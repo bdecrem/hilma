@@ -2,13 +2,13 @@
 // Builds Ola's landing page into the repo's public/ola-site/ (served at ola.cx/ by a host rewrite of
 // / to /ola-site/index.html): index.html, 404.html, icons, the share card, site.webmanifest, fonts.
 //   node build.mjs            the pages (fast, no browser)
-//   node build.mjs --images   also the PNG icons and the share card, rendered with Playwright
+//   node build.mjs --images   also the share cards, rendered with Playwright (the PNG icons: ../brand/icon/web-icons.py)
 // The drawing lives in src/drawing.mjs, the signature in signature.svg, the fonts come from
 // src/fonts.py. No page loads anything from another origin; check.mjs proves it.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { word, mark, ulURI, BTN, scene, T, cr } from './src/drawing.mjs'
+import { word, ulURI, BTN, scene, T, cr } from './src/drawing.mjs'
 // The drawing on the page since 2026-11-17: the datacenter with its own power and water (a wind
 // turbine in front of the computer, a stone-and-bamboo fountain where the plant stood), with the tour:
 // point at a thing and the caption says what it does for the datacenter.
@@ -38,7 +38,6 @@ const SIG_INNER = sigSrc.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$
 const signature = () => `<svg class="sig" viewBox="${SIG_VB}" role="img" aria-label="Bart">${SIG_INNER.includes('fill="currentColor"') ? SIG_INNER : `<g fill="currentColor">${SIG_INNER}</g>`}</svg>`
 
 // ---------- shared head and styles ----------
-const xmlns = (svg) => svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
 const grain = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='8'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 ${T.grain} 0'/></filter><rect width='100%' height='100%' filter='url(#g)'/></svg>`)}")`
 
 const fontFaces = (base) => `
@@ -298,8 +297,10 @@ html,body{width:1200px;height:630px;overflow:hidden;padding:0}
 }
 
 // ---------- icons ----------
-const favicon = xmlns(mark(32, T))
-const iconPage = (px, full) => `<!doctype html><html><body style="margin:0;background:transparent">${full ? mark(px, T).replace(/rx="[\d.]+"/, 'rx="0"') : mark(px, T)}</body></html>`
+// The tab and home-screen icons are Bart's app icon, "the tag" (OLA-92), the same as the web app's and
+// the Mac and iPhone apps': favicon.svg is the full-bleed master copied as it is, and the PNGs are made
+// from it by ../brand/icon/web-icons.py (run that after the master changes). Nothing is drawn here.
+const ICON_MASTER = path.join(HERE, '..', 'brand', 'icon', 'ola-icon-fullbleed.svg')
 const manifest = {
   name: 'Ola',
   short_name: 'Ola',
@@ -362,7 +363,7 @@ figcaption a{color:var(--link);font-size:15px}` })}
 </html>
 `)
 }
-fs.writeFileSync(path.join(OUT, 'favicon.svg'), favicon + '\n')
+fs.copyFileSync(ICON_MASTER, path.join(OUT, 'favicon.svg'))
 fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify(manifest, null, 2) + '\n')
 
 const pairs = [['text on ground', T.text, T.ground], ['text2 on ground', T.text2, T.ground], ['button', T.btnText, T.btn], ['button hover', T.btnHoverText, T.btnHover], ['button focus', T.btnText, T.link], ['link hover', T.link, T.ground]]
@@ -374,15 +375,6 @@ if (process.argv.includes('--images')) {
   const browser = await chromium.launch()
   const tmp = fs.mkdtempSync(path.join(HERE, '.render-'))
   try {
-    for (const [file, px, scale, full] of [['favicon-16.png', 16, 1], ['favicon-32.png', 32, 1], ['apple-touch-icon.png', 180, 1, true], ['icon-192.png', 192, 1, true], ['icon-512.png', 512, 1, true]]) {
-      const src = path.join(tmp, `icon-${px}.html`)
-      // 180 and up use the full-bleed tile: iOS and Android round the corners themselves
-      fs.writeFileSync(src, iconPage(px <= 32 ? px : 180, full).replace(/width="\d+" height="\d+"/, `width="${px}" height="${px}"`))
-      const page = await browser.newPage({ viewport: { width: px, height: px }, deviceScaleFactor: scale })
-      await page.goto(pathToFileURL(src).href)
-      await page.locator('svg').screenshot({ path: path.join(OUT, file), omitBackground: true })
-      await page.close()
-    }
     const og = path.join(tmp, 'og.html')
     fs.writeFileSync(og, ogCard(pathToFileURL(OUT).href + '/'))
     const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 })
@@ -403,5 +395,5 @@ if (process.argv.includes('--images')) {
     await browser.close()
     fs.rmSync(tmp, { recursive: true, force: true })
   }
-  console.log('images written: favicons 16/32, apple-touch-icon 180, icons 192/512, og.png 1200×630')
+  console.log('images written: og.png and architecture-og.png 1200×630 (the icons come from ../brand/icon/web-icons.py)')
 }
