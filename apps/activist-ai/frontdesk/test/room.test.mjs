@@ -6,7 +6,7 @@
 // fake opencode socket says a run is executing.
 // Run: node --test test/room.test.mjs (also part of frontdesk/check.mjs).
 import assert from 'node:assert/strict'
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { test } from 'node:test'
@@ -103,6 +103,56 @@ test('a start that is not use (the update restarting parked projects) keeps the 
     await w.ensureRunning(gone, { use: false })
     await w.ensureRunning('park-y')
     assert.ok(!up.has(gone), `${gone} kept its idle clock and was stopped for park-y: ${[...up].join(', ')}`)
+  } finally {
+    w.close()
+  }
+})
+
+// OLA-469: the Studio's front desk tried every minute to stop eleven test projects destroyed with
+// ws.mjs (2,291 "idle stop failed (START_FAILED)" lines). Only a running project is stopped for
+// idleness; one whose state folder is gone is forgotten; and after a restart an idle project is
+// not counted as just used (from OLA-546: it held one of the four places 5 more minutes).
+test('the idle stop leaves a project that is not running alone, forgets a destroyed one, and a restart does not count every project as just used', async () => {
+  const up = new Set()
+  const calls = []
+  const wsRun = async (cmd, slug) => (calls.push(`${cmd} ${slug}`), cmd === 'stop' ? void up.delete(slug) : void up.add(slug))
+  const dir = mkdtempSync(path.join(tmp, 'fd-'))
+  const db = openDb(dir)
+  db.prepare("INSERT INTO teams (slug, name, created_at) VALUES ('t469', 'T', 0)").run()
+  for (const s of ['gone-469', 'down-469', 'up-469']) db.prepare("INSERT INTO workspaces (slug, name, team_id, status, created_at) VALUES (?, ?, 1, 'active', 0)").run(s, s)
+  for (const s of ['down-469', 'up-469']) mkdirSync(wsPaths(s).dir, { recursive: true, mode: 0o700 })
+  up.add('up-469')
+  const lines = []
+  const mk = () => makeWorkspaces({ db, keys: loadKeys(dir), log: (m) => lines.push(m), idleStopMs: 1000, runCeilingMs: 0, roomIdleMs: 60_000, wsRun, runningIds: () => [...up] })
+  // Restarted: the running idle project is held at most roomIdleMs (60 s here) from now, never more.
+  let w = mk()
+  try {
+    await pause(1300)
+    await w.sweep()
+    await pause(50)
+    assert.ok(calls.includes('stop up-469'), `the running idle project is stopped: ${calls.join(', ')}`)
+    assert.ok(!calls.some((c) => /down-469|gone-469/.test(c)), `nothing is stopped that is not running: ${calls.join(', ')}`)
+    assert.ok(!lines.some((l) => /failed/.test(l)), lines.join('\n'))
+    // The destroyed one is not tracked after the restart; a later sweep tries nothing.
+    calls.length = 0
+    for (let i = 0; i < 3; i++) await w.sweep()
+    assert.deepEqual(calls, [])
+  } finally {
+    w.close()
+  }
+  // One tracked while running, destroyed afterwards (ws.mjs destroy removes the state folder): forgotten.
+  w = mk()
+  try {
+    up.add('down-469')
+    await w.ensureRunning('down-469')
+    up.delete('down-469')
+    rmSync(wsPaths('down-469').dir, { recursive: true, force: true })
+    await pause(1100)
+    calls.length = 0
+    await w.sweep()
+    await w.sweep()
+    assert.ok(!calls.some((c) => c.includes('down-469')), calls.join(', '))
+    assert.equal(lines.filter((l) => l === 'down-469: its workspace is gone (destroyed), no longer tracked').length, 1, lines.join('\n'))
   } finally {
     w.close()
   }

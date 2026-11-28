@@ -318,8 +318,20 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     if (sweeping) return
     sweeping = true
     try {
+      // OLA-469: only a running project is stopped. One whose state folder is gone (destroyed with
+      // ws.mjs) is forgotten; one that is simply not running is left alone. Before, eleven destroyed
+      // test projects were "stopped" every minute and failed every time (2,291 log lines in a day).
+      let up = null
+      try {
+        up = new Set(runningIds())
+      } catch {}
       for (const slug of [...lastUse.keys()]) {
         if (starting.has(slug) || stopping.has(slug) || asleep.has(slug)) continue
+        if (!existsSync(ws.paths(slug).dir)) {
+          drop(slug)
+          continue
+        }
+        if (up && !up.has(slug)) continue
         const now = Date.now()
         const counting = track(slug, now, await active(slug))
         if (counting > 0) {
@@ -339,9 +351,22 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
       sweeping = false
     }
   }
-  // Every workspace the platform knows counts as just used when the front desk starts, so one left
-  // running across a restart is stopped after the same idle time.
-  for (const w of db.prepare("SELECT slug FROM workspaces WHERE status = 'active'").all()) lastUse.set(w.slug, Date.now())
+  // A project the front desk no longer tracks: its computer is gone (destroyed with ws.mjs).
+  function drop(slug) {
+    for (const m of [lastUse, lastRun, busy, runs, secretsSeen, refused]) m.delete(slug)
+    reset(slug)
+    log(`${slug}: its workspace is gone (destroyed), no longer tracked`)
+  }
+  // When the front desk starts, every workspace the platform knows that still has its state folder
+  // is tracked. Its idle clock starts from its last prompt, but at most roomIdleMs ago (OLA-469,
+  // from OLA-546: counted as just used, an idle project held one of the four places 5 more minutes
+  // after a restart). One prompted 2 minutes ago is still held 3 more; the idle stop waits
+  // idleStopMs - roomIdleMs at least, as before nearly the same time.
+  {
+    const now = Date.now()
+    for (const w of db.prepare("SELECT slug FROM workspaces WHERE status = 'active'").all())
+      if (existsSync(ws.paths(w.slug).dir)) lastUse.set(w.slug, Math.max(lastPrompt.get(w.slug) ?? 0, now - roomIdleMs))
+  }
   const sweepMs = Math.max(1000, Math.min(60_000, Math.min(idleStopMs > 0 ? idleStopMs : Infinity, runCeilingMs > 0 ? runCeilingMs : Infinity) / 4))
   const sweeper = idleStopMs > 0 || runCeilingMs > 0 ? setInterval(sweep, sweepMs) : null
   sweeper?.unref()
