@@ -38,7 +38,7 @@
 // included, under /work/.ola), so `files` shows all of it and `destroy` removes all of it.
 import { spawn, spawnSync } from 'node:child_process'
 import { createHash, randomBytes } from 'node:crypto'
-import { chmodSync, closeSync, cpSync, createReadStream, createWriteStream, existsSync, lstatSync, mkdirSync, mkdtempSync, openSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync, realpathSync } from 'node:fs'
+import { appendFileSync, chmodSync, closeSync, cpSync, createReadStream, createWriteStream, existsSync, lstatSync, mkdirSync, mkdtempSync, openSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync, realpathSync } from 'node:fs'
 import http from 'node:http'
 import { homedir, tmpdir } from 'node:os'
 import path from 'node:path'
@@ -657,8 +657,20 @@ export async function reopen(id) {
   })
 }
 
+// Every stop on purpose leaves one line, so the alarm (ops/watch.mjs) can tell a check stopping its
+// own VMs from every project stopping at once (OLA-107: 7 of 18 saved drops were checks stopping
+// theirs through this file, which logged nothing). Never fails the stop.
+const STOPS_LOG = process.env.OLA_STOPS_LOG || path.join(homedir(), 'Library/Logs/ola/vm-stops.log')
+function noteStop(id) {
+  try {
+    mkdirSync(path.dirname(STOPS_LOG), { recursive: true, mode: 0o700 })
+    if (existsSync(STOPS_LOG) && statSync(STOPS_LOG).size > 4 * 1024 * 1024) renameSync(STOPS_LOG, `${STOPS_LOG}.1`)
+    appendFileSync(STOPS_LOG, JSON.stringify({ t: new Date().toISOString(), vm: names(id).container, by: path.basename(process.argv[1] || 'node') }) + '\n', { mode: 0o600 })
+  } catch {}
+}
+
 function stopQuietly(id) {
-  if (inspect(id)) ctr(['stop', names(id).container], { allowFail: true, timeout: 120_000 })
+  if (inspect(id)) noteStop(id), ctr(['stop', names(id).container], { allowFail: true, timeout: 120_000 })
   closeDoor(id)
   closeRelay('desk', id)
 }
@@ -697,7 +709,7 @@ async function startLocked(id) {
 export function stop(id) {
   known(id)
   // A container a rotation removed and has not made again is already stopped.
-  if (inspect(id)) ctr(['stop', names(id).container], { allowFail: true })
+  if (inspect(id)) noteStop(id), ctr(['stop', names(id).container], { allowFail: true })
   closeDoor(id)
   closeRelay('desk', id)
 }

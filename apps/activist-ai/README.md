@@ -1792,7 +1792,13 @@ not to run at all), `KEY_FROM`, `ALMANAC_URL`, `PUBLIC_HOST`. Tests: `node --tes
 **Warnings (the daily note, never a text of their own):**
 
 - **"every running project stopped at once"**: 2 or more sealed VMs ran at the last run and none
-  now, with no deploy in progress (a check suite stopping only its own VMs does not count). The
+  now, with no deploy in progress (a check suite stopping only its own VMs does not count), and not
+  every one of them ended on purpose. On purpose (OLA-107, since Nov 28): the front desk's idle stop
+  (its log), a `ws.mjs stop` (each one writes a line to `~/Library/Logs/ola/vm-stops.log`), or the VM
+  removed by whoever made it (gone from `container list --all`). The 18 drops saved Nov 17 to 28 were
+  all of these, none a crash and none the network: the apiserver kept the same process the whole time.
+  `container system status` on the mini says "apiserver is not running" even while it runs; trust
+  `container list`. The
   evidence is in `~/Library/Logs/ola/watch-vm-drop-<time>.txt`: what ran before, memory, disk, the
   container system's status and its log for the last 10 minutes, and the front desk log's recent
   lines about starting and stopping (an idle stop of two projects in one window looks the same;

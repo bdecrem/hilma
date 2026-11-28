@@ -59,7 +59,7 @@
 // OLA_WATCH_NOW fakes the clock (tests).
 import { execFile } from 'node:child_process'
 import dns from 'node:dns'
-import { existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, statSync, writeFileSync } from 'node:fs'
+import { closeSync, existsSync, openSync, readSync, mkdirSync, readFileSync, readdirSync, realpathSync, renameSync, statSync, writeFileSync } from 'node:fs'
 import http from 'node:http'
 import net from 'node:net'
 import { homedir } from 'node:os'
@@ -321,10 +321,14 @@ const probes = {
     const r = await httpGet({ host: u.hostname, port: Number(u.port || 80), p: u.pathname + u.search, headers: { host: u.host } })
     return { status: r.status, error: r.error }
   },
-  async vms(S) {
-    const r = await run(S.CONTAINER_BIN, ['list', '-q'])
+  async vms(S, since) {
+    const ids = (out) => out.split('\n').map((s) => s.trim()).filter((s) => /^ola-/.test(s)).sort()
+    const [r, a] = await Promise.all([run(S.CONTAINER_BIN, ['list', '-q']), run(S.CONTAINER_BIN, ['list', '--all', '-q'])])
     if (!r.ok) return { running: null, error: (r.err || `exit ${r.code}`).trim().slice(0, 200) }
-    return { running: r.out.split('\n').map((s) => s.trim()).filter((s) => /^ola-/.test(s)).sort() }
+    // How a VM can end on purpose (OLA-107: all 18 drops saved Nov 17 to 28 were one of these, none
+    // a crash): the front desk stopped it for being idle (its log says so), or whoever made it
+    // removed it (a check deleting its own VMs: it is gone from `list --all`).
+    return { running: ids(r.out), all: a.ok ? ids(a.out) : null, idle: idleStops(since) }
   },
   nightly(S, now) {
     const files = []
@@ -411,14 +415,19 @@ function judge(S, r, now, prev) {
     // when none of them belonged to staging (suites stop only their own).
     let drop = null
     if (before && before.length >= S.VM_DROP_MIN && now0.length === 0) {
-      const explained = deploying || prev.vms?.deploying || ((suite || prev.vms?.suite) && !before.some((id) => ours.has(id)))
-      drop = { before, explained, deploying, suite }
+      const idle = new Set(v.idle ?? [])
+      const how = Object.fromEntries(before.map((id) => [id, idle.has(id) ? 'stopped on purpose' : v.all && !v.all.includes(id) ? 'removed' : v.running === null ? 'unknown' : 'stopped, cause not logged']))
+      const onPurpose = v.running !== null && before.every((id) => how[id] === 'stopped on purpose' || how[id] === 'removed')
+      const explained = deploying || prev.vms?.deploying || ((suite || prev.vms?.suite) && !before.some((id) => ours.has(id))) || onPurpose
+      drop = { before, explained, deploying, suite, onPurpose, how }
     }
     c.push({ id: 'vms', item: 6, level: v.running === null ? 'warn' : 'ok', note: 'the system that runs projects did not answer', detail: v.running === null ? `vms: ${v.error}` : `${now0.length} VM(s) running` })
     if (drop && !drop.explained) c.push({ id: 'vm-drop', item: 6, level: 'warn', event: true, note: `every running project stopped at once (${drop.before.length} of them, at ${clock(S, now)})`, detail: `vm drop: ${drop.before.join(' ')} -> none`, drop })
-    else if (drop) c.push({ id: 'vm-drop', item: 6, level: 'ok', detail: `vm drop explained (${drop.deploying ? 'deploy' : 'check suite'})` })
+    else if (drop) c.push({ id: 'vm-drop', item: 6, level: 'ok', detail: `vm drop explained (${drop.deploying || prev.vms?.deploying ? 'deploy' : drop.onPurpose ? before.map((id) => `${id} ${drop.how[id]}`).join(', ') : 'check suite'})` })
     r.vms.deploying = deploying || undefined
     r.vms.suite = suite || undefined
+    delete r.vms.all
+    delete r.vms.idle
   }
   if (r.nightly) {
     for (const f of r.nightly.files) {
@@ -618,6 +627,49 @@ export function loadState() {
     return { version: 1 }
   }
 }
+/** The VMs stopped on purpose since `since`: the front desk's idle stops (`<slug>: stopped after N min
+ *  idle` in its log) and every `ws.mjs stop` (vm-stops.log, written by workspace/ws.mjs, OLA-107). */
+export function idleStops(since) {
+  const out = tail(path.join(LOGS, 'frontdesk.log'), since, (e) => {
+    const m = /^(\S+): stopped after \d+ min idle/.exec(e?.msg ?? '')
+    return m && `ola-${m[1]}`
+  })
+  out.push(...tail(process.env.OLA_STOPS_LOG || path.join(LOGS, 'vm-stops.log'), since, (e) => typeof e?.vm === 'string' && e.vm))
+  return [...new Set(out)].sort()
+}
+/** The JSON lines of a log since `since` (a minute of slack), each through `pick`. The front desk's log
+ *  is large (half a million lines on Nov 28) and busy: only its last 4 MB are read, hours of it. */
+function tail(f, since, pick) {
+  const out = []
+  let text = ''
+  try {
+    const size = statSync(f).size
+    const n = Math.min(size, 4 * 1024 * 1024)
+    const buf = Buffer.alloc(n)
+    const fd = openSync(f, 'r')
+    try {
+      readSync(fd, buf, 0, n, size - n)
+    } finally {
+      closeSync(fd)
+    }
+    text = buf.toString('utf8')
+  } catch {
+    return out
+  }
+  const from = since ? Date.parse(since) - 60_000 : 0
+  for (const line of text.split('\n')) {
+    let e
+    try {
+      e = JSON.parse(line)
+    } catch {
+      continue
+    }
+    const id = pick(e)
+    if (id && Date.parse(e.t) >= from) out.push(id)
+  }
+  return out
+}
+
 function saveState(state) {
   mkdirSync(path.dirname(STATE), { recursive: true, mode: 0o700 })
   const tmp = `${STATE}.tmp`
@@ -639,11 +691,12 @@ async function saveDropEvidence(S, drop, readings, now) {
     `Every running sealed VM stopped at once, seen at ${new Date(now).toISOString()} (between this run and the one before).`,
     `Running at the run before: ${drop.before.join(' ')}`,
     `Running now: none`,
+    `How each ended: ${drop.before.map((id) => `${id} ${drop.how?.[id] ?? '?'}`).join(', ')} (stopped on purpose = the front desk's idle stop or ws.mjs stop logged it; removed = gone from container list --all)`,
     `Deploy in progress: ${drop.deploying ? 'yes' : 'no'}; a check suite held the lock: ${drop.suite ? 'yes' : 'no'}`,
     `Memory now: ${m ? `${m.pressure}, swap ${m.swapPct}% of ${m.swapTotalMB} MB` : 'not read'}; at the run before: ${readings.prevMemory ?? 'not read'}`,
     `Disk free: ${readings.disk?.freeGB ?? '?'} GB`,
     '',
-    '--- container system status',
+    "--- container system status (on this mini it says the apiserver is not running even while it runs and answers: OLA-107; trust 'container list')",
     redact(status.out || status.err).trim(),
     '',
     '--- container system logs, last 10 minutes (tail)',
@@ -678,7 +731,7 @@ export async function runOnce({ dry = false, only = null, force = [] } = {}) {
     want('web') && probes.web(S).then((v) => (r.web = v)),
     want('public') && probes.public(S).then((v) => (r.public = v)),
     want('almanac') && probes.almanac(S).then((v) => (r.almanac = v)),
-    want('vms') && probes.vms(S).then((v) => (r.vms = v)),
+    want('vms') && probes.vms(S, state.lastRun?.at).then((v) => (r.vms = v)),
   ])
   if (want('nightly')) r.nightly = probes.nightly(S, now)
   if (!want('memory')) r.memoryForEvidence = r.memory

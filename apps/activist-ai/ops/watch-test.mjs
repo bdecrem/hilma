@@ -26,6 +26,7 @@ const SECRET = 'VK-fake-9f8e7d6c5b4a39281706f5e4d3c2b1a0'
 const CONTAINER_FAKE = [
   'case "$1 $2" in',
   `  "list -q") cat "${T}/vms";;`,
+  `  "list --all") if [ -f "${T}/vms-all" ]; then cat "${T}/vms-all"; else cat "${T}/vms"; fi;;`,
   '  "system status") echo "status running"; echo "containers.running 0";;',
   `  "system logs") echo "12:01 apiserver: vm ola-a exited, BOX_API_KEY=4e45112f802a4a6da67cb0beb5f823dd OPENCODE_PASSWORD=GB-K0Ma5rZE4kr"; echo "12:01 apiserver: memory pressure critical";;`,
   'esac',
@@ -38,11 +39,13 @@ function script(name, body) {
   writeFileSync(path.join(BIN, name), `#!/bin/sh\n${body}\n`)
   chmodSync(path.join(BIN, name), 0o755)
 }
-function fakes({ freeGB = 36, level = 1, swapUsed = 900, vms = '', tunnel = 'running' } = {}) {
+function fakes({ freeGB = 36, level = 1, swapUsed = 900, vms = '', all = null, tunnel = 'running' } = {}) {
   put('df.out', `Filesystem 1024-blocks Used Available Capacity iused ifree %iused Mounted on\n/dev/disk3s5 239075328 177209344 ${freeGB * 1024 * 1024} 83% 1 1 0% /System/Volumes/Data\n`)
   put('level', `${level}\n`)
   put('swap', `total = 2048.00M  used = ${swapUsed}.00M  free = ${2048 - swapUsed}.00M  (encrypted)\n`)
   put('vms', vms)
+  if (all === null) rmSync(path.join(T, 'vms-all'), { force: true })
+  else put('vms-all', all)
   put('tunnel', tunnel === 'missing' ? '' : `gui/501/cx.ola.tunnel = {\n\tstate = ${tunnel}\n}\n`)
 }
 const ssl = (...a) => {
@@ -347,13 +350,14 @@ test('every VM stopping at once: evidence saved (no secrets in it), a warning, t
   fakes({ vms: 'buildkit\nola-stage-a\nola-x-chk-a\n' })
   await watch(at('14:00'))
   writeFileSync(path.join(LOGS, 'frontdesk.log'), 'ready\nstopped stage-a after 30 min idle token=abcdefabcdefabcdefabcdefabcdef\nsigned in kim\n')
-  fakes({ vms: 'buildkit\n' })
+  fakes({ vms: 'buildkit\n', all: 'buildkit\nola-stage-a\nola-x-chk-a\n' }) // both still exist, stopped: not on purpose
   const r = await watch(at('14:02'))
   assert.deepEqual(r.sent, [])
   assert.match(r.out, /warn vm-drop/)
   const file = readdirSync(LOGS).find((f) => f.startsWith('watch-vm-drop-'))
   const ev = readFileSync(path.join(LOGS, file), 'utf8')
   assert.match(ev, /Running at the run before: ola-stage-a ola-x-chk-a/)
+  assert.match(ev, /How each ended: ola-stage-a stopped, cause not logged, ola-x-chk-a stopped, cause not logged/)
   assert.match(ev, /Memory now: normal, swap 44%/)
   assert.match(ev, /apiserver: vm ola-a exited/)
   assert.doesNotMatch(ev, /4e45112f802a4a6da67cb0beb5f823dd|GB-K0Ma5rZE4kr/)
@@ -389,6 +393,23 @@ test('every VM stopping during a deploy is explained: no warning', async () => {
   const r = await watch(at('14:02'))
   assert.doesNotMatch(r.out, /warn vm-drop/)
   assert.match(r.out, /vm drop explained \(deploy\)/)
+})
+
+test('every VM stopping at once on purpose (an idle stop and a check removing its own) is explained: no warning, no evidence file (OLA-107)', async () => {
+  fakes({ vms: 'ola-kite\nola-chk9-a\nola-chk9-b\n' })
+  await watch(at('14:00'))
+  writeFileSync(path.join(LOGS, 'vm-stops.log'), JSON.stringify({ t: at('14:01'), vm: 'ola-chk9-b', by: 'check.mjs' }) + '\n')
+  writeFileSync(path.join(LOGS, 'frontdesk.log'), [JSON.stringify({ t: at('13:00'), event: 'frontdesk', msg: 'chk9-a: stopped after 30 min idle' }), JSON.stringify({ t: at('14:01'), event: 'frontdesk', msg: 'kite: stopped after 30 min idle' })].join('\n') + '\n')
+  fakes({ vms: '', all: 'ola-kite\nola-chk9-b\n' }) // kite stopped by the front desk, chk9-a deleted by its check, chk9-b stopped by ws.mjs stop
+  const r = await watch(at('14:02'))
+  assert.doesNotMatch(r.out, /warn vm-drop/)
+  assert.match(r.out, /vm drop explained \(ola-chk9-a removed, ola-chk9-b stopped on purpose, ola-kite stopped on purpose\)/)
+  assert.equal(readdirSync(LOGS).filter((f) => f.startsWith('watch-vm-drop-')).length, 0)
+  // An idle stop logged before the run before does not explain a later drop.
+  fakes({ vms: 'ola-chk9-a\nola-kite\n', all: 'ola-chk9-a\nola-kite\n' })
+  await watch(at('14:04'))
+  fakes({ vms: '', all: 'ola-chk9-a\nola-kite\n' })
+  assert.match((await watch(at('14:06'))).out, /warn vm-drop/)
 })
 
 test('a nightly status file that failed is a warning', async () => {
