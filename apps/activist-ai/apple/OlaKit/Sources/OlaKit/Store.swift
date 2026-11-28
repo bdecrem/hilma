@@ -46,6 +46,10 @@ public final class OlaStore {
   /// How often a session shown as working is compared with the server (a missed event can never
   /// leave it stuck on "Working"). Tests shorten it.
   public var watchInterval: TimeInterval = 12
+  /// An update of Ola's server restarts its front desk, which ends the event stream; it is back
+  /// within a second. Only a stream gone this long is shown as lost (OLA-94, as the website does).
+  public var lostAfter: TimeInterval = 5
+  private var lostTimer: Task<Void, Never>?
   private var watchdog: Task<Void, Never>?
   public var onRunEnded: ((_ session: SessionInfo, _ turn: Turn) -> Void)?
   public var onApproval: ((_ session: SessionInfo, _ approval: Approval) -> Void)?
@@ -215,19 +219,23 @@ public final class OlaStore {
   }
 
   private func listen(_ client: OpenCodeClient) async {
-    var backoff: UInt64 = 1
+    // The first retry goes at once (250 ms), then doubling to 10 s (OLA-94).
+    var backoff: UInt64 = 250
     var first = true
     // A listener for a server the store has moved away from must not touch its state (2026-11-16:
     // after several switches an old listener set "connecting" over the new one's "open", for good).
     func current() -> Bool { !Task.isCancelled && self.client === client }
     while current() {
       do {
-        if case .lost = connection {} else { connection = .connecting }
+        // A stream that was open and dropped stays shown open while it comes back (lostTimer).
+        if case .lost = connection {} else if lostTimer == nil { connection = .connecting }
         for try await ev in client.events() {
           guard current() else { return }
           if ev["type"].str == "server.connected" {
+            lostTimer?.cancel()
+            lostTimer = nil
             connection = .open
-            backoff = 1
+            backoff = 250
             await refresh(resync: !first)
             first = false
             continue
@@ -243,9 +251,21 @@ public final class OlaStore {
         // A cloud project rests after a while unused, and its event stream alone does not wake it
         // (as a website tab's does not). With the app in front, any other request does: the list.
         if case OlaError.server(503, _) = error, config?.account == true, isActive { _ = try? await client.sessions() }
-        if case .lost = connection {} else { connection = .lost(since: .now, why: (error as? OlaError)?.detail ?? error.localizedDescription) }
-        try? await Task.sleep(nanoseconds: backoff * 1_000_000_000)
-        backoff = min(backoff * 2, 10)
+        let why = (error as? OlaError)?.detail ?? error.localizedDescription
+        if case .open = connection {
+          // It was open: lost only if it is not back within lostAfter.
+          if lostTimer == nil {
+            let since = Date.now, wait = lostAfter
+            lostTimer = Task { [weak self] in
+              try? await Task.sleep(nanoseconds: UInt64(wait * 1_000_000_000))
+              guard let self, !Task.isCancelled, self.client === client else { return }
+              self.lostTimer = nil
+              if case .open = self.connection { self.connection = .lost(since: since, why: why) }
+            }
+          }
+        } else if case .lost = connection {} else { connection = .lost(since: .now, why: why) }
+        try? await Task.sleep(nanoseconds: backoff * 1_000_000)
+        backoff = min(backoff * 2, 10_000)
       }
     }
   }
