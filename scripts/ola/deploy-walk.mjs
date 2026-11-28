@@ -17,6 +17,10 @@
 //   R2 done                → R4, a short follow-up on page A ("after")
 // --now signs in at once: for an update whose suites are all unit suites (no front desk suite
 // pass to wait for, and no VM suite a woken project could fill the machine for).
+// --kick gateway|tls does to that job what a deploy does when its code changed (launchctl
+// kickstart -k), with no deploy: R2's long answer is streaming when it happens, the upload and R3
+// go at the kick. Implies --now. Run it holding the test turn (ops/turn.mjs run) so no deploy
+// goes at the same time.
 // Page B reloads the home page every ~0.7 s from the start until 90 s after the restart.
 // The password and the setup link live in <out>/.secret (mode 600) and are never printed.
 import { spawn, spawnSync } from 'node:child_process'
@@ -36,6 +40,8 @@ const ID = process.env.OLA94_ID || 'ola94-check'
 const SECRET = path.join(OUT, '.secret')
 // On the mini itself (the runner), OLA94_LOCAL=1 runs the mini's side in a local shell instead of ssh.
 const onMini = (opts, cmd) => (process.env.OLA94_LOCAL === '1' ? ['bash', ['-c', cmd]] : ['ssh', [...opts, SSH, cmd]])
+const KICK = opt('--kick', null)
+if (KICK && !['gateway', 'tls'].includes(KICK)) throw new Error('--kick gateway|tls')
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const iso = (t = Date.now()) => new Date(t).toISOString().slice(11, 23)
 
@@ -138,11 +144,12 @@ watcher.stdout.on('data', (d) => {
       if (o.to === '-') marks.deskDown ??= Date.now()
       else marks.deskUp ??= Date.now()
     }
+    if (KICK && o.kind === 'pid' && o.job === `cx.ola.${KICK}` && o.to !== '-' && marks.kicked) marks.kickUp ??= Date.now()
     if (o.kind === 'pid' && o.job !== 'cx.ola.frontdesk') marks.otherRestart = (marks.otherRestart ?? []).concat(o.job)
   }
 })
 watcher.stderr.on('data', (d) => ev('mini:stderr', { s: String(d).slice(0, 200) }))
-const restartAt = () => marks.deskUp ?? marks.deskDown
+const restartAt = () => marks.deskUp ?? marks.deskDown ?? marks.kickUp
 
 const { chromium } = await import('playwright')
 const browser = await chromium.launch()
@@ -162,7 +169,7 @@ const shot = async (p, label) => {
 
 // The project's computer must stay asleep while the front desk suite checks the machine has room
 // (a running project fills it and the deploy is refused): sign in only once that suite passed.
-if (!args.includes('--now')) {
+if (!args.includes('--now') && !KICK) {
   ev('waiting for the front desk suite to pass before waking the project')
   const endW = Date.now() + Number(opt('--max-min', 40)) * 60_000
   while (!marks.fdPassed && !marks.refused && Date.now() < endW) await sleep(250)
@@ -216,6 +223,7 @@ async function ask(p, name, text) {
   ev(`${name}:shown`, { ms: Date.now() - t0 })
   return t0
 }
+const firstWordsAt = {}
 async function finish(p, name, t0, limitMs) {
   const end = Date.now() + limitMs
   let firstWords = null
@@ -223,7 +231,7 @@ async function finish(p, name, t0, limitMs) {
     const turn = p.locator('.drawer .turn').last()
     const st = await turn.getAttribute('data-status').catch(() => null)
     const said = ((await turn.locator('.said-ola').innerText().catch(() => '')) || '').trim()
-    if (said && !firstWords) (firstWords = Date.now()), ev(`${name}:first-words`, { ms: firstWords - t0 })
+    if (said && !firstWords) (firstWords = Date.now()), (firstWordsAt[name] = firstWords), ev(`${name}:first-words`, { ms: firstWords - t0 })
     const card = p.locator('.drawer .question-card').last()
     if ((await card.count()) && (await card.isVisible().catch(() => false))) {
       const opt1 = card.locator('.question-option').first()
@@ -345,8 +353,22 @@ async function upload() {
 
 const until = async (fn, ms) => { const end = Date.now() + ms; while (!fn()) { if (Date.now() > end) return false; await sleep(150) } return true }
 const maxMs = Number(opt('--max-min', 40)) * 60_000
-ev('waiting for the deploy', { maxMin: maxMs / 60000 })
 let r1 = null
+let r2 = null
+let up = null
+if (KICK) {
+  // No deploy: the long answer first, and the kick once its words are coming.
+  // Long enough to stream well past the gateway's 5 s drain (Ola's model writes ~250 words a second).
+  const t2 = await ask(A, 'R2', 'Write a very long plain-text handbook, at least 4000 words, right here in the conversation (no files): how a small block association runs its first year of meetings, who speaks, how notes are taken, how decisions are made, how money is handled, how disagreements are settled.')
+  r2 = t2 ? finish(A, 'R2', t2, 12 * 60_000) : null
+  await until(() => firstWordsAt.R2, 240_000)
+  up = upload()
+  marks.kicked = Date.now()
+  const k = spawnSync(...onMini([], `/bin/launchctl kickstart -k gui/$(id -u)/cx.ola.${KICK}`), { encoding: 'utf8' })
+  ev('kicked', { job: `cx.ola.${KICK}`, status: k.status, err: (k.stderr || '').trim().slice(0, 160), msAfterFirstWords: marks.kicked - (firstWordsAt.R2 ?? marks.kicked) })
+  if (k.status !== 0) problem(`could not kickstart cx.ola.${KICK}`)
+} else {
+ev('waiting for the deploy', { maxMin: maxMs / 60000 })
 if (await until(() => marks.tls || marks.restartSuite || marks.refused, maxMs)) {
   if (marks.refused && !marks.tls) ev('the deploy was refused before the restart')
   else {
@@ -356,8 +378,6 @@ if (await until(() => marks.tls || marks.restartSuite || marks.refused, maxMs)) 
 }
 await until(() => marks.suitesDone || restartAt() || marks.refused, 15 * 60_000)
 await r1
-let r2 = null
-let up = null
 if (!marks.refused || marks.restartSuite) {
   up = upload()
   // R1 may still run: the long answer goes as soon as the composer is free.
@@ -365,6 +385,7 @@ if (!marks.refused || marks.restartSuite) {
   const t2 = await ask(A, 'R2', 'Write a long plain-text guide, about 1200 words, right here in the conversation (no files): how a small block association runs its first meeting, who speaks, how notes are taken, how decisions are made.')
   ev('R2 sent relative to the restart suite', { msAfterSuite: Date.now() - (marks.restartSuite ?? Date.now()) })
   r2 = t2 ? finish(A, 'R2', t2, 12 * 60_000) : null
+}
 }
 await until(() => restartAt(), 120_000)
 await shot(A, 'A-at-restart')
@@ -391,7 +412,8 @@ await openDrawer(A)
 await sleep(3000)
 const turns = await A.locator('.drawer .turn').count()
 ev('A:after-fresh-load', { turns, text: (await A.locator('.drawer').innerText()).replace(/\s+/g, ' ').slice(0, 400) })
-if (turns < 4) problem('A: after a fresh load the conversation has fewer turns than were sent', { turns, sent: 4 })
+const sentA = KICK ? 3 : 4
+if (turns < sentA) problem('A: after a fresh load the conversation has fewer turns than were sent', { turns, sent: sentA })
 await shot(A, 'A-fresh-load')
 watcher.kill()
 await browser.close()

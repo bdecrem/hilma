@@ -86,7 +86,7 @@ export const CIPHERS = [
   'ECDHE-ECDSA-CHACHA20-POLY1305',
   'ECDHE-RSA-CHACHA20-POLY1305',
 ].join(':')
-const KNOWN = ['LISTEN', 'UPSTREAM', 'CERT_DIR', 'SERVERNAME', 'PROXY_IN', 'PROXY_OUT', 'GATE', 'GATE_PASSCODE', 'CONNECTIONS_PER_ADDRESS', 'MAX_CONNECTIONS'].map((k) => `OLA_TLS_${k}`)
+const KNOWN = ['LISTEN', 'UPSTREAM', 'CERT_DIR', 'SERVERNAME', 'PROXY_IN', 'PROXY_OUT', 'GATE', 'GATE_PASSCODE', 'CONNECTIONS_PER_ADDRESS', 'MAX_CONNECTIONS', 'DRAIN_MS'].map((k) => `OLA_TLS_${k}`)
 // How long a request waits for the front desk to take connections again (it restarts in a deploy).
 export const UPSTREAM_WAIT_MS = 20_000
 export const GATE = { firstDelayMs: 250, maxDelayMs: 8_000, blockAfter: 10, addressBlockAfter: 100, windowMs: 15 * 60_000, blockMs: 15 * 60_000, maxTracked: 20_000 }
@@ -128,6 +128,8 @@ export function config(env = process.env) {
     passKey: passKey(env),
     perAddress: int('OLA_TLS_CONNECTIONS_PER_ADDRESS', 128, 1, 10_000),
     maxConnections: int('OLA_TLS_MAX_CONNECTIONS', 512, 1, 10_000),
+    // A stop's wait for the requests in flight (drain): under launchd's 20 s before it kills the job.
+    drainMs: int('OLA_TLS_DRAIN_MS', 10_000, 0, 15_000),
   }
 }
 
@@ -314,6 +316,8 @@ export function makeTlsFront(cfg = config()) {
       })
       up.on('response', (r) => {
         answered = true
+        // An event stream stays open for as long as the page does: a stop does not wait for it.
+        if (/^text\/event-stream/i.test(String(r.headers['content-type'] ?? ''))) res.olaSettled?.()
         const out = []
         for (let i = 0; i < r.rawHeaders.length; i += 2) if (!HOP.has(r.rawHeaders[i].toLowerCase())) out.push(r.rawHeaders[i], r.rawHeaders[i + 1])
         res.writeHead(r.statusCode, r.statusMessage, out)
@@ -427,9 +431,17 @@ export function makeTlsFront(cfg = config()) {
   // ------------------------------------------------------------ HTTP/1.1, once TLS is done
   // An HTTP server that never listens: each connection is handed to it after its handshake. Its
   // limits are the front desk's.
+  // Requests in flight, event streams not counted: what a stop waits for (drain, below).
+  let inFlight = 0
   const server = http.createServer(
     { requestTimeout: 15 * 60_000, headersTimeout: 5_000, keepAliveTimeout: 5_000, maxHeaderSize: 8 * 1024, connectionsCheckingInterval: 1_000 },
-    (req, res) => handle(req, res).catch(() => res.destroy()),
+    (req, res) => {
+      inFlight++
+      let open = true
+      res.olaSettled = () => open && ((open = false), inFlight--)
+      res.on('close', res.olaSettled)
+      handle(req, res).catch(() => res.destroy())
+    },
   )
   server.on('upgrade', (_req, sock) => (counts.upgrade++, sock.destroy()))
   server.on('clientError', (_e, sock) => sock.destroy())
@@ -541,7 +553,23 @@ export function makeTlsFront(cfg = config()) {
   }, 60_000)
   report.unref()
 
-  return { cfg, listener, reload, cert: () => current.info, log, close: () => (clearInterval(poll), clearInterval(report), listener.close(), server.close()) }
+  /**
+   * A stop (launchd's SIGTERM, which a deploy sends when this front's code changed, OLA-94): every
+   * request in flight gets up to `ms` to finish, a prompt being sent or an upload included; event
+   * streams are not waited for (they are cut at the exit, and the web app reopens one at once).
+   * The front keeps listening meanwhile: launchd starts the next one only after this one has exited,
+   * so a closed port would refuse every new visitor for the whole wait. Resolves with the number
+   * still in flight (0, or what the time limit cut).
+   */
+  function drain(ms) {
+    const until = Date.now() + ms
+    return new Promise((resolve) => {
+      const tick = () => (inFlight <= 0 || Date.now() >= until ? resolve(Math.max(0, inFlight)) : setTimeout(tick, 20))
+      tick()
+    })
+  }
+
+  return { cfg, listener, reload, drain, inFlight: () => inFlight, cert: () => current.info, log, close: () => (clearInterval(poll), clearInterval(report), listener.close(), server.close()) }
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
@@ -558,7 +586,18 @@ if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToP
     front.log({ msg: 'start', listen: `${cfg.listen.host}:${front.listener.address().port}`, upstream: `${cfg.upstream.host}:${cfg.upstream.port}`, servername: cfg.servername, proxyIn: cfg.proxyIn, proxyOut: cfg.proxyOut, gate: cfg.gate, devicePasses: !!cfg.passKey, ...front.cert() }),
   )
   process.on('SIGHUP', () => front.reload('SIGHUP'))
-  const stop = () => (front.close(), process.exit(0))
+  // launchd's default ExitTimeOut is 20 s before it kills the job: the wait stays under it.
+  let stopping = false
+  const stop = async () => {
+    if (stopping) return
+    stopping = true
+    const t0 = Date.now()
+    const waiting = front.inFlight()
+    const cut = await front.drain(cfg.drainMs)
+    front.log({ msg: 'stopped', waited_ms: Date.now() - t0, in_flight: waiting, cut })
+    front.close()
+    process.exit(0)
+  }
   process.on('SIGTERM', stop)
   process.on('SIGINT', stop)
 }

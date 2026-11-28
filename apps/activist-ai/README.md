@@ -1424,7 +1424,17 @@ first deploy carrying this change (a896f4a5) still restarted all four jobs, sinc
 is the release being replaced: 5 of ngrok's 404 (1 s) and the stream gone 1.5 s. The next one
 (0abcbd59) restarted only the front desk: 0 of 602 requests failed in the two minutes around it, the
 longest gap 0.43 s (the TLS front held 3 requests), and the stream back after 0.46 s. A probe this
-fast also meets ngrok's own limit on new connections now and then (a minute of resets, not a deploy). **On a failed suite nothing that runs is touched**: the message names the suite and its
+fast also meets ngrok's own limit on new connections now and then (a minute of resets, not a deploy).
+A restart of the TLS front itself (when `ops/tls.mjs` changes) was the one that still cut things:
+tried 2026-11-28 with `scripts/ola/deploy-walk.mjs --kick tls` (what a deploy does to the job, with a
+long answer streaming), every open connection went at once, the request being sent was lost ("did
+not reach Ola's computer"), a home page load failed and a 40 MB upload never landed; the same walk
+with `--kick gateway` lost nothing. Now the TLS front's stop waits up to `OLA_TLS_DRAIN_MS` (10 s,
+under launchd's 20 s) for the requests in flight, event streams not counted, and keeps listening
+meanwhile, since launchd starts the next one only after it exits. What is left: the gap while the
+next TLS front starts (well under a second), where new connections are refused; closing it needs a
+relay that never changes in front of the TLS front, Node cannot share a port on macOS (`reusePort`
+is ENOTSUP). **On a failed suite nothing that runs is touched**: the message names the suite and its
 count, says the running version was left alone, and keeps the release for a look; the whole output
 is in `~/Library/Logs/ola/deploy-<commit12>.log`. Running workspaces keep their door and desk from
 the release they were started with until they next start. A deploy takes about as long as the

@@ -675,3 +675,64 @@ test('a GET the stopping front desk cuts before answering is sent again; a POST 
   desk.close()
   assert.deepEqual(seen, ['GET /page', 'GET /page', 'POST /change'])
 })
+
+// ------------------------------------------------------------------ a deploy restarts the TLS front itself (OLA-94)
+test('a stop (SIGTERM) lets the requests in flight finish, a slow POST and an upload, and does not wait for an open event stream (OLA-94)', async () => {
+  const desk = await deskOn(0, (req, res) => {
+    if (req.url === '/sse') return res.writeHead(200, { 'content-type': 'text/event-stream' }), res.write('data: 0\n\n')
+    let n = 0
+    req.on('data', (d) => (n += d.length))
+    req.on('end', () => setTimeout(() => res.end(JSON.stringify({ url: req.url, bytes: n })), req.url === '/slow' ? 1200 : 0))
+  })
+  const f = await startFront({ OLA_TLS_UPSTREAM: `127.0.0.1:${desk.address().port}` })
+  // The stream is open and has its first event before the stop.
+  const sse = await connect(f.port)
+  const sseCut = new Promise((r) => sse.once('close', r))
+  await new Promise((r) => {
+    sse.write(`GET /sse HTTP/1.1\r\nhost: ${NAME}\r\nauthorization: ${BASIC}\r\n\r\n`)
+    sse.once('data', r)
+  })
+  const t0 = Date.now()
+  const slow = get(f.port, '/slow', {}, Buffer.from('a prompt'))
+  // An upload whose second half is sent only after the stop.
+  const upSock = await connect(f.port)
+  let upBody = ''
+  const up = new Promise((resolve, reject) => {
+    const req = https.request({ host: NAME, defaultPort: 443, path: '/upload', method: 'POST', createConnection: () => upSock, headers: { authorization: BASIC, 'content-length': 2_000_000 } }, (res) => {
+      res.on('data', (d) => (upBody += d))
+      res.on('end', () => resolve({ status: res.statusCode, body: upBody }))
+    })
+    req.on('error', reject)
+    req.write(Buffer.alloc(1_000_000, 1))
+    setTimeout(() => req.end(Buffer.alloc(1_000_000, 1)), 800)
+  })
+  await new Promise((r) => setTimeout(r, 300))
+  const exited = new Promise((r) => f.proc.once('exit', (code) => r({ code, ms: Date.now() - t0 })))
+  f.proc.kill('SIGTERM')
+  const [a, b] = await Promise.all([slow, up]).finally(() => setTimeout(() => (sse.destroy(), desk.close()), 3000).unref())
+  assert.equal(a.status, 200)
+  assert.deepEqual(JSON.parse(a.body), { url: '/slow', bytes: 8 })
+  assert.equal(b.status, 200)
+  assert.deepEqual(JSON.parse(b.body), { url: '/upload', bytes: 2_000_000 })
+  const e = await exited
+  assert.equal(e.code, 0)
+  assert.ok(e.ms >= 1100 && e.ms < 4000, `exited ${e.ms} ms after the requests went: after they finished, not held by the stream`)
+  await sseCut
+  assert.match(f.out(), /"msg":"stopped".*"in_flight":2,"cut":0/)
+  desk.close()
+})
+
+test('a stop waits no longer than OLA_TLS_DRAIN_MS for a request that does not finish (OLA-94)', async () => {
+  const desk = await deskOn(0, () => {}) // never answers
+  const f = await startFront({ OLA_TLS_UPSTREAM: `127.0.0.1:${desk.address().port}`, OLA_TLS_DRAIN_MS: '600' })
+  const hung = get(f.port, '/never').catch((e) => e)
+  await new Promise((r) => setTimeout(r, 300))
+  const t0 = Date.now()
+  const exited = new Promise((r) => f.proc.once('exit', () => r(Date.now() - t0)))
+  f.proc.kill('SIGTERM')
+  const ms = await exited
+  assert.ok(ms >= 550 && ms < 2000, `exited after ${ms} ms`)
+  assert.ok((await hung) instanceof Error, 'the hung request is cut at the exit')
+  assert.match(f.out(), /"msg":"stopped".*"cut":1/)
+  desk.close()
+})
