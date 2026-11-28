@@ -194,6 +194,31 @@ if (cmd === 'push') {
       }
     }
   }
+  // OLA-177: the link key never stays in a note. Doc links become the board's note links, any other
+  // k=<the key> loses the key (the board adds it for a signed-in reader); the file is rewritten here
+  // first, so a later search of the notes cannot print it. A key left anywhere else is refused.
+  {
+    const { keyHash, scrubKey, holdsKey } = await import('./_linkkey.mjs')
+    const hash = keyHash(root)
+    const TEXT = /\.(md|txt|json|jsonl|py|mjs|js|ts|csv|html)$/i
+    const targets = only ? [only] : [...readdirSync(dirPath).filter((f) => f.endsWith('.md')), ...dataFiles().filter((r) => TEXT.test(r))]
+    const left = []
+    for (const rel of [...new Set(targets)]) {
+      const p = join(dirPath, rel)
+      if (!existsSync(p) || statSync(p).size > 5 * 1024 * 1024) continue
+      const text = readFileSync(p, 'utf8')
+      const s = scrubKey(text, hash)
+      if (s.doc || s.other) {
+        writeFileSync(p, s.text)
+        console.log(`${rel}: took the link key out of ${s.doc + s.other} link(s) (${s.doc} now open on the board)`)
+      }
+      if (holdsKey(s.text, hash)) left.push(rel)
+    }
+    if (left.length) {
+      console.error(`The Venture link key is written out in ${left.join(', ')} (not as a link). Remove it; nothing was pushed. Never print it to find it: compare by hash (scripts/venture/_linkkey.mjs).`)
+      process.exit(1)
+    }
+  }
   for (const f of files().filter((f) => !only || f === only)) {
     const body = readFileSync(new URL(f, dir), 'utf8').trim()
     if (!body) {
