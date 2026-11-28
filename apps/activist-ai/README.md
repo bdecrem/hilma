@@ -2299,6 +2299,10 @@ Nov 20). It cannot run on the 128 GB Studio (172 GB at its smallest), so it stay
   the website, the Mac app in a cloud project and with Ola on the Mac, so there was no card to answer.
   Every runtime's model requests come through here, so this is the one place. Log line:
   `ask_first: 1`. Case `ask-first-card` in the asks checks it (`must: card`).
+  The note makes the card likelier, not certain, so since Nov 28 (OLA-367) a reply to such a request
+  that is words only and holds questions goes out as the question tool's call itself: each line
+  ending in "?" is a question, a list under it or "(e.g. A, B or C)" its choices (two to four; none,
+  and the person answers in their own words, which every card takes). Log line: `ask_card: 1`.
 - **The page first, questions after** (`gateway/firstdraft.mjs`, OLA-168, Nov 22): every design
   request (designWhy, or a caller naming `design`) carries a note to make the first version now from
   what was said, with marked draft lines for missing facts, and to ask after; not when the person

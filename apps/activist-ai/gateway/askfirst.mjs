@@ -43,3 +43,78 @@ export function askFirstNote(messages, offered) {
 
 /** The notes for one request, any may be null. */
 export const bothNotes = (...notes) => notes.filter(Boolean).join('\n\n') || null
+
+// ---------------------------------------------------------------- questions in words, as the card
+//
+// OLA-367. The note above made the card more likely, not certain: a model can still write its
+// questions in its answer. When the note was on this request and the reply is words only (no tool
+// call) holding questions, the gateway turns the reply into the question tool call itself, so the
+// person gets the same card in every place (website, Mac, iPhone; cloud and the Mac). Choices the
+// model listed under a question, or wrote in brackets after "e.g.", become the card's choices; a
+// question without any is answered in the person's own words (every card takes typed words).
+
+const MARK = /^\s*(?:[-*•‣◦]|\d{1,2}[.)]|[a-z][.)])\s+/i
+const plain = (s) => String(s).replace(/\*\*|__|`/g, '').replace(/^#+\s*/, '').replace(/\s+/g, ' ').trim()
+const isQuestion = (line) => /\?\s*(?:\*\*|__)?\s*$/.test(line) || /\?\s+\(/.test(line)
+
+/** Choices written after a question: "(e.g. Saturday, Sunday or both)". */
+function inlineChoices(q) {
+  const m = q.match(/\((?:e\.g\.,?|for example,?|like|such as)\s*([^)]+)\)/i)
+  if (!m) return []
+  return m[1].split(/,\s*|\s+or\s+|\s*\/\s*/).map((s) => s.replace(/^(?:or|and)\s+/i, '').replace(/[.?]$/, '').trim()).filter(Boolean)
+}
+
+const option = (text) => {
+  const t = plain(text).replace(/[.;]$/, '')
+  const m = t.match(/^(.{1,40}?)\s*(?::|\s[–—-]\s)\s*(.+)$/)
+  const label = (m ? m[1] : t).trim()
+  const words = label.split(' ')
+  return { label: words.length > 5 || label.length > 30 ? words.slice(0, 5).join(' ').slice(0, 30).trim() : label, description: (m ? m[2] : t).trim() }
+}
+
+/** The questions written in a reply, each with the choices listed for it. [] when there are none. */
+export function questionsInWords(text) {
+  const lines = String(text ?? '').split('\n')
+  const out = []
+  let open = false // the lines right after a question, while they are list items, are its choices
+  for (const raw of lines) {
+    const line = raw.trim()
+    if (!line) continue
+    const marked = MARK.test(line)
+    const body = plain(line.replace(MARK, ''))
+    if (isQuestion(body)) {
+      // From the first sentence that asks: "Sure. What is the date?" is asked as "What is the date?".
+      const q = body.replace(/^question\s*\d+\s*[:.]\s*/i, '').replace(/^(?:[^?]*?[.!:]\s+)+(?=[^.!:?]*\?)/, '')
+      out.push({ question: q.charAt(0).toUpperCase() + q.slice(1), options: inlineChoices(q).map(option), listed: [] })
+      open = true
+    } else if (marked && open && body) {
+      out.at(-1).listed.push(option(body))
+    } else {
+      open = false
+    }
+  }
+  return out
+    .map((q) => {
+      const options = (q.listed.length >= 2 ? q.listed : q.options).slice(0, 4)
+      return { question: q.question.replace(/\s*\((?:e\.g\.|for example|like|such as)[^)]*\)/i, '').trim(), options: options.length >= 2 ? options : [] }
+    })
+    .filter((q) => q.question.length > 3)
+    .slice(0, 6)
+}
+
+/**
+ * The reply as the question tool's call, or null to leave it as it is.
+ * `message`: the model's reply (no tool calls).
+ */
+export function asCard(message) {
+  if (!message || (message.tool_calls || []).length || typeof message.content !== 'string') return null
+  const qs = questionsInWords(message.content)
+  if (!qs.length) return null
+  const questions = qs.map((q, i) => ({
+    question: q.question,
+    header: qs.length > 1 ? `Question ${i + 1}` : 'Your answer',
+    options: q.options,
+    multiple: false,
+  }))
+  return { id: `call_ola_ask_${Math.random().toString(36).slice(2, 12)}`, type: 'function', function: { name: 'question', arguments: JSON.stringify({ questions }) } }
+}
