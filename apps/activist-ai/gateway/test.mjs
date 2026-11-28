@@ -12,7 +12,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { asksForDesign, designWhy } from './design.mjs'
-import { askFirstNote, asksToBeAsked, asCard, questionsInWords } from './askfirst.mjs'
+import { askFirstNote, asksToBeAsked } from './askfirst.mjs'
 import { argsFit } from './toolargs.mjs'
 import { firstDraftNote, withoutQuestion } from './firstdraft.mjs'
 import { publishedChangeNote, publishedIn, ASKS_PUBLISH as GW_ASKS_PUBLISH, ASKS_CHANGE as GW_ASKS_CHANGE } from './publishedchange.mjs'
@@ -2379,40 +2379,6 @@ test('ask first: a person who asks to be asked first gets a card, through a note
     assert.doesNotMatch(up.st.seen.at(-1).system, /asked you to ask them/)
     await call(g, T.a, { model: 'general', max_tokens: 400, tools, messages: [{ role: 'system', content: 'You are Ola.' }, { role: 'user', content: 'make a page for our block party on Saturday' }] })
     assert.doesNotMatch(up.st.seen.at(-1).system, /asked you to ask them/)
-  } finally {
-    await g.stop()
-  }
-})
-
-// OLA-367: the note made the card likelier, not certain. A reply that, under the note, writes its
-// questions in words goes out as the question tool's call: the same card in every place.
-test('ask first: questions written in words go out as the card (OLA-367)', async () => {
-  const words = 'Happy to! Before I start, two quick questions:\n\n1. **When is the block party?** (e.g. Saturday June 6, Sunday afternoon)\n2. **What should people bring?**\n   - Food: a dish to share\n   - Chairs - their own seating\n\nOnce you answer, I will build the page.'
-  assert.deepEqual(questionsInWords(words), [
-    { question: 'When is the block party?', options: [{ label: 'Saturday June 6', description: 'Saturday June 6' }, { label: 'Sunday afternoon', description: 'Sunday afternoon' }] },
-    { question: 'What should people bring?', options: [{ label: 'Food', description: 'a dish to share' }, { label: 'Chairs', description: 'their own seating' }] },
-  ])
-  assert.deepEqual(questionsInWords('Sure. What is the date, and where will it be held?'), [{ question: 'What is the date, and where will it be held?', options: [] }])
-  assert.deepEqual(questionsInWords('I will make the page now.'), [], 'no question, no card')
-  assert.equal(asCard({ content: 'What date?', tool_calls: [{ id: 'x', type: 'function', function: { name: 'bash', arguments: '{}' } }] }), null, 'a reply that already calls a tool is left alone')
-  const args = JSON.parse(asCard({ content: words }).function.arguments)
-  assert.deepEqual(args.questions.map((q) => q.header), ['Question 1', 'Question 2'])
-  const schema = { type: 'object', required: ['questions'], properties: { questions: { type: 'array', items: { type: 'object', required: ['question', 'header', 'options'], properties: { question: { type: 'string' }, header: { type: 'string' }, options: { type: 'array', items: { type: 'object', required: ['label', 'description'], properties: { label: { type: 'string' }, description: { type: 'string' } } } }, multiple: { type: 'boolean' } } } } } }
-  const tools = [{ type: 'function', function: { name: 'question', parameters: schema } }, { type: 'function', function: { name: 'bash', parameters: { type: 'object' } } }]
-  const up = await fakeUpstream()
-  const g = await gateway(baseEnv(up.url))
-  const ask = (c) => ({ model: 'general', max_tokens: 400, tools, messages: [{ role: 'system', content: 'You are Ola.' }, { role: 'user', content: JSON.stringify(c) }] })
-  try {
-    const r = await call(g, T.a, ask({ tag: 'w1', say: 'make a page for the block party, but ask me two things first', reply: words }))
-    assert.equal(r.status, 200)
-    const m = r.json.choices[0].message
-    assert.equal(m.tool_calls?.[0]?.function?.name, 'question', 'the words went out as the question tool')
-    assert.equal(JSON.parse(m.tool_calls[0].function.arguments).questions.length, 2)
-    assert.equal(m.content, null)
-    assert.equal(r.json.choices[0].finish_reason, 'tool_calls')
-    await waitFor(() => g.logs().find((l) => l.ask_card === 1), 3000, 'the log line says the words became the card')
-    const plainAsk = await call(g, T.a, ask({ tag: 'w2', say: 'make a page for the block party', reply: 'What date is it?' }))
-    assert.equal(plainAsk.json.choices[0].message.tool_calls, undefined, 'without the ask, a question in words stays words')
   } finally {
     await g.stop()
   }

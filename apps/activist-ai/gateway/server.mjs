@@ -54,7 +54,7 @@ import { CLAUDE_SETTINGS, claudeConfig, makeClaude } from './claude.mjs'
 import { HOSTED_SETTINGS, hostedConfig, makeHosted } from './hosted.mjs'
 import { WEB_SETTINGS, webConfig, makeWeb } from './web.mjs'
 import { BATCH_SETTINGS, batchConfig, laneOf, makeBatch } from './batch.mjs'
-import { askFirstNote, asCard, bothNotes } from './askfirst.mjs'
+import { askFirstNote, bothNotes } from './askfirst.mjs'
 import { argsFit, schemasOf } from './toolargs.mjs'
 import { firstDraftNote, withoutQuestion } from './firstdraft.mjs'
 import { publishedChangeNote } from './publishedchange.mjs'
@@ -1374,17 +1374,6 @@ async function handle(req, res, rec, signal) {
     if (out.argsRetried) rec.args_retried = 1
     if (out.argsMissed) rec.args_missed = 1
     if (tally.lengthCuts) rec.length_cuts = tally.lengthCuts
-    if (out.status === 200 && askNote && offered.has('question')) {
-      // OLA-367: asked to ask first, the model wrote its questions in words: they go out as the card.
-      const ch = out.json.choices?.[0]
-      const call = asCard(ch?.message)
-      if (call) {
-        ch.message.tool_calls = [call]
-        if (!C.keepText) ch.message.content = null
-        ch.finish_reason = 'tool_calls'
-        rec.ask_card = 1
-      }
-    }
     if (out.status === 200) {
       const clean = sanitizeCompletion(out.json, body.model)
       if (wantStream) stream(res, clean, wantUsage)
