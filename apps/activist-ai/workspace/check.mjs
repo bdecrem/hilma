@@ -486,7 +486,9 @@ try {
     const rule = /\*\*The standing instruction\*\*[\s\S]*?```text\n([\s\S]*?)\n```/.exec(readFileSync(new URL('../README.md', import.meta.url), 'utf8'))?.[1]
     t('inside: the instructions carry the reactions rule, word for word', !!rule && inImage.includes(rule), rule ? `${inImage.length} bytes` : 'no rule in the README')
     // Asked for Claude (image 2.3.0-29): never "I can't use Claude Code"; /claude is the way.
-    t('inside: the instructions say what to do when the person asks for Claude (follow the app\'s note: type /claude, or say why Claude cannot take it here)', inImage.includes('If the person asks for Claude or Claude Code, the request starts with a note') && inImage.includes('tell them to type /claude followed by the request') && inImage.includes('never tell them to type /claude'), `${inImage.length} bytes`)
+    // OLA-472: the steps are in the web server's note in front of such a request (frontdesk/claude.mjs claudeNote), not in AGENTS.md
+    const claudeNoteText = readFileSync(path.join(here, '../frontdesk/claude.mjs'), 'utf8')
+    t('inside: the instructions say what to do when the person asks for Claude (follow the app\'s note: type /claude, or say why Claude cannot take it here)', inImage.includes('a request that names Claude comes with a note from the app saying what to do in this project: follow it') && claudeNoteText.includes('tell them to type /claude followed by the request') && claudeNoteText.includes('never tell them to type /claude'), `${inImage.length} bytes`)
   }
   // Ola's skills (image 2.3.0-15, README "Skills"): opencode offers Ola's skills from /opt/ola/skills
   // and nothing else, and nothing put in /work (a skill with the same ID, new skills in any of the
