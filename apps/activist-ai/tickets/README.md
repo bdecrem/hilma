@@ -163,7 +163,7 @@ Bart, with the tracker sample and the cost comparison: app.kochitolabs.com/notes
 case at once; a try that passes every test is the fix; else the best try (or the untouched code) seeds three
 fresh runs with the failing tests' output. `--max-usd` stops each try of a priced model (default $1),
 `--steps` raises the 60-step cap, and each try's line says how it ended ("stopped at the 60-step cap with no
-edit", "cut off: the model connection's allowance is used up"). Tests: `node --test three.test.mjs` (6).
+edit", "cut off: the model connection's allowance is used up"). Tests: `node --test three.test.mjs` (8).
 First run, medium case `ola-337-deepseek`, Inkling 2 Mini through OpenRouter on the mini (the mini cannot
 sign in to the Studio, so not the Studio's build): the untouched code is already 53/54 (the one failing test
 is the ticket's own), so "53 of 54" means no change. Round 1: all three tries spent the 60 steps reading
@@ -213,3 +213,10 @@ only if it fails inside the test on untouched code and its "stays" tests pass to
 held-back test in only while scoring a finished try; a try is a fix only if both pass. A second round is told
 how many held-back checks fail and of which kind (too narrow, too broad), never the examples. Changes that
 pass the shown test only are kept as `*.fits-the-test-only.diff.txt`.
+
+First run of the tuned chain, batch N (evening of Nov 27, on the Studio): Qwen chose two bugs (OLA-521,
+OLA-385) and wrote a shown and a held-back test for each; all six Inkmini tries passed both in round 1, 38
+minutes start to finish, so no second round was needed. A review passed both fixes with one small
+correction each. With the morning's OLA-387 and OLA-407/426, four reviewed patches wait in
+`patches/ready/` (reviews `REVIEW-2026-11-27*.md`), not applied. The feedback round has run on a real
+model only once (ola-337 above), and was cut off by the allowance there: it is still not measured.
