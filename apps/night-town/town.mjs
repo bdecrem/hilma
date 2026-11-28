@@ -4,7 +4,9 @@
 // each round Qwen (the mayor) hands out a few small, different jobs; Inkmini agents build them three at a time, each in
 // its own copy; a script with a headless browser judges each change and keeps what works; every job leaves a line in
 // journal.jsonl. See README.md.
-//   node apps/night-town/town.mjs night [--until 07:00 | --minutes 30] [--jobs 6] [--fresh]
+//   node apps/night-town/town.mjs night [--until 07:00 | --minutes 30] [--jobs 6] [--fresh] [--grid]
+//   --grid (OLA-540): each job gets a shape to match, the same base shape with one thing changed (GRID below), so a
+//   night measures which shapes Inkmini lands; every journal row carries its shape (shapes.mjs) and, in a grid, its cell.
 //   node apps/night-town/town.mjs status | report | stop
 // NIGHT_TOWN_DIR (default ~/night-town) holds the town (a git repository), the runs, the journal and the screenshots.
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, readdirSync, rmSync, cpSync, statSync } from 'node:fs'
@@ -12,6 +14,7 @@ import { spawnSync } from 'node:child_process'
 import { createRequire } from 'node:module'
 import path from 'node:path'
 import { homedir } from 'node:os'
+import { shapeOf, fromJournal, tables, SEED_PARTS } from './shapes.mjs'
 
 const here = path.dirname(new URL(import.meta.url).pathname)
 const repo = path.resolve(here, '../..')
@@ -123,8 +126,29 @@ async function townReading() {
   } catch (e) { return { error: e.message.slice(0, 200) } }
 }
 
+// ---------------------------------------------------------------- the grid (OLA-540)
+// One base shape, and cells that each change one thing about it. In --grid nights the mayor writes a job for each cell
+// it is given, in order; the journal records the cell, so the morning table reads kept share per cell.
+const BASE = 'a NEW part in one new file; it names no other part and uses nothing another part made; its check reads only its own part\'s data (town.state.parts.<name>) after town.advance; about 30 lines; an exact ask that gives the numbers (tiles, hours, sizes, layer, fields)'
+export const GRID = [
+  ['base', 'exactly the base shape'],
+  ['edit', 'the base shape, but a change to ONE existing part (change "edit", file = that part) instead of a new file'],
+  ['leans-1', 'the base shape, but it uses ONE other existing part (reads its data, its buildings or reacts to its events), named in the ask'],
+  ['leans-3', 'the base shape, but it uses THREE other existing parts, each named in the ask'],
+  ['check-events', 'the base shape, but its check tests town.state.events (an event this part fires) instead of its own data'],
+  ['check-other', 'the base shape, but its check reads another existing part\'s data or buildings (something this part changes there)'],
+  ['loose', 'the base shape, but the ask is two plain sentences with no numbers, no field names and no code'],
+  ['big', 'the base shape, but about 100 lines: three or four behaviors in the one file'],
+]
+const gridCells = (round, n) => Array.from({ length: n }, (_, i) => GRID[((round - 1) * n + i) % GRID.length])
+function gridText(cells) {
+  return `THIS IS A GRID NIGHT: we are measuring which shapes of job the builder lands. The base shape is: ${BASE}.
+Write job i to match shape i below, in this order, and put the shape's name in the job's "cell" field. Keep each job's idea small and interesting; the shape matters more than the idea. Do not make jobs easier or bolder than the shape says.
+${cells.map(([c, t], i) => `${i + 1}. "${c}": ${t}`).join('\n')}`
+}
+
 // ---------------------------------------------------------------- the mayor (Qwen, one chat call)
-function mayorPrompt(n, reading, recent) {
+function mayorPrompt(n, reading, recent, cells) {
   const parts = partsList().map((p) => `- ${p.file} (${p.lines} lines): ${p.line}`).join('\n')
   return `You are the mayor of a little town that grows all night in one web page. Little agents (a small coding model, Inkling 2 Mini) build what you ask, one job each, side by side, each in its own copy. A script then opens the page in a browser and keeps a job only if the page has no errors, the job's check returns true, and every check of every job kept before still returns true. Failed jobs are thrown away.
 
@@ -140,7 +164,7 @@ ${JSON.stringify(reading).slice(0, 3000)}
 THE LAST JOBS AND WHAT HAPPENED:
 ${recent || '(none yet: this is the first round)'}
 
-${pace()}
+${cells ? gridText(cells) : pace()}
 
 Hand out exactly ${n} small, DIFFERENT jobs. Rules:
 - Small steps: one building, one behavior, or one visible thing per job. A builder has about 8 minutes.
@@ -155,7 +179,7 @@ Hand out exactly ${n} small, DIFFERENT jobs. Rules:
 
 Answer with JSON only, no other text:
 {"note": "one or two sentences: what you are going for this round",
- "jobs": [{"name": "short-name", "kind": "building|behavior|people|visual|sky|interaction|system", "file": "parts/<name>.js", "change": "new|edit", "what": "two or three sentences of what to build", "check": "function body that returns true"}]}`
+ "jobs": [{"name": "short-name", "kind": "building|behavior|people|visual|sky|interaction|system", "file": "parts/<name>.js", "change": "new|edit", "what": "two or three sentences of what to build", "check": "function body that returns true"${cells ? ', "cell": "the shape\'s name"' : ''}}]}`
 }
 // How bold the next round should be, from how the last one went (the town should evolve, not repeat one size of job all night).
 function pace() {
@@ -175,7 +199,7 @@ async function askMayor(prompt) {
   const text = m.content || ''
   return { text, reasoning: m.reasoning_content || m.reasoning || '', usage: j.usage || null, seconds: Math.round((Date.now() - t0) / 1000), status: res.status }
 }
-function parseJobs(text, n) {
+function parseJobs(text, n, cells) {
   const fence = text.match(/```(?:json)?\s*([\s\S]*?)```/i), s = fence ? fence[1] : text
   const a = s.indexOf('{'), b = s.lastIndexOf('}')
   if (a < 0 || b < a) throw new Error('no JSON object in the answer')
@@ -187,7 +211,8 @@ function parseJobs(text, n) {
     const file = /^parts\/[a-z0-9_-]+\.js$/i.test(x.file || '') ? x.file : `parts/${String(x.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.js`
     if (seen.has(file) || ['parts/index.js'].includes(file)) continue
     seen.add(file)
-    jobs.push({ name: String(x.name).slice(0, 60), kind: String(x.kind || 'other').toLowerCase(), file, change: existsSync(path.join(TOWN, file)) ? 'edit' : 'new', what: String(x.what), check: String(x.check), asked: x })
+    const cell = cells ? (GRID.find(([c]) => c === x.cell) || cells[jobs.length] || [null])[0] : undefined
+    jobs.push({ cell, name: String(x.name).slice(0, 60), kind: String(x.kind || 'other').toLowerCase(), file, change: existsSync(path.join(TOWN, file)) ? 'edit' : 'new', what: String(x.what), check: String(x.check), asked: x })
   }
   if (!jobs.length) throw new Error('no usable job in the answer')
   return { note: j.note || '', jobs: jobs.slice(0, n) }
@@ -278,14 +303,15 @@ async function night() {
       // 1. the mayor's turn
       const reading = await townReading()
       const recent = journal().slice(-18).map((j) => `- round ${j.round} "${j.name}" (${j.kind}, ${j.file}): ${j.verdict === 'kept' ? 'KEPT' : `REJECTED, ${j.failure}: ${(j.judge || []).slice(-1)[0] || ''}`.slice(0, 220)}`).join('\n')
-      const prompt = mayorPrompt(N, reading, recent); writeFileSync(path.join(rdir, 'prompt.txt'), prompt)
+      const cells = args.grid ? gridCells(round, N) : null
+      const prompt = mayorPrompt(N, reading, recent, cells); writeFileSync(path.join(rdir, 'prompt.txt'), prompt)
       const s0 = Date.now(), st = bm(['start', 'qwen']), swapIn = Math.round((Date.now() - s0) / 1000)
       log(`round ${round}: Qwen up in ${swapIn} s (${st.code === 0 ? 'ok' : 'FAILED'})`)
       let plan = null, ask = null, mayorWhy = ''
       if (st.code === 0) {
         // One more try while Qwen is up, if the first answer was not usable (not JSON, cut off, or the call failed).
         for (let t = 1; t <= 2 && !plan; t++) {
-          try { ask = await askMayor(prompt); writeFileSync(path.join(rdir, `answer${t > 1 ? '-2' : ''}.json`), JSON.stringify(ask, null, 2)); plan = parseJobs(ask.text, N) }
+          try { ask = await askMayor(prompt); writeFileSync(path.join(rdir, `answer${t > 1 ? '-2' : ''}.json`), JSON.stringify(ask, null, 2)); plan = parseJobs(ask.text, N, cells) }
           catch (e) { mayorWhy = `${t > 1 ? 'twice: ' : ''}${e.message.slice(0, 200)}`; if (t === 1) log(`round ${round}: the mayor's answer was not usable (${mayorWhy}); asking once more`) }
         }
       } else mayorWhy = `Qwen did not start: ${st.out.slice(-200)}`
@@ -333,12 +359,14 @@ async function night() {
             if (m.ok) {
               checks.push({ name: job.name, file: job.file, round, check: job.check }); writeFileSync(path.join(TOWN, 'checks.json'), JSON.stringify(checks, null, 2) + '\n')
               regenIndex(TOWN)
-              sh(`git add -A && git -c user.name=inkmini -c user.email=inkmini@localhost commit -qm ${q(`round ${round}: ${job.name} (${job.file})\n\n${job.what}`)}`, TOWN)
+              writeFileSync(path.join(b.dir, 'commit-msg.txt'), `round ${round}: ${job.name} (${job.file})\n\n${job.what}\n`); sh(`git add -A && git -c user.name=inkmini -c user.email=inkmini@localhost commit -q -F ${q(path.join(b.dir, 'commit-msg.txt'))}`, TOWN)
               verdict = 'kept'; failure = null; kept++; lines.push('merged: every check still true')
             } else { sh('git checkout -q -- . && git clean -qfd', TOWN); failure = m.kind === 'broke an earlier check' ? 'broke an earlier check after merge' : `${m.kind} after merge`; lines.push(...m.lines.map((l) => `after merge: ${l}`)) }
           }
         }
-        appendFileSync(JOURNAL, JSON.stringify({ round, at: stamp(), name: job.name, kind: job.kind, file: job.file, change: job.change, what: job.what, check: job.check, asked: job.asked,
+        const known = [...new Set([...SEED_PARTS, ...journal().filter((r) => r.verdict === 'kept').map((r) => path.basename(r.file, '.js'))])]
+        let shape = null; try { shape = shapeOf({ ...job, files: b.files, diffLines: b.diff.split('\n').filter((l) => /^[+-](?![+-]{2} )/.test(l)).length, diffText: b.diff }, known) } catch (e) { log(`shape of "${job.name}" failed: ${e.message}`) }
+        appendFileSync(JOURNAL, JSON.stringify({ round, at: stamp(), cell: job.cell, shape, name: job.name, kind: job.kind, file: job.file, change: job.change, what: job.what, check: job.check, asked: job.asked,
           mayor: MAYOR, builder: BUILDER, minutes: b.minutes, steps: b.run.requests, end: b.run.end, tokens: { in: b.run.tokens_in, cached: b.run.tokens_cached, out: b.run.tokens_out },
           files: b.files, diffLines: b.diff.split('\n').filter((l) => /^[+-](?![+-]{2} )/.test(l)).length, diff: path.join(b.dir, 'change.diff'), said: (b.run.final || '').slice(0, 600),
           verdict, failure, judge: lines }) + '\n')
@@ -366,6 +394,15 @@ function status() {
   console.log(`rounds ${rounds.length}, jobs ${js.length}: ${js.filter((j) => j.verdict === 'kept').length} kept, ${js.filter((j) => j.verdict !== 'kept').length} rejected; parts now ${existsSync(TOWN) ? partsList().length : 0}`)
   for (const j of js.slice(-5)) console.log(`  r${j.round} ${j.at.slice(11, 16)} ${j.verdict === 'kept' ? 'KEPT    ' : 'rejected'} ${j.name} (${j.kind}) ${j.minutes} min${j.failure ? `: ${j.failure}` : ''}`)
   if (existsSync(LOG)) console.log('last log line: ' + readFileSync(LOG, 'utf8').trim().split('\n').pop())
+}
+function shapeTables() {
+  try {
+    const night = fromJournal(JOURNAL), cells = night.rows.some((r) => r.cell) ? night.rows : null
+    let grid = ''
+    if (cells) { const g = new Map(); for (const r of night.rows) { const c = r.cell || '(none)'; if (!g.has(c)) g.set(c, [0, 0]); g.get(c)[0]++; if (r.kept) g.get(c)[1]++ }
+      grid = `### the grid: kept share per cell\n\n| cell | jobs | kept | share |\n|---|---|---|---|\n${[...g.entries()].map(([c, [n, k]]) => `| ${c} | ${n} | ${k} | ${Math.round((100 * k) / n)}% |`).join('\n')}\n\n` }
+    return grid + tables(night)
+  } catch (e) { return `(the shape tables failed: ${e.message})\n` }
 }
 function report() {
   const js = journal(), rounds = existsSync(path.join(NT, 'rounds.jsonl')) ? readFileSync(path.join(NT, 'rounds.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []
@@ -423,6 +460,9 @@ ${ok.length} rounds that built something averaged ${(total / (ok.length || 1)).t
 2. ${top[0] ? `The most common failure was "${top[0][0]}" (${top[0][1]} of ${rej.length} rejections): ${/time|no change/.test(top[0][0]) ? 'the jobs are too big for 8 minutes, or the ask too long.' : /own check/.test(top[0][0]) ? 'the builder ships before its check passes, or the check asks for more than the words do.' : /earlier/.test(top[0][0]) ? 'new parts step on what exists: the shared state needs firmer rules.' : 'look at those runs first.'}` : 'Nothing was rejected.'}
 3. Swaps cost ${pct(swaps, total)}% of the night; ${pct(swaps, total) > 25 ? 'hand out more jobs per mayor visit.' : 'the mayor-in-turns shape is affordable.'}
 
+## By shape (OLA-540)
+
+${js.length ? shapeTables() : '(no jobs)'}
 Every job, with Qwen's exact words, the change, the judge's output and the time: ${JOURNAL}.
 `
   writeFileSync(path.join(NT, 'REPORT.md'), md)
