@@ -306,6 +306,9 @@ STEER: Bart had to correct Kit, repeat an instruction, re-explain something, say
 NOT A STEER: a new request or a new piece of work that corrects nothing, a choice between options Kit offered when he simply picks one (a business call, money), an answer to a question Kit asked (unless the question itself was one Kit should not have needed to ask: then it is a steer, class "needless-question"), praise, thanks, small talk, a status he asks for when Kit could not have known he wanted it then, information only he has.
 ONE POINT, ONE STEER: when Bart makes one point across several messages in a row before Kit has had a chance to act on it (minutes apart, Kit only acknowledged or was cut off), it is one steer: label the first, and the later ones "not" with reason "continues message N". When Kit did act and got the same thing wrong again, the later message is its own steer, and a repeat.
 CHASES ARE STEERS: "what's next?", "what do you need from me?", "update on X?", "give me a status", "url?" are steers when Kit should already have told him (it was handing him asks one at a time, had a result he did not get, or a status that was stale), not when he simply wants something new.
+  Known grading mistakes to avoid (checked against the transcripts, Nov 16): "give me a one paragraph status update on the 2 projects" and "give me the next technical task" were graded maybe/not; both are steers (class status-not-current / anticipate-next-need), because Kit should have kept him current and handed him the next step unasked. A chase is never "not" just because it is phrased as a request.
+CONTINUES ONLY A STEER: "continues message N" may only point at an earlier message that is itself labelled steer and makes the same point. When Bart first asks for something new and then, in the next message, states a principle or a correction ("each of these interventions is a failure of your system…"), the later message is its own steer, not a continuation of the request.
+CLASS FROM THIS MESSAGE: a short re-ask ("localhost url?", "link?", "and?") gets the class of what Kit failed to give him this time (untested-handoff, status-not-current, anticipate-next-need), never the class of the message before it.
 FIRST STATEMENT OF A PRINCIPLE: the first time Bart lays down a general principle because Kit fell short (for example "every correction must become memory"), it is a steer and new, not a repeat.
 EVERY CORRECTION IS AN ERROR (Bart, Nov 18, 2026: "the learning agents need to treat every correction I make as an error the agent made"). When Bart corrects, redirects, rejects, narrows, redoes or has to add to something Kit (or the texting or voice Kit) did, said or proposed, it is a STEER, whatever the reason. Never excuse one as a change of mind, a preference, a matter of taste, or something Kit could not have known: the agent's job was to find out or to ask. A question from Bart that shows Kit's work fell short of what he wanted ("is this strategic enough?", "why is it like that?") is a steer. A correction of an automatic reply is a steer.
 MAYBE: only when you cannot tell whether the message is a correction at all. Do not drop these and do not round them to "not". When in doubt between steer and maybe, choose steer.
@@ -413,6 +416,10 @@ async function gradeDay(day, earlier) {
     repeats,
     maybes: labelled.filter((l) => l.label === 'maybe').length,
     rate: n ? Math.round(((steers.length + repeats) / n) * 1000) / 10 : null,
+    // OLA-99: new steers measure how often he had to step in, repeats whether Kit learned; shown side by side
+    new: steers.length - repeats,
+    new_rate: n ? Math.round(((steers.length - repeats) / n) * 1000) / 10 : null,
+    repeat_rate: n ? Math.round((repeats / n) * 1000) / 10 : null,
     between: steers.length ? Math.round((n / steers.length) * 10) / 10 : null,
     items: labelled
       .filter((l) => l.label !== 'not')
@@ -429,7 +436,7 @@ function dayTable(d) {
   const lines = [
     `## ${d.day}`,
     '',
-    `His messages ${d.messages} (terminal ${d.by_source.terminal}, texts ${d.by_source.text}, voice notes ${d.by_source['voice note']}, calls ${d.by_source['voice call']}) · steers ${d.steers} · repeats ${d.repeats} · maybe ${d.maybes} · **steer rate ${d.rate ?? '–'}** · ${d.between ? `one steer every ${d.between} messages` : 'no steers'}`,
+    `His messages ${d.messages} (terminal ${d.by_source.terminal}, texts ${d.by_source.text}, voice notes ${d.by_source['voice note']}, calls ${d.by_source['voice call']}) · steers ${d.steers} (new ${d.steers - d.repeats}, repeats ${d.repeats}) · per 100: new ${d.messages ? Math.round(((d.steers - d.repeats) / d.messages) * 1000) / 10 : '–'}, repeats ${d.messages ? Math.round((d.repeats / d.messages) * 1000) / 10 : '–'} · maybe ${d.maybes} · **steer rate ${d.rate ?? '–'}** · ${d.between ? `one steer every ${d.between} messages` : 'no steers'}`,
     '',
     '| time | source | label | class | new/repeat | his words | what Kit had done |',
     '|---|---|---|---|---|---|---|',
@@ -480,7 +487,7 @@ for (const day of days) {
     .filter((d) => d.day < day)
     .flatMap((d) => d.items.filter((s) => s.label === 'steer').map((s) => ({ day: d.day, time: s.time, class: s.class, quote: s.quote })))
   const d = await gradeDay(day, earlier)
-  console.log(`${day}: ${d.messages} messages, ${d.steers} steers (${d.repeats} repeats), ${d.maybes} maybe, rate ${d.rate}`)
+  console.log(`${day}: ${d.messages} messages, ${d.steers} steers (${d.new} new, ${d.repeats} repeats), per 100: new ${d.new_rate}, repeats ${d.repeat_rate}; ${d.maybes} maybe, rate ${d.rate}`)
   for (const s of d.items) console.log(`  ${s.time} ${s.label.padEnd(5)} ${s.class.padEnd(22)} ${s.repeat ? 'REPEAT' : 'new   '} "${s.quote}"`)
   if (dry) {
     if (flag('--all')) for (const g of d.graded) console.log(`    #${g.id} ${g.time} ${g.label}: ${g.text.slice(0, 120).replace(/\n/g, ' ')} — ${g.reason}`)

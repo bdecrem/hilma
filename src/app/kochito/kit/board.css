@@ -607,3 +607,15 @@ input.bd-title-edit { border-color: var(--acc); }
   .bd-steers .c { grid-column: 2; text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { .bd * { transition: none !important; } }
+
+/* Independence (OLA-99): new steers and repeats side by side, steers per day split the same way */
+.bd .bd-ind .pair { display: flex; gap: 22px; }
+.bd .bd-ind .pair > div { display: flex; flex-direction: column; }
+.bd .bd-ind .pair .rep b { color: var(--red); }
+.bd .bd-ind .pair .sub { font-size: 12px; color: var(--ink-2); max-width: 9em; line-height: 1.25; }
+.bd .bd-bars-h { font-size: 12px; color: var(--ink-2); margin: 0 0 4px; }
+.bd .bd-bars-h .key { margin-left: 10px; }
+.bd .bd-bars-h .key::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 4px; background: var(--line-2); vertical-align: 0; }
+.bd .bd-bars-h .key.rep::before { background: var(--red); }
+.bd .bd-ind { grid-template-columns: 300px minmax(0, 1fr); }
+@media (max-width: 860px) { .bd .bd-ind { grid-template-columns: 1fr; } }

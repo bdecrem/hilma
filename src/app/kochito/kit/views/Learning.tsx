@@ -309,6 +309,8 @@ function ReplaySec({ r, a, weak, now }: { r: Replay | null; a: ReplayAttempt | n
   )
 }
 
+const per100 = (n: number, of: number) => (of ? Math.round((n / of) * 1000) / 10 : '–')
+
 function Bars({ items }: { items: { key: string; v: number | null; rep?: number; label: string; title: string; last?: boolean }[] }) {
   const top = Math.max(1, ...items.map((x) => (x.v ?? 0) + (x.rep ?? 0)))
   return (
@@ -317,7 +319,7 @@ function Bars({ items }: { items: { key: string; v: number | null; rep?: number;
         <li key={x.key} className={`${x.v === null ? 'none' : ''}${x.last ? ' last' : ''}`} title={x.title}>
           <span className="v">{x.v === null ? '' : x.v + (x.rep ?? 0)}</span>
           <span className="col">
-            <span className="stack" style={{ height: x.v ? `${Math.max(3, Math.round(((x.v + (x.rep ?? 0)) / top) * 100))}%` : undefined }}>
+            <span className="stack" style={{ height: (x.v ?? 0) + (x.rep ?? 0) > 0 ? `${Math.max(3, Math.round((((x.v ?? 0) + (x.rep ?? 0)) / top) * 100))}%` : undefined }}>
               {!!x.rep && <i className="rep" style={{ flex: x.rep }} />}
               <i style={{ flex: x.v ?? 0 }} />
             </span>
@@ -701,19 +703,40 @@ export default function LearningPage({ d, base }: { d: BoardData; base: string }
           <>
             <div className="bd-ind">
               <div className="now">
-                <b>{latest.rate ?? '–'}</b> <span className="sub">steers per 100 messages</span>
+                <div className="pair">
+                  <div>
+                    <b>{per100(latest.steers - latest.repeats, latest.messages)}</b>
+                    <span className="sub">new steers per 100 messages</span>
+                  </div>
+                  <div className="rep">
+                    <b>{per100(latest.repeats, latest.messages)}</b>
+                    <span className="sub">repeats per 100 messages</span>
+                  </div>
+                </div>
                 <p>
-                  {latest.day === d.today ? 'Today' : dayShort(latest.day)}: {latest.steers} {latest.steers === 1 ? 'steer' : 'steers'} in {latest.messages} messages, {latest.repeats} {latest.repeats === 1 ? 'repeat' : 'repeats'}.
+                  {latest.day === d.today ? 'Today' : dayShort(latest.day)}: {latest.steers} {latest.steers === 1 ? 'steer' : 'steers'} in {latest.messages} messages, {latest.steers - latest.repeats} new and {latest.repeats} {latest.repeats === 1 ? 'repeat' : 'repeats'}.
                 </p>
               </div>
-              <Bars
-                items={window14.map((day) => {
-                  const row = ind.days.find((x) => x.day === day)
-                  return { key: day, v: row?.rate ?? null, label: day.slice(8).replace(/^0/, ''), title: row ? `${dayShort(day)}: ${row.rate}` : `${dayShort(day)}: not graded`, last: day === latest.day }
-                })}
-              />
+              <div>
+                <p className="bd-bars-h">
+                  Steers per day <span className="key new">new</span> <span className="key rep">repeat</span>
+                </p>
+                <Bars
+                  items={window14.map((day) => {
+                    const row = ind.days.find((x) => x.day === day)
+                    return {
+                      key: day,
+                      v: row ? row.steers - row.repeats : null,
+                      rep: row?.repeats ?? 0,
+                      label: day.slice(8).replace(/^0/, ''),
+                      title: row ? `${dayShort(day)}: ${row.steers} steers (${row.steers - row.repeats} new, ${row.repeats} repeats) in ${row.messages} messages` : `${dayShort(day)}: not graded`,
+                      last: day === latest.day,
+                    }
+                  })}
+                />
+              </div>
             </div>
-            <p className="bd-p">A steer is a message in which Bart corrects, redirects or repeats something Kit should have known. A repeat counts twice. The target is zero.</p>
+            <p className="bd-p">A steer is a message in which Bart corrects, redirects or repeats something Kit should have known. A new steer measures how much he had to step in; a repeat, a kind of correction Kit had already been given, measures whether Kit learned. The target for both is zero.</p>
             {steers.length > 0 && (
               <details className="bd-more">
                 <summary>
