@@ -247,6 +247,23 @@ test('a request the computer lost in a restart stays on the page, said plainly (
   assert.equal(mergeResync([old], server, t0 + 30_000).length, 1)
 })
 
+test('OLA-94: a request sent as the front desk restarts is not failed by the reconnect that crossed it', () => {
+  const s = emptyConversation()
+  const t0 = 1_800_000_000_000
+  // The stream reopened and asked for the list at t0; the request went 40 ms later, and its events
+  // made the turn working before the list (taken without it) came back.
+  startTurn(s, 'In one line: how long should a first meeting last?', t0 + 40)
+  s.turns[0].status = 'working'
+  const merged = mergeResync(s.turns, [], t0 + 900, t0)
+  assert.equal(merged.length, 1)
+  assert.equal(merged[0].status, 'working')
+  assert.equal(merged[0].error, null)
+  // Working a moment ago, list asked for after it went: still kept.
+  assert.equal(mergeResync(s.turns, [], t0 + 5000, t0 + 3000)[0].status, 'working')
+  // Long after, the computer still without it: said plainly, as before.
+  assert.equal(mergeResync(s.turns, [], t0 + 60_000, t0 + 59_000)[0].error?.text, LOST_IN_RESTART)
+})
+
 test('a switch (OLA-157): a fallback right after a cheaper engine had the last turn, with that turn’s message id when the page has one', () => {
   const t = (id: string, engine?: 'claude' | 'hosted') => ({ id, request: 'r', at: 0, status: 'done', steps: [], answer: '', notes: [], error: null, notice: null, ended: 1, ...(engine ? { engine } : {}) }) as any
   assert.equal(switchOf([], 'claude'), null, 'nothing before it')

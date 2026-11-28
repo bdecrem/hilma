@@ -207,9 +207,10 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     const sessionID = state.sessionID
     if (!sessionID) return
     try {
+      const asked = Date.now()
       const list = await client.message.list({ sessionID, limit: 200 })
       if (state.sessionID !== sessionID) return
-      const turns = mergeResync(state.turns, await withClaude(sessionID, turnsFromMessages((list as any).data ?? [], state.directory)))
+      const turns = mergeResync(state.turns, await withClaude(sessionID, turnsFromMessages((list as any).data ?? [], state.directory)), Date.now(), asked)
       const last = turns[turns.length - 1]
       // A turn still running has no idle marker yet: keep it working, the stream will finish it.
       setState('turns', reconcile(turns))

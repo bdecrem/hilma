@@ -73,7 +73,7 @@ export const LOST_IN_RESTART = 'Ola’s computer restarted your project as this 
  * example after a member was removed): it stays on the page, said plainly, instead of vanishing
  * (first-user pass, B12). A turn the server has is matched by its request and time.
  */
-export function mergeResync(local: Turn[], fromServer: Turn[], now = Date.now()): Turn[] {
+export function mergeResync(local: Turn[], fromServer: Turn[], now = Date.now(), asked = now): Turn[] {
   // A request that waited for a place (OLA-489) is judged from when it went, not when it was typed:
   // judged from the typing, the project opening (a resync) failed it as lost while Ola answered it.
   const went = (t: Turn) => (t.sent ?? t.at)
@@ -83,7 +83,11 @@ export function mergeResync(local: Turn[], fromServer: Turn[], now = Date.now())
   // A request sent a moment ago, or still waiting for a place (OLA-489: a notice and no `sent` yet),
   // may not have reached the computer yet: kept as it is, not failed.
   const waiting = (t: Turn) => t.status === 'sending' && t.sent === undefined && !!t.notice
-  const young = (t: Turn) => (t.status === 'sending' && now - went(t) < 15_000) || waiting(t)
+  // OLA-94: a request sent as the front desk restarted, while the page's stream reopened, was failed
+  // as "did not run" while Ola answered it: the list was asked for before the request reached the
+  // computer, and the turn was already working from its events. A turn that went after the list was
+  // asked for (`asked`) cannot be judged by it, and one working or sending a moment ago is kept too.
+  const young = (t: Turn) => ((t.status === 'sending' || t.status === 'working') && now - went(t) < 15_000) || waiting(t) || went(t) >= asked
   return [
     ...fromServer,
     ...lost.map((t) => (young(t) ? t : { ...t, status: 'failed' as const, ended: t.ended ?? now, error: t.error ?? { text: LOST_IN_RESTART, detail: 'not in the conversation after a reconnect' } })),
