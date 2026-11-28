@@ -10,14 +10,14 @@ test('a page pressed with nothing dead', () => {
   assert.equal(pokeLine({ ...at, r: { page: 'index.html', pressed: 7, typed: 2, dead: [] }, ms: 3400 }), 'click-through for asks in asks-team: pressed index.html (7 pressed, 2 typed, 3.4 s): nothing dead')
 })
 
-test('a page with dead things: kind and label only, never what the page says', () => {
+test('a page with dead things: kind and place only, never what the page says', () => {
   const r = { page: 'todo/index.html', pressed: 5, typed: 1, dead: [
     { what: 'button', name: 'Done', say: "Pressing 'Done' changed nothing on the page." },
     { what: 'field', name: 'People', say: "The field 'People' did not take what was typed." },
     { what: 'error', name: '', say: 'Script error when the page opened: ReferenceError: secretThing is not defined' },
   ] }
   const line = pokeLine({ ...at, r, ms: 8000 })
-  assert.equal(line, "click-through for asks in asks-team: pressed todo/index.html (5 pressed, 1 typed, 8.0 s): 3 dead: button 'Done', field 'People', script error on load")
+  assert.equal(line, "click-through for asks in asks-team: pressed todo/index.html (5 pressed, 1 typed, 8.0 s): 3 dead: button 1 of 3, field 2 of 3, script error 3 of 3 (on load)")
   assert.ok(!line.includes('secretThing'))
 })
 
@@ -35,7 +35,7 @@ test('many dead things: four named, the rest counted, and the line fits the log 
 
 // OLA-522: the second pressing, the question and the answer each leave one line.
 test('the second pressing, the question and its answer', () => {
-  assert.equal(pokeLine({ ...at, r: { page: 'index.html', pressed: 4, typed: 1, dead: [{ what: 'button', name: 'Done', say: 'x' }] }, ms: 2000, second: true }), "second click-through (after the fix) for asks in asks-team: pressed index.html (4 pressed, 1 typed, 2.0 s): 1 dead: button 'Done'")
+  assert.equal(pokeLine({ ...at, r: { page: 'index.html', pressed: 4, typed: 1, dead: [{ what: 'button', name: 'Done', say: 'x' }] }, ms: 2000, second: true }), "second click-through (after the fix) for asks in asks-team: pressed index.html (4 pressed, 1 typed, 2.0 s): 1 dead: button 1 of 1")
   assert.equal(pokeNoteLine({ ...at, note: { event: 'asked', offered: true, dead: 2 } }), 'click-through for asks in asks-team: still dead after the fix (2); told the person and asked whether to give it to the bigger model')
   assert.match(pokeNoteLine({ ...at, note: { event: 'asked', offered: false, dead: 1 } }), /told the person \(no bigger model offered/)
   assert.equal(pokeNoteLine({ ...at, note: { event: 'yes', offered: true, dead: 2 } }), 'click-through for asks in asks-team: the person said yes: handed to the bigger model')
