@@ -96,6 +96,8 @@
 # line: ola-skillcue 2.5.0 puts each sentence in front of a request that asks for it. Builds on 2.4.2-18.
 # 2.4.2-20 (OLA-472, the update of 2.4.2-19 refused): the drawings paragraph stays beside the reactions rule (one shared
 # text with Claude's, web/src/lib/commands.ts); its copy in the list above is the one taken out. Builds on 2.4.2-19.
+# 2.4.2-21 (OLA-472, the update of 2.4.2-20 refused by the select suite): the Claude note's words are checked in
+# skillcue.test.mjs, not by check.mjs reading the front desk's code. Builds on 2.4.2-20.
 # 2.4.2-14 (OLA-466, check #1 failed on 2.4.2-13: typing 7 on a 5 still gave 57 in 2 of 3 projects): ola-examples 1.4.1, the
 # grid example carries the code that makes a typed key replace a cell (select on focus, keep it on mouseup). Builds on 2.4.2-13.
 # 2.4.2-13 (OLA-466; Bart, Nov 25: 'it failed at the spreadsheet in my opinion'): AGENTS.md says text in anything a person

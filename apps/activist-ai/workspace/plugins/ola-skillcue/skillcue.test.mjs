@@ -149,6 +149,8 @@ test('in a cloud project the web server\'s fact about Claude is followed, and th
   assert.deepEqual(rulesFor(withFact).map((x) => x.id), [])
   const fd = readFileSync(path.resolve(HERE, '../../../frontdesk/claude.mjs'), 'utf8')
   assert.ok(fd.includes(`return \`${CLAUDE_FACT}, true now): \${fact}\``), 'the web server still writes the fact this way')
+  // OLA-472: Ola's standing instructions only say to follow this note, so the note carries the steps
+  assert.ok(fd.includes('tell them to type /claude followed by the request') && fd.includes('never tell them to type /claude'), 'the note says what to do')
 })
 
 test('the copies stay equal: the Claude pattern to the web server\'s, the schedule sentence to abilities.json', async () => {
