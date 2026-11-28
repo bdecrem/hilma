@@ -285,7 +285,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     for (;;) {
       try {
         const r = await f()
-        if (turn()?.notice === WAITING_FOR_ROOM) setState(produce((s) => void Object.assign(s.turns.find((t) => t.at === at)!, { notice: null })))
+        // It went after waiting: the turn is judged from now (conversation.ts mergeResync).
+        if (turn()?.notice === WAITING_FOR_ROOM) setState(produce((s) => void Object.assign(s.turns.find((t) => t.at === at)!, { notice: null, sent: Date.now() })))
         return r
       } catch (e) {
         if (disposed || !/\b503\b/.test(String((e as any)?.message ?? e)) || !turn() || !(await machineFull())) throw e

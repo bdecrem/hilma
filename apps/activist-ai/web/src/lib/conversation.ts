@@ -74,11 +74,16 @@ export const LOST_IN_RESTART = 'Ola’s computer restarted your project as this 
  * (first-user pass, B12). A turn the server has is matched by its request and time.
  */
 export function mergeResync(local: Turn[], fromServer: Turn[], now = Date.now()): Turn[] {
-  const known = (t: Turn) => fromServer.some((s) => s.request.trim() === t.request.trim() && Math.abs(s.at - t.at) < 5 * 60_000)
+  // A request that waited for a place (OLA-489) is judged from when it went, not when it was typed:
+  // judged from the typing, the project opening (a resync) failed it as lost while Ola answered it.
+  const went = (t: Turn) => (t.sent ?? t.at)
+  const known = (t: Turn) => fromServer.some((s) => s.request.trim() === t.request.trim() && Math.abs(s.at - went(t)) < 5 * 60_000)
   const lastServer = fromServer.length ? fromServer[fromServer.length - 1].at : 0
-  const lost = local.filter((t) => t.engine !== 'claude' && t.engine !== 'hosted' && t.request.trim() && t.at >= lastServer && !known(t))
-  // A request sent a moment ago may not have reached the computer yet: kept as it is, not failed.
-  const young = (t: Turn) => t.status === 'sending' && now - t.at < 15_000
+  const lost = local.filter((t) => t.engine !== 'claude' && t.engine !== 'hosted' && t.request.trim() && went(t) >= lastServer && !known(t))
+  // A request sent a moment ago, or still waiting for a place (OLA-489: a notice and no `sent` yet),
+  // may not have reached the computer yet: kept as it is, not failed.
+  const waiting = (t: Turn) => t.status === 'sending' && t.sent === undefined && !!t.notice
+  const young = (t: Turn) => (t.status === 'sending' && now - went(t) < 15_000) || waiting(t)
   return [
     ...fromServer,
     ...lost.map((t) => (young(t) ? t : { ...t, status: 'failed' as const, ended: t.ended ?? now, error: t.error ?? { text: LOST_IN_RESTART, detail: 'not in the conversation after a reconnect' } })),

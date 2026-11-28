@@ -210,6 +210,22 @@ test('a failed step is said in plain words; the machine’s message stays under 
   assert.equal(p.detail, 'ripgrep execution failed')
 })
 
+test('OLA-489: a request that waited for a place is judged from when it went, not when it was typed', () => {
+  const s = emptyConversation()
+  const t0 = 1_800_000_000_000
+  startTurn(s, 'Say hello', t0)
+  // Still waiting for a place 6 min later (the note is up): a resync as the project opens keeps it.
+  s.turns[0].notice = 'Ola’s computer is running as many projects as it can just now, so this waits here.'
+  assert.equal(mergeResync(s.turns, [], t0 + 6 * 60_000)[0].status, 'sending')
+  // It went at 6 min: a resync 3 s later keeps it; the computer's copy 1 s after it went wins.
+  s.turns[0].notice = null
+  s.turns[0].sent = t0 + 6 * 60_000
+  assert.equal(mergeResync(s.turns, [], t0 + 6 * 60_000 + 3000)[0].status, 'sending')
+  const server = [{ ...s.turns[0], id: 'msg_1', status: 'working' as const, at: t0 + 6 * 60_000 + 1000, sent: undefined }]
+  const merged = mergeResync(s.turns, server, t0 + 6 * 60_000 + 30_000)
+  assert.deepEqual(merged.map((t) => [t.id, t.status]), [['msg_1', 'working']])
+})
+
 test('a request the computer lost in a restart stays on the page, said plainly (first-user pass, B12)', () => {
   const s = emptyConversation()
   const t0 = 1_800_000_000_000

@@ -199,6 +199,8 @@ export interface Turn {
   id: string
   request: string
   at: number
+  /** OLA-489: when the request was handed to the computer, if it waited for a place first (else it went at `at`). */
+  sent?: number
   status: TurnStatus
   steps: Step[]
   answer: string
