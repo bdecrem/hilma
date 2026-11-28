@@ -70,6 +70,15 @@ This rule came from 2026-09-11: "add the twelve voices" was called a
 one-line change, then grew into twenty minutes of probes, fallbacks and
 audio regeneration. Bart missed his train.
 
+## "Merge <ticket>" means merge AND close the ticket (2026-11-28)
+
+When Bart says "merge OLA-n" (a reviewed patch, e.g. from `apps/activist-ai/tickets/patches/ready/`), the
+same turn: apply it, run its tests, commit with `[OLA-n]` in the message, push, start the update of the
+Studio (`runner.mjs deploy --on studio`), and close every ticket the patch fixes with
+`issues.mjs done OLA-n --proof "Bart: 'merge n'; checked: <commit>, <tests n of n>"`. A merged ticket
+left open is a chore he has to point out (Nov 28: three merges sat open until he asked "when you merge
+issues, do you close tickets?").
+
 ## Never host deliverables on claude.ai artifacts — we have our own hosting
 
 Do not publish pages, previews, or any work product for Bart as claude.ai Artifacts (the `Artifact` tool), even "private" ones. Everything Bart needs to open lives on our own infrastructure:
