@@ -73,7 +73,7 @@ async function run(file) {
   mem(); const memTimer = setInterval(mem, 60000)
   const BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
   const run = (argv, env = {}) => spawnSync(argv[0], argv.slice(1), { stdio: ['ignore', 'pipe', 'inherit'], env: { ...process.env, ...env }, encoding: 'utf8', maxBuffer: 64 << 20 })
-  const env = { TICKETS_WEEKLY_TOKENS: '200000000', GATEWAY_TOTAL_TIMEOUT_MS: '2400000', GATEWAY_FIRST_BYTE_TIMEOUT_MS: '1800000', GATEWAY_READ_TIMEOUT_MS: '600000' }
+  const env = { GATEWAY_TOTAL_TIMEOUT_MS: '2400000', GATEWAY_FIRST_BYTE_TIMEOUT_MS: '1800000', GATEWAY_READ_TIMEOUT_MS: '600000' }
   const free = () => { while (spawnSync('/bin/sh', ['-c', 'pgrep -f "before-after.mjs|runner.mjs|ola.mjs deploy|three.mjs|write-tests.mjs" >/dev/null']).status === 0) { log('waiting for the Studio'); spawnSync('sleep', ['60']) } }
   const gateway = (m) => { const o = run([path.join(here, 'gateway.sh'), m], env).stdout; log(o.trim()); return Number((o.match(/gateway pid (\d+)/) || [])[1]) }
   const stop = (pid) => { try { process.kill(pid) } catch {} }

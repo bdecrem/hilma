@@ -1,7 +1,9 @@
 #!/bin/zsh
 # The ticket lane's own model connection (OLA-300): one gateway per candidate in models.json, on
 # loopback port 4460 + its place in the file, caller `tickets`, the model under the gateway's name
-# `code`, a weekly ceiling of 20,000,000 tokens each, and the prompt-cache hit count passed back
+# `code`, no weekly token allowance (Bart, Nov 28: "The factory does not need a token allowance ... Get rid of
+# it"; the gateway's setting is at its highest value, and a paid run is still held by trial.mjs --max-usd),
+# and the prompt-cache hit count passed back
 # (GATEWAY_REPORT_CACHED, OLA-356: one caller only, so the runs price hits at the cached rate). Kept apart
 # from Ola's gateway: these models serve our own tracker's tickets only, never a person's project.
 # The upstream is Together, or OpenRouter for a model whose models.json entry says `provider:
@@ -35,7 +37,7 @@ for alias in "$@"; do
   UPSTREAM_BASE_URL=$base UPSTREAM_API_KEY=$key \
   GATEWAY_TOKENS=tickets:$(cat $state/token) GATEWAY_HOST=127.0.0.1 GATEWAY_PORT=$port \
   GATEWAY_MODELS=code=$id GATEWAY_DB=$state/$alias.db GATEWAY_REPORT_CACHED=1 \
-  GATEWAY_WEEKLY_TOKENS=${TICKETS_WEEKLY_TOKENS:-20000000} GATEWAY_MAX_INFLIGHT=6 GATEWAY_MAX_INFLIGHT_PER_CALLER=6 GATEWAY_MAX_QUEUED_PER_CALLER=24 \
+  GATEWAY_WEEKLY_TOKENS=1000000000000 GATEWAY_MAX_INFLIGHT=6 GATEWAY_MAX_INFLIGHT_PER_CALLER=6 GATEWAY_MAX_QUEUED_PER_CALLER=24 \
     nohup node $here/../gateway/server.mjs >> $state/$alias.log 2>&1 &
   echo "$alias ($id at $provider): gateway pid $! on http://127.0.0.1:$port/v1"
 done
