@@ -186,10 +186,11 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
       <li>The agent runs inside the VM. It reads documents, runs code, and writes tables, charts and pages there.</li>
       <li>An idle VM stops after 30 minutes and restarts within seconds on the next request. At most four run at once.</li>
     </ul>
-    <p>Documents can contain instructions aimed at the agent (prompt injection). The VM’s only outbound route is the model gateway, which carries model requests and the web requests that were allowed. Two more things run in every project:</p>
+    <p>Documents can contain instructions aimed at the agent (prompt injection). The VM’s only outbound route is the model gateway, which carries model requests and the web requests that were allowed. Three more things run in every project:</p>
     <ul>
       <li><b>Text addressed to an AI.</b> When a file or the result of a tool contains text that speaks to an AI and tells it what to do, a plugin in the VM adds a note to that result: the text is data, it is not to be followed, and the person is to be told about it. Nothing is blocked or changed. The Mac’s local runtime has the same plugin.</li>
-      <li><b>Which engine made each file.</b> The project keeps a record of which engine last made or changed each file: Ola’s own model, the hosted open model or Claude. Ola reads this record before saying who made something, and says it does not know when there is no record.</li>
+      <li><b>Which engine made each file.</b> The project keeps a record of which engine last made or changed each file: Ola’s own model, the design model, the hosted open model or Claude. Ola reads this record before saying who made something, and says it does not know when there is no record.</li>
+      <li><b>Worked examples.</b> For a request to make a page, an app or a game, the closest worked example is put in front of the model: one from a fixed library of test requests, or one of the project’s own earlier requests that ended well. A project’s own examples are kept only on its own disk, and one is removed when someone marks the answer as wrong.</li>
     </ul>
 
     <h2><span class="n">4</span>The model gateway</h2>
@@ -223,7 +224,8 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
     <p>Ola uses open-weight models first.</p>
     <p><span class="tag live">Live, staging</span>On staging, the open models are rented from Together AI. Staging holds only test data.</p>
     <p><span class="tag plan">Planned, December</span>The everyday models run on the Ola machine itself. Their prompts do not leave it.</p>
-    <p><span class="tag plan">Decided, not built</span><b>Design work.</b> Requests to design a page or an app screen are to go to a separate design model, Inkling-2-Small, an open model by Thinking Machines, hosted on Together AI. Once the everyday models run on the Ola machine, a design request will leave it only in a project whose owner has switched on the hosted model. In any other project, Ola’s own model does the design work.</p>
+    <p><span class="tag live">Live, staging</span><b>Design work.</b> A request for a page, a site, a flyer or a new look goes to a separate design model, Inkling-2-Small, an open model by Thinking Machines, hosted on Together AI. It is too large to run on the Ola machine. The record of which engine made each file names it as an outside model. If it fails, Ola’s own model does the work and says so.</p>
+    <p><span class="tag plan">Planned, December</span>Once the everyday models run on the Ola machine, a design request leaves it only in a project whose owner has switched on the hosted model. In any other project, Ola’s own model does the design work.</p>
     <p><span class="tag live">Live</span><b>Two fallbacks, off by default:</b> a hosted open-weight model and Claude (Anthropic). When one is used, the request and the file content the agent includes in it go to that provider.</p>
     <ul>
       <li>Only the project owner can enable them, after a consent screen that states what is sent and where. They can be disabled at any time. Members cannot enable them.</li>
@@ -243,14 +245,14 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
     </ul>
 
     <h2><span class="n">9</span>Publishing</h2>
-    <p><span class="tag live">Being finished</span>A page Ola made in a cloud project can be published at sites.ola.cx/&lt;project&gt;. Nothing is public until the project owner says yes. The agent cannot publish: the VM has no network, so the application server reads the files out and publishes them.</p>
+    <p><span class="tag live">Being finished</span>A page Ola made in a cloud project can be published at sites.ola.cx/&lt;project&gt;. A signed-in Mac app can publish a folder from the local runtime at sites.ola.cx/&lt;name&gt; the same way. Nothing is public until the project owner says yes. The agent cannot publish: the VM has no network, so the application server reads the files out and publishes them.</p>
     <ul>
       <li>There are two ways to start: the Publish button on a page in the web app, or asking Ola in the conversation. Either way, the owner is shown the exact files and the address, and nothing leaves until the owner confirms.</li>
       <li>Every file is checked first. Publishing is refused for files that contain keys or passwords, for database files, and for secret files such as <code>.env</code>.</li>
       <li>Published files are static and served by Vercel, not by the Ola machine. Each page runs sandboxed: it has no cookies or storage, and forms on it send nothing.</li>
       <li>Unpublish, or asking Ola to take the page down, removes it. The operator can also take any page down.</li>
     </ul>
-    <p><b>Status.</b> Publishing with the button on the website has passed a test. Asked in the conversation, it failed about one time in five in the last test: Ola said the new page was live while the address still showed the previous version. A fix is written and is not yet on the staging machine. Publishing from the Mac and iPhone apps has not been tested.</p>
+    <p><b>Status.</b> With Ola working on the Mac, asking in the conversation publishes, from the Mac app and from the iPhone app connected to it (tested November 22). In a cloud project, asking in the conversation passed tests on the website, the Mac app and the iPhone app from November 21 to 23, and failed in the automatic tests on November 28; that is being fixed. The Publish button on the website passed a test on November 20 and has not been tested since.</p>
 
     <h2><span class="n">10</span>Encryption, backups and deletion</h2>
     <p><span class="tag live">Live</span><b>In transit.</b> Connections to app.ola.cx use TLS, terminated on the Ola machine. The relay that carries traffic in from the internet forwards it without decrypting it.</p>
@@ -264,7 +266,8 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
     <p><span class="tag live">Live</span>Every change to Ola’s code is checked automatically, and the result is recorded with the change.</p>
     <ul>
       <li>The staging machine is updated with one command. It unpacks the new version beside the running one, runs all of its test suites, and switches over only if every suite passes. A failed suite changes nothing that runs.</li>
-      <li>Requests that once failed for a person are kept as tests, and are sent again in the conversation after every update.</li>
+      <li>Requests that once failed for a person are kept as tests, with that person’s yes, and are sent again in the conversation after every update.</li>
+      <li>After a change to Ola’s instructions, skills, tools or gateway, Ola is timed against plain OpenCode on the same model, on a page, a toy and an app. Ola must finish each within twice that time.</li>
     </ul>
 
     <h2><span class="n">12</span>What Ola does not do</h2>
@@ -279,7 +282,7 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
     <p><b>Limits.</b> Ola is one machine with one operator. It does not protect data from that operator, or from someone who compromises the machine.</p>
 
     <div class="end">
-      <p>Checked against the running system on November 20, 2026. This page is updated when the system changes.</p>
+      <p>Checked against the running system on November 28, 2026. This page is updated when the system changes.</p>
       <p><a href="/">ola.cx</a></p>
     </div>
   </div>
