@@ -2,7 +2,7 @@
 // OLA-278: the ways checker-m4b found for a builder's own agent to pass its own checks, or to turn
 // "worked on an earlier version" into WORKS, each tried on a copy of the tracker treated as the real one
 // (VENTURE_FAKE_AS_REAL) where it matters:
-//   --by bart / BART / Bart / kit / lead from the command line; VENTURE_CALLERS_FILE naming another agent;
+//   --by bart / BART / Bart / kit from the command line; VENTURE_CALLERS_FILE naming another agent;
 //   VENTURE_LIVE_RELEASE=<the old release> in front of say; a hand-written venture-live-release.json in
 //   the temp folder with the current time and the mini's name.
 // Never the real tracker: VENTURE_TRACKER_FAKE always points at a file in a temp folder.
@@ -57,8 +57,9 @@ try {
   r = run(tb, ['ready', 'OLA-1', '--on', OLD])
   expect('the builder marks it ready', r.code === 0, r.out)
 
-  // 1. a pass named bart (any case), kit or lead is refused, from anyone (it skipped both tests before)
-  for (const by of ['bart', 'BART', 'Bart', 'bart-m4', 'kit', 'lead']) {
+  // 1. a pass named bart (any case) or kit is refused, from anyone (it skipped both tests before).
+  // "lead" is the lead's one quick try since OLA-519 (Bart, Nov 27), tested in checker-pass-test.mjs.
+  for (const by of ['bart', 'BART', 'Bart', 'bart-m4', 'kit', 'kit-lead']) {
     r = pass(tb, 1, by)
     expect(`the builder passing as "${by}" is refused`, r.code !== 0 && result(1) !== 'pass' && /is not passed as|built OLA-1/.test(r.out), r.out)
   }

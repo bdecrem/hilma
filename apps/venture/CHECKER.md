@@ -7,8 +7,11 @@ happened. `issues.mjs done` refuses until every check has passed.
 
 Since 2026-11-21 (OLA-338, Bart: "Ola-338 yes", after a 30-minute fix took almost five hours under
 the Nov 20 rules), lighter:
-1. Anything Bart will touch is tried once by a checker on the live site or the real build before he
-   is told it works. That part is unchanged.
+1. Superseded Nov 27 (Bart: "kill the fucking second agent", "1 test, not thirty"; OLA-519): anything
+   Bart will touch is tried once by the lead (the session, the builder's own included) on the live
+   site or the real build, recorded as `issues.mjs check <id> pass <n> --by lead --on <release> --saw "…"`.
+   This brief is used only when Bart asks for a checker, or when being wrong would lose data, money
+   or sign-in.
 2. The project's own tools (scripts/venture, apps/venture, hooks, Ola's ops tools) get no checker:
    the builder's tests, and the lead running them once. The ticket is marked internal and closes with
    `issues.mjs done <id> --proof "no user path: <why>; lead ran <test>: n of n"`; `done` refuses it

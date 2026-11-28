@@ -20,7 +20,9 @@
 //   node scripts/venture/issues.mjs claims                                       the live claims
 //   node scripts/venture/issues.mjs done <id> --proof "…" [--commit <hash>]… [--day YYYY-MM-DD]   refused until every check has
 //                                                                                passed (below), unless --proof "Bart: <his words>"
-//   Checks: what Bart will do and see, per place, written BEFORE the work; passed only by someone who did not build it.
+//   Checks: what Bart will do and see, per place, written BEFORE the work; passed on one quick try by the lead
+//   (--by lead, any session, OLA-519) or by a checker that did not build it (only when Bart asked for one).
+//   node scripts/venture/issues.mjs check <id> pass <n> --by lead --on "<release>" --saw "what it did" [--shot <file>]
 //   node scripts/venture/issues.mjs check <id> add --at cloud-web:chat --do "what he types or taps" --see "what he must then see"
 //   node scripts/venture/issues.mjs check <id> edit <n> [--do "…"] [--see "…"] --why "what changed"   (an unchecked check whose facts changed; the old words go on the thread)
 //   node scripts/venture/issues.mjs check <id> skip 'local-*' --why "why this place does not apply"     (a pattern, * allowed)
@@ -488,7 +490,7 @@ function verdict(row, a) {
     if (!a.checks.length) why.push('it has no checks: write what Bart will do and see (issues.mjs check ' + row.id + ' add …), or mark it internal with the reason')
     if (uncovered.length) why.push(`no check and no reason for: ${uncovered.join(', ')}`)
     if (fails.length) why.push(`${fails.length} check(s) failed: ${fails.map((c) => '#' + c.n).join(', ')}`)
-    if (open.length) why.push(`${open.length} check(s) not done yet: ${open.map((c) => '#' + c.n).join(', ')} (a checker who did not build it does them)`)
+    if (open.length) why.push(`${open.length} check(s) not done yet: ${open.map((c) => '#' + c.n).join(', ')} (the lead tries each once: check pass <n> --by lead)`)
   }
   return { ok: !why.length, why, works, fails, open, uncovered }
 }
@@ -672,7 +674,7 @@ if (cmd === 'overrides') {
     // A ticket closes on its checks, each passed by someone who did not build it (see "Checks" above).
     const a = await accept(id)
     const v = verdict(r, a)
-    if (!v.ok) die(`${id} cannot be closed yet:\n` + v.why.map((w) => `  - ${w}`).join('\n') + `\nSee: issues.mjs check ${id}. The builder does not pass its own checks: run "issues.mjs ready ${id} --on <release>" and the lead starts a checker.\nOnly "Bart: <his words>" closes a ticket without checks.`)
+    if (!v.ok) die(`${id} cannot be closed yet:\n` + v.why.map((w) => `  - ${w}`).join('\n') + `\nSee: issues.mjs check ${id}. The builder does not pass its own checks: run "issues.mjs ready ${id} --on <release>" and the lead tries each check once: issues.mjs check ${id} pass <n> --by lead --on <release> --saw "…".\nOnly "Bart: <his words>" closes a ticket without checks.`)
     // Bart, Nov 20 ("Third time. Massive learning fail"): OLA-223 was closed on a test against a fake
     // service while the feature could not run on his devices. An internal ticket still needs the real thing.
     if (a.internal && !/\b(walked|no user path):/i.test(proof)) die(
@@ -764,7 +766,21 @@ if (cmd === 'overrides') {
       const recorded = (a.builders ?? []).filter((b) => b.role === 'builder' || b.role === 'runner')
       const names = new Set(['builder', 'runner', ...recorded.map((b) => b.who), ...(!recorded.length && claimRole({ who: r.who }) === 'builder' ? [r.who] : []), ...(claimRow?.value && ['builder', 'runner'].includes(claimRole(claimRow.value)) ? [claimRow.value.who] : [])].filter(Boolean).map((x) => String(x).toLowerCase()))
       // OLA-251, third pass (OLA-278): Bart does not use the command line; his word is "done --proof 'Bart: …'"
-      if (/\b(bart|kit|lead)\b/i.test(by)) die(`Refused: a check is not passed as "${by}" from the command line. Bart does not use it: what he says is recorded with issues.mjs done ${id} --proof "Bart: <his words>". Kit and the lead do not pass checks; a checker that did not build ${id} does.`)
+      // OLA-519 (Bart, Nov 27: "kill the fucking second agent", "1 test, not thirty"): --by lead is the
+      // session's one quick try of the real thing. Allowed from any session, the builder's too; it needs
+      // what was seen and the version it was seen on, and a file only if there is one.
+      const byLead = /^lead$/i.test(by)
+      if (byLead) {
+        if (!on) die('--on "<release or build>" is required: which live version was tried')
+        const file = str('shot') ?? str('log')
+        if (file && (!existsSync(file) || statSync(file).size < 200)) die(`${file}: no such file, or it is empty`)
+        Object.assign(c, { result: 'pass', by: 'lead', lead: true, saw, on, checked_at: now, evidence: file ? `${file} (${statSync(file).size} bytes)` : 'one quick try', ...(me.id ? { caller: me.id } : {}) })
+        await saveAccept(id, a)
+        await record([{ issue_id: id, kind: 'comment', body: `check #${c.n} (${c.at}) passed on one quick try by the lead, on ${on}${me.known ? ` (${me.why})` : ''}: ${saw}` }])
+        printChecks(r, a)
+        process.exit(0)
+      }
+      if (/\b(bart|kit|lead)\b/i.test(by)) die(`Refused: a check is not passed as "${by}" from the command line. Bart does not use it: what he says is recorded with issues.mjs done ${id} --proof "Bart: <his words>". The lead's one quick try is recorded as --by lead (exactly that word); a checker agent only when Bart asked for one.`)
       if (names.has(by.toLowerCase())) die(`a check is passed by someone who did not build ${id} ("${by}" is its builder). Run "issues.mjs ready ${id} --on <release>"; the lead starts a checker with a fresh context.`)
       const isBart = false
       if (!me.known) await writeOverride(db, { ticket: id, what: `a pass of check #${c.n} was tried by a caller the tracker could not identify (${me.why}); refused` })
@@ -810,7 +826,7 @@ if (cmd === 'overrides') {
   if (me.id && !(a.builders ?? []).some((b) => b.caller === me.id)) a.builders = [...(a.builders ?? []), { who: a.ready.by, role: 'builder', caller: me.id, host: me.host, at: a.ready.at, via: 'ready' }]
   await saveAccept(id, a)
   await record([{ issue_id: id, kind: 'comment', body: `built and live on ${one('on')}: ready for a checker` }])
-  console.log(`${id} is ready for a checker on ${one('on')}. It stays open until every check has passed.`)
+  console.log(`${id} is ready on ${one('on')}. Try each check once yourself and record it (issues.mjs check ${id} pass <n> --by lead --on ${one('on')} --saw "…"); it stays open until every check has passed.`)
 } else if (cmd === 'say' || cmd === 'unchecked') {
   // What may be told to Bart about a ticket: read from the checks, never from memory or a builder's report.
   // A pass is about the version it was made on (OLA-264): on a ticket about the test server, a pass on
@@ -1168,6 +1184,6 @@ if (cmd === 'overrides') {
   }
   console.log(`${items.length} imported`)
 } else {
-  console.error(readFileSync(fileURLToPath(import.meta.url), 'utf8').split("\n").slice(1, 62).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'))
+  console.error(readFileSync(fileURLToPath(import.meta.url), 'utf8').split("\n").slice(1, 70).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'))
   process.exit(cmd ? 1 : 0)
 }

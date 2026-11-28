@@ -49,14 +49,15 @@ close it with proof. Nobody will answer a question in this run.
   must see, one per place (`issues.mjs check <id> add --at … --do … --see …`; `issues.mjs start`
   refuses without them and prints the places). A ticket where nothing a person does or sees
   changes is marked `issues.mjs check <id> internal --why "…"` instead.
-- **Finish:** you do not close your own ticket (since 2026-11-20; `apps/venture/CHECKER.md` says
-  why). When it is built (and, for server code, live once the gate let the update through; `issues.mjs say` shows a pass on an older release as such): `issues.mjs ready <id> --on "<commit or release>"` and a comment in plain
-  words: what changed, how you tested it. Then start a checker: a subagent with a fresh context
-  and the brief in `apps/venture/CHECKER.md`, which does each check on the live thing and records
-  pass or fail (three tries of his exact path unless the check says more). One checker takes every
-  ready ticket the same update of the test server carried, not one checker per ticket. When every
-  check has passed:
-  `node scripts/venture/issues.mjs done <id> --proof "<what proved it>" --commit <hash>…`.
+- **Finish:** one quick try of the real thing by you, no second agent (Bart, Nov 27: "kill the
+  fucking second agent", "1 test, not thirty"; OLA-519). When it is built (and, for server code, live
+  once the gate let the update through; `issues.mjs say` shows a pass on an older release as such):
+  `issues.mjs ready <id> --on "<commit or release>"`, try each check once on the live thing the way
+  Bart would, and record it: `issues.mjs check <id> pass <n> --by lead --on <release> --saw "what you
+  saw"` (or `fail`). Then a comment in plain words (what changed, how you tested it) and
+  `node scripts/venture/issues.mjs done <id> --proof "<what you saw>" --commit <hash>…`.
+  A checker agent (`apps/venture/CHECKER.md`) only when Bart asked for one, or when being wrong would
+  lose data, money or sign-in; then say why in one line on the ticket.
 - **The project's own tools** (scripts/venture, apps/venture, hooks, Ola's ops tools) get **no
   checker** (OLA-338, Bart, Nov 21). Mark the ticket internal, run its tests, and comment the exact
   test commands and their counts. The lead (the session open in the day) runs them once and closes it:

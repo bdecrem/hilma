@@ -70,6 +70,28 @@ try {
   expect('the checker cannot pass under the builder\'s name', r.code !== 0 && !passed() && BUILT.test(r.out), r.out)
   r = pass(tc, 'checker')
   expect('the checker holding the claim passes as "checker" (OLA-263: was refused as "its builder")', r.code === 0 && passed(), r.out)
+
+  // OLA-519 (Bart, Nov 27: one quick try by the lead, no second agent): on a second ticket, the session
+  // that built it passes its check as "lead" with what it saw, no file needed, and the ticket closes.
+  const d = JSON.parse(readFileSync(db, 'utf8')); d.venture_issues.push(T(2)); writeFileSync(db, JSON.stringify(d))
+  const passed2 = () => JSON.parse(readFileSync(db, 'utf8')).venture_state.find((s) => s.key === 'accept:OLA-2')?.value?.checks?.[0]
+  const tl = 'l'.repeat(32)
+  record('', tl, 'node scripts/venture/issues.mjs claim OLA-2 --who builder')
+  r = run(tl, 'claim', 'OLA-2', '--who', 'builder')
+  r = run(tl, 'check', 'OLA-2', 'add', '--at', 'terminal', '--do', 'types "node scripts/venture/issues.mjs list" in the terminal', '--see', 'the words "OLA-2" and "a made-up ticket 2" appear')
+  r = run(tl, 'commit', 'OLA-2', 'HEAD')
+  r = run(tl, 'done', 'OLA-2', '--proof', 'tried it')
+  expect('done is refused while the check is not tried', r.code !== 0 && /pass <n> --by lead/.test(r.out), r.out)
+  r = run(tl, 'check', 'OLA-2', 'pass', '1', '--by', 'lead', '--saw', 'it answered the way the check says it should')
+  expect('a lead pass without --on is refused', r.code !== 0 && !passed2()?.result, r.out)
+  r = run(tl, 'check', 'OLA-2', 'pass', '1', '--by', 'lead', '--saw', 'short', '--on', 'abc1234')
+  expect('a lead pass without what was seen is refused', r.code !== 0 && !passed2()?.result, r.out)
+  r = run(tl, 'check', 'OLA-2', 'pass', '1', '--by', 'lead', '--on', 'abc1234', '--saw', 'it answered the way the check says it should')
+  expect('the builder session passes its check on one quick try as "lead", no file', r.code === 0 && passed2()?.result === 'pass' && passed2()?.lead === true, r.out)
+  r = run(tl, 'check', 'OLA-2', 'pass', '1', '--by', 'kit', '--on', 'abc1234', '--saw', 'it answered the way the check says it should')
+  expect('"kit" is still refused', r.code !== 0 && /--by lead/.test(r.out), r.out)
+  r = run(tl, 'done', 'OLA-2', '--proof', 'lead tried check #1 once on abc1234')
+  expect('the ticket closes on the lead\'s try', r.code === 0 && JSON.parse(readFileSync(db, 'utf8')).venture_issues.find((x) => x.id === 'OLA-2').status === 'done', r.out)
 } finally {
   rmSync(dir, { recursive: true, force: true })
 }
