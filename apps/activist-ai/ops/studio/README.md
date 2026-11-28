@@ -59,6 +59,16 @@ first on a 128 GB Mac: always name the Inkling pack.
 - **Its makers' warning:** less reliable than large models at following detailed instructions, and it
   may misreport what it did. Ola's request tests against it are the next measurement.
 
+**Several agents at once (OLA-379).** The night town ran three Inkmini builders against this one server
+(peak 91 GB). How much more work that buys depends on whether the engine batches: MTPLX has a
+`--scheduler-mode` (serial, cooperative, `ar_batch`, `mtp_batch`, …; per a third-party guide, not yet
+read in its own docs), and the serial one gives a speed-up near 1.0. `parallel-bench.mjs` measures it:
+agent-shaped requests (6,000-token prompt, 300 back) at 1, 2, 3 and 4 at once, output tokens a second
+and the speed-up over one. As ola: `node parallel-bench.mjs --key-file ~/.ola/model-key` against
+`cx.ola.model`; to try batching without touching Ola's model, a second `mtplx serve` on port 8090 with
+`--scheduler-mode ar_batch` and `--url http://127.0.0.1:8090/v1`. `--selftest` checks the tool against
+a stand-in serial and a stand-in batching server (6 of 6).
+
 Check by hand, as ola:
 ```bash
 curl -s -H "Authorization: Bearer $(cat ~/.ola/model-key)" http://127.0.0.1:8080/v1/models | grep -o '"inkling"'
