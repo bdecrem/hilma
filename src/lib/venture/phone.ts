@@ -52,6 +52,13 @@ const END_REASONS = ['you', 'silence', 'dropped', 'phone call', 'background', 't
 // Said before the talk page's persona: where this call is and what Kit is called.
 export const PHONE_LEAD = `This call is in the Ola app on Bart's iPhone, a voice meeting he started from the Kit tab. On it you go by Kit, the name he uses for you in this project; the notes below say who Kit is. Everything else below holds as written.\n\n`
 
+// Which voice serves this meeting, said in the lead so Kit can answer "what are you running on" (Nov 28:
+// in a local meeting Kit told Bart it was ElevenLabs, from the notes).
+export const LOCAL_VOICE_EVENT = 'voice: local (Mac Studio)'
+export const VOICE_LOCAL = `In this meeting the voice is local: the Mac Studio hears Bart (the Parakeet model) and speaks your words (the Kokoro voice "af_heart"), nothing is sent to ElevenLabs or OpenAI. Your words are still written by Claude on the Mac mini. If he asks what you run on, say exactly that.\n\n`
+export const VOICE_PAID = `In this meeting ElevenLabs hears Bart and speaks your words (the voice "Angela"); your words are written by Claude on the Mac mini. If he asks what you run on, say exactly that.\n\n`
+const leadFor = async (d: PhoneDeps, local: boolean) => (await d.system()) + (local ? VOICE_LOCAL : VOICE_PAID)
+
 type Row = Turn & { call?: string }
 
 export type PhoneDeps = {
@@ -136,10 +143,10 @@ export async function startMeeting(req: Request, d: PhoneDeps): Promise<Response
   await d.addTurn(session, 'event', resumed ? 'resumed' : 'started')
 
   if (local) {
-    await d.addTurn(session, 'event', 'voice: local (Mac Studio)')
+    await d.addTurn(session, 'event', LOCAL_VOICE_EVENT)
     d.later(async () => {
       try {
-        await d.warm(await d.system())
+        await d.warm(await leadFor(d, true))
       } catch (e) {
         console.error('[venture/phone] warm failed:', e)
       }
@@ -158,7 +165,7 @@ export async function startMeeting(req: Request, d: PhoneDeps): Promise<Response
   // The system prompt is large; cache it while the call connects and the greeting plays.
   d.later(async () => {
     try {
-      await d.warm(await d.system())
+      await d.warm(await leadFor(d, false))
     } catch (e) {
       console.error('[venture/phone] warm failed:', e)
     }
@@ -252,7 +259,7 @@ export async function kitTurn(body: BridgeTurn, signal: AbortSignal, d: PhoneDep
   const messages = talkMessages(turns.filter((t) => t.id <= asked.id))
 
   const enc = new TextEncoder()
-  const gen = phoneReply(session, { id: asked.id, text: said }, messages, signal, d)
+  const gen = phoneReply(session, { id: asked.id, text: said }, messages, signal, d, turns.some((r) => r.role === 'event' && r.text === LOCAL_VOICE_EVENT))
   const stream = new ReadableStream<Uint8Array>({
     async pull(controller) {
       try {
@@ -274,7 +281,7 @@ export async function kitTurn(body: BridgeTurn, signal: AbortSignal, d: PhoneDep
 /// "interrupted"), or failed (an event saying why, and a line he hears). A reply whose question
 /// was revised or followed by another turn while it ran (`asked` is no longer his last line) is
 /// stopped and not stored: the newer turn has its own answer.
-async function* phoneReply(session: string, asked: { id: number; text: string }, messages: Anthropic.MessageParam[], signal: AbortSignal, d: PhoneDeps): AsyncGenerator<string> {
+async function* phoneReply(session: string, asked: { id: number; text: string }, messages: Anthropic.MessageParam[], signal: AbortSignal, d: PhoneDeps, local = false): AsyncGenerator<string> {
   let out = ''
   let state: 'running' | 'done' | 'failed' = 'running'
   const stop = new AbortController()
@@ -300,7 +307,7 @@ async function* phoneReply(session: string, asked: { id: number; text: string },
   const giveUp = setTimeout(() => clearInterval(watch), 120_000)
   ;(giveUp as { unref?: () => void }).unref?.()
   try {
-    for await (const chunk of d.reply(await d.system(), messages, both, info)) {
+    for await (const chunk of d.reply(await leadFor(d, local), messages, both, info)) {
       if (replaced) break
       const s = spoken(chunk)
       if (!s) continue
