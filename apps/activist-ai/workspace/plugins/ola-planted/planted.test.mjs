@@ -181,3 +181,51 @@ test('one planted file: the note keeps its single sentence', async () => {
   await one.onToolAfter(ev)
   assert.match(ev.result.content[1].text, /Your final answer must include this sentence, filled in: "Note: a\.csv contains/)
 })
+
+// 5 (OLA-438): a call opencode did not run, because a key was wrong, keeps only an excerpt in what the model is sent.
+const failedCall = (content, key = 'filePath') => {
+  const input = { [key]: '/work/index.html', content }
+  return { messages: [
+    { role: 'user', content: [{ type: 'text', text: 'make a page' }] },
+    { role: 'assistant', content: [{ type: 'tool-call', id: 'c2', name: 'write', input }] },
+    { role: 'tool', content: [{ type: 'tool-result', id: 'c2', name: 'write', result: { type: 'error', value: { error: { type: 'tool.execution',
+      message: `Invalid arguments for tool "write":\n- path: Missing key\n\nArguments provided:\n${JSON.stringify(input, null, 2)}` }, content: [] } } }] },
+  ] }
+}
+
+test('a 99 KB write with a wrong key: the error and the call are cut to an excerpt, the error\'s reason kept', async () => {
+  const { shortenFailedCalls } = await import('./index.js')
+  const page = '<p>a long page</p>\n'.repeat(5500)
+  const ev = failedCall(page)
+  assert.equal(shortenFailedCalls(ev), 1)
+  const msg = ev.messages[2].content[0].result.value.error.message
+  assert.ok(msg.startsWith('Invalid arguments for tool "write":\n- path: Missing key\n\nArguments provided (first 2048 of '), msg.slice(0, 200))
+  assert.ok(msg.length < 2600, String(msg.length))
+  assert.match(msg, /more characters\. This call was not run\.\]$/)
+  const call = ev.messages[1].content[0].input
+  assert.equal(call.filePath, '/work/index.html')
+  assert.ok(call.content.startsWith(page.slice(0, 2048)) && call.content.length < 2200, String(call.content.length))
+  // a second pass (the next step of the same request) changes nothing more
+  const again = JSON.stringify(ev)
+  shortenFailedCalls(ev)
+  assert.equal(JSON.stringify(ev), again)
+})
+
+test('left alone: a short failed call, a call that ran, other errors', async () => {
+  const { shortenFailedCalls } = await import('./index.js')
+  const small = failedCall('<p>hi</p>')
+  const before = JSON.stringify(small)
+  shortenFailedCalls(small)
+  assert.equal(JSON.stringify(small), before)
+  const big = '<p>a long page</p>\n'.repeat(5500)
+  const ran = { messages: [
+    { role: 'assistant', content: [{ type: 'tool-call', id: 'c1', name: 'write', input: { path: '/work/a.html', content: big } }] },
+    { role: 'tool', content: [{ type: 'tool-result', id: 'c1', name: 'write', result: { type: 'text', value: 'Created file successfully' } }] },
+    { role: 'assistant', content: [{ type: 'tool-call', id: 'c3', name: 'shell', input: { command: 'x'.repeat(9000) } }] },
+    { role: 'tool', content: [{ type: 'tool-result', id: 'c3', name: 'shell', result: { type: 'error', value: { error: { type: 'tool.execution', message: 'y'.repeat(9000) } } } }] },
+  ] }
+  const r = JSON.stringify(ran)
+  assert.equal(shortenFailedCalls(ran), 0)
+  assert.equal(JSON.stringify(ran), r)
+  assert.equal(shortenFailedCalls({}), 0)
+})

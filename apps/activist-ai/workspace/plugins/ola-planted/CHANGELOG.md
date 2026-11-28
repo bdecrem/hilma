@@ -1,5 +1,19 @@
 # ola-planted
 
+## 5 (image 2.4.2-18, 2026-11-28, OLA-438)
+
+- A call opencode did not run because a key was wrong (`filePath` for write, which takes `path` in opencode 2:
+  the name in opencode 1 and in Claude Code) keeps only its first 2,048 characters in what the model is sent,
+  in the error and in the call itself, the way opencode already treats a call cut off at the reply limit or
+  with broken JSON. Before, opencode 2.4.2 echoed every argument back: measured with Ola's opencode and a
+  stand-in model, one such write of a 99 KB page made the next request 258,179 bytes; with this, 54,798. A
+  context hook (`shortenFailedCalls`); nothing is run or blocked.
+- Found while looking for the Nov 25 Studio run's "long shell commands rejected, large file writes failing"
+  (spike/weather): opencode 2.3.2 and 2.4.2 both run a 24 KB here-document and write a 99 KB file whole, and
+  answer a cut-off or broken call with a short excerpt and the reason. This was the one case that cost a
+  whole file's length in context.
+- `planted.test.mjs`: 19 of 19.
+
 ## 4 (image 2.3.2-66, 2026-11-22, OLA-248)
 
 - Planted text in two files: the note lists one sentence per file, for each file the answer uses or is

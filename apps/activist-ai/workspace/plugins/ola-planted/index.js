@@ -245,9 +245,57 @@ export async function onToolAfter(event) {
   event.result = { ...event.result, content: [...parts, { type: 'text', text: '\n\n' + add.join('\n\n') }] }
 }
 
+// 5 (OLA-438): a call that was not run keeps only an excerpt of its arguments in what the model is sent.
+// When a call's JSON parses but a key is wrong (`filePath` for write, which takes `path`: the name in opencode 1 and
+// in Claude Code), opencode 2.4.2 answers "Invalid arguments for tool ... Arguments provided:" followed by every
+// argument in full, and the failed call itself stays in the history in full too. Measured with Ola's opencode and a
+// stand-in model, Nov 28: one such write of a 99 KB page put 102,605 characters into the error, about 25,000 tokens,
+// twice over with the call, on every later step of the request. A call cut off at the reply limit, or with broken
+// JSON, already gets a 2,048-character excerpt from opencode itself; this does the same for the one case it does not.
+// Nothing is run or blocked; only the text the model is sent of a call that did nothing gets shorter.
+const FAILED_HEAD = 'Invalid arguments for tool'
+const KEEP = 2048
+const LONG = 4096
+
+function excerpt(s, what) {
+  return `${s.slice(0, KEEP)}\n[Ola: the rest of ${what} is not shown, ${s.length - KEEP} more characters. This call was not run.]`
+}
+
+/** The opencode context event (V2): shortens each failed call whose error echoes its arguments, and that call. */
+export function shortenFailedCalls(event) {
+  const msgs = Array.isArray(event?.messages) ? event.messages : []
+  const failed = new Set()
+  for (const m of msgs) {
+    if (m?.role !== 'tool' || !Array.isArray(m.content)) continue
+    for (const part of m.content) {
+      const err = part?.type === 'tool-result' && part.result?.type === 'error' ? part.result.value?.error : null
+      if (typeof err?.message !== 'string' || !err.message.startsWith(FAILED_HEAD)) continue
+      failed.add(part.id)
+      if (err.message.length <= LONG) continue
+      const at = err.message.indexOf('Arguments provided:')
+      const head = at >= 0 ? err.message.slice(0, at) : ''
+      const args = at >= 0 ? err.message.slice(at + 'Arguments provided:'.length).replace(/^\n/, '') : err.message
+      err.message = `${head}Arguments provided (first ${KEEP} of ${args.length} characters):\n${excerpt(args, 'the arguments')}`
+    }
+  }
+  if (!failed.size) return 0
+  let cut = 0
+  for (const m of msgs) {
+    if (m?.role !== 'assistant' || !Array.isArray(m.content)) continue
+    for (const part of m.content) {
+      if (part?.type !== 'tool-call' || !failed.has(part.id) || !part.input || typeof part.input !== 'object') continue
+      for (const [k, v] of Object.entries(part.input)) {
+        if (typeof v === 'string' && v.length > LONG) { part.input[k] = excerpt(v, k); cut++ }
+      }
+    }
+  }
+  return cut
+}
+
 export default {
   id: 'ola-planted',
   async setup(ctx) {
     await ctx.tool.hook('execute.after', onToolAfter)
+    await ctx.session.hook('context', async (ev) => { shortenFailedCalls(ev) })
   },
 }

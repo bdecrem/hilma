@@ -87,6 +87,9 @@
 # 2.4.2-17 (OLA-470: a spreadsheet written in one reply hit the 16,000-token reply limit and was lost): AGENTS.md says
 # thinking counts toward each reply's limit, so think briefly, and a file over about 250 lines is written in parts (write,
 # then edit). Builds on 2.4.2-16.
+# 2.4.2-18 (OLA-438): ola-planted 5: a call that was not run because a key was wrong (write with `filePath`, not `path`)
+# keeps only a 2,048-character excerpt in what the model is sent; opencode echoed every argument back (a 99 KB page: the
+# next request 258,179 bytes, now 54,798). Builds on 2.4.2-17.
 # 2.4.2-14 (OLA-466, check #1 failed on 2.4.2-13: typing 7 on a 5 still gave 57 in 2 of 3 projects): ola-examples 1.4.1, the
 # grid example carries the code that makes a typed key replace a cell (select on focus, keep it on mouseup). Builds on 2.4.2-13.
 # 2.4.2-13 (OLA-466; Bart, Nov 25: 'it failed at the spreadsheet in my opinion'): AGENTS.md says text in anything a person
