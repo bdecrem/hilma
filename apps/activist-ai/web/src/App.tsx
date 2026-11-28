@@ -15,13 +15,14 @@ import { PublishSheet } from './components/PublishSheet.tsx'
 import { SettingsView } from './components/Settings.tsx'
 import { DataView, FileTableView } from './components/DataView.tsx'
 import { JobsView } from './components/JobsView.tsx'
+import { ActivityView } from './components/ActivityView.tsx'
 import { QualityView } from './components/Compare.tsx'
 
-type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality'
-const routeOf = (hash: string): Route => (hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : 'home')
+type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity'
+const routeOf = (hash: string): Route => (hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
 // #/jobs/<id> opens one job.
 const jobOf = (hash: string): string | null => /^#\/jobs\/([0-9a-f]{12})$/.exec(hash)?.[1] ?? null
-const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of yours', data: 'Data', settings: 'Settings', jobs: 'Jobs', table: 'Table', quality: 'Quality' }
+const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of yours', data: 'Data', settings: 'Settings', jobs: 'Jobs', table: 'Table', quality: 'Quality', activity: 'Activity' }
 /** `#/table?path=<file>`: Open on a CSV or Excel file (frontdesk/views.mjs sends it here). */
 const tableOf = (hash: string): string | null => (hash.startsWith('#/table') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
 /** `#/?ask=<conversation id>` opens the drawer on that conversation. */
@@ -151,7 +152,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // A new view moves focus to its heading, so a screen reader hears where it is.
   createEffect((prev: Route | undefined) => {
     const r = route()
-    if (prev && prev !== r) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : 'data-title'))?.focus())
+    if (prev && prev !== r) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : r === 'activity' ? 'activity-title' : 'data-title'))?.focus())
     if (r === 'settings') void ola.loadClaude()
     return r
   })
@@ -316,6 +317,9 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               <Show when={route() === 'jobs'}>
                 <JobsView jobId={jobId()} />
               </Show>
+              <Show when={route() === 'activity'}>
+                <ActivityView me={props.me.person.name} />
+              </Show>
               <Show when={route() === 'table' && tableOf(location.hash)} keyed>
                 {(path) => <FileTableView path={path} />}
               </Show>
@@ -349,6 +353,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               <a href="#/files">What Ola has of yours</a>
               <a href="#/data">Data</a>
               <a href="#/jobs">Jobs</a>
+              <a href="#/activity">Activity</a>
               <a href="#/settings">Settings</a>
               <Show when={props.me.person.admin}>
                 <a href="#/quality">Quality</a>
@@ -522,6 +527,15 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 <span>
                   <span class="menu-name">Jobs</span>
                   <span class="menu-what">Long work over many documents, started by you</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="menu-item" href="#/activity" onClick={(e) => (e.preventDefault(), go('#/activity'))}>
+                <Icon name="look" size={20} />
+                <span>
+                  <span class="menu-name">Activity</span>
+                  <span class="menu-what">Who added, opened or deleted which file, and what Ola read</span>
                 </span>
               </a>
             </li>

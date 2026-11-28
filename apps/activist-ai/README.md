@@ -804,7 +804,7 @@ iMac; `npm test` in `frontdesk/` (6) and `web/` (10).
 **Not done yet.** The relay and TLS in front (the PROXY protocol side is ready); "read by a run"
 sees opencode's `read` tool, not a shell command that reads a file, and the page should label those
 rows "reported by the workspace" (L3); an upload cut off mid-way can leave a hidden `.upload-*`
-temp file in the workspace; the activity view in the page (the API exists); adding a device from
+temp file in the workspace; adding a device from
 inside the app (today: `invite --add-device`); the preview origin; the admin web page; the front desk
 still runs as the account that owns every workspace and the `container` CLI (L4: on the Studio, its
 own account with a narrow helper); `runBy` and the ceremony table are bounded but not pruned by age;

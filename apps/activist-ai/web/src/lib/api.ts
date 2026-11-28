@@ -6,6 +6,7 @@
 // X-Ola-Workspace; the front desk checks membership on each one. Writes also carry the session's
 // CSRF token (X-Ola-CSRF), which the page learns from /api/me.
 import type { DataSummary, DocsPage, FileEntry, MadeByEntry, Me, Problem, ProjectPayload, Settings, TablePage } from './types.ts'
+import type { ActivityRow } from './activity.ts'
 
 export class DeskError extends Error {
   problem: Problem
@@ -64,6 +65,8 @@ export interface FrontDesk {
   /** Runs the front desk stopped at the run ceiling in the last day, and why (the message to show). */
   runs(): Promise<RunsPayload>
   files(): Promise<FileEntry[]>
+  /** What happened to this project's files, newest first (OLA-102): the front desk's own log. */
+  activity(): Promise<ActivityRow[]>
   /** Which engine last changed each file (OLA-224): the project's own record. */
   madeBy(): Promise<MadeByEntry[]>
   /** The page changed since `since` (ms), pressed all over in the project's computer (OLA-515): which page, and what is dead. */
@@ -273,6 +276,7 @@ export const desk: FrontDesk = {
   newProject: (name) => post<{ slug: string; name: string }>('/api/projects', { name }),
   runs: () => call<RunsPayload>('/api/runs'),
   files: async () => (await call<{ files: FileEntry[] }>('/api/files')).files,
+  activity: async () => (await call<{ activity: ActivityRow[] }>('/api/activity')).activity,
   madeBy: async () => (await call<{ files: MadeByEntry[] }>('/api/made-by')).files,
   poke: (since, second) => post<{ page: string | null; dead: { what: string; name: string; say: string }[] }>('/api/poke', { since, ...(second ? { second: true } : {}) }),
   pokeNote: (note) => post('/api/poke/note', note).catch(() => null),

@@ -3451,3 +3451,78 @@ button.thing-action {
     margin-left: 44px;
   }
 }
+
+/* Activity (OLA-102): the project's log, one line per event, a day per group. The time sits in
+   a fixed column so the eye runs down the sentences; Ola's own reports are set quieter. */
+.activity-sheet .files-title:focus {
+  outline: none;
+}
+.activity-day {
+  margin-top: var(--s6);
+}
+.activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1.5px solid var(--ink);
+}
+.activity-row {
+  display: grid;
+  grid-template-columns: 5.5em minmax(0, 1fr) auto;
+  gap: var(--s3);
+  align-items: baseline;
+  padding: var(--s3) 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 16px;
+  line-height: 1.45;
+}
+.activity-when {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.activity-what {
+  overflow-wrap: anywhere;
+}
+.activity-who {
+  font-weight: 650;
+}
+.activity-file {
+  font-weight: 600;
+}
+a.activity-file {
+  color: var(--link);
+}
+.activity-size,
+.activity-gone {
+  color: var(--ink-2);
+}
+.activity-gone {
+  font-style: italic;
+}
+.activity-note {
+  color: var(--vermilion-text);
+  font-weight: 600;
+}
+.activity-tag {
+  color: var(--ink-2);
+  font-size: var(--fs-meta);
+  white-space: nowrap;
+}
+.activity-reported .activity-what {
+  color: var(--ink-2);
+}
+.activity-empty,
+.activity-problem {
+  margin-top: var(--s5);
+  font-size: 16px;
+}
+@media (max-width: 760px) {
+  .activity-row {
+    grid-template-columns: 4.8em minmax(0, 1fr);
+  }
+  .activity-tag {
+    grid-column: 2;
+    white-space: normal;
+  }
+}

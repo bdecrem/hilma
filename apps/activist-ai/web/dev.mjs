@@ -397,6 +397,25 @@ const server = http.createServer(async (req, res) => {
       }
     }
     if (p === '/api/files' && req.method === 'GET') return json(res, 200, { files: await files.list() })
+    // The front desk's log for the Activity view (OLA-102), made up from the files here: an upload
+    // per uploaded file, Ola's reads of them, a request, a download and a file deleted yesterday.
+    if (p === '/api/activity' && req.method === 'GET') {
+      const list = await files.list()
+      const at = (ms) => new Date(Date.now() - ms).toISOString()
+      const row = (o) => ({ by: null, viaRun: false, file: null, size: null, sha256: null, ok: true, ...o })
+      const up = list.filter((f) => f.origin === 'uploaded')
+      const made = list.filter((f) => f.origin === 'made')
+      const activity = [
+        ...up.slice(0, 2).map((f, i) => row({ at: at(20 * 60e3 + i * 60e3), action: 'file_read_by_run', viaRun: true, file: f.path })),
+        row({ at: at(22 * 60e3), action: 'run_started', by: 'You' }),
+        ...made.slice(0, 1).map((f) => row({ at: at(40 * 60e3), action: 'page_opened', by: 'Dana Ruiz', file: f.path })),
+        ...up.slice(0, 1).map((f) => row({ at: at(90 * 60e3), action: 'file_downloaded', by: 'Dana Ruiz', file: f.path, size: f.size })),
+        ...up.map((f) => row({ at: f.modified, action: 'file_uploaded', by: 'You', file: f.path, size: f.size })),
+        row({ at: at(26 * 3600e3), action: 'file_deleted', by: 'You', size: 48211 }),
+        row({ at: at(27 * 3600e3), action: 'run_started', by: 'Dana Ruiz' }),
+      ].sort((x, y) => y.at.localeCompare(x.at))
+      return json(res, 200, { activity })
+    }
     if (p === '/api/files' && req.method === 'POST') {
       const r = await files.upload(url.searchParams.get('name') ?? '', req, { replace: url.searchParams.get('replace') === '1' })
       return json(res, r.status, r.body)

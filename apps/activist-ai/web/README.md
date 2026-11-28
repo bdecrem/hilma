@@ -197,7 +197,9 @@ is in `FIRST-USER-NOTES.md`.
 | The conversation, steps, approvals, stop, errors, reconnect, earlier conversations | "3 people working on the machine" (fixture number) |
 | Files: list, upload, download, delete, with the uploaded/made distinction | The "On this machine" page (static text; no outbound list, no capture report yet) |
 | Things Ola makes: a `.csv` it writes becomes a table, a `.md` a document | Sign-in, accounts, teams, quotas (not in this milestone) |
-| The CSP, the door's allowlist, server-side permissions | Opening a thing (no viewer yet; files download) |
+| The CSP, the door's allowlist, server-side permissions | The Activity view's log (`/api/activity` in `dev.mjs` is made up from the files; the front desk serves its real audit log) |
+| Open on every kind of thing (`desk.openUrl`, the front desk's sandboxed wrapper) | |
+| Activity (`#/activity`, OLA-102): the project's log by day, from `GET /api/activity`; sentences in `src/lib/activity.ts` | |
 
 ## Where opencode 2.3.0 differed from the interface study
 
