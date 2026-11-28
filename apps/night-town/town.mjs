@@ -7,7 +7,7 @@
 //   node apps/night-town/town.mjs night [--until 07:00 | --minutes 30] [--jobs 6] [--fresh] [--grid]
 //   --grid (OLA-540): each job gets a shape to match, the same base shape with one thing changed (GRID below), so a
 //   night measures which shapes Inkmini lands; every journal row carries its shape (shapes.mjs) and, in a grid, its cell.
-//   node apps/night-town/town.mjs status | report | stop
+//   node apps/night-town/town.mjs status | report | stop | live (writes town/live.html, the whole town in one file)
 // NIGHT_TOWN_DIR (default ~/night-town) holds the town (a git repository), the runs, the journal and the screenshots.
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, readdirSync, rmSync, cpSync, statSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
@@ -38,7 +38,19 @@ const running = () => { if (!existsSync(PIDF)) return false; try { process.kill(
 function regenIndex(dir) {
   const parts = readdirSync(path.join(dir, 'parts')).filter((f) => f.endsWith('.js') && f !== 'index.js').sort()
   writeFileSync(path.join(dir, 'parts/index.js'), `window.TOWN_PARTS = ${JSON.stringify(parts)}\n`)
+  if (dir === TOWN) writeLive(parts)
   return parts
+}
+// live.html loads the whole town as one file. The tunnel in front of the Studio answers 429 to a page that asks for
+// 124 part files at once (Nov 28, 7:28 am: 28 of 124 refused, the town drew 98 parts), so the address for people is
+// live.html; index.html stays as it is for the judge and the builders. Both files are kept out of the town's git.
+function writeLive(parts) {
+  const src = ['core.js', 'parts/index.js', ...parts.map((f) => `parts/${f}`)]
+  writeFileSync(path.join(TOWN, 'live.js'), src.map((f) => `// ---- ${f}\n${readFileSync(path.join(TOWN, f), 'utf8')}\n;`).join('\n'))
+  const html = readFileSync(path.join(TOWN, 'index.html'), 'utf8').replace(/<script src="core\.js"><\/script>[\s\S]*?document\.write[^\n]*\n/, '<script src="live.js"></script>\n')
+  writeFileSync(path.join(TOWN, 'live.html'), html)
+  const ex = path.join(TOWN, '.git/info/exclude')
+  if (existsSync(path.dirname(ex)) && !(existsSync(ex) && readFileSync(ex, 'utf8').includes('live.js'))) appendFileSync(ex, '\nlive.js\nlive.html\n')
 }
 function freshTown() {
   if (existsSync(NT) && readdirSync(NT).some((f) => f !== 'tools')) {
@@ -473,6 +485,7 @@ Every job, with Qwen's exact words, the change, the judge's output and the time:
 if (cmd === 'night') await night()
 else if (cmd === 'status') status()
 else if (cmd === 'report') report()
+else if (cmd === 'live') { console.log(`${regenIndex(TOWN).length} parts in ${path.join(TOWN, 'live.html')}`) }
 else if (cmd === 'look') { if (!existsSync(TOWN)) freshTown(); mkdirSync(SHOTS, { recursive: true }); console.log(JSON.stringify(await judge(TOWN, keptChecks(), null))); console.log(JSON.stringify(await townReading()).slice(0, 600)); await screenshot(0); console.log(`shots in ${SHOTS}`); await browser?.close(); process.exit(0) }
 else if (cmd === 'stop') { writeFileSync(STOPF, stamp()); console.log('asked to stop: the night ends after the job in progress, with Ola\'s own model loaded') }
 else { console.error('town.mjs night [--until 07:00 | --minutes 30] [--jobs 6] [--fresh] | status | report | stop'); process.exit(2) }

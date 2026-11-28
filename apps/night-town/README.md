@@ -24,6 +24,8 @@ apps/night-town/start.sh --until 07:00     # start, from a fresh seed (--resume 
 node apps/night-town/town.mjs status      # rounds, kept / rejected, the last five jobs, running or not
 node apps/night-town/town.mjs stop        # ends after the jobs in progress, Ola's own model loaded
 node apps/night-town/town.mjs report      # writes ~/night-town/REPORT.md (works on a partial night)
+node apps/night-town/town.mjs live        # writes town/live.html: the whole town in one file, the page to give people
+                                          # (through the tunnel, index.html's 124 separate files get 429s); every kept job rewrites it
 node apps/night-town/town.mjs look        # judge the town as it is and take a screenshot (no model)
 ```
 
