@@ -15,6 +15,8 @@
 //   "suite restart: passed"→ R3, a short request in a second conversation (page F), landing while
 //                             the front desk drains/restarts ("during")
 //   R2 done                → R4, a short follow-up on page A ("after")
+// --now signs in at once: for an update whose suites are all unit suites (no front desk suite
+// pass to wait for, and no VM suite a woken project could fill the machine for).
 // Page B reloads the home page every ~0.7 s from the start until 90 s after the restart.
 // The password and the setup link live in <out>/.secret (mode 600) and are never printed.
 import { spawn, spawnSync } from 'node:child_process'
