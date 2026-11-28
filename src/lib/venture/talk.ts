@@ -83,7 +83,12 @@ export function talkMessages(turns: Turn[]): TalkMsg[] {
 /// plan-limit line on a live call without the limit (voice-server.ts, VOICE_TEST_LIMIT).
 export async function* talkReply(turns: Turn[]): AsyncGenerator<string> {
   const test = turns.some((t) => t.role === 'event' && t.text === 'test')
-  yield* talkStream('', talkMessages(turns), undefined, undefined, test)
+  // Which voice serves this conversation, so "what do you run on" is answered from the call, not the notes.
+  const local = turns.some((t) => t.role === 'event' && t.text === 'voice: local (Mac Studio)')
+  const voice = local
+    ? 'In this conversation the voice is local: the Mac Studio hears Bart (the Parakeet model) and speaks your words (the Kokoro voice "af_heart"); nothing is sent to OpenAI or ElevenLabs for the voice. Your words are still written by Claude on the Mac mini. If he asks what you run on, say exactly that.\n\n'
+    : ''
+  yield* talkStream(voice, talkMessages(turns), undefined, undefined, test)
 }
 
 function voiceWriter() {
