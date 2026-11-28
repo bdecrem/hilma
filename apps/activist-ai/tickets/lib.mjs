@@ -104,11 +104,14 @@ export function opencodeConfig(model, { lean = false, steps = null, baseURL = `h
 // 80 KB root CLAUDE.md, runner.mjs, issues.mjs three times, a skill), its context grew from 28k to
 // 130k tokens by call 7, and every later call resent all of it. Lean: tool output capped so one read
 // cannot add 40 KB, no skills, and a request that says to search first and read line ranges.
+// OLA-553 (Nov 28): the cap can be loosened for one run, to see whether reading big files in small slices is
+// what uses up a run's steps: OLA_LEAN_LINES, OLA_LEAN_BYTES (one tool result), OLA_LEAN_READ (lines per read).
+const CAP = { lines: Number(process.env.OLA_LEAN_LINES || 250), bytes: Number(process.env.OLA_LEAN_BYTES || 12000), read: Number(process.env.OLA_LEAN_READ || 200) }
 export const LEAN = {
-  config: { tool_output: { max_lines: 250, max_bytes: 12000 }, agents: { build: { steps: 60 } } },
+  config: { tool_output: { max_lines: CAP.lines, max_bytes: CAP.bytes }, agents: { build: { steps: 60 } } },
   permissions: ['skill', 'generate_image', 'question', 'subagent'].map((action) => ({ action, resource: '*', effect: 'deny' })),
   env: { OPENCODE_DISABLE_CLAUDE_CODE: '1' },
-  reading: 'How to read: search first (grep, glob) and then read only the lines you need (read with offset and limit, at most 200 lines at a time); never read a whole large file. Do not read the root CLAUDE.md whole (80 KB): grep it for the folder or file you touch. Do not load skills. Run the tests once your change is made, not before.',
+  reading: `How to read: search first (grep, glob) and then read only the lines you need (read with offset and limit, at most ${CAP.read} lines at a time); never read a whole large file. Do not read the root CLAUDE.md whole (80 KB): grep it for the folder or file you touch. Do not load skills. Run the tests once your change is made, not before.`,
 }
 
 export function sandboxed(run, argv, extra = {}) {
