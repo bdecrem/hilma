@@ -147,7 +147,7 @@ export const GRID = [
   ['edit', 'the base shape, but a change to ONE existing part (change "edit", file = that part) instead of a new file'],
   ['leans-1', 'the base shape, but it uses ONE other existing part (reads its data, its buildings or reacts to its events), named in the ask'],
   ['leans-3', 'the base shape, but it uses THREE other existing parts, each named in the ask'],
-  ['check-events', 'the base shape, but its check tests town.state.events (an event this part fires) instead of its own data'],
+  ['check-events', 'the base shape, but its check tests town.eventCount(kind) (an event this part fires) instead of its own data'],
   ['check-other', 'the base shape, but its check reads another existing part\'s data or buildings (something this part changes there)'],
   ['loose', 'the base shape, but the ask is two plain sentences with no numbers, no field names and no code'],
   ['big', 'the base shape, but about 100 lines: three or four behaviors in the one file'],
@@ -160,6 +160,16 @@ ${cells.map(([c, t], i) => `${i + 1}. "${c}": ${t}`).join('\n')}`
 }
 
 // ---------------------------------------------------------------- the mayor (Qwen, one chat call)
+// What the town already redid (OLA-540: night 1's mayor redrew the same buildings five or six times each and added no
+// new building after round 20, because it saw only the last 18 jobs).
+function edited() {
+  const js = journal(), last = js.length ? js[js.length - 1].round : 0, by = new Map()
+  for (const j of js) if (j.verdict === 'kept' && j.change === 'edit') { const e = by.get(j.file) || { n: 0, round: 0 }; e.n++; e.round = Math.max(e.round, j.round); by.set(j.file, e) }
+  const recent = [...by.entries()].filter(([, e]) => last - e.round < 10)
+  if (!by.size) return ''
+  return `PARTS ALREADY CHANGED AFTER THEY WERE MADE (kept edits, all night): ${[...by.entries()].sort((a, b) => b[1].n - a[1].n).map(([f, e]) => `${f} ${e.n}x (last round ${e.round})`).join(', ')}.` +
+    (recent.length ? ` Do not edit these again this round: ${recent.map(([f]) => f).join(', ')}. Make something new instead.` : '')
+}
 function mayorPrompt(n, reading, recent, cells) {
   const parts = partsList().map((p) => `- ${p.file} (${p.lines} lines): ${p.line}`).join('\n')
   return `You are the mayor of a little town that grows all night in one web page. Little agents (a small coding model, Inkling 2 Mini) build what you ask, one job each, side by side, each in its own copy. A script then opens the page in a browser and keeps a job only if the page has no errors, the job's check returns true, and every check of every job kept before still returns true. Failed jobs are thrown away.
@@ -175,16 +185,17 @@ ${JSON.stringify(reading).slice(0, 3000)}
 
 THE LAST JOBS AND WHAT HAPPENED:
 ${recent || '(none yet: this is the first round)'}
+${edited()}
 
 ${cells ? gridText(cells) : pace()}
 
 Hand out exactly ${n} small, DIFFERENT jobs. Rules:
-- Small steps: one building, one behavior, or one visible thing per job. A builder has about 8 minutes.
+- Small steps: one building, one behavior, or one visible thing per job. A builder has about 6 minutes and 16 steps (night 1: jobs done in 8 steps were kept 92% of the time, over 12 steps under 30%).
 - Each job is a NEW part (a new file parts/<name>.js) or a change to ONE named existing part. Jobs in the same round must touch different files.
 - Favor what makes the town more alive to watch: things that move, change between day and night, react to each other. Build on what exists.
 - Vary the kinds of job across the round (we are learning what the builder is good and bad at).
 - A failed job must not come back in the same words: make it smaller or say it differently.
-- The check is the body of a JavaScript function given \`town\`, run in the page after the town started (time is day 1, 06:00). It must return true ONLY if the thing really happens: call town.advance(hours) first if it needs time, then test state (buildings, people, events, town.state.parts.<name>), not just that a part is registered. Keep it short and deterministic. Do not use the DOM or pixels. It must not hinge on one lucky random draw: give it enough time, and test "at least one" or "more than", not exact counts of random things.
+- The check is the body of a JavaScript function given \`town\`, run in the page after the town started (time is day 1, 06:00). It must return true ONLY if the thing really happens: call town.advance(hours) first if it needs time, then test state (buildings, people, town.eventCount(kind), town.state.parts.<name>), not just that a part is registered. Never search or count town.state.events in a check: it keeps only the last 300, so the check breaks once other parts fire events (night 1: one such check caused 33 of 108 rejections). Use town.eventCount(kind). A longer, exact check (the field and the number it expects) is kept far more often than a short vague one. Keep it short and deterministic. Do not use the DOM or pixels. It must not hinge on one lucky random draw: give it enough time, and test "at least one" or "more than", not exact counts of random things.
 - Each job is built and judged alone, in a copy of the town as it is now: its check must not depend on another job of this round.
 - Never put anything on a road tile; leave the roads as they are.
 - Use only the API above. Never ask for a change to core.js or index.html.
@@ -217,17 +228,18 @@ function parseJobs(text, n, cells) {
   if (a < 0 || b < a) throw new Error('no JSON object in the answer')
   const j = JSON.parse(s.slice(a, b + 1))
   if (!Array.isArray(j.jobs) || !j.jobs.length) throw new Error('no jobs in the answer')
-  const seen = new Set(), jobs = []
+  const seen = new Set(), jobs = [], dropped = []
   for (const x of j.jobs) {
     if (!x || !x.name || !x.what || !x.check) continue
+    if (/state\.events\b/.test(x.check)) { dropped.push(x.name); continue } // capped list: such a check breaks once others fire events (OLA-540)
     const file = /^parts\/[a-z0-9_-]+\.js$/i.test(x.file || '') ? x.file : `parts/${String(x.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.js`
     if (seen.has(file) || ['parts/index.js'].includes(file)) continue
     seen.add(file)
     const cell = cells ? (GRID.find(([c]) => c === x.cell) || cells[jobs.length] || [null])[0] : undefined
     jobs.push({ cell, name: String(x.name).slice(0, 60), kind: String(x.kind || 'other').toLowerCase(), file, change: existsSync(path.join(TOWN, file)) ? 'edit' : 'new', what: String(x.what), check: String(x.check), asked: x })
   }
-  if (!jobs.length) throw new Error('no usable job in the answer')
-  return { note: j.note || '', jobs: jobs.slice(0, n) }
+  if (!jobs.length) throw new Error(`no usable job in the answer${dropped.length ? ` (${dropped.length} dropped: check searched town.state.events)` : ''}`)
+  return { note: j.note || '', jobs: jobs.slice(0, n), dropped }
 }
 
 // ---------------------------------------------------------------- a builder (Inkmini in opencode, its own copy)
@@ -236,7 +248,7 @@ async function build(lib, token, round, job, i) {
   const run = lib.runFolders(dir), { work } = run
   cpSync(TOWN, work, { recursive: true, filter: (s) => !s.includes('/.git') })
   writeFileSync(path.join(work, 'job-check.js'), job.check + '\n')
-  writeFileSync(path.join(work, 'opencode.jsonc'), JSON.stringify(lib.opencodeConfig(BUILDER, { lean: true, steps: 40 }), null, 2))
+  writeFileSync(path.join(work, 'opencode.jsonc'), JSON.stringify(lib.opencodeConfig(BUILDER, { lean: true, steps: 16 }), null, 2))
   writeFileSync(path.join(work, '.gitignore'), 'opencode.jsonc\njob-check.js\n')
   sh('git init -q && git add -A && git -c user.name=t -c user.email=t@l commit -qm base && git tag base', work)
   const where = job.change === 'edit' ? `Change only the file ${job.file}.` : `Write it as one new file, ${job.file}.`
@@ -253,7 +265,7 @@ Every check already in checks.json must stay true.
 Run \`node check.js job-check.js\` to try it without a browser. Search before reading; read files in parts of at most 200 lines. When it passes, stop and say in one sentence what you built.`
   const t0 = Date.now()
   let s
-  try { s = await lib.runOpencode(run, text, { timeLimit: 480, tokenLimit: Infinity, model: BUILDER, token, lean: true }) } catch (e) { s = { end: `harness error: ${e.message}`.slice(0, 120), requests: 0, tokens_in: 0, tokens_cached: 0, tokens_out: 0, final: '' } }
+  try { s = await lib.runOpencode(run, text, { timeLimit: 360, tokenLimit: Infinity, model: BUILDER, token, lean: true }) } catch (e) { s = { end: `harness error: ${e.message}`.slice(0, 120), requests: 0, tokens_in: 0, tokens_cached: 0, tokens_out: 0, final: '' } }
   const minutes = +((Date.now() - t0) / 60000).toFixed(1)
   sh('git add -A', work)
   const files = sh('git diff --cached --name-only base', work).out.split('\n').filter((f) => f && f !== 'parts/index.js')
@@ -347,10 +359,10 @@ async function night() {
           const b = await build(lib, token, round, job, i)
           const allowed = b.files.every((f) => f === job.file || (job.change === 'new' && /^parts\/[^/]+\.js$/.test(f) && !existsSync(path.join(TOWN, f))))
           let j
-          if (b.run.end === 'timeout' && !b.files.length) j = { ok: false, kind: 'did not finish in time', lines: [`stopped at 8 minutes with no change`] }
+          if (b.run.end === 'timeout' && !b.files.length) j = { ok: false, kind: 'did not finish in time', lines: [`stopped at 6 minutes with no change`] }
           else if (!b.files.length) j = { ok: false, kind: 'no change', lines: [`ended ${b.run.end} with no change`] }
           else if (!allowed) j = { ok: false, kind: 'outside its part', lines: [`changed ${b.files.join(', ')}`] }
-          else { j = await judge(b.work, keptChecks(), job.check); if (b.run.end === 'timeout') j.lines.unshift('the builder hit the 8-minute cap; judged what it left') }
+          else { j = await judge(b.work, keptChecks(), job.check); if (b.run.end === 'timeout') j.lines.unshift('the builder hit the 6-minute cap; judged what it left') }
           results[i] = { job, b, j }
           log(`round ${round} job ${i + 1} "${job.name}": ${j.ok ? 'passes in its copy' : `rejected (${j.kind})`}, ${b.minutes} min, ${b.run.requests} steps`)
         }
@@ -385,7 +397,7 @@ async function night() {
       }
       await screenshot(round)
       const minutes = +((Date.now() - r0) / 60000).toFixed(1)
-      appendFileSync(path.join(NT, 'rounds.jsonl'), JSON.stringify({ round, at: stamp(), note: plan.note, mayorSeconds: ask.seconds, swapIn, swapOut, jobs: plan.jobs.length, built: results.filter(Boolean).length, kept, minutes, parts: partsList().length }) + '\n')
+      appendFileSync(path.join(NT, 'rounds.jsonl'), JSON.stringify({ round, at: stamp(), note: plan.note, mayorSeconds: ask.seconds, swapIn, swapOut, jobs: plan.jobs.length, dropped: plan.dropped || [], built: results.filter(Boolean).length, kept, minutes, parts: partsList().length }) + '\n')
       log(`round ${round} done in ${minutes} min: ${kept} of ${results.filter(Boolean).length} kept; swaps ${swapIn + swapOut} s; town has ${partsList().length} parts. Mayor: ${plan.note.slice(0, 160)}`)
     }
   } catch (e) { stopping = `crash: ${e.stack?.split('\n').slice(0, 3).join(' ')}` }
@@ -469,7 +481,7 @@ ${ok.length} rounds that built something averaged ${(total / (ok.length || 1)).t
 ## Three plain lessons for the factory
 
 1. ${good[0] ? `Inkmini is reliable on ${good[0].k} jobs (${good[0].kept} of ${good[0].n}): give it more of those.` : 'No kind of job was reliably landed: shrink the jobs.'}
-2. ${top[0] ? `The most common failure was "${top[0][0]}" (${top[0][1]} of ${rej.length} rejections): ${/time|no change/.test(top[0][0]) ? 'the jobs are too big for 8 minutes, or the ask too long.' : /own check/.test(top[0][0]) ? 'the builder ships before its check passes, or the check asks for more than the words do.' : /earlier/.test(top[0][0]) ? 'new parts step on what exists: the shared state needs firmer rules.' : 'look at those runs first.'}` : 'Nothing was rejected.'}
+2. ${top[0] ? `The most common failure was "${top[0][0]}" (${top[0][1]} of ${rej.length} rejections): ${/time|no change/.test(top[0][0]) ? 'the jobs are too big for 6 minutes and 16 steps, or the ask too long.' : /own check/.test(top[0][0]) ? 'the builder ships before its check passes, or the check asks for more than the words do.' : /earlier/.test(top[0][0]) ? 'new parts step on what exists: the shared state needs firmer rules.' : 'look at those runs first.'}` : 'Nothing was rejected.'}
 3. Swaps cost ${pct(swaps, total)}% of the night; ${pct(swaps, total) > 25 ? 'hand out more jobs per mayor visit.' : 'the mayor-in-turns shape is affordable.'}
 
 ## By shape (OLA-540)

@@ -12,6 +12,7 @@
 //   node apps/night-town/shapes.mjs table [journal.jsonl]       every job of a night, kept and rejected (the real rates)
 //   node apps/night-town/shapes.mjs table --git <town folder>   kept jobs only, from the town's history (no rates)
 //   node apps/night-town/shapes.mjs table ... --md <file>       also write the tables as markdown
+//   node apps/night-town/shapes.mjs fit OLA-n …                 Ola's real tickets: the shape from their words, and a fit score
 //   node apps/night-town/shapes.mjs test                        the labeler on fixed cases
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
@@ -136,6 +137,37 @@ export function tables({ rows, keptOnly }) {
   return `${head}\n\n${blocks.join('\n\n')}\n`
 }
 
+// ---------------------------------------------------------------- Ola's real tickets (step 4)
+// The same questions asked of a tracker ticket, from its words alone (before anyone builds it), and a fit score:
+// how likely the Studio's small builder is to land it whole. PROVISIONAL weights, each from a measured gap:
+//   night 1 (270 town jobs): ask names the exact field +17 points; must read another part's state -17; a time
+//   window in the ask -16; over 100 lines -26 (not known before building, so not used here).
+//   Nov 21-22 trial (apps/activist-ai/tickets): whole tickets whose cause is not known failed on every model; the
+//   same tickets cut into pieces that name the file, the function and the change passed.
+// The grid night and a real-work night replace these numbers; until then a score orders tickets, it is not a rate.
+const PLACES = [['front desk', /front ?desk|frontdesk/i], ['web app', /web app|web\/src|website|app\.ola\.cx/i], ['machine', /\bVM\b|virtual machine|sandbox|workspace|container/i],
+  ['model server', /model server|gateway|model-log|bigmodel/i], ['Studio', /\bStudio\b/], ['Mac app', /Mac app|OlaKit|SwiftUI/i], ['phone', /iPhone|phone app/i],
+  ['publish', /publish/i], ['test server', /test server|the mini\b|Mac mini/i]]
+export function ticketShape(text) {
+  const t = String(text || '')
+  const files = [...new Set(t.match(/\b[\w.-]+(?:\/[\w.-]+)*\.(?:mjs|cjs|js|ts|tsx|swift|json|sh|py|md)\b/g) || [])]
+  const code = [...new Set(t.match(/`[^`\s]{2,40}`|\b[a-z_$][\w$]*\([^)\s]{0,20}\)|\b[a-z_$][\w$]*\.[a-z_$][\w$]+\b/gi) || [])].filter((x) => !files.includes(x) && !/^(e\.g|i\.e|app\.ola|ola\.cx)/i.test(x))
+  const places = PLACES.filter(([, re]) => re.test(t)).map(([n]) => n)
+  const unclear = /cause (is )?(unknown|unclear|not known)|not reproduced|could not reproduce|sometimes|intermittent|now and then|find (out )?(whether|why)/i.test(t)
+  const timing = /time ?zone|timing|\bUTC\b|race|while another|at the same time|retr(y|ies)|queue|after \d+ ?(s|sec|min)/i.test(t)
+  const example = (t.match(/['"‘“][^'"’”]{6,120}['"’”]/g) || []).length
+  const ex = exactness(t)
+  let fit = 0.6
+  const why = []
+  if (files.length || code.length) { fit += 0.17; why.push(`names ${files.length ? `${files.length} file${files.length > 1 ? 's' : ''}` : ''}${files.length && code.length ? ' and ' : ''}${code.length ? `${code.length} code name${code.length > 1 ? 's' : ''}` : ''} +17`) }
+  const extra = Math.max(0, places.length - 1); if (extra) { fit -= Math.min(0.34, 0.09 * extra); why.push(`${places.length} places (${places.join(', ')}) -${Math.min(34, 9 * extra)}`) }
+  if (timing) { fit -= 0.16; why.push('timing or time zone -16') }
+  if (unclear) { fit -= 0.25; why.push('cause not known -25') }
+  if (example) { fit += 0.05; why.push('quotes what is seen +5') }
+  fit = Math.max(0.05, Math.min(0.95, fit))
+  return { files: files.length, code: code.length, places, unclear, timing, example, details: ex.details, fit: +fit.toFixed(2), verdict: fit >= 0.7 ? 'fits' : fit >= 0.45 ? 'maybe' : 'split it first', why }
+}
+
 // ---------------------------------------------------------------- the command line
 function selftest() {
   const known = ['ground', 'road', 'houses', 'people', 'cat', 'market', 'pond', 'food-cart']
@@ -147,6 +179,11 @@ function selftest() {
     [shapeOf({ file: 'parts/cat.js', change: 'edit', what: 'Make the cat orange, radius 4, on layer 35 at x 12 y 16.', check: 'return town.state.people.length > 0', diffLines: 8 }, known),
       { change: 'edit', leansAsk: 0, check: 'people', checkWaits: 'no wait', lines: '≤20', ask: 'specific' }],
   ]
+  const tk = [
+    [ticketShape("The log line in frontdesk/clickthrough.mjs quotes button labels: name the kind and position, not the words, e.g. 'button 3 of 11'."), { verdict: 'fits', unclear: false }],
+    [ticketShape('New projects stay on Opening for minutes while another starts; cause unknown, across the front desk, the VM and the web app, with retries.'), { verdict: 'split it first', unclear: true, timing: true }],
+  ]
+  cases.push(...tk)
   let ok = 0
   for (const [got, want] of cases) { const bad = Object.entries(want).filter(([k, v]) => got[k] !== v); if (bad.length) console.log(`FAIL: ${bad.map(([k, v]) => `${k} ${JSON.stringify(got[k])} (want ${JSON.stringify(v)})`).join(', ')}`); else ok++ }
   console.log(`shapes selftest: ${ok} of ${cases.length}`); process.exit(ok === cases.length ? 0 : 1)
@@ -156,10 +193,25 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const [cmd, ...rest] = process.argv.slice(2)
   const flag = (n) => { const i = rest.indexOf(`--${n}`); return i >= 0 ? rest[i + 1] : null }
   if (cmd === 'test') selftest()
+  else if (cmd === 'fit') {
+    const ids = rest.filter((x) => /^(OLA-)?\d+$/.test(x)).map((x) => `OLA-${x.replace(/^OLA-/, '')}`)
+    const trk = path.join(path.dirname(new URL(import.meta.url).pathname), '../../scripts/venture/issues.mjs')
+    const rows = ids.map((id) => {
+      const r = spawnSync('node', [trk, 'show', id], { encoding: 'utf8' })
+      const lines = r.stdout.split('\n'), title = lines[0].replace(/^OLA-\d+\s+/, '')
+      // Title and description only: the thread is mostly where checkers saw the fault (machines, releases), not where the code is.
+      const cut = lines.findIndex((l) => /^area /.test(l)), body = (rest.includes('--thread') ? lines.filter((l) => !/^(area|opened|commit|proof|part of) |moved this to|changed (who|difficulty|priority)/.test(l)) : lines.slice(0, cut < 0 ? lines.length : cut)).join('\n')
+      const meta = (lines.find((l) => /^area /.test(l)) || '').replace(/^area /, '')
+      return { id, title, meta, ...ticketShape(body) }
+    }).sort((a, b) => b.fit - a.fit)
+    const md = `| ticket | fit | verdict | why | tracker |\n|---|---|---|---|---|\n` + rows.map((r) => `| ${r.id} ${r.title.slice(0, 70).replace(/\|/g, '/')} | ${r.fit} | ${r.verdict} | ${r.why.join('; ') || 'base'} | ${r.meta.replace(/\|/g, '/')} |`).join('\n')
+    console.log(md)
+    if (flag('md')) { writeFileSync(flag('md'), md + '\n'); console.log(`written: ${flag('md')}`) }
+  }
   else if (cmd === 'table') {
     const night = flag('git') ? fromGit(path.resolve(flag('git'))) : fromJournal(rest.find((x) => !x.startsWith('--')) || path.join(process.env.NIGHT_TOWN_DIR || path.join(homedir(), 'night-town'), 'journal.jsonl'))
     const md = tables(night); console.log(md)
     if (flag('md')) { writeFileSync(flag('md'), md); console.log(`written: ${flag('md')}`) }
     if (flag('json')) writeFileSync(flag('json'), JSON.stringify(night.rows, null, 1))
-  } else { console.error('shapes.mjs table [journal.jsonl] | table --git <town folder> [--md file] [--json file] | test'); process.exit(2) }
+  } else { console.error('shapes.mjs table [journal.jsonl] | table --git <town folder> [--md file] [--json file] | fit OLA-n … [--md file] | test'); process.exit(2) }
 }

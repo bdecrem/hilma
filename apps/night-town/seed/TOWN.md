@@ -29,7 +29,9 @@ town.register({
 - `people`: `{ id, name, home, x, y, path, doing, visible, speed, color }`. `home` is a building id; `x, y` are
   tile coordinates (fractions while walking); `doing` is a word (`'home'`, `'walking'`, `'idle'`, `'going home'`,
   or a new one); `visible` false means inside; `speed` is tiles per hour.
-- `events`: `{ hours, day, kind, text }`, the last 300 things that happened.
+- `events`: `{ hours, day, kind, text }`, the last 300 things that happened. Older ones drop off as other parts fire
+  events, so a check never searches or counts this list: it uses `town.eventCount(kind)` (every event of that kind
+  since the start, never dropped).
 - `parts[name]`: each part's own data.
 
 ## Helpers
@@ -42,7 +44,7 @@ town.register({
   returns the building or null. `town.buildingsOf(kind)`, `town.building(id)`.
 - `town.drawBuilding(ctx, b, { roof, wall, sign })`: the standard look; a part draws its own buildings.
 - `town.addPerson({ name, home, color, ...more })`, `town.walkTo(person, x, y, doing)`: walks along roads and grass.
-- `town.findPath(fx, fy, tx, ty)`, `town.event(kind, text)`, `town.part(name)`.
+- `town.findPath(fx, fy, tx, ty)`, `town.event(kind, text)`, `town.eventCount(kind)`, `town.part(name)`.
 - `town.advance(hours)`: runs time forward at once (tests). `town.summary()`: a short reading of the town.
 - `town.errors`: errors thrown inside a part's init, tick or draw. It must stay empty.
 
@@ -50,7 +52,7 @@ town.register({
 
 The page is opened in a browser with `?test` (no animation), `town.start` runs every part's `init`, then the
 job's check runs: a function body given `town`, which returns true only if the feature really happens, for
-example `town.advance(24); return town.buildingsOf('bakery').length === 1 && town.state.events.some(e => e.kind === 'bread')`.
+example `town.advance(24); return town.buildingsOf('bakery').length === 1 && town.eventCount('bread') > 0`.
 Also: no error while loading or while running two days, nothing in `town.errors`, the picture not blank, and
 every check of every feature already kept (in `checks.json`) still true.
 

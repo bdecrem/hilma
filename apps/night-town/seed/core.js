@@ -20,7 +20,7 @@
   const state = {
     time: { hours: 0, day: 1, hour: 6, night: false, light: 1 },
     tiles: Array.from({ length: H }, () => Array(W).fill('grass')),
-    buildings: [], people: [], events: [], parts: {},
+    buildings: [], people: [], events: [], eventCounts: {}, parts: {},
   }
   const town = {
     W, H, TILE, C, mix, state, parts, errors: [],
@@ -35,7 +35,9 @@
     at: (x, y) => (x >= 0 && y >= 0 && x < W && y < H ? state.tiles[y][x] : null),
     set(x, y, kind) { if (town.inside(x, y)) state.tiles[y][x] = kind },
     walkable(x, y) { const k = town.at(x, y); return k !== null && k !== 'building' && k !== 'water' && k !== 'wall' },
-    event(kind, text) { state.events.push({ hours: +state.time.hours.toFixed(2), day: state.time.day, kind, text }); if (state.events.length > 300) state.events.shift() },
+    event(kind, text) { state.events.push({ hours: +state.time.hours.toFixed(2), day: state.time.day, kind, text }); state.eventCounts[kind] = (state.eventCounts[kind] || 0) + 1; if (state.events.length > 300) state.events.shift() },
+    // Every event of a kind since the start, never dropped (OLA-540: checks that searched the capped list failed once other parts fired enough events).
+    eventCount(kind) { return state.eventCounts[kind] || 0 },
     // A free rectangle of grass of w x h tiles whose bottom edge touches a road tile below it, or null.
     findSpot(w, h) {
       const spots = []

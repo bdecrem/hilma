@@ -31,13 +31,14 @@ node apps/night-town/town.mjs look        # judge the town as it is and take a s
 
 Shapes (OLA-540: which shapes of job the Studio's models land). Every journal row carries `shape` (new or edit, lines,
 files, other parts named in the ask and read by the code, what the check reads and how long it waits, how exact the
-ask is; `shapes.mjs` is the labeler) and the report ends with the tables. `--grid` makes a measuring night: each job
+ask is; `shapes.mjs` is the labeler; SHAPES.md has the tables and what changed from them) and the report ends with the tables. `--grid` makes a measuring night: each job
 is given a cell to match (`GRID` in town.mjs: one base shape, each cell changing one thing about it) and the report
 shows kept share per cell.
 
 ```sh
 node apps/night-town/shapes.mjs table                          # every job of the last night, by shape (the real rates)
 node apps/night-town/shapes.mjs table --git ~/night-town/town  # kept jobs only, from the town's history
+node apps/night-town/shapes.mjs fit OLA-385 OLA-412            # Ola's real tickets: labels and a fit score from their words (see SHAPES.md: not predictive yet)
 node apps/night-town/shapes.mjs test                           # the labeler on fixed cases
 apps/night-town/start.sh --until 07:00 --grid                  # a grid night (start.sh passes its flags on)
 ```
