@@ -90,6 +90,10 @@
 # 2.4.2-18 (OLA-438): ola-planted 5: a call that was not run because a key was wrong (write with `filePath`, not `path`)
 # keeps only a 2,048-character excerpt in what the model is sent; opencode echoed every argument back (a 99 KB page: the
 # next request 258,179 bytes, now 54,798). Builds on 2.4.2-17.
+# 2.4.2-19 (OLA-472, from OLA-467: about 11,000 tokens went out before the person's first word): shorter AGENTS.md (18.9 KB
+# to 15.6 KB). The Claude hand-off section is gone (the web server's note in front of such a request says what to do), the
+# job steps are in `ola-batch --help`, the publish and sound lines are one sentence each, and the not-offered list is one
+# line: ola-skillcue 2.5.0 puts each sentence in front of a request that asks for it. Builds on 2.4.2-18.
 # 2.4.2-14 (OLA-466, check #1 failed on 2.4.2-13: typing 7 on a 5 still gave 57 in 2 of 3 projects): ola-examples 1.4.1, the
 # grid example carries the code that makes a typed key replace a cell (select on focus, keep it on mouseup). Builds on 2.4.2-13.
 # 2.4.2-13 (OLA-466; Bart, Nov 25: 'it failed at the spreadsheet in my opinion'): AGENTS.md says text in anything a person

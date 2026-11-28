@@ -57,3 +57,9 @@
   my page", "any news". Still being checked after the wait ("is it up yet" took 393 s and ended "I'll let you know the
   moment it finishes"): say so, ask again in a minute or two, run nothing more, never promise to tell them later.
   Tests: skillcue.test.mjs 16 of 16 (more asserts), opencode.check.mjs 11 of 11.
+- 2.5.0 (OLA-472): Ola's standing instructions got shorter (from OLA-467: about 11,000 tokens went out before the person's
+  first word, and the model's makers say it is weak at instructions with many constraints): the not-offered list there is
+  one line now, and the sentence for sending an email or a text, posting on social media and writing out a recording comes
+  here, as a rule in front of a request that asks for one (like `schedule`), word for word abilities.json's. A page or form
+  that sends something, "make the text bigger", "text everyone the link" get none. Tests: skillcue.test.mjs 17 of 17
+  (1 new), opencode.check.mjs 11 of 11.

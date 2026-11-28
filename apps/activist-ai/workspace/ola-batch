@@ -1,7 +1,17 @@
 #!/usr/bin/python3 -I
 """ola-batch: ask the same thing of every document, as a job that outlives the conversation.
 
-For the agent:
+For the agent (OLA-472: the steps below used to be in Ola's standing instructions):
+  1. Write a spec file with the fields to fill in for each document (below). "not stated" is always a
+     valid answer: say so in the questions.
+  2. `ola-batch propose spec.json`. It does not run. Tell the person, in plain words, what will be asked,
+     of how many documents, how long it may take and the share of the week it uses, as propose prints
+     it, and that under Jobs they start a trial on a few documents, look at the rows, then start the
+     whole job there. Never say it is running when it is not.
+  3. When they ask how it went: `ola-batch show <job>` and `ola-batch results <job> --problems`. Every
+     value has a quote and a page that a program checked; report a value whose quote was not found as
+     unchecked, never as a fact. To check a quote you wrote yourself: `ola-batch check`.
+
   ola-batch propose <spec.json>      write a job down (it does not run): the form, the documents,
                                      the estimate. The person starts it in the app, under Jobs.
   ola-batch list                     every job: its state and progress
@@ -473,6 +483,8 @@ def rows(jid, problems_only, limit):
         print("No rows yet.")
         return
     where = " WHERE checked != 'all quotes found'" if problems_only else ""
+    if problems_only:
+        print("A value whose quote was not found is unchecked: report it as unchecked, never as a fact.")
     for x in con.execute("SELECT * FROM %s%s ORDER BY document_id LIMIT ?" % (qi(r["name"]), where), (limit,)):
         print("\n%s (document %d): %s" % (x["document"], x["document_id"], x["checked"]))
         for f in fields:

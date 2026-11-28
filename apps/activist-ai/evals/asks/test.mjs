@@ -303,7 +303,8 @@ test('OLA-232: the list of abilities, the instructions written from it, and its 
   const A = readAbilities()
   for (const rt of ['cloud', 'local']) {
     const text = instructions(A, rt)
-    for (const a of A) assert.ok(text.includes(a.what), `${a.id} is in the ${rt} instructions`)
+    // OLA-472: a not-offered ability is named in one line by its short name; its sentence comes with the request (ola-skillcue)
+    for (const a of A) assert.ok(text.includes(a[rt]?.notOffered ? (a.short ?? a.what.toLowerCase()) : a.what), `${a.id} is in the ${rt} instructions`)
   }
   // every offered ability that a case covers in a runtime covers both of its reachable places
   const L = lines({ latest: { cases: { 'web-search@cloud-web:chat': { status: 'passing', at: 'x' }, 'send-email@local-mac:chat': { status: 'not working yet', at: 'x' } } } })

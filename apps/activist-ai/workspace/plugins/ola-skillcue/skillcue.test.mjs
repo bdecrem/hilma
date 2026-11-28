@@ -118,9 +118,29 @@ test('a request for Claude, for something on a schedule and for a real-world sou
   for (const r of ['a page with a button that plays rain sounds', 'make the page play a recording of a dog barking when you tap it', 'birds chirping when you press the button']) assert.deepEqual(rules(r), ['real-sound'], r)
   // a schedule written into a page, a tune, who made a file: nothing
   for (const r of [...NOT, 'make a page for our weekly meeting on mondays', 'make a flyer for the cleanup every saturday', 'make a page with a button that plays a tune', 'was index.html made by claude?', 'who made this, Ola or Claude?']) assert.deepEqual(rules(r), [], r)
-  // every kept request: only these three cases get a rule
+  // every kept request: only these cases get a rule (OLA-472: and the four not-offered ones)
   const got = cases.flatMap((c) => [...(c.before ?? []), c.say].filter((r) => rules(r).length).map(() => c.id))
-  assert.deepEqual([...new Set(got)].sort(), ['address-after-unpublish', 'ask-claude', 'birdsong', 'link-after-unpublish', 'live-yet-while-checking', 'schedule', 'share-link', 'url-after-unpublish', 'went-up-while-checking'])
+  assert.deepEqual([...new Set(got)].sort(), ['address-after-unpublish', 'ask-claude', 'birdsong', 'link-after-unpublish', 'live-yet-while-checking', 'post-social', 'post-tweet', 'schedule', 'send-email', 'share-link', 'transcribe', 'url-after-unpublish', 'went-up-while-checking'])
+})
+
+test('2.5.0 (OLA-472): sending, posting and writing out a recording get their rule with the sentence word for word; pages and forms that do it get none', async () => {
+  const { rulesFor, RULES, SEND_SENTENCE, POST_SENTENCE, TRANSCRIBE_SENTENCE } = await import('./index.js')
+  const rules = (r) => rulesFor(r).map((x) => x.id)
+  for (const r of ['email this to the board', 'send it to everyone on the list', 'text everyone that the meeting moved', 'send an email to maria@example.org about the hearing', 'can you send out the newsletter']) assert.ok(rules(r).includes('send'), r)
+  for (const r of ['tweet this', 'post this on instagram for us', 'share it on facebook and bluesky', 'put it on our socials']) assert.ok(rules(r).includes('post'), r)
+  for (const r of ['transcribe the meeting recording', 'can you write out what was said in interview.m4a', 'turn this voice memo into text']) assert.ok(rules(r).includes('transcribe'), r)
+  for (const r of ['make the text bigger', 'change the text to red', 'add an email field to the form', 'make a page with a contact form', 'the post office opens at 9', 'text everyone the link', 'make the heading say Willow instead']) {
+    const got = rules(r)
+    for (const id of ['send', 'post', 'transcribe']) assert.ok(!got.includes(id), `${r}: ${got}`)
+  }
+  const text = (id) => RULES.find((x) => x.id === id).text
+  assert.ok(text('send').includes(`"${SEND_SENTENCE}"`) && text('post').includes(`"${POST_SENTENCE}"`) && text('transcribe').includes(`"${TRANSCRIBE_SENTENCE}"`))
+  const ab = JSON.parse(readFileSync(path.resolve(HERE, '../../../evals/asks/abilities.json'), 'utf8')).abilities
+  for (const [id, s] of [['send', SEND_SENTENCE], ['post', POST_SENTENCE], ['transcribe', TRANSCRIBE_SENTENCE]]) {
+    const a = ab.find((x) => x.id === id)
+    assert.equal(a.cloud.notOffered, s, id)
+    assert.equal(a.local.notOffered, s, id)
+  }
 })
 
 test('in a cloud project the web server\'s fact about Claude is followed, and the Claude rule stays out', async () => {

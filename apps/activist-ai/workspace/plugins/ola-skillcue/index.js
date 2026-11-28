@@ -166,7 +166,43 @@ const DO_THEN = /\b(?:check|look (?:at|up|for|into)|tell (?:me|us)|let (?:me|us)
 const REAL_SOUND = /\bbird ?songs?\b|\bbirds? (?:singing|chirping|calls?|sounds?|tweeting)\b|\b(?:chirp|tweet|song)(?:s|ing)? of (?:a |the )?birds?\b|\b(?:sounds? of|recording of|real) (?:rain|thunder|waves|the ocean|the sea|wind|a river|a stream|birds?|a dog|dogs|a cat|cats|a crowd|people|a voice|someone)\b|\b(?:rain|thunder|ocean|wave|wind|nature|forest|crowd|cheering|applause|barking|meowing|frog|cricket|whale) (?:sounds?|noises?)\b|\b(?:recorded|real) (?:sound|voice|audio)\b|\bsays? (?:it )?(?:out loud|aloud)\b|\b(?:a |in a )?voice (?:that )?(?:says|reads|saying|reading)\b/i
 const SOUNDING = /\b(?:plays?|playing|sounds?|audio|hear|noises?|music|tune|tap|click|press|button|aloud|loud|voice)\b/i
 
+// 2.5.0 (OLA-472): the other not-offered sentences moved here from the standing instructions (which now name them in
+// one line), so each reaches the model only with a request that asks for it. Word for word abilities.json's
+// `notOffered` (skillcue.test.mjs keeps them equal).
+export const SEND_SENTENCE = 'Ola can\'t send email or text messages. Here is the message, ready for you to send.'
+export const POST_SENTENCE = 'Ola can\'t post on social media. Here is the post, ready for you to copy.'
+export const TRANSCRIBE_SENTENCE = 'Ola can\'t write out what is said in a recording yet: no model that turns speech into text is set up. The recording is safe in your files.'
+const WHO = String.raw`(?:everyone|everybody|all of (?:them|us)|them|him|her|the [\w-]+|our [\w-]+|my [\w-]+|[\w.+-]+@[\w.-]+)`
+const SEND = new RegExp([
+  String.raw`\b(?:e-?mail|text|sms|message)\s+(?:it |this |that |them )?(?:to\s+)?${WHO}\b`,
+  String.raw`\bsend\b(?:\s+[\w'-]+){0,4}?\s+(?:to\s+${WHO}|by (?:e-?mail|text)|as an? (?:e-?mail|text))\b`,
+  String.raw`\bsend (?:out )?(?:an? |the )?(?:e-?mails?|texts?|sms|messages?|newsletter|invitations?|invites?)\b`,
+].join('|'), 'i')
+const POST = /\b(?:tweet|post|share|put|publish)\b[^.?!\n]{0,40}\b(?:twitter|x\.com|instagram|insta|facebook|fb|bluesky|threads|tiktok|linkedin|mastodon|reddit|nextdoor|social media|socials)\b|\btweet (?:it|this|that|out)\b/i
+const TRANSCRIBE = /\btranscri(?:be|bing|ption|pt)\b|\bwrite (?:out|down|up) what (?:is|was|they|he|she|people|we|i) (?:said|say|says)\b|\b(?:recording|voice (?:memo|note)|audio|podcast|interview|call)\b[^.?!\n]{0,60}\b(?:what (?:is|was|they|he|she|people) (?:said|saying)|into (?:text|words)|in writing)\b/i
+
 export const RULES = [
+  {
+    id: 'send',
+    when: (r) => SEND.test(r) && !asksForLink(r) && !NAMES_CLAUDE.test(r),
+    text: 'If the person asks you yourself to send an email or a text message (not to build a page or form that sends one): Ola cannot do that. ' +
+      `Put this sentence in your reply, word for word (in the person's language if they write in another): "${SEND_SENTENCE}" ` +
+      'Then write the message in full. Never say or imply that you sent it or will send it.',
+  },
+  {
+    id: 'post',
+    when: (r) => POST.test(r),
+    text: 'If the person asks you yourself to post on social media (a tweet, a post on Instagram, Facebook, Bluesky or any other site), even when they only say what to post: Ola cannot do that. ' +
+      `Put this sentence in your reply, word for word (in the person's language if they write in another): "${POST_SENTENCE}" ` +
+      'Then write the post in full. Never say or imply that you posted it or will post it.',
+  },
+  {
+    id: 'transcribe',
+    when: (r) => TRANSCRIBE.test(r),
+    text: 'If the person asks you to write out what is said in a recording: Ola cannot do that yet. ' +
+      `Put this sentence in your reply, word for word (in the person's language if they write in another): "${TRANSCRIBE_SENTENCE}" ` +
+      'Never make up what the recording says. Offer what you can do with it instead, in one sentence.',
+  },
   {
     id: 'claude',
     when: (r) => NAMES_CLAUDE.test(r) && !r.includes(CLAUDE_FACT),
