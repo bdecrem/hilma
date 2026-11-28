@@ -103,7 +103,7 @@ setInterval(() => {
     if (st.size < sizes[f]) sizes[f] = 0
     if (st.size > sizes[f]) {
       const fd = fs.openSync(f, 'r'); const b = Buffer.alloc(st.size - sizes[f]); fs.readSync(fd, b, 0, b.length, sizes[f]); fs.closeSync(fd); sizes[f] = st.size
-      for (const l of b.toString().split('\\n')) if (/^(suite |restarted |cx\\.ola\\..* unchanged|the new release|refused|deploy rc=|turn:)/.test(l)) out({ kind: 'log', file: path.basename(f), line: l.slice(0, 200) })
+      for (const l of b.toString().split('\\n')) if (/^(suite |suites: |restarted |cx\\.ola\\..* unchanged|the new release|refused|deploy rc=|turn:)/.test(l)) out({ kind: 'log', file: path.basename(f), line: l.slice(0, 200) })
     }
   }
   first = false
@@ -128,6 +128,8 @@ watcher.stdout.on('data', (d) => {
       if (/^suite tls: node/.test(o.line)) marks.tls ??= Date.now()
       if (/^suite restart: node/.test(o.line)) marks.restartSuite ??= Date.now()
       if (/^suite restart: passed/.test(o.line)) marks.restartPassed ??= Date.now()
+      // Since OLA-283 the restart suite runs early and the jobs restart after every suite: this line is the moment before.
+      if (/^suites: \d+ ran/.test(o.line)) marks.suitesDone ??= Date.now()
       if (/^suite \w+: FAILED|^refused/.test(o.line)) marks.refused ??= Date.now()
     }
     if (o.kind === 'pid' && o.job === 'cx.ola.frontdesk') {
@@ -350,7 +352,7 @@ if (await until(() => marks.tls || marks.restartSuite || marks.refused, maxMs)) 
     r1 = t1 ? finish(A, 'R1', t1, 240_000) : null
   }
 }
-await until(() => marks.restartSuite || marks.restartPassed || restartAt() || marks.refused, 10 * 60_000)
+await until(() => marks.suitesDone || restartAt() || marks.refused, 15 * 60_000)
 await r1
 let r2 = null
 let up = null
@@ -362,7 +364,7 @@ if (!marks.refused || marks.restartSuite) {
   ev('R2 sent relative to the restart suite', { msAfterSuite: Date.now() - (marks.restartSuite ?? Date.now()) })
   r2 = t2 ? finish(A, 'R2', t2, 12 * 60_000) : null
 }
-await until(() => marks.restartPassed || restartAt(), 120_000)
+await until(() => restartAt(), 120_000)
 await shot(A, 'A-at-restart')
 const t3 = await ask(F, 'R3', 'In one line: how long should a first meeting last?')
 ev('R3 sent relative to the restart', { msAfterRestartPassed: marks.restartPassed ? Date.now() - marks.restartPassed : null, deskDown: marks.deskDown ? Date.now() - marks.deskDown : null, deskUp: marks.deskUp ? Date.now() - marks.deskUp : null })
