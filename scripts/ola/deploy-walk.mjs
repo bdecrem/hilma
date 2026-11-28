@@ -32,6 +32,8 @@ const SSH = 'admin@100.95.51.98'
 const WHO = process.env.OLA94_WHO || 'ola94check'
 const ID = process.env.OLA94_ID || 'ola94-check'
 const SECRET = path.join(OUT, '.secret')
+// On the mini itself (the runner), OLA94_LOCAL=1 runs the mini's side in a local shell instead of ssh.
+const onMini = (opts, cmd) => (process.env.OLA94_LOCAL === '1' ? ['bash', ['-c', cmd]] : ['ssh', [...opts, SSH, cmd]])
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const iso = (t = Date.now()) => new Date(t).toISOString().slice(11, 23)
 
@@ -48,7 +50,7 @@ process.stdout.write(r.stdout); process.stderr.write(r.stderr); process.exit(r.s
 `
 function remote(tool, a, { ok = false } = {}) {
   const q = a.map((s) => `'${String(s).replace(/'/g, `'\\''`)}'`).join(' ')
-  const r = spawnSync('ssh', ['-o', 'ConnectTimeout=15', SSH, `cd ~/ola-staging/current/apps/activist-ai && PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin node - ${tool} ${q}`], { input: REMOTE, encoding: 'utf8', timeout: 600_000 })
+  const r = spawnSync(...onMini(['-o', 'ConnectTimeout=15'], `cd ~/ola-staging/current/apps/activist-ai && PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin node - ${tool} ${q}`), { input: REMOTE, encoding: 'utf8', timeout: 600_000 })
   if (r.status !== 0 && !ok) throw new Error(`${tool} ${a[0]}: ${(r.stderr || '').trim().split('\n').pop()}`)
   return (r.stdout || '').trim()
 }
@@ -107,7 +109,7 @@ setInterval(() => {
   first = false
 }, 250)
 `
-const watcher = spawn('ssh', ['-o', 'ConnectTimeout=15', '-o', 'ServerAliveInterval=5', SSH, 'PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin node -'], { stdio: ['pipe', 'pipe', 'pipe'] })
+const watcher = spawn(...onMini(['-o', 'ConnectTimeout=15', '-o', 'ServerAliveInterval=5'], 'PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin node -'), { stdio: ['pipe', 'pipe', 'pipe'] })
 watcher.stdin.end(WATCH)
 const marks = {}
 let buf = ''
@@ -121,7 +123,8 @@ watcher.stdout.on('data', (d) => {
     try { o = JSON.parse(line) } catch { continue }
     ev(`mini:${o.kind}`, o)
     if (o.kind === 'log') {
-      if (/^suite frontdesk: passed/.test(o.line)) marks.fdPassed ??= Date.now()
+      // An ordinary update runs the unit forms instead (OLA-464, ops/select.mjs quickForm): no VM suite after them.
+      if (/^suite (frontdesk|frontdesk-unit|web-unit): passed/.test(o.line)) marks.fdPassed ??= Date.now()
       if (/^suite tls: node/.test(o.line)) marks.tls ??= Date.now()
       if (/^suite restart: node/.test(o.line)) marks.restartSuite ??= Date.now()
       if (/^suite restart: passed/.test(o.line)) marks.restartPassed ??= Date.now()
