@@ -13,7 +13,7 @@
 
 // The same two patterns as the web server's (frontdesk/publishednote.mjs), copied: the gateway is its
 // own folder and imports nothing outside it (ops/restart-test.mjs). gateway/test.mjs keeps them equal.
-export const ASKS_PUBLISH = /\bpublish|\bunpublish|\b(?:put|get|bring)\s+(?:it\s+|this\s+|that\s+|the\s+\w+\s+)?(?:back\s+)?(?:up|online|live)\b|\bgo(?:es)?\s+live\b|\bmake\s+(?:it|this|the\s+\w+)\s+(?:public|live)\b|\btake\s+(?:it\s+|this\s+|the\s+\w+\s+)?down\b|\blink\s+anyone\b/i
+export const ASKS_PUBLISH = /\bpublish|\bunpublish|\b(?:put|get|bring|stick)\s+(?:it\s+|this\s+|that\s+|something\s+|anything\s+|a\s+\w+\s+|the\s+\w+\s+)?(?:back\s+)?(?:up|online|live|on\s+(?:ola|the\s+(?:web|internet)))\b|\bgo(?:es)?\s+live\b|\bmake\s+(?:it|this|the\s+\w+)\s+(?:public|live)\b|\btake\s+(?:it\s+|this\s+|the\s+\w+\s+)?down\b|\blink\s+anyone\b/i
 export const ASKS_CHANGE = /\b(?:change|changes|edit|update|make|turn|rename|replace|fix|add|remove|delete|drop|move|swap|redo|rewrite|reword|say|says|instead|heading|headline|title|colou?r|font|text|words?|bigger|smaller|darker|lighter)\b/i
 const asksChangeNotPublish = (t) => ASKS_CHANGE.test(t) && !ASKS_PUBLISH.test(t)
 
