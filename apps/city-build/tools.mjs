@@ -41,7 +41,18 @@ export async function read(url, cap = 8000) {
 // A picture from FLUX.1 schnell (Black Forest Labs, open weights, 4-bit) through mflux, on this machine.
 // Not FLUX.2 klein: its text encoder is a Qwen model, and a Chinese-lab model needs Bart's yes (Nov 28).
 const MFLUX = process.env.OLA_MFLUX || path.join(HOME, 'big-test/imgtool/venv/bin/mflux-generate')
+// Bart, Nov 28: "We are use Apple for image". Pictures come from Apple's Image Playground through the small
+// Swift command in ~/big-test/imgtool (ImageCreator). No quiet fallback: if Apple refuses, the caller is told.
+// The open model below runs only when OLA_IMAGE=flux is set by hand.
+const APPLE = process.env.OLA_IMGTOOL || path.join(HOME, 'big-test/imgtool/imgtool')
 export function image(out, prompt, width = 768, height = 768, seed = 0) {
+  if (process.env.OLA_IMAGE !== 'flux') {
+    if (!existsSync(APPLE)) throw new Error("Apple's image command is not installed on this machine")
+    mkdirSync(path.dirname(path.resolve(out)), { recursive: true }); const t0 = Date.now()
+    const r = spawnSync(APPLE, [path.resolve(out), String(prompt).slice(0, 1200), 'illustration'], { encoding: 'utf8', timeout: 300000 })
+    if (r.status !== 0 || !existsSync(out)) throw new Error(`no picture from Apple's Image Playground: ${String(r.stderr || r.error || '').trim().split('\n').pop().slice(0, 200)}`)
+    return { file: path.resolve(out), seconds: Math.round((Date.now() - t0) / 1000) }
+  }
   if (!existsSync(MFLUX)) throw new Error('the image tool is not installed on this machine')
   mkdirSync(path.dirname(path.resolve(out)), { recursive: true })
   const snap = (n) => Math.max(256, Math.min(1024, Math.round(Number(n) / 16) * 16))
