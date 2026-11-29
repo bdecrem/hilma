@@ -98,7 +98,7 @@ test or both. Job numbers go up and never repeat.
 
 YOUR ANSWER: the first line is "DO: <action>". Text the action takes goes on the lines below it.
 
-DO: search <words>          DO: read <address>
+DO: search <words>          DO: read <web address, or a file of the game such as server.js>
 DO: note <name>             save the text below in your notebook (your only memory)
 DO: picture <file.png> <width>x<height>     the description goes below; it lands in the game as art/<file.png>
 DO: spec                    the text below becomes the spec
@@ -184,7 +184,9 @@ async function masterPlan() {
 async function act(action, arg, body) {
   if (PLANNER && !existsSync(MASTER)) { if (action === 'masterplan') { if (!existsSync(NOTES) || !readdirSync(NOTES).length) return 'Not yet: your notebook is empty, and the Master Planner reads only your notebook. Save what you found with "DO: note <name>" first.'; return await masterPlan() } if (!['search', 'read', 'note', 'open'].includes(action)) return `Not yet: until the master plan exists you can only search, read, note and open, or ask for it with "DO: masterplan".` }
   if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
-  if (action === 'read') return await tools.read((arg || body).trim().split(/\s+/)[0])
+  if (action === 'read') { const what = (arg || body).trim().split(/\s+/)[0]; if (/^https?:/i.test(what)) return await tools.read(what)
+    const f = path.resolve(GAME, what.replace(/^\/+/, '')); if (!f.startsWith(GAME + path.sep) || !existsSync(f) || !statSync(f).isFile()) return `No such file in the game: ${what}. The game's files: ${existsSync(GAME) ? readdirSync(GAME, { recursive: true }).filter((x) => !String(x).startsWith('.git') && !/\.png$/.test(String(x))).slice(0, 80).join(', ') : 'none yet'}`
+    return cap(read(f), 16000) }
   if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
   if (action === 'open') { if (/^spec\b/i.test(arg)) return read(path.join(ROOT, 'spec.md')) || 'There is no spec yet.'; const jn = (arg.match(/^jobs?\s*([\d.]+)?/i) || [])[1]; if (/^jobs?\b/i.test(arg)) return cap(jobBlocks().filter((j) => !jn || j.n === jn).map((j) => j.text).join('\n\n'), 30000) || 'No such job.'; const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}". ("open spec" and "open job 3" also work.)` }
   if (action === 'picture') {
