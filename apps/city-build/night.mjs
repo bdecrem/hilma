@@ -107,7 +107,7 @@ DO: search <words>            search the web; you get 6 results (title, address,
 DO: read <address>            read one web page as text (8,000 characters)
 DO: note <name>               save the text below under that name in your notebook (replaces the same name).
                               Your notebook is the only memory you have: what is not noted is forgotten.
-DO: open <name>               show one of your notes in full
+DO: open <name>               show one of your notes in full (also: open spec, open job 3)
 DO: picture <file.png> <width>x<height>     make a picture from the description below; it lands in the game as art/<file.png>
 DO: spec                      the text below becomes the spec the builder sees with every job (replaces it)
 DO: jobs                      add the jobs below to the end of the job list
@@ -134,10 +134,15 @@ function state() {
 Your notebook:
 ${notes.join('\n') || '(empty)'}
 
-The spec: ${spec ? `${spec.length} characters. It begins: ${spec.replace(/\s+/g, ' ').slice(0, 300)}` : 'none yet'}
+THE SPEC AS IT STANDS (the builder sees this with every job)
+${spec ? cap(spec.trim(), 16000) : '(none yet)'}
+
 The job list: ${jobs.length ? jobs.map((j) => `${j.n} ${j.name} [${k.has(j.n) ? 'KEPT' : [...k].some((x) => x.startsWith(j.n + '.')) ? 'cut into parts by the build, some kept: see the last build' : 'not built'}]`).join(' · ') : 'no jobs yet'}
 Pictures in the game: ${art.join(', ') || 'none'}
-Files of the game: ${existsSync(GAME) ? readdirSync(GAME).filter((f) => !f.startsWith('.')).join(', ') || 'none' : 'none'}`
+Files of the game: ${existsSync(GAME) ? readdirSync(GAME).filter((f) => !f.startsWith('.')).join(', ') || 'none' : 'none'}
+
+THE JOBS NOT BUILT YET, IN FULL
+${cap(jobs.filter((j) => !k.has(j.n)).map((j) => j.text).join('\n\n'), 30000) || '(none)'}`
 }
 
 // ---------------------------------------------------------------- carrying out one action
@@ -147,7 +152,7 @@ async function act(action, arg, body) {
   if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
   if (action === 'read') return await tools.read((arg || body).trim().split(/\s+/)[0])
   if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
-  if (action === 'open') { const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}".` }
+  if (action === 'open') { if (/^spec\b/i.test(arg)) return read(path.join(ROOT, 'spec.md')) || 'There is no spec yet.'; const jn = (arg.match(/^jobs?\s*([\d.]+)?/i) || [])[1]; if (/^jobs?\b/i.test(arg)) return cap(jobBlocks().filter((j) => !jn || j.n === jn).map((j) => j.text).join('\n\n'), 30000) || 'No such job.'; const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}". ("open spec" and "open job 3" also work.)` }
   if (action === 'picture') {
     const m = arg.match(/^(\S+?\.png)\s*(?:(\d+)\s*x\s*(\d+))?/i); if (!m || !body.trim()) return 'No picture: write "DO: picture name.png 768x512" and the description on the lines below.'
     initGame(); const out = path.join(GAME, 'art', safe(m[1].replace(/\.png$/i, '')) + '.png')
@@ -168,7 +173,7 @@ async function act(action, arg, body) {
     const n = (arg.match(/[\d.]+/) || [])[0], all = jobBlocks(), at = all.findIndex((j) => j.n === n)
     if (at < 0) return `There is no job ${n}.`; if (kept().has(n)) return `Job ${n} is already built and kept; it cannot be changed. Add a new job that changes what it made.`
     if (action === 'drop') all.splice(at, 1)
-    else { const { blocks, bad } = checkJobs('\n' + body); if (blocks.length !== 1 || bad.length || (blocks[0].match(/^### Job ([\d.]+)/) || [])[1] !== n) return `Not changed: send exactly one job, numbered ${n}, with its test.`; all[at] = { n, text: blocks[0] } }
+    else { if (!/^\s*### Job /.test(body)) body = `### Job ${n} — ${all[at].name}\n${body.trim()}`; const { blocks, bad } = checkJobs('\n' + body); if (blocks.length !== 1 || bad.length || (blocks[0].match(/^### Job ([\d.]+)/) || [])[1] !== n) return `Not changed: send exactly one job, numbered ${n}, with its test.`; all[at] = { n, text: blocks[0] } }
     writeFileSync(path.join(ROOT, 'jobs.md'), all.map((j) => j.text).join('\n\n') + '\n'); writePlan()
     for (const f of ['splits.json', 'test-fixes.json']) { const p = path.join(ROOT, f); if (existsSync(p)) { const o = JSON.parse(read(p)); delete o[n]; writeFileSync(p, JSON.stringify(o)) } }
     return action === 'drop' ? `Job ${n} is removed.` : `Job ${n} is replaced.`
