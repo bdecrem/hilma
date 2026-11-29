@@ -222,8 +222,8 @@ async function act(action, arg, body) {
     node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
     return cap(node([BUILD, 'status', '--plan', NAME]).stdout, 9000)
   }
-  if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html'))) return 'There is no index.html in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`)], {}, 180000).stdout, 5000) }
-  if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html'))) return 'There is no index.html in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
+  if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`)], {}, 180000).stdout, 5000) }
+  if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
   return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, try, done.`
 }
 
