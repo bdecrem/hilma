@@ -5,7 +5,7 @@
 // It holds no plan of its own: research, ideas, choices, the spec, the jobs and their tests are the lead's.
 //
 //   node apps/city-build/night.mjs run --name <name> --ask "<Bart's instruction>" [--lead inkmini|qwen] [--effort medium]
-//                                      [--until 07:00] [--turns 400]
+//                                      [--planner small] [--until 07:00] [--turns 400]
 //   node apps/city-build/night.mjs status --name <name>      node apps/city-build/night.mjs stop --name <name>
 //
 // Everything is kept in ~/city-build/<name>/: notebook/ (the lead's own notes), spec.md, jobs.md, game/,
@@ -24,6 +24,10 @@ const NAME = String(args.name || 'night'), BASE = process.env.CITY_BUILD_DIR || 
 const NOTES = path.join(ROOT, 'notebook'), GAME = path.join(ROOT, 'game'), PLAN_HOME = path.join(BASE, 'plans'), PLAN_DIR = path.join(PLAN_HOME, NAME)
 const LOG = path.join(ROOT, 'night.log'), TURNS = path.join(ROOT, 'turns.jsonl'), PIDF = path.join(ROOT, 'night.pid'), STOP = path.join(ROOT, 'STOP')
 const LEAD = args.lead === 'qwen' ? 'qwen' : 'inkmini'
+// --planner small: the Master Planner (Inkling 2 Small, on this machine, thinking medium) writes the master plan
+// once, from the owner's instruction and the lead's research notes. Until it exists the lead may only research.
+const PLANNER = args.planner === 'small' ? 'small' : null, MASTER = path.join(ROOT, 'master-plan.md')
+const RESEARCH_TURNS = Number(args['research-turns'] || 30), RESEARCH_MIN = Number(args['research-minutes'] || 40)
 const BUILD = path.join(here, 'build.mjs'), BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
 const now = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' })
 const log = (s) => { const line = `${now()} ${s}`; console.log(line); appendFileSync(LOG, line + '\n') }
@@ -55,7 +59,14 @@ THE INSTRUCTION FROM THE OWNER (his words)
 
 ${readFileSync(path.join(ROOT, 'ask.txt'), 'utf8').trim()}
 
-FACTS ABOUT THIS MACHINE AND THE BUILDER (measured here, not opinions)
+${PLANNER ? (existsSync(MASTER) ? `THE MASTER PLAN is below, under "WHERE THINGS STAND". The owner's Master Planner (a larger, slower model) wrote it
+from the instruction and your research: the concept, the art style, what is in and out, the order. It is the
+direction. You are the Engineering Lead: you turn it into the spec and small jobs and get it built. Where the
+builder's limits force a change, make it and note why.` : `FIRST, RESEARCH. The owner's Master Planner (a larger, slower model) will write the master plan: the concept,
+the art style, what is in and out, the order. It cannot search the web, and it reads only your notebook, about
+14,000 characters of it. So for now you can only search, read, note and open. Find out what it needs to decide
+well, and save it as notes. When your notes are ready, answer "DO: masterplan". It is asked once, takes about
+two hours, and is asked for you after ${RESEARCH_TURNS} turns or ${RESEARCH_MIN} minutes.`) + '\n\n' : ''}FACTS ABOUT THIS MACHINE AND THE BUILDER (measured here, not opinions)
 
 - The builder is a small model. It sees one job at a time: the spec, that job, the files, the tests. It has 30
   steps and 10 minutes for a try, 3 tries for a job. It never sees your notebook.
@@ -135,7 +146,7 @@ function state() {
   const spec = read(path.join(ROOT, 'spec.md'))
   return `WHERE THINGS STAND
 
-Your notebook:
+${PLANNER && existsSync(MASTER) ? `THE MASTER PLAN (from the Master Planner)\n${cap(read(MASTER).trim(), 20000)}\n\n` : ''}Your notebook:
 ${notes.join('\n') || '(empty)'}
 
 THE SPEC AS IT STANDS (the builder sees this with every job)
@@ -152,7 +163,44 @@ ${cap(jobs.filter((j) => !k.has(j.n)).map((j) => j.text).join('\n\n'), 30000) ||
 // ---------------------------------------------------------------- carrying out one action
 function initGame() { if (!existsSync(GAME)) { mkdirSync(GAME, { recursive: true }); writeFileSync(path.join(GAME, '.gitignore'), 'opencode.jsonc\n'); spawnSync('sh', ['-c', 'git init -q && git add -A && git -c user.name=b -c user.email=b@l commit -qm "empty"'], { cwd: GAME }) } }
 const checkJobs = (text) => { const blocks = text.split(/\n(?=### Job )/).map((b) => b.trim()).filter((b) => /^### Job /.test(b)); const bad = blocks.filter((b) => !/```js[\s\S]+?```/.test(b)).map((b) => (b.match(/^### Job ([\d.]+)/) || [])[1]); return { blocks, bad } }
+// The Master Planner: one request to Inkling 2 Small on this machine. Ola's own model is unloaded meanwhile.
+const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
+- You write the master plan once. After you, an Engineering Lead (a smaller model) turns it into a spec and small
+  jobs with tests, and small coding agents build the jobs one at a time until ${'${UNTIL}'}. Nobody is awake.
+- The coding agents are small: a job they finish in 8 steps or fewer is kept 92% of the time, a job over 20
+  steps 10%. Sixteen small jobs were built in 10 minutes; a job that is too big is lost three times over.
+- The result is plain HTML, CSS and JavaScript plus a Node 26 server on this machine (built-in modules only:
+  node:http, node:crypto, node:sqlite for a real SQL database in one file). Nothing goes on the internet.
+- Pictures can be made on this machine by an image model, a few seconds each, up to 1024x1024, no
+  transparency, no readable words inside a picture. Nobody looks at them before the owner does.
+- A character can talk with the player in its own words: the game's server asks a language model on this
+  machine and gets up to three short sentences back in a few seconds.
+- Every job is judged by tests that use the page as a person does (clicks, typing, real time) in Safari's
+  engine and Chrome's. Looks are not judged by anyone.
+- In the morning the owner opens the game in Safari and uses it.`
+async function masterPlan() {
+  const notes = existsSync(NOTES) ? readdirSync(NOTES).filter((f) => f.endsWith('.md')).map((f) => `## ${f.replace(/\.md$/, '')}\n${read(path.join(NOTES, f)).trim()}`).join('\n\n') : ''
+  const ask = `You are the Master Planner of an overnight software build. This is the owner's instruction, in his words:\n\n${read(path.join(ROOT, 'ask.txt')).trim()}\n\n${PLAN_FACTS.replace('${UNTIL}', UNTIL_TEXT)}\n\nRESEARCH NOTES (the Engineering Lead searched the web for you and wrote these)\n\n${cap(notes, 14000) || '(no notes were written)'}\n\nWrite the master plan now, as plain text: the ideas you weighed where the owner asks for several, your picks and why, and the plan the Engineering Lead builds from: what this is, what a person can do in it by morning, what is in and what is left out for one night, and the parts in the order to build them. No code and no tests: those are the Engineering Lead's. At most about 2,500 words.`
+  writeFileSync(path.join(ROOT, 'master-ask.txt'), ask)
+  const payload = path.join(ROOT, 'master-payload.json'), stream = path.join(ROOT, 'master-stream.txt')
+  writeFileSync(payload, JSON.stringify({ model: 'big', stream: true, max_tokens: 9000, reasoning_effort: typeof args['planner-effort'] === 'string' ? args['planner-effort'] : 'medium', messages: [{ role: 'user', content: ask }] }))
+  log(`the Master Planner (Inkling 2 Small, thinking ${typeof args['planner-effort'] === 'string' ? args['planner-effort'] : 'medium'}) is being loaded; Ola's own model is unloaded until it is done`)
+  const t0 = Date.now(); let text = '', think = 0
+  try {
+    if (bm('start', 'inkling2-small').status !== 0) throw new Error('Inkling 2 Small did not start')
+    log('the Master Planner has the request; its words arrive in master-stream.txt')
+    const { spawn } = await import('node:child_process')
+    await new Promise((done) => { const c = spawn('/bin/sh', ['-c', `/usr/bin/curl -sN -m 14400 -H "Authorization: Bearer $(cat $HOME/.ola/bigmodel.key)" -H 'content-type: application/json' http://127.0.0.1:8090/v1/chat/completions -d @${JSON.stringify(payload)} > ${JSON.stringify(stream)}`], { stdio: 'ignore' }); c.on('exit', done) })
+    for (const line of read(stream).split('\n')) { if (!line.startsWith('data: ')) continue; try { const d = JSON.parse(line.slice(6)).choices?.[0]?.delta || {}; if (d.content) text += d.content; if (d.reasoning_content || d.reasoning) think += String(d.reasoning_content || d.reasoning).length } catch {} }
+  } catch (e) { log(`the Master Planner failed: ${String(e.message).slice(0, 160)}`) }
+  bm('back')
+  const min = Math.round((Date.now() - t0) / 60000)
+  if (text.trim().length < 400) { writeFileSync(MASTER, `(The Master Planner gave no usable plan after ${min} minutes. Engineering Lead: you decide the concept, the art style and the scope yourself, from the owner's instruction and your notes.)\n`); log(`the Master Planner gave no usable plan (${min} min, ${text.length} characters written, ${think} of thinking)`); return `The Master Planner gave no usable plan after ${min} minutes. You decide everything yourself now.` }
+  writeFileSync(MASTER, text.trim() + '\n'); log(`the master plan is written: ${min} min, ${text.trim().length} characters (${think} characters of thinking before it)`)
+  return `The master plan is written (${min} minutes). It is shown in full under "WHERE THINGS STAND" from now on.`
+}
 async function act(action, arg, body) {
+  if (PLANNER && !existsSync(MASTER)) { if (action === 'masterplan') return await masterPlan(); if (!['search', 'read', 'note', 'open'].includes(action)) return `Not yet: until the master plan exists you can only search, read, note and open, or ask for it with "DO: masterplan".` }
   if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
   if (action === 'read') return await tools.read((arg || body).trim().split(/\s+/)[0])
   if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
@@ -211,8 +259,9 @@ async function run() {
   for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { end(`signal ${sig}`); process.exit(1) })
   const MAX = Number(args.turns || 400)
   log(`night starts: lead ${LEAD}${typeof args.effort === 'string' ? ` at ${args.effort}` : ''}, until ${UNTIL_TEXT}, at most ${MAX} turns; instruction: ${read(path.join(ROOT, 'ask.txt')).trim().replace(/\s+/g, ' ').slice(0, 160)}`)
-  let misses = 0
+  let misses = 0; const START = Date.now()
   for (let t = turns().length + 1; t <= MAX; t++) {
+    if (PLANNER && !existsSync(MASTER) && (t > RESEARCH_TURNS || Date.now() - START > RESEARCH_MIN * 60000)) { log(`turn ${t}: research time is over; the Master Planner is asked now`); const result = await masterPlan(); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'masterplan', arg: '(asked for you: research time was over)', result }) + '\n'); continue }
     const last = turns().slice(-6), late = Date.now() >= UNTIL || existsSync(STOP)
     const history = last.length ? `WHAT YOU DID LAST (oldest first)\n\n${last.map((x, i) => `[turn ${x.turn}] DO: ${x.action} ${x.arg}\n${cap(x.result, i === last.length - 1 ? 12000 : 700)}`).join('\n\n')}` : 'This is your first turn. Nothing has been done yet.'
     const ask = `${FACTS()}\n\n${state()}\n\n${history}\n\n${late ? 'TIME IS UP. Answer with "DO: done" and your report to the owner below it.' : 'What do you do next? One "DO:" line, and its text below it if it takes text.'}`
