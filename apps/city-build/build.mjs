@@ -100,7 +100,7 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
   for (const engine of ENGINES) {
     let server = null
     try { server = await gameServer(dir) } catch (e) { return String(e.message).slice(0, 600) }
-    const page = await (await getBrowser(engine)).newPage({ viewport: { width: 1024, height: 640 } }), errors = []
+    const page = await (await getBrowser(engine)).newPage({ viewport: { width: 1280, height: 1000 } }), errors = []
     page.on('pageerror', (e) => errors.push(`script error: ${String(e.message).slice(0, 200)}`))
     if (strict) page.on('console', (m) => { if (m.type() === 'error') errors.push(`console error: ${m.text().slice(0, 200)}`) })
     try {
@@ -136,7 +136,7 @@ function prompt(plan, job, checks, failed, node) {
   const judged = []
   if (node) judged.push(`- \`node --test\` must pass: every test in test/, the earlier jobs' and this one's.${job.nodeBlocks.length ? ` This job's test is already in ${[...new Set(job.nodeBlocks.map((x) => x.file))].join(', ')}.` : ''}`)
   if (checks.page?.[job.n]) judged.push('- The page is then opened in a browser by a script and checked as the job says under Test. A script error in the page fails it.')
-  if (inPage(job)) judged.push("- A script opens index.html in a browser and runs this job's test (the code under Test) in the page, and every earlier job's test again. A test that throws fails the job, and so does a script error in the page. In those tests `user.click`, `user.type` and `user.wait` are a real mouse, keyboard and clock. Run `check` in the shell to have this job's page test run in a real browser against your files as they are: it prints PASS or what failed.")
+  if (inPage(job)) judged.push("- A script opens index.html in a browser (a window 1280 wide and 1000 tall; what a test clicks by its place on the screen must be inside it without scrolling) and runs this job's test (the code under Test) in the page, and every earlier job's test again. A test that throws fails the job, and so does a script error in the page. In those tests `user.click`, `user.type` and `user.wait` are a real mouse, keyboard and clock. Run `check` in the shell to have this job's page test run in a real browser against your files as they are: it prints PASS or what failed.")
   return `You are building one job of a small city builder in one web page. Other jobs come before and after yours.
 
 THE SPEC
