@@ -51,95 +51,64 @@ async function askLead(messages) {
 }
 
 // ---------------------------------------------------------------- what the lead is told (facts, no plan)
-const FACTS = () => `You are the lead of an overnight software build on one Mac. Nobody is awake: there is no person to ask.
-You decide everything: what to find out, what to make, how it looks, what is in and out, the order of work.
-A smaller builder model writes all the code, one job at a time, from jobs you write. A script carries out what
-you ask for and tells you what happened. At the end the owner opens the result in Safari and uses it.
+// Kept short on purpose (Nov 28): the model's own release notes name "many constraints at once" as its weak
+// point, and with the first, twice as long sheet about half its turns came back without an action.
+const FACTS = () => `You lead an overnight software build on one Mac. Nobody is awake. You decide; a small builder model writes
+the code from jobs you write; a script does what you ask and tells you what happened. In the morning the owner
+opens the result in Safari and uses it.
 
-THE INSTRUCTION FROM THE OWNER (his words)
+THE OWNER'S INSTRUCTION
 
 ${readFileSync(path.join(ROOT, 'ask.txt'), 'utf8').trim()}
 
-${PLANNER ? (existsSync(MASTER) ? `THE MASTER PLAN is below, under "WHERE THINGS STAND". The owner's Master Planner (a larger, slower model) wrote it
-from the instruction and your research: the concept, the art style, what is in and out, the order. It is the
-direction. You are the Engineering Lead: you turn it into the spec and small jobs and get it built. Where the
-builder's limits force a change, make it and note why.` : `FIRST, RESEARCH. The owner's Master Planner (a larger, slower model) will write the master plan: the concept,
-the art style, what is in and out, the order. It cannot search the web, and it reads only your notebook, about
-14,000 characters of it. So for now you can only search, read, note and open. Find out what it needs to decide
-well, and save it as notes. When your notes are ready, answer "DO: masterplan". It is asked once, takes about
-two hours, and is asked for you after ${RESEARCH_TURNS} turns or ${RESEARCH_MIN} minutes.`) + '\n\n' : ''}FACTS ABOUT THIS MACHINE AND THE BUILDER (measured here, not opinions)
+${PLANNER ? (existsSync(MASTER) ? `THE MASTER PLAN below is the direction: the owner's Master Planner wrote it. You turn it into the spec and jobs
+and get it built. Change it only where the builder's limits force you to.` : `FIRST, RESEARCH. The owner's Master Planner will write the master plan. It cannot search and reads only your
+notebook (14,000 characters). So: search, read, and save what it needs as notes. Then answer "DO: masterplan".`) + '\n\n' : ''}FACTS
 
-- The builder is a small model. It sees one job at a time: the spec, that job, the files, the tests. It has 30
-  steps and 10 minutes for a try, 3 tries for a job. It never sees your notebook.
-- Job size, in the steps the builder takes (a step is one read, edit or command). The owner wants jobs of
-  real size: aim for 9 to 12 steps, avoid jobs under 9, and include some of 13 to 20. In an older setup
-  jobs over 12 steps were kept less than half the time; since then the builder can run its tests itself and
-  read whole files, and tonight a whole game went through as 6 larger jobs, 6 of 6 kept. A job that
-  fails every try is cut smaller by the build itself and comes back to you only if that fails too.
-- Building is fast: a job takes one to three minutes, so this night has room for a few hundred jobs. Last
-  night's game was 16 jobs and the owner found it thin. A game that works after the first hour is the
-  start of the night, not the end: the hours after it are for making it deeper, round after round.
-- "DO: done" is refused until the last half hour. With time left, use the game as a person would ("look",
-  "try"), find what is missing, thin or broken, and write the next round of jobs.
-- A job is kept only when its test passes, and every earlier job's test still passes. A job that fails all its
-  tries stops the build and comes back to you.
-- "Every test passed" has meant "nothing works" here: a game passed 29 tests that called its own functions,
-  and no tile could be clicked and the clock never moved. Tests that use the page the way a person does
-  (clicks, typing, waiting for real time) are the only ones that caught that.
-- Wrong tests cost the most: a test that disagrees with the spec (an index the other way round, a number
-  worked out wrong) loses every try of its job.
-- The game is plain files: HTML, CSS, JavaScript, no libraries, no build step. Node 26 is on the machine with its
-  built-in modules, among them node:http, node:crypto and node:sqlite (a real SQL database in one file).
-- A game with a server has server.js at its root: plain Node, listens on process.env.PORT, keeps every file it
-  writes under process.env.DATA_DIR, serves the page at /. Every page test gets its own server on empty data.
-  The server runs on this machine only; nothing is put on the internet.
-- A character in the game can talk with the player in its own words. The game's server (never the page) posts
-  { system, messages: [{ role: 'user' or 'assistant', content }] } to process.env.TALK_URL and gets back
-  { reply }: up to three short sentences from a language model on this machine. A reply takes a few seconds,
-  and its words differ every time, so a test can check that a reply came, not what it says.
-- Pictures you ask for are made on this machine by an image model (FLUX.1 schnell), about a minute each,
-  up to 1024x1024, PNG, no transparency, and it cannot write readable words inside a picture.
-- You cannot see pictures or the screen. "look" gives you the page as words. Nobody checks how it looks.
-- Time: it is ${now()} (Pacific). The build ends at ${UNTIL_TEXT}; at that time you are asked once for your report.
+- The builder sees the spec, one job, the files and the tests. Never your notebook.
+- Job size: aim for 9 to 12 builder steps (a step is one read, edit or command), some of 13 to 20, none tiny.
+- A job is kept when its test passes and all earlier tests still pass. Tests must use the page as a person
+  does. A test that disagrees with the spec loses the job.
+- Plain HTML, CSS, JavaScript and Node 26 built-ins (node:http, node:crypto, node:sqlite). No libraries.
+- A server is server.js at the root: listens on process.env.PORT, keeps its files under process.env.DATA_DIR,
+  serves the page at /. A talking character: server.js posts { system, messages } to process.env.TALK_URL
+  and gets { reply }.
+- Pictures: "DO: picture". You cannot see them, or the screen; "look" gives you the page as words.
+- A job takes one to three minutes, so the night holds a few hundred. Last night's 16-job game was thin.
+  A working game is the start: keep making it deeper, round after round. "done" is refused until the end.
+- Now: ${now()} Pacific. The night ends ${UNTIL_TEXT}.
 
-HOW A JOB IS WRITTEN (the build script reads exactly this shape)
+A JOB LOOKS LIKE THIS
 
 ### Job 7 — short name
-- **File:** the file or files this job creates or changes
+- **File:** files this job creates or changes
 - **Depends on:** job numbers, or none
-- **Build:** what to build, exact names, exact numbers
+- **Build:** what to build, exact names and numbers
 - **Test (node, test/name.test.js):**
 \`\`\`js
-// appended to that file and run with node --test (node:test, node:assert); may require the game's own modules
+// node:test and node:assert; appended to that file
 \`\`\`
 - **Test (page):**
 \`\`\`js
-// one JavaScript expression, run inside the freshly loaded page in Safari's engine and in Chrome's; it fails
-// by throwing. A real person is available: await user.click(selector), await user.type(selector, text),
-// await user.wait(ms), and for a game with a server await user.restartServer() (the data must survive it).
 (async () => { await user.click('#start'); await user.wait(1200); if (!document.querySelector('#clock').textContent.includes('2')) throw new Error('the clock did not move') })()
 \`\`\`
-A job has one kind of test or both. Numbers go up from 1 and never repeat.
+A page test is one expression run in the loaded page, in Safari's engine and Chrome's; it fails by throwing.
+It has user.click(selector), user.type(selector, text), user.wait(ms), user.restartServer(). One kind of
+test or both. Job numbers go up and never repeat.
 
-WHAT YOU CAN ASK FOR (one thing per answer)
+YOUR ANSWER: the first line is "DO: <action>". Text the action takes goes on the lines below it.
 
-Your answer is a first line "DO: <action>" and, where the action takes text, the text on the lines after it.
-Anything you write before the DO line is thrown away.
-
-DO: search <words>            search the web; you get 6 results (title, address, a line about each)
-DO: read <address>            read one web page as text (8,000 characters)
-DO: note <name>               save the text below under that name in your notebook (replaces the same name).
-                              Your notebook is the only memory you have: what is not noted is forgotten.
-DO: open <name>               show one of your notes in full (also: open spec, open job 3)
-DO: picture <file.png> <width>x<height>     make a picture from the description below; it lands in the game as art/<file.png>
-DO: spec                      the text below becomes the spec the builder sees with every job (replaces it)
-DO: jobs                      add the jobs below to the end of the job list
-DO: rewrite <job number>      replace one job that is not built yet with the job below (the same number)
-DO: drop <job number>         remove one job that is not built yet
-DO: build                     build the jobs not built yet, in order, until all are kept or one fails every try
-DO: look                      open the game as it stands, as a person would, and get back the words and controls on the page
-DO: try                       run the page test below against the game as it stands and get back pass, or the failure
-DO: done                      end the night; the text below is your report to the owner: what works, what does not, what to do next`
+DO: search <words>          DO: read <address>
+DO: note <name>             save the text below in your notebook (your only memory)
+DO: picture <file.png> <width>x<height>     the description goes below; it lands in the game as art/<file.png>
+DO: spec                    the text below becomes the spec
+DO: jobs                    add the jobs below to the list
+DO: rewrite <job number>    replace a job that is not built
+DO: drop <job number>
+DO: build                   build the jobs not built yet
+DO: look                    the game as a person sees it, in words
+DO: try                     run the page test below against the game
+DO: done                    your report to the owner goes below`
 
 // ---------------------------------------------------------------- state the lead is shown each turn
 const read = (f) => existsSync(f) ? readFileSync(f, 'utf8') : ''

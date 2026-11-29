@@ -13,7 +13,7 @@
 //      was, told what failed; three tries, then the build stops. Nothing replans.
 // One line per try in journal.jsonl. Everything is in CITY_BUILD_DIR/<plan> (default ~/city-build).
 //
-//   node apps/city-build/build.mjs run [--plan pocket-metro] [--from 5] [--tries 3] [--steps 30] [--time 600]
+//   node apps/city-build/build.mjs run [--plan pocket-metro] [--from 5] [--tries 3] [--steps 50] [--time 900]
 //   node apps/city-build/build.mjs status [--plan pocket-metro]      where it is, job by job
 //   node apps/city-build/build.mjs stop                              ends after the try in flight
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, cpSync, readdirSync } from 'node:fs'
@@ -32,7 +32,7 @@ const ROOT = path.join(process.env.CITY_BUILD_DIR || path.join(homedir(), 'city-
 const GAME = path.join(ROOT, 'game'), RUNS = path.join(ROOT, 'runs'), SHOTS = path.join(ROOT, 'shots')
 const JOURNAL = path.join(ROOT, 'journal.jsonl'), LOG = path.join(ROOT, 'build.log'), PIDF = path.join(ROOT, 'build.pid'), STOPF = path.join(ROOT, 'STOP'), FIXES = path.join(ROOT, 'test-fixes.json')
 const BUILDER = 'studio-inkling-2-mini'
-const TRIES = Number(args.tries || 3), STEPS = Number(args.steps || 30), TIME = Number(args.time || 600)
+const TRIES = Number(args.tries || 3), STEPS = Number(args.steps || 50), TIME = Number(args.time || 900)   // 50 and 15 min since Nov 28: room for jobs of 13 to 20 steps
 const stamp = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' }).slice(0, 19)
 const log = (m) => { const l = `${stamp()} ${m}`; console.log(l); try { appendFileSync(LOG, l + '\n') } catch {} }
 const sh = (c, cwd) => { const r = spawnSync('/bin/sh', ['-c', c], { cwd, encoding: 'utf8', maxBuffer: 64 << 20 }); return { code: r.status, out: (r.stdout || '') + (r.stderr || '') } }
