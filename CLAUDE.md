@@ -79,6 +79,29 @@ Studio (`runner.mjs deploy --on studio`), and close every ticket the patch fixes
 left open is a chore he has to point out (Nov 28: three merges sat open until he asked "when you merge
 issues, do you close tickets?").
 
+## The factory handbook: where everything we learn about our models goes (2026-11-28)
+
+Bart: "Are we recording all these learnings in a useful way we can refer back to later like a Wikipedia
+almost? This is important", and "make sure that you can always find the handbook ... and that the handbook
+is continuously updated as we continue on these experiments."
+
+**`apps/venture/private/FACTORY-HANDBOOK.md`** is the one reference for the Mac Studio, the local models
+(Inkmini, Qwen, Inkling 2 Small), how they are served, job size, planning, build settings, tests, thinking
+levels, Ola's own steps around the model, the voice models, what was tried and did not help, and the open
+questions. By topic, not by date; each fact with its number, its date and its ticket. It is private (this
+repo is public): on a machine that lacks it, `node scripts/venture/sync.mjs pull`. Bart reads it on the
+board under Notes, "Factory handbook".
+
+- **Before** any work on the factory (`apps/activist-ai/tickets/`), a night or build run (`apps/night-town/`,
+  `apps/city-build/`), a local model or its settings, or a factual question from Bart about them: read it.
+  Answer from it; do not re-measure or guess what it already holds.
+- **The same turn a result comes in** (a run finished, a setting changed, something measured, something
+  that did not help): put the fact in its section. A new number replaces the old one, which moves to
+  "Superseded". Then publish: `node scripts/venture/put.mjs doc factory-handbook apps/venture/private/FACTORY-HANDBOOK.md`.
+- The diary in date order stays on tracker issue OLA-524. `issues.mjs comment` on OLA-524, or on a ticket
+  it lists, prints the handbook's path and how long ago it changed: that line is the cue to update it.
+- A brief for an agent that runs an experiment names the handbook and asks for its facts in that form.
+
 ## Never host deliverables on claude.ai artifacts — we have our own hosting
 
 Do not publish pages, previews, or any work product for Bart as claude.ai Artifacts (the `Artifact` tool), even "private" ones. Everything Bart needs to open lives on our own infrastructure:

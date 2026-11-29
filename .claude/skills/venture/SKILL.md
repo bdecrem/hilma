@@ -80,6 +80,9 @@ Read, in this order:
    doc (the product, the request path, the parts, the settled decisions), and
    run `node scripts/venture/overview-check.mjs`. If it says stale, update the
    overview before relying on it (see step 6, item 5).
+8. **The factory or a local model: read `apps/venture/private/FACTORY-HANDBOOK.md` first** (what we know
+   about the Studio's models and the factory, by topic). Every result goes into it the same turn, then
+   `put.mjs doc factory-handbook <the file>` (the rule is in the root CLAUDE.md).
 
 If the private folder is missing or empty (a new machine, a lost folder):
 `node scripts/venture/sync.mjs pull` restores every document from Supabase,

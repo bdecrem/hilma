@@ -1117,6 +1117,7 @@ if (cmd === 'overrides') {
   if (r.error) die(missing(r.error) ? 'comments are not set up yet (apply apps/venture/schema/012_issue_activity.sql)' : `comment: ${r.error.message}`)
   check(await db.from('venture_issues').update({ updated_at: now }).eq('id', id), 'update')
   console.log(`${id} comment by ${KIT()}: ${text}`)
+  await handbookLine(id)
 } else if (cmd === 'inbox') {
   const rows = await unread()
   if (rows === null) die('the inbox is not set up yet (apply apps/venture/schema/012_issue_activity.sql)')
@@ -1186,4 +1187,18 @@ if (cmd === 'overrides') {
 } else {
   console.error(readFileSync(fileURLToPath(import.meta.url), 'utf8').split("\n").slice(1, 70).map((l) => l.replace(/^\/\/ ?/, '')).join('\n'))
   process.exit(cmd ? 1 : 0)
+}
+
+// OLA-556 (Bart, Nov 28: "make sure ... the handbook is continuously updated as we continue on these
+// experiments"): a comment on the factory's record (OLA-524) or on a ticket it lists is the moment a result
+// is written down, so the handbook is named right there, with how long ago it last changed.
+async function handbookLine(id) {
+  try {
+    let on = id === 'OLA-524'
+    if (!on) { const t = await db.from('venture_issues').select('links').eq('id', 'OLA-524').maybeSingle(); on = JSON.stringify(t.data?.links || []).includes(`"${id}"`) }
+    if (!on) return
+    const f = new URL('../../apps/venture/private/FACTORY-HANDBOOK.md', import.meta.url).pathname
+    const min = existsSync(f) ? Math.round((Date.now() - statSync(f).mtimeMs) / 60000) : null
+    console.log(`Handbook: if this is a result, put the fact in its section of apps/venture/private/FACTORY-HANDBOOK.md (${min === null ? 'not on this machine: node scripts/venture/sync.mjs pull' : `last changed ${min < 90 ? `${min} min` : `${Math.round(min / 60)} h`} ago`}), then publish it: node scripts/venture/put.mjs doc factory-handbook apps/venture/private/FACTORY-HANDBOOK.md`)
+  } catch {}
 }
