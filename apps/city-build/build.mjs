@@ -18,6 +18,7 @@
 //   node apps/city-build/build.mjs stop                              ends after the try in flight
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, rmSync, cpSync, readdirSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { createServer } from 'node:http'
 import { createRequire } from 'node:module'
 import path from 'node:path'
 import { homedir } from 'node:os'
@@ -47,8 +48,17 @@ export function parsePlan(text) {
     const body = part.replace(/\n\*\*Build order:\*\*[\s\S]*$/, '').trim()
     const file = (body.match(/\*\*File:\*\* (.+)/) || [, ''])[1]
     const testAt = body.search(/^- \*\*(Test|Screenshot check)/m)
-    const blocks = [...body.slice(Math.max(0, testAt)).matchAll(/```js\n([\s\S]*?)```/g)].map((b) => b[1].trimEnd())
-    jobs.push({ n: Number(m[1]), name: m[2].trim(), body, file, testFile: (file.match(/test\/[\w.-]+\.js/) || [null])[0], blocks, builds: !/^none\b/i.test(file.replace(/`/g, '')) })
+    const testPart = body.slice(Math.max(0, testAt)), testFile = (file.match(/test\/[\w.-]+\.js/) || [null])[0]
+    // Each code block under Test is a node test (its label names a test file, or the job's File line does)
+    // or a page test (the label says "page", or there is no test file): "- **Test (node, test/sim.test.js):**", "- **Test (page):**".
+    const nodeBlocks = [], pageBlocks = []
+    for (const b of testPart.matchAll(/```js\n([\s\S]*?)```/g)) {
+      const label = (testPart.slice(0, b.index).match(/^- \*\*[^\n]*$/gm) || ['']).pop(), named = (label.match(/test\/[\w.-]+\.js/) || [null])[0]
+      if (named) nodeBlocks.push({ file: named, code: b[1].trimEnd() })
+      else if (/\(page/i.test(label) || !testFile) pageBlocks.push(b[1].trimEnd())
+      else nodeBlocks.push({ file: testFile, code: b[1].trimEnd() })
+    }
+    jobs.push({ n: Number(m[1]), name: m[2].trim(), body, file, testFile, nodeBlocks, pageBlocks, blocks: [...nodeBlocks.map((x) => x.code), ...pageBlocks], builds: !/^none\b/i.test(file.replace(/`/g, '')) })
   }
   return { spec, conventions, jobs }
 }
@@ -60,6 +70,7 @@ export function parsePlan(text) {
 // outside the page: `user.click(selector)`, `user.type(selector, text)`, `user.wait(ms)` are a real mouse,
 // keyboard and clock (Playwright's), and every page test runs in Safari's engine and in Chrome's.
 const ENGINES = ['chromium', 'webkit'], browsers = {}
+let lastEvidence = ''   // what the page held when the last page check failed, for the planner's ruling
 async function getBrowser(engine) {
   if (browsers[engine] && browsers[engine].isConnected()) return browsers[engine]
   browsers[engine] = await createRequire(path.join(homedir(), 'night-town-tools/'))('playwright')[engine].launch({ headless: true })
@@ -82,7 +93,10 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
       if (fn) await within(fn(page), 90000, 'the check')
       if (shot && engine === 'chromium') await page.screenshot({ path: shot })
       if (errors.length) return `${engine === 'webkit' ? 'in Safari: ' : ''}${errors[0]}`
-    } catch (e) { return `${engine === 'webkit' ? 'in Safari: ' : ''}${String(e.message).split('\n')[0].slice(0, 300)}` } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] } }
+    } catch (e) {
+      try { lastEvidence = await within(page.evaluate(() => { const css = [...document.styleSheets].flatMap((s) => { try { return [...s.cssRules].map((r) => r.cssText) } catch { return [] } }).join(' '); return `the page's body: ${(document.body ? document.body.outerHTML : '').replace(/\s+/g, ' ').slice(0, 4000)}\nits style rules: ${css.slice(0, 3000)}` }), 5000, 'evidence') } catch { lastEvidence = '' }
+      return `${engine === 'webkit' ? 'in Safari: ' : ''}${String(e.message).split('\n')[0].slice(0, 300)}`
+    } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] } }
   }
   return true
 }
@@ -94,12 +108,12 @@ const RULES = (job, adds) => `Rules:
 3. Everything that worked before must keep working.
 4. No libraries, no build step, no network. Write like the code already there.`
 
-const inPage = (job) => !job.testFile && job.blocks.length > 0   // the job's test is a check body run in the page
+const inPage = (job) => job.pageBlocks.length > 0   // the job has a test that is run in the page
 function prompt(plan, job, checks, failed, node) {
   const judged = []
-  if (node) judged.push(`- \`node --test\` must pass: every test in test/, the earlier jobs' and this one's.${job.blocks.length && job.testFile ? ` This job's test is already in ${job.testFile}.` : ''}`)
+  if (node) judged.push(`- \`node --test\` must pass: every test in test/, the earlier jobs' and this one's.${job.nodeBlocks.length ? ` This job's test is already in ${[...new Set(job.nodeBlocks.map((x) => x.file))].join(', ')}.` : ''}`)
   if (checks.page?.[job.n]) judged.push('- The page is then opened in a browser by a script and checked as the job says under Test. A script error in the page fails it.')
-  if (inPage(job)) judged.push("- A script opens index.html in a browser and runs this job's test (the code under Test) in the page, and every earlier job's test again. A test that throws fails the job, and so does a script error in the page. You cannot run a browser here: read the test, and make the page do exactly what it checks.")
+  if (inPage(job)) judged.push("- A script opens index.html in a browser and runs this job's test (the code under Test) in the page, and every earlier job's test again. A test that throws fails the job, and so does a script error in the page. In those tests `user.click`, `user.type` and `user.wait` are a real mouse, keyboard and clock. Run `check` in the shell to have this job's page test run in a real browser against your files as they are: it prints PASS or what failed.")
   return `You are building one job of a small city builder in one web page. Other jobs come before and after yours.
 
 THE SPEC
@@ -126,9 +140,28 @@ function testsFor(job, checks) {
   const dir = path.join(GAME, 'test')
   if (existsSync(dir)) for (const f of readdirSync(dir)) if (f.endsWith('.js')) files[`test/${f}`] = readFileSync(path.join(dir, f), 'utf8')
   const add = (file, code) => { files[file] = (files[file] ? files[file].trimEnd() + '\n' : '') + code.trimEnd() + '\n' }
-  if (job.testFile) for (const b of job.blocks) add(job.testFile, b)
+  for (const b of job.nodeBlocks) add(b.file, b.code)
   const extra = checks.tests?.[job.n]; if (extra) add(extra.file, extra.code)
   return files
+}
+
+// `check`, for the builder: its sandbox has no browser, but it may reach this machine's own loopback. The
+// build answers there by running the job's page tests on the builder's files as they are.
+let current = null, checkCalls = 0, checkPort = 0
+function checkServer() {
+  return new Promise((ok) => {
+    const srv = createServer(async (req, res) => {
+      checkCalls++
+      let out = 'PASS'
+      try {
+        if (!current) out = 'no job is being built'
+        else if (!current.job.pageBlocks.length) out = 'this job has no page test; run node --test'
+        else for (const code of current.job.pageBlocks) { const r = await pageCheck(current.work, (page) => page.evaluate(code)); if (r !== true) { out = `FAILED: ${r}`; break } }
+      } catch (e) { out = `the check itself failed: ${String(e.message).slice(0, 200)}` }
+      res.end(out + '\n')
+    })
+    srv.listen(0, '127.0.0.1', () => { checkPort = srv.address().port; ok(srv) })
+  })
 }
 
 async function attempt(lib, token, plan, job, checks, n, failed) {
@@ -140,6 +173,8 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
   for (const [f, c] of Object.entries(tests)) { mkdirSync(path.dirname(path.join(work, f)), { recursive: true }); writeFileSync(path.join(work, f), c) }
   writeFileSync(path.join(work, 'opencode.jsonc'), JSON.stringify(lib.opencodeConfig(BUILDER, { lean: true, steps: STEPS }), null, 2))
   writeFileSync(path.join(work, '.gitignore'), 'opencode.jsonc\n')
+  writeFileSync(path.join(run.home, 'bin', 'check'), `#!/bin/sh\nexec /usr/bin/curl -s -m 150 http://127.0.0.1:${checkPort}/check\n`, { mode: 0o755 })
+  current = { work, job }; checkCalls = 0
   sh('git init -q && git add -A && git -c user.name=b -c user.email=b@l commit -qm base && git tag base', work)
   const node = Object.keys(tests).length > 0
   const text = prompt(plan, job, checks, failed, node); writeFileSync(path.join(dir, 'prompt.txt'), text)
@@ -168,15 +203,23 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
     if (r !== true) { failure = `page check of job ${k}${k === job.n ? '' : ' (an earlier job: it worked before this change)'}: ${r}`; break }
   }
   // The plan's own page tests: every earlier job's, then this one's, each in a fresh page.
-  let checked = 0
-  if (!failure) for (const k of plan.jobs.filter((j) => j.n <= job.n && inPage(j))) for (const code of k.blocks) {
+  let checked = 0, evidence = ''
+  if (!failure) for (const k of plan.jobs.filter((j) => j.n <= job.n && inPage(j))) for (const code of k.pageBlocks) {
     const r = await pageCheck(work, (page) => page.evaluate(code)); checked++
-    if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}`; break }
+    if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}`; evidence = lastEvidence; break }
   }
-  const asPerson = inPage(job) ? job.blocks.some((b) => /\buser\.(click|type)\(/.test(b)) : !!checks.page?.[job.n]
+  const asPerson = inPage(job) ? job.pageBlocks.some((b) => /\buser\.(click|type)\(/.test(b)) : !!checks.page?.[job.n]
   const said = String(s.final || '').slice(0, 600)
-  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total + checked, notes, asPerson,
+  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total + checked, notes, asPerson, evidence, checks: checkCalls,
     steps: s.requests, tools: s.tools, toolErrors: s.tool_errors, end: s.end, tokensOut: s.tokens_out, testWrong: /TEST WRONG/i.test(String(s.final || '')) }
+}
+
+// A planner's corrected test takes the place of the job's tests of that kind.
+function applyFix(job, fix) {
+  const f = typeof fix === 'string' ? { kind: 'page', code: fix } : fix
+  if (f.kind === 'node') job.nodeBlocks = [{ file: job.nodeBlocks[0]?.file || job.testFile || 'test/job.test.js', code: f.code }]
+  else job.pageBlocks = [f.code]
+  job.blocks = [...job.nodeBlocks.map((x) => x.code), ...job.pageBlocks]
 }
 
 // ---------------------------------------------------------------- the planner's ruling
@@ -203,7 +246,7 @@ WHAT THE SCRIPT REPORTED
 
 ${a.failure}
 
-WHAT THE BUILDER SAID WHEN IT STOPPED
+${a.evidence ? `WHAT THE PAGE HELD WHEN THE TEST FAILED (as the browser itself reports it: a color written #f4c95d reads back as rgb(244, 201, 93), an empty attribute may be missing)\n\n${a.evidence}\n\n` : ''}WHAT THE BUILDER SAID WHEN IT STOPPED
 
 ${a.said || '(nothing)'}
 
@@ -233,13 +276,14 @@ async function build() {
   const lib = await import(path.join(repo, 'apps/activist-ai/tickets/lib.mjs'))
   const plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8')), checks = existsSync(path.join(PLAN_DIR, 'checks.mjs')) ? await import(path.join(PLAN_DIR, 'checks.mjs')) : {}
   const fixes = existsSync(FIXES) ? JSON.parse(readFileSync(FIXES, 'utf8')) : {}
-  for (const j of plan.jobs) if (fixes[j.n]) j.blocks = [fixes[j.n]]
+  for (const j of plan.jobs) if (fixes[j.n]) applyFix(j, fixes[j.n])
   const gw = sh(`${JSON.stringify(path.join(repo, 'apps/activist-ai/tickets/gateway.sh'))} ${BUILDER}`).out
   const gwPid = Number((gw.match(/gateway pid (\d+)/) || [])[1]) || null
   const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } closeBrowsers(); rmSync(PIDF, { force: true }) }
   for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { finish(`signal ${sig}`); process.exit(1) })
   for (const ev of ['uncaughtException', 'unhandledRejection']) process.on(ev, (e) => { finish(`crash: ${String(e && e.stack || e).split('\n').slice(0, 3).join(' ')}`); process.exit(3) })
   await new Promise((r) => setTimeout(r, 2500))
+  await checkServer()
   const token = lib.gatewayToken()
   const kept = new Set(journal().filter((j) => j.verdict === 'kept').map((j) => j.job))
   const RULE = !!args.rulings
@@ -262,7 +306,7 @@ async function build() {
       }
       ok = !a.failure
       appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, try: n, verdict: ok ? 'kept' : 'rejected', failure: a.failure, minutes: a.minutes, steps: a.steps, tools: a.tools, toolErrors: a.toolErrors, end: a.end,
-        tokensOut: a.tokensOut, asPerson: !!a.asPerson, files: a.files, diffLines: a.diffLines, tests: a.tests, testWrong: a.testWrong, notes: a.notes, said: a.said, dir: a.dir }) + '\n')
+        tokensOut: a.tokensOut, asPerson: !!a.asPerson, checkCalls: a.checks || 0, files: a.files, diffLines: a.diffLines, tests: a.tests, testWrong: a.testWrong, notes: a.notes, said: a.said, dir: a.dir }) + '\n')
       log(`  ${ok ? 'KEPT' : 'rejected'}: ${a.minutes} min, ${a.steps} steps, ${a.diffLines} lines changed, ${a.tests ?? 0} tests${a.testWrong ? ', the builder said TEST WRONG' : ''}${a.notes.length ? `, ${a.notes.join(', ')} (put back)` : ''}${ok ? '' : `\n  why: ${String(a.failure).split('\n')[0]}`}`)
       if (ok) {
         sh(`rsync -a --delete --exclude .git --exclude opencode.jsonc --exclude node_modules ${JSON.stringify(a.work + '/')} ${JSON.stringify(GAME + '/')}`)
@@ -276,7 +320,7 @@ async function build() {
           const r = await ruling(plan, job, a)
           appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, ruling: r.test, why: r.why, hint: r.hint || null, fixed: !!r.fixed_test, seconds: r.seconds, asked: a.testWrong ? 'the builder said TEST WRONG' : 'two tries rejected' }) + '\n')
           log(`  the planner ruled (${r.seconds} s): the test is ${r.test}${r.why ? `: ${String(r.why).slice(0, 200)}` : ''}`)
-          if (r.test === 'wrong' && r.fixed_test && inPage(job)) { job.blocks = [r.fixed_test]; fixes[job.n] = r.fixed_test; writeFileSync(FIXES, JSON.stringify(fixes, null, 2)); failed = `${failed}\nThe planner looked at this and corrected the test (it is under Test now in its corrected form): ${r.why || ''}` }
+          if (r.test === 'wrong' && r.fixed_test) { const fix = { kind: /^node --test/.test(a.failure) ? 'node' : 'page', code: r.fixed_test }; applyFix(job, fix); fixes[job.n] = fix; writeFileSync(FIXES, JSON.stringify(fixes, null, 2)); failed = `${failed}\nThe planner looked at this and corrected the test (it is under Test now in its corrected form): ${r.why || ''}` }
           else if (r.test === 'right') failed = `${failed}\nThe planner looked at this and says the test is right: ${r.why || ''} ${r.hint || ''}`
         }
       }
@@ -306,5 +350,10 @@ function status() {
 if (cmd === 'run') await build()
 else if (cmd === 'status') status()
 else if (cmd === 'stop') { writeFileSync(STOPF, ''); console.log('stops after the try in flight') }
-else if (cmd === 'plan') { const p = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8')); for (const j of p.jobs) console.log(j.n, j.name, '|', j.file, '| test file', j.testFile, '| blocks', j.blocks.length, '| builds', j.builds) }
+else if (cmd === 'trycheck') { // can a sandboxed builder reach `check`? one try
+  const lib = await import(path.join(repo, 'apps/activist-ai/tickets/lib.mjs')); await checkServer()
+  const run = lib.runFolders(path.join(ROOT, 'runs', 'trycheck')); writeFileSync(path.join(run.home, 'bin', 'check'), `#!/bin/sh\nexec /usr/bin/curl -s -m 20 http://127.0.0.1:${checkPort}/check\n`, { mode: 0o755 })
+  await lib.runTest(run, 'check', 'check 2>&1', 30000); console.log('the sandboxed builder got:', readFileSync(path.join(run.dir, 'test-check.txt'), 'utf8').trim() || '(nothing)'); closeBrowsers(); process.exit(0)
+}
+else if (cmd === 'plan') { const p = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8')); for (const j of p.jobs) console.log(j.n, j.name, '|', j.file, '| node tests', j.nodeBlocks.length, '| page tests', j.pageBlocks.length, j.pageBlocks.some((b) => /\buser\./.test(b)) ? '(as a person)' : '', '| builds', j.builds) }
 else console.log('usage: build.mjs run|status|stop|plan [--plan pocket-metro]')
