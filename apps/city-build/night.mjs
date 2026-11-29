@@ -70,10 +70,12 @@ two hours, and is asked for you after ${RESEARCH_TURNS} turns or ${RESEARCH_MIN}
 
 - The builder is a small model. It sees one job at a time: the spec, that job, the files, the tests. It has 30
   steps and 10 minutes for a try, 3 tries for a job. It never sees your notebook.
-- Size decides whether a job gets built. Jobs it finished in 8 steps or fewer were kept 92% of the time; jobs
-  that took over 20 steps, 10%. A plan of 16 small jobs was built in 10 minutes with 15 kept on the first try.
-  A plan of 6 big jobs for the same game lost its second job three times.
-- Building is fast: a small job takes about a minute, so this night has room for several hundred jobs. Last
+- Job size, in the steps the builder takes (a step is one read, edit or command). The owner wants jobs of
+  real size: aim for 9 to 12 steps, avoid jobs under 9, and include some of 13 to 20. In an older setup
+  jobs over 12 steps were kept less than half the time; since then the builder can run its tests itself and
+  read whole files, and tonight a whole game went through as 6 larger jobs, 6 of 6 kept. A job that
+  fails every try is cut smaller by the build itself and comes back to you only if that fails too.
+- Building is fast: a job takes one to three minutes, so this night has room for a few hundred jobs. Last
   night's game was 16 jobs and the owner found it thin. A game that works after the first hour is the
   start of the night, not the end: the hours after it are for making it deeper, round after round.
 - "DO: done" is refused until the last half hour. With time left, use the game as a person would ("look",
@@ -172,8 +174,9 @@ const checkJobs = (text) => { const blocks = text.split(/\n(?=### Job )/).map((b
 const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
 - You write the master plan once. After you, an Engineering Lead (a smaller model) turns it into a spec and small
   jobs with tests, and small coding agents build the jobs one at a time until ${'${UNTIL}'}. Nobody is awake.
-- The coding agents are small: a job they finish in 8 steps or fewer is kept 92% of the time, a job over 20
-  steps 10%. Sixteen small jobs were built in 10 minutes; a job that is too big is lost three times over.
+- The coding agents are small models. A job for one of them is a piece of about 9 to 20 steps (a step is
+  one read, edit or command): one screen, one rule set, one server route with its table. Bigger pieces
+  are cut into jobs by the Engineering Lead.
 - The result is plain HTML, CSS and JavaScript plus a Node 26 server on this machine (built-in modules only:
   node:http, node:crypto, node:sqlite for a real SQL database in one file). Nothing goes on the internet.
 - Pictures can be made on this machine by an image model, a few seconds each, up to 1024x1024, no
@@ -182,7 +185,7 @@ const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
   machine and gets up to three short sentences back in a few seconds.
 - Every job is judged by tests that use the page as a person does (clicks, typing, real time) in Safari's
   engine and Chrome's. Looks are not judged by anyone.
-- Building is fast: a small job takes about a minute, so the night has room for several hundred jobs. Last
+- Building is fast: a job takes one to three minutes, so the night has room for a few hundred jobs. Last
   night's game was 16 jobs, built in 10 minutes, and the owner found it thin. Plan for the whole night:
   rounds, each one leaving a game a person can play and each one deeper than the last.
 - In the morning the owner opens the game in Safari and uses it.`
