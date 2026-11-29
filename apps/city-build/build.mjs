@@ -254,15 +254,17 @@ Work the expected values out from the spec's own rules. If the test contradicts 
 Reply with JSON only, nothing before or after:
 {"test": "wrong" or "right", "why": "one or two sentences", "fixed_test": "the whole corrected test, same form as the test above (only when wrong)", "hint": "one or two sentences for the builder (only when right)"}`
   let out = { test: 'unknown', why: '' }
+  // --rulings inkmini: Ola's own model rules (already loaded, no swap), at --effort (default its server's own).
+  const mini = args.rulings === 'inkmini'
   try {
-    if (bm('start').status !== 0) throw new Error('the planner did not start')
-    const key = readFileSync(path.join(homedir(), '.ola/bigmodel.key'), 'utf8').trim()
-    const res = await fetch('http://127.0.0.1:8090/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ model: 'big', messages: [{ role: 'user', content: ask }], max_tokens: 30000, reasoning_effort: 'low' }), signal: AbortSignal.timeout(20 * 60000) })
+    if (!mini && bm('start').status !== 0) throw new Error('the planner did not start')
+    const key = readFileSync(path.join(homedir(), mini ? '.ola/model-key' : '.ola/bigmodel.key'), 'utf8').trim()
+    const res = await fetch(`http://127.0.0.1:${mini ? 8080 : 8090}/v1/chat/completions`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages: [{ role: 'user', content: ask }], max_tokens: 30000, ...(mini ? (typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) : { reasoning_effort: 'low' }) }), signal: AbortSignal.timeout(20 * 60000) })
     const text = (await res.json()).choices?.[0]?.message?.content || ''
     const m = text.match(/\{[^]*\}/); if (m) out = JSON.parse(m[0])
   } catch (e) { out = { test: 'unknown', why: `no ruling: ${String(e.message).slice(0, 120)}` } }
-  bm('back')
+  if (!mini) bm('back')
   return { ...out, seconds: Math.round((Date.now() - t0) / 1000) }
 }
 
