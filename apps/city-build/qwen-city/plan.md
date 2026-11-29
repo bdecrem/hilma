@@ -1267,9 +1267,9 @@ These tests are not part of the shipped game. The game must still run without th
   const css = sheets.flatMap(s => { try { return [...s.cssRules].map(r => r.cssText); } catch(e) { return []; } });
   const allCSS = css.join(" ");
 
-  if (!allCSS.includes("tool-build") || !allCSS.includes("f4c95d"))
+  if (!allCSS.includes("tool-build") || !(allCSS.includes("f4c95d") || allCSS.includes("rgb(244, 201, 93)")))
     throw new Error("Missing yellow hover outline CSS for build tools");
-  if (!allCSS.includes("tool-remove") || !allCSS.includes("d95454"))
+  if (!allCSS.includes("tool-remove") || !(allCSS.includes("d95454") || allCSS.includes("rgb(217, 84, 84)")))
     throw new Error("Missing red hover outline CSS for remove tool");
 
   CITY.reset();
