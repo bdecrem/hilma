@@ -44,9 +44,10 @@ async function askLead(messages) {
   leadUp()
   const mini = LEAD === 'inkmini', key = readFileSync(path.join(homedir(), mini ? '.ola/model-key' : '.ola/bigmodel.key'), 'utf8').trim()
   const res = await fetch(`http://127.0.0.1:${mini ? 8080 : 8090}/v1/chat/completions`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages, max_tokens: 60000, ...(typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) }), signal: AbortSignal.timeout(45 * 60000) })
+    body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages, max_tokens: 20000, ...(typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) }), signal: AbortSignal.timeout(45 * 60000) })
   const j = await res.json(); if (!res.ok) throw new Error(`the lead answered ${res.status}: ${JSON.stringify(j).slice(0, 200)}`)
-  return { text: j.choices?.[0]?.message?.content || '', tokens: j.usage?.completion_tokens || 0 }
+  const m = j.choices?.[0]?.message || {}
+  return { text: m.content || '', think: String(m.reasoning_content || m.reasoning || ''), tokens: j.usage?.completion_tokens || 0 }
 }
 
 // ---------------------------------------------------------------- what the lead is told (facts, no plan)
@@ -279,6 +280,9 @@ async function run() {
     let reply
     try { reply = await askLead([{ role: 'user', content: ask }]) } catch (e) { log(`turn ${t}: the lead did not answer (${String(e.message).slice(0, 140)})`); if (++misses >= 3) { end('the lead did not answer three times'); return } await new Promise((r) => setTimeout(r, 30000)); t--; continue }
     let p = parse(reply.text)
+    // This model often writes its DO line inside its thinking and then only reports on it ("Note saved."):
+    // the last DO line of the thinking, with what follows it, is then the action it meant.
+    if (!p && reply.think) { const at = [...reply.think.matchAll(/^[\s>*`#_-]*DO:\s*\S/gm)].pop(); if (at) { p = parse(reply.think.slice(at.index)); if (p) log(`turn ${t}: the DO line was in the thinking, taken from there`) } }
     if (!p && !late) {   // it said what it would do and did not do it: ask once more, in the same conversation, for the DO line alone
       try { const again = await askLead([{ role: 'user', content: ask }, { role: 'assistant', content: reply.text || '(nothing)' }, { role: 'user', content: 'That answer had no "DO:" line, so nothing happened. Write it now: the first line "DO: <action>" and, if the action takes text, the full text below it. Nothing else.' }]); const q = parse(again.text); if (q) { p = q; reply = { text: again.text, tokens: reply.tokens + again.tokens } } } catch {}
     }
