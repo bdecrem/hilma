@@ -149,7 +149,7 @@ async function main() {
       const run = prepare(`r${r}-try${i + 1}`, seedDiff), t0 = Date.now()
       const s = await runOpencode(run, text, { timeLimit, tokenLimit: Infinity, usdLimit, model, token, lean: true })
       const res = { round: r, try: i + 1, end: s.end, requests: s.requests, minutes: +((Date.now() - t0) / 60000).toFixed(1), final: (s.final || '').slice(0, 500), ...(await score(run)) }
-      res.why = whyEnded(res, steps || 60, readFileSync(path.join(run.dir, 'events.jsonl'), 'utf8'))
+      res.why = whyEnded(res, steps || LEAN.config.agents.build.steps, readFileSync(path.join(run.dir, 'events.jsonl'), 'utf8'))
       log(`  round ${r} try ${i + 1}: ${res.pass}/${res.total}${res.held ? ` (shown ${res.shown.pass}/${res.shown.total}, held back ${res.held.pass}/${res.held.total})` : ''}, ${res.minutes} min, ${res.why}, change ${res.size} lines`)
       return res
     }))

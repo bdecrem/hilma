@@ -32,12 +32,12 @@ test('OLA-356: cache hits are priced at the cached rate and count toward the tok
 
 test('OLA-356: the lean configuration caps tool output, drops skills and spare tools; the default is unchanged', () => {
   const lean = opencodeConfig('kimi-k3.1-pro', { lean: true }), full = opencodeConfig('kimi-k3.1-pro')
-  assert.ok(lean.tool_output.max_bytes <= 12000)
+  assert.ok(lean.tool_output.max_bytes <= 80000)
   for (const t of ['skill', 'subagent', 'question', 'generate_image']) assert.ok(lean.permissions.some((p) => p.action === t && p.effect === 'deny'), t)
   assert.equal(full.tool_output, undefined)
   assert.equal(full.permissions.length, 4)
   assert.equal(LEAN.env.OPENCODE_DISABLE_CLAUDE_CODE, '1')
-  assert.equal(lean.agents.build.steps, 60)
+  assert.equal(lean.agents.build.steps, 100)
   const more = opencodeConfig('kimi-k3.1-pro', { lean: true, steps: 120 })
   assert.equal(more.agents.build.steps, 120, 'OLA-370: --steps raises the cap')
   assert.equal(more.tool_output.max_bytes, lean.tool_output.max_bytes, 'and keeps the rest of the lean setup')

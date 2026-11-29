@@ -84,7 +84,7 @@ export function runFolders(dir) {
   return { dir, work, home }
 }
 
-// steps (lean only): the step cap instead of LEAN's 60 (OLA-370: every failed Flint and Inkling run ended at
+// steps (lean only): the step cap instead of LEAN's 100 (OLA-370: every failed Flint and Inkling run ended at
 // the cap with no edit, so a run at 120 shows whether steps are the limit).
 export function opencodeConfig(model, { lean = false, steps = null, baseURL = `http://127.0.0.1:${portOf(model)}/v1` } = {}) {
   const m = MODELS[model]
@@ -104,11 +104,14 @@ export function opencodeConfig(model, { lean = false, steps = null, baseURL = `h
 // 80 KB root CLAUDE.md, runner.mjs, issues.mjs three times, a skill), its context grew from 28k to
 // 130k tokens by call 7, and every later call resent all of it. Lean: tool output capped so one read
 // cannot add 40 KB, no skills, and a request that says to search first and read line ranges.
-// OLA-553 (Nov 28): the cap can be loosened for one run, to see whether reading big files in small slices is
-// what uses up a run's steps: OLA_LEAN_LINES, OLA_LEAN_BYTES (one tool result), OLA_LEAN_READ (lines per read).
-const CAP = { lines: Number(process.env.OLA_LEAN_LINES || 250), bytes: Number(process.env.OLA_LEAN_BYTES || 12000), read: Number(process.env.OLA_LEAN_READ || 200) }
+// OLA-553 (Nov 28): one tool result may be 1,500 lines / 80 KB and a read 1,200 lines, with 100 steps. The
+// cap was 250 lines / 12 KB, 200 lines a read and 60 steps, set to save money on rented models (OLA-356); on
+// the Studio's own model that cost nothing and made Inkmini spend all its steps reading Ola's large files in
+// slices (OLA-337: no change in 60 steps with the tight cap, a fix both times with the loose one). For a run
+// on a rented model set OLA_LEAN_LINES=250 OLA_LEAN_BYTES=12000 OLA_LEAN_READ=200.
+const CAP = { lines: Number(process.env.OLA_LEAN_LINES || 1500), bytes: Number(process.env.OLA_LEAN_BYTES || 80000), read: Number(process.env.OLA_LEAN_READ || 1200) }
 export const LEAN = {
-  config: { tool_output: { max_lines: CAP.lines, max_bytes: CAP.bytes }, agents: { build: { steps: 60 } } },
+  config: { tool_output: { max_lines: CAP.lines, max_bytes: CAP.bytes }, agents: { build: { steps: 100 } } },
   permissions: ['skill', 'generate_image', 'question', 'subagent'].map((action) => ({ action, resource: '*', effect: 'deny' })),
   env: { OPENCODE_DISABLE_CLAUDE_CODE: '1' },
   reading: `How to read: search first (grep, glob) and then read only the lines you need (read with offset and limit, at most ${CAP.read} lines at a time); never read a whole large file. Do not read the root CLAUDE.md whole (80 KB): grep it for the folder or file you touch. Do not load skills. Run the tests once your change is made, not before.`,
