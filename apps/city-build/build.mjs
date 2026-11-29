@@ -161,7 +161,10 @@ function testsFor(job, checks) {
   const files = {}
   const dir = path.join(GAME, 'test')
   if (existsSync(dir)) for (const f of readdirSync(dir)) if (f.endsWith('.js')) files[`test/${f}`] = readFileSync(path.join(dir, f), 'utf8')
-  const add = (file, code) => { files[file] = (files[file] ? files[file].trimEnd() + '\n' : '') + code.trimEnd() + '\n' }
+  // A test file must be able to run by itself: where the planner's code uses test() or assert without bringing
+  // them in, the two lines every such file needs are put at its top (night1 lost job 3 three times to this).
+  const head = (text) => { const need = []; if (/\btest\s*\(/.test(text) && !/\btest\b\s*[,}=]|\{\s*test\b|require\(['"]node:test['"]\)|from ['"]node:test['"]/.test(text)) need.push("const { test } = require('node:test');"); if (/\bassert\b/.test(text) && !/(const|let|var)\s+(\{[^}]*\bassert\b[^}]*\}|assert)\s*=|import\s+assert/.test(text)) need.push("const assert = require('node:assert');"); return need.length ? need.join('\n') + '\n' + text : text }
+  const add = (file, code) => { files[file] = head((files[file] ? files[file].trimEnd() + '\n' : '') + code.trimEnd() + '\n') }
   for (const b of job.nodeBlocks) add(b.file, b.code)
   const extra = checks.tests?.[job.n]; if (extra) add(extra.file, extra.code)
   return files

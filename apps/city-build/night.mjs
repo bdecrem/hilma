@@ -189,7 +189,7 @@ async function act(action, arg, body) {
   if (action === 'open') { if (/^spec\b/i.test(arg)) return read(path.join(ROOT, 'spec.md')) || 'There is no spec yet.'; const jn = (arg.match(/^jobs?\s*([\d.]+)?/i) || [])[1]; if (/^jobs?\b/i.test(arg)) return cap(jobBlocks().filter((j) => !jn || j.n === jn).map((j) => j.text).join('\n\n'), 30000) || 'No such job.'; const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}". ("open spec" and "open job 3" also work.)` }
   if (action === 'picture') {
     const m = arg.match(/^(\S+?\.png)\s*(?:(\d+)\s*x\s*(\d+))?/i); if (!m || !body.trim()) return 'No picture: write "DO: picture name.png 768x512" and the description on the lines below.'
-    initGame(); const out = path.join(GAME, 'art', safe(m[1].replace(/\.png$/i, '')) + '.png')
+    initGame(); const out = path.join(GAME, 'art', safe(m[1].replace(/\.png$/i, '').replace(/^.*\//, '')) + '.png')   // "art/house.png" and "house.png" both land as art/house.png
     leadDown(); const r = tools.image(out, body.trim(), m[2] || 768, m[3] || 768)
     spawnSync('sh', ['-c', 'git add -A && git -c user.name=b -c user.email=b@l commit -qm "a picture"'], { cwd: GAME })
     return `Made art/${path.basename(out)} in ${r.seconds} s. You cannot see it; nobody has looked at it.`
