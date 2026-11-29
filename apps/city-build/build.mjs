@@ -28,7 +28,7 @@ const args = Object.fromEntries(rest.reduce((a, x, i, all) => { if (x.startsWith
 const PLAN = args.plan || 'pocket-metro', PLAN_DIR = path.join(here, PLAN)
 const ROOT = path.join(process.env.CITY_BUILD_DIR || path.join(homedir(), 'city-build'), PLAN)
 const GAME = path.join(ROOT, 'game'), RUNS = path.join(ROOT, 'runs'), SHOTS = path.join(ROOT, 'shots')
-const JOURNAL = path.join(ROOT, 'journal.jsonl'), LOG = path.join(ROOT, 'build.log'), PIDF = path.join(ROOT, 'build.pid'), STOPF = path.join(ROOT, 'STOP')
+const JOURNAL = path.join(ROOT, 'journal.jsonl'), LOG = path.join(ROOT, 'build.log'), PIDF = path.join(ROOT, 'build.pid'), STOPF = path.join(ROOT, 'STOP'), FIXES = path.join(ROOT, 'test-fixes.json')
 const BUILDER = 'studio-inkling-2-mini'
 const TRIES = Number(args.tries || 3), STEPS = Number(args.steps || 30), TIME = Number(args.time || 600)
 const stamp = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' }).slice(0, 19)
@@ -75,16 +75,19 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
 }
 
 // ---------------------------------------------------------------- one try
-const RULES = (job) => `Rules:
+const RULES = (job, adds) => `Rules:
 1. Do only this job. Do not build what later jobs will build.
-2. ${job.n === 15 ? 'Only add tests; do not change or delete a test that is already there.' : 'Do not change or delete any test.'} If you think a test itself is wrong, do not bend the code to it: stop and say "TEST WRONG:" and why, in one line.
+2. ${adds ? 'Only add tests; do not change or delete a test that is already there.' : 'Do not change or delete any test.'} If you think a test itself is wrong, do not bend the code to it: stop and say "TEST WRONG:" and why, in one line.
 3. Everything that worked before must keep working.
 4. No libraries, no build step, no network. Write like the code already there.`
 
-function prompt(plan, job, checks, failed) {
-  const judged = [`- \`node --test\` must pass: every test in test/, the earlier jobs' and this one's.${job.blocks.length && job.testFile ? ` This job's test is already in ${job.testFile}.` : ''}`]
+const inPage = (job) => !job.testFile && job.blocks.length > 0   // the job's test is a check body run in the page
+function prompt(plan, job, checks, failed, node) {
+  const judged = []
+  if (node) judged.push(`- \`node --test\` must pass: every test in test/, the earlier jobs' and this one's.${job.blocks.length && job.testFile ? ` This job's test is already in ${job.testFile}.` : ''}`)
   if (checks.page?.[job.n]) judged.push('- The page is then opened in a browser by a script and checked as the job says under Test. A script error in the page fails it.')
-  return `You are building one job of "Pocket Metro", a small city builder in one web page. Other jobs come before and after yours.
+  if (inPage(job)) judged.push("- A script opens index.html in a browser and runs this job's test (the code under Test) in the page, and every earlier job's test again. A test that throws fails the job, and so does a script error in the page. You cannot run a browser here: read the test, and make the page do exactly what it checks.")
+  return `You are building one job of a small city builder in one web page. Other jobs come before and after yours.
 
 THE SPEC
 
@@ -99,9 +102,9 @@ ${job.body}
 How it is judged, by a script, after you stop:
 ${judged.join('\n')}
 
-${RULES(job)}
+${RULES(job, checks.addsTests?.includes(job.n))}
 ${failed ? `\nAn earlier try at this job was rejected by the script:\n${failed}\n` : ''}
-Run \`node --test\` yourself before you stop. When it passes, stop and say in one sentence what you built.`
+${node ? 'Run \`node --test\` yourself before you stop. When it passes, stop' : 'When it is built, stop'} and say in one sentence what you built.`
 }
 
 // The test files as the script means them for this job: the game's own, plus this job's blocks appended.
@@ -125,7 +128,8 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
   writeFileSync(path.join(work, 'opencode.jsonc'), JSON.stringify(lib.opencodeConfig(BUILDER, { lean: true, steps: STEPS }), null, 2))
   writeFileSync(path.join(work, '.gitignore'), 'opencode.jsonc\n')
   sh('git init -q && git add -A && git -c user.name=b -c user.email=b@l commit -qm base && git tag base', work)
-  const text = prompt(plan, job, checks, failed); writeFileSync(path.join(dir, 'prompt.txt'), text)
+  const node = Object.keys(tests).length > 0
+  const text = prompt(plan, job, checks, failed, node); writeFileSync(path.join(dir, 'prompt.txt'), text)
   const t0 = Date.now()
   let s
   try { s = await lib.runOpencode(run, text, { timeLimit: TIME, tokenLimit: Infinity, model: BUILDER, token, lean: true }) } catch (e) { s = { end: `harness error: ${e.message}`.slice(0, 160), requests: 0, tokens_out: 0, tools: 0, tool_errors: 0, final: '' } }
@@ -135,25 +139,74 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
   for (const [f, c] of Object.entries(tests)) {
     const now = existsSync(path.join(work, f)) ? readFileSync(path.join(work, f), 'utf8') : ''
     if (now === c) continue
-    if (job.n === 15 && now.startsWith(c.trimEnd())) continue
+    if (checks.addsTests?.includes(job.n) && now.startsWith(c.trimEnd())) continue
     notes.push(`changed ${f}`); writeFileSync(path.join(work, f), c)
   }
   sh('git add -A', work)
   const files = sh('git diff --cached --name-only base', work).out.split('\n').filter(Boolean)
   const diff = sh('git diff --cached base', work).out; writeFileSync(path.join(dir, 'change.diff'), diff)
   // The judgment.
-  let failure = null
-  const t = await lib.runTest(run, 'node', 'node --test 2>&1', 120000)
-  const out = readFileSync(path.join(dir, 'test-node.txt'), 'utf8')
-  if (t.exit !== 0 || !t.total || t.pass !== t.total) failure = `node --test: ${t.pass ?? 0} of ${t.total ?? 0} pass\n${(out.match(/^✖ .*$/gm) || []).slice(0, 6).join('\n')}\n${(out.match(/^\s+(Expected values|[+-] |.*(AssertionError|Error:).*)$/gm) || []).slice(0, 12).join('\n')}`.slice(0, 1500)
-  if (!failure && job.n === 15) { const before = Number(journal().filter((j) => j.verdict === 'kept').at(-1)?.tests || 0); if (t.total < before + 4) failure = `job 15 must add edge tests: ${t.total} tests now, ${before} before` }
+  let failure = null, t = { total: 0, pass: 0, exit: 0 }, out = ''
+  if (node) { t = await lib.runTest(run, 'node', 'node --test 2>&1', 120000); out = readFileSync(path.join(dir, 'test-node.txt'), 'utf8') }
+  if (node && (t.exit !== 0 || !t.total || t.pass !== t.total)) failure = `node --test: ${t.pass ?? 0} of ${t.total ?? 0} pass\n${(out.match(/^✖ .*$/gm) || []).slice(0, 6).join('\n')}\n${(out.match(/^\s+(Expected values|[+-] |.*(AssertionError|Error:).*)$/gm) || []).slice(0, 12).join('\n')}`.slice(0, 1500)
+  if (!failure && checks.addsTests?.includes(job.n)) { const before = Number(journal().filter((j) => j.verdict === 'kept').at(-1)?.tests || 0); if (t.total < before + 4) failure = `job 15 must add edge tests: ${t.total} tests now, ${before} before` }
   if (!failure) for (const k of Object.keys(checks.page || {}).map(Number).filter((k) => k <= job.n).sort((a, b) => a - b)) {
     const r = await pageCheck(work, checks.page[k], { strict: k === 16 })
     if (r !== true) { failure = `page check of job ${k}${k === job.n ? '' : ' (an earlier job: it worked before this change)'}: ${r}`; break }
   }
-  const said = String(s.final || '').slice(0, 400)
-  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total, notes,
+  // The plan's own page tests: every earlier job's, then this one's, each in a fresh page.
+  let checked = 0
+  if (!failure) for (const k of plan.jobs.filter((j) => j.n <= job.n && inPage(j))) for (const code of k.blocks) {
+    const r = await pageCheck(work, (page) => page.evaluate(code)); checked++
+    if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}`; break }
+  }
+  const said = String(s.final || '').slice(0, 600)
+  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total + checked, notes,
     steps: s.requests, tools: s.tools, toolErrors: s.tool_errors, end: s.end, tokensOut: s.tokens_out, testWrong: /TEST WRONG/i.test(String(s.final || '')) }
+}
+
+// ---------------------------------------------------------------- the planner's ruling
+// Qwen and Inkmini do not fit in memory together: the big model is started for the one question and Ola's
+// own model is put back before the next try.
+const BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
+async function ruling(plan, job, a) {
+  const t0 = Date.now(), bm = (x) => spawnSync(BM, [x, ...(x === 'start' ? ['qwen'] : [])], { encoding: 'utf8' })
+  const ask = `You wrote this plan. A smaller model is building it one job at a time, and a script runs each job's test. One job is in trouble; decide whether its test is wrong.
+
+THE SPEC
+
+${plan.spec}
+
+THE JOB
+
+${job.body.replace(/```js[^]*?```/g, '(the test, below)')}
+
+THE JOB'S TEST, as the script runs it now
+
+${job.blocks.join('\n\n')}
+
+WHAT THE SCRIPT REPORTED
+
+${a.failure}
+
+WHAT THE BUILDER SAID WHEN IT STOPPED
+
+${a.said || '(nothing)'}
+
+Work the expected values out from the spec's own rules. If the test contradicts the spec, expects something the job does not ask for, or cannot pass for a reason that is not the builder's, the test is wrong: correct it. If the test is right, say what the builder must do.
+Reply with JSON only, nothing before or after:
+{"test": "wrong" or "right", "why": "one or two sentences", "fixed_test": "the whole corrected test, same form as the test above (only when wrong)", "hint": "one or two sentences for the builder (only when right)"}`
+  let out = { test: 'unknown', why: '' }
+  try {
+    if (bm('start').status !== 0) throw new Error('the planner did not start')
+    const key = readFileSync(path.join(homedir(), '.ola/bigmodel.key'), 'utf8').trim()
+    const res = await fetch('http://127.0.0.1:8090/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model: 'big', messages: [{ role: 'user', content: ask }], max_tokens: 30000, reasoning_effort: 'low' }), signal: AbortSignal.timeout(20 * 60000) })
+    const text = (await res.json()).choices?.[0]?.message?.content || ''
+    const m = text.match(/\{[^]*\}/); if (m) out = JSON.parse(m[0])
+  } catch (e) { out = { test: 'unknown', why: `no ruling: ${String(e.message).slice(0, 120)}` } }
+  bm('back')
+  return { ...out, seconds: Math.round((Date.now() - t0) / 1000) }
 }
 
 // ---------------------------------------------------------------- the build
@@ -164,7 +217,9 @@ async function build() {
   rmSync(STOPF, { force: true }); writeFileSync(PIDF, String(process.pid))
   Object.assign(process.env, { GATEWAY_TOTAL_TIMEOUT_MS: '2400000', GATEWAY_FIRST_BYTE_TIMEOUT_MS: '1800000', GATEWAY_READ_TIMEOUT_MS: '600000' })
   const lib = await import(path.join(repo, 'apps/activist-ai/tickets/lib.mjs'))
-  const plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8')), checks = await import(path.join(PLAN_DIR, 'checks.mjs'))
+  const plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8')), checks = existsSync(path.join(PLAN_DIR, 'checks.mjs')) ? await import(path.join(PLAN_DIR, 'checks.mjs')) : {}
+  const fixes = existsSync(FIXES) ? JSON.parse(readFileSync(FIXES, 'utf8')) : {}
+  for (const j of plan.jobs) if (fixes[j.n]) j.blocks = [fixes[j.n]]
   const gw = sh(`${JSON.stringify(path.join(repo, 'apps/activist-ai/tickets/gateway.sh'))} ${BUILDER}`).out
   const gwPid = Number((gw.match(/gateway pid (\d+)/) || [])[1]) || null
   const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } try { browser && browser.close() } catch {} rmSync(PIDF, { force: true }) }
@@ -173,12 +228,13 @@ async function build() {
   await new Promise((r) => setTimeout(r, 2500))
   const token = lib.gatewayToken()
   const kept = new Set(journal().filter((j) => j.verdict === 'kept').map((j) => j.job))
+  const RULE = !!args.rulings
   const from = Number(args.from || 0)
   log(`build starts: ${plan.jobs.length} jobs, ${TRIES} tries each, ${STEPS} steps and ${TIME} s a try; ${gw.trim().split('\n').pop()}`)
   for (const job of plan.jobs) {
     if (job.n < from || (!args.from && kept.has(job.n))) continue
     if (existsSync(STOPF)) return finish('stopped by hand')
-    let failed = null, ok = false
+    let failed = null, ok = false, ruled = false
     for (let n = 1; n <= TRIES && !ok; n++) {
       log(`job ${job.n} "${job.name}", try ${n}`)
       let a
@@ -198,7 +254,18 @@ async function build() {
         sh(`rsync -a --delete --exclude .git --exclude opencode.jsonc --exclude node_modules ${JSON.stringify(a.work + '/')} ${JSON.stringify(GAME + '/')}`)
         sh(`git add -A && git -c user.name=b -c user.email=b@l commit -qm ${JSON.stringify(`job ${job.n}: ${job.name}`)}`, GAME)
         await pageCheck(GAME, checks.demo || null, { shot: path.join(SHOTS, `job-${String(job.n).padStart(2, '0')}.png`) })
-      } else failed = a.failure
+      } else {
+        failed = a.failure
+        // A disputed test, or a second rejection: the planner looks once per job (OLA-557).
+        if (RULE && !ruled && (a.testWrong || n === 2) && n < TRIES) {
+          ruled = true
+          const r = await ruling(plan, job, a)
+          appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, ruling: r.test, why: r.why, hint: r.hint || null, fixed: !!r.fixed_test, seconds: r.seconds, asked: a.testWrong ? 'the builder said TEST WRONG' : 'two tries rejected' }) + '\n')
+          log(`  the planner ruled (${r.seconds} s): the test is ${r.test}${r.why ? `: ${String(r.why).slice(0, 200)}` : ''}`)
+          if (r.test === 'wrong' && r.fixed_test && inPage(job)) { job.blocks = [r.fixed_test]; fixes[job.n] = r.fixed_test; writeFileSync(FIXES, JSON.stringify(fixes, null, 2)); failed = `${failed}\nThe planner looked at this and corrected the test (it is under Test now in its corrected form): ${r.why || ''}` }
+          else if (r.test === 'right') failed = `${failed}\nThe planner looked at this and says the test is right: ${r.why || ''} ${r.hint || ''}`
+        }
+      }
       if (existsSync(STOPF)) return finish('stopped by hand')
     }
     if (!ok) { writeFileSync(path.join(ROOT, 'STOPPED.txt'), `job ${job.n} "${job.name}" failed ${TRIES} tries\n${failed}\n`); return finish(`job ${job.n} failed ${TRIES} tries; the game stands at the last kept job`) }
@@ -208,12 +275,13 @@ async function build() {
 
 function status() {
   if (!existsSync(JOURNAL)) return console.log(`no build yet in ${ROOT}`)
-  const J = journal(), plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8'))
+  const J = journal().filter((j) => j.verdict), R = journal().filter((j) => j.ruling), plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8'))
   const kept = J.filter((j) => j.verdict === 'kept'), min = J.reduce((s, j) => s + j.minutes, 0)
   console.log(`${running() ? 'RUNNING' : 'not running'} · ${kept.length} of ${plan.jobs.length} jobs kept · ${J.length} tries (${J.length - kept.length} rejected) · ${min.toFixed(0)} min of building`)
   for (const job of plan.jobs) {
     const t = J.filter((j) => j.job === job.n); if (!t.length) { console.log(`  ${String(job.n).padStart(2)} ${job.name}: not started`); continue }
     console.log(`  ${String(job.n).padStart(2)} ${job.name}: ${t.map((j) => `${j.verdict === 'kept' ? 'KEPT' : 'rejected'} (${j.minutes} min, ${j.steps} steps${j.testWrong ? ', said TEST WRONG' : ''})`).join(', ')}`)
+    for (const r of R.filter((r) => r.job === job.n)) console.log(`       planner (${r.asked}): the test is ${r.ruling}${r.fixed ? ', corrected' : ''}: ${String(r.why || '').slice(0, 180)}`)
     for (const j of t.filter((j) => j.verdict !== 'kept')) console.log(`       try ${j.try}: ${String(j.failure).split('\n').slice(0, 2).join(' | ').slice(0, 220)}`)
   }
   if (existsSync(LOG)) console.log(readFileSync(LOG, 'utf8').trim().split('\n').slice(-2).join('\n'))

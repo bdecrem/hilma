@@ -90,3 +90,6 @@ export const tests = {
   for(const e of ['🛣','🏠','🏪','🌳','🏭','🧹']) assert.ok(h.includes(e),'missing '+e);
 });` },
 }
+
+// Job 15 adds tests to the suite; it may extend a test file, never change what is there.
+export const addsTests = [15]
