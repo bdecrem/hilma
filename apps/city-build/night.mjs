@@ -74,6 +74,10 @@ FACTS ABOUT THIS MACHINE AND THE BUILDER (measured here, not opinions)
 - A game with a server has server.js at its root: plain Node, listens on process.env.PORT, keeps every file it
   writes under process.env.DATA_DIR, serves the page at /. Every page test gets its own server on empty data.
   The server runs on this machine only; nothing is put on the internet.
+- A character in the game can talk with the player in its own words. The game's server (never the page) posts
+  { system, messages: [{ role: 'user' or 'assistant', content }] } to process.env.TALK_URL and gets back
+  { reply }: up to three short sentences from a language model on this machine. A reply takes a few seconds,
+  and its words differ every time, so a test can check that a reply came, not what it says.
 - Pictures you ask for are made on this machine by an image model (FLUX.1 schnell), about a minute each,
   up to 1024x1024, PNG, no transparency, and it cannot write readable words inside a picture.
 - You cannot see pictures or the screen. "look" gives you the page as words. Nobody checks how it looks.
@@ -202,7 +206,8 @@ async function run() {
   if (typeof args.ask === 'string') writeFileSync(path.join(ROOT, 'ask.txt'), args.ask + '\n')
   if (!existsSync(path.join(ROOT, 'ask.txt'))) { console.error('give the instruction with --ask "<words>"'); process.exit(2) }
   writeFileSync(PIDF, String(process.pid)); rmSync(STOP, { force: true })
-  const end = (why) => { leadDown(); rmSync(PIDF, { force: true }); log(`night ends: ${why}`) }
+  let talk = null; try { talk = tools.serveTalk(4480); talk.on('error', () => {}) } catch {}
+  const end = (why) => { leadDown(); try { talk?.close() } catch {} rmSync(PIDF, { force: true }); log(`night ends: ${why}`) }
   for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { end(`signal ${sig}`); process.exit(1) })
   const MAX = Number(args.turns || 400)
   log(`night starts: lead ${LEAD}${typeof args.effort === 'string' ? ` at ${args.effort}` : ''}, until ${UNTIL_TEXT}, at most ${MAX} turns; instruction: ${read(path.join(ROOT, 'ask.txt')).trim().replace(/\s+/g, ' ').slice(0, 160)}`)
@@ -233,7 +238,16 @@ function status() {
   for (const x of T.slice(-8)) console.log(`  [${x.turn}] ${x.at.slice(11, 16)} ${x.action} ${x.arg.slice(0, 60)} -> ${String(x.result).replace(/\s+/g, ' ').slice(0, 120)}`)
 }
 
-if (cmd === 'run') await run()
+async function play() {   // open the game for a person: its server (when it has one) and the talk relay, until Ctrl-C
+  const { spawn } = await import('node:child_process'); const port = Number(args.port || 4500)
+  try { tools.serveTalk(4480).on('error', () => {}) } catch {}
+  if (!existsSync(path.join(GAME, 'server.js'))) { console.log(`this game has no server: open ${path.join(GAME, 'index.html')}`); return }
+  const data = path.join(ROOT, 'play-data'); mkdirSync(data, { recursive: true })
+  spawn(process.execPath, ['server.js'], { cwd: GAME, env: { ...process.env, PORT: String(port), DATA_DIR: data, TALK_URL: 'http://127.0.0.1:4480/talk' }, stdio: 'inherit' })
+  console.log(`the game is at http://127.0.0.1:${port}/ (its data is kept in ${data})`)
+}
+if (cmd === 'run') { await run(); process.exit(0) }
+else if (cmd === 'play') await play()
 else if (cmd === 'status') status()
 else if (cmd === 'stop') { mkdirSync(ROOT, { recursive: true }); writeFileSync(STOP, now()); console.log('the lead will be asked for its report at its next turn') }
 else { console.error('usage: night.mjs run --name <name> --ask "<instruction>" [--lead inkmini|qwen] [--effort medium] [--until 07:00] [--turns 400] | status --name <name> | stop --name <name>'); process.exit(2) }

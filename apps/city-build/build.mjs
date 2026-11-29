@@ -86,7 +86,7 @@ async function gameServer(dir) {
   if (!existsSync(path.join(dir, 'server.js'))) return null
   const port = await freePort(), data = mkdtempSync(path.join(tmpdir(), 'city-data-')); let child = null, out = ''
   const up = async () => {
-    child = spawn(process.execPath, ['server.js'], { cwd: dir, env: { ...process.env, PORT: String(port), DATA_DIR: data, NODE_NO_WARNINGS: '1' }, stdio: ['ignore', 'pipe', 'pipe'] })
+    child = spawn(process.execPath, ['server.js'], { cwd: dir, env: { ...process.env, PORT: String(port), DATA_DIR: data, TALK_URL: process.env.TALK_URL || 'http://127.0.0.1:4480/talk', NODE_NO_WARNINGS: '1' }, stdio: ['ignore', 'pipe', 'pipe'] })
     child.stdout.on('data', (d) => { out = (out + d).slice(-2000) }); child.stderr.on('data', (d) => { out = (out + d).slice(-2000) })
     for (let i = 0; i < 50; i++) { await new Promise((r) => setTimeout(r, 200)); if (child.exitCode !== null) break; try { await fetch(`http://127.0.0.1:${port}/`, { signal: AbortSignal.timeout(1500) }); return } catch {} }
     throw new Error(`server.js did not answer on its PORT within 10 s${out ? `; it printed: ${out.replace(/\s+/g, ' ').slice(-400)}` : ''}`)
@@ -127,7 +127,8 @@ const RULES = (job, adds) => `Rules:
 2. ${adds ? 'Only add tests; do not change or delete a test that is already there.' : 'Do not change or delete any test.'} If you think a test itself is wrong, do not bend the code to it: stop and say "TEST WRONG:" and why, in one line.
 3. Everything that worked before must keep working.
 4. No libraries (Node's built-in modules are fine: node:http, node:sqlite, node:crypto), no build step, no network beyond this machine. Write like the code already there.
-5. If the game has a server, it is server.js at the root: it listens on process.env.PORT, keeps every file it writes under process.env.DATA_DIR, and serves the page at /. The tests start it themselves, on empty data.`
+5. If the game has a server, it is server.js at the root: it listens on process.env.PORT, keeps every file it writes under process.env.DATA_DIR, and serves the page at /. The tests start it themselves, on empty data.
+6. If a character talks: only server.js may ask for the words, with a POST to process.env.TALK_URL, body { system, messages: [{ role: 'user' or 'assistant', content }] }, answer { reply }. A reply takes a few seconds and its words differ every time.`
 
 const inPage = (job) => job.pageBlocks.length > 0   // the job has a test that is run in the page
 function prompt(plan, job, checks, failed, node) {

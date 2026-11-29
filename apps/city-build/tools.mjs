@@ -6,6 +6,7 @@
 //   node apps/city-build/tools.mjs image <out.png> "<prompt>" [width height]   a picture, made on this machine
 import { readFileSync, existsSync, mkdirSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
+import { createServer } from 'node:http'
 import path from 'node:path'
 import os from 'node:os'
 
@@ -63,12 +64,34 @@ export function image(out, prompt, width = 768, height = 768, seed = 0) {
   return { file: path.resolve(out), seconds: Math.round((Date.now() - t0) / 1000) }
 }
 
+// Character talk for a game (Bart, Nov 28: "option 1"): a small relay on this machine. The game's server posts
+// { system, messages: [{ role: 'user'|'assistant', content }] } to TALK_URL and gets { reply } from Ola's own
+// model. The relay holds the model's key, so no game file ever does. Loopback only, short answers.
+export function serveTalk(port = 4480) {
+  const key = () => readFileSync(path.join(HOME, '.ola/model-key'), 'utf8').trim()
+  const srv = createServer(async (req, res) => {
+    const send = (code, o) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)) }
+    if (req.method !== 'POST' || !req.url.startsWith('/talk')) return send(404, { error: 'POST /talk' })
+    let raw = ''; for await (const c of req) { raw += c; if (raw.length > 60000) return send(413, { error: 'too long' }) }
+    try {
+      const j = JSON.parse(raw || '{}'), msgs = (Array.isArray(j.messages) ? j.messages : []).slice(-20).filter((m) => m && (m.role === 'user' || m.role === 'assistant')).map((m) => ({ role: m.role, content: String(m.content || '').slice(0, 2000) }))
+      if (!msgs.length) return send(400, { error: 'messages: [{ role: "user", content: "..." }] is needed' })
+      const r = await fetch('http://127.0.0.1:8080/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${key()}`, 'content-type': 'application/json' }, signal: AbortSignal.timeout(120000),
+        body: JSON.stringify({ model: 'inkling', max_tokens: 1200, reasoning_effort: 'low', messages: [{ role: 'system', content: `${String(j.system || 'You are a character in a game.').slice(0, 3000)}\nAnswer in character, in at most three short sentences.` }, ...msgs] }) })
+      const out = await r.json(); const reply = String(out.choices?.[0]?.message?.content || '').trim()
+      return reply ? send(200, { reply }) : send(502, { error: 'the model gave no reply' })
+    } catch (e) { return send(502, { error: String(e.message).slice(0, 200) }) }
+  })
+  srv.listen(port, '127.0.0.1'); return srv
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const [cmd, a, b, c, d] = process.argv.slice(2)
   try {
     if (cmd === 'search') console.log(JSON.stringify(await search(a), null, 1))
     else if (cmd === 'read') console.log(await read(a))
     else if (cmd === 'image') console.log(JSON.stringify(image(a, b, c || 768, d || 768)))
+    else if (cmd === 'talk') { serveTalk(Number(a) || 4480); console.log(`talk relay on http://127.0.0.1:${Number(a) || 4480}/talk`) }
     else { console.error('usage: tools.mjs search "<query>" | read <url> | image <out.png> "<prompt>" [width height]'); process.exit(2) }
   } catch (e) { console.error(`failed: ${e.message}`); process.exit(1) }
 }
