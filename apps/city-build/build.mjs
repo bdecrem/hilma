@@ -16,12 +16,13 @@
 //   node apps/city-build/build.mjs run [--plan pocket-metro] [--from 5] [--tries 3] [--steps 30] [--time 600]
 //   node apps/city-build/build.mjs status [--plan pocket-metro]      where it is, job by job
 //   node apps/city-build/build.mjs stop                              ends after the try in flight
-import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, rmSync, cpSync, readdirSync } from 'node:fs'
-import { spawnSync } from 'node:child_process'
+import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, mkdtempSync, rmSync, cpSync, readdirSync } from 'node:fs'
+import { spawnSync, spawn } from 'node:child_process'
+import net from 'node:net'
 import { createServer } from 'node:http'
 import { createRequire } from 'node:module'
 import path from 'node:path'
-import { homedir } from 'node:os'
+import { homedir, tmpdir } from 'node:os'
 
 const here = path.dirname(new URL(import.meta.url).pathname), repo = path.resolve(here, '../..')
 const [cmd, ...rest] = process.argv.slice(2)
@@ -78,9 +79,27 @@ async function getBrowser(engine) {
 }
 const closeBrowsers = () => { for (const b of Object.values(browsers)) { try { b.close() } catch {} } }
 const within = (p, ms, what) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(`${what}: no answer in ${ms / 1000} s`)), ms))])
+// A game with a backend has server.js at its root: plain Node, listens on PORT, keeps its data under DATA_DIR,
+// serves the page at /. Each page check gets its own server on empty data; restart() keeps the data.
+const freePort = () => new Promise((ok, no) => { const srv = net.createServer(); srv.once('error', no); srv.listen(0, '127.0.0.1', () => { const { port } = srv.address(); srv.close(() => ok(port)) }) })
+async function gameServer(dir) {
+  if (!existsSync(path.join(dir, 'server.js'))) return null
+  const port = await freePort(), data = mkdtempSync(path.join(tmpdir(), 'city-data-')); let child = null, out = ''
+  const up = async () => {
+    child = spawn(process.execPath, ['server.js'], { cwd: dir, env: { ...process.env, PORT: String(port), DATA_DIR: data, NODE_NO_WARNINGS: '1' }, stdio: ['ignore', 'pipe', 'pipe'] })
+    child.stdout.on('data', (d) => { out = (out + d).slice(-2000) }); child.stderr.on('data', (d) => { out = (out + d).slice(-2000) })
+    for (let i = 0; i < 50; i++) { await new Promise((r) => setTimeout(r, 200)); if (child.exitCode !== null) break; try { await fetch(`http://127.0.0.1:${port}/`, { signal: AbortSignal.timeout(1500) }); return } catch {} }
+    throw new Error(`server.js did not answer on its PORT within 10 s${out ? `; it printed: ${out.replace(/\s+/g, ' ').slice(-400)}` : ''}`)
+  }
+  const down = () => new Promise((r) => { if (!child || child.exitCode !== null) return r(); child.once('exit', r); child.kill('SIGTERM'); setTimeout(() => { try { child.kill('SIGKILL') } catch {} r() }, 3000) })
+  await up().catch(async (e) => { await down(); rmSync(data, { recursive: true, force: true }); throw e })
+  return { url: `http://127.0.0.1:${port}/`, restart: async () => { await down(); await up(); return true }, stop: async () => { await down(); rmSync(data, { recursive: true, force: true }) }, said: () => out }
+}
 // One page check, in a fresh page in each engine: true, or the reason it is not. `strict`: console errors count too.
 async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
   for (const engine of ENGINES) {
+    let server = null
+    try { server = await gameServer(dir) } catch (e) { return String(e.message).slice(0, 600) }
     const page = await (await getBrowser(engine)).newPage({ viewport: { width: 1024, height: 640 } }), errors = []
     page.on('pageerror', (e) => errors.push(`script error: ${String(e.message).slice(0, 200)}`))
     if (strict) page.on('console', (m) => { if (m.type() === 'error') errors.push(`console error: ${m.text().slice(0, 200)}`) })
@@ -88,15 +107,16 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
       await page.exposeFunction('__userClick', (s) => page.click(s, { timeout: 5000 }).then(() => true))
       await page.exposeFunction('__userType', (s, text) => page.fill(s, String(text), { timeout: 5000 }).then(() => true))
       await page.exposeFunction('__userWait', (ms) => new Promise((r) => setTimeout(() => r(true), Math.min(Number(ms) || 0, 20000))))
-      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), wait: (ms) => window.__userWait(ms) } })
-      await within(page.goto(`file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
+      await page.exposeFunction('__userRestart', () => server ? server.restart() : Promise.reject(new Error('this game has no server.js to restart')))
+      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), wait: (ms) => window.__userWait(ms), restartServer: () => window.__userRestart() } })
+      await within(page.goto(server ? server.url : `file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
       if (fn) await within(fn(page), 90000, 'the check')
       if (shot && engine === 'chromium') await page.screenshot({ path: shot })
       if (errors.length) return `${engine === 'webkit' ? 'in Safari: ' : ''}${errors[0]}`
     } catch (e) {
       try { lastEvidence = await within(page.evaluate(() => { const css = [...document.styleSheets].flatMap((s) => { try { return [...s.cssRules].map((r) => r.cssText) } catch { return [] } }).join(' '); return `the page's body: ${(document.body ? document.body.outerHTML : '').replace(/\s+/g, ' ').slice(0, 4000)}\nits style rules: ${css.slice(0, 3000)}` }), 5000, 'evidence') } catch { lastEvidence = '' }
       return `${engine === 'webkit' ? 'in Safari: ' : ''}${String(e.message).split('\n')[0].slice(0, 300)}`
-    } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] } }
+    } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] }  if (server) await server.stop() }
   }
   return true
 }
@@ -106,7 +126,8 @@ const RULES = (job, adds) => `Rules:
 1. Do only this job. Do not build what later jobs will build.
 2. ${adds ? 'Only add tests; do not change or delete a test that is already there.' : 'Do not change or delete any test.'} If you think a test itself is wrong, do not bend the code to it: stop and say "TEST WRONG:" and why, in one line.
 3. Everything that worked before must keep working.
-4. No libraries, no build step, no network. Write like the code already there.`
+4. No libraries (Node's built-in modules are fine: node:http, node:sqlite, node:crypto), no build step, no network beyond this machine. Write like the code already there.
+5. If the game has a server, it is server.js at the root: it listens on process.env.PORT, keeps every file it writes under process.env.DATA_DIR, and serves the page at /. The tests start it themselves, on empty data.`
 
 const inPage = (job) => job.pageBlocks.length > 0   // the job has a test that is run in the page
 function prompt(plan, job, checks, failed, node) {
@@ -403,6 +424,9 @@ function status() {
 if (cmd === 'run') await build()
 else if (cmd === 'status') status()
 else if (cmd === 'stop') { writeFileSync(STOPF, ''); console.log('stops after the try in flight') }
+else if (cmd === 'trypage') { // run one page test against a folder: build.mjs trypage <folder> '<expression>'
+  const r = await pageCheck(path.resolve(process.argv[3]), (page) => page.evaluate(process.argv[4])); console.log(r === true ? 'passed in both engines' : `FAILED: ${r}`); closeBrowsers(); process.exit(r === true ? 0 : 1)
+}
 else if (cmd === 'trycheck') { // can a sandboxed builder reach `check`? one try
   const lib = await import(path.join(repo, 'apps/activist-ai/tickets/lib.mjs')); await checkServer()
   const run = lib.runFolders(path.join(ROOT, 'runs', 'trycheck')); writeFileSync(path.join(run.home, 'bin', 'check'), `#!/bin/sh\nexec /usr/bin/curl -s -m 20 http://127.0.0.1:${checkPort}/check\n`, { mode: 0o755 })
