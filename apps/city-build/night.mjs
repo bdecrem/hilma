@@ -211,7 +211,7 @@ async function masterPlan() {
   return `The master plan is written (${min} minutes). It is shown in full under "WHERE THINGS STAND" from now on.`
 }
 async function act(action, arg, body) {
-  if (PLANNER && !existsSync(MASTER)) { if (action === 'masterplan') return await masterPlan(); if (!['search', 'read', 'note', 'open'].includes(action)) return `Not yet: until the master plan exists you can only search, read, note and open, or ask for it with "DO: masterplan".` }
+  if (PLANNER && !existsSync(MASTER)) { if (action === 'masterplan') { if (!existsSync(NOTES) || !readdirSync(NOTES).length) return 'Not yet: your notebook is empty, and the Master Planner reads only your notebook. Save what you found with "DO: note <name>" first.'; return await masterPlan() } if (!['search', 'read', 'note', 'open'].includes(action)) return `Not yet: until the master plan exists you can only search, read, note and open, or ask for it with "DO: masterplan".` }
   if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
   if (action === 'read') return await tools.read((arg || body).trim().split(/\s+/)[0])
   if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
@@ -278,7 +278,10 @@ async function run() {
     const ask = `${FACTS()}\n\n${state()}\n\n${history}\n\n${late ? 'TIME IS UP. Answer with "DO: done" and your report to the owner below it.' : `What do you do next? Your answer must BEGIN with the line "DO: <action>"${misses ? ' (your last answer had no DO line, so nothing happened and the turn was lost)' : ''}. Do not announce what you will do: do it. Its text goes below the DO line if it takes text.`}`
     let reply
     try { reply = await askLead([{ role: 'user', content: ask }]) } catch (e) { log(`turn ${t}: the lead did not answer (${String(e.message).slice(0, 140)})`); if (++misses >= 3) { end('the lead did not answer three times'); return } await new Promise((r) => setTimeout(r, 30000)); t--; continue }
-    const p = parse(reply.text)
+    let p = parse(reply.text)
+    if (!p && !late) {   // it said what it would do and did not do it: ask once more, in the same conversation, for the DO line alone
+      try { const again = await askLead([{ role: 'user', content: ask }, { role: 'assistant', content: reply.text || '(nothing)' }, { role: 'user', content: 'That answer had no "DO:" line, so nothing happened. Write it now: the first line "DO: <action>" and, if the action takes text, the full text below it. Nothing else.' }]); const q = parse(again.text); if (q) { p = q; reply = { text: again.text, tokens: reply.tokens + again.tokens } } } catch {}
+    }
     if (!p) { log(`turn ${t}: no DO line in the answer (${reply.tokens} tokens): ${reply.text.replace(/\s+/g, ' ').slice(0, 300) || '(empty)'}`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: '(none)', arg: '', result: 'Your answer had no line beginning with "DO:". Nothing was done. Answer with one DO line.' }) + '\n'); misses++; empty++; if (misses >= 40) { end('forty answers in a row without a DO line'); return } continue }
     misses = 0
     if (p.action === 'done' && !late && UNTIL - Date.now() > 30 * 60000) { const left = Math.round((UNTIL - Date.now()) / 60000); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', body: cap(p.body, 20000), result: `Not yet: ${Math.floor(left / 60)} h ${left % 60} min of the night are left, and the owner wants them used. Use the game as a person would ("look", "try"), find what is missing, thin or broken, and write the next round of jobs.` }) + '\n'); log(`turn ${t}: done refused, ${left} min left`); continue }
