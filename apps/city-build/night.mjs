@@ -135,7 +135,7 @@ Your notebook:
 ${notes.join('\n') || '(empty)'}
 
 The spec: ${spec ? `${spec.length} characters. It begins: ${spec.replace(/\s+/g, ' ').slice(0, 300)}` : 'none yet'}
-The job list: ${jobs.length ? jobs.map((j) => `${j.n} ${j.name} [${k.has(j.n) ? 'KEPT' : 'not built'}]`).join(' · ') : 'no jobs yet'}
+The job list: ${jobs.length ? jobs.map((j) => `${j.n} ${j.name} [${k.has(j.n) ? 'KEPT' : [...k].some((x) => x.startsWith(j.n + '.')) ? 'cut into parts by the build, some kept: see the last build' : 'not built'}]`).join(' · ') : 'no jobs yet'}
 Pictures in the game: ${art.join(', ') || 'none'}
 Files of the game: ${existsSync(GAME) ? readdirSync(GAME).filter((f) => !f.startsWith('.')).join(', ') || 'none' : 'none'}`
 }
@@ -175,7 +175,7 @@ async function act(action, arg, body) {
   }
   if (action === 'build') {
     if (!read(path.join(ROOT, 'spec.md'))) return 'Nothing built: there is no spec yet.'
-    if (!jobBlocks().some((j) => !kept().has(j.n))) return 'Nothing to build: every job in the list is kept.'
+    if (!jobBlocks().length) return 'Nothing built: there are no jobs yet.'
     writePlan(); leadDown()
     const left = Math.max(60, Math.round((UNTIL - Date.now()) / 1000))
     node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
