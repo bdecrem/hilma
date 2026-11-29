@@ -102,7 +102,7 @@ test('no plants means nothing powered',()=>{ const s=Sim.createState(); assert.e
 ```js
 test('road access via 4-neighbors',()=>{ const s=Sim.createState(); Sim.placeTile(s,3,3,'house'); assert.equal(Sim.hasRoadAccess(s,Sim.idx(3,3)),false); Sim.placeTile(s,4,3,'road'); assert.equal(Sim.hasRoadAccess(s,Sim.idx(3,3)),true); });
 test('happiness: unpowered, no road = 25',()=>{ const s=Sim.createState(); Sim.placeTile(s,3,3,'house'); assert.equal(Sim.happinessAt(s,Sim.idx(3,3)),25); });
-test('happiness: powered + road + park = 100 cap',()=>{ const s=Sim.createState(); Sim.placeTile(s,5,5,'plant'); Sim.placeTile(s,5,6,'house'); Sim.placeTile(s,5,7,'road'); Sim.placeTile(s,6,6,'park'); assert.equal(Sim.happinessAt(s,Sim.idx(5,6)),100); });
+test('happiness: powered + road + park = 85',()=>{ const s=Sim.createState(); Sim.placeTile(s,5,5,'plant'); Sim.placeTile(s,5,6,'house'); Sim.placeTile(s,5,7,'road'); Sim.placeTile(s,6,6,'park'); assert.equal(Sim.happinessAt(s,Sim.idx(5,6)),85); });
 test('cityHappiness is 0 with no houses',()=>{ assert.equal(Sim.cityHappiness(Sim.createState()),0); });
 ```
 
