@@ -73,6 +73,11 @@ two hours, and is asked for you after ${RESEARCH_TURNS} turns or ${RESEARCH_MIN}
 - Size decides whether a job gets built. Jobs it finished in 8 steps or fewer were kept 92% of the time; jobs
   that took over 20 steps, 10%. A plan of 16 small jobs was built in 10 minutes with 15 kept on the first try.
   A plan of 6 big jobs for the same game lost its second job three times.
+- Building is fast: a small job takes about a minute, so this night has room for several hundred jobs. Last
+  night's game was 16 jobs and the owner found it thin. A game that works after the first hour is the
+  start of the night, not the end: the hours after it are for making it deeper, round after round.
+- "DO: done" is refused until the last half hour. With time left, use the game as a person would ("look",
+  "try"), find what is missing, thin or broken, and write the next round of jobs.
 - A job is kept only when its test passes, and every earlier job's test still passes. A job that fails all its
   tries stops the build and comes back to you.
 - "Every test passed" has meant "nothing works" here: a game passed 29 tests that called its own functions,
@@ -177,6 +182,9 @@ const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
   machine and gets up to three short sentences back in a few seconds.
 - Every job is judged by tests that use the page as a person does (clicks, typing, real time) in Safari's
   engine and Chrome's. Looks are not judged by anyone.
+- Building is fast: a small job takes about a minute, so the night has room for several hundred jobs. Last
+  night's game was 16 jobs, built in 10 minutes, and the owner found it thin. Plan for the whole night:
+  rounds, each one leaving a game a person can play and each one deeper than the last.
 - In the morning the owner opens the game in Safari and uses it.`
 async function masterPlan() {
   const notes = existsSync(NOTES) ? readdirSync(NOTES).filter((f) => f.endsWith('.md')).map((f) => `## ${f.replace(/\.md$/, '')}\n${read(path.join(NOTES, f)).trim()}`).join('\n\n') : ''
@@ -270,6 +278,7 @@ async function run() {
     const p = parse(reply.text)
     if (!p) { log(`turn ${t}: no DO line in the answer (${reply.tokens} tokens): ${reply.text.replace(/\s+/g, ' ').slice(0, 300) || '(empty)'}`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: '(none)', arg: '', result: 'Your answer had no line beginning with "DO:". Nothing was done. Answer with one DO line.' }) + '\n'); if (++misses >= 5) { end('five answers in a row without a DO line'); return } continue }
     misses = 0
+    if (p.action === 'done' && !late && UNTIL - Date.now() > 30 * 60000) { const left = Math.round((UNTIL - Date.now()) / 60000); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', body: cap(p.body, 20000), result: `Not yet: ${Math.floor(left / 60)} h ${left % 60} min of the night are left, and the owner wants them used. Use the game as a person would ("look", "try"), find what is missing, thin or broken, and write the next round of jobs.` }) + '\n'); log(`turn ${t}: done refused, ${left} min left`); continue }
     if (p.action === 'done' || late) { writeFileSync(path.join(ROOT, 'report.md'), `${p.body.trim() || reply.text.trim()}\n`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', result: 'report saved' }) + '\n'); end(late ? 'time is up; the report is saved' : 'the lead said it is done; the report is saved'); return }
     const t0 = Date.now(); let result
     try { result = await act(p.action, p.arg, p.body) } catch (e) { result = `That failed: ${String(e.message).slice(0, 400)}` }
