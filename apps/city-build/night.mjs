@@ -27,6 +27,8 @@ const LEAD = args.lead === 'qwen' ? 'qwen' : 'inkmini'
 // --planner small: the Master Planner (Inkling 2 Small, on this machine, thinking medium) writes the master plan
 // once, from the owner's instruction and the lead's research notes. Until it exists the lead may only research.
 const PLANNER = args.planner === 'small' ? 'small' : args.planner === 'inkmini' ? 'inkmini' : null, MASTER = path.join(ROOT, 'master-plan.md')
+// Job size (Nov 29, the A/B test Bart asked for): --job-steps "20 to 60" --steps 80 --time 1500 is the pushed setting.
+const SIZE = typeof args['job-steps'] === 'string' ? args['job-steps'] : '10 to 25', STEPS = Number(args.steps || 50), TIME = Number(args.time || 900), BIG = STEPS > 50
 const RESEARCH_TURNS = Number(args['research-turns'] || 30), RESEARCH_MIN = Number(args['research-minutes'] || 40)
 const BUILD = path.join(here, 'build.mjs'), BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
 const now = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' })
@@ -66,8 +68,8 @@ and get it built. Change it only where the builder's limits force you to.` : `FI
 notebook (14,000 characters). So: search, read, and save what it needs as notes. Then answer "DO: masterplan".`) + '\n\n' : ''}FACTS
 
 - The builder sees the spec, one job, the files and the tests. Never your notebook.
-- Job size: 10 to 25 builder steps (a step is one read, edit or command), none tiny, one feature a job.
-  A try is cut off at 50 steps, and no try over 40 has ever been kept.
+- Job size: ${SIZE} builder steps (a step is one read, edit or command), none ${BIG ? 'small' : 'tiny'}, one feature a job${BIG ? ', whole: its server route, its data, its part of the page' : ''}.
+  A try is cut off at ${STEPS} steps${BIG ? ` and ${Math.round(TIME / 60)} minutes. Never put two features in one job to make it bigger.` : ', and no try over 40 has ever been kept.'}
 - A job is kept when its test passes and all earlier tests still pass. Tests must use the page as a person
   does. A test that disagrees with the spec loses the job.
 - Plain HTML, CSS, JavaScript and Node 26 built-ins (node:http, node:crypto, node:sqlite). No libraries.
@@ -75,7 +77,7 @@ notebook (14,000 characters). So: search, read, and save what it needs as notes.
   serves the page at /. A talking character: server.js posts { system, messages } to process.env.TALK_URL
   and gets { reply }.
 - Pictures: "DO: picture". You cannot see them, or the screen; "look" gives you the page as words.
-- A job takes two to ten minutes, so the night holds dozens. Last night's 16-job game was thin.
+- A job takes ${BIG ? 'five to twenty' : 'two to ten'} minutes, so the night holds dozens. Last night's 16-job game was thin.
   A working game is the start: keep making it deeper, round after round. "done" is refused until the end.
 - Now: ${now()} Pacific. The night ends ${UNTIL_TEXT}.
 
@@ -145,7 +147,7 @@ const checkJobs = (text) => { const blocks = text.split(/\n(?=### Job )/).map((b
 const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
 - You write the master plan once. After you, an Engineering Lead (a smaller model) turns it into a spec and small
   jobs with tests, and small coding agents build the jobs one at a time until ${'${UNTIL}'}. Nobody is awake.
-- The coding agents are small models. A job for one of them is a piece of about 10 to 25 steps (a step is
+- The coding agents are small models. A job for one of them is a piece of about ${SIZE} steps (a step is
   one read, edit or command): one screen, one rule set, one server route with its table. Bigger pieces
   are cut into jobs by the Engineering Lead.
 - The result is plain HTML, CSS and JavaScript plus a Node 26 server on this machine (built-in modules only:
@@ -238,7 +240,7 @@ async function act(action, arg, body) {
     rmSync(SF, { force: true })
     writePlan(); leadDown()
     const left = Math.max(60, Math.round((UNTIL - Date.now()) / 1000))
-    node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
+    node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--steps', String(STEPS), '--time', String(TIME), '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
     // Parts the build cut a job into become jobs of the list, so the lead can see, rewrite or drop each one.
     const SP = path.join(ROOT, 'splits.json'); let synced = []
     if (existsSync(SP)) { const sp = JSON.parse(read(SP)), all = jobBlocks(); for (const n of Object.keys(sp)) { const at = all.findIndex((j) => j.n === n); const { blocks } = checkJobs('\n' + sp[n]); if (at >= 0 && blocks.length) { all.splice(at, 1, ...blocks.map((text) => ({ n: (text.match(/^### Job ([\d.]+)/) || [])[1], text }))); delete sp[n]; synced.push(n) } } if (synced.length) { writeFileSync(path.join(ROOT, 'jobs.md'), all.map((j) => j.text).join('\n\n') + '\n'); writeFileSync(SP, JSON.stringify(sp)); writePlan() } }
