@@ -106,9 +106,10 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
     try {
       await page.exposeFunction('__userClick', (s) => page.click(s, { timeout: 5000 }).then(() => true))
       await page.exposeFunction('__userType', (s, text) => page.fill(s, String(text), { timeout: 5000 }).then(() => true))
+      await page.exposeFunction('__userPress', (k) => page.keyboard.press(String(k)).then(() => true))
       await page.exposeFunction('__userWait', (ms) => new Promise((r) => setTimeout(() => r(true), Math.min(Number(ms) || 0, 20000))))
       await page.exposeFunction('__userRestart', () => server ? server.restart() : Promise.reject(new Error('this game has no server.js to restart')))
-      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), wait: (ms) => window.__userWait(ms), restartServer: () => window.__userRestart() } })
+      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), fill: (s, t) => window.__userType(s, t), press: (k) => window.__userPress(k), wait: (ms) => window.__userWait(ms), restartServer: () => window.__userRestart() } })
       await within(page.goto(server ? server.url : `file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
       if (fn) await within(fn(page), 90000, 'the check')
       if (shot && engine === 'chromium') await page.screenshot({ path: shot })
