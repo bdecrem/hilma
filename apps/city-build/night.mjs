@@ -189,7 +189,7 @@ async function act(action, arg, body) {
 // ---------------------------------------------------------------- the loop
 let UNTIL = 0, UNTIL_TEXT = ''
 function until() { const [h, m] = String(args.until || '07:00').split(':').map(Number); const d = new Date(); const t = new Date(d); t.setHours(h, m || 0, 0, 0); if (t <= d) t.setDate(t.getDate() + 1); UNTIL = t.getTime(); UNTIL_TEXT = t.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' }) }
-const parse = (text) => { const at = text.search(/^DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^DO:\s*/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').trim(), body: restLines.join('\n') } }
+const parse = (text) => { const at = text.search(/^[\s>*`#_-]*DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^[\s>*`#_-]*DO:\s*/, '').replace(/[*`_]+\s*$/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').trim(), body: restLines.join('\n') } }
 
 async function run() {
   mkdirSync(ROOT, { recursive: true }); until()
@@ -209,7 +209,7 @@ async function run() {
     let reply
     try { reply = await askLead([{ role: 'user', content: ask }]) } catch (e) { log(`turn ${t}: the lead did not answer (${String(e.message).slice(0, 140)})`); if (++misses >= 3) { end('the lead did not answer three times'); return } await new Promise((r) => setTimeout(r, 30000)); t--; continue }
     const p = parse(reply.text)
-    if (!p) { log(`turn ${t}: no DO line in the answer (${reply.tokens} tokens)`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: '(none)', arg: '', result: 'Your answer had no line beginning with "DO:". Nothing was done. Answer with one DO line.' }) + '\n'); if (++misses >= 5) { end('five answers in a row without a DO line'); return } continue }
+    if (!p) { log(`turn ${t}: no DO line in the answer (${reply.tokens} tokens): ${reply.text.replace(/\s+/g, ' ').slice(0, 300) || '(empty)'}`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: '(none)', arg: '', result: 'Your answer had no line beginning with "DO:". Nothing was done. Answer with one DO line.' }) + '\n'); if (++misses >= 5) { end('five answers in a row without a DO line'); return } continue }
     misses = 0
     if (p.action === 'done' || late) { writeFileSync(path.join(ROOT, 'report.md'), `${p.body.trim() || reply.text.trim()}\n`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', result: 'report saved' }) + '\n'); end(late ? 'time is up; the report is saved' : 'the lead said it is done; the report is saved'); return }
     const t0 = Date.now(); let result
