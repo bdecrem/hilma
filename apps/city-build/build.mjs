@@ -40,11 +40,11 @@ const running = () => { if (!existsSync(PIDF)) return false; try { process.kill(
 
 // ---------------------------------------------------------------- the plan, as written
 export function parsePlan(text) {
-  const at = text.search(/^# JOBS\s*$/m), first = text.search(/^### Job 1\b/m)
+  const at = text.search(/^# JOBS\s*$/m), first = text.search(/^### Job \d/m)
   const spec = text.slice(0, at).trim(), conventions = text.slice(at, first).replace(/^# JOBS\s*$/m, '').trim()
   const jobs = []
-  for (const part of text.slice(first).split(/^(?=### Job \d+ — )/m)) {
-    const m = part.match(/^### Job (\d+) — (.+)$/m); if (!m) continue
+  for (const part of text.slice(first).split(/^(?=### Job \d+(?:\.\d+)? — )/m)) {
+    const m = part.match(/^### Job (\d+(?:\.\d+)?) — (.+)$/m); if (!m) continue
     const body = part.replace(/\n\*\*Build order:\*\*[\s\S]*$/, '').trim()
     const file = (body.match(/\*\*File:\*\* (.+)/) || [, ''])[1]
     const testAt = body.search(/^- \*\*(Test|Screenshot check)/m)
@@ -165,7 +165,7 @@ function checkServer() {
 }
 
 async function attempt(lib, token, plan, job, checks, n, failed) {
-  const dir = path.join(RUNS, `job-${String(job.n).padStart(2, '0')}-try${n}`)
+  const dir = path.join(RUNS, `job-${String(job.n).padStart(2, '0').replace('.', '_')}-try${n}`)
   rmSync(dir, { recursive: true, force: true })
   const run = lib.runFolders(dir), { work } = run
   cpSync(GAME, work, { recursive: true, filter: (s) => !s.includes('/.git') })
@@ -226,46 +226,79 @@ function applyFix(job, fix) {
 // Qwen and Inkmini do not fit in memory together: the big model is started for the one question and Ola's
 // own model is put back before the next try.
 const BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
+// --rulings qwen: the big model is started for the one question and Ola's own model put back.
+// --rulings inkmini: Ola's own model answers (already loaded, no swap), at --effort (default its server's own).
+async function askPlanner(ask, effort = 'low') {
+  const mini = args.rulings === 'inkmini', bm = (x) => spawnSync(BM, [x, ...(x === 'start' ? ['qwen'] : [])], { encoding: 'utf8' })
+  let text = ''
+  try {
+    if (!mini && bm('start').status !== 0) throw new Error('the planner did not start')
+    const key = readFileSync(path.join(homedir(), mini ? '.ola/model-key' : '.ola/bigmodel.key'), 'utf8').trim()
+    const res = await fetch(`http://127.0.0.1:${mini ? 8080 : 8090}/v1/chat/completions`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages: [{ role: 'user', content: ask }], max_tokens: 40000, ...(mini ? (typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) : { reasoning_effort: effort }) }), signal: AbortSignal.timeout(30 * 60000) })
+    text = (await res.json()).choices?.[0]?.message?.content || ''
+  } catch (e) { text = ''; log(`  the planner did not answer: ${String(e.message).slice(0, 120)}`) }
+  if (!mini) bm('back')
+  return text
+}
+const tried = (job, a) => `${job.body}
+
+WHAT HAPPENED
+
+The builder took ${a.steps} steps and ${a.minutes} min and stopped ${a.end === 'done' ? 'by itself' : `at a limit (${a.end})`}. The script reported:
+${a.failure}
+
+${a.evidence ? `WHAT THE PAGE HELD WHEN THE TEST FAILED (as the browser itself reports it: a color written #f4c95d reads back as rgb(244, 201, 93), an empty attribute may be missing)\n\n${a.evidence}\n\n` : ''}WHAT THE BUILDER SAID WHEN IT STOPPED
+
+${a.said || '(nothing)'}`
+
 async function ruling(plan, job, a) {
-  const t0 = Date.now(), bm = (x) => spawnSync(BM, [x, ...(x === 'start' ? ['qwen'] : [])], { encoding: 'utf8' })
-  const ask = `You wrote this plan. A smaller model is building it one job at a time, and a script runs each job's test. One job is in trouble; decide whether its test is wrong.
+  const t0 = Date.now()
+  const text = await askPlanner(`You wrote the build plan below from this spec. A smaller model is building it one job at a time, and a script runs each job's tests. One job is in trouble; decide whether its test is wrong.
 
 THE SPEC
 
 ${plan.spec}
 
-THE JOB
+THE JOB, with its tests as the script runs them now
 
-${job.body.replace(/```js[^]*?```/g, '(the test, below)')}
+${tried(job, a)}
 
-THE JOB'S TEST, as the script runs it now
-
-${job.blocks.join('\n\n')}
-
-WHAT THE SCRIPT REPORTED
-
-${a.failure}
-
-${a.evidence ? `WHAT THE PAGE HELD WHEN THE TEST FAILED (as the browser itself reports it: a color written #f4c95d reads back as rgb(244, 201, 93), an empty attribute may be missing)\n\n${a.evidence}\n\n` : ''}WHAT THE BUILDER SAID WHEN IT STOPPED
-
-${a.said || '(nothing)'}
-
-Work the expected values out from the spec's own rules. If the test contradicts the spec, expects something the job does not ask for, or cannot pass for a reason that is not the builder's, the test is wrong: correct it. If the test is right, say what the builder must do.
+Work the expected values out from the spec's own rules, and from what the page held. If a test contradicts the spec, expects something the job does not ask for, or cannot pass for a reason that is not the builder's, the test is wrong: correct it. If the tests are right, say what the builder must do.
 Reply with JSON only, nothing before or after:
-{"test": "wrong" or "right", "why": "one or two sentences", "fixed_test": "the whole corrected test, same form as the test above (only when wrong)", "hint": "one or two sentences for the builder (only when right)"}`
-  let out = { test: 'unknown', why: '' }
-  // --rulings inkmini: Ola's own model rules (already loaded, no swap), at --effort (default its server's own).
-  const mini = args.rulings === 'inkmini'
-  try {
-    if (!mini && bm('start').status !== 0) throw new Error('the planner did not start')
-    const key = readFileSync(path.join(homedir(), mini ? '.ola/model-key' : '.ola/bigmodel.key'), 'utf8').trim()
-    const res = await fetch(`http://127.0.0.1:${mini ? 8080 : 8090}/v1/chat/completions`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages: [{ role: 'user', content: ask }], max_tokens: 30000, ...(mini ? (typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) : { reasoning_effort: 'low' }) }), signal: AbortSignal.timeout(20 * 60000) })
-    const text = (await res.json()).choices?.[0]?.message?.content || ''
-    const m = text.match(/\{[^]*\}/); if (m) out = JSON.parse(m[0])
-  } catch (e) { out = { test: 'unknown', why: `no ruling: ${String(e.message).slice(0, 120)}` } }
-  if (!mini) bm('back')
+{"test": "wrong" or "right", "why": "one or two sentences", "fixed_test": "the whole corrected test, same form as the failing test above (only when wrong)", "hint": "one or two sentences for the builder (only when right)"}`)
+  let out = { test: 'unknown', why: 'no ruling' }
+  try { const m = text.match(/\{[^]*\}/); if (m) out = JSON.parse(m[0]) } catch {}
   return { ...out, seconds: Math.round((Date.now() - t0) / 1000) }
+}
+
+// A job the builder could not do in all its tries is cut into smaller ones by the planner (OLA-559): the
+// same thing built in parts, numbered <n>.1, <n>.2 ..., each with its tests, in the plan's own format.
+async function split(plan, job, a) {
+  const t0 = Date.now()
+  const text = await askPlanner(`You wrote the build plan below from this spec. One job was too much for the builder: it failed every try. Cut that job into smaller jobs.
+
+THE BUILDER (measured on this machine): it passes 9 in 10 jobs that take 8 steps or fewer, 6 in 10 at 11 to 12 steps, and 1 in 10 over 20 steps. One function, one part of the page, one rule at a time.
+
+THE SPEC
+
+${plan.spec}
+
+THE JOB THAT FAILED, with its tests
+
+${tried(job, a)}
+
+Write the smaller jobs that together build exactly what this job builds, in build order, numbered ${job.n}.1, ${job.n}.2 and so on. Every test of the failed job must end up in the part that makes it pass (corrected if it was wrong); a part with no test gets one. Same format as the job above:
+
+### Job ${job.n}.1 — <name>
+- **File:** ...
+- **Depends on:** ...
+- **Build:** ...
+- **Test (node, test/<name>.test.js):** or **Test (page):**, each followed by its code block
+
+Output only the jobs: start with "### Job ${job.n}.1" and end with the last test. No text before or after.`, 'medium')
+  const parts = parsePlan(`# JOBS\n\n${text.slice(Math.max(0, text.search(/^### Job \d/m)))}`).jobs.filter((j) => Math.floor(j.n) === Math.floor(job.n) && j.n !== job.n && j.blocks.length)
+  return { parts, text, seconds: Math.round((Date.now() - t0) / 1000) }
 }
 
 // ---------------------------------------------------------------- the build
@@ -291,7 +324,12 @@ async function build() {
   const RULE = !!args.rulings
   const from = Number(args.from || 0)
   log(`build starts: ${plan.jobs.length} jobs, ${TRIES} tries each, ${STEPS} steps and ${TIME} s a try; ${gw.trim().split('\n').pop()}`)
-  for (const job of plan.jobs) {
+  const SPLITS = path.join(ROOT, 'splits.json'), splits = existsSync(SPLITS) ? JSON.parse(readFileSync(SPLITS, 'utf8')) : {}
+  const cut = (job, md) => { const parts = parsePlan(`# JOBS\n\n${md}`).jobs; const at = plan.jobs.indexOf(job); if (at >= 0 && parts.length) plan.jobs.splice(at, 1, ...parts); return parts }
+  for (let again = true; again;) { again = false; for (const j of [...plan.jobs]) if (splits[j.n]) { cut(j, splits[j.n]); delete splits[j.n]; again = true } }
+  const queue = [...plan.jobs]
+  while (queue.length) {
+    const job = queue.shift(); let last = null
     if (job.n < from || (!args.from && kept.has(job.n))) continue
     if (existsSync(STOPF)) return finish('stopped by hand')
     let failed = null, ok = false, ruled = false
@@ -306,7 +344,7 @@ async function build() {
         if (!failure && checks.page?.[job.n]) { const r = await pageCheck(run.work, checks.page[job.n], { strict: true }); if (r !== true) failure = `page check of job ${job.n}: ${r}` }
         a = { dir: run.dir, work: run.work, minutes: 0, files: [], diffLines: 0, failure, said: '', tests: t.total, notes: [], steps: 0, tools: 0, toolErrors: 0, end: 'no builder', tokensOut: 0, testWrong: false }
       }
-      ok = !a.failure
+      ok = !a.failure; last = a
       appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, try: n, verdict: ok ? 'kept' : 'rejected', failure: a.failure, minutes: a.minutes, steps: a.steps, tools: a.tools, toolErrors: a.toolErrors, end: a.end,
         tokensOut: a.tokensOut, asPerson: !!a.asPerson, checkCalls: a.checks || 0, files: a.files, diffLines: a.diffLines, tests: a.tests, testWrong: a.testWrong, notes: a.notes, said: a.said, dir: a.dir }) + '\n')
       log(`  ${ok ? 'KEPT' : 'rejected'}: ${a.minutes} min, ${a.steps} steps, ${a.diffLines} lines changed, ${a.tests ?? 0} tests${a.testWrong ? ', the builder said TEST WRONG' : ''}${a.notes.length ? `, ${a.notes.join(', ')} (put back)` : ''}${ok ? '' : `\n  why: ${String(a.failure).split('\n')[0]}`}`)
@@ -328,6 +366,16 @@ async function build() {
       }
       if (existsSync(STOPF)) return finish('stopped by hand')
     }
+    if (!ok && RULE && job.builds && String(job.n).split('.').length < 3) { // too much for the builder: the planner cuts it smaller, once per level
+      const s = await split(plan, job, last)
+      appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, split: s.parts.map((p) => `${p.n} ${p.name}`), seconds: s.seconds }) + '\n')
+      if (s.parts.length >= 2) {
+        log(`  the planner cut job ${job.n} into ${s.parts.length} (${s.seconds} s): ${s.parts.map((p) => p.name).join(' | ').slice(0, 300)}`)
+        const all = JSON.parse(existsSync(SPLITS) ? readFileSync(SPLITS, 'utf8') : '{}'); all[job.n] = s.text.slice(Math.max(0, s.text.search(/^### Job \d/m))); writeFileSync(SPLITS, JSON.stringify(all, null, 2))
+        queue.unshift(...cut(job, all[job.n])); continue
+      }
+      log(`  the planner gave no usable split (${s.seconds} s)`)
+    }
     if (!ok) { writeFileSync(path.join(ROOT, 'STOPPED.txt'), `job ${job.n} "${job.name}" failed ${TRIES} tries\n${failed}\n`); return finish(`job ${job.n} failed ${TRIES} tries; the game stands at the last kept job`) }
   }
   finish('every job kept')
@@ -335,11 +383,14 @@ async function build() {
 
 function status() {
   if (!existsSync(JOURNAL)) return console.log(`no build yet in ${ROOT}`)
-  const J = journal().filter((j) => j.verdict), R = journal().filter((j) => j.ruling), plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8'))
+  const J = journal().filter((j) => j.verdict), R = journal().filter((j) => j.ruling), CUT = journal().filter((j) => j.split), plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8'))
   const kept = J.filter((j) => j.verdict === 'kept'), min = J.reduce((s, j) => s + j.minutes, 0)
   const walked = kept.filter((j) => j.asPerson).length
   console.log(walked ? `used as a person (real clicks, in Safari's engine and Chrome's): the tests of ${walked} kept job(s)` : 'NOT USED AS A PERSON: no kept test clicks the page with a real mouse. "Kept" means its tests passed, not that a person can use it.')
   console.log(`${running() ? 'RUNNING' : 'not running'} · ${kept.length} of ${plan.jobs.length} jobs kept · ${J.length} tries (${J.length - kept.length} rejected) · ${min.toFixed(0)} min of building`)
+  const SP = path.join(ROOT, 'splits.json'), sp = existsSync(SP) ? JSON.parse(readFileSync(SP, 'utf8')) : {}
+  for (let again = true; again;) { again = false; for (const j of [...plan.jobs]) if (sp[j.n]) { const parts = parsePlan(`# JOBS\n\n${sp[j.n]}`).jobs; plan.jobs.splice(plan.jobs.indexOf(j), 1, ...parts); delete sp[j.n]; again = true } }
+  for (const c of CUT) console.log(`  job ${c.job} "${c.name}" was too much for the builder (${J.filter((j) => j.job === c.job).length} tries rejected); the planner cut it into ${c.split.length}`)
   for (const job of plan.jobs) {
     const t = J.filter((j) => j.job === job.n); if (!t.length) { console.log(`  ${String(job.n).padStart(2)} ${job.name}: not started`); continue }
     console.log(`  ${String(job.n).padStart(2)} ${job.name}: ${t.map((j) => `${j.verdict === 'kept' ? 'KEPT' : 'rejected'} (${j.minutes} min, ${j.steps} steps${j.testWrong ? ', said TEST WRONG' : ''})`).join(', ')}`)
