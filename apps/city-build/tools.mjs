@@ -43,10 +43,11 @@ export async function read(url, cap = 8000) {
 const MFLUX = process.env.OLA_MFLUX || path.join(HOME, 'big-test/imgtool/venv/bin/mflux-generate')
 // Bart, Nov 28: "We are use Apple for image". Pictures come from Apple's Image Playground through the small
 // Swift command in ~/big-test/imgtool (ImageCreator). No quiet fallback: if Apple refuses, the caller is told.
-// The open model below runs only when OLA_IMAGE=flux is set by hand.
+// Apple's command answered "notSupported" on macOS 27.2.1 (three ways, Nov 28), so Bart chose the open model
+// below ("1"). OLA_IMAGE=apple tries Apple's again.
 const APPLE = process.env.OLA_IMGTOOL || path.join(HOME, 'big-test/imgtool/imgtool')
 export function image(out, prompt, width = 768, height = 768, seed = 0) {
-  if (process.env.OLA_IMAGE !== 'flux') {
+  if (process.env.OLA_IMAGE === 'apple') {
     if (!existsSync(APPLE)) throw new Error("Apple's image command is not installed on this machine")
     mkdirSync(path.dirname(path.resolve(out)), { recursive: true }); const t0 = Date.now()
     const r = spawnSync(APPLE, [path.resolve(out), String(prompt).slice(0, 1200), 'illustration'], { encoding: 'utf8', timeout: 300000 })
