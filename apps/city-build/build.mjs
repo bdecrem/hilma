@@ -54,24 +54,37 @@ export function parsePlan(text) {
 }
 
 // ---------------------------------------------------------------- the browser
-let browser = null
-async function getBrowser() {
-  if (browser && browser.isConnected()) return browser
-  browser = await createRequire(path.join(homedir(), 'night-town-tools/'))('playwright').chromium.launch({ headless: true })
-  return browser
+// Correction 141 (Bart, Nov 28: "the qwen version doesn't even work on safari - i don't know why you say it
+// works"): every test of that plan called the game's own functions, and so did the lead's look; with a real
+// mouse a click on a tile did nothing and the clock never moved. So a page test gets a real user from
+// outside the page: `user.click(selector)`, `user.type(selector, text)`, `user.wait(ms)` are a real mouse,
+// keyboard and clock (Playwright's), and every page test runs in Safari's engine and in Chrome's.
+const ENGINES = ['chromium', 'webkit'], browsers = {}
+async function getBrowser(engine) {
+  if (browsers[engine] && browsers[engine].isConnected()) return browsers[engine]
+  browsers[engine] = await createRequire(path.join(homedir(), 'night-town-tools/'))('playwright')[engine].launch({ headless: true })
+  return browsers[engine]
 }
+const closeBrowsers = () => { for (const b of Object.values(browsers)) { try { b.close() } catch {} } }
 const within = (p, ms, what) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(`${what}: no answer in ${ms / 1000} s`)), ms))])
-// One page check in a fresh page: true, or the reason it is not. `strict`: console errors count too.
+// One page check, in a fresh page in each engine: true, or the reason it is not. `strict`: console errors count too.
 async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
-  const page = await (await getBrowser()).newPage({ viewport: { width: 1024, height: 640 } }), errors = []
-  page.on('pageerror', (e) => errors.push(`script error: ${String(e.message).slice(0, 200)}`))
-  if (strict) page.on('console', (m) => { if (m.type() === 'error') errors.push(`console error: ${m.text().slice(0, 200)}`) })
-  try {
-    await within(page.goto(`file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
-    if (fn) await within(fn(page), 60000, 'the check')
-    if (shot) await page.screenshot({ path: shot })
-    return errors.length ? errors[0] : true
-  } catch (e) { return String(e.message).split('\n')[0].slice(0, 300) } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browser.close() } catch {} browser = null } }
+  for (const engine of ENGINES) {
+    const page = await (await getBrowser(engine)).newPage({ viewport: { width: 1024, height: 640 } }), errors = []
+    page.on('pageerror', (e) => errors.push(`script error: ${String(e.message).slice(0, 200)}`))
+    if (strict) page.on('console', (m) => { if (m.type() === 'error') errors.push(`console error: ${m.text().slice(0, 200)}`) })
+    try {
+      await page.exposeFunction('__userClick', (s) => page.click(s, { timeout: 5000 }).then(() => true))
+      await page.exposeFunction('__userType', (s, text) => page.fill(s, String(text), { timeout: 5000 }).then(() => true))
+      await page.exposeFunction('__userWait', (ms) => new Promise((r) => setTimeout(() => r(true), Math.min(Number(ms) || 0, 20000))))
+      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), wait: (ms) => window.__userWait(ms) } })
+      await within(page.goto(`file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
+      if (fn) await within(fn(page), 90000, 'the check')
+      if (shot && engine === 'chromium') await page.screenshot({ path: shot })
+      if (errors.length) return `${engine === 'webkit' ? 'in Safari: ' : ''}${errors[0]}`
+    } catch (e) { return `${engine === 'webkit' ? 'in Safari: ' : ''}${String(e.message).split('\n')[0].slice(0, 300)}` } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] } }
+  }
+  return true
 }
 
 // ---------------------------------------------------------------- one try
@@ -160,8 +173,9 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
     const r = await pageCheck(work, (page) => page.evaluate(code)); checked++
     if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}`; break }
   }
+  const asPerson = inPage(job) ? job.blocks.some((b) => /\buser\.(click|type)\(/.test(b)) : !!checks.page?.[job.n]
   const said = String(s.final || '').slice(0, 600)
-  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total + checked, notes,
+  return { dir, work, minutes, files, diffLines: diff.split('\n').filter((l) => /^[+-][^+-]/.test(l)).length, failure, said, tests: t.total + checked, notes, asPerson,
     steps: s.requests, tools: s.tools, toolErrors: s.tool_errors, end: s.end, tokensOut: s.tokens_out, testWrong: /TEST WRONG/i.test(String(s.final || '')) }
 }
 
@@ -222,7 +236,7 @@ async function build() {
   for (const j of plan.jobs) if (fixes[j.n]) j.blocks = [fixes[j.n]]
   const gw = sh(`${JSON.stringify(path.join(repo, 'apps/activist-ai/tickets/gateway.sh'))} ${BUILDER}`).out
   const gwPid = Number((gw.match(/gateway pid (\d+)/) || [])[1]) || null
-  const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } try { browser && browser.close() } catch {} rmSync(PIDF, { force: true }) }
+  const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } closeBrowsers(); rmSync(PIDF, { force: true }) }
   for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { finish(`signal ${sig}`); process.exit(1) })
   for (const ev of ['uncaughtException', 'unhandledRejection']) process.on(ev, (e) => { finish(`crash: ${String(e && e.stack || e).split('\n').slice(0, 3).join(' ')}`); process.exit(3) })
   await new Promise((r) => setTimeout(r, 2500))
@@ -248,7 +262,7 @@ async function build() {
       }
       ok = !a.failure
       appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, try: n, verdict: ok ? 'kept' : 'rejected', failure: a.failure, minutes: a.minutes, steps: a.steps, tools: a.tools, toolErrors: a.toolErrors, end: a.end,
-        tokensOut: a.tokensOut, files: a.files, diffLines: a.diffLines, tests: a.tests, testWrong: a.testWrong, notes: a.notes, said: a.said, dir: a.dir }) + '\n')
+        tokensOut: a.tokensOut, asPerson: !!a.asPerson, files: a.files, diffLines: a.diffLines, tests: a.tests, testWrong: a.testWrong, notes: a.notes, said: a.said, dir: a.dir }) + '\n')
       log(`  ${ok ? 'KEPT' : 'rejected'}: ${a.minutes} min, ${a.steps} steps, ${a.diffLines} lines changed, ${a.tests ?? 0} tests${a.testWrong ? ', the builder said TEST WRONG' : ''}${a.notes.length ? `, ${a.notes.join(', ')} (put back)` : ''}${ok ? '' : `\n  why: ${String(a.failure).split('\n')[0]}`}`)
       if (ok) {
         sh(`rsync -a --delete --exclude .git --exclude opencode.jsonc --exclude node_modules ${JSON.stringify(a.work + '/')} ${JSON.stringify(GAME + '/')}`)
@@ -277,6 +291,8 @@ function status() {
   if (!existsSync(JOURNAL)) return console.log(`no build yet in ${ROOT}`)
   const J = journal().filter((j) => j.verdict), R = journal().filter((j) => j.ruling), plan = parsePlan(readFileSync(path.join(PLAN_DIR, 'plan.md'), 'utf8'))
   const kept = J.filter((j) => j.verdict === 'kept'), min = J.reduce((s, j) => s + j.minutes, 0)
+  const walked = kept.filter((j) => j.asPerson).length
+  console.log(walked ? `used as a person (real clicks, in Safari's engine and Chrome's): the tests of ${walked} kept job(s)` : 'NOT USED AS A PERSON: no kept test clicks the page with a real mouse. "Kept" means its tests passed, not that a person can use it.')
   console.log(`${running() ? 'RUNNING' : 'not running'} · ${kept.length} of ${plan.jobs.length} jobs kept · ${J.length} tries (${J.length - kept.length} rejected) · ${min.toFixed(0)} min of building`)
   for (const job of plan.jobs) {
     const t = J.filter((j) => j.job === job.n); if (!t.length) { console.log(`  ${String(job.n).padStart(2)} ${job.name}: not started`); continue }
