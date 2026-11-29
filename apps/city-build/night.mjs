@@ -254,7 +254,7 @@ async function act(action, arg, body) {
 // ---------------------------------------------------------------- the loop
 let UNTIL = 0, UNTIL_TEXT = ''
 function until() { const [h, m] = String(args.until || '07:00').split(':').map(Number); const d = new Date(); const t = new Date(d); t.setHours(h, m || 0, 0, 0); if (t <= d) t.setDate(t.getDate() + 1); UNTIL = t.getTime(); UNTIL_TEXT = t.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' }) }
-const parse = (text) => { const at = text.search(/^[\s>*`#_-]*DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^[\s>*`#_-]*DO:\s*/, '').replace(/[*`_]+\s*$/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').trim(), body: restLines.join('\n') } }
+const parse = (text) => { const at = text.search(/^[\s>*`#_-]*DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^[\s>*`#_-]*DO:\s*/, '').replace(/[*`_]+\s*$/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').split(/DO:/)[0].trim(), body: restLines.join('\n') } }
 
 async function run() {
   mkdirSync(ROOT, { recursive: true }); until()
