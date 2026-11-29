@@ -1,0 +1,234 @@
+#!/usr/bin/env node
+// A night build (OLA-558): one instruction from Bart, and a lead model that decides everything from there.
+// This script is only the plumbing: it shows the lead the instruction, the facts of this machine and what it
+// has done so far, asks "what next?", carries out the one thing it asks for, and writes everything down.
+// It holds no plan of its own: research, ideas, choices, the spec, the jobs and their tests are the lead's.
+//
+//   node apps/city-build/night.mjs run --name <name> --ask "<Bart's instruction>" [--lead inkmini|qwen] [--effort medium]
+//                                      [--until 07:00] [--turns 400]
+//   node apps/city-build/night.mjs status --name <name>      node apps/city-build/night.mjs stop --name <name>
+//
+// Everything is kept in ~/city-build/<name>/: notebook/ (the lead's own notes), spec.md, jobs.md, game/,
+// night.log (every turn), report.md (the lead's own report at the end).
+import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, readdirSync, rmSync, statSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
+import { homedir } from 'node:os'
+import path from 'node:path'
+import * as tools from './tools.mjs'
+
+const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.resolve(here, '../..')
+const [cmd, ...rest] = process.argv.slice(2)
+const args = Object.fromEntries(rest.reduce((a, x, i, all) => { if (x.startsWith('--')) a.push([x.slice(2), all[i + 1] && !all[i + 1].startsWith('--') ? all[i + 1] : true]); return a }, []))
+const NAME = String(args.name || 'night'), BASE = process.env.CITY_BUILD_DIR || path.join(homedir(), 'city-build'), ROOT = path.join(BASE, NAME)
+const NOTES = path.join(ROOT, 'notebook'), GAME = path.join(ROOT, 'game'), PLAN_HOME = path.join(BASE, 'plans'), PLAN_DIR = path.join(PLAN_HOME, NAME)
+const LOG = path.join(ROOT, 'night.log'), TURNS = path.join(ROOT, 'turns.jsonl'), PIDF = path.join(ROOT, 'night.pid'), STOP = path.join(ROOT, 'STOP')
+const LEAD = args.lead === 'qwen' ? 'qwen' : 'inkmini'
+const BUILD = path.join(here, 'build.mjs'), BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
+const now = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' })
+const log = (s) => { const line = `${now()} ${s}`; console.log(line); appendFileSync(LOG, line + '\n') }
+const cap = (s, n) => { s = String(s ?? ''); return s.length > n ? `${s.slice(0, n)}\n[... cut here: ${s.length - n} more characters]` : s }
+const safe = (s) => String(s || '').trim().toLowerCase().replace(/[^a-z0-9._-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60)
+const node = (argv, env = {}, timeout = 0) => spawnSync(process.execPath, argv, { encoding: 'utf8', env: { ...process.env, CITY_PLAN_DIR: PLAN_HOME, ...env }, timeout: timeout || undefined, maxBuffer: 64 * 1024 * 1024 })
+
+// ---------------------------------------------------------------- the lead model
+let qwenUp = false
+const bm = (...a) => spawnSync(BM, a, { encoding: 'utf8' })
+function leadUp() { if (LEAD === 'qwen' && !qwenUp) { if (bm('start', 'qwen').status !== 0) throw new Error('the big model did not start'); qwenUp = true } }
+function leadDown() { if (qwenUp) { bm('back'); qwenUp = false } }   // Ola's own model must be loaded again before a build
+async function askLead(messages) {
+  leadUp()
+  const mini = LEAD === 'inkmini', key = readFileSync(path.join(homedir(), mini ? '.ola/model-key' : '.ola/bigmodel.key'), 'utf8').trim()
+  const res = await fetch(`http://127.0.0.1:${mini ? 8080 : 8090}/v1/chat/completions`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ model: mini ? 'inkling' : 'big', messages, max_tokens: 60000, ...(typeof args.effort === 'string' ? { reasoning_effort: args.effort } : {}) }), signal: AbortSignal.timeout(45 * 60000) })
+  const j = await res.json(); if (!res.ok) throw new Error(`the lead answered ${res.status}: ${JSON.stringify(j).slice(0, 200)}`)
+  return { text: j.choices?.[0]?.message?.content || '', tokens: j.usage?.completion_tokens || 0 }
+}
+
+// ---------------------------------------------------------------- what the lead is told (facts, no plan)
+const FACTS = () => `You are the lead of an overnight software build on one Mac. Nobody is awake: there is no person to ask.
+You decide everything: what to find out, what to make, how it looks, what is in and out, the order of work.
+A smaller builder model writes all the code, one job at a time, from jobs you write. A script carries out what
+you ask for and tells you what happened. At the end the owner opens the result in Safari and uses it.
+
+THE INSTRUCTION FROM THE OWNER (his words)
+
+${readFileSync(path.join(ROOT, 'ask.txt'), 'utf8').trim()}
+
+FACTS ABOUT THIS MACHINE AND THE BUILDER (measured here, not opinions)
+
+- The builder is a small model. It sees one job at a time: the spec, that job, the files, the tests. It has 30
+  steps and 10 minutes for a try, 3 tries for a job. It never sees your notebook.
+- Size decides whether a job gets built. Jobs it finished in 8 steps or fewer were kept 92% of the time; jobs
+  that took over 20 steps, 10%. A plan of 16 small jobs was built in 10 minutes with 15 kept on the first try.
+  A plan of 6 big jobs for the same game lost its second job three times.
+- A job is kept only when its test passes, and every earlier job's test still passes. A job that fails all its
+  tries stops the build and comes back to you.
+- "Every test passed" has meant "nothing works" here: a game passed 29 tests that called its own functions,
+  and no tile could be clicked and the clock never moved. Tests that use the page the way a person does
+  (clicks, typing, waiting for real time) are the only ones that caught that.
+- Wrong tests cost the most: a test that disagrees with the spec (an index the other way round, a number
+  worked out wrong) loses every try of its job.
+- The game is plain files: HTML, CSS, JavaScript, no libraries, no build step. Node 26 is on the machine with its
+  built-in modules, among them node:http, node:crypto and node:sqlite (a real SQL database in one file).
+- A game with a server has server.js at its root: plain Node, listens on process.env.PORT, keeps every file it
+  writes under process.env.DATA_DIR, serves the page at /. Every page test gets its own server on empty data.
+  The server runs on this machine only; nothing is put on the internet.
+- Pictures you ask for are made on this machine by an image model (FLUX.1 schnell), about a minute each,
+  up to 1024x1024, PNG, no transparency, and it cannot write readable words inside a picture.
+- You cannot see pictures or the screen. "look" gives you the page as words. Nobody checks how it looks.
+- Time: it is ${now()} (Pacific). The build ends at ${UNTIL_TEXT}; at that time you are asked once for your report.
+
+HOW A JOB IS WRITTEN (the build script reads exactly this shape)
+
+### Job 7 — short name
+- **File:** the file or files this job creates or changes
+- **Depends on:** job numbers, or none
+- **Build:** what to build, exact names, exact numbers
+- **Test (node, test/name.test.js):**
+\`\`\`js
+// appended to that file and run with node --test (node:test, node:assert); may require the game's own modules
+\`\`\`
+- **Test (page):**
+\`\`\`js
+// one JavaScript expression, run inside the freshly loaded page in Safari's engine and in Chrome's; it fails
+// by throwing. A real person is available: await user.click(selector), await user.type(selector, text),
+// await user.wait(ms), and for a game with a server await user.restartServer() (the data must survive it).
+(async () => { await user.click('#start'); await user.wait(1200); if (!document.querySelector('#clock').textContent.includes('2')) throw new Error('the clock did not move') })()
+\`\`\`
+A job has one kind of test or both. Numbers go up from 1 and never repeat.
+
+WHAT YOU CAN ASK FOR (one thing per answer)
+
+Your answer is a first line "DO: <action>" and, where the action takes text, the text on the lines after it.
+Anything you write before the DO line is thrown away.
+
+DO: search <words>            search the web; you get 6 results (title, address, a line about each)
+DO: read <address>            read one web page as text (8,000 characters)
+DO: note <name>               save the text below under that name in your notebook (replaces the same name).
+                              Your notebook is the only memory you have: what is not noted is forgotten.
+DO: open <name>               show one of your notes in full
+DO: picture <file.png> <width>x<height>     make a picture from the description below; it lands in the game as art/<file.png>
+DO: spec                      the text below becomes the spec the builder sees with every job (replaces it)
+DO: jobs                      add the jobs below to the end of the job list
+DO: rewrite <job number>      replace one job that is not built yet with the job below (the same number)
+DO: drop <job number>         remove one job that is not built yet
+DO: build                     build the jobs not built yet, in order, until all are kept or one fails every try
+DO: look                      open the game as it stands, as a person would, and get back the words and controls on the page
+DO: try                       run the page test below against the game as it stands and get back pass, or the failure
+DO: done                      end the night; the text below is your report to the owner: what works, what does not, what to do next`
+
+// ---------------------------------------------------------------- state the lead is shown each turn
+const read = (f) => existsSync(f) ? readFileSync(f, 'utf8') : ''
+const turns = () => read(TURNS).split('\n').filter(Boolean).map((l) => JSON.parse(l))
+const jobsText = () => read(path.join(ROOT, 'jobs.md'))
+const jobBlocks = () => jobsText().split(/\n(?=### Job )/).map((b) => b.trim()).filter((b) => /^### Job /.test(b)).map((text) => ({ n: (text.match(/^### Job ([\d.]+)/) || [])[1], name: (text.match(/^### Job [\d.]+\s*[—–-]\s*(.+)/) || [])[1] || '', text }))
+const writePlan = () => { mkdirSync(PLAN_DIR, { recursive: true }); writeFileSync(path.join(PLAN_DIR, 'plan.md'), `${read(path.join(ROOT, 'spec.md')).trim() || '# SPEC\n\n(no spec yet)'}\n\n# JOBS\n\n${jobBlocks().map((j) => j.text).join('\n\n')}\n`) }
+const kept = () => new Set(read(path.join(ROOT, 'journal.jsonl')).split('\n').filter(Boolean).map((l) => { try { return JSON.parse(l) } catch { return {} } }).filter((j) => j.verdict === 'kept').map((j) => String(j.job)))
+function state() {
+  const notes = existsSync(NOTES) ? readdirSync(NOTES).filter((f) => f.endsWith('.md')).map((f) => `- ${f.replace(/\.md$/, '')} (${statSync(path.join(NOTES, f)).size} characters): ${read(path.join(NOTES, f)).replace(/\s+/g, ' ').slice(0, 140)}`) : []
+  const k = kept(), jobs = jobBlocks(), art = existsSync(path.join(GAME, 'art')) ? readdirSync(path.join(GAME, 'art')) : []
+  const spec = read(path.join(ROOT, 'spec.md'))
+  return `WHERE THINGS STAND
+
+Your notebook:
+${notes.join('\n') || '(empty)'}
+
+The spec: ${spec ? `${spec.length} characters. It begins: ${spec.replace(/\s+/g, ' ').slice(0, 300)}` : 'none yet'}
+The job list: ${jobs.length ? jobs.map((j) => `${j.n} ${j.name} [${k.has(j.n) ? 'KEPT' : 'not built'}]`).join(' · ') : 'no jobs yet'}
+Pictures in the game: ${art.join(', ') || 'none'}
+Files of the game: ${existsSync(GAME) ? readdirSync(GAME).filter((f) => !f.startsWith('.')).join(', ') || 'none' : 'none'}`
+}
+
+// ---------------------------------------------------------------- carrying out one action
+function initGame() { if (!existsSync(GAME)) { mkdirSync(GAME, { recursive: true }); writeFileSync(path.join(GAME, '.gitignore'), 'opencode.jsonc\n'); spawnSync('sh', ['-c', 'git init -q && git add -A && git -c user.name=b -c user.email=b@l commit -qm "empty"'], { cwd: GAME }) } }
+const checkJobs = (text) => { const blocks = text.split(/\n(?=### Job )/).map((b) => b.trim()).filter((b) => /^### Job /.test(b)); const bad = blocks.filter((b) => !/```js[\s\S]+?```/.test(b)).map((b) => (b.match(/^### Job ([\d.]+)/) || [])[1]); return { blocks, bad } }
+async function act(action, arg, body) {
+  if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
+  if (action === 'read') return await tools.read((arg || body).trim().split(/\s+/)[0])
+  if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
+  if (action === 'open') { const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}".` }
+  if (action === 'picture') {
+    const m = arg.match(/^(\S+?\.png)\s*(?:(\d+)\s*x\s*(\d+))?/i); if (!m || !body.trim()) return 'No picture: write "DO: picture name.png 768x512" and the description on the lines below.'
+    initGame(); const out = path.join(GAME, 'art', safe(m[1].replace(/\.png$/i, '')) + '.png')
+    leadDown(); const r = tools.image(out, body.trim(), m[2] || 768, m[3] || 768)
+    spawnSync('sh', ['-c', 'git add -A && git -c user.name=b -c user.email=b@l commit -qm "a picture"'], { cwd: GAME })
+    return `Made art/${path.basename(out)} in ${r.seconds} s. You cannot see it; nobody has looked at it.`
+  }
+  if (action === 'spec') { if (body.trim().length < 200) return 'Not saved: that is too short to be a spec.'; writeFileSync(path.join(ROOT, 'spec.md'), body.trim() + '\n'); writePlan(); return `The spec is saved (${body.trim().length} characters). The builder sees all of it with every job.` }
+  if (action === 'jobs') {
+    const { blocks, bad } = checkJobs('\n' + body); if (!blocks.length) return 'No jobs added: none of the text began with "### Job <number> — <name>".'
+    if (bad.length) return `No jobs added: job ${bad.join(', ')} has no test in a \`\`\`js block. Send the jobs again, each with its test.`
+    const have = new Set(jobBlocks().map((j) => j.n)), dup = blocks.map((b) => (b.match(/^### Job ([\d.]+)/) || [])[1]).filter((n) => have.has(n))
+    if (dup.length) return `No jobs added: job number ${dup.join(', ')} is already in the list. Numbers never repeat; use "rewrite" to change a job that is not built.`
+    writeFileSync(path.join(ROOT, 'jobs.md'), [...jobBlocks().map((j) => j.text), ...blocks].join('\n\n') + '\n'); writePlan()
+    return `Added ${blocks.length} job(s). The list now has ${jobBlocks().length}.`
+  }
+  if (action === 'rewrite' || action === 'drop') {
+    const n = (arg.match(/[\d.]+/) || [])[0], all = jobBlocks(), at = all.findIndex((j) => j.n === n)
+    if (at < 0) return `There is no job ${n}.`; if (kept().has(n)) return `Job ${n} is already built and kept; it cannot be changed. Add a new job that changes what it made.`
+    if (action === 'drop') all.splice(at, 1)
+    else { const { blocks, bad } = checkJobs('\n' + body); if (blocks.length !== 1 || bad.length || (blocks[0].match(/^### Job ([\d.]+)/) || [])[1] !== n) return `Not changed: send exactly one job, numbered ${n}, with its test.`; all[at] = { n, text: blocks[0] } }
+    writeFileSync(path.join(ROOT, 'jobs.md'), all.map((j) => j.text).join('\n\n') + '\n'); writePlan()
+    for (const f of ['splits.json', 'test-fixes.json']) { const p = path.join(ROOT, f); if (existsSync(p)) { const o = JSON.parse(read(p)); delete o[n]; writeFileSync(p, JSON.stringify(o)) } }
+    return action === 'drop' ? `Job ${n} is removed.` : `Job ${n} is replaced.`
+  }
+  if (action === 'build') {
+    if (!read(path.join(ROOT, 'spec.md'))) return 'Nothing built: there is no spec yet.'
+    if (!jobBlocks().some((j) => !kept().has(j.n))) return 'Nothing to build: every job in the list is kept.'
+    writePlan(); leadDown()
+    const left = Math.max(60, Math.round((UNTIL - Date.now()) / 1000))
+    node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
+    return cap(node([BUILD, 'status', '--plan', NAME]).stdout, 9000)
+  }
+  if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html'))) return 'There is no index.html in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`)], {}, 180000).stdout, 5000) }
+  if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html'))) return 'There is no index.html in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
+  return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, try, done.`
+}
+
+// ---------------------------------------------------------------- the loop
+let UNTIL = 0, UNTIL_TEXT = ''
+function until() { const [h, m] = String(args.until || '07:00').split(':').map(Number); const d = new Date(); const t = new Date(d); t.setHours(h, m || 0, 0, 0); if (t <= d) t.setDate(t.getDate() + 1); UNTIL = t.getTime(); UNTIL_TEXT = t.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' }) }
+const parse = (text) => { const at = text.search(/^DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^DO:\s*/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').trim(), body: restLines.join('\n') } }
+
+async function run() {
+  mkdirSync(ROOT, { recursive: true }); until()
+  if (existsSync(PIDF)) { try { process.kill(Number(read(PIDF)), 0); console.error(`this night build is already running (pid ${read(PIDF)})`); process.exit(1) } catch {} }
+  if (typeof args.ask === 'string') writeFileSync(path.join(ROOT, 'ask.txt'), args.ask + '\n')
+  if (!existsSync(path.join(ROOT, 'ask.txt'))) { console.error('give the instruction with --ask "<words>"'); process.exit(2) }
+  writeFileSync(PIDF, String(process.pid)); rmSync(STOP, { force: true })
+  const end = (why) => { leadDown(); rmSync(PIDF, { force: true }); log(`night ends: ${why}`) }
+  for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { end(`signal ${sig}`); process.exit(1) })
+  const MAX = Number(args.turns || 400)
+  log(`night starts: lead ${LEAD}${typeof args.effort === 'string' ? ` at ${args.effort}` : ''}, until ${UNTIL_TEXT}, at most ${MAX} turns; instruction: ${read(path.join(ROOT, 'ask.txt')).trim().replace(/\s+/g, ' ').slice(0, 160)}`)
+  let misses = 0
+  for (let t = turns().length + 1; t <= MAX; t++) {
+    const last = turns().slice(-6), late = Date.now() >= UNTIL || existsSync(STOP)
+    const history = last.length ? `WHAT YOU DID LAST (oldest first)\n\n${last.map((x, i) => `[turn ${x.turn}] DO: ${x.action} ${x.arg}\n${cap(x.result, i === last.length - 1 ? 12000 : 700)}`).join('\n\n')}` : 'This is your first turn. Nothing has been done yet.'
+    const ask = `${FACTS()}\n\n${state()}\n\n${history}\n\n${late ? 'TIME IS UP. Answer with "DO: done" and your report to the owner below it.' : 'What do you do next? One "DO:" line, and its text below it if it takes text.'}`
+    let reply
+    try { reply = await askLead([{ role: 'user', content: ask }]) } catch (e) { log(`turn ${t}: the lead did not answer (${String(e.message).slice(0, 140)})`); if (++misses >= 3) { end('the lead did not answer three times'); return } await new Promise((r) => setTimeout(r, 30000)); t--; continue }
+    const p = parse(reply.text)
+    if (!p) { log(`turn ${t}: no DO line in the answer (${reply.tokens} tokens)`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: '(none)', arg: '', result: 'Your answer had no line beginning with "DO:". Nothing was done. Answer with one DO line.' }) + '\n'); if (++misses >= 5) { end('five answers in a row without a DO line'); return } continue }
+    misses = 0
+    if (p.action === 'done' || late) { writeFileSync(path.join(ROOT, 'report.md'), `${p.body.trim() || reply.text.trim()}\n`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', result: 'report saved' }) + '\n'); end(late ? 'time is up; the report is saved' : 'the lead said it is done; the report is saved'); return }
+    const t0 = Date.now(); let result
+    try { result = await act(p.action, p.arg, p.body) } catch (e) { result = `That failed: ${String(e.message).slice(0, 400)}` }
+    appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: p.action, arg: p.arg.slice(0, 200), body: cap(p.body, 60000), result: cap(result, 14000), seconds: Math.round((Date.now() - t0) / 1000), tokens: reply.tokens }) + '\n')
+    log(`turn ${t}: ${p.action} ${p.arg.slice(0, 80)} (${reply.tokens} tokens, ${Math.round((Date.now() - t0) / 1000)} s) -> ${String(result).replace(/\s+/g, ' ').slice(0, 160)}`)
+  }
+  end('the turn limit was reached')
+}
+
+function status() {
+  const T = turns(), count = {}; for (const x of T) count[x.action] = (count[x.action] || 0) + 1
+  let alive = false; try { process.kill(Number(read(PIDF)), 0); alive = true } catch {}
+  console.log(`${alive ? 'RUNNING' : 'not running'} · ${T.length} turns · ${Object.entries(count).map(([k, v]) => `${k} ${v}`).join(', ') || 'nothing yet'}`)
+  console.log(`jobs: ${jobBlocks().length} written, ${[...kept()].length} kept · notes: ${existsSync(NOTES) ? readdirSync(NOTES).length : 0} · pictures: ${existsSync(path.join(GAME, 'art')) ? readdirSync(path.join(GAME, 'art')).length : 0} · report: ${existsSync(path.join(ROOT, 'report.md')) ? 'written' : 'not yet'}`)
+  for (const x of T.slice(-8)) console.log(`  [${x.turn}] ${x.at.slice(11, 16)} ${x.action} ${x.arg.slice(0, 60)} -> ${String(x.result).replace(/\s+/g, ' ').slice(0, 120)}`)
+}
+
+if (cmd === 'run') await run()
+else if (cmd === 'status') status()
+else if (cmd === 'stop') { mkdirSync(ROOT, { recursive: true }); writeFileSync(STOP, now()); console.log('the lead will be asked for its report at its next turn') }
+else { console.error('usage: night.mjs run --name <name> --ask "<instruction>" [--lead inkmini|qwen] [--effort medium] [--until 07:00] [--turns 400] | status --name <name> | stop --name <name>'); process.exit(2) }

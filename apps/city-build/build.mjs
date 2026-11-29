@@ -27,7 +27,7 @@ import { homedir, tmpdir } from 'node:os'
 const here = path.dirname(new URL(import.meta.url).pathname), repo = path.resolve(here, '../..')
 const [cmd, ...rest] = process.argv.slice(2)
 const args = Object.fromEntries(rest.reduce((a, x, i, all) => { if (x.startsWith('--')) a.push([x.slice(2), all[i + 1] && !all[i + 1].startsWith('--') ? all[i + 1] : true]); return a }, []))
-const PLAN = args.plan || 'pocket-metro', PLAN_DIR = path.join(here, PLAN)
+const PLAN = args.plan || 'pocket-metro', PLAN_DIR = path.join(process.env.CITY_PLAN_DIR || here, PLAN)   // CITY_PLAN_DIR: a plan kept outside the repo (a night build writes its own)
 const ROOT = path.join(process.env.CITY_BUILD_DIR || path.join(homedir(), 'city-build'), PLAN)
 const GAME = path.join(ROOT, 'game'), RUNS = path.join(ROOT, 'runs'), SHOTS = path.join(ROOT, 'shots')
 const JOURNAL = path.join(ROOT, 'journal.jsonl'), LOG = path.join(ROOT, 'build.log'), PIDF = path.join(ROOT, 'build.pid'), STOPF = path.join(ROOT, 'STOP'), FIXES = path.join(ROOT, 'test-fixes.json')
@@ -424,6 +424,11 @@ function status() {
 if (cmd === 'run') await build()
 else if (cmd === 'status') status()
 else if (cmd === 'stop') { writeFileSync(STOPF, ''); console.log('stops after the try in flight') }
+else if (cmd === 'lookpage') { // what a person sees: build.mjs lookpage <folder> [shot.png] prints the page's words, its controls and any errors
+  let seen = ''
+  const r = await pageCheck(path.resolve(process.argv[3]), async (page) => { await page.waitForTimeout(1500); seen = await page.evaluate(() => { const vis = (e) => { const c = getComputedStyle(e); return c.display !== 'none' && c.visibility !== 'hidden' && e.getClientRects().length > 0 }; const ctl = [...document.querySelectorAll('button, a[href], input, select, textarea, [role="button"]')].filter(vis).slice(0, 60).map((e) => `${e.tagName.toLowerCase()}${e.id ? '#' + e.id : ''}${e.type ? `[${e.type}]` : ''} "${(e.innerText || e.placeholder || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 40)}"`); return `TITLE: ${document.title}\nWORDS ON THE PAGE: ${(document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 2500)}\nCONTROLS A PERSON CAN SEE: ${ctl.join(' | ') || '(none)'}\nSIZE: page ${document.documentElement.scrollWidth}x${document.documentElement.scrollHeight} in a 1024x640 window; ${document.images.length} pictures, ${[...document.images].filter((i) => !i.naturalWidth).length} of them broken; ${document.querySelectorAll('canvas').length} canvas` }) }, { strict: true, shot: process.argv[4] || null })
+  console.log(seen || '(the page could not be read)'); console.log(r === true ? 'ERRORS: none, in both engines' : `PROBLEM: ${r}`); closeBrowsers(); process.exit(0)
+}
 else if (cmd === 'trypage') { // run one page test against a folder: build.mjs trypage <folder> '<expression>'
   const r = await pageCheck(path.resolve(process.argv[3]), (page) => page.evaluate(process.argv[4])); console.log(r === true ? 'passed in both engines' : `FAILED: ${r}`); closeBrowsers(); process.exit(r === true ? 0 : 1)
 }

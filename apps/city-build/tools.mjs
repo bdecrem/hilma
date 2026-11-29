@@ -38,14 +38,15 @@ export async function read(url, cap = 8000) {
   return t.slice(0, cap)
 }
 
-// A picture from FLUX.2 klein (Black Forest Labs, open weights) through mflux, on this machine.
-const MFLUX = process.env.OLA_MFLUX || path.join(HOME, 'big-test/imgtool/venv/bin/mflux-generate-flux2')
+// A picture from FLUX.1 schnell (Black Forest Labs, open weights, 4-bit) through mflux, on this machine.
+// Not FLUX.2 klein: its text encoder is a Qwen model, and a Chinese-lab model needs Bart's yes (Nov 28).
+const MFLUX = process.env.OLA_MFLUX || path.join(HOME, 'big-test/imgtool/venv/bin/mflux-generate')
 export function image(out, prompt, width = 768, height = 768, seed = 0) {
   if (!existsSync(MFLUX)) throw new Error('the image tool is not installed on this machine')
   mkdirSync(path.dirname(path.resolve(out)), { recursive: true })
   const snap = (n) => Math.max(256, Math.min(1024, Math.round(Number(n) / 16) * 16))
   const t0 = Date.now()
-  const r = spawnSync(MFLUX, ['--model', 'flux2-klein-4b', '--steps', '4', '--width', String(snap(width)), '--height', String(snap(height)), '--seed', String(seed || Math.floor(Math.random() * 1e6)), '--prompt', String(prompt).slice(0, 1200), '--output', path.resolve(out)], { encoding: 'utf8', timeout: 600000 })
+  const r = spawnSync(MFLUX, ['--model', 'madroid/flux.1-schnell-mflux-4bit', '--base-model', 'schnell', '--steps', '4', '--width', String(snap(width)), '--height', String(snap(height)), '--seed', String(seed || Math.floor(Math.random() * 1e6)), '--prompt', String(prompt).slice(0, 1200), '--output', path.resolve(out)], { encoding: 'utf8', timeout: 600000 })
   if (r.status !== 0 || !existsSync(out)) throw new Error(`no picture: ${String(r.stderr || r.error || '').trim().split('\n').slice(-2).join(' ').slice(0, 300)}`)
   return { file: path.resolve(out), seconds: Math.round((Date.now() - t0) / 1000) }
 }
