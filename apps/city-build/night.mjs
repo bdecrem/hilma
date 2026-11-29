@@ -171,7 +171,8 @@ async function masterPlan() {
     if (bm('start', 'inkling2-small').status !== 0) throw new Error('Inkling 2 Small did not start')
     log('the Master Planner has the request; its words arrive in master-stream.txt')
     const { spawn } = await import('node:child_process')
-    await new Promise((done) => { const c = spawn('/bin/sh', ['-c', `/usr/bin/curl -sN -m 14400 -H "Authorization: Bearer $(cat $HOME/.ola/bigmodel.key)" -H 'content-type: application/json' http://127.0.0.1:8090/v1/chat/completions -d @${JSON.stringify(payload)} > ${JSON.stringify(stream)}`], { stdio: 'ignore' }); c.on('exit', done) })
+    await new Promise((done) => { const hdr = path.join(ROOT, '.master-header'); writeFileSync(hdr, `Authorization: Bearer ${readFileSync(path.join(homedir(), '.ola/bigmodel.key'), 'utf8').trim()}\n`, { mode: 0o600 })   // the key goes in a file, never on a command line (ps shows command lines)
+      const c = spawn('/bin/sh', ['-c', `/usr/bin/curl -sN -m 14400 -H @${JSON.stringify(hdr)} -H 'content-type: application/json' http://127.0.0.1:8090/v1/chat/completions -d @${JSON.stringify(payload)} > ${JSON.stringify(stream)}`], { stdio: 'ignore' }); c.on('exit', () => { rmSync(hdr, { force: true }); done() }) })
     for (const line of read(stream).split('\n')) { if (!line.startsWith('data: ')) continue; try { const d = JSON.parse(line.slice(6)).choices?.[0]?.delta || {}; if (d.content) text += d.content; if (d.reasoning_content || d.reasoning) think += String(d.reasoning_content || d.reasoning).length } catch {} }
   } catch (e) { log(`the Master Planner failed: ${String(e.message).slice(0, 160)}`) }
   bm('back')
