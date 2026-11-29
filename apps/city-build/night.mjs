@@ -186,7 +186,9 @@ async function act(action, arg, body) {
   if (action === 'search') return JSON.stringify(await tools.search(arg || body), null, 1)
   if (action === 'read') { const what = (arg || body).trim().split(/\s+/)[0]; if (/^https?:/i.test(what)) return await tools.read(what)
     const f = path.resolve(GAME, what.replace(/^\/+/, '')); if (!f.startsWith(GAME + path.sep) || !existsSync(f) || !statSync(f).isFile()) return `No such file in the game: ${what}. The game's files: ${existsSync(GAME) ? readdirSync(GAME, { recursive: true }).filter((x) => !String(x).startsWith('.git') && !/\.png$/.test(String(x))).slice(0, 80).join(', ') : 'none yet'}`
-    return cap(read(f), 16000) }
+    // A long file comes in parts of 16,000 characters: "read public/app.js 2" is the second part.
+    const whole = read(f), parts = Math.max(1, Math.ceil(whole.length / 16000)), n = Math.min(parts, Math.max(1, parseInt((arg || body).trim().split(/\s+/)[1], 10) || 1))
+    return parts === 1 ? whole : `${what}, part ${n} of ${parts} (for another part: read ${what} <number>)\n${whole.slice((n - 1) * 16000, n * 16000)}` }
   if (action === 'note') { const n = safe(arg); if (!n || !body.trim()) return 'Nothing saved: a note needs a name on the DO line and text below it.'; mkdirSync(NOTES, { recursive: true }); writeFileSync(path.join(NOTES, `${n}.md`), body.trim() + '\n'); return `Saved as "${n}" (${body.trim().length} characters).` }
   if (action === 'open') { if (/^spec\b/i.test(arg)) return read(path.join(ROOT, 'spec.md')) || 'There is no spec yet.'; const jn = (arg.match(/^jobs?\s*([\d.]+)?/i) || [])[1]; if (/^jobs?\b/i.test(arg)) return cap(jobBlocks().filter((j) => !jn || j.n === jn).map((j) => j.text).join('\n\n'), 30000) || 'No such job.'; const f = path.join(NOTES, `${safe(arg)}.md`); return existsSync(f) ? read(f) : `No note named "${safe(arg)}". ("open spec" and "open job 3" also work.)` }
   if (action === 'picture') {
