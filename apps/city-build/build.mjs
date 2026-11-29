@@ -48,14 +48,16 @@ export function parsePlan(text) {
     const m = part.match(/^### Job (\d+(?:\.\d+)?) — (.+)$/m); if (!m) continue
     const body = part.replace(/\n\*\*Build order:\*\*[\s\S]*$/, '').trim()
     const file = (body.match(/\*\*File:\*\* (.+)/) || [, ''])[1]
-    const testAt = body.search(/^- \*\*(Test|Screenshot check)/m)
+    const testAt = body.search(/^-\s*(?:\*\*)?(Test|Screenshot check)/m)
     const testPart = body.slice(Math.max(0, testAt)), testFile = (file.match(/test\/[\w.-]+\.js/) || [null])[0]
     // Each code block under Test is a node test (its label names a test file, or the job's File line does)
     // or a page test (the label says "page", or there is no test file): "- **Test (node, test/sim.test.js):**", "- **Test (page):**".
     const nodeBlocks = [], pageBlocks = []
     for (const b of testPart.matchAll(/```js\n([\s\S]*?)```/g)) {
-      const label = (testPart.slice(0, b.index).match(/^- \*\*[^\n]*$/gm) || ['']).pop(), named = (label.match(/test\/[\w.-]+\.js/) || [null])[0]
+      const label = (testPart.slice(0, b.index).match(/^-\s*(?:\*\*)?(?:Test|Screenshot check)[^\n]*$/gm) || ['']).pop(), named = (label.match(/test\/[\w.-]+\.js/) || [null])[0]
       if (named) nodeBlocks.push({ file: named, code: b[1].trimEnd() })
+      // Nov 29: the lead wrote "Test (node):" with no file name and the plain test was run in the page ("require is not defined", both size runs).
+      else if (/\(node/i.test(label) || /node:test|\brequire\(|^\s*import\s/m.test(b[1])) nodeBlocks.push({ file: testFile || `test/job${String(m[1]).replace('.', '-')}.test.js`, code: b[1].trimEnd() })
       else if (/\(page/i.test(label) || !testFile) pageBlocks.push(b[1].trimEnd())
       else nodeBlocks.push({ file: testFile, code: b[1].trimEnd() })
     }
