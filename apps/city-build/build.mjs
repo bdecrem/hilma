@@ -314,7 +314,7 @@ async function build() {
   for (const j of plan.jobs) if (fixes[j.n]) applyFix(j, fixes[j.n])
   const gw = sh(`${JSON.stringify(path.join(repo, 'apps/activist-ai/tickets/gateway.sh'))} ${BUILDER}`).out
   const gwPid = Number((gw.match(/gateway pid (\d+)/) || [])[1]) || null
-  const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } closeBrowsers(); rmSync(PIDF, { force: true }) }
+  const finish = (why) => { log(`build ends: ${why}`); if (gwPid) { try { process.kill(gwPid) } catch {} } closeBrowsers(); rmSync(PIDF, { force: true }); setTimeout(() => process.exit(0), 2000).unref() }
   for (const sig of ['SIGTERM', 'SIGINT', 'SIGHUP']) process.on(sig, () => { finish(`signal ${sig}`); process.exit(1) })
   for (const ev of ['uncaughtException', 'unhandledRejection']) process.on(ev, (e) => { finish(`crash: ${String(e && e.stack || e).split('\n').slice(0, 3).join(' ')}`); process.exit(3) })
   await new Promise((r) => setTimeout(r, 2500))
