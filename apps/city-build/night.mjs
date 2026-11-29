@@ -5,7 +5,7 @@
 // It holds no plan of its own: research, ideas, choices, the spec, the jobs and their tests are the lead's.
 //
 //   node apps/city-build/night.mjs run --name <name> --ask "<Bart's instruction>" [--lead inkmini|qwen] [--effort medium]
-//                                      [--planner small] [--until 07:00] [--turns 400]
+//                                      [--planner small|inkmini] [--until 07:00] [--turns 400]
 //   node apps/city-build/night.mjs status --name <name>      node apps/city-build/night.mjs stop --name <name>
 //
 // Everything is kept in ~/city-build/<name>/: notebook/ (the lead's own notes), spec.md, jobs.md, game/,
@@ -26,7 +26,7 @@ const LOG = path.join(ROOT, 'night.log'), TURNS = path.join(ROOT, 'turns.jsonl')
 const LEAD = args.lead === 'qwen' ? 'qwen' : 'inkmini'
 // --planner small: the Master Planner (Inkling 2 Small, on this machine, thinking medium) writes the master plan
 // once, from the owner's instruction and the lead's research notes. Until it exists the lead may only research.
-const PLANNER = args.planner === 'small' ? 'small' : null, MASTER = path.join(ROOT, 'master-plan.md')
+const PLANNER = args.planner === 'small' ? 'small' : args.planner === 'inkmini' ? 'inkmini' : null, MASTER = path.join(ROOT, 'master-plan.md')
 const RESEARCH_TURNS = Number(args['research-turns'] || 30), RESEARCH_MIN = Number(args['research-minutes'] || 40)
 const BUILD = path.join(here, 'build.mjs'), BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
 const now = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' })
@@ -66,7 +66,8 @@ and get it built. Change it only where the builder's limits force you to.` : `FI
 notebook (14,000 characters). So: search, read, and save what it needs as notes. Then answer "DO: masterplan".`) + '\n\n' : ''}FACTS
 
 - The builder sees the spec, one job, the files and the tests. Never your notebook.
-- Job size: aim for 9 to 12 builder steps (a step is one read, edit or command), some of 13 to 20, none tiny.
+- Job size: 10 to 25 builder steps (a step is one read, edit or command), none tiny, one feature a job.
+  A try is cut off at 50 steps, and no try over 40 has ever been kept.
 - A job is kept when its test passes and all earlier tests still pass. Tests must use the page as a person
   does. A test that disagrees with the spec loses the job.
 - Plain HTML, CSS, JavaScript and Node 26 built-ins (node:http, node:crypto, node:sqlite). No libraries.
@@ -74,7 +75,7 @@ notebook (14,000 characters). So: search, read, and save what it needs as notes.
   serves the page at /. A talking character: server.js posts { system, messages } to process.env.TALK_URL
   and gets { reply }.
 - Pictures: "DO: picture". You cannot see them, or the screen; "look" gives you the page as words.
-- A job takes one to three minutes, so the night holds a few hundred. Last night's 16-job game was thin.
+- A job takes two to ten minutes, so the night holds dozens. Last night's 16-job game was thin.
   A working game is the start: keep making it deeper, round after round. "done" is refused until the end.
 - Now: ${now()} Pacific. The night ends ${UNTIL_TEXT}.
 
@@ -106,7 +107,7 @@ DO: jobs                    add the jobs below to the list
 DO: rewrite <job number>    replace a job that is not built
 DO: drop <job number>
 DO: build                   build the jobs not built yet
-DO: look                    the game as a person sees it, in words
+DO: look                    the game as a person sees it, in words; a page test below it runs first (to sign in)
 DO: try                     run the page test below against the game
 DO: done                    your report to the owner goes below`
 
@@ -144,7 +145,7 @@ const checkJobs = (text) => { const blocks = text.split(/\n(?=### Job )/).map((b
 const PLAN_FACTS = `FACTS FOR YOUR PLAN (measured on this machine)
 - You write the master plan once. After you, an Engineering Lead (a smaller model) turns it into a spec and small
   jobs with tests, and small coding agents build the jobs one at a time until ${'${UNTIL}'}. Nobody is awake.
-- The coding agents are small models. A job for one of them is a piece of about 9 to 20 steps (a step is
+- The coding agents are small models. A job for one of them is a piece of about 10 to 25 steps (a step is
   one read, edit or command): one screen, one rule set, one server route with its table. Bigger pieces
   are cut into jobs by the Engineering Lead.
 - The result is plain HTML, CSS and JavaScript plus a Node 26 server on this machine (built-in modules only:
@@ -163,6 +164,18 @@ async function masterPlan() {
   const notes = existsSync(NOTES) ? readdirSync(NOTES).filter((f) => f.endsWith('.md')).map((f) => `## ${f.replace(/\.md$/, '')}\n${read(path.join(NOTES, f)).trim()}`).join('\n\n') : ''
   const ask = `You are the Master Planner of an overnight software build. This is the owner's instruction, in his words:\n\n${read(path.join(ROOT, 'ask.txt')).trim()}\n\n${PLAN_FACTS.replace('${UNTIL}', UNTIL_TEXT)}\n\nRESEARCH NOTES (the Engineering Lead searched the web for you and wrote these)\n\n${cap(notes, 14000) || '(no notes were written)'}\n\nWrite the master plan now, as plain text: the ideas you weighed where the owner asks for several, your picks and why, and the plan the Engineering Lead builds from: what this is, what a person can do in it by morning, what is in and what is left out for one night, and the parts in the order to build them. No code and no tests: those are the Engineering Lead's. At most about 2,500 words.`
   writeFileSync(path.join(ROOT, 'master-ask.txt'), ask)
+  // --planner inkmini (Nov 29): the same request to Ola's own model. One try gave a plan like Small's in 66 s
+  // against 68 min, with nothing unloaded. Without the last line it answered with a tool call and no plan.
+  if (PLANNER === 'inkmini') {
+    const t0 = Date.now(); let text = ''
+    try { const res = await fetch('http://127.0.0.1:8080/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${readFileSync(path.join(homedir(), '.ola/model-key'), 'utf8').trim()}`, 'content-type': 'application/json' }, signal: AbortSignal.timeout(30 * 60000),
+        body: JSON.stringify({ model: 'inkling', max_tokens: 20000, reasoning_effort: typeof args['planner-effort'] === 'string' ? args['planner-effort'] : 'high', messages: [{ role: 'user', content: `${ask}\n\nYou have no tools here. Write the whole plan now, as plain text.` }] }) })
+      text = String((await res.json()).choices?.[0]?.message?.content || '') } catch (e) { log(`the Master Planner failed: ${String(e.message).slice(0, 160)}`) }
+    const sec = Math.round((Date.now() - t0) / 1000)
+    if (text.trim().length < 400) { writeFileSync(MASTER, `(The Master Planner gave no usable plan. Engineering Lead: you decide the concept, the art style and the scope yourself, from the owner's instruction and your notes.)\n`); log(`the Master Planner (Inkmini) gave no usable plan (${sec} s, ${text.length} characters)`); return 'The Master Planner gave no usable plan. You decide everything yourself now.' }
+    writeFileSync(MASTER, text.trim() + '\n'); log(`the master plan is written by Inkmini: ${sec} s, ${text.trim().length} characters`)
+    return `The master plan is written (${sec} seconds). It is shown in full under "WHERE THINGS STAND" from now on.`
+  }
   const payload = path.join(ROOT, 'master-payload.json'), stream = path.join(ROOT, 'master-stream.txt')
   writeFileSync(payload, JSON.stringify({ model: 'big', stream: true, max_tokens: 9000, reasoning_effort: typeof args['planner-effort'] === 'string' ? args['planner-effort'] : 'medium', messages: [{ role: 'user', content: ask }] }))
   log(`the Master Planner (Inkling 2 Small, thinking ${typeof args['planner-effort'] === 'string' ? args['planner-effort'] : 'medium'}) is being loaded; Ola's own model is unloaded until it is done`)
@@ -219,6 +232,10 @@ async function act(action, arg, body) {
   if (action === 'build') {
     if (!read(path.join(ROOT, 'spec.md'))) return 'Nothing built: there is no spec yet.'
     if (!jobBlocks().length) return 'Nothing built: there are no jobs yet.'
+    // A job that failed every try is not built again as it is (night1: 25 tries went into one job this way).
+    const SF = path.join(ROOT, 'stuck.json'), was = existsSync(SF) ? JSON.parse(read(SF)) : null, same = was && jobBlocks().find((j) => j.n === was.job)
+    if (same && same.text === was.text && !kept().has(was.job)) return `Not built: job ${was.job} failed every try last time and it has not changed. Rewrite job ${was.job} (its build text, or its test if the test is what is wrong), or drop it and add jobs that get there another way. Then build.`
+    rmSync(SF, { force: true })
     writePlan(); leadDown()
     const left = Math.max(60, Math.round((UNTIL - Date.now()) / 1000))
     node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
@@ -226,9 +243,10 @@ async function act(action, arg, body) {
     const SP = path.join(ROOT, 'splits.json'); let synced = []
     if (existsSync(SP)) { const sp = JSON.parse(read(SP)), all = jobBlocks(); for (const n of Object.keys(sp)) { const at = all.findIndex((j) => j.n === n); const { blocks } = checkJobs('\n' + sp[n]); if (at >= 0 && blocks.length) { all.splice(at, 1, ...blocks.map((text) => ({ n: (text.match(/^### Job ([\d.]+)/) || [])[1], text }))); delete sp[n]; synced.push(n) } } if (synced.length) { writeFileSync(path.join(ROOT, 'jobs.md'), all.map((j) => j.text).join('\n\n') + '\n'); writeFileSync(SP, JSON.stringify(sp)); writePlan() } }
     const status = node([BUILD, 'status', '--plan', NAME]).stdout, stuck = (read(path.join(ROOT, 'build.log')).trim().split('\n').pop().match(/build ends: job ([\d.]+) failed/) || [])[1]
+    if (stuck) { const j = jobBlocks().find((x) => x.n === stuck); if (j) writeFileSync(path.join(ROOT, 'stuck.json'), JSON.stringify({ job: stuck, text: j.text })) }
     return cap(status, 9000) + (synced.length ? `\n\nThe build cut job ${synced.join(', ')} into smaller parts; they are in your job list now under their own numbers.` : '') + (stuck ? `\n\nJob ${stuck} failed every try. Building again without a change will fail the same way. Read why above, then rewrite job ${stuck} (its build text, or its test if the test is what is wrong), or drop it and add jobs that get there another way.` : '')
   }
-  if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`)], {}, 180000).stdout, 5000) }
+  if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); const first = ((body.match(/```(?:js)?\n([\s\S]+?)```/) || [])[1] || (/\buser\.|document\./.test(body) ? body : '')).trim(); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`), ...(first ? [first] : [])], {}, 180000).stdout, 5000) }
   if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
   return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, try, done.`
 }
@@ -253,8 +271,15 @@ async function run() {
   for (let t = turns().length + 1; t <= MAX; t++) {
     if (PLANNER && !existsSync(MASTER) && (t - empty > RESEARCH_TURNS || Date.now() - START > RESEARCH_MIN * 60000)) { log(`turn ${t}: research time is over; the Master Planner is asked now`); const result = await masterPlan(); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'masterplan', arg: '(asked for you: research time was over)', result }) + '\n'); continue }
     const last = turns().slice(-6), late = Date.now() >= UNTIL || existsSync(STOP)
-    const history = last.length ? `WHAT YOU DID LAST (oldest first)\n\n${last.map((x, i) => `[turn ${x.turn}] DO: ${x.action} ${x.arg}\n${cap(x.result, i === last.length - 1 ? 12000 : 700)}`).join('\n\n')}` : 'This is your first turn. Nothing has been done yet.'
-    const ask = `${FACTS()}\n\n${state()}\n\n${history}\n\n${late ? 'TIME IS UP. Answer with "DO: done" and your report to the owner below it.' : `What do you do next? Your answer must BEGIN with the line "DO: <action>"${misses ? ' (your last answer had no DO line, so nothing happened and the turn was lost)' : ''}. Do not announce what you will do: do it. Its text goes below the DO line if it takes text.`}`
+    // What the lead has read of the game since the last build stays in front of it, in full (night1: with only
+    // six turns of memory it read the same file 256 times).
+    const all = turns(), since = all.slice(all.map((x) => x.action).lastIndexOf('build') + 1), open = new Map()
+    for (const x of since) if (x.action === 'read' && !/^https?:/i.test(x.arg) && !/^No such file/.test(x.result || '')) { const k = x.arg.trim().split(/\s+/).slice(0, 2).join(' '); open.delete(k); open.set(k, x) }
+    const shown = [...open.entries()].slice(-4), isShown = (x) => shown.some(([, y]) => y.turn === x.turn)
+    const files = shown.length ? `FILES OF THE GAME YOU HAVE READ SINCE THE LAST BUILD (in full; do not read them again)\n\n${shown.map(([k, x]) => `--- ${k} ---\n${x.result}`).join('\n\n')}\n\n` : ''
+    const trail = all.length > 6 ? `YOUR LAST ${Math.min(40, all.length)} ACTIONS, IN ORDER: ${all.slice(-40).map((x) => `${x.action}${x.arg ? ' ' + x.arg.slice(0, 30) : ''}`).join(' · ')}\n\n` : ''
+    const history = last.length ? `WHAT YOU DID LAST (oldest first)\n\n${last.map((x, i) => `[turn ${x.turn}] DO: ${x.action} ${x.arg}\n${isShown(x) ? '(shown above, under the files you have read)' : cap(x.result, i === last.length - 1 ? 12000 : 700)}`).join('\n\n')}` : 'This is your first turn. Nothing has been done yet.'
+    const ask = `${FACTS()}\n\n${state()}\n\n${files}${trail}${history}\n\n${late ? 'TIME IS UP. Answer with "DO: done" and your report to the owner below it.' : `What do you do next? Your answer must BEGIN with the line "DO: <action>"${misses ? ' (your last answer had no DO line, so nothing happened and the turn was lost)' : ''}. Do not announce what you will do: do it. Its text goes below the DO line if it takes text.`}`
     let reply
     try { reply = await askLead([{ role: 'user', content: ask }]) } catch (e) { log(`turn ${t}: the lead did not answer (${String(e.message).slice(0, 140)})`); if (++misses >= 3) { end('the lead did not answer three times'); return } await new Promise((r) => setTimeout(r, 30000)); t--; continue }
     let p = parse(reply.text)
@@ -270,7 +295,7 @@ async function run() {
     if (p.action === 'done' || late) { writeFileSync(path.join(ROOT, 'report.md'), `${p.body.trim() || reply.text.trim()}\n`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', result: 'report saved' }) + '\n'); end(late ? 'time is up; the report is saved' : 'the lead said it is done; the report is saved'); return }
     const t0 = Date.now(); let result
     try { result = await act(p.action, p.arg, p.body) } catch (e) { result = `That failed: ${String(e.message).slice(0, 400)}` }
-    appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: p.action, arg: p.arg.slice(0, 200), body: cap(p.body, 60000), result: cap(result, 14000), seconds: Math.round((Date.now() - t0) / 1000), tokens: reply.tokens }) + '\n')
+    appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: p.action, arg: p.arg.slice(0, 200), body: cap(p.body, 60000), result: cap(result, 17000), seconds: Math.round((Date.now() - t0) / 1000), tokens: reply.tokens }) + '\n')
     log(`turn ${t}: ${p.action} ${p.arg.slice(0, 80)} (${reply.tokens} tokens, ${Math.round((Date.now() - t0) / 1000)} s) -> ${String(result).replace(/\s+/g, ' ').slice(0, 160)}`)
   }
   end('the turn limit was reached')
@@ -286,7 +311,8 @@ function status() {
 
 async function play() {   // open the game for a person: its server (when it has one) and the talk relay, until Ctrl-C
   const { spawn } = await import('node:child_process'); const port = Number(args.port || 4500)
-  try { tools.serveTalk(4480).on('error', () => {}) } catch {}
+  // The relay's port may be held by a night run that ends later: keep trying until this one has it.
+  const relay = () => { try { tools.serveTalk(4480).on('error', () => setTimeout(relay, 20000)) } catch { setTimeout(relay, 20000) } }; relay()
   if (!existsSync(path.join(GAME, 'server.js'))) { console.log(`this game has no server: open ${path.join(GAME, 'index.html')}`); return }
   const data = path.join(ROOT, 'play-data'); mkdirSync(data, { recursive: true })
   spawn(process.execPath, ['server.js'], { cwd: GAME, env: { ...process.env, PORT: String(port), DATA_DIR: data, TALK_URL: 'http://127.0.0.1:4480/talk' }, stdio: 'inherit' })
