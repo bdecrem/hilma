@@ -154,8 +154,8 @@ function state() {
   const spec = read(path.join(ROOT, 'spec.md'))
   return `WHERE THINGS STAND
 
-${PLANNER && existsSync(MASTER) ? `THE MASTER PLAN (from the Master Planner)\n${cap(read(MASTER).trim(), 20000)}\n\n` : ''}Your notebook:
-${notes.join('\n') || '(empty)'}
+${PLANNER && existsSync(MASTER) ? `THE MASTER PLAN (from the Master Planner)\n${cap(read(MASTER).trim(), 20000)}\n\n` : ''}Your notebook, in full (you do not need to open these):
+${existsSync(NOTES) && readdirSync(NOTES).length ? cap(readdirSync(NOTES).filter((f) => f.endsWith('.md')).map((f) => `--- note "${f.replace(/\.md$/, '')}" ---\n${read(path.join(NOTES, f)).trim()}`).join('\n\n'), 24000) : '(empty)'}
 
 THE SPEC AS IT STANDS (the builder sees this with every job)
 ${spec ? cap(spec.trim(), 16000) : '(none yet)'}
