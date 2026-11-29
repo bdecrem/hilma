@@ -1195,7 +1195,7 @@ if (cmd === 'overrides') {
 async function handbookLine(id) {
   try {
     let on = id === 'OLA-524'
-    if (!on) { const t = await db.from('venture_issues').select('links').eq('id', 'OLA-524').maybeSingle(); on = JSON.stringify(t.data?.links || []).includes(`"${id}"`) }
+    if (!on) { const t = await db.from('venture_issues').select('tracker').eq('id', 'OLA-524').maybeSingle(); on = JSON.stringify(t.data?.tracker || []).includes(`"${id}"`) }
     if (!on) return
     const f = new URL('../../apps/venture/private/FACTORY-HANDBOOK.md', import.meta.url).pathname
     const min = existsSync(f) ? Math.round((Date.now() - statSync(f).mtimeMs) / 60000) : null
