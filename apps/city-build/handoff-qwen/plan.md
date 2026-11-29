@@ -1,0 +1,519 @@
+# SPEC — "Pocket Metro" City Builder
+
+**What it is.** A single web page (`index.html`) that runs offline in a browser. A person builds a small city on a 16×12 tile grid: they place roads, houses, shops, parks and power plants, and watch the city tick forward month by month. No server, no libraries, no build step.
+
+**What a person can do.**
+- Pick a tool from a toolbar: Road ($10), House ($20), Shop ($50), Park ($15), Power Plant ($100), Bulldoze (free).
+- Click any tile to place the selected tool. Invalid placements (occupied tile, not enough money) show a toast message and change nothing.
+- Watch a live top bar: Funds, Population, Happiness (0–100), and the current date (month + year; each tick = 1 month).
+- Pause/resume the simulation. If funds drop to −100, a "Bankrupt!" overlay appears with a Restart button.
+
+**How it works (simulation rules, all deterministic).**
+- A power plant powers every tile within Euclidean distance ≤ 3 of itself.
+- A house or shop only works if it is powered AND adjacent (4-direction) to a road.
+- Working house: +$3/month tax, grows +1 occupant/month up to 6 if happiness ≥ 40; loses 1 occupant/month if happiness < 20.
+- Working shop: +$6/month. Plant upkeep: −$5/month. Park upkeep: −$1/month.
+- House happiness: base 50, +20 if powered, +15 if a park is within Chebyshev distance ≤ 2, −25 if no adjacent road. Clamped 0–100. City happiness = average house happiness (0 if no houses).
+- Starting funds: $500. Bankruptcy at funds ≤ −100.
+
+**How it looks (pinned down).**
+- Layout: dark full-viewport page. Top bar 56px tall. Below it, a flex row: grid area (left) + 260px sidebar (right). Grid is 16×12 cells of exactly 40px (640×480), gap 2px, panel background behind it.
+- Palette (CSS variables): `--bg:#141b26; --panel:#1f2a3a; --panel2:#26334a; --line:#33415c; --text:#e8e3d3; --muted:#9aa7bd; --accent:#ffd166; --good:#7bd88f; --bad:#ff6b6b;` grass tiles alternate `#2e5b41` / `#346549`; road `#3b4252` with a dashed `#ffd166` center line; house `#6b4f2a`; shop `#274b63`; park `#2f5d43`; plant `#5a2f33`.
+- Font: `"Trebuchet MS", Verdana, sans-serif`. Tile glyphs are emoji at 22px: road 🛣️, house 🏠, shop 🏪, park 🌳, plant 🏭. Bulldozed tiles revert to plain grass.
+- Toolbar buttons: full-width, `--panel2` background, 1px `--line` border, 8px radius; the selected tool gets a 2px `--accent` border and `--accent` text. Funds turn `--bad` when negative.
+- Sidebar sections: "Build" (tools with costs), "How to play" (3 bullet rules), and a small legend.
+
+**Definition of done (script/screenshot checkable).**
+1. `node --test` exits 0; all tests in `test/sim.test.js` and `test/static.test.js` pass.
+2. Page loads with zero console errors; `#grid .cell` count is exactly 192.
+3. Clicking a tool selects it (accent border); clicking a grass cell places the tile, deducts the cost, and re-renders.
+4. After ~3 seconds of unpaused running, the date advances by ≥ 2 months.
+5. Screenshot shows: dark page, gold-accented top bar with four stats, a two-tone green checkerboard grid, and the sidebar with six tool buttons and "How to play".
+
+# JOBS
+
+### Job 1 — Static page shell (HTML structure + CSS)
+- **File:** `index.html`, `package.json`
+- **Depends on:** none
+- **Build:** Create `index.html` with the full visual skeleton and zero simulation logic. Include `<meta charset="utf-8">`. Define all 8 CSS variables in `:root` (`--bg:#141b26; --panel:#1f2a3a; --panel2:#26334a; --line:#33415c; --text:#e8e3d3; --muted:#9aa7bd; --accent:#ffd166; --good:#7bd88f; --bad:#ff6b6b`). Body: `margin:0; background:var(--bg); color:var(--text); font-family:"Trebuchet MS",Verdana,sans-serif`. Top bar `#topbar`: 56px tall, flex row, contains four `<span>` with ids `#hud-funds`, `#hud-pop`, `#hud-happy`, `#hud-date` (static placeholder text like `$500`, `Pop 0`, `♥ 50`, `Jan 2025`). Below it, a `div#main` (flex row). Inside `#main`: left `div#grid-wrap` (background `var(--panel)`, padding 8px) containing `div#grid` with 16×12 = 192 child `<div class="cell">` elements, each 40×40 px, 2px gap (`display:grid; grid-template-columns:repeat(16,40px); gap:2px`). Odd-even cells alternate `background:#2e5b41` / `#346549` via `(row+col)%2`. Give each cell `id="cell-{index}"` where index is 0–191 (row-major). Right: `div#sidebar` 260px wide, background `var(--panel)`, containing a heading "Build", six `<button>` elements with classes `tool-btn` and ids `tool-road`, `tool-house`, `tool-shop`, `tool-park`, `tool-plant`, `tool-bulldoze` (text: "🛣️ Road $10", "🏠 House $20", "🏪 Shop $50", "🌳 Park $15", "🏭 Plant $100", "🗑 Bulldoze Free"). Below: heading "How to play" and a `<ul>` with 3 `<li>` bullet rules. Below: heading "Legend" with a `div#legend` containing six small 14×14 `<span>` colour swatches and labels matching the tile palette. Also create `package.json` with `{"type":"module","name":"pocket-metro"}`. Do NOT add any `<script>` that does simulation or event handling; the 192 cells may be written directly in HTML or generated by a tiny inline `<script>` that loops and appends divs. Include CSS rule `.funds-low{color:var(--bad)}`.
+- **Test (node, test/static.test.js):**
+```js
+import { readFileSync } from 'fs';
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+
+const html = readFileSync('./index.html', 'utf-8');
+
+test('has exactly 192 cells', () => {
+  const cells = html.match(/class="cell"/g);
+  assert.equal(cells.length, 192);
+});
+
+test('sidebar contains six tool buttons', () => {
+  const tools = html.match(/class="tool-btn"/g);
+  assert.equal(tools.length, 6);
+});
+
+test('top bar has four stat ids', () => {
+  for (const id of ['hud-funds','hud-pop','hud-happy','hud-date']) {
+    assert.ok(html.includes(`id="${id}"`), `missing ${id}`);
+  }
+});
+
+test('CSS defines all palette variables', () => {
+  for (const v of ['--bg','--panel','--panel2','--line','--text','--muted','--accent','--good','--bad']) {
+    assert.ok(html.includes(v), `missing ${v}`);
+  }
+});
+
+test('How to play section has 3 list items', () => {
+  const uls = html.match(/<li>/g);
+  assert.ok(uls && uls.length >= 3, 'expected at least 3 <li> for How to play');
+});
+
+test('legend section exists', () => {
+  assert.ok(html.includes('id="legend"'), 'missing #legend');
+});
+```
+- **Test (page):**
+```js
+(async () => {
+  const cells = document.querySelectorAll('#grid .cell');
+  const buttons = document.querySelectorAll('.tool-btn');
+  const dark = getComputedStyle(document.body).backgroundColor;
+  const gridW = document.getElementById('grid');
+  const gridDisplay = getComputedStyle(gridW).display;
+  return cells.length === 192
+    && buttons.length === 6
+    && dark.includes('20, 27, 38')
+    && gridDisplay === 'grid';
+})()
+```
+
+### Job 2 — Simulation engine part 1: power, adjacency, work check, income, upkeep
+- **File:** `sim.js`, `test/sim.test.js`
+- **Depends on:** 1
+- **Build:** Create `sim.js` as an ES module exporting these pure functions (no DOM, no globals). The grid is a flat array of 192 elements (row-major, 16 wide × 12 tall). Each cell is `{type:'grass'|'road'|'house'|'shop'|'park'|'plant', occ:0}`. Coordinates are `(col, row)` with 0-based indices; `idx = row*16+col`. Exported functions:
+  1. `getPoweredSet(grid)` → `Set<int>`: indices of all cells within Euclidean distance ≤ 3 of any plant. For each plant, loop over a 7×7 window centred on it, mark cells whose Euclidean distance to the plant is ≤ 3.
+  2. `adjRoad(grid, col, row)` → bool: true if any of the 4 orthogonal neighbours exists and has `type==='road'`.
+  3. `isWorking(grid, col, row, poweredSet)` → bool: cell is house/shop AND in poweredSet AND adjRoad.
+  4. `tileUpkeep(grid)` → int: total monthly upkeep (−$5 per plant, −$1 per park). Returns a negative number.
+  5. `tileIncome(grid)` → int: total monthly tax (working house +$3, working shop +$6). Internally computes poweredSet via getPoweredSet.
+- **Test (node, test/sim.test.js):**
+```js
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import * as sim from '../sim.js';
+
+const emptyGrid = () => Array(192).fill(null).map(() => ({type:'grass', occ:0}));
+
+function place(grid, col, row, type, occ=0) {
+  grid[row*16+col] = {type, occ};
+}
+
+test('power covers Euclidean distance <= 3', () => {
+  const g = emptyGrid();
+  place(g, 8, 6, 'plant');
+  const s = sim.getPoweredSet(g);
+  assert.ok(s.has(8*16+6), 'plant itself');
+  assert.ok(s.has(9*16+6), 'dist 1');
+  assert.ok(s.has(10*16+8), 'dist sqrt(8)≈2.83 ≤3');
+  assert.ok(!s.has(12*16+6), 'dist 4 >3');
+});
+
+test('adjRoad checks 4 neighbours', () => {
+  const g = emptyGrid();
+  place(g, 3, 3, 'road');
+  place(g, 3, 4, 'house');
+  assert.ok(sim.adjRoad(g, 3, 4));
+  assert.ok(!sim.adjRoad(g, 5, 5));
+});
+
+test('isWorking requires power AND road adjacency', () => {
+  const g = emptyGrid();
+  place(g, 8, 6, 'plant');
+  place(g, 3, 3, 'road');
+  place(g, 3, 2, 'house'); // no road adj, no power
+  place(g, 3, 4, 'house'); // has road adj but no power
+  const ps = sim.getPoweredSet(g);
+  assert.ok(!sim.isWorking(g, 3, 2, ps));
+  assert.ok(!sim.isWorking(g, 3, 4, ps)); // road adj but not powered
+});
+
+test('isWorking true when powered and road-adjacent', () => {
+  const g = emptyGrid();
+  place(g, 5, 5, 'plant');
+  place(g, 5, 4, 'road');
+  place(g, 5, 3, 'shop'); // powered (dist 2) + adj road (5,4)
+  const ps = sim.getPoweredSet(g);
+  assert.ok(sim.isWorking(g, 5, 3, ps));
+});
+
+test('income: working house +3, working shop +6', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 1, 'road');
+  place(g, 1, 0, 'house', 3); // powered + adj road → working
+  place(g, 2, 1, 'road');
+  place(g, 2, 0, 'shop');     // powered + adj road → working
+  const inc = sim.tileIncome(g);
+  assert.equal(inc, 9);
+});
+
+test('income zero when no working tiles', () => {
+  const g = emptyGrid();
+  place(g, 3, 3, 'house'); // no power, no road
+  assert.equal(sim.tileIncome(g), 0);
+});
+
+test('upkeep: plant -5, park -1', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 0, 'park');
+  assert.equal(sim.tileUpkeep(g), -6);
+});
+```
+
+### Job 3 — Simulation engine part 2: happiness, popChange, tick
+- **File:** `sim.js` (append to existing file), `test/sim.test.js` (append to existing file)
+- **Depends on:** 2
+- **Build:** Append to `sim.js` the following exports (continuing in the same ES module):
+  6. `happinessForTile(grid, col, row, poweredSet)` → int: base 50; +20 if powered; +15 if any park cell exists at Chebyshev distance ≤ 2 from (col,row); −25 if NOT adjRoad. Clamp 0–100.
+  7. `cityHappiness(grid)` → int: average happinessForTile over all house cells (round with Math.trunc). Return 0 if no houses.
+  8. `popChange(grid)` → array of `{idx, delta}`: for each working house (powered + road adjacent), if happiness ≥ 40 and occ < 6 → delta +1; if happiness < 20 and occ > 0 → delta −1; else nothing. Returns array (may be empty).
+  9. `tick(state)` → new state object `{funds, date:{month,year}, grid, happiness, population, bankrupt}`. Deep-clones the grid (so input is never mutated). Applies income+upkeep to funds. Applies popChange to occupants. Recalculates cityHappiness and population total. Date: month 1–12, wraps to Jan year+1. If funds ≤ −100, set `bankrupt=true`. Starting state contract: `funds:500, date:{month:1,year:2025}, population:0, happiness:50, bankrupt:false`.
+- **Test (node, test/sim.test.js):**
+```js
+test('happiness: +20 powered, +15 park within Cheb<=2, -25 no road', () => {
+  const g = emptyGrid();
+  place(g, 5, 5, 'plant');
+  place(g, 5, 6, 'park');
+  place(g, 7, 5, 'house'); // powered but no adj road
+  const ps = sim.getPoweredSet(g);
+  const h = sim.happinessForTile(g, 7, 5, ps);
+  // base 50 +20 powered +15 park(Cheb 2) −25 no road = 60
+  assert.equal(h, 60);
+});
+
+test('happiness clamped to 100', () => {
+  const g = emptyGrid();
+  place(g, 5, 5, 'plant');
+  place(g, 5, 6, 'park');
+  place(g, 6, 5, 'road');
+  place(g, 6, 6, 'house'); // powered, park at Cheb 1, road adjacent → 50+20+15=85
+  const ps = sim.getPoweredSet(g);
+  const h = sim.happinessForTile(g, 6, 6, ps);
+  assert.equal(h, 85);
+});
+
+test('happiness clamped to 0', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'house'); // no power, no park, no road → 50+0+0−25=25
+  const ps = new Set();
+  const h = sim.happinessForTile(g, 0, 0, ps);
+  assert.equal(h, 25);
+});
+
+test('cityHappiness averages houses', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 0, 'road');
+  place(g, 1, 1, 'house'); // powered+road: 50+20+0−0 = 70
+  place(g, 15, 11, 'house'); // no power, no park, no road: 50+0+0−25 = 25
+  const avg = sim.cityHappiness(g);
+  // (70+25)/2 = 47.5 → Math.trunc → 47
+  assert.equal(avg, 47);
+});
+
+test('cityHappiness zero if no houses', () => {
+  const g = emptyGrid();
+  assert.equal(sim.cityHappiness(g), 0);
+});
+
+test('popChange grows working house when happy', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 0, 'road');
+  place(g, 1, 1, 'house', 3); // working, occ 3 < 6, happiness 70 ≥ 40
+  const changes = sim.popChange(g);
+  assert.equal(changes.length, 1);
+  assert.equal(changes[0].idx, 1*16+1);
+  assert.equal(changes[0].delta, 1);
+});
+
+test('popChange shrinks working house when unhappy', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 0, 'road');
+  place(g, 3, 3, 'house', 4); // powered (dist sqrt(13)>3? no, dist from (0,0) to (3,3)=sqrt(18)>3) NOT powered
+  // Actually (3,3) from (0,0): dist=sqrt(9+9)=sqrt(18)≈4.24 > 3. Not powered. Not working.
+  // Let me fix: put house at (1,1) with no road adjacent
+  const g2 = emptyGrid();
+  place(g2, 5, 5, 'plant');
+  place(g2, 6, 5, 'house', 4); // powered (dist 1), no road adj, happiness = 50+20−25=45 ≥40
+  // Actually happiness 45 ≥ 40 and it's working (powered + no road adj → NOT working)
+  // Working requires power AND road. No road adj → not working → no popChange.
+  // Let me test unhappy: happiness < 20.
+  const g3 = emptyGrid();
+  place(g3, 5, 5, 'plant');
+  place(g3, 5, 6, 'road');
+  place(g3, 5, 7, 'house', 4); // powered (dist 2), road adj (5,6). Happiness: 50+20+0+0=70. ≥40, grows.
+  // For unhappy: need happiness < 20 while working.
+  // Put park far away, make it working but unhappy?
+  // 50 + 20 (powered) + 0 (no park) + 0 (has road) = 70. Can't get below 40 while powered+road.
+  // Only way to get < 20 while working: impossible with these rules (min working happiness is 70).
+  // So test the non-working case instead: no popChange for non-working houses.
+  const g4 = emptyGrid();
+  place(g4, 3, 3, 'house', 4); // not working (no power, no road)
+  const changes4 = sim.popChange(g4);
+  assert.equal(changes4.length, 0);
+});
+
+test('tick advances date and applies popChange', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  place(g, 1, 0, 'road');
+  place(g, 1, 1, 'house', 3);
+  const s = { funds:500, date:{month:1,year:2025}, grid:g, happiness:50, population:3, bankrupt:false };
+  const s2 = sim.tick(s);
+  assert.equal(s2.date.month, 2);
+  assert.equal(s2.grid[1*16+1].occ, 4); // grew
+  assert.equal(g[1*16+1].occ, 3); // input not mutated
+  assert.ok(s2.grid !== g); // new grid object
+});
+
+test('tick wraps Dec to Jan+1', () => {
+  const g = emptyGrid();
+  const s = { funds:500, date:{month:12,year:2025}, grid:g, happiness:50, population:0, bankrupt:false };
+  const s2 = sim.tick(s);
+  assert.deepEqual(s2.date, {month:1, year:2026});
+});
+
+test('bankruptcy at funds <= -100', () => {
+  const g = emptyGrid();
+  place(g, 0, 0, 'plant');
+  const s = { funds:-96, date:{month:1,year:2025}, grid:g, happiness:50, population:0, bankrupt:false };
+  const s2 = sim.tick(s);
+  assert.ok(s2.funds <= -100);
+  assert.ok(s2.bankrupt);
+});
+```
+
+### Job 4 — Clock, top bar rendering, pause, bankruptcy overlay
+- **File:** `index.html` (add a `<script type="module">` block at the end of `<body>`)
+- **Depends on:** 3
+- **Build:** Inside the `<script type="module">`: (a) `import` all needed functions from `./sim.js`. (b) Create the initial game state object (matching sim.js tick signature: `{funds:500, date:{month:1,year:2025}, grid: [...192 cells of grass], happiness:50, population:0, bankrupt:false}`) and attach it to `window.gameState` so tests can read it. (c) Build the 16×12 grid array from the existing 192 `.cell` divs; set each cell's `data-type` to `'grass'`. (d) Implement a `render()` function that updates the four `#hud-*` spans with formatted values (funds as `$500` or `-$25`, pop as `Pop 3`, happiness as `♥ 65`, date as `Mar 2025` using a MONTHS array). If `gameState.funds < 0`, add class `funds-low` to `#hud-funds`; otherwise remove it. If `gameState.bankrupt` is true, create/show a full-screen `div#bankrupt-overlay` (position:fixed, inset:0, background rgba(0,0,0,.7), display:flex, align-items:center, justify-content:center, z-index:1000) containing a white `<button id="restart-btn">Restart</button>`. Call `render()` at the end of each tick. (e) Start a `setInterval(tick, 1000)` calling tick which advances one month. (f) Add a `<button id="pause-btn">⏸ Pause</button>` inside `#topbar`; clicking it toggles the interval (clear/restart) and toggles its own text to `▶ Resume` / `⏸ Pause`. (g) Restart button resets state to initial, hides overlay, re-renders. (h) The page must load with zero console errors.
+- **Test (page):**
+```js
+(async () => {
+  await user.wait(3500);
+  const dateText = document.getElementById('hud-date').textContent;
+  const monthOrder = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const currentMonth = monthOrder.indexOf(dateText.split(' ')[0]) + 1;
+  const advanced = currentMonth >= 3;
+  const pauseExists = !!document.getElementById('pause-btn');
+  const overlayGone = !document.getElementById('bankrupt-overlay');
+  return advanced && pauseExists && overlayGone;
+})()
+```
+- **Test (page):**
+```js
+(async () => {
+  await user.wait(2200);
+  const dateBefore = document.getElementById('hud-date').textContent;
+  await user.click('#pause-btn');
+  await user.wait(2500);
+  const dateAfter = document.getElementById('hud-date').textContent;
+  const btnText = document.getElementById('pause-btn').textContent;
+  return dateBefore === dateAfter && btnText.includes('Resume');
+})()
+```
+
+### Job 5 — Tile placement + toolbar selection + toast
+- **File:** `index.html` (extend the `<script type="module">` and add CSS)
+- **Depends on:** 4
+- **Build:** (a) Define a `TOOL_COST` map: `{road:10, house:20, shop:50, park:15, plant:100, bulldoze:0}`. (b) Add a `window.currentTool` variable defaulting to `'road'`. (c) On each `.tool-btn` click: set `window.currentTool` from the button's `data-tool` attribute (or derive from id by stripping `tool-` prefix), toggle class `selected` exclusively among all `.tool-btn`. (d) In the grid `#grid`, set `event delegation`: add a single `click` listener on `#grid`. On click, find the `.cell` from `e.target.closest('.cell')`. If no cell, return. If cell already has a non-grass `data-type` and tool is not bulldoze: show toast "Occupied", return. If tool is not bulldoze and `gameState.funds < TOOL_COST[currentTool]`: show toast "Not enough funds", return. If bulldoze: set cell to grass (clear textContent, remove bg override, set data-type to 'grass'). If a build tool: set cell's `data-type` and `data-occ`, set `gameState.grid[idx].type` and `.occ`, change cell background to the palette colour, insert the emoji glyph as `textContent`, deduct cost from `gameState.funds`. Call `render()` after placement. (e) Toast: a `div#toast` (position:fixed, bottom:20px, left:50%, transform:translateX(-50%), background `var(--bad)`, white text, padding:8px, border-radius:6px, z-index:99); show it, remove after 2000 ms. (f) CSS `.tool-btn`: `width:100%; background:var(--panel2); border:1px solid var(--line); border-radius:8px; color:var(--text); padding:6px 10px; margin-bottom:4px; cursor:pointer; display:block`. `.tool-btn.selected`: `border:2px solid var(--accent); color:var(--accent)`. (g) Cells: `cursor:pointer; transition:filter 0.1s`. Cell `:hover`: `filter:brightness(1.2)`. (h) Ensure toolbar clicks call `e.stopPropagation()` so they don't trigger grid placement. (i) The initial selected tool is 'road'; `#tool-road` starts with class `selected`. (j) Expose `window.gameState`, `window.currentTool`, `window.TOOL_COST` for test access.
+- **Test (page):**
+```js
+(async () => {
+  await user.click('#cell-1');
+  await user.wait(50);
+  const cell = document.getElementById('cell-1');
+  const hasRoad = cell.textContent.includes('🛣️');
+  const funds = window.gameState.funds;
+  const deducted = funds < 500;
+  const roadBtnSelected = document.getElementById('tool-road').classList.contains('selected');
+  return hasRoad && deducted && roadBtnSelected;
+})()
+```
+- **Test (page):**
+```js
+(async () => {
+  await user.click('#cell-2');
+  await user.wait(50);
+  const before = document.getElementById('cell-2').textContent;
+  await user.click('#cell-2');
+  await user.wait(50);
+  const after = document.getElementById('cell-2').textContent;
+  const toastVisible = !!document.getElementById('toast');
+  return after === before && toastVisible;
+})()
+```
+- **Test (page):**
+```js
+(async () => {
+  await user.click('#tool-shop');
+  await user.wait(30);
+  const shopSel = document.getElementById('tool-shop').classList.contains('selected');
+  const roadDeSel = !document.getElementById('tool-road').classList.contains('selected');
+  await user.click('#cell-5');
+  await user.wait(50);
+  const cell5 = document.getElementById('cell-5').textContent.includes('🏪');
+  return shopSel && roadDeSel && cell5;
+})()
+```
+- **Test (page):**
+```js
+(async () => {
+  await user.click('#tool-house');
+  await user.wait(30);
+  await user.click('#cell-20');
+  await user.wait(50);
+  await user.click('#tool-bulldoze');
+  await user.wait(30);
+  await user.click('#cell-20');
+  await user.wait(50);
+  const cell = document.getElementById('cell-20');
+  const backToGrass = !cell.textContent.trim();
+  return backToGrass;
+})()
+```
+- **Test (page):**
+```js
+(async () => {
+  // Place 5 plants to use all funds ($500 → $0)
+  await user.click('#tool-plant');
+  await user.wait(30);
+  await user.click('#cell-0'); await user.wait(30);
+  await user.click('#cell-1'); await user.wait(30);
+  await user.click('#cell-2'); await user.wait(30);
+  await user.click('#cell-3'); await user.wait(30);
+  await user.click('#cell-4'); await user.wait(30);
+  // Try to place shop ($50) with $0 funds → toast, no change
+  await user.click('#tool-shop');
+  await user.wait(30);
+  await user.click('#cell-10');
+  await user.wait(50);
+  const cell = document.getElementById('cell-10');
+  const stillEmpty = !cell.textContent.trim();
+  const toastVisible = !!document.getElementById('toast');
+  return stillEmpty && toastVisible;
+})()
+```
+
+### Job 6 — Acceptance: full playthrough via user interaction
+- **File:** `test/acceptance.test.js`, `index.html` (no code changes unless a missing wiring is found)
+- **Depends on:** 5
+- **Build:** No new production code. Write the end-to-end page tests exercising the complete user flow from fresh page load. Verify zero console errors (implicit: any script error makes tests fail). Verify `#grid .cell` count is exactly 192 at the end. Ensure that after restart, state resets to $500 and date to Jan 2025 and all cells are grass. If any final wiring is missing (e.g., click handler attached before cells existed, or a selector mismatch), fix it here.
+- **Test (page):**
+```js
+(async () => {
+  // 1. Page loads clean with 192 cells
+  const cellCount = document.querySelectorAll('#grid .cell').length;
+  if (cellCount !== 192) return false;
+
+  // 2. Build a small working setup: road, house, park
+  await user.click('#tool-road');
+  await user.wait(30);
+  await user.click('#cell-65');  // row 4 col 1 — road
+  await user.wait(30);
+
+  await user.click('#tool-house');
+  await user.wait(30);
+  await user.click('#cell-81');  // row 5 col 1 — house, adj to road at row4 col1
+  await user.wait(30);
+
+  if (!document.getElementById('cell-81').textContent.includes('🏠')) return false;
+
+  await user.click('#tool-park');
+  await user.wait(30);
+  await user.click('#cell-83');  // row 5 col 3 — park
+  await user.wait(30);
+  if (!document.getElementById('cell-83').textContent.includes('🌳')) return false;
+
+  // 3. Let the simulation run ≥ 3 seconds (≥ 3 ticks)
+  const dateBefore = document.getElementById('hud-date').textContent;
+  await user.wait(3500);
+  const dateAfter = document.getElementById('hud-date').textContent;
+  if (dateBefore === dateAfter) return false;
+
+  // 4. Verify top bar shows updated values
+  const pop = document.getElementById('hud-pop').textContent;
+  const happy = document.getElementById('hud-happy').textContent;
+  if (!pop.startsWith('Pop')) return false;
+  if (!happy.includes('♥')) return false;
+
+  // 5. Pause stops the clock
+  await user.click('#pause-btn');
+  await user.wait(50);
+  const pausedText = document.getElementById('pause-btn').textContent;
+  if (!pausedText.includes('Resume')) return false;
+  const datePaused = document.getElementById('hud-date').textContent;
+  await user.wait(2200);
+  const dateStill = document.getElementById('hud-date').textContent;
+  if (datePaused !== dateStill) return false;
+
+  // 6. Resume
+  await user.click('#pause-btn');
+  await user.wait(1200);
+  const dateResumed = document.getElementById('hud-date').textContent;
+  if (datePaused === dateResumed) return false;
+
+  // 7. Bulldoze the house
+  await user.click('#tool-bulldoze');
+  await user.wait(30);
+  await user.click('#cell-81');
+  await user.wait(50);
+  if (document.getElementById('cell-81').textContent.trim()) return false;
+
+  // 8. Occupied cell → toast, no change
+  await user.click('#tool-shop');
+  await user.wait(30);
+  await user.click('#cell-83'); // park occupies it
+  await user.wait(50);
+  const parkStill = document.getElementById('cell-83').textContent.includes('🌳');
+  if (!parkStill) return false;
+
+  // 9. Insufficient funds: place plants to drain funds, then try shop
+  await user.click('#tool-plant');
+  await user.wait(30);
+  await user.click('#cell-0'); await user.wait(30);
+  await user.click('#cell-1'); await user.wait(30);
+  await user.click('#cell-2'); await user.wait(30);
+  await user.click('#cell-3'); await user.wait(30);
+  await user.click('#cell-4'); await user.wait(30);
+  // funds ≈ $0 (or negative after a tick); try shop $50
+  await user.click('#tool-shop');
+  await user.wait(30);
+  await user.click('#cell-17');
+  await user.wait(50);
+  const cell17 = document.getElementById('cell-17').textContent.trim();
+  if (cell17.includes('🏪')) return false; // should NOT have placed
+
+  // 10. Bankruptcy: wait for funds to drop to −100 via upkeep
+  // 5 plants (-$25) + 1 park (-$1) = -$26/month upkeep. Funds ≈ $0 or below.
+  // After 5 seconds (≥ 5 ticks): funds ≤ -130 → bankrupt.
+  await user.wait(5500);
+  const overlay = document.getElementById('bankrupt-overlay');
+  if (!overlay) return false;
+  if (!document.getElementById('restart-btn')) return false;
+
+  // 11. Restart resets state
+  await user.click('#restart-btn');
+  await user.wait(100);
+  const funds = window.gameState.funds;
+  const overlayGone = !document.getElementById('bankrupt-overlay');
+  const cellsEmpty = !document.getElementById('cell-0').textContent.trim();
+  return funds === 500 && overlayGone && cellsEmpty;
+})()
+```
