@@ -220,7 +220,11 @@ async function act(action, arg, body) {
     writePlan(); leadDown()
     const left = Math.max(60, Math.round((UNTIL - Date.now()) / 1000))
     node([BUILD, 'run', '--plan', NAME, '--tries', '3', '--rulings', LEAD, ...(typeof args.effort === 'string' ? ['--effort', args.effort] : [])], {}, left * 1000)
-    return cap(node([BUILD, 'status', '--plan', NAME]).stdout, 9000)
+    // Parts the build cut a job into become jobs of the list, so the lead can see, rewrite or drop each one.
+    const SP = path.join(ROOT, 'splits.json'); let synced = []
+    if (existsSync(SP)) { const sp = JSON.parse(read(SP)), all = jobBlocks(); for (const n of Object.keys(sp)) { const at = all.findIndex((j) => j.n === n); const { blocks } = checkJobs('\n' + sp[n]); if (at >= 0 && blocks.length) { all.splice(at, 1, ...blocks.map((text) => ({ n: (text.match(/^### Job ([\d.]+)/) || [])[1], text }))); delete sp[n]; synced.push(n) } } if (synced.length) { writeFileSync(path.join(ROOT, 'jobs.md'), all.map((j) => j.text).join('\n\n') + '\n'); writeFileSync(SP, JSON.stringify(sp)); writePlan() } }
+    const status = node([BUILD, 'status', '--plan', NAME]).stdout, stuck = (read(path.join(ROOT, 'build.log')).trim().split('\n').pop().match(/build ends: job ([\d.]+) failed/) || [])[1]
+    return cap(status, 9000) + (synced.length ? `\n\nThe build cut job ${synced.join(', ')} into smaller parts; they are in your job list now under their own numbers.` : '') + (stuck ? `\n\nJob ${stuck} failed every try. Building again without a change will fail the same way. Read why above, then rewrite job ${stuck} (its build text, or its test if the test is what is wrong), or drop it and add jobs that get there another way.` : '')
   }
   if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`)], {}, 180000).stdout, 5000) }
   if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
