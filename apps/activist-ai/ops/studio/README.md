@@ -13,9 +13,10 @@ the recovery sheet printed and taken home (`~ola/ola-recovery-sheet.html`, then 
 drive, Bart's signing key (step 7), `cx.kit.voice` out of the ola account, and the gate below
 (only a version the mini deployed reaches the Studio). The Studio's updates until that gate exists:
 as ola, `OLA_DEPLOY_VIA='runner.mjs deploy' node ~/ola-staging/current/apps/activist-ai/ops/ola.mjs
-deploy <a commit the mini deployed> --unsigned`. One WebKit case of the web suite fails on the
-Studio's macOS 27 and passes on the mini (the answer typed while Ola works, OLA-311's third case);
-75548b9a4fa1 was switched in by hand for that reason, recorded in `deploys.log`.
+deploy <a commit the mini deployed> --unsigned`. 75548b9a4fa1 (what the mini served) was switched in by hand that morning, recorded in
+`deploys.log`: one WebKit case of the web suite failed on the Studio with OLA-367's gateway change
+in it. With the revert of OLA-367 the Studio's own update passed all 21 suites the same day
+(b81bb62d74ad, 785 s), so its updates run normally.
 
 The Studio (M5 Max, 128 GB, 1 TB, arriving Nov 30 to Dec 3, Study 16 at CASBS) replaces the Mac mini as
 the Ola machine. The mini stays the test machine and never holds user data. This is the install, in
