@@ -480,6 +480,9 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           </Show>
         </nav>
         <div class="topbar-right">
+          <a class="ghost-button quiet icon-button on-room-wide" href="/#/account" aria-label="Your account" title="Your account">
+            <Icon name="gear" size={18} />
+          </a>
           <button type="button" class="ghost-button quiet signout on-room-wide" onClick={props.onSignOut} title={`Signed in as ${props.me.person.name}`}>
             Sign out
           </button>

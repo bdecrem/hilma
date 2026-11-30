@@ -1201,8 +1201,8 @@ await check('devices, behind the real TLS front with its gate switched on (https
 
 await check('devices: an open model request is cut within two seconds when the device is removed in the page; the person sees their devices and removes one', async () => {
   const shots = []
-  // dina has no project: her devices are on the projects page.
-  await dina.page.goto(`${ORIGIN}/#/`)
+  // Her devices are in Your account (OLA-574; they were on the projects page).
+  await dina.page.goto(`${ORIGIN}/#/account`)
   await dina.page.reload()
   await dina.page.locator('.your-devices .device-row-name', { hasText: /^Made-up Mac$/ }).waitFor({ timeout: 15_000 })
   const rows = await dina.page.locator('.your-devices .device-row-name').allInnerTexts()

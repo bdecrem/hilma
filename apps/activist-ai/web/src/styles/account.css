@@ -269,3 +269,11 @@
   outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
+/* Your devices in Your account (OLA-574): the card is the frame, so no rule over its name. */
+.account-devices .setting-row {
+  border-top: 0;
+  padding-top: 0;
+}
+.account-devices .setting {
+  margin-top: 0;
+}

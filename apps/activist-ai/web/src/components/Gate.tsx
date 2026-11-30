@@ -17,7 +17,7 @@ import { createResource, createSignal, For, Match, onCleanup, Show, Switch } fro
 import { account, desk, DeskError, passkeys, passkeyUsedHere, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
-import { Wordmark } from './Icon.tsx'
+import { Icon, Wordmark } from './Icon.tsx'
 import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
 
 const LOOKS: [Appearance, string][] = [
@@ -613,8 +613,8 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
       light
       bar={
         <>
-          <a class="ghost-button quiet" href="#/account">
-            Your account
+          <a class="ghost-button quiet icon-button" href="#/account" aria-label="Your account" title="Your account">
+            <Icon name="gear" size={18} />
           </a>
           <button type="button" class="ghost-button quiet" onClick={props.onSignOut}>
             Sign out
@@ -648,9 +648,6 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
       </Show>
       <Show when={props.me.person.admin}>
         <NewProject />
-      </Show>
-      <Show when={props.me.devices && (props.me.devices.allowed || props.me.devices.count > 0)}>
-        <YourDevices tone="paper" />
       </Show>
     </Room>
   )
