@@ -82,6 +82,7 @@ notebook (14,000 characters). So: search, read, and save what it needs as notes.
   that walk on the map, are DRAWN in code ("DO: draw"), because they must join and move exactly. Each
   character has a large painted portrait for talks and a small drawn figure for the map. The growth stages
   of one building are name-1.png, name-2.png, name-3.png: same words, same angle, only the stage changes.
+  The empty-plot picture must not name the building at all, or the painter paints the building anyway.
   No emoji anywhere as art.
 - "look" gives you the game as words. "see" shows a screenshot to your eyes and answers one question about
   how it looks. Both sign up by themselves first, so you get the game and not the sign-in page.${ROUND ? `
