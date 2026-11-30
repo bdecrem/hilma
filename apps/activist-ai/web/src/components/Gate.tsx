@@ -17,6 +17,7 @@ import { createResource, createSignal, For, Match, onCleanup, Show, Switch } fro
 import { account, desk, DeskError, passkeys, passkeyUsedHere, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
+import { Wordmark } from './Icon.tsx'
 import { DeviceSignIn, deviceRequestOf, YourDevices } from './Device.tsx'
 
 const inviteOf = () => /^#\/invite\/([A-Za-z0-9_-]{20,100})$/.exec(location.hash)?.[1] ?? null
@@ -116,16 +117,27 @@ function Notices(props: { notices?: Me['notices'] }) {
 
 // The sign-in and setup pages are the door: the blue room, as on ola.cx. The pages after it (your
 // projects, your account) are the desk in daylight, like the app (light).
-function Room(props: { children: any; wide?: boolean; light?: boolean }) {
+// A light page has the app's top bar (the wordmark, then its quiet buttons) and no footer.
+function Room(props: { children: any; wide?: boolean; light?: boolean; bar?: any }) {
   return (
     <div class="gate" classList={{ daylight: props.light }}>
+      <Show when={props.light}>
+        <header class="topbar">
+          <a class="brand" href="/#/projects" aria-label="Ola, your projects">
+            <Wordmark />
+          </a>
+          <div class="topbar-right">{props.bar}</div>
+        </header>
+      </Show>
       <main class="gate-main" classList={{ wide: props.wide }} id="main">
         {props.children}
       </main>
-      <footer class="gate-foot">
-        <img src="/favicon.svg" alt="" width="28" height="28" />
-        <span>A private AI agent for activists and academics.</span>
-      </footer>
+      <Show when={!props.light}>
+        <footer class="gate-foot">
+          <img src="/favicon.svg" alt="" width="28" height="28" />
+          <span>A private AI agent for activists and academics.</span>
+        </footer>
+      </Show>
     </div>
   )
 }
@@ -435,12 +447,18 @@ function AccountView(props: { me: Me; onSignOut: () => void }) {
     }
   }
   return (
-    <Room light>
+    <Room
+      light
+      bar={
+        <>
+          <a class="ghost-button quiet" href={back()}>
+            Back to your projects
+          </a>
+        </>
+      }
+    >
       <div class="gate-head">
         <h1 class="gate-title">Your account</h1>
-        <a class="ghost-button" href={back()}>
-          Back to your projects
-        </a>
       </div>
       <p class="gate-lede account-who">
         You sign in as <strong>{props.me.person.handle}</strong>.
@@ -569,17 +587,21 @@ function NewProject() {
 function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
   const roleWords = { owner: 'You run this project', member: 'You work in this project', viewer: 'You can read this project' }
   return (
-    <Room light>
-      <div class="gate-head">
-        <h1 class="gate-title">Your projects, {props.me.person.name}</h1>
-        <div class="gate-head-actions">
+    <Room
+      light
+      bar={
+        <>
           <a class="ghost-button quiet" href="#/account">
             Your account
           </a>
           <button type="button" class="ghost-button quiet" onClick={props.onSignOut}>
             Sign out
           </button>
-        </div>
+        </>
+      }
+    >
+      <div class="gate-head">
+        <h1 class="gate-title">Your projects, {props.me.person.name}</h1>
       </div>
       <Show when={props.unknown}>
         {/* With no project left, "Here are the ones you can open" pointed at nothing (first-user pass:

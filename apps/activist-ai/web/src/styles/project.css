@@ -303,6 +303,11 @@
   .menu-button {
     display: none;
   }
+  /* The bar's quiet buttons have no box, so their words, not their padding, meet the right
+     gutter: 1280 - 24 = 1256, the same edge as "Add files" and the cards. */
+  .topbar-right {
+    margin-right: calc(-1 * var(--s4));
+  }
   /* The project page's place is said in the top bar (Your projects / its name); the row of tabs
      is the way around the project, so the "Back to the project" link is the phone's only. */
   .back-link {
@@ -325,11 +330,14 @@
     gap: 0 var(--s1);
     padding: var(--s2) 0 0;
   }
+  /* Header (all CSS px): bar 56 + 8 above the title row + its 28 + tabs 36 = 128 to the
+     conversation. Each tap target stays 44 tall by reaching past what it draws. */
   .to-projects {
+    position: relative;
     display: inline-grid;
     place-items: center;
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 28px;
     margin-left: calc(-1 * var(--s2));
     border-radius: var(--radius);
     color: var(--ink-2);
@@ -337,6 +345,23 @@
   }
   .to-projects:hover {
     background: var(--sunk);
+  }
+  .to-projects::before {
+    content: '';
+    position: absolute;
+    inset: -8px -6px;
+  }
+  .tab {
+    position: relative;
+    min-height: 36px;
+  }
+  .tab::after {
+    content: '';
+    position: absolute;
+    inset: -8px 0 0;
+  }
+  .tabs {
+    margin-top: 0;
   }
   .to-projects-word {
     position: absolute;
@@ -348,6 +373,7 @@
   }
   .project-title {
     font-size: 19px;
+    line-height: 28px;
     font-weight: 650;
     letter-spacing: -0.01em;
     white-space: nowrap;
@@ -444,5 +470,25 @@
   }
   .autonomy label.lots-toggle {
     min-height: 36px;
+  }
+}
+
+/* The Menu on a phone: one line per place, so it fits the screen. The line that explains each one
+   stays in the page for screen readers (it is part of the item's name), not on screen. */
+@media (max-width: 760px) {
+  .menu-what {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .menu-item {
+    min-height: 44px;
+    padding: 0 var(--s2);
+  }
+  .menu-sheet .sheet-title {
+    font-size: 19px;
   }
 }

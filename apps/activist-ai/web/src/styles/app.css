@@ -832,11 +832,18 @@ code {
 .drawer-close .close-word {
   display: none;
 }
-.drawer-close {
-  width: 36px;
+.ghost-button.drawer-close {
+  width: 32px;
+  min-height: 32px;
+  height: 32px;
   padding: 0;
   justify-content: center;
   margin-left: var(--s1);
+  color: var(--ink-2);
+}
+.ghost-button.drawer-close:hover {
+  background: var(--sunk);
+  color: var(--ink);
 }
 .drawer-title {
   font-size: var(--fs-section);
@@ -2012,9 +2019,22 @@ button.thing-action {
   --mist: var(--ink-2);
   --dim: var(--ink-3);
 }
+.gate.daylight {
+  padding: 0 0 env(safe-area-inset-bottom);
+}
 .gate.daylight .gate-main {
   justify-content: flex-start;
-  padding-top: var(--s5);
+  flex: none;
+  width: 100%;
+  max-width: calc(720px + 2 * var(--gutter));
+  padding: var(--s6) var(--gutter) var(--s7);
+  gap: var(--s5);
+}
+.gate.daylight .gate-title {
+  font-size: var(--fs-title);
+}
+.gate.daylight .new-project {
+  margin-top: var(--s2);
 }
 .gate.daylight .gate-lede {
   font-family: var(--font-ui);
@@ -2918,7 +2938,7 @@ button.thing-action {
 /* ---------------------------------------------------------------- reactions and slash commands
    README, "Slash commands and reactions (all surfaces)". A reaction is a small chip at the trailing
    edge under the person's message, set on the end of its line like the Mac app's: the system emoji
-   on paper, a hairline, a gentle pop when it appears (none under reduced motion), no interaction. */
+   on white, a hairline, no motion (it is the agent's, not an answer to a tap), no interaction. */
 .said-you {
   position: relative;
 }
@@ -2951,19 +2971,6 @@ button.thing-action {
   border: 1px solid var(--hairline);
   border-radius: 999px;
   user-select: none;
-  transform-origin: 50% 60%;
-  animation: reaction-pop 340ms cubic-bezier(0.34, 1.56, 0.64, 1);
-}
-@keyframes reaction-pop {
-  from {
-    opacity: 0;
-    transform: scale(0.4);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .reaction {
-    animation: none;
-  }
 }
 /* "Claude" / "Hosted open model" beside the time: who this request went to. */
 .engine-mark {

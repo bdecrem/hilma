@@ -232,9 +232,3 @@
     align-items: flex-start;
   }
 }
-/* Quiet buttons under a title line up with its first letter. */
-@media (max-width: 720px) {
-  .gate-head-actions .ghost-button.quiet:first-child {
-    margin-left: calc(-1 * var(--s4));
-  }
-}

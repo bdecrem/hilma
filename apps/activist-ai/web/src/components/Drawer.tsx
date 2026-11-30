@@ -209,7 +209,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
           </button>
         </Show>
         <button type="button" class="ghost-button quiet small drawer-close" onClick={props.onClose} aria-controls="ask-drawer" aria-label="Close the drawer">
-          <Icon name="close" size={20} /> <span class="close-word">Close</span>
+          <Icon name="close" size={18} /> <span class="close-word">Close</span>
         </button>
       </header>
 
