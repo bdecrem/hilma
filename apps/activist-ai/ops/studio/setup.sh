@@ -274,12 +274,9 @@ d_gateway_local() {
 }
 # The first deploy builds the workspace image, before `install` has made the job that keeps Apple's
 # container services up: start them once here (Nov 24: "Plugins are unavailable", nothing deployed).
-# Until app.ola.cx moves here, that name leads to the mini: Ola's own request tests on this machine
-# reach its secure front directly instead (evals/asks/lib.mjs reads this file, OLA-452).
-# REMOVE at the address move: rm ~/.ola/local-front, and take this step out.
-LOCAL_FRONT=127.0.0.1:4743
-t_local_front() { [ "$(cat "$OLA/local-front" 2>/dev/null)" = "$LOCAL_FRONT" ]; }
-d_local_front() { (umask 077; printf '%s\n' "$LOCAL_FRONT" > "$OLA/local-front"); }
+# app.ola.cx is served from this machine since Nov 30 (OLA-561): Ola's request tests here go by the
+# public address like everyone else. The mini, now the test machine, has ~/.ola/local-front instead
+# (127.0.0.1:4743, evals/asks/lib.mjs reads it, OLA-452), so its tests reach its own front.
 # The Almanac (Frances's service) runs on the mini and stays there: this machine's health check must
 # not look for it here (Nov 26: an alarm every two minutes that it was "not answering", OLA-476).
 # The line is added to ~/.ola/watch.env, whatever else that file holds.
@@ -331,7 +328,6 @@ run_ola() {
   step "the model answers as \"$MODEL_ALIAS\"" t_model_up d_model_up
   human "the settings moved from the mini" t_envs "on the iMac: ops/studio/move-env.sh ola@<studio> (README step 6)"
   if t_envs; then step "the gateway uses the local model for: $GATEWAY_NAMES" t_gateway_local d_gateway_local; fi
-  step "Ola's own tests reach this machine's front ($LOCAL_FRONT in ~/.ola/local-front, until app.ola.cx moves here)" t_local_front d_local_front
   step "the health check does not look for the Almanac here (OFF=almanac in ~/.ola/watch.env)" t_watch_off d_watch_off
   human "the key the health check sends with, in ~/.ola/venture.env" t_venture_key "on the iMac: ops/studio/move-env.sh ola@<studio> --key"
   if t_venture_key; then step "the health check sends its alarms and status as the Studio (KEY_FROM, MACHINE in ~/.ola/watch.env)" t_watch_key d_watch_key; fi

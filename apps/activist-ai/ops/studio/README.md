@@ -1,5 +1,22 @@
 # The Mac Studio's install (OLA-100)
 
+**Since Nov 30, 2026 the Studio is the Ola machine (OLA-561).** It moved to Bart's office at Stanford
+that morning (ethernet, `171.66.240.225`, Tailscale `100.100.60.59`), and step 10 was done the same
+day: `app.ola.cx` is served from the Studio (job `cx.ola.tunnel` there; on the mini the tunnel is
+unloaded and its settings wait as `~/.ola/tunnel.env.moved`). The mini keeps its own copy of Ola as
+the test machine, with no public address: `~/.ola/local-front` there (`127.0.0.1:4743`) sends its own
+request tests to its own front. Also done that day: the backup key and the SanDisk (wiped on Bart's
+word, drive "sandisk", jobs `cx.ola.backup` and `cx.ola.restoretest` loaded), the health check's key
+(`~/.ola/venture.env`, `MACHINE=Studio`), and the certificate job on the M1 iMac pointed here
+(`OLA_CERT_MINI=ola@100.100.60.59`, `OLA_CERT_CHECK=app.ola.cx:443` in its plist). Still open:
+the recovery sheet printed and taken home (`~ola/ola-recovery-sheet.html`, then deleted), the second
+drive, Bart's signing key (step 7), `cx.kit.voice` out of the ola account, and the gate below
+(only a version the mini deployed reaches the Studio). The Studio's updates until that gate exists:
+as ola, `OLA_DEPLOY_VIA='runner.mjs deploy' node ~/ola-staging/current/apps/activist-ai/ops/ola.mjs
+deploy <a commit the mini deployed> --unsigned`. One WebKit case of the web suite fails on the
+Studio's macOS 27 and passes on the mini (the answer typed while Ola works, OLA-311's third case);
+75548b9a4fa1 was switched in by hand for that reason, recorded in `deploys.log`.
+
 The Studio (M5 Max, 128 GB, 1 TB, arriving Nov 30 to Dec 3, Study 16 at CASBS) replaces the Mac mini as
 the Ola machine. The mini stays the test machine and never holds user data. This is the install, in
 order. Steps marked **Bart** need a person at the Studio; everything else is `setup.sh`, which checks
