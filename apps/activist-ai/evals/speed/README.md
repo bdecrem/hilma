@@ -5,7 +5,7 @@ MINUTES." A fix for Ola's slowness was tried on one page request and called done
 15 min 22 s on Ola against 4 min 58 s on plain OpenCode. This check makes that comparison every time
 Ola's instructions, skills or tools change, on more than one kind of request.
 
-Each request in `requests.json` (a page, a toy, an app) is made twice on the machine's own model:
+Each request in `requests.json` (a simple page, a page, a toy, an app) is made twice on the machine's own model:
 
 - **plain OpenCode**: OpenCode at the image's version in an empty folder, no instructions, no skills,
   no Ola tools, straight to the model the gateway calls `general` (what `spike/plain/run-plain.sh`
@@ -13,8 +13,10 @@ Each request in `requests.json` (a page, a toy, an app) is made twice on the mac
 - **Ola**: typed into app.ola.cx on a phone-size screen by a made-up person in a new project
   (`web/bart-test.mjs`), timed from Send to the finished reply, every question answered the first way.
 
-Ola passes a request when it finishes with a page within **twice** plain OpenCode's time. One
-failed request fails the run.
+Ola passes a request when it finishes with a page within **1.3 times** plain OpenCode's time, or 15
+seconds more when that is longer. One failed request fails the run. (Twice, until Nov 30; Bart, OLA-577:
+"that should take not much longer than if i use stock opencode against inkling 2 mini for that same
+request ... we don't want everythign 2x or 3x". The first request is his: "make me a Hi Bart web page".)
 
 ```
 node evals/speed/run.mjs                 # all requests (on the test server or the Studio, as Ola's account)

@@ -4,7 +4,7 @@
 // twice on this machine's model: once by plain OpenCode (no instructions, no skills, no Ola tools,
 // an empty folder: what spike/plain/run-plain.sh does) and once by Ola, typed into app.ola.cx on a
 // phone-size screen (web/bart-test.mjs). Ola passes a request when it finishes with a page within
-// twice plain OpenCode's time. One failed request fails the run.
+// 1.3 times plain OpenCode's time, or 15 seconds more when that is longer (OLA-577). One failed request fails the run.
 //
 //   node evals/speed/run.mjs [--only page,toy] [--fresh] [--plain-only] [--after-deploy --changed <file>]
 //
@@ -25,7 +25,7 @@ import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSyn
 import { homedir } from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { baselineKey, fmt, freshBaseline, judge, olaLimit, overall, shouldRun, upstreamFrom } from './lib.mjs'
+import { FACTOR, SLACK_SECONDS, baselineKey, fmt, freshBaseline, judge, olaLimit, overall, shouldRun, upstreamFrom } from './lib.mjs'
 
 const AI = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const args = process.argv.slice(2)
@@ -181,7 +181,7 @@ for (const r of requests) {
 }
 
 const pass = args.includes('--plain-only') ? null : overall(rows)
-const result = { at: new Date().toISOString(), release, model, opencode: OC, factor: 2, pass, rows, dir: RUN }
+const result = { at: new Date().toISOString(), release, model, opencode: OC, factor: FACTOR, slackSeconds: SLACK_SECONDS, pass, rows, dir: RUN }
 writeFileSync(path.join(RUN, 'result.json'), JSON.stringify(result, null, 2))
 if (!args.includes('--plain-only') && !only) writeFileSync(LATEST, JSON.stringify(result, null, 2))
 const line = `${result.at} ${release ?? '?'} ${model} ${pass === null ? 'MEASURED' : pass ? 'PASS' : 'FAIL'} ${rows.map((x) => `${x.id} ${x.ola?.seconds ? fmt(x.ola.seconds) : '-'} / plain ${fmt(x.plain.seconds)}${x.verdict.pass === false ? ' FAIL' : ''}`).join('; ')}`

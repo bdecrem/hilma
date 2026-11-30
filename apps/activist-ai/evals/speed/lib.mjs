@@ -15,16 +15,22 @@ export function shouldRun(changed) {
     : { run: false, why: "nothing of Ola's instructions, skills or tools changed" }
 }
 
-export const FACTOR = 2
+// Bart, Nov 30 (OLA-577): "that should take not much longer than if i use stock opencode against inkling 2
+// mini for that same request ... we don't want everythign 2x or 3x or 15 minutes longer because of our
+// stuff on top of opencode". Was twice plain OpenCode's time. Now 1.3 times, or 15 seconds more when that is
+// longer (a 20-second request swings by more than 30% from run to run).
+export const FACTOR = 1.3
+export const SLACK_SECONDS = 15
+export const limitFor = (plainSeconds) => Math.max(FACTOR * plainSeconds, plainSeconds + SLACK_SECONDS)
 
 /** One request's verdict. plain: { seconds, made } or null; ola: { seconds, status, page }. */
 export function judge(plain, ola) {
   if (!plain || !plain.made) return { pass: null, why: 'no baseline: plain OpenCode made nothing, so there is nothing to compare with' }
-  const limit = FACTOR * plain.seconds
+  const limit = limitFor(plain.seconds)
   const ratio = ola?.seconds ? +(ola.seconds / plain.seconds).toFixed(2) : null
   if (!ola || ola.status !== 'done') return { pass: false, ratio, why: `Ola did not finish (${ola?.status ?? ola?.error ?? 'no result'})` }
   if (!ola.page) return { pass: false, ratio, why: 'Ola finished without a page to open' }
-  if (ola.seconds > limit) return { pass: false, ratio, why: `Ola took ${fmt(ola.seconds)}, over twice plain OpenCode's ${fmt(plain.seconds)}` }
+  if (ola.seconds > limit) return { pass: false, ratio, why: `Ola took ${fmt(ola.seconds)}, much longer than plain OpenCode's ${fmt(plain.seconds)} (the limit was ${fmt(limit)})` }
   return { pass: true, ratio, why: `Ola ${fmt(ola.seconds)} against plain OpenCode's ${fmt(plain.seconds)}` }
 }
 

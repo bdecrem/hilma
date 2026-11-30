@@ -16,8 +16,13 @@ ok('a change elsewhere does not', () => {
   assert.equal(shouldRun([]).run, false)
 })
 ok('an update that cannot say what changed runs it', () => assert.equal(shouldRun(null).run, true))
-ok('within twice plain passes', () => assert.equal(judge({ seconds: 100, made: true }, { seconds: 200, status: 'done', page: 'a.html' }).pass, true))
-ok('over twice plain fails, with both times', () => {
+ok('within 1.3 times plain passes', () => assert.equal(judge({ seconds: 100, made: true }, { seconds: 130, status: 'done', page: 'a.html' }).pass, true))
+ok('twice plain fails now (OLA-577)', () => assert.equal(judge({ seconds: 100, made: true }, { seconds: 200, status: 'done', page: 'a.html' }).pass, false))
+ok('a short request gets 15 seconds, not 30%', () => {
+  assert.equal(judge({ seconds: 20, made: true }, { seconds: 34, status: 'done', page: 'a.html' }).pass, true)
+  assert.equal(judge({ seconds: 20, made: true }, { seconds: 36, status: 'done', page: 'a.html' }).pass, false)
+})
+ok('much longer than plain fails, with both times', () => {
   const v = judge({ seconds: 298, made: true }, { seconds: 922, status: 'done', page: 'kite.html' })
   assert.equal(v.pass, false)
   assert.equal(v.ratio, 3.09)
