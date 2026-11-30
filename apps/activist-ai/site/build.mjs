@@ -107,6 +107,9 @@ p{margin:0 0 12px;max-width:34em;text-wrap:pretty}
 .act small{font-size:15px;color:var(--text2)}
 .act small a{color:var(--text);text-underline-offset:3px;text-decoration-color:var(--comma);text-decoration-thickness:1.5px}
 .act small a:hover{color:var(--link);text-decoration-color:var(--link)}
+.apps{font-size:14px;color:var(--text2);margin:14px 0 0}
+.apps a{color:var(--text2);text-underline-offset:3px;text-decoration-color:var(--comma);text-decoration-thickness:1px}
+.apps a:hover{color:var(--link);text-decoration-color:var(--link)}
 .letter p a{color:var(--text);text-underline-offset:3px;text-decoration-color:var(--comma);text-decoration-thickness:1.5px}
 .letter p a:hover{color:var(--link);text-decoration-color:var(--link)}
 .art{grid-column:2;grid-row:2;margin:0;align-self:end;display:flex;flex-direction:column;align-items:flex-end;min-width:0}
@@ -121,7 +124,7 @@ figcaption{font-style:italic;font-size:14.5px;color:var(--text2);margin-top:4px;
   .art svg{width:100%;max-width:none;max-height:none}
   .art figcaption{padding-left:6px;margin-top:2px;font-size:14px}
   .art .wide{display:none}
-  h1,.letter>p,.sig,.act{order:3}
+  h1,.letter>p,.sig,.act,.apps{order:3}
   h1 .h{font-size:29px}
   h1 .k{font-size:19px}
   .sig{width:92px}
@@ -214,6 +217,7 @@ function landing(alt = HERO) {
     <p>We’re starting small, but we think the idea is pretty big: AI that works for the people doing work that matters, and answers to them. The first group starts in December.</p>
     ${signature()}
     <div class="act">${btn('Ask to join', MAILTO)}<small>or write to <a href="${MAILTO}">bart@ola.cx</a></small></div>
+    <p class="apps"><a href="${BASE}web/index.html">On the web</a> · <a href="${BASE}mac/index.html">for Mac</a> · <a href="${BASE}iphone/index.html">for iPhone</a></p>
   </div>
   ${artFigure(alt)}
 </main>

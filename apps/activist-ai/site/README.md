@@ -5,6 +5,12 @@ The page is a letter from Bart's office beside a drawing of the study where the 
 It is a static page with no JavaScript, no cookies, no analytics, and no request to any other origin.
 The fonts are self-hosted, and the only link off the page is the `mailto:`.
 
+**Under Ask to join, three small links (2026-11-30, OLA-572):** "On the web", "for Mac" and "for iPhone"
+each open a screenshot of that front end on the page's blue with a Back button. Those three pages are
+written by hand, not by `build.mjs`: `public/ola-site/web/index.html` + `olaweb.png`,
+`mac/index.html` + `olamac.png` and `iphone/index.html` + `olaios2.png` (Bart's screenshots, as he took
+them). They are linked by full file name, because a folder address answers 404 on ola.cx.
+
 The design is Ola identity 7b2 ("the letter and the desk", evening, lamp on), approved
 2026-11-15. The drawing code in `src/drawing.mjs` is ported verbatim from that design's generator,
 so the art, the wordmark and the mark match it. At 1280×800 and 390×844 the page matches the approved
