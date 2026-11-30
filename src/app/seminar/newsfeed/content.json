@@ -16,7 +16,7 @@
   "steps": [
     {
       "title": "Step 1: Pick your topic and build it",
-      "prompt": "make me a daily research newsletter about [YOUR TOPIC, e.g. loneliness and health], with good news stories and new research papers. (1) make sure it pull live data and never makes up stuff in the abstracts etc (2) make it look nice (3) produce it as an Artifact that we can then save as a Native App (a new feature in claude) and it will look great as a mac desktop (web) app (4) it must have both an automatic weekly update using the claude Schedule feature and a \"Fetch new\" type button",
+      "prompt": "Make me a daily research newsletter about [your topic, e.g. loneliness and health], with good news stories and new research papers. Use only live data from the web and never make anything up, including the summaries. Make it look nice. Build it as an Artifact I can save as an app on my Mac. Give it a \"Fetch new\" button, and have it update itself every week with Claude's Schedule feature.",
       "note": "Put your own topic in place of the brackets. Pick one with news or new papers most days."
     },
     {
