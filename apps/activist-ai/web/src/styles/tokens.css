@@ -1,7 +1,12 @@
-/* Design tokens: look A, "paper under the lamp" (~/Desktop/ola-brand/app/spec.md).
-   The room is evening blue: navigation and the machine live there. Whatever you read is paper.
-   Lamp yellow marks only what is happening now. Vermilion marks only what needs you.
-   Contrast ratios are the spec's, measured against the surface each color is used on. */
+/* Design tokens: "the desk in daylight" (OLA-312, Nov 30). The landing page (ola.cx) is the room at
+   night; the app is the same desk by day, where the work happens. A warm white page, white raised
+   surfaces with a hairline and no shadow, neutral warm grays. The brand's evening blue is the accent
+   only (the primary button, links in prose, the selected state, the focus ring), never a surface.
+   Vermilion marks only what needs you, lamp yellow only what is running now, green only "live".
+   One family, Bricolage Grotesque; Ola's own prose is one variable (--font-read) and document
+   previews keep Literata (--font-doc). The sign-in and setup pages are the door: they stay the
+   blue room (the --room tokens) with the same radii, buttons and focus ring.
+   No text under 15 px; every text color is AA (4.5:1) on the surface it sits on. */
 
 @font-face {
   font-family: 'Bricolage Grotesque';
@@ -26,48 +31,61 @@
 }
 
 :root {
-  /* The room */
+  /* The desk */
+  --page: #fbfaf8;
+  --surface: #ffffff;
+  --sunk: #f3f1ed; /* hover, tracks, quiet fills */
+  --hairline: #e5e1d8;
+  --hairline-strong: #d3cec2;
+  --ink: #141c33; /* 16.5 on page */
+  --ink-2: #4b5268; /* 7.6 on page, 6.9 on sunk */
+  --ink-3: #5c6175; /* 5.9 on page, 5.4 on sunk */
+  --accent: #25407a; /* 9.6 on page */
+  --accent-hover: #1d3566;
+  --on-accent: #ffffff;
+  --accent-wash: #eef1f7; /* the selected row */
+
+  /* Older names, kept so the rules read the same: paper is now the white surface */
+  --paper: var(--surface);
+  --paper-2: var(--sunk);
+  --rule: var(--hairline);
+  --link: var(--accent);
+
+  /* The room: the sign-in and setup pages only (the door) */
   --room: #25407a;
   --room-selected: #1f386d;
   --room-deep: #1d3566;
   --on-room: #f7f0e3; /* 8.9 */
   --mist: #c9d2ea; /* 6.6 on room */
   --dim: #9fb0d6; /* 4.6 on room */
-  --lamp: #efcf82; /* 6.6 on room */
-
-  /* Paper */
-  --paper: #f7f0e3;
-  --paper-2: #efe6d3; /* details, card headers */
-  --rule: #dccfb6;
-  --ink: #141c33; /* 14.9 */
-  --ink-2: #4b5268; /* 6.8 */
-  --ink-3: #5c6175; /* 5.4; 4.9 on paper-2 */
-  --link: #25407a; /* blue on paper, 8.9 */
+  --cream: #f7f0e3; /* the door's fields and button, as on ola.cx */
 
   /* Marks */
-  --vermilion: #ff6a3d; /* marks only, never text on paper */
-  --vermilion-text: #b93d17; /* as text on paper, 5.0 */
-  --lamp-wash: #f6e4ae; /* with ink 13.4 */
-  --leaf: #3c7334; /* 4.6 */
+  --vermilion: #ff6a3d; /* "needs you", and the wordmark's comma; never text */
+  --vermilion-text: #b93d17; /* as text, 5.4 on white */
+  --lamp: #efcf82; /* running now; never focus, never links */
+  --lamp-wash: #f8ecc9; /* with ink 14.0 */
+  --leaf: #3c7334; /* live, 5.4 on page */
   --bar: #25407a;
-  --bar-track: #e6dcc6;
+  --bar-track: #ebe8e1;
   --chart-green: #2f5d4e;
 
   /* Type */
   --font-ui: 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-read: 'Literata', ui-serif, Georgia, 'Times New Roman', serif;
+  --font-doc: 'Literata', ui-serif, Georgia, 'Times New Roman', serif; /* the person's documents */
+  --font-read: var(--font-ui); /* what Ola writes; Literata is the other choice (OLA-312) */
   --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
-  --fs-display: 34px;
-  --fs-title: 25px;
-  --fs-section: 19px;
-  --fs-read: 17px;
-  --fs-quote: 16.5px;
+  --fs-display: 28px;
+  --fs-title: 23px;
+  --fs-section: 17px;
+  --fs-read: 16.5px;
+  --fs-quote: 16px;
   --fs-ui: 15px;
-  --fs-meta: 15px; /* the spec's 13–13.5 is raised: no content under 15 px for readers over forty */
-  --fs-small: 15px; /* chart axis labels; nothing is set smaller */
+  --fs-meta: 15px; /* nothing under 15 px: the readers are over forty */
+  --fs-small: 15px;
   --fs-mono: 15px;
-  --lh-read: 1.62;
+  --lh-read: 1.6;
 
   /* Space: a 4 px base */
   --s1: 4px;
@@ -78,14 +96,18 @@
   --s6: 32px;
   --s7: 56px;
 
-  --radius: 3px;
-  --shadow: 0 1px 0 rgba(20, 28, 51, 0.06), 0 6px 18px rgba(10, 18, 40, 0.18);
-  --focus: 0 0 0 3px var(--lamp);
+  --radius: 8px; /* controls */
+  --radius-card: 12px; /* cards and sheets */
+  --shadow: none; /* cards: a hairline, no shadow */
+  --float: 0 1px 2px rgba(20, 28, 51, 0.06), 0 8px 24px rgba(20, 28, 51, 0.1); /* only what floats */
+  --focus-ring: var(--accent);
+  --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
 
   --t-step: 120ms;
   --t-sheet: 180ms;
 
-  --drawer-w: 560px;
+  --bar-h: 56px;
+  --drawer-w: 520px;
   --gutter: 24px;
 
   color-scheme: light;
@@ -93,9 +115,9 @@
 
 @media (max-width: 640px) {
   :root {
-    --fs-display: 28px;
+    --fs-display: 24px;
     --fs-title: 22px;
-    --fs-read: 16.5px;
+    --fs-read: 16px;
     --gutter: 16px;
   }
 }

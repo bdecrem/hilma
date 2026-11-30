@@ -30,8 +30,14 @@ and then we'll see if in practice that's useful": watch how often "Not now" is t
 The only client customers get. A project opens on its **things** (documents, tables, charts,
 small sites, a dashboard Bart built with them); **Ask Ola** is a bar at the bottom that opens
 into a drawer with the conversation; **What Ola has of yours** is one click from the header.
-Look A, "paper under the lamp" (the spec and mocks live outside the repo, in
-`~/Desktop/ola-brand/app/`). The document editor is milestone 2's neighbor, not part of this one.
+The look is "the desk in daylight" (OLA-312, Nov 30, replacing look A, "paper under the lamp"):
+ola.cx is the room at night, the app is the same desk by day. A warm white page, white cards with a
+hairline and no shadow, one family (Bricolage Grotesque), the brand's evening blue only as the accent
+(primary button, links in prose, the selected tab, the focus ring), vermilion only for "needs you",
+lamp yellow only for what is running. The sign-in and setup pages stay the blue room (the door). Ola's
+own prose is `--font-read` (Bricolage; Literata is the other choice); document previews keep Literata
+(`--font-doc`). `scripts/project-shots.mjs` and `scripts/screen-shots.mjs` shoot every screen at 390
+and 1280. The document editor is milestone 2's neighbor, not part of this one.
 
 Vite + Solid + TypeScript, on `@opencode/client` 2.3.0. No fork of opencode's UI. No CDN, no
 analytics, no third-party request of any kind; the page's CSP says `default-src 'self'` and

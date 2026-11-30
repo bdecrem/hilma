@@ -208,8 +208,8 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
             New conversation
           </button>
         </Show>
-        <button type="button" class="ghost-button small drawer-close" onClick={props.onClose} aria-controls="ask-drawer" aria-label="Close the drawer">
-          <Icon name="close" size={16} /> <span class="close-word">Close</span>
+        <button type="button" class="ghost-button quiet small drawer-close" onClick={props.onClose} aria-controls="ask-drawer" aria-label="Close the drawer">
+          <Icon name="close" size={20} /> <span class="close-word">Close</span>
         </button>
       </header>
 
@@ -335,7 +335,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
             {/* Drawn like Settings' switches: the knob moves across, the pill turns blue, Off becomes On. */}
             <span class="switch" aria-hidden="true" aria-checked={s().autonomy === 'go'}>
               <span class="switch-knob" />
-              {s().autonomy === 'go' ? 'On' : 'Off'}
+              <span class="switch-word">{s().autonomy === 'go' ? 'On' : 'Off'}</span>
             </span>
             <span class="lots-toggle-label">Lots of permissions</span>
           </label>

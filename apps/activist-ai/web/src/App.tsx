@@ -162,7 +162,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   })
   createEffect(() => {
     if (!promiseDialog) return
-    if (promise() && !promiseDialog.open) promiseDialog.showModal()
+    if (promise() && !promiseDialog.open) (promiseDialog.showModal(), promiseDialog.querySelector<HTMLElement>('.sheet-title')?.focus())
     else if (!promise() && promiseDialog.open) promiseDialog.close()
   })
 
@@ -250,13 +250,46 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   let menuDialog: HTMLDialogElement | undefined
   createEffect(() => {
     if (!menuDialog) return
-    if (menu() && !menuDialog.open) menuDialog.showModal()
+    // Focus goes to the sheet's title, not its Close button: no ring on a button nobody touched.
+    if (menu() && !menuDialog.open) (menuDialog.showModal(), menuDialog.querySelector<HTMLElement>('.sheet-title')?.focus())
     else if (!menu() && menuDialog.open) menuDialog.close()
   })
   const go = (hash: string) => {
     setMenu(false)
     if (isNarrow()) setDrawer(false)
     location.hash = hash
+  }
+
+  // The other places of the project, on a laptop: one row of tabs, the page you are on underlined
+  // (on a phone, the Menu). On the project page itself none is underlined.
+  const ProjectLinks = () => {
+    const here = (r: Route) => (route() === r || (r === 'data' && route() === 'table') ? 'page' : undefined)
+    return (
+      <nav class="project-links" aria-label="This project">
+        <a href="#/files" aria-current={here('files')}>What Ola has of yours</a>
+        <a href="#/data" aria-current={here('data')}>Data</a>
+        <a href="#/jobs" aria-current={here('jobs')}>Jobs</a>
+        <a href="#/activity" aria-current={here('activity')}>Activity</a>
+        <a href="#/settings" aria-current={here('settings')}>Settings</a>
+        <Show when={props.me.person.admin}>
+          <a href="#/quality" aria-current={here('quality')}>Quality</a>
+        </Show>
+        {/* What its people already use elsewhere (OLA-103): after the project's own places, opens in a new tab. */}
+        <For each={project()?.links ?? []}>
+          {(l) => (
+            <a class="project-away" href={l.url} target="_blank" rel="noopener noreferrer">
+              {l.label} <Icon name="away" size={14} />
+              <span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          )}
+        </For>
+        <Show when={canRun() && route() === 'home'}>
+          <button type="button" class="ghost-button small project-add" onClick={addFiles}>
+            <Icon name="plus" size={16} /> Add files
+          </button>
+        </Show>
+      </nav>
+    )
   }
 
   return (
@@ -269,6 +302,16 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           <Wordmark />
         </a>
         <nav class="crumbs" aria-label="Where you are">
+          {/* On a laptop the project page says where it is here: Your projects / its name. */}
+          <Show when={route() === 'home'}>
+            <a href="/#/projects">Your projects</a>
+            <span class="crumb-sep" aria-hidden="true">
+              /
+            </span>
+            <span class="crumb-here" aria-current="page">
+              {p()?.name ?? 'Your project'}
+            </span>
+          </Show>
           <Show when={p() && route() !== 'home'}>
             <a href="#/">{p()!.name}</a>
             <span class="crumb-sep" aria-hidden="true">
@@ -280,13 +323,13 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           </Show>
         </nav>
         <div class="topbar-right">
-          <button type="button" class="ghost-button on-room on-room-wide" onClick={() => setPromise(true)}>
+          <button type="button" class="ghost-button quiet on-room-wide" onClick={() => setPromise(true)}>
             <Icon name="machine" size={18} /> On this machine
           </button>
-          <button type="button" class="ghost-button on-room signout on-room-wide" onClick={props.onSignOut} title={`Signed in as ${props.me.person.name}`}>
+          <button type="button" class="ghost-button quiet signout on-room-wide" onClick={props.onSignOut} title={`Signed in as ${props.me.person.name}`}>
             Sign out
           </button>
-          <button type="button" class="ghost-button on-room menu-button" aria-haspopup="dialog" onClick={() => setMenu(true)}>
+          <button type="button" class="ghost-button quiet menu-button" aria-haspopup="dialog" onClick={() => setMenu(true)}>
             <span class="menu-lines" aria-hidden="true" /> Menu
           </button>
         </div>
@@ -304,6 +347,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           when={route() === 'home'}
           fallback={
             <>
+              <ProjectLinks />
               <a class="back-link" href="#/">
                 {/* "Back to one thing" read oddly in a project full of files (first-user pass). */}
                 <Icon name="back" size={16} /> Back to the project
@@ -335,11 +379,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
         >
           <section class="project-head" aria-labelledby="project-title">
             <a class="to-projects" href="/#/projects">
-              <Icon name="back" size={16} /> Your projects
+              <Icon name="back" size={20} /> <span class="to-projects-word">Your projects</span>
             </a>
-            <p class="project-kicker" aria-hidden="true">
-              Project
-            </p>
             <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
               {p()?.name ?? 'Your project'}
             </h1>
@@ -348,31 +389,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 {p()!.group} · {p()!.people.length > 1 ? `with ${people(p()!.people.filter((x) => x !== 'you'))}` : 'just you'}
               </p>
             </Show>
-            {/* The other places of the project, on a laptop: one quiet row (on a phone, the Menu). */}
-            <nav class="project-links" aria-label="This project">
-              <a href="#/files">What Ola has of yours</a>
-              <a href="#/data">Data</a>
-              <a href="#/jobs">Jobs</a>
-              <a href="#/activity">Activity</a>
-              <a href="#/settings">Settings</a>
-              <Show when={props.me.person.admin}>
-                <a href="#/quality">Quality</a>
-              </Show>
-              {/* What its people already use elsewhere (OLA-103): first in the row's second half, opens in a new tab. */}
-              <For each={project()?.links ?? []}>
-                {(l) => (
-                  <a class="project-away" href={l.url} target="_blank" rel="noopener noreferrer">
-                    {l.label} <Icon name="away" size={14} />
-                    <span class="sr-only"> (opens in a new tab)</span>
-                  </a>
-                )}
-              </For>
-              <Show when={canRun()}>
-                <button type="button" class="link-button on-room" onClick={addFiles}>
-                  <Icon name="plus" size={16} /> Add files
-                </button>
-              </Show>
-            </nav>
+            <ProjectLinks />
             {/* On a phone the page is one of three: the conversation, what Ola made, its sources. */}
             <Show when={project() && isNarrow()}>
               <div class="tabs" role="tablist" aria-label="Show">
@@ -484,10 +501,10 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
  <dialog ref={menuDialog} class="sheet menu-sheet" aria-labelledby="menu-title" onClose={() => setMenu(false)} onClick={(e) => e.target === menuDialog && setMenu(false)}>
         <div class="sheet-inner">
           <div class="menu-head">
-            <h2 id="menu-title" class="sheet-title">
+            <h2 id="menu-title" class="sheet-title" tabindex="-1">
               {p()?.name ?? 'Your project'}
             </h2>
-            <button type="button" class="ghost-button small on-paper" onClick={() => setMenu(false)}>
+            <button type="button" class="ghost-button quiet small sheet-close" onClick={() => setMenu(false)}>
               <Icon name="close" size={16} /> Close
             </button>
           </div>
@@ -616,7 +633,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
 
       <dialog ref={promiseDialog} class="sheet promise" aria-labelledby="promise-title" onClose={() => setPromise(false)}>
         <div class="sheet-inner">
-          <h2 id="promise-title" class="sheet-title">
+          <h2 id="promise-title" class="sheet-title" tabindex="-1">
             On this machine
           </h2>
           <p class="sheet-lede">Everything you do here runs on one Mac that Bart owns, in his office. The model that reads your files runs on it too.</p>

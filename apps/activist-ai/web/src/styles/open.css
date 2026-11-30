@@ -10,7 +10,7 @@
   font-family: var(--font-ui);
   font-size: var(--fs-section);
   font-weight: 650;
-  color: var(--on-room);
+  color: var(--ink);
   display: flex;
   align-items: baseline;
   gap: var(--s2);
@@ -18,7 +18,7 @@
 .group-count {
   font-size: var(--fs-meta);
   font-weight: 600;
-  color: var(--mist);
+  color: var(--ink-3);
 }
 .pic-frame,
 .filedoc-page {
@@ -40,7 +40,7 @@
 .filedoc-page:focus-visible,
 .made-picture:focus-visible,
 .sheet-tab:focus-visible {
-  outline: 3px solid var(--lamp);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
 .pic-missing {
@@ -102,9 +102,9 @@
   cursor: pointer;
 }
 .sheet-tab[aria-pressed='true'] {
-  background: var(--room);
-  border-color: var(--room);
-  color: var(--on-room);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
 }
 .upload-progress {
   display: grid;
@@ -114,7 +114,7 @@
 .upload-progress progress {
   width: 100%;
   height: 10px;
-  accent-color: var(--room);
+  accent-color: var(--accent);
 }
 .upload-note {
   margin: var(--s2) 0;
@@ -136,7 +136,7 @@
   height: 100%;
 }
 .disk-files {
-  background: var(--room);
+  background: var(--accent);
 }
 .disk-data {
   background: var(--lamp);

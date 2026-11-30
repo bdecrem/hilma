@@ -114,9 +114,11 @@ function Notices(props: { notices?: Me['notices'] }) {
   )
 }
 
-function Room(props: { children: any; wide?: boolean }) {
+// The sign-in and setup pages are the door: the blue room, as on ola.cx. The pages after it (your
+// projects, your account) are the desk in daylight, like the app (light).
+function Room(props: { children: any; wide?: boolean; light?: boolean }) {
   return (
-    <div class="gate">
+    <div class="gate" classList={{ daylight: props.light }}>
       <main class="gate-main" classList={{ wide: props.wide }} id="main">
         {props.children}
       </main>
@@ -433,10 +435,10 @@ function AccountView(props: { me: Me; onSignOut: () => void }) {
     }
   }
   return (
-    <Room>
+    <Room light>
       <div class="gate-head">
         <h1 class="gate-title">Your account</h1>
-        <a class="ghost-button on-room" href={back()}>
+        <a class="ghost-button" href={back()}>
           Back to your projects
         </a>
       </div>
@@ -550,7 +552,7 @@ function NewProject() {
           The project's name
         </label>
         <input id="new-project-name" type="text" maxlength={80} autocomplete="off" placeholder="The project's name" value={name()} disabled={busy()} onInput={(e) => setName(e.currentTarget.value)} />
-        <button type="submit" class="primary-button on-room-primary" disabled={busy() || !name().trim()}>
+        <button type="submit" class="primary-button" disabled={busy() || !name().trim()}>
           {busy() ? 'Making it…' : 'Make the project'}
         </button>
       </div>
@@ -567,14 +569,14 @@ function NewProject() {
 function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
   const roleWords = { owner: 'You run this project', member: 'You work in this project', viewer: 'You can read this project' }
   return (
-    <Room>
+    <Room light>
       <div class="gate-head">
         <h1 class="gate-title">Your projects, {props.me.person.name}</h1>
         <div class="gate-head-actions">
-          <a class="ghost-button on-room" href="#/account">
+          <a class="ghost-button quiet" href="#/account">
             Your account
           </a>
-          <button type="button" class="ghost-button on-room" onClick={props.onSignOut}>
+          <button type="button" class="ghost-button quiet" onClick={props.onSignOut}>
             Sign out
           </button>
         </div>
@@ -604,7 +606,7 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
         <NewProject />
       </Show>
       <Show when={props.me.devices && (props.me.devices.allowed || props.me.devices.count > 0)}>
-        <YourDevices tone="room" />
+        <YourDevices tone="paper" />
       </Show>
     </Room>
   )

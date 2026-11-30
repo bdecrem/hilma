@@ -456,7 +456,8 @@ await check('keyboard: a skip link first, and focus is visible', async () => {
     const s = getComputedStyle(document.activeElement)
     return `${s.outlineStyle} ${s.outlineWidth}`
   })
-  assert(ring.startsWith('solid 3px'), `focus ring: ${ring}`)
+  // OLA-312: a 2 px accent ring with a 2 px offset (it was the lamp's 3 px glow).
+  assert(/^solid ([2-9]|\d\d)(\.\d+)?px/.test(ring), `focus ring: ${ring}`)
 })
 
 // The page's text: sizes and contrast, in every view.
@@ -775,7 +776,6 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
     await p2.waitForSelector('.drawer.open #ask-input')
     await p2.evaluate(() => document.fonts.ready)
     // Which project, and how to leave it.
-    assert((await p2.locator('.project-kicker').innerText()).toLowerCase() === 'project', 'no "Project" over the name')
     assert((await p2.locator('h1').innerText()) === 'Spring eviction report', 'the name')
     assert((await p2.getByRole('link', { name: 'Your projects' }).getAttribute('href')) === '/#/projects', 'no way to the other projects')
     assert(!(await p2.locator('.machine-lights, .light').count()), 'the unexplained dots are back')
