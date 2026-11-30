@@ -99,6 +99,16 @@ async function send(page, text) {
   }
 }
 const lastTurn = (page) => page.locator('.drawer .turn').last()
+// On a laptop the conversation is the page (OLA-312, Nov 30); a narrower window may still have the bar.
+async function askOla(page) {
+  if (!(await page.locator('.drawer.open').count())) await askOla(page)
+}
+// What Ola made: on a laptop in the "Made by Ola" panel beside the conversation, opened from the row.
+async function showMade(page) {
+  if (await page.locator('.side-panel .made, .side-panel .empty-project').count()) return
+  const link = page.getByRole('link', { name: /^Made by Ola/ })
+  if (await link.count()) await link.click()
+}
 // Opens the project on its conversation at any width: a laptop shows the things and an Ask Ola bar,
 // a phone opens on the conversation itself (OLA-128), where the things sit behind a tab.
 async function openConversation(page, url) {
@@ -117,8 +127,10 @@ console.log('\nwith the scripted model (no model calls):')
 const dev = await startDev(['--fake-model'])
 const { ctx, page } = await newPage(dev.origin)
 
-await check('the home renders the project and its things', async () => {
+await check('the home renders the project, its conversation, and its things beside it', async () => {
   await page.goto(dev.url)
+  await page.waitForSelector('.drawer.open #ask-input')
+  await showMade(page)
   await page.waitForSelector('.thing')
   const h1 = await page.locator('h1').innerText()
   assert(h1 === 'Spring eviction report', `h1 is "${h1}"`)
@@ -126,7 +138,7 @@ await check('the home renders the project and its things', async () => {
   for (const k of ['dashboard', 'document', 'chart', 'table', 'site']) assert(kinds.includes(k), `no ${k}`)
   assert(await page.getByRole('link', { name: 'What Ola has of yours' }).isVisible(), 'no "What Ola has of yours" in the header')
   assert(await page.getByRole('button', { name: 'Add files' }).first().isVisible(), 'no Add files')
-  assert(await page.locator('#askbar-input').isVisible(), 'no Ask Ola bar')
+  assert(await page.locator('#ask-input').isVisible(), 'no place to ask on the page')
   return `${kinds.length} things`
 })
 
@@ -158,13 +170,12 @@ await check('"Show details" reveals the raw command', async () => {
 })
 
 await check('what Ola made appears among the things', async () => {
-  await page.keyboard.press('Escape')
-  await page.waitForSelector('.drawer:not(.open)')
+  await showMade(page)
   await page.waitForSelector('.thing-slot h2:text("Rows in survey.csv")', { timeout: 10_000 })
 })
 
 await check('an approval can be answered, yes and then no', async () => {
-  await page.getByRole('button', { name: 'Ask Ola' }).click()
+  await askOla(page)
   await page.getByRole('button', { name: 'New conversation' }).click()
   await page.locator('#lots-switch').setChecked(false)
   await send(page, 'Count the rows in survey.csv with a short program and write the number to rows.md.')
@@ -391,12 +402,15 @@ await check('a stopped workspace is said out loud, and the page recovers', async
   await page.waitForSelector('.banner-lost', { state: 'detached', timeout: 30_000 })
 })
 
-await check('Escape closes the drawer and focus returns to the bar', async () => {
-  await page.locator('#ask-input').focus()
+await check('a place opens in the panel beside the conversation; Escape closes it and focus returns to its link', async () => {
+  await page.getByRole('link', { name: 'Settings', exact: true }).click()
+  await page.waitForSelector('.side-panel #settings-title')
+  assert(await page.locator('#ask-input').isVisible(), 'the panel covers the conversation')
   await page.keyboard.press('Escape')
-  await page.waitForSelector('.drawer:not(.open)')
-  const id = await page.evaluate(() => document.activeElement?.id)
-  assert(id === 'askbar-input', `focus on ${id}`)
+  await page.waitForSelector('.side-panel', { state: 'detached' })
+  const href = await page.evaluate(() => document.activeElement?.getAttribute('href'))
+  assert(href === '#/settings', `focus on ${href}`)
+  assert(await page.locator('.drawer.open #ask-input').isVisible(), 'the conversation went away')
 })
 
 const madeFile = path.join(os.tmpdir(), `ola-check-notes-${process.pid}.txt`)
@@ -505,7 +519,7 @@ await check('no text under 15 px and AA contrast: home', async () => {
   assert(!low.length, `low contrast: ${low.slice(0, 4).join('; ')}`)
 })
 await check('no text under 15 px and AA contrast: the drawer with a finished run', async () => {
-  await page.getByRole('button', { name: 'Ask Ola' }).click()
+  await askOla(page)
   await page.locator('.earlier summary').click()
   await page.locator('.earlier li button').last().click()
   await page.waitForSelector('.drawer .step')
@@ -856,7 +870,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
     await p3.locator('.sources').scrollIntoViewIfNeeded()
     await p3.evaluate(() => window.scrollTo(0, 0))
     await snap(p3, 'laptop-1-home')
-    await p3.getByRole('button', { name: 'Ask Ola' }).click()
+    await askOla(p3)
     await p3.waitForSelector('.drawer.open')
     await snap(p3, 'laptop-2-conversation')
     await c3.close()
@@ -968,7 +982,7 @@ async function claudeChecks(engine, label) {
     await check(`${label}: with Claude off there is no Claude control anywhere, and no "On this machine" (OLA-568)`, async () => {
       await pg.goto(d.url)
       await pg.waitForSelector('.thing')
-      await pg.getByRole('button', { name: 'Ask Ola' }).click()
+      await askOla(pg)
       assert((await pg.locator('fieldset.engine').count()) === 0, 'the Ola / Claude choice is shown')
       assert((await pg.getByRole('button', { name: 'Ask Claude instead' }).count()) === 0, 'Ask Claude instead is shown')
       await pg.keyboard.press('Escape')
@@ -1002,7 +1016,7 @@ async function claudeChecks(engine, label) {
     })
     await check(`${label}: a request handed to Claude runs in the drawer, marked "Claude, outside this machine", and wrote its file`, async () => {
       await pg.goto(`${d.url}#/`)
-      await pg.getByRole('button', { name: 'Ask Ola' }).click()
+      await askOla(pg)
       await pg.locator('fieldset.engine label', { hasText: 'Claude' }).click()
       await pg.fill('#ask-input', 'write hello-claude.txt saying hi')
       await pg.press('#ask-input', 'Enter')
@@ -1089,7 +1103,7 @@ async function claudeChecks(engine, label) {
       await pg.getByRole('switch', { name: 'Fallback to Claude' }).click()
       await pg.waitForFunction(() => document.querySelector('[aria-labelledby=claude-setting]')?.getAttribute('aria-checked') === 'false')
       await pg.goto(`${d.url}#/`)
-      await pg.getByRole('button', { name: 'Ask Ola' }).click()
+      await askOla(pg)
       await pg.waitForTimeout(300)
       assert((await pg.locator('fieldset.engine').count()) === 0 && (await pg.getByRole('button', { name: 'Ask Claude instead' }).count()) === 0, 'a Claude control is still there')
     })
@@ -1136,7 +1150,7 @@ async function fallbackChecks(engine, label) {
   const openDrawer = async () => {
     await pg.goto(`${d.url}#/`)
     await pg.waitForSelector('.thing')
-    await pg.getByRole('button', { name: 'Ask Ola' }).click()
+    await askOla(pg)
     await pg.waitForTimeout(300)
   }
   try {
@@ -1816,7 +1830,7 @@ async function commandChecks(engine, label) {
   const openDrawer = async () => {
     await pg.goto(`${d.url}#/`)
     await pg.waitForSelector('.thing')
-    await pg.getByRole('button', { name: 'Ask Ola' }).click()
+    await askOla(pg)
     await pg.waitForTimeout(300)
   }
   const fresh = async () => {
@@ -1969,7 +1983,7 @@ async function commandChecks(engine, label) {
       rawBefore.push(...(await pg.evaluate(() => window.__rawMarkers)))
       await pg.reload()
       await pg.waitForSelector('.thing')
-      await pg.getByRole('button', { name: 'Ask Ola' }).click()
+      await askOla(pg)
       // A reload comes back to the conversation that was open in this tab (OLA-311).
       await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
       assert(/Great job/.test(await lastTurn(pg).locator('.request').innerText()), 'after a reload another conversation is open')

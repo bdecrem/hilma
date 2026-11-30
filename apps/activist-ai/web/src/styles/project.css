@@ -492,3 +492,161 @@
     font-size: 19px;
   }
 }
+
+/* ---- the laptop: the conversation is the page, the project's places open beside it (OLA-312,
+   Nov 30). The title block and the row of places sit at the top; the conversation fills the rest
+   from under them (--drawer-top, measured) to the bottom edge, a 720 px reading column centered in
+   whatever width is left; its composer is pinned at the bottom. A place opens in a panel on the
+   right, under the top bar: from 1100 px it pushes the conversation over, below that it lies over
+   it with the soft shadow. */
+.app {
+  --panel-w: 480px;
+}
+.app.panel-wide {
+  --panel-w: 60vw;
+}
+@media (min-width: 761px) {
+  .app.docked .main {
+    padding-bottom: 0;
+  }
+  .app.docked .project-links {
+    margin-bottom: 0;
+  }
+  .app.docked .drawer {
+    top: var(--drawer-top, 200px);
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    border-left: 0;
+    box-shadow: none;
+    transform: none;
+    transition: none;
+    z-index: 10;
+  }
+  .app.docked .drawer-head .drawer-title,
+  .app.docked .drawer-head .drawer-mark,
+  .app.docked .drawer-close {
+    display: none;
+  }
+  .app.docked .drawer-head {
+    border-bottom: 0;
+    min-height: 44px;
+  }
+  .app.docked .drawer-head:not(:has(.link-button)) {
+    display: none;
+  }
+  .app.docked .drawer-head,
+  .app.docked .drawer-body,
+  .app.docked .composer {
+    padding-left: max(var(--gutter), calc((100% - 720px) / 2));
+    padding-right: max(var(--gutter), calc((100% - 720px) / 2));
+  }
+  .app.docked .composer {
+    border-top: 0;
+    padding-bottom: var(--s5);
+  }
+  .app.docked .drawer-body {
+    padding-top: var(--s5);
+  }
+  .side-panel {
+    position: fixed;
+    top: var(--bar-h);
+    right: 0;
+    bottom: 0;
+    width: min(var(--panel-w), 100%);
+    z-index: 25;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border-left: 1px solid var(--hairline);
+    box-shadow: var(--float);
+  }
+  .side-panel-head {
+    display: flex;
+    align-items: center;
+    gap: var(--s1);
+    min-height: 52px;
+    padding: 0 var(--s3) 0 var(--s5);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .side-panel-title {
+    margin-right: auto;
+    font-size: var(--fs-section);
+    font-weight: 650;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .side-panel-title:focus {
+    outline: none;
+  }
+  .side-panel-actions {
+    display: flex;
+    gap: var(--s1);
+  }
+  .side-panel-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 var(--s5) var(--s6);
+  }
+  /* The page's own big title is said once, by the panel's head. */
+  .side-panel .files-title,
+  .side-panel .back-link {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .side-panel .files-sheet {
+    padding: var(--s4) 0 0;
+  }
+  .side-panel .files-lede {
+    margin-top: 0;
+  }
+  .side-panel .files-top {
+    gap: var(--s4);
+  }
+  .side-panel .files-upload {
+    max-width: none;
+  }
+  .side-panel .facts,
+  .side-panel .things,
+  .side-panel .stops.two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .side-panel .thing-slot {
+    grid-row: span 1 !important;
+  }
+  .side-panel .setting-row {
+    gap: var(--s4);
+  }
+  .side-panel .made,
+  .side-panel .thing-view {
+    padding-top: var(--s4);
+  }
+  .side-panel .thing-view-file {
+    color: var(--ink-2);
+    overflow-wrap: anywhere;
+  }
+}
+/* With a panel open the composer's own Add files is the one; the row keeps to one line. */
+.app.panel-open .project-add {
+  display: none;
+}
+@media (min-width: 1100px) {
+  .side-panel {
+    box-shadow: none;
+  }
+  .app.panel-open .main {
+    margin-right: var(--panel-w);
+  }
+  .app.docked.panel-open .drawer {
+    right: var(--panel-w);
+  }
+}

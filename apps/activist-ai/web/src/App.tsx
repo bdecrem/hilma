@@ -18,11 +18,13 @@ import { JobsView } from './components/JobsView.tsx'
 import { ActivityView } from './components/ActivityView.tsx'
 import { QualityView } from './components/Compare.tsx'
 
-type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity'
-const routeOf = (hash: string): Route => (hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
+type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity' | 'made' | 'view'
+const routeOf = (hash: string): Route => (hash.startsWith('#/made') ? 'made' : hash.startsWith('#/view') ? 'view' : hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
 // #/jobs/<id> opens one job.
 const jobOf = (hash: string): string | null => /^#\/jobs\/([0-9a-f]{12})$/.exec(hash)?.[1] ?? null
-const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of yours', data: 'Data', settings: 'Settings', jobs: 'Jobs', table: 'Table', quality: 'Quality', activity: 'Activity' }
+const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of yours', data: 'Data', settings: 'Settings', jobs: 'Jobs', table: 'Table', quality: 'Quality', activity: 'Activity', made: 'Made by Ola', view: 'Made by Ola' }
+/** `#/view?path=<file>`: a thing Ola made, opened beside the conversation (or full screen on a phone). */
+const viewOf = (hash: string): string | null => (hash.startsWith('#/view') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
 /** `#/table?path=<file>`: Open on a CSV or Excel file (frontdesk/views.mjs sends it here). */
 const tableOf = (hash: string): string | null => (hash.startsWith('#/table') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
 /** `#/?ask=<conversation id>` opens the drawer on that conversation. */
@@ -39,7 +41,14 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   const canRun = () => props.role !== 'viewer'
   const [route, setRoute] = createSignal<Route>(routeOf(location.hash))
   const [jobId, setJobId] = createSignal<string | null>(jobOf(location.hash))
-  const onHash = () => (setRoute(routeOf(location.hash)), setJobId(jobOf(location.hash)))
+  const [viewing, setViewing] = createSignal<string | null>(viewOf(location.hash))
+  const onHash = () => {
+    setRoute(routeOf(location.hash))
+    setJobId(jobOf(location.hash))
+    setViewing(viewOf(location.hash))
+    // On a phone another place is a page of its own: the conversation gives way to it.
+    if (isNarrow() && routeOf(location.hash) !== 'home') setDrawer(false)
+  }
   window.addEventListener('hashchange', onHash)
   onCleanup(() => window.removeEventListener('hashchange', onHash))
 
@@ -117,6 +126,20 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   let uploadButton: HTMLButtonElement | undefined
   let heading: HTMLHeadingElement | undefined
   let settingsTitle: HTMLHeadingElement | undefined
+  // On a laptop (OLA-312, Nov 30) the conversation is the project page and the project's other
+  // places open in a panel beside it; on a phone they are pages of their own. A viewer, who cannot
+  // ask, keeps the page of things.
+  const docked = () => !isNarrow() && canRun()
+  const panelOpen = () => docked() && route() !== 'home'
+  const [panelWide, setPanelWide] = createSignal(false)
+  const navHref = (r: Route) => (r === 'table' ? '#/data' : r === 'view' ? '#/made' : `#/${r}`)
+  /** Closes the panel; focus goes back to the place in the row that opened it. */
+  const closePanel = () => {
+    const from = route()
+    location.hash = '#/'
+    setPanelWide(false)
+    queueMicrotask(() => document.querySelector<HTMLElement>(`.project-links a[href="${navHref(from)}"]`)?.focus())
+  }
   const claudeOn = () => !!ola.state.claude?.enabled
   const hostedOn = () => !!ola.state.hosted?.enabled
 
@@ -127,6 +150,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     if (focus) queueMicrotask(() => drawerInput?.focus())
   }
   const closeDrawer = () => {
+    if (docked()) return // on a laptop the conversation is the page: it does not close
     setDrawer(false)
     queueMicrotask(() => barInput?.focus())
   }
@@ -150,7 +174,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // A new view moves focus to its heading, so a screen reader hears where it is.
   createEffect((prev: Route | undefined) => {
     const r = route()
-    if (prev && prev !== r) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : r === 'activity' ? 'activity-title' : 'data-title'))?.focus())
+    if (prev && prev !== r) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : r === 'activity' ? 'activity-title' : r === 'made' || r === 'view' ? 'panel-title' : 'data-title'))?.focus())
     if (r === 'settings') void ola.loadClaude()
     return r
   })
@@ -166,21 +190,37 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
       void ola.open(ask)
     } else void ola.resumeOpen().then((opened) => opened || ola.resumeWorking())
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && drawer() && !document.querySelector('dialog[open]')) closeDrawer()
+      if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return
+      if (panelOpen()) closePanel()
+      else if (drawer()) closeDrawer()
     }
+    // Opening a thing Ola made (an answer's Open, a card's Open, a picture) shows it in the panel
+    // beside the conversation, or full screen on a phone. A page (html) and a PDF still open in a
+    // new tab: the front desk shows them only in their own sealed tab (frontdesk/views.mjs).
+    const onClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+      const a = (e.target as Element | null)?.closest?.('a[href^="/api/open?"]') as HTMLAnchorElement | null
+      if (!a || a.matches('.cite, [data-newtab]') || a.closest('.side-panel, .thing-view, dialog')) return
+      const path = new URL(a.href, location.href).searchParams.get('path')
+      if (!path || /\.(html?|pdf)$/i.test(path)) return
+      e.preventDefault()
+      location.hash = `#/view?path=${encodeURIComponent(path)}`
+    }
+    document.addEventListener('click', onClick)
+    onCleanup(() => document.removeEventListener('click', onClick))
     window.addEventListener('keydown', onKey)
     onCleanup(() => window.removeEventListener('keydown', onKey))
   })
 
   const addFiles = () => {
-    if (window.matchMedia('(max-width: 1099px)').matches) setDrawer(false)
+    if (!docked() && window.matchMedia('(max-width: 1099px)').matches) setDrawer(false)
     location.hash = '#/files'
     setTimeout(() => uploadButton?.focus(), 50)
   }
 
   /** /files: the files view (the drawer gives way on a narrow screen, as for Add files). */
   const showFiles = () => {
-    if (window.matchMedia('(max-width: 1099px)').matches) setDrawer(false)
+    if (!docked() && window.matchMedia('(max-width: 1099px)').matches) setDrawer(false)
     location.hash = '#/files'
   }
   // The bar sends what the drawer sends, slash commands included (lib/commands.ts): a command is
@@ -230,6 +270,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     void isNarrow()
     queueMicrotask(measure)
   })
+  // On a laptop the conversation is always there.
+  createEffect(() => docked() && !drawer() && setDrawer(true))
   // A phone opens the project on its conversation (the person asks; what was made is a tab away).
   let opened = false
   createEffect(() => {
@@ -255,9 +297,19 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // The other places of the project, on a laptop: one row of tabs, the page you are on underlined
   // (on a phone, the Menu). On the project page itself none is underlined.
   const ProjectLinks = () => {
-    const here = (r: Route) => (route() === r || (r === 'data' && route() === 'table') ? 'page' : undefined)
+    const here = (r: Route) => (route() === r || (r === 'data' && route() === 'table') || (r === 'made' && route() === 'view') ? 'page' : undefined)
+    // The place that is open, pressed again, closes its panel.
+    const toggle = (e: MouseEvent) => {
+      const a = (e.target as Element).closest('a')
+      if (a && docked() && a.getAttribute('aria-current') === 'page') (e.preventDefault(), closePanel())
+    }
     return (
-      <nav class="project-links" aria-label="This project">
+      <nav class="project-links" aria-label="This project" onClick={toggle}>
+        <Show when={docked()}>
+          <a href="#/made" aria-current={here('made')}>
+            Made by Ola <span class="tab-count">{madeThings().length}</span>
+          </a>
+        </Show>
         <a href="#/files" aria-current={here('files')}>What Ola has of yours</a>
         <a href="#/data" aria-current={here('data')}>Data</a>
         <a href="#/jobs" aria-current={here('jobs')}>Jobs</a>
@@ -275,7 +327,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
             </a>
           )}
         </For>
-        <Show when={canRun() && route() === 'home'}>
+        <Show when={canRun() && (route() === 'home' || docked())}>
           <button type="button" class="ghost-button small project-add" onClick={addFiles}>
             <Icon name="plus" size={16} /> Add files
           </button>
@@ -284,8 +336,120 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     )
   }
 
+  // A thing Ola made, opened by its file: its own card, as on the page of things.
+  const viewThing = () => madeThings().find((t) => t.file === viewing())
+  const ViewActions = () => (
+    <div class="side-panel-actions">
+      <a class="ghost-button quiet small" data-newtab="" href={desk.openUrl(viewing() ?? '')} target="_blank" rel="noopener noreferrer">
+        <Icon name="away" size={16} /> Open in a new tab
+      </a>
+      <a class="ghost-button quiet small" href={desk.downloadUrl(viewing() ?? '')} download="">
+        <Icon name="down" size={16} /> Download
+      </a>
+    </div>
+  )
+  // What Ola made, its sources and the project's other files: the page of things (a viewer's and
+  // a phone's), or the "Made by Ola" panel on a laptop.
+  const MadeContent = () => (
+    <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p></Show>}>
+      <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={<EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
+        <div class="made" classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
+          {/* What Ola made, by kind: pages, charts and images, tables, documents. */}
+          <For each={groupThings(madeThings())}>
+            {(g) => (
+              <section class="thing-group" aria-labelledby={`group-${g.key}`} data-group={g.key}>
+                <h2 id={`group-${g.key}`} class="group-title">
+                  {g.title} <span class="group-count">{g.things.length}</span>
+                </h2>
+                <div class="things" role="list" aria-label={g.title}>
+                  <For each={g.things}>
+                    {(t) => (
+                      <div role="listitem" class="thing-slot" data-kind={t.kind}>
+                        <ThingCard thing={t} onPublish={canPublish() && t.kind === 'site' && /\.html?$/i.test(t.file ?? '') ? setPublishing : undefined} published={publishedFor(t.file, t.kind === 'site' ? t.copies : undefined)} />
+                      </div>
+                    )}
+                  </For>
+                </div>
+              </section>
+            )}
+          </For>
+          <Show when={!madeThings().length}>
+            <p class="made-none">Ola has not made anything in this project yet. Ask for something and it shows up here.</p>
+          </Show>
+          <Show when={project()!.files?.length}>
+            <OtherFiles files={project()!.files!} total={project()!.otherTotal ?? project()!.files!.length} hasThings={!!project()!.things.length} />
+          </Show>
+        </div>
+        <Show when={sources().length}>
+          <div classList={{ 'tab-hidden': isNarrow() && tab() !== 'sources' }}>
+            <Sources sources={sources()} />
+          </div>
+        </Show>
+      </Show>
+      {/* What the project's people already use elsewhere: under what Ola made (on a phone, in its tab and the Menu). */}
+      <Show when={project()!.links?.length}>
+        <div classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
+          <Elsewhere links={project()!.links!} />
+        </div>
+      </Show>
+    </Show>
+  )
+  // The project's other places, as a page (a phone) or in the panel (a laptop).
+  const RoutePage = () => (
+    <>
+    <Show when={route() === 'files'}>
+      <FilesView onChanged={() => void refetch()} uploadRef={(el) => (uploadButton = el)} canWrite={canRun()} deleteNotice={props.me.policy.deleteNotice} claudeOn={claudeOn()} hostedOn={hostedOn()} />
+    </Show>
+    <Show when={route() === 'data'}>
+      <DataView />
+    </Show>
+    <Show when={route() === 'jobs'}>
+      <JobsView jobId={jobId()} />
+    </Show>
+    <Show when={route() === 'activity'}>
+      <ActivityView me={props.me.person.name} />
+    </Show>
+    <Show when={route() === 'table' && tableOf(location.hash)} keyed>
+      {(path) => <FileTableView path={path} />}
+    </Show>
+    <Show when={route() === 'settings'}>
+      <SettingsView ola={ola} titleRef={(el) => (settingsTitle = el)} canWrite={canRun()} showDevices={!!props.me.devices && (props.me.devices.allowed || props.me.devices.count > 0)} />
+    </Show>
+    {/* Bart's own page (admins only; the front desk answers 404 to anyone else). */}
+    <Show when={route() === 'quality' && props.me.person.admin}>
+      <QualityView />
+    </Show>
+      <Show when={route() === 'made'}>{MadeContent()}</Show>
+      <Show when={route() === 'view' && viewing()} keyed>
+        {(path) => (
+          <section class="thing-view" aria-label={viewThing()?.title ?? path}>
+            <Show when={isNarrow()}>
+              <h1 id="panel-title" class="files-title" tabindex="-1">
+                {viewThing()?.title ?? path.split('/').pop()}
+              </h1>
+            </Show>
+            <Show
+              when={viewThing()}
+              fallback={
+                <>
+                  <p class="thing-view-file">{path}</p>
+                  <ViewActions />
+                </>
+              }
+            >
+              {(t) => {
+                const th = t()
+                return <ThingCard thing={th} onPublish={canPublish() && th.kind === 'site' && /\.html?$/i.test(th.file ?? '') ? setPublishing : undefined} published={publishedFor(th.file, th.kind === 'site' ? th.copies : undefined)} />
+              }}
+            </Show>
+          </section>
+        )}
+      </Show>
+    </>
+  )
+
   return (
-    <div class="app" classList={{ 'drawer-open': drawer(), 'on-home': route() === 'home' }} style={{ '--drawer-top': `${drawerTop()}px` }}>
+    <div class="app" classList={{ 'drawer-open': drawer(), 'on-home': route() === 'home', docked: docked(), 'panel-open': panelOpen(), 'panel-wide': panelOpen() && panelWide() }} style={{ '--drawer-top': `${drawerTop()}px` }}>
       <a class="skip-link" href="#main">
         Skip to the content
       </a>
@@ -295,7 +459,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
         </a>
         <nav class="crumbs" aria-label="Where you are">
           {/* On a laptop the project page says where it is here: Your projects / its name. */}
-          <Show when={route() === 'home'}>
+          <Show when={route() === 'home' || docked()}>
             <a href="/#/projects">Your projects</a>
             <span class="crumb-sep" aria-hidden="true">
               /
@@ -304,7 +468,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               {p()?.name ?? 'Your project'}
             </span>
           </Show>
-          <Show when={p() && route() !== 'home'}>
+          <Show when={p() && route() !== 'home' && !docked()}>
             <a href="#/">{p()!.name}</a>
             <span class="crumb-sep" aria-hidden="true">
               /
@@ -333,7 +497,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           )}
         </Show>
         <Show
-          when={route() === 'home'}
+          when={route() === 'home' || docked()}
           fallback={
             <>
               <ProjectLinks />
@@ -341,28 +505,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 {/* "Back to one thing" read oddly in a project full of files (first-user pass). */}
                 <Icon name="back" size={16} /> Back to the project
               </a>
-              <Show when={route() === 'files'}>
-                <FilesView onChanged={() => void refetch()} uploadRef={(el) => (uploadButton = el)} canWrite={canRun()} deleteNotice={props.me.policy.deleteNotice} claudeOn={claudeOn()} hostedOn={hostedOn()} />
-              </Show>
-              <Show when={route() === 'data'}>
-                <DataView />
-              </Show>
-              <Show when={route() === 'jobs'}>
-                <JobsView jobId={jobId()} />
-              </Show>
-              <Show when={route() === 'activity'}>
-                <ActivityView me={props.me.person.name} />
-              </Show>
-              <Show when={route() === 'table' && tableOf(location.hash)} keyed>
-                {(path) => <FileTableView path={path} />}
-              </Show>
-              <Show when={route() === 'settings'}>
-                <SettingsView ola={ola} titleRef={(el) => (settingsTitle = el)} canWrite={canRun()} showDevices={!!props.me.devices && (props.me.devices.allowed || props.me.devices.count > 0)} />
-              </Show>
-              {/* Bart's own page (admins only; the front desk answers 404 to anyone else). */}
-              <Show when={route() === 'quality' && props.me.person.admin}>
-                <QualityView />
-              </Show>
+              {RoutePage()}
             </>
           }
         >
@@ -398,50 +541,30 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               </div>
             </Show>
           </section>
-          <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p></Show>}>
-            <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={<EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
-              <div class="made" classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
-                {/* What Ola made, by kind: pages, charts and images, tables, documents. */}
-                <For each={groupThings(madeThings())}>
-                  {(g) => (
-                    <section class="thing-group" aria-labelledby={`group-${g.key}`} data-group={g.key}>
-                      <h2 id={`group-${g.key}`} class="group-title">
-                        {g.title} <span class="group-count">{g.things.length}</span>
-                      </h2>
-                      <div class="things" role="list" aria-label={g.title}>
-                        <For each={g.things}>
-                          {(t) => (
-                            <div role="listitem" class="thing-slot" data-kind={t.kind}>
-                              <ThingCard thing={t} onPublish={canPublish() && t.kind === 'site' && /\.html?$/i.test(t.file ?? '') ? setPublishing : undefined} published={publishedFor(t.file, t.kind === 'site' ? t.copies : undefined)} />
-                            </div>
-                          )}
-                        </For>
-                      </div>
-                    </section>
-                  )}
-                </For>
-                <Show when={!madeThings().length}>
-                  <p class="made-none">Ola has not made anything in this project yet. Ask for something and it shows up here.</p>
-                </Show>
-                <Show when={project()!.files?.length}>
-                  <OtherFiles files={project()!.files!} total={project()!.otherTotal ?? project()!.files!.length} hasThings={!!project()!.things.length} />
-                </Show>
-              </div>
-              <Show when={sources().length}>
-                <div classList={{ 'tab-hidden': isNarrow() && tab() !== 'sources' }}>
-                  <Sources sources={sources()} />
-                </div>
-              </Show>
-            </Show>
-            {/* What the project's people already use elsewhere: under what Ola made (on a phone, in its tab and the Menu). */}
-            <Show when={project()!.links?.length}>
-              <div classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
-                <Elsewhere links={project()!.links!} />
-              </div>
-            </Show>
-          </Show>
+          <Show when={!docked()}>{MadeContent()}</Show>
         </Show>
       </main>
+
+      <Show when={panelOpen()}>
+        <aside class="side-panel" aria-labelledby={route() === 'made' || route() === 'view' ? 'panel-title' : undefined} aria-label={route() === 'made' || route() === 'view' ? undefined : ROUTE_TITLE[route()]}>
+          <header class="side-panel-head">
+            <Show when={route() === 'made' || route() === 'view'} fallback={<p class="side-panel-title">{ROUTE_TITLE[route()]}</p>}>
+              <h2 id="panel-title" class="side-panel-title" tabindex="-1">
+                {route() === 'view' ? (viewThing()?.title ?? viewing()?.split('/').pop()) : ROUTE_TITLE.made}
+              </h2>
+            </Show>
+            <Show when={route() === 'view'}>
+              <button type="button" class="ghost-button quiet small panel-wider" aria-pressed={panelWide()} onClick={() => setPanelWide(!panelWide())}>
+                {panelWide() ? 'Narrower' : 'Wider'}
+              </button>
+            </Show>
+            <button type="button" class="ghost-button quiet small panel-close" onClick={closePanel} aria-label="Close the panel">
+              <Icon name="close" size={18} />
+            </button>
+          </header>
+          <div class="side-panel-body">{RoutePage()}</div>
+        </aside>
+      </Show>
 
       <Show when={!canRun()}>
         <p class="viewer-note" role="note">

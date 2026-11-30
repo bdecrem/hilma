@@ -17,7 +17,6 @@ import { canOpen, compare, desk, plainPath, wrong } from '../lib/api.ts'
 import { CompareLine, CompareSheet } from './Compare.tsx'
 
 // Requests that work in any project, empty or not: nothing here names a file the person may not have.
-const STARTERS = ['Make a hello world web page', 'Make a one-page site that says what our group does and when we meet', 'Look at the files I uploaded and tell me what is in them']
 
 export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; onAddFiles: () => void; onFiles: () => void; draft: string; setDraft: (s: string) => void; inputRef?: (el: HTMLTextAreaElement) => void }) {
   const s = () => props.ola.state
@@ -225,23 +224,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
       <div class="drawer-body" ref={scroller} tabindex="-1">
         <Show
           when={s().turns.length}
-          fallback={
-            <div class="drawer-empty">
-              <p class="empty-lede">Ask for something to be made or changed. Ola works on its own computer, with the files you gave it, and tells you each step.</p>
-              <p class="empty-label">For example</p>
-              <ul class="starters">
-                <For each={STARTERS}>
-                  {(st) => (
-                    <li>
-                      <button type="button" class="starter" onClick={() => props.setDraft(st)}>
-                        {st}
-                      </button>
-                    </li>
-                  )}
-                </For>
-              </ul>
-            </div>
-          }
+          fallback={<div class="drawer-empty" />}
         >
           <ol class="turns">
             <For each={s().turns}>

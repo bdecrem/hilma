@@ -801,23 +801,23 @@ code {
   transition: transform var(--t-sheet) ease;
 }
 @media (min-width: 1100px) {
-  .app.drawer-open .main {
+  .app.drawer-open:not(.docked) .main {
     margin-right: var(--drawer-w);
   }
-  .app.drawer-open .things {
+  .app.drawer-open:not(.docked) .things {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
-  .app.drawer-open .thing-slot[data-kind='document'] {
+  .app.drawer-open:not(.docked) .thing-slot[data-kind='document'] {
     grid-row: span 1;
   }
   /* With the drawer open the page is half as wide: the title keeps its line and the buttons go
      under it, left-aligned, instead of a ragged stack beside a title broken in two. */
-  .app.drawer-open .project-head {
+  .app.drawer-open:not(.docked) .project-head {
     flex-direction: column;
     align-items: flex-start;
     gap: var(--s4);
   }
-  .app.drawer-open .project-actions {
+  .app.drawer-open:not(.docked) .project-actions {
     justify-content: flex-start;
   }
 }
@@ -832,7 +832,8 @@ code {
 .drawer-close .close-word {
   display: none;
 }
-.ghost-button.drawer-close {
+.ghost-button.drawer-close,
+.ghost-button.panel-close {
   width: 32px;
   min-height: 32px;
   height: 32px;
@@ -841,7 +842,8 @@ code {
   margin-left: var(--s1);
   color: var(--ink-2);
 }
-.ghost-button.drawer-close:hover {
+.ghost-button.drawer-close:hover,
+.ghost-button.panel-close:hover {
   background: var(--sunk);
   color: var(--ink);
 }
@@ -873,38 +875,6 @@ code {
 }
 .drawer-empty {
   font-family: var(--font-ui);
-}
-.empty-lede {
-  font-size: var(--fs-read);
-  line-height: var(--lh-read);
-  color: var(--ink-2);
-}
-.empty-label {
-  margin: var(--s5) 0 var(--s2);
-  font-family: var(--font-ui);
-  font-weight: 600;
-  color: var(--ink-3);
-}
-.starters {
-  display: grid;
-  gap: 0;
-  border-top: 1px solid var(--hairline);
-}
-.starter {
-  width: 100%;
-  text-align: left;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--hairline);
-  border-radius: 0;
-  padding: var(--s3) var(--s2);
-  font-size: var(--fs-ui);
-  line-height: 1.45;
-  color: var(--ink);
-  transition: background-color var(--t-step) ease;
-}
-.starter:hover {
-  background: var(--sunk);
 }
 .turns {
   display: grid;
