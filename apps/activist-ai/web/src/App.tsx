@@ -273,6 +273,15 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   })
   // On a laptop the conversation is always there.
   createEffect(() => docked() && !drawer() && setDrawer(true))
+  // It opens without a press of the Ask Ola bar, which used to read the fallbacks again (OLA-573): a page opened
+  // while the project was waking could not read them at its start, and never showed the Ola / Claude choice. So
+  // they are read once more as soon as the project has opened.
+  let fallbacksRead = false
+  createEffect(() => {
+    if (fallbacksRead || !project() || !docked()) return
+    fallbacksRead = true
+    void ola.loadClaude()
+  })
   // A phone opens the project on its conversation (the person asks; what was made is a tab away).
   let opened = false
   createEffect(() => {
@@ -545,6 +554,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               </div>
             </Show>
           </section>
+          {/* On a laptop what Ola made is in the panel, so the page itself says that it is opening or waking (OLA-573). */}
+          <Show when={docked() && !project() && !loadProblem()}>
+            <p class="loading" role="status">
+              {full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}
+            </p>
+          </Show>
           <Show when={!docked()}>{MadeContent()}</Show>
         </Show>
       </main>

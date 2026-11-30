@@ -49,7 +49,8 @@ export async function docChecks({ check, assert, api, A, a, v, FA, CTR, ORIGIN, 
         const page = await ctx.newPage()
         const outside = outsideOf(page)
         const n0 = hits.length
-        await page.goto(`${ORIGIN}/?w=${FA}#/`)
+        // On a laptop what Ola made is in the Made by Ola panel (OLA-312, OLA-573).
+        await page.goto(`${ORIGIN}/?w=${FA}#/made`)
         await page.waitForSelector('.thing-group[data-group="charts"] .pic-frame img', { timeout: 30_000 })
         const groups = await page.locator('.thing-group .group-title').allInnerTexts()
         await page.waitForFunction(() => [...document.querySelectorAll('.pic-frame img')].every((i) => i.complete), null, { timeout: 15_000 })
