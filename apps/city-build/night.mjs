@@ -77,7 +77,12 @@ notebook (14,000 characters). So: search, read, and save what it needs as notes.
 - A server is server.js at the root: listens on process.env.PORT, keeps its files under process.env.DATA_DIR,
   serves the page at /. A talking character: server.js posts { system, messages } to process.env.TALK_URL
   and gets { reply }.
-- Pictures: "DO: picture" paints one; a job can also have the builder draw in code (SVG).
+- Art, the owner's rules (from his own comparison, Nov 29): the map's land and every building are PAINTED
+  ("DO: picture"; add the word cutout for a building, so it has no background). Roads, and the small figures
+  that walk on the map, are DRAWN in code ("DO: draw"), because they must join and move exactly. Each
+  character has a large painted portrait for talks and a small drawn figure for the map. The growth stages
+  of one building are name-1.png, name-2.png, name-3.png: same words, same angle, only the stage changes.
+  No emoji anywhere as art.
 - "look" gives you the game as words. "see" shows a screenshot to your eyes and answers one question about
   how it looks. Both sign up by themselves first, so you get the game and not the sign-in page.${ROUND ? `
 - At most ${ROUND} jobs may wait to be built at a time. Write a round of ${ROUND} or fewer, each a whole feature,
@@ -109,7 +114,9 @@ YOUR ANSWER: the first line is "DO: <action>". Text the action takes goes on the
 
 DO: search <words>          DO: read <web address, or a file of the game such as server.js>
 DO: note <name>             save the text below in your notebook (your only memory)
-DO: picture <file.png> <width>x<height>     the description goes below; it lands in the game as art/<file.png>
+DO: picture <file.png> <width>x<height> [cutout]     painted; the description goes below; lands as art/<file.png>
+DO: draw <file.svg> <width>x<height>        drawn in code; the description goes below. Ask for several
+                            (stages, walk frames) in one description and they come as file-1.svg, file-2.svg ...
 DO: spec                    the text below becomes the spec
 DO: jobs                    add the jobs below to the list
 DO: rewrite <job number>    replace a job that is not built
@@ -217,9 +224,19 @@ async function act(action, arg, body) {
   if (action === 'picture') {
     const m = arg.match(/^(\S+?\.png)\s*(?:(\d+)\s*x\s*(\d+))?/i); if (!m || !body.trim()) return 'No picture: write "DO: picture name.png 768x512" and the description on the lines below.'
     initGame(); const out = path.join(GAME, 'art', safe(m[1].replace(/\.png$/i, '').replace(/^.*\//, '')) + '.png')   // "art/house.png" and "house.png" both land as art/house.png
-    leadDown(); const r = tools.image(out, body.trim(), m[2] || 768, m[3] || 768)
+    // Pictures of one thing ("house-1.png", "house-2.png") start from the same seed, so growth stages stay closer.
+    const stem = path.basename(out, '.png').replace(/[-_]?\d+$/, ''), seed = 1 + [...stem].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 900000, 7)
+    leadDown(); const r = tools.image(out, body.trim(), m[2] || 768, m[3] || 768, seed), cut = /\bcutout\b/i.test(arg) ? tools.cutout(out) : ''
     spawnSync('sh', ['-c', 'git add -A && git -c user.name=b -c user.email=b@l commit -qm "a picture"'], { cwd: GAME })
-    return `Made art/${path.basename(out)} in ${r.seconds} s. You cannot see it; nobody has looked at it.`
+    return `Made art/${path.basename(out)} in ${r.seconds} s${cut ? ` (${cut})` : ''}. Nobody has looked at it.`
+  }
+  if (action === 'draw') {
+    const m = arg.match(/^(\S+?)\.svg\s*(?:(\d+)\s*x\s*(\d+))?/i); if (!m || !body.trim()) return 'No drawing: write "DO: draw name.svg 256x256" and the description on the lines below.'
+    initGame(); const name = safe(m[1].replace(/^.*\//, '')), style = (read(path.join(ROOT, 'spec.md')).match(/^#+[^\n]*\b(art|style|look)\b[^\n]*\n[\s\S]*?(?=\n#+ |$)/im) || [''])[0]
+    const r = await tools.draw(body.trim(), Number(m[2]) || 256, Number(m[3]) || 256, style); if (!r.svgs.length) return `No drawing came back (${r.seconds} s). Ask again, more simply.`
+    const files = r.svgs.map((x, i) => { const f = `${name}${r.svgs.length > 1 ? `-${i + 1}` : ''}.svg`; mkdirSync(path.join(GAME, 'art'), { recursive: true }); writeFileSync(path.join(GAME, 'art', f), x + '\n'); return `art/${f}` })
+    spawnSync('sh', ['-c', 'git add -A && git -c user.name=b -c user.email=b@l commit -qm "a drawing"'], { cwd: GAME })
+    return `Drew ${files.join(', ')} in ${r.seconds} s. Nobody has looked at ${files.length > 1 ? 'them' : 'it'}.`
   }
   if (action === 'spec') { if (body.trim().length < 200) return 'Not saved: that is too short to be a spec.'; writeFileSync(path.join(ROOT, 'spec.md'), body.trim() + '\n'); writePlan(); return `The spec is saved (${body.trim().length} characters). The builder sees all of it with every job.` }
   if (action === 'jobs') {
@@ -273,7 +290,7 @@ async function act(action, arg, body) {
     return `${(words.match(/^\(.*\)$/m) || [''])[0]}\nWHAT YOUR EYES SAY (from the screenshot):\n${cap(seen.trim(), 3500)}`
   }
   if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
-  return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, see, try, done.`
+  return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, draw, spec, jobs, rewrite, drop, build, look, see, try, done.`
 }
 
 // ---------------------------------------------------------------- the loop

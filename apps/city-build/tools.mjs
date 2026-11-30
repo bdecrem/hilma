@@ -47,6 +47,21 @@ const MFLUX = process.env.OLA_MFLUX || path.join(HOME, 'big-test/imgtool/venv/bi
 // Apple's command answered "notSupported" on macOS 27.2.1 (three ways, Nov 28), so Bart chose the open model
 // below ("1"). OLA_IMAGE=apple tries Apple's again.
 const APPLE = process.env.OLA_IMGTOOL || path.join(HOME, 'big-test/imgtool/imgtool')
+// The flat background of a painted picture made transparent (cutout.py, beside this file). Returns what it said.
+export function cutout(file) {
+  const py = path.join(HOME, 'big-test/imgtool/venv/bin/python'), r = spawnSync(existsSync(py) ? py : 'python3', [path.join(import.meta.dirname, 'cutout.py'), path.resolve(file)], { encoding: 'utf8', timeout: 120000 })
+  return String(r.stdout || r.stderr || '').trim().split('\n').pop().slice(0, 160)
+}
+// A drawing in code: Ola's own model writes SVG. One request can ask for a matching set (growth stages, walk
+// frames): every <svg> in the answer is one drawing. Learned Nov 29: a set drawn in one request stays matched
+// in size and angle; without "this is the real art" the drawings come out as sketches.
+export async function draw(what, width = 256, height = 256, style = '') {
+  const key = readFileSync(path.join(HOME, '.ola/model-key'), 'utf8').trim(), t0 = Date.now()
+  const r = await fetch('http://127.0.0.1:8080/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' }, signal: AbortSignal.timeout(20 * 60000),
+    body: JSON.stringify({ model: 'inkling', max_tokens: 30000, reasoning_effort: 'medium', messages: [{ role: 'user', content: `${style ? `THE ART STYLE OF THIS PROJECT\n\n${String(style).slice(0, 3000)}\n\n` : ''}Draw this as SVG, by hand, with care: it is the real art of a finished product, not a sketch.\n\n${String(what).slice(0, 3000)}\n\nIf the description asks for several drawings (stages, frames, versions), answer with that many separate SVGs in the order asked; they must show the same thing at the same size, from the same angle, in the same colors, so that they can replace each other on the screen.\nEach SVG: <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">. Shapes, paths and gradients only: no text, no <image>, no scripts, no outside files. Transparent wherever nothing is drawn. Fill the view: the subject reaches close to the edges. Answer with the SVG code only.` }] }) })
+  const text = (await r.json()).choices?.[0]?.message?.content || ''
+  return { svgs: [...text.matchAll(/<svg[\s\S]*?<\/svg>/g)].map((m) => m[0]).filter((x) => !/<script|<image|<foreignObject|href\s*=\s*["']https?:/i.test(x)), seconds: Math.round((Date.now() - t0) / 1000) }
+}
 export function image(out, prompt, width = 768, height = 768, seed = 0) {
   if (process.env.OLA_IMAGE === 'apple') {
     if (!existsSync(APPLE)) throw new Error("Apple's image command is not installed on this machine")
