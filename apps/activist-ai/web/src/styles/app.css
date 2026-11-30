@@ -272,27 +272,6 @@ code {
   align-items: center;
   gap: var(--s1);
 }
-.machine {
-  display: flex;
-  align-items: center;
-  gap: var(--s3);
-  color: var(--mist);
-  font-size: var(--fs-ui);
-}
-.machine-lights {
-  display: inline-flex;
-  gap: 6px;
-}
-.light {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  border: 1.5px solid var(--mist);
-}
-.light.on {
-  background: var(--lamp);
-  border-color: var(--lamp);
-}
 
 /* ---------------------------------------------------------------- project head */
 .main {
@@ -1381,15 +1360,6 @@ code {
   flex-wrap: wrap;
   gap: var(--s3);
 }
-.promise-list {
-  margin-top: var(--s4);
-  display: grid;
-  gap: var(--s3);
-  font-size: 16px;
-  line-height: 1.55;
-  list-style: disc;
-  padding-left: 1.2em;
-}
 
 /* Publish (OLA-209): the list of what goes public, in the sheets' own style. */
 button.thing-action {
@@ -1631,9 +1601,6 @@ button.thing-action {
   }
   .thing-slot[data-kind='document'] {
     grid-row: span 1;
-  }
-  .machine-text {
-    display: none;
   }
 }
 
@@ -2797,10 +2764,9 @@ button.thing-action {
 }
 
 /* ------------------------------------------------------------ the stretch card
-   The approval sheet's sibling, set in the conversation instead of over it: the same paper, title,
-   reading lede and row of answers, with the room's blue along its top (like the "On this machine"
-   sheet: it is about where your words go), never vermilion and never the lamp: nothing failed and
-   nothing is running while it waits. */
+   The approval sheet's sibling, set in the conversation instead of over it: the same white card,
+   title, lede and row of answers, floating with the one soft shadow; never vermilion and never the
+   lamp: nothing failed and nothing is running while it waits. */
 .stretch-card {
   margin-top: var(--s5);
   padding: var(--s5);

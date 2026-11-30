@@ -835,7 +835,8 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
     const menu = p2.locator('dialog.menu-sheet[open]')
     await menu.waitFor()
     const items = await menu.locator('.menu-name').allInnerTexts()
-    for (const w of ['Add files', 'What Ola has of yours', 'Data', 'Jobs', 'Settings', 'On this machine', 'Your projects', 'Sign out']) assert(items.includes(w), `the Menu has no ${w}: ${items.join(', ')}`)
+    for (const w of ['Add files', 'What Ola has of yours', 'Data', 'Jobs', 'Settings', 'Your projects', 'Sign out']) assert(items.includes(w), `the Menu has no ${w}: ${items.join(', ')}`)
+    assert(!items.includes('On this machine'), 'the Menu has "On this machine" (OLA-568)')
     await snap(p2, 'phone-6-menu')
     await menu.getByRole('link', { name: /^Data/ }).click()
     await p2.waitForSelector('table.data-tables')
@@ -964,17 +965,14 @@ async function claudeChecks(engine, label) {
   pg.on('console', (m) => m.type() === 'error' && errors.push(m.text().slice(0, 200)))
   pg.on('pageerror', (e) => errors.push(String(e).slice(0, 200)))
   try {
-    await check(`${label}: with Claude off there is no Claude control anywhere, and the promise says nothing leaves`, async () => {
+    await check(`${label}: with Claude off there is no Claude control anywhere, and no "On this machine" (OLA-568)`, async () => {
       await pg.goto(d.url)
       await pg.waitForSelector('.thing')
       await pg.getByRole('button', { name: 'Ask Ola' }).click()
       assert((await pg.locator('fieldset.engine').count()) === 0, 'the Ola / Claude choice is shown')
       assert((await pg.getByRole('button', { name: 'Ask Claude instead' }).count()) === 0, 'Ask Claude instead is shown')
       await pg.keyboard.press('Escape')
-      await pg.getByRole('button', { name: 'On this machine' }).click()
-      const promise = await pg.locator('dialog.promise').innerText()
-      await pg.getByRole('button', { name: 'Close' }).click()
-      assert(/not sent to any AI company/.test(promise), 'the promise lost its line')
+      assert(!(await pg.getByText('On this machine', { exact: true }).count()) && !(await pg.locator('dialog.promise').count()), '"On this machine" is back')
     })
     await check(`${label}: Settings shows the toggle off; turning it on needs the confirming click, with the exact words`, async () => {
       await pg.getByRole('link', { name: 'Settings' }).click()
@@ -1067,12 +1065,8 @@ async function claudeChecks(engine, label) {
       const line = await lastTurn(pg).locator('.stopped-line').innerText()
       assert(/Files Claude already wrote/.test(line), `after Stop: ${line}`)
     })
-    await check(`${label}: with Claude on, the promise and the files view say what may leave`, async () => {
+    await check(`${label}: with Claude on, the files view says what may leave`, async () => {
       await pg.keyboard.press('Escape')
-      await pg.getByRole('button', { name: 'On this machine' }).click()
-      const promise = await pg.locator('dialog.promise').innerText()
-      await pg.getByRole('button', { name: 'Close' }).click()
-      assert(/turned on Fallback to Claude/.test(promise) && !/not sent to any AI company/.test(promise), 'the promise still says nothing leaves')
       await pg.goto(`${d.url}#/files`)
       // The facts fill in after the page opens: wait for the line, do not read the first paint.
       await pg.locator('.facts', { hasText: 'Claude read' }).first().waitFor({ timeout: 10_000 }).catch(() => {})

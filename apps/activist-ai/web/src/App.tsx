@@ -107,7 +107,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
 
   const [drawer, setDrawer] = createSignal(false)
   const [draft, setDraft] = createSignal('')
-  const [promise, setPromise] = createSignal(false)
   const narrow = window.matchMedia('(max-width: 760px)')
   const [isNarrow, setNarrow] = createSignal(narrow.matches)
   const onNarrow = () => setNarrow(narrow.matches)
@@ -120,7 +119,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   let settingsTitle: HTMLHeadingElement | undefined
   const claudeOn = () => !!ola.state.claude?.enabled
   const hostedOn = () => !!ola.state.hosted?.enabled
-  let promiseDialog: HTMLDialogElement | undefined
 
   const openDrawer = (focus = true) => {
     void ola.loadClaude() // the owner may have turned a fallback on or off since this page opened
@@ -159,11 +157,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   createEffect(() => {
     const p = project()?.project
     document.title = p ? `${route() !== 'home' ? `${ROUTE_TITLE[route()]} · ` : ''}${p.name} · Ola` : 'Ola'
-  })
-  createEffect(() => {
-    if (!promiseDialog) return
-    if (promise() && !promiseDialog.open) (promiseDialog.showModal(), promiseDialog.querySelector<HTMLElement>('.sheet-title')?.focus())
-    else if (!promise() && promiseDialog.open) promiseDialog.close()
   })
 
   onMount(() => {
@@ -206,7 +199,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   }
 
   const p = () => project()?.project
-  const machine = () => project()?.machine
   // What Ola made, and apart from it what it downloaded from the web (sources/).
   const madeThings = () => (project()?.things ?? []).filter((t) => t.kind !== 'source')
   const sources = () => (project()?.things ?? []).filter((t): t is SourceThing => t.kind === 'source')
@@ -323,9 +315,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           </Show>
         </nav>
         <div class="topbar-right">
-          <button type="button" class="ghost-button quiet on-room-wide" onClick={() => setPromise(true)}>
-            <Icon name="machine" size={18} /> On this machine
-          </button>
           <button type="button" class="ghost-button quiet signout on-room-wide" onClick={props.onSignOut} title={`Signed in as ${props.me.person.name}`}>
             Sign out
           </button>
@@ -589,15 +578,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 </li>
               )}
             </For>
-            <li>
-              <button type="button" class="menu-item" onClick={() => (setMenu(false), setPromise(true))}>
-                <Icon name="machine" size={20} />
-                <span>
-                  <span class="menu-name">On this machine</span>
-                  <span class="menu-what">Where your files are, and what never leaves</span>
-                </span>
-              </button>
-            </li>
           </ul>
           <ul class="menu-list menu-you">
             <li>
@@ -628,47 +608,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
               </button>
             </li>
           </ul>
-        </div>
-      </dialog>
-
-      <dialog ref={promiseDialog} class="sheet promise" aria-labelledby="promise-title" onClose={() => setPromise(false)}>
-        <div class="sheet-inner">
-          <h2 id="promise-title" class="sheet-title" tabindex="-1">
-            On this machine
-          </h2>
-          <p class="sheet-lede">Everything you do here runs on one Mac that Bart owns, in his office. The model that reads your files runs on it too.</p>
-          <Show when={machine()}>
-            {(m) => (
-              <p class="machine-now">
-                Right now {m().working === 1 ? 'one person is' : `${count(m().working, 'person', 'people')} are`} using it, of the {m().capacity} it can take at once. It never says who.
-              </p>
-            )}
-          </Show>
-          <ul class="promise-list">
-            <Show
-              when={claudeOn() || hostedOn()}
-              fallback={<li>Your files and requests are not sent to any AI company or cloud service.</li>}
-            >
-              <Show when={hostedOn()}>
-                <li>
-                  {`This project’s owner turned on Fallback to a hosted open model. A request you hand to it, this conversation so far, and the parts of your files it reads go to ${ola.state.hosted?.provider ?? 'an outside company'}; each such reply is marked “Hosted open model, outside this machine”. Everything you ask Ola stays here.`}
-                </li>
-              </Show>
-              <Show when={claudeOn()}>
-                <li>
-                  This project’s owner turned on Fallback to Claude. A request you hand to Claude, and the parts of your files Claude reads to answer it, go to Anthropic; each such reply is marked “Claude, outside this machine”. Everything you ask Ola stays here.
-                </li>
-              </Show>
-            </Show>
-            <li>Ola can read only the files you upload, listed under “What Ola has of yours”.</li>
-            <li>Your conversations stay in your project until you delete them. Bart, who runs the machine, could read a conversation while it runs; he does not keep logs of what you ask.</li>
-            <li>A web search or a download asks you first, unless your project said Always (Settings). Only the words of the search, or the one address, leave the machine; your files never do.</li>
-          </ul>
-          <div class="sheet-actions">
-            <button type="button" class="primary-button" onClick={() => setPromise(false)}>
-              Close
-            </button>
-          </div>
         </div>
       </dialog>
     </div>

@@ -81,16 +81,9 @@ try {
       await snap(name)
     }
     await snap('18b-settings-full', true)
-    // The promise sheet.
     await pg.goto(`${url}#/`)
     await pg.reload()
     await pg.waitForSelector('.project-title')
-    if (size === 'laptop') {
-      await pg.getByRole('button', { name: 'On this machine' }).click()
-      await pg.waitForSelector('dialog.promise[open]')
-      await snap('19-on-this-machine')
-      await pg.keyboard.press('Escape')
-    }
     // The answered conversation, in both reading faces.
     if (size === 'laptop') {
       await pg.getByRole('button', { name: 'Ask Ola' }).click()

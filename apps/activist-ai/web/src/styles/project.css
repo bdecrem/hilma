@@ -269,11 +269,6 @@
   color: var(--ink-2);
   font-size: var(--fs-meta);
 }
-.machine-now {
-  margin-top: var(--s3);
-  font-size: 16px;
-  color: var(--ink-2);
-}
 
 /* ---- New project (admins, on the projects page) */
 .new-project {
