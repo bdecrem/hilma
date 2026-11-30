@@ -29,6 +29,7 @@ const LEAD = args.lead === 'qwen' ? 'qwen' : 'inkmini'
 const PLANNER = args.planner === 'small' ? 'small' : args.planner === 'inkmini' ? 'inkmini' : null, MASTER = path.join(ROOT, 'master-plan.md')
 // Job size (Nov 29, the A/B test Bart asked for): --job-steps "20 to 60" --steps 80 --time 1500 is the pushed setting.
 const SIZE = typeof args['job-steps'] === 'string' ? args['job-steps'] : '10 to 25', STEPS = Number(args.steps || 50), TIME = Number(args.time || 900), BIG = STEPS > 50
+const ROUND = Number(args['round-jobs'] || 0)   // at most this many unbuilt jobs at a time: the lead cuts fewer, bigger jobs (Nov 29: telling it a size changed nothing)
 const RESEARCH_TURNS = Number(args['research-turns'] || 30), RESEARCH_MIN = Number(args['research-minutes'] || 40)
 const BUILD = path.join(here, 'build.mjs'), BM = path.join(repo, 'apps/activist-ai/ops/studio/big-model.sh')
 const now = () => new Date().toLocaleString('sv-SE', { timeZone: 'America/Los_Angeles' })
@@ -76,7 +77,11 @@ notebook (14,000 characters). So: search, read, and save what it needs as notes.
 - A server is server.js at the root: listens on process.env.PORT, keeps its files under process.env.DATA_DIR,
   serves the page at /. A talking character: server.js posts { system, messages } to process.env.TALK_URL
   and gets { reply }.
-- Pictures: "DO: picture". You cannot see them, or the screen; "look" gives you the page as words.
+- Pictures: "DO: picture" paints one; a job can also have the builder draw in code (SVG).
+- "look" gives you the game as words. "see" shows a screenshot to your eyes and answers one question about
+  how it looks. Both sign up by themselves first, so you get the game and not the sign-in page.${ROUND ? `
+- At most ${ROUND} jobs may wait to be built at a time. Write a round of ${ROUND} or fewer, each a whole feature,
+  build it, look, then write the next round.` : ''}
 - A job takes ${BIG ? 'five to twenty' : 'two to ten'} minutes, so the night holds dozens. Last night's 16-job game was thin.
   A working game is the start: keep making it deeper, round after round. "done" is refused until the end.
 - Now: ${now()} Pacific. The night ends ${UNTIL_TEXT}.
@@ -96,7 +101,8 @@ A JOB LOOKS LIKE THIS
 (async () => { await user.click('#start'); await user.wait(1200); if (!document.querySelector('#clock').textContent.includes('2')) throw new Error('the clock did not move') })()
 \`\`\`
 A page test is one expression run in the loaded page, in Safari's engine and Chrome's; it fails by throwing.
-It has user.click(selector), user.type(selector, text), user.wait(ms), user.restartServer(). One kind of
+It has user.click(selector), user.type(selector, text), user.drag(fromSelector, toSelector),
+user.hover(selector), user.wait(ms), user.restartServer(). One kind of
 test or both. Job numbers go up and never repeat.
 
 YOUR ANSWER: the first line is "DO: <action>". Text the action takes goes on the lines below it.
@@ -109,7 +115,9 @@ DO: jobs                    add the jobs below to the list
 DO: rewrite <job number>    replace a job that is not built
 DO: drop <job number>
 DO: build                   build the jobs not built yet
-DO: look                    the game as a person sees it, in words; a page test below it runs first (to sign in)
+DO: look                    the game as a person sees it, in words; a page test below it runs first
+DO: see <question>          a screenshot of the game, and the answer to your question about how it looks
+                            (overlap, covered buttons, sizes, is it pretty); a page test below it runs first
 DO: try                     run the page test below against the game
 DO: done                    your report to the owner goes below`
 
@@ -219,6 +227,8 @@ async function act(action, arg, body) {
     if (bad.length) return `No jobs added: job ${bad.join(', ')} has no test in a \`\`\`js block. Send the jobs again, each with its test.`
     const have = new Set(jobBlocks().map((j) => j.n)), dup = blocks.map((b) => (b.match(/^### Job ([\d.]+)/) || [])[1]).filter((n) => have.has(n))
     if (dup.length) return `No jobs added: job number ${dup.join(', ')} is already in the list. Numbers never repeat; use "rewrite" to change a job that is not built.`
+    const waiting = jobBlocks().filter((j) => !kept().has(j.n)).length
+    if (ROUND && waiting + blocks.length > ROUND) return `No jobs added: at most ${ROUND} jobs may wait to be built at a time. ${waiting} wait now and you sent ${blocks.length}. ${waiting >= ROUND ? 'Build first.' : `Send at most ${ROUND - waiting}: make each one a whole feature (its server route, its data, its part of the page, its test), never two features in one.`}`
     writeFileSync(path.join(ROOT, 'jobs.md'), [...jobBlocks().map((j) => j.text), ...blocks].join('\n\n') + '\n'); writePlan()
     return `Added ${blocks.length} job(s). The list now has ${jobBlocks().length}.`
   }
@@ -249,8 +259,21 @@ async function act(action, arg, body) {
     return cap(status, 9000) + (synced.length ? `\n\nThe build cut job ${synced.join(', ')} into smaller parts; they are in your job list now under their own numbers.` : '') + (stuck ? `\n\nJob ${stuck} failed every try. Building again without a change will fail the same way. Read why above, then rewrite job ${stuck} (its build text, or its test if the test is what is wrong), or drop it and add jobs that get there another way.` : '')
   }
   if (action === 'look') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; leadDown(); mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); const first = ((body.match(/```(?:js)?\n([\s\S]+?)```/) || [])[1] || (/\buser\.|document\./.test(body) ? body : '')).trim(); return cap(node([BUILD, 'lookpage', GAME, path.join(ROOT, 'looks', `${Date.now()}.png`), ...(first ? [first] : [])], {}, 180000).stdout, 5000) }
+  if (action === 'see') {
+    if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'
+    const T = turns(), n = T.slice(T.map((x) => x.action).lastIndexOf('build') + 1).filter((x) => x.action === 'see').length
+    if (n >= 6) return 'Not now: six screenshots since the last build. Act on what you saw: write or rewrite jobs, then build.'
+    mkdirSync(path.join(ROOT, 'looks'), { recursive: true }); const shot = path.join(ROOT, 'looks', `see-${Date.now()}.png`), code = ((body.match(/```(?:js)?\n([\s\S]+?)```/) || [])[1] || (/\buser\.|document\./.test(body) ? body : '')).trim()
+    const words = node([BUILD, 'lookpage', GAME, shot, ...(code ? [code] : [])], {}, 180000).stdout; if (!existsSync(shot)) return `No screenshot could be taken. ${cap(words, 1500)}`
+    const small = shot.replace(/\.png$/, '-s.png'); spawnSync('sips', ['-Z', '1100', shot, '--out', small]); const q = (arg || (code ? '' : body)).trim() || 'What is wrong with how this looks?'
+    const res = await fetch('http://127.0.0.1:8080/v1/chat/completions', { method: 'POST', headers: { authorization: `Bearer ${readFileSync(path.join(homedir(), '.ola/model-key'), 'utf8').trim()}`, 'content-type': 'application/json' }, signal: AbortSignal.timeout(10 * 60000),
+      body: JSON.stringify({ model: 'inkling', max_tokens: 3000, messages: [{ role: 'user', content: [{ type: 'text', text: `This is a screenshot of a game in a browser window 1280 wide and 1000 tall. Answer from what you can see in it, not from what such a game should have.\n\nQUESTION: ${q}\n\nThen, in at most six lines: anything that overlaps, a button or text that is covered or cut off, a picture that is missing or broken, and the layout from top to bottom.` }, { type: 'image_url', image_url: { url: `data:image/png;base64,${readFileSync(existsSync(small) ? small : shot).toString('base64')}` } }] }] }) })
+    const seen = (await res.json()).choices?.[0]?.message?.content || '(the eyes gave no answer)'
+    appendFileSync(path.join(ROOT, 'sees.jsonl'), JSON.stringify({ at: now(), shot, question: q, answer: seen }) + '\n')
+    return `${(words.match(/^\(.*\)$/m) || [''])[0]}\nWHAT YOUR EYES SAY (from the screenshot):\n${cap(seen.trim(), 3500)}`
+  }
   if (action === 'try') { if (!existsSync(path.join(GAME, 'index.html')) && !existsSync(path.join(GAME, 'server.js'))) return 'There is no page in the game yet.'; const code = (body.match(/```(?:js)?\n([\s\S]+?)```/) || [, body])[1].trim(); if (!code) return 'Nothing run: put the page test on the lines below "DO: try".'; leadDown(); return cap(node([BUILD, 'trypage', GAME, code], {}, 300000).stdout, 3000) }
-  return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, try, done.`
+  return `"${action}" is not one of the things you can ask for. Use one of: search, read, note, open, picture, spec, jobs, rewrite, drop, build, look, see, try, done.`
 }
 
 // ---------------------------------------------------------------- the loop

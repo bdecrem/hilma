@@ -70,7 +70,7 @@ export function parsePlan(text) {
 // Correction 141 (Bart, Nov 28: "the qwen version doesn't even work on safari - i don't know why you say it
 // works"): every test of that plan called the game's own functions, and so did the lead's look; with a real
 // mouse a click on a tile did nothing and the clock never moved. So a page test gets a real user from
-// outside the page: `user.click(selector)`, `user.type(selector, text)`, `user.wait(ms)` are a real mouse,
+// outside the page: `user.click(selector)`, `user.type(selector, text)`, `user.drag(from, to)`, `user.wait(ms)` are a real mouse,
 // keyboard and clock (Playwright's), and every page test runs in Safari's engine and in Chrome's.
 const ENGINES = ['chromium', 'webkit'], browsers = {}
 let lastEvidence = ''   // what the page held when the last page check failed, for the planner's ruling
@@ -108,10 +108,12 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
     try {
       await page.exposeFunction('__userClick', (s) => page.click(s, { timeout: 5000 }).then(() => true))
       await page.exposeFunction('__userType', (s, text) => page.fill(s, String(text), { timeout: 5000 }).then(() => true))
+      await page.exposeFunction('__userDrag', (from, to) => page.dragAndDrop(from, to, { timeout: 8000 }).then(() => true))   // a real press, move and release (Nov 29: placing a building by dragging)
+      await page.exposeFunction('__userHover', (sel) => page.hover(sel, { timeout: 5000 }).then(() => true))
       await page.exposeFunction('__userPress', (k) => page.keyboard.press(String(k)).then(() => true))
       await page.exposeFunction('__userWait', (ms) => new Promise((r) => setTimeout(() => r(true), Math.min(Number(ms) || 0, 20000))))
       await page.exposeFunction('__userRestart', () => server ? server.restart() : Promise.reject(new Error('this game has no server.js to restart')))
-      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), fill: (s, t) => window.__userType(s, t), press: (k) => window.__userPress(k), wait: (ms) => window.__userWait(ms), restartServer: () => window.__userRestart() } })
+      await page.addInitScript(() => { window.user = { click: (s) => window.__userClick(s), type: (s, t) => window.__userType(s, t), fill: (s, t) => window.__userType(s, t), press: (k) => window.__userPress(k), drag: (from, to) => window.__userDrag(from, to), hover: (sel) => window.__userHover(sel), wait: (ms) => window.__userWait(ms), restartServer: () => window.__userRestart() } })
       await within(page.goto(server ? server.url : `file://${dir}/index.html`), 20000, 'load'); await page.waitForTimeout(300)
       if (fn) await within(fn(page), 90000, 'the check')
       if (shot && engine === 'chromium') await page.screenshot({ path: shot })
@@ -122,6 +124,19 @@ async function pageCheck(dir, fn, { strict = false, shot = null } = {}) {
     } finally { try { await within(page.close(), 5000, 'close') } catch { try { await browsers[engine].close() } catch {} delete browsers[engine] }  if (server) await server.stop() }
   }
   return true
+}
+
+// A look starts past the sign-in page (night1: the lead looked 100 times and saw only the sign-in page).
+// When the page shows a password box, a new name and password are typed and the sign-up button pressed.
+async function signUpFirst(page) {
+  try {
+    const pw = page.locator('input[type=password]:visible').first(); if (!(await pw.count())) return ''
+    const who = `looker${String(Date.now()).slice(-6)}`, fillIn = async () => { const name = page.locator('input:visible:not([type=password]):not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]):not([type=range])').first(); if (await name.count()) await name.fill(who, { timeout: 3000 }); for (const box of await page.locator('input[type=password]:visible').all()) await box.fill('look-1234', { timeout: 3000 }) }
+    const press = async () => { const b = page.locator('button:visible, input[type=submit]:visible, [role=button]:visible, a:visible').filter({ hasText: /sign\s*-?\s*up|register|create|join|new (town|game|account)/i }).last(); if (await b.count()) await b.click({ timeout: 3000 }); else await pw.press('Enter') }
+    await fillIn(); await press(); await page.waitForTimeout(1800)
+    if (await pw.isVisible().catch(() => false)) { await fillIn(); await press(); await page.waitForTimeout(1800) }   // the first press may only have switched to the sign-up form
+    return (await pw.isVisible().catch(() => false)) ? `(the look tried to sign up as "${who}" and the sign-in form is still showing)\n` : `(signed up first as "${who}" with password "look-1234": this is the game after sign-in, on a new account)\n`
+  } catch (e) { return `(the look tried to sign up first and could not: ${String(e.message).split('\n')[0].slice(0, 160)})\n` }
 }
 
 // ---------------------------------------------------------------- one try
@@ -280,6 +295,27 @@ ${a.evidence ? `WHAT THE PAGE HELD WHEN THE TEST FAILED (as the browser itself r
 
 ${a.said || '(nothing)'}`
 
+async function diagnose(plan, job, a) {
+  const t0 = Date.now(); let diff = ''
+  try { diff = spawnSync('diff', ['-ruN', '--exclude=.git', '--exclude=node_modules', '--exclude=opencode.jsonc', '--exclude=art', GAME, a.work], { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).stdout.slice(0, 24000) } catch {}
+  const text = await askPlanner(`A small model is building a program one job at a time. A script runs each job's tests and throws away a change that fails. This try was thrown away. Find out why, so the next try does not repeat it.
+
+THE SPEC
+
+${plan.spec}
+
+THE JOB, with its tests as the script runs them
+
+${tried(job, a)}
+
+THE CHANGE THE BUILDER MADE (a diff against the program as it stood; thrown away now)
+
+${diff || '(no change at all)'}
+
+Answer in at most six sentences, plain text: the exact cause (name the file, the function, the element or the value), then what the next try must do differently. The next try starts from the program as it stood, without this change, so say also what was right and should be done again. If the test itself cannot pass for a reason that is not the builder's, begin your answer with the words TEST WRONG and say what is wrong with it.`)
+  return { text: String(text || '').trim().slice(0, 1500), seconds: Math.round((Date.now() - t0) / 1000) }
+}
+
 async function ruling(plan, job, a) {
   const t0 = Date.now()
   const text = await askPlanner(`You wrote the build plan below from this spec. A smaller model is building it one job at a time, and a script runs each job's tests. One job is in trouble; decide whether its test is wrong.
@@ -382,6 +418,15 @@ async function build() {
         await pageCheck(GAME, checks.demo || null, { shot: path.join(SHOTS, `job-${String(job.n).padStart(2, '0')}.png`) })
       } else {
         failed = a.failure
+        // Before the second try someone reads what the builder changed and why it failed (Nov 29: until now the
+        // next try got only the error; night1 lost 25 tries to one earlier test nobody diagnosed).
+        if (RULE && n === 1 && n < TRIES && job.builds && !a.testWrong) {
+          const d = await diagnose(plan, job, a)
+          appendFileSync(JOURNAL, JSON.stringify({ at: stamp(), job: job.n, name: job.name, diagnosis: d.text, seconds: d.seconds }) + '\n')
+          log(`  diagnosis (${d.seconds} s): ${d.text.replace(/\s+/g, ' ').slice(0, 240) || '(none)'}`)
+          if (d.text) failed = `${failed}\nA reviewer read the rejected change and says: ${d.text}`
+          if (/TEST WRONG/.test(d.text)) a.testWrong = true
+        }
         // A disputed test, or a second rejection: the planner looks once per job (OLA-557).
         if (RULE && !ruled && (a.testWrong || n === 2) && n < TRIES) {
           ruled = true
@@ -432,9 +477,9 @@ if (cmd === 'run') await build()
 else if (cmd === 'status') status()
 else if (cmd === 'stop') { writeFileSync(STOPF, ''); console.log('stops after the try in flight') }
 else if (cmd === 'lookpage') { // what a person sees: build.mjs lookpage <folder> [shot.png] ['<page test run first, e.g. to sign in>'] prints the page's words, its controls and any errors
-  let seen = ''
-  const r = await pageCheck(path.resolve(process.argv[3]), async (page) => { await page.waitForTimeout(1500); if (process.argv[5]) { await page.evaluate(process.argv[5]); await page.waitForTimeout(800) } seen = await page.evaluate(() => { const vis = (e) => { const c = getComputedStyle(e); return c.display !== 'none' && c.visibility !== 'hidden' && e.getClientRects().length > 0 }; const ctl = [...document.querySelectorAll('button, a[href], input, select, textarea, [role="button"]')].filter(vis).slice(0, 60).map((e) => `${e.tagName.toLowerCase()}${e.id ? '#' + e.id : ''}${e.type ? `[${e.type}]` : ''} "${(e.innerText || e.placeholder || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 40)}"`); return `TITLE: ${document.title}\nWORDS ON THE PAGE: ${(document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 2500)}\nCONTROLS A PERSON CAN SEE: ${ctl.join(' | ') || '(none)'}\nSIZE: page ${document.documentElement.scrollWidth}x${document.documentElement.scrollHeight} in a 1280x1000 window; ${document.images.length} pictures, ${[...document.images].filter((i) => !i.naturalWidth).length} of them broken; ${document.querySelectorAll('canvas').length} canvas` }) }, { strict: true, shot: process.argv[4] || null })
-  console.log(seen || '(the page could not be read)'); console.log(r === true ? 'ERRORS: none, in both engines' : `PROBLEM: ${r}`); closeBrowsers(); process.exit(0)
+  let seen = '', note = ''
+  const r = await pageCheck(path.resolve(process.argv[3]), async (page) => { await page.waitForTimeout(1500); const signed = await signUpFirst(page); let firstNote = ''; if (process.argv[5]) { try { await page.evaluate(process.argv[5]); await page.waitForTimeout(800) } catch (e) { firstNote = `(your page test, run before the look, threw: ${String(e.message).split('\n')[0].slice(0, 200)})\n` } } note = signed + firstNote; seen = await page.evaluate(() => { const vis = (e) => { const c = getComputedStyle(e); return c.display !== 'none' && c.visibility !== 'hidden' && e.getClientRects().length > 0 }; const ctl = [...document.querySelectorAll('button, a[href], input, select, textarea, [role="button"]')].filter(vis).slice(0, 60).map((e) => `${e.tagName.toLowerCase()}${e.id ? '#' + e.id : ''}${e.type ? `[${e.type}]` : ''} "${(e.innerText || e.placeholder || e.value || '').replace(/\s+/g, ' ').trim().slice(0, 40)}"`); return `TITLE: ${document.title}\nWORDS ON THE PAGE: ${(document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 2500)}\nCONTROLS A PERSON CAN SEE: ${ctl.join(' | ') || '(none)'}\nSIZE: page ${document.documentElement.scrollWidth}x${document.documentElement.scrollHeight} in a 1280x1000 window; ${document.images.length} pictures, ${[...document.images].filter((i) => !i.naturalWidth).length} of them broken; ${document.querySelectorAll('canvas').length} canvas` }) }, { strict: true, shot: process.argv[4] || null })
+  console.log(note + (seen || '(the page could not be read)')); console.log(r === true ? 'ERRORS: none, in both engines' : `PROBLEM: ${r}`); closeBrowsers(); process.exit(0)
 }
 else if (cmd === 'trypage') { // run one page test against a folder: build.mjs trypage <folder> '<expression>'
   const r = await pageCheck(path.resolve(process.argv[3]), (page) => page.evaluate(process.argv[4])); console.log(r === true ? 'passed in both engines' : `FAILED: ${r}`); closeBrowsers(); process.exit(r === true ? 0 : 1)
