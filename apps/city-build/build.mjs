@@ -132,10 +132,12 @@ async function signUpFirst(page) {
   try {
     const pw = page.locator('input[type=password]:visible').first(); if (!(await pw.count())) return ''
     const who = `looker${String(Date.now()).slice(-6)}`, fillIn = async () => { const name = page.locator('input:visible:not([type=password]):not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]):not([type=range])').first(); if (await name.count()) await name.fill(who, { timeout: 3000 }); for (const box of await page.locator('input[type=password]:visible').all()) await box.fill('look-1234', { timeout: 3000 }) }
-    const press = async () => { const b = page.locator('button:visible, input[type=submit]:visible, [role=button]:visible, a:visible').filter({ hasText: /sign\s*-?\s*up|register|create|join|new (town|game|account)/i }).last(); if (await b.count()) await b.click({ timeout: 3000 }); else await pw.press('Enter') }
+    const ups = () => page.locator('button:visible, input[type=submit]:visible, [role=button]:visible, a:visible').filter({ hasText: /sign\s*-?\s*up|register|create|join|new (town|game|account)/i })
+    const press = async () => { const b = ups().last(); if (await b.count()) await b.click({ timeout: 3000 }); else await pw.press('Enter') }
+    const two = (await ups().count()) > 1   // a tab and a button: the first press may only switch to the sign-up form
     await fillIn(); await press(); await page.waitForTimeout(1800)
-    if (await pw.isVisible().catch(() => false)) { await fillIn(); await press(); await page.waitForTimeout(1800) }   // the first press may only have switched to the sign-up form
-    return (await pw.isVisible().catch(() => false)) ? `(the look tried to sign up as "${who}" and the sign-in form is still showing)\n` : `(signed up first as "${who}" with password "look-1234": this is the game after sign-in, on a new account)\n`
+    if (two && await pw.isVisible().catch(() => false)) { await fillIn(); await press(); await page.waitForTimeout(1800) }
+    return (await pw.isVisible().catch(() => false)) ? `(the look signed up as "${who}" with password "look-1234"; the sign-in form is still on the page)\n` : `(signed up first as "${who}" with password "look-1234": this is the game after sign-in, on a new account)\n`
   } catch (e) { return `(the look tried to sign up first and could not: ${String(e.message).split('\n')[0].slice(0, 160)})\n` }
 }
 
