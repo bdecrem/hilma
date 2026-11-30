@@ -27,6 +27,11 @@ export function count(n: number, one: string, many = `${one}s`): string {
   return `${n < 10 ? words[n] : n.toLocaleString('en-US')} ${n === 1 ? one : many}`
 }
 
+/** The publish yes for n files: "Publish this file", "Publish these three files", "again" when the address already shows them (the same as web/server/cards.mjs publishYes). */
+export function publishYes(n: number, again = false): string {
+  return `Publish ${n === 1 ? 'this file' : `these ${count(n, 'file')}`}${again ? ' again' : ''}`
+}
+
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 /** "you and Dana", "you, Dana and Ruth" */

@@ -5,7 +5,7 @@
 // the list that was shown (frontdesk/sites.mjs).
 import { createEffect, createSignal, For, Show } from 'solid-js'
 import { DeskError, site, type SiteChoice, type SitePreview, type SiteStatus } from '../lib/api.ts'
-import { bytes, count } from '../lib/format.ts'
+import { bytes, count, publishYes } from '../lib/format.ts'
 import type { Problem } from '../lib/types.ts'
 import { ProblemBox } from './Drawer.tsx'
 
@@ -95,7 +95,9 @@ export function PublishSheet(props: { page: string | null; status: SiteStatus | 
           {published() ? 'Publish again' : 'Publish to the web'}
         </h2>
         <p id="publish-why" class="sheet-lede">
-          These files will be public: anyone with the address can open them, and search engines may find them. Nothing else in the project leaves Ola’s computer.
+          {plan()?.items.length === 1
+            ? 'This file will be public: anyone with the address can open it, and search engines may find it. Nothing else in the project leaves Ola’s computer.'
+            : 'These files will be public: anyone with the address can open them, and search engines may find them. Nothing else in the project leaves Ola’s computer.'}
         </p>
         <Show when={folder()}>
           <fieldset class="publish-choice">
@@ -165,7 +167,7 @@ export function PublishSheet(props: { page: string | null; status: SiteStatus | 
         <div class="sheet-actions">
           <Show when={plan() && !done()}>
             <button type="button" class="primary-button" disabled={!!busy()} onClick={publish}>
-              {busy() === 'publishing' ? 'Publishing…' : published() ? `Publish these ${count(plan()!.items.length, 'file')} again` : `Publish these ${count(plan()!.items.length, 'file')}`}
+              {busy() === 'publishing' ? 'Publishing…' : publishYes(plan()!.items.length, !!published())}
             </button>
           </Show>
           <Show when={published() || done()}>
