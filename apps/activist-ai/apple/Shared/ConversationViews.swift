@@ -687,6 +687,9 @@ struct ConversationPane: View {
           .frame(maxWidth: .infinity)
         }
         .modifier(ChatAnchor())
+        // On the phone, a drag down over the conversation takes the keyboard with the finger, as in
+        // Messages; a tap in the box brings it back (OLA-571).
+        .scrollDismissesKeyboard(.interactively)
         // Whether "Try again with" under the latest request is all in view, above the box (OLA-337).
         .coordinateSpace(name: LastTryAgainFrame.space)
         .onPreferenceChange(LastTryAgainFrame.self) { f in Task { @MainActor in LastTryAgainFrame.frame = f } }
