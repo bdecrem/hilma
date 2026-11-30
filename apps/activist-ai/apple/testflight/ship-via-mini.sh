@@ -102,7 +102,7 @@ archive() { # $1 scheme, $2 destination, $3 name
   [ -f "$plist" ] || plist="$OUT/$3.xcarchive/Products/Applications/Ola.app/Contents/Info.plist"
   local got; got=$(/usr/libexec/PlistBuddy -c "Print CFBundleVersion" "$plist")
   [ "$got" = "$BUILD" ] || { echo "error: the mini archived build $got, project.yml says $BUILD" >&2; exit 1; }
-  got=$(/usr/libexec/PlistBuddy -c "Print OlaCommit" "$plist" 2>/dev/null)
+  got=$(/usr/libexec/PlistBuddy -c "Print OlaCommit" "$plist" 2>/dev/null || true)   # the phone app carries no OlaCommit: an empty answer, not the end of the script
   [ "$1" != OlaMac ] || [ "$got" = "$COMMIT" ] || { echo "error: $3 says OlaCommit '$got', not $COMMIT (the phone drive builds from it)" >&2; exit 1; }
   local ver; ver=$(/usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" "$plist")
   [ "$ver" = "$VERSION" ] || { echo "error: the mini archived version $ver, project.yml says $VERSION" >&2; exit 1; }
