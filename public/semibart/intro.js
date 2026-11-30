@@ -10,7 +10,7 @@
 // The clock is the game's AudioContext, so the picture cannot drift from the sound.
 import { createIntro3D } from '/semibart/intro3d.js';
 
-const E = { HITS: [1.2, 3.6, 6.0], WORDS: ['THIS.', 'CHANGES.', 'EVERYTHING.'], WORD_OUT: [3.0, 5.4], HEAT: [0.3, 0.85], RISER: [6.7, 8.4], CRUMBLE: [8.4, 9.05], JINGLE: 9.2, T0: 10.0 };
+const E = { HITS: [1.2, 3.6, 6.0], WORDS: ['THIS.', 'CHANGES.', 'EVERYTHING.'], WORD_OUT: [3.0, 5.4], HEAT: [0.3, 0.85], RISER: [6.7, 8.4], CRUMBLE: [8.4, 11.4], JINGLE: 11.55, T0: 12.35 };
 const q = window.quest;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const mulberry = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -115,8 +115,8 @@ function scheduleSound(AC, T) {
     for (let t = r0, gap = 0.3; t < r1; t += gap, gap = Math.max(0.035, gap * 0.86)) { tone(1400, 0.03, 'square', 0.05 + 0.1 * (t - r0) / (r1 - r0), t, 0, cut); tone(70, 0.08, 'sine', 0.001 + 0.3 * (t - r0) / (r1 - r0), t, 45, cut); } }
   const [k0, k1] = E.CRUMBLE;
   [261.63, 311.13, 392.0, 523.25].forEach((fr, i) => tone(fr, k1 - k0, 'square', 0.055, k0 + i * 0.012, fr / 4, chip));
-  noise(0.35, 0.3, 3000, 400, k0, 1, 'bandpass', chip);
-  for (let i = 0; i < 8; i++) noise(0.04, 0.1, 1200 + i * 300, null, k0 + 0.05 + i * 0.07, 4, 'bandpass', chip);
+  noise(0.54 * (k1 - k0), 0.3, 3000, 400, k0, 1, 'bandpass', chip);
+  for (let i = 0; i < 8; i++) noise(0.04, 0.1, 1200 + i * 300, null, k0 + 0.05 + i * 0.108 * (k1 - k0), 4, 'bandpass', chip);
   // the hot line crossing CHANGES.: a sear that climbs as it goes, a growl under it, crackle off the sparks
   { const h0 = E.HITS[1] + E.HEAT[0], d = E.HEAT[1], src = AC.createBufferSource(), f = AC.createBiquadFilter(), g = AC.createGain(), rc = mulberry(77); src.buffer = noiseBuf; src.loop = true;
     f.type = 'bandpass'; f.Q.value = 2.2; f.frequency.setValueAtTime(900, T + h0); f.frequency.exponentialRampToValueAtTime(5600, T + h0 + d);

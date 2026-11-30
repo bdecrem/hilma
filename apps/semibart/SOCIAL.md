@@ -272,3 +272,30 @@ Mostly.") and brings next week's seminar in.
   account, stirs once, checks it plays to the end, refuses a second grab and resets when you leave,
   walks back in through the door to find the check account's wreck waiting, and sweeps it off the
   server. Its sheets are drawn by Playwright, not ffmpeg.
+
+## For the seminar of Dec 2 (changed 2026-11-30, at Bart's desk, each tried once)
+
+Bart shows the game from `demobart` on the big screen and wants no waiting. All of it is in
+`public/semibart/index.html` unless a file is named.
+
+- **The crumble in the opening runs 3 seconds** (`CRUMBLE: [8.4, 11.4]` in `intro.js`; it was 0.65 s),
+  and its sounds stretch with it.
+- **A conversation can be cut short** (`cutTalk`, `canCutTalk`, `S.ff`, `S.next`): a click on a thing
+  that opens something (a hotspot with `href`), or a double click anywhere, ends the talk. The script
+  is not thrown away half-way: `S.ff` runs the rest with every line unsaid and every pause at zero, so
+  whatever it sets is still set; it stops at a menu of choices; `S.next` is done afterwards. One click
+  on a study's `door` leaves at any moment. On the map, a click on a lit study goes there even during
+  the opening lines. The seminar room is left out (the question mic is its own way in).
+- **Lit studies open straight away**: no "Knock, knock.", no "Come in!" (`enterPerson`,
+  `knockAndEnter`; the `come` lines are still in `PEOPLE`, unused). A click up to 9 px outside a study
+  you can enter counts as a click on it (`nearDoor`, `lit` on the map spot).
+- **Bart's monitor opens the slides with nothing said** before or after (`presentTalk`). A slide shows
+  its title and first bullet; each step forward adds a bullet, each step back takes one away
+  (`DECK.b`, `showBullets`). The slides are `public/semibart/talk.md`, which Bart edits himself.
+- **Frances sits behind a standard desk** (Bart: the reading chair was "not a super flattering look");
+  the Almanac is an open book on it and still opens almanac.tunn3l.sh. `readingScene` is still there
+  for anyone who wants the chair. `roster.json` was rebuilt.
+- **Two new things that open a page**: three law books on the right end of Ian's desk (ola.cx/mrd; the
+  wall map still opens the story), and a clipboard with ticks on Bart's desk (bartin16.xyz/seminar).
+- To sign a browser in on localhost without a passcode: `ACCOUNTS.md`, last section.
+

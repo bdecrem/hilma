@@ -86,3 +86,14 @@ their passcode, so anyone with the link can sign in as a fellow who hasn't set t
 Bart's call: fine as is for now. If it changes, the proposal was a shared word given out at the
 seminar, required only while an account still uses its study number, plus choosing your own four
 digits at that first sign-in (accounts.js and src/lib/semibart/auth.ts; index.html doesn't change).
+
+## Signing in on localhost without a passcode (2026-11-30)
+
+`node scripts/semibart/local-signin.mjs demobart [port, default 3277]` opens the local game signed in
+as that account: it signs a cookie with this machine's own `SEMIBART_SESSION_SECRET` (it adds one to
+`.env.local` the first time; the live site's secret is not on this iMac, so the cookie opens only
+localhost). Start the dev server with the database key from `.env.local` given explicitly
+(`SUPABASE_SERVICE_KEY="$GOOD" npx next dev --turbopack -p 3277`): a dev server that inherited the
+shell's old key answers 500 on every `/api/semibart/*` call that reads the database, which is what the
+one on port 3000 did that day.
+

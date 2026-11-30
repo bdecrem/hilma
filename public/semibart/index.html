@@ -79,6 +79,8 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 #deck.on #slide { opacity: 1; }
 .s-in { position: absolute; inset: 0; transition: opacity 0.14s linear; }
 .s-in.swap { opacity: 0; }
+#sList li { transition: opacity 0.18s linear; }
+#sList li.wait { opacity: 0; }   /* a bullet not shown yet keeps its place, so nothing moves when it arrives */
 #slide h2 { position: absolute; left: 7.7%; right: 7.7%; top: 6%; margin: 0; font: 400 5.4cqw/1.05 Georgia, 'Times New Roman', serif; color: #1d2a5a; letter-spacing: -0.005em; }
 #slide .rule { position: absolute; left: 7.7%; right: 7.7%; top: 24.5%; height: 0.35cqw; background: #1d2a5a; }
 #slide .rule::after { content: ''; position: absolute; left: 0; right: 0; top: 0.75cqw; height: 0.12cqw; background: #1d2a5a; }
@@ -182,7 +184,7 @@ const W = 320, H = 144, OY = 18, FH = 180;
 const HOOKS = { roomBack: [], roomMid: [], roomFront: [], roomSpots: [], keyBlock: [], roomHide: [], roomPersonAt: [], roomSeats: [], seminarWall: [], seminarBack: [], seminarMid: [], seminarFront: [], seminarSpots: [], seminarEnter: [], mapOver: [], mapSpots: [], sayYou: [] };
 // parts of a room a rider draws its own way: 'occupant', 'desk', 'chair', 'mates', 'extras'
 // which part of a room a hotspot belongs to, so hiding the part hides its hotspot too
-const PART_OF = { 'name plate': 'desk', Socrates: 'desk', monitor: 'desk', monitors: 'desk', 'coffee mug': 'desk', phone: 'desk', 'the Almanac': 'occupant', 'reading chair': 'chair', lamp: 'chair', easel: 'extras', 'world map': 'extras', plant: 'extras', window: 'window' };
+const PART_OF = { 'name plate': 'desk', Socrates: 'desk', monitor: 'desk', monitors: 'desk', 'coffee mug': 'desk', clipboard: 'desk', phone: 'desk', 'the Almanac': 'desk', 'reading chair': 'chair', lamp: 'chair', easel: 'extras', 'world map': 'extras', plant: 'extras', window: 'window' };
 function hiddenIn(room) { const out = new Set(); HOOKS.roomHide.forEach(f => { try { (f(room) || []).forEach(n => out.add(n)); } catch (e) { console.error('[hook]', e); } }); return out; }
 // where a rider has put a person instead (top-left of their head and shoulders), or null
 function personAt(room, slug) { if (povHidden(room, slug)) return null; for (const f of HOOKS.roomPersonAt) { try { const p = f(room, slug); if (p) return p; } catch (e) { console.error('[hook]', e); } } return null; }
@@ -699,6 +701,7 @@ function deskScene(k, o, t, talk, blink, hide) {
   if (k === 'daniel') { // a little marble Socrates
     rect(g, 155, 93, 14, 2, '#9a9a94'); rect(g, 157, 89, 10, 4, '#e8e6df'); rect(g, 158, 80, 8, 9, '#f2f0ea'); rect(g, 157, 78, 10, 3, '#d9d6cc');
     rect(g, 158, 86, 8, 4, '#d9d6cc'); rect(g, 159, 83, 2, 1, '#8a8780'); rect(g, 163, 83, 2, 1, '#8a8780'); rect(g, 161, 84, 2, 2, '#cfccc2'); }
+  if (k === 'frances') { rect(g, 153, 87, 22, 9, INK); rect(g, 154, 88, 20, 7, '#fff7e6'); rect(g, 164, 88, 1, 7, '#c8553a'); [0, 1, 2].forEach(i => { rect(g, 156, 89 + i * 2, 7, 1, '#c9bfa8'); rect(g, 166, 89 + i * 2, 7, 1, '#c9bfa8'); }); }   // the Almanac, open
   if (k === 'kahwee') { rect(g, 156, 84, 6, 11, INK); rect(g, 157, 85, 4, 10, '#c46a4a'); rect(g, 157, 81, 1, 4, '#ffd93b'); rect(g, 159, 80, 1, 5, '#2b3fff'); }
   if (k === 'ian') [0, 2, 4, 6].forEach(i => rect(g, 154 + i, 92 - i, 18, 2, i % 4 ? '#fff7e6' : '#e8e2d2'));
   if (k === 'jacqueline') { rect(g, 156, 88, 9, 7, '#c46a4a'); disc(g, 160, 84, 4, '#2f6b45'); disc(g, 158, 82, 2, '#4a8f5f'); }
@@ -735,6 +738,11 @@ function sharedScene(k, t, hide) {
     const mx = w >= 70 ? c + 18 : c + 14;
     rect(g, mx, 88, 7, 8, INK); rect(g, mx + 1, 89, 5, 6, { ian: '#fff7e6', jacqueline: '#ff9ccf' }[slug] || ['#ff9ccf', '#2b3fff', '#7ee0b5', '#ffd93b', '#fff7e6'][hashK(slug) % 5]); rect(g, mx + 7, 90, 2, 3, INK);
     if (slug === 'jacqueline') { rect(g, X + 15, 88, 9, 7, '#c46a4a'); disc(g, X + 19, 84, 4, '#2f6b45'); disc(g, X + 17, 82, 2, '#4a8f5f'); }
+    if (slug === 'ian') { // three law books, stacked: the Migrant Rights Database (the hotspot 'law books' opens it)
+      const bx = X + w - 19;   // the right end of the desk: his sailboat and lantern have the rest
+      rect(g, bx, 86, 14, 10, INK);
+      [['#c8553a', 0], ['#2b3fff', 3], ['#2f6b45', 6]].forEach(([col, dy]) => { rect(g, bx + 1, 87 + dy, 12, 2, col); rect(g, bx + 11, 87 + dy, 2, 2, '#fff7e6'); rect(g, bx + 3, 87 + dy, 1, 2, '#ffd93b'); });
+    }
   });
   // the host's own things on the wall and floor, moved to where the plan has room for them
   const [dx, dy] = SHARED_EXTRAS[k] || [0, 0];
@@ -846,8 +854,8 @@ const PEOPLE = {
     hello: [['kahwee', 'Hello! You found me.'], ['you', 'Study 2. Right next to Daniel.'], ['kahwee', 'We share a wall. And a printer. Mostly the printer.']],
     talks: [[['you', 'What are you working on?'], ['kahwee', 'Thinking. With the glasses on, it counts double.']],
       [['you', 'Nice glasses.'], ['kahwee', 'Thank you. I see everything now.'], ['kahwee', 'Some of it I regret.']]] },
-  frances: { name: 'Frances', n: 10, scene: 'read', at: [186, 52], color: '#ffb3d9', come: 'Mm-hm.',
-    look: 'Frances, deep in a book, deep in the comfiest chair on campus.',
+  frances: { name: 'Frances', n: 10, scene: 'desk', at: [190, 54], color: '#ffb3d9', come: 'Mm-hm.',   // behind a standard desk since Nov 30 (Bart: the reading chair was not a flattering look); readingScene stays for whoever wants the chair
+    look: 'Frances, deep in a book. The Almanac is open on her desk.',
     hello: [['you', 'Hi, Frances.'], ['frances', 'One more page.'], ['frances', '...'], ['frances', 'Okay. Hi! Sorry. It was a good page.']],
     talks: [[['you', 'What are you reading?'], ['frances', 'Something long. I am on the good part.'], ['frances', 'I have been on the good part for a week.']],
       [['you', 'Great chair.'], ['frances', "Best chair at CASBS. Don't tell anyone."], ['you', 'My lips are sealed.']]] },
@@ -1029,8 +1037,16 @@ const S = {
 };
 
 /* ---------- script plumbing ---------- */
-const wait = s => new Promise(res => setTimeout(res, calm ? Math.min(s, 0.2) * 1000 : s * 1000));
+const wait = s => new Promise(res => setTimeout(res, S.ff ? 0 : calm ? Math.min(s, 0.2) * 1000 : s * 1000));
+// Cutting a conversation short (Bart, Nov 30, for the seminar): a click on a thing that opens something
+// (the Almanac on Frances's desk, Socrates, the easel, the map) while people are talking, or a double
+// click anywhere, ends the talk. The script is not thrown away half-way: S.ff runs the rest of it
+// with every line unsaid and every pause at zero, exactly as if each line had been clicked through, so
+// whatever it sets is still set. It stops at a menu of choices. S.next is the thing to do afterwards.
+const canCutTalk = () => S.busy && !!S.line && !S.choices && S.zoomT < 0 && !DECK.open && !(S.scene === 'room' && S.room === 'seminar');   // the seminar has its own way in: the question mic
+function cutTalk(next) { S.ff = true; S.next = next || null; skipLine(); }
 function say(who, text) {
+  if (S.ff) return Promise.resolve();
   if (who === 'you') HOOKS.sayYou.forEach(f => { try { const v = f(text); if (typeof v === 'string' && v) text = v; } catch (e) { console.error('[hook]', e); } });
   return new Promise(res => { S.line = { who, text, t: 0, dur: Math.max(1.5, 0.75 + text.length * 0.062), res, nodes: garble(who, text) }; });
 }
@@ -1082,8 +1098,16 @@ function clampCam(y) { return Math.max(0, Math.min(MAXCAM, y)); }
 
 function goTo(p) { return S.scene === 'map' ? walkTo(route(p)) : walkTo([p]); }
 function fadeTo(on) { fadeEl.classList.toggle('on', on); return wait(0.32); }
-async function run(fn) { if (S.busy) return; S.busy = true; labelEl.hidden = true; try { await fn(); } finally { S.busy = false; } }
+async function run(fn) {
+  if (S.busy) return; S.busy = true; S.runT = performance.now(); labelEl.hidden = true;
+  try { await fn(); } finally {
+    S.busy = false; S.doing = null;
+    const n = S.next; S.ff = false; S.next = null;
+    if (n && hotspots().some(h => h.name === n.h.name)) run(() => doAction(n.verb || n.h.def, n.h));   // what the talk was cut short for
+  }
+}
 function choose(opts) {
+  S.ff = false; S.next = null;   // a cut conversation stops here: the choice is the player's
   return new Promise(res => {
     S.choices = true; choicesEl.innerHTML = '';
     opts.forEach((o, i) => {
@@ -1096,14 +1120,11 @@ function choose(opts) {
 }
 
 /* ---------- scenes ---------- */
-async function knockAndEnter() {
-  SFX.knock(); await say('you', 'Knock, knock.');
-  await enterRoom();
-}
+// Since Nov 30 a lit study opens straight away: no "Knock, knock.", no "Come in!" (Bart, for the seminar:
+// "walks over there then instantly switches to the inside view, no further clicks needed").
+async function knockAndEnter() { await enterRoom(); }
 async function enterPerson(k) {
   const p = PEOPLE[k];
-  SFX.knock(); await say('you', 'Knock, knock.');
-  await wait(0.3); await say(k, p.come || 'Come in!');
   SFX.creak();
   await fadeTo(true);
   S.scene = 'room'; S.room = k; S.x = 30; S.y = 132; S.face = 1; S.path = [];
@@ -1295,7 +1316,7 @@ async function loadTalk() {
 }
 const LIVE = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 const deckEl = $('deck'), slideIn = deckEl.querySelector('.s-in'), endEl = $('dEnd');
-const DECK = { open: false, i: 0, done: null, seen: false };
+const DECK = { open: false, i: 0, b: 1, done: null, seen: false };   // b: how many of the slide's bullets are showing
 S.mon = { f: 0, to: 0 };
 function zoomMonitor(on, dur) {
   // pan and zoom so the monitor's screen (26x20 px, centred at 236,98) fills the stage's height, centred
@@ -1306,9 +1327,12 @@ function zoomMonitor(on, dur) {
   return dur ? wait(dur) : Promise.resolve();
 }
 window.addEventListener('resize', () => { if (DECK.open) zoomMonitor(true, 0); });
-function showSlide(i, cut) {
+// a slide opens on its title and first bullet; each step forward shows one more (Bart, Nov 30)
+function showBullets() { [...$('sList').children].forEach((li, k) => li.classList.toggle('wait', k >= DECK.b)); }
+function showSlide(i, cut, all) {
   const n = TALK.length;
   DECK.i = Math.max(0, Math.min(n, i));
+  if (DECK.i < n && all !== 'keep') DECK.b = all ? TALK[DECK.i].bullets.length : 1;
   $('dPrev').disabled = DECK.i === 0;
   if (DECK.i === n) { endEl.hidden = false; $('dNext').disabled = true; return; }
   endEl.hidden = true; $('dNext').disabled = false;
@@ -1318,7 +1342,7 @@ function showSlide(i, cut) {
     $('sList').replaceChildren(...sl.bullets.map(b => { const li = document.createElement('li'); li.textContent = b; return li; }));
     $('sList').classList.toggle('two', sl.bullets.length > 8); // a long list (the groups slide) sets in two columns
     $('sNum').textContent = (DECK.i + 1) + ' / ' + n;
-    fitList();
+    showBullets(); fitList();
   };
   if (cut || calm) { fill(); return; }
   slideIn.classList.add('swap');
@@ -1334,8 +1358,11 @@ window.addEventListener('resize', () => { if (DECK.open && DECK.i < TALK.length)
 function deckStep(d) {
   if (!DECK.open) return;
   if (DECK.i === TALK.length && d > 0) { closeDeck(); return; }
+  const sl = TALK[DECK.i];
+  if (sl && d > 0 && DECK.b < sl.bullets.length) { DECK.b++; SFX.key(); showBullets(); return; }
+  if (sl && d < 0 && DECK.b > 1) { DECK.b--; SFX.key(); showBullets(); return; }
   if (DECK.i + d < 0) return;
-  SFX.key(); showSlide(DECK.i + d);
+  SFX.key(); showSlide(DECK.i + d, false, d < 0);   // going back lands on the slide with all its bullets up
 }
 function closeDeck() { if (DECK.done) { const d = DECK.done; DECK.done = null; d(); } }
 $('slide').addEventListener('click', e => { e.stopPropagation(); const b = $('slide').getBoundingClientRect(); deckStep(e.clientX - b.left < b.width * 0.25 && DECK.i < TALK.length ? -1 : 1); });
@@ -1343,11 +1370,7 @@ $('dPrev').addEventListener('click', e => { e.stopPropagation(); deckStep(-1); }
 $('dNext').addEventListener('click', e => { e.stopPropagation(); deckStep(1); });
 $('dBack').addEventListener('click', e => { e.stopPropagation(); closeDeck(); });
 async function presentTalk() {
-  if (!DECK.seen) {
-    await say('you', "What's on the monitor?");
-    await say('bart', 'My talk. Three slides on how to use AI.');
-    await say('bart', "Here. I'll turn it around.");
-  } else await say('bart', 'Again? Sure.');
+  // no lines before or after: a click on the monitor opens the slides (Bart, Nov 30, for the seminar)
   const loaded = loadTalk();
   S.mon.to = 1; SFX.swoosh(); await wait(0.7);
   await loaded;
@@ -1356,7 +1379,7 @@ async function presentTalk() {
   deckEl.hidden = false; DECK.open = true; fitList();
   void deckEl.offsetWidth; deckEl.classList.add('on');
   await wait(0.35); $('dNext').focus({ preventScroll: true });
-  const live = LIVE && setInterval(() => loadTalk().then(ch => { if (ch && DECK.open) showSlide(Math.min(DECK.i, TALK.length), true); }).catch(() => {}), 1000);
+  const live = LIVE && setInterval(() => loadTalk().then(ch => { if (ch && DECK.open) showSlide(Math.min(DECK.i, TALK.length), true, 'keep'); }).catch(() => {}), 1000);
   await new Promise(res => { DECK.done = res; });
   if (live) clearInterval(live);
   DECK.open = false; deckEl.classList.remove('on');
@@ -1365,12 +1388,6 @@ async function presentTalk() {
   SFX.unzoom(); await zoomMonitor(false, 0.85);
   cv.style.transition = ''; cv.style.transform = ''; cv.style.transformOrigin = '';
   S.mon.to = 0; SFX.swoosh(); await wait(0.5);
-  if (!DECK.seen) {
-    DECK.seen = true;
-    await say('bart', "That's the whole talk.");
-    await say('you', 'Shorter than the seminar.');
-    await say('bart', 'Everything is shorter than the seminar.');
-  } else await say('bart', 'Still three slides.');
 }
 async function talkBart() {
   await say('you', S.talked ? 'Me again.' : 'Hi, Bart.');
@@ -1596,8 +1613,8 @@ function studySpot(n, r, walk) {
   if (n === '34') return Object.assign(base, { on: ELI_ON });
   if (n === '44') return Object.assign(base, { on: FORREST_ON });
   if (n === '49') return Object.assign(base, { on: LANA_ON });
-  if (PERSON_AT[n]) { const k = PERSON_AT[n], p = PEOPLE[k]; return Object.assign(base, { on: { look: `Study ${n}. ${p.name}'s. The light's on.`, open: () => enterPerson(k) } }); }
-  if (n === '16') return Object.assign(base, { on: { look: "Study 16. Bart's. The light's on. Someone's typing in there.", open: knockAndEnter } });
+  if (PERSON_AT[n]) { const k = PERSON_AT[n], p = PEOPLE[k]; return Object.assign(base, { lit: true, on: { look: `Study ${n}. ${p.name}'s. The light's on.`, open: () => enterPerson(k) } }); }
+  if (n === '16') return Object.assign(base, { lit: true, on: { look: "Study 16. Bart's. The light's on. Someone's typing in there.", open: knockAndEnter } });
   if (!who.length) return Object.assign(base, { on: { look: `${word} ${n}. Nobody in it this year.`, open: async () => { SFX.rattle(); await say('you', 'Locked. Through the glass: a desk, a chair, a very clean whiteboard.'); } } });
   const note = NOTE_POOL[(parseInt(n, 10) * 7 + 3) % NOTE_POOL.length];
   return Object.assign(base, { on: { look: `${word} ${n}, ${who.join(' and ')}. Dark. There's a note on the door.`, open: async () => { SFX.rattle(); await say('you', `Locked. The note says: "${note}"`); } } });
@@ -1732,6 +1749,7 @@ const ROOM = [
   { name: 'coffee mug', r: [204, 86, 13, 12], walk: { x: 212, y: 130 }, def: 'pick', on: { look: 'Coffee. Still hot. The mug says TAKT.', pick: "It's Bart's. He'd notice. He'd definitely notice." } },
   { name: 'phone', r: [246, 76, 22, 22], walk: { x: 232, y: 132 }, def: 'use', on: { look: lookPhone, use: lookPhone } },
   { name: 'monitor', r: [218, 66, 28, 32], walk: { x: 148, y: 134 }, def: 'use', on: { look: "The back of Bart's monitor. It has stickers. Something with slides is on the other side.", use: presentTalk } },
+  { name: 'clipboard', r: [167, 83, 11, 13], walk: { x: 150, y: 132 }, def: 'open', href: 'https://bartin16.xyz/seminar', on: { look: 'A clipboard. The seminar, one tick at a time.', open: 'The seminar sheets. Opening in a new tab.' } },
   { name: 'Bart', who: 'bart', at0: [176, 66], r: [172, 56, 34, 42], walk: { x: 160, y: 132 }, def: 'talk', on: {
     look: () => say('you', S.bart.shades ? 'Bart Decrem. Fellow. Builder of things. Currently cool.' : 'Bart Decrem. Fellow. Builder of things. Owner of sunglasses.'),
     talk: talkBart
@@ -1749,16 +1767,18 @@ Object.keys(PEOPLE).forEach(k => {
   const p = PEOPLE[k], sp = [pl
     ? { name: p.name, who: k, at0: [seatX(0), 66], r: [seatX(0) - 3, 56, 34, 42], walk: standAt(0), def: 'talk', on: { look: p.look, talk: () => talkPerson(k) } }
     : { name: p.name, who: k, at0: { desk: [176, 66], read: [172, 62], stand: [176, 38] }[p.scene], r: PERSON_R[p.scene], walk: { x: 160, y: 134 }, def: 'talk', on: { look: p.look, talk: () => talkPerson(k) } }];
-  if (p.scene === 'read') sp.unshift({ name: 'the Almanac', r: [176, 84, 24, 14], walk: { x: 170, y: 134 }, def: 'open', href: 'https://almanac.tunn3l.sh/almanac/', on: { look: 'The Adaptation Almanac. Thousands of studies on how people adapt to a changing climate. She is on the good part.', open: 'The Almanac. Opening in a new tab.' } });
   if (p.scene === 'read') sp.push(
     { name: 'reading chair', r: [146, 48, 80, 66], walk: { x: 200, y: 134 }, def: 'look', on: { look: 'A big soft reading chair. There is a waiting list for it. Frances is the list.' } },
     { name: 'lamp', r: [234, 44, 24, 84], walk: { x: 244, y: 134 }, def: 'look', on: { look: 'A reading lamp, on at three in the afternoon. Committed.' } });
   if (p.scene === 'stand') sp.push({ name: 'monitors', r: [106, 14, 172, 66], walk: { x: 190, y: 134 }, def: 'look', on: { look: 'Two monitors. You could land a plane on that spreadsheet.' } });
   const LINKS = {
+    frances: { name: 'the Almanac', r: [151, 85, 26, 12], walk: { x: 136, y: 134 }, href: 'https://almanac.tunn3l.sh/almanac/', look: 'The Adaptation Almanac. Thousands of studies on how people adapt to a changing climate. She is on the good part.', open: 'The Almanac. Opening in a new tab.' },
     daniel: { name: 'Socrates', r: [154, 76, 16, 20], walk: { x: 136, y: 134 }, href: 'https://ola.cx/socratic', look: 'A little marble Socrates. He only asks questions. Daniel built him a tutor.', open: 'Socratic. Opening in a new tab.' },
     jacqueline: { name: 'easel', r: [120, 44, 34, 84], walk: { x: 104, y: 134 }, href: 'https://claude.ai/artifact/GDghc49kAqy7JaTdwwYSbo#slide-3dd33bdac6c2', look: 'An easel with a pitch on it. The chart only goes up.', open: 'The pitch. Opening in a new tab.' },
     ian: { name: 'world map', r: [136, 14, 64, 38], walk: { x: 168, y: 134 }, href: 'https://ola.cx/mrd/story', look: "A world map with pins in it. Every pin is a country's rules for migrants.", open: 'The migrant rights story. Opening in a new tab.' }
   };
+  if (k === 'ian' && pl) { const bx = pl.c[0] + deskW(pl, 0) / 2 - 19;   // the law books on Ian's desk (Bart, Nov 30)
+    sp.unshift({ name: 'law books', part: 'desk:ian', r: [bx - 1, 85, 16, 12], walk: standAt(0), def: 'open', href: 'https://ola.cx/mrd', on: { look: "A stack of law books. Migrants' rights in 46 countries, law by law.", open: 'The Migrant Rights Database. Opening in a new tab.' } }); }
   if (LINKS[k]) { const L = LINKS[k], [dx, dy] = (pl && SHARED_EXTRAS[k]) || [0, 0]; sp.unshift({ name: L.name, r: [L.r[0] + dx, L.r[1] + dy, L.r[2], L.r[3]], walk: { x: Math.max(40, L.walk.x + dx), y: L.walk.y }, def: 'open', href: L.href, on: { look: L.look, open: L.open } }); }
   (p.mates || []).forEach((m, i) => sp.unshift({ name: FELLOWS[m].name, who: m, at0: [mateX(k, i), 66], r: [mateX(k, i) - 3, 56, 34, 42], walk: pl ? standAt(i + 1) : { x: mateX(k, i) + 14, y: 134 }, def: 'talk', on: { look: FELLOWS[m].look, talk: [[m, unshh(FELLOWS[m].whisper)]] } }));
   if (pl) [k].concat(p.mates).forEach((slug, i) => sp.push({ name: 'name plate', part: 'desk:' + slug, r: plateOf(slug, pl.c[i]), walk: standAt(i), def: 'look', on: { look: `${(FELLOWS[slug] || PEOPLE[slug]).name}. In brass, so it's official.` } }));
@@ -1807,6 +1827,7 @@ async function perform(r) {
   else if (Array.isArray(r)) for (const l of r) await say(l[0], l[1]);
 }
 async function doAction(verb, h) {
+  S.doing = h.name;
   if (h.study) S.door = h;
   if (!S.seated) await goTo(h.walk);
   const cx = h.r[0] + h.r[2] / 2; if (Math.abs(cx - S.x) > 3) S.face = Math.sign(cx - S.x);
@@ -1827,13 +1848,32 @@ function showLabel(e) {
 }
 cv.addEventListener('mousemove', e => { const p = toScene(e); S.hover = hit(p[0], p[1]) || null; showLabel(e); });
 cv.addEventListener('mouseleave', () => { S.hover = null; labelEl.hidden = true; });
+// a click that lands just outside a study you can walk into (someone is in, or it is yours) counts as a click on it
+const NEAR_DOOR = 9;
+function nearDoor(p) {
+  let best = null, bd = 1e9;
+  MAP.forEach(h => { if (!h.study || !(h.lit || mineStudy(h))) return;
+    const dx = Math.max(h.r[0] - p[0], 0, p[0] - (h.r[0] + h.r[2])), dy = Math.max(h.r[1] - p[1], 0, p[1] - (h.r[1] + h.r[3])), d = Math.max(dx, dy);
+    if (d <= NEAR_DOOR && d < bd) { bd = d; best = h; } });
+  return best;
+}
 function act(e, verb) {
   if (!S.started || S.dragged || WHO_UI.open) return;
-  const p = toScene(e), h = hit(p[0], p[1]);
+  const p = toScene(e); let h = hit(p[0], p[1]);
   // a thing marked interrupt (the seminar's question mic) cuts into a running scene instead of waiting for it
   if (h && h.interrupt && S.busy && !S.choices && typeof h.interrupt === 'function' && h.interrupt()) { S.cut = h; skipLine(); return; }
+  // a thing that opens something cuts into a conversation (not the one that is about that very thing)
+  if (h && h.href && !verb && h.name !== S.doing && canCutTalk()) { window.open(h.href, '_blank', 'noopener'); cutTalk({ h }); return; }
+  // and one click on a study's door leaves at any moment: mid-line, between lines, while still walking in
+  // on the map, a click on (or just outside) a study you can walk into goes there at once, also during the opening lines
+  if (!verb && S.scene === 'map' && S.busy && (S.line || !S.doing) && !S.choices && S.zoomT < 0 && !DECK.open) {
+    const d = h ? (h.study && (h.lit || mineStudy(h)) ? h : null) : nearDoor(p);
+    if (d && d.name !== S.doing) { cutTalk({ h: d }); return; }
+  }
+  if (h && h.name === 'door' && !verb && S.doing !== 'door' && S.scene === 'room' && S.room !== 'seminar' && S.busy && !S.choices && S.zoomT < 0 && !DECK.open) { cutTalk({ h }); return; }
   if (S.line) { skipLine(); return; }
   if (S.busy || S.choices || S.zoomT >= 0) return;
+  if (!h && !verb && S.scene === 'map') h = nearDoor(p);
   if (h && h.name === 'turkey' && !verb) { S.turkeyT = performance.now() / 1000; SFX.gobble(); return; }
   if (h) {
     if (h.href && (verb || h.def) === h.def) window.open(h.href, '_blank', 'noopener');
@@ -1845,6 +1885,8 @@ function act(e, verb) {
   else goTo({ x: p[0], y: p[1] });
 }
 cv.addEventListener('click', e => act(e, null));
+// a double click ends the conversation (not one that this same double click started)
+cv.addEventListener('dblclick', () => { if (canCutTalk() && performance.now() - S.runT > 700) cutTalk(null); });
 cv.addEventListener('contextmenu', e => { e.preventDefault(); act(e, 'look'); });
 /* ---------- looking around: the map scrolls up and down (drag, wheel, Page Up/Down, the bar on the right) ---------- */
 function canPan() { return S.started && S.scene === 'map' && !S.choices && S.zoomT < 0 && !DECK.open; }
@@ -2206,6 +2248,9 @@ function drawRoom(t) {
   const mh = B.mode === 'startle' && B.t < 0.4 && !calm ? Math.round(Math.sin(B.t / 0.4 * Math.PI) * 5) : 0;
   rect(g, 206, 88 - mh, 7, 8, '#141414'); rect(g, 207, 89 - mh, 5, 6, '#fff7e6'); rect(g, 207, 91 - mh, 5, 2, '#ff5a1f'); rect(g, 213, 90 - mh, 2, 3, '#141414');
   if (B.mode === 'type' && !calm) { const s = Math.floor(t * 3) % 3; rect(g, 209, 84 - s, 1, 1, 'rgba(255,247,230,0.8)'); }
+  // a clipboard with a ticked checklist, between the pad and Bart: the seminar sheets (the hotspot 'clipboard' opens bartin16.xyz/seminar)
+  rect(g, 168, 85, 9, 11, '#141414'); rect(g, 169, 86, 7, 9, '#7d5632'); rect(g, 170, 87, 5, 8, '#fff7e6'); rect(g, 171, 84, 3, 2, '#141414'); rect(g, 171, 84, 3, 1, '#9a9a94');
+  [88, 90, 92].forEach(y => { rect(g, 171, y, 1, 1, '#2f9e5a'); rect(g, 172, y, 3, 1, '#c9bfa8'); });
   }
   if (B.mode === 'startle' && show('occupant')) { rect(g, 206, by - 12, 11, 14, '#141414'); rect(g, 207, by - 11, 9, 12, '#fff7e6'); rect(g, 211, by - 9, 2, 5, '#ff5a1f'); rect(g, 211, by - 3, 2, 2, '#ff5a1f'); }
   if (show('extras')) { disc(g, 295, 108, 7, '#2f6b45'); disc(g, 290, 112, 4, '#4a8f5f'); disc(g, 301, 112, 4, '#24553a');
