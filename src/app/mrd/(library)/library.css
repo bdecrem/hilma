@@ -244,7 +244,7 @@
 }
 @media (max-width: 640px) {
   .mri main { padding: 16px 16px 72px; }
-  .mri .hdr nav { margin-left: 0; width: 100%; justify-content: flex-start; gap: 10px; }
+  .mri .hdr nav { margin-left: 0; width: 100%; justify-content: flex-start; gap: 10px; flex-wrap: wrap; }
   .mri .hdr nav .pill { font-size: 13px; padding: 4px 10px; }
   .mri h1 { font-size: 38px; }
   .mri .law-h h1 { font-size: 32px; }

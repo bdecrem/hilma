@@ -23,6 +23,7 @@ export default function Header() {
         <Link className={on('search')} href={`${BASE}/search`}>Search</Link>
         <Link className={on('categories')} href={`${BASE}/categories`}>Categories</Link>
         <Link className={on('countries')} href={`${BASE}/countries`}>Countries</Link>
+        <a className="pill ghost" href="https://www.migrantrightsinitiative.org/en" target="_blank" rel="noreferrer">Migrant Rights Initiative ↗</a>
       </nav>
     </header>
   )
