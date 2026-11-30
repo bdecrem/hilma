@@ -18,6 +18,13 @@ import { account, desk, DeskError, passkeys, passkeyUsedHere, setCsrf, setMaxUpl
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
 import { Wordmark } from './Icon.tsx'
+import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
+
+const LOOKS: [Appearance, string][] = [
+  ['light', 'Light'],
+  ['dark', 'Dark'],
+  ['device', 'Match this device'],
+]
 import { DeviceSignIn, deviceRequestOf, YourDevices } from './Device.tsx'
 
 const inviteOf = () => /^#\/invite\/([A-Za-z0-9_-]{20,100})$/.exec(location.hash)?.[1] ?? null
@@ -417,6 +424,7 @@ function ResetPassword(props: { token: string; onSignedIn: () => void }) {
 
 /** The person's own account: password, passkeys, the switch, their Macs, sign out everywhere. */
 function AccountView(props: { me: Me; onSignOut: () => void }) {
+  const [look, setLook] = createSignal<Appearance>(appearance())
   const [info, { refetch }] = createResource(() => account.get())
   const [said, setSaid] = createSignal<{ text: string; bad?: boolean } | null>(null)
   const [busy, setBusy] = createSignal(false)
@@ -537,6 +545,20 @@ function AccountView(props: { me: Me; onSignOut: () => void }) {
           </div>
         )}
       </Show>
+      {/* This browser's choice, kept here only (OLA-570): it needs nothing from Ola's computer. */}
+      <section class="account-card" aria-labelledby="acct-appearance">
+        <h2 id="acct-appearance">Appearance</h2>
+        <div class="segmented" role="radiogroup" aria-labelledby="acct-appearance">
+          <For each={LOOKS}>
+            {([v, label]) => (
+              <label class="segment" classList={{ on: look() === v }}>
+                <input type="radio" name="appearance" value={v} checked={look() === v} onChange={() => (setLook(v), setAppearance(v))} />
+                {label}
+              </label>
+            )}
+          </For>
+        </div>
+      </section>
     </Room>
   )
 }

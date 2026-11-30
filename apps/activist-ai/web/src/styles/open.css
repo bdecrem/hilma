@@ -102,8 +102,8 @@
   cursor: pointer;
 }
 .sheet-tab[aria-pressed='true'] {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--accent-fill);
+  border-color: var(--accent-fill);
   color: var(--on-accent);
 }
 .upload-progress {
@@ -114,7 +114,7 @@
 .upload-progress progress {
   width: 100%;
   height: 10px;
-  accent-color: var(--accent);
+  accent-color: var(--accent-fill);
 }
 .upload-note {
   margin: var(--s2) 0;

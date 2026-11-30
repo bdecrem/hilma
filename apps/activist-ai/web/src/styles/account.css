@@ -213,7 +213,7 @@
   margin-top: 4px;
   width: 18px;
   height: 18px;
-  accent-color: var(--accent);
+  accent-color: var(--accent-fill);
 }
 .account-switch > span {
   display: flex;
@@ -231,4 +231,41 @@
     flex-direction: column;
     align-items: flex-start;
   }
+}
+/* Appearance (OLA-570): three choices in one segmented control. */
+.segmented {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--radius);
+  background: var(--sunk);
+  align-self: flex-start;
+}
+.segment {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 var(--s4);
+  border-radius: 6px;
+  color: var(--ink-2);
+  font-weight: 550;
+  cursor: pointer;
+}
+.segment input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.segment.on {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+.segment:has(input:focus-visible) {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }

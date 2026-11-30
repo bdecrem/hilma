@@ -99,7 +99,7 @@ code {
   left: var(--s4);
   top: -60px;
   z-index: 50;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   padding: var(--s2) var(--s3);
   border-radius: var(--radius);
@@ -131,13 +131,13 @@ code {
   transition: background-color var(--t-step) ease, border-color var(--t-step) ease;
 }
 .primary-button {
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
-  border: 1px solid var(--accent);
+  border: 1px solid var(--accent-fill);
 }
 .primary-button:hover:not(:disabled) {
-  background: var(--accent-hover);
-  border-color: var(--accent-hover);
+  background: var(--accent-fill-hover);
+  border-color: var(--accent-fill-hover);
 }
 .primary-button:disabled,
 .ghost-button:disabled {
@@ -402,6 +402,11 @@ code {
 }
 .thing-action:hover {
   text-decoration: underline;
+}
+/* A preview of the person's own document stays paper in Dark too (tokens.css). */
+:root[data-theme='dark'] .thing-body {
+  background: var(--surface);
+  color: var(--ink);
 }
 .thing-body {
   padding: var(--s2) var(--s5) var(--s5);
@@ -728,14 +733,14 @@ code {
   height: 40px;
   border-radius: 999px;
   border: 0;
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   display: grid;
   place-items: center;
   flex: none;
 }
 .send-button:hover:not(:disabled) {
-  background: var(--accent-hover);
+  background: var(--accent-fill-hover);
 }
 .send-button:disabled {
   background: var(--sunk);
@@ -2170,14 +2175,14 @@ button.thing-action {
   min-height: 40px;
   padding: 0 var(--s4);
   border-radius: var(--radius);
-  background: var(--accent);
+  background: var(--accent-fill);
   color: var(--on-accent);
   font-weight: 600;
   font-size: var(--fs-ui);
   text-decoration: none;
 }
 .open-page:hover {
-  background: var(--accent-hover);
+  background: var(--accent-fill-hover);
 }
 .open-page:focus-visible {
   outline: 2px solid var(--focus-ring);
@@ -2600,7 +2605,7 @@ button.thing-action {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: var(--surface);
+  background: #fff;
   box-shadow: 0 1px 2px rgba(20, 28, 51, 0.2);
   transition: transform var(--t-step) ease;
 }
@@ -2620,7 +2625,7 @@ button.thing-action {
   color: var(--ink);
 }
 .switch[aria-checked='true'] .switch-knob {
-  background: var(--accent);
+  background: var(--accent-fill);
 }
 .switch:disabled {
   cursor: not-allowed;
@@ -2667,7 +2672,7 @@ button.thing-action {
   margin: 3px 0 0;
   width: 18px;
   height: 18px;
-  accent-color: var(--accent);
+  accent-color: var(--accent-fill);
 }
 .stop-label {
   font-weight: 600;
@@ -3229,7 +3234,7 @@ button.thing-action {
   margin-top: 4px;
   width: 18px;
   height: 18px;
-  accent-color: var(--accent);
+  accent-color: var(--accent-fill);
   flex: none;
 }
 .job-consent {
@@ -3264,7 +3269,7 @@ button.thing-action {
   font-size: 16px;
 }
 .job-filters input {
-  accent-color: var(--accent);
+  accent-color: var(--accent-fill);
   margin-right: var(--s1);
 }
 .job-grid th[scope='row'] {

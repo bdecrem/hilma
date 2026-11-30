@@ -30,7 +30,12 @@
   font-display: swap;
 }
 
-:root {
+/* The colors, light. Declared again on what stays light in either mode: the door (the sign-in
+   room's fields and cream) and the previews of the person's own documents inside a card, so they
+   read as paper in Dark too (OLA-570). */
+:root,
+.gate:not(.daylight),
+.thing-body {
   /* The desk */
   --page: #fbfaf8;
   --surface: #ffffff;
@@ -42,6 +47,8 @@
   --ink-3: #5c6175; /* 5.9 on page, 5.4 on sunk */
   --accent: #25407a; /* 9.6 on page */
   --accent-hover: #1d3566;
+  --accent-fill: #25407a; /* the filled button, the send button, a switch that is on */
+  --accent-fill-hover: #1d3566;
   --on-accent: #ffffff;
   --accent-wash: #eef1f7; /* the selected row */
 
@@ -70,6 +77,49 @@
   --bar-track: #ebe8e1;
   --chart-green: #2f5d4e;
 
+  --float: 0 1px 2px rgba(20, 28, 51, 0.06), 0 8px 24px rgba(20, 28, 51, 0.1); /* only what floats */
+  --focus-ring: var(--accent);
+  --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
+  color-scheme: light;
+}
+
+/* Dark (OLA-570, Your account, Appearance): the Mac app's dark page, neutral grays, a lighter
+   evening blue for links, the selected state and the focus ring, a mid blue under white words for
+   the filled button. Every text color AA on the surface it sits on. theme.js sets data-theme before
+   the first paint: from the person's choice, or from the device when they chose "Match this device". */
+:root[data-theme='dark'] {
+  --page: #1e1e1e;
+  --surface: #262628;
+  --sunk: #2c2c2e;
+  --hairline: #3a3a3c;
+  --hairline-strong: #4c4c50;
+  --ink: #f2f2f4; /* 15.6 on page */
+  --ink-2: #b8bac4; /* 9.0 on page, 7.8 on sunk */
+  --ink-3: #9a9ca6; /* 6.4 on page, 5.5 on sunk */
+  --accent: #8fa8e6; /* 7.6 on page */
+  --accent-hover: #a9bdee;
+  --accent-fill: #3d5ba8; /* white on it 6.5 */
+  --accent-fill-hover: #4a69b8;
+  --on-accent: #ffffff;
+  --accent-wash: #29324a;
+  --paper: var(--surface);
+  --paper-2: var(--sunk);
+  --rule: var(--hairline);
+  --link: var(--accent);
+  --vermilion: #ff7a50;
+  --vermilion-text: #ff9a78; /* 7.5 on surface */
+  --lamp: #efcf82;
+  --lamp-wash: #403719;
+  --leaf: #86c978; /* 8.9 on page */
+  --bar: #8fa8e6;
+  --bar-track: #3a3a3c;
+  --float: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.55);
+  --focus-ring: var(--accent);
+  --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
+  color-scheme: dark;
+}
+
+:root {
   /* Type */
   --font-ui: 'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-doc: 'Literata', ui-serif, Georgia, 'Times New Roman', serif; /* the person's documents */
@@ -99,9 +149,6 @@
   --radius: 8px; /* controls */
   --radius-card: 12px; /* cards and sheets */
   --shadow: none; /* cards: a hairline, no shadow */
-  --float: 0 1px 2px rgba(20, 28, 51, 0.06), 0 8px 24px rgba(20, 28, 51, 0.1); /* only what floats */
-  --focus-ring: var(--accent);
-  --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
 
   --t-step: 120ms;
   --t-sheet: 180ms;
@@ -110,7 +157,6 @@
   --drawer-w: 520px;
   --gutter: 24px;
 
-  color-scheme: light;
 }
 
 @media (max-width: 640px) {
