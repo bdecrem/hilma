@@ -136,10 +136,15 @@ async function signUpFirst(page) {
     const press = async () => { const b = ups().last(); if (await b.count()) await b.click({ timeout: 3000 }); else await pw.press('Enter') }
     const two = (await ups().count()) > 1   // a tab and a button: the first press may only switch to the sign-up form
     await fillIn(); await press(); await page.waitForTimeout(1800)
-    if (two && await pw.isVisible().catch(() => false)) { await fillIn(); await press(); await page.waitForTimeout(1800) }
+    // a second press when the first only switched to the sign-up form: two sign-up buttons, or the password box now showing is empty
+    const pw2 = page.locator('input[type=password]:visible').first(); if (await pw2.count() && (two || !(await pw2.inputValue().catch(() => 'x')))) { await fillIn(); await press(); await page.waitForTimeout(1800) }
     return (await pw.isVisible().catch(() => false)) ? `(the look signed up as "${who}" with password "look-1234"; the sign-in form is still on the page)\n` : `(signed up first as "${who}" with password "look-1234": this is the game after sign-in, on a new account)\n`
   } catch (e) { return `(the look tried to sign up first and could not: ${String(e.message).split('\n')[0].slice(0, 160)})\n` }
 }
+
+// A page test that never touches the sign-in form is run on a signed-up page (Nov 29, night2: tests of game features
+// were written without a sign-up, opened on the sign-in screen and failed three tries running). A test that signs in itself is left alone.
+const runTest = async (page, code) => { if (!/password|sign\s*-?\s*(up|in)|log\s*-?\s*in|register|auth/i.test(String(code))) { await page.waitForTimeout(800); await signUpFirst(page) } return page.evaluate(code) }
 
 // ---------------------------------------------------------------- one try
 const RULES = (job, adds) => `Rules:
@@ -201,7 +206,7 @@ function checkServer() {
       try {
         if (!current) out = 'no job is being built'
         else if (!current.job.pageBlocks.length) out = 'this job has no page test; run node --test'
-        else for (const code of current.job.pageBlocks) { const r = await pageCheck(current.work, (page) => page.evaluate(code)); if (r !== true) { out = `FAILED: ${r}`; break } }
+        else for (const code of current.job.pageBlocks) { const r = await pageCheck(current.work, (page) => runTest(page, code)); if (r !== true) { out = `FAILED: ${r}`; break } }
       } catch (e) { out = `the check itself failed: ${String(e.message).slice(0, 200)}` }
       res.end(out + '\n')
     })
@@ -250,7 +255,7 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
   // The plan's own page tests: every earlier job's, then this one's, each in a fresh page.
   let checked = 0, evidence = ''
   if (!failure) for (const k of plan.jobs.filter((j) => j.n <= job.n && inPage(j))) for (const code of k.pageBlocks) {
-    const r = await pageCheck(work, (page) => page.evaluate(code)); checked++
+    const r = await pageCheck(work, (page) => runTest(page, code)); checked++
     if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}${/context was destroyed|navigation/i.test(String(r)) ? ' (the page reloaded or went to another address while the test ran, and a test stops when that happens: the page must stay one page, changing what it shows without a reload, a form post or a new address)' : ''}${k.n === job.n ? '' : `\nThat earlier test, which must keep passing as it is:\n${String(code).slice(0, 3500)}`}`; evidence = lastEvidence; break }
   }
   const asPerson = inPage(job) ? job.pageBlocks.some((b) => /\buser\.(click|type)\(/.test(b)) : !!checks.page?.[job.n]
@@ -484,7 +489,7 @@ else if (cmd === 'lookpage') { // what a person sees: build.mjs lookpage <folder
   console.log(note + (seen || '(the page could not be read)')); console.log(r === true ? 'ERRORS: none, in both engines' : `PROBLEM: ${r}`); closeBrowsers(); process.exit(0)
 }
 else if (cmd === 'trypage') { // run one page test against a folder: build.mjs trypage <folder> '<expression>'
-  const r = await pageCheck(path.resolve(process.argv[3]), (page) => page.evaluate(process.argv[4])); console.log(r === true ? 'passed in both engines' : `FAILED: ${r}`); closeBrowsers(); process.exit(r === true ? 0 : 1)
+  const r = await pageCheck(path.resolve(process.argv[3]), (page) => runTest(page, process.argv[4])); console.log(r === true ? 'passed in both engines' : `FAILED: ${r}`); closeBrowsers(); process.exit(r === true ? 0 : 1)
 }
 else if (cmd === 'trycheck') { // can a sandboxed builder reach `check`? one try
   const lib = await import(path.join(repo, 'apps/activist-ai/tickets/lib.mjs')); await checkServer()
