@@ -15,6 +15,17 @@
     "href": "/seminar/fact-checker/SKILL.md",
     "note": "One text file, SKILL.md."
   },
+  "ideas": [
+    {
+      "title": "💡 Idea: a level 2 fact checker",
+      "body": "This skill checks that a source says what you claim. Level 2 asks whether the source itself holds up: is the study sound, replicated, challenged, retracted?"
+    },
+    {
+      "title": "💡 Idea: search across your own materials",
+      "quote": "This is the year that I finished The Decoder Book. It took a long time and it didn't click into place until I built a Claude artifact that searched all 400 Decoder transcripts for me. … Often, I'm not searching, I don't remember the words, I'm searching for themes across 400 interviews. … I wrote every word of that book myself. … It just worked, and then I checked all the quotes and they were all right.",
+      "source": "Nilay Patel on The Vergecast, “The best and worst of tech in 2026”, Nov 30, 2026"
+    }
+  ],
   "parts": [
     {
       "label": "Steps",

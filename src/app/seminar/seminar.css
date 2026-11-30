@@ -1121,6 +1121,27 @@
   color: var(--soft);
 }
 
+/* somebody's words on a sheet: the note's size, a clay rule down the left, the source small underneath */
+.sem-s-quote {
+  margin: 14px 0 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--clay);
+}
+
+.sem-s-quote p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--soft);
+}
+
+.sem-s-quote footer {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
 .sem-s-step p {
   margin: 0;
   padding-top: 6px;

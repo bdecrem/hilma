@@ -139,3 +139,14 @@ page (cut the tall screenshot into pieces), click a tick and a Copy, fetch
 full `pnpm build` there while he is (Nov 23: it took the machine from him; OLA-430). Then commit, push, watch the deployment
 (`npx vercel ls hilma`, `npx vercel inspect <url>`), and load
 https://bartin16.xyz/seminar once it is out.
+
+## Notes under the download (2026-11-30)
+
+A sheet's `content.json` may carry `ideas`: short notes drawn right under the download button, each a
+title with either a `body` (a line or two) or a `quote` with its `source` (`.sem-s-quote`, a clay rule
+down the left). The fact-checker sheet has two, each headed with a 💡 at Bart's request: the level 2
+fact checker (judge the cited study itself: sound, replicated, challenged, retracted; nobody has built
+it, it is an idea for the room), and Nilay Patel on searching 400 Decoder transcripts by theme, cut
+from Bart's paste of the Vergecast of Nov 30, 2026 to about 75 of its 190 words, every cut marked
+with an ellipsis. Do not reword a quote; cut it or leave it.
+

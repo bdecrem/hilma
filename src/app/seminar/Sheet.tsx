@@ -23,6 +23,8 @@ export type SheetContent = {
   byline?: string
   hero?: Slide[]
   download?: { label: string; href: string; note: string }
+  // short notes under the download: an idea in a line or two, or somebody's words with where they said them
+  ideas?: { title: string; body?: string; quote?: string; source?: string }[]
   why?: Why
   parts: Part[]
   stuck?: { title: string; lede: string; items: { when: string; say: string }[] }
@@ -62,6 +64,18 @@ export function Sheet({ id, content }: { id: (typeof SHEETS)[number]['id']; cont
           <span>{content.download.note}</span>
         </p>
       )}
+      {content.ideas?.map((idea) => (
+        <section key={idea.title} className="sem-s-part" aria-label={idea.title}>
+          <h2 className="sem-tips-title">{idea.title}</h2>
+          {idea.body && <p className="sem-s-note">{idea.body}</p>}
+          {idea.quote && (
+            <blockquote className="sem-s-quote">
+              <p>“{idea.quote}”</p>
+              {idea.source && <footer>{idea.source}</footer>}
+            </blockquote>
+          )}
+        </section>
+      ))}
 
       {why && (
         <section className="sem-s-why" aria-labelledby="sem-why-h">
