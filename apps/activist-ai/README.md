@@ -3255,6 +3255,102 @@ SanDisk and for the drive from home, then `ola.mjs install` loads the two jobs.
 filtered page of it comes back through `container exec` in 0.3 s; in the page (web/check.mjs, Chromium
 and WebKit) the table opens, sorts, searches and pages well within the check's limits.
 
+## The big build: a whole app, built in the background as small checked jobs (2026-11-30, OLA-575)
+
+**The principle: add as few instructions as possible, and plenty of ways to check the work.** The weekend's
+night builds (factory handbook, sections 4, 5, 7 and 12b) were won by plumbing that checks work and keeps jobs
+small, never by longer prompts. So everything learned lives inside one tool, `workspace/ola-build`; everyday
+Ola is told one line about it (abilities.json, "Build a whole app or game, or several features at once") and
+nothing about job sizes, and the limits below are enforced by the script, not told to a model.
+
+The goals, in the owner's words. Bart: "LEARNING is the main thing: all of this is to make our code factory
+better, to the ultimate benefit of Ola." And on Nov 30: "do not overload opencode with extra stuff - when in
+doubt, do less." A simple request ("make me a Hi Bart web page") must stay as fast as plain OpenCode
+(the speed check, OLA-577); this adds one ability line and a few permission lines, nothing to the path a small
+request takes.
+
+**What a person sees.**
+1. In a cloud project (website, Mac app or iPhone app) they ask for a whole app or game with several features.
+2. Ola runs `ola-build propose "<their words>"` and says what it prints: this is a big one, about how long
+   (2 hours unless they named a time), in the background, in a folder of its own. Nothing runs yet. A small
+   request never gets this.
+3. Ola runs `ola-build start <id>`; the person sees a yes card ("Ola wants to start a big build in the
+   background"), the same kind of ask as a publish, on all three. Their yes starts it; their no starts nothing.
+4. It runs inside the project's sealed computer. The conversation is free; the build's model requests go in
+   the gateway's batch lane, so a person's own request always goes first.
+5. Under **Jobs** the build is listed with jobs kept of jobs planned, the time left, what it is doing and
+   **Stop**. Asked "how is the build going?", Ola runs `ola-build status`, which reads the same record.
+6. When it ends (finished, out of time, stopped, or it could not go on) a note goes into the conversation that
+   started it (opencode's synthetic input, marked as the server's, not the person's; Ola then tells them in two
+   or three sentences). The app is in its own folder (`city-builder-game/` and the like), shown under Made by Ola.
+   Whatever happened, the folder holds the last version whose tests all passed, never a half-built try.
+7. On a Mac (the local runtime) it is not offered: one sentence says big builds run in a cloud project.
+
+**How it works inside.**
+
+```
+agent:        ola-build propose "<words>" [--minutes N]   /work/.ola/build/<id>/build.json, state proposed
+agent:        ola-build start <id>                        always asked (web/server/buildask.mjs, opencode.jsonc)
+person:       yes on the card  ->  frontdesk/bigbuild.mjs  ->  jobs.mjs buildYes: who may (owner or member),
+              one job at a time in a project, `ola-build api set --state running`, a batch_jobs row of kind
+              'build' with the conversation's id; then the command runs and prints "Started"
+front desk:   jobs.mjs, as for a batch job: the grant (GATEWAY_BATCH_FILE) bound to its runner's key, `ola-build
+              run <id> --key-stdin` through `container exec` (work:olarun), restarted when its heartbeat stops
+ola-build run: research (only when the project lets web steps go without asking; the gateway decides too),
+              then the planner's spec and first jobs, then job after job, round after round (below)
+the end:      the VM's state ends; jobs.mjs ends the row, drops the grant, and puts the note into the conversation
+Stop:         under Jobs (POST /api/jobs/stop) or `ola-build stop <id>` in the conversation: a STOP file the
+              runner reads every 3 s; it ends the builder and the build
+```
+
+Inkmini (the gateway's `general`) is every role: planner, lead, builder and referee. One job:
+
+1. Its tests were written first, by the planner, in the answer that planned the job. The script refuses a test
+   that pins a size or position to a number of pixels, and a job with no usable test.
+2. A fresh `opencode run` builds it on a scratch copy of the app's folder (its own config through
+   `OPENCODE_CONFIG_CONTENT`, its own database, no Ola instructions, no skills, no web, 40 steps), reaching the
+   model through a small relay in the runner that adds the job's lane, id and key; the relay answers only the
+   token in that builder's environment. It can run `ola-build check` to run the tests against its files.
+3. The script runs the job's tests and every earlier kept test in the computer's Chrome, each in a fresh page,
+   served with the same `sandbox allow-scripts allow-forms` header as Open (so no storage and no cookies, as for
+   the person). A test is the body of an async function; `user.click`, `user.type`, `user.press`, `user.drag`,
+   `user.hover` and `user.wait` are a real mouse, keyboard and clock (CDP input events). A script error when
+   the page opens fails every try. All pass: the scratch copy becomes the app's folder in one swap, and a copy
+   goes to the build's records (`kept/job-N/`). Anything else: the try is thrown away.
+
+**Every limit, with the fact behind it.**
+
+| Limit | Number | Why (factory handbook) |
+|---|---|---|
+| A job's aim, told to the planner | 10 to 25 steps | Run A of the Nov 29 size runs; telling a size changes little, so the cap below is what holds |
+| A try is cut off at | 40 steps or 15 minutes | night2: kept tries took 7 to 44 steps, nothing over 44 was ever kept (sec. 12b) |
+| Jobs waiting at once | 4 | the dry run's job limit (sec. 12b): the lead plans in rounds and sees what was built |
+| Tries per job | 3 | sec. 9; then the planner cuts the job into 2 to 4 smaller ones (once per level) |
+| Before the second try | a diagnosis of the thrown-away change | dry run: both rejections kept on the second try after it |
+| A test that fails 3 tries in a row | a ruling by itself, which may rewrite or retire any test, an earlier job's too | night2: one stale 22 px test cost 17 of 44 rejections (39%); nothing could change an earlier test |
+| A job that changes a fact an earlier test holds | the planner retires or rewrites that test in the same answer (`### Retire test t4`, `### Replace test t4`) | the same night2 fault |
+| Tests | what a person sees or does, never a pixel count (refused by the script) | the same night2 fault |
+| Three failed jobs in a row, or an hour on one job | the lead replans by itself (drop, rewrite, retire) | night1: 25 tries into one test; nobody watches |
+| No new job | when under 15 minutes are left; a later try of the job in hand needs 3 minutes and is cut at the time left | the time budget fixed at the start |
+| Time budget | 2 hours by default, 20 to 720 with `--minutes` | told to the person; the lead is told the time left every round |
+| The model budget | 60 million tokens | a ceiling for a build that loops; the Studio's own model costs nothing |
+
+Fault (d) of night2, plain tests written with `require()` in an ES-module project, cannot happen here: the
+sealed computer has no Node, so every test runs in the page.
+
+**Not in it yet.** Safari's engine is not checked (Chrome's only; the night builds ran both). Saving between
+visits: a page here has no browser storage under Open and no server of its own, so an app's state lives in
+memory while it is open (OLA-576 gives the app its own server). Pictures from a picture model. An app with a
+server (sign-up, database). The Mac's local runtime. A live run on the Studio: the lead's 25-minute test
+after the deploy.
+
+**Its tests.** `python3 -I workspace/build_test.py` (the loop with a fake model, builder and tests: kept,
+rejected then kept, three tries then cut smaller, a stale earlier test retired by the planner, a ruling on a
+test that failed three tries in a row, a pixel test refused, three failures and a replan, out of time on the
+last kept version, stop, the commands; about a second). `node --test frontdesk/test/bigbuild.test.mjs` (the
+yes, the grant and runner, a viewer, Stop, the note at the end). `workspace/check.mjs` runs the first and, inside a
+real VM, proposes a build and runs page tests in the VM's Chrome; `frontdesk/check.mjs` runs the second.
+
 ## Batch jobs: the same question for every document (2026-11-17)
 
 What a person can do: in a project with many documents in its database, ask "For each of these 400
