@@ -17,7 +17,11 @@
     {
       "title": "Step 1: Pick your topic and build it",
       "prompt": "Make me a daily research newsletter about [your topic, e.g. loneliness and health], with good news stories and new research papers. Use only live data from the web and never make anything up, including the summaries. Make it look nice. Build it as an Artifact I can save as an app on my Mac. Give it a \"Fetch new\" button, and have it update itself every week with Claude's Schedule feature.",
-      "note": "Put your own topic in place of the brackets. Pick one with news or new papers most days."
+      "note": "Put your own topic in place of the brackets. Pick one with news or new papers most days.",
+      "example": {
+        "name": "The Daily Mind",
+        "text": "Find the most interesting new research published or covered in the past 24 hours on human behavior, emotion, decision-making, happiness and wellbeing, and mental and social health. Prioritize peer-reviewed papers and preprints (Nature Human Behaviour, PNAS, Psychological Science, PsyArXiv, medRxiv) and serious science journalism. Give 6–8 items with links, what was found, sample size and method, and one line on how surprising or robust it seems."
+      }
     },
     {
       "title": "Step 2: Make it a newsletter",

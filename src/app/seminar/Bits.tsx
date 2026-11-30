@@ -117,7 +117,7 @@ export function Slides({ slides, caption }: { slides: Slide[]; caption?: { label
 }
 
 // A prompt to paste into Claude: a code block with a Copy button.
-export function Prompt({ text }: { text: string }) {
+function CopyButton({ text, label, title }: { text: string; label: string; title?: string }) {
   const [copied, setCopied] = useState(false)
 
   async function copy() {
@@ -131,13 +131,22 @@ export function Prompt({ text }: { text: string }) {
   }
 
   return (
+    <button type="button" className="sem-copy" onClick={copy} title={title}>
+      {copied ? 'Copied' : label}
+    </button>
+  )
+}
+
+export function Prompt({ text, example }: { text: string; example?: { name: string; text: string } }) {
+  return (
     <div className="sem-code">
       <pre>
         <code>{text}</code>
       </pre>
-      <button type="button" className="sem-copy" onClick={copy}>
-        {copied ? 'Copied' : 'Copy'}
-      </button>
+      <div className="sem-copies">
+        <CopyButton text={text} label="Copy" />
+        {example && <CopyButton text={example.text} label="Copy example" title={example.name} />}
+      </div>
     </div>
   )
 }

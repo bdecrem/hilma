@@ -1285,10 +1285,16 @@
   line-height: 1.55;
 }
 
-.sem-code .sem-copy {
+.sem-copies {
   grid-column: 2;
   grid-row: 1;
-  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.sem-code .sem-copy {
   margin-top: 0;
 }
 
@@ -1297,10 +1303,11 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .sem-code .sem-copy {
+  .sem-copies {
     grid-column: 1;
     grid-row: auto;
-    justify-self: start;
+    flex-direction: row;
+    align-items: start;
     margin-top: 10px;
   }
 }

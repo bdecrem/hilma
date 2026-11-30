@@ -51,7 +51,7 @@ export default function NewsfeedPage() {
       {content.steps.map((step) => (
         <section key={step.title} aria-label={step.title}>
           <h2 className="sem-tips-title">{step.title}</h2>
-          <Prompt text={step.prompt} />
+          <Prompt text={step.prompt} example={'example' in step ? step.example : undefined} />
           {'note' in step && step.note && <p className="sem-p-text">{step.note}</p>}
         </section>
       ))}
