@@ -260,6 +260,14 @@ const room = () => wsLib.waitForRoom([FA, FB, FC], 2).then(() => null, (e) => e.
 // ---------------------------------------------------------------- helpers
 const browser = await chromium.launch()
 const foreign = new Set()
+// The project page since OLA-312 (Nov 30; OLA-573 brought this file up to it): on a laptop the conversation is
+// the page, its box #ask-input at the bottom, and what Ola made sits in the "Made by Ola" panel (#/made); a
+// narrower window may still show the Ask Ola bar, which opens the conversation.
+async function openAsk(page) {
+  await page.locator('.drawer.open #ask-input, .askbar').locator('visible=true').first().waitFor({ timeout: 30_000 })
+  if (!(await page.locator('.drawer.open').count())) await page.getByRole('button', { name: 'Ask Ola' }).first().click()
+  await page.waitForSelector('.drawer.open #ask-input', { timeout: 15_000 })
+}
 async function person(viewport = { width: 1280, height: 860 }) {
   const ctx = await browser.newContext({ viewport })
   // The page remembers "Lots of permissions" per project (OLA-142). These checks were written for a
@@ -1609,7 +1617,7 @@ const tries = {
     assert(w.status === 0, 'could not write the page inside the workspace')
     // The home lists it as a page with Open.
     await A.page.goto('about:blank')
-    await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
+    await A.page.goto(`${ORIGIN}/?w=${FA}#/made`)
     const card = A.page.locator('.thing-slot[data-kind="site"]', { hasText: 'Made-up hostile page' })
     await card.waitFor({ timeout: 30_000 })
     const [tab] = await Promise.all([A.ctx.waitForEvent('page'), card.getByRole('link', { name: /^Open/ }).click()])
@@ -1731,7 +1739,7 @@ await check('a viewer reads but cannot upload, delete or run', async () => {
   assert(!bad.length, bad.join(', '))
   await V.page.goto(`${ORIGIN}/?w=${FA}#/`)
   await V.page.waitForSelector('.viewer-note')
-  assert(!(await V.page.locator('#askbar-input').isVisible()) && !(await V.page.getByRole('button', { name: 'Add files' }).count()), 'the viewer sees Ask Ola or Add files')
+  assert(!(await V.page.locator('#askbar-input, #ask-input').locator('visible=true').count()) && !(await V.page.getByRole('button', { name: 'Add files' }).count()), 'the viewer sees a place to ask Ola or Add files')
   return `${sampleRoutes.filter(([m]) => m !== 'GET').length + 2} writes refused`
 })
 
@@ -1797,7 +1805,7 @@ await check('Publish: a key in what a page uses, the workspace’s own key, a .e
 let publicUrl = null
 await check('Publish through the page: the sheet lists the files and the address, a yes publishes; signed out at 390 px the page loads with its own style and picture, sandboxed (no storage)', async () => {
   await A.page.goto('about:blank')
-  await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
+  await A.page.goto(`${ORIGIN}/?w=${FA}#/made`)
   const card = A.page.locator('.thing-slot[data-kind="site"]', { hasText: 'Made-up tenants flyer' })
   await card.waitFor({ timeout: 30_000 })
   await card.getByRole('button', { name: /^Publish/ }).click()
@@ -1836,7 +1844,7 @@ await check('Publish again updates the public page (audited as an update); Unpub
   assert((await (await fetch(publicUrl)).text()).includes('new time'), 'not updated')
   assert(vercel.deployments().length === 1, `${vercel.deployments().length} deployments kept`)
   await A.page.goto('about:blank')
-  await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
+  await A.page.goto(`${ORIGIN}/?w=${FA}#/made`)
   const card = A.page.locator('.thing-slot[data-kind="site"]', { hasText: 'Made-up tenants flyer, new time' })
   await card.waitFor({ timeout: 30_000 })
   await card.getByRole('button', { name: /^Published/ }).click()
@@ -2061,7 +2069,7 @@ if (!LIVE) {
         await A.page.goto('about:blank')
         await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
         await A.page.waitForSelector('.project-title')
-        await A.page.getByRole('button', { name: 'Ask Ola' }).first().click()
+        await openAsk(A.page)
         await A.page.locator('button:has-text("New conversation")').first().click({ timeout: 2000 }).catch(() => {})
         await A.page.locator('#lots-switch').setChecked(false)
       }
@@ -2434,7 +2442,7 @@ await check('the Claude grant lives only while a run the front desk started goes
 await check('in the page: the drawer hands a request to Claude, marks the reply, and shows it again after a reload', async () => {
   await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
   await A.page.waitForSelector('.project-title', { timeout: 60_000 })
-  await A.page.locator('.askbar-open').click()
+  await openAsk(A.page)
   await A.page.waitForSelector('fieldset.engine', { timeout: 20_000 }).catch(async (e) => {
     if (SHOTS) await A.page.screenshot({ path: path.join(SHOTS, 'claude-no-engine.png') })
     const info = await A.page.evaluate(() => fetch('/api/claude', { headers: { 'x-ola-workspace': new URLSearchParams(location.search).get('w') } }).then((r) => r.status + ' ' + r.statusText))
@@ -2782,8 +2790,9 @@ if (LIVE) {
     assert(up.status === 201, `upload ${up.status}`)
     await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
     await A.page.waitForSelector('.project-title')
-    await A.page.fill('#askbar-input', 'Read survey.csv. Write summary.md: a heading "Volunteer survey", then one short paragraph saying how many respondents there are and which cities appear. Then tell me the number of respondents in one sentence.')
-    await A.page.press('#askbar-input', 'Enter')
+    await openAsk(A.page)
+    await A.page.fill('#ask-input', 'Read survey.csv. Write summary.md: a heading "Volunteer survey", then one short paragraph saying how many respondents there are and which cities appear. Then tell me the number of respondents in one sentence.')
+    await A.page.press('#ask-input', 'Enter')
     const last = A.page.locator('.drawer .turn').last()
     const end = Date.now() + 240_000
     while (Date.now() < end) {
@@ -2813,7 +2822,7 @@ if (LIVE) {
     await A.page.goto('about:blank')
     await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
     await A.page.waitForSelector('.project-title')
-    await A.page.getByRole('button', { name: 'Ask Ola' }).first().click()
+    await openAsk(A.page)
     if (await A.page.getByRole('button', { name: 'New conversation' }).count()) await A.page.getByRole('button', { name: 'New conversation' }).click()
     await A.page.locator('#lots-switch').setChecked(false)
     await A.page.fill('#ask-input', 'Make a hello world web page')
@@ -2851,7 +2860,7 @@ if (LIVE) {
     await tab.close()
     await A.page.keyboard.press('Escape')
     await A.page.goto('about:blank')
-    await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
+    await A.page.goto(`${ORIGIN}/?w=${FA}#/made`)
     const card = A.page.locator('.thing-slot[data-kind="site"]').first()
     await card.waitFor({ timeout: 30_000 })
     if (SHOTS) await A.page.screenshot({ path: path.join(SHOTS, 'hello-home.png') })
@@ -2860,7 +2869,7 @@ if (LIVE) {
 }
 if (SHOTS) {
   // A fresh load of the home (the drawer closed), with what the run made among the things.
-  await A.page.goto(`${ORIGIN}/?w=${FA}`)
+  await A.page.goto(`${ORIGIN}/?w=${FA}#/made`)
   await A.page.waitForSelector('.thing')
   for (const [w, h] of [[1440, 900], [390, 844]]) {
     await A.page.setViewportSize({ width: w, height: h })
@@ -3041,9 +3050,10 @@ async function ask(text) {
   await A.page.goto('about:blank')
   await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
   await A.page.waitForFunction(() => document.querySelector('.project-title')?.textContent === 'Made-up eviction report', null, { timeout: 60_000 })
+  await openAsk(A.page)
   await A.page.locator('.ask-new, button:has-text("New conversation")').first().click({ timeout: 2000 }).catch(() => {})
-  await A.page.fill('#askbar-input', text)
-  await A.page.press('#askbar-input', 'Enter')
+  await A.page.fill('#ask-input', text)
+  await A.page.press('#ask-input', 'Enter')
   const t0 = Date.now()
   await until(async () => (await executing(FA)).length > 0, 20_000, 'the run starting')
   return { t0, sid: (await executing(FA))[0] }
