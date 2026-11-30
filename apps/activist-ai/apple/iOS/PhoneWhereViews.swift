@@ -398,7 +398,7 @@ struct ServerSheet: View {
             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled().submitLabel(.done).onSubmit(save)
           if bad { Text("That is not an address this phone can use.").foregroundStyle(Ola.vermilionText) }
         } footer: {
-          Text("The Ola this phone signs in to. Leave it empty for app.ola.cx. For an Ola on your own network, type its name, like ola-studio.local:4780.")
+          Text("The Ola this phone signs in to. Leave it empty for app.ola.cx. For another Ola, type its address.")
         }
         if !AccountServer.isDefault {
           Section { Button("Use app.ola.cx") { AccountServer.use(nil); onDone(); dismiss() } }

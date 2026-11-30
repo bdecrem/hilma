@@ -164,12 +164,17 @@ public enum AccountServer {
 
   public static var isDefault: Bool { AccountAPI.configured == AccountAPI.address }
 
-  /// The server as the person reads it: "app.ola.cx", "ola-studio.local:4780".
+  /// The server as the person reads it: "app.ola.cx", "ola.example.org:8443".
   public static func name(_ u: URL = AccountAPI.configured) -> String { (u.host ?? "") + (u.port.map { ":\($0)" } ?? "") }
 
-  /// nil, or app.ola.cx itself, goes back to app.ola.cx.
+  /// The side door (ops/sidedoor.mjs, port 4780, OLA-457) was the way in to the Studio while it had no
+  /// public address. Since Nov 30, 2026 app.ola.cx is served from the Studio and the side door is
+  /// removed (OLA-567): a stored or typed address on that port is not used.
+  public static func retired(_ u: URL) -> Bool { u.port == 4780 }
+
+  /// nil, app.ola.cx itself, or the retired side door goes back to app.ola.cx.
   public static func use(_ u: URL?) {
-    if let u, u != AccountAPI.address { UserDefaults.standard.set(u.absoluteString, forKey: key) }
+    if let u, u != AccountAPI.address, !retired(u) { UserDefaults.standard.set(u.absoluteString, forKey: key) }
     else { UserDefaults.standard.removeObject(forKey: key) }
   }
 }
@@ -180,7 +185,10 @@ public struct AccountAPI: Sendable {
   public static let address = URL(string: "https://app.ola.cx")!
   public static var configured: URL {
     if let s = ProcessInfo.processInfo.environment["OLA_ACCOUNT_BASE"], let u = URL(string: s), u.host != nil { return u }
-    if let s = UserDefaults.standard.string(forKey: AccountServer.key), let u = URL(string: s), u.host != nil { return u }
+    if let s = UserDefaults.standard.string(forKey: AccountServer.key), let u = URL(string: s), u.host != nil {
+      // The side door is gone (below): an app still pointed at it goes back to app.ola.cx, for good.
+      if AccountServer.retired(u) { UserDefaults.standard.removeObject(forKey: AccountServer.key) } else { return u }
+    }
     return address
   }
 

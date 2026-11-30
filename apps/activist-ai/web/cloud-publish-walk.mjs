@@ -162,7 +162,7 @@ async function finishRun(limitMs, { sheet = () => 'Yes, this once', card = () =>
       const title = (await dlg.locator('.sheet-title').innerText()).replace(/\s+/g, ' ')
       if (/publish this on the web/i.test(title)) {
         // Ola's publish question: the list comes from the server's own check, then one yes.
-        const yes = dlg.getByRole('button', { name: /^Publish these / })
+        const yes = dlg.getByRole('button', { name: /^Publish (this file|these )/ })
         await yes.waitFor({ timeout: 60_000 })
         await sleep(500)
         await page.screenshot({ path: path.join(SHOTS, `asked-${asked.length + 1}-publish.png`) })
@@ -233,7 +233,7 @@ async function publishFromCard(match, { again = false } = {}) {
   await card.first().locator('.thing-publish').click()
   const sheet = page.locator('dialog.publish-sheet[open]')
   await sheet.waitFor({ timeout: 10_000 })
-  const yes = sheet.getByRole('button', { name: again ? /^Publish these .* again$/ : /^Publish these / })
+  const yes = sheet.getByRole('button', { name: again ? /^Publish (this file|these .*) again$/ : /^Publish (this file|these )/ })
   await yes.waitFor({ timeout: 60_000 })
   await sleep(500)
   await page.screenshot({ path: path.join(SHOTS, `sheet-${again ? 'again' : 'first'}.png`) })

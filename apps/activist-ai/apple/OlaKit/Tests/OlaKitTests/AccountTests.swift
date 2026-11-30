@@ -452,4 +452,21 @@ final class OpencodeInstallTests: XCTestCase {
     XCTAssertEqual(AccountServer.name(URL(string: "http://ola-studio.local:4780")!), "ola-studio.local:4780")
     XCTAssertEqual(AccountServer.name(AccountAPI.address), "app.ola.cx")
   }
+
+  /// OLA-567 (Bart, Nov 30: "i suspect they are tied to some wrong server url"): an app still pointed at
+  /// the Studio's side door (port 4780, removed when app.ola.cx moved to the Studio) uses app.ola.cx,
+  /// and the stored address is dropped; another server a person named is kept.
+  func testTheRetiredSideDoorGoesBackToOla() throws {
+    try XCTSkipIf(ProcessInfo.processInfo.environment["OLA_ACCOUNT_BASE"] != nil, "a check points the account at a stand-in")
+    let d = UserDefaults.standard
+    let before = d.string(forKey: AccountServer.key)
+    defer { if let before { d.set(before, forKey: AccountServer.key) } else { d.removeObject(forKey: AccountServer.key) } }
+    d.set("http://ola-studio.local:4780", forKey: AccountServer.key)
+    XCTAssertEqual(AccountAPI.configured, AccountAPI.address)
+    XCTAssertNil(d.string(forKey: AccountServer.key), "the retired address is dropped")
+    AccountServer.use(URL(string: "http://ola-studio.tail1234.ts.net:4780")!)
+    XCTAssertTrue(AccountServer.isDefault, "typed again, it is not kept")
+    AccountServer.use(URL(string: "https://studio.ola.cx")!)
+    XCTAssertEqual(AccountAPI.configured.absoluteString, "https://studio.ola.cx")
+  }
 }
