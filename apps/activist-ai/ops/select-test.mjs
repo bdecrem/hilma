@@ -91,7 +91,15 @@ test('an ordinary update runs light (OLA-464): quick tests in place of the front
   // the project's computer: the workspace suite in full, the front desk's quick tests
   const wsq = q(['workspace/ws.mjs']).big
   assert.ok(wsq.includes('workspace') && wsq.includes('frontdesk-unit') && !wsq.includes('frontdesk') && !wsq.includes('web'), wsq.join(' '))
-  assert.deepEqual(q(['workspace/AGENTS.md']).big, ['workspace'])
+  // what Ola is told, alone (Bart, Nov 30: "for minor updates it should take maybe 3 minutes, not 30"): no VM suite in an
+  // ordinary update, and the skip says why; with the project computer's code beside it the suite runs; a check runs it
+  const told = q(['workspace/AGENTS.md', 'skills/publish/SKILL.md'])
+  assert.deepEqual(told.big, [])
+  assert.ok(told.skip.some((x) => x.name === 'workspace' && /only what Ola is told/.test(x.why)), JSON.stringify(told.skip))
+  assert.ok(q(['workspace/AGENTS.md', 'workspace/ws.mjs']).big.includes('workspace'))
+  assert.deepEqual(ran(['workspace/AGENTS.md']).big, ['workspace'])
+  // the ticket factory is served by no job and read by no suite: the seconds-long suites only
+  assert.deepEqual(q(['tickets/batch.mjs', 'tickets/gateway.sh']).big, [])
   // every skipped long suite says why
   assert.ok(q(['frontdesk/server.mjs']).skip.some((x) => x.name === 'frontdesk' && /quick tests/.test(x.why)))
   // a big change: every suite, in full (an opencode upgrade changes the top packages)

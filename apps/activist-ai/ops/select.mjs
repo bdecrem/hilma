@@ -86,6 +86,9 @@ export const ALL_IF = ['package.json', 'package-lock.json']
 const UNCHECKED = [
   /\.md$/, /^evals\//, /^site\//, /^brand\//, /^bart\//, /^opencode-fork\//, /(^|\/)\.gitignore$/, /^apple\//,
   /^ops\/(cert|dns|probe|tunnel|prepush|sidedoor)\.mjs$/, /^ops\/ngrok\.yml$/,
+  // The ticket factory (OLA-553): run by hand on the Studio, served by no job and read by no suite. On Nov 30 a
+  // change there made an update run all 21 suites (785 s).
+  /^tickets\//,
 ]
 // *.md in these folders goes into the image or is read by a check: never "unchecked" by its name.
 const READ_MD = [/^workspace\//, /^skills\//]
@@ -128,6 +131,7 @@ export function quickForm(pick, changed) {
   const skip = [...pick.skip]
   for (const n of pick.run) {
     if (QUICK[n]) (run.push(QUICK[n]), skip.push({ name: n, why: `an ordinary update: its quick tests run instead (${QUICK[n]}); the long suite runs for a big change and in the automatic checks` }))
+    else if (n === 'workspace' && pick.toldOnly) skip.push({ name: n, why: 'an ordinary update that changes only what Ola is told (its instructions, a skill\'s writing, the image\'s version): the update builds the image with it and refuses when that fails; the VM suite runs for a big change and in the automatic checks (Bart, Nov 30: a minor update takes 3 minutes, not 30)' })
     else if (n === 'workspace' && !ownsWorkspace) skip.push({ name: n, why: 'an ordinary update that changes nothing in workspace/ or skills/; it runs for a big change and in the automatic checks' })
     else run.push(n)
   }
@@ -284,6 +288,7 @@ export function plan({ root, changed, suites, before = () => null }) {
   const touches = (s, f) => uses[s].closure.has(f) || owned(s, f)
   const why = {}
   const unplaced = []
+  let workspaceByCode = false // a changed file other than what Ola is told is used by the workspace suite
   const same = []
   for (const f of changed) {
     if (PARTS[f]) {
@@ -321,6 +326,7 @@ export function plan({ root, changed, suites, before = () => null }) {
       continue
     }
     const by = suites.filter((s) => touches(s, f))
+    if (by.includes('workspace')) workspaceByCode = true
     for (const s of by) why[s] ??= `the change touches ${f}`
     if (!by.length && !unchecked(f)) unplaced.push(f)
   }
@@ -332,7 +338,8 @@ export function plan({ root, changed, suites, before = () => null }) {
     else if (why[s]) run.push(s)
     else skip.push({ name: s, why: `the change touches none of its ${uses[s].closure.size} files${uses[s].owns.length ? ` or ${uses[s].owns.join(' ')}` : ''}${same.length ? ` (${same.join(', ')}: changed outside the part checks read)` : ''}` })
   }
-  return { run, skip, all: null, why }
+  // toldOnly: the workspace suite is wanted only for what Ola is told (quickForm leaves it out of an ordinary update).
+  return { run, skip, all: null, why, toldOnly: run.includes('workspace') && !workspaceByCode }
 }
 
 /** The lanes for the suites to run: LANES order, each suite once; a suite in no lane gets its own. */

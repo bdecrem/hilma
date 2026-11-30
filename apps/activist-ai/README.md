@@ -1383,6 +1383,16 @@ rule, including the cross-part cases: a shared file the front desk check imports
 the pass code the TLS front imports, the gateway every VM suite starts. The update that runs is the
 previous release's tool, so this takes effect from the second update after it lands.
 
+**A change to only what Ola is told runs no VM suite in an ordinary update (OLA-565, 2026-11-30;
+Bart: "for minor updates it should take maybe 3 minutes, not 30").** On Nov 30 one new paragraph in
+`workspace/AGENTS.md` took 301 s to go live on the Studio, 212 s of it the workspace suite. When the
+only thing an update changes for that suite is what Ola is told (`TOLD` in `ops/select.mjs`: the
+instruction file, a skill's writing, the image's version), the update builds the image with it,
+refuses when that fails, and leaves the VM suite to a big change and to the automatic checks
+(`plan()` returns `toldOnly`, `quickForm` skips the suite and says why). The ticket factory
+(`tickets/`) is on the unchecked list: served by no job, read by no suite; a change there had run all
+21 suites (785 s) the same day.
+
 **A time limit per suite, and a failed suite run once more (OLA-335, OLA-334, 2026-11-21,
 `ops/suite.mjs`).** On Nov 21 from 1:12 to 1:43 am the automatic check's apps suite (`swift test`)
 sat in `OnlyOlasModelsTests.testSettingsFileDamagedWhileItRuns` and held the turn: `LocalServer.stop()`
