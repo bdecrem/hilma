@@ -447,8 +447,28 @@ export interface JobOption {
   allowed: boolean
   prices?: { in: number; out: number } | null
 }
+/** A big build (OLA-575, frontdesk/jobs.mjs cleanBuild): a whole app built in the background as small checked jobs. */
+export type BuildState = 'proposed' | 'running' | 'done' | 'out_of_time' | 'stopped' | 'failed'
+export interface Build {
+  id: string
+  kind: 'build'
+  state: BuildState
+  title: string
+  folder: string | null
+  minutes: number | null
+  kept: number
+  planned: number
+  tries: number
+  rejected: number
+  secondsLeft: number | null
+  heartbeatAge: number | null
+  note: string | null
+  outcome: string
+}
 export interface JobsPayload {
   jobs: Job[]
+  /** Absent from an older front desk. */
+  builds?: Build[]
   options: JobOption[]
   role: string
 }

@@ -5,6 +5,7 @@
 // Ran, Checked, Searched.
 import { webRequestOf } from '../../server/webask.mjs'
 import { publishAskOf, publishRequestOf } from '../../server/publishask.mjs'
+import { buildAskOf } from '../../server/buildask.mjs'
 import { publishCard } from '../../server/cards.mjs'
 import type { Problem, PublishCard, StepIcon, StretchReason } from './types.ts'
 
@@ -93,6 +94,15 @@ export function describeCommand(command: string): Words {
     if (sub === 'check') return { icon: 'check', verb: 'Checked a quote in', object: 'the document' }
     if (sub === 'run') return { icon: 'run', verb: 'Tried to start the job', object: '' }
     return { icon: 'look', verb: 'Checked on the job', object: '' }
+  }
+  // The big build (OLA-575).
+  if (own?.[1] === 'ola-build') {
+    const sub = c.split(/\s+/)[1] ?? ''
+    if (sub === 'propose') return { icon: 'write', verb: 'Wrote down a plan for a big build', object: '' }
+    if (sub === 'start') return { icon: 'run', verb: 'Started the big build', object: '' }
+    if (sub === 'stop') return { icon: 'change', verb: 'Stopped the big build', object: '' }
+    if (sub === 'check') return { icon: 'check', verb: 'Tested', object: 'its work' }
+    return { icon: 'look', verb: 'Checked on the big build', object: '' }
   }
   if (own && OWN[own[1]]) return OWN[own[1]]
   if (own) return { icon: 'run', verb: 'Used one of Ola’s tools', object: '' }
@@ -281,6 +291,9 @@ export function describeApproval(action: string, resources: string[], metadata: 
       web: w,
     }
   }
+  // The big build's one yes (OLA-575, server/buildask.mjs): what it starts, in plain words.
+  const build = buildAskOf(action, resources)
+  if (build?.start) return { title: 'Ola wants to start a big build in the background', items: [{ label: 'Start the big build (it shows under Jobs, where you can stop it)', detail: resources[0] ?? null }] }
   if (action === 'shell' || action === 'bash') {
     return {
       title: 'Ola wants to run code on its computer',

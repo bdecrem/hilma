@@ -176,6 +176,20 @@
       ]
     },
     {
+      "id": "big-build",
+      "what": "Build a whole app or game, or several features at once",
+      "short": "big builds of a whole app (they run in a cloud project on Ola)",
+      "cloud": {
+        "tell": "run `ola-build propose \"<their words>\"` and say what it prints; `ola-build status` says how one is going"
+      },
+      "local": {
+        "notOffered": "Big builds of a whole app run in a cloud project on Ola, not on this Mac: here I can build it one request at a time."
+      },
+      "screens": [
+        "cloud-web:screen"
+      ]
+    },
+    {
       "id": "claude",
       "what": "Hand a request to Claude",
       "cloud": {

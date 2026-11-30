@@ -5,7 +5,7 @@
 // the page is closed; this page shows how far it is, and pauses, resumes or cancels it.
 import { createEffect, createResource, createSignal, For, onCleanup, Show } from 'solid-js'
 import { desk, DeskError, jobs as api } from '../lib/api.ts'
-import type { Job, JobOption, JobPage, JobState, Problem } from '../lib/types.ts'
+import type { Build, BuildState, Job, JobOption, JobPage, JobState, Problem } from '../lib/types.ts'
 import { cap, count, when } from '../lib/format.ts'
 import { Icon } from './Icon.tsx'
 import { ProblemBox } from './Drawer.tsx'
@@ -85,7 +85,8 @@ function poll(refetch: () => void, active: () => boolean) {
 
 function JobList() {
   const [list, { refetch }] = createResource(() => api.list())
-  poll(() => void refetch(), () => (list()?.jobs ?? []).some((j) => going(stateOf(j))))
+  poll(() => void refetch(), () => (list()?.jobs ?? []).some((j) => going(stateOf(j))) || (list()?.builds ?? []).some((b) => b.state === 'running'))
+  const canRun = () => list()?.role === 'owner' || list()?.role === 'member'
   return (
     <>
       <div class="files-top">
@@ -104,14 +105,21 @@ function JobList() {
           </button>
         </div>
       </Show>
+      <Show when={(list()?.builds ?? []).length}>
+        <ul class="job-list" aria-label="Big builds">
+          <For each={list()!.builds}>{(b) => <BuildCard build={b} canRun={canRun()} onChange={() => void refetch()} />}</For>
+        </ul>
+      </Show>
       <Show when={list()}>
         <Show
-          when={list()!.jobs.length}
+          when={list()!.jobs.length || (list()!.builds ?? []).length}
           fallback={<p class="meta empty-files jobs-empty">No jobs yet. Ask Ola something like “For each of these studies, tell me who makes the decision, with a quote”. It writes the job down here, and nothing runs until you say so.</p>}
         >
-          <ul class="job-list" aria-label="Jobs">
-            <For each={list()!.jobs}>{(j) => <JobCard job={j} />}</For>
-          </ul>
+          <Show when={list()!.jobs.length}>
+            <ul class="job-list" aria-label="Jobs">
+              <For each={list()!.jobs}>{(j) => <JobCard job={j} />}</For>
+            </ul>
+          </Show>
         </Show>
       </Show>
     </>
@@ -139,6 +147,72 @@ function Progress(props: { job: Job }) {
         <Show when={going(stateOf(props.job)) && props.job.secondsLeft !== null && finished() < total()}> · {duration(props.job.secondsLeft)} left</Show>
       </p>
     </div>
+  )
+}
+
+const BUILD_WORDS: Record<BuildState, string> = {
+  proposed: 'Waiting for your yes in the conversation',
+  running: 'Building',
+  done: 'Finished',
+  out_of_time: 'Out of time',
+  stopped: 'Stopped',
+  failed: 'Could not go on',
+}
+
+/** A big build (OLA-575): how far it is (jobs kept of jobs planned, time left) and Stop. It is started by a yes in the conversation, never here. */
+function BuildCard(props: { build: Build; canRun: boolean; onChange: () => void }) {
+  const b = () => props.build
+  const [busy, setBusy] = createSignal(false)
+  const [problem, setProblem] = createSignal<Problem | null>(null)
+  const pct = () => (b().planned ? Math.round((b().kept / b().planned) * 100) : 0)
+  const stop = async () => {
+    setBusy(true)
+    setProblem(null)
+    try {
+      await api.act('stop', { job: b().id })
+      props.onChange()
+    } catch (e) {
+      setProblem(problemOf(e, 'The build could not be stopped just now.'))
+    } finally {
+      setBusy(false)
+    }
+  }
+  return (
+    <li class="job-card" data-state={b().state}>
+      <div class="job-card-head">
+        <span class="table-name">
+          <Icon name="table" size={18} />
+          <span>Big build: {b().title}</span>
+        </span>
+        <span class="job-state" data-state={b().state}>
+          {BUILD_WORDS[b().state]}
+        </span>
+      </div>
+      <Show when={b().state !== 'proposed'}>
+        <div class="job-progress">
+          <div class="bar" role="progressbar" aria-valuemin={0} aria-valuemax={b().planned} aria-valuenow={b().kept} aria-label={`${b().kept} of ${b().planned} jobs built`}>
+            <span class="bar-fill" style={{ width: `${pct()}%` }} />
+          </div>
+          <p class="job-counts">
+            <strong>
+              {num(b().kept)} of {num(b().planned)}
+            </strong>{' '}
+            planned jobs built and checked
+            <Show when={b().state === 'running' && b().secondsLeft !== null}> · {duration(b().secondsLeft)} left</Show>
+            <Show when={b().folder && b().kept}> · in the folder {b().folder}</Show>
+          </p>
+        </div>
+      </Show>
+      <p class="job-note">{b().state === 'running' && b().note ? b().note : b().outcome}</p>
+      <Show when={problem()}>{(p) => <ProblemBox problem={p()} role="alert" />}</Show>
+      <Show when={b().state === 'running' && props.canRun}>
+        <div class="job-actions">
+          <button type="button" class="ghost-button on-paper" disabled={busy()} onClick={() => void stop()}>
+            <Icon name="stop" size={16} /> Stop
+          </button>
+        </div>
+      </Show>
+    </li>
   )
 }
 

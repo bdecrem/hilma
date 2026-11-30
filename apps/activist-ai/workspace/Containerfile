@@ -101,6 +101,9 @@
 # 2.4.2-22 (OLA-564; Bart, Nov 30: a hello world page asked for in a new conversation replaced an earlier one): AGENTS.md
 # says a new thing gets a new file: list the folder first, and a name already there that the person did not ask to change
 # is left alone. Builds on 2.4.2-21.
+# 2.4.2-23 (OLA-575, the big build): ola-build, a whole app built in the background as small jobs a script checks
+# (propose, the person's yes to start, status, stop; the front desk runs `ola-build run`); AGENTS.md gains its one
+# ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-14 (OLA-466, check #1 failed on 2.4.2-13: typing 7 on a 5 still gave 57 in 2 of 3 projects): ola-examples 1.4.1, the
 # grid example carries the code that makes a typed key replace a cell (select on focus, keep it on mouseup). Builds on 2.4.2-13.
 # 2.4.2-13 (OLA-466; Bart, Nov 25: 'it failed at the spreadsheet in my opinion'): AGENTS.md says text in anything a person
@@ -327,7 +330,7 @@ COPY --from=fetch /opencode /usr/local/bin/opencode
 COPY --from=fetch /claude /usr/local/bin/claude
 COPY opencode.jsonc AGENTS.md /opt/ola/config/opencode/
 COPY claude-ola.md /opt/ola/config/claude/ola.md
-COPY ola-init ola-files ola-put ola-get ola-rm ola-claude ola-db ola-made-by ola-search ola-fetch ola-page ola-batch ola-unzip ola-view olaspec.py ola-see ola-ocr ola-embed ola-rerank ola-translate ola-transcribe ola-draw ola-lookup ola-twin ola-publish ola-test ola-poke /opt/ola/bin/
+COPY ola-init ola-files ola-put ola-get ola-rm ola-claude ola-db ola-made-by ola-search ola-fetch ola-page ola-batch ola-unzip ola-view olaspec.py ola-see ola-ocr ola-embed ola-rerank ola-translate ola-transcribe ola-draw ola-lookup ola-twin ola-publish ola-test ola-poke ola-build /opt/ola/bin/
 COPY lib/olatext.py lib/olatwin.py lib/common-words.txt /opt/ola/lib/
 # Ola's skills, and the system config that makes them the only ones (see the header).
 COPY opencode-system.jsonc /etc/opencode/opencode.jsonc

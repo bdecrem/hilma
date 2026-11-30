@@ -17,6 +17,7 @@ import { makeProxy, opencodeCall } from '../web/server/proxy.mjs'
 import { audit, nameRef } from './db.mjs'
 import { webRequests } from '../web/server/webask.mjs'
 import { publishAskOf } from '../web/server/publishask.mjs'
+import { buildAskOf } from '../web/server/buildask.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const WS_CLI = path.join(HERE, '../workspace/ws.mjs')
@@ -580,6 +581,13 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
         // would not publish is answered no, with the reason for Ola (server.mjs onPublishAsk, OLA-267).
         if (publishAskOf(d.action, d.resources)) {
           onPublishAsk(slug, workspaceId, d.sessionID, d.id, d.action, d.resources).catch((e) => log(`${slug}: a publish ask was not checked (${e?.message ?? e})`))
+          return
+        }
+        // The big build's start (OLA-575): the person's own yes, never answered for them; one in a form
+        // the front desk does not act on is answered no with the reason, so Ola can run it again right.
+        const build = buildAskOf(d.action, d.resources)
+        if (build) {
+          if (build.bad) opencodeCall({ socketPath: ws.paths(slug).opencode, agent: agentFor(slug), authorization: authorization(slug) }, 'POST', `/api/session/${d.sessionID}/permission/${d.id}/reply`, { decision: 'reject', message: `Not started, and the person was not asked: ${build.bad}` }).catch(() => {})
           return
         }
         if (allowed?.has(d.action) && !web && !publishAskOf(d.action, d.resources)) opencodeCall({ socketPath: ws.paths(slug).opencode, agent: agentFor(slug), authorization: authorization(slug) }, 'POST', `/api/session/${d.sessionID}/permission/${d.id}/reply`, { decision: 'once' }).catch(() => {})

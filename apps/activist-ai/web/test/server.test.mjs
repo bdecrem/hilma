@@ -31,7 +31,7 @@ test('a session is created in the workspace with rules the page cannot widen', (
   assert.ok(body.permissions.some((r) => r.action === 'shell' && r.effect === 'ask'))
   assert.equal(rewriteSessionCreate('{not json', '/work'), null)
   const go = rewriteSessionCreate('{}', '/work')
-  assert.ok(!go.permissions.some((r) => r.effect === 'ask' && !/^(\/opt\/ola\/bin\/)?ola-(search|fetch|lookup) \*$/.test(r.resource) && !/^(\/opt\/ola\/bin\/)?ola-publish( \*)?$/.test(r.resource)), 'go ahead asks nothing but a web search, download, paper lookup or a publish (OLA-230)')
+  assert.ok(!go.permissions.some((r) => r.effect === 'ask' && !/^(\/opt\/ola\/bin\/)?ola-(search|fetch|lookup) \*$/.test(r.resource) && !/^(\/opt\/ola\/bin\/)?ola-publish( \*)?$/.test(r.resource) && !/^(\/opt\/ola\/bin\/)?ola-build start( \*)?$/.test(r.resource)), 'go ahead asks nothing but a web search, download, paper lookup, a publish (OLA-230) or a big build’s start (OLA-575)')
 })
 
 test('an update carries only a title and an autonomy', () => {

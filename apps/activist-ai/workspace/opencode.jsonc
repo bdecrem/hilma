@@ -58,6 +58,10 @@
     { "action": "shell", "resource": "ola-publish *", "effect": "ask" },
     { "action": "shell", "resource": "/opt/ola/bin/ola-publish *", "effect": "ask" },
     { "action": "shell", "resource": "ola-publish status", "effect": "allow" },
+    // The big build (OLA-575): starting one is always the person's yes; propose, status and stop are not asked.
+    { "action": "shell", "resource": "ola-build start", "effect": "ask" },
+    { "action": "shell", "resource": "ola-build start *", "effect": "ask" },
+    { "action": "shell", "resource": "/opt/ola/bin/ola-build start *", "effect": "ask" },
     { "action": "external_directory", "resource": "*", "effect": "deny" },
     // the desktop app's browser and preview tool: there is no desktop app here
     { "action": "browser", "resource": "*", "effect": "deny" }

@@ -729,6 +729,15 @@ const MIGRATIONS = [
   ) STRICT;
   CREATE INDEX wrong_marks_at ON wrong_marks(at);
   `,
+  // 19: the big build (OLA-575, jobs.mjs): a build is a job of its own kind beside the batch jobs (one
+  // job at a time in a project, the same grant, runner and key), started by the person's yes in a
+  // conversation. `session`: that conversation's opencode id, so the note at the end lands there;
+  // `noted_at`: when it did (once).
+  `
+  ALTER TABLE batch_jobs ADD COLUMN kind TEXT NOT NULL DEFAULT 'batch' CHECK (kind IN ('batch', 'build'));
+  ALTER TABLE batch_jobs ADD COLUMN session TEXT CHECK (session IS NULL OR (length(session) <= 80 AND session NOT GLOB '*[^A-Za-z0-9_-]*'));
+  ALTER TABLE batch_jobs ADD COLUMN noted_at INTEGER;
+  `,
 ]
 
 /** Opens (and creates, and migrates) the platform database in `dir`. */

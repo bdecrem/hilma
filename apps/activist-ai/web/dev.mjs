@@ -278,9 +278,9 @@ const devDb = openDb(path.join(run, 'platform'))
 const devPerson = Number(devDb.prepare("INSERT INTO people (handle, display_name, status, is_admin, webauthn_user_id, created_at) VALUES ('dev', 'You', 'active', 0, randomblob(16), ?)").run(Date.now()).lastInsertRowid)
 const devTeam = Number(devDb.prepare("INSERT INTO teams (slug, name, created_at) VALUES ('dev', 'Dev', ?)").run(Date.now()).lastInsertRowid)
 const devWs = { id: Number(devDb.prepare("INSERT INTO workspaces (slug, name, team_id, status, created_at) VALUES ('dev', 'Dev', ?, 'active', ?)").run(devTeam, Date.now()).lastInsertRowid), slug: 'dev' }
-const pyJson = (args) =>
+const pyJson = (args, tool = 'ola-batch') =>
   new Promise((resolve, reject) => {
-    const c = spawn('python3', [path.join(AI, 'workspace/ola-batch'), ...args], { env: batchEnv, stdio: ['ignore', 'pipe', 'pipe'] })
+    const c = spawn('python3', [path.join(AI, 'workspace', tool), ...args], { env: batchEnv, stdio: ['ignore', 'pipe', 'pipe'] })
     let o = ''
     let e = ''
     c.stdout.on('data', (d) => (o += d))
@@ -313,6 +313,11 @@ devJobs = makeJobs({
       c.stdin.end(key + '\n')
       return c
     },
+  },
+  // The big build (OLA-575): its records on the dev folder; a run here would need opencode and Chrome in a VM, so none is started.
+  buildTool: {
+    api: (_slug, args) => pyJson(['api', ...args], 'ola-build'),
+    runner: () => Object.assign(spawn('true'), {}),
   },
 })
 // Publish (../frontdesk/sites.mjs), against the stand-in for Vercel (server/fake-vercel.mjs): the

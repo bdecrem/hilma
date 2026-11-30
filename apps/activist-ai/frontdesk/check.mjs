@@ -1877,7 +1877,7 @@ spawnSync(CTR, ['exec', `ola-${FA}`, 'rm', '-rf', '/work/flyer', '/work/leak', '
   // fingerprint, live, publish again, names nobody else can take (another person's, a project's, a
   // reserved word, and a project never taking a Mac site's address), unpublish, an admin's takedown
   // holding the name until site-release, not set up said plainly.
-  for (const [file, what] of [['sites.test.mjs', 'Publish’s rules without a VM'], ['sites-device.test.mjs', 'Publish from a Mac: the list, secrets, the yes, live, names owned, unpublish, a takedown held'], ['chatpublish.test.mjs', 'Publish from the conversation: the yes publishes exactly the list, no and a member’s yes publish nothing, the apps’ list must match']]) {
+  for (const [file, what] of [['sites.test.mjs', 'Publish’s rules without a VM'], ['sites-device.test.mjs', 'Publish from a Mac: the list, secrets, the yes, live, names owned, unpublish, a takedown held'], ['chatpublish.test.mjs', 'Publish from the conversation: the yes publishes exactly the list, no and a member’s yes publish nothing, the apps’ list must match'], ['bigbuild.test.mjs', 'The big build: only its start is asked, the yes starts it with a grant bound to its runner, a viewer’s starts nothing, Stop, and the note at its end lands once in its conversation']]) {
     const u = spawnSync(process.execPath, ['--test', path.join(HERE, 'test', file)], { encoding: 'utf8', timeout: 180_000 })
     ok(`${what} (test/${file})`, u.status === 0, `${/ℹ pass (\d+)/.exec(u.stdout)?.[1] ?? '?'} passed${u.status ? `: ${u.stdout.split('\n').filter((l) => /not ok|Error/.test(l)).slice(0, 3).join(' | ')}` : ''}`)
   }

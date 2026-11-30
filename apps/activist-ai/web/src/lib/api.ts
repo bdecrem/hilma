@@ -342,7 +342,7 @@ export const jobs = {
   list: () => call<import('./types.ts').JobsPayload>('/api/jobs'),
   one: (id: string, o: { stage?: 'trial' | 'full'; offset?: number; problems?: boolean } = {}) =>
     call<import('./types.ts').JobPage>(`/api/jobs/job?${qs({ id, stage: o.stage, offset: o.offset, limit: 50, problems: o.problems ? 1 : undefined })}`),
-  act: (action: 'trial' | 'start' | 'pause' | 'resume' | 'cancel', body: Record<string, unknown>) => post<{ ok: boolean; state: string; budget?: number }>(`/api/jobs/${action}`, body),
+  act: (action: 'trial' | 'start' | 'pause' | 'resume' | 'cancel' | 'stop', body: Record<string, unknown>) => post<{ ok: boolean; state: string; budget?: number }>(`/api/jobs/${action}`, body),
 }
 
 // ---------------------------------------------------------------- passkeys (WebAuthn)

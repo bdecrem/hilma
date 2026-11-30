@@ -48,7 +48,7 @@ import { skillFolders as listSkills, skillsHash as hashSkills } from '../skills/
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 export const CONTAINER = process.env.OLA_CONTAINER_BIN || '/usr/local/bin/container'
-export const IMAGE = 'ola-workspace:2.4.2-22'
+export const IMAGE = 'ola-workspace:2.4.2-23'
 export const HOME = process.env.OLA_HOME || path.join(homedir(), '.ola')
 export const GATEWAY_PORT = Number(process.env.OLA_GATEWAY_PORT || 4180)
 // The gateway's door sockets, one per workspace (the gateway's GATEWAY_DOOR_DIR): each door
@@ -1061,6 +1061,33 @@ export function batchRunner(id, job, key) {
   // as the agent does, but the agent's processes cannot read its memory, environment or pipes (the
   // kernel's ptrace check wants the same uid and gid), so the key on its input stays its own.
   const child = spawn(CONTAINER, ['exec', '-i', '--user', `${WORK_UID}:${RUNNER_GID}`, names(id).container, '/opt/ola/bin/ola-batch', 'run', job, '--key-stdin'], { stdio: ['pipe', 'pipe', 'pipe'] })
+  child.stdin.on('error', () => {})
+  child.stdin.end(key + '\n')
+  child.stdout.resume()
+  return child
+}
+
+/** `ola-build api <args>` in the VM (the big build, OLA-575), parsed like batchApi; a build the VM does not have is NO_JOB. */
+export async function buildApi(id, args, { ms = 20_000, max = 2 * 1024 * 1024 } = {}) {
+  validId(id)
+  const child = execTool(id, 'ola-build', ['api', ...args])
+  const timer = setTimeout(() => child.kill('SIGKILL'), ms)
+  const r = await collect(child, max)
+  clearTimeout(timer)
+  if (r.code !== 0) refuse(/no such job/.test(r.err) ? 'no such build' : 'the build did not answer', /no such job/.test(r.err) ? 'NO_JOB' : 'JOB_FAILED')
+  try {
+    const x = JSON.parse(r.out)
+    if (x && typeof x === 'object' && !Array.isArray(x)) return x
+  } catch {}
+  refuse('the build answered out of shape', 'JOB_FAILED')
+}
+
+/** `ola-build run <id>` in the VM: the build itself, as the agent's user in the runner's own group, its key on its input (as batchRunner). */
+export function buildRunner(id, job, key) {
+  validId(id)
+  if (!/^[0-9a-f]{12}$/.test(job)) refuse('not a build id')
+  if (!/^[0-9a-f]{64}$/.test(key ?? '')) refuse('not a runner key')
+  const child = spawn(CONTAINER, ['exec', '-i', '--user', `${WORK_UID}:${RUNNER_GID}`, names(id).container, '/opt/ola/bin/ola-build', 'run', job, '--key-stdin'], { stdio: ['pipe', 'pipe', 'pipe'] })
   child.stdin.on('error', () => {})
   child.stdin.end(key + '\n')
   child.stdout.resume()

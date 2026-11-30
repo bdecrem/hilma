@@ -46,6 +46,7 @@ import { asksChangeNotPublish, publishedFact } from './publishednote.mjs'
 import { devicesConfig, makeDevices } from './devices.mjs'
 import { ACCEPTABLE_USE, makeSiteNames, makeSites, readSent, sentCtx, sitesConfig } from './sites.mjs'
 import { makeChatPublish } from './chatpublish.mjs'
+import { makeChatBuild } from './bigbuild.mjs'
 import { makeExamples } from './examples.mjs'
 import { publishAskOf } from '../web/server/publishask.mjs'
 import { linksOf } from './links.mjs'
@@ -393,7 +394,16 @@ export function makeFrontDesk(cfg = config()) {
   const views = makeViews({ cfg, db, keys, auth, membership, workspaces, clientOf, sessionIdOf: (req) => auth.session(req)?.id ?? null })
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
-  const jobs = makeJobs({ db, jc: cfg.jobs, cc: cfg.claude, workspaces, hostedInfo: (w) => hosted.info(w), claudeInfo: (w) => claude.info(w), otherGrants: () => (claude.writeGrants(), hosted.writeGrants()), log })
+  // The note at a big build's end (OLA-575): a message the model reads as the server's, not the person's (opencode's
+  // synthetic input), in the conversation the yes came from; it wakes Ola there to tell the person. 'gone' when that
+  // conversation no longer exists, so the note is not tried for ever.
+  const buildNote = async (slug, session, text) => {
+    const r = await workspaces.ocCall(slug, 'POST', `/api/session/${session}/synthetic`, { text, description: 'The big build ended', resume: true, delivery: 'queue' })
+    return r.status < 300 ? true : r.status === 404 ? 'gone' : false
+  }
+  const jobs = makeJobs({ db, jc: cfg.jobs, cc: cfg.claude, workspaces, hostedInfo: (w) => hosted.info(w), claudeInfo: (w) => claude.info(w), otherGrants: () => (claude.writeGrants(), hosted.writeGrants()), log, noteTo: buildNote, webModeOf: (slug) => web.modeBySlug(slug) })
+  // The big build's one yes in the conversation (bigbuild.mjs, OLA-575).
+  const chatBuild = makeChatBuild({ buildYes: (w, personId, sessionID, id) => jobs.buildYes(w, personId, sessionID, id), log })
   const compare = makeCompare({ db, xc: cfg.compare, cc: cfg.claude, claude, hosted, workspaces, container: CONTAINER, log, switches })
   const sites = makeSites({ cfg: cfg.sites, dataDir: cfg.data, log })
   const siteNames = makeSiteNames(db, sites)
@@ -549,6 +559,14 @@ export function makeFrontDesk(cfg = config()) {
         const body = await readJson(req, 16 * 1024)
         if (!body || typeof body.decision !== 'string') return json(res, 400, { error: 'bad_json' })
         const ask = (m, pathname, b) => workspaces.ocCall(ws.slug, m, pathname, b)
+        // A big build's start (ola-build start): the front desk starts it on the yes, and the command prints whether it did.
+        const bld = await chatBuild.onReply(ws, sess, reply[1], reply[2], body.decision, ask)
+        if (bld) {
+          const msg = bld.message ?? (bld.decision === 'reject' && typeof body.message === 'string' ? body.message : null)
+          const r = await ask('POST', `/api/session/${reply[1]}/permission/${reply[2]}/reply`, { decision: bld.decision, ...(bld.decision === 'reject' && msg ? { message: msg.slice(0, 2000) } : {}) })
+          if (r.status >= 400) return json(res, r.status === 404 ? 404 : 502, { error: 'reply_failed', message: 'Your answer did not reach Ola. Try again.' })
+          return res.writeHead(204, { 'cache-control': 'no-store' }).end()
+        }
         // A publish (ola-publish): the front desk publishes on the yes, and the command prints how it went.
         const pub = await chatPublish.onReply(ws, sess, reply[1], reply[2], body.decision, body, ask)
         if (pub) {
@@ -766,7 +784,8 @@ export function makeFrontDesk(cfg = config()) {
       }
     }
     // Batch jobs (jobs.mjs): the list and one job (any member), and trial, start, pause, resume and
-    // cancel (owners and members; the whole job, outside models and budgets: owners).
+    // cancel (owners and members; the whole job, outside models and budgets: owners). The list also
+    // carries the big builds (OLA-575), and stop is a build's (owners and members).
     if (p === '/api/jobs' || p.startsWith('/api/jobs/')) {
       try {
         if (p === '/api/jobs' && req.method === 'GET') return json(res, 200, await jobs.list(ws))
@@ -775,7 +794,7 @@ export function makeFrontDesk(cfg = config()) {
           return json(res, r.status, r.body)
         }
         const what = p.slice('/api/jobs/'.length)
-        if (req.method !== 'POST' || !['trial', 'start', 'pause', 'resume', 'cancel'].includes(what)) return json(res, 404, NOT_FOUND)
+        if (req.method !== 'POST' || !['trial', 'start', 'pause', 'resume', 'cancel', 'stop'].includes(what)) return json(res, 404, NOT_FOUND)
         const body = await readJson(req, 16 * 1024)
         if (!body) return json(res, 400, { error: 'bad_json' })
         const r = await jobs.act(ws, sess.personId, what, body)

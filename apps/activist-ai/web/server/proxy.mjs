@@ -10,6 +10,7 @@ import http from 'node:http'
 import { closeAfter, readUpTo } from './linger.mjs'
 import { webRules } from './webask.mjs'
 import { publishRules } from './publishask.mjs'
+import { buildRules } from './buildask.mjs'
 
 /**
  * Routes the page may use, and what each needs: `read` (any member, viewers included) or `run`
@@ -65,6 +66,8 @@ export function permissionsFor(autonomy, web = 'ask') {
   rules.push(...webRules(web === 'always' && autonomy !== 'ask' ? 'allow' : 'ask'))
   // Publishing from the conversation (OLA-230): always the person's yes, in both modes.
   rules.push(...publishRules())
+  // The big build (OLA-575): its start is always the person's yes, in both modes; its other commands never asked.
+  rules.push(...buildRules())
   for (const action of ALWAYS_DENY) rules.push({ action, resource: '*', effect: 'deny' })
   // Ola's own skills are files in the image, read-only, outside the project folder: a skill tells the
   // agent to read its references (designer: references/brief.md), and the denial above refused

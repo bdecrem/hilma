@@ -33,6 +33,12 @@
 //
 // Everything the VM says about a job (its state, progress, rows) is the VM's word: typed, capped,
 // and never trusted for a decision that matters. A VM that says "done" early only stops its own job.
+//
+// The big build (OLA-575, workspace/ola-build) is a job of its own kind here (batch_jobs.kind = 'build'):
+// the same one-job-at-a-time rule, grant, runner key and keeping-going as a batch job, but started by
+// the person's yes in a conversation (bigbuild.mjs: the yes to `ola-build start <id>`), with no trial,
+// stopped under Jobs or from the conversation, and when it ends (finished, out of time, stopped) a note
+// goes into the conversation that started it, once (`noteTo`).
 import { createHash, randomBytes } from 'node:crypto'
 import { homedir } from 'node:os'
 import path from 'node:path'
@@ -43,6 +49,10 @@ import * as ws from '../workspace/ws.mjs'
 const JOB = /^[0-9a-f]{12}$/
 const MODELS = ['general', 'hosted', 'claude']
 const VM_STATES = ['proposed', 'trial', 'trial_done', 'running', 'paused', 'done', 'cancelled']
+export const BUILD_STATES = ['proposed', 'running', 'done', 'out_of_time', 'stopped', 'failed']
+export const BUILD_ENDED = ['done', 'out_of_time', 'stopped', 'failed']
+/** A big build's model budget: Inkmini on our own machine; a ceiling so a build that loops cannot run for ever. */
+export const BUILD_BUDGET = 60_000_000
 
 export function jobsConfig(env = process.env) {
   const home = env.OLA_HOME || path.join(homedir(), '.ola')
@@ -99,6 +109,36 @@ function cleanJob(j) {
   }
 }
 
+const plain = (v, n) => (typeof v === 'string' ? v.replace(/[<>]/g, '').slice(0, n) : null)
+/** One big build as the VM tells it (`ola-build api status|list`), typed and capped (the VM's word). */
+export function cleanBuild(b) {
+  if (!b || typeof b !== 'object' || !JOB.test(b.id ?? '')) return null
+  return {
+    id: b.id,
+    kind: 'build',
+    state: BUILD_STATES.includes(b.state) ? b.state : 'failed',
+    title: plain(b.title, 160) ?? '',
+    folder: /^[a-z0-9][a-z0-9-]{0,60}$/.test(b.folder ?? '') ? b.folder : null,
+    minutes: int(b.minutes),
+    kept: int(b.kept) ?? 0,
+    planned: int(b.planned) ?? 0,
+    tries: int(b.tries) ?? 0,
+    rejected: int(b.rejected) ?? 0,
+    secondsLeft: int(b.secondsLeft),
+    heartbeatAge: num(b.heartbeatAge),
+    note: plain(b.note, 300),
+    outcome: plain(b.outcome, 400) ?? '',
+  }
+}
+
+/** What Ola's model is told when a build ends, in the conversation that started it (a note, not the person's words). */
+export function endNote(b) {
+  return (
+    `From Ola's server, not the person: the big build "${b.title}" has ended. ${b.outcome} ` +
+    `Tell the person this now in two or three plain sentences, in their language: how it ended, what the app does, and that it is in the folder ${b.folder ?? 'named above'}/ and shows under Made by Ola. Change nothing in that folder in this answer.`
+  )
+}
+
 /**
  * A job the agent set going before any person said yes: the gateway refused it at its first document
  * (nothing was read), and the VM calls it paused, "No job is approved…". With no row here no person
@@ -112,7 +152,7 @@ export function unapproved(j, row) {
 
 // `tool` reaches ola-batch in a project's VM (ws.mjs: `container exec`); web/dev.mjs passes one that
 // runs it on its dev folder, so the page's checks drive this same code.
-export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, otherGrants = () => {}, tool = { api: ws.batchApi, runner: ws.batchRunner } }) {
+export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, otherGrants = () => {}, tool = { api: ws.batchApi, runner: ws.batchRunner }, buildTool = { api: ws.buildApi, runner: ws.buildRunner }, noteTo = async () => false, webModeOf = () => 'ask' }) {
   const runners = new Map() // `${slug}:${job}` -> the `container exec` child
   const holds = new Map() // slug -> release() of its busy hold (a job keeps the VM awake)
   const waiting = new Map() // slug -> what keeps the job from going on now ("the machine is full")
@@ -166,7 +206,15 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     const r = await vm(w.slug, ['list'])
     const rows = new Map(rowsOf(w.id).map((x) => [x.job, x]))
     const jobs = (Array.isArray(r.jobs) ? r.jobs : []).slice(0, 50).map(cleanJob).filter(Boolean).map((j) => decorate(w, unapproved(j, rows.get(j.id)), rows.get(j.id)))
-    return { jobs, options: await options(w), role: w.role }
+    // The big builds (OLA-575): a project whose computer has no ola-build yet (an older image) lists none, and the log says so.
+    let builds = []
+    try {
+      const b = await buildTool.api(w.slug, ['list'])
+      builds = (Array.isArray(b.builds) ? b.builds : []).slice(0, 20).map(cleanBuild).filter(Boolean)
+    } catch (e) {
+      log(`${w.slug}: the big builds could not be read (${e?.code ?? e?.message ?? e})`)
+    }
+    return { jobs, builds, options: await options(w), role: w.role }
   }
 
   async function show(w, job, q) {
@@ -197,6 +245,7 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     if (!canRun) return refuse(403, 'read_only', 'You can read this project, but not start or change its jobs. Ask its owner if you need more.')
     const job = body?.job
     if (!JOB.test(job ?? '')) return refuse(400, 'bad_job', 'That job could not be read.')
+    if (action === 'stop') return stopBuild(w, personId, job)
     let j
     try {
       j = cleanJob(await vm(w.slug, ['status', '--job', job]))
@@ -276,6 +325,52 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     return refuse(404, 'not_found', 'not found')
   }
 
+  // ---------------------------------------------------------------- the big build (OLA-575)
+  /** The person's yes to `ola-build start <id>` in a conversation (bigbuild.mjs). Resolves { ok, message }; the VM's build says the same to the waiting command. */
+  async function buildYes(w, personId, sessionID, job) {
+    const no = async (message) => {
+      await buildTool.api(w.slug, ['set', '--job', job, '--state', 'refused', '--note', message]).catch(() => {})
+      return { ok: false, message }
+    }
+    if (!JOB.test(job ?? '')) return { ok: false, message: 'That build could not be read.' }
+    if (w.role !== 'owner' && w.role !== 'member') return no('Only the project’s owner or a member can start a big build.')
+    await workspaces.ensureRunning(w.slug)
+    let b
+    try {
+      b = cleanBuild(await buildTool.api(w.slug, ['status', '--job', job]))
+    } catch (e) {
+      return { ok: false, message: e?.code === 'NO_JOB' ? 'That build is not in this project.' : 'The build could not be read just now.' }
+    }
+    if (!b || b.state !== 'proposed') return { ok: false, message: 'That build has already started or ended.' }
+    if (db.prepare("SELECT 1 FROM batch_jobs WHERE workspace_id = ? AND state IN ('trial', 'running')").get(w.id)) return no('Another job is running in this project. Stop it under Jobs, or wait for it to end, then ask again.')
+    if (rowOf(w.id, job)) return no('That build was started before.')
+    await buildTool.api(w.slug, ['set', '--job', job, '--state', 'running', '--web', webModeOf(w.slug) === 'always' ? 'always' : 'ask'])
+    const now = Date.now()
+    const budget = Math.min(BUILD_BUDGET, jc.maxTokens)
+    db.prepare("INSERT INTO batch_jobs (workspace_id, job, state, stage, model, budget, started_by, created_at, updated_at, kind, session) VALUES (?, ?, 'running', 'full', 'general', ?, ?, ?, ?, 'build', ?)").run(w.id, job, budget, personId, now, now, /^[A-Za-z0-9_-]{1,80}$/.test(sessionID ?? '') ? sessionID : null)
+    audit(db, { actor: personId, action: 'job_started', workspace: w.id, tokensIn: budget })
+    writeBatchGrants(db, jc)
+    tick().catch(() => {})
+    log(`${w.slug}: a big build started from the conversation`)
+    return { ok: true }
+  }
+
+  /** Stop, under Jobs: the build's runner ends within seconds; the note at the end follows as for any end. */
+  async function stopBuild(w, personId, job) {
+    if (w.role !== 'owner' && w.role !== 'member') return refuse(403, 'read_only', 'You can read this project, but not stop its jobs. Ask its owner if you need more.')
+    const row = rowOf(w.id, job)
+    if (!row || row.kind !== 'build') return refuse(404, 'not_found', 'That build is not in this project.')
+    if (row.state !== 'running') return refuse(409, 'state', 'This build is not running.')
+    await vmBuild(w.slug, ['set', '--job', job, '--state', 'stopped', '--note', 'Stopped by a person, under Jobs.'])
+    audit(db, { actor: personId, action: 'job_cancelled', workspace: w.id })
+    tick().catch(() => {})
+    return { status: 200, body: { ok: true, state: 'stopping' } }
+  }
+  async function vmBuild(slug, args, ms = 20_000) {
+    await workspaces.ensureRunning(slug)
+    return buildTool.api(slug, args, { ms })
+  }
+
   function stopRunner(slug, job) {
     const c = runners.get(`${slug}:${job}`)
     if (!c) return
@@ -283,7 +378,7 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     setTimeout(() => c.exitCode === null && c.kill('SIGTERM'), 5000).unref()
   }
 
-  function startRunner(slug, job) {
+  function startRunner(slug, job, kind = 'batch') {
     const key = `${slug}:${job}`
     if (runners.has(key)) return
     // This runner's key: given to it alone, its sha256 kept for the grants (and nothing else).
@@ -292,7 +387,7 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     const set = (v) => db.prepare('UPDATE batch_jobs SET runner_key_sha256 = ? WHERE job = ? AND workspace_id = (SELECT id FROM workspaces WHERE slug = ?)').run(v, job, slug)
     set(sha)
     grantsAll()
-    const c = tool.runner(slug, job, secret)
+    const c = (kind === 'build' ? buildTool : tool).runner(slug, job, secret)
     runners.set(key, c)
     let err = ''
     c.stderr?.on('data', (d) => (err = (err + d).slice(-400)))
@@ -324,6 +419,10 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
           waiting.set(r.slug, e?.code === 'MACHINE_BUSY' ? 'Waiting for room on this machine: it runs four projects at once.' : e?.code === 'CLOSED' ? 'This project is closed for now.' : 'Waiting for this project’s computer to start.')
           continue
         }
+        if (r.kind === 'build') {
+          await tickBuild(r)
+          continue
+        }
         let s
         try {
           s = cleanJob(await tool.api(r.slug, ['status', '--job', r.job], { ms: 15_000 }))
@@ -351,9 +450,44 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
         if (!runners.has(`${r.slug}:${r.job}`) && (!fresh || !r.runner_key_sha256)) startRunner(r.slug, r.job)
       }
       for (const [slug, release] of holds) if (!live.has(slug)) holds.delete(slug), release()
+      // A build that ended: its note into the conversation that started it, once (a failed try is tried again next tick).
+      for (const r of db.prepare("SELECT j.*, w.slug FROM batch_jobs j JOIN workspaces w ON w.id = j.workspace_id WHERE j.kind = 'build' AND j.state IN ('done', 'cancelled') AND j.session IS NOT NULL AND j.noted_at IS NULL AND w.status = 'active'").all()) await noteBuild(r)
     } finally {
       ticking = false
     }
+  }
+
+  async function tickBuild(r) {
+    let b
+    try {
+      b = cleanBuild(await buildTool.api(r.slug, ['status', '--job', r.job], { ms: 15_000 }))
+    } catch {
+      return
+    }
+    if (!b) return
+    if (BUILD_ENDED.includes(b.state)) {
+      db.prepare('UPDATE batch_jobs SET state = ?, updated_at = ? WHERE id = ?').run(b.state === 'stopped' ? 'cancelled' : 'done', Date.now(), r.id)
+      grantsAll()
+      audit(db, { actorKind: 'system', action: b.state === 'stopped' ? 'job_cancelled' : 'job_finished', workspace: r.workspace_id })
+      log(`${r.slug}: a big build ended (${b.state})`)
+      return
+    }
+    const fresh = b.heartbeatAge !== null && b.heartbeatAge * 1000 < jc.staleMs
+    if (!runners.has(`${r.slug}:${r.job}`) && (!fresh || !r.runner_key_sha256)) startRunner(r.slug, r.job, 'build')
+  }
+
+  async function noteBuild(r) {
+    let b
+    try {
+      await workspaces.ensureRunning(r.slug)
+      b = cleanBuild(await buildTool.api(r.slug, ['status', '--job', r.job], { ms: 15_000 }))
+    } catch {
+      return
+    }
+    if (!b) return
+    const sent = await noteTo(r.slug, r.session, endNote(b)).catch(() => false)
+    if (sent === 'gone' || sent === true) db.prepare('UPDATE batch_jobs SET noted_at = ? WHERE id = ?').run(Date.now(), r.id)
+    log(`${r.slug}: the note that a big build ended ${sent === true ? 'went into its conversation' : sent === 'gone' ? 'had no conversation to go to (it was deleted)' : 'did not reach its conversation; tried again shortly'}`)
   }
   const timer = setInterval(() => tick().catch((e) => log(`jobs: ${e?.code ?? 'error'}`)), jc.tickMs)
   timer.unref()
@@ -365,6 +499,7 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     show,
     act,
     tick,
+    buildYes,
     /** Whether a job is going in this project (it is activity: the idle stop waits). */
     running: (wsId) => Boolean(db.prepare("SELECT 1 FROM batch_jobs WHERE workspace_id = ? AND state IN ('trial', 'running')").get(wsId)),
     close() {
