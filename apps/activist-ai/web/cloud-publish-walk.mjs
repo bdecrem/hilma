@@ -207,6 +207,7 @@ async function finishRun(limitMs, { sheet = () => 'Yes, this once', card = () =>
 }
 async function toThings() {
   const tab = page.getByRole('tab', { name: /Made by Ola/ })
+  await tab.waitFor({ timeout: 5000 }).catch(() => {}) // after a reload the tabs come a moment after the title
   if (await tab.isVisible().catch(() => false)) return tab.click()
   await page.getByRole('button', { name: 'Close the drawer' }).click()
 }
