@@ -16,7 +16,7 @@
 - The only way to keep your data truly under your control is Local AI
 - Anthropic: by default, all of your conversations MAY be used to train future models. Turn that toggle off. OpenAI has a similar one
 - Even so, some of your data will still end up on their servers
-- Ask yourself: How much do I trust this company? What is their history? Business model? My answer: OpenAI and Meta are in the business of collecting and selling your data. Google, really, is as well. Apple and Anthropics much less so.
+- Ask yourself: How much do I trust this company? What is their history? Business model? My answer: OpenAI and Meta are in the business of collecting and selling your data. Google, really, is as well. Apple and Anthropic much less so.
 - Anthropic comp: it's not unlike using iCloud. 
 - Ola.cx
  

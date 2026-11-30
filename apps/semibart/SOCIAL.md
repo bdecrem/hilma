@@ -297,5 +297,7 @@ Bart shows the game from `demobart` on the big screen and wants no waiting. All 
   for anyone who wants the chair. `roster.json` was rebuilt.
 - **Two new things that open a page**: three law books on the right end of Ian's desk (ola.cx/mrd; the
   wall map still opens the story), and a clipboard with ticks on Bart's desk (bartin16.xyz/seminar).
+- **Walking into study 29 you stop at the left end of Ian's desk**, facing him (`enterPerson`, x = his desk's
+  centre minus 34), so Ian and the law books stay in view; every other study still stops at its plan's `enterX`.
 - To sign a browser in on localhost without a passcode: `ACCOUNTS.md`, last section.
 

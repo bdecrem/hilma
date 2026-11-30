@@ -1129,7 +1129,9 @@ async function enterPerson(k) {
   await fadeTo(true);
   S.scene = 'room'; S.room = k; S.x = 30; S.y = 132; S.face = 1; S.path = [];
   await fadeTo(false);
-  await walkTo([{ x: p.enterX || 120, y: 134 }]);
+  // in Ian's study you stop at the left end of his desk, looking at him: Ian and his law books stay in view
+  await walkTo([{ x: k === 'ian' ? Math.max(40, planOf(k).c[0] - 34) : p.enterX || 120, y: 134 }]);
+  if (k === 'ian') S.face = 1;
   if (!p.met) { p.met = true; for (const l of p.hello) await say(l[0], l[1]); }
   else await say(k, 'Back again? Come in.');
 }
