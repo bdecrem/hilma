@@ -38,6 +38,13 @@ enum Snapshot {
       ("mac-view-items-light", "results", chosen, .aqua, CGSize(width: 1440, height: 1100)),
       ("mac-view-items-dark", "results", chosen, .darkAqua, CGSize(width: 1440, height: 1100)),
       ("mac-reactions-dark", "reactions", chosen, .darkAqua, CGSize(width: 1440, height: 1100)),
+      // Pictures Ola made, inline under the answer (OLA-569).
+      ("mac-pictures-light", "pictures", chosen, .aqua, CGSize(width: 1440, height: 1100)),
+      ("mac-pictures-dark", "pictures", chosen, .darkAqua, CGSize(width: 1440, height: 1100)),
+      ("mac-pictures-narrow", "pictures", chosen, .aqua, CGSize(width: 900, height: 900)),
+      ("mac-pictures-cloud-light", "pictures-cloud", chosen, .aqua, CGSize(width: 1440, height: 1100)),
+      ("mac-pictures-more-light", "pictures-more", chosen, .aqua, CGSize(width: 1440, height: 2600)),
+      ("mac-pictures-more-dark", "pictures-more", chosen, .darkAqua, CGSize(width: 1440, height: 2600)),
     ]
     let only = CommandLine.arguments.firstIndex(of: "-OlaOnly").map { CommandLine.arguments[$0 + 1] }
     for (name, fixture, treatment, appearance, size) in shots where only == nil || name.contains(only!) {

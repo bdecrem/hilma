@@ -363,6 +363,19 @@ public final class OpenCodeClient: @unchecked Sendable {
     .sorted { ($0.isDirectory ? 0 : 1, $0.name.lowercased()) < ($1.isDirectory ? 0 : 1, $1.name.lowercased()) }
   }
 
+  /// The cloud only: when each file Ola made last changed, from the same list of the project's files
+  /// (the person's uploads left out). Which pictures a turn made, for the ones shown inline (OLA-569).
+  public func madeFileTimes() async throws -> [String: Date] {
+    guard config.account else { return [:] }
+    let iso = ISO8601DateFormatter()
+    iso.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+    var out: [String: Date] = [:]
+    for f in try await json("GET", "/project/api/files")["files"].array where f["origin"].str != "uploaded" {
+      if let d = iso.date(from: f["modified"].str) { out[f["path"].str] = d }
+    }
+    return out
+  }
+
   /// A file's bytes, relative to the project folder.
   public func read(_ path: String) async throws -> Data {
     let encoded = path.split(separator: "/").map { $0.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? String($0) }.joined(separator: "/")

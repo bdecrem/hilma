@@ -845,6 +845,24 @@ with no scripts or loads), then name, kind and View for the rest (four, then "an
 pages in the page viewer, websites in the in-app browser (phone) or the browser (Mac), pictures full
 size with zoom, tables as a table, Markdown and text rendered, anything else in Quick Look.
 
+## Pictures Ola made, inline (OLA-569, 2026-11-30)
+
+A chart or picture an answer made is drawn right under that answer: at the column's width at most
+(never past its own Retina size), at most 520 points tall, its path under it in small grey type, a
+hairline border. A click opens it full size (View: Quick Look on the Mac). The rule is one pure
+function, `TurnPictures` in `OlaKit/Sources/OlaKit/TurnPictures.swift` (tests `TurnPicturesTests`):
+only files THIS turn made or changed, only `.png .jpg .jpeg .gif .webp .heic .svg`, never under a
+folder or name starting with "." (`.shots/`), a PNG and an SVG of the same name show once (the PNG),
+three at most, then "and N more pictures", which shows the rest inline (closed, they are rows). A
+turn's files: its own write and change steps (shown as soon as the step is done), the project's
+record (`Turn.changed`, On this Mac, so a chart a shell command drew shows once the turn ended), and
+in the cloud the project's file list by time (`madeFileTimes`, read when a conversation opens and
+when a turn ends; a file Ola made that changed while the turn ran; the person's uploads never).
+A later answer that changes the same file takes it in the cloud; On this Mac both answers keep it,
+and both draw the file as it is now (no old versions are kept). A picture that does not load shows
+nothing. Views: `Shared/InlinePictures.swift`; the phone shares them (it has shown pictures inline
+since Nov 16). Fixtures `pictures`, `pictures-more`, `pictures-cloud`; shots `OLA_ONLY=pictures`.
+
 ## Kit: voice meetings and notes (phone, admins only, 2026-11-17)
 
 Bart: "proper full duplex voice meetings with you or leave you voice notes", like Dodo's voice mode.

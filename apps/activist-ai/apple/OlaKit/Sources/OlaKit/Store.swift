@@ -59,6 +59,7 @@ public final class OlaStore {
   /// for keeping conversations the person chose to share (KeptConversations, OLA-159).
   public var onTurnEnded: ((SessionInfo, Turn, Turn?) -> Void)?
   private func turnEnded(_ s: SessionInfo) {
+    if wantsFileTimes { Task { await loadFileTimes() } }
     guard let onTurnEnded, let turns = conversations[s.id]?.turns, let t = turns.last, [.done, .failed, .stopped].contains(t.status) else { return }
     onTurnEnded(s, t, turns.count > 1 ? turns[turns.count - 2] : nil)
   }
@@ -121,6 +122,7 @@ public final class OlaStore {
     if fixture.claudeOn { claudeUnavailable = nil }
     previews = fixture.previews
     fixtureFiles = fixture.fileData
+    fileTimes = fixture.fileTimes
   }
 
   /// A fixture store only: shows it as the given runtime (screenshots of both runtimes' lists).
@@ -473,6 +475,7 @@ public final class OlaStore {
       // replaces: a card read at the start is kept only if the request is still waiting (OLA-250).
       if let a = c.approval, a.engine != .claude, !(await stillWaiting(id, a.id)) { c.approval = nil }
       conversations[id] = c
+      if wantsFileTimes { Task { await loadFileTimes() } }
       if stale { saveClaude(id) }
       if hostedRuns[id] != nil, !c.isRunning, !running.contains(id) { await finishHosted(id) }
     } catch {
@@ -908,6 +911,17 @@ public final class OlaStore {
   func saveClaude(_ id: String) {
     guard let base = claudeTurnsBase, let turns = conversations[id]?.turns.filter({ $0.engine == .claude }) else { return }
     ClaudeTurns.save(turns, session: id, base: base)
+  }
+
+  /// The cloud: when each file Ola made last changed, so a turn's pictures drawn by a shell command
+  /// (the chart skill) show under it too (OLA-569, `TurnPictures.madeDuring`). Only where the app shows
+  /// pictures inline from it (the Mac sets `wantsFileTimes`).
+  public private(set) var fileTimes: [String: Date] = [:]
+  public var wantsFileTimes = false
+
+  public func loadFileTimes() async {
+    guard wantsFileTimes, live, let client, client.config.account else { return }
+    if let t = try? await client.madeFileTimes() { fileTimes = t }
   }
 
   public func read(_ path: String) async throws -> Data {

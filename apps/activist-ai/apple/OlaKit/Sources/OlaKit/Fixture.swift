@@ -28,6 +28,8 @@ public struct Fixture: Sendable {
   ]
   /// Made-up file contents, for the pictures shown inline.
   public var fileData: [String: Data] = [:]
+  /// The cloud's list of when each file Ola made last changed (OLA-569).
+  public var fileTimes: [String: Date] = [:]
 
   static let dir = "/Users/admin/ola-bart"
   static let t0 = Date(timeIntervalSince1970: 1_794_870_000)
@@ -226,6 +228,9 @@ public struct Fixture: Sendable {
       f.suggestion = s
       return f
     case "results": return results
+    case "pictures": return pictures
+    case "pictures-more": return picturesMore
+    case "pictures-cloud": return picturesCloud
     case "reactions": return reactions
     case "approval": return approval
     case "publish":

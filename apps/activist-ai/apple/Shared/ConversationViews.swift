@@ -19,6 +19,10 @@ struct TurnView: View {
   var view: ((ResultItem) -> Void)?
   /// A file's bytes, for the pictures shown inline.
   var load: ((String) async -> Data?)?
+  /// Files this turn made that neither its steps nor the record know (the cloud's file list by time).
+  var alsoMade: [String] = []
+  /// "and 2 more pictures" pressed: every picture inline.
+  @State private var allPictures = false
 
   var body: some View {
     VStack(alignment: .leading, spacing: Space.l) {
@@ -33,11 +37,11 @@ struct TurnView: View {
         if turn.engine == .hosted, !turn.isRunning, !turn.shownAnswer.isEmpty {
           Text(FallbackWords.hostedAnswered(hostedProvider, model: turn.model)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
         }
+        // Pictures this turn made, under its answer (OLA-569): each as soon as its write step is done.
+        let pick = load == nil ? TurnPictures.Pick(shown: [], more: []) : TurnPictures.pick(turn, also: alsoMade)
+        if let load, let view, !pick.shown.isEmpty { InlinePictures(pick: pick, expanded: $allPictures, load: load, open: view) }
         if !turn.isRunning, let view {
-          let items = ResultItem.derive(turn)
-          let pictures = load == nil ? [] : Array(items.filter(InlinePictures.isPicture).prefix(3))
-          if let load, !pictures.isEmpty { InlinePictures(items: pictures, load: load, open: view) }
-          let rest = items.filter { i in !pictures.contains(where: { $0.id == i.id }) }
+          let rest = TurnPictures.rows(turn, pick: pick, expanded: allPictures)
           if !rest.isEmpty { ResultList(items: rest, view: view) }
         }
         // Which engine changed which files, from the project's record (OLA-224): a shell command's
@@ -667,7 +671,8 @@ struct ConversationPane: View {
               ForEach(Array(convo.turns.enumerated()), id: \.element.id) { i, t in
                 TurnView(turn: t, isLast: i == convo.turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
                          askHosted: store.hostedOn ? { Task { await store.askHosted(t.request) } } : nil, hostedProvider: store.hosted.provider,
-                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0) })
+                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0) },
+                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < convo.turns.count ? convo.turns[i + 1].at : nil))
               }
             } else if store.selectedID == nil {
               EmptyConversation(folder: store.projectFolder, runtime: store.runtime)

@@ -91,6 +91,9 @@ struct OlaMacApp: App {
           for s in [store, peer] {
             Notifier.wire(s)
             PermissionSettings.wire(s)
+            // Pictures Ola made, inline under the answer (OLA-569): in the cloud, the shell-drawn
+            // ones (the chart skill) are found by when they changed in the project's file list.
+            s.wantsFileTimes = true
             // Conversations the person chose to share (Settings, Advanced; off by default).
             s.onTurnEnded = { [weak s] session, turn, previous in
               KeptConversations.turnEnded(turn, previous: previous, session: session, runtime: s?.runtime, product: "mac", model: s?.model?.id)

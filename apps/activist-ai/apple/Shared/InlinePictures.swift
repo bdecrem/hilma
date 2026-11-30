@@ -1,81 +1,121 @@
 import OlaKit
 import SwiftUI
 import WebKit
+import ImageIO
 
-/// Pictures a run made, shown right under its reply: fitted to the column, at most 380 points
-/// tall; a tap opens it full size. SVG is drawn as an image (an <img> of a data URL, in a web view
-/// with JavaScript off and every load blocked), so it cannot run scripts or reach anything.
+/// Pictures a turn made, drawn right under its answer (OLA-569; which ones: `TurnPictures` in OlaKit):
+/// at the column's width at most (never past the picture's own Retina size), at most 520 points tall,
+/// its file name under it. A click opens it full size, as View does. One that does not load shows
+/// nothing (its row is still there). SVG is drawn as an image, with no scripts and no loads.
 struct InlinePictures: View {
-  var items: [ResultItem]
+  var pick: TurnPictures.Pick
+  @Binding var expanded: Bool
   var load: (String) async -> Data?
   var open: (ResultItem) -> Void
 
   var body: some View {
-    VStack(alignment: .leading, spacing: 10) {
-      ForEach(items) { item in InlinePicture(item: item, load: load).onTapGesture { open(item) } }
+    VStack(alignment: .leading, spacing: Space.l) {
+      ForEach(expanded ? pick.shown + pick.more : pick.shown) { item in InlinePicture(item: item, load: load, open: open) }
+      if !pick.more.isEmpty, !expanded {
+        // The simpler of the two: the rest join the pictures here (their rows go).
+        Button(TurnPictures.moreWords(pick.more.count)) { expanded = true }
+          .buttonStyle(.plain).font(OlaFont.sans(Metrics.meta, .medium)).foregroundStyle(Ola.blue)
+          .help("Show the other pictures this answer made")
+      }
     }
-  }
-
-  static func isPicture(_ i: ResultItem) -> Bool {
-    ["png", "jpg", "jpeg", "gif", "webp", "svg"].contains((i.target as NSString).pathExtension.lowercased())
   }
 }
 
 struct InlinePicture: View {
   var item: ResultItem
   var load: (String) async -> Data?
-  @State private var data: Data?
-  @State private var failed = false
-  static let maxHeight: CGFloat = 380
+  var open: (ResultItem) -> Void
+  @State private var loaded: Loaded?
+  static let maxHeight: CGFloat = 520
 
-  var isSVG: Bool { (item.target as NSString).pathExtension.lowercased() == "svg" }
+  /// What is drawn, with its size in points, known before anything shows: the picture takes its
+  /// place once, at its size (no placeholder that then grows).
+  struct Loaded {
+    var image: Image?
+    var svg: Data?
+    var size: CGSize
+  }
 
   var body: some View {
-    Group {
-      if let data {
-        // On the Mac, Core SVG draws it as a plain image (no scripts, no loads); the phone has no
-        // public SVG image API, so it uses the locked-down web view below.
-        if isSVG, let img = Self.svgImage(data) {
-          img.resizable().scaledToFit().frame(maxHeight: Self.maxHeight, alignment: .leading)
-        } else if isSVG {
-          let ratio = Self.svgRatio(data)
-          SVGView(svg: data)
-            .aspectRatio(ratio, contentMode: .fit)
-            .frame(maxWidth: .infinity, maxHeight: Self.maxHeight, alignment: .leading)
-        } else if let img = Self.image(data) {
-          img.resizable().scaledToFit().frame(maxHeight: Self.maxHeight, alignment: .leading)
-        } else {
-          Text(item.name).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
-        }
-      } else if failed {
-        EmptyView()
-      } else {
-        RoundedRectangle(cornerRadius: 6).fill(Ola.details).frame(height: 120).overlay(ProgressView())
+    if let loaded {
+      VStack(alignment: .leading, spacing: 6) {
+        picture(loaded)
+          .clipShape(RoundedRectangle(cornerRadius: 4))
+          .overlay(RoundedRectangle(cornerRadius: 4).strokeBorder(Ola.rule, lineWidth: 1))
+          .frame(maxWidth: loaded.size.width, maxHeight: min(Self.maxHeight, loaded.size.height), alignment: .leading)
+          .contentShape(Rectangle())
+          .onTapGesture { open(item) }
+          #if os(macOS)
+          .help("Open \(item.name) full size")
+          .onHover { inside in if inside { NSCursor.pointingHand.push() } else { NSCursor.pop() } }
+          #endif
+          .accessibilityAddTraits(.isButton)
+          .accessibilityLabel("Picture \(item.name). Opens full size.")
+        Text(item.target).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle)
+          .textSelection(.enabled)
       }
-    }
-    .clipShape(RoundedRectangle(cornerRadius: 6))
-    .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Ola.rule, lineWidth: data == nil ? 0 : 1))
-    .contentShape(Rectangle())
-    .accessibilityLabel("Picture \(item.name)")
-    .task {
-      if data == nil { data = await load(item.target); failed = data == nil }
+      .frame(maxWidth: .infinity, alignment: .leading)
+    } else {
+      // Nothing until it has loaded, and nothing at all when it cannot.
+      Color.clear.frame(height: 0)
+        .task(id: item.target) { loaded = await Self.make(item, load: load) }
     }
   }
 
-  static func svgImage(_ d: Data) -> Image? {
+  @ViewBuilder func picture(_ l: Loaded) -> some View {
+    let ratio = l.size.width / max(l.size.height, 1)
+    if let image = l.image {
+      image.resizable().interpolation(.high).aspectRatio(ratio, contentMode: .fit)
+    } else if let svg = l.svg {
+      SVGView(svg: svg).aspectRatio(ratio, contentMode: .fit)
+    }
+  }
+
+  static func make(_ item: ResultItem, load: (String) async -> Data?) async -> Loaded? {
+    guard let data = await load(item.target), !data.isEmpty else { return nil }
+    if (item.target as NSString).pathExtension.lowercased() == "svg" {
+      // The Mac draws SVG as a plain image (Core SVG: no scripts, no loads); the phone has no
+      // public SVG image API, so it uses the locked-down web view below.
+      if let (img, size) = svgImage(data) { return Loaded(image: img, size: size) }
+      #if os(macOS)
+      return nil
+      #else
+      let r = svgRatio(data)
+      return Loaded(svg: data, size: CGSize(width: 2000, height: 2000 / r))
+      #endif
+    }
+    guard let (img, size) = image(data) else { return nil }
+    return Loaded(image: img, size: size)
+  }
+
+  static func svgImage(_ d: Data) -> (Image, CGSize)? {
     #if os(macOS)
-    guard let img = NSImage(data: d), img.size.width > 0 else { return nil }
-    return Image(nsImage: img)
+    guard let img = NSImage(data: d), img.size.width > 0, img.size.height > 0 else { return nil }
+    // An SVG has no pixels: up to the column's width, at its own shape.
+    let r = img.size.width / img.size.height
+    return (Image(nsImage: img), CGSize(width: 2000, height: 2000 / r))
     #else
     return nil
     #endif
   }
 
-  static func image(_ d: Data) -> Image? {
+  /// The picture and its size in points: its pixels at Retina density (two to a point), so a small
+  /// picture is never blown up past sharp, and a big one is fitted to the column.
+  static func image(_ d: Data) -> (Image, CGSize)? {
+    guard let src = CGImageSourceCreateWithData(d as CFData, nil), let cg = CGImageSourceCreateImageAtIndex(src, 0, nil),
+          cg.width > 0, cg.height > 0 else { return nil }
+    let size = CGSize(width: CGFloat(cg.width) / 2, height: CGFloat(cg.height) / 2)
     #if os(macOS)
-    NSImage(data: d).map { Image(nsImage: $0) }
+    guard let img = NSImage(data: d) else { return nil }
+    return (Image(nsImage: img), size)
     #else
-    UIImage(data: d).map { Image(uiImage: $0) }
+    guard let img = UIImage(data: d) else { return nil }
+    return (Image(uiImage: img), size)
     #endif
   }
 
