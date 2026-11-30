@@ -138,7 +138,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     const from = route()
     location.hash = '#/'
     setPanelWide(false)
-    queueMicrotask(() => document.querySelector<HTMLElement>(`.project-links a[href="${navHref(from)}"]`)?.focus())
+    setTimeout(() => document.querySelector<HTMLElement>(`.project-links a[href="${navHref(from)}"]`)?.focus(), 0)
   }
   const claudeOn = () => !!ola.state.claude?.enabled
   const hostedOn = () => !!ola.state.hosted?.enabled
@@ -174,7 +174,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // A new view moves focus to its heading, so a screen reader hears where it is.
   createEffect((prev: Route | undefined) => {
     const r = route()
-    if (prev && prev !== r) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : r === 'activity' ? 'activity-title' : r === 'made' || r === 'view' ? 'panel-title' : 'data-title'))?.focus())
+    // Closing the panel puts focus back on its link (closePanel), not on the project's name.
+    if (prev && prev !== r && !(r === 'home' && docked())) queueMicrotask(() => (r === 'home' ? heading : r === 'settings' ? settingsTitle : document.getElementById(r === 'files' ? 'files-title' : r === 'jobs' ? 'jobs-title' : r === 'quality' ? 'quality-title' : r === 'activity' ? 'activity-title' : r === 'made' || r === 'view' ? 'panel-title' : 'data-title'))?.focus())
     if (r === 'settings') void ola.loadClaude()
     return r
   })

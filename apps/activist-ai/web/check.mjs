@@ -460,7 +460,7 @@ await check('the door to opencode refuses what the page does not use', async () 
 
 await check('keyboard: a skip link first, and focus is visible', async () => {
   await page.goto(dev.url)
-  await page.waitForSelector('.thing')
+  await page.waitForSelector('.drawer.open #ask-input, .thing')
   await page.keyboard.press('Tab')
   const first = await page.evaluate(() => document.activeElement?.className)
   assert(first === 'skip-link', `first stop: ${first}`)
@@ -527,6 +527,24 @@ await check('no text under 15 px and AA contrast: the drawer with a finished run
   assert(!small.length, `small: ${small.slice(0, 4).join('; ')}`)
   assert(!low.length, `low contrast: ${low.slice(0, 4).join('; ')}`)
 })
+// Dark (OLA-570): the person's choice in Your account, applied before the first paint (theme.js).
+await check('Dark: no text under 15 px and AA contrast in the conversation with a finished run', async () => {
+  await page.evaluate(() => localStorage.setItem('ola.appearance', 'dark'))
+  try {
+    await page.reload()
+    await page.waitForSelector('.drawer.open #ask-input, .thing')
+    assert((await page.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'the page is not dark')
+    await askOla(page)
+    await page.locator('.earlier summary').click()
+    await page.locator('.earlier li button').last().click()
+    await page.waitForSelector('.drawer .step')
+    const { small, low } = await textAudit(page)
+    assert(!small.length, `small: ${small.slice(0, 4).join('; ')}`)
+    assert(!low.length, `low contrast: ${low.slice(0, 4).join('; ')}`)
+  } finally {
+    await page.evaluate(() => localStorage.removeItem('ola.appearance'))
+  }
+})
 await check('no text under 15 px and AA contrast: files', async () => {
   await page.goto(`${dev.url}#/files`)
   await page.waitForSelector('table.files')
@@ -558,7 +576,7 @@ await check('no sideways scroll at 390 px (home, drawer, files)', async () => {
 await check('reduced motion stops the lamp and the slides', async () => {
   const { ctx: c3, page: p3 } = await newPage(dev.origin, { reducedMotion: 'reduce' })
   await p3.goto(dev.url)
-  await p3.waitForSelector('.thing')
+  await p3.waitForSelector('.drawer.open #ask-input, .thing')
   const s = await p3.evaluate(() => {
     const d = getComputedStyle(document.querySelector('.drawer'))
     const probe = document.createElement('span')
@@ -597,7 +615,7 @@ await check('reduced motion stops the lamp and the slides', async () => {
   }
 
   await check('Publish: the owner sees exactly the files that go public and the address; a yes publishes', async () => {
-    await page.goto(`${dev.url}#/`)
+    await page.goto(`${dev.url}#/made`)
     await card().waitFor({ timeout: 20_000 })
     await card().getByRole('button', { name: /^Publish/ }).click()
     await sheet.locator('.publish-files li').first().waitFor({ timeout: 20_000 })
@@ -696,7 +714,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
     await pg.waitForSelector('table.data-tables')
     const row = await pg.locator('table.data-tables tbody tr', { hasText: 'laws' }).innerText()
     assert(/200,000/.test(row) && /laws\.csv/.test(row) && /Made-up laws/.test(row), `row: ${row}`)
-    assert((await pg.locator('h1').innerText()) === 'Your project’s data', 'heading')
+    assert((await pg.locator('#data-title').innerText()) === 'Your project’s data', 'heading')
   })
   await check(`${engine}: a 200,000-row table opens, sorts, searches and pages fast`, async () => {
     const t0 = Date.now()
@@ -745,7 +763,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
   })
   await check(`${engine}: the first web search asks in plain words, with what leaves the machine; Not now refuses it`, async () => {
     await pg.goto(dev.url)
-    await pg.waitForSelector('.thing')
+    await pg.waitForSelector('.drawer.open #ask-input, .thing')
     await send(pg, 'Please search the web for coastal adaptation plans')
     const dialog = pg.locator('dialog.approval[open]')
     await dialog.waitFor({ timeout: 30_000 })
@@ -862,8 +880,10 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
     const c3 = await b.newContext({ viewport: { width: 1280, height: 860 }, deviceScaleFactor: 1 })
     const p3 = await c3.newPage()
     await p3.goto(dev.url)
-    await p3.waitForSelector('.thing')
+    await p3.waitForSelector('.drawer.open #ask-input')
     assert(await p3.getByRole('link', { name: 'What Ola has of yours' }).isVisible(), 'no row of links on a laptop')
+    await showMade(p3)
+    await p3.waitForSelector('.side-panel .thing')
     assert(!(await p3.getByRole('tab').count()), 'tabs on a laptop')
     // The list of sources arrives after the things: wait for it, do not read the empty section.
     await p3.locator('.sources', { hasText: 'example.org/coastal-plans' }).waitFor({ timeout: 10_000 }).catch(() => assert(false, 'no Sources on a laptop'))
@@ -889,7 +909,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
   // wrappers are proved in frontdesk/check-docs.mjs; here, the page against dev.mjs's stand-ins.
   const DOCS_SHOTS = process.env.OLA_WEB_SHOTS || null
   await check(`${engine}: the home groups what Ola made by kind: pages, charts and images, tables, documents`, async () => {
-    await pg.goto(dev.url)
+    await pg.goto(`${dev.url}#/made`)
     await pg.waitForSelector('.thing-group')
     const groups = await pg.locator('.thing-group .group-title').allInnerTexts()
     const names = groups.map((g) => g.trim().replace(/\s+\d+$/, ''))
@@ -898,7 +918,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
   })
   await check(`${engine}: a drawing run shows its two pictures inline (the hostile SVG runs and loads nothing), Open for its table and note, and its citation opens report.pdf at page 2`, async () => {
     await pg.goto(dev.url)
-    await pg.waitForSelector('.thing')
+    await pg.waitForSelector('.drawer.open #ask-input, .thing')
     const before = [...foreign].length
     await send(pg, 'draw the delta')
     await waitDone(pg)
@@ -981,7 +1001,7 @@ async function claudeChecks(engine, label) {
   try {
     await check(`${label}: with Claude off there is no Claude control anywhere, and no "On this machine" (OLA-568)`, async () => {
       await pg.goto(d.url)
-      await pg.waitForSelector('.thing')
+      await pg.waitForSelector('.drawer.open #ask-input, .thing')
       await askOla(pg)
       assert((await pg.locator('fieldset.engine').count()) === 0, 'the Ola / Claude choice is shown')
       assert((await pg.getByRole('button', { name: 'Ask Claude instead' }).count()) === 0, 'Ask Claude instead is shown')
@@ -1149,7 +1169,7 @@ async function fallbackChecks(engine, label) {
   const engines = () => pg.locator('fieldset.engine label').allInnerTexts()
   const openDrawer = async () => {
     await pg.goto(`${d.url}#/`)
-    await pg.waitForSelector('.thing')
+    await pg.waitForSelector('.drawer.open #ask-input, .thing')
     await askOla(pg)
     await pg.waitForTimeout(300)
   }
@@ -1385,7 +1405,7 @@ async function jobsChecks(engine, label) {
   let job = null
   try {
     await pg.goto(`${d.url}#/`)
-    await pg.waitForSelector('.thing')
+    await pg.waitForSelector('.drawer.open #ask-input, .thing')
     job = (await dev('/__dev/batch?corpus=30')).job
     await check(`${label}: a proposed job is listed under Jobs, waiting for a look, and nothing has run`, async () => {
       assert(job, 'no job was proposed')
@@ -1829,7 +1849,7 @@ async function commandChecks(engine, label) {
   const ask = async (text) => (await type(text), await enter())
   const openDrawer = async () => {
     await pg.goto(`${d.url}#/`)
-    await pg.waitForSelector('.thing')
+    await pg.waitForSelector('.drawer.open #ask-input, .thing')
     await askOla(pg)
     await pg.waitForTimeout(300)
   }
@@ -1839,7 +1859,7 @@ async function commandChecks(engine, label) {
   try {
     await check(`${label}: the app icon: the page names the favicon, the touch icon and the manifest on its own origin, and each loads with its type`, async () => {
       await pg.goto(d.url)
-      await pg.waitForSelector('.thing')
+      await pg.waitForSelector('.drawer.open #ask-input, .thing')
       const got = await pg.evaluate(async () => {
         const links = [...document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"], link[rel="manifest"]')].map((l) => l.href)
         const manifest = links.find((h) => h.endsWith('.webmanifest'))
@@ -1982,7 +2002,7 @@ async function commandChecks(engine, label) {
       await shot('reaction-thanks')
       rawBefore.push(...(await pg.evaluate(() => window.__rawMarkers)))
       await pg.reload()
-      await pg.waitForSelector('.thing')
+      await pg.waitForSelector('.drawer.open #ask-input, .thing')
       await askOla(pg)
       // A reload comes back to the conversation that was open in this tab (OLA-311).
       await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
@@ -2053,7 +2073,7 @@ if (LIVE) {
     const { ctx: lc, page: lp } = await newPage(live.origin)
     await check('a real request runs end to end in the drawer, in plain words', async () => {
       await lp.goto(live.url)
-      await lp.waitForSelector('.thing')
+      await lp.waitForSelector('.drawer.open #ask-input, .thing')
       await send(lp, 'How many respondents are in survey.csv? Count them by running a short program, and say the number in one sentence.')
       // Under "Lots of permissions" nothing should ask; if it does, the check says yes once.
       const deadline = Date.now() + 240_000

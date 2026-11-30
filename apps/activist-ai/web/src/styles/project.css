@@ -649,4 +649,12 @@
   .app.docked.panel-open .drawer {
     right: var(--panel-w);
   }
+  /* Beside a panel the column keeps clear margins (1280 - 480 = 800 left: 640 of column, 80 each
+     side), so it reads as centered in that space rather than as pushed to the left edge. */
+  .app.docked.panel-open .drawer-head,
+  .app.docked.panel-open .drawer-body,
+  .app.docked.panel-open .composer {
+    padding-left: max(var(--gutter), calc((100% - 720px) / 2), 10%);
+    padding-right: max(var(--gutter), calc((100% - 720px) / 2), 10%);
+  }
 }
