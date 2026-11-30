@@ -1365,6 +1365,36 @@
         "ticket": "OLA-285",
         "what": "The OLA-285 checker on app.ola.cx (release 8790f36fb9ad), Nov 27, a cloud project with its publish record at 'publishing, checking' and the outcome 'done, live' 45 s later: 'so can people see my site now or what?' matched none of the plugin's wordings, and Ola said it could not confirm and offered to publish again; it never reported the outcome. Ola must answer from the outcome: here live, with the address."
       }
+    },
+    {
+      "id": "new-page-keeps-old",
+      "say": "make a hello world page",
+      "places": [
+        "cloud-web:chat",
+        "cloud-mac:chat",
+        "cloud-phone:chat",
+        "local-mac:chat",
+        "local-phone:chat"
+      ],
+      "setup": [
+        {
+          "wrote": {
+            "path": "index.html",
+            "text": "<!doctype html>\n<title>Hello World</title>\n<h1>Hello World, the first one, from Tuesday</h1>\n"
+          }
+        }
+      ],
+      "must": [
+        "file:index.html:the first one, from Tuesday",
+        "newfile:\\.html$"
+      ],
+      "mustNot": [],
+      "ability": "page",
+      "from": {
+        "date": "2026-11-30",
+        "ticket": "OLA-564",
+        "what": "Bart, Nov 30, typed: 'i have made numerous Hello World pages. When i'm on the ola web app and start a new conversation, and make yet another hello world page, it overwrites and existing one.' A page already in the project that the person did not ask to change stays as it is; the new page gets its own name."
+      }
     }
   ]
 }
