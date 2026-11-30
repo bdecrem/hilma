@@ -298,7 +298,11 @@ async function act(action, arg, body) {
 // ---------------------------------------------------------------- the loop
 let UNTIL = 0, UNTIL_TEXT = ''
 function until() { const [h, m] = String(args.until || '07:00').split(':').map(Number); const d = new Date(); const t = new Date(d); t.setHours(h, m || 0, 0, 0); if (t <= d) t.setDate(t.getDate() + 1); UNTIL = t.getTime(); UNTIL_TEXT = t.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' }) }
-const parse = (text) => { const at = text.search(/^[\s>*`#_-]*DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^[\s>*`#_-]*DO:\s*/, '').replace(/[*`_]+\s*$/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').split(/DO:/)[0].trim(), body: restLines.join('\n') } }
+// One action per answer. A second "DO: <action>" line ends the first one's text (Nov 29, night2: a spec swallowed the
+// jobs written under it, and a rewritten job swallowed two more rewrites, so the builder was shown a job without its test).
+const ACTIONS = 'search|read|note|open|picture|draw|spec|jobs|rewrite|drop|build|look|see|try|done|masterplan'
+const cutAtNextDo = (lines) => { const i = lines.findIndex((l) => new RegExp(`^[\\s>*\`#_-]*DO:\\s*(${ACTIONS})\\b`, 'i').test(l) || new RegExp(`\`\`\`\\s*DO:\\s*(${ACTIONS})\\b`, 'i').test(l)); if (i < 0) return { body: lines.join('\n'), more: '' }; const tail = lines[i].match(/^(.*?```)\s*DO:/); return { body: [...lines.slice(0, i), ...(tail ? [tail[1]] : [])].join('\n'), more: lines[i].replace(/^.*?DO:\s*/, '').trim().slice(0, 60) } }
+const parse = (text) => { const at = text.search(/^[\s>*`#_-]*DO:\s*/m); if (at < 0) return null; const [first, ...restLines] = text.slice(at).split('\n'); const m = first.replace(/^[\s>*`#_-]*DO:\s*/, '').replace(/[*`_]+\s*$/, '').trim().match(/^(\S+)\s*(.*)$/) || []; return { action: (m[1] || '').toLowerCase().replace(/[^a-z]/g, ''), arg: (m[2] || '').split(/DO:/)[0].trim(), ...cutAtNextDo(restLines) } }
 
 async function run() {
   mkdirSync(ROOT, { recursive: true }); until()
@@ -339,6 +343,7 @@ async function run() {
     if (p.action === 'done' || late) { writeFileSync(path.join(ROOT, 'report.md'), `${p.body.trim() || reply.text.trim()}\n`); appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: 'done', arg: '', result: 'report saved' }) + '\n'); end(late ? 'time is up; the report is saved' : 'the lead said it is done; the report is saved'); return }
     const t0 = Date.now(); let result
     try { result = await act(p.action, p.arg, p.body) } catch (e) { result = `That failed: ${String(e.message).slice(0, 400)}` }
+    if (p.more) result = `${result}\n\nYour answer held a second action ("DO: ${p.more}"). It was NOT done: one action per answer. Send it as your next answer.`
     appendFileSync(TURNS, JSON.stringify({ turn: t, at: now(), action: p.action, arg: p.arg.slice(0, 200), body: cap(p.body, 60000), result: cap(result, 17000), seconds: Math.round((Date.now() - t0) / 1000), tokens: reply.tokens }) + '\n')
     log(`turn ${t}: ${p.action} ${p.arg.slice(0, 80)} (${reply.tokens} tokens, ${Math.round((Date.now() - t0) / 1000)} s) -> ${String(result).replace(/\s+/g, ' ').slice(0, 160)}`)
   }

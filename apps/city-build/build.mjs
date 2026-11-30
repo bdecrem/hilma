@@ -251,7 +251,7 @@ async function attempt(lib, token, plan, job, checks, n, failed) {
   let checked = 0, evidence = ''
   if (!failure) for (const k of plan.jobs.filter((j) => j.n <= job.n && inPage(j))) for (const code of k.pageBlocks) {
     const r = await pageCheck(work, (page) => page.evaluate(code)); checked++
-    if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}${k.n === job.n ? '' : `\nThat earlier test, which must keep passing as it is:\n${String(code).slice(0, 3500)}`}`; evidence = lastEvidence; break }
+    if (r !== true) { failure = `the test of job ${k.n} "${k.name}"${k.n === job.n ? '' : ' (an earlier job: it passed before this change)'} failed in the page: ${r}${/context was destroyed|navigation/i.test(String(r)) ? ' (the page reloaded or went to another address while the test ran, and a test stops when that happens: the page must stay one page, changing what it shows without a reload, a form post or a new address)' : ''}${k.n === job.n ? '' : `\nThat earlier test, which must keep passing as it is:\n${String(code).slice(0, 3500)}`}`; evidence = lastEvidence; break }
   }
   const asPerson = inPage(job) ? job.pageBlocks.some((b) => /\buser\.(click|type)\(/.test(b)) : !!checks.page?.[job.n]
   const said = String(s.final || '').slice(0, 600)
