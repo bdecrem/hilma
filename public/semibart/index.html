@@ -1968,13 +1968,8 @@ function start() {
   if (window.SEMIBART_GATE && !window.SEMIBART_GATE()) return;
   audio(); S.started = true; titleEl.hidden = true; SFX.jingle(); cv.focus && cv.focus();
   if (window.questMusic && AC) window.questMusic.play(AC.currentTime + 0.8);   // the theme comes in after the jingle
-  const u = window.quest && window.quest.me;
-  run(async () => {
-    await wait(0.6);
-    if (u && roomOf(u.character)) { await say('you', `Study ${u.study}. ${(WHO[u.study] || []).length > 1 ? 'Ours.' : 'Mine.'}`); await say('you', u.character === 'bart' ? 'Fifty-three more out there.' : "Fifty-three more. Somebody's typing in one of them."); }
-    else { await say('you', 'CASBS. Fifty-four studies.'); await say('you', "Somebody's typing in one of them."); }
-    await say('you', "Looking for someone? Who's where, top left.");
-  });
+  // no lines on arrival, from the title card or from demo.html (Bart, Nov 30): you land in the world, quiet
+
 }
 $('startBtn').addEventListener('click', e => { e.stopPropagation(); start(); });
 $('startBtn').focus({ preventScroll: true });
