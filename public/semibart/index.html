@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ola.cx/semibart/og.png">
 <title>CASBS Quest</title>
-<link href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root {
   --black: #000000;
@@ -76,7 +76,7 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
    at the sides. The serious register is the title card's (warm black, cream, one yellow), set quiet: big type, one
    short yellow rule, numbers in the corner. Everything inside is sized to the 16:9 frame (#slide is its container). */
 #deck { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: var(--d-bg); opacity: 0; transition: opacity 0.35s linear; font-family: var(--font);
-  --d-bg: #12100c; --d-ink: #fff7e6; --d-body: #e6dfcf; --d-mute: #7d7564; --d-acc: var(--hot); --d-eye: var(--cyan); --d-line: #2c2820; }
+  --d-bg: #12100c; --d-ink: #fff7e6; --d-body: #e6dfcf; --d-mute: #7d7564; --d-acc: var(--acc, var(--hot)); --d-eye: var(--cyan); --d-line: #2c2820; }
 #deck[hidden] { display: none; }
 #deck.on { opacity: 1; }
 #slide { position: relative; width: min(100vw, calc(100dvh * 16 / 9)); aspect-ratio: 16 / 9; color: var(--d-ink); cursor: pointer; overflow: hidden; container-type: inline-size; }
@@ -84,16 +84,36 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 .s-in.swap { opacity: 0; }
 #sList li { transition: opacity 0.18s linear; }
 #sList li.wait { opacity: 0; }   /* a bullet not shown yet keeps its place, so nothing moves when it arrives */
-#slide .eye { position: absolute; left: 8cqw; top: 6cqw; margin: 0; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.3em; text-transform: uppercase; color: var(--d-eye); }
-#slide h2 { position: absolute; left: 8cqw; right: 8cqw; top: 9.6cqw; margin: 0; font-weight: 400; font-size: 7.4cqw; line-height: 0.95; letter-spacing: 0.01em; color: var(--d-ink); }
-#slide .rule { position: absolute; left: 8cqw; top: 19cqw; width: 9cqw; height: 0.7cqw; background: var(--d-acc); }
-#slide ul { --k: 1; position: absolute; left: 8cqw; right: 8cqw; top: 23.5cqw; margin: 0; padding: 0; list-style: none; font-size: calc(3.1cqw * var(--k)); line-height: 1.16; letter-spacing: 0.01em; color: var(--d-body); text-wrap: pretty; }
-#slide ul.two { columns: 2; column-gap: 6cqw; }
+/* the slide: words on the left, one pixel picture for the slide on the right that builds in when it opens.
+   Titles and bullets in Space Grotesk, the small labels
+   stay in the game's Jersey 15. Each slide takes one colour from the game's palette (--acc, set per slide). */
+.s-in { position: absolute; inset: 5.6cqw 8cqw 10.5cqw; display: grid; grid-template-columns: 1fr 24cqw; column-gap: 6cqw; align-items: start; }
+.s-in.bare { grid-template-columns: 1fr; }
+.s-txt { min-width: 0; }
+#slide .eye { margin: 0; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.3em; text-transform: uppercase; color: var(--d-mute); }
+#slide .eye b { font-weight: 400; color: var(--acc); }
+#slide h2 { margin: 2.4cqw 0 0; font: 700 6.2cqw/1 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.03em; color: var(--d-ink); text-wrap: balance; }
+#slide .rule { margin: 2.6cqw 0 3.2cqw; width: 9cqw; height: 0.7cqw; background: var(--acc); box-shadow: 0.7cqw 0.7cqw 0 rgba(0,0,0,0.6); }
+#slide ul { --k: 1; margin: 0; padding: 0; list-style: none; font: 500 calc(2.45cqw * var(--k))/1.3 'Space Grotesk', system-ui, sans-serif; letter-spacing: -0.005em; color: var(--d-body); text-wrap: pretty; }
+#slide ul.two { columns: 2; column-gap: 5cqw; }
 #slide ul.two li { break-inside: avoid; }
-#slide li { position: relative; padding-left: calc(3cqw * var(--k)); margin-bottom: calc(1.5cqw * var(--k)); }
-#slide li::before { content: ''; position: absolute; left: 0; top: calc(1.05cqw * var(--k)); width: calc(0.9cqw * var(--k)); height: calc(0.9cqw * var(--k)); background: var(--d-acc); }
+#slide li { position: relative; padding-left: calc(2.8cqw * var(--k)); margin-bottom: calc(1.5cqw * var(--k)); }
+#slide li::before { content: ''; position: absolute; left: 0; top: calc(1.05cqw * var(--k)); width: calc(0.85cqw * var(--k)); height: calc(0.85cqw * var(--k)); background: var(--acc); }
+.s-art { align-self: center; margin-top: -2cqw; }
+/* slide 1's film (one seed) sits in the picture slot as it is: 24cqw wide, 36cqw tall (2 : 3), its foot on the
+   content's foot, its head just under the close button */
+.s-art.film-on { align-self: end; margin-top: 0; }
+.s-art canvas.film.pix { image-rendering: pixelated; image-rendering: crisp-edges; }
+.s-art canvas.film { width: 24cqw; height: 36cqw; image-rendering: auto; filter: none; animation: filmIn 0.5s linear both; 
+  /* black all the way: the slot's edges fade into the slide, so nothing in the film reads as a box */
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent), linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent), linear-gradient(to right, transparent, #000 7%, #000 93%, transparent);
+  mask-composite: intersect; }
+@keyframes filmIn { from { opacity: 0; } }
+.s-art canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; image-rendering: crisp-edges; filter: drop-shadow(1cqw 1cqw 0 rgba(0,0,0,0.55)); }
 #slide .foot { position: absolute; left: 8cqw; right: 8cqw; bottom: 4cqw; display: flex; justify-content: space-between; align-items: baseline; border-top: 0.2cqw solid var(--d-line); padding-top: 1.2cqw; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.08em; color: var(--d-mute); }
 #slide .foot b { font-weight: 400; color: var(--d-ink); }
+#slide .foot { left: 8cqw; right: 8cqw; }
 #dEnd { position: absolute; inset: 0; display: grid; place-items: center; background: #000; color: var(--d-mute); font-size: 2.4cqw; letter-spacing: 0.08em; }
 #dEnd[hidden] { display: none; }
 .dnav, #dBack { position: absolute; z-index: 2; color: var(--d-mute); opacity: 0; transition: opacity 0.3s linear 0.2s, color 0.1s; font-size: 2.4cqw; line-height: 1; padding: 1cqw; }
@@ -171,7 +191,7 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 </div>
 <div id="deck" hidden role="dialog" aria-modal="true" aria-label="Bart's talk: How to use AI">
   <div id="slide" aria-live="polite">
-    <div class="s-in"><p class="eye">How to use AI</p><h2 id="sTitle"></h2><div class="rule"></div><ul id="sList"></ul></div>
+    <div class="s-in"><div class="s-txt"><p class="eye">How to use AI &middot; <b id="sEye"></b></p><h2 id="sTitle"></h2><div class="rule"></div><ul id="sList"></ul></div><div class="s-art" id="sArt" aria-hidden="true"></div></div>
     <div id="dEnd" hidden>End of slide show. Click to go back.</div>
     <div class="foot"><span>B. Decrem &middot; CASBS &middot; Fall 2026</span><span class="pager"><button class="dnav" id="dPrev" type="button" aria-label="Previous slide">&#9664;</button><b id="sNum"></b><button class="dnav" id="dNext" type="button" aria-label="Next slide">&#9654;</button></span></div>
     <button id="dBack" type="button" aria-label="Back to the room (Esc)"><svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h1v1H0zM1 1h1v1H1zM2 2h1v1H2zM3 3h1v1H3zM4 4h1v1H4zM5 5h1v1H5zM6 6h1v1H6zM6 0h1v1H6zM5 1h1v1H5zM4 2h1v1H4zM2 4h1v1H2zM1 5h1v1H1zM0 6h1v1H0z"/></svg></button>
@@ -1334,18 +1354,93 @@ function zoomMonitor(on, dur) {
   return dur ? wait(dur) : Promise.resolve();
 }
 window.addEventListener('resize', () => { if (DECK.open) zoomMonitor(true, 0); });
-// a slide opens on its title and first bullet; each step forward shows one more (Bart, Nov 30)
-function showBullets() { [...$('sList').children].forEach((li, k) => li.classList.toggle('wait', k >= DECK.b)); }
+// one pixel picture per slide, by its title; a slide not listed here sets full width. Letters are colours:
+// a = the slide's colour, k = the page, w = white, y c p g = the game's yellow, cyan, purple, gold.
+const SLIDE_ART = {
+  'What I believe': ['#55ffff', [
+    '.....aaaaaa.....', '...aaaaaaaaaa...', '..aaaaaaaaaaaa..', '.aaaaaaaaaaaaaa.', '.aaaaaaaaaaaaaa.', 'aaaaaaaaaaaaaaaa',
+    'aakkkaaaaaakkkaa', 'akkwkkaaaakkwkka', 'akkkkkaaaakkkkka', '.akkkaaaaaakkka.', '.aaaaaaaaaaaaaa.', '..aaaaaaaaaaaa..',
+    '...aaaakkaaaa...', '....aaaaaaaa....', '.....aaaaaa.....', '......aaaa......']],
+  'Data and Privacy': ['#ffff55', [
+    '.....aaaaaa.....', '....aa....aa....', '...aa......aa...', '...aa......aa...', '...aa......aa...', '...aa......aa...',
+    '.aaaaaaaaaaaaaa.', '.aaaaaaaaaaaaaa.', '.aaaaaakkaaaaaa.', '.aaaaakkkkaaaaa.', '.aaaaaakkaaaaaa.', '.aaaaaakkaaaaaa.',
+    '.aaaaaakkaaaaaa.', '.aaaaaaaaaaaaaa.', '.aaaaaaaaaaaaaa.']],
+  'Which AI Systems to Use': ['#d58bff', [
+    'yyyyyyy..ccccccc', 'yyyyyyy..ccccccc', 'y.....y..c.....c', 'y.yyy.y..c.cc..c', 'y.....y..c.....c', 'yyyyyyy..ccccccc',
+    '................', '................',
+    'ppppppp..ggggggg', 'ppppppp..ggggggg', 'p.....p..g.....g', 'p.pp..p..g.ggg.g', 'p.....p..g.....g', 'ppppppp..ggggggg']],
+  'The Quest': ['#e6b547', (() => {   // twice as good every year: bars of 1, 2, 4, 8 and 16
+    const h = [1, 2, 4, 8, 16], rows = [];
+    for (let y = 16; y >= 1; y--) rows.push(h.map((v, i) => (v >= y ? (i === 4 ? 'y' : 'a') : '.').repeat(3)).join('.'));
+    return rows;
+  })()]
+};
+const ART_INK = { k: '#12100c', w: '#ffffff', y: '#ffff55', c: '#55ffff', p: '#d58bff', g: '#e6b547' };
+let artTimer = 0;
+// draws the slide's picture on a tiny canvas (one canvas pixel per cell, scaled up crisp) and lets the cells
+// land in a shuffled order over half a second, in steps
+function slideArt(title, box) {
+  clearInterval(artTimer); box.replaceChildren();
+  const a = SLIDE_ART[title]; if (!a) return null;
+  const [acc, rows] = a, w = Math.max(...rows.map(r => r.length)), cells = [];
+  rows.forEach((r, y) => [...r].forEach((ch, x) => { if (ch !== '.') cells.push([x, y, ch === 'a' ? acc : ART_INK[ch]]); }));
+  const c = document.createElement('canvas'); c.width = w; c.height = rows.length; box.append(c);
+  const g2 = c.getContext('2d');
+  const order = cells.slice().sort(() => Math.random() - 0.5);
+  let k = 0; const per = calm ? order.length : Math.ceil(order.length / 13);
+  const step = () => { for (const [x, y, col] of order.slice(k, k + per)) { g2.fillStyle = col; g2.fillRect(x, y, 1, 1); } k += per; if (k >= order.length) clearInterval(artTimer); };
+  step(); if (k < order.length) artTimer = setInterval(step, 40);
+  return acc;
+}
+// slide 1, a picture per bullet in the picture slot (Bart, Nov 30). The first three are the unlikeable side of AI,
+// sharpening from the game's bitmaps towards the film's diagrams (slide-pictures.js): no one home (the sci-fi future
+// with no humans), the paperclip maximizer (the risks), one seat (the oligarchs). From the fourth bullet, "one seed"
+// (/one-seed.html on the slide's black: one-seed-slide.js), AI expanding our thinking. They play even with Reduce Motion on.
+const SLIDE_ANIM = { 'What I believe': {
+  prepare: box => window.OneSeed.prepare(box),
+  stages: [
+    { from: 1, mount: box => window.SlidePics.mount('nohumans', box) },
+    { from: 2, mount: box => window.SlidePics.mount('paperclips', box) },
+    { from: 3, mount: box => window.SlidePics.mount('rocket', box) },
+    { from: 4, mount: box => window.OneSeed.mount(box) },
+  ] } };
+let animRaf = 0, animKey = '', animStop = null;
+// the picture slot follows the bullets: empty on the title alone, then the slide's picture with the first bullet,
+// and on a slide with stages (slide 1) the picture for each bullet
+function slideAnim(sl, box) {
+  const a = SLIDE_ANIM[sl.title], st = a ? a.stages.filter(x => DECK.b >= x.from).pop() : null;
+  const key = sl.title + ':' + (DECK.b === 0 ? 'none' : st ? st.from : 'still');
+  if (key === animKey && (DECK.b === 0 || box.firstChild)) return;
+  animKey = key; if (animStop) { animStop(); animStop = null; }
+  clearInterval(artTimer);
+  box.classList.toggle('film-on', !!st && DECK.b > 0);
+  if (DECK.b === 0) { box.replaceChildren(); return; }
+  if (!st) { slideArt(sl.title, box); return; }
+  animStop = st.mount(box);
+}
+const SLIDE_ACC = ['#ffff55', '#55ffff', '#d58bff', '#e6b547'];
+// a slide opens on its title alone; the first step brings the first bullet and the picture, each step after
+// shows one more bullet (Bart, Nov 30)
+function showBullets() {
+  [...$('sList').children].forEach((li, k) => li.classList.toggle('wait', k >= DECK.b));
+  const sl = TALK[DECK.i]; if (sl) slideAnim(sl, $('sArt'));
+}
 function showSlide(i, cut, all) {
   const n = TALK.length;
   DECK.i = Math.max(0, Math.min(n, i));
-  if (DECK.i < n && all !== 'keep') DECK.b = all ? TALK[DECK.i].bullets.length : 1;
+  if (DECK.i < n && all !== 'keep') DECK.b = all ? TALK[DECK.i].bullets.length : 0;
   $('dPrev').disabled = DECK.i === 0;
   if (DECK.i === n) { endEl.hidden = false; $('dNext').disabled = true; return; }
   endEl.hidden = true; $('dNext').disabled = false;
   const fill = () => {
     const sl = TALK[DECK.i];
     $('sTitle').textContent = sl.title;
+    if (animStop) { animStop(); animStop = null; } animKey = '';
+    const film = SLIDE_ANIM[sl.title]; $('sArt').classList.remove('film-on');
+    if (film && film.prepare) setTimeout(() => film.prepare($('sArt')), 60);   // build its textures before the cut
+    const acc = SLIDE_ART[sl.title] ? SLIDE_ART[sl.title][0] : null;   // the slide's colour and its picture slot, before the picture arrives
+    deckEl.style.setProperty('--acc', acc || SLIDE_ACC[DECK.i % SLIDE_ACC.length]); slideIn.classList.toggle('bare', !acc && !film);
+    $('sEye').textContent = String(DECK.i + 1).padStart(2, '0');
     $('sList').replaceChildren(...sl.bullets.map(b => { const li = document.createElement('li'); li.textContent = b; return li; }));
     $('sList').classList.toggle('two', sl.bullets.length > 8); // a long list (the groups slide) sets in two columns
     $('sNum').textContent = (DECK.i + 1) + ' / ' + n;
@@ -1359,15 +1454,16 @@ function showSlide(i, cut, all) {
 function fitList() {
   const ul = $('sList'), foot = deckEl.querySelector('.foot');
   let k = 1; ul.style.setProperty('--k', k);
-  while (k > 0.5 && ul.getBoundingClientRect().bottom > foot.getBoundingClientRect().top - foot.offsetHeight * 0.6) { k -= 0.04; ul.style.setProperty('--k', k); }
+  while (k > 0.5 && ul.getBoundingClientRect().bottom > foot.getBoundingClientRect().top - foot.offsetHeight * 1.6) { k -= 0.04; ul.style.setProperty('--k', k); }
 }
 window.addEventListener('resize', () => { if (DECK.open && DECK.i < TALK.length) fitList(); });
+document.fonts && document.fonts.ready.then(() => { if (DECK.open && DECK.i < TALK.length) fitList(); });
 function deckStep(d) {
   if (!DECK.open) return;
   if (DECK.i === TALK.length && d > 0) { closeDeck(); return; }
   const sl = TALK[DECK.i];
   if (sl && d > 0 && DECK.b < sl.bullets.length) { DECK.b++; SFX.key(); showBullets(); return; }
-  if (sl && d < 0 && DECK.b > 1) { DECK.b--; SFX.key(); showBullets(); return; }
+  if (sl && d < 0 && DECK.b > 0) { DECK.b--; SFX.key(); showBullets(); return; }
   if (DECK.i + d < 0) return;
   SFX.key(); showSlide(DECK.i + d, false, d < 0);   // going back lands on the slide with all its bullets up
 }
@@ -1389,7 +1485,7 @@ async function presentTalk() {
   const live = LIVE && setInterval(() => loadTalk().then(ch => { if (ch && DECK.open) showSlide(Math.min(DECK.i, TALK.length), true, 'keep'); }).catch(() => {}), 1000);
   await new Promise(res => { DECK.done = res; });
   if (live) clearInterval(live);
-  DECK.open = false; deckEl.classList.remove('on');
+  DECK.open = false; deckEl.classList.remove('on'); if (animStop) { animStop(); animStop = null; } animKey = '';
   await wait(0.35);
   deckEl.hidden = true; endEl.hidden = true;
   SFX.unzoom(); await zoomMonitor(false, 0.85);
@@ -2320,6 +2416,8 @@ window.quest = { S, hit, run, doAction, MAP, ROOM, start, hot: hotspots, world, 
 })();
 </script>
 <script src="/semibart/music.js"></script>
+<script src="/semibart/one-seed-slide.js"></script>
+<script src="/semibart/slide-pictures.js"></script>
 <script src="/semibart/accounts.js"></script>
 <script src="/semibart/rooms.js"></script>
 <script src="/semibart/notes.js"></script>

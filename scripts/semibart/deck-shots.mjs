@@ -16,8 +16,16 @@ await p.waitForTimeout(300);
 await p.evaluate(() => { const q = window.quest; q.run(() => q.doAction('use', q.hot().find(x => x.name === 'monitor'))); });
 await p.waitForTimeout(1500); await p.screenshot({ path: `${out}/deck-0-zoom.png` });
 await p.waitForSelector('#deck.on'); await p.waitForTimeout(700);
-const n = 5;
-for (let i = 0; i < n; i++) { await p.screenshot({ path: `${out}/deck-${i + 1}.png` }); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(450); }
+const n = await p.evaluate(() => fetch('/semibart/talk.md').then(r => r.text()).then(t => t.split('\n').filter(l => l.startsWith('# ')).length));
+// each slide with all its bullets up: step forward until the next press would change slides, then shoot
+const num = () => p.evaluate(() => document.getElementById('sNum').textContent + (document.getElementById('dEnd').hidden ? '' : 'end'));
+const waiting = () => p.evaluate(() => document.querySelectorAll('#sList li.wait').length);
+for (let i = 1; i <= n; i++) {
+  while (await waiting()) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(120); }
+  await p.waitForTimeout(700); await p.screenshot({ path: `${out}/deck-${i}.png` });
+  const at = await num(); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(400);
+  if (await num() === at) break;
+}
 await p.screenshot({ path: `${out}/deck-end.png` });
 await p.keyboard.press('Escape'); await idle(); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/deck-after.png` });
 console.log('errors', errs); await b.close();
