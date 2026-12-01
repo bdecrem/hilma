@@ -1890,6 +1890,7 @@ const ROOM = [
   } },
   { name: 'Ola poster', r: [130, 16, 22, 32], walk: { x: 142, y: 130 }, def: 'open', href: 'https://ola.cx', on: { look: 'A poster for Ola. A luggage tag on a string. It is going somewhere.', open: 'Ola. Opening in a new tab.' } },
   { name: 'Gegenlicht', r: [196, 12, 34, 32], walk: { x: 212, y: 130 }, def: 'play', href: 'https://www.daskollektiv.rip/dk024.html', on: { look: 'A framed record. Das Kollektiv, Gegenlicht. Techno with an acid riff, one warm light behind the blinds.', play: 'Gegenlicht. Playing in a new tab.' } },
+  { name: 'sticky note', r: [207, 43, 14, 14], walk: { x: 238, y: 130 }, def: 'open', href: 'https://docs.google.com/document/d/1PjlxVSyNP3Aap8o2xTED_nCFLyfAS62sNxM6v5E_VaA/edit?usp=sharing', on: { look: "A yellow sticky note in Bart's handwriting.", open: 'The note. Opening in a new tab.' } },
   { name: 'pinboard', r: [155, 12, 40, 38], walk: { x: 174, y: 130 }, def: 'look', on: { look: 'A pinboard. Cork, mostly.' } },
   { name: 'bookshelf', r: [266, 10, 48, 90], walk: { x: 284, y: 132 }, def: 'push', on: { look: 'Social science. Lots of it.', push: 'No secret passage. I checked.' } },
   { name: 'window', r: [44, 14, 78, 60], walk: { x: 84, y: 130 }, def: 'look', on: { look: 'The hills, the Dish, Stanford down below. Good office.' } },
@@ -2346,6 +2347,9 @@ function drawRoom(t) {
   g.save(); g.translate(0, OY);
   roomLight(t, 'bart');
   runHooks(HOOKS.roomBack, 'bart', t);
+  // a sticky note on the wall under the framed record (Bart, Dec 1), drawn over his room's own decor: opens his Google Doc
+  { const x = 208, y = 44; rect(g, x + 1, y + 1, 12, 12, 'rgba(0,0,0,0.2)'); rect(g, x, y, 12, 12, '#ffe066'); rect(g, x, y + 10, 12, 2, '#f2cf4a');
+    [[2, 3, 8], [2, 6, 7], [2, 8, 5]].forEach(([dx, dy, w]) => rect(g, x + dx, y + dy, w, 1, '#8a6d1f')); rect(g, x + 5, y, 2, 1, '#e23b2e'); }
   const hide = hiddenIn('bart'); if (hide.has('person:bart')) hide.add('occupant');
   const show = n => !hide.has(n);
   const bartTalk = voiced('bart') && (calm || Math.floor(t * 8) % 2 === 0);
