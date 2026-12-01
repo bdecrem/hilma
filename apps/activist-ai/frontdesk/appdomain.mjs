@@ -438,14 +438,24 @@ export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membe
     try {
       await workspaces.ensureRunning(slug)
       if (read && workspaces.validRel(rel) && (await file(req, res, slug, rel))) return
-      if (folder && SLUG_FOLDER.test(folder) && (await folderHasServer(slug, folder))) {
+      // A page in an app's folder that calls its server from the top (/api/save instead of api/save,
+      // as models often write it): what is neither a file nor under an app's folder goes to the server
+      // of the folder the calling page is in (its same-origin Referer), with the path unchanged.
+      let target = folder && SLUG_FOLDER.test(folder) && (await folderHasServer(slug, folder)) ? folder : null
+      let whole = false
+      if (!target) {
+        const from = refererFolder(req.headers.referer, appOrigin(app, slug))
+        if (from && from !== folder && SLUG_FOLDER.test(from) && (await folderHasServer(slug, from))) (target = from), (whole = true)
+      }
+      if (target) {
+        const folder = target
         const ok = await serverFor(slug, folder)
         if (ok === 'full') return send(res, 503, page('Too many apps', `<p>This project already runs the servers of ${SERVERS_PER_PROJECT} apps. Open one of them again later.</p>`))
         if (!ok) return send(res, 502, page('The app did not start', '<p>The app’s server did not start. Ask Ola to look at its server.py.</p>'))
         const s = servers.get(`${slug}/${folder}`)
         if (!s) return send(res, 502, page('The app did not start', '<p>The app’s server stopped. Reload the page.</p>'))
         // The path without the folder in front: /<folder>/api/save arrives as /api/save.
-        const rest = p.indexOf('/', 1) > 0 ? p.slice(p.indexOf('/', 1)) : '/'
+        const rest = whole ? p : p.indexOf('/', 1) > 0 ? p.slice(p.indexOf('/', 1)) : '/'
         return await forward(req, res, slug, s.port, appHost(app, slug), `${rest}${url.search}`)
       }
       return send(res, read ? 404 : 405, page('Not here', read ? '<p>That is not here.</p>' : '<p>This app has no server, so it can only be read.</p>'))
@@ -470,6 +480,19 @@ export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membe
     servers: () => [...servers].map(([k, s]) => ({ app: k, port: s.port })),
     stopServer,
     close: () => [...servers.keys()].forEach((k) => stopServer(...k.split('/'))),
+  }
+}
+// The top folder of the page that made a request, from its Referer, when that page is on this app's
+// own address; else null.
+export function refererFolder(referer, origin) {
+  if (!referer) return null
+  try {
+    const r = new URL(referer)
+    if (r.origin !== origin) return null
+    const parts = decodeURIComponent(r.pathname).split('/').filter(Boolean)
+    return parts.length > 1 || (parts.length === 1 && r.pathname.endsWith('/')) ? parts[0] : null
+  } catch {
+    return null
   }
 }
 // A folder that may hold an app with a server: a plain name, as the project's files have.

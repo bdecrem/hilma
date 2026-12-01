@@ -228,3 +228,14 @@ test('an app with a server: what is not a file goes to it, without the folder in
     t.close()
   }
 })
+
+test('a page in an app folder that calls /api/... from the top reaches its own folder (refererFolder)', async () => {
+  const { refererFolder } = await import('../appdomain.mjs')
+  const o = 'https://p.ola-app.cx'
+  assert.equal(refererFolder('https://p.ola-app.cx/journal/index.html', o), 'journal')
+  assert.equal(refererFolder('https://p.ola-app.cx/my%20app/', o), 'my app')
+  assert.equal(refererFolder('https://p.ola-app.cx/index.html', o), null)
+  assert.equal(refererFolder('https://q.ola-app.cx/journal/index.html', o), null)
+  assert.equal(refererFolder(undefined, o), null)
+  assert.equal(refererFolder('not a url', o), null)
+})
