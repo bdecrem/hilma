@@ -736,3 +736,42 @@ test('a stop waits no longer than OLA_TLS_DRAIN_MS for a request that does not f
   assert.match(f.out(), /"msg":"stopped".*"cut":1/)
   desk.close()
 })
+
+test('the apps domain (OLA-576): its own certificate for one label under it, its Host only, no gate, Authorization kept; never crossed with app.ola.cx', async () => {
+  const D = 'ola-app.test'
+  mkdirSync(path.join(T, 'apps'))
+  ssl('ecparam', '-name', 'prime256v1', '-genkey', '-noout', '-out', 'apps/key.pem')
+  ssl('req', '-new', '-sha256', '-key', 'apps/key.pem', '-subj', `/CN=${D}`, '-out', 'apps/csr.pem')
+  writeFileSync(path.join(T, 'apps/ext.cnf'), `subjectAltName=DNS:*.${D},DNS:${D}\nextendedKeyUsage=serverAuth\n`)
+  ssl('x509', '-req', '-sha256', '-in', 'apps/csr.pem', '-CA', 'ca.pem', '-CAkey', 'ca.key', '-CAcreateserial', '-days', '2', '-extfile', 'apps/ext.cnf', '-out', 'apps/leaf.pem')
+  writeFileSync(path.join(T, 'apps/cert.pem'), readFileSync(path.join(T, 'apps/leaf.pem'), 'utf8') + readFileSync(path.join(T, 'ca.pem'), 'utf8'))
+  const appSerial = new X509Certificate(readFileSync(path.join(T, 'apps/leaf.pem'))).serialNumber
+  const f = await startFront({ OLA_TLS_APP_DOMAIN: D, OLA_TLS_APP_CERT_DIR: path.join(T, 'apps') })
+  assert.match(f.out(), /apps certificate loaded/)
+  // A project's name: its certificate, no passcode asked (the gate is on), its Authorization passed on.
+  const a = await get(f.port, '/who', { servername: `journal.${D}`, auth: 'app-user:app-pass', headers: { host: `journal.${D}` } })
+  assert.equal(a.status, 200)
+  assert.equal(a.serial, appSerial)
+  const who = JSON.parse(a.body)
+  assert.equal(who.host, `journal.${D}`)
+  assert.equal(who.authorization, `Basic ${Buffer.from('app-user:app-pass').toString('base64')}`)
+  // Another Host on that connection, app.ola.cx's included: 421, nothing reaches the front desk.
+  assert.equal((await get(f.port, '/who', { servername: `journal.${D}`, headers: { host: `other.${D}` } })).status, 421)
+  assert.equal((await get(f.port, '/who', { servername: `journal.${D}`, headers: { host: NAME } })).status, 421)
+  // An apps' Host on app.ola.cx's connection: 421.
+  assert.equal((await get(f.port, '/who', { headers: { host: `journal.${D}` } })).status, 421)
+  // app.ola.cx itself: its own certificate, the gate as before.
+  const m = await get(f.port, '/who')
+  assert.equal(m.status, 200)
+  assert.notEqual(m.serial, appSerial)
+  assert.equal((await get(f.port, '/who', { auth: null })).status, 401)
+  // Two labels under the domain: no certificate at all.
+  await assert.rejects(connect(f.port, { servername: `a.b.${D}` }))
+  f.proc.kill('SIGTERM')
+  // Without its certificate the apps' names are refused, and app.ola.cx still starts and serves.
+  const g = await startFront({ OLA_TLS_APP_DOMAIN: D, OLA_TLS_APP_CERT_DIR: path.join(T, 'nothing-here') })
+  assert.match(g.out(), /apps certificate NOT loaded; their names are refused/)
+  await assert.rejects(connect(g.port, { servername: `journal.${D}` }))
+  assert.equal((await get(g.port, '/who')).status, 200)
+  g.proc.kill('SIGTERM')
+})

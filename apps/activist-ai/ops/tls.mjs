@@ -19,7 +19,10 @@
 //   OLA_TLS_LISTEN        127.0.0.1:4743   loopback only: the relay runs on this machine
 //   OLA_TLS_UPSTREAM      127.0.0.1:4700   the front desk
 //   OLA_TLS_CERT_DIR      ~/.ola/tls/current, holding key.pem and cert.pem (the chain)
-//   OLA_TLS_SERVERNAME    app.ola.cx       the only name served; any other SNI is refused
+//   OLA_TLS_SERVERNAME    app.ola.cx       the app's name; any other SNI is refused (but the apps' below)
+//   OLA_TLS_APP_DOMAIN                     the apps' domain (ola-app.cx, OLA-576): <project>.ola-app.cx and the
+//                                          bare name are served too, with their own certificate (*.ola-app.cx)
+//   OLA_TLS_APP_CERT_DIR  ~/.ola/tls-app/current, its key.pem and cert.pem
 //   OLA_TLS_PROXY_IN      1                a connection must start with a PROXY v1 line (else refused)
 //   OLA_TLS_PROXY_OUT     1                send a PROXY v1 line to the front desk (OLA_FD_PROXY_PROTOCOL=1 there)
 //   OLA_TLS_GATE          0                1: a site-wide passcode is required before the sign-in page (off
@@ -65,6 +68,15 @@
 // block, the same reply. An `X-Ola-Pass` a client sends is always removed. This is the same with
 // the gate on or off, so a device keeps working the day the passcode goes.
 //
+// Apps with their own address (OLA-576). With OLA_TLS_APP_DOMAIN set, a ClientHello naming the apps'
+// domain or one label under it gets that domain's own certificate (a wildcard, its own key, renewed
+// like app.ola.cx's), and the connection goes to the front desk like any other, with the client's
+// Authorization kept (it is the app's own) and no gate: the front desk's access cookie is the check
+// there. The Host of each request on such a connection must be the name the ClientHello gave (else
+// 421), and a Host under the apps' domain on app.ola.cx's connection is refused the same way, so a
+// request can never be steered between the two sites. When that certificate does not load, the apps'
+// names are refused and app.ola.cx goes on as before (the start log and every reload say so).
+//
 // Logs: one JSON line per start and reload, and once a minute the counts of refusals. Never an
 // address, a path or a header.
 import { X509Certificate, createHash, timingSafeEqual } from 'node:crypto'
@@ -86,7 +98,7 @@ export const CIPHERS = [
   'ECDHE-ECDSA-CHACHA20-POLY1305',
   'ECDHE-RSA-CHACHA20-POLY1305',
 ].join(':')
-const KNOWN = ['LISTEN', 'UPSTREAM', 'CERT_DIR', 'SERVERNAME', 'PROXY_IN', 'PROXY_OUT', 'GATE', 'GATE_PASSCODE', 'CONNECTIONS_PER_ADDRESS', 'MAX_CONNECTIONS', 'DRAIN_MS'].map((k) => `OLA_TLS_${k}`)
+const KNOWN = ['LISTEN', 'UPSTREAM', 'CERT_DIR', 'SERVERNAME', 'APP_DOMAIN', 'APP_CERT_DIR', 'PROXY_IN', 'PROXY_OUT', 'GATE', 'GATE_PASSCODE', 'CONNECTIONS_PER_ADDRESS', 'MAX_CONNECTIONS', 'DRAIN_MS'].map((k) => `OLA_TLS_${k}`)
 // How long a request waits for the front desk to take connections again (it restarts in a deploy).
 export const UPSTREAM_WAIT_MS = 20_000
 export const GATE = { firstDelayMs: 250, maxDelayMs: 8_000, blockAfter: 10, addressBlockAfter: 100, windowMs: 15 * 60_000, blockMs: 15 * 60_000, maxTracked: 20_000 }
@@ -112,6 +124,8 @@ export function config(env = process.env) {
   }
   const servername = env.OLA_TLS_SERVERNAME ?? 'app.ola.cx'
   if (!/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/.test(servername)) throw new Error('OLA_TLS_SERVERNAME must be a lower-case host name')
+  const appDomain = env.OLA_TLS_APP_DOMAIN || null
+  if (appDomain && (!/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/.test(appDomain) || servername === appDomain || servername.endsWith(`.${appDomain}`))) throw new Error('OLA_TLS_APP_DOMAIN must be a lower-case domain, not the server name\'s')
   const gate = flag('OLA_TLS_GATE', '0')
   const pass = env.OLA_TLS_GATE_PASSCODE ?? ''
   if (gate && !/^[\x21-\x7e]{20,200}$/.test(pass)) throw new Error('OLA_TLS_GATE_PASSCODE must be 20 to 200 printable characters while OLA_TLS_GATE=1')
@@ -119,6 +133,8 @@ export function config(env = process.env) {
     listen: hostPort(env.OLA_TLS_LISTEN ?? '127.0.0.1:4743', 'OLA_TLS_LISTEN'),
     upstream: hostPort(env.OLA_TLS_UPSTREAM ?? '127.0.0.1:4700', 'OLA_TLS_UPSTREAM'),
     servername,
+    appDomain,
+    appCertDir: env.OLA_TLS_APP_CERT_DIR ?? path.join(homedir(), '.ola/tls-app/current'),
     certDir: env.OLA_TLS_CERT_DIR ?? path.join(homedir(), '.ola/tls/current'),
     proxyIn: flag('OLA_TLS_PROXY_IN', '1'),
     proxyOut: flag('OLA_TLS_PROXY_OUT', '1'),
@@ -198,6 +214,10 @@ export function nameKey(authorization) {
   const n = user.normalize('NFKC').trim().toLowerCase()
   return n.length <= 64 ? `name:${n}` : `name#${createHash('sha256').update(n).digest('hex').slice(0, 32)}`
 }
+/** A name under the apps' domain: the bare domain or one project's label in front of it. */
+export const isAppName = (appDomain, name) =>
+  !!appDomain && typeof name === 'string' && (name === appDomain || (name.endsWith(`.${appDomain}`) && /^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]$/.test(name.slice(0, -appDomain.length - 1))))
+const hostName = (h) => String(h ?? '').toLowerCase().replace(/:\d{1,5}$/, '')
 // A view of a page Ola made: GET or HEAD under /v/<43 base64url characters>/ (see "A page Ola made").
 const VIEW_PATH = /^\/v\/[A-Za-z0-9_-]{43}\/[^?#]/
 
@@ -265,10 +285,10 @@ export function makeTlsFront(cfg = config()) {
   // ------------------------------------------------------------ to the front desk
   // Hop-by-hop headers stay on their own hop; Node frames each side itself.
   const HOP = new Set(['connection', 'keep-alive', 'proxy-connection', 'transfer-encoding', 'te', 'trailer', 'upgrade', 'proxy-authorization', 'proxy-authenticate'])
-  const pipeUp = (req, res, client, pass = null) => {
+  const pipeUp = (req, res, client, pass = null, keepAuth = false) => {
     const headers = {}
     // The client's own X-Ola-Pass never goes on: only one this front checked does.
-    for (const [k, v] of Object.entries(req.headers)) if (!HOP.has(k) && k !== 'authorization' && k !== 'x-ola-pass') headers[k] = v
+    for (const [k, v] of Object.entries(req.headers)) if (!HOP.has(k) && (keepAuth || k !== 'authorization') && k !== 'x-ola-pass') headers[k] = v
     if (pass) headers['x-ola-pass'] = pass
     // A chunked body stays chunked. Node's client frames a GET, HEAD or DELETE body only when told:
     // without this the body went up as raw bytes after the headers, where a request inside it was
@@ -361,6 +381,13 @@ export function makeTlsFront(cfg = config()) {
   async function handle(req, res) {
     const client = req.socket.olaClient
     if (!client) return req.socket.destroy()
+    // The apps' domain (OLA-576): its own connections, its own Host, no gate; never the other way round.
+    if (req.socket.olaApp) {
+      if (hostName(req.headers.host) !== req.socket.olaApp) return counts.wrongHost = (counts.wrongHost ?? 0) + 1, refuse(res, 421, '<!doctype html><meta charset="utf-8"><title>Ola</title><p>Wrong address.</p>\n')
+      counts.apps = (counts.apps ?? 0) + 1
+      return pipeUp(req, res, client, null, true)
+    }
+    if (cfg.appDomain && (hostName(req.headers.host) === cfg.appDomain || hostName(req.headers.host).endsWith(`.${cfg.appDomain}`))) return counts.wrongHost = (counts.wrongHost ?? 0) + 1, refuse(res, 421, '<!doctype html><meta charset="utf-8"><title>Ola</title><p>Wrong address.</p>\n')
     // The apps' probe, before they open the browser: is device sign-in open here? Exactly
     // `GET /api/device/me` with no Authorization, answered here with a fixed reply and nothing
     // read or passed on: 401 {"error":"signed_out"} when the pass key is set, 404 when it is not
@@ -449,7 +476,26 @@ export function makeTlsFront(cfg = config()) {
   // ------------------------------------------------------------ TLS
   // The secure context in force; a reload swaps it, and only new connections use it.
   let ctx = tls.createSecureContext(current.opts)
+  // The apps' certificate (OLA-576): null while it does not load, and then their names are refused.
+  let app = null
+  let appSeen = null
+  function reloadApp(why) {
+    if (!cfg.appDomain) return
+    const now = stamp(cfg.appCertDir)
+    if (why === 'poll' && now === appSeen) return
+    appSeen = now
+    try {
+      const next = loadCert(cfg.appCertDir, `x.${cfg.appDomain}`)
+      if (!new X509Certificate(readFileSync(path.join(cfg.appCertDir, 'cert.pem'))).checkHost(cfg.appDomain)) throw new Error(`the certificate does not name ${cfg.appDomain}`)
+      app = { ctx: tls.createSecureContext(next.opts), info: next.info }
+      log({ msg: 'apps certificate loaded', why, domain: cfg.appDomain, ...next.info })
+    } catch (e) {
+      log({ msg: app ? 'apps certificate NOT reloaded; the one in force stays' : 'apps certificate NOT loaded; their names are refused', why, domain: cfg.appDomain, error: String(e.message).slice(0, 200) })
+    }
+  }
+  reloadApp('start')
   function reload(why) {
+    reloadApp(why)
     const now = stamp(cfg.certDir)
     if (why === 'poll' && now === seen) return
     seen = now
@@ -486,7 +532,7 @@ export function makeTlsFront(cfg = config()) {
       secureContext: ctx,
       ALPNProtocols: ['http/1.1'],
       // Only our name; a ClientHello naming another gets no certificate at all.
-      SNICallback: (name, cb) => (name === cfg.servername ? cb(null, ctx) : cb(new Error('unknown server name'))),
+      SNICallback: (name, cb) => (name === cfg.servername ? cb(null, ctx) : isAppName(cfg.appDomain, name) && app ? ((sock.olaApp = name), cb(null, app.ctx)) : cb(new Error('unknown server name'))),
     })
     sock.olaClient = client
     let secure = false
@@ -569,7 +615,7 @@ export function makeTlsFront(cfg = config()) {
     })
   }
 
-  return { cfg, listener, reload, drain, inFlight: () => inFlight, cert: () => current.info, log, close: () => (clearInterval(poll), clearInterval(report), listener.close(), server.close()) }
+  return { cfg, listener, reload, drain, inFlight: () => inFlight, cert: () => current.info, appCert: () => app?.info ?? null, log, close: () => (clearInterval(poll), clearInterval(report), listener.close(), server.close()) }
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {

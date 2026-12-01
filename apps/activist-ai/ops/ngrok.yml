@@ -15,3 +15,10 @@ endpoints:
     upstream:
       url: 127.0.0.1:4743
       proxy_protocol: 1
+  # Apps with their own address (OLA-576): every <project>.ola-app.cx, passed through the same way
+  # to the same TLS front, which holds the *.ola-app.cx certificate (OLA_TLS_APP_DOMAIN there).
+  - name: ola-apps
+    url: tls://*.ola-app.cx
+    upstream:
+      url: 127.0.0.1:4743
+      proxy_protocol: 1

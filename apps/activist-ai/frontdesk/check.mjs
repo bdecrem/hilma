@@ -13,7 +13,7 @@
 //
 // OLA_CHECK_TAG=<word> (a scratch copy run beside a deploy's suites): workspaces <word>-fd-a and
 // <word>-fd-b under ~/.ola-fdcheck-<word>, and the front desk and gateway ports from
-// OLA_CHECK_FD_PORT (4790; it also uses the next two) and OLA_CHECK_GW_PORT (4182).
+// OLA_CHECK_FD_PORT (4790; it also uses the next three) and OLA_CHECK_GW_PORT (4182).
 import { RUNNER_PEEK, TWIN_ATTACK } from './test/attacks.mjs'
 import { spawn, spawnSync } from 'node:child_process'
 import { createHash, randomBytes } from 'node:crypto'
@@ -1726,6 +1726,140 @@ await check('"Open": page files given up on, or left unread, hold no exec (third
 // ---------------------------------------------------------------- roles
 // Reading real documents and Open for every kind (check-docs.mjs), in Chromium and WebKit.
 await (await import('./check-docs.mjs')).docChecks({ check, assert, api, A, a, v, FA, CTR, ORIGIN, CK, SHOTS, sleep, until, auditRows, dataDir: env.OLA_FD_DATA, live: LIVE })
+
+// Apps with their own address (OLA-576, appdomain.mjs): a second front desk on PORT + 3, the same
+// database and workspaces, with the apps' domain under .localhost (Chromium resolves it to loopback
+// itself). A made-up journal with a server.py, written into the project as a model would.
+const JOT_SERVER = `import http.server, json, os, secrets, time
+DATA = os.environ["DATA_DIR"]
+STARTED = str(time.time())
+def load(n):
+    try:
+        return json.load(open(os.path.join(DATA, n)))
+    except FileNotFoundError:
+        return {}
+def save(n, v):
+    json.dump(v, open(os.path.join(DATA, n), "w"))
+class H(http.server.BaseHTTPRequestHandler):
+    def who(self):
+        c = dict(p.strip().split("=", 1) for p in (self.headers.get("Cookie") or "").split(";") if "=" in p)
+        return load("users.json").get(c.get("sid", ""))
+    def reply(self, v, extra=()):
+        b = json.dumps(v).encode()
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(b)))
+        for k, x in extra:
+            self.send_header(k, x)
+        self.end_headers()
+        self.wfile.write(b)
+    def do_GET(self):
+        me = self.who()
+        if self.path == "/api/me":
+            return self.reply({"me": me, "started": STARTED})
+        if self.path == "/api/entries":
+            return self.reply(load("entries.json").get(me or "", []))
+        self.send_error(404)
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers.get("Content-Length") or 0)) or b"{}")
+        if self.path == "/api/signup":
+            sid = secrets.token_hex(16)
+            u = load("users.json"); u[sid] = body["name"]; save("users.json", u)
+            return self.reply({"me": body["name"]}, [("Set-Cookie", "sid=" + sid + "; HttpOnly; SameSite=Lax; Max-Age=86400"), ("Set-Cookie", "tossed=1; Domain=ola-app.localhost")])
+        me = self.who()
+        if self.path == "/api/entries" and me:
+            e = load("entries.json"); e.setdefault(me, []).append(body["text"]); save("entries.json", e)
+            return self.reply({"ok": True})
+        self.send_error(403)
+    def log_message(self, *a):
+        pass
+http.server.ThreadingHTTPServer(("127.0.0.1", int(os.environ["PORT"])), H).serve_forever()
+`
+const JOT_PAGE = `<!doctype html><html><head><meta charset="utf-8"><title>Made-up journal</title></head><body>
+<p id="me">…</p><p id="started"></p>
+<input id="name"><button id="signup">Sign up</button>
+<input id="entry"><button id="add">Add</button>
+<ul id="entries"></ul>
+<script>
+const j = (u, b) => fetch(u, b ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) } : {}).then((r) => r.json())
+async function show() {
+  const m = await j('api/me')
+  document.getElementById('me').textContent = m.me ? 'Signed in as ' + m.me : 'Not signed in'
+  document.getElementById('started').textContent = m.started
+  document.getElementById('entries').innerHTML = ''
+  for (const e of m.me ? await j('api/entries') : []) document.getElementById('entries').appendChild(Object.assign(document.createElement('li'), { textContent: e }))
+}
+document.getElementById('signup').onclick = async () => (await j('api/signup', { name: document.getElementById('name').value }), show())
+document.getElementById('add').onclick = async () => (await j('api/entries', { text: document.getElementById('entry').value }), show())
+show()
+</script></body></html>
+`
+await check('apps with their own address (OLA-576): Open goes to the project’s own address; signing up in an app with a server sets its cookie, a reload keeps it, what was saved survives a restart of its server, and Ola’s own address is out of its reach', async () => {
+  const P3 = PORT + 3
+  const O3 = `http://localhost:${P3}`
+  const HOST = `${FA}.ola-app.localhost:${P3}`
+  const fd3 = start('frontdesk-apps', 'frontdesk/server.mjs', { OLA_FD_ORIGIN: O3, OLA_FD_PORT: String(P3), OLA_FD_APP_DOMAIN: 'ola-app.localhost', OLA_FD_IDLE_STOP_MIN: '0' })
+  try {
+    await until(async () => (await fetch(`${O3}/api/health`)).ok, 30_000, 'the second front desk answering')
+    const py = 'import json, os, sys\nos.makedirs("/work/jot", exist_ok=True)\nfor k, v in json.loads(sys.stdin.read()).items():\n    open("/work/jot/" + k, "w").write(v)\n'
+    const w = spawnSync(CTR, ['exec', '-i', `ola-${FA}`, 'python3', '-I', '-c', py], { input: JSON.stringify({ 'index.html': JOT_PAGE, 'server.py': JOT_SERVER }), encoding: 'utf8' })
+    assert(w.status === 0, 'could not write the app inside the workspace')
+    const page = await A.ctx.newPage()
+    try {
+      const open = async () => {
+        await page.goto(`${O3}/api/open?w=${FA}&path=jot/index.html`)
+        await page.waitForURL(`http://${HOST}/jot/index.html`, { timeout: 30_000 }).catch(async (e) => {
+          throw new Error(`${e.message.split('\n')[0]} at ${page.url()}: ${(await page.textContent('body').catch(() => '')).slice(0, 200)}; cookies ${JSON.stringify((await A.ctx.cookies(`http://${HOST}`)).map((c) => c.name))}; ${fd3.log.slice(-300)}`)
+        })
+        await page.waitForFunction(() => /signed in/i.test(document.getElementById('me')?.textContent ?? ''), null, { timeout: 60_000 })
+      }
+      await open()
+      assert((await page.locator('#me').textContent()) === 'Not signed in', 'a new visitor is not signed in')
+      await page.fill('#name', 'Made-up Mo')
+      await page.click('#signup')
+      await page.locator('#me', { hasText: 'Signed in as Made-up Mo' }).waitFor({ timeout: 15_000 })
+      await page.fill('#entry', 'made-up first entry')
+      await page.click('#add')
+      await page.locator('#entries li', { hasText: 'made-up first entry' }).waitFor({ timeout: 15_000 })
+      await page.evaluate(() => localStorage.setItem('made-up', 'kept'))
+      const cookies = await A.ctx.cookies(`http://${HOST}`)
+      const sid = cookies.find((c) => c.name === '__Host-sid')
+      const access = cookies.find((c) => c.name === '__Host-olaapp')
+      assert(sid?.httpOnly && sid.secure && sid.path === '/', `the app's cookie: ${JSON.stringify(sid)}`)
+      assert(access?.httpOnly && access.secure && access.sameSite === 'Lax' && !access.domain.startsWith('.'), `the access cookie: ${JSON.stringify(access)}`)
+      assert(!cookies.some((c) => /tossed/.test(c.name)), 'a cookie for the whole apps domain was let through')
+      const first = await page.locator('#started').textContent()
+      await page.reload()
+      await page.locator('#me', { hasText: 'Signed in as Made-up Mo' }).waitFor({ timeout: 15_000 })
+      await page.locator('#entries li', { hasText: 'made-up first entry' }).waitFor({ timeout: 15_000 })
+      assert((await page.evaluate(() => localStorage.getItem('made-up'))) === 'kept', 'localStorage did not keep its value')
+      // Open again: the app's server starts again (the newest code); the sign-up and the entry are on disk.
+      await open()
+      await page.locator('#entries li', { hasText: 'made-up first entry' }).waitFor({ timeout: 15_000 })
+      assert((await page.locator('#me').textContent()) === 'Signed in as Made-up Mo', 'signed out after the restart')
+      assert((await page.locator('#started').textContent()) !== first, 'the server was not started again')
+      // From the app's page, Ola's own address cannot be reached (its CSP, and Ola refuses cross-site).
+      const reach = await page.evaluate(async (o) => fetch(`${o}/api/me`, { credentials: 'include' }).then(() => 'reached', () => 'blocked'), O3)
+      assert(reach === 'blocked', `the app reached ${O3}`)
+    } finally {
+      await page.close()
+    }
+    // bob is not in the project: no link; and the address itself, without the cookie, says to sign in.
+    const bob = await B.ctx.newPage()
+    try {
+      const r = await bob.goto(`${O3}/api/open?w=${FA}&path=jot/index.html`)
+      assert(r.status() === 404, `bob's Open: ${r.status()}`)
+      const d = await bob.goto(`http://${HOST}/jot/index.html`)
+      assert(d.status() === 403 && /Only the people in that project can open it/.test(await bob.content()), `bob at the address: ${d.status()}`)
+    } finally {
+      await bob.close()
+    }
+    return 'signed up, reloaded, restarted: still signed in with the entry; cookies host-only and HttpOnly; bob refused'
+  } finally {
+    fd3.kill('SIGTERM')
+    spawnSync(CTR, ['exec', `ola-${FA}`, 'rm', '-rf', '/work/jot'])
+  }
+})
 
 await check('a viewer reads but cannot upload, delete or run', async () => {
   const base = { cookie: v.cookie, csrf: v.csrf, ws: FA }

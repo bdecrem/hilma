@@ -778,7 +778,7 @@ export function loadKeys(dir) {
   const root = Buffer.from(readFileSync(file, 'utf8').trim(), 'hex')
   if (root.length !== 32) throw new Error('frontdesk.key is not 32 bytes of hex')
   const sub = (label) => createHmac('sha256', root).update(label).digest()
-  return { names: sub('ola names v1'), csrf: sub('ola csrf v1'), known: sub('ola known device v1') }
+  return { names: sub('ola names v1'), csrf: sub('ola csrf v1'), known: sub('ola known device v1'), app: sub('ola app access v1') }
 }
 
 /** The keyed hash of a file name within one workspace. */

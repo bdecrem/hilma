@@ -2,7 +2,7 @@
 // relative assets (css, js, images, data files beside it) working.
 //
 // A model wrote that page, so it is treated as hostile. The proper home for it is a separate
-// registrable domain per workspace (README, "The preview origin"); until that exists, this is the
+// registrable domain per workspace (appdomain.mjs, OLA-576, used when OLA_FD_APP_DOMAIN is set); without it, this is the
 // strongest arrangement we found on one origin. Three layers, each enough on its own for what it
 // covers:
 //

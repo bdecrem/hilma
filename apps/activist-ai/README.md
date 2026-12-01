@@ -618,13 +618,10 @@ in circles. Proven in WebKit (Playwright's build, not Safari itself); `test/unit
 the https cookie is unchanged. A browser that drops the cookie anyway is told so, not that the
 passkey failed.
 
-**The preview origin (not in this milestone).** Apart from "Open" above, nothing a workspace makes
-is served from this origin as a page: downloads are `attachment` with a `sandbox` CSP. Sites and previews the
-agent builds will be served from a **separate registrable domain** (for example
-`ola-preview.net`, not `preview.ola.cx`: a subdomain is the same site, so SameSite=Strict
-cookies would be sent to it and its pages could be "same-site" to the app), each preview on its
-own subdomain, with a sandboxed CSP, no cookies of ours, and access by a short-lived signed
-link minted here for members. The seam is the "Open" action on a thing; today it downloads. Published pages, which are public by design, are another matter: they are on `sites.ola.cx`, served by Vercel, never by this front desk (see [Publish](#publish-pages-on-the-public-web-2026-11-19-ola-209)).
+**Pages at their own address.** With `OLA_FD_APP_DOMAIN` set, Open on a page no longer uses the
+grant above: it sends the person to the project's own address on a second domain, where an app can
+keep its own sign-in and data. See [Apps with their own address: ola-app.cx](#apps-with-their-own-address-ola-appcx-2026-11-30-ola-576).
+Published pages, which are public by design, are another matter: they are on `sites.ola.cx`, served by Vercel, never by this front desk (see [Publish](#publish-pages-on-the-public-web-2026-11-19-ola-209)).
 
 **The project view** (M4; v0.1 shows only what is really there: no made-up examples, an empty
 project says so and points at Ask Ola, every other file is listed with its size and a download)
@@ -2767,6 +2764,120 @@ an **Open \<name\>** for every other kind. A citation in the agreed form, writte
 the file at that page (`web/src/lib/cite.ts`; any other link form stays text). The project home
 lists what Ola made in groups: Pages, Charts and images, Tables, Documents. AGENTS.md also asks for
 drawings to be drawn in code as SVG.
+
+## Apps with their own address: ola-app.cx (2026-11-30, OLA-576)
+
+Bart asked whether a person on ola.cx could ever get something as rich as the night city builder (sign
+up, saved towns). Under `/v/<grant>/` a page has an opaque origin: no cookies, no storage, so it can
+keep nobody signed in and remember nothing. He bought **ola-app.cx** for this.
+
+**Why a second domain.** A subdomain of ola.cx would be the same *site* as app.ola.cx: SameSite
+cookies would flow between them and a page a model wrote could act on the person's Ola sign-in.
+ola-app.cx is another site. The Ola cookie (`__Host-ola`, SameSite=Strict) is never sent with a
+request an app starts, `/api` and `/oc` refuse every cross-site request (Sec-Fetch-Site), and
+app.ola.cx sends no CORS headers. Each project has its own host, `<project>.ola-app.cx`, so its
+cookies and storage are its own origin's.
+
+**What a person sees.**
+1. Ola builds an app in the project as usual (a folder with `index.html`, and `server.py` when it
+   needs a server).
+2. Open on any page (website; a signed-in Mac or iPhone can ask `GET
+   /api/device/w/<project>/api/open-link?path=` for the same address, which the apps do not call
+   yet) opens `https://<project>.ola-app.cx/<path>` in a new tab.
+3. There it is a real website: its own cookies and localStorage; with a `server.py`, its own routes
+   (sign-up, saving) work and its data stays in the project, in `<folder>/.data`.
+4. A reload, or Open again tomorrow: still signed in to the app, the entries are there.
+5. Only members of the project get in. Anyone else, or a link that ran out, reads: "This app belongs
+   to a project in Ola. Only the people in that project can open it: sign in at app.ola.cx, go to the
+   project and press Open on it there."
+6. Nothing on ola-app.cx can read or act on app.ola.cx as the person, and one project's address
+   cannot read another's (the list below).
+
+**How a request travels.**
+
+```
+browser ─ ngrok edge (tls://*.ola-app.cx, passed through) ─ PROXY v1 ─► ops/tls.mjs :4743
+   SNI <project>.ola-app.cx → the *.ola-app.cx certificate; Host must equal the SNI (else 421)
+   ─ PROXY v1 ─► front desk :4700, Host <project>.ola-app.cx → frontdesk/appdomain.mjs
+      a file:      ola-get in the project's sealed computer (as Open reads files)
+      its server:  container exec … socat to 127.0.0.1:<port> in the same computer
+```
+
+The TLS front picks the certificate by SNI (`OLA_TLS_APP_DOMAIN=ola-app.cx`,
+`OLA_TLS_APP_CERT_DIR`, default `~/.ola/tls-app/current`), keeps the client's `Authorization` (it is
+the app's own) and never asks the gate's passcode there. An apps Host on app.ola.cx's connection, or
+another Host on an app's connection, is 421, so a request is never steered between the two sites.
+When the apps' certificate does not load, their names are refused and app.ola.cx goes on as before.
+
+**The access link.** `GET /api/open` (a signed-in member, a page) answers a 303 to
+`https://<project>.ola-app.cx/_ola/enter?t=<link>`: signed with a key only the front desk holds
+(`frontdesk.key`, label `ola app access v1`), good for 60 seconds, once, from the address that asked,
+for that project only. `/_ola/enter` sets the access cookie `__Host-olaapp` on that host alone
+(HttpOnly, Secure, SameSite=Lax, Path=/, no Domain, 7 days), signed the same way and tied to the
+person's Ola session (or their signed-in Mac): sign-out, the session's end or idle limit, removal
+from the team and a closed project end it at the next request. Then a page of ours with no script
+moves on by a meta refresh, so the request that follows is same-origin. No table: it is all signed
+values and one in-memory list of used links. `/_ola/*` never reaches an app.
+
+**Headers on ola-app.cx.** `Content-Security-Policy: default-src 'self'; script-src 'self'
+'unsafe-inline'; … connect-src 'self'; form-action 'self'; frame-ancestors 'self'` (the app may
+fetch only its own address), `X-Frame-Options: SAMEORIGIN`, COOP and CORP same-origin, HSTS, the
+same Permissions-Policy as the app. A request started by another page (Sec-Fetch-Site other than
+same-origin or none: another project's app is the same site) is refused before the cookie is read; a
+navigation from elsewhere gets the "open it from Ola" page. Hidden names (`.data`, opencode's files)
+are never served nor passed to a server.
+
+**Cookies an app sets.** Each `Set-Cookie` from an app's server becomes a `__Host-<name>` cookie of
+its own host (Secure, Path=/, no Domain); one with a Domain wider than the host, or the access
+cookie's name, is dropped. On the way in, only `__Host-` cookies reach the app (without the prefix),
+never the access cookie. So a cookie another project's page writes for all of ola-app.cx (which a
+browser allows from script) never reaches this app's server, and no app can overwrite the access
+cookie.
+
+**The server convention.** A folder at the top of the project with a `server.py` is an app with a
+server: Python 3's standard library (the sealed computer has no Node), listening on 127.0.0.1 at
+`PORT`, keeping its data under `DATA_DIR` (`/work/<folder>/.data`). Every request under
+`/<folder>/` that is not a file there, and every request but GET and HEAD, goes to it with the
+folder's name taken off the front (`/journal/api/save` arrives as `/api/save`), so the page asks
+with relative paths (`fetch('api/save')`). It runs inside the project's sealed computer (no
+network) as the agent's user, ports from 4300, at most 4 per project; the front desk starts it on
+the first request (a small Python wrapper says when the port answers, 15 seconds at most), and it
+stops when the project stops (the exec ends with it), when the front desk lets go, or when Open is
+pressed on the app again (so the newest code runs; its data stays). A request to it counts as use of
+the project. The big build's planner is told this in one fact line in `workspace/ola-build` (it goes
+into the sealed computer with the next image).
+
+**The certificate.** One for `ola-app.cx` and `*.ola-app.cx`, by DNS-01 at `_acme-challenge.ola-app.cx`
+through Namecheap (`ops/dns.mjs` with `OLA_DNS_DOMAIN=ola-app.cx OLA_DNS_MIN_RECORDS=1`; the zone
+holds one record, `*` CNAME to ngrok's target; no `_acme-challenge` CNAME to ngrok: we pass TLS
+through and issue our own). `ops/cert.mjs` has both certificates in one table (`CERTS`); `renew`
+renews each at 30 days or fewer and fails if either fails; `renew --only ola-app.cx` renews one; the
+server's commands take `--name`. Its key is made on the server (`~/.ola/tls-app/<date>/key.pem`) and
+never leaves it; after a renewal it checks what `check.ola-app.cx:443` serves (`OLA_CERT_APPS_CHECK`).
+The same daily job `cx.ola.cert` renews it. `install-job` now writes the job's `OLA_CERT_*` settings
+from its environment into the plist (it used to drop them).
+
+**Turning it on (the lead's deploy).** On the server: the certificate installed (`cert.mjs renew
+--only ola-app.cx`), `OLA_TLS_APP_DOMAIN=ola-app.cx` in `~/.ola/tls.env`, `OLA_FD_APP_DOMAIN=ola-app.cx`
+in `~/.ola/frontdesk.env`, the tunnel restarted with the new `ops/ngrok.yml` (endpoint `ola-apps`,
+`tls://*.ola-app.cx`, reserved on the ngrok account), the TLS front and the front desk restarted.
+Without `OLA_FD_APP_DOMAIN`, Open is exactly as before.
+
+**Tests.** `node --test frontdesk/test/appdomain.test.mjs` (host routing, the access link made,
+used, used twice, from another address, on another project's host, expired; the cookie and
+sign-out and removal; requests from another page; the cookie rule; a server reached through a stand-in
+exec), `node --test ops/tls-test.mjs` (the apps' certificate by SNI, the Host rules, no gate), and in
+`frontdesk/check.mjs` (VMs) "apps with their own address": a made-up journal with a `server.py` in
+Chromium, sign up, a reload, Open again (its server restarts), still signed in with the entry; the
+cookies host-only and HttpOnly; Ola's address out of the page's reach; bob refused.
+
+**Not in it yet.** The Mac and iPhone apps do not call the open-link route (they show pages as
+before). A page can still carry what it can read out by navigating its own tab to another site
+(no CSP stops a top-level navigation), by WebRTC or by DNS prefetch: under `/v/` the wrapper's
+frame stopped the first. A cookie set from script for all of ola-app.cx reaches every project's
+pages in the browser (not their servers); ola-app.cx on the Public Suffix List would close that. No
+WebSockets. The app's own sign-in is the app's (Ola does not know its users). Each project's servers
+share its four exec lanes with its files.
 
 ## Publish: pages on the public web (2026-11-19, OLA-209)
 

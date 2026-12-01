@@ -18,7 +18,8 @@
 //      that workspace's desk socket, with the workspace's opencode password added here.
 // Pages the agent builds are never served as documents of this origin: "Open" shows them under
 // /v/<grant>/ with an opaque origin, a path-limited CSP and a wrapper that holds their navigation
-// (views.mjs, which says why); a separate origin per workspace comes later (README).
+// (views.mjs, which says why), or with OLA_FD_APP_DOMAIN set at the project's own address on a
+// second domain (appdomain.mjs).
 import { createHash, randomUUID } from 'node:crypto'
 import fs from 'node:fs'
 import http from 'node:http'
@@ -30,7 +31,8 @@ import { audit, nameRef, openDb, loadKeys } from './db.mjs'
 import { addressKey, makeAuth, parseCookie } from './auth.mjs'
 import { minLength } from './passwords.mjs'
 import { makeWorkspaces } from './workspaces.mjs'
-import { makeViews } from './views.mjs'
+import { kindOf, makeViews } from './views.mjs'
+import { appDomainConfig, makeAppDomain, slugOfHost } from './appdomain.mjs'
 import { NAMES_CLAUDE, claudeConfig, makeClaude } from './claude.mjs'
 import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
@@ -90,6 +92,8 @@ export function config(env = process.env) {
   }
   return {
     origin: origin.origin,
+    // Apps with their own address (appdomain.mjs, OLA-576): OLA_FD_APP_DOMAIN, e.g. ola-app.cx.
+    app: appDomainConfig(env, origin.origin),
     host,
     port: num('OLA_FD_PORT', Number(origin.port || 4700), 0, 65535),
     data: env.OLA_FD_DATA ?? path.join(os.homedir(), '.ola-frontdesk'),
@@ -392,6 +396,8 @@ export function makeFrontDesk(cfg = config()) {
   // A grant answers only the addresses it knows (OLA-96): the one that opened it, and one that
   // brings the opener's own session cookie.
   const views = makeViews({ cfg, db, keys, auth, membership, workspaces, clientOf, sessionIdOf: (req) => auth.session(req)?.id ?? null })
+  // Apps with their own address (OLA-576): with the apps' domain set, Open on a page goes there.
+  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   // The note at a big build's end (OLA-575): a message the model reads as the server's, not the person's (opencode's
@@ -1313,6 +1319,15 @@ export function makeFrontDesk(cfg = config()) {
     // The front desk's look at the files before a publish yes (OLA-325): the apps' card shows the
     // same sizes, left-out line and warnings as the website's sheet, and its yes the fingerprint.
     const sitePreview = req.method === 'GET' && rest === '/api/site/preview'
+    // A page's own address for a signed-in device to open in the browser (OLA-576): {url}, the same
+    // short-lived link the website's Open sends a person to.
+    if (m && req.method === 'GET' && rest === '/api/open-link') {
+      const ws = membership(dev.personId, m[1])
+      const rel = url.searchParams.get('path') ?? ''
+      if (!appdomain || !ws || kindOf(rel) !== 'page' || !workspaces.validRel(rel) || rel.split('/').some((x) => x.startsWith('.'))) return json(res, 404, NOT_FOUND)
+      if (ws.status !== 'active') return json(res, 423, CLOSED)
+      return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
+    }
     if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
     req.headers['x-ola-workspace'] = m[1]
@@ -1397,6 +1412,9 @@ export function makeFrontDesk(cfg = config()) {
   async function handle(req, res) {
     // A request pipelined behind one already refused and closing is not answered.
     if (lingering(req)) return req.socket.destroy()
+    // A project's own address under the apps' domain (appdomain.mjs): its own checks and headers.
+    const appSlug = slugOfHost(cfg.app, req.headers.host)
+    if (appSlug !== undefined) return appdomain.handle(req, res, appSlug)
     secure(res, https)
     if (req.headers.host !== originHost) return json(res, 421, { error: 'wrong_host' })
     const url = new URL(req.url ?? '/', cfg.origin)
@@ -1470,7 +1488,7 @@ export function makeFrontDesk(cfg = config()) {
         return json(res, 404, NOT_FOUND)
       }
       // "Open" on a page: a navigation from the app (same-origin, so the Strict cookie came along).
-      if (p === '/api/open' && req.method === 'GET') return views.open(req, res, sess, url)
+      if (p === '/api/open' && req.method === 'GET') return appdomain && kindOf(url.searchParams.get('path') ?? '') === 'page' ? appdomain.open(req, res, sess, url) : views.open(req, res, sess, url)
       // The Quality page (admins only): comparisons over time, Ola against Claude, the copies; and
       // the weekly number as a small JSON for the lead's board.
       if ((p === '/api/quality' || p === '/api/quality/weekly') && req.method === 'GET') {
@@ -1523,7 +1541,7 @@ export function makeFrontDesk(cfg = config()) {
 
     // ---------------------------------------------- the page
     // Only the built app. Nothing a workspace made is ever served from this origin: a site or
-    // preview the agent builds gets its own origin (see README, "The preview origin").
+    // preview the agent builds gets its own origin (appdomain.mjs, README "Apps with their own address").
     if (req.method !== 'GET' && req.method !== 'HEAD') return json(res, 405, { error: 'method' })
     let rel = '/'
     try {
@@ -1631,7 +1649,7 @@ export function makeFrontDesk(cfg = config()) {
       const tick = () => (active.size === 0 || Date.now() >= until ? resolve(active.size) : setTimeout(tick, 25))
       tick()
     })
-  return { server, listener, db, cfg, workspaces, views, claude, hosted, jobs, compare, devices, sites, drain, close: () => (madeBy.close(), devices.close(), compare.close(), jobs.close(), claude.close(), hosted.close(), workspaces.close(), web.close(), listener.close(), listener !== server && server.close(), db.close()) }
+  return { server, listener, db, cfg, workspaces, views, appdomain, claude, hosted, jobs, compare, devices, sites, drain, close: () => (appdomain?.close(), madeBy.close(), devices.close(), compare.close(), jobs.close(), claude.close(), hosted.close(), workspaces.close(), web.close(), listener.close(), listener !== server && server.close(), db.close()) }
 }
 
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url))) {

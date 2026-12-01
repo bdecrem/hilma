@@ -104,6 +104,8 @@
 # 2.4.2-23 (OLA-575, the big build): ola-build, a whole app built in the background as small jobs a script checks
 # (propose, the person's yes to start, status, stop; the front desk runs `ola-build run`); AGENTS.md gains its one
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
+# 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
+# its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
 # 2.4.2-14 (OLA-466, check #1 failed on 2.4.2-13: typing 7 on a 5 still gave 57 in 2 of 3 projects): ola-examples 1.4.1, the
 # grid example carries the code that makes a typed key replace a cell (select on focus, keep it on mouseup). Builds on 2.4.2-13.
 # 2.4.2-13 (OLA-466; Bart, Nov 25: 'it failed at the spreadsheet in my opinion'): AGENTS.md says text in anything a person
