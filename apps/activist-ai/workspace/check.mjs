@@ -1308,7 +1308,7 @@ print(json.dumps({"mib": n, "stopped": why}))
 {
   const bt = spawnSync('python3', ['-I', path.join(path.dirname(fileURLToPath(import.meta.url)), 'build_test.py')], { encoding: 'utf8', timeout: 120_000 })
   const last = (bt.stdout ?? '').trim().split('\n').pop()
-  t('ola-build: the plan sized to the time, jobs from its features, filler and early DONE refused, a round added when finished early, the sign-in test required; a job kept only when every test passes, diagnosed, cut smaller, ended on the last kept version (build_test.py)', bt.status === 0 && / 0 failed$/.test(last), `${last}${bt.status ? ` ${(bt.stdout ?? '').split('\n').filter((l) => l.startsWith('FAIL')).slice(0, 3).join(' | ')} ${(bt.stderr ?? '').slice(-300)}` : ''}`)
+  t('ola-build: the plan sized to the time, jobs from its features, filler and early DONE refused, a round added when finished early, the sign-in test required; a job kept only when every test passes, diagnosed, cut smaller, ended on the last kept version (build_test.py)', bt.status === 0 && / 0 failed\b/.test(last), `${last}${bt.status ? ` ${(bt.stdout ?? '').split('\n').filter((l) => l.startsWith('FAIL')).slice(0, 3).join(' | ')} ${(bt.stderr ?? '').slice(-300)}` : ''}`)
 }
 
 // ola-twin on the host against the scripted model (workspace/twin.test.mjs): a made-up copy made,
