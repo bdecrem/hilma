@@ -612,6 +612,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
     ['park', ['--test', 'ops/park-test.mjs']], // idle projects parked for the VM suites (OLA-240), seconds, no VM
     ['comeback', ['--test', 'ops/comeback-test.mjs']], // projects started again after the machine restarts (OLA-101), seconds, no VM
     ['speed', ['evals/speed/test.mjs']], // the speed check's rules (OLA-456), a second, no VM, no model call
+    ['bigbuild', ['evals/bigbuild/test.mjs']], // the long big-build check's rules (OLA-575), a second, no VM, no model call
     // OLA-464: an ordinary update runs these in place of the web and front desk suites (ops/select.mjs, quickForm)
     ['web-unit', ['ops/unit.mjs', 'web']], // web/test, about a second, no browser
     ['frontdesk-unit', ['ops/unit.mjs', 'frontdesk']], // frontdesk/test, under a minute, no VM
@@ -1033,6 +1034,19 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
     const fd = openSync(path.join(dir, `run-${short}.log`), 'a')
     spawn(NODE, [speed, '--after-deploy', '--changed', list], { cwd: code, detached: true, stdio: ['ignore', fd, fd], env: { ...process.env, OLA_TURN_HELD: '' } }).unref()
     say(`speed check: started in the background, log ~/ola-speed/run-${short}.log`)
+  }
+  // The long big-build check (OLA-575): one real 45-minute big build as a made-up person, after an
+  // update that changed the big build (evals/bigbuild/lib.mjs TRIGGERS); never beside a person's build.
+  // Result in ~/ola-bigbuild/history.log. OLA_BIGBUILD_AFTER_DEPLOY=0 leaves it out.
+  const bigbuild = path.join(code, 'evals/bigbuild/run.mjs')
+  if (process.env.OLA_BIGBUILD_AFTER_DEPLOY !== '0' && existsSync(bigbuild)) {
+    const dir = path.join(homedir(), 'ola-bigbuild')
+    mkdirSync(dir, { recursive: true })
+    const list = path.join(dir, `changed-${short}.json`)
+    writeFileSync(list, JSON.stringify(changed))
+    const fd = openSync(path.join(dir, `run-${short}.log`), 'a')
+    spawn(NODE, [bigbuild, '--after-deploy', '--changed', list], { cwd: code, detached: true, stdio: ['ignore', fd, fd], env: { ...process.env, OLA_TURN_HELD: '' } }).unref()
+    say(`big build check: started in the background, log ~/ola-bigbuild/run-${short}.log`)
   }
   out.end()
 }

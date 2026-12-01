@@ -7,9 +7,9 @@
 // web search or a download ("Allow once" / "Always in this project" / "Not now"), with one line on
 // what leaves the machine. "Always in this project" is kept by the front desk for the project,
 // shown and reversible in Settings; the gateway enforces it.
-import { createEffect, createSignal, For, Show } from 'solid-js'
-import { DeskError, site, type SitePreview } from '../lib/api.ts'
-import type { Approval, Problem, PublishCard } from '../lib/types.ts'
+import { createEffect, createSignal, For, onCleanup, Show } from 'solid-js'
+import { DeskError, jobs, site, type SitePreview } from '../lib/api.ts'
+import type { Approval, Build, Problem, PublishCard } from '../lib/types.ts'
 import type { Ola } from '../lib/ola.ts'
 import { ProblemBox } from './Drawer.tsx'
 import { publishWithPlan } from '../../server/cards.mjs'
@@ -54,6 +54,7 @@ export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
       <Show when={a()}>
         {(ap) => (
           <div class="sheet-inner">
+            <Show when={!ap().build} fallback={<BuildAsk id={ap().build!} busy={busy()} reply={reply} first={(b) => (first = b)} />}>
             <Show when={!ap().publish} fallback={<PublishAsk approval={ap()} />}>
             <Show when={ap().card?.kind !== 'unpublish'} fallback={<TakeDownAsk card={ap().card!} busy={busy()} reply={reply} first={(b) => (first = b)} />}>
             <Show
@@ -119,6 +120,7 @@ export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
             </Show>
             </Show>
             </Show>
+            </Show>
           </div>
         )}
       </Show>
@@ -151,6 +153,77 @@ function ApprovalItem(props: { label: string; detail: string | null; action: str
         </Show>
       </Show>
     </li>
+  )
+}
+
+/** "About 2 hours", as ola-build says a time. */
+function about(minutes: number | null | undefined) {
+  const m = Math.max(0, Math.round(minutes ?? 0))
+  if (m < 90) return `${m} minute${m === 1 ? '' : 's'}`
+  return `${String(Math.round(m / 30) / 2)} hours`
+}
+
+/**
+ * A big build's yes (OLA-575): the person sees the plan before saying yes (the app's name, its rounds
+ * with their features, how many, how long). While the plan is being written the card says so and the
+ * yes waits for it; the front desk starts nothing before the plan is there either.
+ */
+function BuildAsk(props: { id: string; busy: boolean; reply: (d: 'once' | 'reject') => void; first: (b: HTMLButtonElement) => void }) {
+  const [build, setBuild] = createSignal<Build | null>(null)
+  const [unread, setUnread] = createSignal(false)
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const load = async () => {
+    try {
+      const r = await jobs.buildPlan(props.id)
+      setBuild(r.build)
+      setUnread(false)
+      if (r.build.plan?.state === 'writing') timer = setTimeout(() => void load(), 3000)
+    } catch {
+      setUnread(true)
+      timer = setTimeout(() => void load(), 5000)
+    }
+  }
+  void load()
+  onCleanup(() => clearTimeout(timer))
+  const plan = () => build()?.plan ?? null
+  const ready = () => plan()?.state === 'ready'
+  return (
+    <>
+      <h2 id="approval-title" class="sheet-title">
+        {ready() ? `Ola wants to build ${plan()!.name} in the background` : 'Ola wants to start a big build in the background'}
+      </h2>
+      <p id="approval-why" class="sheet-lede">
+        {ready()
+          ? `${plan()!.features} features in ${plan()!.rounds?.length ?? 0} rounds, about ${about(build()!.minutes)}. It runs in a folder of its own, ${build()!.folder ?? 'a new one'}, where the plan is too (PLAN.md); you can stop it under Jobs.`
+          : plan()?.state === 'failed'
+            ? `There is no plan to build: ${plan()!.note ?? 'it could not be written.'}`
+            : unread()
+              ? 'The plan could not be read just now. Trying again.'
+              : 'Writing the plan. It takes a minute or two; the yes waits for it.'}
+      </p>
+      <Show when={ready()} fallback={<p class="build-writing">{plan()?.state === 'failed' ? '' : 'Writing the plan…'}</p>}>
+        <Show when={plan()!.summary}>
+          <p class="build-writing">{plan()!.summary}</p>
+        </Show>
+        <ol class="build-rounds">
+          <For each={plan()!.rounds ?? []}>
+            {(r) => (
+              <li>
+                <strong>{r.name}:</strong> {r.features.join(', ')}
+              </li>
+            )}
+          </For>
+        </ol>
+      </Show>
+      <div class="sheet-actions">
+        <button type="button" class="primary-button" ref={props.first} disabled={props.busy || !ready()} onClick={() => props.reply('once')}>
+          Yes, build it
+        </button>
+        <button type="button" class="ghost-button on-paper danger" disabled={props.busy} onClick={() => props.reply('reject')}>
+          Not now
+        </button>
+      </div>
+    </>
   )
 }
 

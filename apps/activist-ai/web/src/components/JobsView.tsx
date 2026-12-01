@@ -164,7 +164,10 @@ function BuildCard(props: { build: Build; canRun: boolean; onChange: () => void 
   const b = () => props.build
   const [busy, setBusy] = createSignal(false)
   const [problem, setProblem] = createSignal<Problem | null>(null)
-  const pct = () => (b().planned ? Math.round((b().kept / b().planned) * 100) : 0)
+  // The plan's features when the build has a plan (OLA-575); jobs for one from an older computer.
+  const done = () => (b().features ? (b().built ?? 0) : b().kept)
+  const all = () => (b().features ? b().features! : b().planned)
+  const pct = () => (all() ? Math.round((done() / all()) * 100) : 0)
   const stop = async () => {
     setBusy(true)
     setProblem(null)
@@ -190,14 +193,14 @@ function BuildCard(props: { build: Build; canRun: boolean; onChange: () => void 
       </div>
       <Show when={b().state !== 'proposed'}>
         <div class="job-progress">
-          <div class="bar" role="progressbar" aria-valuemin={0} aria-valuemax={b().planned} aria-valuenow={b().kept} aria-label={`${b().kept} of ${b().planned} jobs built`}>
+          <div class="bar" role="progressbar" aria-valuemin={0} aria-valuemax={all()} aria-valuenow={done()} aria-label={`${done()} of ${all()} ${b().features ? 'features' : 'jobs'} built`}>
             <span class="bar-fill" style={{ width: `${pct()}%` }} />
           </div>
           <p class="job-counts">
             <strong>
-              {num(b().kept)} of {num(b().planned)}
+              {num(done())} of {num(all())}
             </strong>{' '}
-            planned jobs built and checked
+            {b().features ? 'features built' : 'planned jobs built and checked'}
             <Show when={b().state === 'running' && b().secondsLeft !== null}> · {duration(b().secondsLeft)} left</Show>
             <Show when={b().folder && b().kept}> · in the folder {b().folder}</Show>
           </p>

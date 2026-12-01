@@ -55,8 +55,8 @@ function desk() {
   db.prepare("INSERT INTO teams (slug, name, created_at) VALUES ('tea', 'T', 0)").run()
   const wsId = Number(db.prepare("INSERT INTO workspaces (slug, name, team_id, status, created_at) VALUES ('p-one', 'One', 1, 'active', 0)").run().lastInsertRowid)
   db.prepare("INSERT INTO people (handle, display_name, status, webauthn_user_id, created_at) VALUES ('ann', 'Ann', 'active', randomblob(16), 0)").run()
-  const vm = { state: 'proposed', heartbeatAge: null, sets: [] }
-  const summary = () => ({ id: ID, state: vm.state, title: 'a city game', folder: 'city-game', minutes: 25, kept: 2, planned: 3, tries: 4, rejected: 1, secondsLeft: 600, heartbeatAge: vm.heartbeatAge, note: 'Building job 3.', outcome: vm.state === 'done' ? 'Finished: 2 of 3 planned jobs built and checked; the app is in city-game/.' : 'Running.' })
+  const vm = { state: 'proposed', heartbeatAge: null, sets: [], plan: { state: 'ready', name: 'Tiny Town', summary: 'A town.', features: 3, minutes: 25, rounds: [{ n: 1, name: 'The core', features: ['roads', 'houses', 'a clock'] }] } }
+  const summary = () => ({ id: ID, state: vm.state, title: 'a city game', folder: 'city-game', minutes: 25, kept: 2, planned: 3, tries: 4, rejected: 1, secondsLeft: 600, heartbeatAge: vm.heartbeatAge, note: 'Building job 3.', outcome: vm.state === 'done' ? 'Finished: 2 of 3 planned jobs built and checked; the app is in city-game/.' : 'Running.', features: 3, built: 2, plan: vm.plan })
   const runners = []
   const notes = []
   const file = path.join(mkdtempSync(path.join(tmpdir(), 'ola-bb-g-')), 'gateway-batch')
@@ -144,4 +144,24 @@ test('the VM’s word is typed and capped; the note says it is not the person', 
   assert.ok(b.title.length <= 160 && !b.title.includes('<'))
   assert.equal(b.kept, 0)
   assert.match(endNote({ title: 't', outcome: 'Stopped.', folder: 'a' }), /^From Ola's server, not the person/)
+})
+
+test('the yes waits for the plan: while it is written nothing starts; the card reads the plan from /api/build-plan', async () => {
+  const d = desk()
+  const w = { id: d.wsId, slug: 'p-one', role: 'member' }
+  d.vm.plan = { state: 'writing', note: null }
+  const r = await d.jobs.buildYes(w, 1, 'ses_1', ID)
+  assert.equal(r.ok, false)
+  assert.match(r.message, /still being written/)
+  assert.deepEqual(d.vm.sets.at(-1).slice(1, 3), ['refused', '--note'])
+  assert.equal(d.db.prepare('SELECT count(*) AS n FROM batch_jobs').get().n, 0)
+  d.vm.plan = { state: 'ready', name: 'Tiny <b>Town</b>', features: 3, minutes: 25, rounds: [{ n: 1, name: 'The core', features: ['roads', 'houses', 'a clock'] }] }
+  const card = await d.jobs.buildPlan(w, ID)
+  assert.equal(card.status, 200)
+  assert.equal(card.body.build.plan.name, 'Tiny bTown/b')
+  assert.deepEqual(card.body.build.plan.rounds[0].features, ['roads', 'houses', 'a clock'])
+  assert.deepEqual([card.body.build.features, card.body.build.built], [3, 2])
+  assert.equal((await d.jobs.buildPlan(w, 'nope')).status, 404)
+  assert.deepEqual(await d.jobs.buildYes(w, 1, 'ses_1', ID), { ok: true })
+  d.jobs.close()
 })

@@ -1300,7 +1300,7 @@ code {
   max-height: calc(100dvh - 2 * var(--s5));
 }
 /* A sheet that asks (approval, publish) carries the "needs you" edge; the others do not. */
-.sheet:has(.approval-items, .web-title, .publish-choice, .publish-files) {
+.sheet:has(.approval-items, .web-title, .publish-choice, .publish-files, .build-rounds, .build-writing) {
   border-top: 2px solid var(--vermilion);
 }
 .sheet[open] {
@@ -1343,6 +1343,29 @@ code {
 .approval-label {
   font-weight: 600;
   font-size: 16px;
+}
+/* A big build's plan on its yes card (OLA-575): the rounds and their features, compact. */
+.build-rounds {
+  margin-top: var(--s4);
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--s2);
+  max-height: 40dvh;
+  overflow-y: auto;
+  border-top: 1px solid var(--hairline);
+  padding-top: var(--s3);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.build-rounds strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.build-writing {
+  margin-top: var(--s4);
+  color: var(--ink-2);
 }
 .sheet-actions {
   margin-top: var(--s5);

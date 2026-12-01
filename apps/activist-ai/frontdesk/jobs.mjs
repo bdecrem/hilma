@@ -128,7 +128,24 @@ export function cleanBuild(b) {
     heartbeatAge: num(b.heartbeatAge),
     note: plain(b.note, 300),
     outcome: plain(b.outcome, 400) ?? '',
+    // The plan (OLA-575): how many features, how many built; the yes card shows its outline before the yes.
+    features: int(b.features) ?? 0,
+    built: int(b.built) ?? 0,
+    dropped: int(b.dropped) ?? 0,
+    minFeatures: int(b.minFeatures),
+    signinNeeded: b.signinNeeded === true,
+    signinOk: b.signinOk === true,
+    plan: cleanPlan(b.plan),
   }
+}
+
+/** The plan's outline as the VM tells it: its state, the app's name, the rounds with their feature names (capped). */
+export function cleanPlan(p) {
+  if (!p || typeof p !== 'object') return { state: 'writing', note: null }
+  const state = ['writing', 'ready', 'failed'].includes(p.state) ? p.state : 'failed'
+  if (state !== 'ready') return { state, note: plain(p.note, 300) }
+  const rounds = (Array.isArray(p.rounds) ? p.rounds : []).slice(0, 12).map((r) => ({ n: int(r?.n) ?? 0, name: plain(r?.name, 60) ?? '', features: (Array.isArray(r?.features) ? r.features : []).slice(0, 40).map((f) => plain(f, 60) ?? '').filter(Boolean) }))
+  return { state, name: plain(p.name, 80) ?? '', summary: plain(p.summary, 300) ?? '', features: int(p.features) ?? 0, minutes: int(p.minutes), rounds }
 }
 
 /** What Ola's model is told when a build ends, in the conversation that started it (a note, not the person's words). */
@@ -342,6 +359,8 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
       return { ok: false, message: e?.code === 'NO_JOB' ? 'That build is not in this project.' : 'The build could not be read just now.' }
     }
     if (!b || b.state !== 'proposed') return { ok: false, message: 'That build has already started or ended.' }
+    // The person says yes to a plan they have seen: none starts before it is written (OLA-575).
+    if (b.plan?.state !== 'ready') return no(b.plan?.state === 'failed' ? `There is no plan to build: ${b.plan.note ?? 'it could not be written.'}` : 'The plan is still being written. Say yes once it shows.')
     if (db.prepare("SELECT 1 FROM batch_jobs WHERE workspace_id = ? AND state IN ('trial', 'running')").get(w.id)) return no('Another job is running in this project. Stop it under Jobs, or wait for it to end, then ask again.')
     if (rowOf(w.id, job)) return no('That build was started before.')
     await buildTool.api(w.slug, ['set', '--job', job, '--state', 'running', '--web', webModeOf(w.slug) === 'always' ? 'always' : 'ask'])
@@ -353,6 +372,18 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     tick().catch(() => {})
     log(`${w.slug}: a big build started from the conversation`)
     return { ok: true }
+  }
+
+  /** One build's summary with its plan, for the yes card (GET /api/build-plan?id=): any member of the project. */
+  async function buildPlan(w, job) {
+    if (!JOB.test(job ?? '')) return { status: 404, body: { error: 'not_found' } }
+    try {
+      const b = cleanBuild(await vmBuild(w.slug, ['status', '--job', job]))
+      return b ? { status: 200, body: { build: b } } : { status: 502, body: { error: 'job_failed', message: 'The build could not be read just now.' } }
+    } catch (e) {
+      if (e?.code === 'NO_JOB') return { status: 404, body: { error: 'not_found', message: 'That build is not in this project.' } }
+      throw e
+    }
   }
 
   /** Stop, under Jobs: the build's runner ends within seconds; the note at the end follows as for any end. */
@@ -500,6 +531,7 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     act,
     tick,
     buildYes,
+    buildPlan,
     /** Whether a job is going in this project (it is activity: the idle stop waits). */
     running: (wsId) => Boolean(db.prepare("SELECT 1 FROM batch_jobs WHERE workspace_id = ? AND state IN ('trial', 'running')").get(wsId)),
     close() {

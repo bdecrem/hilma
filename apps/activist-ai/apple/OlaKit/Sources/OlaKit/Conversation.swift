@@ -71,6 +71,10 @@ public struct Approval: Identifiable, Equatable, Sendable {
   /// The big build's start (OLA-579): one yes, once, as the front desk counts it; no "for the rest
   /// of this session".
   public var isBuild = false
+  /// The build's id, and its plan once the front desk has read it (OLA-575): the card shows the plan
+  /// before the yes, and the yes waits while the plan is being written.
+  public var buildID: String?
+  public var buildPlan: BuildPlanCard?
   /// The front desk is looking at those files now (the card shows its `checking` line, no yes yet).
   public var lookingAtFiles = false
   public init(id: String, sessionID: String, action: String, title: String, items: [ApprovalItem], stepID: String?) {
@@ -88,6 +92,51 @@ public struct Approval: Identifiable, Equatable, Sendable {
     note = Plain.webNote(action: d["action"].str, resources: d["resources"].array.map(\.str))
     card = Plain.publishCard(action: d["action"].str, resources: d["resources"].array.map(\.str), dir: dir, cloudProject: cloudProject)
     isBuild = Plain.buildStart(action: d["action"].str, resources: d["resources"].array.map(\.str)) != nil
+    buildID = isBuild ? Plain.buildStart(action: d["action"].str, resources: d["resources"].array.map(\.str))?.split(whereSeparator: \.isWhitespace).dropFirst(2).first.map(String.init) : nil
+  }
+}
+
+/// A big build's plan as its yes card shows it (OLA-575; the front desk's `GET /api/build-plan`,
+/// the same the website reads): the app's name, its rounds with their features, how many, how long.
+public struct BuildPlanCard: Equatable, Sendable {
+  public struct Round: Equatable, Sendable { public var name: String; public var features: [String] }
+  public var state: String
+  public var name: String
+  public var summary: String
+  public var features: Int
+  public var minutes: Int
+  public var folder: String?
+  public var rounds: [Round]
+  public var note: String?
+  public var ready: Bool { state == "ready" }
+
+  /// From the front desk's `{build}`; nil when it is not one.
+  public init?(build b: JSON) {
+    guard b["id"].string != nil else { return nil }
+    let p = b["plan"]
+    state = ["writing", "ready", "failed"].contains(p["state"].str) ? p["state"].str : "writing"
+    name = p["name"].str
+    summary = p["summary"].str
+    features = p["features"].int ?? 0
+    minutes = b["minutes"].int ?? p["minutes"].int ?? 0
+    folder = b["folder"].string
+    rounds = p["rounds"].array.prefix(12).map { Round(name: $0["name"].str, features: $0["features"].array.map(\.str)) }
+    note = p["note"].string
+  }
+
+  /// "About 2 hours", as ola-build says a time.
+  public static func about(_ minutes: Int) -> String {
+    if minutes < 90 { return "\(minutes) minute\(minutes == 1 ? "" : "s")" }
+    let h = Double((Double(minutes) / 30).rounded()) / 2
+    return h == h.rounded() ? "\(Int(h)) hours" : "\(h) hours"
+  }
+
+  /// The card's title and line, the website's words (ApprovalSheet.tsx BuildAsk).
+  public var title: String { ready ? "Ola wants to build \(name) in the background" : "Ola wants to start a big build in the background" }
+  public var line: String {
+    if ready { return "\(features) features in \(rounds.count) rounds, about \(Self.about(minutes)). It runs in a folder of its own, \(folder ?? "a new one"), where the plan is too (PLAN.md); you can stop it under Jobs." }
+    if state == "failed" { return "There is no plan to build: \(note ?? "it could not be written.")" }
+    return "Writing the plan. It takes a minute or two; the yes waits for it."
   }
 }
 

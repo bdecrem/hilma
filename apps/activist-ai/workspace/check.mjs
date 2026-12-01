@@ -722,32 +722,36 @@ print(json.dumps(out))
     const agents = spawnSync(ws.CONTAINER, ['exec', ws.names(A).container, 'cat', '/opt/ola/config/opencode/AGENTS.md'], { encoding: 'utf8' }).stdout
     t('inside: ola-batch checks quotes across a line-break hyphen and a ligature, refuses an invented one, and keeps its own tables out of Data; AGENTS.md names it', got.ok === 'found' && got.bad === 'quote not found' && !(got.tables ?? []).some((n) => n.startsWith('batch_')) && agents.includes('ola-batch propose'), JSON.stringify(got) || r.err.slice(-200))
   }
-  // The big build (ola-build, image 2.4.2-23, OLA-575): propose writes it down and nothing starts without
-  // the front desk's yes; its tests run in the VM's Chrome with a real click, and a page that reaches for
-  // storage fails as it would under Open. The loop itself is build_test.py's (on the host, below).
+  // The big build (ola-build, OLA-575): propose writes the plan (here from a file, no model) and nothing starts
+  // without the front desk's yes; its tests run in the VM's Chrome with a real click, on a real http address with
+  // the app's own server.py, storage and cookies kept across user.reload(). The loop is build_test.py's (on the host, below).
   {
+    const plan = '# APP\\nName: Counter\\nA counter.\\n# DESIGN\\n' + 'A counter with levels and a score board, kept on the server. '.repeat(5) + '\\n## Shared\\nindex.html, server.py\\n# FEATURES\\n## Round 1 — core\\n' + Array.from({ length: 15 }, (_, i) => `${i + 1}. part ${i + 1} — it works`).join('\\n')
     const r = inside(A, [
       'import json, os, subprocess',
-      'env = dict(os.environ, OLA_BUILD_WAIT="1")',
+      `open("/work/.ola/bt-plan.txt", "w").write("${plan}")`,
+      'env = dict(os.environ, OLA_BUILD_WAIT="1", OLA_BUILD_PLAN_TEXT="/work/.ola/bt-plan.txt", OLA_BUILD_PLAN_WAIT="30")',
       'run = lambda *a, cwd=None: subprocess.run(["/opt/ola/bin/ola-build", *a], capture_output=True, text=True, env=env, cwd=cwd)',
       'p = run("propose", "make me a whole counter game with levels and a score board")',
       'bid = p.stdout.split()[3].rstrip(":")',
       's = run("start", bid)',
+      'folder = json.loads(run("api", "status", "--job", bid).stdout)["folder"]',
       'd = "/work/.ola/bt-app"',
       'os.makedirs(d, exist_ok=True)',
       'open(d + "/index.html", "w").write("<button id=add>Add</button><b id=n>0</b><script>let n=0;add.onclick=()=>{n++;document.querySelector(\'#n\').textContent=n}</script>")',
-      'open(d + "/.ola-tests.json", "w").write(json.dumps([["t1", "await user.click(\'#add\'); if (document.querySelector(\'#n\').textContent !== \'1\') throw new Error(\'no count\')"], ["t2", "localStorage.setItem(\'x\', \'1\')"]]))',
+      'open(d + "/server.py", "w").write("import http.server, os\\nclass H(http.server.BaseHTTPRequestHandler):\\n  def log_message(self, *a): pass\\n  def do_GET(self):\\n    self.send_response(200); self.end_headers(); self.wfile.write(b\'pong\')\\nhttp.server.HTTPServer((\'127.0.0.1\', int(os.environ[\'PORT\'])), H).serve_forever()\\n")',
+      'open(d + "/.ola-tests.json", "w").write(json.dumps([["t1", "await user.click(\'#add\'); if (document.querySelector(\'#n\').textContent !== \'1\') throw new Error(\'no count\')"], ["t2", "localStorage.setItem(\'x\', \'1\')\\nawait user.reload()\\nif (localStorage.getItem(\'x\') !== \'1\') throw new Error(\'storage lost\')\\nif (await (await fetch(\'api/ping\')).text() !== \'pong\') throw new Error(\'no server\')"], ["t3", "throw new Error(\'on purpose\')"]]))',
       'c = run("check", cwd=d)',
       'run("stop", bid)',
-      'subprocess.run(["rm", "-rf", d, "/work/.ola/build/" + bid])',
-      'print(json.dumps({"proposed": p.returncode, "start": s.returncode, "started": s.stdout[:80], "check": c.stdout}))',
-    ].join('\n'), { timeout: 180_000 })
+      'subprocess.run(["rm", "-rf", d, "/work/.ola/build/" + bid, "/work/" + folder, "/work/.ola/bt-plan.txt"])',
+      'print(json.dumps({"proposed": p.returncode, "plan": p.stdout[:160], "start": s.returncode, "started": s.stdout[:80], "check": c.stdout}))',
+    ].join('\n'), { timeout: 240_000 })
     let got = {}
     try {
       got = JSON.parse(r.out.trim().split('\n').pop())
     } catch {}
     const agents = spawnSync(ws.CONTAINER, ['exec', ws.names(A).container, 'cat', '/opt/ola/config/opencode/AGENTS.md'], { encoding: 'utf8' }).stdout
-    t('inside: ola-build proposes without starting, start without a yes does not start, its page tests click in Chrome and storage fails as under Open; AGENTS.md names it', got.proposed === 0 && got.start === 1 && /Not started/.test(got.started ?? '') && !/FAILED t1/.test(got.check ?? '') && /FAILED t2/.test(got.check ?? '') && agents.includes('ola-build propose'), JSON.stringify(got) || r.err.slice(-200))
+    t('inside: ola-build writes the plan at propose and starts nothing without a yes; its page tests click in Chrome with the app\'s server.py, storage kept across user.reload(); AGENTS.md names it', got.proposed === 0 && /Counter, 15 features/.test(got.plan ?? '') && got.start === 1 && /Not started/.test(got.started ?? '') && !/FAILED t1/.test(got.check ?? '') && !/FAILED t2/.test(got.check ?? '') && /FAILED t3/.test(got.check ?? '') && agents.includes('ola-build propose'), JSON.stringify(got) || r.err.slice(-200))
   }
   // Fallback to a hosted open model: the image's opencode names `ola/hosted`; the gateway serves it
   // to this VM only while the project has a grant, a one-time grant only until its moment, and the
@@ -1304,7 +1308,7 @@ print(json.dumps({"mib": n, "stopped": why}))
 {
   const bt = spawnSync('python3', ['-I', path.join(path.dirname(fileURLToPath(import.meta.url)), 'build_test.py')], { encoding: 'utf8', timeout: 120_000 })
   const last = (bt.stdout ?? '').trim().split('\n').pop()
-  t('ola-build: the loop keeps a job only when every test passes, diagnoses, cuts a failed job smaller, retires a stale test, replans, ends on the last kept version when out of time or stopped (build_test.py)', bt.status === 0 && / 0 failed$/.test(last), `${last}${bt.status ? ` ${(bt.stdout ?? '').split('\n').filter((l) => l.startsWith('FAIL')).slice(0, 3).join(' | ')} ${(bt.stderr ?? '').slice(-300)}` : ''}`)
+  t('ola-build: the plan sized to the time, jobs from its features, filler and early DONE refused, a round added when finished early, the sign-in test required; a job kept only when every test passes, diagnosed, cut smaller, ended on the last kept version (build_test.py)', bt.status === 0 && / 0 failed$/.test(last), `${last}${bt.status ? ` ${(bt.stdout ?? '').split('\n').filter((l) => l.startsWith('FAIL')).slice(0, 3).join(' | ')} ${(bt.stderr ?? '').slice(-300)}` : ''}`)
 }
 
 // ola-twin on the host against the scripted model (workspace/twin.test.mjs): a made-up copy made,

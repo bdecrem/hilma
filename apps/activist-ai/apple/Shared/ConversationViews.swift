@@ -275,7 +275,23 @@ struct ApprovalPanel: View {
           Circle().fill(Ola.vermilion).frame(width: 6, height: 6)
           Text("Ola asks").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.vermilionText)
         }
-        Text(approval.title).font(OlaFont.sans(Metrics.heading, .semibold)).foregroundStyle(Ola.ink)
+        Text(approval.buildPlan?.title ?? approval.title).font(OlaFont.sans(Metrics.heading, .semibold)).foregroundStyle(Ola.ink)
+        // A big build (OLA-575): the plan before the yes, the website's lines (BuildAsk).
+        if approval.isBuild, approval.buildID != nil {
+          Text(approval.buildPlan?.line ?? "Reading the plan\u{2026}").font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+          if let p = approval.buildPlan, p.ready {
+            ScrollView {
+              VStack(alignment: .leading, spacing: 4) {
+                ForEach(Array(p.rounds.enumerated()), id: \.offset) { _, r in
+                  (Text(r.name + ": ").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundColor(Ola.ink) + Text(r.features.joined(separator: ", ")).font(OlaFont.sans(Metrics.meta)).foregroundColor(Ola.ink2))
+                    .fixedSize(horizontal: false, vertical: true)
+                }
+              }
+              .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .frame(maxHeight: 180)
+          }
+        }
         if let note = approval.card?.lede ?? approval.note {
           Text(note).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
         }
@@ -372,8 +388,10 @@ struct ApprovalPanel: View {
     // A publish or a take-down is one yes for this list, once (cards.mjs: "Publish these two files").
     // A cloud publish has its yes only once the front desk has looked at the files (as on the website).
     if !approval.lookingAtFiles, approval.publishProblem == nil {
-      Button { reply(.once) } label: { Text(approval.card?.yes ?? "Yes, this once").frame(maxWidth: w) }
+      // A big build's yes waits for its plan (OLA-575): the front desk starts nothing before it either.
+      Button { reply(.once) } label: { Text(approval.card?.yes ?? (approval.isBuild ? "Yes, build it" : "Yes, this once")).frame(maxWidth: w) }
         .buttonStyle(OlaButton(kind: .primary)).keyboardShortcut(.defaultAction)
+        .disabled(approval.buildPlan.map { !$0.ready } ?? false)
     }
     if approval.card == nil, !approval.isBuild {
       Button { reply(.always) } label: { Text("Yes, for the rest of this session").frame(maxWidth: w) }
@@ -711,7 +729,7 @@ struct ConversationPane: View {
         if let a = convo?.approval {
           ZStack(alignment: .bottom) {
             ApprovalPanel(approval: a) { d in Task { await store.answer(d) } }
-              .task(id: a.id) { await store.lookAtPublish() }
+              .task(id: a.id) { await store.lookAtPublish(); await store.lookAtBuild() }
               .frame(maxWidth: columnWidth + 2 * Space.l)
               .padding(.horizontal, max(Space.s, sidePadding - Space.l)).padding(.bottom, Space.m)
               .transition(.move(edge: .bottom).combined(with: .opacity))

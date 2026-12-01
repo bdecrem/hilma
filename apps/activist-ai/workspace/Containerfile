@@ -106,6 +106,9 @@
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
 # its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
+# 2.4.2-28 (OLA-575): a big build writes the whole plan first, sized to the time (a feature for each 8 minutes), at
+# propose, and the yes card shows it; jobs build its features and DONE is the script's; tests run on a real address with
+# the app's server.py, storage and user.reload(), and an ask with accounts needs a sign-up, reload, log-in test.
 # 2.4.2-27 (OLA-575): a big build refuses the lead DONE while more than a fifth of its time is left (a 6-hour build ended after 20 minutes).
 # 2.4.2-26 (OLA-576): Ola is told an app with a sign-up or saved data gets a folder with a server.py.
 # 2.4.2-25 (OLA-575): a big build starts a new job while 5 minutes are left (was 15; a 25-minute build sat idle for its last

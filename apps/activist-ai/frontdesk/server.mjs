@@ -792,9 +792,15 @@ export function makeFrontDesk(cfg = config()) {
     // Batch jobs (jobs.mjs): the list and one job (any member), and trial, start, pause, resume and
     // cancel (owners and members; the whole job, outside models and budgets: owners). The list also
     // carries the big builds (OLA-575), and stop is a build's (owners and members).
-    if (p === '/api/jobs' || p.startsWith('/api/jobs/')) {
+    if (p === '/api/jobs' || p.startsWith('/api/jobs/') || p === '/api/build-plan') {
       try {
         if (p === '/api/jobs' && req.method === 'GET') return json(res, 200, await jobs.list(ws))
+        // A big build's plan, for its yes card (OLA-575): the website's and the apps' card both read it here.
+        if (p === '/api/build-plan') {
+          if (req.method !== 'GET') return json(res, 405, { error: 'method' })
+          const r = await jobs.buildPlan(ws, url.searchParams.get('id'))
+          return json(res, r.status, r.body)
+        }
         if (p === '/api/jobs/job' && req.method === 'GET') {
           const r = await jobs.show(ws, url.searchParams.get('id'), { stage: url.searchParams.get('stage'), offset: intParam(url, 'offset', 0, 1_000_000), limit: intParam(url, 'limit', 50, 200), problems: url.searchParams.get('problems') === '1' })
           return json(res, r.status, r.body)
@@ -1296,6 +1302,7 @@ export function makeFrontDesk(cfg = config()) {
   //   GET /api/device/w/<project>/api/fallback     the project's fallbacks (OLA-337)
   //   POST /api/device/w/<project>/api/hosted/run  one request on the hosted model or a picked choice
   //   GET /api/device/w/<project>/api/site/preview  the files a publish yes would put online (owner only)
+  //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
   // Under /api/device/ the TLS front lets a pass through (ops/tls.mjs) and nowhere else. A write
   // needs no Origin or CSRF token: the pass is never sent by a browser on its own.
   const projectsOf = (personId) =>
@@ -1319,6 +1326,8 @@ export function makeFrontDesk(cfg = config()) {
     // The front desk's look at the files before a publish yes (OLA-325): the apps' card shows the
     // same sizes, left-out line and warnings as the website's sheet, and its yes the fingerprint.
     const sitePreview = req.method === 'GET' && rest === '/api/site/preview'
+    // A big build's plan for the apps' yes card (OLA-575), as the website reads it.
+    const buildPlan = req.method === 'GET' && rest === '/api/build-plan'
     // A page's own address for a signed-in device to open in the browser (OLA-576): {url}, the same
     // short-lived link the website's Open sends a person to.
     if (m && req.method === 'GET' && rest === '/api/open-link') {
@@ -1328,7 +1337,7 @@ export function makeFrontDesk(cfg = config()) {
       if (ws.status !== 'active') return json(res, 423, CLOSED)
       return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
     }
-    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview)) return json(res, 404, NOT_FOUND)
+    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
     req.headers['x-ola-workspace'] = m[1]
     if (rest === '/oc/api/info' && req.method === 'GET') {

@@ -325,6 +325,8 @@ export interface Approval {
   publish?: { sel: { folder: string } | { page: string }; files: string[] } | null
   /** A publish or a take-down: the card's words, the same in every client (OLA-325). */
   card?: PublishCard | null
+  /** A big build's start (OLA-575): its id; the card shows the build's plan before the yes. */
+  build?: string | null
 }
 
 /** The project's settings (GET /api/settings). */
@@ -464,6 +466,21 @@ export interface Build {
   heartbeatAge: number | null
   note: string | null
   outcome: string
+  /** The plan (OLA-575): its features, how many are built; absent from an older front desk. */
+  features?: number
+  built?: number
+  dropped?: number
+  plan?: BuildPlan
+}
+/** A big build's plan as its yes card shows it: the app's name, the rounds with their feature names. */
+export interface BuildPlan {
+  state: 'writing' | 'ready' | 'failed'
+  note?: string | null
+  name?: string
+  summary?: string
+  features?: number
+  minutes?: number | null
+  rounds?: { n: number; name: string; features: string[] }[]
 }
 export interface JobsPayload {
   jobs: Job[]

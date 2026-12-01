@@ -271,7 +271,7 @@ const hostOf = (u: string) => {
 }
 
 /** A permission request as a question the person can answer. */
-export function describeApproval(action: string, resources: string[], metadata: Record<string, unknown> | undefined, dir: string | null): { title: string; items: { label: string; detail: string | null }[]; web?: { kind: 'search' | 'fetch' | 'lookup'; item: string | null } | null; publish?: { sel: { folder: string } | { page: string }; files: string[] } | null; card?: PublishCard | null } {
+export function describeApproval(action: string, resources: string[], metadata: Record<string, unknown> | undefined, dir: string | null): { title: string; items: { label: string; detail: string | null }[]; web?: { kind: 'search' | 'fetch' | 'lookup'; item: string | null } | null; publish?: { sel: { folder: string } | { page: string }; files: string[] } | null; card?: PublishCard | null; build?: string | null } {
   const files = Array.isArray(metadata?.files) ? (metadata.files as { file?: string; patch?: string; status?: string }[]) : []
   // Publishing from the conversation (OLA-230): the sheet shows the list that would go public.
   // The card's words come from server/cards.mjs (OLA-325), the same in the Mac and iPhone apps; never the command.
@@ -293,7 +293,7 @@ export function describeApproval(action: string, resources: string[], metadata: 
   }
   // The big build's one yes (OLA-575, server/buildask.mjs): what it starts, in plain words.
   const build = buildAskOf(action, resources)
-  if (build?.start) return { title: 'Ola wants to start a big build in the background', items: [{ label: 'Start the big build (it shows under Jobs, where you can stop it)', detail: resources[0] ?? null }] }
+  if (build?.start) return { title: 'Ola wants to start a big build in the background', items: [{ label: 'Start the big build (it shows under Jobs, where you can stop it)', detail: resources[0] ?? null }], build: build.start }
   if (action === 'shell' || action === 'bash') {
     return {
       title: 'Ola wants to run code on its computer',

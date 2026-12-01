@@ -308,6 +308,14 @@ public final class OpenCodeClient: @unchecked Sendable {
     return try await json("GET", "/project/api/site/preview", query: q)
   }
 
+  /// The cloud: a big build's summary with its plan, for its yes card (OLA-575; the front desk's
+  /// `GET /api/device/w/<project>/api/build-plan?id=`, the website's own route).
+  public func buildPlan(_ id: String) async throws -> BuildPlanCard? {
+    guard config.account else { return nil }
+    let j = try await json("GET", "/project/api/build-plan", query: [URLQueryItem(name: "id", value: id)])
+    return BuildPlanCard(build: j["build"])
+  }
+
   /// The cloud: a page's own address, already let in (OLA-579; the front desk's
   /// `GET /api/device/w/<project>/api/open-link`, OLA-576): a one-time link to
   /// `https://<project>.ola-app.cx/_ola/enter?t=…`, good for 60 seconds, that sets the app's access

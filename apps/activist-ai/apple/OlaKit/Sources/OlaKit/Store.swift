@@ -800,6 +800,20 @@ public final class OlaStore {
     if conversations[id]?.approval?.id == a.id { conversations[id]?.approval?.publishProblem = problem }
   }
 
+  /// A big build's yes card waiting (OLA-575): the front desk's plan for it, read again every 3 s
+  /// while it is being written (at most 5 minutes), so the card shows the plan before the yes.
+  public func lookAtBuild(in sessionID: String? = nil) async {
+    guard let id = sessionID ?? selectedID, let a = conversations[id]?.approval, let bid = a.buildID, let client, client.config.account else { return }
+    for _ in 0..<100 {
+      if let p = try? await client.buildPlan(bid), conversations[id]?.approval?.id == a.id {
+        conversations[id]?.approval?.buildPlan = p
+        if p.state != "writing" { return }
+      }
+      if conversations[id]?.approval?.id != a.id || Task.isCancelled { return }
+      try? await Task.sleep(nanoseconds: 3_000_000_000)
+    }
+  }
+
   /// "Yes, for the rest of this session" to one waiting request (OLA-142), wherever it was given
   /// (this app's card, or the phone's through the relay, `MacRelay.sessionYes`). Returns an HTTP
   /// status. Never opencode's own "always" (a lasting rule for the whole project):
