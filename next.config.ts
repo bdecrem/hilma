@@ -483,6 +483,10 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // CASBS Quest: the SCAN FOR COFFEE sticker on Lana's door is a real QR code, and a version 1
+      // code only holds capitals, so it says HTTPS://OLA.CX/COFFEE. Both spellings land on the page.
+      { source: '/coffee', destination: '/semibart/coffee', permanent: false },
+      { source: '/COFFEE', destination: '/semibart/coffee', permanent: false },
       // seminar project "Make your idea playable" became "Custom newsfeed" (2026-11-26)
       { source: '/seminar/playable', destination: '/seminar/newsfeed', permanent: false },
       // the board's Numbers page became Learning (2026-11-18); old links and bookmarks follow

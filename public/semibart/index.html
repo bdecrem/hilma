@@ -1614,6 +1614,13 @@ const LANA_DOOR = 'door49';
 const GLYPH = Object.assign({}, LET, DIG, { $: ['011', '110', '111', '011', '110'], '%': ['101', '001', '010', '100', '101'], '?': ['110', '001', '010', '000', '010'] });
 function glyphs(m, cx, y, s, col) { let x = Math.round(cx - (s.length * 4 - 1) / 2); for (const ch of s) { const d = GLYPH[ch]; if (d) d.forEach((rw, j) => { for (let i = 0; i < 3; i++) if (rw[i] === '1') rect(m, x + i, y + j, 1, 1, col); }); x += 4; } }
 const DOOR_WOOD = '#b8733f', DOOR_WALL = '#8e4f2e', DOOR_INK = '#141414';
+// SCAN FOR COFFEE scans: HTTPS://OLA.CX/COFFEE as a version 1 QR code (21 modules, level L, capitals so it
+// fits), which next.config.ts sends on to /semibart/coffee (public/semibart/coffee.html). A new address
+// means a new matrix: scripts/semibart/qr-coffee.mjs prints one and reads the door's back off a screenshot.
+const QR_COFFEE_URL = 'https://ola.cx/coffee';
+const QR_COFFEE = ['111111101010101111111', '100000100011001000001', '101110101100001011101', '101110101100101011101', '101110101000101011101', '100000100111001000001', '111111101010101111111',
+  '000000000001100000000', '111100101110010011101', '101011010000011010001', '001000110000011001100', '110010001101011111000', '111000110001100010000', '000000001110100000010',
+  '111111100001010111011', '100000100110111101101', '101110100110010101000', '101110101000000111010', '101110101101011010000', '100000101010010101000', '111111101011110101110'];
 // x, y, w, h; the text is centred under `top` px of art; `peel` lifts the top-right corner
 const STICKERS = [
   { k: 'moon', x: 130, y: 10, w: 40, h: 21, bg: DOOR_INK, fg: '#ffd93b', lines: ['$LANA', 'TO THE', 'MOON'], tx: -6, walk: 112,
@@ -1635,13 +1642,13 @@ const STICKERS = [
     look: 'A prince needs my help. Princes rarely need help.' },
   { k: 'apy', x: 64, y: 36, w: 43, h: 15, bg: '#ff9ccf', fg: DOOR_INK, lines: ['40% APY', 'GUARANTEED'], peel: true, walk: 84,
     look: 'Forty percent a year, guaranteed. Two words that should never touch.' },
-  { k: 'car', x: 18, y: 62, w: 35, h: 21, bg: '#fff7e6', fg: '#d6402e', lines: ['YOUR CAR', 'WARRANTY', 'EXPIRING'], walk: 112,
+  { k: 'car', x: 63, y: 60, w: 35, h: 21, bg: '#fff7e6', fg: '#d6402e', lines: ['YOUR CAR', 'WARRANTY', 'EXPIRING'], walk: 112,
     look: "My car's warranty is expiring. I walked here." },
-  { k: 'qr', x: 60, y: 60, w: 37, h: 33, bg: '#ffffff', fg: DOOR_INK, lines: ['SCAN FOR', 'COFFEE'], top: 18, walk: 112,
-    art: (m, s) => { const r = rng(49), ox = s.x + 11, oy = s.y + 3;
-      for (let j = 0; j < 15; j++) for (let i = 0; i < 15; i++) if (r() < 0.5) rect(m, ox + i, oy + j, 1, 1, DOOR_INK);
-      [[0, 0], [10, 0], [0, 10]].forEach(([a, b]) => { rect(m, ox + a, oy + b, 5, 5, DOOR_INK); rect(m, ox + a + 1, oy + b + 1, 3, 3, '#ffffff'); rect(m, ox + a + 2, oy + b + 2, 1, 1, DOOR_INK); }); },
-    look: 'Scan for free coffee. Eli warned me about the free coffee.' },
+  // the one sticker that is what it says: a real QR code (QR_COFFEE), two pixels a module so a phone reads it off the screen
+  { k: 'qr', name: 'SCAN FOR COFFEE', href: QR_COFFEE_URL, x: 6, y: 32, w: 54, h: 65, bg: '#ffffff', fg: DOOR_INK, lines: ['SCAN FOR', 'COFFEE'], top: 47, walk: 84,
+    art: (m, s) => QR_COFFEE.forEach((rw, j) => { for (let i = 0; i < rw.length; i++) if (rw[i] === '1') rect(m, s.x + 6 + i * 2, s.y + 5 + j * 2, 2, 2, '#000000'); }),
+    look: 'Scan for free coffee. Eli warned me about the free coffee.',
+    open: 'Free coffee, in a new tab. Eli warned me about the free coffee.' },
   { k: 'journal', x: 200, y: 26, w: 39, h: 22, bg: '#f0efea', fg: DOOR_INK, lines: ['ACCEPTED', 'IN 48 HRS', '$99'], top: 1, band: '#d6402e', walk: 214,
     look: 'Accepted in 48 hours, for 99 dollars. Reviewer two would never.' },
   { k: 'irs', x: 246, y: 8, w: 43, h: 21, bg: '#34446e', fg: '#fff7e6', lines: ['IRS', 'GIFT CARDS', 'ONLY'], walk: 230,
@@ -1712,8 +1719,8 @@ async function toLanaDoor() {
   if (!lanaDoorSeen) { lanaDoorSeen = true; await say('you', "Lana's door. Every sticker is an offer."); }
 }
 const onDoor = s => s.disc ? s.disc[0] - s.disc[2] >= 124 && s.disc[0] + s.disc[2] <= 196 : s.x >= 124 && s.x + s.w <= 196;
-const LANA_DOOR_SPOTS = STICKERS.filter(s => !onDoor(s)).map(s => ({ name: s.k, r: s.disc ? [s.disc[0] - s.disc[2], s.disc[1] - s.disc[2], s.disc[2] * 2 + 1, s.disc[2] * 2 + 1] : [s.x, s.y, s.w, s.h],
-  walk: { x: s.walk, y: 134 }, def: 'look', on: { look: s.look } })).concat([
+const LANA_DOOR_SPOTS = STICKERS.filter(s => !onDoor(s)).map(s => Object.assign({ name: s.name || s.k, r: s.disc ? [s.disc[0] - s.disc[2], s.disc[1] - s.disc[2], s.disc[2] * 2 + 1, s.disc[2] * 2 + 1] : [s.x, s.y, s.w, s.h],
+  walk: { x: s.walk, y: 134 } }, s.href ? { def: 'open', href: s.href, on: { look: s.look, open: s.open } } : { def: 'look', on: { look: s.look } })).concat([
   { name: 'doormat', r: [132, 105, 56, 15], walk: { x: 160, y: 130 }, def: 'look', on: { look: 'INVESTORS WELCOME. The one honest thing out here.' } },
   { name: 'Study 49 · Lana Swartz', r: [124, 4, 72, 100], walk: { x: 160, y: 132 }, def: 'open', on: {
     look: "Study 49. Lana's. There is a door under the stickers somewhere.",

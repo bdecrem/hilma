@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Coffee*</title>
+<meta name="description" content="Scan for coffee. A small processing fee applies.">
+<!-- A parody of a scam page: kept out of search so nobody finds it without the door it hangs on. -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Free Coffee*">
+<meta property="og:description" content="Scan for coffee. A small processing fee applies.">
+<meta property="og:url" content="https://ola.cx/semibart/coffee">
+<meta name="theme-color" content="#141414">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap" rel="stylesheet">
+<!--
+  Where the SCAN FOR COFFEE sticker on Lana's door leads (CASBS Quest, Study 49, public/semibart/index.html).
+  One of the door's offers seen through: the free coffee, a tap at a time, to its receipt. The other
+  stickers turn up as its steps (the IRS's gift cards, send 1 get 2, 40% APY, recruit 2 fellows).
+  The colours are the stickers' own. Nothing here is sent anywhere: no form, no field, no request.
+-->
+<style>
+:root { --ink: #141414; --cream: #fff7e6; --yellow: #ffd93b; --red: #d6402e; --blue: #2b3fff; --orange: #ff5a1f;
+  --mint: #7ee0b5; --pink: #ff9ccf; --navy: #34446e; --wall: #8e4f2e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--wall); }
+body { min-height: 100vh; min-height: 100dvh; font-family: 'Jersey 15', 'Courier New', monospace; color: var(--ink);
+  /* the wall the stickers hang on: redwood board and batten, as outside Study 49 */
+  background: repeating-linear-gradient(90deg, #74401f 0 8px, #a8653c 8px 12px, var(--wall) 12px 48px);
+  display: flex; flex-direction: column; align-items: center; text-transform: uppercase; -webkit-font-smoothing: none; -webkit-tap-highlight-color: transparent; }
+canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; margin: 0 auto; }
+
+#top { width: 100%; background: var(--ink); color: var(--yellow); font-size: 19px; line-height: 1; padding: 9px 8px; text-align: center; white-space: nowrap; overflow: hidden; position: sticky; top: 0; z-index: 2; }
+#clock { display: table; margin: 0 auto 12px; background: var(--red); color: var(--cream); font-size: 22px; line-height: 1; padding: 5px 10px; border: 2px solid #fff; box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3); white-space: nowrap; }
+#clock.out { background: var(--yellow); color: var(--ink); }
+
+main { width: 100%; max-width: 440px; padding: 16px 16px 12px; flex: 1; }
+#card { border: 4px solid #fff; box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.3); background: var(--bg, var(--cream)); color: var(--fg, var(--ink)); padding: 22px 18px 20px; text-align: center; }
+#card.slap { animation: slap 0.16s steps(2, jump-none) both; }
+@keyframes slap { from { transform: translate(-8px, -8px); box-shadow: 12px 12px 0 rgba(0, 0, 0, 0.3); } to { transform: none; } }
+#art { margin-bottom: 14px; }
+#art:empty { display: none; }
+h1 { font-weight: 400; font-size: clamp(60px, 19vw, 86px); line-height: 0.82; letter-spacing: 1px; margin-bottom: 14px; }
+h1.tight { font-size: clamp(44px, 13.5vw, 62px); line-height: 0.9; }
+.line { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+.note { font-size: 24px; line-height: 1; margin: 14px 0 0; padding: 8px; background: var(--ink); color: var(--yellow); }
+.note:empty { display: none; }
+#widget:empty { display: none; }
+#widget { margin: 14px 0 2px; }
+.go { display: block; width: 100%; margin-top: 18px; font: inherit; text-transform: uppercase; font-size: 34px; line-height: 1; padding: 12px 8px; background: var(--btn, var(--red)); color: var(--btnfg, var(--cream)); border: 4px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); cursor: pointer; text-decoration: none; }
+.go:active { transform: translate(4px, 4px); box-shadow: none; }
+.alt { display: inline-block; margin-top: 16px; font: inherit; text-transform: uppercase; font-size: 22px; line-height: 1; background: none; border: 0; border-bottom: 2px solid currentColor; color: inherit; cursor: pointer; padding: 0 0 1px; }
+.alt[hidden] { display: none; }
+.small { font-size: 18px; line-height: 1; margin-top: 16px; opacity: 0.8; }
+.small:empty { display: none; }
+.blink { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { visibility: hidden; } }
+
+/* the 40% APY counter */
+.bal { background: var(--ink); color: var(--yellow); padding: 10px 8px 8px; }
+.bal b { display: block; font-weight: 400; font-size: 52px; line-height: 0.9; }
+.bal span { font-size: 20px; }
+.bal canvas { margin-top: 8px; }
+
+/* the receipt */
+.rc { text-align: left; font-size: 24px; line-height: 1; margin: 4px 0 16px; border-top: 2px dashed var(--ink); border-bottom: 2px dashed var(--ink); padding: 10px 0 4px; }
+.rc div { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.rc div span:last-child { white-space: nowrap; }
+.rc .tot { border-top: 2px solid var(--ink); padding-top: 8px; margin-top: 8px; font-size: 32px; }
+
+#seals { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 20px 0 0; }
+#seals span { font-size: 17px; line-height: 1; padding: 6px 8px; border: 2px solid #fff; box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3); }
+#terms { color: #f3d9c2; font-size: 16px; line-height: 1.05; margin: 20px 4px 0; text-align: center; text-transform: none; }
+#terms a { color: var(--yellow); }
+
+#owe { width: 100%; position: sticky; bottom: 0; background: var(--ink); color: var(--cream); font-size: 26px; line-height: 1; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; justify-content: space-between; margin-top: 16px; }
+#owe[hidden] { display: none; }
+#owe b { font-weight: 400; color: var(--yellow); }
+@media (prefers-reduced-motion: reduce) { .blink, #card.slap { animation: none; } }
+</style>
+</head>
+<body>
+<div id="top" aria-hidden="true"><span id="tick"></span></div>
+<main>
+  <div id="clock"></div>
+  <section id="card" aria-live="polite">
+    <div id="art"></div>
+    <h1 id="h"></h1>
+    <div id="lines"></div>
+    <div id="widget"></div>
+    <p class="note" id="note"></p>
+    <button class="go" id="go" type="button"></button>
+    <button class="alt" id="alt" type="button" hidden></button>
+    <p class="small" id="small"></p>
+  </section>
+  <div id="seals" aria-hidden="true">
+    <span style="background:#d4b46a">Ponzi certified · since 1920</span>
+    <span style="background:#fff7e6;color:#2b3fff">As seen on a door</span>
+    <span style="background:#ff9ccf">Guaranteed*</span>
+  </div>
+  <p id="terms">*Coffee not included. Offer void where coffee exists. Past coffee is no guarantee of future coffee. By scanning, the terms were agreed to. This is the short version. Really: this page is a sticker on the door of Study 49 in <a href="/semibart">CASBS Quest</a>. It takes no money and keeps nothing.</p>
+</main>
+<div id="owe" hidden><span>You owe</span><b id="total"></b></div>
+<script>
+const $ = id => document.getElementById(id);
+const INK = '#141414', CREAM = '#fff7e6', YELLOW = '#ffd93b', RED = '#d6402e', BLUE = '#2b3fff', ORANGE = '#ff5a1f', MINT = '#7ee0b5', PINK = '#ff9ccf', NAVY = '#34446e';
+
+/* ---------- pictures: a few rectangles each, six screen pixels to one ---------- */
+function pic(w, h, draw, px = 6) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; c.style.width = w * px + 'px'; c.style.height = h * px + 'px';
+  const g = c.getContext('2d'), r = (x, y, w, h, col) => { g.fillStyle = col; g.fillRect(x, y, w, h); };
+  c.paint = f => { g.clearRect(0, 0, w, h); draw(r, f | 0); }; c.paint(0);
+  return c;
+}
+function cup(r, x, y, f, steam) {
+  if (steam) for (let k = 0; k < 2; k++) for (let j = 0; j < 3; j++) r(x + 5 + k * 5 + ((j + f) % 2), y - 6 + j * 2, 1, 1, steam);
+  r(x, y, 14, 11, INK); r(x + 1, y + 1, 12, 9, '#ffffff'); r(x + 1, y + 1, 12, 2, '#5a3a22'); r(x + 1, y + 5, 12, 2, RED);
+  r(x + 14, y + 2, 4, 2, INK); r(x + 16, y + 2, 2, 7, INK); r(x + 14, y + 7, 4, 2, INK); r(x - 2, y + 11, 18, 2, INK);
+}
+const ART = {
+  cup: () => pic(26, 22, (r, f) => cup(r, 5, 8, f, '#8a7a66')),
+  won: () => pic(30, 30, (r, f) => {
+    for (let a = 0; a < 16; a++) { const an = a / 16 * Math.PI * 2, d = 13 + (a + f) % 2; r(Math.round(15 + Math.cos(an) * d) - 1, Math.round(15 + Math.sin(an) * d) - 1, 3, 3, RED); }
+    for (let y = -11; y <= 11; y++) { const w = Math.floor(Math.sqrt(121 - y * y) + 0.5); r(15 - w, 15 + y, w * 2 + 1, 1, y * y + w * w > 90 ? '#ffffff' : RED); }
+    cup(r, 7, 11, f, '#ffffff'); }),
+  card: () => pic(26, 16, (r) => { r(0, 0, 26, 16, INK); r(1, 1, 24, 14, CREAM); r(11, 1, 4, 14, RED); r(1, 6, 24, 4, RED); r(10, 5, 6, 6, YELLOW); r(12, 7, 2, 2, RED); }),
+  send: () => pic(72, 22, (r, f) => { cup(r, 2, 8, f, null); r(23, 13, 6, 1, CREAM); for (let k = 0; k < 3; k++) r(29 + k, 11 + k, 1, 5 - k * 2, CREAM);
+    cup(r, 36, 8, f, CREAM); cup(r, 54, 8, f + 1, CREAM); }, 4),
+  pyramid: () => pic(34, 20, (r, f) => { for (let j = 0; j < 14; j++) r(17 - j, 2 + j, j * 2 + 1, 1, j % 3 === 2 ? '#2f6b45' : INK); r(17, 2, 1, 1, YELLOW);
+    if (f % 2 === 0) r(4, 15, 3, 1, RED); })
+};
+const chart = () => pic(44, 20, (r, f) => { const n = 4 + f % 9; for (let k = 0; k < n; k++) { const h = Math.min(19, Math.round(Math.pow(1.4, k) / 2 + 1)); r(2 + k * 3 + (k > 5 ? k - 5 : 0), 20 - h, 2, h, k === n - 1 ? RED : YELLOW); } });
+
+/* ---------- the offer: each step is one sticker ---------- */
+const bill = [];                       // [what, dollars]
+const charge = (what, n) => { bill.push([what, n]); showOwe(); };
+const owed = () => bill.reduce((a, b) => a + b[1], 0);
+function showOwe() { const n = owed(); $('owe').hidden = !n; $('total').textContent = '$' + n; }
+
+// alt: a second button with more to say each time, settling on its last line. [line, [what, dollars]?]
+const STEPS = [
+  { bg: CREAM, fg: INK, btn: RED, btnfg: CREAM, art: 'cup', h: 'Free coffee*',
+    lines: ['You scanned. That was the hard part.'], go: 'Claim my coffee',
+    small: '*One per scholar. Terms apply. They are at the bottom. They are small.' },
+  { bg: YELLOW, fg: RED, btn: RED, btnfg: CREAM, art: 'won', h: 'You won',
+    lines: ['You are the 1,000,000th scanner.', 'So was the last one.'], go: 'Reserve my coffee' },
+  { bg: CREAM, fg: RED, btn: RED, btnfg: CREAM, h: 'One small thing',
+    lines: ['The coffee is free. The cup is $4.', 'A processing fee. Everyone pays it. Ask anyone.'], go: 'Pay $4', item: ['Cup', 4],
+    alt: 'I have a question', says: [['Questions are $2 each.', ['Question', 2]], ['That was also a question.', ['Question', 2]], ['The answer is yes. Answers are $5.', ['Answer', 5]], ['No further questions.']] },
+  { bg: NAVY, fg: CREAM, btn: YELLOW, btnfg: INK, art: 'card', h: 'Gift cards only',
+    lines: ['Payment is by gift card. Only gift card.', 'It is how the IRS does it.'], go: 'Pay in gift cards', item: ['Gift card handling', 4],
+    alt: 'I have no gift card', says: [['There is a no-gift-card fee. It is payable in gift cards.', ['No-gift-card fee', 4]], ['Yes. That is the same problem.'], ['The big button still works.']] },
+  { bg: ORANGE, fg: CREAM, btn: INK, btnfg: YELLOW, art: 'send', h: 'Send 1, get 2', tight: true,
+    lines: ['Send one coffee. Get two back.', 'The math is very confident.'], go: 'Send 1 coffee', item: ['Coffee, lent to you', 4],
+    alt: 'I have no coffee', says: [['Correct. We lend you one. It goes on the bill.'], ['It is a coffee to get your coffee. Everyone starts somewhere.']] },
+  { bg: PINK, fg: INK, btn: INK, btnfg: PINK, h: '40% APY', widget: 'balance',
+    lines: ['Your two coffees stay with us and grow. Forty percent a year. Guaranteed.'], go: 'Withdraw my coffee', item: ['Withdrawal', 4],
+    small: 'None of it is here.' },
+  { bg: MINT, fg: INK, btn: INK, btnfg: MINT, art: 'pyramid', h: 'Be your own boss',
+    lines: ['To withdraw, recruit two fellows.', 'They each recruit two. It is not a pyramid. It has ambitions.'], go: 'I recruited two', item: ['Two fellows, on trust', 0],
+    alt: 'Copy my link', copy: 'https://ola.cx/coffee', says: [['Copied. You are in sales now.'], ['Copied again. That is called hustle.'], ['Recruit two fellows, get tenure. Roughly.']] },
+  { bg: '#ffffff', fg: INK, btn: INK, btnfg: YELLOW, h: 'Receipt', widget: 'receipt',
+    lines: ['There is no coffee. There was a sticker.', 'The lounge has coffee. It is free. Nobody put a sticker on it.'], go: 'Back to campus', href: '/semibart',
+    alt: 'Claim another coffee', restart: true }
+];
+let at = 0, said = 0, timer = 0;
+function show(i) {
+  at = i; said = 0; clearInterval(timer);
+  const s = STEPS[i], card = $('card');
+  card.style.setProperty('--bg', s.bg); card.style.setProperty('--fg', s.fg); card.style.setProperty('--btn', s.btn); card.style.setProperty('--btnfg', s.btnfg);
+  card.classList.remove('slap'); void card.offsetWidth; card.classList.add('slap');
+  const art = $('art'); art.textContent = '';
+  if (s.art) { const c = ART[s.art](); art.appendChild(c); let f = 0; timer = setInterval(() => c.paint(++f), 500); }
+  $('h').textContent = s.h; $('h').className = s.tight ? 'tight' : '';
+  $('lines').innerHTML = ''; s.lines.forEach(l => { const p = document.createElement('p'); p.className = 'line'; p.textContent = l; $('lines').appendChild(p); });
+  $('widget').textContent = ''; if (s.widget) WIDGET[s.widget]($('widget'));
+  $('note').textContent = '';
+  $('go').textContent = s.go;
+  $('alt').hidden = !s.alt; $('alt').textContent = s.alt || '';
+  $('small').textContent = s.small || '';
+  window.scrollTo(0, 0);
+}
+$('go').onclick = () => {
+  const s = STEPS[at];
+  if (s.href) { location.href = s.href; return; }
+  if (s.item) charge(s.item[0], s.item[1]);
+  show(at + 1);
+};
+$('alt').onclick = () => {
+  const s = STEPS[at];
+  if (s.restart) { bill.length = 0; showOwe(); show(0); return; }
+  if (s.copy && navigator.clipboard) navigator.clipboard.writeText(s.copy).catch(() => {});
+  const last = said >= s.says.length - 1, say = s.says[Math.min(said, s.says.length - 1)]; said++;
+  $('note').textContent = say[0];
+  if (say[1]) charge(say[1][0], say[1][1]);
+  if (last && !s.copy) $('alt').hidden = true;
+};
+const WIDGET = {
+  balance(el) {
+    const box = document.createElement('div'); box.className = 'bal';
+    const b = document.createElement('b'), sp = document.createElement('span'), c = chart(); sp.textContent = 'cups, and rising';
+    box.append(b, sp, c); el.appendChild(box);
+    let n = 2, f = 0; const put = () => { b.textContent = n.toFixed(4); };
+    put(); timer = setInterval(() => { n *= 1.0007; put(); if (++f % 3 === 0) c.paint(f / 3); }, 200);
+  },
+  receipt(el) {
+    const rows = [['Coffee', 'Free']], seen = {};
+    bill.forEach(([what, n]) => { if (seen[what]) { seen[what][1] += n; seen[what][2]++; } else rows.push(seen[what] = [what, n, 1]); });
+    rows.push(['Loan to a prince', 'Pending'], ['Coffees received', '0']);
+    const box = document.createElement('div'); box.className = 'rc';
+    const row = (a, b, cls) => { const d = document.createElement('div'), x = document.createElement('span'), y = document.createElement('span'); x.textContent = a; y.textContent = b; if (cls) d.className = cls; d.append(x, y); box.appendChild(d); };
+    rows.forEach(r => row(r[2] > 1 ? r[0] + ' x' + r[2] : r[0], typeof r[1] === 'number' ? (r[1] ? '$' + r[1] : 'Free') : r[1]));
+    row('Total', '$' + owed(), 'tot'); row('Payable in', 'Gift cards');
+    el.appendChild(box);
+  }
+};
+
+/* ---------- the bar on top: other people's coffees, and a clock that never quite runs out ---------- */
+const TICKS = ['A fellow down the hall just claimed a coffee.', 'Only 3 coffees left.', '47 scholars are looking at this coffee.', 'Only 3 coffees left. Still.',
+  'Reviewer two claimed a coffee.', 'Reviewer two had notes.', 'A prince just claimed a coffee.', 'Someone with tenure claimed two.', 'Only 3 coffees left. It is a different 3.'];
+let tk = 0; const tick = () => { $('tick').textContent = TICKS[tk++ % TICKS.length]; }; tick(); setInterval(tick, 4000);
+let left = 90, held = 0;
+function clock() {
+  const el = $('clock');
+  if (held > 0) { held--; el.className = 'out'; el.textContent = 'Extended. For you.'; if (!held) left = 90; return; }
+  el.className = left <= 10 ? 'blink' : ''; el.textContent = 'Offer ends in ' + String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+  if (left-- <= 0) held = 5;
+}
+clock(); setInterval(clock, 1000);
+window.coffee = { show, STEPS, bill };   // for scripts/semibart/coffee-shots.mjs
+show(0);
+</script>
+</body>
+</html>
