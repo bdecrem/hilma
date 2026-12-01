@@ -207,7 +207,7 @@ const W = 320, H = 144, OY = 18, FH = 180;
 // hooks for the files that ride on the game (accounts.js, rooms.js, notes.js): they push functions here
 // on the map: mapOver(t) draws in map coordinates over the campus, mapSpots() adds hover targets;
 // sayYou(text) may reword what the player's own character says
-const HOOKS = { roomBack: [], roomMid: [], roomFront: [], roomSpots: [], keyBlock: [], roomHide: [], roomPersonAt: [], roomSeats: [], seminarWall: [], seminarBack: [], seminarMid: [], seminarFront: [], seminarSpots: [], seminarEnter: [], mapOver: [], mapSpots: [], sayYou: [] };
+const HOOKS = { roomBack: [], roomMid: [], roomFront: [], roomSpots: [], keyBlock: [], roomHide: [], roomPersonAt: [], roomSeats: [], seminarWall: [], seminarBack: [], seminarMid: [], seminarFront: [], seminarSpots: [], seminarEnter: [], mapOver: [], mapSpots: [], sayYou: [], abort: [] };
 // parts of a room a rider draws its own way: 'occupant', 'desk', 'chair', 'mates', 'extras'
 // which part of a room a hotspot belongs to, so hiding the part hides its hotspot too
 const PART_OF = { 'name plate': 'desk', Socrates: 'desk', monitor: 'desk', monitors: 'desk', 'coffee mug': 'desk', clipboard: 'desk', phone: 'desk', 'the Almanac': 'desk', 'reading chair': 'chair', lamp: 'chair', easel: 'extras', 'world map': 'extras', plant: 'extras', window: 'window' };
@@ -1059,12 +1059,31 @@ function garble(who, text) {
 /* ---------- state ---------- */
 const S = {
   scene: 'map', turkeyT: -9, x: 150, y: 200, cam: 96, camFree: false, fast: false, drag: null, dragged: false, railDrag: false, uiShown: null, face: 1, path: [], arrive: null, stepT: 0, keyT: 0,
-  hover: null, busy: false, line: null, choices: null, started: false, study: -1,
+  hover: null, busy: false, gen: 0, line: null, choices: null, started: false, study: -1,
   bart: { mode: 'type', t: 0, shades: false }, met: false, talked: false, phoneOn: false, phoneT: 0, zoomT: -1, screenDone: null
 };
 
 /* ---------- script plumbing ---------- */
-const wait = s => new Promise(res => setTimeout(res, S.ff ? 0 : calm ? Math.min(s, 0.2) * 1000 : s * 1000));
+// a pause started before abortScript() never ends: the script that asked for it stops there for good
+const wait = s => { const g = S.gen; return new Promise(res => setTimeout(() => { if (S.gen === g) res(); }, S.ff ? 0 : calm ? Math.min(s, 0.2) * 1000 : s * 1000)); };
+// Clicks always win (Bart, Dec 1: "THE GAME SHOULD ALWAYS respond to clicks, which should always interrupt
+// conversations and other scripted stuff"). abortScript() drops whatever is running where it stands: its line,
+// walk, pause and menu are never resolved, so it never resumes, and the click is handled as if the game were idle.
+// A module with its own state in a script (the mic in flamewar.js) cleans it up in HOOKS.abort.
+function abortScript() {
+  S.gen++;
+  if (S.line) { (S.line.nodes || []).forEach(n => { try { n.stop(); } catch (e) {} }); S.line = null; }
+  S.arrive = null; S.path = [];
+  if (S.choices) { S.choices = null; choicesEl.hidden = true; }
+  S.ff = false; S.next = null; S.cut = null; S.busy = false; S.doing = null;
+  fadeEl.classList.remove('on');
+  HOOKS.abort.forEach(f => { try { f(); } catch (e) { console.error('[hook]', e); } });
+}
+// the door, clicked while something plays: out at once (the seminar starts over next week, as after the chaos)
+async function leaveNow(h) {
+  if (S.room === 'seminar') { S.sem.gone.clear(); S.sem.lift = {}; S.sem.presX = undefined; S.sem.pose = {}; S.sem.at = {}; S.sem.wild = false; S.sem.v++; S.doing = 'door'; await exitRoom(); return; }
+  await doAction(h.def, h);
+}
 // Cutting a conversation short (Bart, Nov 30, for the seminar): a click on a thing that opens something
 // (the Almanac on Frances's desk, Socrates, the easel, the map) while people are talking, or a double
 // click anywhere, ends the talk. The script is not thrown away half-way: S.ff runs the rest of it
@@ -1985,8 +2004,14 @@ function act(e, verb) {
     const d = h ? (h.study && (h.lit || mineStudy(h)) ? h : null) : nearDoor(p);
     if (d && d.name !== S.doing) { cutTalk({ h: d }); return; }
   }
-  if (h && h.name === 'door' && !verb && S.doing !== 'door' && S.scene === 'room' && S.room !== 'seminar' && S.busy && !S.choices && S.zoomT < 0 && !DECK.open) { cutTalk({ h }); return; }
-  if (S.line) { skipLine(); return; }
+  const free = S.zoomT < 0 && !DECK.open;
+  // the door of any room, the seminar too: out now, whatever is being said or played
+  if (h && h.name === 'door' && !verb && S.scene === 'room' && S.doing !== 'door' && free && (S.busy || S.line || S.choices)) { abortScript(); run(() => leaveNow(h)); return; }
+  // any other thing clicked while a script plays stops it and is done at once; a click on nothing, or on
+  // what is being talked about, skips the line on screen; a click on the floor between lines stops the script
+  if (h && h.name !== S.doing && free && (S.busy || S.choices)) abortScript();
+  else if (S.line) { skipLine(); return; }
+  else if (!h && free && S.busy && !S.choices) abortScript();
   if (S.busy || S.choices || S.zoomT >= 0) return;
   if (!h && !verb && S.scene === 'map') h = nearDoor(p);
   if (h && h.name === 'turkey' && !verb) { S.turkeyT = performance.now() / 1000; SFX.gobble(); return; }

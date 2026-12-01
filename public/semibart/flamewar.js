@@ -651,6 +651,9 @@ function askComment() {
   setTimeout(() => inp.focus(), 30);
   return new Promise(res => { panelDone = res; });
 }
+// a click stopped the script (index.html abortScript): the mic scene is dropped where it stands, and the
+// panel goes without answering, so nothing resumes; leaving the room then resets the rest (reset below)
+q.hooks.abort.push(() => { if (panel) { panel.remove(); panel = null; panelDone = null; } fw.busy = false; fw.live = false; });
 q.hooks.keyBlock.push(e => { if (!panel) return false; if (e.key === 'Escape') closePanel(null); return true; });
 setInterval(() => { if (panel && (S.scene !== 'room' || S.room !== 'seminar')) closePanel(null); }, 300);
 // Leaving the room puts everything back for next week's seminar (index.html clears S.sem's side).
