@@ -143,7 +143,7 @@ async function renew(C, { force, staging }) {
   const lego = sh(
     '/opt/homebrew/bin/lego',
     ['run', '--accept-tos', '--path', work, '--account-id', 'ola', '--csr', csr, '--dns', 'exec', '--log.format', 'text', ...(staging ? ['--server', 'letsencrypt-staging'] : [])],
-    { env: { HOME, PATH, OLA_DNS_DOMAIN: C.zone, ...(C.minRecords ? { OLA_DNS_MIN_RECORDS: C.minRecords } : {}), EXEC_PATH: path.join(path.dirname(SELF), 'dns.mjs'), EXEC_PROPAGATION_TIMEOUT: '1800', EXEC_POLLING_INTERVAL: '20', EXEC_SEQUENCE_INTERVAL: '60' }, maxBuffer: 1 << 22, timeout: 45 * 60_000 },
+    { env: { HOME, PATH, OLA_DNS_DOMAIN: C.zone, ...(C.minRecords ? { OLA_DNS_MIN_RECORDS: C.minRecords } : {}), LEGO_DISABLE_CNAME_SUPPORT: 'true', EXEC_PATH: path.join(path.dirname(SELF), 'dns.mjs'), EXEC_PROPAGATION_TIMEOUT: '1800', EXEC_POLLING_INTERVAL: '20', EXEC_SEQUENCE_INTERVAL: '60' }, maxBuffer: 1 << 22, timeout: 45 * 60_000 },
   )
   const out = `${lego.stdout}\n${lego.stderr}`
   writeFileSync(path.join(LOGS, 'cert-lego.log'), out, { mode: 0o600 })
