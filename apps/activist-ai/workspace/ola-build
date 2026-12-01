@@ -38,6 +38,8 @@ ID = re.compile(r"^[0-9a-f]{12}$")
 TRY_STEPS = 40        # a try is cut off at 40 builder steps: nothing over 44 was ever kept (night2)
 TRY_S = 15 * 60       # and at 15 minutes; no new job starts with less time than this left
 LATE_TRY_S = 3 * 60   # a second or third try of a job in hand needs at least this much
+NEW_JOB_S = 5 * 60    # a new job starts while 5 minutes are left: a kept job took 0.6 to 5.5 min (Nov 30, OLA-575); its try
+                      # is cut at the time left. With TRY_S here, a 25-minute build sat idle for its last 15 minutes.
 TRIES = 3             # three tries a job, then the planner cuts it smaller (once per level)
 WAITING = 4           # at most four jobs wait at a time, so the lead plans in rounds
 FAILED_ROW = 3        # three failed jobs in a row: the lead replans
@@ -561,7 +563,7 @@ def loop(st, io):
             if not any(j["status"] == "waiting" for j in st["jobs"]):
                 if st.get("leadDone"):
                     raise Ended("done")
-                if left() < TRY_S:
+                if left() < NEW_JOB_S:
                     raise Ended("out_of_time")
                 refused = ask_plan(refused=refused)
                 if not any(j["status"] == "waiting" for j in st["jobs"]) and not st.get("leadDone"):
@@ -571,7 +573,7 @@ def loop(st, io):
                         raise Ended("failed" if not counts(st)["kept"] else "done")
                 continue
             empty = 0
-            if left() < TRY_S:
+            if left() < NEW_JOB_S:
                 raise Ended("out_of_time")
             job = next(j for j in st["jobs"] if j["status"] == "waiting")
             ok = build_job(st, job, app, io, left)
