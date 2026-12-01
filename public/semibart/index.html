@@ -1642,11 +1642,11 @@ const STICKERS = [
     look: 'A prince needs my help. Princes rarely need help.' },
   { k: 'apy', x: 64, y: 36, w: 43, h: 15, bg: '#ff9ccf', fg: DOOR_INK, lines: ['40% APY', 'GUARANTEED'], peel: true, walk: 84,
     look: 'Forty percent a year, guaranteed. Two words that should never touch.' },
-  { k: 'car', x: 63, y: 60, w: 35, h: 21, bg: '#fff7e6', fg: '#d6402e', lines: ['YOUR CAR', 'WARRANTY', 'EXPIRING'], walk: 112,
+  { k: 'car', x: 18, y: 62, w: 35, h: 21, bg: '#fff7e6', fg: '#d6402e', lines: ['YOUR CAR', 'WARRANTY', 'EXPIRING'], walk: 112,
     look: "My car's warranty is expiring. I walked here." },
-  // the one sticker that is what it says: a real QR code (QR_COFFEE), two pixels a module so a phone reads it off the screen
-  { k: 'qr', name: 'SCAN FOR COFFEE', href: QR_COFFEE_URL, x: 6, y: 32, w: 54, h: 65, bg: '#ffffff', fg: DOOR_INK, lines: ['SCAN FOR', 'COFFEE'], top: 47, walk: 84,
-    art: (m, s) => QR_COFFEE.forEach((rw, j) => { for (let i = 0; i < rw.length; i++) if (rw[i] === '1') rect(m, s.x + 6 + i * 2, s.y + 5 + j * 2, 2, 2, '#000000'); }),
+  // the one sticker that is what it says: a real QR code (QR_COFFEE), a pixel a module, the smallest a real one gets (Bart, 2026-12-01)
+  { k: 'qr', name: 'SCAN FOR COFFEE', href: QR_COFFEE_URL, x: 60, y: 58, w: 37, h: 42, bg: '#ffffff', fg: DOOR_INK, lines: ['SCAN FOR', 'COFFEE'], top: 25, walk: 112,
+    art: (m, s) => QR_COFFEE.forEach((rw, j) => { for (let i = 0; i < rw.length; i++) if (rw[i] === '1') rect(m, s.x + 8 + i, s.y + 4 + j, 1, 1, '#000000'); }),
     look: 'Scan for free coffee. Eli warned me about the free coffee.',
     open: 'Free coffee, in a new tab. Eli warned me about the free coffee.' },
   { k: 'journal', x: 200, y: 26, w: 39, h: 22, bg: '#f0efea', fg: DOOR_INK, lines: ['ACCEPTED', 'IN 48 HRS', '$99'], top: 1, band: '#d6402e', walk: 214,

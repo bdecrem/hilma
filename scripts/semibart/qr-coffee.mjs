@@ -16,7 +16,7 @@ if (mode === 'matrix') {
 } else if (mode === 'read') {
   const { chromium } = await import('playwright');
   const jsQR = tools('jsqr'), { PNG } = tools('pngjs');
-  const out = a, base = b || 'http://localhost:3471', widths = (c || '1440,1200,900,390').split(',').map(Number);
+  const out = a, base = b || 'http://localhost:3471', widths = (c || '1440,1200,900').split(',').map(Number);   // a module is one game pixel: too fine at a phone's width, where the sticker is a link
   const br = await chromium.launch(), res = [];
   for (const w of widths) {
     const h = w < 600 ? Math.round(w * 2.1) : Math.round(w * 0.5625);
