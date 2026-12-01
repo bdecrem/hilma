@@ -15,8 +15,13 @@ const rowFor = (character: string | null | undefined) => (character === 'check' 
 export async function getWreck(character: string | null | undefined): Promise<Wreck | null> {
   const { data, error } = await db().from('semibart_seminar').select('wreck').eq('id', rowFor(character)).maybeSingle()
   if (error) throw new Error(`semibart_seminar: ${error.message}`)
-  return (data?.wreck as Wreck | null) ?? null
+  const w = (data?.wreck as Wreck | null) ?? null
+  // Bart, 2026-12-01: the room resets on its own 5 minutes after the feud, broom or no broom.
+  if (w && Date.now() - (Date.parse(w.at) || 0) > WRECK_TTL_MS) return null
+  return w
 }
+
+const WRECK_TTL_MS = 5 * 60 * 1000
 
 export async function saveWreck(character: string, wreck: Wreck): Promise<void> {
   const { error } = await db().from('semibart_seminar').upsert({ id: rowFor(character), wreck, updated_by: character, updated_at: new Date().toISOString() })
