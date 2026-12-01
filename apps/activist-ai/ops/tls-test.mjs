@@ -755,6 +755,19 @@ test('the apps domain (OLA-576): its own certificate for one label under it, its
   const who = JSON.parse(a.body)
   assert.equal(who.host, `journal.${D}`)
   assert.equal(who.authorization, `Basic ${Buffer.from('app-user:app-pass').toString('base64')}`)
+  // A browser's second and third connection resume the TLS session (no certificate asked again): the same
+  // project's Host is served there too. (Nov 30: an app's app.js got 421 on a resumed connection, so its
+  // buttons did nothing; a one-file page never opened a second connection.)
+  const first = await connect(f.port, { servername: `journal.${D}` })
+  const session = await new Promise((resolve) => (first.getProtocol() === 'TLSv1.3' ? first.once('session', resolve) : resolve(first.getSession())))
+  first.destroy()
+  const again = await connect(f.port, { servername: `journal.${D}`, session })
+  assert.equal(again.isSessionReused(), true, 'the second connection resumed the session')
+  again.destroy()
+  const r2 = await get(f.port, '/who', { servername: `journal.${D}`, session, headers: { host: `journal.${D}` } })
+  assert.equal(r2.status, 200)
+  assert.equal(JSON.parse(r2.body).host, `journal.${D}`)
+  assert.equal((await get(f.port, '/who', { servername: `journal.${D}`, session, headers: { host: NAME } })).status, 421)
   // Another Host on that connection, app.ola.cx's included: 421, nothing reaches the front desk.
   assert.equal((await get(f.port, '/who', { servername: `journal.${D}`, headers: { host: `other.${D}` } })).status, 421)
   assert.equal((await get(f.port, '/who', { servername: `journal.${D}`, headers: { host: NAME } })).status, 421)

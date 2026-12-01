@@ -547,6 +547,9 @@ export function makeTlsFront(cfg = config()) {
     sock.once('secure', () => {
       clearTimeout(shake)
       secure = true
+      // A resumed session runs no SNICallback, so the name is read from the handshake itself: a browser's
+      // second connection to a project's address is that project's too (Nov 30: its app.js got 421).
+      if (!sock.olaApp && app && typeof sock.servername === 'string' && isAppName(cfg.appDomain, sock.servername)) sock.olaApp = sock.servername
       server.emit('connection', sock)
     })
     raw.resume()
