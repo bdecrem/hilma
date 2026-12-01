@@ -81,8 +81,9 @@ public enum PermissionSettings {
   }
 
   /// Whether an opencode approval goes ahead without asking under Lots (the caller checks the mode).
+  /// A big build's start always asks too (OLA-575/579: buildask.mjs buildRules), so its card shows at once.
   public static func goesAhead(action: String, resources: [String]) -> Bool {
-    askFirstActions.contains(action) && !resources.contains(where: alwaysAsks)
+    askFirstActions.contains(action) && !resources.contains(where: alwaysAsks) && Plain.buildStart(action: action, resources: resources) == nil
   }
 
   #if os(macOS)

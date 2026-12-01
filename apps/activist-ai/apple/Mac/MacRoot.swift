@@ -392,7 +392,7 @@ struct FilesPanel: View {
       Rectangle().fill(Ola.rule).frame(height: 1)
       ScrollView {
         VStack(alignment: .leading, spacing: 0) {
-          FolderRows(store: store, path: "", depth: 0, open: open, page: { openWindow(id: "page", value: $0) }, loading: loading)
+          FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading)
           if store.files[""]?.isEmpty == true {
             Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
           }

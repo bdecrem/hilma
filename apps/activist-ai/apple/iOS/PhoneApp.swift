@@ -366,7 +366,9 @@ struct ConversationScreen: View {
     }
     .onAppear {
       if !id.isEmpty, store.selectedID != id { store.selectedID = id }
-      store.onView = { viewed = ViewedItem(item: $0) }
+      store.onView = { item in
+        if item.kind == .page { PhoneOpen.page(item.target, store: store) { _ in viewed = ViewedItem(item: item) } } else { viewed = ViewedItem(item: item) }
+      }
       store.onFiles = { filesShown = true }
       PhonePushState.shared.setViewing(store.selectedID)
     }
@@ -394,7 +396,7 @@ struct PhoneFiles: View {
         ForEach(store.files[folder] ?? []) { f in
           Button {
             if f.isDirectory { folder = f.path; Task { await store.loadFiles(f.path) } }
-            else if f.name.hasSuffix(".html") { page = f.path }
+            else if f.name.hasSuffix(".html") { PhoneOpen.page(f.path, store: store) { page = $0 } }
             else { open(f) }
           } label: {
             Label(f.name, systemImage: f.isDirectory ? "folder" : "doc").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
@@ -430,6 +432,18 @@ struct PhoneFiles: View {
       try? FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
       try? data.write(to: url)
       preview = url
+    }
+  }
+}
+
+/// A page in a cloud project with the apps domain opens at its own address in the default browser,
+/// already let in (OLA-579: an app with a sign-up keeps its own cookies there); else in the app.
+@MainActor
+enum PhoneOpen {
+  static func page(_ path: String, store: OlaStore, inApp: @escaping (String) -> Void) {
+    guard store.runtime == .cloud else { return inApp(path) }
+    Task {
+      if let u = await store.appLink(path) { await UIApplication.shared.open(u) } else { inApp(path) }
     }
   }
 }

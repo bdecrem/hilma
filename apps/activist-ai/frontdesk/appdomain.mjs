@@ -11,7 +11,7 @@
 //
 // How a person gets in. Open on app.ola.cx (a signed-in member) answers a 303 to
 // `https://<project>.ola-app.cx/_ola/enter?t=<link>`: a link signed with a key only this process
-// holds, good for 60 seconds, once, from the address that asked, for that one project. /_ola/enter
+// holds, good for 60 seconds, once, from the address that asked (a Mac or iPhone's link: any), for that one project. /_ola/enter
 // checks it and sets the access cookie on that host alone (__Host-olaapp: HttpOnly, Secure,
 // SameSite=Lax, Path=/, no Domain), signed the same way and tied to the person's Ola session (or
 // their signed-in Mac): sign-out, the session's end, removal from the team or a closed project end
@@ -229,7 +229,11 @@ export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membe
     // Open again on an app with a server: its server starts again with the newest code.
     const folder = rel.split('/')[0]
     if (rel.includes('/')) stopServer(ws.slug, folder)
-    const t = sign(key, 'link', { s: ws.slug, p: sess.personId, w: whoOf(sess), r: rel, a: clientOf(req), n: randomBytes(12).toString('base64url'), e: now() + LINK_MS })
+    // A link a signed-in Mac or iPhone asked for (OLA-579) is opened by the device's browser, which may
+    // reach us from another address than the app did (Safari's iCloud Private Relay, IPv4 beside IPv6):
+    // it is tied to no address (a: null). It is still once, 60 seconds, that project, that person, and
+    // only that device's sign-in keeps the cookie it sets valid; the app hands it straight to the browser.
+    const t = sign(key, 'link', { s: ws.slug, p: sess.personId, w: whoOf(sess), r: rel, a: sess.device ? null : clientOf(req), n: randomBytes(12).toString('base64url'), e: now() + LINK_MS })
     audit(db, { actor: sess.personId, action: 'page_opened', workspace: ws.id, nameRef: nameRef(keys, ws.id, rel) })
     return `${appOrigin(app, ws.slug)}${ENTER_PATH}?t=${t}`
   }
@@ -237,7 +241,7 @@ export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membe
   function enter(req, res, slug, url) {
     const v = unsign(key, 'link', url.searchParams.get('t'))
     for (const [n, e] of used) if (e < now()) used.delete(n)
-    if (!v || typeof v.n !== 'string' || used.has(v.n) || v.a !== clientOf(req) || typeof v.r !== 'string' || !workspaces.validRel(v.r) || !allowed(v, slug)) return refused(res, 'This link has run out or is not yours.')
+    if (!v || typeof v.n !== 'string' || used.has(v.n) || (v.a === null ? v.w?.k !== 'd' : v.a !== clientOf(req)) || typeof v.r !== 'string' || !workspaces.validRel(v.r) || !allowed(v, slug)) return refused(res, 'This link has run out or is not yours.')
     used.set(v.n, v.e)
     const access = sign(key, 'access', { s: slug, p: v.p, w: v.w, e: now() + ACCESS_S * 1000 })
     const to = `/${v.r.split('/').map(encodeURIComponent).join('/')}`

@@ -1124,6 +1124,21 @@ each file the page asks for is read from the project on the machine with the sav
 content rule blocks every other load (http, https, websockets, file URLs) and navigation away is
 refused; the page's own JavaScript runs.
 
+In a cloud project (OLA-579, 2026-11-30) Open on a page (the Files list, View on a result) first asks
+the front desk for the page's own address, `GET /api/device/w/<project>/api/open-link?path=<rel>`
+with the device key (`OpenCodeClient.openLink`, `OlaStore.appLink`), and hands that one-time link
+(`https://<project>.ola-app.cx/_ola/enter?t=…`, 60 s, once) to the default browser
+(`NSWorkspace` / `UIApplication.open`, never an in-app Safari view: its cookie jar is not the
+browser's). The browser is then let in, so an app with a `server.py` keeps its sign-up there. A
+device's link is tied to no address (Safari's Private Relay comes from another one); the website's is.
+A 404 (no apps domain) opens the page in the app as before.
+
+The big build's yes (OLA-579): `ola-build start <id>` alone (`Plain.buildStart`, the form
+`buildask.mjs` acts on) is titled as on the website, always shows at once under Lots of
+permissions, and has no "for the rest of this session" (the front desk counts any yes as once).
+The yes goes through the usual permission reply; the front desk starts the build
+(`frontdesk/bigbuild.mjs`). `ola-build` steps read as on the website (`Plain.describeCommand`).
+
 ## Keeping OlaKit in step with the web app (Fallback to Claude, 2026-11-16)
 
 `web/src/lib/steps.ts` and `conversation.ts` gained Claude Code's side; the Swift ports in

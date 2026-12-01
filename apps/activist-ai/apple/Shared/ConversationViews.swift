@@ -375,7 +375,7 @@ struct ApprovalPanel: View {
       Button { reply(.once) } label: { Text(approval.card?.yes ?? "Yes, this once").frame(maxWidth: w) }
         .buttonStyle(OlaButton(kind: .primary)).keyboardShortcut(.defaultAction)
     }
-    if approval.card == nil {
+    if approval.card == nil, !approval.isBuild {
       Button { reply(.always) } label: { Text("Yes, for the rest of this session").frame(maxWidth: w) }
         .buttonStyle(OlaButton(kind: .ghost))
     }

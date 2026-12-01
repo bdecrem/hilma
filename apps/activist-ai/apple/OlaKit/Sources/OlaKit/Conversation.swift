@@ -68,6 +68,9 @@ public struct Approval: Identifiable, Equatable, Sendable {
   public var card: PublishCard?
   /// A cloud publish whose files the front desk could not look at: why, in its words.
   public var publishProblem: String?
+  /// The big build's start (OLA-579): one yes, once, as the front desk counts it; no "for the rest
+  /// of this session".
+  public var isBuild = false
   /// The front desk is looking at those files now (the card shows its `checking` line, no yes yet).
   public var lookingAtFiles = false
   public init(id: String, sessionID: String, action: String, title: String, items: [ApprovalItem], stepID: String?) {
@@ -84,6 +87,7 @@ public struct Approval: Identifiable, Equatable, Sendable {
     self.init(id: d["id"].str, sessionID: d["sessionID"].str, action: d["action"].str, title: words.title, items: words.items, stepID: d["source"]["id"].string)
     note = Plain.webNote(action: d["action"].str, resources: d["resources"].array.map(\.str))
     card = Plain.publishCard(action: d["action"].str, resources: d["resources"].array.map(\.str), dir: dir, cloudProject: cloudProject)
+    isBuild = Plain.buildStart(action: d["action"].str, resources: d["resources"].array.map(\.str)) != nil
   }
 }
 

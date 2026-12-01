@@ -92,7 +92,7 @@ async function setup() {
     db: { prepare: () => ({ run() {} }) },
     keys: { names: Buffer.alloc(32) },
     auth: { stillValid: (s) => Buffer.isBuffer(s.id) && valid.has(s.id.toString()) },
-    devices: null,
+    devices: { stillValid: (d) => d.id === 'dev-mac' && d.passExp === 99 },
     membership: (personId, slug) => (PROJECTS[slug]?.members.includes(personId) ? PROJECTS[slug] : undefined),
     workspaces: {
       validRel: (rel) => typeof rel === 'string' && rel.length > 0 && !rel.includes('..'),
@@ -131,8 +131,13 @@ async function setup() {
     const u = new URL(res.headers.location)
     return { status: 303, host: u.host, path: `${u.pathname}${u.search}` }
   }
+  /** The device route's link (GET /api/device/w/<p>/api/open-link): a signed-in Mac or iPhone, from its own address. */
+  const deviceLink = (personId, slug, rel, device = { id: 'dev-mac', passExp: 99 }) => {
+    const u = new URL(appdomain.link({ headers: { 'x-test-client': '198.51.100.7' } }, { personId, device }, PROJECTS[slug], rel))
+    return { host: u.host, path: `${u.pathname}${u.search}` }
+  }
   const cookieOf = (r) => (r.headers['set-cookie'] ?? []).map((c) => c.split(';')[0]).join('; ')
-  return { appdomain, get, open, cookieOf, execs, valid, tick: (ms) => (clock += ms), close: () => (appdomain.close(), server.close(), upstream.close()) }
+  return { appdomain, get, open, deviceLink, cookieOf, execs, valid, tick: (ms) => (clock += ms), close: () => (appdomain.close(), server.close(), upstream.close()) }
 }
 
 test('the access link: made for a member, used once, from the address that asked, for its own project', async () => {
@@ -238,4 +243,34 @@ test('a page in an app folder that calls /api/... from the top reaches its own f
   assert.equal(refererFolder('https://q.ola-app.cx/journal/index.html', o), null)
   assert.equal(refererFolder(undefined, o), null)
   assert.equal(refererFolder('not a url', o), null)
+})
+
+test('a Mac or iPhone’s link (OLA-579): its browser may come from another address; still once, and the device’s sign-in keeps it', async () => {
+  const t = await setup()
+  try {
+    // The app asked from one address; the browser (Private Relay, IPv4 beside IPv6) comes from another.
+    const l = t.deviceLink(7, 'journal', 'journal/index.html')
+    assert.equal(l.host, 'journal.ola-app.cx')
+    const e = await t.get('journal', l.path, { client: '203.0.113.9', site: 'none', mode: 'navigate' })
+    assert.equal(e.status, 200, e.text)
+    const cookie = t.cookieOf(e)
+    assert.equal((await t.get('journal', '/journal/index.html', { cookie, client: '203.0.113.9' })).status, 200)
+    // Once.
+    assert.equal((await t.get('journal', l.path, { client: '203.0.113.9' })).status, 403)
+    // Runs out after a minute.
+    const late = t.deviceLink(7, 'journal', 'journal/index.html')
+    t.tick(61_000)
+    assert.equal((await t.get('journal', late.path)).status, 403)
+    // A device that is signed out (or another device's pass): no way in.
+    const gone = t.deviceLink(7, 'journal', 'journal/index.html', { id: 'dev-old', passExp: 1 })
+    assert.equal((await t.get('journal', gone.path)).status, 403)
+    // Another project's host refuses it.
+    const mine = t.deviceLink(7, 'journal', 'journal/index.html')
+    assert.equal((await t.get('other', mine.path)).status, 403)
+    // The website's Open is still tied to the address that asked.
+    const web = t.open('alice', 'journal', 'journal/index.html', '127.0.0.1')
+    assert.equal((await t.get('journal', web.path, { client: '203.0.113.9' })).status, 403)
+  } finally {
+    t.close()
+  }
 })

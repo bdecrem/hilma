@@ -308,6 +308,22 @@ public final class OpenCodeClient: @unchecked Sendable {
     return try await json("GET", "/project/api/site/preview", query: q)
   }
 
+  /// The cloud: a page's own address, already let in (OLA-579; the front desk's
+  /// `GET /api/device/w/<project>/api/open-link`, OLA-576): a one-time link to
+  /// `https://<project>.ola-app.cx/_ola/enter?t=…`, good for 60 seconds, that sets the app's access
+  /// cookie in the browser it is opened in. nil when the front desk has no apps domain (404): the
+  /// caller then opens the page as before.
+  public func openLink(_ path: String) async throws -> URL? {
+    guard config.account else { return nil }
+    do {
+      let j = try await json("GET", "/project/api/open-link", query: [URLQueryItem(name: "path", value: path)])
+      guard let s = j["url"].string, let u = URL(string: s), u.scheme == "https" || u.scheme == "http" else { throw OlaError.badReply("no link") }
+      return u
+    } catch OlaError.server(404, _) {
+      return nil
+    }
+  }
+
   // MARK: models
 
   /// Models the server offers through Ola's gateway (the config allows no other provider).

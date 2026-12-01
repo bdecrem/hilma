@@ -85,7 +85,7 @@ struct PushSettings: View {
 enum MacViewer {
   static func open(_ item: ResultItem, store: OlaStore, openWindow: OpenWindowAction, preview: @escaping (URL) -> Void) {
     switch item.kind {
-    case .page: openWindow(id: "page", value: item.target)
+    case .page: page(item.target, store: store, openWindow: openWindow)
     case .site: if let u = URL(string: item.target) { NSWorkspace.shared.open(u) }
     default:
       Task {
@@ -95,6 +95,15 @@ enum MacViewer {
         try? data.write(to: url)
         preview(url)
       }
+    }
+  }
+
+  /// A page: in a cloud project with the apps domain, its own address in the default browser, already
+  /// let in (OLA-579: an app with a sign-up keeps its own cookies there); else the page window.
+  static func page(_ path: String, store: OlaStore, openWindow: OpenWindowAction) {
+    guard store.runtime == .cloud else { return openWindow(id: "page", value: path) }
+    Task {
+      if let u = await store.appLink(path) { NSWorkspace.shared.open(u) } else { openWindow(id: "page", value: path) }
     }
   }
 }

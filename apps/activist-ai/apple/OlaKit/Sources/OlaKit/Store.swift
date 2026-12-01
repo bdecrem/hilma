@@ -86,7 +86,8 @@ public final class OlaStore {
   /// The yes kinds kept for a session (checks).
   public func yesKinds(_ session: String) -> Set<String> { sessionYes[session] ?? [] }
   func covered(_ session: String, _ action: String, _ resources: [String]) -> Bool {
-    sessionYes[session]?.contains(SessionYes.kind(action: action, resources: resources)) == true
+    // A big build's start is never covered by an earlier yes (OLA-579): always its own card.
+    Plain.buildStart(action: action, resources: resources) == nil && sessionYes[session]?.contains(SessionYes.kind(action: action, resources: resources)) == true
   }
   /// The runtime this store works in now.
   public var runtime: Runtime? { Runtime.of(config) }
@@ -928,6 +929,14 @@ public final class OlaStore {
     if let d = fixtureFiles[path] { return d }
     guard let client else { throw OlaError.unreachable("not connected") }
     return try await client.read(path)
+  }
+
+  /// Open on a page in a cloud project (OLA-579): its own address on the apps domain, a one-time
+  /// link that lets the default browser in (`OpenCodeClient.openLink`). nil anywhere else, or when
+  /// the front desk has none or could not make one: the caller opens the page in the app as before.
+  public func appLink(_ path: String) async -> URL? {
+    guard live, let client, client.config.account else { return nil }
+    return try? await client.openLink(path)
   }
 
   /// The project folder as Bart says it: "~/ola-bart".

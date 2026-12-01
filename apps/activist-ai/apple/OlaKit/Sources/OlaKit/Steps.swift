@@ -87,6 +87,16 @@ public enum Plain {
         .first { !$0.hasPrefix("-") && matches($0, #"\.\w{1,5}$"#) } ?? ""
       return Words(icon: .check, verb: "Tested", object: file.isEmpty ? "its work" : file.split(separator: "/").last.map(String.init) ?? file)
     }
+    // The big build (OLA-575), said as the website says it (steps.ts).
+    if matches(c, #"^(?:/opt/ola/bin/)?ola-build(\s|$)"#) {
+      switch c.split(whereSeparator: \.isWhitespace).dropFirst().first.map(String.init) ?? "" {
+      case "propose": return Words(icon: .write, verb: "Wrote down a plan for a big build", object: "")
+      case "start": return Words(icon: .run, verb: "Started the big build", object: "")
+      case "stop": return Words(icon: .change, verb: "Stopped the big build", object: "")
+      case "check": return Words(icon: .check, verb: "Tested", object: "its work")
+      default: return Words(icon: .look, verb: "Checked on the big build", object: "")
+      }
+    }
     if let script = firstMatch(c, #"^(?:python3?|node|Rscript|bash|sh)\s+(?!-)([\w./-]+\.(?:py|js|mjs|R|sh))"#, group: 1) {
       return Words(icon: .run, verb: "Ran", object: script.split(separator: "/").last.map(String.init) ?? script)
     }
@@ -296,6 +306,17 @@ public enum Plain {
     return out.sorted()
   }
 
+  /// The command of a big build's start (`ola-build start <id>`, one command and nothing else: the
+  /// form the front desk acts on, buildask.mjs buildAskOf), or nil for any other request.
+  public static func buildStart(action: String, resources: [String]) -> String? {
+    guard action == "shell" || action == "bash", resources.count == 1 else { return nil }
+    var c = resources[0].trimmingCharacters(in: .whitespacesAndNewlines)
+    if let r = c.range(of: #"\s+2>&1$"#, options: .regularExpression) { c.removeSubrange(r) }
+    let w = c.split(whereSeparator: \.isWhitespace).map(String.init)
+    guard w.count == 3, w[0] == "ola-build" || w[0] == "/opt/ola/bin/ola-build", w[1] == "start", matches(w[2], #"^[0-9a-f]{12}$"#) else { return nil }
+    return resources[0]
+  }
+
   /// A permission request as a question Bart can answer.
   public static func describeApproval(action: String, resources: [String], metadata: JSON, dir: String?, cloudProject: String? = nil) -> (title: String, items: [ApprovalItem]) {
     let files = metadata["files"].array
@@ -312,6 +333,10 @@ public enum Plain {
     // sites.ola.cx/<project>/, when known: OLA-267 #8), never the command (OLA-325).
     if let c = publishCard(action: action, resources: resources, dir: dir, cloudProject: cloudProject) {
       return (c.title, c.files.map { ApprovalItem(label: $0, detail: nil, isCommand: false) })
+    }
+    // The big build's one yes (OLA-575, web/server/buildask.mjs), in the website's words (steps.ts).
+    if let cmd = buildStart(action: action, resources: resources) {
+      return ("Ola wants to start a big build in the background", [ApprovalItem(label: "Start the big build (it shows under Jobs, where you can stop it)", detail: cmd, isCommand: true)])
     }
     if action == "shell" || action == "bash" {
       return ("Ola wants to run a command", resources.map { cmd in
