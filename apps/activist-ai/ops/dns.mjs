@@ -104,7 +104,9 @@ async function writeAll(zone) {
 /** Read all, change, write all, read again, compare; on any surprise put the old set back and fail. */
 export async function change(mutate, what) {
   const before = await read()
-  if (before.hosts.length < 3) throw new Error(`${DOMAIN} read back with ${before.hosts.length} records; refusing to write the whole zone from that`)
+  // A zone just bought holds only the registrar's two parking records (ola-app.cx, Nov 30): OLA_DNS_MIN_RECORDS=2.
+  const MIN = Number(process.env.OLA_DNS_MIN_RECORDS || 3)
+  if (before.hosts.length < MIN) throw new Error(`${DOMAIN} read back with ${before.hosts.length} records; refusing to write the whole zone from that`)
   const meant = { ...before, hosts: mutate(before.hosts.map((r) => ({ ...r }))) }
   const intended = diff(before, meant)
   if (same(intended)) return console.log(`no change: ${what}`)
