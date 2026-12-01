@@ -453,6 +453,11 @@ def files_of(folder):
     return ", ".join(out[:40]) or "none yet"
 
 
+def done_floor(st):
+    """The time left under which the lead may end a build: a fifth of its budget, at least NEW_JOB_S."""
+    return max(NEW_JOB_S, st["minutes"] * 60 // 5)
+
+
 def plan_prompt(st, left, slots, why=None, refused=None):
     kept = [j for j in st["jobs"] if j["status"] == "kept"]
     gone = [j for j in st["jobs"] if j["status"] in ("failed", "dropped")]
@@ -544,6 +549,13 @@ def loop(st, io):
             note(st, "The planner gave no spec; asking again.")
             return ["your answer had no # SPEC section"]
         if ans["done"] and not any(j["status"] == "waiting" for j in st["jobs"]):
+            # DONE is the lead's to say only near the end of the time the person gave (Bart, Nov 30: a 6-hour
+            # city builder said DONE after 6 jobs and 20 minutes). Before that the script refuses it.
+            if left() > done_floor(st):
+                note(st, "The lead said the app was complete with %s left; asked for the next round." % human_minutes(left()))
+                return ["DONE: %s is still left of the %s the person gave, and that time is theirs. Plan the next round: more of what they asked for,"
+                        " deeper rules, more to do and see, polish, sound, the details that make it feel finished. Each job stays small" % (
+                            human_minutes(left()), human_minutes(st["minutes"] * 60))]
             st["leadDone"] = True
             return []
         refused = take_jobs(st, ans, WAITING, "lead")

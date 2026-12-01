@@ -136,6 +136,15 @@ def _():
     assert "Finished: 1 of 1 planned jobs" in B.outcome(st), B.outcome(st)
 
 
+@case("the lead says DONE early: the script refuses it while more than a fifth of the time is left, and the next round is built")
+def _():
+    st = new_build(minutes=60)
+    f = Fake([PLAN + job(1, "the button", "add-button"), "DONE", job(2, "the counter", "count")], {"the button": "add-button", "the counter": "count"})
+    B.loop(st, f)
+    assert B.counts(st)["kept"] == 2, B.counts(st)
+    assert "count" in app_text(st)
+
+
 @case("a rejected first try is diagnosed, and the diagnosis goes to the second try, which is kept")
 def _():
     st = new_build()
