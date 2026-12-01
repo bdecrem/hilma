@@ -2440,12 +2440,15 @@ await check('the Claude grant lives only while a run the front desk started goes
   return `during a run 200; after Stop ${afterStop}; after a killed front desk ${afterKill}`
 })
 await check('in the page: the drawer hands a request to Claude, marks the reply, and shows it again after a reload', async () => {
+  // A fresh load (OLA-573): the page may still be on this very address, where a goto is no reload, and on a laptop
+  // nothing then reads the fallbacks again (the Ask Ola bar's press used to; Claude was turned on above by the API).
+  await A.page.goto('about:blank')
   await A.page.goto(`${ORIGIN}/?w=${FA}#/`)
   await A.page.waitForSelector('.project-title', { timeout: 60_000 })
   await openAsk(A.page)
   await A.page.waitForSelector('fieldset.engine', { timeout: 20_000 }).catch(async (e) => {
     if (SHOTS) await A.page.screenshot({ path: path.join(SHOTS, 'claude-no-engine.png') })
-    const info = await A.page.evaluate(() => fetch('/api/claude', { headers: { 'x-ola-workspace': new URLSearchParams(location.search).get('w') } }).then((r) => r.status + ' ' + r.statusText))
+    const info = await A.page.evaluate(() => Promise.all(['/api/claude', '/api/fallback'].map((u) => fetch(u, { headers: { 'x-ola-workspace': new URLSearchParams(location.search).get('w') } }).then(async (r) => `${u} ${r.status} ${(await r.text()).slice(0, 160)}`))).then((x) => x.join('; ')))
     throw new Error(`no Ola / Claude choice in the drawer (GET /api/claude from the page: ${info})`)
   })
   await A.page.locator('fieldset.engine label', { hasText: 'Claude' }).click()
