@@ -1750,10 +1750,16 @@ def one_test(cdp, url, tid, code, width, height):
             return {"id": tid, "ok": True, "why": "", "evidence": ""}
         if not SIGNS_IN.search(code):
             mark = len(cdp.events)
+            signed = None
             try:
-                cdp.send("Runtime.evaluate", {"expression": SIGN_UP_FIRST, "awaitPromise": True, "returnByValue": True}, session=sid, timeout=15)
+                signed = ((cdp.send("Runtime.evaluate", {"expression": SIGN_UP_FIRST, "awaitPromise": True, "returnByValue": True}, session=sid, timeout=15) or {}).get("result") or {}).get("value")
             except Exception:
                 pass  # the sign-up posted a form and the page went on to the next one
+            # The form it just filled is still showing: sign-up did not work, or the page did not put its sign-in
+            # screen away (Nov 30: a reading log kept the sign-up card beside the app, and every test passed).
+            if signed == "still":
+                return {"id": tid, "ok": False, "why": "before this test a new person was signed up through the page (a plain name, the password test-pass-1234) and a password field is"
+                        " still showing afterwards: either sign-up does not work with those, or the sign-in screen is not hidden once the person is in", "evidence": evidence(cdp, sid)}
             if any(e.get("method") == "Page.frameNavigated" and e.get("sessionId") == sid for e in cdp.events[mark:]):
                 wait_load(cdp, sid, mark)
         for k, part in enumerate(RELOAD_LINE.split(code)):

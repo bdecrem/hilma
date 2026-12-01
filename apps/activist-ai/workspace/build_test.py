@@ -516,6 +516,16 @@ def _():
     assert not (d / ".data").exists(), "the test's data went elsewhere"
 
 
+@case("real Chrome: a page that keeps its sign-up form on screen after the sign-up fails a feature test with that reason")
+def _():
+    if not chrome():
+        return "skip"
+    d = fixture()
+    (d / "index.html").write_text(PAGE.replace("document.querySelector('#signin').hidden = !!me.user; ", ""))
+    res = B.run_tests(str(d), [("t1", "if (document.querySelector('#app').hidden) throw new Error('not signed in')")], mount="notes-app")
+    assert res[0]["ok"] is False and "password field is still showing" in res[0]["why"], res
+
+
 @case("real Chrome: a server.py that will not start fails the test with that reason; with no server.py a call to it fails")
 def _():
     if not chrome():
