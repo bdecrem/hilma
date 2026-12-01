@@ -1,0 +1,23 @@
+// Bart's talk in Study 16: open the deck straight from the room and screenshot every slide.
+//   node scripts/semibart/deck-shots.mjs <dir> [url] [width] [height]
+import { chromium } from 'playwright';
+const out = process.argv[2], url = process.argv[3] || 'http://localhost:3277/semibart';
+const vw = +(process.argv[4] || 1440), vh = +(process.argv[5] || 900);
+const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: vw, height: vh } })).newPage();
+const errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto(url); await p.waitForTimeout(800);
+await p.evaluate(() => { window.SEMIBART_GATE = null; window.quest.start(); });   // past the sign-in, as a visitor
+await p.evaluate(() => { const S = window.quest.S; setInterval(() => { if (S.line && S.line.t > 0.2) S.line.t = S.line.dur; }, 30); });
+const idle = () => p.waitForFunction(() => !window.quest.S.busy && !window.quest.S.line, null, { timeout: 60000 });
+await idle();
+// into Bart's study the way the door does it, then the monitor
+await p.evaluate(() => { const q = window.quest; Object.assign(q.S, { scene: 'room', room: 'bart', x: 120, y: 134, met: true }); q.S.bart.mode = 'idle'; });
+await p.waitForTimeout(300);
+await p.evaluate(() => { const q = window.quest; q.run(() => q.doAction('use', q.hot().find(x => x.name === 'monitor'))); });
+await p.waitForTimeout(1500); await p.screenshot({ path: `${out}/deck-0-zoom.png` });
+await p.waitForSelector('#deck.on'); await p.waitForTimeout(700);
+const n = 5;
+for (let i = 0; i < n; i++) { await p.screenshot({ path: `${out}/deck-${i + 1}.png` }); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(450); }
+await p.screenshot({ path: `${out}/deck-end.png` });
+await p.keyboard.press('Escape'); await idle(); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/deck-after.png` });
+console.log('errors', errs); await b.close();

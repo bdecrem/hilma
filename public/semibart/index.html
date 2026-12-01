@@ -72,34 +72,39 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 #startBtn:hover { background: #fff; }
 #startBtn:focus-visible { outline: 0.3cqw solid #fff; outline-offset: 0.4cqw; }
 #startBtn:active { transform: translate(0.5cqw, 0.5cqw); box-shadow: none; }
-/* Bart's talk: the slide sits exactly where the zoomed monitor's screen lands (26x20 px at 9x = 73.125cqw by the full height, a 4:3-ish slide), so the crisp slide resolves out of the pixel one */
-#deck { position: absolute; inset: 0; }
+/* Bart's talk: after the zoom into his monitor the slides take the whole window, edge to edge, so no room shows
+   at the sides. The serious register is the title card's (warm black, cream, one yellow), set quiet: big type, one
+   short yellow rule, numbers in the corner. Everything inside is sized to the 16:9 frame (#slide is its container). */
+#deck { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: var(--d-bg); opacity: 0; transition: opacity 0.35s linear; font-family: var(--font);
+  --d-bg: #12100c; --d-ink: #fff7e6; --d-body: #e6dfcf; --d-mute: #7d7564; --d-acc: var(--hot); --d-eye: var(--cyan); --d-line: #2c2820; }
 #deck[hidden] { display: none; }
-#slide { position: absolute; top: 0; bottom: 0; left: 13.4375cqw; width: 73.125cqw; background: #f7f3eb; color: #1f1f1f; opacity: 0; transition: opacity 0.35s linear; cursor: pointer; overflow: hidden; }
-#deck.on #slide { opacity: 1; }
+#deck.on { opacity: 1; }
+#slide { position: relative; width: min(100vw, calc(100dvh * 16 / 9)); aspect-ratio: 16 / 9; color: var(--d-ink); cursor: pointer; overflow: hidden; container-type: inline-size; }
 .s-in { position: absolute; inset: 0; transition: opacity 0.14s linear; }
 .s-in.swap { opacity: 0; }
 #sList li { transition: opacity 0.18s linear; }
 #sList li.wait { opacity: 0; }   /* a bullet not shown yet keeps its place, so nothing moves when it arrives */
-#slide h2 { position: absolute; left: 7.7%; right: 7.7%; top: 6%; margin: 0; font: 400 5.4cqw/1.05 Georgia, 'Times New Roman', serif; color: #1d2a5a; letter-spacing: -0.005em; }
-#slide .rule { position: absolute; left: 7.7%; right: 7.7%; top: 24.5%; height: 0.35cqw; background: #1d2a5a; }
-#slide .rule::after { content: ''; position: absolute; left: 0; right: 0; top: 0.75cqw; height: 0.12cqw; background: #1d2a5a; }
-#slide ul { --k: 1; position: absolute; left: 7.7%; right: 9%; top: 34%; margin: 0; padding: 0; list-style: none; font: calc(2.55cqw * var(--k))/1.28 Arial, Helvetica, sans-serif; color: #2a2a2a; }
-#slide ul.two { columns: 2; column-gap: 4cqw; }
+#slide .eye { position: absolute; left: 8cqw; top: 6cqw; margin: 0; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.3em; text-transform: uppercase; color: var(--d-eye); }
+#slide h2 { position: absolute; left: 8cqw; right: 8cqw; top: 9.6cqw; margin: 0; font-weight: 400; font-size: 7.4cqw; line-height: 0.95; letter-spacing: 0.01em; color: var(--d-ink); }
+#slide .rule { position: absolute; left: 8cqw; top: 19cqw; width: 9cqw; height: 0.7cqw; background: var(--d-acc); }
+#slide ul { --k: 1; position: absolute; left: 8cqw; right: 8cqw; top: 23.5cqw; margin: 0; padding: 0; list-style: none; font-size: calc(3.1cqw * var(--k)); line-height: 1.16; letter-spacing: 0.01em; color: var(--d-body); text-wrap: pretty; }
+#slide ul.two { columns: 2; column-gap: 6cqw; }
 #slide ul.two li { break-inside: avoid; }
-#slide li { position: relative; padding-left: 3.2cqw; margin-bottom: calc(2.3cqw * var(--k)); }
-#slide li::before { content: ''; position: absolute; left: 0.3cqw; top: calc(1.05cqw * var(--k)); width: calc(1cqw * var(--k)); height: calc(1cqw * var(--k)); background: #1d2a5a; }
-#slide .foot { position: absolute; left: 7.7%; right: 7.7%; bottom: 4.5%; display: flex; justify-content: space-between; border-top: 0.1cqw solid #b5ad9c; padding-top: 0.8cqw; font: 1.45cqw/1 Arial, Helvetica, sans-serif; color: #8a8273; letter-spacing: 0.04em; text-transform: uppercase; }
-#dEnd { position: absolute; inset: 0; background: #000; color: #fff; font: 1.9cqw/1 Arial, Helvetica, sans-serif; padding: 2cqw 2.4cqw; }
+#slide li { position: relative; padding-left: calc(3cqw * var(--k)); margin-bottom: calc(1.5cqw * var(--k)); }
+#slide li::before { content: ''; position: absolute; left: 0; top: calc(1.05cqw * var(--k)); width: calc(0.9cqw * var(--k)); height: calc(0.9cqw * var(--k)); background: var(--d-acc); }
+#slide .foot { position: absolute; left: 8cqw; right: 8cqw; bottom: 4cqw; display: flex; justify-content: space-between; align-items: baseline; border-top: 0.2cqw solid var(--d-line); padding-top: 1.2cqw; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.08em; color: var(--d-mute); }
+#slide .foot b { font-weight: 400; color: var(--d-ink); }
+#dEnd { position: absolute; inset: 0; display: grid; place-items: center; background: #000; color: var(--d-mute); font-size: 2.4cqw; letter-spacing: 0.08em; }
 #dEnd[hidden] { display: none; }
-.dnav, #dBack { position: absolute; color: var(--hot); opacity: 0; transition: opacity 0.3s linear 0.2s; }
+.dnav, #dBack { position: absolute; z-index: 2; color: var(--d-mute); opacity: 0; transition: opacity 0.3s linear 0.2s, color 0.1s; font-size: 2.4cqw; line-height: 1; padding: 1cqw; }
 #deck.on .dnav, #deck.on #dBack { opacity: 1; }
-.dnav { top: 50%; transform: translateY(-50%); width: 13.4cqw; height: 30cqw; font-size: 4.5cqw; }
-.dnav:disabled { color: #6a6450; cursor: default; }
-#dPrev { left: 0; } #dNext { right: 0; }
-.dnav:hover:not(:disabled), .dnav:focus-visible { color: #fff; outline: none; }
-#dBack { top: 1.4cqw; right: 1.4cqw; font-size: 2.2cqw; border: 0.25cqw solid var(--hot); padding: 0.4cqw 1.4cqw; background: rgba(0,0,0,0.55); }
-#dBack:hover, #dBack:focus-visible { color: #fff; border-color: #fff; outline: none; }
+#slide .pager { display: flex; align-items: baseline; gap: 0.4cqw; }
+#slide .pager .dnav { position: static; padding: 0 0.8cqw; font-size: 1.7cqw; }
+#slide .foot { z-index: 1; }
+#dBack { top: 4.6cqw; right: 6.6cqw; width: 4.4cqw; height: 4.4cqw; padding: 1.3cqw; }
+#dBack svg { display: block; width: 100%; height: 100%; }
+.dnav:disabled { opacity: 0.25 !important; cursor: default; }
+.dnav:hover:not(:disabled), .dnav:focus-visible, #dBack:hover, #dBack:focus-visible { color: var(--d-acc); outline: none; }
 #bWho { position: absolute; left: 1cqw; top: 1cqw; color: var(--cyan); font-size: 2.5cqw; padding: 0.4cqw 1.1cqw; background: rgba(0, 0, 0, 0.55); z-index: 4; }
 #bWho:hover, #bWho:focus-visible { color: var(--hot); outline: none; }
 #bWho[hidden], #rail[hidden], #who[hidden] { display: none; }
@@ -148,15 +153,6 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
       <div class="phone"><img src="/semibart/rocky-hot.png" alt="Rocky Road, set to 76 degrees: Rocky is too hot. A dog panting under a sun"></div>
     </div>
   </div>
-  <div id="deck" hidden role="dialog" aria-label="Bart's talk: How to use AI">
-    <div id="slide" aria-live="polite"><div class="s-in">
-      <h2 id="sTitle"></h2><div class="rule"></div><ul id="sList"></ul>
-      <div class="foot"><span>How to use AI &middot; B. Decrem &middot; CASBS</span><span id="sNum"></span></div>
-    </div><div id="dEnd" hidden>End of slide show, click to exit.</div></div>
-    <button class="dnav outlined" id="dPrev" type="button" aria-label="Previous slide">&#9664;</button>
-    <button class="dnav outlined" id="dNext" type="button" aria-label="Next slide">&#9654;</button>
-    <button id="dBack" class="outlined" type="button">Back</button>
-  </div>
   <div id="fade"></div>
   <div id="title" role="dialog" aria-modal="true" aria-labelledby="titleH">
     <div class="card">
@@ -171,6 +167,14 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
       </dl>
       <button id="startBtn" type="button">Start</button>
     </div>
+  </div>
+</div>
+<div id="deck" hidden role="dialog" aria-modal="true" aria-label="Bart's talk: How to use AI">
+  <div id="slide" aria-live="polite">
+    <div class="s-in"><p class="eye">How to use AI</p><h2 id="sTitle"></h2><div class="rule"></div><ul id="sList"></ul></div>
+    <div id="dEnd" hidden>End of slide show. Click to go back.</div>
+    <div class="foot"><span>B. Decrem &middot; CASBS &middot; Fall 2026</span><span class="pager"><button class="dnav" id="dPrev" type="button" aria-label="Previous slide">&#9664;</button><b id="sNum"></b><button class="dnav" id="dNext" type="button" aria-label="Next slide">&#9654;</button></span></div>
+    <button id="dBack" type="button" aria-label="Back to the room (Esc)"><svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h1v1H0zM1 1h1v1H1zM2 2h1v1H2zM3 3h1v1H3zM4 4h1v1H4zM5 5h1v1H5zM6 6h1v1H6zM6 0h1v1H6zM5 1h1v1H5zM4 2h1v1H4zM2 4h1v1H2zM1 5h1v1H1zM0 6h1v1H0z"/></svg></button>
   </div>
 </div>
 
@@ -888,13 +892,14 @@ function drawMonitor(f) {
   rect(g, x - 2, 66, w + 4, 28, 'rgba(255,247,230,0.25)');
   rect(g, x, 68, w, 24, '#141414'); rect(g, x + 1, 69, w - 2, 22, '#26262b');
   if (w > 8) {
-    const sx = x + 2, sw = w - 4; rect(g, sx, 70, sw, 20, '#f7f3eb');
+    const sx = x + 2, sw = w - 4; rect(g, sx, 70, sw, 20, '#12100c');
     if (w >= full - 1) {
       // the talk's first slide, in pixels: the same layout the real slide resolves into
-      rect(g, sx + 2, 71, 14, 2, '#1d2a5a'); rect(g, sx + 17, 71, 5, 2, '#1d2a5a');
-      rect(g, sx + 2, 74, 22, 1, '#1d2a5a');
-      [[77, 19], [80, 16], [83, 18]].forEach(([y, l]) => { rect(g, sx + 2, y, 1, 1, '#1d2a5a'); rect(g, sx + 4, y, l, 1, '#8a8a8a'); });
-      rect(g, sx + 2, 87, 22, 1, '#d6cfbf'); rect(g, sx + 2, 88, 8, 1, '#b5ad9c'); rect(g, sx + 22, 88, 2, 1, '#b5ad9c');
+      rect(g, sx + 2, 71, 6, 1, '#55ffff');
+      rect(g, sx + 2, 72, 11, 2, '#fff7e6'); rect(g, sx + 14, 72, 6, 2, '#fff7e6');
+      rect(g, sx + 2, 75, 3, 1, '#ffff55');
+      [[77, 12], [79, 17], [81, 10], [83, 13]].forEach(([y, l]) => { rect(g, sx + 2, y, 1, 1, '#ffff55'); rect(g, sx + 4, y, l, 1, '#8a8270'); });
+      rect(g, sx + 2, 86, 22, 1, '#2c2820'); rect(g, sx + 2, 87, 8, 1, '#7d7564'); rect(g, sx + 21, 87, 3, 1, '#fff7e6');
     }
   }
 }
