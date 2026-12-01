@@ -117,7 +117,7 @@ export function Slides({ slides, caption }: { slides: Slide[]; caption?: { label
 }
 
 // A prompt to paste into Claude: a code block with a Copy button.
-function CopyButton({ text, label, title }: { text: string; label: string; title?: string }) {
+function CopyButton({ text, label, title, className = 'sem-copy' }: { text: string; label: string; title?: string; className?: string }) {
   const [copied, setCopied] = useState(false)
 
   async function copy() {
@@ -131,7 +131,7 @@ function CopyButton({ text, label, title }: { text: string; label: string; title
   }
 
   return (
-    <button type="button" className="sem-copy" onClick={copy} title={title}>
+    <button type="button" className={className} onClick={copy} title={title}>
       {copied ? 'Copied' : label}
     </button>
   )
@@ -145,7 +145,7 @@ export function Prompt({ text, example }: { text: string; example?: { name: stri
       </pre>
       <div className="sem-copies">
         <CopyButton text={text} label="Copy" />
-        {example && <CopyButton text={example.text} label="Copy example" title={example.name} />}
+        {example && <CopyButton text={example.text} label={`${example.name} Prompt`} title={`Copy the ${example.name} prompt`} className="sem-copy-link" />}
       </div>
     </div>
   )
