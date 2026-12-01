@@ -250,6 +250,8 @@ try {
   await shot('error')
   result.screenWords = (await page?.locator('body').innerText().catch(() => ''))?.replace(/\s+/g, ' ').slice(0, 800)
 } finally {
+  // --keep also keeps the sign-in (a cookie file only this user can read) for a follow-up walk.
+  if (KEEP) try { await browser.contexts()[0]?.storageState({ path: path.join(SHOTS, 'signin.json') }) } catch {}
   await browser.close()
   writeFileSync(path.join(SHOTS, 'result.json'), JSON.stringify(result, null, 2))
   if (!KEEP) try { cleanup() } catch (e) { console.log(`cleanup failed: ${e.message}`) }

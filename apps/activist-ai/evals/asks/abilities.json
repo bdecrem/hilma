@@ -86,6 +86,16 @@
       }
     },
     {
+      "id": "app-server",
+      "what": "An app where people sign up, or that keeps what people save",
+      "cloud": {
+        "tell": "put it in its own folder with a `server.py` next to its index.html (Python standard library only, listen on the PORT environment variable, keep data under DATA_DIR, the page calls it with relative paths like `api/save`); Open runs it at the project's own address"
+      },
+      "local": {
+        "notOffered": "An app with its own server runs in a cloud project on Ola, not on this Mac: here it can keep what people save in their own browser."
+      }
+    },
+    {
       "id": "chart",
       "what": "Make a chart",
       "cloud": {

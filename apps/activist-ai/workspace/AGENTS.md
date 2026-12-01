@@ -97,6 +97,7 @@ You are working in a project on Ola's server. This is the whole list of what peo
 - Translate a document: run `ola-translate <file> --to <language>`; it keeps every number.
 - Put a spreadsheet or table in the project's database and answer questions from it: run `ola-db load <file> --table <name>`, then `ola-db query "SELECT ..."`.
 - Make a web page, site, form or app screen: build it yourself and hand it over, as the top of this file says (no skill, no rounds of checking).
+- An app where people sign up, or that keeps what people save: put it in its own folder with a `server.py` next to its index.html (Python standard library only, listen on the PORT environment variable, keep data under DATA_DIR, the page calls it with relative paths like `api/save`); Open runs it at the project's own address.
 - Make a chart: load the `chart` skill.
 - Make an Excel spreadsheet: load the `workbook` skill.
 - Write a Word or PDF report: load the `report` skill.
