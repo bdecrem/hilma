@@ -9,6 +9,8 @@
                      of clips that keeps growing, a red lamp.
      3 'rocket'      The industry is hard to like: the oligarchs. Lines on black, the film's
                      diagram style: one rocket, "1 seat", everyone else on the ground.
+   And one still picture each for slides 2 to 4, at the paperclips' grain: a padlock on a chain (Data and
+   Privacy), four tool windows (Which AI Systems to Use), an explorer on a cliff (The Quest).
    window.SlidePics.mount(name, box) draws into box and returns stop().
    ============================================================ */
 (() => {
@@ -193,10 +195,137 @@ function rocket(g, t, S) {
   label('escape velocity 11.2 km/s', 300, 120, .7 * seg(tt, 5, 5.6) * (1 - seg(tt, 9.2, 9.8)), 'center', 20);
 }
 
+// ---------- slides 2 to 4: still pictures at the paperclips' grain (96 x 144 cells) ----------
+const px = g => (x, y, c) => { x = Math.round(x); y = Math.round(y); if (x >= 0 && x < 96 && y >= 0 && y < 144) { g.fillStyle = c; g.fillRect(x, y, 1, 1); } };
+const shade = (P, x, y, v, cols) => {   // pick one of cols by v (0 dark .. 1 light), dithering between neighbours
+  const f = clamp(v) * (cols.length - 1), i = Math.floor(f);
+  P(x, y, cols[Math.min(cols.length - 1, i + (dither(x, y, f - i) ? 1 : 0))]);
+};
+
+// Data and Privacy: a padlock on a chain, in a pool of light
+function vault(g) {
+  const P = px(g); g.fillStyle = BG; g.fillRect(0, 0, 96, 144);
+  for (let y = 0; y < 144; y++) for (let x = 0; x < 96; x++) {   // the light falls from above in a cone
+    const w = 10 + y * .32, d = Math.abs(x - 48) / w, v = (1 - d) * (.25 + y / 144 * .35);
+    if (d < 1 && dither(x, y, v)) P(x, y, y > 120 ? '#2c2612' : '#201c10');
+  }
+  for (let y = 0; y < 34; y += 7) {   // the chain, links turning
+    const vert = (y / 7) % 2 === 0;
+    for (let a = 0; a < 6.283; a += .2) {
+      const x = 48 + Math.cos(a) * (vert ? 2.5 : 4.5), yy = y + 3 + Math.sin(a) * (vert ? 4.5 : 2.5);
+      P(x, yy, Math.cos(a) < 0 ? '#d7dbe2' : '#7d828c');
+    }
+  }
+  const STEEL = ['#3a3d45', '#5d616b', '#8a8f99', '#c3c7ce', '#f2f0ea'];
+  for (let y = 36; y < 72; y++) for (let x = 26; x < 71; x++) {   // the shackle: a thick U
+    const dx = x - 48, cy = 56, dy = y - cy;
+    const inRing = y < cy ? (dx * dx + dy * dy <= 19.5 * 19.5 && dx * dx + dy * dy >= 12 * 12) : (Math.abs(dx) >= 12 && Math.abs(dx) <= 19.5);
+    if (!inRing) continue;
+    const r = y < cy ? Math.sqrt(dx * dx + dy * dy) : Math.abs(dx), across = (r - 12) / 7.5;
+    shade(P, x, y, .25 + Math.sin(across * Math.PI) * .7 - (dx > 0 ? .15 : 0), STEEL);
+  }
+  const GOLD = ['#3b2c0c', '#6e5216', '#a8801f', '#d9a632', '#f2c94c', '#fff39a'];
+  const bx = 20, by = 68, bw = 56, bh = 58;
+  for (let y = by; y < by + bh; y++) for (let x = bx; x < bx + bw; x++) {   // the body, rounded, lit from the upper left
+    const cx = (x - bx) / bw, cyy = (y - by) / bh;
+    const corner = (cx < .06 || cx > .94) && (cyy < .06 || cyy > .94); if (corner) continue;
+    let v = .78 - cx * .55 - cyy * .25 + Math.sin(cx * Math.PI) * .2;
+    if (y === by || y === by + 1) v = .98; if (y >= by + bh - 3) v = .12; if (x === bx) v = .9; if (x >= bx + bw - 2) v = .1;
+    shade(P, x, y, v, GOLD);
+  }
+  for (let y = 0; y < 9; y++) for (let x = 0; x < 9; x++) { const d = Math.hypot(x - 4, y - 4); if (d <= 4.2) P(44 + x, 86 + y, d > 3.2 ? '#6e5216' : '#120d04'); }   // the keyhole
+  for (let y = 94; y < 108; y++) { const w = 1 + Math.floor((y - 94) / 5); for (let x = 48 - w; x <= 48 + w; x++) P(x, y, '#120d04'); P(48 - w - 1, y, '#6e5216'); }
+  [[25, 73], [70, 73], [25, 120], [70, 120]].forEach(([x, y]) => { P(x, y, '#fff39a'); P(x + 1, y + 1, '#6e5216'); });
+  P(24, 71, '#ffffff'); P(25, 71, '#fff39a'); P(24, 72, '#fff39a');
+  for (let x = 14; x < 82; x++) { const d = Math.abs(x - 48) / 34; if (dither(x, 130, .7 - d * .6)) P(x, 130, '#0a0907'); if (dither(x, 131, .5 - d * .5)) P(x, 131, '#0a0907'); }
+}
+
+// Which AI systems: four kinds of tool, four windows cascading forward
+function windows(g) {
+  const P = px(g); g.fillStyle = BG; g.fillRect(0, 0, 96, 144);
+  const R = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
+  const wins = [
+    { x: 4, y: 10, c: '#ffff55', d: '#8a8a2e' },    // the scholar's tools: search, results
+    { x: 14, y: 40, c: '#55ffff', d: '#2a7f86' },   // the personal agents: a grid of little tasks
+    { x: 24, y: 70, c: '#e6b547', d: '#7a5f24' },   // the chat assistants
+    { x: 34, y: 100, c: '#d58bff', d: '#6e4a87' },  // and Claude, in front
+  ];
+  const W = 58, H = 40;
+  wins.forEach((w, i) => {
+    for (let y = 0; y < H + 4; y++) for (let x = 0; x < W + 4; x++) if (x > 3 || y > 3) if (dither(w.x + x, w.y + y, .55)) P(w.x + x + 1, w.y + y + 1, '#050506');   // its shadow
+    R(w.x, w.y, W, H, '#17151f'); R(w.x, w.y, W, 7, w.c); R(w.x, w.y + 6, W, 1, w.d);
+    R(w.x, w.y, 1, H, '#2c2938'); R(w.x + W - 1, w.y, 1, H, '#0b0a10'); R(w.x, w.y + H - 1, W, 1, '#0b0a10');
+    [2, 6, 10].forEach((dx, k) => R(w.x + dx, w.y + 2, 2, 2, k === 0 ? '#0b0a10' : w.d));
+    const cx = w.x + 4, cy = w.y + 11;
+    if (i === 0) {   // a search field and result lines
+      R(cx, cy, W - 8, 6, '#2c2938'); R(cx + 1, cy + 1, W - 10, 4, '#0f0e15');
+      for (let a = 0; a < 6.283; a += .4) P(cx + 4 + Math.cos(a) * 1.6, cy + 3 + Math.sin(a) * 1.6, w.c);
+      for (let k = 0; k < 3; k++) { R(cx, cy + 10 + k * 6, 3, 3, w.d); R(cx + 5, cy + 10 + k * 6, 20 + (k * 13) % 24, 2, '#6c6880'); R(cx + 5, cy + 13 + k * 6, 14 + (k * 7) % 18, 1, '#3d3a4c'); }
+    } else if (i === 1) {   // a grid of task tiles, some done
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) { const done = (r * 6 + c) % 4 !== 1; R(cx + c * 8, cy + r * 8, 6, 6, done ? w.d : '#2c2938'); if (done) { P(cx + c * 8 + 1, cy + r * 8 + 3, w.c); P(cx + c * 8 + 2, cy + r * 8 + 4, w.c); P(cx + c * 8 + 3, cy + r * 8 + 3, w.c); P(cx + c * 8 + 4, cy + r * 8 + 2, w.c); } }
+    } else if (i === 2) {   // a conversation
+      R(cx, cy, 30, 7, '#2c2938'); R(cx + 2, cy + 2, 22, 1, '#8a8699'); R(cx + 2, cy + 4, 14, 1, '#8a8699');
+      R(cx + W - 38, cy + 10, 30, 7, w.d); R(cx + W - 36, cy + 12, 24, 1, '#f2e2b8'); R(cx + W - 36, cy + 14, 16, 1, '#f2e2b8');
+      R(cx, cy + 20, 24, 5, '#2c2938'); R(cx + 2, cy + 22, 18, 1, '#8a8699');
+    } else {   // a spark, and a cursor waiting
+      const sx = cx + 25, sy = cy + 12;
+      for (let k = 0; k < 8; k++) { const a = k / 8 * 6.283, L = k % 2 ? 6 : 10; for (let r = 1; r <= L; r++) P(sx + Math.cos(a) * r, sy + Math.sin(a) * r, r > L - 2 ? w.d : w.c); }
+      P(sx, sy, '#ffffff'); R(cx, cy + 20, 2, 6, '#f2f0ea');
+    }
+  });
+}
+
+// The Quest: an explorer at the edge of the known, a new land across the water
+function explorer(g) {
+  const P = px(g); g.fillStyle = BG; g.fillRect(0, 0, 96, 144);
+  const R = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
+  const HZ = 84;   // the horizon
+  for (let y = 30; y < HZ; y++) for (let x = 0; x < 96; x++) {   // dawn, deepening to the horizon
+    const v = (y - 30) / (HZ - 30);
+    if (dither(x, y, v * v * .95)) P(x, y, v > .82 ? '#7a5420' : v > .55 ? '#43301a' : '#24190e');
+  }
+  for (let i = 0; i < 22; i++) { const y = hash(i, 2) * 46; P(hash(i, 1) * 96, y, hash(i, 3) < .3 ? '#e6dfcf' : '#5c5870'); }
+  // the sun, rising behind the new land
+  const sx = 68, sy = HZ - 7;
+  for (let y = -16; y <= 16; y++) for (let x = -16; x <= 16; x++) {
+    const d = Math.hypot(x, y);
+    if (d <= 9) P(sx + x, sy + y, d > 7.5 ? '#f2c94c' : '#fff39a');
+    else if (d < 15 && dither(sx + x, sy + y, .42 - (d - 9) * .07)) P(sx + x, sy + y, '#a8801f');
+  }
+  // the new land: low hills along the horizon, their rims lit
+  const land = x => HZ - Math.max(0, 5 * Math.sin((x - 50) / 42 * Math.PI) + 1.6 * Math.sin((x - 50) / 5));
+  for (let x = 50; x < 92; x++) { const top = Math.round(land(x)); for (let y = top; y <= HZ; y++) P(x, y, y === top ? '#f2c94c' : '#1a140e'); }
+  // the sea, and a narrow road of light on it
+  for (let y = HZ + 1; y < 144; y++) for (let x = 0; x < 96; x++) {
+    const k = y - HZ, road = Math.abs(x - sx) < 1 + k * .16 && (x + y * 2) % 3 === 0 && dither(x, y, .7 - k / 70);
+    P(x, y, road ? (k < 12 ? '#fff39a' : '#f2c94c') : (y + Math.floor(x / 7)) % 6 === 0 && dither(x, y, .35) ? '#18263a' : '#0c1421');
+  }
+  // the cliff, foreground left
+  const cliff = x => 104 + Math.max(0, (x - 34) * 1.1) + hash(Math.floor(x / 4), 9) * 3;
+  for (let x = 0; x < 52; x++) for (let y = Math.round(cliff(x)); y < 144; y++) {
+    const top = y - Math.round(cliff(x)) < 2;
+    P(x, y, top ? '#a8801f' : dither(x, y, .3 + (52 - x) / 170) ? '#2a2218' : '#17120c');
+  }
+  // the explorer at the edge, telescope up to the new land, a flag planted beside
+  const fx = 30, fy = Math.round(cliff(30));
+  R(fx - 2, fy - 8, 2, 8, '#2c2218'); R(fx + 1, fy - 8, 2, 8, '#241b12');            // legs
+  R(fx - 3, fy - 18, 7, 11, '#5a3d22'); R(fx - 3, fy - 18, 2, 11, '#7a5530');       // coat
+  R(fx - 3, fy - 9, 7, 1, '#3a2814');                                                // belt
+  R(fx - 1, fy - 23, 4, 5, '#e0b48a'); P(fx + 2, fy - 21, '#2c2218');               // face, an eye
+  R(fx - 4, fy - 24, 9, 1, '#2c2218'); R(fx - 2, fy - 27, 5, 3, '#2c2218');         // hat
+  R(fx + 3, fy - 22, 11, 2, '#c3c7ce'); R(fx + 3, fy - 22, 11, 1, '#f2f0ea'); R(fx + 13, fy - 23, 2, 4, '#8a8f99');   // the telescope
+  R(fx + 2, fy - 17, 3, 2, '#e0b48a');                                               // the hand on it
+  R(fx - 12, fy - 32, 1, 32, '#c3c7ce');                                             // the flag
+  for (let y = 0; y < 9; y++) for (let x = 0; x < 12; x++) if (x < 12 - Math.abs(y - 4) * .8) P(fx - 11 + x, fy - 32 + y, (x + y) % 4 === 0 ? '#f2c94c' : '#e6b547');
+}
+
 const PICS = {
   nohumans: { cells: [48, 72], draw: noHumans },
   paperclips: { cells: [96, 144], draw: paperclips },
   rocket: { world: [600, 900], draw: rocket },
+  vault: { cells: [96, 144], draw: vault, still: true },
+  windows: { cells: [96, 144], draw: windows, still: true },
+  explorer: { cells: [96, 144], draw: explorer, still: true },
 };
 window.SlidePics = {
   mount(name, box) {
@@ -208,7 +337,7 @@ window.SlidePics = {
     box.replaceChildren(cv);
     let raf = 0, on = true; const t0 = performance.now();
     const loop = now => { if (!on) return; pic.draw(g, (now - t0) / 1000, S); raf = requestAnimationFrame(loop); };
-    pic.draw(g, 0, S); raf = requestAnimationFrame(loop);
+    pic.draw(g, 0, S); if (!pic.still) raf = requestAnimationFrame(loop);   // the still pictures are drawn once
     return () => { on = false; cancelAnimationFrame(raf); };
   },
   still(name, box, t) { const stop = this.mount(name, box); stop(); const cv = box.firstChild; PICS[name].draw(cv.getContext('2d'), t, PICS[name].cells ? 1 : cv.width / PICS[name].world[0]); },

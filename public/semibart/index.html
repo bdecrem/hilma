@@ -99,6 +99,8 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 #slide ul.two li { break-inside: avoid; }
 #slide li { position: relative; padding-left: calc(2.8cqw * var(--k)); margin-bottom: calc(1.5cqw * var(--k)); }
 #slide li::before { content: ''; position: absolute; left: 0; top: calc(1.05cqw * var(--k)); width: calc(0.85cqw * var(--k)); height: calc(0.85cqw * var(--k)); background: var(--acc); }
+#slide li b.ps { font-weight: 700; color: var(--acc); }
+#slide li.ps { margin-top: calc(1.2cqw * var(--k)); }
 .s-art { align-self: center; margin-top: -2cqw; }
 /* slide 1's film (one seed) sits in the picture slot as it is: 24cqw wide, 36cqw tall (2 : 3), its foot on the
    content's foot, its head just under the close button */
@@ -1403,7 +1405,12 @@ const SLIDE_ANIM = { 'What I believe': {
     { from: 2, mount: box => window.SlidePics.mount('paperclips', box) },
     { from: 3, mount: box => window.SlidePics.mount('rocket', box) },
     { from: 4, mount: box => window.OneSeed.mount(box) },
-  ] } };
+  ] },
+  // slides 2 to 4: one still picture each, at the same grain, from the first bullet
+  'Data and Privacy': { stages: [{ from: 1, mount: box => window.SlidePics.mount('vault', box) }] },
+  'Which AI Systems to Use': { stages: [{ from: 1, mount: box => window.SlidePics.mount('windows', box) }] },
+  'The Quest': { stages: [{ from: 1, mount: box => window.SlidePics.mount('explorer', box) }] },
+};
 let animRaf = 0, animKey = '', animStop = null;
 // the picture slot follows the bullets: empty on the title alone, then the slide's picture with the first bullet,
 // and on a slide with stages (slide 1) the picture for each bullet
@@ -1441,7 +1448,12 @@ function showSlide(i, cut, all) {
     const acc = SLIDE_ART[sl.title] ? SLIDE_ART[sl.title][0] : null;   // the slide's colour and its picture slot, before the picture arrives
     deckEl.style.setProperty('--acc', acc || SLIDE_ACC[DECK.i % SLIDE_ACC.length]); slideIn.classList.toggle('bare', !acc && !film);
     $('sEye').textContent = String(DECK.i + 1).padStart(2, '0');
-    $('sList').replaceChildren(...sl.bullets.map(b => { const li = document.createElement('li'); li.textContent = b; return li; }));
+    $('sList').replaceChildren(...sl.bullets.map(b => {
+      const li = document.createElement('li'), ps = /^P\.S\.\s*/.exec(b);
+      if (ps) { const t = document.createElement('b'); t.className = 'ps'; t.textContent = 'P.S. '; li.append(t, b.slice(ps[0].length)); li.classList.add('ps'); }   // a P.S. bullet: its label in the slide's colour
+      else li.textContent = b;
+      return li;
+    }));
     $('sList').classList.toggle('two', sl.bullets.length > 8); // a long list (the groups slide) sets in two columns
     $('sNum').textContent = (DECK.i + 1) + ' / ' + n;
     showBullets(); fitList();

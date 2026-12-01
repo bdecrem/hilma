@@ -26,3 +26,4 @@
 - It's already pretty amazing
 - It's weird and jagged. You still have to check. Think: an RA
 - One key thing: you are learning how to best use this weird new tech
+- P.S. 🧭 Pro tips: models matter. Context pollution is a thing. Sometimes you have to insist, or rephrase.
