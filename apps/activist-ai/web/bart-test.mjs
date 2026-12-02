@@ -173,6 +173,12 @@ try {
       const title = (await dlg.locator('.sheet-title').innerText().catch(() => '')).replace(/\s+/g, ' ')
       const names = await dlg.getByRole('button').allInnerTexts()
       const pick = names.find((b) => /once/i.test(b)) ?? names.find((b) => /^(yes|allow|ok)/i.test(b)) ?? names[0]
+      // A big build's yes is greyed out while its plan is being written (an hour or two with the bigger model, OLA-582): wait for it.
+      if (await dlg.getByRole('button', { name: pick, exact: true }).first().isDisabled().catch(() => false)) {
+        if (Date.now() - lastShot > 600_000) { lastShot = Date.now(); await shot('waiting-for-the-plan') }
+        await page.waitForTimeout(15_000)
+        continue
+      }
       await shot(`asked-${asked.length + 1}`)
       asked.push(`${Math.round((Date.now() - t0) / 1000)} s: sheet "${title}" → ${pick}`)
       await dlg.getByRole('button', { name: pick, exact: true }).first().click()
