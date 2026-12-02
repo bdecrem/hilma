@@ -148,7 +148,8 @@ const server = http.createServer((req, res) => {
     if (d) return send(res, d.status, d.body)
     if (busy?.key === key) return send(res, 425, { error: { message: `the plan is being written (${Math.round((Date.now() - busy.started) / 60000)} min so far)`, type: 'in_progress' } }, { 'Retry-After': '60' })
     if (busy) return send(res, 503, { error: { message: 'the planner is writing another plan', type: 'overloaded_error' } })
-    plan(key, messages, outFor(chars))
+    // The caller's max_tokens when it asks for less (ola-build asks 9,000, as night.mjs did; a check asks 20).
+    plan(key, messages, Math.min(outFor(chars), Number(body.max_tokens) > 0 ? Number(body.max_tokens) : Infinity))
     send(res, 425, { error: { message: 'the plan is being written', type: 'in_progress' } }, { 'Retry-After': '60' })
   })
 })
