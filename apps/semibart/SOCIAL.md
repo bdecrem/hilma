@@ -316,3 +316,19 @@ Bart at his desk is hand-drawn and keeps its colors; his walker changes.
 One real message without a browser: `npx tsx scripts/semibart/agent-try.ts <character> "<message>"
 [--clean]` (it takes its own ticker lines down; `--clean` puts lines, look and room back). Measured
 Dec 2 on Janzen's account: a look change 9 s, new lines 7 s, a room change 35 s.
+
+## The ghosts in the studies (2026-12-02)
+
+Ten past fellows haunt five studies (`public/semibart/ghosts.js`, loaded by notes.js): Parsons,
+Koopmans, Foot and Riker in 36, Friedman, Bronfenbrenner and Wallerstein in 51, Feferman in 47,
+Brodbeck in 11, Shannon in 50. Four to seven seconds after you walk in, a grey sheet ghost drifts
+through, stays about 26 seconds and fades; another comes half a minute later, the ones you have not
+met first. They all look the same and their hover name is just "ghost": you tell them apart by what
+they say. Click one and it opens on a line of its own; type and it answers in character, and gives
+its name only when asked (`src/lib/semibart/ghosts.ts`, `POST /api/semibart/ghost`, Sonnet 5.5 at
+low effort, one to two seconds a reply, counted against the same daily allowance as the door-frame
+Claude). Which ghosts you have met is kept in the browser (`localStorage` `semibart:ghosts`), and
+the player counts them aloud. Only people who have died are ghosts; the study and year of each come
+from the Center's own lists (the two public ones are Studies 36 and 51). To add one: an entry in
+`GHOSTS` in both files. One real conversation without a browser:
+`npx tsx scripts/semibart/ghost-try.ts friedman <character> "who are you?"`.

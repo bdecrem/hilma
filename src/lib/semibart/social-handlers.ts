@@ -10,6 +10,7 @@ import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, eventsAfter, pi
 import { getBook } from './books'
 import { MAX_COMMENT, runFlamewar } from './flamewar'
 import { getWreck, sweepWreck } from './seminar'
+import { runGhostChat, type GhostTurn } from './ghosts'
 
 const json = (body: unknown, status = 200, cache = 'no-store') =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': cache } })
@@ -77,6 +78,19 @@ export const agent: Handler = guarded(async req => {
     .filter(m => m.text).slice(-12)
   const r = await runRoomChat(user, room, turns)
   return json(r.body, r.status)
+})
+
+/** POST { ghost, messages } (signed in) -> { reply }: one line to a ghost in a study (ghosts.ts). */
+export const ghost: Handler = guarded(async req => {
+  const user = await sessionUser(req)
+  if (!user) return json({ error: 'Sign in first.', reply: 'Sign in first.' }, 401)
+  const b = await readBody(req)
+  const turns: GhostTurn[] = (Array.isArray(b.messages) ? b.messages : [])
+    .filter((m): m is { role: string; text: string } => !!m && typeof m === 'object' && typeof (m as { text?: unknown }).text === 'string')
+    .map(m => ({ role: m.role === 'ghost' ? 'ghost' as const : 'user' as const, text: m.text.trim().slice(0, 400) }))
+    .filter(m => m.text).slice(-16)
+  const r = await runGhostChat(user, String(b.ghost || '').toLowerCase(), turns)
+  return json({ reply: r.reply }, r.status)
 })
 
 /** GET -> { pages: { mary: 4 } }: how far everyone's manuscript has got (the stacks on the desks).
