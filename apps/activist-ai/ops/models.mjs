@@ -68,6 +68,7 @@ const DEAREST = { in: 1.4, out: 4.4 }
 export const DAY_BUDGET_USD = 0.5
 
 // Which names are asked like the agent (a tool call expected) and which like a specialist (text).
+const NEVER = ['planner']
 const AGENT_NAMES = ['general', 'fast', 'code', 'design', 'hosted']
 const ORDER = ['general', 'fast', 'code', 'design', 'see', 'read', 'translate', 'ocr', 'route']
 
@@ -154,7 +155,10 @@ export function judgeReply(json, shape) {
 // ---------------------------------------------------------------- the plan: one try per model
 /** The models to try, from the gateway's own list: one per upstream model, through its first name. */
 export function plan(list) {
-  const chat = list.filter((m) => m.kind === 'chat' && typeof m.upstream === 'string' && m.upstream && m.upstream !== 'off')
+  // The planner (OLA-582) is never tried: a request to it unloads Ola's own model for half an hour or more
+  // (Dec 1: this check's request did, beside a big build).
+  const never = (m) => NEVER.includes(m.id)
+  const chat = list.filter((m) => m.kind === 'chat' && !never(m) && typeof m.upstream === 'string' && m.upstream && m.upstream !== 'off')
   const rank = (id) => {
     const i = ORDER.indexOf(id)
     return id.startsWith('backup:') ? 50 : id === 'hosted' ? 60 : i < 0 ? 40 : i
@@ -168,7 +172,7 @@ export function plan(list) {
     if (t) t.names.push(name)
     else byKey.set(key, { key, upstream: m.upstream, via: m.id, names: [name], shape: AGENT_NAMES.includes(m.id) || m.backup_of ? 'agent' : 'reader', provider: m.provider ?? null })
   }
-  return { targets: [...byKey.values()], skipped: list.filter((m) => m.kind !== 'chat').map((m) => m.id) }
+  return { targets: [...byKey.values()], skipped: list.filter((m) => m.kind !== 'chat' || never(m)).map((m) => m.id) }
 }
 
 export function everyFor(S, via) {

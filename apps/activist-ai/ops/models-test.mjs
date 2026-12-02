@@ -280,6 +280,7 @@ test('the plan: one try per model through its first name, backups and the hosted
     { id: 'translate', kind: 'chat', upstream: 'm/glimmer' },
     { id: 'design', kind: 'chat', upstream: 't/inkling' },
     { id: 'embed', kind: 'embed', upstream: 'e/x' },
+    { id: 'planner', kind: 'chat', upstream: 'big' },
     { id: 'backup:general', kind: 'chat', upstream: 'o/oss', backup_of: 'general' },
     { id: 'hosted', kind: 'chat', upstream: 'n/nemo', provider: 'Other Cloud' },
   ])
@@ -290,7 +291,7 @@ test('the plan: one try per model through its first name, backups and the hosted
     ['o/oss', 'backup:general', 'agent', 'backup of general'],
     ['hosted:n/nemo', 'hosted', 'agent', 'hosted'],
   ])
-  assert.deepEqual(p.skipped, ['embed'])
+  assert.deepEqual(p.skipped, ['embed', 'planner'], 'the planner is never tried: it unloads Ola’s own model (OLA-582)')
   assert.equal(judgeReply({ choices: [{ message: { content: 'x' }, finish_reason: 'content_filter' }] }, 'agent'), 'the provider refused the request (content filter)')
   assert.equal(judgeReply({ choices: [{ message: { content: null, tool_calls: [{ function: { name: 'nope', arguments: '{}' } }] } }] }, 'agent'), 'a call to a tool that was not offered')
 })

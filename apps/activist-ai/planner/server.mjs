@@ -139,6 +139,8 @@ const server = http.createServer((req, res) => {
     }
     const messages = Array.isArray(body?.messages) ? body.messages.filter((m) => typeof m?.content === 'string').map((m) => ({ role: m.role === 'system' ? 'system' : 'user', content: m.content })) : []
     if (!messages.length) return send(res, 400, { error: { message: 'no messages' } })
+    // A plan is asked without tools; anything with tools (an agent's step, the model check) is not a plan.
+    if (Array.isArray(body.tools) && body.tools.length) return send(res, 400, { error: { message: 'the planner takes no tools' } })
     // The prompt and the plan must fit Small's 16,384 tokens (about 3 characters a token, counted high).
     const chars = messages.reduce((a, m) => a + m.content.length, 0)
     if (outFor(chars) < MIN_OUT) return send(res, 413, { error: { message: 'the request is too long for the planner' } })
