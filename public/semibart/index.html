@@ -1778,7 +1778,8 @@ const PERSON_AT = {}; Object.keys(PEOPLE).forEach(k => { PERSON_AT[String(PEOPLE
 function studySpot(n, r, walk) {
   const who = WHO[n] || [], office = /^00/.test(n) || n === '060', word = office ? 'Office' : 'Study';
   const base = { name: word + ' ' + n + (who.length ? ' · ' + who.join(', ') : ''), study: true, n, who, where: word + ' ' + n, r, walk, def: 'open' };
-  if (n === '34') return Object.assign(base, { on: ELI_ON });
+  // Eli's door opens too (Bart, Dec 2); the fast typing stays in the look
+  if (n === '34') return Object.assign(base, { lit: true, on: { look: ELI_ON.look, open: () => enterPerson('eli') } });
   // Forrest's door opens like everyone's since Dec 2 (Bart: "why is forrest's room locked? fix that"); the pock stays in the look
   if (n === '44') return Object.assign(base, { lit: true, on: { look: FORREST_ON.look, open: () => enterPerson('forrest') } });
   if (n === '49') return Object.assign(base, { on: LANA_ON });
