@@ -92,7 +92,7 @@
       return;
     }
     if (dl) dl.hidden = false; startBtn.hidden = false;
-    box.innerHTML = `<p class="sb-who">Signed in as <b>${esc(u.name)}</b> · Study ${esc(u.study)} <button class="sb-quiet" type="button">Not you?</button></p>`;
+    box.innerHTML = `<p class="sb-who">Signed in as <b>${esc(u.name)}</b> · ${esc(Q.PlaceOf(u.study))} <button class="sb-quiet" type="button">Not you?</button></p>`;
     box.querySelector('button').addEventListener('click', e => { e.stopPropagation(); signOut(); });
   }
   // you start the afternoon at your own door
@@ -117,7 +117,7 @@
     const u = Q.me; menu.innerHTML = '';
     if (!u) return;
     const who = document.createElement('p'); who.className = 'sb-me';
-    const b = document.createElement('b'); b.textContent = u.name; who.appendChild(b); who.appendChild(document.createTextNode(' · Study ' + u.study));
+    const b = document.createElement('b'); b.textContent = u.name; who.appendChild(b); who.appendChild(document.createTextNode(' · ' + Q.PlaceOf(u.study)));
     menu.appendChild(who);
     const item = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.addEventListener('click', e => { e.stopPropagation(); closeMenu(); fn(); }); menu.appendChild(b); };
     item(Q.isMuted() ? 'Sound: off' : 'Sound: on', () => Q.setMute(!Q.isMuted()));
@@ -162,7 +162,7 @@
     const u = Q.me; if (!u) return;
     openPane(`<h2>Your passcode</h2>
       <form>
-        <label for="sbCur">${u.passcodeIsDefault ? 'Current passcode (your study number)' : 'Current passcode'}</label>
+        <label for="sbCur">${u.passcodeIsDefault ? (/^\d+$/.test(u.study) ? 'Current passcode (your study number)' : 'Current passcode (000)') : 'Current passcode'}</label>
         <input id="sbCur" type="password" inputmode="numeric" autocomplete="current-password">
         <label for="sbNew">New passcode, four digits</label>
         <input id="sbNew" type="password" inputmode="numeric" autocomplete="new-password" maxlength="4" pattern="[0-9]{4}">

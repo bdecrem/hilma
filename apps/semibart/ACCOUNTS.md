@@ -5,6 +5,16 @@ study number (Bart: `bart` / `16`); your own square in the dock at the bottom le
 place to change it to four digits of your own (it shows a dot until you have). All 49 people are
 seeded, so nobody signs up. Bart is the first admin.
 
+## The staff (2026-12-02)
+
+The 13 staff are characters like the fellows (schema 004): a line and a look each in `FELLOWS` /
+`LOOKS` (from their CASBS staff page; Janzen Alejo has no page, so a generic look), an office you
+can walk into, a sign-in. Eight have a number on the door (002, 003, 005, 21, 22, 24, 25, 060) and
+it is their first passcode. Five work in a room with a name: Cooper (`reception`), Janzen
+(`office`, the one past 002), Jason and Fatma (`library`, shared), Jeremy (`kitchen`). For them
+`study` holds that name and the first passcode is **000** (`firstPasscode` in auth.ts). The words
+for a room come from `placeOf` in index.html and `placeName` in rooms.ts; keep the two alike.
+
 ## Server (src/lib/semibart, no Next imports: movable to the game's own project)
 
 - `sessionUser(req: Request): Promise<SemibartUser | null>` in `auth.ts` is the one function

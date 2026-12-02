@@ -5,7 +5,7 @@
 
 import type Anthropic from '@anthropic-ai/sdk'
 import { checkRoomCode, MAX_CODE, MAX_OPS, type RoomCheck } from './room-check'
-import type { RoomLogEntry, RosterRoom } from './rooms'
+import { placeName, type RoomLogEntry, type RosterRoom } from './rooms'
 
 const MODEL = 'claude-opus-5-5'
 const MAX_REPAIRS = 2
@@ -254,7 +254,7 @@ export async function decorateRoom(input: DecorateInput): Promise<DecorateResult
   const lives = !!input.askerCharacter && input.room.occupants.includes(input.askerCharacter)
   const past = (input.history ?? []).map(h => h.kind === 'undo' ? `- ${h.who} undid the change before.` : `- ${h.who} asked: ${JSON.stringify(h.ask)} -> ${JSON.stringify(h.say)}`)
   const brief = [
-    `Room: Study ${input.room.study} (${who}).`,
+    `Room: ${placeName(input.room.study)} (${who}).`,
     roomNotes(input.key, input.room, input.askerCharacter),
     past.length ? `The room's recent changes, oldest first:\n${past.join('\n')}` : '',
     input.current.trim()

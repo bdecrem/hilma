@@ -55,6 +55,17 @@
     "Brooke"
    ]
   },
+  "bruce": {
+   "name": "Bruce",
+   "study": "25",
+   "scene": "desk",
+   "occupants": [
+    "bruce"
+   ],
+   "names": [
+    "Bruce"
+   ]
+  },
   "bryn": {
    "name": "Bryn",
    "study": "52",
@@ -64,6 +75,17 @@
    ],
    "names": [
     "Bryn"
+   ]
+  },
+  "cooper": {
+   "name": "Cooper",
+   "study": "reception",
+   "scene": "desk",
+   "occupants": [
+    "cooper"
+   ],
+   "names": [
+    "Cooper"
    ]
   },
   "corey": {
@@ -246,6 +268,41 @@
     "Jamie"
    ]
   },
+  "janzen": {
+   "name": "Janzen",
+   "study": "office",
+   "scene": "desk",
+   "occupants": [
+    "janzen"
+   ],
+   "names": [
+    "Janzen"
+   ]
+  },
+  "jason": {
+   "name": "Jason",
+   "study": "library",
+   "scene": "duo",
+   "occupants": [
+    "jason",
+    "fatma"
+   ],
+   "names": [
+    "Jason",
+    "Fatma"
+   ]
+  },
+  "jeremy": {
+   "name": "Jeremy",
+   "study": "kitchen",
+   "scene": "desk",
+   "occupants": [
+    "jeremy"
+   ],
+   "names": [
+    "Jeremy"
+   ]
+  },
   "john": {
    "name": "John",
    "study": "13",
@@ -349,6 +406,28 @@
     "Lana"
    ]
   },
+  "lara": {
+   "name": "Lara",
+   "study": "002",
+   "scene": "desk",
+   "occupants": [
+    "lara"
+   ],
+   "names": [
+    "Lara"
+   ]
+  },
+  "laurenn": {
+   "name": "Laurenn",
+   "study": "005",
+   "scene": "desk",
+   "occupants": [
+    "laurenn"
+   ],
+   "names": [
+    "Laurenn"
+   ]
+  },
   "lawrence": {
    "name": "Lawrence",
    "study": "7",
@@ -393,6 +472,17 @@
     "Lynda"
    ]
   },
+  "manny": {
+   "name": "Manny",
+   "study": "22",
+   "scene": "desk",
+   "occupants": [
+    "manny"
+   ],
+   "names": [
+    "Manny"
+   ]
+  },
   "mary": {
    "name": "Mary",
    "study": "4",
@@ -402,6 +492,17 @@
    ],
    "names": [
     "Mary"
+   ]
+  },
+  "mike": {
+   "name": "Mike",
+   "study": "21",
+   "scene": "desk",
+   "occupants": [
+    "mike"
+   ],
+   "names": [
+    "Mike"
    ]
   },
   "milena": {
@@ -437,6 +538,17 @@
     "Robert"
    ]
   },
+  "sally": {
+   "name": "Sally",
+   "study": "003",
+   "scene": "desk",
+   "occupants": [
+    "sally"
+   ],
+   "names": [
+    "Sally"
+   ]
+  },
   "salman": {
    "name": "Salman",
    "study": "37",
@@ -446,6 +558,17 @@
    ],
    "names": [
     "Salman"
+   ]
+  },
+  "sejung": {
+   "name": "Sejung",
+   "study": "24",
+   "scene": "desk",
+   "occupants": [
+    "sejung"
+   ],
+   "names": [
+    "Sejung"
    ]
   },
   "shigehiro": {
@@ -493,6 +616,17 @@
     "Toussaint",
     "Matthew"
    ]
+  },
+  "wayne": {
+   "name": "Wayne",
+   "study": "060",
+   "scene": "desk",
+   "occupants": [
+    "wayne"
+   ],
+   "names": [
+    "Wayne"
+   ]
   }
  },
  "fellows": {
@@ -512,9 +646,17 @@
    "name": "Brooke",
    "look": "Brooke. Studies offshore wealth. Trained as a wealth manager to get inside."
   },
+  "bruce": {
+   "name": "Bruce",
+   "look": "Bruce. IT manager. The network, the hardware, the software. A sociologist by degree."
+  },
   "bryn": {
    "name": "Bryn",
    "look": "Bryn. Studies how people in autocracies read the news and take political risks."
+  },
+  "cooper": {
+   "name": "Cooper",
+   "look": "Cooper. Administrative associate. The front desk. Knows where everybody is."
   },
   "corey": {
    "name": "Corey",
@@ -531,6 +673,10 @@
   "eli": {
    "name": "Eli",
    "look": "Eli. Historian of American capitalism. Writing about how stock ownership changed politics."
+  },
+  "fatma": {
+   "name": "Fatma",
+   "look": "Fatma. Library assistant. Two master's degrees in computer science. Paints, and makes jewelry."
   },
   "forrest": {
    "name": "Forrest",
@@ -584,6 +730,18 @@
    "name": "Jamie",
    "look": "Jamie. Medieval historian. Studies how monks thought with notes and habits."
   },
+  "janzen": {
+   "name": "Janzen",
+   "look": "Janzen. On staff. The office past the Director's. Usually on a call."
+  },
+  "jason": {
+   "name": "Jason",
+   "look": "Jason. Librarian. Finds any book at Stanford. Plays the drums when nobody is reading."
+  },
+  "jeremy": {
+   "name": "Jeremy",
+   "look": "Jeremy. Runs the dining program. Sixteen years in food and drink. 49ers."
+  },
   "john": {
    "name": "John",
    "look": "John. Geographer. Writing about how conservation and the gun industry shaped each other."
@@ -624,6 +782,14 @@
    "name": "Lana",
    "look": "Lana. Studies payments, crypto and scams. Asks what makes money feel legit."
   },
+  "lara": {
+   "name": "Lara",
+   "look": "Lara. Director of CASBS. Social psychologist. Studies who ends up in charge, and why."
+  },
+  "laurenn": {
+   "name": "Laurenn",
+   "look": "Laurenn. Finance and research administration. Studied philosophy. Reads the receipts."
+  },
   "lawrence": {
    "name": "Lawrence",
    "look": "Lawrence. Linguist. Uses AI to spot early dementia in how people talk."
@@ -640,6 +806,10 @@
    "name": "Lynda",
    "look": "Lynda. Doctor. Runs trials on helping midlife women with heart health and mood."
   },
+  "manny": {
+   "name": "Manny",
+   "look": "Manny. Facilities. Kept buildings running at Apple and Facebook. Now this hill."
+  },
   "mary": {
    "name": "Mary",
    "look": "Mary. Neuroscientist. Studies how teenagers' big ideas build healthy brains."
@@ -651,6 +821,10 @@
   "mikael": {
    "name": "Mikael",
    "look": "Mikael. Designs and studies games. Looks at games that give voice to the underdog."
+  },
+  "mike": {
+   "name": "Mike",
+   "look": "Mike. Communications Director. Tells the world what the fellows did. Red Sox, by birth."
   },
   "milena": {
    "name": "Milena",
@@ -668,9 +842,17 @@
    "name": "Robert",
    "look": "Robert. Health researcher. Measures whether treatments help people live better."
   },
+  "sally": {
+   "name": "Sally",
+   "look": "Sally. Deputy Director. The budget, the operations, the fellows program. So, everything."
+  },
   "salman": {
    "name": "Salman",
    "look": "Salman. Built AI systems for years. Studies what AI does to office jobs."
+  },
+  "sejung": {
+   "name": "Sejung",
+   "look": "Sejung. Events manager. From Seoul by way of Queens. Every event here is hers."
   },
   "shigehiro": {
    "name": "Shigehiro",
@@ -687,6 +869,10 @@
   "toussaint": {
    "name": "Toussaint",
    "look": "Toussaint. Studies Facebook's free internet push in the Global South."
+  },
+  "wayne": {
+   "name": "Wayne",
+   "look": "Wayne. Computing support. Laptops, projectors, the sound. Cooks and gardens."
   }
  }
 }

@@ -7,7 +7,7 @@
 import type Anthropic from '@anthropic-ai/sdk'
 import type { SemibartUser } from './auth'
 import { changeRoom, undoChange } from './room-change'
-import { mayDecorate, rosterRoom } from './rooms'
+import { mayDecorate, placeName, rosterRoom } from './rooms'
 import { allPages, announce, BOOK_PAGES, countTurn, getPersona, setPersona, type Persona } from './social'
 import { getBook, reviseBook, saveBook, undoBook } from './books'
 
@@ -146,7 +146,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
   const found = await allPages()
   const booksNow = await Promise.all(info.occupants.map(async c => { const b = await getBook(c); const n = Math.min(BOOK_PAGES, found[c] || 0); return b ? `${c}: "${b.title}" (${b.form}), ${n >= BOOK_PAGES ? 'finished' : `${n} of ${BOOK_PAGES} pages found`}` : `${c}: no book yet` }))
   const context = [
-    `Study ${info.study}. It belongs to: ${info.occupants.map((c, i) => `${info.names[i]} (${c})`).join(', ')}.`,
+    `${placeName(info.study)}. It belongs to: ${info.occupants.map((c, i) => `${info.names[i]} (${c})`).join(', ')}.`,
     `Asking: ${first} (${user.character}), ${admin ? 'an admin' : 'a fellow'}${lives ? ', who lives here' : ', who does not live here'}.`,
     `Lines changed so far (anything missing is as the game shipped it): ${JSON.stringify(Object.fromEntries(personasNow))}`,
     `Books: ${booksNow.join('; ')}.`,
@@ -171,7 +171,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       const r = await changeRoom(user, room, str(input.request).slice(0, 600))
       if (!r.ok) return `Nothing changed. The decorator says: ${r.say}`
       out.room = { room: r.room, version: r.version, code: r.code }
-      await tell({ kind: 'room', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${first} changed Study ${info.study}.` })
+      await tell({ kind: 'room', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${first} changed ${placeName(info.study)}.` })
       return `The room changed (version ${r.version}). The decorator says: ${r.say}`
     }
     if (name === 'undo_room') {

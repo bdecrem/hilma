@@ -69,11 +69,13 @@ function matchesHash(code: string, stored: string): boolean {
   return a.length === b.length && timingSafeEqual(a, b)
 }
 const noZeros = (s: string) => s.replace(/^0+(?=\d)/, '')
+const firstPasscode = (study: string) => /^\d+$/.test(study) ? study : '000'
 function passcodeMatches(row: Row, code: string): boolean {
   code = code.trim()
   if (!code) return false
-  // until it's changed, the passcode is the study number ("016" and "16" both work for 016)
-  return row.passcode_hash ? matchesHash(code, row.passcode_hash) : noZeros(code) === noZeros(row.study)
+  // until it's changed, the passcode is the study number ("016" and "16" both work for 016);
+  // a room with a name instead of a number (reception, the library office, the kitchen) starts at 000
+  return row.passcode_hash ? matchesHash(code, row.passcode_hash) : noZeros(code) === noZeros(firstPasscode(row.study))
 }
 export const passcodeIsDefault = (row: Row) => !row.passcode_hash
 
@@ -99,7 +101,7 @@ export async function logIn(name: string, passcode: string): Promise<{ user: Sem
   if (error) throw new Error(`semibart_try_login: ${error.message}`)
   if (attempt === null || attempt === undefined) return { error: 'Too many tries. Wait a few minutes, then try again.', status: 429 }
   if (!passcodeMatches(row, passcode || '')) {
-    return { error: row.passcode_hash ? "That passcode doesn't match." : "That passcode doesn't match. Your first passcode is your study number.", status: 401 }
+    return { error: row.passcode_hash ? "That passcode doesn't match." : /^\d+$/.test(row.study) ? "That passcode doesn't match. Your first passcode is your study number." : "That passcode doesn't match. Your first passcode is 000.", status: 401 }
   }
   await db().from('semibart_users').update({ failed_attempts: 0, locked_until: null, last_seen_at: new Date().toISOString() }).eq('id', row.id)
   return { user: pub(row), token: makeToken(row.id, row.session_version) }

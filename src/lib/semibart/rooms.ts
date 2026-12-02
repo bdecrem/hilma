@@ -17,6 +17,13 @@ export type RosterRoom = { name: string; study: string; scene: 'desk' | 'read' |
 /** The game's rooms, generated from the game by scripts/semibart/roster.mjs. */
 export const ROSTER = (rosterFile as { rooms: Record<string, RosterRoom> }).rooms
 
+/** What a room is called: a study, an office (the 00s and 060), or its own name. The same words as placeOf in the game. */
+const PLACE: Record<string, string> = { reception: 'reception', office: "Janzen's office", library: 'the library office', kitchen: 'the kitchen' }
+export function placeName(study: string): string {
+  const p = PLACE[study] || (/^00/.test(study) || study === '060' ? 'Office ' : 'Study ') + study
+  return p.charAt(0).toUpperCase() + p.slice(1)
+}
+
 export function rosterRoom(room: string): RosterRoom | null {
   return Object.prototype.hasOwnProperty.call(ROSTER, room) ? ROSTER[room] : null
 }

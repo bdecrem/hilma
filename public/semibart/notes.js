@@ -304,7 +304,7 @@ async function openDesk(room, focusId) {
   await load(room, true);
   const board = spotOf(room) !== 'desk';
   const word = room === 'bart' ? 'pinboard' : 'board';
-  const title = board ? (q.occupants(room).length > 1 ? `The board in Study ${q.PEOPLE[room] ? q.PEOPLE[room].n : ''}` : mine(room) ? `My ${word}` : `${nameOf(room)}'s ${word}`) : mine(room) ? 'My desk' : q.occupants(room).length > 1 ? `The desk in Study ${q.PEOPLE[room] ? q.PEOPLE[room].n : ''}` : `${nameOf(room)}'s desk`;
+  const title = board ? (q.occupants(room).length > 1 ? `The board in ${q.PEOPLE[room] ? q.placeOf(q.PEOPLE[room].n) : ''}` : mine(room) ? `My ${word}` : `${nameOf(room)}'s ${word}`) : mine(room) ? 'My desk' : q.occupants(room).length > 1 ? `The desk in ${q.PEOPLE[room] ? q.placeOf(q.PEOPLE[room].n) : ''}` : `${nameOf(room)}'s desk`;
   const all = notesIn(room).slice().reverse();
   const done = openVeil(`<div class="nb-board${board ? ' nb-cork' : ''}" role="dialog" aria-modal="true" aria-label="${esc(title)}">
     <div class="nb-top"><span>${esc(title)}</span><button type="button" data-close>Close</button></div>
