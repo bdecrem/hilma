@@ -129,7 +129,7 @@
       "id": "drawing",
       "what": "Draw a picture, diagram or illustration",
       "cloud": {
-        "tell": "draw it in code as an SVG file"
+        "tell": "for an illustration run `ola-draw \"what it shows\" --out art/name.png`; draw diagrams and icons in code as SVG"
       },
       "local": {
         "tell": "draw it in code as an SVG file"

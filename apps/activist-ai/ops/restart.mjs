@@ -17,6 +17,7 @@ export const FILES = {
   'cx.ola.gateway': { entries: ['ops/run.mjs', 'gateway/server.mjs'] },
   'cx.ola.tls': { entries: ['ops/run.mjs', 'ops/tls.mjs'] },
   'cx.ola.tunnel': { entries: ['ops/run.mjs', 'ops/tunnel.mjs'], read: ['ops/ngrok.yml'] },
+  'cx.ola.draw': { entries: ['draw/server.py'] },
 }
 
 const SPEC = /(?:\bfrom\s*|\bimport\s*\(\s*|\bimport\s+)(['"])([^'"\n]+)\1/g

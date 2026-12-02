@@ -92,6 +92,23 @@ Check by hand, as ola:
 curl -s -H "Authorization: Bearer $(cat ~/.ola/model-key)" http://127.0.0.1:8080/v1/models | grep -o '"inkling"'
 ```
 
+## The picture server (OLA-581)
+
+`ola-draw` in a project goes to the gateway's `draw` name, and on this machine that is
+`draw/server.py`: FLUX.1 schnell 4-bit (`madroid/flux.1-schnell-mflux-4bit`, in `~ola/.cache/huggingface`)
+through mflux 0.24 in the venv the night builds used, `~ola/big-test/imgtool/venv`.
+
+- **Job:** `cx.ola.draw`, written by `ola.mjs install` (so every deploy) wherever that venv exists,
+  kept alive, `127.0.0.1:4166` only, no key. A deploy restarts it only when `draw/server.py` changed.
+  Restart by hand: `launchctl kickstart -k gui/$(id -u)/cx.ola.draw`.
+- **Log:** `~/Library/Logs/ola/draw.log`: size and seconds per picture, never the prompt.
+- **Work:** one picture at a time, up to 8 waiting (10 minutes each at most); sizes over 1024 a side
+  are scaled to fit. Measured Dec 1: 6 s at 768 px, 11 s at 1024 px; the model loads in 1.3 s on the
+  first request and is let go after 5 minutes idle (about 10 GB while loaded, 13.7 GB peak).
+- **Gateway:** `GATEWAY_MODELS` ends `,draw=flux-schnell` and `GATEWAY_UPSTREAMS=draw=http://127.0.0.1:4166/v1`
+  (`setup.sh ola` writes both; the file before is `~/.ola/backup/gateway.env.before-draw`).
+- **Check by hand:** `curl -s http://127.0.0.1:4166/health`.
+
 ## Where everything the mini runs goes (surveyed 2026-11-20)
 
 | On the mini today | On the Studio |

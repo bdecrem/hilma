@@ -222,7 +222,7 @@ export function buildRequest(kind, body, upstreamId) {
     let height = 1024
     if (body.size !== undefined) {
       const m = /^(\d{3,4})x(\d{3,4})$/.exec(String(body.size))
-      if (!m || [m[1], m[2]].some((v) => Number(v) < 256 || Number(v) > 2048 || Number(v) % 64)) return { error: 'size is WIDTHxHEIGHT, each 256 to 2048 and a multiple of 64' }
+      if (!m || [m[1], m[2]].some((v) => Number(v) < 256 || Number(v) > 1024 || Number(v) % 64)) return { error: 'size is WIDTHxHEIGHT, each 256 to 1024 and a multiple of 64' }
       width = Number(m[1])
       height = Number(m[2])
     }

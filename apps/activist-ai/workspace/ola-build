@@ -645,6 +645,7 @@ def take_jobs(st, ans, slots, said):
 
 FACTS = """- The app is plain HTML, CSS and JavaScript in one folder, index.html at its top. No libraries, no build step, nothing from the internet.
 - The app has its own web address: localStorage and cookies work, and a server.py at the top of the app's folder (Python 3 standard library only, listening on 127.0.0.1 at the PORT in its environment, keeping its data under DATA_DIR) answers what the page asks at relative paths (fetch('api/save') reaches it as /api/save). The tests run it the same way: the app's own server.py on empty data, a fresh browser for each test.
+- Pictures: a builder can paint a picture file with `ola-draw "what it shows" --out art/name.png` (a few seconds each, up to 1024 by 1024, no transparency, no readable words inside it) or draw one in code as SVG. Nobody looks at a picture before the person does.
 - A builder model writes each job. Aim for 10 to 25 builder steps a job (a step is one read, edit or command): one feature. A try is cut off at %d steps or %d minutes.
 - A script judges every job: it is kept only when its tests and every earlier test pass in Chrome, each in a freshly opened page. You write the tests, before the work; the builder cannot change them.
 - A test is the body of an async JavaScript function run in the opened page; it fails by throwing. user.click(selector), user.type(selector, text), user.press(key), user.drag(fromSelector, toSelector), user.hover(selector) and user.wait(ms) are a real mouse, keyboard and clock. Test anything a person does through user. Test what a person sees or can do (it shows, it changes, it can be clicked, it fits in the 1280 by 1000 window), never a size in pixels.
@@ -1416,7 +1417,9 @@ class RealIO:
                + [{"action": "shell", "resource": r, "effect": "allow"} for r in ("ola-build check", "ola-build check *")]}
         cfgdir = d / "cfg"
         cfgdir.mkdir(exist_ok=True)
-        env = dict(os.environ, BOX_API_KEY=token, OPENCODE_CONFIG_CONTENT=json.dumps(cfg), XDG_CONFIG_HOME=str(cfgdir), OPENCODE_DB=str(d / "builder.db"),
+        # OLA_GATEWAY_HOSTPORT: the builder's ola-draw (and the other specialist commands) go through the same relay with
+        # the same token, so a picture is counted on this build's budget (OLA-581).
+        env = dict(os.environ, BOX_API_KEY=token, OLA_GATEWAY_HOSTPORT="127.0.0.1:%d" % port, OPENCODE_CONFIG_CONTENT=json.dumps(cfg), XDG_CONFIG_HOME=str(cfgdir), OPENCODE_DB=str(d / "builder.db"),
                    OPENCODE_DISABLE_PROJECT_CONFIG="1", OPENCODE_DISABLE_CLAUDE_CODE="1", OLA_BUILD_CHECK=str(work), OLA_BUILD_MOUNT=st["folder"])
         t0, s = now(), {"steps": 0, "end": "done", "said": "", "tools": 0}
         events = open(work.parent / "events.jsonl", "w")

@@ -56,6 +56,7 @@
 //                      automatic checks on every change to main (ops/ci.mjs, OLA-84)
 //   cx.ola.backup      ops/backup.mjs run, nightly at 3:30 (only where ~/.ola/backup/key exists)
 //   cx.ola.restoretest ops/backup.mjs restore-test, Sundays at 5:00 (same)
+//   cx.ola.draw        draw/server.py, the picture server on 127.0.0.1:4166 (only where its venv exists)
 // and, while a workspace runs, its door and desk (cx.ola.door.<id>, cx.ola.desk.<id>), loaded and
 // unloaded by workspace/ws.mjs start/stop under OLA_LAUNCHD=1 (set in frontdesk.env), with their
 // plists in ~/.ola/launchd/ (not loaded at login: after a reboot no workspace runs).
@@ -108,6 +109,7 @@ const ENV = { gateway: path.join(OLA, 'gateway.env'), frontdesk: path.join(OLA, 
 const TLS_ENV = path.join(OLA, 'tls.env')
 const TUNNEL_ENV = path.join(OLA, 'tunnel.env')
 const BACKUP_KEY = path.join(OLA, 'backup', 'key')
+const DRAW_PY = path.join(HOME, 'big-test/imgtool/venv/bin/python')
 const STAGING = process.env.OLA_STAGING || path.join(HOME, 'ola-staging')
 const CURRENT = path.join(STAGING, 'current')
 const SERVED = path.join(CURRENT, 'apps/activist-ai') // what the jobs run, through the symlink
@@ -156,6 +158,9 @@ const JOBS = [
   // Sundays at 5:00, local time. Only where the backup key exists; never run at load or by a deploy.
   { label: 'cx.ola.backup', args: [NODE, path.join(SERVED, 'ops/backup.mjs'), 'run'], keepAlive: false, calendar: { Hour: 3, Minute: 30 }, log: 'backup', optional: BACKUP_KEY },
   { label: 'cx.ola.restoretest', args: [NODE, path.join(SERVED, 'ops/backup.mjs'), 'restore-test'], keepAlive: false, calendar: { Weekday: 0, Hour: 5, Minute: 0 }, log: 'restoretest', optional: BACKUP_KEY },
+  // The picture server (OLA-581, draw/server.py): FLUX.1 schnell through mflux on 127.0.0.1:4166, the
+  // gateway's `draw` upstream. Only where the mflux venv exists (the Studio, from the night builds).
+  { label: 'cx.ola.draw', args: [DRAW_PY, path.join(SERVED, 'draw/server.py')], keepAlive: true, log: 'draw', optional: DRAW_PY },
 ]
 /** The jobs this machine runs: the TLS front and the tunnel only where their env files exist. */
 const jobsHere = () => JOBS.filter((j) => !j.optional || existsSync(j.optional))

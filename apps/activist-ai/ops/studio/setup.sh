@@ -251,11 +251,13 @@ t_envs() {
   [ "$(mode_of "$OLA/tunnel.env")" = 600 ] || [ "$(mode_of "$OLA/$TUNNEL_WAITING")" = 600 ] || return 1
   [ -d "$OLA/tls/current" ]
 }
-gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s"; }
+# draw: the picture server (OLA-581, draw/server.py, job cx.ola.draw from ops/ola.mjs install).
+DRAW_UPSTREAM="draw=http://127.0.0.1:4166/v1"
+gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell"; }
 MINI_ONLY="GATEWAY_QUOTAS|GATEWAY_BACKUP_MODELS|GATEWAY_HOSTED_FILE|GATEWAY_HOSTED_PRICES|HOSTED_[A-Z_]*"
 t_gateway_local() {
   ! grep -qE "^($MINI_ONLY)=" "$GWENV" 2>/dev/null &&
-  [ -f "$GWENV" ] && grep -qx "UPSTREAM_BASE_URL=http://127.0.0.1:$MODEL_PORT/v1" "$GWENV" && grep -qx "GATEWAY_MODELS=$(gw_models)" "$GWENV" &&
+  [ -f "$GWENV" ] && grep -qx "UPSTREAM_BASE_URL=http://127.0.0.1:$MODEL_PORT/v1" "$GWENV" && grep -qx "GATEWAY_MODELS=$(gw_models)" "$GWENV" && grep -qx "GATEWAY_UPSTREAMS=$DRAW_UPSTREAM" "$GWENV" &&
     [ "$(grep '^UPSTREAM_API_KEY=' "$GWENV" | cut -d= -f2-)" = "$(cat "$KEYFILE" 2>/dev/null)" ]
 }
 set_env() { # file name value: replaces the line, keeps the file 600, prints nothing
@@ -267,6 +269,7 @@ d_gateway_local() {
   set_env "$GWENV" UPSTREAM_BASE_URL "http://127.0.0.1:$MODEL_PORT/v1"
   set_env "$GWENV" UPSTREAM_API_KEY "$(cat "$KEYFILE")"
   set_env "$GWENV" GATEWAY_MODELS "$(gw_models)"
+  set_env "$GWENV" GATEWAY_UPSTREAMS "$DRAW_UPSTREAM"
   # Settings that are the mini's own and stop the gateway here (Nov 24): a weekly allowance for a caller
   # that stays on the mini, a backup model the local server does not have, and the hosted fallback
   # (its models need Bart's yes before they are on this machine). The originals are in .before-studio.
