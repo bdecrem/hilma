@@ -24,3 +24,6 @@ Alien intelligence is here, and it's jagged. It can help us think bolder and dre
 - It's already pretty amazing
 - It's jagged. You still have to check. Think: an RA
 - Play.
+
+#
+![Fight Score, A.I., And Surviving The Epistemic Death Spiral (Brian Beutler) and How to pay for Medicare for All (Matthew Yglesias)](/semibart/talk-reading.png)

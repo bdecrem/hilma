@@ -123,7 +123,11 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 #slide .foot { position: absolute; left: 8cqw; right: 8cqw; bottom: 4cqw; display: flex; justify-content: space-between; align-items: baseline; border-top: 0.2cqw solid var(--d-line); padding-top: 1.2cqw; font-size: 1.7cqw; line-height: 1; letter-spacing: 0.08em; color: var(--d-mute); }
 #slide .foot b { font-weight: 400; color: var(--d-ink); }
 #slide .foot { left: 8cqw; right: 8cqw; }
-#dEnd { position: absolute; inset: 0; display: grid; place-items: center; background: #000; color: var(--d-mute); font-size: 2.4cqw; letter-spacing: 0.08em; }
+/* a picture slide fills the frame; only the close button sits on it */
+#sImg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; z-index: 1; }
+#sImg[hidden] { display: none; }
+#slide.img-on .foot, #slide.img-on .s-in { visibility: hidden; }
+#dEnd { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; background: #000; color: var(--d-mute); font-size: 2.4cqw; letter-spacing: 0.08em; }
 #dEnd[hidden] { display: none; }
 .dnav, #dBack { position: absolute; z-index: 2; color: var(--d-mute); opacity: 0; transition: opacity 0.3s linear 0.2s, color 0.1s; font-size: 2.4cqw; line-height: 1; padding: 1cqw; }
 #deck.on .dnav, #deck.on #dBack { opacity: 1; }
@@ -201,6 +205,7 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 <div id="deck" hidden role="dialog" aria-modal="true" aria-label="Bart's talk: How to use AI">
   <div id="slide" aria-live="polite">
     <div class="s-in"><div class="s-txt"><p class="eye">How to use AI &middot; <b id="sEye"></b></p><h2 id="sTitle"></h2><div class="rule"></div><ul id="sList"></ul></div><div class="s-art" id="sArt" aria-hidden="true"></div></div>
+    <img id="sImg" alt="" hidden>
     <div id="dEnd" hidden>End of slide show. Click to go back.</div>
     <div class="foot"><span>B. Decrem &middot; CASBS &middot; Fall 2026</span><span class="pager"><button class="dnav" id="dPrev" type="button" aria-label="Previous slide">&#9664;</button><b id="sNum"></b><button class="dnav" id="dNext" type="button" aria-label="Next slide">&#9654;</button></span></div>
     <button id="dBack" type="button" aria-label="Back to the room (Esc)"><svg viewBox="0 0 7 7" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h1v1H0zM1 1h1v1H1zM2 2h1v1H2zM3 3h1v1H3zM4 4h1v1H4zM5 5h1v1H5zM6 6h1v1H6zM6 0h1v1H6zM5 1h1v1H5zM4 2h1v1H4zM2 4h1v1H2zM1 5h1v1H1zM0 6h1v1H0z"/></svg></button>
@@ -1351,6 +1356,7 @@ async function lookPhone() {
 // the slides live in talk.md next to this page: '# Title' starts a slide, '- ' lines are its bullets, and a plain
 // line under a title is a paragraph (no square in front; slide 1 since Dec 1). A bare '#' starts a slide with no
 // title, set as a quote: it opens with its words up, and a '— ' line under a paragraph is who said it (Dec 2).
+// A '![alt](src)' line makes the slide that picture, edge to edge, only the close button over it (the last slide, Dec 2).
 // Read when the monitor turns on; on localhost it is reread every second while the talk is up, so edits show live.
 let TALK = [];
 function parseTalk(md) {
@@ -1358,6 +1364,7 @@ function parseTalk(md) {
   md.split('\n').forEach(l => {
     const t = l.trim();
     if (t === '#' || t.startsWith('# ')) out.push({ title: t.slice(1).trim(), bullets: [], paras: new Set(), by: {} });
+    else if (/^!\[[^\]]*\]\([^)]+\)$/.test(t) && out.length) { const m = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(t); Object.assign(out[out.length - 1], { img: m[2], alt: m[1] }); }
     else if (/^— /.test(t) && out.length && out[out.length - 1].bullets.length) { const sl = out[out.length - 1]; sl.by[sl.bullets.length - 1] = t; }
     else if (/^[-*] /.test(t) && out.length) out[out.length - 1].bullets.push(t.slice(2).trim());
     else if (t && out.length) { const sl = out[out.length - 1]; sl.paras.add(sl.bullets.length); sl.bullets.push(t); }
@@ -1481,6 +1488,8 @@ function showSlide(i, cut, all) {
     const acc = SLIDE_ART[sl.title] ? SLIDE_ART[sl.title][0] : null;   // the slide's colour and its picture slot, before the picture arrives
     deckEl.style.setProperty('--acc', acc || SLIDE_ACC[DECK.i % SLIDE_ACC.length]); slideIn.classList.toggle('bare', !acc && !film);
     slideIn.classList.toggle('quote', !sl.title);
+    const img = $('sImg'); $('slide').classList.toggle('img-on', !!sl.img); img.hidden = !sl.img;
+    if (sl.img) { img.src = sl.img; img.alt = sl.alt || ''; } else img.removeAttribute('src');
     $('sEye').textContent = String(DECK.i + 1).padStart(2, '0');
     $('sList').replaceChildren(...sl.bullets.map((b, k) => {
       const li = document.createElement('li'), ps = /^P\.S\.\s*/.exec(b);
