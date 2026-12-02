@@ -100,6 +100,8 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 #slide li { position: relative; padding-left: calc(2.8cqw * var(--k)); margin-bottom: calc(1.5cqw * var(--k)); }
 #slide li::before { content: ''; position: absolute; left: 0; top: calc(1.05cqw * var(--k)); width: calc(0.85cqw * var(--k)); height: calc(0.85cqw * var(--k)); background: var(--acc); }
 #slide li b.ps { font-weight: 700; color: var(--acc); }
+#slide li.para { padding-left: 0; font-size: 1.25em; line-height: 1.35; }   /* a paragraph (slide 1): no square, a size up */
+#slide li.para::before { display: none; }
 #slide li.ps { margin-top: calc(1.2cqw * var(--k)); }
 .s-art { align-self: center; margin-top: -2cqw; }
 /* slide 1's film (one seed) sits in the picture slot as it is: 24cqw wide, 36cqw tall (2 : 3), its foot on the
@@ -1341,15 +1343,17 @@ async function lookPhone() {
   await say('bart', 'Then turn it up. Fifty-three more studies. Go knock.');
 }
 /* ---------- Bart's talk, on his monitor: three slides ---------- */
-// the slides live in talk.md next to this page: '# Title' starts a slide, '- ' lines are its bullets.
+// the slides live in talk.md next to this page: '# Title' starts a slide, '- ' lines are its bullets, and a plain
+// line under a title is a paragraph (no square in front; slide 1 since Dec 1).
 // Read when the monitor turns on; on localhost it is reread every second while the talk is up, so edits show live.
 let TALK = [];
 function parseTalk(md) {
   const out = [];
   md.split('\n').forEach(l => {
     const t = l.trim();
-    if (t.startsWith('# ')) out.push({ title: t.slice(2).trim(), bullets: [] });
+    if (t.startsWith('# ')) out.push({ title: t.slice(2).trim(), bullets: [], paras: new Set() });
     else if (/^[-*] /.test(t) && out.length) out[out.length - 1].bullets.push(t.slice(2).trim());
+    else if (t && out.length) { const sl = out[out.length - 1]; sl.paras.add(sl.bullets.length); sl.bullets.push(t); }
   });
   return out;
 }
@@ -1417,13 +1421,15 @@ function slideArt(title, box) {
 // sharpening from the game's bitmaps towards the film's diagrams (slide-pictures.js): no one home (the sci-fi future
 // with no humans), the paperclip maximizer (the risks), one seat (the oligarchs). From the fourth bullet, "one seed"
 // (/one-seed.html on the slide's black: one-seed-slide.js), AI expanding our thinking. They play even with Reduce Motion on.
+// Slide 1 is one paragraph and two clicks (Bart, Dec 1): the first brings the words and the dark side (the empty
+// future, the paperclips, then the rocket, which stays), the second swaps in the hopeful one, the one-seed film.
+// `steps` is how many clicks a slide takes when it has fewer lines than that.
 const SLIDE_ANIM = { 'What I believe': {
+  steps: 2,
   prepare: box => window.OneSeed.prepare(box),
   stages: [
-    { from: 1, mount: box => window.SlidePics.mount('nohumans', box) },
-    { from: 2, mount: box => window.SlidePics.mount('paperclips', box) },
-    { from: 3, mount: box => window.SlidePics.mount('rocket', box) },
-    { from: 4, mount: box => window.OneSeed.mount(box) },
+    { from: 1, mount: box => window.SlidePics.sequence(['nohumans', 'paperclips', 'rocket'], box, 4) },
+    { from: 2, mount: box => window.OneSeed.mount(box) },
   ] },
   // slides 2 to 4: one still picture each, at the same grain, from the first bullet
   'Data and Privacy': { stages: [{ from: 1, mount: box => window.SlidePics.mount('vault', box) }] },
@@ -1447,6 +1453,7 @@ function slideAnim(sl, box) {
 const SLIDE_ACC = ['#ffff55', '#55ffff', '#d58bff', '#e6b547'];
 // a slide opens on its title alone; the first step brings the first bullet and the picture, each step after
 // shows one more bullet (Bart, Nov 30)
+const stepsOf = sl => Math.max(sl.bullets.length, (SLIDE_ANIM[sl.title] || {}).steps || 0);
 function showBullets() {
   [...$('sList').children].forEach((li, k) => li.classList.toggle('wait', k >= DECK.b));
   const sl = TALK[DECK.i]; if (sl) slideAnim(sl, $('sArt'));
@@ -1454,7 +1461,7 @@ function showBullets() {
 function showSlide(i, cut, all) {
   const n = TALK.length;
   DECK.i = Math.max(0, Math.min(n, i));
-  if (DECK.i < n && all !== 'keep') DECK.b = all ? TALK[DECK.i].bullets.length : 0;
+  if (DECK.i < n && all !== 'keep') DECK.b = all ? stepsOf(TALK[DECK.i]) : 0;
   $('dPrev').disabled = DECK.i === 0;
   if (DECK.i === n) { endEl.hidden = false; $('dNext').disabled = true; return; }
   endEl.hidden = true; $('dNext').disabled = false;
@@ -1467,8 +1474,9 @@ function showSlide(i, cut, all) {
     const acc = SLIDE_ART[sl.title] ? SLIDE_ART[sl.title][0] : null;   // the slide's colour and its picture slot, before the picture arrives
     deckEl.style.setProperty('--acc', acc || SLIDE_ACC[DECK.i % SLIDE_ACC.length]); slideIn.classList.toggle('bare', !acc && !film);
     $('sEye').textContent = String(DECK.i + 1).padStart(2, '0');
-    $('sList').replaceChildren(...sl.bullets.map(b => {
+    $('sList').replaceChildren(...sl.bullets.map((b, k) => {
       const li = document.createElement('li'), ps = /^P\.S\.\s*/.exec(b);
+      if (sl.paras && sl.paras.has(k)) li.classList.add('para');
       if (ps) { const t = document.createElement('b'); t.className = 'ps'; t.textContent = 'P.S. '; li.append(t, b.slice(ps[0].length)); li.classList.add('ps'); }   // a P.S. bullet: its label in the slide's colour
       else li.textContent = b;
       return li;
@@ -1493,7 +1501,7 @@ function deckStep(d) {
   if (!DECK.open) return;
   if (DECK.i === TALK.length && d > 0) { closeDeck(); return; }
   const sl = TALK[DECK.i];
-  if (sl && d > 0 && DECK.b < sl.bullets.length) { DECK.b++; SFX.key(); showBullets(); return; }
+  if (sl && d > 0 && DECK.b < stepsOf(sl)) { DECK.b++; SFX.key(); showBullets(); return; }
   if (sl && d < 0 && DECK.b > 0) { DECK.b--; SFX.key(); showBullets(); return; }
   if (DECK.i + d < 0) return;
   SFX.key(); showSlide(DECK.i + d, false, d < 0);   // going back lands on the slide with all its bullets up

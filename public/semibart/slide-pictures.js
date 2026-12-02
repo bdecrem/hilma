@@ -11,7 +11,8 @@
                      diagram style: one rocket, "1 seat", everyone else on the ground.
    And one still picture each for slides 2 to 4, at the paperclips' grain: a padlock on a chain (Data and
    Privacy), four tool windows (Which AI Systems to Use), an explorer on a cliff (The Quest).
-   window.SlidePics.mount(name, box) draws into box and returns stop().
+   window.SlidePics.mount(name, box) draws into box and returns stop(); SlidePics.sequence(names, box, secs) plays
+   several in turn and keeps the last (slide 1's first click since Dec 1: all three, ending on the rocket).
    ============================================================ */
 (() => {
 'use strict';
@@ -339,6 +340,13 @@ window.SlidePics = {
     const loop = now => { if (!on) return; pic.draw(g, (now - t0) / 1000, S); raf = requestAnimationFrame(loop); };
     pic.draw(g, 0, S); if (!pic.still) raf = requestAnimationFrame(loop);   // the still pictures are drawn once
     return () => { on = false; cancelAnimationFrame(raf); };
+  },
+  // several pictures in turn, `secs` each, the last one stays; returns stop() for whichever is up
+  sequence(names, box, secs) {
+    let stop = this.mount(names[0], box), k = 0, timer = 0;
+    const next = () => { if (++k >= names.length) return; stop(); stop = this.mount(names[k], box); timer = setTimeout(next, secs * 1000); };
+    timer = setTimeout(next, secs * 1000);
+    return () => { clearTimeout(timer); stop(); };
   },
   still(name, box, t) { const stop = this.mount(name, box); stop(); const cv = box.firstChild; PICS[name].draw(cv.getContext('2d'), t, PICS[name].cells ? 1 : cv.width / PICS[name].world[0]); },
 };

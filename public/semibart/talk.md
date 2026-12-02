@@ -1,11 +1,5 @@
 # What I believe
-- AI is Alien Intelligence, now
-- This comes with many risks 
-- The AI industry is hard to like
-- Augmentation > automation
-- I love building with AI
-- Wouldn't mind if we slowed down by 80% for a decade
-
+Alien intelligence is here, and it's jagged. It can help us think bolder and dream bigger. Keep it decentralized, with humans in control. Today's models hold a decade of progress, so we must slow down and get safety right.
 
 # Data and Privacy
 - Only local AI keeps your data fully yours

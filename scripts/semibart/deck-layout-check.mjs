@@ -16,7 +16,7 @@ const boxes = () => p.evaluate(() => {
   const art = document.getElementById('sArt').getBoundingClientRect();
   return { words: r('.s-txt'), slotX: [Math.round(art.left), Math.round(art.width)], close: r('#dBack'), foot: r('.foot') };
 });
-for (let k = 0; k < 6; k++) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(120); }   // slide 1 opens on its title; six clicks: all bullets, film playing
+for (let k = 0; k < 2; k++) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(120); }   // slide 1 opens on its title; two clicks: the paragraph and the dark pictures, then the film
 await p.waitForTimeout(800);
 const one = await boxes();
 await p.keyboard.press('ArrowRight'); await p.waitForTimeout(400); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700);   // slide 2, its first bullet and picture
