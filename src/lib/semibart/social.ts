@@ -119,6 +119,43 @@ export type Persona = {
   lines?: string[]
   /** What you are up to, in a few words: "napping on the couch". */
   doing?: string
+  /** How you look, laid over the look the game drew you with: at your desk, on the map, in the seminar. */
+  avatar?: Avatar
+}
+/** The parts of a figure the game can draw (bust() in index.html). A color is '#rrggbb'; false takes a thing off. */
+export type Avatar = {
+  skin?: string; skinD?: string; hair?: string; hairD?: string; brow?: string; shirt?: string; shirtD?: string; trim?: string
+  style?: string; top?: string
+  glasses?: string | false; round?: boolean; beard?: string | false; stubble?: string | false; mous?: boolean; earrings?: string | false
+  dots?: string | false; band?: string | false
+}
+export const HAIR_STYLES = ['short', 'swept', 'back', 'bald', 'bob', 'long', 'curly', 'buzz', 'receding'] as const
+export const TOPS = ['collar', 'vneck', 'cardigan', 'tee', 'blazer', 'jacket'] as const
+const HEX = /^#[0-9a-f]{6}$/
+const shade = (hex: string, k: number) => '#' + [1, 3, 5].map(i => Math.max(0, Math.min(255, Math.round(parseInt(hex.slice(i, i + 2), 16) * k))).toString(16).padStart(2, '0')).join('')
+const OFF = new Set(['', 'none', 'no', 'off', 'false'])
+/** Only what bust() understands, in the form it wants. A base color brings its own shade. */
+export function cleanAvatar(a: unknown): Avatar {
+  const out: Record<string, unknown> = {}
+  if (!a || typeof a !== 'object') return out
+  const src = a as Record<string, unknown>
+  const hex = (v: unknown) => (typeof v === 'string' && HEX.test(v.trim().toLowerCase()) ? v.trim().toLowerCase() : null)
+  for (const k of ['skin', 'skinD', 'hair', 'hairD', 'brow', 'shirt', 'shirtD', 'trim']) { const c = hex(src[k]); if (c) out[k] = c }
+  if (out.skin && !hex(src.skinD)) out.skinD = shade(out.skin as string, 0.85)
+  if (out.hair && !hex(src.hairD)) out.hairD = shade(out.hair as string, 0.75)
+  if (out.shirt && !hex(src.shirtD)) out.shirtD = shade(out.shirt as string, 0.82)
+  if ((HAIR_STYLES as readonly string[]).includes(src.style as string)) out.style = src.style
+  if ((TOPS as readonly string[]).includes(src.top as string)) out.top = src.top
+  // no second color given: a light top under a blazer or cardigan, a lighter shade of the shirt on anything else
+  if (!out.trim && out.top) out.trim = out.top === 'blazer' || out.top === 'cardigan' ? '#f2efe9' : out.shirt ? shade(out.shirt as string, 1.18) : undefined
+  if (out.trim === undefined) delete out.trim
+  for (const k of ['glasses', 'beard', 'stubble', 'earrings', 'dots', 'band']) {
+    const v = src[k]
+    if (v === false || (typeof v === 'string' && OFF.has(v.trim().toLowerCase()))) out[k] = false
+    else { const c = hex(v); if (c) out[k] = c }
+  }
+  for (const k of ['round', 'mous']) if (typeof src[k] === 'boolean') out[k] = src[k]
+  return out as Avatar
 }
 const LINE = 140, MAX_LINES = 6
 
@@ -133,6 +170,8 @@ export function cleanPersona(p: unknown): Persona {
     const lines = src.lines.filter((l): l is string => typeof l === 'string').map(l => clean(l, LINE)).filter(Boolean).slice(0, MAX_LINES)
     if (lines.length) out.lines = lines
   }
+  const avatar = cleanAvatar(src.avatar)
+  if (Object.keys(avatar).length) out.avatar = avatar
   return out
 }
 
@@ -159,6 +198,11 @@ export async function setPersona(character: string, patch: Record<string, unknow
     const v = patch[k]
     if (v === '' || v === null || (Array.isArray(v) && !v.length)) delete now[k]
     else now[k] = v
+  }
+  // the look: part by part over what is stored; null puts back the look the game drew
+  if ('avatar' in patch) {
+    if (patch.avatar === null) delete now.avatar
+    else now.avatar = { ...((now.avatar as object) || {}), ...cleanAvatar(patch.avatar) }
   }
   const next = cleanPersona(now)
   const { error } = await db().from('semibart_personas').upsert({ character, data: next, updated_by: by, updated_at: new Date().toISOString() })

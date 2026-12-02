@@ -9,13 +9,13 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 let html = readFileSync('public/semibart/index.html', 'utf8');
 // The game keeps its tables private; hand the page a copy that also shows them to this script.
-if (html.includes('window.quest = {')) html = html.replace('window.quest = {', 'window.__cast = { PEOPLE, FELLOWS }; window.quest = {');
+if (html.includes('window.quest = {')) html = html.replace('window.quest = {', 'window.__cast = { PEOPLE, FELLOWS, LOOKS }; window.quest = {');
 
 const b = await chromium.launch();
 const p = await b.newPage();
 await p.route('http://semibart.local/**', route => route.request().url() === 'http://semibart.local/' ? route.fulfill({ contentType: 'text/html', body: html }) : route.fulfill({ status: 404, body: '' }));
 await p.goto('http://semibart.local/');
-const { rooms, fellows } = await p.evaluate(() => {
+const { rooms, fellows, looks } = await p.evaluate(() => {
   const cast = window.__cast || window.quest;
   if (!cast || !cast.PEOPLE) throw new Error('the page exposes no PEOPLE table');
   const { PEOPLE, FELLOWS } = cast, out = {};
@@ -30,12 +30,14 @@ const { rooms, fellows } = await p.evaluate(() => {
   // writes their lines from it).
   const fellows = {};
   for (const k of Object.keys(FELLOWS || {})) fellows[k] = { name: FELLOWS[k].name, look: FELLOWS[k].look };
-  return { rooms: out, fellows };
+  // how each person is drawn (the room's Claude changes it part by part: social-agent.ts, set_look)
+  const looks = {}; for (const k of Object.keys(cast.LOOKS || {})) if (FELLOWS[k]) looks[k] = cast.LOOKS[k];
+  return { rooms: out, fellows, looks };
 });
 await b.close();
 
 const keys = Object.keys(rooms).sort();
 const sorted = Object.fromEntries(keys.map(k => [k, rooms[k]]));
 const people = Object.fromEntries(Object.keys(fellows).sort().map(k => [k, fellows[k]]));
-writeFileSync('src/lib/semibart/roster.json', JSON.stringify({ rooms: sorted, fellows: people }, null, 1) + '\n');
+writeFileSync('src/lib/semibart/roster.json', JSON.stringify({ rooms: sorted, fellows: people, looks: Object.fromEntries(Object.keys(looks).sort().map(k => [k, looks[k]])) }, null, 1) + '\n');
 console.log(Object.keys(fellows).length, 'fellows;', keys.length, 'rooms;', keys.reduce((n, k) => n + rooms[k].occupants.length, 0), 'occupants;', 'shared:', keys.filter(k => rooms[k].occupants.length > 1).map(k => k + '=' + rooms[k].occupants.join('+')).join(' '));

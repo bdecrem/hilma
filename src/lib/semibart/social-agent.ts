@@ -8,7 +8,10 @@ import type Anthropic from '@anthropic-ai/sdk'
 import type { SemibartUser } from './auth'
 import { changeRoom, undoChange } from './room-change'
 import { mayDecorate, placeName, rosterRoom } from './rooms'
-import { allPages, announce, BOOK_PAGES, countTurn, getPersona, setPersona, type Persona } from './social'
+import { allPages, announce, BOOK_PAGES, countTurn, getPersona, HAIR_STYLES, setPersona, TOPS, type Persona } from './social'
+import rosterFile from './roster.json'
+
+const SHIPPED_LOOKS = (rosterFile as unknown as { looks?: Record<string, Record<string, unknown>> }).looks || {}
 import { getBook, reviseBook, saveBook, undoBook } from './books'
 
 const MODEL = 'claude-opus-5-5'
@@ -39,11 +42,13 @@ You act only through tools, and you never claim a change that a tool did not con
 
 2. How the fellow comes across: set_lines. Their character's lines in the game: what a visitor says when they look at them (look), what they call through the door at a knock (come), what they say when someone first walks in (hello), what they say when talked to, one per click (lines, up to six), and a few words on what they are up to (doing). Use this for personality, attitude, mood, background, a new bio, a running joke, "make me grumpy", "I only speak in questions today". You write the lines: short, in the voice asked for, something a colleague would smile at, each at most 140 characters. Change only the fields the request touches; pass reset true to go back to the lines the game shipped with.
 
+3. How the fellow's own figure looks: set_look. Their avatar: the head and shoulders at their desk, the small figure that walks the map, their seat in the seminar. Everyone sees it, everywhere, at once. It has these parts and no others: skin color, hair color and hair style, the top they wear and its color, glasses, a beard, stubble, a moustache, earrings. "Give me green hair", "make me bald", "take off my glasses", "put me in a black blazer", "I have a beard now" are all set_look. Pass only the parts the request changes, colors as #rrggbb that you choose to match their words. The request tells you how each person looks now. For anything a figure cannot wear here (a hat, a crown, a costume, a parrot on the shoulder, a whole different body) say in a line that the avatar cannot do it, then offer to draw it in the room with change_room, which can redraw them at their desk in this room only. reset true puts back the look the game drew.
+
 A request about what the fellow is doing usually needs both: draw it (change_room) and say it (set_lines, with look, lines and doing to match). Call both in the same turn.
 
-3. undo_room steps the room's drawing back one change.
+4. undo_room steps the room's drawing back one change.
 
-4. The fellow's book: change_book and undo_book. Every fellow has a short, funny book written about their work (the request tells you its title and form, and whether it is finished: they collect its ten pages one at a time). Once it is finished, its owner can ask you to change it: another form, a different joke, more about something, a page rewritten. Pass their request on whole; another model rewrites the book and you say what changed in a line. Before it is finished, it is not theirs to change yet: say so, kindly, and tell them how many pages are still out there. An admin may change anyone's book in the study they are standing in, finished or not.
+5. The fellow's book: change_book and undo_book. Every fellow has a short, funny book written about their work (the request tells you its title and form, and whether it is finished: they collect its ten pages one at a time). Once it is finished, its owner can ask you to change it: another form, a different joke, more about something, a page rewritten. Pass their request on whole; another model rewrites the book and you say what changed in a line. Before it is finished, it is not theirs to change yet: say so, kindly, and tell them how many pages are still out there. An admin may change anyone's book in the study they are standing in, finished or not.
 
 # The ticker
 
@@ -52,8 +57,8 @@ Every change is announced to the whole campus on a line that scrolls along the b
 # Who may ask for what
 
 Each request tells you who is asking and their level.
-- A fellow, in their own study: the room, and their own lines. In a shared study each person changes only their own lines; the room is everyone's.
-- An admin: any study they are standing in, and the lines of anyone who lives in it (set_lines takes who). An admin also has announce, to put a line of their own on the ticker.
+- A fellow, in their own study: the room, and their own lines and look. In a shared study each person changes only their own lines and look; the room is everyone's.
+- An admin: any study they are standing in, and the lines and look of anyone who lives in it (set_lines and set_look take who). An admin also has announce, to put a line of their own on the ticker.
 A fellow's lines are theirs to make as silly or as self-deprecating as they like. Do not write lines that mock or misrepresent a colleague, and keep everything fit for a workplace where senior scholars will read it; say so plainly and offer the nearest thing you can do.
 
 # How you talk
@@ -86,6 +91,30 @@ const TOOLS: Anthropic.Beta.BetaTool[] = [
         lines: { type: 'array', items: { type: 'string' }, description: 'What this person says when talked to, one per click, up to six.' },
         doing: { type: 'string', description: 'A few words on what this person is up to: "napping on the couch".' },
         reset: { type: 'boolean', description: 'True to drop every earlier change first, back to the lines the game shipped with.' },
+        headline: { type: 'string', description: 'The ticker line: one sentence, at most 90 characters.' },
+      },
+    },
+  },
+  {
+    name: 'set_look',
+    description: 'Change how a character\'s own figure looks everywhere in the game. Only the parts you pass change. Returns the look as it now stands.',
+    input_schema: {
+      type: 'object', additionalProperties: false, required: ['headline'],
+      properties: {
+        who: { type: 'string', description: 'The lowercase character slug to change. Leave out for the person asking; an admin passes one of the study\'s occupants.' },
+        skin: { type: 'string', description: 'Skin color, #rrggbb.' },
+        hair: { type: 'string', description: 'Hair color, #rrggbb.' },
+        style: { type: 'string', enum: [...HAIR_STYLES], description: 'Hair style. short: cropped. swept: side part with some height. back: combed back. bald: bare on top, hair at the sides. bob: chin length. long: past the shoulders. curly: a round head of curls. buzz: very short all over. receding: thin on top.' },
+        top: { type: 'string', enum: [...TOPS], description: 'What they wear. collar: a shirt with a collar. vneck. cardigan: open over a light top. tee. blazer: over a light top. jacket: a dark zip jacket.' },
+        shirt: { type: 'string', description: 'Color of the top, #rrggbb.' },
+        trim: { type: 'string', description: 'Second color of the top (the collar, the top under a blazer or cardigan), #rrggbb. Leave out and a lighter shade of shirt is used.' },
+        glasses: { type: 'string', description: 'Frame color #rrggbb to wear glasses, or "none" to take them off.' },
+        round: { type: 'boolean', description: 'True for round frames, false for square.' },
+        beard: { type: 'string', description: 'Beard color #rrggbb for a full beard, or "none".' },
+        stubble: { type: 'string', description: 'Stubble color #rrggbb, or "none".' },
+        mous: { type: 'boolean', description: 'True for a moustache (in the hair color).' },
+        earrings: { type: 'string', description: 'Earring color #rrggbb, or "none".' },
+        reset: { type: 'boolean', description: 'True to go back to the look the game drew, before applying anything else passed here.' },
         headline: { type: 'string', description: 'The ticker line: one sentence, at most 90 characters.' },
       },
     },
@@ -148,7 +177,8 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
   const context = [
     `${placeName(info.study)}. It belongs to: ${info.occupants.map((c, i) => `${info.names[i]} (${c})`).join(', ')}.`,
     `Asking: ${first} (${user.character}), ${admin ? 'an admin' : 'a fellow'}${lives ? ', who lives here' : ', who does not live here'}.`,
-    `Lines changed so far (anything missing is as the game shipped it): ${JSON.stringify(Object.fromEntries(personasNow))}`,
+    `Lines and look changed so far (anything missing is as the game shipped it): ${JSON.stringify(Object.fromEntries(personasNow))}`,
+    `How each person looks now: ${JSON.stringify(Object.fromEntries(personasNow.map(([c, p]) => [c, { ...(SHIPPED_LOOKS[c] || {}), ...(p.avatar || {}) }])))}`,
     `Books: ${booksNow.join('; ')}.`,
   ].join('\n')
 
@@ -188,6 +218,17 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       out.personas = { ...(out.personas || {}), [who]: next }
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${info.names[info.occupants.indexOf(who)]} has new things to say.` })
       return `Saved. ${who}'s lines now: ${JSON.stringify(next)}`
+    }
+    if (name === 'set_look') {
+      const who = str(input.who).toLowerCase() || self
+      if (!info.occupants.includes(who)) return `Not done: ${who} does not live in this study.`
+      if (!admin && who !== user.character) return 'Not done: a fellow changes only their own look.'
+      const { who: _w, headline: _h, reset, ...parts } = input
+      if (reset === true) await setPersona(who, { avatar: null }, user.character)
+      const next = await setPersona(who, { avatar: parts }, user.character)
+      out.personas = { ...(out.personas || {}), [who]: next }
+      await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${info.names[info.occupants.indexOf(who)]} has a new look.` })
+      return `Saved. ${who} now looks like: ${JSON.stringify({ ...(SHIPPED_LOOKS[who] || {}), ...(next.avatar || {}) })}${who === 'bart' ? ' (Bart at his desk is a hand-drawn figure and keeps its colors; the new look shows when he walks.)' : ''}`
     }
     if (name === 'change_book' || name === 'undo_book') {
       const who = str(input.who).toLowerCase() || self

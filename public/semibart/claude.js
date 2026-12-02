@@ -129,9 +129,17 @@ setInterval(() => { if (chat.open && (S.scene !== 'room' || S.room !== chat.room
 if (window.questRooms && typeof window.questRooms.ui === 'function') window.questRooms.ui(false);
 
 /* ---------- personas: people's own lines, laid over the game's ---------- */
-const personas = {}, orig = {};
+const personas = {}, orig = {}, origLook = {};
+// the look: what set_look stored, laid over the look the game drew (the same object the game draws from)
+function applyLook(c) {
+  const L = q.lookOf(c); if (!L) return;
+  const o = origLook[c] || (origLook[c] = Object.assign({}, L));
+  Object.keys(L).forEach(k => { delete L[k]; });
+  Object.assign(L, o, (personas[c] || {}).avatar || {});
+}
 function hostOf(c) { return c === 'bart' || q.PEOPLE[c] ? c : Object.keys(q.PEOPLE).find(k => (q.PEOPLE[k].mates || []).includes(c)); }
 function applyOne(c) {
+  applyLook(c);
   const p = personas[c] || {}, host = hostOf(c); if (!host) return;
   const look = p.look || null, lines = p.lines && p.lines.length ? p.lines : null;
   if (c === 'bart') {
@@ -157,7 +165,7 @@ function applyOne(c) {
   spot.on.look = look || o.look;
   spot.on.talk = lines ? async () => { await q.say(c, lines[o.i++ % lines.length]); } : o.talk;
 }
-function applyAll() { new Set(Object.keys(personas).concat(Object.keys(orig))).forEach(applyOne); }
+function applyAll() { new Set(Object.keys(personas).concat(Object.keys(orig), Object.keys(origLook))).forEach(applyOne); }
 async function loadPersonas() {
   try {
     const r = await fetch('/api/semibart/personas'); if (!r.ok) return;

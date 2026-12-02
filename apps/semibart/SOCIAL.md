@@ -301,3 +301,18 @@ Bart shows the game from `demobart` on the big screen and wants no waiting. All 
   centre minus 34), so Ian and the law books stay in view; every other study still stops at its plan's `enterX`.
 - To sign a browser in on localhost without a passcode: `ACCOUNTS.md`, last section.
 
+## The look: set_look (2026-12-02)
+
+The door-frame Claude has a third thing it changes besides the room and the lines: the person's own
+figure. `set_look` (social-agent.ts) takes the parts `bust()` can draw (skin, hair color and style,
+top and its color, glasses, beard, stubble, moustache, earrings), `cleanAvatar` (social.ts) keeps
+only those and adds the shades, and it is stored as `avatar` inside the person's row in
+`semibart_personas`. The browser (claude.js, `applyLook`) lays it over the same `LOOKS` object the
+game draws from, so the desk figure, the map walker and the seminar seat all change, for everyone.
+The agent is told how each person looks now from `roster.json` `looks` (roster.mjs writes it).
+Anything a figure cannot wear (a hat, a costume) the agent offers to draw in the room instead.
+Bart at his desk is hand-drawn and keeps its colors; his walker changes.
+
+One real message without a browser: `npx tsx scripts/semibart/agent-try.ts <character> "<message>"
+[--clean]` (it takes its own ticker lines down; `--clean` puts lines, look and room back). Measured
+Dec 2 on Janzen's account: a look change 9 s, new lines 7 s, a room change 35 s.
