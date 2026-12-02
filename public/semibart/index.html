@@ -1779,7 +1779,8 @@ function studySpot(n, r, walk) {
   const who = WHO[n] || [], office = /^00/.test(n) || n === '060', word = office ? 'Office' : 'Study';
   const base = { name: word + ' ' + n + (who.length ? ' · ' + who.join(', ') : ''), study: true, n, who, where: word + ' ' + n, r, walk, def: 'open' };
   if (n === '34') return Object.assign(base, { on: ELI_ON });
-  if (n === '44') return Object.assign(base, { on: FORREST_ON });
+  // Forrest's door opens like everyone's since Dec 2 (Bart: "why is forrest's room locked? fix that"); the pock stays in the look
+  if (n === '44') return Object.assign(base, { lit: true, on: { look: FORREST_ON.look, open: () => enterPerson('forrest') } });
   if (n === '49') return Object.assign(base, { on: LANA_ON });
   if (PERSON_AT[n]) { const k = PERSON_AT[n], p = PEOPLE[k]; return Object.assign(base, { lit: true, on: { look: `${word} ${n}. ${p.name}'s. The light's on.`, open: () => enterPerson(k) } }); }
   if (n === '16') return Object.assign(base, { lit: true, on: { look: "Study 16. Bart's. The light's on. Someone's typing in there.", open: knockAndEnter } });
