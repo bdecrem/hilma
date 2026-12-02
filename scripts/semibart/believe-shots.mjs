@@ -24,6 +24,8 @@ await p.waitForTimeout(4000); await shot('1c-rocket');
 await p.waitForTimeout(5000); await shot('1d-rocket-stays');
 await p.keyboard.press('ArrowRight'); await p.waitForTimeout(2500); await shot('2-film');
 await p.keyboard.press('ArrowRight'); await p.waitForTimeout(800); await shot('3-next-slide');
+await p.keyboard.press('ArrowRight'); await p.waitForTimeout(800); await shot('3b-after-quote');
+await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(800); await shot('3c-back-to-quote');
 await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(1500); await shot('4-back-to-1');
 console.log(JSON.stringify({ log, errs }, null, 1));
 await b.close();
