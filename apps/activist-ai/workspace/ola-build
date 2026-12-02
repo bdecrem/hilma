@@ -135,9 +135,10 @@ def counts(st):
 
 
 def plan_state(st):
-    """writing, ready or failed; a plan still "writing" after 15 minutes had its process stopped (the project's computer went to sleep)."""
+    """writing, ready or failed; a plan still "writing" after 15 minutes (the planner's limit and 15 minutes when Inkling 2 Small
+    writes it) had its process stopped (the project's computer went to sleep)."""
     s = st.get("planState") or ("ready" if st.get("plan") else "writing")
-    if s == "writing" and now() - (st.get("created") or now()) > 15 * 60:
+    if s == "writing" and now() - (st.get("created") or now()) > 15 * 60 + (PLANNER_LIMIT_S if st.get("planWriter") == "planner" else 0):
         st["planNote"] = st.get("planNote") or "the plan was never finished (its writing stopped); propose the build again."
         return "failed"
     return s
@@ -232,6 +233,7 @@ def report_lines(st):
            "Time: %s given, %s used%s." % (human_minutes(st["minutes"] * 60), human_minutes(used), " (it ended before half its time)" if st.get("ended") and used < st["minutes"] * 30 else ""),
            "Plan: %d features (at least %d for the time), %d built, %d dropped, %d open; %d rounds, %d added after the first plan; nothing more to add %d time(s)." % (
                c["features"], min_features(st["minutes"] * 60), c["built"], c["dropped"], len(features(st, "open")), len(p.get("rounds") or []), p.get("extensions", 0), p.get("nothing", 0)),
+           "Plan written by %s." % plan_by(st),
            "Sign-in test: %s." % ("not needed" if not needs_signin(st["ask"]) else "in force" if signin_ok(st) else "MISSING"),
            "Lead: asked %d times. Jobs: %d kept, %d failed, %d planned." % (st.get("rounds", 0), c["kept"], c["failed"], c["planned"]),
            "Tries: %d, rejected %d%s." % (c["tries"], c["rejected"], (": " + ", ".join("%s %d" % kv for kv in sorted(causes.items(), key=lambda x: -x[1]))) if causes else ""),
@@ -307,12 +309,39 @@ def propose(argv):
     return 0
 
 
+# The master plan of a long build is written by Inkling 2 Small on this machine (OLA-582), the gateway's `planner`: it
+# swaps Ola's own model out for about an hour or two, so it is asked once, only for the first plan of a build of at least
+# PLANNER_MIN minutes. It answers asynchronously: 425 while it writes, the same request again until it is done. Anything
+# else (no planner here, an error, the time limit, a plan too short) and the plan is asked of Ola's own model as before;
+# added rounds and everything else stay on `general`.
+PLANNER_MIN = 120
+PLANNER_LIMIT_S = 160 * 60
+PLANNER_POLL_S = float(os.environ.get("OLA_BUILD_PLANNER_POLL_S", "60"))
+PLAN_BY = {"planner": "Inkling 2 Small on this machine", "general": "Ola's own model"}
+
+
+def planner_chat(holder, ask, prompt, why):
+    """ask(prompt, model, poll) -> text. Sets holder.last_by (and last_min for the planner) to who wrote the answer."""
+    if why == "master" and getattr(holder, "use_planner", False) and not getattr(holder, "planner_tried", False):
+        holder.planner_tried = True
+        t0 = time.time()
+        text = ask(prompt, "planner", True)
+        if text and text.strip():
+            holder.last_by, holder.last_min = "planner", max(1, round((time.time() - t0) / 60))
+            return text
+    holder.last_by = "general"
+    return ask(prompt, "general", False)
+
+
 class AgentChat:
     """The planner's call at propose time: the agent's own way to the model (the loopback bridge opencode uses, its key), in the
     conversation's lane, so a plan is written before anything is granted. OLA_BUILD_PLAN_TEXT (tests): a file with the answers."""
 
-    def __init__(self):
+    def __init__(self, use_planner=False, on_wait=None):
         self.fake = os.environ.get("OLA_BUILD_PLAN_TEXT")
+        self.last_by = "general"
+        self.use_planner = use_planner
+        self.on_wait = on_wait
 
     def chat(self, prompt, why):
         if self.fake:
@@ -320,31 +349,44 @@ class AgentChat:
             k = int(os.environ.get("OLA_BUILD_PLAN_K", "0"))
             os.environ["OLA_BUILD_PLAN_K"] = str(k + 1)
             return answers[min(k, len(answers) - 1)]
+        return planner_chat(self, self._ask, prompt, why)
+
+    def _ask(self, prompt, model, poll):
+        """poll (the planner): the same request again every PLANNER_POLL_S while it answers 425, up to PLANNER_LIMIT_S; any
+        other answer than a plan is "" at once. Otherwise up to six tries on a busy or failing server."""
         import http.client
         host, _, port = os.environ.get("OLA_BUILD_GATEWAY", "127.0.0.1:4180").partition(":")
-        body = json.dumps({"model": "general", "messages": [{"role": "user", "content": prompt}], "max_tokens": 16000}).encode()
-        for _ in range(6):
+        body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 9000 if poll else 16000}).encode()
+        end, tries = time.time() + PLANNER_LIMIT_S, 0
+        while True:
             c = http.client.HTTPConnection(host, int(port or 80), timeout=900)
             try:
                 c.request("POST", "/v1/chat/completions", body, {"Authorization": "Bearer " + os.environ.get("BOX_API_KEY", ""), "Content-Type": "application/json"})
                 r = c.getresponse()
                 raw = r.read(16 << 20).decode("utf-8", "replace")
+                status = r.status
+                ra = r.getheader("retry-after") or ""
             except OSError:
-                time.sleep(10)
-                continue
+                status, raw, ra = 0, "", ""
             finally:
                 c.close()
-            if r.status == 200:
+            if status == 200:
                 try:
                     return (json.loads(raw).get("choices") or [{}])[0].get("message", {}).get("content") or ""
                 except ValueError:
                     return ""
-            if r.status in (429, 503) or r.status >= 500:
-                ra = r.getheader("retry-after") or ""
-                time.sleep(min(60, int(ra)) if ra.isdigit() else 20)
+            if poll:
+                if status != 425 or time.time() > end:
+                    return ""
+                if self.on_wait:
+                    self.on_wait()
+                    self.on_wait = None
+                time.sleep(PLANNER_POLL_S)
                 continue
-            return ""
-        return ""
+            tries += 1
+            if tries >= 6 or not (status == 0 or status in (429, 503) or status >= 500):
+                return ""
+            time.sleep(10 if status == 0 else min(60, int(ra)) if ra.isdigit() else 20)
 
 
 def plan_cmd(bid):
@@ -353,15 +395,21 @@ def plan_cmd(bid):
     if not st or st["state"] != "proposed" or st.get("planState") != "writing":
         return 1
     try:
-        plan_round(st, AgentChat().chat, st["minutes"] * 60)
+        def waiting():  # the planner took it: the yes card says how long, and the plan is not called stopped meanwhile
+            cur = load(bid) or st
+            cur["planWriter"] = st["planWriter"] = "planner"
+            cur["planNote"] = st["planNote"] = "the bigger model on this machine (Inkling 2 Small) is writing it, which takes about an hour or two."
+            save(cur)
+        plan_round(st, AgentChat(use_planner=st["minutes"] >= PLANNER_MIN, on_wait=waiting).chat, st["minutes"] * 60)
     except Exception as e:  # anything at all: the proposal says so, it never hangs at "writing"
         st.setdefault("refusals", []).append({"at": now(), "kind": "other", "why": "the plan broke: %s" % str(e)[:150]})
     fresh = load(bid) or st
-    for k in ("plan", "spec", "refusals", "planBest"):
+    for k in ("plan", "spec", "refusals", "planBest", "planBy", "planMin"):
         if k in st:
             fresh[k] = st[k]
     if fresh.get("plan"):
         fresh["planState"], fresh["title"] = "ready", fresh["title"]
+        fresh.pop("planNote", None)
         write_plan_md(fresh)
     else:
         best = st.get("planBest") or 0
@@ -794,6 +842,7 @@ def plan_round(st, chat, seconds):
     why, best = None, 0
     for _ in range(PLAN_ASKS):
         text = chat(master_prompt(st, seconds, need, why) if first else extend_prompt(st, seconds, need, why), "master" if first else "extend")
+        by = getattr(getattr(chat, "__self__", None), "last_by", None) or "general"
         p = parse_plan(text)
         if not first and p["nothing"]:
             journal_safe(st, {"extend": "nothing"})
@@ -809,6 +858,11 @@ def plan_round(st, chat, seconds):
                    " asked for, deeper rules, more content, polish, sound; each one a job of 10 to 25 steps" % (n, human_minutes(seconds), need, MIN_PER_FEATURE))
         else:
             add_features(st, p, first)
+            if first:
+                st["planBy"] = by
+                if by == "planner":
+                    st["planMin"] = getattr(getattr(chat, "__self__", None), "last_min", None)
+            journal_safe(st, {"plan": "taken", "by": by, "features": n})
             return n
         st.setdefault("refusals", []).append({"at": now(), "kind": refusal_kind(why), "why": why[:200]})
         journal_safe(st, {"plan": "refused", "why": why})
@@ -871,7 +925,8 @@ def plan_md(st):
     if not p:
         return None
     mark = {"open": " ", "built": "x", "dropped": "-"}
-    out = ["# %s" % p["name"], "", p["summary"], "", "A big build of %s. Started %s." % (human_minutes(st["minutes"] * 60), time.strftime("%Y-%m-%d %H:%M", time.localtime(st["started"])) if st.get("started") else "not yet"), "", "## Features", ""]
+    out = ["# %s" % p["name"], "", p["summary"], "", "A big build of %s. Started %s." % (human_minutes(st["minutes"] * 60), time.strftime("%Y-%m-%d %H:%M", time.localtime(st["started"])) if st.get("started") else "not yet"), "",
+           "Plan written by %s." % plan_by(st), "", "## Features", ""]
     for r in p["rounds"]:
         out.append("### Round %d: %s" % (r["n"], r["name"]))
         for f in p["features"]:
@@ -880,6 +935,13 @@ def plan_md(st):
         out.append("")
     out += ["## Design", "", p["design"], ""]
     return "\n".join(out)
+
+
+def plan_by(st):
+    by = st.get("planBy")
+    if by == "planner":
+        return "%s in %s" % (PLAN_BY["planner"], human_minutes((st.get("planMin") or 1) * 60))
+    return PLAN_BY.get(by, "a model not recorded")
 
 
 def write_plan_md(st):

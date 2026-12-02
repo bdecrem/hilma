@@ -379,6 +379,8 @@ export function makeJobs({ db, jc, cc, workspaces, hostedInfo, claudeInfo, log, 
     if (!JOB.test(job ?? '')) return { status: 404, body: { error: 'not_found' } }
     try {
       const b = cleanBuild(await vmBuild(w.slug, ['status', '--job', job]))
+      // A plan by the bigger model takes an hour or two (OLA-582): while its card is open the project's computer is in use.
+      if (b?.plan?.state === 'writing') workspaces?.touch?.(w.slug)
       return b ? { status: 200, body: { build: b } } : { status: 502, body: { error: 'job_failed', message: 'The build could not be read just now.' } }
     } catch (e) {
       if (e?.code === 'NO_JOB') return { status: 404, body: { error: 'not_found', message: 'That build is not in this project.' } }

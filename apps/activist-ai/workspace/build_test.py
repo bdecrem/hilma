@@ -419,6 +419,93 @@ def _():
     assert run("propose", "x").returncode == 2
 
 
+# ---------------------------------------------------------------- who writes the plan (OLA-582)
+
+def fake_gateway(planner, waits=1, n=40):
+    """A gateway on loopback. `planner`: "plan" (425 `waits` times, then a 5-feature plan), "short" (then a 2-feature plan),
+    a status number (always that), or None (not served: 503 not configured). general always answers a 5-feature plan.
+    Returns (address, the models asked in order)."""
+    import http.server, threading
+    seen = []
+    left = [waits]
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def do_POST(self):
+            body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+            seen.append(body["model"])
+            code, out = 200, None
+            if body["model"] == "planner":
+                if planner is None or isinstance(planner, int):
+                    code = planner or 503
+                elif left[0] > 0:
+                    left[0] -= 1
+                    code = 425
+                else:
+                    out = master(["a", "b"] if planner == "short" else ["f%d" % i for i in range(n)], name="By Small")
+            else:
+                out = master(["f%d" % i for i in range(n)], name="By general")
+            data = json.dumps({"choices": [{"message": {"role": "assistant", "content": out}}]} if code == 200 else {"error": {"message": "no"}}).encode()
+            self.send_response(code)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return "127.0.0.1:%d" % srv.server_address[1], seen
+
+
+def plan_with(gw, minutes=180, waited=None):
+    st = new_build(minutes=minutes)
+    os.environ["OLA_BUILD_GATEWAY"], os.environ["OLA_BUILD_PLANNER_POLL_S"] = gw, "0.05"
+    B.PLANNER_POLL_S = 0.05
+    try:
+        B.plan_round(st, B.AgentChat(use_planner=minutes >= B.PLANNER_MIN, on_wait=waited).chat, minutes * 60)
+    finally:
+        os.environ.pop("OLA_BUILD_GATEWAY")
+    return st
+
+
+@case("a long build's master plan is asked of the planner once; while it writes the card is told; its plan is recorded as Inkling 2 Small's")
+def _():
+    gw, seen = fake_gateway("plan", waits=3)
+    told = []
+    st = plan_with(gw, waited=lambda: told.append(1))
+    assert seen == ["planner"] * 4, seen
+    assert told == [1], told
+    assert st["plan"]["name"] == "By Small" and st["planBy"] == "planner" and st["planMin"] >= 1, st.get("planBy")
+    assert "Plan written by Inkling 2 Small on this machine in 1 minute." in B.plan_md(st), B.plan_md(st)
+    assert "Plan written by Inkling 2 Small on this machine" in "\n".join(B.report_lines(st))
+    # a writing plan is not called stopped after 15 minutes while the planner has it
+    assert B.plan_state({"planState": "writing", "created": B.now() - 60 * 60, "planWriter": "planner"}) == "writing"
+    assert B.plan_state({"planState": "writing", "created": B.now() - 60 * 60}) == "failed"
+
+
+@case("no planner, a planner error, a short plan or a short build: Ola's own model writes it, and the planner is never asked twice")
+def _():
+    for planner, want in ((None, ["planner", "general"]), (500, ["planner", "general"]), ("short", ["planner", "general"])):
+        gw, seen = fake_gateway(planner, waits=0)
+        st = plan_with(gw)
+        assert seen == want, (planner, seen)
+        assert st["plan"]["name"] == "By general" and st["planBy"] == "general", planner
+        assert "Plan written by Ola's own model." in B.plan_md(st)
+    gw, seen = fake_gateway("plan")
+    st = plan_with(gw, minutes=45)
+    assert seen == ["general"], seen
+    # an added round stays on general
+    gw, seen = fake_gateway("plan")
+    os.environ["OLA_BUILD_GATEWAY"] = gw
+    try:
+        B.AgentChat(use_planner=True).chat("more", "extend")
+    finally:
+        os.environ.pop("OLA_BUILD_GATEWAY")
+    assert seen == ["general"], seen
+
+
 # ---------------------------------------------------------------- real Chrome, a real server.py
 
 def chrome():

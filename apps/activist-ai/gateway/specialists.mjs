@@ -1,6 +1,6 @@
 // The specialist names: models with one job each, reached by a fixed name like the everyday ones.
 //
-//   chat-shaped (POST /v1/chat/completions):  see (pictures in), ocr (text out of a picture), read
+//   chat-shaped (POST /v1/chat/completions):  see (pictures in), ocr (text out of a picture), read, planner (OLA-582),
 //     (fast reading at volume, fixed-shape answers), translate, route (a label from a fixed list)
 //   POST /v1/embeddings                  embed       passages to numbers
 //   POST /v1/rerank                      rerank      reorder the best hits for a question
@@ -35,6 +35,9 @@ export const NAMES = {
   rerank: { kind: 'rerank', path: '/rerank', lane: 'interactive', body: 4 * MIB, images: 0, pool: 2, perMinute: 240 },
   transcribe: { kind: 'transcribe', path: '/audio/transcriptions', lane: 'batch', body: 24 * MIB, images: 0, pool: 1, perMinute: 10 },
   draw: { kind: 'draw', path: '/images/generations', lane: 'batch', body: 64 * 1024, images: 0, pool: 1, perMinute: 6 },
+  // The planner (planner/server.mjs, OLA-582): Inkling 2 Small on the Studio writes a big build's master plan,
+  // asynchronously (425 while it writes; the caller asks again with the same request).
+  planner: { kind: 'chat', lane: 'batch', body: 1 * MIB, images: 0, pool: 1, perMinute: 0 },
   // The design model (design.mjs, OLA-168): pages and app screens, after the designer skill is loaded.
   design: { kind: 'chat', lane: 'interactive', body: 4 * MIB, images: 0, pool: 0, perMinute: 0 },
 }
@@ -55,6 +58,7 @@ export const NOT_SET = {
   rerank: 'No model for ranking search hits is set up on this machine yet.',
   transcribe: 'No model that turns recordings into text is set up on this machine yet.',
   design: 'No design model is set up on this machine.',
+  planner: 'No planner model is set up on this machine.',
   draw: 'No model that makes pictures is set up on this machine yet, so Ola cannot draw this. It can make diagrams and charts with code instead.',
 }
 

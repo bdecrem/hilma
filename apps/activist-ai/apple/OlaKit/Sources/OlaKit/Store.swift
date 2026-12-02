@@ -801,10 +801,11 @@ public final class OlaStore {
   }
 
   /// A big build's yes card waiting (OLA-575): the front desk's plan for it, read again every 3 s
-  /// while it is being written (at most 5 minutes), so the card shows the plan before the yes.
+  /// while it is being written (at most 3 hours: a plan by the bigger model takes one or two, OLA-582), so the card
+  /// shows the plan before the yes.
   public func lookAtBuild(in sessionID: String? = nil) async {
     guard let id = sessionID ?? selectedID, let a = conversations[id]?.approval, let bid = a.buildID, let client, client.config.account else { return }
-    for _ in 0..<100 {
+    for _ in 0..<3600 {
       if let p = try? await client.buildPlan(bid), conversations[id]?.approval?.id == a.id {
         conversations[id]?.approval?.buildPlan = p
         if p.state != "writing" { return }

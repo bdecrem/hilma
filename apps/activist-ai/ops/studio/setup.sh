@@ -252,8 +252,9 @@ t_envs() {
   [ -d "$OLA/tls/current" ]
 }
 # draw: the picture server (OLA-581, draw/server.py, job cx.ola.draw from ops/ola.mjs install).
-DRAW_UPSTREAM="draw=http://127.0.0.1:4166/v1"
-gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell"; }
+# planner: Inkling 2 Small for a long big build's master plan (OLA-582, planner/server.mjs, job cx.ola.planner).
+DRAW_UPSTREAM="draw=http://127.0.0.1:4166/v1,planner=http://127.0.0.1:4167/v1"
+gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell,planner=big"; }
 MINI_ONLY="GATEWAY_QUOTAS|GATEWAY_BACKUP_MODELS|GATEWAY_HOSTED_FILE|GATEWAY_HOSTED_PRICES|HOSTED_[A-Z_]*"
 t_gateway_local() {
   ! grep -qE "^($MINI_ONLY)=" "$GWENV" 2>/dev/null &&

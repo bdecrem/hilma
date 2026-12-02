@@ -109,6 +109,24 @@ through mflux 0.24 in the venv the night builds used, `~ola/big-test/imgtool/ven
   (`setup.sh ola` writes both; the file before is `~/.ola/backup/gateway.env.before-draw`).
 - **Check by hand:** `curl -s http://127.0.0.1:4166/health`.
 
+## The planner (OLA-582)
+
+A big build of 2 hours or more asks Inkling 2 Small for its master plan, once, through the gateway's
+`planner` name; `planner/server.mjs` serves it on `127.0.0.1:4167` (no key).
+
+- **Job:** `cx.ola.planner`, written by `ola.mjs install` wherever `~/ola-models/big/Inkling-2-Small/.complete`
+  exists. Restart: `launchctl kickstart -k gui/$(id -u)/cx.ola.planner`. Log: `~/Library/Logs/ola/planner.log`.
+- **What it does:** `big-model.sh start inkling2-small` (Ola's own model is unloaded for everyone), one streamed
+  request (reasoning medium; max_tokens what the 16,384 context leaves, 9,000 to 14,000), then always `big-model.sh back`: after the plan,
+  an error, the 2.5-hour limit, a stop, and at start-up when `~/.ola/planner.busy` says a plan was cut off.
+  One plan at a time; a second request meanwhile gets 503 and the build asks Ola's own model.
+- **Asynchronous:** the first request answers 425 and starts the plan; the same request again gets 425 until
+  the plan is there (200, kept an hour) or failed (500, kept an hour, never started twice). `ola-build` asks
+  every minute for up to 160 minutes.
+- **Gateway:** `GATEWAY_MODELS` holds `planner=big` and `GATEWAY_UPSTREAMS` `planner=http://127.0.0.1:4167/v1`
+  (`setup.sh ola` writes both; the file before is `~/.ola/backup/gateway.env.before-planner`).
+- **Check by hand:** `curl -s http://127.0.0.1:4167/health` (`busy` is the minutes of the plan in flight).
+
 ## Where everything the mini runs goes (surveyed 2026-11-20)
 
 | On the mini today | On the Studio |

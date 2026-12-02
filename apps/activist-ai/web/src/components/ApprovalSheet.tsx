@@ -199,7 +199,9 @@ function BuildAsk(props: { id: string; busy: boolean; reply: (d: 'once' | 'rejec
             ? `There is no plan to build: ${plan()!.note ?? 'it could not be written.'}`
             : unread()
               ? 'The plan could not be read just now. Trying again.'
-              : 'Writing the plan. It takes a minute or two; the yes waits for it.'}
+              : plan()?.note
+                ? `Writing the plan: ${plan()!.note} The yes waits for it.`
+                : 'Writing the plan. It takes a minute or two; the yes waits for it.'}
       </p>
       <Show when={ready()} fallback={<p class="build-writing">{plan()?.state === 'failed' ? '' : 'Writing the plan…'}</p>}>
         <Show when={plan()!.summary}>

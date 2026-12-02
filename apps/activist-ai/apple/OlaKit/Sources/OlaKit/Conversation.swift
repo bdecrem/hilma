@@ -136,6 +136,7 @@ public struct BuildPlanCard: Equatable, Sendable {
   public var line: String {
     if ready { return "\(features) features in \(rounds.count) rounds, about \(Self.about(minutes)). It runs in a folder of its own, \(folder ?? "a new one"), where the plan is too (PLAN.md); you can stop it under Jobs." }
     if state == "failed" { return "There is no plan to build: \(note ?? "it could not be written.")" }
+    if let note, !note.isEmpty { return "Writing the plan: \(note) The yes waits for it." }
     return "Writing the plan. It takes a minute or two; the yes waits for it."
   }
 }

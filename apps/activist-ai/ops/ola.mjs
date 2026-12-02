@@ -57,6 +57,7 @@
 //   cx.ola.backup      ops/backup.mjs run, nightly at 3:30 (only where ~/.ola/backup/key exists)
 //   cx.ola.restoretest ops/backup.mjs restore-test, Sundays at 5:00 (same)
 //   cx.ola.draw        draw/server.py, the picture server on 127.0.0.1:4166 (only where its venv exists)
+//   cx.ola.planner     planner/server.mjs, Inkling 2 Small for master plans on 127.0.0.1:4167 (only where Small is on disk)
 // and, while a workspace runs, its door and desk (cx.ola.door.<id>, cx.ola.desk.<id>), loaded and
 // unloaded by workspace/ws.mjs start/stop under OLA_LAUNCHD=1 (set in frontdesk.env), with their
 // plists in ~/.ola/launchd/ (not loaded at login: after a reboot no workspace runs).
@@ -110,6 +111,7 @@ const TLS_ENV = path.join(OLA, 'tls.env')
 const TUNNEL_ENV = path.join(OLA, 'tunnel.env')
 const BACKUP_KEY = path.join(OLA, 'backup', 'key')
 const DRAW_PY = path.join(HOME, 'big-test/imgtool/venv/bin/python')
+const SMALL = path.join(HOME, 'ola-models/big/Inkling-2-Small/.complete')
 const STAGING = process.env.OLA_STAGING || path.join(HOME, 'ola-staging')
 const CURRENT = path.join(STAGING, 'current')
 const SERVED = path.join(CURRENT, 'apps/activist-ai') // what the jobs run, through the symlink
@@ -161,6 +163,9 @@ const JOBS = [
   // The picture server (OLA-581, draw/server.py): FLUX.1 schnell through mflux on 127.0.0.1:4166, the
   // gateway's `draw` upstream. Only where the mflux venv exists (the Studio, from the night builds).
   { label: 'cx.ola.draw', args: [DRAW_PY, path.join(SERVED, 'draw/server.py')], keepAlive: true, log: 'draw', optional: DRAW_PY },
+  // The planner (OLA-582, planner/server.mjs): Inkling 2 Small writes a big build's master plan on 127.0.0.1:4167,
+  // the gateway's `planner`. Only where Small is on disk (the Studio). It swaps Ola's own model out and back.
+  { label: 'cx.ola.planner', args: [NODE, path.join(SERVED, 'planner/server.mjs')], keepAlive: true, log: 'planner', optional: SMALL },
 ]
 /** The jobs this machine runs: the TLS front and the tunnel only where their env files exist. */
 const jobsHere = () => JOBS.filter((j) => !j.optional || existsSync(j.optional))
