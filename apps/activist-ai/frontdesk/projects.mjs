@@ -53,3 +53,28 @@ export function slugFor(name, tail) {
   const base = name.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 22).replace(/-+$/, '')
   return `${base || 'project'}-${tail}`
 }
+
+// What counts as a change to a project, of the things the audit log records. Opening a project,
+// reading or downloading a file, and settings are not in the list.
+const CHANGES = ['workspace_created', 'run_started', 'file_uploaded', 'file_deleted', 'claude_used', 'hosted_used', 'job_trial_started', 'job_started', 'job_resumed', 'job_finished', 'site_published', 'site_updated', 'site_unpublished'].map((a) => `'${a}'`).join(', ')
+
+/**
+ * A person's active projects, the one changed last first (OLA-593, Bart, Dec 2: "projects should be
+ * sorted by date most recently modified (reverse chronological order)"). Changed: a request to Ola,
+ * Ola still working on one (`workedAt(slug)`, a time the front desk holds in memory, 0 when none), a
+ * file added or deleted, a big job, a site put online or taken down. A project nothing happened in
+ * counts from the day it was made. Two changed at the same moment are in name order.
+ */
+export function listProjects(db, personId, { workedAt = () => 0 } = {}) {
+  return db
+    .prepare(
+      `SELECT w.slug, w.name, t.name AS team, m.role,
+         COALESCE((SELECT max(a.at) FROM audit a WHERE a.workspace_id = w.id AND a.action IN (${CHANGES})), w.created_at) AS changed
+       FROM memberships m JOIN teams t ON t.id = m.team_id JOIN workspaces w ON w.team_id = t.id
+       WHERE m.person_id = ? AND w.status = 'active'`,
+    )
+    .all(personId)
+    .map((w) => ({ ...w, changed: Math.max(w.changed, workedAt(w.slug) || 0) }))
+    .sort((a, b) => b.changed - a.changed || a.name.localeCompare(b.name))
+    .map(({ changed, ...w }) => ({ ...w, changedAt: new Date(changed).toISOString() }))
+}

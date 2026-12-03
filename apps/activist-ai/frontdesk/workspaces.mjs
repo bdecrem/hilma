@@ -632,6 +632,8 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     isAsleep,
     holdBusy,
     touch: (slug) => lastUse.set(slug, Date.now()),
+    /** When Ola was last seen working in this project (0: not since the front desk started). */
+    workedAt: (slug) => lastRun.get(slug) ?? 0,
     /**
      * The admin's "right now" (now.mjs): every project this front desk knows to be on, turning on or
      * off, or waiting for a place on a full machine. Slugs and times only.

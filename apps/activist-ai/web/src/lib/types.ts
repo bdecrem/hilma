@@ -139,7 +139,7 @@ export interface ProjectLink {
 export interface Me {
   person: { handle: string; name: string; admin?: boolean }
   csrf: string
-  workspaces: { slug: string; name: string; team: string; role: Role }[]
+  workspaces: { slug: string; name: string; team: string; role: Role; changedAt?: string }[]
   machine: { working: number; capacity: number }
   policy: { deleteNotice: string; maxUpload?: number; searchProvider?: string }
   /** What the person must be told once, such as a passkey added for another device. */

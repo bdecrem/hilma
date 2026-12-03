@@ -58,7 +58,7 @@ import { tooLargeMessage, validName } from '../web/server/files.mjs'
 import { closeAfter, lingering, readUpTo } from '../web/server/linger.mjs'
 import { derivedThings, isSourceFile, isThingFile, markSiteCopies, otherCount, otherFiles } from '../web/server/project.mjs'
 import { skillsHash } from '../skills/version.mjs'
-import { createWorkspace, makeVm, slugFor, validProjectName } from './projects.mjs'
+import { createWorkspace, makeVm, slugFor, validProjectName, listProjects } from './projects.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 
@@ -1311,13 +1311,9 @@ export function makeFrontDesk(cfg = config()) {
   //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
   // Under /api/device/ the TLS front lets a pass through (ops/tls.mjs) and nowhere else. A write
   // needs no Origin or CSRF token: the pass is never sent by a browser on its own.
-  const projectsOf = (personId) =>
-    db
-      .prepare(
-        `SELECT w.slug, w.name, t.name AS team, m.role FROM memberships m JOIN teams t ON t.id = m.team_id JOIN workspaces w ON w.team_id = t.id
-         WHERE m.person_id = ? AND w.status = 'active' ORDER BY w.name`,
-      )
-      .all(personId)
+  // The person's projects, the one changed last first (projects.mjs, OLA-593): one list for the
+  // website (/api/me) and the apps (/api/device/projects), which show it in the order sent.
+  const projectsOf = (personId) => listProjects(db, personId, { workedAt: workspaces.workedAt })
   async function deviceCloud(req, res, url, p) {
     const dev = devices.deviceFor(req)
     if (!dev) return json(res, 401, { error: 'signed_out' })
@@ -1482,12 +1478,7 @@ export function makeFrontDesk(cfg = config()) {
       if (writes && !auth.csrfOk(sess, req)) return json(res, 403, { error: 'csrf', message: 'Reload the page and try again.' })
       seen(sess.personId)
       if (p === '/api/me' && req.method === 'GET') {
-        const list = db
-          .prepare(
-            `SELECT w.slug, w.name, t.name AS team, m.role FROM memberships m JOIN teams t ON t.id = m.team_id JOIN workspaces w ON w.team_id = t.id
-             WHERE m.person_id = ? AND w.status = 'active' ORDER BY w.name`,
-          )
-          .all(sess.personId)
+        const list = projectsOf(sess.personId)
         const dl = devices.enabled ? devices.list(sess) : null
         return json(res, 200, { person: { handle: sess.handle, name: sess.name, ...(sess.isAdmin ? { admin: true } : {}) }, csrf: sess.csrf, workspaces: list, machine: { working: working(sess.personId), capacity: cfg.capacity }, policy: { deleteNotice: cfg.deleteNotice, maxUpload: cfg.maxUpload, searchProvider: cfg.searchProvider }, notices: auth.notices(sess), devices: dl ? { allowed: dl.allowed, count: dl.devices.length } : null })
       }

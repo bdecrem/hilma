@@ -6,8 +6,8 @@ import { mkdtempSync } from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { test } from 'node:test'
-import { openDb } from '../db.mjs'
-import { createWorkspace, slugFor, validProjectName } from '../projects.mjs'
+import { audit, openDb } from '../db.mjs'
+import { createWorkspace, listProjects, slugFor, validProjectName } from '../projects.mjs'
 
 const fresh = () => {
   const db = openDb(mkdtempSync(path.join(os.tmpdir(), 'ola-projects-')))
@@ -47,4 +47,26 @@ test('slugs from names, and what a name may be', () => {
   assert.equal(slugFor('日本', 'ab12cd'), 'project-ab12cd')
   assert.match(slugFor('A very long project name that goes on and on', 'ab12cd'), /^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]$/)
   assert.ok(validProjectName('Spring report') && !validProjectName('') && !validProjectName('   ') && !validProjectName('x'.repeat(81)))
+})
+
+test('a person’s projects are listed with the one changed last first; looking at one changes nothing', async () => {
+  const { db, id } = fresh()
+  const vm = async () => 0
+  const made = {}
+  for (const [slug, name] of [['aaa-first', 'Apples'], ['bbb-second', 'Bread'], ['ccc-third', 'Cherries']]) {
+    made[slug] = (await createWorkspace(db, { slug, name, team: { slug: 'olga-team', name: 'Olga O.' }, ownerId: id, actor: { actor: id }, vm })).id
+    db.prepare('UPDATE workspaces SET created_at = ? WHERE slug = ?').run(1000 + made[slug], slug)
+    db.prepare('UPDATE audit SET at = ? WHERE workspace_id = ?').run(1000 + made[slug], made[slug])
+  }
+  const order = (o) => listProjects(db, id, o).map((w) => w.name)
+  assert.deepEqual(order(), ['Cherries', 'Bread', 'Apples'], 'the newest project is not first')
+  audit(db, { actor: id, action: 'run_started', workspace: made['aaa-first'] })
+  assert.deepEqual(order(), ['Apples', 'Cherries', 'Bread'], 'a request to Ola did not move its project up')
+  audit(db, { actor: id, action: 'file_downloaded', workspace: made['bbb-second'] })
+  audit(db, { actor: id, action: 'page_opened', workspace: made['bbb-second'] })
+  assert.deepEqual(order(), ['Apples', 'Cherries', 'Bread'], 'a download or an opened page counted as a change')
+  assert.deepEqual(order({ workedAt: (slug) => (slug === 'bbb-second' ? Date.now() + 5000 : 0) }), ['Bread', 'Apples', 'Cherries'], 'a project Ola is working in is not first')
+  const row = listProjects(db, id)[0]
+  assert.deepEqual(Object.keys(row).sort(), ['changedAt', 'name', 'role', 'slug', 'team'])
+  assert.ok(!Number.isNaN(Date.parse(row.changedAt)))
 })
