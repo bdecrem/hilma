@@ -317,18 +317,75 @@ One real message without a browser: `npx tsx scripts/semibart/agent-try.ts <char
 [--clean]` (it takes its own ticker lines down; `--clean` puts lines, look and room back). Measured
 Dec 2 on Janzen's account: a look change 9 s, new lines 7 s, a room change 35 s.
 
-## The ghosts in the studies (2026-12-02)
+## The ghosts in the studies (2026-12-02; picked by the fellows since 2026-12-03)
 
-Ten past fellows haunt five studies (`public/semibart/ghosts.js`, loaded by notes.js): Parsons,
-Koopmans, Foot and Riker in 36, Friedman, Bronfenbrenner and Wallerstein in 51, Feferman in 47,
-Brodbeck in 11, Shannon in 50. Four to seven seconds after you walk in, a grey sheet ghost drifts
-through, stays about 26 seconds and fades; another comes half a minute later, the ones you have not
-met first. They all look the same and their hover name is just "ghost": you tell them apart by what
-they say. Click one and it opens on a line of its own; type and it answers in character, and gives
-its name only when asked (`src/lib/semibart/ghosts.ts`, `POST /api/semibart/ghost`, Sonnet 5.5 at
-low effort, one to two seconds a reply, counted against the same daily allowance as the door-frame
-Claude). Which ghosts you have met is kept in the browser (`localStorage` `semibart:ghosts`), and
-the player counts them aloud. Only people who have died are ghosts; the study and year of each come
-from the Center's own lists (the two public ones are Studies 36 and 51). To add one: an entry in
-`GHOSTS` in both files. One real conversation without a browser:
-`npx tsx scripts/semibart/ghost-try.ts friedman <character> "who are you?"`.
+Outside every real study at CASBS hangs a list of the fellows who had it before: the Ghosts in
+the Study. In the game they drift through the studies as plain grey sheet ghosts
+(`public/semibart/ghosts.js`, loaded by notes.js). They all look alike and their hover name is
+"ghost": you tell them apart by what they say, and they give their name only when asked or guessed.
+
+**The card.** Every numbered study on the Center's list has a "Ghosts in the Study" card pinned to
+the inside of its door (x 13-26, y 37-47). Click it and it opens as a sheet: everyone who had the
+study, by year, with their field. The people of that study tick up to five each (in a shared study
+each room-mate has their own five; the sheet shows the others' ticks with their names) and can
+change them any time; anyone else sees the ticks and cannot change them. Esc closes it. Rooms with
+no number on the Center's list (016, the 00x offices, 060, the named staff rooms) have no card.
+The list is `src/lib/semibart/ghost-roster.json`, 3,140 fellows in 54 studies, built from the
+Center's own data by `node scripts/semibart/ghosts-build.mjs` (id `lastname-firstname-startyear`).
+
+**The note.** The first time anyone picks a given person, the server writes a note about them once,
+for everyone (`writeNote` in `src/lib/semibart/ghost-picks.ts`: Sonnet 5.5 with the
+`web_search_20250305` tool, about 15-20 s): who they are, field, best-known work, real views, manner,
+era, whether and when they died, two opening lines, the sources. Only what the search found; a
+fellow with little public record gets `record: "thin"` and speaks modestly from field, institution
+and year. The pick is saved at once and the note is written after the answer has gone out
+(`after()` in `src/app/api/semibart/ghosts/route.ts`); until it is ready that ghost does not drift
+in. A failed note, or one stuck writing for ten minutes, is written again the next time one of its
+pickers opens the study.
+
+**The voice.** Every ghost talks on Haiku 5.5 (`ghostReply` in `src/lib/semibart/ghosts.ts`), fed
+its note: first person, one or two sentences, plain text, accurate, nothing invented, not for laughs
+(VOICE.md). A fellow who has died speaks as now and knows nothing after. A living fellow's ghost is
+what they left behind in the study in their fellowship year: it knows its work up to then, knows the
+living person went on, and does not speak for them. The ten hand-written ghosts (Parsons, Koopmans,
+Foot and Riker in 36, Friedman, Bronfenbrenner and Wallerstein in 51, Feferman in 47, Brodbeck in
+11, Shannon in 50; `GHOSTS` in both files) still haunt any study whose people have picked nobody,
+and which of them you have met is still kept in the browser (`localStorage` `semibart:ghosts`).
+
+**Who drifts where.** In your own study, four to seven seconds after you walk in, one of your five
+drifts through, the ones you have not really talked with first, and another half a minute after it
+goes. In someone else's study, one of its people's picks on about one visit in four. A study whose
+people have picked nobody behaves as before (the ten). Nothing drifts in a numbered study until the
+server has answered.
+
+**Memory.** Every player's conversation with every ghost is kept on the server, and the ghost sees
+the earlier turns (the last 40) when the player comes back. Three exchanges with one of your own five
+is a "real talk"; the server counts them, and the player says so when the chat closes ("Two of my
+five ghosts. Real conversations."). Each line counts against the same daily allowance as the
+door-frame Claude (`countTurn`).
+
+**Tables** (schema `025_semibart_ghosts.sql`, applied 2026-12-03 with `supabase db query --linked -f`):
+`semibart_ghost_picks` (character, study, ghost_id), `semibart_ghost_notes` (ghost_id, status
+writing / ready / failed, note jsonb), `semibart_ghost_turns` (character, ghost_id, role user /
+ghost, text). The check account may pick in any study under its own name; everyone else only in
+their own (`canPickIn`).
+
+**Routes.** `GET /api/semibart/ghosts?study=36` → `{ canPick, max, list, mine, owners: [{ character,
+name, picks }], ready: { id: { openers } }, exchanges, talked, writing }`; `POST { study, picks }`
+saves the viewer's picks and answers the same. `POST /api/semibart/ghost { ghost, text, opener? }`
+→ `{ reply, talked?, of?, real? }` (`opener`: the line the ghost opened this visit with, stored before
+the player's line).
+
+**For the book and the gong** (functions in `ghost-picks.ts` unless noted): `picksOf(character,
+study?)` a player's five; `ghostNote(id)` the note or null; `conversation(character, ghostId)` the
+turns, oldest first; `realTalks(user, study)`; `rosterGhost(id)` and `studyList(study)`;
+`ghostSays(id, prompt)` and `ghostReply(id, turns)` in `ghosts.ts`, one line in the ghost's voice
+(no allowance, nothing stored).
+
+**Trying it.** One conversation from the shell: `set -a; source ./.env.local; set +a;
+npx tsx scripts/semibart/ghost-try.ts gordon-deborah-2001 check "who are you?"` (a roster ghost
+must be picked by someone; the ten work always, e.g. `friedman`); `ghost-try.ts --note <id>` writes
+and prints a note without storing it. In a browser:
+`node scripts/semibart/ghosts-check.mjs <dir>` against `next dev -p 3277` signs in as `check`, opens
+the card in Study 36, picks a ghost, waits for the note, lets it drift in, talks three lines, shoots
+the card and the ghost, and takes its picks and turns out again.

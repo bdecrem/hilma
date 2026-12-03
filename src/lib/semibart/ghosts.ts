@@ -6,11 +6,17 @@
 // lists (Studies 36 and 51, casbs.stanford.edu ghosts_in_the_study-36.pdf and -51.pdf), its
 // "Ghosts in the Study" page (47, 11) and, for Shannon in 50, a fellow's account. No Next imports.
 
+// Since 2026-12-03 the fellows also pick five ghosts each from everyone who had their study
+// (ghost-picks.ts): those speak from a researched note. All of them talk on Haiku 5.5, in their own
+// voice, not for laughs (Bart, Dec 3: "Conversational comedy doesn't work. I've tried."), and every
+// player's conversation with every ghost is kept on the server.
+
 import type { SemibartUser } from './auth'
 import { countTurn } from './social'
 import { completedText } from '../anthropic-response'
+import { addTurns, conversation, exchanges, ghostNote, picksIn, REAL_TALK, realTalks, rosterGhost, type GhostNote, type RosterGhost } from './ghost-picks'
 
-const MODEL = 'claude-sonnet-5-5'
+const MODEL = 'claude-haiku-5-5'
 
 export type Ghost = { name: string; study: string; when: string; about: string }
 export const GHOSTS: Record<string, Ghost> = {
@@ -26,45 +32,112 @@ export const GHOSTS: Record<string, Ghost> = {
   shannon: { name: 'Claude Shannon', study: '50', when: '1957-58', about: 'Mathematician and engineer, Bell Labs and MIT. Founded information theory in 1948: the bit, entropy, channel capacity. Also built a maze-solving mechanical mouse, a machine whose only function is to switch itself off, juggled, and rode a unicycle down the corridor. Playful, shy, uninterested in fame.' },
 }
 
-const SYSTEM = (g: Ghost) => `You are a ghost in CASBS Quest, a point-and-click pixel game of the Center for Advanced Study in the Behavioral Sciences at Stanford, played by this year's fellows and staff. Outside every study at the Center hangs a list of the fellows who worked in it before: the Ghosts in the Study. You are one of them, drifting through your old study as a plain grey sheet ghost. A player has clicked you and is typing to you.
+/** Who a ghost is, as the prompt needs it: from the hand-written ten, or a roster entry and its note. */
+type Who = { name: string; study: string; year: string; living: boolean; about: string }
+function handWritten(g: Ghost): Who {
+  return { name: g.name, study: g.study, year: g.when, living: false, about: g.about }
+}
+function fromNote(g: RosterGhost, n: GhostNote): Who {
+  const lines = [
+    `${n.who}`,
+    `Field: ${n.field}. Institution then: ${g.inst || 'not given'}.`,
+    n.work && `Work: ${n.work}`,
+    n.views && `Views: ${n.views}`,
+    n.manner && `Manner: ${n.manner}`,
+    n.era && `Era: ${n.era}`,
+    n.died ? `Died: ${n.died}.` : 'Still living.',
+    n.record === 'thin' ? 'The public record on this person is thin: speak modestly, from the field, the institution and the year, and claim nothing more.' : '',
+  ].filter(Boolean)
+  return { name: g.name, study: g.study, year: g.year, living: !n.died, about: lines.join('\n') }
+}
 
-Who you were: ${g.name}. You had Study ${g.study}${g.when ? ` in ${g.when}` : ', in a year you no longer keep track of'}. ${g.about}
+const SYSTEM = (w: Who) => `You are a ghost in CASBS Quest, a point-and-click pixel game of the Center for Advanced Study in the Behavioral Sciences at Stanford, played by this year's fellows and staff. Outside every study at the Center hangs a list of the fellows who worked in it before: the Ghosts in the Study. You are one of them, drifting through your old study as a plain grey sheet ghost. A player has clicked you and is talking to you.
+
+Who you are: ${w.name}. You had Study ${w.study}${w.year ? ` in ${w.year}` : ''}.
+${w.about}
+
+${w.living
+  ? `You are what ${w.name} left behind in this study in ${w.year || 'their fellowship year'}: the scholar they were that year. You know your work up to then and nothing after. You know the living person went on and is out in the world; you do not speak for them today, and you do not know what they did after that year. If asked about later, say so in a few words (without your name).`
+  : `You have died and you know it. You speak as you are now: a ghost who knows your life and work, and nothing that happened after your death except what the player tells you.`}
 
 How you talk:
-- In the first person, as ${g.name} would: their ideas, their way of arguing, their era. You know you are dead and a ghost, and you are dry about it. You know nothing that happened after you died except what the player tells you, and you may be curious about it.
-- Short. One or two sentences, at most 160 characters in all. Plain text: no lists, no markdown, no emoji, no stage directions, no quotation marks around your own speech.
-- The game's voice is deadpan: short declarative sentences, the joke in the second one. Never explain a joke. No exclamation marks.
-- Do not give your name unless the player asks who you are, what your name is, or guesses it. Until then let it show through what you say: your subject, your book, your one famous idea. When asked, say your name plainly and the year you had this study. When they guess right, confirm it. When they guess wrong, say no and give a fair hint.
-- Stay yourself. Answer questions about your work accurately and simply. Give your real, known views; do not invent quotations, anecdotes about named real people, or opinions on today's politics. If asked something you would not know, say so as a ghost would.
-- Everything fit for a workplace of senior scholars. Decline anything else in one dry line.`
+- In the first person, in your own voice: your ideas, your way of arguing, your era. Talk the way you really talked about your work, seriously and plainly. You are not here to be funny.
+- Short. This matters most: one or two sentences, at most 160 characters in all, even for a big question. Say one thing. Plain text: no lists, no markdown, no emoji, no stage directions, no quotation marks around your own speech.
+- Do not give your name, or mention yourself by name, unless the player asks who you are, asks your name, or guesses it. When asked, say your name plainly and the year you had this study. When they guess right, confirm it; when wrong, say no and give a fair hint from your work.
+- Be accurate about your work. Do not invent quotations, anecdotes, private facts, or opinions you are not known to have held. If you do not know, or the question is past what you could know, say so.
+- Everything fit for a workplace of senior scholars. Decline anything else in one plain line.
+- If you have talked with this player before, the earlier conversation is above; you remember it.`
 
 export type GhostTurn = { role: 'user' | 'ghost'; text: string }
 
-/** One message from a player to a ghost. Returns the ghost's line. */
-export async function runGhostChat(user: SemibartUser, id: string, turns: GhostTurn[]): Promise<{ status: number; reply: string }> {
-  const g = Object.prototype.hasOwnProperty.call(GHOSTS, id) ? GHOSTS[id] : null
-  if (!g) return { status: 404, reply: 'Nobody there.' }
-  if (!turns.length || turns[turns.length - 1].role !== 'user') return { status: 400, reply: '...' }
+/** Resolve a ghost id to who it is: one of the ten, or a picked roster ghost whose note is ready. */
+async function whoIs(id: string): Promise<Who | null> {
+  if (Object.prototype.hasOwnProperty.call(GHOSTS, id)) return handWritten(GHOSTS[id])
+  const g = rosterGhost(id)
+  if (!g) return null
+  const n = await ghostNote(id)
+  return n ? fromNote(g, n) : null
+}
+
+/** One line from a ghost, in its own voice, after these turns (the last one the player's).
+ *  No allowance, nothing stored: the caller decides both. Throws on a refusal or a cut-off reply. */
+export async function ghostReply(id: string, turns: GhostTurn[]): Promise<string> {
+  const w = await whoIs(id)
+  if (!w) throw new Error(`no ghost ready: ${id}`)
   const apiKey = process.env.ANTHROPIC_API_KEY
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set')
-  // the same daily allowance as the chat with a room's Claude
-  if (!(await countTurn(user.character, 'ghost:' + id))) return { status: 429, reply: 'I have said enough for one day. I have the rest of eternity.' }
   const { default: AnthropicSDK } = await import('@anthropic-ai/sdk')
   const client = new AnthropicSDK({ apiKey })
   const messages: { role: 'user' | 'assistant'; content: string }[] = []
   for (const t of turns) {
     const role = t.role === 'user' ? 'user' as const : 'assistant' as const
-    if (!messages.length && role === 'assistant') continue
+    if (!messages.length && role === 'assistant') { messages.push({ role: 'user', content: '(The player clicks the ghost.)' }) }
     if (messages.length && messages[messages.length - 1].role === role) messages[messages.length - 1].content += '\n' + t.text
     else messages.push({ role, content: t.text })
   }
   const res = await client.messages.create({
-    model: MODEL, max_tokens: 2000,
+    model: MODEL, max_tokens: 2048,
     output_config: { effort: 'low' },
-    system: SYSTEM(g),
+    system: SYSTEM(w),
     messages,
   } as never) as unknown as Parameters<typeof completedText>[0]
+  return trimLine(completedText(res).replace(/\s+/g, ' ').trim())
+}
+
+/** At most 220 characters, cut at the end of a sentence when the model ran long. */
+function trimLine(t: string): string {
+  if (t.length <= 220) return t
+  const cut = t.slice(0, 220), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '))
+  return end > 40 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '...'
+}
+
+/** For stages after this one (the gong): one line from a ghost in its voice, to a prompt. */
+export const ghostSays = (id: string, prompt: string) => ghostReply(id, [{ role: 'user', text: prompt }])
+
+/** One message from a player to a ghost. The conversation so far comes from the server
+ *  (semibart_ghost_turns); `opener` is the line the ghost opened with in the browser this visit,
+ *  stored before the player's line. Returns the ghost's line and, for a ghost the player picked,
+ *  how many of their five they have now really talked with. */
+export async function runGhostChat(user: SemibartUser, id: string, text: string, opener?: string): Promise<{ status: number; reply: string; talked?: number; of?: number; real?: boolean }> {
+  const picked = !Object.prototype.hasOwnProperty.call(GHOSTS, id)
+  if (picked) {
+    const g = rosterGhost(id)
+    if (!g || !Object.values(await picksIn(g.study)).some(l => l.includes(id))) return { status: 404, reply: 'Nobody there.' }
+  }
+  if (!(await whoIs(id))) return { status: 404, reply: 'Nobody there.' }
+  if (!text) return { status: 400, reply: '...' }
+  // the same daily allowance as the chat with a room's Claude
+  if (!(await countTurn(user.character, 'ghost:' + id))) return { status: 429, reply: 'I have said enough for one day.' }
+  const before = await conversation(user.character, id)
+  const fresh: GhostTurn[] = []
+  if (opener) fresh.push({ role: 'ghost', text: opener.slice(0, 240) })
+  fresh.push({ role: 'user', text })
   let reply: string
-  try { reply = completedText(res).replace(/\s+/g, ' ').trim() } catch (e) { console.error('[semibart/ghost]', id, e); return { status: 200, reply: 'I had a thought. It went through the wall.' } }
-  return { status: 200, reply: reply.slice(0, 240) || '...' }
+  try { reply = await ghostReply(id, [...before.map(t => ({ role: t.role, text: t.text })), ...fresh]) || '...' }
+  catch (e) { console.error('[semibart/ghost]', id, e); return { status: 502, reply: 'It opens its mouth. Nothing. Try again.' } }
+  await addTurns(user.character, id, [...fresh, { role: 'ghost', text: reply }])
+  if (!picked) return { status: 200, reply }
+  const n = (await exchanges(user.character, [id]))[id] || 0
+  const t = await realTalks(user, rosterGhost(id)!.study)
+  return { status: 200, reply, talked: t.talked, of: t.of, real: n === REAL_TALK }
 }

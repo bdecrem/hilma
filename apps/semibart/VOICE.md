@@ -16,6 +16,10 @@ the thing changes, not the rule.
 - **Things escalate.** A place worth clicking twice has something else to say the second time
   (`again()` in `index.html`: the restrooms, the library, the small conference room), and settles
   on a last line.
+- **The ghosts are not comedy.** A ghost in a study talks in the real voice of the scholar it
+  was, seriously and plainly, from what is known of them; it does not do bits (Bart, 2026-12-03:
+  "Conversational comedy doesn't work. I've tried."). The deadpan above is the game's own voice,
+  not a voice put in real people's mouths.
 - **Second person never.** The player's character says "I". Claude says what is now true ("Ten
   rats. One is already in your bookshelf."), not what it did.
 

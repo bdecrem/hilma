@@ -5,6 +5,12 @@
    by what they say. Click one and it says a line of its own; type, and it answers in character
    (POST /api/semibart/ghost, src/lib/semibart/ghosts.ts). It never gives its name unless you ask.
    Ten to meet; which ones you have met is kept in this browser.
+   Since Dec 3 each fellow also picks five from everyone who had their study: the "Ghosts in the
+   Study" card beside the door (GET/POST /api/semibart/ghosts, src/lib/semibart/ghost-picks.ts).
+   In your own study one of your five drifts through a few seconds after you walk in, the ones you
+   have not really talked with (three exchanges) first; in someone else's study one of theirs, on
+   about one visit in four. A study whose people have picked nobody keeps the ten. Every
+   conversation is kept on the server, and the ghosts talk in their own voice, not for laughs.
    Bart, Dec 2: "they should look like stereotypical ghosts, just a grey bag", "we don't advertise
    their name, but you can tell from what they say, and if you ask they'll tell".
    The chat uses the door-frame Claude's one line (claude.js's styles). Loaded by notes.js. */
@@ -31,6 +37,34 @@ const GHOSTS = {
 const IDS = Object.keys(GHOSTS);
 const inRoom = room => IDS.filter(id => GHOSTS[id].room === room);
 
+// ---------- the picked ghosts of the study you are in (from the server) ----------
+const studyOf = room => room === 'bart' ? '16' : q.PEOPLE[room] && /^\d+$/.test(String(q.PEOPLE[room].n)) ? String(q.PEOPLE[room].n) : null;
+const studies = {};   // study -> { d: the server's answer, at, loading }
+async function loadStudy(study, force) {
+  if (!study || !q.me) return null;
+  const c = studies[study] || (studies[study] = { d: null, at: 0, loading: false });
+  if (c.loading || (!force && Date.now() - c.at < 30000)) return c.d;
+  c.loading = true;
+  try { const r = await fetch('/api/semibart/ghosts?study=' + study, { credentials: 'same-origin' }); if (r.ok) { c.d = await r.json(); c.at = Date.now(); } else if (r.status === 404) { c.d = { list: [] }; c.at = Date.now(); } }
+  catch (e) {}
+  c.loading = false;
+  return c.d;
+}
+const dataOf = room => { const st = studyOf(room); return st && studies[st] ? studies[st].d : null; };
+// Who may drift through this room, and how: 'own' (your five, the ones you have not really talked with
+// first), 'visit' (the owners' picks, one roll per visit), 'ten' (the hand-written ghosts), or none.
+function poolOf(room) {
+  const d = dataOf(room);
+  if (d && d.list && d.list.length) {
+    const ready = id => d.ready && d.ready[id];
+    if (d.canPick && d.mine.length) return { mode: 'own', ids: d.mine.filter(ready) };
+    const theirs = [...new Set((d.owners || []).flatMap(o => o.picks))];
+    if (theirs.length) return { mode: 'visit', ids: theirs.filter(ready) };
+  }
+  return { mode: 'ten', ids: inRoom(room) };
+}
+const isPicked = id => !GHOSTS[id];
+
 // ---------- who you have met (this browser) ----------
 const KEY = 'semibart:ghosts';
 let met = new Set();
@@ -47,17 +81,27 @@ const H = { room: null, id: null, from: 0, due: 0, turn: {}, x: 0, y: 0, a: 0 };
 const now = () => performance.now() / 1000;
 const chat = { open: false, id: null, busy: false, logs: {} };
 function next(room) {
-  const ids = inRoom(room), fresh = ids.filter(id => !met.has(id)), pool = fresh.length ? fresh : ids;
+  const P = poolOf(room), d = dataOf(room), talked = id => isPicked(id) ? ((d && d.exchanges && d.exchanges[id]) || 0) >= ((d && d.realTalk) || 3) : met.has(id);
+  const ids = P.ids, fresh = ids.filter(id => !talked(id)), pool = fresh.length ? fresh : ids;
+  if (!pool.length) return null;
+  if (P.mode === 'visit') return pool[Math.floor(Math.random() * pool.length)];
   const i = (H.turn[room] = (H.turn[room] || 0) + 1);
   return pool[i % pool.length];
 }
 function tick(room) {
   const t = now();
-  if (H.room !== room) { H.room = room; H.id = null; H.due = t + 4 + Math.random() * 3; }
-  if (!H.id) { if (t < H.due || !inRoom(room).length) { H.a = 0; return; } H.id = next(room); H.from = t; }
+  // walking in: ask the server about this study, and (as a visitor) roll the one-in-four once
+  if (H.room !== room) { H.room = room; H.id = null; H.due = t + 4 + Math.random() * 3; H.roll = Math.random(); H.done = false; loadStudy(studyOf(room), true); }
+  if (!H.id) {
+    // a numbered study: nothing drifts until the server has said whose ghosts these are
+    const st = studyOf(room); if (st && q.me && !(studies[st] && studies[st].at)) { H.a = 0; return; }
+    const P = poolOf(room);
+    if (t < H.due || H.done || !P.ids.length || (P.mode === 'visit' && H.roll >= 0.25)) { H.a = 0; return; }
+    H.id = next(room); H.from = t; H.mode = P.mode; if (!H.id) return;
+  }
   const age = t - H.from;
   const leaving = !chat.open && age > STAY;
-  if (leaving && age > STAY + FADE) { H.id = null; H.due = t + 25 + Math.random() * 20; H.a = 0; return; }
+  if (leaving && age > STAY + FADE) { H.id = null; H.due = t + 25 + Math.random() * 20; H.a = 0; if (H.mode === 'visit') H.done = true; return; }
   H.a = leaving ? 1 - (age - STAY) / FADE : Math.min(1, age / FADE);
   // it comes out of the left wall and wanders the room; while you talk it holds still and bobs
   if (!chat.open) H.x = 150 + Math.round(Math.sin(age * 0.23 - 1.5) * 96);
@@ -92,10 +136,15 @@ function closeChat() {
   if (bubble) bubble.remove(); if (panel) panel.remove(); bubble = panel = null;
   H.from = now() - STAY + 4;   // it lingers a moment, then goes
   const cv = document.getElementById('cv'); cv.focus && cv.focus();
-  if (id && !met.has(id)) { met.add(id); saveMet(); const n = met.size; q.run(() => q.say('you', n >= IDS.length ? 'Ten ghosts. That is all of them. I should get out more.' : n === 1 ? 'A ghost. One of ten, if the lists by the doors are right.' : `Ghost ${n} of ten.`)); }
+  const c = chat.counted; chat.counted = null;
+  const W = ['none', 'one', 'two', 'three', 'four', 'five'];
+  if (c) q.run(() => q.say('you', c.of === 1 ? 'My one ghost. A real conversation.' : c.talked >= c.of ? `All ${W[c.of]} of my ghosts. Real conversations, every one.` : `${W[c.talked].replace(/^./, x => x.toUpperCase())} of my ${W[c.of]} ghosts. Real conversations.`));
+  if (id && GHOSTS[id] && !met.has(id)) { met.add(id); saveMet(); const n = met.size; q.run(() => q.say('you', n >= IDS.length ? 'Ten ghosts. That is all of them. I should get out more.' : n === 1 ? 'A ghost. One of ten, if the lists by the doors are right.' : `Ghost ${n} of ten.`)); }
 }
 function openChat(id) {
-  if (!id || !GHOSTS[id]) return; closeChat();
+  const d = dataOf(H.room);
+  const lines = GHOSTS[id] ? GHOSTS[id].lines : d && d.ready && d.ready[id] ? d.ready[id].openers : null;
+  if (!id || !lines || !lines.length) return; closeChat();
   chat.open = true; chat.id = id;
   const log = chat.logs[id] || (chat.logs[id] = []);
   bubble = document.createElement('p'); bubble.className = 'cl-say gh-say outlined'; bubble.setAttribute('aria-live', 'polite');
@@ -106,22 +155,26 @@ function openChat(id) {
   const inp = panel.querySelector('input');
   inp.placeholder = ASK[asks++ % ASK.length];
   // it opens on a line of its own: a different one each visit, and the conversation starts there
-  const L = GHOSTS[id].lines, opener = L[(chat.logs[id + ':n'] = (chat.logs[id + ':n'] || 0) + 1) % L.length];
+  // the server keeps the conversation; the opener is sent with the first line of this visit so it is kept too
+  const L = lines, opener = L[(chat.logs[id + ':n'] = (chat.logs[id + ':n'] || 0) + 1) % L.length];
+  let unsent = opener;
   log.push({ role: 'ghost', text: opener }); setBubble(opener);
   async function send(text) {
     text = text.trim(); if (!text || chat.busy) return;
-    log.push({ role: 'user', text });
     chat.busy = true; inp.disabled = true; setBubble('...', true);
-    let reply = 'It opens its mouth. Nothing. Try again.';
+    let reply = 'It opens its mouth. Nothing. Try again.', got = {};
     try {
-      const r = await fetch('/api/semibart/ghost', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ghost: id, messages: log.slice(-16) }) });
-      const d = await r.json().catch(() => ({}));
-      if (typeof d.reply === 'string' && d.reply) reply = d.reply;
-      if (r.ok) log.push({ role: 'ghost', text: reply }); else log.pop();
-    } catch (e) { log.pop(); }
+      const r = await fetch('/api/semibart/ghost', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ghost: id, text, opener: unsent || undefined }) });
+      got = await r.json().catch(() => ({}));
+      if (typeof got.reply === 'string' && got.reply) reply = got.reply;
+      if (r.ok) { unsent = null; log.push({ role: 'user', text }, { role: 'ghost', text: reply }); }
+    } catch (e) {}
     chat.busy = false;
+    if (got.real && d && d.exchanges) { d.exchanges[id] = d.realTalk || 3; d.talked = got.talked; }
     if (!chat.open || chat.id !== id) return;
     inp.disabled = false; inp.value = ''; inp.placeholder = ''; setBubble(reply); inp.focus();
+    // the third exchange with one of your own five is a real conversation: the player counts them
+    if (got.real && got.of) chat.counted = got;
   }
   panel.querySelector('form').addEventListener('submit', e => { e.preventDefault(); send(inp.value); });
   panel.querySelector('.cl-x').addEventListener('click', closeChat);
@@ -129,7 +182,96 @@ function openChat(id) {
   setTimeout(() => inp.focus(), 30);
 }
 q.hooks.keyBlock.push(e => { if (!chat.open) return false; if (e.key === 'Escape') closeChat(); return true; });
-setInterval(() => { if (chat.open && (S.scene !== 'room' || S.room !== H.room)) closeChat(); }, 300);
+setInterval(() => { if (chat.open && (S.scene !== 'room' || S.room !== H.room)) closeChat(); if (S.scene !== 'room' && !chat.open) { H.room = null; H.id = null; } }, 300);
 
-window.questGhosts = { GHOSTS, H, met, openChat, closeChat, chat, summon: (room, id) => { H.room = room; H.id = id || next(room); H.from = now() - FADE; } };
+// ---------- the card beside the door: Ghosts in the Study ----------
+/* At the Center the list hangs outside each study, framed, by the door. Here it is pinned to the
+   inside of the door, on the upper panel (the door is x 4-35, from y 30; the wall beside it is the
+   window): a dark frame 14 x 11 with a cream card, a title bar and the lines of names. Every numbered
+   study on the Center's list has one; its people tick their five on it, anyone else may read it. */
+const CARD = [13, 37, 14, 11];
+const hasCard = room => { const d = dataOf(room); return !!(d && d.list && d.list.length); };
+q.hooks.roomBack.push(room => {
+  if (S.scene !== 'room' || !hasCard(room)) return;
+  const [x, y, w, h] = CARD, R = (x, y, w, h, c) => G.rect(g, x, y, w, h, c);
+  R(x, y, w, h, '#1c1712'); R(x + 1, y + 1, w - 2, h - 2, '#efe6cf');
+  R(x + 2, y + 2, w - 4, 2, '#3a2f26');
+  for (let i = 0; i < 3; i++) R(x + 2, y + 5 + i * 2, i % 2 ? w - 7 : w - 4, 1, '#8c8270');
+  R(x + w, y + 1, 1, h, 'rgba(0,0,0,0.35)');
+});
+q.hooks.roomSpots.push(room => hasCard(room) ? [{ name: 'Ghosts in the Study', r: [CARD[0] - 1, CARD[1] - 1, CARD[2] + 2, CARD[3] + 2], walk: { x: 40, y: 134 }, def: 'read', on: {
+  look: (dataOf(room) || {}).canPick ? 'The list of everyone who had this study before me. I can pick five to keep me company.' : 'The list of everyone who had this study before. Somebody has ticked a few.',
+  read: () => openCard(room)
+} }] : []);
+
+const ccss = document.createElement('style');
+ccss.textContent = `
+.gc-veil { position: absolute; inset: 0; z-index: 7; display: grid; place-items: center; background: rgba(0, 0, 0, 0.6); }
+.gc-card { width: 62cqw; height: 50cqw; display: flex; flex-direction: column; background: #efe6cf; color: #1c1712; border: 0.6cqw solid #1c1712; box-shadow: 1.2cqw 1.2cqw 0 #000; }
+.gc-top { flex: none; background: #3a2f26; color: #efe6cf; padding: 1cqw 2cqw 0.8cqw; display: flex; align-items: baseline; gap: 2cqw; }
+.gc-top h2 { margin: 0; font-weight: 400; font-size: 3.6cqw; line-height: 1; letter-spacing: 0.04em; }
+.gc-top span { font-size: 2.4cqw; opacity: 0.8; }
+.gc-top button { margin-left: auto; color: #efe6cf; font-size: 2.2cqw; border: 0.25cqw solid #efe6cf; padding: 0.1cqw 1.1cqw; }
+.gc-top button:hover { background: #efe6cf; color: #3a2f26; }
+.gc-list { flex: 1; min-height: 0; overflow-y: auto; margin: 0; padding: 1cqw 2cqw; list-style: none; }
+.gc-list li { display: grid; grid-template-columns: 3cqw 8.4cqw 1fr auto; align-items: baseline; gap: 1cqw; font-size: 2.45cqw; line-height: 1.12; padding: 0.15cqw 0; border-bottom: 0.15cqw solid #d8ccb0; }
+.gc-list li.gc-on { background: #ffe566; }
+.gc-tick { width: 2.2cqw; height: 2.2cqw; border: 0.25cqw solid #1c1712; padding: 0; align-self: center; position: relative; background: #fff7e6; }
+.gc-tick[aria-pressed="true"]::after { content: ''; position: absolute; inset: 0.3cqw; background: #1c1712; }
+.gc-tick:disabled { opacity: 0.35; cursor: default; }
+.gc-tick.gc-ro { border-style: solid; cursor: default; }
+.gc-year { color: #6b604f; }
+.gc-field { color: #6b604f; font-size: 2.05cqw; text-align: right; }
+.gc-who { font-size: 1.9cqw; color: #8a3560; margin-left: 0.6cqw; }
+.gc-foot { flex: none; padding: 0.6cqw 2cqw 1cqw; font-size: 2.2cqw; color: #3a2f26; border-top: 0.25cqw solid #1c1712; min-height: 2.4cqw; }
+`;
+document.head.appendChild(ccss);
+let card = null;
+function closeCard() { if (!card) return; card.remove(); card = null; const cv = document.getElementById('cv'); cv.focus && cv.focus(); }
+const cesc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+async function openCard(room) {
+  const study = studyOf(room); if (!study) return;
+  const d = await loadStudy(study, true); if (!d || !d.list || !d.list.length) return;
+  closeCard(); closeChat();
+  const mine = new Set(d.mine), others = {};
+  (d.owners || []).forEach(o => o.picks.forEach(id => (others[id] = others[id] || []).push(o.name)));
+  const shared = (d.owners || []).length > 0;
+  card = document.createElement('div'); card.className = 'gc-veil';
+  card.innerHTML = `<div class="gc-card" role="dialog" aria-modal="true" aria-label="Ghosts in the Study ${cesc(study)}">
+    <div class="gc-top"><h2>Ghosts in the Study</h2><span>Study ${cesc(study)}</span><button type="button" data-close>esc</button></div>
+    <ul class="gc-list">${d.list.map(g => {
+      const on = mine.has(g.id), by = others[g.id] || [];
+      const tick = d.canPick ? `<button type="button" class="gc-tick" aria-pressed="${on}" aria-label="Pick ${cesc(g.name)}" data-id="${cesc(g.id)}"></button>`
+        : `<span class="gc-tick gc-ro" aria-hidden="true" ${by.length ? 'data-on' : ''}></span>`;
+      return `<li class="${on || (!d.canPick && by.length) ? 'gc-on' : ''}">${tick}<span class="gc-year">${cesc(g.year)}</span><span>${cesc(g.name)}${by.length && (d.canPick || shared) ? `<span class="gc-who">${cesc(by.join(', '))}</span>` : ''}</span><span class="gc-field">${cesc(g.field)}</span></li>`;
+    }).join('')}</ul>
+    <p class="gc-foot"></p>
+  </div>`;
+  ['pointerdown', 'pointerup', 'click', 'contextmenu', 'keyup', 'wheel', 'mousemove'].forEach(ev => card.addEventListener(ev, e => e.stopPropagation()));
+  card.addEventListener('click', e => { if (e.target === card) closeCard(); });
+  card.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); closeCard(); } });
+  stage.appendChild(card);
+  card.querySelectorAll('.gc-ro[data-on]').forEach(t => { t.style.background = '#1c1712'; });
+  card.querySelector('[data-close]').addEventListener('click', closeCard);
+  const foot = card.querySelector('.gc-foot');
+  const say = () => { foot.textContent = d.canPick ? (mine.size ? `${mine.size} of ${d.max} picked.` : `Pick up to ${d.max}. They will keep you company.`) : ''; };
+  const sync = () => card && card.querySelectorAll('.gc-tick[data-id]').forEach(b => { const on = mine.has(b.dataset.id); b.setAttribute('aria-pressed', on); b.disabled = !on && mine.size >= d.max; b.closest('li').classList.toggle('gc-on', on); });
+  say(); sync();
+  card.querySelectorAll('.gc-tick[data-id]').forEach(b => b.addEventListener('click', async () => {
+    const id = b.dataset.id; mine.has(id) ? mine.delete(id) : mine.add(id); sync(); say();
+    try {
+      const r = await fetch('/api/semibart/ghosts', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ study, picks: [...mine] }) });
+      const got = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(got.error || 'That did not save.');
+      studies[study] = { d: got, at: Date.now(), loading: false };
+      q.SFX && q.SFX.pick && q.SFX.pick();
+    } catch (x) { mine.has(id) ? mine.delete(id) : mine.add(id); sync(); foot.textContent = x.message; }
+  }));
+  setTimeout(() => { const f = card && card.querySelector('.gc-tick[data-id], [data-close]'); f && f.focus(); }, 30);
+}
+q.hooks.keyBlock.push(e => { if (!card) return false; if (e.key === 'Escape') closeCard(); return true; });
+setInterval(() => { if (card && S.scene !== 'room') closeCard(); }, 300);
+
+window.questGhosts = { GHOSTS, H, met, openChat, closeChat, chat, studies, loadStudy, poolOf, openCard: room => openCard(room || S.room),
+  summon: (room, id) => { H.room = room; H.id = id || next(room); H.mode = poolOf(room).mode; H.from = now() - FADE; } };
 })();

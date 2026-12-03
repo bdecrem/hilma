@@ -10,7 +10,8 @@ import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, eventsAfter, pi
 import { getBook } from './books'
 import { MAX_COMMENT, runFlamewar } from './flamewar'
 import { getWreck, sweepWreck } from './seminar'
-import { runGhostChat, type GhostTurn } from './ghosts'
+import { runGhostChat } from './ghosts'
+import { setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
 
 const json = (body: unknown, status = 200, cache = 'no-store') =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': cache } })
@@ -80,18 +81,43 @@ export const agent: Handler = guarded(async req => {
   return json(r.body, r.status)
 })
 
-/** POST { ghost, messages } (signed in) -> { reply }: one line to a ghost in a study (ghosts.ts). */
+/** POST { ghost, text, opener? } (signed in) -> { reply, talked?, of?, real? }: one line to a ghost
+ *  in a study (ghosts.ts). The conversation so far is kept on the server. */
 export const ghost: Handler = guarded(async req => {
   const user = await sessionUser(req)
   if (!user) return json({ error: 'Sign in first.', reply: 'Sign in first.' }, 401)
   const b = await readBody(req)
-  const turns: GhostTurn[] = (Array.isArray(b.messages) ? b.messages : [])
-    .filter((m): m is { role: string; text: string } => !!m && typeof m === 'object' && typeof (m as { text?: unknown }).text === 'string')
-    .map(m => ({ role: m.role === 'ghost' ? 'ghost' as const : 'user' as const, text: m.text.trim().slice(0, 400) }))
-    .filter(m => m.text).slice(-16)
-  const r = await runGhostChat(user, String(b.ghost || '').toLowerCase(), turns)
-  return json({ reply: r.reply }, r.status)
+  const text = typeof b.text === 'string' ? b.text.trim().slice(0, 400) : ''
+  const opener = typeof b.opener === 'string' ? b.opener.trim().slice(0, 240) : undefined
+  const r = await runGhostChat(user, String(b.ghost || '').toLowerCase(), text, opener || undefined)
+  const { status, ...body } = r
+  return json(body, status)
 })
+
+/** The ghosts of one study (ghost-picks.ts). GET ?study=36 -> the card's list, who picked whom,
+ *  which picked ghosts are ready to drift in. POST { study, picks: [ids] } -> the same, after saving
+ *  the viewer's picks (five at most; their own study only). Notes that need writing are handed to
+ *  `later`, which the route runs after answering, so a pick never waits on a web search. */
+export async function ghosts(req: Request, later: (work: () => Promise<void>) => void): Promise<Response> {
+  return guarded(async req => {
+    const user = await sessionUser(req)
+    if (!user) return json({ error: 'Sign in first.' }, 401)
+    const url = new URL(req.url)
+    let study = url.searchParams.get('study') || '', toWrite: string[] = []
+    if (req.method === 'POST') {
+      const b = await readBody(req)
+      study = String(b.study || '')
+      const r = await setPicks(user, study, Array.isArray(b.picks) ? b.picks.map(String) : [])
+      if (r.error) return json({ error: r.error }, 403)
+      toWrite = r.toWrite
+    }
+    if (!studyList(study).length) return json({ error: 'No such study.' }, 404)
+    const s = await studyGhosts(user, study)
+    const ids = [...new Set([...toWrite, ...s.toWrite])]
+    if (ids.length) later(() => writeNotes(ids))
+    return json({ ...s.body, writing: ids })
+  })(req)
+}
 
 /** GET -> { pages: { mary: 4 } }: how far everyone's manuscript has got (the stacks on the desks).
  *  POST (signed in) -> { pages, picked }: you picked up a loose leaf. The tenth makes the book. */
