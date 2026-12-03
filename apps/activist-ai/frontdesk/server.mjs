@@ -1542,8 +1542,7 @@ export function makeFrontDesk(cfg = config()) {
         const w = typeof body?.slug === 'string' ? db.prepare("SELECT slug FROM workspaces WHERE slug = ? AND status = 'active'").get(body.slug) : null
         if (!w) return json(res, 404, NOT_FOUND)
         try {
-          const was = await workspaces.turnOff(w.slug)
-          log(`${w.slug}: turned off by the admin ${sess.handle}`)
+          const was = await workspaces.turnOff(w.slug, `the admin ${sess.handle}, from the admin page`)
           return json(res, 200, { ok: true, was: was ? 'on' : 'off' })
         } catch {
           return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })

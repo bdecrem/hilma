@@ -657,11 +657,11 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
      * OLA-589: a person turns their project's computer off. Stopped the idle stop's way: nothing is
      * deleted, and the project's next request turns it on again. False when it was already off.
      */
-    turnOff: async (slug) => {
+    turnOff: async (slug, by = 'a person, from the Projects page') => {
       if (stopping.has(slug)) return stopping.get(slug).then(() => true)
       upCache.at = 0
       if (!upNow().has(slug)) return false
-      await sleep(slug, 'turned off by a person, from the Projects page', 'turn off')
+      await sleep(slug, `turned off by ${by}`, 'turn off')
       upCache.at = 0
       return true
     },

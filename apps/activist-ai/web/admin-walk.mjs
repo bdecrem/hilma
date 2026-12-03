@@ -63,7 +63,7 @@ const signIn = async (who) => {
   await page.goto(linkOf(who))
   await page.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await page.getByRole('button', { name: 'Make my account' }).click()
-  await page.waitForSelector('.gate-projects, .project-title', { timeout: 60_000 })
+  await page.waitForSelector('.gate-title, .project-title', { timeout: 60_000 })
   return page
 }
 try {
@@ -78,7 +78,7 @@ try {
   console.log(`${ID} is on (${Math.round((Date.now() - t0) / 1000)} s)`)
 
   await page.goto(`${ORIGIN}/#/projects`)
-  await page.getByRole('link', { name: 'Admin' }).click()
+  await page.getByRole('link', { name: 'Admin', exact: true }).click()
   await page.waitForSelector('.now-summary', { timeout: 30_000 })
   const row = page.locator('.now-row', { hasText: 'Made-up admin check' })
   await row.waitFor({ timeout: 30_000 })
@@ -99,7 +99,7 @@ try {
   const plain = await signIn(PLAIN)
   await plain.goto(`${ORIGIN}/#/projects`)
   await plain.waitForTimeout(1500)
-  const links = await plain.getByRole('link', { name: 'Admin' }).count()
+  const links = await plain.getByRole('link', { name: 'Admin', exact: true }).count()
   const csrf = (await (await plain.request.get(`${ORIGIN}/api/me`)).json()).csrf
   const doc = await plain.request.get(`${ORIGIN}/api/admin/now`)
   const off = await plain.request.post(`${ORIGIN}/api/admin/off`, { headers: { origin: ORIGIN, 'x-ola-csrf': csrf }, data: { slug: ID } })
