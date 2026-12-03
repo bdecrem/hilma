@@ -69,7 +69,7 @@ export type Activity = {
 }
 export type LiveStatus = {
   at: string
-  deployed: { commit: string; at: string; suites: Record<string, string> } | null
+  deployed: { commit: string; at: string; suites: Record<string, string>; tookS?: number | null } | null
   checks: { passed: number; total: number } | null
   /** The newest automatic check of main (OLA-84): by 'check', 'deploy', or 'same' (no Ola change since a checked commit). */
   ci?: { commit: string; at: string | null; ok: boolean; by: string | null; suites: Record<string, string>; why: string | null } | null

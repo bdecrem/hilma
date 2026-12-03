@@ -1021,7 +1021,9 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   rmSync(tmp, { force: true })
   symlinkSync(`releases/${short}`, tmp)
   renameSync(tmp, CURRENT)
-  const record = { commit, ref, at: new Date().toISOString(), release: `releases/${short}`, suites, skipped: Object.fromEntries(pick.skip.map((x) => [x.name, x.why])), base: baseCommit, skills: { hash: skills.hash, image: skills.image, commit }, previous: before?.commit ?? null, ...(flaky.length ? { flaky } : {}) }
+  // tookS: from the start of this update to the switch, the wait for the test turn included (OLA-595:
+  // the board shows it, in red over 5 minutes, so a slow update is seen the day it starts being slow).
+  const record = { commit, ref, at: new Date().toISOString(), tookS: Math.round((Date.now() - T0) / 1000), release: `releases/${short}`, suites, skipped: Object.fromEntries(pick.skip.map((x) => [x.name, x.why])), base: baseCommit, skills: { hash: skills.hash, image: skills.image, commit }, previous: before?.commit ?? null, ...(flaky.length ? { flaky } : {}) }
   writeFileSync(DEPLOYED, JSON.stringify(record, null, 2) + '\n')
   if (existsSync(ENV.frontdesk) && existsSync(ENV.gateway)) {
     install({ restart: true })

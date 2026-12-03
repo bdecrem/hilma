@@ -555,7 +555,7 @@ export function boardStatus(S, state, r, conds, now) {
   let deployed = null
   try {
     const d = JSON.parse(readFileSync(path.join(S.STAGING, 'deployed.json'), 'utf8'))
-    deployed = { commit: String(d.commit ?? ''), at: d.at ?? null, suites: d.suites ?? {} }
+    deployed = { commit: String(d.commit ?? ''), at: d.at ?? null, suites: d.suites ?? {}, tookS: Number.isFinite(d.tookS) ? d.tookS : null }
   } catch {}
   // The automatic checks on main (OLA-84, ops/ci.mjs): the newest result, commit and counts only.
   let ci = null

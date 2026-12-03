@@ -17,6 +17,15 @@ export function reading(s: LiveStatus | null, now: string) {
   return { state, says, dropped, ago: ago(s.at, now), stale: Date.parse(now) - Date.parse(s.at) > STATUS_STALE }
 }
 
+/** How long the last update took from start to live (OLA-595); over 5 minutes is a fault to fix. */
+export const SLOW_UPDATE_S = 300
+export const slowUpdate = (s: LiveStatus) => (s.deployed?.tookS ?? 0) > SLOW_UPDATE_S
+export function tookWords(s: LiveStatus) {
+  const t = s.deployed?.tookS
+  if (t == null) return ''
+  return `, the update took ${t < 120 ? `${t} s` : `${Math.round(t / 60)} min`}${t > SLOW_UPDATE_S ? ' (SLOW: over 5 min)' : ''}`
+}
+
 /** The newest automatic check of main (OLA-84): "a1b2c3d4 passed 520 of 520, 12 min ago" or why it failed. */
 export function ciLine(s: LiveStatus, now: string) {
   const c = s.ci
@@ -45,7 +54,7 @@ export function Health({ s, now }: { s: LiveStatus | null; now: string }) {
         {r.dropped > 0 && <span className="note">(an older alarm sentence this reading contradicts is not shown)</span>}
       </dd>
       <dt>Web app</dt>
-      <dd>{s.deployed ? `version ${s.deployed.commit.slice(0, 8)}${s.deployed.at ? `, updated ${at(s.deployed.at, now)}` : ''}${s.checks ? `, ${s.checks.passed} of ${s.checks.total} checks` : ''}` : 'no version reported'}</dd>
+      <dd className={slowUpdate(s) ? 'state alarm' : undefined}>{s.deployed ? `version ${s.deployed.commit.slice(0, 8)}${s.deployed.at ? `, updated ${at(s.deployed.at, now)}` : ''}${tookWords(s)}${s.checks ? `, ${s.checks.passed} of ${s.checks.total} checks` : ''}` : 'no version reported'}</dd>
       <dt>Checks on main</dt>
       <dd className={s.ci && !s.ci.ok ? 'state alarm' : undefined}>{ciLine(s, now)}</dd>
       <dt>Disk</dt>
