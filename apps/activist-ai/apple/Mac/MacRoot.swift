@@ -227,6 +227,7 @@ struct Sidebar: View {
       ForEach(sections) { sec in
         let r = sec.runtime, st = sec.store
         Section(isExpanded: Binding(get: { !hidden(r) }, set: { if $0 == hidden(r) { toggle(r) } })) {
+          if r == .cloud, let w = whereOla, !w.cloudProjects.isEmpty { ProjectSwitcher(whereOla: w) }
           ForEach(st.sessions) { s in
             SessionRow(session: s, running: st.running.contains(s.id), unseen: st.unseen.contains(s.id), needsYou: st.needsYou(s.id), waiting: st.waitingWords(s.id))
               .tag("\(r.rawValue)/\(s.id)")
@@ -255,6 +256,11 @@ struct Sidebar: View {
     }
     .listStyle(.sidebar)
     .darkFrame()
+    // The projects as the server lists them now (OLA-596: a project made on the website after launch
+    // was missing until the app restarted). Same project, same config: nothing reconnects.
+    .onReceive(NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification)) { _ in
+      Task { await whereOla?.refreshCloud() }
+    }
     .onDeleteCommand { if let s = store.selected, store.runtime != .cloud { deleting = s } }
     .alert("Rename session", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
       TextField("Name", text: $newTitle)
@@ -268,6 +274,38 @@ struct Sidebar: View {
     }
   }
 
+}
+
+/// The cloud project on screen, and every other one a click away, in the website's order: the one
+/// changed last first (OLA-596; Bart, Dec 2: "i am not seeing my most recent projects from app.ola.cx").
+/// Before, the sidebar showed only the remembered project and the rest sat in Settings.
+struct ProjectSwitcher: View {
+  var whereOla: WhereOlaWorks
+  var body: some View {
+    let current = OlaCloud.project(of: whereOla.accountCloud)
+    let name = whereOla.cloudProjects.first { $0.slug == current }?.name ?? "Choose a project"
+    Menu {
+      ForEach(whereOla.cloudProjects) { p in
+        Button { whereOla.chooseProject(p.slug) } label: {
+          if p.slug == current { Label(p.name, systemImage: "checkmark") } else { Text(p.name) }
+        }
+      }
+    } label: {
+      HStack(spacing: 6) {
+        Image(systemName: "folder")
+        Text(name).lineLimit(1).truncationMode(.tail)
+        Spacer(minLength: 4)
+        Image(systemName: "chevron.up.chevron.down").font(.system(size: 9, weight: .semibold)).foregroundStyle(.secondary)
+      }
+      .foregroundStyle(Ola.onRoom)
+      .contentShape(Rectangle())
+    }
+    .menuStyle(.button)
+    .buttonStyle(.plain)
+    .menuIndicator(.hidden)
+    .selectionDisabled()
+    .help("Your projects on app.ola.cx, the one changed last first")
+  }
 }
 
 struct RuntimeSection: Identifiable {

@@ -82,6 +82,12 @@ final class WhereOlaWorks {
     attachBoth()
   }
 
+  /// Screenshots only: a made-up project list, the first one on screen (OLA-596's sidebar shot).
+  func previewProjects(_ list: [CloudProject]) {
+    cloudProjects = list
+    if let p = list.first { accountCloud = OlaCloud.config(token: "made-up", project: p.slug) }
+  }
+
   /// Settings' project picker: the cloud shows that project's sessions from now on.
   func chooseProject(_ slug: String) {
     guard let s = AccountKeeper.session, cloudProjects.contains(where: { $0.slug == slug }) else { return }

@@ -59,6 +59,13 @@ enum Snapshot {
       let local = OlaStore(fixture: Fixture.named("results"))
       local.previewAs(.local)
       write(SnapshotFrame(store: cloud, treatment: chosen, peer: local).environment(\.treatment, chosen), size: CGSize(width: 1440, height: 900), appearance: .aqua, to: dir.appendingPathComponent("mac-runtimes-sessions.png"), titled: false)
+      // The sidebar's project switcher (OLA-596): made-up projects, the one changed last first.
+      for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
+        let w = WhereOlaWorks(store: cloud)
+        w.previewProjects([CloudProject(slug: "city-night2", name: "City builder, night 2"), CloudProject(slug: "pagoda", name: "Pagoda"),
+                           CloudProject(slug: "drawrooms", name: "Drawing rooms"), CloudProject(slug: "studio", name: "On the Studio")])
+        write(Sidebar(store: cloud, whereOla: w).frame(width: 260), size: CGSize(width: 260, height: 420), appearance: appearance, to: dir.appendingPathComponent("mac-runtimes-projects-\(mode).png"), titled: false)
+      }
       // The empty session in each runtime (OLA-207: where it works, and who else sees it).
       for r in [Runtime.cloud, .local] {
         let empty = OlaStore(fixture: Fixture.named("empty"))
