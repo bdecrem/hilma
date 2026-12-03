@@ -103,10 +103,18 @@ test('an ordinary update runs light (OLA-464): quick tests in place of the front
   // every skipped long suite says why
   assert.ok(q(['frontdesk/server.mjs']).skip.some((x) => x.name === 'frontdesk' && /quick tests/.test(x.why)))
   // a big change: every suite, in full (an opencode upgrade changes the top packages)
-  for (const c of [['package.json'], ['package-lock.json', 'web/package.json'], ['ops/ola.mjs'], ['workspace/Containerfile']]) {
+  for (const c of [['package.json'], ['package-lock.json', 'web/package.json']]) {
     const p = q(c)
     assert.ok(p.all && ['workspace', 'web', 'frontdesk'].every((s) => p.run.includes(s)) && !p.quick, `${c}: ${p.run.join(' ')}`)
   }
+  // OLA-595: the update tool, or a file the rule cannot place: every suite still, the long ones in their quick
+  // form and no project computer (23 minutes on Dec 2); the project computer's own code keeps its suite
+  for (const c of [['ops/ola.mjs'], ['ops/a-new-program.mjs']]) {
+    const p = q(c)
+    assert.ok(p.quick && !p.all && ['web-unit', 'frontdesk-unit', 'gateway', 'tls', 'select'].every((s) => p.run.includes(s)) && !['workspace', 'web', 'frontdesk'].some((s) => p.run.includes(s)), `${c}: ${p.run.join(' ')}`)
+    assert.ok(p.skip.some((x) => x.name === 'web' && /every night/.test(x.why)), JSON.stringify(p.skip))
+  }
+  assert.ok(q(['ops/ola.mjs', 'workspace/Containerfile']).run.includes('workspace'))
 })
 
 test('when it cannot tell, every suite runs: a file no suite is known to use, the update tool, the top packages, no base', () => {

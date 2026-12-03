@@ -1,6 +1,8 @@
 #!/usr/bin/env node
-// Automatic checks on every change to main (OLA-84). launchd cx.ola.ci runs `node ops/ola.mjs ci`
-// every 10 minutes on the staging machine; one run:
+// Automatic checks of main (OLA-84). Since Dec 2 (OLA-595) launchd cx.ola.ci runs `node ops/ola.mjs ci --night`
+// once a night at 1:30: every suite in full on the newest commit, whatever a deploy said about it, then the long
+// runs against what is live (the asks, the speed check, the big-build check). Before that it ran every 10
+// minutes, as below, which `node ops/ola.mjs ci` (no --night) still does; one such run:
 //
 //   1. git fetch in ~/ola-staging, and look at the newest commit on origin/main (the tip).
 //   2. If a check already has a result for the tip, that is its result; so is a deploy's, unless the
@@ -107,7 +109,7 @@ export function opensIssue(result, runs) {
   return !prev || prev.ok === true
 }
 
-export async function ciOnce({ STAGING, check, dry = false }) {
+export async function ciOnce({ STAGING, check, dry = false, night = false }) {
   const git = (...a) => spawnSync('/usr/bin/git', ['-C', STAGING, ...a], { encoding: 'utf8' })
   const say = (m) => console.log(`${new Date().toISOString()} ${m}`)
   const f = git('fetch', '--quiet', 'origin')
@@ -139,7 +141,10 @@ export async function ciOnce({ STAGING, check, dry = false }) {
   }
   const baseSame = !!base && git('diff', '--quiet', base, tip, '--', 'apps/activist-ai').status === 0
   const appsSame = !!base && git('diff', '--quiet', base, tip, '--', 'apps/activist-ai/apple').status === 0
-  const d = decide({ tip, tipAt, now: Date.now(), runs, deploys, base, baseSame, appsSame })
+  // OLA-595: the nightly run checks the tip in full whatever a deploy said about it (a deploy runs the long
+  // suites in their quick form), unless a full check of this very commit is already on record.
+  const full = runs.find((r) => r.commit === tip && r.by === 'check' && (r.ok === true || r.ok === false))
+  const d = night ? (full ? { do: 'known', result: full } : { do: 'check' }) : decide({ tip, tipAt, now: Date.now(), runs, deploys, base, baseSame, appsSame })
   const short = tip.slice(0, 12)
   if (d.do === 'wait') return say(`${short}: ${d.minutes} min until it is checked (a deploy usually covers it first)`), 0
   if (dry) return say(`${short}: would ${d.do}${d.result ? ` (${d.result.ok ? 'passed' : 'failed'} by ${d.result.by})` : ''}${base ? `; base ${base.slice(0, 12)}${baseSame ? ', no Ola change since' : ''}` : ''}`), 0

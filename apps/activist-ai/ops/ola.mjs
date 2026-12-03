@@ -155,7 +155,11 @@ const JOBS = [
   { label: 'cx.ola.watch', args: [NODE, path.join(SERVED, 'ops/watch.mjs')], keepAlive: false, interval: 120, log: 'watch' },
   // The automatic checks (OLA-84, ops/ci.mjs): every 10 minutes, the newest change to main that no
   // deploy or check has covered yet goes through the deploy's suites without being served.
-  { label: 'cx.ola.ci', args: [NODE, path.join(SERVED, 'ops/ola.mjs'), 'ci'], keepAlive: false, interval: 600, log: 'ci' },
+  // OLA-595 (Bart, Dec 2: "find ALL the things that are unnecessarily long / overly cautious"): once a night at
+  // 1:30, not every 10 minutes. It runs every suite in full on the newest change (the page check in both browsers,
+  // the suites that start project computers), then the long runs an update used to start (the asks, the speed
+  // check, the big-build check).
+  { label: 'cx.ola.ci', args: [NODE, path.join(SERVED, 'ops/ola.mjs'), 'ci', '--night'], keepAlive: false, calendar: { Hour: 1, Minute: 30 }, log: 'ci' },
   // Encrypted backups (OLA-86, ops/backup.mjs): the nightly copy at 3:30 and the restore test on
   // Sundays at 5:00, local time. Only where the backup key exists; never run at load or by a deploy.
   { label: 'cx.ola.backup', args: [NODE, path.join(SERVED, 'ops/backup.mjs'), 'run'], keepAlive: false, calendar: { Hour: 3, Minute: 30 }, log: 'backup', optional: BACKUP_KEY },
@@ -349,7 +353,24 @@ if (cmd === 'container-up') {
   if (!r?.ok) process.exitCode = r?.yielded ? 3 : 1
 } else if (cmd === 'ci') {
   const { ciOnce } = await import('./ci.mjs')
-  process.exitCode = await ciOnce({ STAGING, check: (ref) => deploy(ref, { check: true }), dry: process.argv.includes('--dry') })
+  const night = process.argv.includes('--night')
+  const dry = process.argv.includes('--dry')
+  process.exitCode = await ciOnce({ STAGING, check: (ref) => deploy(ref, { check: true, all: night, noApps: night && process.argv.includes('--no-apps') }), dry, night })
+  if (night && !dry) {
+    // the long runs, against what is live; the files changed since the night before decide two of them
+    const live = existsSync(DEPLOYED) ? JSON.parse(readFileSync(DEPLOYED, 'utf8')) : null
+    const mark = path.join(STAGING, 'night.json')
+    let last = null
+    try {
+      last = JSON.parse(readFileSync(mark, 'utf8')).commit
+    } catch {}
+    if (live?.commit) {
+      const { changedFiles } = await import('./select.mjs')
+      const git = (...a) => spawnSync('/usr/bin/git', ['-C', STAGING, ...a], { encoding: 'utf8' })
+      longRuns(path.join(realpathSafe(SERVED)), live.commit.slice(0, 12), last ? changedFiles(git, last, live.commit) : null)
+      writeFileSync(mark, JSON.stringify({ commit: live.commit, at: new Date().toISOString() }) + '\n')
+    }
+  }
 } else if (cmd === 'uninstall') {
   for (const j of JOBS) {
     sh('/bin/launchctl', ['bootout', `${DOMAIN}/${j.label}`])
@@ -834,7 +855,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   }
   // A check builds the image holding the turn, so it never builds beside a deploy.
   if (check) {
-    const early = await covered(() => turnAbort.abort())
+    const early = all ? null : await covered(() => turnAbort.abort()) // the nightly run (--all) runs every suite itself
     if (early) return early
     const tq = Date.now()
     turn = await turnP
@@ -842,7 +863,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
     if (!turn) return refuse('the turn for the suites was given up')
     process.on('exit', turn.release)
     say('turn: the check holds it')
-    const late = await covered(turn.release)
+    const late = all ? null : await covered(turn.release)
     if (late) return late
   }
   say('workspace image: built if missing (node workspace/ws.mjs image --missing)')
@@ -870,7 +891,14 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
 
   // The suites, from the release itself, holding the machine's turn (the suites inherit it).
   const tw = Date.now()
-  if (!check) {
+  // OLA-595: the turn is for suites that start project computers. An ordinary update starts none, so it does not
+  // queue for it: on Dec 2 one waited 11 minutes behind a 38-minute run of the asks.
+  const needsTurn = check || pick.run.some((n) => VM_SUITES.includes(n))
+  if (!needsTurn) {
+    turnAbort.abort()
+    ;(await turnP.catch(() => null))?.release() // it may have been free and taken already
+    say('turn: not taken (no suite of this update starts a project computer)')
+  } else if (!check) {
     const tq = Date.now()
     turn = await turnP
     turnWait = Date.now() - tq
@@ -925,7 +953,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
       for (const piece of String(d).split(/(?<=\n)/)) (text += (atStart ? at : '') + piece), (atStart = piece.endsWith('\n'))
     }
     // OLA-335: under its time limit, in its own process group (ops/suite.mjs)
-    const s = await runLimited(NODE, args, { cwd: code, out: { write: stamp }, limit, env: { ...process.env, PATH, OLA_TURN_HELD: String(process.pid), ...(name === 'web' ? {} : { OLA_FD_DIST: fdDist }) } })
+    const s = await runLimited(NODE, args, { cwd: code, out: { write: stamp }, limit, env: { ...process.env, PATH, ...(turn ? { OLA_TURN_HELD: String(process.pid) } : {}), ...(name === 'web' ? {} : { OLA_FD_DIST: fdDist }) } })
     suites[name] = counts(s.tail)
     out.write(`---- suite ${name} output${attempt > 1 ? ' (rerun)' : ''} ----\n${text}${text.endsWith('\n') ? '' : '\n'}---- end of ${name} ----\n`)
     say(`suite ${name}: ${s.code === 0 ? 'passed' : s.timedOut ? 'STOPPED at its time limit' : 'FAILED'}, ${suites[name]}, ${Math.round((Date.now() - t0) / 1000)} s`)
@@ -969,7 +997,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   const took = Math.round((Date.now() - ts) / 1000)
   if (failures.length) return refuse(`${failures.join('; ')}${skipped.length ? `; skipped ${skipped.join(', ')}` : ''}`)
   if (yielded) {
-    turn.release()
+    turn?.release()
     out.end()
     rmSync(rel, { recursive: true, force: true })
     return { ok: null, yielded: true, commit, suites }
@@ -982,7 +1010,7 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   if (check) {
     history(`passed ${short} (${ref}); ${Object.entries(suites).map(([k, v]) => `${k} ${v}`).join(', ')}; ${picked}`)
     say(`check passed ${short}: ${Object.entries(suites).map(([k, v]) => `${k} ${v}`).join(', ')}`)
-    turn.release()
+    turn?.release()
     out.end()
     rmSync(rel, { recursive: true, force: true })
     return recordCheck({ commit, ok: true, suites, why: null, by: 'check', log: logFile })
@@ -1014,12 +1042,25 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   // The disk (OLA-135): old images, releases beyond the current and the previous, an oversized
   // builder, builders' leftovers. Still holding the turn, so no suite starts a VM meanwhile. A
   // failure here is reported and never undoes the deploy.
-  try {
-    clean({ say })
-  } catch (e) {
-    say(`clean failed (the deploy stands): ${e.message}`)
-  }
-  turn.release()
+  // Without the turn (an ordinary update), only while nobody else holds it; the next update cleans otherwise.
+  if (!turn && turnHolder()) say('clean: left for the next update (a suite holds the turn and may be using an image)')
+  else
+    try {
+      clean({ say })
+    } catch (e) {
+      say(`clean failed (the deploy stands): ${e.message}`)
+    }
+  turn?.release()
+  out.end()
+}
+
+/**
+ * The long runs against what is live (OLA-595): until Dec 2 every update started them, and the asks alone
+ * (49 real requests, up to five tries each) then held the machine's turn and Ola's model for an hour or more
+ * while the next update waited. Now `ola.mjs ci --night` starts them once a night. `changed`: the files changed
+ * since the night before (null: not known, the speed and big-build checks then decide to run).
+ */
+function longRuns(code, short, changed, say = console.log) {
   // The asks (OLA-231): people's real requests that once failed, sent again as chat to what is now
   // live, in both runtimes. In the background, after the turn is given back (it takes its own); its
   // result goes to ~/ola-asks and ~/ola-staging/asks.json. OLA_ASKS_AFTER_DEPLOY=0 leaves it out.
@@ -1058,7 +1099,6 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
     spawn(NODE, [bigbuild, '--after-deploy', '--changed', list], { cwd: code, detached: true, stdio: ['ignore', fd, fd], env: { ...process.env, OLA_TURN_HELD: '' } }).unref()
     say(`big build check: started in the background, log ~/ola-bigbuild/run-${short}.log`)
   }
-  out.end()
 }
 /** A deploy is waiting for (or holds) the machine's turn: ops/turn.mjs's hold file, with a live pid. */
 function deployWaiting() {

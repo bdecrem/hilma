@@ -826,6 +826,26 @@ ceiling (it then refuses only anonymous requests; sign-ins with a known passkey 
 - Tried on the live Ola with made-up people who are suspended afterwards: `node web/projects-walk.mjs`,
   `node web/admin-walk.mjs`. Looked at locally: `OLA_DEV_PROJECTS=1 node web/dev.mjs --fake-model`.
 
+## How long a change takes to go live (2026-12-02, OLA-595)
+
+Bart, Dec 2: "it's taking 30 minutes or more to fix / add a simple feature", then, after an update waited 11
+minutes behind a 38-minute test run: "find ALL the things that are unnecessarily long / overly cautious and
+cumbersome and get rid of them". What was on the path of every change, measured that day, and what it is now:
+
+| Step | Before | Now |
+|---|---|---|
+| The page check before a push (`web/check.mjs --no-live`) | all 171 checks, Chromium then WebKit, 6 min | `--quick`: Chromium only, 99 checks in 2.5 min; `--only <group>` for the one group a change touches |
+| Waiting for the machine's test turn | every update queued for it: 75 s on a good day, 11 min behind the asks | an update whose suites start no project computer does not take the turn |
+| The seconds-long suites | one lane, 105 s one after the other | the four slow ones in a lane each: the suites end with the longest, 45 s |
+| A change to the update tool, or a file the rule cannot place | every suite in full, 23 min, two project computers | every suite, the long ones in their quick form |
+| After every update: the asks (49 real requests, up to 5 tries each), the speed check, the big-build check | started by each update; held the turn and Ola's model for an hour or more | once a night |
+| The automatic checks (`cx.ola.ci`) | every 10 minutes | once a night at 1:30 (`ola.mjs ci --night`): every suite in full, both browsers, then the long runs |
+| An update after a recorded check | refused for 15 minutes | no wait |
+
+What is given up: a break that only shows in WebKit, in a suite's long form, or in the asks is found the next
+morning (on the board, under the automatic checks) instead of before the change is live. `--full` on an update
+still runs everything first.
+
 ## One conversation, the same in every browser (2026-12-02, OLA-594, OLA-593)
 
 Bart, Dec 2: "conversation state is pretty messy from client to client. conversation state should be

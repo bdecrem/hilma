@@ -6,6 +6,11 @@
 //                               ONE real request through Together (needs TOGETHER_API_KEY or the
 //                               repo's .env.local; about a cent)
 //   node check.mjs --no-live    the scripted model only (no model calls)
+//   node check.mjs --no-live --quick [--only basics,claude,hosted,jobs,compare,cards,commands]
+//                               the quick form (OLA-595): Chromium only, and only the named groups
+//                               (all of them without --only). This is what a change is tried with
+//                               before it is pushed; the whole run, WebKit too, happens every night
+//                               on Ola's server (ops/pagecheck.mjs) and after a big change.
 //
 // What it proves: the home renders its things; a request runs end to end in the drawer with its
 // steps in plain words and an answer; an approval can be answered (yes and no); a failure and a
@@ -41,6 +46,11 @@ import { publishCard } from './server/cards.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const LIVE = !process.argv.includes('--no-live')
+const QUICK = process.argv.includes('--quick')
+const ONLY = process.argv.includes('--only') ? String(process.argv[process.argv.indexOf('--only') + 1] ?? '').split(',').filter(Boolean) : null
+const GROUPS = ['basics', 'claude', 'hosted', 'jobs', 'compare', 'cards', 'commands']
+for (const g of ONLY ?? []) if (!GROUPS.includes(g)) (console.error(`--only: no group "${g}" (the groups: ${GROUPS.join(', ')})`), process.exit(2))
+const want = (g) => !ONLY || ONLY.includes(g)
 const results = []
 const foreign = new Set()
 
@@ -49,9 +59,11 @@ function ok(name, pass, detail = '') {
   console.log(`${pass ? '  ok  ' : '  FAIL'} ${name}${detail ? ` (${detail})` : ''}`)
 }
 async function check(name, fn) {
+  const t0 = Date.now()
+  const took = () => (Date.now() - t0 >= 5000 ? `${Math.round((Date.now() - t0) / 1000)} s` : '')
   try {
     const detail = await fn()
-    ok(name, true, typeof detail === 'string' ? detail : '')
+    ok(name, true, [typeof detail === 'string' ? detail : '', took()].filter(Boolean).join('; '))
   } catch (e) {
     ok(name, false, String(e?.message ?? e).split('\n')[0].slice(0, 300))
   }
@@ -141,6 +153,7 @@ const waitDone = (page, ms = 60_000) => page.waitForFunction(() => {
 }, null, { timeout: ms })
 
 // ---------------------------------------------------------------- the scripted model
+if (want('basics')) {
 console.log('\nwith the scripted model (no model calls):')
 const dev = await startDev(['--fake-model'])
 const { ctx, page } = await newPage(dev.origin)
@@ -272,7 +285,7 @@ await check('a question from Ola shows as a card with its choices; a tap answers
 // (the run counted as working), not send. Safari's engine, 390 px wide, touch, the height a phone
 // has left with the keyboard up. Every way of answering, card and words, each sent on the first
 // tap and carried on by Ola. Before the fix the composer cases fail: no "Send your answer" button.
-{
+if (!QUICK) {
   const wk = await webkit.launch()
   const phone = await wk.newContext({ viewport: { width: 390, height: 664 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 })
   const pp = await phone.newPage()
@@ -731,7 +744,7 @@ const seeded = (() => {
 })()
 ok('the dev project database is made (200,000 rows and a three-page PDF)', !seeded, seeded ?? '')
 
-for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
+for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit', webkit]])]) {
   const b = launcher ? await launcher.launch().catch((e) => (ok(`${engine} starts`, false, String(e.message).split('\n')[0]), null)) : browser
   if (!b) continue
   const c = await b.newContext({ viewport: { width: 1440, height: 900 }, acceptDownloads: true })
@@ -1009,6 +1022,7 @@ for (const [engine, launcher] of [['Chromium', null], ['WebKit', webkit]]) {
 
 await ctx.close()
 await dev.stop()
+} // basics
 
 // ---------------------------------------------------------------- Fallback to Claude (the stand-in)
 // The page's side, in Chromium and WebKit (Bart's browser is Safari), against dev.mjs's stand-in
@@ -1164,11 +1178,10 @@ async function claudeChecks(engine, label) {
     await d.stop()
   }
 }
-{
+if (want('claude')) {
   const { webkit } = await import('playwright')
   console.log('\nFallback to Claude, the page (stand-in front desk):')
-  await claudeChecks(chromium, 'chromium')
-  await claudeChecks(webkit, 'webkit')
+  await Promise.all([claudeChecks(chromium, 'chromium'), ...(QUICK ? [] : [claudeChecks(webkit, 'webkit')])]) // side by side: each has its own stand-in server (OLA-595)
 }
 
 // ---------------------------------------------------------------- the hosted open model and the stretch card
@@ -1410,11 +1423,10 @@ async function fallbackChecks(engine, label) {
     await d.stop()
   }
 }
-{
+if (want('hosted')) {
   const { webkit } = await import('playwright')
   console.log('\nThe hosted open model and the stretch card, the page (stand-in front desk, real opencode):')
-  await fallbackChecks(chromium, 'chromium')
-  await fallbackChecks(webkit, 'webkit')
+  await Promise.all([fallbackChecks(chromium, 'chromium'), ...(QUICK ? [] : [fallbackChecks(webkit, 'webkit')])]) // side by side: each has its own stand-in server (OLA-595)
 }
 
 // ---------------------------------------------------------------- batch jobs (README, "Batch jobs")
@@ -1558,11 +1570,10 @@ async function jobsChecks(engine, label) {
     await d.stop()
   }
 }
-{
+if (want('jobs')) {
   const { webkit } = await import('playwright')
   console.log('\nBatch jobs, the page (the front desk’s jobs code, ola-batch, the gateway’s batch lane, the scripted model):')
-  await jobsChecks(chromium, 'jobs-chromium')
-  await jobsChecks(webkit, 'jobs-webkit')
+  await Promise.all([jobsChecks(chromium, 'jobs-chromium'), ...(QUICK ? [] : [jobsChecks(webkit, 'jobs-webkit')])]) // side by side: each has its own stand-in server (OLA-595)
 }
 
 // ---------------------------------------------------------------- Compare with Claude
@@ -1779,11 +1790,10 @@ async function compareChecks(engine, label) {
     await d.stop()
   }
 }
-{
+if (want('compare')) {
   const { webkit } = await import('playwright')
   console.log('\nCompare with Claude, the page (the front desk’s routes, stood in):')
-  await compareChecks(chromium, 'compare-chromium')
-  await compareChecks(webkit, 'compare-webkit')
+  await Promise.all([compareChecks(chromium, 'compare-chromium'), ...(QUICK ? [] : [compareChecks(webkit, 'compare-webkit')])]) // side by side: each has its own stand-in server (OLA-595)
 }
 
 // ---------------------------------------------------------------- slash commands and reactions
@@ -1799,7 +1809,7 @@ ok('the command and reaction parsers, the conversation reducer, the switch rule,
 // fixture (test/cards.test.mjs), then the web app's own card components draw every fixture on one
 // page (test/cards/), in Chromium and WebKit, and each card must show every line, in order, with no
 // command and no marker. The Mac's own publish (Ola working on the Mac) is not a web card.
-{
+if (want('cards')) {
   const cardUnit = spawnSync(process.execPath, ['--test', 'test/cards.test.mjs'], { cwd: HERE, encoding: 'utf8' })
   ok('the cards’ description: every fixture’s lines, typed words answer every question card (test/cards.test.mjs)', cardUnit.status === 0, (/(?:#|ℹ) pass (\d+)/.exec(cardUnit.stdout)?.[1] ?? '?') + ' tests' + (cardUnit.status === 0 ? '' : `: ${cardUnit.stdout.split('\n').filter((l) => /not ok|Error/.test(l)).slice(0, 3).join(' | ')}`))
   const appsCopy = spawnSync(process.execPath, [path.join(HERE, '../apple/tools/cards-js.mjs'), '--check'], { encoding: 'utf8' })
@@ -1807,7 +1817,7 @@ ok('the command and reaction parsers, the conversation reducer, the switch rule,
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'ola-cards-'))
   const b = spawnSync(path.join(HERE, 'node_modules/.bin/vite'), ['build', 'test/cards', '--config', 'vite.config.ts', '--outDir', out, '--emptyOutDir', '--logLevel', 'error'], { cwd: HERE, encoding: 'utf8' })
   const { cards } = JSON.parse(fs.readFileSync(path.join(HERE, 'test/cards.fixtures.json'), 'utf8'))
-  for (const [engine, label] of [[chromium, 'Chromium'], [webkit, 'WebKit']]) {
+  for (const [engine, label] of [[chromium, 'Chromium'], ...(QUICK ? [] : [[webkit, 'WebKit']])]) {
     await check(`${label}: every card fixture drawn by the web app shows the description’s lines in order, no command, no marker (OLA-325)`, async () => {
       assert(b.status === 0, `the cards page did not build: ${(b.stderr || b.stdout).slice(0, 200)}`)
       const br = await engine.launch()
@@ -2084,11 +2094,10 @@ async function commandChecks(engine, label) {
     await d.stop()
   }
 }
-{
+if (want('commands')) {
   const { webkit } = await import('playwright')
   console.log('\nSlash commands and reactions (stand-in front desk, real opencode):')
-  await commandChecks(chromium, 'chromium')
-  await commandChecks(webkit, 'webkit')
+  await Promise.all([commandChecks(chromium, 'chromium'), ...(QUICK ? [] : [commandChecks(webkit, 'webkit')])]) // side by side: each has its own stand-in server (OLA-595)
 }
 
 // ---------------------------------------------------------------- one real request

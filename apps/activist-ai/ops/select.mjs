@@ -75,7 +75,9 @@ export const OWNS = {
   studio: ['ops/studio/'],
 }
 // Lanes: the suites of one lane run in order; lanes run side by side.
-export const LANES = [['workspace', 'frontdesk'], ['web'], ['gateway'], ['tls'], ['apps'], ['turn', 'backup', 'ci', 'signers', 'restart', 'asks', 'select', 'models', 'suite', 'watch', 'clean', 'studio', 'disk', 'park', 'comeback', 'speed', 'bigbuild']]
+// OLA-595: the seconds-long suites stood in one lane, 105 s one after the other on every update (Dec 2); the
+// four that take 10 s or more now have a lane each, so an ordinary update's suites end with the longest (45 s).
+export const LANES = [['workspace', 'frontdesk'], ['web'], ['gateway'], ['tls'], ['apps'], ['asks'], ['select'], ['models'], ['watch', 'clean'], ['turn', 'backup', 'ci', 'signers', 'restart', 'suite', 'studio', 'disk', 'park', 'comeback', 'speed', 'bigbuild']]
 // A change to these runs every suite (with the update tool's own files, toolFiles).
 export const ALL_IF = ['package.json', 'package-lock.json']
 // Files no suite runs or reads, when no suite's closure names them: writing (*.md outside the
@@ -126,8 +128,23 @@ export const QUICK = { web: 'web-unit', frontdesk: 'frontdesk-unit' }
 const WORKSPACE_OWN = /^(workspace|skills)\//
 /** The ordinary update's form of a plan, or the plan itself when it is a big change. */
 export function quickForm(pick, changed) {
-  if (pick.all || !changed) return pick
+  if (!changed) return pick
   const ownsWorkspace = changed.some((f) => WORKSPACE_OWN.test(f) && !unchecked(f))
+  // OLA-595: a change to the update tool, or a file the rule cannot place, still runs every suite, but the long
+  // ones in their quick form: on Dec 2 such a change cost 23 minutes and two of the machine's four project
+  // computers. The long suites run in full every night (`ola.mjs ci --night`), with --full, and when the
+  // packages change.
+  if (pick.all) {
+    if (changed.some((f) => ALL_IF.includes(f))) return pick
+    const run = []
+    const skip = []
+    for (const n of pick.run) {
+      if (QUICK[n]) (run.push(QUICK[n]), skip.push({ name: n, why: `its quick tests run instead (${QUICK[n]}); the long suite runs every night and with --full` }))
+      else if (n === 'workspace' && !ownsWorkspace) skip.push({ name: n, why: 'the change touches nothing in workspace/ or skills/; it runs every night and with --full' })
+      else run.push(n)
+    }
+    return { ...pick, all: null, run, skip, why: Object.fromEntries(run.map((n) => [n, pick.all])), quick: true }
+  }
   const run = []
   const skip = [...pick.skip]
   for (const n of pick.run) {

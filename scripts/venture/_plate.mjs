@@ -448,7 +448,10 @@ export const liveWaiters = (waiters = {}, now = Date.now()) => Object.fromEntrie
 //   (b) no other update is running (one at a time: ola.mjs deploy's deploy.lock with a live pid);
 //   (c) no checker recorded a check on the live server, and no such checker's claim was renewed, in the
 //       last CHECKER_QUIET (never while a second agent's check is running on the live server).
-export const CHECKER_QUIET = 15 * MIN
+// OLA-595 (Bart, Dec 2: "find ALL the things that are unnecessarily long / overly cautious"): 0 since then. It
+// was 15 minutes, and held an update back that long after anyone recorded a check on the live server; an
+// update restarts the front desk without dropping a request (OLA-94), so a checker is not disturbed by one.
+export const CHECKER_QUIET = 0 * MIN
 const isDeployable = (i) => ['open', 'in_progress'].includes(i.status)
 
 /** Ready tickets (rows are already filtered to those marked ready) whose server commits are not live. */
