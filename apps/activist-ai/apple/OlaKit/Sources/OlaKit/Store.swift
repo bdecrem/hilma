@@ -180,6 +180,7 @@ public final class OlaStore {
     let target = config ?? (orSaved ? Credentials.load() : nil)
     self.config = target
     client = target.map(OpenCodeClient.init)
+    projectNames = OlaCloud.names
     sessions = []
     conversations = [:]
     files = [:]
@@ -443,6 +444,15 @@ public final class OlaStore {
 
   /// This store shows a cloud project: directly, or through a Mac whose relay serves one.
   public var oneConversation: Bool { config?.account == true || (config?.viaMac == true && macHello?["mode"].string == "machine") }
+
+  /// The projects' names by address (`OlaCloud.names`), kept here so a screen that shows one follows it.
+  public var projectNames: [String: String] = OlaCloud.names
+
+  /// What the project's one conversation is called: the project's name, as on the website.
+  public var projectTitle: String {
+    guard let slug = config?.cloudProject else { return "Your project" }
+    return projectNames[slug] ?? slug
+  }
 
   /// The project's conversation: the root session used last, nil when the project has none yet.
   public var projectConversation: String? { Self.conversationSession(sessions) }

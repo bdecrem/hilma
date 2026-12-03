@@ -146,7 +146,7 @@ struct MacRoot: View {
   /// The window's title: the session's, or in a cloud project the project's name (OLA-598: one
   /// conversation per project, so no session title of its own).
   var title: String {
-    if store.oneConversation { return whereOla?.cloudProjects.first { $0.slug == store.config?.cloudProject }?.name ?? store.config?.cloudProject ?? "Your project" }
+    if store.oneConversation { return whereOla?.cloudProjects.first { $0.slug == store.config?.cloudProject }?.name ?? store.projectTitle }
     return store.selected?.title ?? "New session"
   }
 
@@ -278,7 +278,7 @@ struct Sidebar: View {
           } else if r == .cloud {
             // No list of projects (yet): the project on screen, as its one row (OLA-598).
             if let id = st.projectConversation, let s = st.sessions.first(where: { $0.id == id }) {
-              SessionRow(session: SessionInfo(id: id, title: st.config?.cloudProject ?? "Your project", created: s.created, updated: s.updated), running: !st.running.isEmpty, unseen: false,
+              SessionRow(session: SessionInfo(id: id, title: st.projectTitle, created: s.created, updated: s.updated), running: !st.running.isEmpty, unseen: false,
                          needsYou: st.sessions.contains { st.needsYou($0.id) })
                 .tag("cloud/\(id)")
                 .listRowBackground(whereOla == nil && st === store ? RoundedRectangle(cornerRadius: 6).fill(Ola.roomRaised).padding(.horizontal, 10) : nil)

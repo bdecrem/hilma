@@ -172,7 +172,7 @@ struct SessionsHome: View {
   func shown(_ st: OlaStore) -> [SessionInfo] {
     let q = query.trimmingCharacters(in: .whitespaces).lowercased()
     // A cloud project is one conversation (OLA-598): one row, named after the project.
-    let list = st.oneConversation ? st.sessions.filter { $0.id == st.projectConversation }.map { SessionInfo(id: $0.id, title: st.config?.cloudProject ?? "Your project", created: $0.created, updated: $0.updated) } : st.sessions
+    let list = st.oneConversation ? st.sessions.filter { $0.id == st.projectConversation }.map { SessionInfo(id: $0.id, title: st.projectTitle, created: $0.created, updated: $0.updated) } : st.sessions
     return q.isEmpty ? list : list.filter { $0.title.lowercased().contains(q) || (st.previews[$0.id] ?? "").lowercased().contains(q) }
   }
 

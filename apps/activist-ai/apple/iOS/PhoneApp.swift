@@ -354,7 +354,7 @@ struct ConversationScreen: View {
   /// A cloud project's one conversation is named after the project (OLA-598). A property of its own:
   /// written inside `body`, Xcode 26.3 gave up type-checking the whole chain.
   private var title: String {
-    if store.oneConversation { return store.config?.cloudProject ?? "Your project" }
+    if store.oneConversation { return store.projectTitle }
     return store.selected?.title ?? "New session"
   }
 

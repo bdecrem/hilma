@@ -106,6 +106,8 @@ final class PhoneWhereState {
   /// holds the cloud, when it differs from the remembered one (or none was remembered yet).
   func refreshCloud(store: OlaStore) async {
     guard !fixture, PhoneWhere.signedIn, let c = await PhoneWhere.refreshCloud() else { return }
+    store.projectNames = OlaCloud.names
+    peer?.projectNames = OlaCloud.names
     if mode == .machine {
       if store.config != c { store.attach(c, orSaved: false) }
     } else if let peer, peer.config != c {

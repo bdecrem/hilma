@@ -37,6 +37,13 @@ public enum OlaCloud {
     set { defaults.set(newValue, forKey: projectKey) }
   }
 
+  /// The names of the person's projects by address, as the server last listed them: what a project's
+  /// one conversation is called (OLA-598) before the list has been asked for again.
+  public static var names: [String: String] {
+    get { defaults.dictionary(forKey: "ola.cloud.projectNames") as? [String: String] ?? [:] }
+    set { defaults.set(newValue, forKey: "ola.cloud.projectNames") }
+  }
+
   /// A project's opencode through the front desk, as this device.
   public static func config(token: String, project: String, base: URL = AccountAPI.configured) -> ServerConfig {
     var s = base.absoluteString
@@ -60,7 +67,9 @@ public enum OlaCloud {
     r.setValue("application/json", forHTTPHeaderField: "Accept")
     let (d, _) = try await api.send(r, signedIn: true)
     guard let j = JSON.parse(d) else { throw AccountError.badReply }
-    return parse(j)
+    let list = parse(j)
+    names = Dictionary(list.map { ($0.slug, $0.name) }, uniquingKeysWith: { a, _ in a })
+    return list
   }
 
   static func parse(_ j: JSON) -> [CloudProject] {
