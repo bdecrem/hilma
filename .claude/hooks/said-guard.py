@@ -147,6 +147,12 @@ def main() -> int:
         ]
     )
     verdict, why = judge(transcript, shipping)
+    # Every judgment is kept, one line each, so a wrong ALLOW or BLOCK can be found later (the owed fix of OLA-588).
+    try:
+        with open(os.path.expanduser("~/.claude/said-guard.log"), "a") as f:
+            f.write(json.dumps({"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "verdict": verdict, "why": why, "command": cmd[:200]}) + "\n")
+    except Exception:
+        pass
     if verdict != "BLOCK":
         return 0
     sys.stderr.write(
