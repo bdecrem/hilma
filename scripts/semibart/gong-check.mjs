@@ -65,6 +65,26 @@ await A.screenshot({ path: `${out}/gong-room-A.png` });
 await B.screenshot({ path: `${out}/gong-room-B.png` });
 const [gong] = await rest('semibart_gongs?select=id,ghosts,ended_at&channel=eq.check&order=id.desc&limit=1');
 ok('the gong holds five ghosts', gong && gong.ghosts.length === 5, gong && gong.ghosts.length);
+// a ghost's line on the server after `id`, within 40 s (lines live 30 s there)
+const lastId = async () => ((await rest(`semibart_gong_lines?select=id&gong_id=eq.${gong.id}&order=id.desc&limit=1`))[0] || { id: 0 }).id;
+const ghostAfter = async id => { const t0 = Date.now(); while (Date.now() - t0 < 40000) { await sleep(1000); const [l] = await rest(`semibart_gong_lines?select=id,who,text&gong_id=eq.${gong.id}&kind=eq.ghost&id=gt.${id}&order=id&limit=1`); if (l) return { ...l, seconds: (Date.now() - t0) / 1000 }; } return null; };
+// a question to nobody in particular, far from all five: a ghost still answers
+let mark = await lastId();
+await A.fill('.gg-panel input', 'What should I have for lunch today?'); await A.press('.gg-panel input', 'Enter');
+let l = await ghostAfter(mark);
+ok('a question to nobody still gets a ghost', !!l, l);
+// A clicks the fourth ghost in the back row and says something that is not a question: that ghost answers
+const names = await A.evaluate(() => window.questGong.st.names);
+ok('the game knows the ghosts by name', names.length === 5 && names.every(n => n && n !== 'a ghost'), names);
+const seat = await A.evaluate(() => window.questGong.st.ghosts[3].x);
+const gp = await at(A, seat + 8, 46); await A.mouse.click(gp.x, gp.y);
+await A.waitForFunction(() => window.questGong.st.to === 3, null, { timeout: 15000 });
+ok('the line is to the ghost that was clicked', true, { gt: await A.textContent('.gg-panel .cl-gt'), hint: await A.getAttribute('.gg-panel input', 'placeholder') });
+await sleep(8000); mark = await lastId();
+await A.fill('.gg-panel input', 'I brought sandwiches for everyone.'); await A.press('.gg-panel input', 'Enter');
+l = await ghostAfter(mark);
+ok('the clicked ghost answers', !!l && l.who === 'g3', l);
+await sleep(1500); await A.screenshot({ path: `${out}/gong-one-ghost.png` });
 // the ringer leaves through the door: it ends for everyone
 const door = await at(A, 18, 60); await A.mouse.click(door.x, door.y);
 await A.waitForFunction(() => window.quest.S.scene === 'map', null, { timeout: 20000 });

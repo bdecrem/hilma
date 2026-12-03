@@ -8,7 +8,10 @@
      one control; go() below is where the control takes you).
    - In the room it is one conversation: the one line to type on, and every line floats over its
      speaker's head for everyone in the room, people in their own colour, ghosts in grey. At most one
-     ghost answers a line, and only when it is about their work or to them (the server decides).
+     ghost answers a line. A question always gets one (the server picks who fits), and so does any
+     line when you are alone with them.
+   - Click a ghost and the line is to that ghost: its name is on the line, a gold mark is over its
+     head, and it is the one who answers, whatever you say. Click a person or the gong: the room again.
    - No log: nothing here keeps what was said, and the server forgets a line in thirty seconds.
    Server: src/lib/semibart/gong.ts, GET/POST /api/semibart/gong. Loaded by notes.js. */
 (() => {
@@ -28,7 +31,8 @@ const colorOf = k => k === me() ? '#ffffff' : (q.PEOPLE[k] && q.PEOPLE[k].color)
 const lookOf = k => (q.lookOf && q.lookOf(k)) || q.LOOKS[k] || { skin: '#e8b08f', skinD: '#c98d6c', hair: '#3b2416', hairD: '#2a190f', shirt: '#7d8597', shirtD: '#5d6474', trim: '#fff7e6' };
 
 // The state. live: the gong as the wire last told it (any game); in: this game is in the room for it.
-const st = { live: null, in: false, gong: null, people: [], after: 0, recent: [], ghosts: [], hitT: -9, polling: false, endedT: -1 };
+const st = { live: null, in: false, gong: null, people: [], after: 0, recent: [], ghosts: [], names: [], to: null, hitT: -9, polling: false, endedT: -1 };
+const nameOf = i => st.names[i] || 'a ghost';
 S.sem.gong = null;
 
 /* ---------- the sound: a gong, synthesized ---------- */
@@ -76,8 +80,8 @@ q.hooks.seminarSpots.push(() => {
     use: () => bang(), talk: () => bang(), open: () => bang(), pick: "It's bolted to the floor. Of course it is."
   } }];
   if (!st.in) return out;
-  st.ghosts.forEach((gh, i) => { if (gh.a > 0.5) out.push({ name: 'ghost', r: [gh.x - 2, BACK_Y - 2, 20, 24], walk: { x: Math.max(40, Math.min(290, gh.x + 8)), y: 134 }, def: 'talk', on: { look: 'A ghost in the back row. Listening.', talk: () => openLine(), open: () => openLine() } }); });
-  seated().forEach(p => out.push({ name: p.name, r: [p.x, 60, 28, 36], walk: { x: p.x + 14, y: 134 }, def: 'talk', on: { look: `${p.name}. Came for the gong.`, talk: () => openLine() } }));
+  st.ghosts.forEach((gh, i) => { if (gh.a > 0.5 && !gh.leaving) out.push({ name: st.names[i] || 'ghost', r: [gh.x - 2, BACK_Y - 2, 20, 24], walk: { x: Math.max(40, Math.min(290, gh.x + 8)), y: 134 }, def: 'talk', on: { look: st.names[i] ? `The ghost of ${st.names[i]}. Listening.` : 'A ghost in the back row. Listening.', talk: () => aim(i), open: () => aim(i), use: () => aim(i) } }); });
+  seated().forEach(p => out.push({ name: p.name, r: [p.x, 60, 28, 36], walk: { x: p.x + 14, y: 134 }, def: 'talk', on: { look: `${p.name}. Came for the gong.`, talk: () => aim(null) } }));
   return out;
 });
 
@@ -103,6 +107,8 @@ q.hooks.seminarWall.push(t => {
   st.ghosts.forEach((gh, i) => {
     const bob = G.calm ? 0 : Math.round(Math.sin(t * 1.4 + i) * 1.5);
     g.save(); g.globalAlpha = Math.max(0, Math.min(1, gh.a)); G.sprite(g, GHOST_TOP.concat(HEMS[(frame + i) % 2]), GPAL, gh.x, BACK_Y + bob); g.restore();
+    // the one you are talking to: a gold mark over its head
+    if (st.to === i && st.in && gh.a > 0.5 && !gh.leaving) { const mx = gh.x + 5, my = BACK_Y + bob - 6; R(mx, my, 5, 1, '#e6b547'); R(mx + 1, my + 1, 3, 1, '#e6b547'); R(mx + 2, my + 2, 1, 1, '#e6b547'); }
   });
 });
 // who came, apart from you, in the order they arrived: a seat each
@@ -121,7 +127,7 @@ q.hooks.seminarBack.push(t => {
 const css = document.createElement('style');
 css.textContent = `
 .gg-say { position: absolute; width: 36%; margin: 0; text-align: center; font-size: 3cqw; line-height: 1.08; letter-spacing: 0.02em; word-spacing: 0.06em; transform: translateY(-100%); pointer-events: none; text-wrap: balance; z-index: 4; }
-.gg-panel { border-top-color: var(--gold); } .gg-panel .cl-gt { color: var(--gold); } .gg-panel input { caret-color: var(--gold); }
+.gg-panel { border-top-color: var(--gold); } .gg-panel .cl-gt { color: var(--gold); width: auto; min-width: var(--h); padding: 0 1.2cqw; white-space: nowrap; } .gg-panel input { caret-color: var(--gold); }
 `;
 document.head.appendChild(css);
 let floats = [];   // { who, el, t0, dur }
@@ -166,6 +172,16 @@ function placeFloats() {
 
 /* ---------- the one line to type on ---------- */
 let panel = null;
+// who the line is to: a ghost's seat, or null for the room
+const lineHint = () => st.to !== null ? `say something to ${nameOf(st.to)}` : st.gong && st.gong.ghosts ? 'say something to the room. the ghosts are listening.' : 'say something to the room';
+function aim(i) {
+  if (!st.in) return;
+  st.to = i !== null && st.ghosts[i] ? i : null;
+  openLine();
+  if (!panel) return;
+  panel.querySelector('.cl-gt').textContent = st.to !== null ? nameOf(st.to).split(' ').pop() + ' >' : '>';
+  const inp = panel.querySelector('input'); inp.placeholder = lineHint(); inp.setAttribute('aria-label', st.to !== null ? `Say something to the ghost of ${nameOf(st.to)}` : 'Say something to the room');
+}
 function openLine() {
   if (!st.in) return;
   if (panel) { panel.querySelector('input').focus(); return; }
@@ -174,8 +190,9 @@ function openLine() {
   stage.appendChild(panel);
   ['pointerdown', 'pointerup', 'click', 'contextmenu', 'keyup', 'wheel', 'mousemove'].forEach(ev => panel.addEventListener(ev, e => e.stopPropagation()));
   const inp = panel.querySelector('input');
-  inp.placeholder = st.gong && st.gong.ghosts ? 'say something to the room. the ghosts are listening.' : 'say something to the room';
-  panel.querySelector('form').addEventListener('submit', e => { e.preventDefault(); const v = inp.value.trim(); if (!v) return; inp.value = ''; inp.placeholder = ''; send(v); });
+  inp.placeholder = lineHint();
+  if (st.to !== null) panel.querySelector('.cl-gt').textContent = nameOf(st.to).split(' ').pop() + ' >';
+  panel.querySelector('form').addEventListener('submit', e => { e.preventDefault(); const v = inp.value.trim(); if (!v) return; inp.value = ''; inp.placeholder = st.to !== null ? lineHint() : ''; send(v); });
   panel.querySelector('.cl-x').addEventListener('click', closeLine);
   panel.addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape') closeLine(); });
   setTimeout(() => inp.focus(), 30);
@@ -187,7 +204,7 @@ async function send(text) {
   const recent = st.recent.slice(-8);
   remember(me(), text);
   try {
-    const r = await fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'say', text, recent }) });
+    const r = await fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'say', text, recent, to: st.to }) });
     const d = await r.json().catch(() => ({}));
     if (d.id) st.mine.add(d.id);
     if (r.status === 404) end();
@@ -202,7 +219,7 @@ function remember(who, text) {
 
 /* ---------- in the room ---------- */
 function begin(gong, rang) {
-  st.in = true; st.gong = gong; st.live = gong; S.sem.gong = gong; st.after = 0; st.recent = []; st.mine = new Set(); st.people = [];
+  st.in = true; st.gong = gong; st.live = gong; S.sem.gong = gong; st.after = 0; st.recent = []; st.mine = new Set(); st.people = []; st.to = null; st.names = [];
   // the room goes quiet: the seminar stops, its people leave the table to whoever came
   for (const k of q.seminar.cast()) S.sem.gone.add(k);
   if (window.questMusic && window.questMusic.playing()) window.questMusic.stop();
@@ -213,7 +230,7 @@ function begin(gong, rang) {
 }
 function end() {
   if (!st.in) return;
-  st.in = false; st.gong = null; st.live = null; S.sem.gong = null; st.people = []; st.recent = [];
+  st.in = false; st.gong = null; st.live = null; S.sem.gong = null; st.people = []; st.recent = []; st.to = null;
   closeLine();
   const t = now(); st.ghosts.forEach((gh, i) => { gh.from = gh.x; gh.t0 = t + i * 0.3; gh.leaving = true; });
   floats.forEach(f => f.el.remove()); floats = [];
@@ -230,7 +247,7 @@ async function poll() {
         if (st.in && S.scene === 'room' && S.room === 'seminar') { end(); q.run(() => q.say('you', 'Quiet again.')); }
         else end();
       } else {
-        st.gong = d.gong; st.people = d.people || [];
+        st.gong = d.gong; st.people = d.people || []; if (d.names) st.names = d.names;
         for (const l of d.lines || []) {
           st.after = Math.max(st.after, l.id);
           if (l.who === me() && l.kind === 'person') continue;   // already floating
@@ -247,7 +264,7 @@ setInterval(() => {
   if (S.scene !== 'room' || S.room !== 'seminar') {
     // left the room: the server is told, and the ringer leaving ends the gong
     fetch(API, { method: 'POST', credentials: 'same-origin', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'leave' }) }).catch(() => {});
-    st.in = false; st.gong = null; S.sem.gong = null; st.ghosts = []; st.people = []; st.recent = []; closeLine();
+    st.in = false; st.gong = null; S.sem.gong = null; st.ghosts = []; st.people = []; st.recent = []; st.to = null; closeLine();
     if (window.questTicker && window.questTicker.poll) setTimeout(window.questTicker.poll, 500);
     return;
   }
@@ -257,7 +274,7 @@ window.addEventListener('pagehide', () => { if (st.in) fetch(API, { method: 'POS
 
 /* ---------- the bang ---------- */
 async function bang() {
-  if (st.in) { openLine(); return; }
+  if (st.in) { aim(null); return; }
   if (!q.me) { await q.say('you', 'I should sign in before I start anything.'); return; }
   await q.walkTo([{ x: 280, y: 134 }]); S.face = 1;
   let d = null;
@@ -265,7 +282,7 @@ async function bang() {
   catch (e) { d = {}; }
   if (!d || !d.gong) { await q.say('you', (d && d.say) || 'The mallet slips. Nothing.'); return; }
   st.hitT = now(); gongSound();
-  begin(d.gong, true);
+  begin(d.gong, true); if (d.names) st.names = d.names;
   if (window.questTicker && window.questTicker.poll) setTimeout(window.questTicker.poll, 400);
 }
 
@@ -279,7 +296,7 @@ q.hooks.seminarEnter.push(() => {
   if (!q.me) return null;
   return fetch(API, { credentials: 'same-origin', cache: 'no-store' }).then(r => r.json()).then(d => {
     if (!d || !d.gong) { st.live = null; S.sem.gong = null; return null; }
-    const takeover = async () => { begin(d.gong, false); st.people = d.people || []; };
+    const takeover = async () => { begin(d.gong, false); st.people = d.people || []; if (d.names) st.names = d.names; };
     takeover.first = true;
     return takeover;
   }).catch(() => null);
@@ -294,5 +311,5 @@ function go() {
   q.run(q.enterSeminar);
 }
 
-window.questGong = { go, st, bang, openLine, closeLine, live: () => st.live };
+window.questGong = { go, st, bang, aim, openLine, closeLine, live: () => st.live };
 })();

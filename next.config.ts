@@ -200,6 +200,17 @@ const nextConfig: NextConfig = {
           has: [{ type: 'host', value: 'www.onething.ink' }],
           destination: '/onething',
         },
+        // casbs.quest root → /semibart (CASBS Quest, the game, on its own domain since 2026-12-03)
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'casbs.quest' }],
+          destination: '/semibart',
+        },
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'www.casbs.quest' }],
+          destination: '/semibart',
+        },
         // takt.pizza root → /takt (the Takt landing page)
         {
           source: '/',
@@ -398,6 +409,17 @@ const nextConfig: NextConfig = {
           source: '/:path((?!(?:onething|api|_next)(?:/|$)).*)',
           has: [{ type: 'host', value: 'www.onething.ink' }],
           destination: '/onething/:path',
+        },
+        // casbs.quest/anything → /semibart/anything (demo.html, coffee, a book's page)
+        {
+          source: '/:path((?!(?:semibart|api|_next)(?:/|$)).*)',
+          has: [{ type: 'host', value: 'casbs.quest' }],
+          destination: '/semibart/:path',
+        },
+        {
+          source: '/:path((?!(?:semibart|api|_next)(?:/|$)).*)',
+          has: [{ type: 'host', value: 'www.casbs.quest' }],
+          destination: '/semibart/:path',
         },
         // takt.pizza/anything → /takt/anything (opengraph-image, icons, /hands)
         {

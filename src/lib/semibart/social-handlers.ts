@@ -216,7 +216,8 @@ export async function gong(req: Request, later: (work: () => Promise<void>) => v
       const recent: Recent[] = (Array.isArray(b.recent) ? b.recent : []).slice(-8)
         .filter((r): r is Recent => !!r && typeof r === 'object' && typeof (r as Recent).text === 'string')
         .map(r => ({ who: String(r.who || '').slice(0, 40), text: r.text.slice(0, 200) }))
-      const r = await gongSay(user, typeof b.text === 'string' ? b.text : '', recent)
+      const to = typeof b.to === 'number' && Number.isInteger(b.to) && b.to >= 0 && b.to < 5 ? b.to : null
+      const r = await gongSay(user, typeof b.text === 'string' ? b.text : '', recent, to)
       if (r.later) later(r.later)
       return r.error ? json({ error: r.error }, r.status) : json({ id: r.id })
     }
