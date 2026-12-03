@@ -115,7 +115,17 @@ export function Gate() {
       </Match>
       <Match when={me()}>
         <Notices notices={me()!.notices} />
-        <Projects me={me()!} unknown={!!workspace()} onSignOut={signOut} onChanged={() => void refetch()} />
+        <Projects
+          me={me()!}
+          unknown={!!workspace()}
+          onSignOut={signOut}
+          onChanged={() => {
+            // The list stays on screen after a rename or a delete: with one project left, reading who
+            // we are again would open that project by itself (first live try of OLA-597).
+            if (location.hash !== '#/projects') history.replaceState(null, '', `${location.pathname}${location.search}#/projects`)
+            void refetch()
+          }}
+        />
       </Match>
     </Switch>
   )
