@@ -137,11 +137,14 @@ q.hooks.roomSpots.push(room => {
     const own = slug === me(), who = own ? 'my' : nameOf(slug) + "'s";
     if (done) {
       const at = standAt(room, slug); if (!at) return;
-      const line = own ? 'My book. Finished. I will be mentioning it.' : `${nameOf(slug)}'s book. Finished. They will be mentioning it.`;
+      const pr = slug === 'bart' ? 'he' : q.FELLOWS[slug] && q.FELLOWS[slug].pron, Pr = pr === 'he' ? 'He' : pr === 'she' ? 'She' : 'They';
+      const line = own ? 'My book. Finished. I will be mentioning it.' : `${nameOf(slug)}'s book. Finished. ${Pr} will be mentioning it.`;
       out.push({ name: `${who} book`, r: [at[0] - 3, at[1] - 19, 18, 21], walk: { x: Math.max(40, Math.min(300, at[0] - 16)), y: 134 }, def: 'read', on: { look: line, read: () => openBook(slug) } });
     } else if (isAdmin()) {   // an admin can take it down before it is done; nobody else knows it is there
-      const sp = spineAt(room, i); if (!sp) return;
-      out.push({ name: `${who} book (not finished)`, r: [sp[0] - 1, sp[1] - 1, sp[2] + 2, sp[3] + 2], walk: { x: Math.max(40, Math.min(300, sp[0] + 2)), y: 132 }, def: 'read', on: { look: `${nameOf(slug)}'s book. ${Math.min(BOOK, pages[slug] || 0)} of ${BOOK} pages found.`, read: () => openBook(slug) } });
+      // a room that painted its own bookshelf has no spine: the spot moves to where the finished book will stand
+      const sp = spineAt(room, i), at = sp ? null : standAt(room, slug); if (!sp && !at) return;
+      const r = sp ? [sp[0] - 1, sp[1] - 1, sp[2] + 2, sp[3] + 2] : [at[0] - 3, at[1] - 19, 18, 21];
+      out.push({ name: `${who} book (not finished)`, r, walk: { x: Math.max(40, Math.min(300, r[0] + 3)), y: sp ? 132 : 134 }, def: 'read', on: { look: `${nameOf(slug)}'s book. ${Math.min(BOOK, pages[slug] || 0)} of ${BOOK} pages found.`, read: () => openBook(slug) } });
     }
   });
   return out;
