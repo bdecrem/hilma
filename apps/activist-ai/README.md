@@ -809,6 +809,23 @@ the prompt body is forwarded as sent (which opencode fields a member may set per
 mapped); a distributed attacker with dozens of addresses can still reach the global sign-in
 ceiling (it then refuses only anonymous requests; sign-ins with a known passkey still pass).
 
+## Projects that are on, and the admin's page (2026-12-02, OLA-589, OLA-591)
+
+- **Your projects** shows a dot on each of the person's own projects whose computer is on, and a … that
+  opens **Turn off** (`GET /api/projects/on`, `POST /api/projects/off`; `workspaces.onNow`, `turnOff`).
+  The limit of four computers and the 5-minute idle rule are unchanged (Bart, Dec 2: "DON'T CHANGE THE
+  CORE LOGIC FOR NOW"; a 20-second rule was shipped against his words and taken back, OLA-588).
+- **Ola right now** (`#/admin`, the Admin link on Your projects, admins only; `web/src/components/Admin.tsx`)
+  reads one document every 3 seconds: `GET /api/admin/now`, built by `frontdesk/now.mjs`. The plan is at
+  the top of that file: the document is made of sections (machine, computers, people, models, events),
+  a new thing to watch is one more section, a section this page does not know is still drawn, a section
+  that fails says so alone. It says who, which project, what kind of work and since when; never what was
+  asked or a file's name. The admin can turn off any project (`POST /api/admin/off`). Not built yet: the
+  same page in the Mac and phone apps (they can read the same document), history beyond the last 300
+  log lines (they are in memory and start empty after a restart), the app servers inside a project.
+- Tried on the live Ola with made-up people who are suspended afterwards: `node web/projects-walk.mjs`,
+  `node web/admin-walk.mjs`. Looked at locally: `OLA_DEV_PROJECTS=1 node web/dev.mjs --fake-model`.
+
 ## Signing in from the Mac app and the command line (2026-11-17)
 
 **What.** A person signs the Ola app for Mac, or Ola on the command line, in to their own Ola account
