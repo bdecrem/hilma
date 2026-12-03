@@ -171,7 +171,9 @@ struct SessionsHome: View {
 
   func shown(_ st: OlaStore) -> [SessionInfo] {
     let q = query.trimmingCharacters(in: .whitespaces).lowercased()
-    return q.isEmpty ? st.sessions : st.sessions.filter { $0.title.lowercased().contains(q) || (st.previews[$0.id] ?? "").lowercased().contains(q) }
+    // A cloud project is one conversation (OLA-598): one row, named after the project.
+    let list = st.oneConversation ? st.sessions.filter { $0.id == st.projectConversation }.map { SessionInfo(id: $0.id, title: st.config?.cloudProject ?? "Your project", created: $0.created, updated: $0.updated) } : st.sessions
+    return q.isEmpty ? list : list.filter { $0.title.lowercased().contains(q) || (st.previews[$0.id] ?? "").lowercased().contains(q) }
   }
 
   var allEmpty: Bool { sections.allSatisfy { $0.store.sessions.isEmpty } }
@@ -200,13 +202,14 @@ struct SessionsHome: View {
             .listRowBackground(Ola.paper)
             .task { await st.loadPreview(s.id) }
             // A cloud session stays in its project, as on the website (OLA-150): no Delete there.
+            // Nor renamed: a cloud project is one conversation, not sessions of its own (OLA-598).
             .swipeActions {
-              if r != .cloud { Button("Delete", systemImage: "trash") { target = st; deleting = s }.tint(Ola.vermilion) }
-              Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s }.tint(Ola.ink3)
+              if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash") { target = st; deleting = s }.tint(Ola.vermilion) }
+              if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s }.tint(Ola.ink3) }
             }
             .contextMenu {
-              Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s }
-              if r != .cloud { Button("Delete", systemImage: "trash", role: .destructive) { target = st; deleting = s } }
+              if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s } }
+              if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash", role: .destructive) { target = st; deleting = s } }
             }
           }
           if !hidden(r), st.sessions.isEmpty, !allEmpty || st !== store {
@@ -218,7 +221,7 @@ struct SessionsHome: View {
             Image(systemName: r.symbol)
             Text(r.label).fontWeight(.semibold)
             Spacer(minLength: 4)
-            if hidden(r) { Text("\(st.sessions.count)").monospacedDigit() }
+            if hidden(r) { Text("\(shown(st).count)").monospacedDigit() }
             Image(systemName: "chevron.down").font(.caption2.weight(.semibold)).rotationEffect(.degrees(hidden(r) ? -90 : 0))
           }
           .font(.footnote).foregroundStyle(Ola.ink2).textCase(nil)

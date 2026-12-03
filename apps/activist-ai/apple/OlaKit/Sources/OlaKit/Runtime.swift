@@ -29,7 +29,8 @@ public enum Runtime: String, CaseIterable, Sendable, Identifiable {
   /// The one line under each choice in New Session.
   public func detail(phone: Bool) -> String {
     switch self {
-    case .cloud: return phone ? "Works with your Mac off. The files stay on the Ola machine." : "Works with this Mac asleep. The files stay on the Ola machine; your phone can follow."
+    // A cloud project is one conversation (OLA-598): choosing the cloud goes on with it, never a new one.
+    case .cloud: return phone ? "Goes on with your project\u{2019}s conversation. Works with your Mac off." : "Goes on with your project\u{2019}s conversation. Works with this Mac asleep."
     case .local: return phone ? "Ola works on your Mac, in its folder. Your Mac needs to be on." : "Ola works in a folder on this Mac. Only the model runs at Ola."
     }
   }

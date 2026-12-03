@@ -893,6 +893,18 @@ code {
   display: grid;
   gap: var(--s6);
 }
+/* OLA-598: above the oldest turn shown while more of the conversation lies above; its room is kept
+   while hidden, so what the person reads does not move when it shows. */
+.older-line {
+  font-family: var(--font-ui);
+  color: var(--ink-2);
+  text-align: center;
+  margin: 0 0 var(--s4);
+}
+.older-line[hidden] {
+  display: block;
+  visibility: hidden;
+}
 .said-you {
   border-left: 0;
   padding: var(--s3) var(--s4);
@@ -1273,19 +1285,6 @@ code {
   gap: var(--s4);
   align-items: flex-start;
   flex-wrap: wrap;
-}
-.earlier summary {
-  cursor: pointer;
-  color: var(--ink-2);
-  font-weight: 550;
-  padding: var(--s1) 0;
-}
-.earlier ul {
-  margin-top: var(--s2);
-  display: grid;
-  gap: var(--s1);
-  max-height: 160px;
-  overflow: auto;
 }
 
 /* ---------------------------------------------------------------- sheets (dialogs) */

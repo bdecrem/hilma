@@ -678,19 +678,42 @@ struct ConversationPane: View {
   var columnWidth: CGFloat = Metrics.column
   var sidePadding: CGFloat = Space.xxl
   @State private var questionHeight: CGFloat = 0
+  /// The newest turn is in view (the end of the conversation): kept there when older turns arrive.
+  @State private var endInView = true
+  /// Where the "earlier" row's bottom is in the viewport (nil: not drawn).
+  @State private var earlierEdge: CGFloat?
 
   var body: some View {
     let convo = store.conversation
+    // A cloud project is one conversation (OLA-598): what was said before, in older pages and older
+    // sessions, sits above its turns as turns like any other, loaded as the person nears the top.
+    let turns = convo == nil ? [] : (store.oneConversation ? store.earlier : []) + convo!.turns
     VStack(spacing: 0) {
       ScrollViewReader { proxy in
         ScrollView {
           VStack(alignment: .leading, spacing: Space.xxl) {
-            if let convo, !convo.turns.isEmpty {
-              ForEach(Array(convo.turns.enumerated()), id: \.element.id) { i, t in
-                TurnView(turn: t, isLast: i == convo.turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
+            if convo != nil, store.oneConversation, store.hasEarlier {
+              ProgressView().controlSize(.small).frame(maxWidth: .infinity)
+                .background(GeometryReader { g in Color.clear.preference(key: EarlierEdge.self, value: g.frame(in: .named(LastTryAgainFrame.space)).maxY) })
+                .onPreferenceChange(EarlierEdge.self) { y in
+                  Task { @MainActor in
+                    earlierEdge = y
+                    await loadEarlier(proxy, above: turns.first?.id)
+                  }
+                }
+                // Still in view after a part arrived (a short one): the next, without a scroll.
+                .task(id: store.earlier.count) {
+                  try? await Task.sleep(nanoseconds: 100_000_000)
+                  await loadEarlier(proxy, above: turns.first?.id)
+                }
+            }
+            if convo != nil, !turns.isEmpty {
+              ForEach(Array(turns.enumerated()), id: \.element.id) { i, t in
+                TurnView(turn: t, isLast: i == turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
                          askHosted: store.hostedOn ? { Task { await store.askHosted(t.request) } } : nil, hostedProvider: store.hosted.provider,
                          tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0) },
-                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < convo.turns.count ? convo.turns[i + 1].at : nil))
+                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil))
+                  .id(t.id)
               }
             } else if store.selectedID == nil {
               EmptyConversation(folder: store.projectFolder, runtime: store.runtime)
@@ -699,6 +722,7 @@ struct ConversationPane: View {
             }
             // Room under the last turn for the approval, so it never hides what it is about.
             Color.clear.frame(height: convo?.approval == nil && convo?.question == nil ? Space.l : 300).id("end")
+              .background(GeometryReader { g in Color.clear.preference(key: EndEdge.self, value: g.frame(in: .named(LastTryAgainFrame.space)).minY) })
           }
           .frame(maxWidth: columnWidth, alignment: .leading)
           .padding(.horizontal, sidePadding).padding(.top, Space.xl).padding(.bottom, Space.l)
@@ -711,6 +735,7 @@ struct ConversationPane: View {
         // Whether "Try again with" under the latest request is all in view, above the box (OLA-337).
         .coordinateSpace(name: LastTryAgainFrame.space)
         .onPreferenceChange(LastTryAgainFrame.self) { f in Task { @MainActor in LastTryAgainFrame.frame = f } }
+        .onPreferenceChange(EndEdge.self) { y in Task { @MainActor in if let y { endInView = y <= LastTryAgainFrame.viewport + 1 } } }
         .background(GeometryReader { vp in Color.clear.onAppear { LastTryAgainFrame.viewport = vp.size.height }.onChange(of: vp.size.height) { _, h in LastTryAgainFrame.viewport = h } })
         .onChange(of: convo?.turns.last?.answer.count) { _, _ in proxy.scrollTo("end", anchor: .bottom) }
         // The run ending adds "Try again with", the files and who made them under the last answer:
@@ -783,6 +808,18 @@ struct ConversationPane: View {
         .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
     }
     .background(Ola.paper)
+  }
+
+  /// The next older part of a cloud project's conversation (OLA-598). Whoever reads at the end stays
+  /// at the end; whoever reads near the top keeps the turn they were on where it was.
+  func loadEarlier(_ proxy: ScrollViewProxy, above first: String?) async {
+    // Within a screen of the top: the next older part.
+    guard !store.loadingEarlier, store.hasEarlier, let y = earlierEdge, y > -max(LastTryAgainFrame.viewport, 300) else { return }
+    let atEnd = endInView
+    let before = store.earlier.count
+    await store.loadEarlier()
+    guard store.earlier.count != before else { return }
+    if atEnd { proxy.scrollTo("end", anchor: .bottom) } else if let first { proxy.scrollTo(first, anchor: .top) }
   }
 
   /// A question waits and an approval does not: the box answers it (any card, cards.mjs answerFromWords).
@@ -929,6 +966,16 @@ struct ConnectionBar: View {
 
 /// Where "Try again with" under the latest request is, in the conversation's visible area (OLA-337:
 /// in build 28 it stayed behind the box). The Mac app's drive mode checks it after every answer.
+/// Where the top of a cloud conversation's "earlier" row is in the viewport, and where its end is (OLA-598).
+struct EarlierEdge: PreferenceKey {
+  static var defaultValue: CGFloat? { nil }
+  static func reduce(value: inout CGFloat?, nextValue: () -> CGFloat?) { if let n = nextValue() { value = n } }
+}
+struct EndEdge: PreferenceKey {
+  static var defaultValue: CGFloat? { nil }
+  static func reduce(value: inout CGFloat?, nextValue: () -> CGFloat?) { if let n = nextValue() { value = n } }
+}
+
 struct LastTryAgainFrame: PreferenceKey {
   static let space = "olaChatViewport"
   static var defaultValue: CGRect? { nil }

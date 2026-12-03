@@ -17,12 +17,6 @@ export const fallbackName = (f: Fallback) => (f === 'claude' ? 'Claude' : 'the h
 /** Where a request handed to it goes: the provider's name, or Anthropic. */
 export const fallbackPlace = (f: Fallback, provider: string | null | undefined) => (f === 'claude' ? 'Anthropic' : provider || 'an outside company')
 
-export interface EarlierConversation {
-  id: string
-  title: string
-  updated: number
-}
-
 export interface OlaState extends ConversationState {
   connection: Connection
   /** How long the current outage has lasted, for "Trying again". */
@@ -30,7 +24,12 @@ export interface OlaState extends ConversationState {
   autonomy: Autonomy
   /** A problem with the conversation itself (not one turn): could not start, could not answer. */
   problem: Problem | null
-  earlier: EarlierConversation[]
+  /**
+   * OLA-598: a project is one conversation. Whether more of it lies above what is shown: 'more'
+   * (read when the person scrolls near the top), 'loading' (also while the page first reads it), or
+   * 'none' (the very first request is shown).
+   */
+  older: 'more' | 'loading' | 'none'
   /** Fallback to Claude for this project (null until known). */
   claude: ClaudeInfo | null
   /** Fallback to a hosted open model for this project (null until known). */
@@ -81,8 +80,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   // The workspace and the CSRF token ride on every request; the front desk checks both.
   const client = OpenCode.make({ baseUrl, headers: deskHeaders() })
   // "Lots of permissions" stays as the person left it in this project (OLA-142: the setting follows
-  // the runtime, not the conversation): a new conversation, and the page opened again, start from
-  // the last choice. An older conversation still opens on its own.
+  // the runtime, not the conversation): the project's conversation, when it is first made, starts
+  // from the last choice; once made it opens on its own (OLA-598).
   const lotsKey = `ola.permissions.${new URLSearchParams(location.search).get('w') ?? ''}`
   const rememberedAutonomy = (): Autonomy => {
     try {
@@ -91,23 +90,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       return 'go'
     }
   }
-  // The conversation open in this tab, so a reload comes back to it (OLA-311: a question Ola asked
-  // in words waits in a conversation whose run has ended; after a reload the page opened an empty
-  // one and the answer would have gone to a new conversation). Per tab (sessionStorage); a new tab
-  // starts fresh, as before.
-  const openKey = `ola.open.${new URLSearchParams(location.search).get('w') ?? ''}`
-  const remember = (id: string | null) => {
-    try {
-      if (id) sessionStorage.setItem(openKey, id)
-      else sessionStorage.removeItem(openKey)
-    } catch {
-      /* a browser that keeps nothing: a reload opens an empty conversation, as before */
-    }
-  }
-  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, autonomy: rememberedAutonomy(), problem: null, earlier: [], claude: null, hosted: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
+  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, autonomy: rememberedAutonomy(), problem: null, older: 'loading', claude: null, hosted: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
   let disposed = false
-  /** Counts what the person did to the conversation (sent, opened, started one): resumeWorking yields to it. */
-  let acted = 0
   let streamAbort: AbortController | null = null
 
   // A request to this conversation that this page did not send: another browser, the Mac or the
@@ -121,8 +105,11 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   let adopted: string | null = null
   let adopting: Promise<void> | null = null
   const isEnd = (type: string) => type === 'session.execution.succeeded' || type === 'session.execution.failed' || type === 'session.execution.interrupted'
+  // OLA-598: the conversation's last turn in its own session; a turn from an older session (shown
+  // above when this one is still empty) is never the one that runs, stops or blocks the composer.
+  const lastHere = () => state.turns.findLast((t) => !t.session || t.session === state.sessionID)
   const flagLast = (sessionID: string) => {
-    const t = state.turns[state.turns.length - 1]
+    const t = lastHere()
     if (t && state.sessionID === sessionID) flagged.add(t.id)
     return t
   }
@@ -131,7 +118,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     adopting = (async () => {
       await resync()
       // Read before the new request was written down: once more, a moment later.
-      const t = state.turns[state.turns.length - 1]
+      const t = lastHere()
       if (state.sessionID === sessionID && (!t || t.status !== 'working')) {
         await sleep(1500)
         if (!disposed && state.sessionID === sessionID) await resync()
@@ -141,8 +128,9 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   }
   const fold = (ev: any) => {
     const sid = ev?.data?.sessionID
+    if (sid && state.sessionID && sid !== state.sessionID && (ev.type === 'session.inbox.delivered' || ev.type === 'session.execution.started') && !known.has(sid) && !looked.has(sid)) void joinNewer(sid)
     if (sid && sid === state.sessionID) {
-      const last = state.turns[state.turns.length - 1]
+      const last = lastHere()
       const ended = !last || last.status === 'done' || last.status === 'failed' || last.status === 'stopped'
       if (ended && (ev.type === 'session.inbox.delivered' || ev.type === 'session.execution.started')) {
         if (!adopting) adopt(sid)
@@ -232,7 +220,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
             everOpen = true
             backoff = 250
             if (wasLost) void resync()
-            void refreshEarlier()
             continue
           }
           fold(ev)
@@ -253,22 +240,187 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     }
   }
 
-  /** After a reconnect: take the session's history and pending approval from opencode. */
+  // ------------------------------------------------------------ one conversation (OLA-598)
+  //
+  // Bart, Dec 2: "it should just be one conversation that i can scroll through all the way to the
+  // beginning". A project's conversation is its root opencode session (no parent) used last; every
+  // request goes there, and a session is made only when the project has none. Sessions from before
+  // (people pressed "New conversation", another client started one) are its older part: read a page
+  // at a time as the person scrolls up, newest first, the current session's older pages and then
+  // each older session, and shown in one scroll in time order, each turn knowing its own session.
+  const PAGE = 60
+  /** The messages read so far, per session. */
+  const known = new Map<string, any[]>()
+  /** Each read session's Claude runs (kept in the project), as turns. */
+  const runs = new Map<string, Turn[]>()
+  /** What is left to read, newest first: a session and where its next older page starts (null: from its newest). */
+  let queue: { id: string; cursor: string | null }[] = []
+  const looked = new Set<string>()
+
+  async function readPage(sessionID: string, cursor: string | null) {
+    // The cursor carries the order (opencode refuses both: "Cursor cannot be combined with order").
+    const list = (await client.message.list({ sessionID, limit: PAGE, ...(cursor ? { cursor } : { order: 'desc' as const }) })) as any
+    const data: any[] = list.data ?? []
+    return { data, next: data.length < PAGE ? null : ((list.cursor?.next as string | null | undefined) ?? null) }
+  }
+  const keep = (sessionID: string, msgs: any[]) => {
+    const byId = new Map<string, any>((known.get(sessionID) ?? []).map((m) => [m.id, m]))
+    for (const m of msgs) byId.set(m.id, m)
+    known.set(sessionID, [...byId.values()])
+  }
+  async function readRuns(sessionID: string) {
+    try {
+      const list = (await claude.turns(sessionID)).map(turnFromClaudeRun)
+      runs.set(sessionID, list)
+      const live = [...list].sort((a, b) => a.at - b.at).at(-1)
+      if (sessionID === state.sessionID && live?.status === 'working' && live.run && !following.has(live.run)) void followRun(live.run)
+    } catch {
+      /* the Claude record could not be read: its turns are left out, as before */
+    }
+  }
+  /**
+   * Every turn read so far, in time order. A session with older pages still unread leaves out its
+   * Claude runs from before what is shown, so they come in with their page, never on top early.
+   */
+  function compose(): Turn[] {
+    const all: Turn[] = []
+    for (const [sid, msgs] of known) {
+      const turns = turnsFromMessages(msgs, state.directory)
+      for (const t of turns) {
+        const turn = { ...t, session: sid }
+        // A request in an older session with no end in its history: the conversation went on
+        // without it, so it ended (opencode writes no end after a "No" to an approval, for one).
+        if (sid !== state.sessionID && turn.status === 'working' && turn.engine !== 'claude') {
+          turn.status = 'stopped'
+          turn.error = { text: 'This stopped before it finished.', detail: 'no end in its history, in an older session' }
+          for (const st of turn.steps) if (st.status !== 'done' && st.status !== 'failed') Object.assign(st, { status: 'failed', error: st.error ?? 'This step did not finish.' })
+        }
+        all.push(turn)
+      }
+      const floor = queue.some((q) => q.id === sid && q.cursor) && turns.length ? turns[0].at : -Infinity
+      for (const t of runs.get(sid) ?? []) if (t.at >= floor) all.push({ ...t, session: sid })
+    }
+    return all.sort((a, b) => a.at - b.at)
+  }
+
+  /** The project's root sessions, the one used last first. */
+  async function roots() {
+    const out: any[] = []
+    let cursor: string | undefined
+    for (let i = 0; i < 20; i++) {
+      const res = (await client.session.list({ limit: 100, ...(cursor ? { cursor } : { order: 'desc' as const }) })) as any
+      out.push(...(res.data ?? []))
+      cursor = res.cursor?.next ?? undefined
+      if (!cursor || (res.data ?? []).length < 100) break
+    }
+    return out.filter((x) => !x.parentID).sort((a, b) => (b.time?.updated ?? 0) - (a.time?.updated ?? 0))
+  }
+  const useSession = (s: any) => setState({ sessionID: s.id, directory: s.location?.directory ?? state.directory, autonomy: s.metadata?.autonomy === 'ask' ? 'ask' : s.metadata?.autonomy === 'go' ? 'go' : state.autonomy })
+  /** Finds the project's conversation (once, shared by whoever asks first). */
+  let choosing: Promise<void> | null = null
+  function choose() {
+    choosing ??= (async () => {
+      const list = await roots()
+      if (!state.sessionID && list[0]) useSession(list[0])
+      queue = list.filter((x) => x.id !== state.sessionID).map((x) => ({ id: x.id, cursor: null }))
+    })().catch((e) => {
+      choosing = null
+      throw e
+    })
+    return choosing
+  }
+
+  /** The page opened: the project's one conversation, at its newest words. */
+  async function openConversation() {
+    try {
+      await choose()
+      await resync()
+    } catch (e) {
+      setState('problem', { text: 'The conversation could not be read just now.', detail: String((e as any)?.message ?? e) })
+    }
+    setState('older', queue.length ? 'more' : 'none')
+  }
+
+  /**
+   * The person scrolled near the top: the next older part, until at least one more turn shows.
+   * False when it could not be read (tried again when the person scrolls).
+   */
+  async function loadOlder(): Promise<boolean> {
+    if (state.older !== 'more') return true
+    setState('older', 'loading')
+    try {
+      const before = state.turns.length
+      for (let i = 0; i < 20 && queue.length && state.turns.length === before; i++) {
+        const q = queue[0]
+        const page = await readPage(q.id, q.cursor)
+        if (!known.has(q.id)) await readRuns(q.id)
+        keep(q.id, page.data)
+        if (page.next) q.cursor = page.next
+        else queue.shift()
+        // Only added: what is shown already stays as it is (a request on its way, a run going on).
+        const have = new Set(state.turns.map((t) => t.id))
+        const add = compose().filter((t) => !have.has(t.id))
+        if (add.length) setState(produce((s) => void (s.turns.unshift(...add), s.turns.sort((a, b) => a.at - b.at))))
+      }
+      setState('older', queue.length ? 'more' : 'none')
+      return true
+    } catch {
+      setState('older', 'more')
+      return false
+    }
+  }
+
+  /**
+   * A request to a root session this page has not read: another client started one. It is the
+   * project's conversation now (the root used last); the one before stays above it in the scroll.
+   */
+  async function joinNewer(sessionID: string) {
+    looked.add(sessionID)
+    try {
+      const s = (await client.session.get({ sessionID })) as any
+      if (s.parentID || state.sessionID === sessionID) return
+      queue = queue.filter((q) => q.id !== sessionID || q.cursor)
+      useSession(s)
+      await resync()
+      flagLast(sessionID)
+    } catch {
+      /* not one this page can read: the stream goes on as before */
+    }
+  }
+
+  /** After a reconnect (and on opening): the conversation's newest part, its pending approval and question, from opencode. */
   async function resync() {
     const sessionID = state.sessionID
     if (!sessionID) return
     try {
       const asked = Date.now()
-      const list = await client.message.list({ sessionID, limit: 200 })
+      const first = !known.has(sessionID)
+      const page = await readPage(sessionID, null)
+      let msgs = page.data
+      // More than a page came since the last read: read back until it meets what is already here.
+      if (!first) {
+        const had = new Set((known.get(sessionID) ?? []).map((m) => m.id))
+        let cursor = page.next
+        for (let i = 0; i < 10 && cursor && !msgs.some((m) => had.has(m.id)); i++) {
+          const more = await readPage(sessionID, cursor)
+          msgs = [...msgs, ...more.data]
+          cursor = more.next
+        }
+      }
       if (state.sessionID !== sessionID) return
-      const turns = mergeResync(state.turns, await withClaude(sessionID, turnsFromMessages((list as any).data ?? [], state.directory)), Date.now(), asked)
+      keep(sessionID, msgs)
+      if (first && page.next) queue.unshift({ id: sessionID, cursor: page.next })
+      await readRuns(sessionID)
+      if (state.sessionID !== sessionID) return
+      const turns = mergeResync(state.turns, compose(), Date.now(), asked)
       const last = turns[turns.length - 1]
       // A turn still running has no idle marker yet: keep it working, the stream will finish it.
       setState('turns', reconcile(turns))
+      if (state.older !== 'loading') setState('older', queue.length ? 'more' : 'none')
       if (last && last.status === 'working') {
-        // Its next words continue the text just read (as in load), instead of starting the answer
-        // over and pushing its start into the notes.
-        const writing = [...((list as any).data ?? [])].filter((m: any) => m.type === 'assistant').sort((a: any, b: any) => (b.time?.created ?? 0) - (a.time?.created ?? 0))[0]
+        // Its next words continue the text just read, instead of starting the answer over and
+        // pushing its start into the notes.
+        const writing = [...page.data].filter((m: any) => m.type === 'assistant').sort((a: any, b: any) => (b.time?.created ?? 0) - (a.time?.created ?? 0))[0]
         setState('answerMessage', writing?.id ?? null)
       } else void noteCeiling(sessionID)
       const pending = await client.permission.list({ sessionID })
@@ -281,32 +433,26 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     }
   }
 
-  async function refreshEarlier() {
-    try {
-      const res = await client.session.list({ limit: 20, order: 'desc' })
-      setState(
-        'earlier',
-        res.data.filter((s) => s.id !== state.sessionID).map((s) => ({ id: s.id, title: s.title || 'A conversation', updated: s.time.updated })),
-      )
-    } catch {
-      /* the list is a convenience; the connection banner reports real outages */
-    }
-  }
-
+  /** The conversation to send to: the project's one, made only when the project has none. */
+  let creating: Promise<string> | null = null
   async function ensureSession(firstRequest: string): Promise<string> {
     if (state.sessionID) return state.sessionID
-    const title = firstRequest.length > 60 ? `${firstRequest.slice(0, 57)}…` : firstRequest
-    const session = await client.session.create({ title, metadata: { autonomy: state.autonomy } })
-    setState({ sessionID: session.id, directory: session.location?.directory ?? null })
-    remember(session.id)
-    return session.id
+    await choose()
+    if (state.sessionID) return state.sessionID
+    creating ??= (async () => {
+      const title = firstRequest.length > 60 ? `${firstRequest.slice(0, 57)}…` : firstRequest
+      const session = await client.session.create({ title, metadata: { autonomy: state.autonomy } })
+      known.set(session.id, [])
+      setState({ sessionID: session.id, directory: session.location?.directory ?? null })
+      return session.id
+    })().finally(() => (creating = null))
+    return creating
   }
 
   /** A request. `via` overrides the choice beside the composer for this one request (a slash command). */
   async function send(text: string, via: Engine = state.engine) {
     const request = text.trim()
     if (!request) return
-    acted++
     setState({ suggestion: null, said: null, help: false }) // a new request answers an open card by moving on
     if (state.claude?.enabled && via === 'claude') return sendClaude(request, 'asked')
     if (state.hosted?.enabled && via === 'hosted') return sendHosted(request)
@@ -396,7 +542,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   }
 
   async function stop() {
-    const last = state.turns[state.turns.length - 1]
+    const last = lastHere()
     // A request still waiting for room never reached Ola's computer: Stop takes it back here.
     if (roomWait && last?.at === roomWait.at && last.status === 'sending') return roomWait.stop()
     if (last?.engine === 'claude' && (last.status === 'working' || last.status === 'sending')) {
@@ -619,19 +765,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     }
   }
 
-  /** The conversation's Claude runs, kept in the project, put among opencode's turns by time. */
-  async function withClaude(sessionID: string, turns: Turn[]): Promise<Turn[]> {
-    let runs
-    try {
-      runs = await claude.turns(sessionID)
-    } catch {
-      return turns
-    }
-    const all = [...turns, ...runs.map(turnFromClaudeRun)].sort((a, b) => a.at - b.at)
-    const live = all[all.length - 1]
-    if (live?.engine === 'claude' && live.status === 'working' && live.run && !following.has(live.run)) void followRun(live.run)
-    return all
-  }
   const following = new Set<string>()
   /** A Claude run that went on while the page was away: caught up from the front desk, then followed. */
   async function followRun(run: string) {
@@ -689,7 +822,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     } catch (e) {
       update((_, t) => Object.assign(t, { status: 'failed', ended: Date.now(), error: (e as any)?.problem ?? { text: 'Claude could not start just now.', detail: String((e as any)?.message ?? e) } }))
     }
-    void refreshEarlier()
     void loadFallback() // this month's use changed
   }
   /** "Ask Claude instead" / "Ask the hosted model instead" on a finished Ola reply: the same request again. */
@@ -768,13 +900,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     void desk.pokeNote({ event: 'asked', offered: q.offered, dead: dead.length })
   }
 
-  function newConversation() {
-    acted++
-    if (state.sessionID) void refreshEarlier()
-    setState({ ...emptyConversation(), problem: null, suggestion: null, declined: [], said: null, help: false, autonomy: rememberedAutonomy() })
-    remember(null)
-  }
-
   // ------------------------------------------------------------ what the person typed: a request or a slash command
   //
   // The README's "Slash commands and reactions (all surfaces)". The command word never reaches a
@@ -783,7 +908,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   // claude_once / hosted_once) and the switch stays off. A member with the switch off sends
   // nothing and reads who can turn it on; a fallback not set up on this machine says so.
   const busy = () => {
-    const t = state.turns[state.turns.length - 1]
+    const t = lastHere()
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
   const BUSY = 'Ola is still working on your last request. Wait for it to finish, or type /stop.'
@@ -826,11 +951,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       void stop()
       return { keep: false }
     }
-    if (name === 'new') {
-      if (busy()) return say('Wait for this request to finish, or stop it, before starting a new conversation.')
-      newConversation()
-      return { keep: false }
-    }
     if (busy()) return say(BUSY)
     if (state.connection === 'lost' && !state.held) return say('The connection to Ola’s computer is lost. Send this again when it is back.')
     const last = [...state.turns].reverse().find((t) => t.request.trim())
@@ -855,42 +975,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     return { keep: false }
   }
 
-  async function open(id: string) {
-    acted++
-    return load(id)
-  }
-  /** `still`: false once the person has done something since, and then nothing is changed. */
-  async function load(id: string, still: () => boolean = () => true) {
-    try {
-      const session = await client.session.get({ sessionID: id })
-      const list = await client.message.list({ sessionID: id, limit: 200 })
-      const msgs = (list as any).data ?? []
-      const turns = await withClaude(id, turnsFromMessages(msgs, session.location?.directory ?? null))
-      // Everything is read before anything is shown, and then shown in one go (OLA-594): a request
-      // the person sent while this was being read (a project now opens on its last conversation, so
-      // this runs on every opening) is never wiped by the turns arriving after it.
-      if (!still()) return
-      setState({ ...emptyConversation(), suggestion: null, declined: [], sessionID: id, directory: session.location?.directory ?? null, problem: null, autonomy: (session.metadata as any)?.autonomy === 'ask' ? 'ask' : 'go' })
-      remember(id)
-      setState('turns', turns)
-      // Opened while a reply is being written (a second tab): its next words continue the text
-      // already loaded instead of starting the answer over and pushing the start into the notes.
-      if (turns.at(-1)?.status === 'working') {
-        const writing = [...msgs].filter((m: any) => m.type === 'assistant').sort((a: any, b: any) => (b.time?.created ?? 0) - (a.time?.created ?? 0))[0]
-        setState('answerMessage', writing?.id ?? null)
-      }
-      void noteCeiling(id)
-      const pending = (await client.permission.list({ sessionID: id })) as any[]
-      const p = pending[0]
-      if (p) setState('approval', { id: p.id, sessionID: id, action: p.action, ...describeApproval(p.action, p.resources ?? [], p.metadata, state.directory), stepID: p.source?.id ?? null })
-      await loadQuestion(id)
-      void settleCut(id)
-      void refreshEarlier()
-    } catch (e) {
-      setState('problem', { text: 'That conversation could not be opened.', detail: String((e as any)?.message ?? e) })
-    }
-  }
-
   /** The conversations running on Ola's computer right now (opencode's GET /api/session/active), or null when it did not answer. */
   async function runningNow(): Promise<Set<string> | null> {
     try {
@@ -908,12 +992,12 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
    * the composer is not left on Stop for a run that will never finish (OLA-311).
    */
   async function settleCut(sessionID: string) {
-    const last = state.turns[state.turns.length - 1]
+    const last = lastHere()
     // Only 'working' (read from the history): a request still 'sending' may not be running yet.
     if (!last || last.engine === 'claude' || last.status !== 'working') return
     const notRunning = async () => {
       const running = await runningNow()
-      return !!running && !running.has(sessionID) && state.sessionID === sessionID && state.turns[state.turns.length - 1]?.id === last.id && state.turns[state.turns.length - 1]?.status === 'working'
+      return !!running && !running.has(sessionID) && state.sessionID === sessionID && lastHere()?.id === last.id && lastHere()?.status === 'working'
     }
     // Asked twice, a few seconds apart: a run that ended just as the history was read finishes
     // through the event stream in that time and is never called cut.
@@ -922,8 +1006,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     if (disposed || !(await notRunning())) return
     setState(
       produce((s) => {
-        const t = s.turns[s.turns.length - 1]
-        if (!t || t.id !== last.id || t.status !== 'working') return
+        const t = s.turns.find((x) => x.id === last.id)
+        if (!t || t.status !== 'working') return
         t.status = 'stopped'
         t.ended = Date.now()
         t.error = { text: 'This stopped before it finished, when Ola’s computer restarted. Ask again to carry on.', detail: 'not running on Ola’s computer' }
@@ -932,86 +1016,6 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     )
   }
 
-  /**
-   * The page reloaded in the same tab: the conversation that was open there opens again (with its
-   * question, if Ola waits on one). True when it did. One that is gone is forgotten quietly.
-   */
-  async function resumeOpen(): Promise<boolean> {
-    let id: string | null = null
-    try {
-      id = sessionStorage.getItem(openKey)
-    } catch {
-      return false
-    }
-    if (!id || state.sessionID) return false
-    // Only when this tab was reloaded (or came back with Back): opening the address again is a
-    // fresh start, as it always was.
-    const how = (performance.getEntriesByType?.('navigation')[0] as PerformanceNavigationTiming | undefined)?.type
-    if (how !== 'reload' && how !== 'back_forward') return false
-    const at = acted
-    const still = () => acted === at && !state.sessionID
-    try {
-      await client.session.get({ sessionID: id })
-    } catch {
-      remember(null)
-      return false
-    }
-    if (!still()) return false
-    await load(id, still)
-    return state.sessionID === id
-  }
-
-  /**
-   * The project opened in a browser that has no conversation of its own open (another computer, a
-   * phone, a new tab): the conversation used last in this project opens, from Ola's computer, so
-   * every browser shows the same one (OLA-594). Before, each opened an empty conversation and the
-   * work sat under "earlier conversations". "New conversation" starts an empty one, as before.
-   * True when it opened one.
-   */
-  async function resumeLatest(): Promise<boolean> {
-    if (state.sessionID) return false
-    const at = acted
-    const still = () => acted === at && !state.sessionID
-    try {
-      const list = await client.session.list({ limit: 20, order: 'desc' })
-      const s = [...list.data].filter((x) => !(x as any).parentID).sort((a, b) => (b.time?.updated ?? 0) - (a.time?.updated ?? 0))[0]
-      if (!s || !still()) return false
-      await load(s.id, still)
-      return state.sessionID === s.id
-    } catch {
-      return false
-    }
-  }
-
-  /**
-   * A second tab, or the page opened again, while Ola works (first-user walk J, OLA-87): the
-   * conversation that is working right now is opened, so the person sees the run and its end
-   * instead of an empty conversation with the work under "earlier conversations". Only the newest
-   * conversation, only when it changed in the last 10 minutes (a run cut by a restart never ends in
-   * the history) and its last request has not ended. True when it opened one.
-   */
-  async function resumeWorking(): Promise<boolean> {
-    if (state.sessionID) return false
-    // Whatever the person does first wins: a request sent, a conversation opened or started while
-    // this looks (the web check's phone page types at once) is never replaced by this one.
-    const at = acted
-    const still = () => acted === at && !state.sessionID
-    try {
-      // opencode's own word on what is running now (GET /api/session/active), not the history: a
-      // run cut short by a restart has no end marker there and would look like it was still going.
-      const running = await runningNow()
-      if (!running) return false
-      const active = [...running]
-      if (!active.length || !still()) return false
-      const list = await client.session.list({ limit: 20, order: 'desc' })
-      const s = list.data.find((x) => active.includes(x.id))
-      if (!s || !still()) return false
-      await load(s.id, still)
-      return state.sessionID === s.id
-    } catch {
-      return false
-    }
-  }
 
   const onOffline = () => {
     markLost()
@@ -1035,10 +1039,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   document.addEventListener('visibilitychange', onVisible)
   void loadFallback()
   if (live) void listen()
-  else {
-    setState('connection', 'open')
-    void refreshEarlier()
-  }
+  else setState('connection', 'open')
 
   return {
     state,
@@ -1060,11 +1061,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     answer,
     answerQuestion,
     setAutonomy,
-    newConversation,
-    open,
-    resumeOpen,
-    resumeWorking,
-    resumeLatest,
+    openConversation,
+    loadOlder,
     dispose() {
       disposed = true
       if (lostTimer) clearTimeout(lostTimer)

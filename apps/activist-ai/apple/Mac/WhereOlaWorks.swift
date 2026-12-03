@@ -132,7 +132,8 @@ final class WhereOlaWorks {
     if !already { chooseProject(slug) }
     front(.cloud)
     let st = store(.cloud)
-    func latest() -> String? { st.sessions.max { $0.updated < $1.updated }?.id }
+    // The project's one conversation: its root session used last (OLA-598).
+    func latest() -> String? { st.projectConversation }
     if already, st.selectedID != nil { return }
     if let id = latest() { st.selectedID = id; return }
     Task {

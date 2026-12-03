@@ -27,7 +27,7 @@ const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of y
 const viewOf = (hash: string): string | null => (hash.startsWith('#/view') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
 /** `#/table?path=<file>`: Open on a CSV or Excel file (frontdesk/views.mjs sends it here). */
 const tableOf = (hash: string): string | null => (hash.startsWith('#/table') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
-/** `#/?ask=<conversation id>` opens the drawer on that conversation. */
+/** `#/?ask=…` opens the drawer on the project's conversation (OLA-598: a project has one; the id is not needed). */
 const askOf = (hash: string): string | null => new URLSearchParams(hash.split('?')[1] ?? '').get('ask')
 /** `?still` in the address: no live stream (screenshots, printing). */
 const STILL = new URLSearchParams(location.search).has('still')
@@ -154,11 +154,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     setDrawer(false)
     queueMicrotask(() => barInput?.focus())
   }
+  // OLA-598: the conversation's own last turn, never one of an older session shown above it.
+  const lastTurn = () => ola.state.turns.findLast((t) => !t.session || t.session === ola.state.sessionID)
   const working = () => {
-    const t = ola.state.turns[ola.state.turns.length - 1]
+    const t = lastTurn()
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
-  const lastTurn = () => ola.state.turns[ola.state.turns.length - 1]
 
   // A question from Ola opens the drawer, so the answer it waits for is in view.
   createEffect(() => (ola.state.approval || ola.state.question) && setDrawer(true))
@@ -185,16 +186,9 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   })
 
   onMount(() => {
-    const ask = askOf(location.hash)
-    if (ask) {
-      setDrawer(true)
-      void ola.open(ask)
-    } else
-      void ola
-        .resumeOpen()
-        .then((opened) => opened || ola.resumeWorking())
-        // check.mjs sets __olaStartEmpty: its checks were written for a page that opens empty.
-        .then((opened) => opened || (window as any).__olaStartEmpty || ola.resumeLatest())
+    if (askOf(location.hash)) setDrawer(true)
+    // A project is one conversation (OLA-598): it opens at its newest words, in every browser.
+    void ola.openConversation()
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return
       if (panelOpen()) closePanel()

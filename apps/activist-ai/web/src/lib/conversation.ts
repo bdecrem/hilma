@@ -156,8 +156,9 @@ export function applyEvent(state: ConversationState, ev: LooseEvent): boolean {
     return true
   }
   const turn = current(state)
-  // A Claude turn is fed by its own run (applyClaudeEvent), never by opencode's stream.
-  if (!turn || !sid || turn.engine === 'claude') return false
+  // A Claude turn is fed by its own run (applyClaudeEvent), never by opencode's stream; a turn of an
+  // older session (OLA-598: shown above while this one is still empty) by nothing.
+  if (!turn || !sid || turn.engine === 'claude' || (turn.session && turn.session !== sid)) return false
   switch (ev.type) {
     case 'session.inbox.delivered':
     case 'session.execution.started':
@@ -320,8 +321,11 @@ function settleSteps(turn: Turn, at: number) {
 
 /**
  * Rebuilds the turns from opencode's message list (GET /api/session/:id/message, newest first).
- * Used when the drawer opens an earlier conversation and after a lost connection comes back,
- * so what the person sees is what opencode has, not what the page happened to hear.
+ * Used when the conversation opens, as older parts of it are read (OLA-598) and after a lost
+ * connection comes back, so what the person sees is what opencode has, not what the page happened
+ * to hear. Messages before the first request read are left out (their request is on an older page).
+ * Only requests, replies and ends make turns: a `compaction` message (opencode shortening a long
+ * conversation for the model) and the other kinds are passed over.
  */
 export function turnsFromMessages(messages: any[], directory: string | null): Turn[] {
   const ordered = [...messages].sort((a, b) => (a.time?.created ?? 0) - (b.time?.created ?? 0))

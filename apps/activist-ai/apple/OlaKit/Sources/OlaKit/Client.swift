@@ -72,13 +72,17 @@ public struct SessionInfo: Identifiable, Equatable, Sendable, Hashable {
   public var created: Date
   public var updated: Date
   public var directory: String?
+  /// The session this one was started from (a helper Ola ran inside a request), nil for a
+  /// conversation of its own. A cloud project's one conversation is a root session (OLA-598).
+  public var parentID: String?
 
-  public init(id: String, title: String, created: Date, updated: Date, directory: String? = nil) {
+  public init(id: String, title: String, created: Date, updated: Date, directory: String? = nil, parentID: String? = nil) {
     self.id = id
     self.title = title
     self.created = created
     self.updated = updated
     self.directory = directory
+    self.parentID = parentID
   }
 
   init(_ j: JSON) {
@@ -88,6 +92,7 @@ public struct SessionInfo: Identifiable, Equatable, Sendable, Hashable {
     created = j["time"]["created"].date ?? .now
     updated = j["time"]["updated"].date ?? created
     directory = j["location"]["directory"].string
+    parentID = j["parentID"].string.flatMap { $0.isEmpty ? nil : $0 }
   }
 }
 
@@ -213,9 +218,21 @@ public final class OpenCodeClient: @unchecked Sendable {
 
   // MARK: sessions
 
-  public func sessions(limit: Int = 100) async throws -> [SessionInfo] {
-    let j = try await json("GET", "/api/session", query: [URLQueryItem(name: "limit", value: String(limit))])
-    return j["data"].array.map(SessionInfo.init).sorted { $0.updated > $1.updated }
+  /// The sessions, the one used last first. `pages`: how many pages of `limit` to follow
+  /// (`cursor.next`); a cloud project's one conversation reaches back through all of them (OLA-598).
+  public func sessions(limit: Int = 100, pages: Int = 1) async throws -> [SessionInfo] {
+    var out: [SessionInfo] = []
+    var cursor: String?
+    for _ in 0..<max(1, pages) {
+      var q = [URLQueryItem(name: "limit", value: String(limit))]
+      if let cursor { q.append(URLQueryItem(name: "cursor", value: cursor)) }
+      let j = try await json("GET", "/api/session", query: q)
+      out += j["data"].array.map(SessionInfo.init)
+      guard j["data"].array.count == limit, let next = j["cursor"]["next"].string else { break }
+      cursor = next
+    }
+    var seen = Set<String>()
+    return out.filter { seen.insert($0.id).inserted }.sorted { $0.updated > $1.updated }
   }
 
   public func session(_ id: String) async throws -> SessionInfo {
@@ -271,6 +288,17 @@ public final class OpenCodeClient: @unchecked Sendable {
       cursor = next
     }
     return out
+  }
+
+  /// One page of the stored history, newest first, and the cursor to the page before it (nil at
+  /// the session's first message). A cloud project's conversation loads its past this way, as the
+  /// person scrolls up (OLA-598).
+  public func messagePage(_ id: String, cursor: String? = nil, limit: Int = 200) async throws -> (messages: [JSON], older: String?) {
+    var q = [URLQueryItem(name: "limit", value: String(limit))]
+    if let cursor { q.append(URLQueryItem(name: "cursor", value: cursor)) }
+    let j = try await json("GET", "/api/session/\(id)/message", query: q)
+    let page = j["data"].array
+    return (page, page.count < limit ? nil : j["cursor"]["next"].string)
   }
 
   public func pendingPermissions(_ id: String) async throws -> [JSON] {

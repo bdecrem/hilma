@@ -8,7 +8,7 @@ import { runSummary, stepVerb } from '../lib/conversation.ts'
 import { JOB_PROPOSED } from '../lib/steps.ts'
 import { projectPaths } from '../lib/blocks.ts'
 import { COMMANDS, commandMatches, parseCommand, reactionOnly, REACTIONS, shown, turnReaction, type CommandName } from '../lib/commands.ts'
-import { clock, when } from '../lib/format.ts'
+import { clock } from '../lib/format.ts'
 import { Answer } from './Answer.tsx'
 import { Icon } from './Icon.tsx'
 import { StretchCard } from './StretchCard.tsx'
@@ -20,8 +20,10 @@ import { CompareLine, CompareSheet } from './Compare.tsx'
 
 export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; onAddFiles: () => void; onFiles: () => void; draft: string; setDraft: (s: string) => void; inputRef?: (el: HTMLTextAreaElement) => void }) {
   const s = () => props.ola.state
+  // OLA-598: a turn from an older session is never the conversation's running one.
+  const here = (t: Turn) => !t.session || t.session === s().sessionID
   const working = () => {
-    const t = s().turns[s().turns.length - 1]
+    const t = s().turns.findLast(here)
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
   const [now, setNow] = createSignal(Date.now())
@@ -30,17 +32,59 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
   // the conversation (2026-11-18: with it, the conversation had about a quarter of the screen).
   const [switchTouched, setSwitchTouched] = createSignal(false)
   // The next request puts it away again.
-  createEffect(on(() => [props.ola.state.turns.length, props.ola.state.suggestion?.id], () => setSwitchTouched(false), { defer: true }))
+  createEffect(on(() => [props.ola.state.turns.at(-1)?.request, props.ola.state.turns.length, props.ola.state.suggestion?.id], () => setSwitchTouched(false), { defer: true }))
   const tick = setInterval(() => working() && setNow(Date.now()), 1000)
   onCleanup(() => clearInterval(tick))
 
   let scroller: HTMLDivElement | undefined
-  // A new turn (or a conversation just opened) starts at its request, so it is read from the top.
-  createEffect((prev: number | undefined) => {
+  // A project is one conversation (OLA-598). It opens at its newest words; a new turn starts at its
+  // request, so it is read from the top; older turns coming in above (the first turn changed) move
+  // nothing: what the person reads stays where it is (olderTurns).
+  createEffect((prev: { n: number; first: string | undefined } | undefined) => {
     const n = s().turns.length
-    if (n && n !== prev && scroller) queueMicrotask(() => scroller?.querySelector('.turn:last-child')?.scrollIntoView({ block: 'start' }))
-    return n
+    const first = s().turns[0]?.id
+    if (n && scroller) {
+      if (!prev?.n) queueMicrotask(() => (scroller && (scroller.scrollTop = scroller.scrollHeight), maybeOlder()))
+      else if (n > prev.n && first === prev.first) queueMicrotask(() => scroller?.querySelector('.turn:last-child')?.scrollIntoView({ block: 'start' }))
+    }
+    return { n, first }
   })
+  // Older parts are read as the person nears the top, a page at a time, and never while the drawer is
+  // put away. The turn at the top of the view is noted (again at each scroll until the older turns
+  // are in) and put back at the same place after, so nothing jumps (Safari has no scroll anchoring).
+  let loadingOlder = false
+  // A read that failed is tried again when the person scrolls, not in a loop.
+  let stalled = false
+  let anchor: { id: string; at: number; n: number } | null = null
+  const viewTop = () => scroller!.getBoundingClientRect().top
+  const noteAnchor = () => {
+    const el = [...scroller!.querySelectorAll<HTMLElement>('.turn')].find((x) => x.getBoundingClientRect().bottom > viewTop())
+    anchor = el ? { id: el.dataset.id ?? '', at: el.getBoundingClientRect().top - viewTop(), n: s().turns.length } : null
+  }
+  const onScroll = () => {
+    stalled = false
+    if (loadingOlder && anchor && s().turns.length === anchor.n) noteAnchor()
+    maybeOlder()
+  }
+  const maybeOlder = () => {
+    if (!loadingOlder && !stalled && props.open && scroller && scroller.clientHeight > 0 && scroller.scrollTop < 400 && s().older === 'more') void olderTurns()
+  }
+  async function olderTurns() {
+    if (!scroller) return
+    loadingOlder = true
+    try {
+      noteAnchor()
+      stalled = !(await props.ola.loadOlder())
+      const a = anchor
+      const el = a ? [...scroller.querySelectorAll<HTMLElement>('.turn')].find((x) => x.dataset.id === a.id) : undefined
+      if (a && el) scroller.scrollTop += el.getBoundingClientRect().top - viewTop() - a.at
+    } finally {
+      loadingOlder = false
+      anchor = null
+    }
+    maybeOlder()
+  }
+  createEffect(on(() => [props.open, s().older], () => queueMicrotask(maybeOlder), { defer: true }))
   // A question from Ola is brought into view when it comes (on a phone it was below the fold, under
   // the run's steps, while the composer said "Or write your answer here…").
   createEffect((prev: string | undefined) => {
@@ -105,27 +149,35 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
 
   // "Compare with Claude" (Compare.tsx): the owner's only. The conversation's comparisons, asked
   // again while one is under way and whenever a run finishes.
+  // OLA-598: a turn acts on its own session. The comparisons and the marks are read for every session
+  // shown, the conversation's own first.
+  const sessionOf = (t: Turn) => t.session ?? s().sessionID
+  const sessions = () => [...new Set([s().sessionID, ...s().turns.map(sessionOf)].filter((x): x is string => !!x))]
   const [cmp, { refetch: refetchCompare }] = createResource(
-    () => (props.open ? `${s().sessionID ?? ''}|${working() ? 'w' : 'i'}|${s().turns.length}` : null),
-    (k) => compare.info(k.split('|')[0] || null).catch((): CompareInfo | null => null),
+    () => (props.open ? `${sessions().join(',')}|${working() ? 'w' : 'i'}|${s().turns.length}` : null),
+    async (k): Promise<CompareInfo | null> => {
+      const ids = k.split('|')[0].split(',').filter(Boolean)
+      const all = await Promise.all((ids.length ? ids : [null]).map((id) => compare.info(id).catch((): CompareInfo | null => null)))
+      return all[0] ? { ...all[0], results: Object.assign({}, ...all.map((x) => x?.results ?? {})) } : null
+    },
   )
   const pending = () => Object.values(cmp()?.results ?? {}).some((r) => ['making', 'running'].includes(r.state))
   const poll = setInterval(() => props.open && pending() && void refetchCompare(), 4000)
   onCleanup(() => clearInterval(poll))
-  const [sheet, setSheet] = createSignal<{ message: string | null; id: string | null } | null>(null)
+  const [sheet, setSheet] = createSignal<{ message: string | null; id: string | null; session: string | null } | null>(null)
 
   // "This was wrong" (OLA-235): which turns of this conversation the person kept as a test.
   const [wrongMarked, { mutate: setWrongMarked }] = createResource(
-    () => (props.open && s().sessionID ? `${s().sessionID}|${s().turns.length}` : null),
-    (k) => wrong.marked(k.split('|')[0]).then((r) => r.marked).catch((): string[] => []),
+    () => (props.open && s().sessionID ? `${sessions().join(',')}|${s().turns.length}` : null),
+    async (k) => (await Promise.all(k.split('|')[0].split(',').map((id) => wrong.marked(id).then((r) => r.marked).catch((): string[] => [])))).flat(),
   )
-  const markWrong = async (turn: string, why: string) => {
-    await wrong.mark(s().sessionID!, turn, why)
-    setWrongMarked([...(wrongMarked() ?? []), turn])
+  const markWrong = async (t: Turn, why: string) => {
+    await wrong.mark(sessionOf(t)!, t.id, why)
+    setWrongMarked([...(wrongMarked() ?? []), t.id])
   }
-  const unmarkWrong = async (turn: string) => {
-    await wrong.unmark(s().sessionID!, turn)
-    setWrongMarked((wrongMarked() ?? []).filter((x) => x !== turn))
+  const unmarkWrong = async (t: Turn) => {
+    await wrong.unmark(sessionOf(t)!, t.id)
+    setWrongMarked((wrongMarked() ?? []).filter((x) => x !== t.id))
   }
 
   // "Ask … instead" under a finished Ola reply: one for each fallback that is switched on.
@@ -206,11 +258,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
         <span class="drawer-mark" classList={{ working: working() }} aria-hidden="true" />
         <h2 class="drawer-title">Ask Ola</h2>
         <span class="drawer-status">{working() ? 'working on your request' : s().turns.length ? '' : 'ready'}</span>
-        <Show when={s().turns.length && !working()}>
-          <button type="button" class="link-button on-paper" onClick={() => props.ola.newConversation()}>
-            New conversation
-          </button>
-        </Show>
         <button type="button" class="ghost-button quiet small drawer-close" onClick={props.onClose} aria-controls="ask-drawer" aria-label="Close the drawer">
           <Icon name="close" size={18} /> <span class="close-word">Close</span>
         </button>
@@ -225,11 +272,16 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
       </Show>
       <Show when={s().problem}>{(p) => <ProblemBox problem={p()} role="alert" />}</Show>
 
-      <div class="drawer-body" ref={scroller} tabindex="-1">
+      <div class="drawer-body" ref={scroller} tabindex="-1" onScroll={onScroll} aria-busy={s().older === 'loading'}>
         <Show
           when={s().turns.length}
           fallback={<div class="drawer-empty" />}
         >
+          <Show when={s().older !== 'none'}>
+            <p class="older-line" role="status" hidden={s().older !== 'loading'}>
+              Loading earlier…
+            </p>
+          </Show>
           <ol class="turns">
             <For each={s().turns}>
               {(t, i) => (
@@ -238,17 +290,17 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                   now={now()}
                   last={i() === s().turns.length - 1}
                   alsoMade={madeIn(t, i())}
-                  onStop={() => props.ola.stop()}
+                  onStop={here(t) ? () => props.ola.stop() : undefined}
                   instead={working() || s().suggestion ? [] : insteadOf()}
                   onAsk={(f) => props.ola.askInstead(t.id, f)}
                   canCompare={!!cmp()?.canCompare && !working()}
                   compared={cmp()?.results?.[t.id] ?? null}
-                  onCompare={() => setSheet({ message: t.id, id: null })}
-                  onOpenCompare={(id) => setSheet({ message: t.id, id })}
-                  canMarkWrong={!!s().sessionID}
+                  onCompare={() => setSheet({ message: t.id, id: null, session: sessionOf(t) })}
+                  onOpenCompare={(id) => setSheet({ message: t.id, id, session: sessionOf(t) })}
+                  canMarkWrong={!!sessionOf(t)}
                   markedWrong={(wrongMarked() ?? []).includes(t.id)}
-                  onMarkWrong={(why) => markWrong(t.id, why)}
-                  onUnmarkWrong={() => unmarkWrong(t.id)}
+                  onMarkWrong={(why) => markWrong(t, why)}
+                  onUnmarkWrong={() => unmarkWrong(t)}
                 />
               )}
             </For>
@@ -266,7 +318,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
         <Show when={s().suggestion?.id} keyed>
           {(_id) => <StretchCard ola={props.ola} />}
         </Show>
-        <CompareSheet open={!!sheet()} info={cmp() ?? null} conversation={s().sessionID ?? null} message={sheet()?.message ?? null} id={sheet()?.id ?? null} onClose={() => (setSheet(null), void refetchCompare())} onChanged={() => void refetchCompare()} />
+        <CompareSheet open={!!sheet()} info={cmp() ?? null} conversation={sheet()?.session ?? s().sessionID ?? null} message={sheet()?.message ?? null} id={sheet()?.id ?? null} onClose={() => (setSheet(null), void refetchCompare())} onChanged={() => void refetchCompare()} />
         <Show when={s().help}>
           <section class="command-help" aria-label="Commands">
             <p class="command-help-title">Commands</p>
@@ -414,30 +466,13 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
           <button type="button" class="link-button on-paper" onClick={props.onAddFiles}>
             <Icon name="plus" size={16} /> Add files
           </button>
-          <Show when={s().earlier.length}>
-            <details class="earlier">
-              <summary>{s().earlier.length === 1 ? 'One earlier conversation' : `${s().earlier.length} earlier conversations`}</summary>
-              <ul>
-                <For each={s().earlier}>
-                  {(c) => (
-                    <li>
-                      <button type="button" class="link-button on-paper" onClick={() => props.ola.open(c.id)}>
-                        {c.title}
-                      </button>{' '}
-                      <span class="meta">{when(c.updated)}</span>
-                    </li>
-                  )}
-                </For>
-              </ul>
-            </details>
-          </Show>
         </div>
       </form>
     </aside>
   )
 }
 
-function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: string[]; onStop: () => void; instead: Fallback[]; onAsk: (f: Fallback) => void; canCompare: boolean; compared: CompareResultLine | null; onCompare: () => void; onOpenCompare: (id: string) => void; canMarkWrong: boolean; markedWrong: boolean; onMarkWrong: (why: string) => Promise<void>; onUnmarkWrong: () => Promise<void> }) {
+function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: string[]; onStop?: () => void; instead: Fallback[]; onAsk: (f: Fallback) => void; canCompare: boolean; compared: CompareResultLine | null; onCompare: () => void; onOpenCompare: (id: string) => void; canMarkWrong: boolean; markedWrong: boolean; onMarkWrong: (why: string) => Promise<void>; onUnmarkWrong: () => Promise<void> }) {
   const t = () => props.turn
   const byClaude = () => t().engine === 'claude'
   const byHosted = () => t().engine === 'hosted'
@@ -462,7 +497,7 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
   const madePictures = () => madePages().filter(isPicture).sort((a, b) => Number(a.startsWith('shots/')) - Number(b.startsWith('shots/'))).slice(0, 3)
   const madeOthers = () => madePages().filter((p) => !madePictures().includes(p))
   return (
-    <li class="turn" data-status={t().status}>
+    <li class="turn" data-status={t().status} data-id={t().id}>
       <div class="said-you" classList={{ reacted: !!reaction() }}>
         <p class="who">
           {t().nudge ? 'Ola' : 'You'} <span class="meta">{clock(t().at)}</span>
@@ -519,9 +554,11 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
                 <span class="run-status">
                   <strong>{t().status === 'sending' ? 'Sending' : 'Working'}</strong> <span class="meta">{runSummary(t(), props.now).replace(/^Working for /, '')}</span>
                 </span>
-                <button type="button" class="ghost-button small" onClick={props.onStop}>
-                  <Icon name="stop" size={14} /> Stop
-                </button>
+                <Show when={props.onStop}>
+                  <button type="button" class="ghost-button small" onClick={() => props.onStop?.()}>
+                    <Icon name="stop" size={14} /> Stop
+                  </button>
+                </Show>
               </Show>
             </div>
             <Show when={t().notice}>

@@ -30,6 +30,8 @@ public struct Fixture: Sendable {
   public var fileData: [String: Data] = [:]
   /// The cloud's list of when each file Ola made last changed (OLA-569).
   public var fileTimes: [String: Date] = [:]
+  /// A cloud project's earlier turns, loaded above the conversation (OLA-598).
+  public var earlier: [Turn] = []
 
   static let dir = "/Users/admin/ola-bart"
   static let t0 = Date(timeIntervalSince1970: 1_794_870_000)
@@ -217,8 +219,32 @@ public struct Fixture: Sendable {
     return f
   }
 
+  /// A cloud project with three sessions shown as its one conversation (OLA-598): the session used
+  /// last ("s1") with its turn, and above it, already scrolled to, the turns of the two older ones.
+  public static var oneConversation: Fixture {
+    var f = main
+    f.sessions = [
+      SessionInfo(id: "s1", title: "Volunteer survey totals", created: t(-600), updated: t(110), directory: dir),
+      SessionInfo(id: "s2", title: "Court-watch page, first draft", created: t(-90_000), updated: t(-3_000), directory: dir),
+      SessionInfo(id: "s3", title: "Glossary of crop terms", created: t(-200_000), updated: t(-86_000), directory: dir),
+    ]
+    f.unseen = []
+    f.running = []
+    f.earlier = [
+      Turn(id: "e1", request: "Make a glossary of the crop terms in the grant report, with a plain definition for each.", at: t(-200_000), status: .done, steps: [
+        Step(id: "e1a", tool: "read", words: Words(icon: .read, verb: "Read", object: "grant-report.md"), result: "212 lines", status: .done, started: t(-199_990), ended: t(-199_989)),
+        Step(id: "e1b", tool: "write", words: Words(icon: .write, verb: "Wrote", object: "glossary.md"), status: .done, started: t(-199_950), ended: t(-199_940)),
+      ], answer: "[[ola:react done]]\nI listed 64 terms with a plain definition for each, in `glossary.md`.", ended: t(-199_930)),
+      Turn(id: "e2", request: "Draft a one-page court-watch page: what we watch, when, and how to join.", at: t(-90_000), status: .done, steps: [
+        Step(id: "e2a", tool: "write", words: Words(icon: .write, verb: "Wrote", object: "court-watch/index.html"), status: .done, started: t(-89_980), ended: t(-89_960)),
+      ], answer: "[[ola:react done]]\nThe page is ready in `court-watch/index.html`: three short sections and a sign-up link.", ended: t(-89_950)),
+    ]
+    return f
+  }
+
   public static func named(_ name: String) -> Fixture {
     switch name {
+    case "one-conversation": return oneConversation
     case "fallbacks": return fallbacks
     case "ask-claude":
       // Bart, 2026-11-17: "hey can you use claude code for this next thing?": the Claude card.

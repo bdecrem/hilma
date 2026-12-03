@@ -52,6 +52,27 @@ enum Snapshot {
       let root = SnapshotFrame(store: store, treatment: treatment).environment(\.treatment, treatment)
       write(root, size: size, appearance: appearance, to: dir.appendingPathComponent("\(name).png"), titled: false)
     }
+    // A cloud project is one conversation (OLA-598): three sessions in the project, one row in the
+    // sidebar with nothing under it, and the turns of all three in one scroll, oldest at the top.
+    if only == nil || "mac-one-conversation".contains(only!) || only == "one-conversation" {
+      // The snapshot's own defaults (the Cloud open and on screen), never the app's.
+      let suite = UserDefaults(suiteName: "cx.ola.mac.snapshot")!
+      let saved = LocalSettings.defaults
+      LocalSettings.defaults = suite
+      defer { LocalSettings.defaults = saved }
+      LocalSettings.shown = .cloud
+      suite.set(false, forKey: "ola.sessions.hidden.cloud")
+      for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
+        let one = OlaStore(fixture: Fixture.named("one-conversation"))
+        one.previewAs(.cloud, project: "pagoda")
+        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        let w = WhereOlaWorks(store: one)
+        let ago = { (h: Double) in Date().addingTimeInterval(-h * 3600) }
+        w.previewProjects([CloudProject(slug: "pagoda", name: "Pagoda", changedAt: ago(0.2)), CloudProject(slug: "city-night2", name: "City builder, night 2", changedAt: ago(1)),
+                           CloudProject(slug: "drawrooms", name: "Drawing rooms", changedAt: ago(4))])
+        write(Sidebar(store: one, whereOla: w).frame(width: 260).defaultAppStorage(suite), size: CGSize(width: 260, height: 420), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-sidebar-\(mode).png"), titled: false)
+      }
+    }
     // New Session (OLA-143): the list with both runtimes' sessions, and the chooser in its states.
     if only == nil || "mac-runtimes".contains(only!) || only == "runtimes" {
       let cloud = OlaStore(fixture: Fixture.main)

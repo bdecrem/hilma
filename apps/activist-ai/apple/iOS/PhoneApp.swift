@@ -37,6 +37,8 @@ struct OlaPhoneApp: App {
         _peer = State(initialValue: back)
       } else {
         if let m = PhoneWhere.mode { front.previewAs(m.runtime) }
+        // A cloud project's one conversation (OLA-598), whatever the phone was set to.
+        if args[i + 1] == "one-conversation" { front.previewAs(.cloud, project: "pagoda") }
         _peer = State(initialValue: OlaStore(config: nil))
       }
       _store = State(initialValue: front)
@@ -355,7 +357,8 @@ struct ConversationScreen: View {
       ConversationPane(store: store, draft: $draft, columnWidth: 640, sidePadding: 18)
     }
     .background(Ola.paper)
-    .navigationTitle(store.selected?.title ?? "New session")
+    // A cloud project's one conversation is named after the project (OLA-598).
+    .navigationTitle(store.oneConversation ? store.config?.cloudProject ?? "Your project" : store.selected?.title ?? "New session")
     .navigationBarTitleDisplayMode(.inline)
     .toolbarBackground(Ola.paper, for: .navigationBar)
     .toolbarBackground(.visible, for: .navigationBar)

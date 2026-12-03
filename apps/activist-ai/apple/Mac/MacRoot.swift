@@ -105,7 +105,7 @@ struct MacRoot: View {
         .inspectorColumnWidth(min: 200, ideal: 248, max: 400)
       }
     }
-    .navigationTitle(store.selected?.title ?? "New session")
+    .navigationTitle(title)
     .navigationSubtitle(subtitle)
     .toolbar {
       // The system's toolbar with plain symbols (OLA-207: no chunky backgrounds behind them).
@@ -133,7 +133,8 @@ struct MacRoot: View {
     // the sign-in screen asks again (OLA-150; the cloud has no password of its own).
     .onChange(of: store.connection) { _, c in if c == .refused, store.config?.account == true { whereOla?.account?.signedOutByServer(token: store.config?.password, from: "from the cloud project") } }
     .onAppear {
-      if store.selectedID == nil, let s = savedSelection { store.selectedID = s }
+      // A cloud project opens on its one conversation by itself (OLA-598).
+      if store.selectedID == nil, !store.oneConversation, let s = savedSelection { store.selectedID = s }
       store.onFiles = { filesShown.toggle() }
       store.onView = { item in MacViewer.open(item, store: store, openWindow: openWindow) { viewed = $0 } }
     }
@@ -141,6 +142,13 @@ struct MacRoot: View {
   }
 
   var subtitle: String { Self.subtitle(store) }
+
+  /// The window's title: the session's, or in a cloud project the project's name (OLA-598: one
+  /// conversation per project, so no session title of its own).
+  var title: String {
+    if store.oneConversation { return whereOla?.cloudProjects.first { $0.slug == store.config?.cloudProject }?.name ?? store.config?.cloudProject ?? "Your project" }
+    return store.selected?.title ?? "New session"
+  }
 
   static func subtitle(_ store: OlaStore) -> String {
     switch store.connection {
@@ -203,9 +211,8 @@ struct Sidebar: View {
   var selection: Binding<String?> {
     Binding(get: {
       guard let r = store.runtime else { return nil }
-      // The cloud is a list of projects: the open one is the selection, or one of its conversations
-      // when it has several (they are listed under it).
-      if r == .cloud, let open = openProject, store.sessions.count < 2 || store.selectedID == nil { return "project/\(open)" }
+      // The cloud is a list of projects, each one conversation (OLA-598): the open one is the selection.
+      if r == .cloud, let open = openProject { return "project/\(open)" }
       guard let id = store.selectedID else { return nil }
       return "\(r.rawValue)/\(id)"
     }, set: { key in
@@ -252,7 +259,7 @@ struct Sidebar: View {
         Label("New Session", systemImage: "square.and.pencil").foregroundStyle(Ola.onRoom).contentShape(Rectangle())
       }
       .buttonStyle(.plain)
-      .help("Start a new session, in the cloud or on this Mac (\u{2318}N)")
+      .help("Start a new session on this Mac, or go to your cloud project\u{2019}s conversation (\u{2318}N)")
       ForEach(sections) { sec in
         let r = sec.runtime, st = sec.store
         // Opening the Cloud's triangle asks the server for the projects again (Bart, Dec 2).
@@ -260,15 +267,24 @@ struct Sidebar: View {
           if r == .cloud, let w = whereOla, !w.cloudProjects.isEmpty {
             // One cloud, one list (OLA-596; Bart, Dec 2: "we only have one cloud: ola.cx ... it should
             // all be one list"): every project, the one changed last first, as the website's Your
-            // projects. A click opens it on the conversation used last. Only the open project, and
-            // only when it has more than one conversation, lists them under its name.
+            // projects. A project is one conversation (OLA-598; Bart, Dec 2: "it should just be one
+            // conversation that i can scroll through all the way to the beginning"): one row, nothing
+            // under it, however many sessions it holds.
             ForEach(w.cloudProjects) { p in
               let isOpen = p.slug == openProject
               ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) })
                 .tag("project/\(p.slug)")
-              if isOpen, st.sessions.count > 1 {
-                ForEach(st.sessions) { s in sessionRow(r, s, in: st).padding(.leading, 14) }
-              }
+            }
+          } else if r == .cloud {
+            // No list of projects (yet): the project on screen, as its one row (OLA-598).
+            if let id = st.projectConversation, let s = st.sessions.first(where: { $0.id == id }) {
+              SessionRow(session: SessionInfo(id: id, title: st.config?.cloudProject ?? "Your project", created: s.created, updated: s.updated), running: !st.running.isEmpty, unseen: false,
+                         needsYou: st.sessions.contains { st.needsYou($0.id) })
+                .tag("cloud/\(id)")
+                .listRowBackground(whereOla == nil && st === store ? RoundedRectangle(cornerRadius: 6).fill(Ola.roomRaised).padding(.horizontal, 10) : nil)
+            } else {
+              Text(st.connection == .open ? "No conversation yet." : st.connection == .connecting ? "Connecting\u{2026}" : "Not answering.")
+                .foregroundStyle(.secondary).selectionDisabled()
             }
           } else {
             ForEach(st.sessions) { s in sessionRow(r, s, in: st) }

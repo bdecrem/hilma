@@ -44,7 +44,7 @@ struct SnapshotFrame: View {
   var titleLine: some View {
     HStack(spacing: 10) {
       VStack(alignment: .leading, spacing: 1) {
-        Text(store.selected?.title ?? "New session").font(.system(size: 13, weight: .semibold)).foregroundStyle(Ola.onRoom)
+        Text(store.oneConversation ? store.config?.cloudProject ?? "Your project" : store.selected?.title ?? "New session").font(.system(size: 13, weight: .semibold)).foregroundStyle(Ola.onRoom)
         Text(MacRoot.subtitle(store)).font(.system(size: 11)).foregroundStyle(Ola.dim)
       }
       Spacer()

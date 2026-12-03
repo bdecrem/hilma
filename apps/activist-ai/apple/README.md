@@ -386,6 +386,16 @@ website's projects. Now:
   desk as `always`, which keeps it for the conversation.
 - **The same as the website:** the model is the project's (no picker), files are the project's own list
   and downloads, and a cloud session cannot be deleted from the apps (the website keeps them all).
+- **A project is one conversation (OLA-598, 2026-12-02).** Bart: "it should just be one conversation
+  that i can scroll through all the way to the beginning." The Mac sidebar lists each cloud project as
+  one row with nothing under it; the phone's Cloud section shows one row named after the project. The
+  conversation is the root session (no parent) used last (`OlaStore.projectConversation`); every
+  request goes there and a session is made only when the project has none (the web app keeps the same
+  rule). Above its newest part come its own older pages, then the project's older sessions (used last
+  first), a page at a time as the person nears the top (`OlaStore.window`, `loadEarlier`, `earlier`).
+  New Session's Cloud choice opens that conversation. No cloud session is listed, renamed or picked by
+  itself. Through a Mac that serves the cloud (relay mode `machine`) the phone does the same.
+  Tests: `OneConversationTests`; screens: `OLA_ONLY=one-conversation tools/build.sh mac <dir>`.
 - **Gone from the apps:** the connect sheet (address and password), "Use my own Ola machine instead",
   the phone door and every "Turn on Tailscale" line for the cloud. A signed-in Mac forgets the old
   machine address and password at launch. Local, and the phone through its Mac (Tailscale), are as before.

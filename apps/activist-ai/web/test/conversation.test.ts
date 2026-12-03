@@ -369,3 +369,27 @@ test('OLA-486: a hand-off without asking is Ola\'s turn with the sentence of why
   assert.deepEqual(nudgeOf(p), { request: 'Ola’s own model did the same step 3 times without getting further. This project hands such requests to the hosted open model, so it is working on it.', nudge: true })
   assert.ok(p.endsWith('Their request: build a budget page') && /do not ask the person what they want/.test(p))
 })
+
+test('OLA-598: opencode shortening a long conversation (a compaction message) is no turn, no bubble and no error, and splits nothing', () => {
+  const msgs = [
+    { type: 'user', id: 'u1', text: 'Count the rows', time: { created: 10 } },
+    { type: 'assistant', id: 'a1', content: [{ type: 'text', text: 'There are 56.' }], time: { created: 11 } },
+    { type: 'idle', id: 'i1', outcome: 'succeeded', time: { created: 12 } },
+    // Between two turns: the summary opencode keeps for the model.
+    { type: 'compaction', id: 'c1', status: 'completed', reason: 'auto', summary: 'The person asked to count rows; 56.', time: { created: 13 } },
+    { type: 'user', id: 'u2', text: 'Now chart them', time: { created: 20 } },
+    // Inside a turn, before its answer: one that ran, and one that failed.
+    { type: 'compaction', id: 'c2', status: 'running', reason: 'auto', summary: '', time: { created: 21 } },
+    { type: 'compaction', id: 'c3', status: 'failed', reason: 'auto', error: { type: 'unknown', message: 'too long' }, time: { created: 22 } },
+    { type: 'assistant', id: 'a2', content: [{ type: 'text', text: 'Here is the chart.' }], time: { created: 23 } },
+    { type: 'idle', id: 'i2', outcome: 'succeeded', time: { created: 24 } },
+  ]
+  // opencode lists newest first; the order it comes in changes nothing.
+  for (const list of [msgs, [...msgs].reverse()]) {
+    const turns = turnsFromMessages(list, null)
+    assert.deepEqual(turns.map((t) => [t.id, t.request, t.answer, t.status, t.error, t.notes.length]), [
+      ['u1', 'Count the rows', 'There are 56.', 'done', null, 0],
+      ['u2', 'Now chart them', 'Here is the chart.', 'done', null, 0],
+    ])
+  }
+})

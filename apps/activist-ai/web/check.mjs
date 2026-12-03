@@ -25,23 +25,6 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium, webkit } from 'playwright'
 
-// A project opens on the conversation used last in it (OLA-594). The checks here were written for a
-// page that opens on an empty conversation, and each leaves one behind (a question unanswered, a
-// refused search), so every browser context starts empty, as before; `resume: true` opens one the
-// way a person's browser does, for the one check of that.
-for (const type of [chromium, webkit]) {
-  const launch = type.launch.bind(type)
-  type.launch = async (...a) => {
-    const b = await launch(...a)
-    const newContext = b.newContext.bind(b)
-    b.newContext = async ({ resume = false, ...o } = {}) => {
-      const c = await newContext(o)
-      if (!resume) await c.addInitScript(() => (window.__olaStartEmpty = true))
-      return c
-    }
-    return b
-  }
-}
 import { publishCard } from './server/cards.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
@@ -147,8 +130,37 @@ async function openConversation(page, url) {
   if (!(await page.locator('.drawer.open').count())) await page.getByRole('button', { name: 'Ask Ola' }).click({ timeout: 3000 }).catch(() => {})
   await page.waitForSelector('.drawer.open #ask-input')
 }
+// A project is one conversation (OLA-598): every page opens on it, with all that was said before. A
+// check that wants a clean start (no question left waiting from the check before it, its own turns
+// to count) makes a new root session through the door, as another client may, opens the page on it
+// (the root used last is the conversation), waits until what is read on opening is in, and marks the
+// turns already there as old: `.drawer .turn:not([data-old])` are the check's own.
+async function settle(pg) {
+  let last = ''
+  for (let i = 0; i < 80; i++) {
+    const now = await pg.evaluate(() => `${document.querySelector('.drawer-body')?.getAttribute('aria-busy') === 'true'}:${document.querySelectorAll('.drawer .turn:not([data-old])').length}`)
+    if (now === last && now.startsWith('false')) return
+    last = now
+    await pg.waitForTimeout(150)
+  }
+}
+async function fresh(pg) {
+  const open = await pg.locator('.drawer.open').count()
+  await pg.evaluate(async () => {
+    // With the page's own "Lots of permissions", as the page makes one.
+    const autonomy = document.querySelector('#lots-switch')?.checked === false ? 'ask' : 'go'
+    const r = await fetch('/oc/api/session', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ title: 'check', metadata: { autonomy } }) })
+    if (!r.ok) throw new Error(`a new session: ${r.status}`)
+  })
+  await pg.reload()
+  await pg.locator('.drawer.open #ask-input, .thing, #askbar-input').locator('visible=true').first().waitFor({ timeout: 30_000 })
+  if (open && !(await pg.locator('.drawer.open').count())) await pg.getByRole('button', { name: 'Ask Ola' }).first().click({ timeout: 3000 }).catch(() => {})
+  await settle(pg)
+  await pg.evaluate(() => document.querySelectorAll('.drawer .turn').forEach((el) => (el.dataset.old = '1')))
+}
+// The check's own last turn: one from before fresh() (marked old) has ended already (OLA-598).
 const waitDone = (page, ms = 60_000) => page.waitForFunction(() => {
-  const t = [...document.querySelectorAll('.drawer .turn')].pop()
+  const t = [...document.querySelectorAll('.drawer .turn:not([data-old])')].pop()
   return t && ['done', 'failed', 'stopped'].includes(t.dataset.status)
 }, null, { timeout: ms })
 
@@ -196,7 +208,7 @@ await check('a request runs end to end in the drawer, in plain words', async () 
 
 await check('a second browser opens the project on the conversation used last, not an empty one', async () => {
   const asked = await lastTurn(page).locator('.said-you, .request').first().innerText().catch(() => '')
-  const c2 = await browser.newContext({ viewport: { width: 1440, height: 900 }, resume: true })
+  const c2 = await browser.newContext({ viewport: { width: 1440, height: 900 } })
   const p2 = await c2.newPage()
   await p2.goto(dev.url)
   await p2.waitForSelector('.drawer .turn', { timeout: 20_000 })
@@ -220,7 +232,7 @@ await check('what Ola made appears among the things', async () => {
 
 await check('an approval can be answered, yes and then no', async () => {
   await askOla(page)
-  await page.getByRole('button', { name: 'New conversation' }).click()
+  await fresh(page)
   await page.locator('#lots-switch').setChecked(false)
   await send(page, 'Count the rows in survey.csv with a short program and write the number to rows.md.')
   const dialog = page.locator('dialog.approval[open]')
@@ -238,10 +250,12 @@ await check('an approval can be answered, yes and then no', async () => {
   assert(/You said no/.test(err), `the refused step says: ${err}`)
   const ran = await lastTurn(page).locator('.step', { hasText: 'Ran a short program' }).getAttribute('data-status')
   assert(ran === 'done', `the approved step is ${ran}`)
+  // The switch belongs to the project's one conversation (OLA-598), which the checks after this share.
+  await page.locator('#lots-switch').setChecked(true)
 })
 
 await check('a failed request is said out loud', async () => {
-  await page.getByRole('button', { name: 'New conversation' }).click()
+  await fresh(page)
   await send(page, 'please fail')
   await waitDone(page)
   const text = await lastTurn(page).locator('.problem').innerText()
@@ -250,7 +264,7 @@ await check('a failed request is said out loud', async () => {
 })
 
 await check('a question from Ola shows as a card with its choices; a tap answers it and the run goes on; after a reload it is still there, and own words answer it', async () => {
-  await page.getByRole('button', { name: 'New conversation' }).click()
+  await fresh(page)
   await send(page, 'Make a page, but ask me which one first')
   const card = page.locator('.drawer .question-card')
   await card.waitFor({ timeout: 30_000 })
@@ -266,7 +280,7 @@ await check('a question from Ola shows as a card with its choices; a tap answers
   const said = await lastTurn(page).locator('.said-ola').innerText()
   assert(/Shelbyville/.test(said), `the reply did not get the answer: ${said.slice(-200)}`)
   // Asked again, then the page is reloaded on that conversation: the question is fetched and shown.
-  await page.getByRole('button', { name: 'New conversation' }).click()
+  await fresh(page)
   await send(page, 'Ask me which one, please')
   await card.waitFor({ timeout: 30_000 })
   const id = await page.evaluate(async () => (await (await fetch('/oc/api/session?limit=1&order=desc')).json()).data[0].id)
@@ -300,10 +314,7 @@ if (!QUICK) {
     await pp.locator('#ask-input').fill(text)
     await pp.locator('#ask-input').press('Enter')
   }
-  const fresh = async () => {
-    const nc = pp.getByRole('button', { name: 'New conversation' })
-    if (await nc.count()) await nc.tap()
-  }
+  const freshPhone = () => fresh(pp)
   /** Writes the answer in the composer and taps the button beside it, once: it must be "Send your answer", active. */
   const answerInComposer = async (words) => {
     await pp.locator('#ask-input').tap()
@@ -322,7 +333,7 @@ if (!QUICK) {
   await check('WebKit 390 px: Ola asks on a card and the run waits; the answer written in the composer goes on the first tap, three times in a row (OLA-311)', async () => {
     await openConversation(pp, dev.url)
     for (const words of ['Yes', 'Springfield, please', 'The one by the river']) {
-      await fresh()
+      await freshPhone()
       await ask('Make a page, but ask me which one first')
       await card.waitFor({ timeout: 30_000 })
       assert(await pp.locator('#ask-input').getAttribute('placeholder') === 'Or write your answer here…', 'the composer does not invite the answer')
@@ -342,7 +353,7 @@ if (!QUICK) {
       ['Ask me two things, please', 'Sunday, and the food', /answer to both questions/],
       ['Make a list, but ask me to pick several', 'Games and music', /own answer in the box below/],
     ]) {
-      await fresh()
+      await freshPhone()
       await ask(req)
       await card.waitFor({ timeout: 30_000 })
       assert(note.test(await card.innerText()), `the card does not say the box answers it (${req}): ${(await card.innerText()).slice(-80)}`)
@@ -355,7 +366,7 @@ if (!QUICK) {
     return '3 of 3'
   })
   await check('WebKit 390 px: the card itself, its own words and Answer, then a choice tapped (OLA-311)', async () => {
-    await fresh()
+    await freshPhone()
     await ask('Ask me which one, please')
     await card.waitFor({ timeout: 30_000 })
     const own = card.locator('.question-own input')
@@ -366,7 +377,7 @@ if (!QUICK) {
     await ans.tap()
     let r = await reply()
     assert(r.status === 'done' && /Yes/.test(r.said), `own words: ${r.status} ${r.said.slice(-120)}`)
-    await fresh()
+    await freshPhone()
     await ask('Ask me which one, please')
     await card.waitFor({ timeout: 30_000 })
     await card.getByRole('button', { name: /Shelbyville/ }).tap()
@@ -374,7 +385,7 @@ if (!QUICK) {
     assert(r.status === 'done' && /Shelbyville/.test(r.said), `choice: ${r.status} ${r.said.slice(-120)}`)
   })
   await check('WebKit 390 px: reloaded while the card waits, the question is back and the composer answers it (OLA-311)', async () => {
-    await fresh()
+    await freshPhone()
     await ask('Ask me which one, please')
     await card.waitFor({ timeout: 30_000 })
     await pp.reload()
@@ -385,7 +396,7 @@ if (!QUICK) {
   })
   await check('WebKit 390 px: Ola asks in words; the answer typed while it works goes the moment its turn ends, three times in a row (OLA-311)', async () => {
     for (const words of ['Springfield', 'Shelbyville', 'Capital City']) {
-      await fresh()
+      await freshPhone()
       await ask('Make a page, but ask me in words first')
       await pp.locator('.drawer .turn:last-child[data-status="working"], .drawer .turn:last-child[data-status="sending"]').waitFor({ timeout: 10_000 })
       await pp.locator('#ask-input').tap()
@@ -394,21 +405,24 @@ if (!QUICK) {
       // At once: no wait for anything but the button the person sees.
       assert(await answerButton.isEnabled({ timeout: 1000 }), 'send is inactive right after the turn ended, with the answer written')
       await answerButton.tap()
-      await pp.waitForFunction((n) => document.querySelectorAll('.drawer .turn').length === n, 2, { timeout: 10_000 })
+      await pp.waitForFunction((n) => document.querySelectorAll('.drawer .turn:not([data-old])').length === n, 2, { timeout: 10_000 })
       const r = await reply()
       assert(r.status === 'done' && r.said.includes(`You answered in words: ${words}`), `${r.status}: ${r.said.slice(-160)}`)
     }
     return '3 of 3'
   })
   await check('WebKit 390 px: reloaded while a question in words waits, the conversation is still open and the answer reaches it (OLA-311)', async () => {
-    await fresh()
+    await freshPhone()
     await ask('Make a page, but ask me in words first')
     await waitDone(pp)
     await pp.reload()
     await pp.locator('.drawer.open .turn').first().waitFor({ timeout: 30_000 }).catch(() => {})
-    assert((await pp.locator('.drawer .turn').count()) === 1, 'after the reload the conversation with the question is not open')
+    await settle(pp)
+    const req = await pp.locator('.drawer .turn:last-child .request').innerText().catch(() => '')
+    assert(req === 'Make a page, but ask me in words first', `after the reload the conversation ends on "${req}", not the question`)
+    await pp.evaluate(() => document.querySelectorAll('.drawer .turn').forEach((el) => (el.dataset.old = '1')))
     await ask('Springfield')
-    await pp.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2, null, { timeout: 10_000 })
+    await pp.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1, null, { timeout: 10_000 })
     const r = await reply()
     assert(r.status === 'done' && r.said.includes('You answered in words: Springfield'), `${r.status}: ${r.said.slice(-160)}`)
   })
@@ -557,6 +571,15 @@ async function textAudit(p) {
   })
 }
 
+// A finished run with steps, opened (OLA-598): the older part of the one conversation is read by
+// scrolling up until one is there.
+async function openARun(page) {
+  for (let i = 0; i < 30 && !(await page.locator('.drawer .step, .drawer .run-toggle').count()); i++) {
+    await page.locator('.drawer-body').evaluate((el) => (el.scrollTop = 0))
+    await page.waitForTimeout(500)
+  }
+  if (!(await page.locator('.drawer .step').count())) await page.locator('.drawer .run-toggle').first().click()
+}
 await check('no text under 15 px and AA contrast: home', async () => {
   const { small, low } = await textAudit(page)
   assert(!small.length, `small: ${small.slice(0, 4).join('; ')}`)
@@ -564,8 +587,9 @@ await check('no text under 15 px and AA contrast: home', async () => {
 })
 await check('no text under 15 px and AA contrast: the drawer with a finished run', async () => {
   await askOla(page)
-  await page.locator('.earlier summary').click()
-  await page.locator('.earlier li button').last().click()
+  await settle(page)
+  // The one conversation, its finished runs above (OLA-598): one of them opened to its steps.
+  await openARun(page)
   await page.waitForSelector('.drawer .step')
   const { small, low } = await textAudit(page)
   assert(!small.length, `small: ${small.slice(0, 4).join('; ')}`)
@@ -579,8 +603,8 @@ await check('Dark: no text under 15 px and AA contrast in the conversation with 
     await page.waitForSelector('.drawer.open #ask-input, .thing')
     assert((await page.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'the page is not dark')
     await askOla(page)
-    await page.locator('.earlier summary').click()
-    await page.locator('.earlier li button').last().click()
+    await settle(page)
+    await openARun(page)
     await page.waitForSelector('.drawer .step')
     const { small, low } = await textAudit(page)
     assert(!small.length, `small: ${small.slice(0, 4).join('; ')}`)
@@ -850,6 +874,7 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     const p2 = await c2.newPage()
     await p2.goto(dev.url)
     await p2.waitForSelector('.drawer.open #ask-input')
+    await fresh(p2) // the search refused with "Not now" before this has no end in opencode's history
     await p2.evaluate(() => document.fonts.ready)
     // Which project, and how to leave it.
     assert((await p2.locator('h1').innerText()) === 'Spring eviction report', 'the name')
@@ -878,10 +903,9 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     assert((await p2.locator('.lots-perms .switch').innerText()) === (was ? 'Off' : 'On'), 'the On/Off did not change')
     assert((await p2.locator('.lots-perms .autonomy-hint').innerText()) !== hint0, 'the line under the switch did not change')
     await snap(p2, 'phone-3-switch')
-    // The choice stays with the project (OLA-142): the page opened again, a new conversation, start from it.
+    // The choice stays with the project (OLA-142): the page opened again starts from it.
     await p2.reload()
     await p2.waitForSelector('.drawer.open #ask-input')
-    await p2.getByRole('button', { name: 'New conversation' }).click({ timeout: 2000 }).catch(() => {}) // not shown when the page opened on a new one
     assert((await sw.isChecked()) === !was, 'the choice was forgotten when the page was opened again')
     await p2.locator('label.lots-toggle').click()
     assert((await sw.isChecked()) === was, 'the switch did not flip back')
@@ -963,6 +987,7 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
   await check(`${engine}: a drawing run shows its two pictures inline (the hostile SVG runs and loads nothing), Open for its table and note, and its citation opens report.pdf at page 2`, async () => {
     await pg.goto(dev.url)
     await pg.waitForSelector('.drawer.open #ask-input, .thing')
+    await fresh(pg)
     const before = [...foreign].length
     await send(pg, 'draw the delta')
     await waitDone(pg)
@@ -1022,6 +1047,124 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
 
 await ctx.close()
 await dev.stop()
+
+// ---------------------------------------------------------------- one conversation (OLA-598)
+// Bart, Dec 2: "it should just be one conversation that i can scroll through all the way to the
+// beginning". A project of its own whose opencode holds three sessions (from before: "New
+// conversation", or another client), the newest longer than one page (60 messages).
+{
+  const one = await startDev(['--fake-model'])
+  const { ctx: oc, page: op } = await newPage(one.origin)
+  await op.goto(one.url)
+  await op.waitForSelector('.drawer.open #ask-input')
+  const api = (p, method = 'GET', body) => op.evaluate(async ([p, method, body]) => {
+    const r = await fetch(p, { method, headers: { 'content-type': 'application/json' }, ...(body ? { body: JSON.stringify(body) } : {}) })
+    if (!r.ok) throw new Error(`${method} ${p}: ${r.status}`)
+    return r.json().catch(() => null)
+  }, [p, method, body])
+  const roots = async () => ((await api('/oc/api/session?limit=100')).data ?? []).filter((s) => !s.parentID)
+  const idles = async (sid) => ((await api(`/oc/api/session/${sid}/message?limit=200&type=idle`)).data ?? []).length
+  /** One request straight to a session (as another client would), waited for until it ends. */
+  const askIn = async (sid, text) => {
+    const n = await idles(sid)
+    await api(`/oc/api/session/${sid}/prompt`, 'POST', { text })
+    for (let i = 0; i < 200 && (await idles(sid)) <= n; i++) await op.waitForTimeout(100)
+  }
+  const said = []
+  for (const [name, count] of [['first', 3], ['second', 3], ['third', 24]]) {
+    const s = await api('/oc/api/session', 'POST', { title: `the ${name}` })
+    for (let i = 1; i <= count; i++) {
+      const text = `${name} ${i}: say hi on one line`
+      await askIn((s.data ?? s).id, text)
+      said.push(text)
+    }
+  }
+  const requests = () => op.locator('.drawer .turn .request').allInnerTexts()
+  const body = '.drawer-body'
+  const geometry = () => op.locator(body).evaluate((el) => ({ top: el.scrollTop, height: el.scrollHeight, view: el.clientHeight }))
+
+  await check('one conversation: the project opens at its newest words, and only the newest part is read', async () => {
+    await op.reload()
+    await op.waitForSelector('.drawer .turn')
+    await settle(op)
+    const r = await requests()
+    const g = await geometry()
+    assert(r.at(-1) === said.at(-1), `the last turn is "${r.at(-1)}"`)
+    assert(g.top + g.view >= g.height - 4, `not at the newest words: ${JSON.stringify(g)}`)
+    assert(r.length < said.length && !r.includes(said[0]), `${r.length} of ${said.length} turns read up front`)
+    return `${r.length} of ${said.length} turns shown, at the bottom`
+  })
+  await check('one conversation: scrolling up brings in the older turns and the turn being read keeps its place on screen', async () => {
+    const before = await requests()
+    // What the person reads at the top of the view, and where it is.
+    const mark = () => op.evaluate((sel) => {
+      const sc = document.querySelector(sel)
+      const top = sc.getBoundingClientRect().top
+      const el = [...sc.querySelectorAll('.turn')].find((e) => e.getBoundingClientRect().bottom > top + 1)
+      return { id: el.dataset.id, at: Math.round(el.getBoundingClientRect().top - top) }
+    }, body)
+    await op.locator(body).evaluate((el) => el.scrollBy(0, -el.scrollTop + 40))
+    const was = await mark()
+    await op.locator(body).evaluate((el) => (el.scrollTop = 0, el.dispatchEvent(new Event('scroll'))))
+    const seen = await mark()
+    await op.waitForFunction((n) => document.querySelectorAll('.drawer .turn').length > n, before.length, { timeout: 15_000 })
+    await op.waitForTimeout(100)
+    const now = await op.evaluate(([sel, id]) => {
+      const sc = document.querySelector(sel)
+      const el = [...sc.querySelectorAll('.turn')].find((e) => e.dataset.id === id)
+      return Math.round(el.getBoundingClientRect().top - sc.getBoundingClientRect().top)
+    }, [body, seen.id])
+    assert(Math.abs(now - seen.at) <= 2, `the turn at the top moved from ${seen.at} to ${now} px`)
+    return `${(await requests()).length - before.length} older turns in; the one at the top stayed at ${now} px (${was.id === seen.id ? 'same' : 'next'} turn)`
+  })
+  await check('one conversation: up to the very first request, three sessions in one scroll in time order, no seam, no titles', async () => {
+    for (let i = 0; i < 30 && (await op.locator('.older-line').count()); i++) {
+      await op.locator(body).evaluate((el) => (el.scrollTop = 0, el.dispatchEvent(new Event('scroll'))))
+      await op.waitForTimeout(250)
+    }
+    await settle(op)
+    const r = await requests()
+    assert(JSON.stringify(r) === JSON.stringify(said), `turns: ${r.length} of ${said.length}; first "${r[0]}", last "${r.at(-1)}"`)
+    const between = await op.locator('.drawer ol.turns > :not(li.turn)').count()
+    assert(!between && !(await op.locator('.older-line').count()), 'something between the turns, or a loading line at the beginning')
+    return `${r.length} turns, the first "${r[0]}"`
+  })
+  await check('one conversation: no "New conversation", no earlier conversations, and /new is no command', async () => {
+    assert(!(await op.getByRole('button', { name: /new conversation/i }).count()), 'a New conversation button')
+    assert(!(await op.getByText(/earlier conversation/i).count()) && !(await op.locator('.earlier').count()), 'a list of earlier conversations')
+    await op.fill('#ask-input', '/help')
+    await op.press('#ask-input', 'Enter')
+    const help = await op.locator('.command-help dt').allInnerTexts()
+    assert(help.length && !help.includes('/new'), `/help lists ${help.join(' ')}`)
+    const n = (await roots()).length
+    await op.fill('#ask-input', '/new')
+    assert(await op.locator('.command-menu .command-none', { hasText: 'No such command' }).isVisible(), 'no "No such command" while typing /new')
+    await op.fill('#ask-input', '/new conversation')
+    await op.press('#ask-input', 'Enter')
+    const note = await op.locator('.command-note').innerText({ timeout: 3000 })
+    assert(note === 'No such command. Type / to see the commands.' && (await op.inputValue('#ask-input')) === '/new conversation', `/new says: ${note}`)
+    assert((await roots()).length === n, 'a session was made')
+    await op.fill('#ask-input', '')
+    return help.join(' ')
+  })
+  await check('one conversation: a request typed in the page goes to the session used last, and no session is made', async () => {
+    const before = await roots()
+    const last = [...before].sort((a, b) => b.time.updated - a.time.updated)[0]
+    const n = await idles(last.id)
+    await op.evaluate(() => document.querySelectorAll('.drawer .turn').forEach((el) => (el.dataset.old = '1')))
+    await send(op, 'say hi on one line, from the page')
+    await waitDone(op)
+    const after = await roots()
+    assert(after.length === before.length, `${before.length} sessions before, ${after.length} after`)
+    assert((await idles(last.id)) === n + 1, 'the request did not go to the session used last')
+    const users = ((await api(`/oc/api/session/${last.id}/message?limit=5&type=user`)).data ?? []).map((m) => m.text)
+    assert(users.includes('say hi on one line, from the page'), `that session's newest requests: ${users.join(' | ')}`)
+    assert((await requests()).at(-1) === 'say hi on one line, from the page', 'the request is not the last turn')
+    return `${after.length} sessions, the request in "${last.title}"`
+  })
+  await oc.close()
+  await one.stop()
+}
 } // basics
 
 // ---------------------------------------------------------------- Fallback to Claude (the stand-in)
@@ -1097,7 +1240,7 @@ async function claudeChecks(engine, label) {
       await shot('drawer-claude')
     })
     await check(`${label}: under "Ask before each step" Claude's write waits for a yes in the same sheet as Ola's, and a no is honored`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await pg.locator('#lots-switch').setChecked(false)
       await pg.locator('fieldset.engine label', { hasText: 'Claude' }).click()
       await pg.fill('#ask-input', 'write asked.txt saying yes')
@@ -1118,7 +1261,7 @@ async function claudeChecks(engine, label) {
       await pg.locator('#lots-switch').setChecked(true)
     })
     await check(`${label}: "Ask Claude instead" on Ola's finished reply runs the same request with Claude`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await pg.locator('fieldset.engine label', { hasText: 'Ola' }).click()
       await pg.fill('#ask-input', 'Say hello')
       await pg.press('#ask-input', 'Enter')
@@ -1126,7 +1269,7 @@ async function claudeChecks(engine, label) {
       assert((await lastWho()).trim() === 'Ola', 'the first reply is not Ola’s')
       const sent = pg.waitForRequest((r) => r.url().endsWith('/api/claude/run') && r.method() === 'POST')
       await lastTurn(pg).getByRole('button', { name: 'Ask Claude instead' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       const req = await lastTurn(pg).locator('.request').innerText()
       assert(req === 'Say hello' && /outside this machine/.test(await lastWho()), `second turn: ${req} / ${await lastWho()}`)
@@ -1279,7 +1422,7 @@ async function fallbackChecks(engine, label) {
     })
     await check(`${label}: "Just this once" runs exactly one request through the hosted model, marked, and leaves the switch off; a second is refused`, async () => {
       await card().getByRole('button', { name: 'Just this once' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       const w = await who()
       const answer = await lastTurn(pg).locator('.answer').last().innerText()
@@ -1304,16 +1447,16 @@ async function fallbackChecks(engine, label) {
       assert((await card().count()) === 0 && (await lastTurn(pg).getAttribute('data-status')) === 'failed', 'it asked again')
     })
     await check(`${label}: before a run, a long build in many parts is offered to the hosted model; "Not now" sends it to Ola`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
-      const turns = await pg.locator('.drawer .turn').count()
+      await fresh(pg)
+      const turns = await pg.locator('.drawer .turn:not([data-old])').count()
       await ask(LONG_BUILD)
       await card().waitFor({ timeout: 15_000 })
       const why = await card().locator('.stretch-why').innerText()
-      assert(turns === 0 && (await pg.locator('.drawer .turn').count()) === 0 && /long build in many parts\. Ola has not started on it\./.test(why), `before the run: ${why}`)
+      assert(turns === 0 && (await pg.locator('.drawer .turn:not([data-old])').count()) === 0 && /long build in many parts\. Ola has not started on it\./.test(why), `before the run: ${why}`)
       assert((await card().locator('.stretch-request').innerText()).includes('tenants'), 'the card does not show the request')
       await shot('card-before-run')
       await card().getByRole('button', { name: 'Not now' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       await waitDone(pg)
       assert((await who()) === 'Ola', 'not sent to Ola')
     })
@@ -1322,29 +1465,29 @@ async function fallbackChecks(engine, label) {
     // the run and goes straight to Ola; a request that is a stretch for another reason still gets its
     // card with its reason (the long build just above, and here once more right after the design one).
     await check(`${label}: before a run, a design request gets no card and goes to Ola; a long build still gets its card, and an ordinary request gets none`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask('Design a landing page for the tenants’ union')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       assert((await card().count()) === 0, 'a design request got the card')
       await waitDone(pg)
       assert((await who()) === 'Ola', 'not sent to Ola')
       await shot('design-no-card')
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask(LONG_BUILD)
       await card().waitFor({ timeout: 15_000 })
       const why = await card().locator('.stretch-why').innerText()
-      assert((await pg.locator('.drawer .turn').count()) === 0 && /long build in many parts\. Ola has not started on it\./.test(why), `before the run: ${why}`)
+      assert((await pg.locator('.drawer .turn:not([data-old])').count()) === 0 && /long build in many parts\. Ola has not started on it\./.test(why), `before the run: ${why}`)
       await card().getByRole('button', { name: 'Not now' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       await waitDone(pg)
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask('Count the rows in survey.csv')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       assert((await card().count()) === 0, 'an ordinary request got the card')
       await waitDone(pg)
     })
     await check(`${label}: "Always in this project" asks with the consent text, turns the switch on, and later stretches go over without asking`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask('please fail')
       await card().waitFor({ timeout: 30_000 })
       await card().getByRole('button', { name: 'Always in this project' }).click()
@@ -1353,14 +1496,14 @@ async function fallbackChecks(engine, label) {
       assert((await dlg.locator('.sheet-lede').innerText()) === HOSTED_CONSENT, 'not the consent text')
       await shot('card-always-confirm')
       await dlg.getByRole('button', { name: 'Turn it on' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       const f = await dev('/api/fallback')
       assert(f.hosted.enabled === true && f.stretch === 'handover' && f.stretchTo === 'hosted' && f.claude.enabled === false, JSON.stringify({ h: f.hosted.enabled, s: f.stretch, to: f.stretchTo }))
       assert((await who()) === 'Hosted open model, outside this machine', 'the handed-over reply is not marked')
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask('please fail')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2, null, { timeout: 30_000 })
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2, null, { timeout: 30_000 })
       await waitDone(pg)
       // OLA-486: the hand-off is Ola's turn, its line the sentence of why (the request is not shown twice).
       const handoff = (await lastTurn(pg).locator('.said-you').innerText()).replace(/\s+/g, ' ')
@@ -1371,12 +1514,12 @@ async function fallbackChecks(engine, label) {
       await shot('drawer-hosted-handover')
     })
     await check(`${label}: with the switch on, "Ask the hosted model instead" under Ola's finished reply`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await ask('Say hello')
       await waitDone(pg)
       assert((await who()) === 'Ola', 'not Ola’s')
       await lastTurn(pg).getByRole('button', { name: 'Ask the hosted model instead' }).click()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       assert((await who()) === 'Hosted open model, outside this machine' && (await lastTurn(pg).locator('.request').innerText()) === 'Say hello', 'the same request was not handed over')
     })
@@ -1384,7 +1527,7 @@ async function fallbackChecks(engine, label) {
       assert((await settings('/api/hosted/settings', { enabled: false })) === 200 && (await settings('/api/fallback/settings', { stretch: 'suggest' })) === 200, 'could not reset')
       await dev('/__dev/role?to=member', 'POST')
       await openDrawer()
-      await pg.getByRole('button', { name: 'New conversation' }).click().catch(() => {})
+      await fresh(pg)
       await ask('please fail')
       await card().waitFor({ timeout: 30_000 })
       const title = await card().locator('.stretch-title').innerText()
@@ -1647,7 +1790,7 @@ async function compareChecks(engine, label) {
       return t
     })
     await check(`${label}: a copy that may still hold something of the person's is held: they read what, and "Don’t send" keeps it here`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await askAndWait('How many rows does survey.csv have, again?')
       await dev('/__dev/compare?held=1')
       await lastTurn(pg).getByRole('button', { name: 'Compare with Claude' }).click()
@@ -1662,7 +1805,7 @@ async function compareChecks(engine, label) {
       return 'held, not sent'
     })
     await check(`${label}: the real task "Just this once" shows the consent text word for word first, then runs, and says it was the real task`, async () => {
-      await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await askAndWait('Count survey.csv once more.')
       await lastTurn(pg).getByRole('button', { name: 'Compare with Claude' }).click()
       await sheet().getByRole('button', { name: 'Just this once: the real task' }).click()
@@ -1769,7 +1912,7 @@ async function compareChecks(engine, label) {
       await dev('/__dev/role?to=member')
       await pg.goto('about:blank') // a fresh load: the page reads who it is again
       await openDrawer()
-      if (await pg.getByRole('button', { name: 'New conversation' }).count()) await pg.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(pg)
       await askAndWait('How many rows, as a member?')
       await pg.waitForTimeout(800)
       assert(!(await pg.locator('.drawer').getByRole('button', { name: 'Compare with Claude' }).count()) && !(await pg.locator('.compare-line').count()), 'a member sees the compare action')
@@ -1879,7 +2022,7 @@ async function commandChecks(engine, label) {
   })
   const shot = async (name, page = pg) => SHOTS && (await page.waitForTimeout(450), await page.screenshot({ path: path.join(SHOTS, `${label}-${name}.png`), fullPage: false }))
   const dev = (p, method = 'GET') => pg.evaluate(([p, method]) => fetch(p, { method }).then((r) => r.json()), [p, method])
-  const turns = () => pg.locator('.drawer .turn').count()
+  const turns = () => pg.locator('.drawer .turn:not([data-old])').count()
   const rawBefore = []
   const chip = () => lastTurn(pg).locator('.said-you .reaction')
   const reactionOf = () => chip().getAttribute('data-reaction', { timeout: 2000 }).catch(() => null)
@@ -1894,9 +2037,7 @@ async function commandChecks(engine, label) {
     await askOla(pg)
     await pg.waitForTimeout(300)
   }
-  const fresh = async () => {
-    if (await pg.getByRole('button', { name: 'New conversation' }).count()) await pg.getByRole('button', { name: 'New conversation' }).click()
-  }
+  const freshHere = () => fresh(pg)
   try {
     await check(`${label}: the app icon: the page names the favicon, the touch icon and the manifest on its own origin, and each loads with its type`, async () => {
       await pg.goto(d.url)
@@ -1922,7 +2063,7 @@ async function commandChecks(engine, label) {
       await type('/')
       const names = await pg.locator('.command-menu .command-name').allInnerTexts()
       const lines = await pg.locator('.command-menu .command-summary').allInnerTexts()
-      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/new', '/stop', '/files', '/help']) && lines.every((l) => l.length > 8), `menu: ${names} / ${lines}`)
+      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/stop', '/files', '/help']) && lines.every((l) => l.length > 8), `menu: ${names} / ${lines}`)
       await pg.press('#ask-input', 'ArrowDown')
       const active = await pg.locator('.command-menu li[aria-selected="true"] .command-name').innerText()
       assert(active === '/ola', `after ArrowDown: ${active}`)
@@ -1949,13 +2090,13 @@ async function commandChecks(engine, label) {
       await enter() // Return on an exact command in the menu runs it
       await pg.locator('.command-help').waitFor()
       const rows = await pg.locator('.command-help dt').allInnerTexts()
-      assert(rows.length === 7 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
+      assert(rows.length === 6 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
       await shot('command-help')
     })
     await check(`${label}: /claude as the owner with the switch off: one request through the one-time path, the command not in the request, marked Claude; the switch stays off`, async () => {
       const before = (await dev('/__dev/role?to=owner', 'POST')).claudeOnce
       await ask('/claude write slash-claude.txt saying hi')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       await waitDone(pg)
       const req = await lastTurn(pg).locator('.request').innerText()
       const mark = await lastTurn(pg).locator('.said-you .engine-mark').innerText()
@@ -1973,7 +2114,7 @@ async function commandChecks(engine, label) {
       const before = (await dev('/__dev/role?to=owner', 'POST')).claudeOnce
       await type('/claude')
       await enter()
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       const req = await lastTurn(pg).locator('.request').innerText()
       assert(req === 'write slash-claude.txt saying hi' && (await dev('/__dev/role?to=owner', 'POST')).claudeOnce === before + 1, `rerun: ${req}`)
@@ -1992,9 +2133,9 @@ async function commandChecks(engine, label) {
       await openDrawer() // the owner again
     })
     await check(`${label}: /hosted as the owner with the switch off: one request with the hosted model, marked, the switch stays off`, async () => {
-      await fresh()
+      await freshHere()
       await ask('/hosted Count the rows in survey.csv')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       await waitDone(pg)
       const mark = await lastTurn(pg).locator('.said-you .engine-mark').innerText()
       const req = await lastTurn(pg).locator('.request').innerText()
@@ -2004,7 +2145,7 @@ async function commandChecks(engine, label) {
     })
     await check(`${label}: /ola sends this one request to Ola's own model, without the command`, async () => {
       await ask('/ola say hi on one line')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
       const who = (await lastTurn(pg).locator('.said-ola .who').innerText()).trim()
       const req = await lastTurn(pg).locator('.request').innerText()
@@ -2033,9 +2174,7 @@ async function commandChecks(engine, label) {
       assert((await lastTurn(pg).getAttribute('data-status')) === 'stopped' && (await chip().count()) === 0, `after /stop: ${await lastTurn(pg).getAttribute('data-status')}, chip ${await chip().count()}`)
     })
     await check(`${label}: a compliment gets 🙏 and no reply at all (Ola's model), and the reaction survives a reload`, async () => {
-      await type('/new')
-      await enter()
-      assert((await turns()) === 0, '/new did not start a new conversation')
+      await freshHere()
       await ask('Great job, thank you!')
       await waitDone(pg)
       const t = lastTurn(pg)
@@ -2045,15 +2184,16 @@ async function commandChecks(engine, label) {
       await pg.reload()
       await pg.waitForSelector('.drawer.open #ask-input, .thing')
       await askOla(pg)
-      // A reload comes back to the conversation that was open in this tab (OLA-311).
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 1)
+      // A reload comes back to the project's one conversation (OLA-311, OLA-598), this turn last.
+      await settle(pg)
       assert(/Great job/.test(await lastTurn(pg).locator('.request').innerText()), 'after a reload another conversation is open')
+      await pg.evaluate(() => document.querySelectorAll('.drawer .turn').forEach((el) => (el.dataset.old = '1')))
       await pg.waitForTimeout(300)
       assert((await reactionOf()) === 'thanks' && (await lastTurn(pg).locator('.said-ola').count()) === 0, `after a reload: ${await reactionOf()}`)
     })
     await check(`${label}: a compliment to Claude gets 🙏 and no reply too`, async () => {
       await ask('/claude Great job, thank you!')
-      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn').length === 2)
+      await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 1)
       await waitDone(pg)
       assert((await reactionOf()) === 'thanks' && (await lastTurn(pg).locator('.said-ola').count()) === 0, `Claude: ${await reactionOf()}`)
     })
@@ -2133,7 +2273,7 @@ if (LIVE) {
       return `${words.length} steps: ${words.join(' / ')}; answer: ${answer.slice(0, 80)}`
     })
     await check('a real model: "Great job, thank you!" gets 🙏 and no reply (README, reactions)', async () => {
-      await lp.getByRole('button', { name: 'New conversation' }).click()
+      await fresh(lp)
       await send(lp, 'Great job, thank you!')
       await waitDone(lp, 120_000)
       const r = await lastTurn(lp).locator('.said-you .reaction').getAttribute('data-reaction').catch(() => null)

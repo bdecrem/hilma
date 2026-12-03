@@ -811,6 +811,14 @@ ceiling (it then refuses only anonymous requests; sign-ins with a known passkey 
 
 ## Projects that are on, and the admin's page (2026-12-02, OLA-589, OLA-591)
 
+**Rename and delete (OLA-597).** The same "…" on Your projects gives a project's owner a name field
+with Rename (`POST /api/projects/rename`: the name changes, the address stays) and Delete project…,
+which asks once (`POST /api/projects/delete`: the computer is turned off, published pages taken down,
+`ws.mjs destroy` wipes the computer and every file, and only then is the row marked `deleted_at` with
+status closed, so a wipe that fails leaves the project as it was). A deleted project is "not one of
+yours" (404) to its people, `admin.mjs list` says deleted, `reopen` refuses it. Database migration 20.
+Live try as a made-up owner: `node web/project-menu-walk.mjs`.
+
 - **Your projects** shows a dot on each of the person's own projects whose computer is on, and a … that
   opens **Turn off** (`GET /api/projects/on`, `POST /api/projects/off`; `workspaces.onNow`, `turnOff`).
   The limit of four computers and the 5-minute idle rule are unchanged (Bart, Dec 2: "DON'T CHANGE THE
@@ -857,9 +865,7 @@ sessions in the project). What each browser still kept to itself, found by `web/
 on the live site, and what was done:
 
 - **Which conversation is open.** A browser with none of its own (another computer, a phone, a new
-  tab) opened an empty one. Now it opens the conversation used last in the project
-  (`resumeLatest` in `web/src/lib/ola.ts`, after `resumeOpen` for a reload and `resumeWorking`).
-  "New conversation" still starts an empty one.
+  tab) opened an empty one. Now every browser opens the project's one conversation (below, OLA-598).
 - **A request sent from somewhere else.** A browser with the conversation open added the steps and
   the answer of a request another client sent to the turn before it, and never showed the request.
   Now a run that starts while the last turn here has ended makes the page read the conversation
@@ -877,6 +883,18 @@ Your projects (`listProjects` in `frontdesk/projects.mjs`) lists the project cha
 the website and the apps: a request to Ola, Ola working, a file added or deleted, a big job, a site.
 
     node web/two-clients-walk.mjs      # one made-up person, two browsers, on the live site
+
+**A project is one conversation (2026-12-02, OLA-598).** Bart: "it should just be one conversation
+that i can scroll through all the way to the beginning". The web app has no "New conversation", no
+list of earlier conversations and no `/new`. The conversation is the project's root opencode session
+used last; every request goes there, and one is made only when the project has none. Sessions from
+before are its older part, shown in the same scroll in time order with no seam: the page opens at the
+newest words having read only the newest 60 messages, and reads the next 60 (by opencode's cursor,
+then the next older session) as the person nears the top, keeping the turn they read in place. Each
+turn keeps its own session, so "This was wrong" and "Compare with Claude" act on it; Stop is only on
+the conversation's own run. A `compaction` message (opencode shortening a long session for the model)
+is never a turn. `openConversation`, `loadOlder` in `web/src/lib/ola.ts`; `web/check.mjs` "one
+conversation".
 
 ## Signing in from the Mac app and the command line (2026-11-17)
 
@@ -1949,7 +1967,6 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/claude <request>` | Hands this one request to Claude Code. It just does it: typing the command is the yes, so it works even when "Fallback to Claude" is off (it does not turn the switch on). With no text after it, it runs the previous request again with Claude (the same as "Ask Claude instead"). If Claude Code is not available, say why in one sentence. |
 | `/ola <request>` | Uses Ola's own model for this one request (for when the choice beside the composer is set to Claude). |
 | `/hosted <request>` | Hands this one request to the hosted open model (Fallback to a hosted open model). Typing the command is the yes, as for `/claude`. Where it is not set up, or not allowed for the person, one sentence says so. |
-| `/new` | A new session. |
 | `/stop` | Stops the run. |
 | `/files` | Shows or hides the files panel (Mac, web), or opens the files list (phone). |
 | `/help` | Lists the commands. |
@@ -2016,7 +2033,7 @@ Claude or hosted run. A **member** with the switch off sends nothing and reads "
 project. The project’s owner can turn it on in Settings."; a fallback not set up on the machine says
 so in one sentence. `/hosted` is live here and in the Mac app and `ola` (apple/README.md, "Both fallbacks on the Mac and in ola"). The
 transcript marks such a request "Claude" or "Hosted open model" beside the time. `/files` opens the
-files view, `/new` a new conversation, `/stop` stops the run (the only commands taken while a run
+files view, `/stop` stops the run (the only commands taken while a run
 works), `/help` lists the commands in the conversation. The reaction is read from the first line of
 the turn's first text (a reply that speaks before its tools is still the reply), and while a reply
 streams, a first line that may yet become a marker is held back. Opencode in the VM reads the rule from

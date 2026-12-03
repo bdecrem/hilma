@@ -34,6 +34,8 @@ public final class OlaStore {
   public var selectedID: String? {
     didSet {
       if selectedID != oldValue { swapPick(from: oldValue, to: selectedID) }
+      // Another conversation: what was loaded above the last one is not this one's (OLA-598).
+      if selectedID != oldValue { forgetEarlier() }
       guard selectedID != oldValue, let id = selectedID else { return }
       unseen.remove(id)
       if conversations[id] == nil, client != nil { Task { await self.open(id) } }
@@ -124,11 +126,14 @@ public final class OlaStore {
     previews = fixture.previews
     fixtureFiles = fixture.fileData
     fileTimes = fixture.fileTimes
+    earlier = fixture.earlier
   }
 
   /// A fixture store only: shows it as the given runtime (screenshots of both runtimes' lists).
-  public func previewAs(_ r: Runtime) {
+  /// `project`: a cloud project's slug, for the title of its one conversation (OLA-598).
+  public func previewAs(_ r: Runtime, project: String? = nil) {
     guard !live else { return }
+    if r == .cloud, let project { config = OlaCloud.config(token: "", project: project, base: URL(string: "https://app.ola.cx")!); return }
     config = r == .cloud ? ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", account: true) : ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", viaMac: true, macName: "Bart\u{2019}s iMac")
   }
 
@@ -184,6 +189,8 @@ public final class OlaStore {
     model = nil
     running = []
     selectedID = nil
+    macHello = nil
+    forgetEarlier()
     connection = target == nil ? .notSetUp : .connecting
     start()
   }
@@ -279,7 +286,7 @@ public final class OlaStore {
     guard client != nil else { return }
     // The list too: a conversation started elsewhere on the same store (the `ola` command in a
     // terminal) shows up when Bart comes back to the app.
-    if let s = try? await client?.sessions() { sessions = s }
+    if let s = try? await listSessions() { sessions = s; followConversation() }
     for id in conversations.keys where !claudeRunning(id) { await open(id) }
     if let a = try? await client?.active() { running = a.union(Set(claudeRuns.keys)) }
   }
@@ -301,7 +308,10 @@ public final class OlaStore {
   public func refresh(resync: Bool = false) async {
     guard let client else { return }
     do {
-      sessions = try await client.sessions()
+      // Through a Mac, whether it serves a cloud project (its relay's mode): then it is one conversation too.
+      if config?.viaMac == true { macHello = try? await client.hello() }
+      sessions = try await listSessions()
+      followConversation()
       running = (try? await client.active()) ?? running
       if models.isEmpty {
         models = (try? await client.models()) ?? []
@@ -359,7 +369,8 @@ public final class OlaStore {
     switch type {
     case "session.created":
       if !sessions.contains(where: { $0.id == sid }) {
-        sessions.insert(SessionInfo(id: sid, title: d["title"].string.flatMap { $0.isEmpty ? nil : $0 } ?? "New session", created: at, updated: at, directory: d["location"]["directory"].string), at: 0)
+        sessions.insert(SessionInfo(id: sid, title: d["title"].string.flatMap { $0.isEmpty ? nil : $0 } ?? "New session", created: at, updated: at, directory: d["location"]["directory"].string,
+                                    parentID: d["parentID"].string.flatMap { $0.isEmpty ? nil : $0 }), at: 0)
       }
     case "session.renamed":
       if let i = sessions.firstIndex(where: { $0.id == sid }) { sessions[i].title = d["title"].str }
@@ -373,6 +384,9 @@ public final class OlaStore {
       running.insert(sid)
       bump(sid, at)
       beginRecord(sid)
+      // A request in another of the project's own conversations (an older client that still makes
+      // new ones): that one is used last now, so it is the one conversation (OLA-598).
+      followConversation()
     case "session.execution.succeeded", "session.execution.failed", "session.execution.interrupted":
       running.remove(sid)
       bump(sid, at)
@@ -419,6 +433,153 @@ public final class OlaStore {
     sessions.sort { $0.updated > $1.updated }
   }
 
+  // MARK: a cloud project is one conversation (OLA-598)
+
+  // Bart, Dec 2: "it should just be one conversation that i can scroll through all the way to the
+  // beginning." In a cloud project the store shows one conversation: the root session (no parent)
+  // used last. Every request goes there, and a session is made only when the project has none.
+  // Above its newest part comes everything said before, in its own older pages and in the
+  // project's older sessions, loaded a page at a time as the person scrolls up (`loadEarlier`).
+
+  /// This store shows a cloud project: directly, or through a Mac whose relay serves one.
+  public var oneConversation: Bool { config?.account == true || (config?.viaMac == true && macHello?["mode"].string == "machine") }
+
+  /// The project's conversation: the root session used last, nil when the project has none yet.
+  public var projectConversation: String? { Self.conversationSession(sessions) }
+
+  nonisolated public static func conversationSession(_ sessions: [SessionInfo]) -> String? {
+    sessions.filter { $0.parentID == nil }.max { $0.updated < $1.updated }?.id
+  }
+
+  /// What was said before the conversation's loaded turns, oldest first: turns like any other,
+  /// from older pages of its session and from the project's older sessions.
+  public private(set) var earlier: [Turn] = []
+  /// More was said before `earlier`.
+  public var hasEarlier: Bool { older.map { $0.session != nil || $0.queue?.isEmpty != true } ?? false }
+  public private(set) var loadingEarlier = false
+  /// Messages a page (opencode serves at most 200). Tests make it small.
+  public var pageSize = 200
+
+  /// Where the next older part comes from: a session and the cursor to its next older page (nil
+  /// for its newest), the messages read but not yet shown (the part of a turn whose request is on
+  /// the page before), then the older sessions still to read, newest first (nil until first needed).
+  struct Older {
+    var session: String?
+    var cursor: String?
+    var carry: [JSON] = []
+    var queue: [String]?
+  }
+  private var older: Older?
+  /// The oldest message of the conversation's own turns (their first request), when its session
+  /// holds more before it: a refresh reads back to it, so nothing between it and `earlier` is lost.
+  private var windowStart: String?
+
+  private func forgetEarlier() {
+    earlier = []
+    older = nil
+    windowStart = nil
+  }
+
+  /// The session list: in a cloud project every page of it, so the conversation reaches back to
+  /// the project's first session.
+  func listSessions() async throws -> [SessionInfo] {
+    guard let client else { return [] }
+    return try await client.sessions(pages: oneConversation ? 20 : 1)
+  }
+
+  /// A cloud project shows the root session used last.
+  func followConversation() {
+    guard oneConversation, let id = projectConversation, id != selectedID else { return }
+    selectedID = id
+  }
+
+  /// The project's other conversations, read after the conversation's own past: the one used last first.
+  func olderSessions(than main: String) -> [String] {
+    sessions.filter { $0.parentID == nil && $0.id != main }.sorted { $0.updated > $1.updated }.map(\.id)
+  }
+
+  /// The newest part of the conversation's own session: from its newest message back to its latest
+  /// request at least (a page; more while the page holds no request), or, on a refresh, back to
+  /// where the shown part began. What is older waits in `older` for the person to scroll up.
+  func window(_ id: String, _ client: OpenCodeClient) async throws -> [JSON] {
+    let keep = windowStart
+    var out: [JSON] = []
+    var cursor: String?
+    for _ in 0..<25 {
+      let page = try await client.messagePage(id, cursor: cursor, limit: pageSize)
+      out += page.messages
+      cursor = page.older
+      if cursor == nil { break }
+      if let keep { if page.messages.contains(where: { $0["id"].str == keep }) { break } }
+      else if out.contains(where: { $0["type"].str == "user" }) { break }
+    }
+    guard id == selectedID else { return out }
+    if let keep, let i = out.firstIndex(where: { $0["id"].str == keep }) {
+      return Array(out[...i])
+    }
+    // The first read (or the start was not found, so what was loaded above is read again): the
+    // part before the oldest request read here belongs to a turn whose request is older, so it
+    // waits with the rest.
+    if keep != nil { earlier = [] }
+    let queue = olderSessions(than: id)
+    if cursor == nil {
+      windowStart = nil
+      older = Older(session: nil, queue: queue)
+      return out
+    }
+    guard let k = out.lastIndex(where: { $0["type"].str == "user" }) else {
+      older = Older(session: id, cursor: cursor, carry: out, queue: queue)
+      return []
+    }
+    windowStart = out[k]["id"].str
+    older = Older(session: id, cursor: cursor, carry: Array(out[(k + 1)...]), queue: queue)
+    return Array(out[...k])
+  }
+
+  /// The next older part of the conversation, above what is shown: at least one turn, unless
+  /// nothing older is left. Called as the person nears the top.
+  public func loadEarlier() async {
+    guard oneConversation, !loadingEarlier, var o = older, let client, let main = selectedID else { return }
+    loadingEarlier = true
+    defer { loadingEarlier = false }
+    if o.queue == nil { o.queue = olderSessions(than: main) }
+    var added: [Turn] = []
+    do {
+      while added.isEmpty {
+        if o.session == nil {
+          guard let next = o.queue?.first else { break }
+          o.queue?.removeFirst()
+          o.session = next
+          o.cursor = nil
+          o.carry = []
+        }
+        let sid = o.session!
+        let page = try await client.messagePage(sid, cursor: o.cursor, limit: pageSize)
+        let all = o.carry + page.messages
+        let fold: [JSON]
+        if let next = page.older {
+          o.cursor = next
+          guard let k = all.lastIndex(where: { $0["type"].str == "user" }) else { o.carry = all; continue }
+          fold = Array(all[...k])
+          o.carry = Array(all[(k + 1)...])
+        } else {
+          fold = all
+          o.session = nil
+          o.cursor = nil
+          o.carry = []
+        }
+        added = Conversation.turns(fromMessages: fold, directory: sessions.first { $0.id == sid }?.directory)
+      }
+    } catch {
+      if selectedID == main { older = o }
+      note(error, "The earlier part of the conversation could not be loaded.")
+      return
+    }
+    guard selectedID == main else { return }
+    earlier = added + earlier
+    older = o
+  }
+
   // MARK: sessions
 
   /// Loads a session's history and any approval waiting in it.
@@ -428,7 +589,8 @@ public final class OlaStore {
       let info = sessions.first { $0.id == id }
       var directory = info?.directory
       if directory == nil { directory = (try? await client.session(id))?.directory }
-      var c = Conversation(sessionID: id, directory: directory, turns: Conversation.turns(fromMessages: try await client.messages(id), directory: directory))
+      let history = oneConversation && id == selectedID ? try await window(id, client) : try await client.messages(id)
+      var c = Conversation(sessionID: id, directory: directory, turns: Conversation.turns(fromMessages: history, directory: directory))
       if let p = try await client.pendingPermissions(id).first {
         let res = p["resources"].array.map(\.str)
         let ahead = !serverAnswers() && ((goesAhead?(p["action"].str, res) ?? false) || covered(id, p["action"].str, res))
@@ -487,6 +649,8 @@ public final class OlaStore {
   /// Starts a fresh conversation; the session is made with the first request. In the Mac app it
   /// starts on Ola's own model, whatever the last session was picked for (OLA-337).
   public func newSession() {
+    // A cloud project has one conversation (OLA-598): "new" is that one, ready to type in.
+    if oneConversation { selectedID = projectConversation; return }
     if offersEveryChoice { picks[""] = nil }
     selectedID = nil
     if offersEveryChoice { nextChoice = .ola; nextOnly = false }
@@ -653,6 +817,15 @@ public final class OlaStore {
     if let id = selectedID { return id }
     guard let client else { return nil }
     do {
+      // A cloud project: its one conversation, asked of the server first; a session is made only
+      // when the project has none (OLA-598). The website follows the same rule.
+      if oneConversation {
+        sessions = try await listSessions()
+        if let id = projectConversation {
+          selectedID = id
+          return id
+        }
+      }
       let title = request.count > 60 ? String(request.prefix(57)) + "\u{2026}" : request
       let autonomy = config?.account == true ? CloudAutonomy.word(cloudLots()) : nil
       let s = try await client.createSession(title: title.replacingOccurrences(of: "\n", with: " "), autonomy: autonomy)

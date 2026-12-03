@@ -12,7 +12,8 @@ test('a command only at the very start, as "/" and a word, then a space, a line 
   assert.deepEqual(parseCommand('/claude build the page'), { kind: 'command', name: 'claude', rest: 'build the page' })
   assert.deepEqual(parseCommand('/Claude\nline two'), { kind: 'command', name: 'claude', rest: 'line two' })
   assert.deepEqual(parseCommand('/claude'), { kind: 'command', name: 'claude', rest: '' })
-  assert.deepEqual(parseCommand('/new'), { kind: 'command', name: 'new', rest: '' })
+  // OLA-598: a project is one conversation; /new is gone and gets what any unknown word gets.
+  assert.deepEqual(parseCommand('/new'), { kind: 'unknown', word: 'new' })
   assert.deepEqual(parseCommand('/hosted   count the rows  '), { kind: 'command', name: 'hosted', rest: 'count the rows' })
   assert.deepEqual(parseCommand('/frobnicate x'), { kind: 'unknown', word: 'frobnicate' })
   assert.deepEqual(parseCommand('/claudex do it'), { kind: 'unknown', word: 'claudex' })
@@ -22,7 +23,7 @@ test('a command only at the very start, as "/" and a word, then a space, a line 
 })
 
 test('the menu shows what matches the word typed so far, and nothing once a space follows', () => {
-  assert.deepEqual(commandMatches('/'), ['claude', 'ola', 'hosted', 'new', 'stop', 'files', 'help'])
+  assert.deepEqual(commandMatches('/'), ['claude', 'ola', 'hosted', 'stop', 'files', 'help'])
   assert.deepEqual(commandMatches('/cl'), ['claude'])
   assert.deepEqual(commandMatches('/H'), ['hosted', 'help'])
   assert.deepEqual(commandMatches('/claude x'), [])

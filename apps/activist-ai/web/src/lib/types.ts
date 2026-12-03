@@ -243,6 +243,12 @@ export interface Turn {
   handoff?: string | null
   /** A turn Ola itself sent its model (a hand-off, or an older conversation's nudge), not the person's words. */
   nudge?: boolean
+  /**
+   * OLA-598: the opencode session the turn lives in, when read from Ola's computer. A project is one
+   * conversation, but its older turns may sit in older sessions; whatever acts on a turn uses this.
+   * Absent on a turn this page just sent: that one is in the conversation's own session.
+   */
+  session?: string
 }
 
 export type Engine = 'ola' | 'claude' | 'hosted'

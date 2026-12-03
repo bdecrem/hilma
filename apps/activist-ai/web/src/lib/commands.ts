@@ -4,14 +4,13 @@
 // tests (test/commands.test.ts) run them as they are.
 import type { Turn } from './types.ts'
 
-export type CommandName = 'claude' | 'ola' | 'hosted' | 'new' | 'stop' | 'files' | 'help'
+export type CommandName = 'claude' | 'ola' | 'hosted' | 'stop' | 'files' | 'help'
 
 /** The commands, in the menu's order, each with its one line. */
 export const COMMANDS: { name: CommandName; summary: string }[] = [
   { name: 'claude', summary: 'Hand this request to Claude Code' },
   { name: 'ola', summary: 'Use Ola’s own model for this request' },
   { name: 'hosted', summary: 'Hand this request to the hosted open model' },
-  { name: 'new', summary: 'Start a new conversation' },
   { name: 'stop', summary: 'Stop the run' },
   { name: 'files', summary: 'Show the project’s files' },
   { name: 'help', summary: 'List the commands' },
