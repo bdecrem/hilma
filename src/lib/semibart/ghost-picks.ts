@@ -37,7 +37,7 @@ export const rosterGhost = (id: string): RosterGhost | null => byId().get(id) ||
 
 /** Whether this player picks ghosts in this study: it is their own (numbered, on the Center's list),
  *  or they are the check-only account, which may pick in any study under its own name. */
-export const canPickIn = (user: SemibartUser, study: string) => !!studyList(study).length && (user.study === study || user.character === 'check')
+export const canPickIn = (user: SemibartUser, study: string) => !!studyList(study).length && (user.study === study || /^check\d*$/.test(user.character))
 
 /* ---------- picks ---------- */
 

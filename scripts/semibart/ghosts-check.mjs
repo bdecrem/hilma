@@ -6,15 +6,13 @@
 // its conversation and its allowance rows are taken out again at the end. The note stays: it is for everyone.
 //   set -a; source ./.env.local; set +a; node scripts/semibart/ghosts-check.mjs <dir> [url] [room] [ghost id]
 import { chromium } from 'playwright';
-import { createHmac } from 'node:crypto';
+import { cast, sessionToken } from './check-session.mjs';
 const out = process.argv[2], url = process.argv[3] || 'http://localhost:3277/semibart', room = process.argv[4] || 'alison', pick = process.argv[5] || 'gordon-deborah-2001';
 const { SUPABASE_URL: SU, SUPABASE_SERVICE_KEY: SK, SEMIBART_SESSION_SECRET: SECRET } = process.env;
 if (!out || !SU || !SK || !SECRET) { console.error('need <dir> and SUPABASE_URL, SUPABASE_SERVICE_KEY, SEMIBART_SESSION_SECRET in the environment'); process.exit(1); }
 const rest = async (path, opts = {}) => { const r = await fetch(`${SU}/rest/v1/${path}`, { ...opts, headers: { apikey: SK, authorization: `Bearer ${SK}`, 'content-type': 'application/json', prefer: 'return=representation', ...(opts.headers || {}) } }); const t = await r.text(); if (!r.ok) throw new Error(`${path}: ${r.status} ${t}`); return t ? JSON.parse(t) : null; };
-const [me] = await rest('semibart_users?select=id,character,session_version&character=eq.check');
-if (!me) { console.error('no check account: run node scripts/semibart/make-check-account.mjs'); process.exit(1); }
-const payload = `${me.id}.${me.session_version}.${Date.now() + 3600e3}`;
-const token = `${payload}.${createHmac('sha256', SECRET).update(`semibart.${payload}`).digest('hex')}`;
+const who = cast(new URL(url).origin)[0];   // check on localhost, check2 on a live site (check-session.mjs)
+const token = await sessionToken(who, new URL(url).origin);
 const started = new Date().toISOString();
 let failed = 0; const ok = (name, cond, extra) => { console.log(`${cond ? 'ok  ' : 'FAIL'} ${name}${extra !== undefined ? '  ' + JSON.stringify(extra) : ''}`); if (!cond) failed++; };
 
@@ -58,15 +56,15 @@ try {
     console.log(`    > ${line}\n      ${await p.textContent('.gh-say')}`);
   }
   await shot('3-ghost');
-  const talk = await rest(`semibart_ghost_turns?select=role,text&character=eq.check&ghost_id=eq.${pick}&order=id`);
+  const talk = await rest(`semibart_ghost_turns?select=role,text&character=eq.${who}&ghost_id=eq.${pick}&order=id`);
   ok('the conversation is kept', talk.filter(t => t.role === 'user').length === 3, talk.length);
   const st = await p.evaluate(({ room }) => window.questGhosts.studies[String(window.quest.PEOPLE[room].n)].d, { room });
   await p.waitForTimeout(1500); await shot('4-counted');
   ok('page errors', !errs.length, errs);
 } finally {
-  await rest(`semibart_ghost_picks?character=eq.check`, { method: 'DELETE' });
-  await rest(`semibart_ghost_turns?character=eq.check&created_at=gte.${encodeURIComponent(started)}`, { method: 'DELETE' });
-  await rest(`semibart_agent_turns?character=eq.check&created_at=gte.${encodeURIComponent(started)}`, { method: 'DELETE' });
+  await rest(`semibart_ghost_picks?character=eq.${who}`, { method: 'DELETE' });
+  await rest(`semibart_ghost_turns?character=eq.${who}&created_at=gte.${encodeURIComponent(started)}`, { method: 'DELETE' });
+  await rest(`semibart_agent_turns?character=eq.${who}&created_at=gte.${encodeURIComponent(started)}`, { method: 'DELETE' });
   await b.close();
 }
 console.log(failed ? `${failed} failed` : 'all ok'); process.exit(failed ? 1 : 0);

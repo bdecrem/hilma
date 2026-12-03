@@ -8,7 +8,7 @@
 // Creates check2 (role user, study 0, a random passcode nobody knows) the first time. It picks five
 // ghosts for `check` in Study 36 and takes them out again at the end.
 import { chromium } from 'playwright';
-import { createHmac, randomBytes, scryptSync } from 'node:crypto';
+import { cast, sessionToken } from './check-session.mjs';
 const [out, url = 'http://localhost:3277/semibart'] = process.argv.slice(2), base = new URL(url).origin;
 const { SUPABASE_URL: SU, SUPABASE_SERVICE_KEY: SK, SEMIBART_SESSION_SECRET: SECRET } = process.env;
 if (!out || !SU || !SK || !SECRET) { console.error('need <dir> and SUPABASE_URL, SUPABASE_SERVICE_KEY, SEMIBART_SESSION_SECRET'); process.exit(1); }
@@ -17,14 +17,8 @@ const rest = async (path, opts = {}) => { const r = await fetch(`${SU}/rest/v1/$
 let failed = 0; const ok = (name, cond, extra) => { console.log(`${cond ? 'ok  ' : 'FAIL'} ${name}${extra !== undefined ? '  ' + JSON.stringify(extra) : ''}`); if (!cond) failed++; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// the second check account
-if (!(await rest('semibart_users?select=id&character=eq.check2')).length) {
-  const salt = randomBytes(16), hash = `scrypt$${salt.toString('hex')}$${scryptSync(randomBytes(18).toString('hex'), salt, 32).toString('hex')}`;
-  await rest('semibart_users', { method: 'POST', body: JSON.stringify({ character: 'check2', login: 'check2', aliases: [], name: 'Check Two (headless checks)', study: '0', role: 'user', passcode_hash: hash, passcode_set_at: new Date().toISOString() }) });
-  console.log('made check2');
-}
-const tokenFor = async c => { const [u] = await rest(`semibart_users?select=id,session_version&character=eq.${c}`); const p = `${u.id}.${u.session_version}.${Date.now() + 3600e3}`; return `${p}.${createHmac('sha256', SECRET).update(`semibart.${p}`).digest('hex')}`; };
-const [tA, tB] = [await tokenFor('check'), await tokenFor('check2')];
+// who plays: check and check2 on localhost, check2 and check3 on a live site (check-session.mjs)
+const [tA, tB] = [await sessionToken(cast(base)[0], base), await sessionToken(cast(base)[1], base)];
 // a fresh start: the check channel's old gongs (they only hold the cooldown) and check's picks
 await rest('semibart_gongs?channel=eq.check', { method: 'DELETE' });
 const pick = await fetch(base + '/api/semibart/ghosts', { method: 'POST', headers: { cookie: `semibart_session=${tA}`, 'content-type': 'application/json' }, body: JSON.stringify({ study: '36', picks: FIVE }) });
