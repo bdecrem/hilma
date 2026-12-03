@@ -238,7 +238,7 @@ export async function runFlamewar(user: SemibartUser, req: FlameRequest, opts: {
       const headline = scene.headline.slice(0, 110) || `${first} grabbed the mic at the seminar. It did not go well.`
       // The wire is everyone's: tests (the check account, flamewar-try) stay off it. The mess is
       // kept for the next visitor; the check account keeps its own, flamewar-try none.
-      if (!opts.quiet && user.character !== 'check') await announce({ kind: 'system', actor: user.character, room: 'seminar', text: headline }).catch(e => console.error('[semibart/flamewar] announce', e))
+      if (!opts.quiet && !/^check\d*$/.test(user.character)) await announce({ kind: 'system', actor: user.character, room: 'seminar', text: headline }).catch(e => console.error('[semibart/flamewar] announce', e))
       if (!opts.quiet) await saveWreck(user.character, { by: user.character, name: first, at: new Date().toISOString(), headline, moves: scene.script.filter((i): i is Extract<FlameItem, { act: Move }> => 'act' in i) })
         .catch(e => console.error('[semibart/flamewar] wreck', e))
       return { ok: true, comment: scene.comment, script: scene.script, headline, shape: shape.split(':')[0] }

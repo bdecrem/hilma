@@ -195,7 +195,7 @@ export const seminar: Handler = guarded(async req => {
   if (req.method !== 'POST') return json({ error: 'Method not allowed.' }, 405)
   if (!user) return json({ error: 'Sign in first.' }, 401)
   const swept = await sweepWreck(user.character)
-  if (swept && user.character !== 'check') await announce({ kind: 'system', actor: user.character, room: 'seminar', text: `${first(user.name)} swept up the seminar room. Mostly.`, quietMinutes: 30 }).catch(e => console.error('[semibart/social] announce', e))
+  if (swept && !/^check\d*$/.test(user.character)) await announce({ kind: 'system', actor: user.character, room: 'seminar', text: `${first(user.name)} swept up the seminar room. Mostly.`, quietMinutes: 30 }).catch(e => console.error('[semibart/social] announce', e))
   return json({ swept })
 })
 

@@ -9,7 +9,7 @@
 //   --look: skip the talking, only open the check account's book; --clean: take the check account's
 //   picks, turns, book and job out again at the end (the notes stay: they are for everyone).
 import { chromium } from 'playwright';
-import { createHmac } from 'node:crypto';
+import { cast, sessionToken } from './check-session.mjs';
 const args = process.argv.slice(2), flags = new Set(args.filter(a => a.startsWith('--'))), pos = args.filter(a => !a.startsWith('--'));
 const out = pos[0], url = pos[1] || 'http://localhost:3277/semibart', base = new URL(url).origin;
 const STUDY = '36', FIVE = ['gordon-deborah-2001', 'parsons-talcott-1957', 'riker-william-1960', 'koopmans-tjalling-1968', 'foot-philippa-1981'];
@@ -21,10 +21,8 @@ const LINES = [
 const { SUPABASE_URL: SU, SUPABASE_SERVICE_KEY: SK, SEMIBART_SESSION_SECRET: SECRET } = process.env;
 if (!out || !SU || !SK || !SECRET) { console.error('need <dir> and SUPABASE_URL, SUPABASE_SERVICE_KEY, SEMIBART_SESSION_SECRET in the environment'); process.exit(1); }
 const rest = async (path, opts = {}) => { const r = await fetch(`${SU}/rest/v1/${path}`, { ...opts, headers: { apikey: SK, authorization: `Bearer ${SK}`, 'content-type': 'application/json', prefer: 'return=representation', ...(opts.headers || {}) } }); const t = await r.text(); if (!r.ok) throw new Error(`${path}: ${r.status} ${t}`); return t ? JSON.parse(t) : null; };
-const [me] = await rest('semibart_users?select=id,character,session_version&character=eq.check');
-if (!me) { console.error('no check account: run node scripts/semibart/make-check-account.mjs'); process.exit(1); }
-const payload = `${me.id}.${me.session_version}.${Date.now() + 3600e3}`;
-const cookie = `semibart_session=${payload}.${createHmac('sha256', SECRET).update(`semibart.${payload}`).digest('hex')}`;
+const who = cast(base)[0];   // check on localhost, check2 on a live site (check-session.mjs)
+const cookie = `semibart_session=${await sessionToken(who, base)}`;
 const api = async (path, body) => { const r = await fetch(base + path, { method: body ? 'POST' : 'GET', headers: { cookie, 'content-type': 'application/json' }, body: body ? JSON.stringify(body) : undefined }); return { status: r.status, d: await r.json().catch(() => ({})) }; };
 let failed = 0; const ok = (name, cond, extra) => { console.log(`${cond ? 'ok  ' : 'FAIL'} ${name}${extra !== undefined ? '  ' + JSON.stringify(extra) : ''}`); if (!cond) failed++; };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -47,12 +45,12 @@ if (!flags.has('--look')) {
     ok(`a real talk with ${id}`, last.status === 200, { talked: last.d.talked, of: last.d.of, real: last.d.real });
   }
   const t0 = Date.now(); let job = null;
-  while (Date.now() - t0 < 900000) { [job] = await rest('semibart_ghost_books?select=status,work,error,started_at,updated_at&character=eq.check'); if (job && job.status !== 'writing') break; await sleep(10000); process.stdout.write(`  writing... ${job ? Object.keys(job.work).join(',') : 'not started'}\n`); }
+  while (Date.now() - t0 < 900000) { [job] = await rest('semibart_ghost_books?select=status,work,error,started_at,updated_at&character=eq.' + who); if (job && job.status !== 'writing') break; await sleep(10000); process.stdout.write(`  writing... ${job ? Object.keys(job.work).join(',') : 'not started'}\n`); }
   ok('the book is written', job && job.status === 'ready', job && job.error);
   if (job) console.log('  took', Math.round((Date.parse(job.updated_at) - Date.parse(job.started_at)) / 1000), 's; usage', JSON.stringify(job.work.usage));
 }
 
-const [book] = await rest('semibart_books?select=title,subtitle,form,pages,ghosts&character=eq.check');
+const [book] = await rest('semibart_books?select=title,subtitle,form,pages,ghosts&character=eq.' + who);
 ok('the check account has a book by its ghosts', !!(book && book.ghosts));
 if (book) {
   console.log(`\n${book.form}\n${book.title}\n${book.subtitle}\n`);
@@ -66,7 +64,7 @@ if (book) {
   await p.goto(url); await p.waitForFunction(() => window.quest && window.quest.me && window.questBooks, null, { timeout: 60000 });
   ok('the title card says what is now true', /Talk to your ghosts/.test(await p.textContent('#title')));
   await p.click('#startBtn'); await p.waitForFunction(() => window.quest.S.started, null, { timeout: 20000 });
-  await p.evaluate(() => window.questBooks.openBook('check')); await p.waitForSelector('.bk-veil', { timeout: 20000 });
+  await p.evaluate(w => window.questBooks.openBook(w), who); await p.waitForSelector('.bk-veil', { timeout: 20000 });
   const shots = { 0: 'cover', 1: 'preface', 2: 'chapter-1-drawing', 3: 'chapter-1-margin', 5: 'chapter-2-margin', [book.pages.length - 1]: 'plate', [book.pages.length]: 'credits' };
   for (let i = 0; i <= book.pages.length; i++) {
     if (shots[i]) { await p.waitForTimeout(150); await p.screenshot({ path: `${out}/book-${String(i).padStart(2, '0')}-${shots[i]}.png` }); }
@@ -83,11 +81,11 @@ if (book) {
 }
 
 if (flags.has('--clean')) {
-  await rest('semibart_ghost_picks?character=eq.check', { method: 'DELETE' });
-  await rest('semibart_ghost_turns?character=eq.check', { method: 'DELETE' });
-  await rest('semibart_ghost_books?character=eq.check', { method: 'DELETE' });
-  await rest('semibart_book_versions?character=eq.check', { method: 'DELETE' });
-  await rest('semibart_books?character=eq.check', { method: 'DELETE' });
+  await rest('semibart_ghost_picks?character=eq.' + who, { method: 'DELETE' });
+  await rest('semibart_ghost_turns?character=eq.' + who, { method: 'DELETE' });
+  await rest('semibart_ghost_books?character=eq.' + who, { method: 'DELETE' });
+  await rest('semibart_book_versions?character=eq.' + who, { method: 'DELETE' });
+  await rest('semibart_books?character=eq.' + who, { method: 'DELETE' });
   console.log('cleaned: the check account has no picks, turns or book');
 }
 console.log(failed ? `\n${failed} failed` : '\nall ok'); process.exit(failed ? 1 : 0);

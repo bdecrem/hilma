@@ -309,7 +309,7 @@ export async function writeGhostBook(character: string, first: string, study: st
     const book = assemble(work, five, first, study)
     await saveBook(character, book, '(written by the ghosts)', 'ghosts', line)
     await save(character, { status: 'ready', work, error: null })
-    if (character !== 'check') await announce({ kind: 'system', actor: character, room: '', text: `${first}'s five ghosts wrote ${first}'s book: "${book.title}".` }).catch(e => console.error('[semibart/ghost-book] announce', e))
+    if (!/^check\d*$/.test(character)) await announce({ kind: 'system', actor: character, room: '', text: `${first}'s five ghosts wrote ${first}'s book: "${book.title}".` }).catch(e => console.error('[semibart/ghost-book] announce', e))
     return book
   } catch (e) {
     console.error('[semibart/ghost-book]', character, e)
