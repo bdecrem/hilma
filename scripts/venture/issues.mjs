@@ -513,10 +513,13 @@ function printChecks(row, a) {
 
 // ---- The test server, read over ssh (OLA-264, OLA-259): the release that is live, and the request
 // tests' result file. Each read is kept two minutes in the temp folder, so `say` on many tickets asks once.
-const MINI = ['admin@171.66.240.175', 'admin@100.95.51.98']
+// Ola's server is the Studio since Dec 2026 (the name MINI is from when the Mac mini was): the live
+// release, the request tests' results and the update log are read there. The mini still holds an old
+// ~/ola-staging, which until Dec 2 was read as "live" and made every passed check read as "an earlier version".
+const MINI = ['ola@100.100.60.59']
 // OLA-264, Nov 20: on the test server itself (the runner's own runs) ssh to its own addresses is refused
 // (no key to itself), so every pass printed "live version unknown". Here the same command runs locally.
-const HERE = existsSync(`${process.env.HOME}/ola-staging/current`)
+const HERE = existsSync(`${process.env.HOME}/ola-staging/current`) && process.env.USER === 'ola'
 // OLA-278: what decides WORKS (the live release, the request tests' results) is never read from a cache:
 // a file in the temp folder written with the current time and the mini's name passed every test above, so
 // those two are asked fresh at each command (cached: false) and a cache file for them is ignored.
