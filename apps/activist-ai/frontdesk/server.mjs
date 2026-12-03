@@ -1585,6 +1585,12 @@ export function makeFrontDesk(cfg = config()) {
       const where = /^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]$/.test(w) ? ` in ${w}` : ''
       log(`error (${e?.code ?? e?.name ?? 'error'})${where} on ${req.method} ${(req.url ?? '').split('?')[0].slice(0, 120)}`)
       if (res.headersSent) res.destroy()
+      else if (e?.code === 'MACHINE_BUSY' && req.method === 'GET' && req.headers['sec-fetch-dest'] === 'document') {
+        // OLA-588: a page a person opened (an app's address) says so in words and tries again by
+        // itself every 5 seconds; before, the browser showed the raw JSON.
+        res.writeHead(503, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '5', refresh: '5' })
+        res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="5"><title>Opening…</title><style>body{margin:0;padding:48px 20px;background:#f7f0e3;color:#1d1a16;font:18px/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif}main{max-width:560px;margin:0 auto}</style></head><body><main><p>Opening. Ola’s computer is making room for this project; this page opens by itself in a few seconds.</p></main></body></html>')
+      }
       else if (['MACHINE_BUSY', 'CLOSED', 'START_FAILED'].includes(e?.code)) startRefused(res, e)
       else json(res, 500, { error: 'server_error', message: 'Ola’s computer could not do that just now. Nothing was changed.' })
     })
