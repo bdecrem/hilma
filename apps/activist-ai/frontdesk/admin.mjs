@@ -279,6 +279,7 @@ switch (cmd) {
   case 'reopen': {
     // A closed workspace made safe again: a fresh rotation, its container made, left stopped; then open.
     const w = workspace(args[0])
+    if (db.prepare('SELECT deleted_at FROM workspaces WHERE id = ?').get(w.id).deleted_at) fail(`${w.slug} was deleted by its owner: its computer and files are gone, there is nothing to reopen`)
     const r = wsCli('reopen', w.slug)
     if (r.state !== 'stopped') fail(`${w.slug} stays closed: ${r.why ?? r.state}`)
     db.prepare("UPDATE workspaces SET status = 'active' WHERE id = ?").run(w.id)
@@ -774,7 +775,7 @@ switch (cmd) {
       const day = (ms) => new Date(ms).toISOString().slice(0, 10)
       console.log(`person ${p.handle} (${p.display_name}) ${p.status}${p.is_admin ? ' admin' : ''}, ${p.password_set_at ? `password set ${day(p.password_set_at)}` : 'no password'}${p.require_passkey ? ' (asks for the passkey too)' : ''}, ${keys.length} passkey(s)${keys.length ? ': ' + keys.map((k) => `#${k.id} added ${day(k.created_at)}${k.via === 'device' ? ' (another device)' : ''}, last used ${k.last_used_on ?? 'never'}`).join('; ') : ''}${macs.length ? `; Macs: ${macs.map((m) => `#${m.id} ${m.kind} added ${day(m.created_at)}, last used ${day(m.last_used_at)}`).join('; ')}` : ''}`)
     }
-    for (const w of db.prepare('SELECT w.slug, w.name, w.status, t.slug AS team FROM workspaces w JOIN teams t ON t.id = w.team_id ORDER BY w.slug').all()) {
+    for (const w of db.prepare("SELECT w.slug, w.name, CASE WHEN w.deleted_at IS NULL THEN w.status ELSE 'deleted' END AS status, t.slug AS team FROM workspaces w JOIN teams t ON t.id = w.team_id ORDER BY w.slug").all()) {
       const members = db.prepare('SELECT p.handle, m.role FROM memberships m JOIN people p ON p.id = m.person_id JOIN teams t ON t.id = m.team_id WHERE t.slug = ?').all(w.team)
       console.log(`workspace ${w.slug} (${w.name}) ${w.status}, team ${w.team}: ${members.map((m) => `${m.handle} ${m.role}`).join(', ') || 'no members'}`)
     }

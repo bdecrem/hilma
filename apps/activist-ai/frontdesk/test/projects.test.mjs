@@ -7,7 +7,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { test } from 'node:test'
 import { audit, openDb } from '../db.mjs'
-import { createWorkspace, listProjects, slugFor, validProjectName } from '../projects.mjs'
+import { createWorkspace, deleteProject, listProjects, renameProject, slugFor, validProjectName } from '../projects.mjs'
 
 const fresh = () => {
   const db = openDb(mkdtempSync(path.join(os.tmpdir(), 'ola-projects-')))
@@ -69,4 +69,24 @@ test('a person’s projects are listed with the one changed last first; looking 
   const row = listProjects(db, id)[0]
   assert.deepEqual(Object.keys(row).sort(), ['changedAt', 'name', 'role', 'slug', 'team'])
   assert.ok(!Number.isNaN(Date.parse(row.changedAt)))
+})
+
+test('OLA-597: a project is renamed in place; deleted, it is wiped first and then leaves every list, and a wipe that fails leaves it as it was', async () => {
+  const { db, id } = fresh()
+  const a = await createWorkspace(db, { slug: 'tea-ab12cd', name: 'Tea', team: { slug: 'olga-team', name: 'Olga O.' }, ownerId: id, vm: async () => 0 })
+  const b = await createWorkspace(db, { slug: 'jam-ab12cd', name: 'Jam', team: { slug: 'olga-team' }, ownerId: id, vm: async () => 0 })
+  assert.equal(renameProject(db, { id: a.id, name: '  Green tea ', actor: { actor: id } }), 'Green tea')
+  assert.equal(db.prepare('SELECT slug FROM workspaces WHERE name = ?').get('Green tea').slug, 'tea-ab12cd', 'the address stays')
+  assert.throws(() => renameProject(db, { id: a.id, name: 'two\nlines', actor: { actor: id } }), /one line/)
+  // a wipe that fails: nothing changes
+  await assert.rejects(deleteProject(db, { id: b.id, slug: b.slug, actor: { actor: id }, vm: async () => 1 }), /still there/)
+  assert.deepEqual(listProjects(db, id).map((w) => w.name).sort(), ['Green tea', 'Jam'])
+  // deleted: the steps before the wipe may fail, the wipe decides
+  const order = []
+  await deleteProject(db, { id: b.id, slug: b.slug, actor: { actor: id }, before: async () => (order.push('before'), Promise.reject(new Error('could not turn off'))), vm: async (slug) => (order.push(`wipe ${slug}`), 0) })
+  assert.deepEqual(order, ['before', 'wipe jam-ab12cd'])
+  assert.deepEqual(listProjects(db, id).map((w) => w.name), ['Green tea'])
+  const row = db.prepare('SELECT status, deleted_at FROM workspaces WHERE id = ?').get(b.id)
+  assert.ok(row.status === 'closed' && row.deleted_at > 0)
+  assert.deepEqual(db.prepare("SELECT action FROM audit WHERE action LIKE 'workspace_%' ORDER BY id").all().map((x) => x.action), ['workspace_created', 'workspace_created', 'workspace_renamed', 'workspace_deleted'])
 })

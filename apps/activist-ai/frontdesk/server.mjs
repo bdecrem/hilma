@@ -58,7 +58,7 @@ import { tooLargeMessage, validName } from '../web/server/files.mjs'
 import { closeAfter, lingering, readUpTo } from '../web/server/linger.mjs'
 import { derivedThings, isSourceFile, isThingFile, markSiteCopies, otherCount, otherFiles } from '../web/server/project.mjs'
 import { skillsHash } from '../skills/version.mjs'
-import { createWorkspace, makeVm, slugFor, validProjectName, listProjects } from './projects.mjs'
+import { createWorkspace, deleteProject, makeVm, renameProject, slugFor, validProjectName, listProjects } from './projects.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 
@@ -394,7 +394,7 @@ export function makeFrontDesk(cfg = config()) {
       ? db
           .prepare(
             `SELECT w.id, w.slug, w.name, w.status, t.name AS team, m.role FROM workspaces w JOIN teams t ON t.id = w.team_id
-             JOIN memberships m ON m.team_id = w.team_id WHERE m.person_id = ? AND w.slug = ?`,
+             JOIN memberships m ON m.team_id = w.team_id WHERE m.person_id = ? AND w.slug = ? AND w.deleted_at IS NULL`,
           )
           .get(personId, slug)
       : undefined
@@ -527,6 +527,7 @@ export function makeFrontDesk(cfg = config()) {
   }
 
   const creating = new Set() // admins with a new project being made (one at a time each)
+  const deleting = new Set() // projects being deleted now (OLA-597), by slug
 
   async function workspaceRoute(req, res, sess, url, p) {
     const slug = req.headers['x-ola-workspace'] ?? (req.method === 'GET' ? url.searchParams.get('w') : null)
@@ -1554,6 +1555,38 @@ export function makeFrontDesk(cfg = config()) {
           return json(res, 200, { ok: true, was: (await workspaces.turnOff(w.slug)) ? 'on' : 'off' })
         } catch {
           return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
+        }
+      }
+      // OLA-597, the "…" on Your projects: a new name, or the project deleted for good. Its owner only.
+      if ((p === '/api/projects/rename' || p === '/api/projects/delete') && req.method === 'POST') {
+        const body = await readJson(req)
+        const w = membership(sess.personId, body?.slug)
+        if (!w || w.status !== 'active') return json(res, 404, NOT_FOUND)
+        if (w.role !== 'owner') return json(res, 403, { error: 'owner_only', message: `Only this project’s owner can ${p.endsWith('rename') ? 'rename' : 'delete'} it.` })
+        if (p === '/api/projects/rename') {
+          if (!validProjectName(body.name)) return json(res, 400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
+          return json(res, 200, { ok: true, name: renameProject(db, { id: w.id, name: body.name, actor: { actor: sess.personId } }) })
+        }
+        if (deleting.has(w.slug)) return json(res, 429, { error: 'busy', message: 'This project is being deleted. Wait for it.' }, { 'retry-after': '5' })
+        deleting.add(w.slug)
+        try {
+          await deleteProject(db, {
+            id: w.id,
+            slug: w.slug,
+            actor: { actor: sess.personId },
+            before: async () => {
+              await workspaces.turnOff(w.slug, `its owner ${sess.handle}, who deleted the project`).catch(() => {})
+              await sites.unpublish(w.slug).catch(() => {})
+            },
+          })
+          claude.writeGrants()
+          hosted.writeGrants()
+          log(`${w.slug}: deleted by its owner ${sess.handle}`)
+          return json(res, 200, { ok: true })
+        } catch (e) {
+          return json(res, 500, { error: 'not_deleted', message: 'The project could not be deleted. It is still here.', detail: String(e.message ?? e).slice(0, 300) })
+        } finally {
+          deleting.delete(w.slug)
         }
       }
       if (p === '/api/signout' && req.method === 'POST') {

@@ -2001,6 +2001,28 @@ button.thing-action {
   color: var(--ink-2);
   font-size: 15px;
 }
+/* OLA-597: rename and delete, each on a line of its own under the on/off words. */
+.gate-more-row {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+}
+.gate-more-row input {
+  flex: 1 1 220px;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius);
+  padding: 0 var(--s3);
+  font-size: 16px;
+}
+.gate-delete {
+  color: var(--vermilion-text);
+}
 /* OLA-591: the admin's "Ola right now". Lists of plain lines; the only color is the dot and a failure. */
 .now {
   display: flex;

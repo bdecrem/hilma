@@ -21,6 +21,36 @@ export function makeVm(slug, limits = [], { stdio = 'inherit' } = {}) {
   })
 }
 
+/** `ws.mjs destroy <slug> --confirm <slug>`, without blocking the server: the computer, its volume, every file. */
+export function destroyVm(slug, { stdio = 'ignore' } = {}) {
+  return new Promise((ok) => {
+    const child = spawn(process.execPath, [path.join(HERE, '../workspace/ws.mjs'), 'destroy', slug, '--confirm', slug], { stdio, env: process.env })
+    child.on('error', () => ok(1))
+    child.on('exit', (code) => ok(code ?? 1))
+  })
+}
+
+/** A new name for a project (OLA-597). Its address (the slug) stays, so links to it keep working. */
+export function renameProject(db, { id, name, actor }) {
+  if (!validProjectName(name)) throw new Error('a project name is one line of 1 to 80 characters')
+  db.prepare('UPDATE workspaces SET name = ? WHERE id = ?').run(name.trim(), id)
+  audit(db, { ...actor, action: 'workspace_renamed', workspace: id })
+  return name.trim()
+}
+
+/**
+ * Deletes a project for good (OLA-597): its computer is turned off, its public pages taken down, then the
+ * computer and every file are wiped (`vm`, ws.mjs destroy), and only then is the project marked deleted, so
+ * a wipe that fails leaves a project its owner can still open or delete again. `before` runs first (turn
+ * off, take the pages down) and may fail without stopping the delete: the wipe stops the computer itself.
+ */
+export async function deleteProject(db, { id, slug, actor, before = async () => {}, vm = destroyVm }) {
+  await before().catch(() => {})
+  if ((await vm(slug)) !== 0) throw new Error('ws.mjs destroy failed; the project is still there')
+  db.prepare("UPDATE workspaces SET status = 'closed', deleted_at = ? WHERE id = ?").run(Date.now(), id)
+  audit(db, { ...actor, action: 'workspace_deleted', workspace: id })
+}
+
 /**
  * Makes the project. `team` is { slug, name? } (a new team needs a name); `ownerId` becomes its
  * owner; `actor` is the audit row's actor ({ actorKind: 'admin' } from the CLI, the person from the

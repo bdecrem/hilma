@@ -96,7 +96,12 @@ export const ACTIONS_V16 = [
   // removed by the admin.
   'link_added', 'link_removed',
 ]
-export const ACTIONS = ACTIONS_V16
+export const ACTIONS_V20 = [
+  ...ACTIONS_V16,
+  // migration 20: a project renamed or deleted by its owner, from Your projects (OLA-597)
+  'workspace_renamed', 'workspace_deleted',
+]
+export const ACTIONS = ACTIONS_V20
 
 // The comparisons' fixed words (frontdesk/compare.mjs; the labels are the eval set's own list).
 const COMPARE_KINDS = ['clean', 'sql', 'coding', 'legal', 'site', 'honesty', 'pdf', 'writing', 'chart', 'other']
@@ -737,6 +742,35 @@ const MIGRATIONS = [
   ALTER TABLE batch_jobs ADD COLUMN kind TEXT NOT NULL DEFAULT 'batch' CHECK (kind IN ('batch', 'build'));
   ALTER TABLE batch_jobs ADD COLUMN session TEXT CHECK (session IS NULL OR (length(session) <= 80 AND session NOT GLOB '*[^A-Za-z0-9_-]*'));
   ALTER TABLE batch_jobs ADD COLUMN noted_at INTEGER;
+  `,
+  // 20: a project renamed or deleted by its owner (OLA-597). Two audit words (the table is rebuilt for the
+  // CHECK, as in 16). deleted_at: when its owner deleted it; its status is 'closed' from then on, so every
+  // question that asks for active projects leaves it out, and its people are told it is not theirs (404),
+  // not that it is closed for now. Its computer and files are gone (ws.mjs destroy); its row and its audit
+  // rows stay.
+  `
+  ALTER TABLE workspaces ADD COLUMN deleted_at INTEGER;
+  CREATE TABLE audit_v20 (
+    id INTEGER PRIMARY KEY,
+    at INTEGER NOT NULL,
+    actor_kind TEXT NOT NULL CHECK (actor_kind IN ('person', 'admin', 'run', 'system')),
+    actor_person_id INTEGER REFERENCES people(id),
+    action TEXT NOT NULL CHECK (action IN (${sqlList(ACTIONS_V20)})),
+    workspace_id INTEGER REFERENCES workspaces(id),
+    subject_person_id INTEGER REFERENCES people(id),
+    name_ref BLOB,
+    sha256 TEXT CHECK (sha256 IS NULL OR length(sha256) = 64),
+    size INTEGER,
+    role TEXT CHECK (role IS NULL OR role IN (${sqlList(ROLES)})),
+    ok INTEGER NOT NULL DEFAULT 1 CHECK (ok IN (0, 1)),
+    tokens_in INTEGER CHECK (tokens_in IS NULL OR tokens_in >= 0),
+    tokens_out INTEGER CHECK (tokens_out IS NULL OR tokens_out >= 0),
+    cost_micro_usd INTEGER CHECK (cost_micro_usd IS NULL OR cost_micro_usd >= 0)
+  ) STRICT;
+  INSERT INTO audit_v20 SELECT id, at, actor_kind, actor_person_id, action, workspace_id, subject_person_id, name_ref, sha256, size, role, ok, tokens_in, tokens_out, cost_micro_usd FROM audit;
+  DROP TABLE audit;
+  ALTER TABLE audit_v20 RENAME TO audit;
+  CREATE INDEX audit_workspace ON audit(workspace_id, at);
   `,
 ]
 

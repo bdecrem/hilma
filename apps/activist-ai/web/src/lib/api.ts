@@ -269,6 +269,9 @@ export const site = {
 export const projectsApi = {
   on: () => call<{ on: { slug: string; working: boolean }[]; capacity: number }>('/api/projects/on'),
   off: (slug: string) => post<{ ok: boolean; was: 'on' | 'off' }>('/api/projects/off', { slug }),
+  /** OLA-597: a new name, or the project deleted for good. Its owner only. */
+  rename: (slug: string, name: string) => post<{ ok: boolean; name: string }>('/api/projects/rename', { slug, name }),
+  remove: (slug: string) => post<{ ok: boolean }>('/api/projects/delete', { slug }),
 }
 /** The admin's panel (OLA-591): everything happening on Ola's computer now, and turning off any project. */
 export const adminApi = {

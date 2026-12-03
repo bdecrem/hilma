@@ -115,7 +115,7 @@ export function Gate() {
       </Match>
       <Match when={me()}>
         <Notices notices={me()!.notices} />
-        <Projects me={me()!} unknown={!!workspace()} onSignOut={signOut} />
+        <Projects me={me()!} unknown={!!workspace()} onSignOut={signOut} onChanged={() => void refetch()} />
       </Match>
     </Switch>
   )
@@ -620,7 +620,7 @@ function NewProject() {
   )
 }
 
-function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
+function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void; onChanged: () => void }) {
   const roleWords = { owner: 'You run this project', member: 'You work in this project', viewer: 'You can read this project' }
   // OLA-589: which of these projects have their computer on (asked every 4 seconds while this page
   // shows), and a "…" on each row that opens "Turn off".
@@ -631,6 +631,45 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
   const [more, setMore] = createSignal<string | null>(null)
   const [turning, setTurning] = createSignal<string | null>(null)
   const [offProblem, setOffProblem] = createSignal<Problem | null>(null)
+  // OLA-597: the same "…" renames a project or deletes it, for its owner.
+  const [newName, setNewName] = createSignal('')
+  const [sure, setSure] = createSignal(false)
+  const [busy, setBusy] = createSignal<'rename' | 'delete' | null>(null)
+  const openMore = (w: { slug: string; name: string }) => {
+    setOffProblem(null)
+    setSure(false)
+    setNewName(w.name)
+    setMore(more() === w.slug ? null : w.slug)
+  }
+  const rename = async (e: Event, slug: string) => {
+    e.preventDefault()
+    if (!newName().trim() || busy()) return
+    setBusy('rename')
+    setOffProblem(null)
+    try {
+      await projectsApi.rename(slug, newName().trim())
+      setMore(null)
+      props.onChanged()
+    } catch (err) {
+      setOffProblem(problemOf(err, 'The name could not be changed. Try again in a moment.'))
+    } finally {
+      setBusy(null)
+    }
+  }
+  const remove = async (slug: string) => {
+    setBusy('delete')
+    setOffProblem(null)
+    try {
+      await projectsApi.remove(slug)
+      setMore(null)
+      props.onChanged()
+    } catch (err) {
+      setOffProblem(problemOf(err, 'The project could not be deleted. It is still here.'))
+    } finally {
+      setBusy(null)
+      setSure(false)
+    }
+  }
   const turnOff = async (slug: string) => {
     setTurning(slug)
     setOffProblem(null)
@@ -700,7 +739,7 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
                     aria-label={`More for ${w.name}`}
                     title="More"
                     aria-expanded={more() === w.slug}
-                    onClick={() => (setOffProblem(null), setMore(more() === w.slug ? null : w.slug))}
+                    onClick={() => openMore(w)}
                   >
                     <Icon name="more" size={20} />
                   </button>
@@ -727,6 +766,37 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
                           </Show>
                         </>
                       )}
+                    </Show>
+                    <Show when={w.role === 'owner'}>
+                      <form class="gate-more-row" onSubmit={(e) => void rename(e, w.slug)}>
+                        <label class="sr-only" for={`rename-${w.slug}`}>
+                          The project's name
+                        </label>
+                        <input id={`rename-${w.slug}`} type="text" maxlength={80} autocomplete="off" value={newName()} disabled={!!busy()} onInput={(e) => setNewName(e.currentTarget.value)} />
+                        <button type="submit" class="ghost-button" disabled={!!busy() || !newName().trim() || newName().trim() === w.name}>
+                          {busy() === 'rename' ? 'Renaming…' : 'Rename'}
+                        </button>
+                      </form>
+                      <div class="gate-more-row">
+                        <Show
+                          when={sure()}
+                          fallback={
+                            <button type="button" class="ghost-button gate-delete" disabled={!!busy()} onClick={() => setSure(true)}>
+                              Delete project…
+                            </button>
+                          }
+                        >
+                          <p class="gate-more-words">
+                            Delete “{w.name}”? Its files, its conversations and any pages it published are removed, for everyone in the project. This cannot be undone.
+                          </p>
+                          <button type="button" class="ghost-button gate-delete" disabled={!!busy()} onClick={() => void remove(w.slug)}>
+                            {busy() === 'delete' ? 'Deleting…' : 'Delete it for good'}
+                          </button>
+                          <button type="button" class="ghost-button" disabled={!!busy()} onClick={() => setSure(false)}>
+                            Keep it
+                          </button>
+                        </Show>
+                      </div>
                     </Show>
                     <Show when={offProblem()}>{(p) => <GateProblem problem={p()} />}</Show>
                   </div>
