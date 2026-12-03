@@ -101,7 +101,11 @@ case "$CARD" in yes|any|no) ;; *) echo "--card yes, any or no"; exit 2 ;; esac
 [ ${#SAYS[@]} -gt 0 ] || { echo "at least one --say"; exit 2; }
 [ -z "$TYPE_ONLY" ] || [ "$WHERE" = cloud ] || { echo "--type-only is for --where cloud"; exit 2; }
 [ "$PROJECT" = appdriver ] || fail "the made-up person has one project, appdriver (asked for $PROJECT)"
-[ -d "$LIVE" ] || fail "no live release at $LIVE: run this on the test server (the Mac mini)"
+# Ola's server is another machine (the Studio) since Dec 2026: OLA_DRIVE_SSH=<user@host> is where the
+# made-up account is prepared and cleaned up, over ssh. The machine's test turn lives there too and is
+# not taken from here: a drive uses one project's computer, as a person's own request does.
+if [ -n "${OLA_DRIVE_SSH:-}" ]; then export OLA_DRIVE_SSH OLA_DRIVE_NO_TURN=1
+else [ -d "$LIVE" ] || fail "no live release at $LIVE: run this on Ola's server, or name the server with OLA_DRIVE_SSH=<user@host>"; fi
 
 # The machine's test turn, for a run that uses the cloud project's computer (and for every phone run,
 # which boots a simulator): deploys go first. A child of the turn's holder does not queue again.

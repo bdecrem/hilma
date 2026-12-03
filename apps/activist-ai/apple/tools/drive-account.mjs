@@ -10,7 +10,7 @@
 //   node tools/drive-account.mjs cleanup                   its pages taken down, signed out everywhere, its
 //                                                          project's computer stopped
 //
-// Run on the test server (the Mac mini). Prints no secret.
+// Run on Ola's server, or from another Mac with OLA_DRIVE_SSH=<user@host of the server>. Prints no secret.
 import { spawnSync } from 'node:child_process'
 import { randomBytes } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync, chmodSync, mkdirSync } from 'node:fs'
@@ -32,9 +32,32 @@ function liveEnv() {
   }
   return env
 }
+// Ola's server is another machine since the move to the Studio (Dec 2026): OLA_DRIVE_SSH=<user@host>
+// runs the live release's tools there, over ssh (the caller's key, or its forwarded agent). Without
+// it, the tools of a release on this machine, as when the Mac mini was the server.
+const SSH = process.env.OLA_DRIVE_SSH || ''
+const REMOTE = `
+const fs = require('fs'), cp = require('child_process')
+const env = { ...process.env, OLA_HOME: process.env.HOME + '/.ola' }
+for (const l of fs.readFileSync(process.env.HOME + '/.ola/frontdesk.env', 'utf8').split('\\n')) {
+  const m = l.match(/^([A-Z0-9_]+)=(.*)$/)
+  if (m) env[m[1]] = m[2].replace(/^"|"$/g, '')
+}
+const [tool, ...rest] = process.argv.slice(2)
+const r = cp.spawnSync(tool.startsWith('/') ? tool : process.execPath, tool.startsWith('/') ? rest : [tool, ...rest], { env, encoding: 'utf8', timeout: 600000 })
+process.stdout.write(r.stdout || ''); process.stderr.write(r.stderr || ''); process.exit(r.status ?? 1)
+`
+/** Runs one of the live release's tools (or a program by its full path) on Ola's server: { status, stdout, stderr }. */
+function onServer(tool, args) {
+  if (SSH) {
+    const q = [tool, ...args].map((x) => `'${String(x).replace(/'/g, `'\\''`)}'`).join(' ')
+    return spawnSync('ssh', ['-o', 'ConnectTimeout=15', '-o', 'BatchMode=yes', SSH, `cd ~/ola-staging/current/apps/activist-ai && PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin node - ${q}`], { input: REMOTE, encoding: 'utf8', timeout: 660_000 })
+  }
+  if (!existsSync(LIVE)) throw new Error(`the live server's release is not on this machine (${LIVE}): run this on the server, or name it with OLA_DRIVE_SSH=<user@host>`)
+  return tool.startsWith('/') ? spawnSync(tool, args, { encoding: 'utf8', timeout: 600_000 }) : spawnSync(process.execPath, [path.join(LIVE, tool), ...args], { cwd: LIVE, env: liveEnv(), encoding: 'utf8', timeout: 600_000 })
+}
 function live(tool, args, { ok = false } = {}) {
-  if (!existsSync(LIVE)) throw new Error(`the live server's release is not on this machine (${LIVE}): run this on the test server`)
-  const r = spawnSync(process.execPath, [path.join(LIVE, tool), ...args], { cwd: LIVE, env: liveEnv(), encoding: 'utf8', timeout: 600_000 })
+  const r = onServer(tool, args)
   if (r.status !== 0 && !ok) throw new Error(`${tool} ${args[0]}: ${(r.stderr || r.stdout || '').trim().split('\n').pop()}`)
   return (r.stdout || '').trim()
 }
@@ -64,13 +87,13 @@ function emptyProject() {
   let e, started = ''
   const full = Date.now() + 20 * 60_000
   for (let i = 0; i < 12; i++) {
-    const s = spawnSync(process.execPath, [path.join(LIVE, 'workspace/ws.mjs'), 'start', PROJECT], { cwd: LIVE, env: liveEnv(), encoding: 'utf8', timeout: 600_000 })
+    const s = onServer('workspace/ws.mjs', ['start', PROJECT])
     started = (s.stderr || s.stdout || '').trim().split('\n').pop() || ''
     if (s.status !== 0 && /already running; the machine runs at most/.test(started) && Date.now() < full) {
       console.log(`waiting for a free project computer (${started})`)
       spawnSync('/bin/sleep', ['30']); i--; continue
     }
-    e = spawnSync('/usr/local/bin/container', ['exec', `ola-${PROJECT}`, 'sh', '-c', 'find /work -mindepth 1 -maxdepth 1 ! -name project.db ! -name project.db-wal ! -name project.db-shm ! -name .ola -exec rm -rf {} +'], { encoding: 'utf8' })
+    e = onServer('/usr/local/bin/container', ['exec', `ola-${PROJECT}`, 'sh', '-c', 'find /work -mindepth 1 -maxdepth 1 ! -name project.db ! -name project.db-wal ! -name project.db-shm ! -name .ola -exec rm -rf {} +'])
     if (e.status === 0 || !/not running/.test(e.stderr || '')) break
     spawnSync('/bin/sleep', ['5'])
   }

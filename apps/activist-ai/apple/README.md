@@ -84,6 +84,13 @@ the yes card, waits for the answer and reads it from the screen. A picture of ev
 `transcript.json` (each sentence, each card and what was answered, the answer as read from the screen,
 the answer as the app holds it, timings, the build and the bundle it drove) land in `--out`.
 
+**Since Ola's server is the Studio (Dec 2026)** the drive still runs on the Mac mini (the Studio has
+no Xcode), and prepares its made-up person on the Studio over ssh: `OLA_DRIVE_SSH=ola@100.100.60.59`.
+The mini holds no key for the Studio, so the caller lends its own for the length of the run:
+`ssh-agent` + `ssh-add` on the calling Mac, then `ssh -A admin@171.66.240.175 'OLA_DRIVE_SSH=… tools/drive.sh …'`.
+Build the app to drive from a git checkout of the commit (`git -C ~/ola-staging worktree add`), since the
+build stages Ola's skills as committed.
+
 ```bash
 ssh admin@171.66.240.175
 export PATH=/opt/homebrew/bin:/usr/local/bin:$PATH
