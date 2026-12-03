@@ -455,6 +455,28 @@ const server = http.createServer(async (req, res) => {
         machine: { working: 1, capacity: 4 },
         policy: { maxUpload: MAX_UPLOAD_BYTES, searchProvider: 'Brave Search', deleteNotice: 'It is removed from Ola’s computer, and Ola can no longer read it. This cannot be undone. Your own copy, if you have one, is not touched.' },
       })
+    // The admin's panel (OLA-591), with OLA_DEV_PROJECTS=1: a made-up "right now" from the same made-up projects.
+    if (p === '/api/admin/now' && req.method === 'GET') {
+      const t = (min) => new Date(Date.now() - min * 60_000).toISOString()
+      return json(res, 200, {
+        v: 1,
+        at: new Date().toISOString(),
+        machine: { release: 'abcdef012345', upSince: t(95), capacity: 4, memoryFreePercent: 61, diskFreeGb: 314 },
+        computers: [
+          ...[...devOn].map(([slug, working], i) => ({ slug, name: devMore.find((w) => w.slug === slug)?.name ?? slug, team: i === 2 ? 'Lina’s team' : 'Dev', owner: i === 2 ? 'Lina M.' : 'You', state: 'on', usedAt: t(i * 7 + 0.2), working, runs: working ? [{ since: t(12), by: 'You' }] : [], jobs: working ? [{ state: 'running', stage: 'full', since: t(40) }] : [] })),
+          { slug: 'dkit', name: null, team: null, owner: null, state: 'on', usedAt: null, working: false, runs: [], jobs: [] },
+          { slug: 'orbit', name: 'Orbit', team: 'Dev', owner: 'You', state: 'waiting', usedAt: t(0.1), working: false, runs: [], jobs: [] },
+        ],
+        people: [{ handle: 'dev', name: 'You', admin: true, seenAt: t(0) }, { handle: 'lina', name: 'Lina M.', admin: false, seenAt: t(6) }],
+        models: { checkedAt: t(2), list: [{ name: 'inkling', ok: true, checkedAt: t(2), ms: 1319, failingSince: null, said: null }], notChecked: ['draw', 'planner'] },
+        events: [{ at: t(0.5), msg: 'orbit: the machine is full and no running project has been idle for 5 min' }, { at: t(12), msg: 'city-builder: a big build started from the conversation' }, { at: t(31), msg: 'night-sky: stopped after 31 min idle' }],
+      })
+    }
+    if (p === '/api/admin/off' && req.method === 'POST') {
+      let raw = ''
+      for await (const c of req) raw += c
+      return json(res, 200, { ok: true, was: devOn.delete(JSON.parse(raw || '{}').slug) ? 'on' : 'off' })
+    }
     // The Projects page's dots and "Turn off" (OLA-589), with OLA_DEV_PROJECTS=1: made-up projects, on or off in memory.
     if (p === '/api/projects/on' && req.method === 'GET') return json(res, 200, { on: [...devOn].map(([slug, working]) => ({ slug, working })), capacity: 4 })
     if (p === '/api/projects/off' && req.method === 'POST') {

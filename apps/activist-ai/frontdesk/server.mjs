@@ -38,6 +38,7 @@ import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
 import { hostedConfig, makeHosted } from './hosted.mjs'
 import { jobsConfig, makeJobs } from './jobs.mjs'
+import { makeEvents, makeNow } from './now.mjs'
 import { compareConfig, makeCompare } from './compare.mjs'
 import { makeSwitches } from './switches.mjs'
 import { makeFaults } from './faults.mjs'
@@ -216,7 +217,9 @@ export function makeFrontDesk(cfg = config()) {
   const https = cfg.origin.startsWith('https:')
   const originHost = new URL(cfg.origin).host
   const release = releaseVersion()
-  const log = (m) => console.log(JSON.stringify({ t: new Date().toISOString(), event: 'frontdesk', msg: String(m).slice(0, 300) }))
+  // The last lines logged are also kept in memory, for the admin's "right now" (now.mjs).
+  const events = makeEvents()
+  const log = (m) => (events.add(m), console.log(JSON.stringify({ t: new Date().toISOString(), event: 'frontdesk', msg: String(m).slice(0, 300) })))
   // A refused start of something that would leave this machine (Claude, the hosted model, Compare
   // with Claude) is logged by its status and error code only, never its words: before, a refusal
   // left no trace and "it did nothing" could not be traced (OLA-131).
@@ -337,7 +340,10 @@ export function makeFrontDesk(cfg = config()) {
     if (cur.k !== k) (prev = { k: cur.k, n: cur.people.size, people: cur.people }), (cur = { k, people: new Set() })
     return k
   }
-  const seen = (personId) => (roll(), cur.people.add(personId))
+  // When each person last made a request, in memory only: read by the admin's "right now" and by nothing else.
+  const lastSeen = new Map()
+  const seen = (personId) => (roll(), lastSeen.set(personId, Date.now()), cur.people.add(personId))
+  const rightNow = makeNow({ db, workspaces, home: WS_HOME, capacity: cfg.capacity, events, lastSeen })
   const working = (viewer) => (prev.k === roll() - 1 ? prev.n + (prev.people.has(viewer) ? 0 : 1) : 1)
 
   // Transfers in flight (review of 2026-11-16, M5): each holds a host `container exec`.
@@ -1522,6 +1528,25 @@ export function makeFrontDesk(cfg = config()) {
           return json(res, 500, { error: 'not_made', message: 'The project could not be made. Nothing was added.', detail: String(e.message ?? e).slice(0, 300) })
         } finally {
           creating.delete(sess.personId)
+        }
+      }
+      // OLA-591, the admin's panel: everything happening on this machine now (now.mjs), and turning
+      // off any project's computer. Anyone else hears 404, as for the other admin routes.
+      if (p === '/api/admin/now' && req.method === 'GET') {
+        if (!sess.isAdmin) return json(res, 404, NOT_FOUND)
+        return json(res, 200, rightNow.snapshot())
+      }
+      if (p === '/api/admin/off' && req.method === 'POST') {
+        if (!sess.isAdmin) return json(res, 404, NOT_FOUND)
+        const body = await readJson(req)
+        const w = typeof body?.slug === 'string' ? db.prepare("SELECT slug FROM workspaces WHERE slug = ? AND status = 'active'").get(body.slug) : null
+        if (!w) return json(res, 404, NOT_FOUND)
+        try {
+          const was = await workspaces.turnOff(w.slug)
+          log(`${w.slug}: turned off by the admin ${sess.handle}`)
+          return json(res, 200, { ok: true, was: was ? 'on' : 'off' })
+        } catch {
+          return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
         }
       }
       // OLA-589, the Projects page: which of the person's own projects have their computer on, and

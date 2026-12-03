@@ -270,6 +270,11 @@ export const projectsApi = {
   on: () => call<{ on: { slug: string; working: boolean }[]; capacity: number }>('/api/projects/on'),
   off: (slug: string) => post<{ ok: boolean; was: 'on' | 'off' }>('/api/projects/off', { slug }),
 }
+/** The admin's panel (OLA-591): everything happening on Ola's computer now, and turning off any project. */
+export const adminApi = {
+  now: () => call<import('./types.ts').Now>('/api/admin/now'),
+  off: (slug: string) => post<{ ok: boolean; was: 'on' | 'off' }>('/api/admin/off', { slug }),
+}
 export const qualityApi = { get: () => call<import('./types.ts').Quality>('/api/quality') }
 
 export const desk: FrontDesk = {

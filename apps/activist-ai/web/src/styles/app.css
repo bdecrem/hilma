@@ -2001,6 +2001,93 @@ button.thing-action {
   color: var(--ink-2);
   font-size: 15px;
 }
+/* OLA-591: the admin's "Ola right now". Lists of plain lines; the only color is the dot and a failure. */
+.now {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+  max-width: 860px;
+}
+.now-summary {
+  margin: 0;
+  font-size: 17px;
+  color: var(--ink);
+}
+.now-at,
+.now-dim {
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.now-section h2 {
+  margin: 0 0 var(--s3);
+  font-size: var(--fs-section);
+  font-weight: 650;
+}
+.now-none {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.now-row .gate-project {
+  cursor: default;
+}
+.gate.daylight .now-row .gate-project:hover {
+  background: none;
+}
+.now-who {
+  font-weight: 400;
+  color: var(--ink-2);
+  font-size: 15px;
+  margin-left: 6px;
+}
+.now-off {
+  flex: none;
+  margin-right: var(--s5);
+}
+.now-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+.now-lines b {
+  font-weight: 650;
+}
+.now-bad,
+.now-problem {
+  color: var(--vermilion-text);
+}
+.now-problem {
+  margin: 0;
+}
+.now-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 5px;
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.now-events li {
+  display: grid;
+  grid-template-columns: 7.2em 1fr;
+  gap: var(--s3);
+}
+.now-events time {
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.now-raw {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  white-space: pre-wrap;
+  color: var(--ink-2);
+}
 .viewer-note {
   position: fixed;
   left: 50%;

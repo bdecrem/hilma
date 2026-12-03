@@ -632,6 +632,22 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     isAsleep,
     holdBusy,
     touch: (slug) => lastUse.set(slug, Date.now()),
+    /**
+     * The admin's "right now" (now.mjs): every project this front desk knows to be on, turning on or
+     * off, or waiting for a place on a full machine. Slugs and times only.
+     */
+    everything: () => {
+      const up = upNow()
+      const now = Date.now()
+      const waiting = [...refused].filter(([, f]) => now - f.at < 20_000 && f.e?.code === 'MACHINE_BUSY').map(([s]) => s)
+      return [...new Set([...up, ...starting.keys(), ...stopping.keys(), ...waiting])].map((slug) => ({
+        slug,
+        state: stopping.has(slug) ? 'turning off' : up.has(slug) ? 'on' : starting.has(slug) ? 'turning on' : 'waiting',
+        usedAt: Math.max(lastUse.get(slug) ?? 0, lastRun.get(slug) ?? 0) || null,
+        runs: [...(runs.get(slug) ?? [])].map(([sessionID, r]) => ({ since: r.since ?? null, by: runBy.get(`${slug}:${sessionID}`) ?? null })),
+        held: (busy.get(slug) ?? 0) > 0,
+      }))
+    },
     /** OLA-589, the Projects page: which of `slugs` have their computer on, and whether Ola is working in each now. */
     onNow: (slugs) => {
       const up = upNow()

@@ -17,6 +17,7 @@ import { createResource, createSignal, For, Match, onCleanup, Show, Switch } fro
 import { account, desk, DeskError, passkeys, passkeyUsedHere, projectsApi, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
+import { AdminBody } from './Admin.tsx'
 import { Icon, Wordmark } from './Icon.tsx'
 import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
 
@@ -90,6 +91,19 @@ export function Gate() {
       <Match when={me() && deviceAsk()}>
         <Room>
           <DeviceSignIn request={deviceAsk()!} me={me()!} onDone={() => (location.hash = '#/')} />
+        </Room>
+      </Match>
+      <Match when={me() && hash() === '#/admin' && me()!.person.admin}>
+        <Room
+          light
+          wide
+          bar={
+            <a class="ghost-button quiet" href="/#/projects">
+              Your projects
+            </a>
+          }
+        >
+          <AdminBody />
         </Room>
       </Match>
       <Match when={me() && hash() === '#/account'}>
@@ -635,6 +649,11 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
       light
       bar={
         <>
+          <Show when={props.me.person.admin}>
+            <a class="ghost-button quiet" href="#/admin">
+              Admin
+            </a>
+          </Show>
           <a class="ghost-button quiet icon-button" href="#/account" aria-label="Your account" title="Your account">
             <Icon name="gear" size={18} />
           </a>

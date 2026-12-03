@@ -148,6 +148,28 @@ export interface Me {
   devices?: { allowed: boolean; count: number } | null
 }
 
+/** The admin's "right now" (frontdesk/now.mjs, OLA-591). A section that failed is { error }. */
+export interface NowComputer {
+  slug: string
+  name: string | null
+  team: string | null
+  owner: string | null
+  state: 'on' | 'turning on' | 'turning off' | 'waiting'
+  usedAt: string | null
+  working: boolean
+  runs: { since: string | null; by: string | null }[]
+  jobs: { state: string; stage: string; since: string | null }[]
+}
+export interface Now {
+  v: number
+  at: string
+  machine: { release: string | null; upSince: string | null; capacity: number; memoryFreePercent: number | null; diskFreeGb: number | null }
+  computers: NowComputer[]
+  people: { handle: string | null; name: string; admin: boolean; seenAt: string | null }[]
+  models: { checkedAt: string | null; list: { name: string; ok: boolean; checkedAt: string | null; ms: number | null; failingSince: string | null; said: string | null }[]; notChecked: string[] }
+  events: { at: string; msg: string }[]
+}
+
 /** A computer signed in to the person's account (the Mac app, the command line). */
 export interface Device {
   id: number
