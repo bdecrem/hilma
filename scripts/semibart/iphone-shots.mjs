@@ -5,7 +5,12 @@ import { sessionToken, cast } from './check-session.mjs';
 const out = process.argv[2], base = process.argv[3] || 'https://ola.cx';
 const who = cast(base)[0], token = await sessionToken(who, base);
 const b = await webkit.launch();
-for (const [tag, dev] of [['portrait', devices['iPhone 15']], ['landscape', devices['iPhone 15 landscape']]]) {
+// Sideways is NOT Playwright's 'iPhone 15 landscape' (734 x 343): on Bart's iPhone (screenshot, Dec 3) Safari's
+// address bar and tab bar leave the page 271 points of height, so the game is 481 x 271. A sideways
+// keyboard takes about 200 more. The home-screen app (no bars) is the full 852 x 393.
+const sideways = { ...devices['iPhone 15 landscape'], viewport: { width: 852, height: 271 } };
+const homeApp = { ...devices['iPhone 15 landscape'], viewport: { width: 734, height: 393 } };
+for (const [tag, dev] of [['portrait', devices['iPhone 15']], ['landscape', sideways], ['homeapp', homeApp]]) {
   const ctx = await b.newContext({ ...dev });
   await ctx.addCookies([{ name: 'semibart_session', value: token, url: base }]);
   const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
