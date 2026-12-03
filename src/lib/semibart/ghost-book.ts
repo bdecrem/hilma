@@ -37,7 +37,7 @@ const LINES: Record<string, string> = {
   check: 'Check. A test fellow. Studies how small towns decide where the new school goes, and who gets heard.',
 }
 export function workLine(character: string): string | null {
-  return LINES[character] || FELLOWS[character]?.look || null
+  return LINES[character] || (/^check\d+$/.test(character) ? LINES.check : null) || FELLOWS[character]?.look || null
 }
 
 type Plan = { title: string; subtitle: string; preface: string; drawings: string; chapters: { by: string; title: string; brief: string }[] }
