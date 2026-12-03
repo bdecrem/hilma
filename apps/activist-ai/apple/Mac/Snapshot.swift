@@ -62,9 +62,11 @@ enum Snapshot {
       // The sidebar's project switcher (OLA-596): made-up projects, the one changed last first.
       for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
         let w = WhereOlaWorks(store: cloud)
-        w.previewProjects([CloudProject(slug: "city-night2", name: "City builder, night 2"), CloudProject(slug: "pagoda", name: "Pagoda"),
-                           CloudProject(slug: "drawrooms", name: "Drawing rooms"), CloudProject(slug: "studio", name: "On the Studio")])
-        write(Sidebar(store: cloud, whereOla: w).frame(width: 260), size: CGSize(width: 260, height: 420), appearance: appearance, to: dir.appendingPathComponent("mac-runtimes-projects-\(mode).png"), titled: false)
+        let ago = { (h: Double) in Date().addingTimeInterval(-h * 3600) }
+        w.previewProjects([CloudProject(slug: "city-night2", name: "City builder, night 2", changedAt: ago(0.2)), CloudProject(slug: "pagoda", name: "Pagoda", changedAt: ago(1)),
+                           CloudProject(slug: "drawrooms", name: "Drawing rooms", changedAt: ago(4)), CloudProject(slug: "airplane", name: "Paper airplane lab", changedAt: ago(10)),
+                           CloudProject(slug: "studio", name: "On the Studio", changedAt: ago(60))])
+        write(Sidebar(store: cloud, whereOla: w).frame(width: 260), size: CGSize(width: 260, height: 520), appearance: appearance, to: dir.appendingPathComponent("mac-runtimes-projects-\(mode).png"), titled: false)
       }
       // The empty session in each runtime (OLA-207: where it works, and who else sees it).
       for r in [Runtime.cloud, .local] {

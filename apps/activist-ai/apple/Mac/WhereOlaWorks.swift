@@ -82,7 +82,7 @@ final class WhereOlaWorks {
     attachBoth()
   }
 
-  /// Screenshots only: a made-up project list, the first one on screen (OLA-596's sidebar shot).
+  /// Screenshots only: a made-up project list, the first one open (OLA-596's sidebar shot).
   func previewProjects(_ list: [CloudProject]) {
     cloudProjects = list
     if let p = list.first { accountCloud = OlaCloud.config(token: "made-up", project: p.slug) }
@@ -113,17 +113,42 @@ final class WhereOlaWorks {
     }
   }
 
+  /// Brings a runtime on screen: both stores keep their servers (a swap, no restart).
+  private func front(_ r: Runtime) {
+    guard r != shown else { return }
+    LocalSettings.shown = r
+    let front = store.config, back = peer.config
+    store.attach(back, orSaved: false)
+    peer.attach(front, orSaved: false)
+    configureClaude()
+    Task { await refreshCloudHosted() }
+  }
+
+  /// A click on a project in the sidebar (OLA-596; Bart, Dec 2: "we only have one cloud: ola.cx ...
+  /// it should all be one list"): the cloud shows that project, on the conversation used last, as
+  /// the website opens a project. A project with no conversation yet stays on the empty one.
+  func openProject(_ slug: String) {
+    let already = OlaCloud.project(of: accountCloud) == slug
+    if !already { chooseProject(slug) }
+    front(.cloud)
+    let st = store(.cloud)
+    func latest() -> String? { st.sessions.max { $0.updated < $1.updated }?.id }
+    if already, st.selectedID != nil { return }
+    if let id = latest() { st.selectedID = id; return }
+    Task {
+      // The project's computer may have to turn on first: wait for its list, up to half a minute.
+      for _ in 0..<120 {
+        try? await Task.sleep(nanoseconds: 250_000_000)
+        guard OlaCloud.project(of: accountCloud) == slug, store(.cloud) === st, st.selectedID == nil else { return }
+        if let id = latest() { st.selectedID = id; return }
+      }
+    }
+  }
+
   /// Brings a runtime on screen (both stores keep their servers: a swap, no restart), and opens one
   /// of its sessions, or a new one.
   func show(_ r: Runtime, select id: String? = nil) {
-    if r != shown {
-      LocalSettings.shown = r
-      let front = store.config, back = peer.config
-      store.attach(back, orSaved: false)
-      peer.attach(front, orSaved: false)
-      configureClaude()
-      Task { await refreshCloudHosted() }
-    }
+    front(r)
     // A new session asks again what this Mac may use (the hosted model, its picks): a grant or a
     // new pick at the machine shows without a restart (OLA-337).
     if id == nil, r == .local { Task { await refreshHosted() } }

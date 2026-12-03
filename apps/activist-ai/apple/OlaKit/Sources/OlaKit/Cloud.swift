@@ -15,12 +15,15 @@ public struct CloudProject: Equatable, Hashable, Sendable, Identifiable {
   public var name: String
   public var team: String
   public var role: String
+  /// When the project last changed, as the server orders the list (OLA-593); nil from an older server.
+  public var changedAt: Date?
   public var id: String { slug }
-  public init(slug: String, name: String, team: String = "", role: String = "owner") {
+  public init(slug: String, name: String, team: String = "", role: String = "owner", changedAt: Date? = nil) {
     self.slug = slug
     self.name = name
     self.team = team
     self.role = role
+    self.changedAt = changedAt
   }
 }
 
@@ -64,7 +67,9 @@ public enum OlaCloud {
     j["projects"].array.compactMap { p in
       let slug = p["slug"].str
       guard !slug.isEmpty else { return nil }
-      return CloudProject(slug: slug, name: p["name"].string ?? slug, team: p["team"].str, role: p["role"].string ?? "member")
+      let f = ISO8601DateFormatter()
+      f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+      return CloudProject(slug: slug, name: p["name"].string ?? slug, team: p["team"].str, role: p["role"].string ?? "member", changedAt: p["changedAt"].string.flatMap(f.date(from:)))
     }
   }
 

@@ -189,6 +189,12 @@ struct Sidebar: View {
     return out
   }
 
+  /// The cloud project on screen (its slug), when the cloud is listed by project (OLA-596).
+  var openProject: String? {
+    guard let w = whereOla, !w.cloudProjects.isEmpty else { return nil }
+    return OlaCloud.project(of: w.accountCloud)
+  }
+
   func open(_ r: Runtime, _ s: SessionInfo, in st: OlaStore) {
     if st === store { store.selectedID = s.id } else { whereOla?.show(r, select: s.id) }
   }
@@ -196,11 +202,17 @@ struct Sidebar: View {
   /// The list's selection: "<runtime>/<session id>", so a session of either runtime can be chosen.
   var selection: Binding<String?> {
     Binding(get: {
-      guard let id = store.selectedID, let r = store.runtime else { return nil }
+      guard let r = store.runtime else { return nil }
+      // The cloud is a list of projects: the open one is the selection, or one of its conversations
+      // when it has several (they are listed under it).
+      if r == .cloud, let open = openProject, store.sessions.count < 2 || store.selectedID == nil { return "project/\(open)" }
+      guard let id = store.selectedID else { return nil }
       return "\(r.rawValue)/\(id)"
     }, set: { key in
-      guard let key, let slash = key.firstIndex(of: "/"), let r = Runtime(rawValue: String(key[..<slash])) else { return }
+      guard let key, let slash = key.firstIndex(of: "/") else { return }
       let id = String(key[key.index(after: slash)...])
+      if key.hasPrefix("project/") { whereOla?.openProject(id); return }
+      guard let r = Runtime(rawValue: String(key[..<slash])) else { return }
       guard let sec = sections.first(where: { $0.runtime == r }), let s = sec.store.sessions.first(where: { $0.id == id }) else { return }
       open(r, s, in: sec.store)
     })
@@ -217,6 +229,23 @@ struct Sidebar: View {
     }
   }
 
+  func sessionRow(_ r: Runtime, _ s: SessionInfo, in st: OlaStore) -> some View {
+    SessionRow(session: s, running: st.running.contains(s.id), unseen: st.unseen.contains(s.id), needsYou: st.needsYou(s.id), waiting: st.waitingWords(s.id))
+      .tag("\(r.rawValue)/\(s.id)")
+      // Screenshots (no app around the list): the system's selection does not draw off
+      // screen, so the selected row gets the sidebar's selection tone instead.
+      .listRowBackground(whereOla == nil && st === store && store.selectedID == s.id ? RoundedRectangle(cornerRadius: 6).fill(Ola.roomRaised).padding(.horizontal, 10) : nil)
+      .contextMenu {
+        if st === store {
+          Button("Rename\u{2026}") { newTitle = s.title; renaming = s }
+          // A cloud session stays in its project, as on the website (OLA-150).
+          if r != .cloud { Button("Delete\u{2026}", role: .destructive) { deleting = s } }
+        } else {
+          Button("Open") { open(r, s, in: st) }
+        }
+      }
+  }
+
   var list: some View {
     List(selection: whereOla == nil ? .constant(nil) : selection) {
       Button { if whereOla != nil { NewSessionChooser.shared.shown = true } else { store.newSession() } } label: {
@@ -226,27 +255,27 @@ struct Sidebar: View {
       .help("Start a new session, in the cloud or on this Mac (\u{2318}N)")
       ForEach(sections) { sec in
         let r = sec.runtime, st = sec.store
-        Section(isExpanded: Binding(get: { !hidden(r) }, set: { if $0 == hidden(r) { toggle(r) } })) {
-          if r == .cloud, let w = whereOla, !w.cloudProjects.isEmpty { ProjectSwitcher(whereOla: w) }
-          ForEach(st.sessions) { s in
-            SessionRow(session: s, running: st.running.contains(s.id), unseen: st.unseen.contains(s.id), needsYou: st.needsYou(s.id), waiting: st.waitingWords(s.id))
-              .tag("\(r.rawValue)/\(s.id)")
-              // Screenshots (no app around the list): the system's selection does not draw off
-              // screen, so the selected row gets the sidebar's selection tone instead.
-              .listRowBackground(whereOla == nil && st === store && store.selectedID == s.id ? RoundedRectangle(cornerRadius: 6).fill(Ola.roomRaised).padding(.horizontal, 10) : nil)
-              .contextMenu {
-                if st === store {
-                  Button("Rename\u{2026}") { newTitle = s.title; renaming = s }
-                  // A cloud session stays in its project, as on the website (OLA-150).
-                  if r != .cloud { Button("Delete\u{2026}", role: .destructive) { deleting = s } }
-                } else {
-                  Button("Open") { open(r, s, in: st) }
-                }
+        // Opening the Cloud's triangle asks the server for the projects again (Bart, Dec 2).
+        Section(isExpanded: Binding(get: { !hidden(r) }, set: { if $0 == hidden(r) { toggle(r); if $0, r == .cloud { Task { await whereOla?.refreshCloud() } } } })) {
+          if r == .cloud, let w = whereOla, !w.cloudProjects.isEmpty {
+            // One cloud, one list (OLA-596; Bart, Dec 2: "we only have one cloud: ola.cx ... it should
+            // all be one list"): every project, the one changed last first, as the website's Your
+            // projects. A click opens it on the conversation used last. Only the open project, and
+            // only when it has more than one conversation, lists them under its name.
+            ForEach(w.cloudProjects) { p in
+              let isOpen = p.slug == openProject
+              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) })
+                .tag("project/\(p.slug)")
+              if isOpen, st.sessions.count > 1 {
+                ForEach(st.sessions) { s in sessionRow(r, s, in: st).padding(.leading, 14) }
               }
-          }
-          if st.sessions.isEmpty {
-            Text(st.connection == .open ? "No sessions yet." : st.connection == .connecting ? "Connecting\u{2026}" : r == .local ? "Starting\u{2026}" : "Not answering.")
-              .foregroundStyle(.secondary).selectionDisabled()
+            }
+          } else {
+            ForEach(st.sessions) { s in sessionRow(r, s, in: st) }
+            if st.sessions.isEmpty {
+              Text(st.connection == .open ? "No sessions yet." : st.connection == .connecting ? "Connecting\u{2026}" : r == .local ? "Starting\u{2026}" : "Not answering.")
+                .foregroundStyle(.secondary).selectionDisabled()
+            }
           }
         } header: {
           Text(r.label)
@@ -276,35 +305,15 @@ struct Sidebar: View {
 
 }
 
-/// The cloud project on screen, and every other one a click away, in the website's order: the one
-/// changed last first (OLA-596; Bart, Dec 2: "i am not seeing my most recent projects from app.ola.cx").
-/// Before, the sidebar showed only the remembered project and the rest sat in Settings.
-struct ProjectSwitcher: View {
-  var whereOla: WhereOlaWorks
+/// A project in the sidebar's Cloud list (OLA-596): its name and when it last changed, drawn as a
+/// session's row is, so the cloud and this Mac read as two lists of the same kind.
+struct ProjectRow: View {
+  var project: CloudProject
+  var running: Bool = false
+  var needsYou: Bool = false
   var body: some View {
-    let current = OlaCloud.project(of: whereOla.accountCloud)
-    let name = whereOla.cloudProjects.first { $0.slug == current }?.name ?? "Choose a project"
-    Menu {
-      ForEach(whereOla.cloudProjects) { p in
-        Button { whereOla.chooseProject(p.slug) } label: {
-          if p.slug == current { Label(p.name, systemImage: "checkmark") } else { Text(p.name) }
-        }
-      }
-    } label: {
-      HStack(spacing: 6) {
-        Image(systemName: "folder")
-        Text(name).lineLimit(1).truncationMode(.tail)
-        Spacer(minLength: 4)
-        Image(systemName: "chevron.up.chevron.down").font(.system(size: 9, weight: .semibold)).foregroundStyle(.secondary)
-      }
-      .foregroundStyle(Ola.onRoom)
-      .contentShape(Rectangle())
-    }
-    .menuStyle(.button)
-    .buttonStyle(.plain)
-    .menuIndicator(.hidden)
-    .selectionDisabled()
-    .help("Your projects on app.ola.cx, the one changed last first")
+    SessionRow(session: SessionInfo(id: project.slug, title: project.name, created: project.changedAt ?? .distantPast, updated: project.changedAt ?? .distantPast),
+               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil)
   }
 }
 
@@ -323,6 +332,8 @@ struct SessionRow: View {
   var needsYou: Bool
   /// "Needs your yes" or "Waits for your answer" (OLA-321).
   var waiting: String? = nil
+  /// false for a project whose server sent no date.
+  var showsTime = true
 
   var body: some View {
     HStack(alignment: .firstTextBaseline, spacing: 6) {
@@ -340,7 +351,7 @@ struct SessionRow: View {
       }
       .frame(width: needsYou || running || unseen ? 10 : 0, height: 8)
       .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
-      Text(running ? "now" : shortTime(session.updated)).font(.system(size: Metrics.meta)).foregroundStyle(.secondary).monospacedDigit()
+      if showsTime || running { Text(running ? "now" : shortTime(session.updated)).font(.system(size: Metrics.meta)).foregroundStyle(.secondary).monospacedDigit() }
     }
     .help(session.title)
   }
