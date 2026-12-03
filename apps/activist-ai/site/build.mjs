@@ -214,7 +214,7 @@ function landing(alt = HERO) {
     <p>Hi. This is something I’m building for friends, community groups and researchers.</p>
     <p>Most of you don’t love Big Tech, and you think hard about where your data goes. So I’ve built an AI agent that runs on its own machine, just for this. It builds code, websites and data analysis. You decide what data you give it, and it runs on open models, so none of it goes to an AI company.</p>
     <p>You’ll always know where your stuff is and what’s happening to it, and you can see all of it and delete it anytime. <a href="/architecture">Here’s how it works.</a></p>
-    <p>We’re starting small, but we think the idea is pretty big: AI that works for the people doing work that matters, and answers to them. The first group starts in December.</p>
+    <p>We’re starting small, but we think the idea is pretty big: AI that works for the people doing work that matters, and answers to them.</p>
     ${signature()}
     <div class="act">${btn('Ask to join', MAILTO)}<small>or write to <a href="${MAILTO}">bart@ola.cx</a></small></div>
     <p class="apps"><a href="${BASE}web/index.html">On the web</a> · <a href="${BASE}mac/index.html">for Mac</a> · <a href="${BASE}iphone/index.html">for iPhone</a></p>
