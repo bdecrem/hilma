@@ -265,6 +265,11 @@ export const site = {
     post<null>(`/oc/api/session/${encodeURIComponent(sessionID)}/permission/${encodeURIComponent(requestID)}/reply`, a),
 }
 /** The Quality page (admins only). */
+/** The Projects page (OLA-589): which of the person's projects have their computer on, and turning one off. */
+export const projectsApi = {
+  on: () => call<{ on: { slug: string; working: boolean }[]; capacity: number }>('/api/projects/on'),
+  off: (slug: string) => post<{ ok: boolean; was: 'on' | 'off' }>('/api/projects/off', { slug }),
+}
 export const qualityApi = { get: () => call<import('./types.ts').Quality>('/api/quality') }
 
 export const desk: FrontDesk = {

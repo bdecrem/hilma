@@ -34,10 +34,7 @@ const READS_PER_PROMPT = 200
 // long after: no longer activity (a stuck or lying opencode does not hold the VM).
 const CANCEL_GRACE_MS = 60_000
 // A running project unused this long may be stopped to make room for one a person is opening (OLA-412).
-// 20 seconds since Dec 2 (was 5 minutes): Bart opened the demo apps one after another and the fifth
-// waited behind four he had only looked at. A stopped project wakes on its next request, and one
-// with a run executing or a transfer under way is never stopped, so the cost is a short wake.
-export const ROOM_IDLE_MS = 20_000
+export const ROOM_IDLE_MS = 5 * 60_000
 // What the page shows on a run stopped at the ceiling (GET /api/runs).
 export const ceilingMessage = (minutes) =>
   `Ola stopped this after ${minutes >= 60 && minutes % 60 === 0 ? `${minutes / 60} hour${minutes === 60 ? '' : 's'}` : minutes < 1 ? `${Math.round(minutes * 60)} seconds` : `${Math.round(minutes * 10) / 10} minutes`}: that is the longest one request may run, so that no request can hold Ola’s computer for good. What it finished is in the folder. Ask again to carry on, in smaller steps.`
@@ -142,7 +139,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
 
   // OLA-412: a person waits for a slot only while every running project is really in use. When the
   // machine is full, the running project of this front desk that has gone longest without a request
-  // or a run, at least roomIdleMs (20 seconds), with no transfer under
+  // or a run, at least roomIdleMs (5 minutes, the update's park threshold), with no transfer under
   // way and nothing executing in it, is stopped the idle stop's way (its next request wakes it), and
   // the start is tried once more. Before, a new project waited up to 30 minutes behind idle ones.
   let making = null
@@ -166,7 +163,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
           return true
         } catch {}
       }
-      log(`${slug}: the machine is full and no running project has been idle for ${Math.round(roomIdleMs / 1000)} s`)
+      log(`${slug}: the machine is full and no running project has been idle for ${Math.round(roomIdleMs / 60_000)} min`)
       return false
     })()
     try {
@@ -316,6 +313,19 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
       .finally(() => stopping.delete(slug))
     stopping.set(slug, p)
     return p
+  }
+  // The running projects, asked of the machine at most every 2 seconds (the Projects page asks often).
+  const upCache = { at: 0, set: new Set() }
+  function upNow() {
+    if (Date.now() - upCache.at > 2000) {
+      try {
+        upCache.set = new Set(runningIds())
+      } catch {
+        upCache.set = new Set()
+      }
+      upCache.at = Date.now()
+    }
+    return upCache.set
   }
   let sweeping = false
   async function sweep() {
@@ -622,6 +632,23 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     isAsleep,
     holdBusy,
     touch: (slug) => lastUse.set(slug, Date.now()),
+    /** OLA-589, the Projects page: which of `slugs` have their computer on, and whether Ola is working in each now. */
+    onNow: (slugs) => {
+      const up = upNow()
+      return slugs.filter((s) => up.has(s) && !stopping.has(s)).map((slug) => ({ slug, working: (runs.get(slug)?.size ?? 0) > 0 || (busy.get(slug) ?? 0) > 0 }))
+    },
+    /**
+     * OLA-589: a person turns their project's computer off. Stopped the idle stop's way: nothing is
+     * deleted, and the project's next request turns it on again. False when it was already off.
+     */
+    turnOff: async (slug) => {
+      if (stopping.has(slug)) return stopping.get(slug).then(() => true)
+      upCache.at = 0
+      if (!upNow().has(slug)) return false
+      await sleep(slug, 'turned off by a person, from the Projects page', 'turn off')
+      upCache.at = 0
+      return true
+    },
     /** Runs stopped at the ceiling in the last 24 hours, and how many sessions are executing. */
     runsOf: (slug) => ({
       executing: runs.get(slug)?.size ?? 0,

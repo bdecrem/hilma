@@ -15,6 +15,13 @@ const PATHS: Record<string, () => JSX.Element> = {
       <path d="M8 9h5M8 12h5M8 15h3" />
     </>
   ),
+  more: () => (
+    <>
+      <circle cx="4.5" cy="10" r="0.9" fill="currentColor" />
+      <circle cx="10" cy="10" r="0.9" fill="currentColor" />
+      <circle cx="15.5" cy="10" r="0.9" fill="currentColor" />
+    </>
+  ),
   chart: () => <path d="M3.5 3.5v13h13M7 13.5V10M10 13.5V7M13 13.5V9.5" />,
   image: () => (
     <>

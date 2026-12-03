@@ -1940,6 +1940,67 @@ button.thing-action {
   color: var(--ink-2);
   font-size: 15px;
 }
+/* OLA-589: a project whose computer is on carries a dot that breathes; "…" opens what can be done. */
+.gate-row-line {
+  display: flex;
+  align-items: center;
+}
+.gate-row-line .gate-project {
+  flex: 1;
+  min-width: 0;
+}
+.gate-more {
+  flex: none;
+  margin-right: var(--s3);
+}
+.on-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  vertical-align: 1px;
+  animation: on-dot 2.4s ease-in-out infinite;
+}
+.on-dot.working {
+  animation-duration: 0.9s;
+}
+@keyframes on-dot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--vermilion) 45%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--vermilion) 0%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .on-dot {
+    animation: none;
+  }
+}
+.gate-project-on {
+  color: var(--vermilion-text);
+}
+.gate-on-count {
+  margin: 0 0 var(--s3);
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.gate-more-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3) var(--s4);
+  padding: 0 var(--s5) var(--s4);
+}
+.gate-more-words {
+  flex: 1 1 280px;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 15px;
+}
 .viewer-note {
   position: fixed;
   left: 50%;

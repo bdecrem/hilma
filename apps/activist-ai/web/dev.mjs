@@ -36,6 +36,9 @@ import { makeFaults } from '../frontdesk/faults.mjs'
 import { ACCEPTABLE_USE, folderCtx, makeSites, sitesConfig } from '../frontdesk/sites.mjs'
 import { startFakeVercel } from './server/fake-vercel.mjs'
 const fixtureName = fixture.project.name
+// OLA_DEV_PROJECTS=1: more made-up projects on the Projects page, some with their computer on.
+const devMore = process.env.OLA_DEV_PROJECTS === '1' ? [{ slug: 'night-sky', name: 'Night sky', team: 'Dev', role: 'owner' }, { slug: 'city-builder', name: 'City builder', team: 'Dev', role: 'owner' }, { slug: 'reading-group', name: 'Reading group', team: 'Lina’s team', role: 'viewer' }] : []
+const devOn = new Map(process.env.OLA_DEV_PROJECTS === '1' ? [['night-sky', false], ['city-builder', true], ['reading-group', false]] : [])
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const AI = path.join(HERE, '..')
@@ -448,10 +451,18 @@ const server = http.createServer(async (req, res) => {
       return json(res, 200, {
         person: { handle: 'dev', name: 'You', ...(devRole === 'owner' ? { admin: true } : {}) },
         csrf: 'dev',
-        workspaces: [{ slug: 'dev', name: fixtureName, team: 'Dev', role: devRole === 'member' ? 'member' : 'owner' }],
+        workspaces: [{ slug: 'dev', name: fixtureName, team: 'Dev', role: devRole === 'member' ? 'member' : 'owner' }, ...devMore],
         machine: { working: 1, capacity: 4 },
         policy: { maxUpload: MAX_UPLOAD_BYTES, searchProvider: 'Brave Search', deleteNotice: 'It is removed from Ola’s computer, and Ola can no longer read it. This cannot be undone. Your own copy, if you have one, is not touched.' },
       })
+    // The Projects page's dots and "Turn off" (OLA-589), with OLA_DEV_PROJECTS=1: made-up projects, on or off in memory.
+    if (p === '/api/projects/on' && req.method === 'GET') return json(res, 200, { on: [...devOn].map(([slug, working]) => ({ slug, working })), capacity: 4 })
+    if (p === '/api/projects/off' && req.method === 'POST') {
+      let raw = ''
+      for await (const c of req) raw += c
+      const body = JSON.parse(raw || '{}')
+      return json(res, 200, { ok: true, was: devOn.delete(body.slug) ? 'on' : 'off' })
+    }
     if (p === '/api/signout' && req.method === 'POST') return json(res, 200, { ok: true })
     // Settings and Data, as the front desk serves them: the web choice in memory, the project
     // database through the real ola-db (../workspace/ola-db) on the dev folder.

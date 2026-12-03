@@ -14,7 +14,7 @@
 // straight from the click (Safari requires that); the passkey after a right password is its own click.
 // Nothing asks the browser for a passkey on page load.
 import { createResource, createSignal, For, Match, onCleanup, Show, Switch } from 'solid-js'
-import { account, desk, DeskError, passkeys, passkeyUsedHere, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
+import { account, desk, DeskError, passkeys, passkeyUsedHere, projectsApi, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
 import { Icon, Wordmark } from './Icon.tsx'
@@ -608,6 +608,28 @@ function NewProject() {
 
 function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
   const roleWords = { owner: 'You run this project', member: 'You work in this project', viewer: 'You can read this project' }
+  // OLA-589: which of these projects have their computer on (asked every 4 seconds while this page
+  // shows), and a "…" on each row that opens "Turn off".
+  const [state, { refetch: again }] = createResource(() => projectsApi.on().catch(() => null))
+  const timer = setInterval(() => document.visibilityState === 'visible' && void again(), 4000)
+  onCleanup(() => clearInterval(timer))
+  const onOf = (slug: string) => state.latest?.on.find((x) => x.slug === slug)
+  const [more, setMore] = createSignal<string | null>(null)
+  const [turning, setTurning] = createSignal<string | null>(null)
+  const [offProblem, setOffProblem] = createSignal<Problem | null>(null)
+  const turnOff = async (slug: string) => {
+    setTurning(slug)
+    setOffProblem(null)
+    try {
+      await projectsApi.off(slug)
+      setMore(null)
+    } catch (e) {
+      setOffProblem(e instanceof DeskError ? e.problem : { text: 'Ola’s computer did not answer. Try again in a moment.', detail: String(e) })
+    } finally {
+      await again()
+      setTurning(null)
+    }
+  }
   return (
     <Room
       light
@@ -631,16 +653,65 @@ function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void }) {
         <GateProblem problem={{ text: props.me.workspaces.length ? 'That project is not one of yours, or it is closed. Here are the ones you can open.' : 'That project is not one of yours, or it is closed.', detail: null }} />
       </Show>
       <Show when={props.me.workspaces.length} fallback={<p class="gate-lede">You are signed in, but no project is shared with you yet. Bart will add you to one.</p>}>
+        <Show when={state.latest?.on.length}>
+          <p class="gate-on-count">
+            <span class="on-dot" aria-hidden="true" /> {state.latest!.on.length === 1 ? '1 project is on' : `${state.latest!.on.length} projects are on`}. Ola runs up to {state.latest!.capacity} at a time, for everyone together.
+          </p>
+        </Show>
         <ul class="gate-projects">
           <For each={props.me.workspaces}>
             {(w) => (
-              <li>
-                <a class="gate-project" href={`?w=${encodeURIComponent(w.slug)}#/`}>
-                  <span class="gate-project-name">{w.name}</span>
-                  <span class="gate-project-meta">
-                    {w.team} · {roleWords[w.role]}
-                  </span>
-                </a>
+              <li class="gate-row" classList={{ on: !!onOf(w.slug) }}>
+                <div class="gate-row-line">
+                  <a class="gate-project" href={`?w=${encodeURIComponent(w.slug)}#/`}>
+                    <span class="gate-project-name">
+                      <Show when={onOf(w.slug)}>
+                        <span class="on-dot" classList={{ working: onOf(w.slug)!.working }} aria-hidden="true" />
+                      </Show>
+                      {w.name}
+                    </span>
+                    <span class="gate-project-meta">
+                      {w.team} · {roleWords[w.role]}
+                      <Show when={onOf(w.slug)}>{(o) => <span class="gate-project-on"> · {o().working ? 'On, Ola is working' : 'On'}</span>}</Show>
+                    </span>
+                  </a>
+                  <button
+                    type="button"
+                    class="ghost-button quiet icon-button gate-more"
+                    aria-label={`More for ${w.name}`}
+                    title="More"
+                    aria-expanded={more() === w.slug}
+                    onClick={() => (setOffProblem(null), setMore(more() === w.slug ? null : w.slug))}
+                  >
+                    <Icon name="more" size={20} />
+                  </button>
+                </div>
+                <Show when={more() === w.slug}>
+                  <div class="gate-more-panel">
+                    <Show
+                      when={onOf(w.slug)}
+                      fallback={<p class="gate-more-words">This project is off. It turns on when you open it.</p>}
+                    >
+                      {(o) => (
+                        <>
+                          <p class="gate-more-words">
+                            {o().working ? 'Ola is working in this project. Turning it off stops that work. ' : ''}
+                            Your files stay. The project turns on again when you open it.
+                          </p>
+                          <Show
+                            when={w.role !== 'viewer'}
+                            fallback={<p class="gate-more-words">You can read this project, so only its owner can turn it off.</p>}
+                          >
+                            <button type="button" class="ghost-button" disabled={turning() === w.slug} onClick={() => void turnOff(w.slug)}>
+                              {turning() === w.slug ? 'Turning off…' : 'Turn off'}
+                            </button>
+                          </Show>
+                        </>
+                      )}
+                    </Show>
+                    <Show when={offProblem()}>{(p) => <GateProblem problem={p()} />}</Show>
+                  </div>
+                </Show>
               </li>
             )}
           </For>

@@ -1524,6 +1524,23 @@ export function makeFrontDesk(cfg = config()) {
           creating.delete(sess.personId)
         }
       }
+      // OLA-589, the Projects page: which of the person's own projects have their computer on, and
+      // "Turn off" for one of them. Never another person's project: both go by membership.
+      if (p === '/api/projects/on' && req.method === 'GET') {
+        const mine = db.prepare("SELECT w.slug FROM memberships m JOIN workspaces w ON w.team_id = m.team_id WHERE m.person_id = ? AND w.status = 'active'").all(sess.personId).map((r) => r.slug)
+        return json(res, 200, { on: workspaces.onNow(mine), capacity: cfg.capacity })
+      }
+      if (p === '/api/projects/off' && req.method === 'POST') {
+        const body = await readJson(req)
+        const w = membership(sess.personId, body?.slug)
+        if (!w || w.status !== 'active') return json(res, 404, NOT_FOUND)
+        if (w.role !== 'owner' && w.role !== 'member') return json(res, 403, { error: 'read_only', message: 'You can read this project, but not turn its computer off. Ask its owner.' })
+        try {
+          return json(res, 200, { ok: true, was: (await workspaces.turnOff(w.slug)) ? 'on' : 'off' })
+        } catch {
+          return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
+        }
+      }
       if (p === '/api/signout' && req.method === 'POST') {
         auth.signOut(sess)
         return json(res, 200, { ok: true }, { 'set-cookie': auth.clearCookie })
@@ -1585,12 +1602,6 @@ export function makeFrontDesk(cfg = config()) {
       const where = /^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]$/.test(w) ? ` in ${w}` : ''
       log(`error (${e?.code ?? e?.name ?? 'error'})${where} on ${req.method} ${(req.url ?? '').split('?')[0].slice(0, 120)}`)
       if (res.headersSent) res.destroy()
-      else if (e?.code === 'MACHINE_BUSY' && req.method === 'GET' && req.headers['sec-fetch-dest'] === 'document') {
-        // OLA-588: a page a person opened (an app's address) says so in words and tries again by
-        // itself every 5 seconds; before, the browser showed the raw JSON.
-        res.writeHead(503, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'retry-after': '5', refresh: '5' })
-        res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="5"><title>Opening…</title><style>body{margin:0;padding:48px 20px;background:#f7f0e3;color:#1d1a16;font:18px/1.5 ui-sans-serif,system-ui,-apple-system,sans-serif}main{max-width:560px;margin:0 auto}</style></head><body><main><p>Opening. Ola’s computer is making room for this project; this page opens by itself in a few seconds.</p></main></body></html>')
-      }
       else if (['MACHINE_BUSY', 'CLOSED', 'START_FAILED'].includes(e?.code)) startRefused(res, e)
       else json(res, 500, { error: 'server_error', message: 'Ola’s computer could not do that just now. Nothing was changed.' })
     })
