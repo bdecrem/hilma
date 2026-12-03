@@ -704,7 +704,7 @@ async function entrance() {
   await q.say('you', 'There is a broom. Of course there is.');
 }
 q.hooks.seminarEnter.push(() => {
-  if (!q.me) return null;
+  if (!q.me || S.sem.gong) return null;   // gong time (gong.js): no mess, no mic
   return fetch('/api/semibart/seminar', { credentials: 'same-origin' }).then(r => r.json()).then(d => {
     if (!d || !d.wreck) return null;
     pendingWreck = d.wreck;
@@ -802,6 +802,7 @@ async function play(script) {
 }
 async function grabMic() {
   if (fw.busy) return;
+  if (S.sem.gong) { await q.say('you', 'The gong has the floor.'); return; }
   if (FX.persist) { await q.say('you', 'Not in this mess. Somebody has to sweep up first.'); return; }
   if (S.sem.wild || S.sem.gone.size || fw.done) { await q.say('you', "I think I've done enough for one seminar."); return; }
   if (!q.me) { await q.say('you', 'I should sign in before I start anything.'); return; }

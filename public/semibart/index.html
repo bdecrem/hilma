@@ -1277,10 +1277,10 @@ async function enterSeminar() {
   S.door = MAP.find(h => h.seminar);
   // a hook may find the room as somebody left it (flamewar.js: the mess after the chaos); it answers with how to play the entrance
   const ahead = HOOKS.seminarEnter.map(f => { try { return Promise.resolve(f()).catch(() => null); } catch (e) { return null; } });
-  await say('you', 'The seminar. Everybody is in there.');
+  if (!S.sem.gong) await say('you', 'The seminar. Everybody is in there.');   // gong.js: gong time, straight in
   SFX.creak();
   await fadeTo(true);
-  const takeover = (await Promise.all(ahead)).find(x => typeof x === 'function');
+  const got = await Promise.all(ahead), takeover = got.find(x => typeof x === 'function' && x.first) || got.find(x => typeof x === 'function');
   S.scene = 'room'; S.room = 'seminar'; S.x = 30; S.y = 132; S.face = 1; S.path = [];
   await fadeTo(false);
   await walkTo([{ x: 66, y: 134 }]);
@@ -2491,7 +2491,7 @@ function person(slug, x, y, opts) {
   bust(o, x, y, { talk, blink: !!opts.asleep || (!calm && (now + slug.length) % 4.3 < 0.13), down: !!opts.down });
 }
 window.quest = { S, hit, run, doAction, MAP, ROOM, start, hot: hotspots, world, L, DIRECTORY, openWho, goFind, STUDIES,
-  say, wait, choose, skipLine, walkTo, SFX, PEOPLE, FELLOWS, LOOKS, placeOf, PlaceOf, hooks: HOOKS, me: undefined,
+  say, wait, choose, skipLine, walkTo, SFX, abort: abortScript, enterSeminar, standUp, PEOPLE, FELLOWS, LOOKS, placeOf, PlaceOf, hooks: HOOKS, me: undefined,
   occupants: k => k === 'bart' ? ['bart'] : PEOPLE[k] ? [k].concat(PEOPLE[k].mates || []) : [],
   oaks: OAKS, setMute: m => { audio(); setMute(!!m); }, isMuted: () => muted, fullscreen, lookOf: lookFor,
   sound: () => { audio(); return { ac: AC, master }; },

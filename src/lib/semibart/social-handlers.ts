@@ -13,6 +13,7 @@ import { MAX_COMMENT, runFlamewar } from './flamewar'
 import { getWreck, sweepWreck } from './seminar'
 import { runGhostChat } from './ghosts'
 import { canPickIn, rosterGhost, setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
+import { gongForFeed, leave as leaveGong, ring as ringGong, room as gongRoom, say as gongSay, type Recent } from './gong'
 
 const json = (body: unknown, status = 200, cache = 'no-store') =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': cache } })
@@ -60,8 +61,12 @@ export const desk: Handler = guarded(async req => {
 /** GET ?after=ID -> { events }: announcements newer than that id (0: the last few of today).
  *  Every open tab polls this, so the CDN holds each answer for a few seconds. */
 export const events: Handler = guarded(async req => {
-  const after = Math.max(0, Math.floor(Number(new URL(req.url).searchParams.get('after')) || 0))
-  return json({ events: await eventsAfter(after) }, 200, 'public, max-age=0, s-maxage=4, stale-while-revalidate=8')
+  const url = new URL(req.url)
+  const after = Math.max(0, Math.floor(Number(url.searchParams.get('after')) || 0))
+  // the live gong, if any: ch=check is the check accounts' own gong (gong.ts), asked for only by their games
+  const channel = url.searchParams.get('ch') === 'check' ? 'check' : 'room'
+  const [evs, gong] = await Promise.all([eventsAfter(after), gongForFeed(channel)])
+  return json({ events: evs, gong }, 200, 'public, max-age=0, s-maxage=4, stale-while-revalidate=8')
 })
 
 /** GET -> { personas: { mary: { look, come, hello, lines, doing } } }: only what differs from the game. */
@@ -193,3 +198,28 @@ export const seminar: Handler = guarded(async req => {
   if (swept && user.character !== 'check') await announce({ kind: 'system', actor: user.character, room: 'seminar', text: `${first(user.name)} swept up the seminar room. Mostly.`, quietMinutes: 30 }).catch(e => console.error('[semibart/social] announce', e))
   return json({ swept })
 })
+
+/** The gong in the seminar room (gong.ts). Signed in only, never cached.
+ *  GET ?after=ID -> { gong, people, lines }: the room for a game standing in it (marks the asker there).
+ *  POST { action: 'ring' } -> { gong } or { say }; { action: 'say', text, recent: [{ who, text }] } -> { id };
+ *  { action: 'leave' } -> { ok }. Whether a ghost answers a line is worked out after answering (`later`). */
+export async function gong(req: Request, later: (work: () => Promise<void>) => void): Promise<Response> {
+  return guarded(async req => {
+    const user = await sessionUser(req)
+    if (!user) return json({ error: 'Sign in first.', say: 'I should sign in first.' }, 401)
+    if (req.method === 'GET') return json(await gongRoom(user, Math.max(0, Math.floor(Number(new URL(req.url).searchParams.get('after')) || 0))))
+    if (req.method !== 'POST') return json({ error: 'Method not allowed.' }, 405)
+    const b = await readBody(req)
+    if (b.action === 'ring') { const r = await ringGong(user); const { status, ...body } = r; return json(body, status) }
+    if (b.action === 'leave') { await leaveGong(user); return json({ ok: true }) }
+    if (b.action === 'say') {
+      const recent: Recent[] = (Array.isArray(b.recent) ? b.recent : []).slice(-8)
+        .filter((r): r is Recent => !!r && typeof r === 'object' && typeof (r as Recent).text === 'string')
+        .map(r => ({ who: String(r.who || '').slice(0, 40), text: r.text.slice(0, 200) }))
+      const r = await gongSay(user, typeof b.text === 'string' ? b.text : '', recent)
+      if (r.later) later(r.later)
+      return r.error ? json({ error: r.error }, r.status) : json({ id: r.id })
+    }
+    return json({ error: 'Unknown action.' }, 400)
+  })(req)
+}

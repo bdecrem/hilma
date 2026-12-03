@@ -43,22 +43,44 @@ css.textContent = `
 #tk .tk-run .sys { color: var(--hot); }
 #tk .tk-run .old { color: #b9b2a0; }
 #tk .tk-run i { font-style: normal; color: var(--choice); padding: 0 1.6cqw; }
+#tk .tk-gong { position: absolute; inset: 0; display: flex; align-items: center; gap: 1.6cqw; padding-left: 1.2cqw; background: rgba(8, 7, 5, 0.96); color: var(--hot); font-size: 2.5cqw; white-space: nowrap; pointer-events: auto; }
+#tk .tk-gong[hidden] { display: none; }
+#tk .tk-gong span { min-width: 0; overflow: hidden; text-overflow: clip; }
+#tk .tk-gong button { flex: none; height: 100%; aspect-ratio: 1; display: grid; place-items: center; background: var(--hot); color: #000; }
+#tk .tk-gong button:hover, #tk .tk-gong button:focus-visible { background: #fff; outline: none; }
+#tk .tk-gong svg { width: 58%; height: 58%; display: block; }
+#tk.gong .tk-strip { transform: none; }
 @media (prefers-reduced-motion: reduce) { #tk, #tk .tk-strip { transition: none; } }
 `;
 document.head.appendChild(css);
 const ICON = {
   wire: 'M1 1h1v1H1zM0 2h1v4H0zM1 6h1v1H1zM3 2h1v1H3zM2 3h1v2H2zM3 5h1v1H3zM5 3h2v2H5zM5 6h2v3H5zM4 9h4v1H4zM8 2h1v1H8zM9 3h1v2H9zM8 5h1v1H8zM10 1h1v1h-1zM11 2h1v4h-1zM10 6h1v1h-1z',
-  who: 'M3 1h4v1H3zM2 2h1v1H2zM7 2h1v1H7zM1 3h1v4H1zM8 3h1v4H8zM2 7h1v1H2zM7 7h1v1H7zM3 8h4v1H3zM8 8h1v1H8zM9 9h1v1H9zM10 10h1v1h-1z'
+  who: 'M3 1h4v1H3zM2 2h1v1H2zM7 2h1v1H7zM1 3h1v4H1zM8 3h1v4H8zM2 7h1v1H2zM7 7h1v1H7zM3 8h4v1H3zM8 8h1v1H8zM9 9h1v1H9zM10 10h1v1h-1z',
+  go: 'M1 5h7v2H1zM6 3h1v1H6zM7 2h1v2H7zM8 3h1v2H8zM9 4h1v4H9zM8 7h1v2H8zM7 8h1v2H7zM6 8h1v1H6zM10 5h1v2h-1z'
 };
 const svg = d => `<svg viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="${d}"/></svg>`;
 const bar = document.createElement('div'); bar.id = 'tk';
 bar.innerHTML = `<button type="button" class="tk-b tk-tag" aria-expanded="true" aria-controls="tkStrip">${svg(ICON.wire)}<span class="tk-new" hidden></span></button>`
   + `<button type="button" class="tk-b tk-who" aria-label="Who's where">${svg(ICON.who)}</button>`
   + `<button type="button" class="tk-b tk-me" aria-label="You: sound, full screen, passcode, sign out"><canvas width="12" height="12"></canvas><span class="tk-dot" hidden></span></button>`
-  + '<div class="tk-body"><div class="tk-strip" id="tkStrip"><div class="tk-win" aria-live="polite"><div class="tk-run"></div></div></div></div>';
+  + '<div class="tk-body"><div class="tk-strip" id="tkStrip"><div class="tk-win" aria-live="polite"><div class="tk-run"></div>'
+  + `<div class="tk-gong" hidden><button type="button" aria-label="Go to the seminar room">${svg(ICON.go)}</button><span></span></div></div></div></div>`;
 stage.insertBefore(bar, $('fade'));
 const tag = bar.querySelector('.tk-tag'), badge = bar.querySelector('.tk-new'), win = bar.querySelector('.tk-win'), run = bar.querySelector('.tk-run');
 const whoBtn = bar.querySelector('.tk-who'), meBtn = bar.querySelector('.tk-me'), dot = bar.querySelector('.tk-dot');
+// Gong time (gong.js): the one message that appears by itself (Bart asked for it, VOICE.md), with the
+// one control that takes you straight into the seminar room. It goes when the gong ends.
+const gongEl = bar.querySelector('.tk-gong'), gongBtn = gongEl.querySelector('button');
+let gongLive = null;
+['pointerdown', 'pointerup', 'contextmenu'].forEach(ev => gongEl.addEventListener(ev, e => e.stopPropagation()));
+gongEl.addEventListener('click', e => { e.stopPropagation(); if (window.questGong) window.questGong.go(); });
+function paintGong() {
+  const u = q.me, inRoom = S.scene === 'room' && S.room === 'seminar';
+  const show = !!(gongLive && u && gongLive.ringer !== u.character && !inRoom);
+  if (show) { const t = `Gong. ${gongLive.name} is convening their ghosts.`; if (gongEl.lastChild.textContent !== t) gongEl.lastChild.textContent = t; }
+  if (gongEl.hidden === show) gongEl.hidden = !show;
+  bar.classList.toggle('gong', show);
+}
 // The canvas listens for clicks and keys on the stage and the window; the dock's are its own.
 bar.querySelectorAll('.tk-b').forEach(b => {
   ['pointerdown', 'pointerup', 'contextmenu'].forEach(ev => b.addEventListener(ev, e => e.stopPropagation()));
@@ -122,6 +144,7 @@ function frame(now) {
   const hide = blocked();
   bar.classList.toggle('on', !hide);
   if (whoBtn.hidden !== (S.scene !== 'map')) whoBtn.hidden = S.scene !== 'map';
+  paintGong();
   if (hide && window.semibartAccounts && window.semibartAccounts.menuOpen && window.semibartAccounts.menuOpen()) window.semibartAccounts.closeMenu();
   if (running) {
     if (hide) {
@@ -154,9 +177,12 @@ function add(item, isNew) {
 async function poll() {
   if (document.hidden) return;
   try {
-    const r = await fetch(API + '?after=' + lastId);
+    // the check accounts' games ask for their own gong (src/lib/semibart/gong.ts); nobody else's ever sees it
+    const r = await fetch(API + '?after=' + lastId + (q.me && /^check\d*$/.test(q.me.character) ? '&ch=check' : ''));
     if (!r.ok) return;
-    const evs = (await r.json()).events || [];
+    const body = await r.json(), evs = body.events || [];
+    const g = body.gong || null;
+    if ((g && g.id) !== (gongLive && gongLive.id)) { gongLive = g; window.dispatchEvent(new CustomEvent('semibart:gong', { detail: g })); }
     for (const ev of evs) {
       if (seen.has(ev.id)) continue;
       seen.add(ev.id); lastId = Math.max(lastId, ev.id);

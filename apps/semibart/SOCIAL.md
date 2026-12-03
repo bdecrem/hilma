@@ -419,3 +419,55 @@ and prints a note without storing it. In a browser:
 `node scripts/semibart/ghosts-check.mjs <dir>` against `next dev -p 3277` signs in as `check`, opens
 the card in Study 36, picks a ghost, waits for the note, lets it drift in, talks three lines, shoots
 the card and the ghost, and takes its picks and turns out again.
+
+## The gong (2026-12-03)
+
+Bart: "we want a Gong feature in the seminar room. Where you bang the gong (that's how we start each
+seminar)." "I like that you're convening all 5. Also, we could send a message to anyone in the game at
+that time telling them it's gong time and if they click a button it takes them straight there. So it's
+like starting a group chat." And: "We won't need a chat log. That's a little creepy."
+
+- **The gong** (`public/semibart/gong.js`, loaded by notes.js): brass on a dark stand right of the
+  screen (disc at 309, 101). Click it and you bang it: a synthesized tam-tam (inharmonic partials and a
+  noise bloom, no audio file), the music stops, the seminar's six leave the table (`S.sem.gone`), the
+  mic refuses ("The gong has the floor.") and no wreck is shown. The ringer's five ghosts come through
+  the left wall one after another and take the back row (grey sheets above the chairs). One gong at a
+  time per channel (a partial unique index); one ring per person in ten minutes.
+- **Gong time, for everyone.** The events feed answers `{ events, gong }`; `ticker.js` shows the one
+  message in the wire strip (it opens the strip even if shut) with one yellow control, and
+  `questGong.go()` stops whatever is playing and runs `enterSeminar` from anywhere. In the try the
+  second game had it 4.3 s after the bang (the poll is every 12 s, the CDN holds 4). It goes when a
+  poll finds no gong. VOICE.md has this as the one thing that appears by itself.
+- **The room during a gong.** Everyone who came sits at the table as themselves (in order of arrival,
+  five seats; a sixth is not drawn). One line to type on (claude.js's `.cl-panel`, a gold edge); Esc
+  closes it, clicking the gong, a ghost or a person opens it again. Each line floats over its speaker
+  for a few seconds, people in their own colour, ghosts in grey; the newest sits by its speaker and an
+  older one in its way moves up or goes. Games in the room ask `GET /api/semibart/gong?after=` every
+  2 s, not through the CDN (it also marks them there).
+- **The ghosts in the conversation.** After a person's line, `after()` runs one Haiku 5.5 call that
+  answers a number (which ghost, or 0); most lines get 0. The line itself is `ghostSays` with the last
+  few lines the speaker's game sent along (`recent`, at most 8, never stored). It counts against the
+  day of the person it answers (`countTurn`, room `gong:<id>`). Ghost lines are stored as `g0`..`g4`,
+  the seat, so no game is told a ghost's id.
+- **No log.** A line is deleted about 30 s after it was said (on the next poll), and all lines and the
+  list of who was there go when the gong ends. Nothing reaches `semibart_ghost_turns`, the books or the
+  wire, except "<Name> rang the gong in the seminar room."
+- **The end.** The ringer leaves the room (the game posts `leave`; a closed tab stops polling and
+  counts as leaving after 90 s), the room has been empty for three minutes, or thirty minutes. Checked
+  lazily whenever anyone asks (`liveGong`). The ghosts go back through the wall; those still in the room
+  hear "Quiet again."; the next person to walk in finds the ordinary seminar.
+- **Server** `src/lib/semibart/gong.ts` (`ring`, `room`, `say`, `leave`, `liveGong`, `gongForFeed`),
+  handler `gong` in `social-handlers.ts`, route `src/app/api/semibart/gong/route.ts`: `GET ?after=ID`
+  -> `{ gong, people, lines }`; `POST { action: 'ring' | 'say' | 'leave', text?, recent? }`.
+- **Tables** (schema `027_semibart_gong.sql`, applied 2026-12-03): `semibart_gongs` (channel, ringer,
+  name, ghosts, started_at, ended_at, end_reason), `semibart_gong_people`, `semibart_gong_lines`.
+- **Check accounts ring on their own channel.** Any account named `check` or `check<N>` rings on
+  channel `check`; only those games add `&ch=check` to the events poll, so a real player's game never
+  hears a check gong, and a check gong puts nothing on the wire. `check2` (role user, study 0, a random
+  passcode nobody knows, not in the game's roster or Who's where) was made for the second player.
+- **Trying it**: `set -a; source ./.env.local; set +a; node scripts/semibart/gong-check.mjs <dir>`
+  against `next dev -p 3277`: two games as `check` and `check2`, `check` picks five in Study 36 and
+  bangs the gong with a real click, `check2` gets the message on the map and clicks through, both type a
+  line (one to Parsons), a ghost answers, `check` walks out of the door and it ends; then it confirms
+  no line or person row is left and nothing went on the wire, shoots `gong-message.png` and
+  `gong-room-A.png` / `-B.png`, and takes `check`'s picks out again.

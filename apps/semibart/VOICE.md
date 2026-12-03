@@ -43,6 +43,12 @@ the thing changes, not the rule.
 ## How it behaves
 
 - **You are one click from the game at all times.** Esc closes anything. Nothing opens by itself.
+  One exception: gong time (2026-12-03). When someone bangs the gong in the seminar room, every open
+  game shows one line on the wire, "Gong. <Name> is convening their ghosts.", with one yellow control
+  that goes straight to the seminar room, until the gong ends. Bart asked for it in so many words: "we
+  could send a message to anyone in the game at that time telling them it's gong time and if they click
+  a button it takes them straight there. So it's like starting a group chat." It lives in the wire
+  strip and uses the one accent; it is not a box in a new corner. Nothing else appears by itself.
 - **Nothing asks twice.** No confirmations, no tutorials, no tips. The title card has three lines
   (the three things worth doing: decorate, leave notes, talk to your ghosts; the controls left it on
   2026-11-13) and that is all the game ever explains, unless asked: the menu under your
