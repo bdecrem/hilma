@@ -15,14 +15,14 @@ const json = body => ({ contentType: 'application/json', body: JSON.stringify(bo
 const b = await chromium.launch();
 const errs = [];
 const ready = async p => {
-  await p.waitForFunction(() => window.quest && window.quest.me !== undefined && window.questLeaves, null, { timeout: 30000 });
+  await p.waitForFunction(() => window.quest && window.quest.me !== undefined && window.questBooks, null, { timeout: 30000 });
   await p.evaluate(() => { const q = window.quest, S = q.S; q.start(); setInterval(() => { if (S.line && S.line.t > 0.15) S.line.t = S.line.dur; }, 30); });
   await p.waitForTimeout(1200);
 };
 const enter = (p, k) => p.evaluate(k => { const S = window.quest.S; S.scene = 'room'; S.room = k; S.x = 70; S.y = 134; S.path = []; S.busy = false; S.seated = false; }, k);
 const hot = p => p.evaluate(() => window.quest.hot().map(h => h.name));
 const act = (p, name) => p.evaluate(n => { const q = window.quest, h = q.hot().find(x => x.name === n); if (!h) return false; q.run(() => q.doAction(h.def, h)); return true; }, name);
-const reader = p => p.evaluate(() => { const v = document.querySelector('.bk-veil'); return v ? { at: window.questLeaves.reading(), text: v.innerText.replace(/\s+/g, ' ').slice(0, 140) } : null; });
+const reader = p => p.evaluate(() => { const v = document.querySelector('.bk-veil'); return v ? { at: window.questBooks.reading(), text: v.innerText.replace(/\s+/g, ' ').slice(0, 140) } : null; });
 
 // ---------- part one: the real server, as an admin
 const ctx = await b.newContext({ viewport: { width: 1280, height: 720 } });
@@ -60,7 +60,7 @@ async function play(me, found) {
   await q.route('**/api/semibart/desk**', r => r.fulfill(json({ notes: [] })));
   await q.route('**/api/semibart/events**', r => r.fulfill(json({ events: [] })));
   await q.route('**/api/semibart/personas', r => r.fulfill(json({ personas: {} })));
-  await q.route('**/api/semibart/pages', r => r.fulfill(json({ pages: { alison: found } })));
+  await q.route('**/api/semibart/pages', r => r.fulfill(json({ pages: { alison: found }, done: found >= 10 ? ["alison"] : [], talked: { alison: Math.min(5, found) } })));
   await q.route('**/api/semibart/books/**', r => found >= 10 ? r.fulfill(json(BOOK)) : r.fulfill({ status: 403, contentType: 'application/json', body: '{"error":"Not finished yet."}' }));
   await q.goto(base + '/semibart'); await ready(q); await q.evaluate(() => window.questTicker && window.questTicker.setOpen(false));
   await enter(q, 'alison'); await q.waitForTimeout(900);

@@ -1,107 +1,62 @@
-/* CASBS Quest, loose leaves and books (2026-11-13). The one thing to collect.
-   Everyone at CASBS is supposed to be writing a book. Theirs is already written (books.ts, ahead
-   of time, a different funny form for everyone: a Western, a cookbook, terms and conditions), and
-   its pages are lying around campus. Now and then a loose leaf falls under an oak; pick it up and
-   it is the next page of your book. Read what you have from the stack on your desk. At ten pages
-   the book is finished: it stands bound on your desk, anyone who walks in can read it, and you
-   can ask Claude on the door frame to change it. Admins can read every book, from every desk.
-   The other catch is that you start to talk like an author: footnotes, then hedges, then citing
-   yourself, then mentioning the book.
-   Server: semibart_pages and semibart_books; GET and POST /api/semibart/pages, GET
-   /api/semibart/books/:who (social-handlers.ts). Rides on the game through quest.hooks (mapOver,
-   mapSpots, sayYou, roomMid, roomSpots, keyBlock). Loaded by notes.js. */
+/* CASBS Quest, books (2026-11-13; written by the ghosts since 2026-12-03). The one thing to collect.
+   Everyone at CASBS is supposed to be writing a book. Yours is written by your ghosts: pick five
+   from the card on your door (ghosts.js), really talk with each, and the five write it together
+   (src/lib/semibart/ghost-book.ts): one the preface, three a chapter each with notes in each
+   other's margins, each in their own ink, one every drawing. Progress shows quietly on your shelf:
+   beside your book's spine, a thin grey spine for each ghost you have really talked with. Finished,
+   the book stands face-out on your desk, anyone who walks in can read it, and you can ask Claude on
+   the door frame to change it. Admins can read every book, from every desk.
+   The books written ahead of time and finished from loose leaves (2026-11-13 to 12-03; no leaf falls
+   any more) stay on their owners' desks until their ghosts write a new one.
+   The catch is that you start to talk like an author: footnotes, then hedges, then citing yourself,
+   then mentioning the book.
+   Server: GET /api/semibart/pages (whose book is done, how many ghosts each has really talked with),
+   GET /api/semibart/books/:who (social-handlers.ts). Rides on the game through quest.hooks (sayYou,
+   roomBack, roomMid, roomSpots, keyBlock). Loaded by notes.js. */
 (() => {
 'use strict';
 const q = window.quest;
-if (!q || !q.hooks || !q.gfx || !Array.isArray(q.hooks.mapOver) || window.questLeaves) return;
-const G = q.gfx, g = G.g, S = q.S, R = (x, y, w, h, c) => G.rect(g, x, y, w, h, c);
-const API = '/api/semibart/pages', BOOK = 10;
-const pages = {};          // character -> pages, everyone
+if (!q || !q.hooks || !q.gfx || !Array.isArray(q.hooks.roomBack) || window.questBooks) return;
+const G = q.gfx, g = G.g, R = (x, y, w, h, c) => G.rect(g, x, y, w, h, c);
+const API = '/api/semibart/pages';
+const done = new Set();    // whose book is finished: ten leaves, or written by their ghosts
+const talks = {};          // character -> how many of their own five they have really talked with
 const me = () => (q.me ? q.me.character : null);
-const mine = () => (me() ? pages[me()] || 0 : 0);
-const nameOf = c => c === 'bart' ? 'Bart' : q.PEOPLE[c] ? q.PEOPLE[c].name : q.FELLOWS[c] ? q.FELLOWS[c].name : c;
+const mine = () => (me() ? talks[me()] || 0 : 0);
+const nameOf = c => c === 'bart' ? 'Bart' : c === 'check' ? 'Check' : q.PEOPLE[c] ? q.PEOPLE[c].name : q.FELLOWS[c] ? q.FELLOWS[c].name : c;
 // FNV-1a with a final stir, so that lines that differ a little land far apart
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 13; h = Math.imul(h, 0x5bd1e995); h ^= h >>> 15; return h >>> 0; };
 
 async function load() {
-  try { const r = await fetch(API); if (!r.ok) return; const d = await r.json(); if (d && d.pages) { Object.keys(pages).forEach(k => { if (k !== me()) delete pages[k]; }); Object.keys(d.pages).forEach(k => { if (k !== me() || d.pages[k] > (pages[k] || 0)) pages[k] = d.pages[k]; }); } } catch (e) {}
+  try {
+    const r = await fetch(API, { cache: 'no-store' }); if (!r.ok) return; const d = await r.json(); if (!d) return;
+    done.clear(); (d.done || []).forEach(c => done.add(c));
+    Object.keys(talks).forEach(k => { if (k !== me()) delete talks[k]; });
+    Object.keys(d.talked || {}).forEach(k => { talks[k] = Math.max(k === me() ? talks[k] || 0 : 0, d.talked[k]); });
+  } catch (e) {}
 }
 load(); setInterval(() => { if (!document.hidden) load(); }, 60000);
 window.addEventListener('semibart:user', load);
 window.addEventListener('semibart:event', e => { if (e.detail && e.detail.kind === 'system') load(); });
 
-/* ---------- on the map: a leaf falls, lies there, gets picked up ---------- */
-const PICKED = [
-  'A loose page, under the oak. It says it is page one of my book. I have not written a book.',
-  'Page two. It is better than page one.',
-  'Page three. I would not have gone this way. It is working.',
-  'Page four. I keep wanting to read ahead.',
-  'Page five. Halfway. I have notes.',
-  'Page six. I am starting to take credit for this.',
-  'Page seven. My best work.',
-  'Page eight. Something is about to happen.',
-  'Page nine. One more.',
-  'The last page. My book is finished. I wrote it, in a sense.'
-];
-let leaf = null;           // { ox, oy, x, y, t0 } falling until t0 + FALL, then on the ground
-let nextAt = 0, mapClock = 0, lastT = 0, picking = false;
-const FALL = 2.6;
-function drop(t) {
-  const oaks = (q.oaks || []).filter(o => o[1] > S.cam + 24 && o[1] < S.cam + G.FH - 34);
-  const pool = oaks.length ? oaks : q.oaks || [];
-  if (!pool.length) return;
-  const o = pool[Math.floor(Math.random() * pool.length)], side = Math.random() < 0.5 ? -1 : 1;
-  leaf = { ox: o[0], oy: o[1] - o[2], x: Math.max(8, Math.min(G.W - 8, o[0] + side * (o[2] + 3 + Math.floor(Math.random() * 5)))), y: o[1] + o[2] + 4, t0: t };
-}
-q.hooks.mapOver.push(t => {
-  const dt = Math.min(0.1, Math.max(0, t - lastT)); lastT = t;
-  if (!me() || mine() >= BOOK) { leaf = null; return; }
-  if (!leaf && !picking) {
-    mapClock += dt;
-    if (!nextAt) nextAt = mapClock + (mine() ? 30 + Math.random() * 30 : 9 + Math.random() * 6);
-    if (mapClock >= nextAt) { nextAt = 0; drop(t); }
-  }
-  if (!leaf) return;
-  const k = G.calm ? 1 : Math.min(1, (t - leaf.t0) / FALL);
-  if (k < 1) {   // on its way down, side to side
-    const x = leaf.ox + (leaf.x - leaf.ox) * k + Math.sin(k * 9) * 5 * (1 - k), y = leaf.oy + (leaf.y - leaf.oy) * k * k;
-    R(x - 1, y - 2, 3, 4, '#141414'); R(x, y - 1, Math.floor(k * 8) % 2 ? 1 : 2, 2, '#fff7e6');
-    return;
-  }
-  // on the ground: a sheet with a line of writing, and a glint so it is not missed
-  const { x, y } = leaf;
-  R(x - 3, y - 2, 7, 5, '#141414'); R(x - 2, y - 1, 5, 3, '#fff7e6'); R(x - 1, y, 3, 1, '#9a917e');
-  if (!G.calm && (t - leaf.t0) % 2.4 < 0.25) { R(x + 3, y - 5, 1, 3, '#ffffff'); R(x + 2, y - 4, 3, 1, '#ffffff'); }
-});
-async function pick() {
-  if (!leaf) return;
-  leaf = null; picking = true; q.SFX.pick();
-  let n = null;
-  try { const r = await fetch(API, { method: 'POST', credentials: 'same-origin' }); const d = await r.json(); if (r.ok && d.picked) n = d.pages; } catch (e) {}
-  try {
-    if (n === null) { await q.say('you', 'It blew away before I could read it.'); return; }
-    pages[me()] = n;
-    await q.say('you', PICKED[Math.max(0, Math.min(BOOK, n) - 1)]);
-    if (n === 1) await q.say('you', 'I will hold on to it. Nine more and I can read the thing.');
-    if (n >= BOOK) { q.SFX.jingle(); await q.say('you', 'It goes on my desk, face out. I will be mentioning it.'); if (window.questTicker) setTimeout(window.questTicker.poll, 600); }
-  } finally { picking = false; }
-}
-q.hooks.mapSpots.push(() => leaf && (G.calm || performance.now() / 1000 - leaf.t0 >= FALL) && me() ? [{ name: 'loose leaf', r: [leaf.x - 5, leaf.y - 5, 11, 11], walk: { x: leaf.x, y: leaf.y + 2 }, def: 'pick', on: { look: 'A loose leaf under the oak. There is writing on it.', pick } }] : []);
-
 /* ---------- in a study: the book on the shelf, then on the desk ----------
    Until it is finished, a fellow's book is the first spine on the top shelf of their study's
-   bookshelf (in a shared study, one spine each, left to right), drawn like the books around it.
-   Nothing marks it and nothing happens when it is clicked; only an admin gets its name and can
-   read it. Finished, it leaves the shelf, a gap where it stood, and stands face-out on its
-   owner's desk, where anyone can read it. */
+   bookshelf (in a shared study, one spine each, left to right), drawn like the books around it,
+   and beside it a thin grey spine for each of their five ghosts they have really talked with.
+   Nothing marks them and nothing happens when they are clicked; only an admin gets the book's name
+   and can read it. Finished, it leaves the shelf, a gap where it stood, and stands face-out on its
+   owner's desk, where anyone can read it. The grey spines stay. */
 const ELSEWHERE = { read: [229, 95], stand: [236, 80] };   // no desk: the side table, the standing desk
 const isAdmin = () => !!(q.me && q.me.role === 'admin');
 const hiddenIn = room => (window.questRooms && typeof window.questRooms.hidden === 'function' ? window.questRooms.hidden(room) || [] : []);
 const SPINE = ['#7d2e2e', '#34446e', '#2f6b45', '#5c3a6e', '#8a5a1e'];
+const GREY = ['#8b8d94', '#a6a8ae'];
+// each occupant's group on the top shelf: their book (4 wide), then five thin grey spines
+const greyW = n => (n >= 3 ? 1 : 2), stride = n => 4 + 1 + 5 * greyW(n) + 1;
 function spineAt(room, i) {
   const fx = typeof q.fixtures === 'function' ? q.fixtures(room) : { bookshelf: [266, 10, 48, 97] };
   if (hiddenIn(room).includes('bookshelf')) return null;
-  return [fx.bookshelf[0] + 4 + i * 5, 15, 4, 14];   // top shelf: books stand on y 29, the shelf board
+  return [fx.bookshelf[0] + 4 + i * stride(q.occupants(room).length), 15, 4, 14];   // top shelf: books stand on y 29, the shelf board
 }
 function standAt(room, slug) {   // where a finished book stands, face-out: [x, y of its foot]
   const d = (typeof q.desks === 'function' ? q.desks(room) || [] : []).find(e => e.slug === slug);
@@ -109,15 +64,20 @@ function standAt(room, slug) {   // where a finished book stands, face-out: [x, 
   const p = q.PEOPLE[room];
   return p && slug === room && ELSEWHERE[p.scene] ? ELSEWHERE[p.scene] : null;
 }
-const books = room => q.occupants(room).map((slug, i) => ({ slug, i, done: (pages[slug] || 0) >= BOOK }));
+const books = room => q.occupants(room).map((slug, i) => ({ slug, i, done: done.has(slug) }));
 // The spines go on behind everyone (the shelf is part of the room); the finished books on the desks.
 q.hooks.roomBack.push(room => {
+  const n = q.occupants(room).length, gw = greyW(n);
   books(room).forEach(({ slug, i, done }) => {
     const sp = spineAt(room, i); if (!sp) return;
     const [x, y, w, h] = sp;
-    if (done) { R(x, y, w, h, '#3d2112'); R(x, y + h - 1, w, 1, '#2e180c'); return; }   // the gap
-    const c = SPINE[(slug.length * 7 + slug.charCodeAt(0)) % SPINE.length];
-    R(x, y, w, h, c); R(x, y, 1, h, 'rgba(255,255,255,0.18)'); R(x + 1, y + 3, w - 2, 1, '#e6b547'); R(x + 1, y + h - 4, w - 2, 1, '#e6b547');
+    if (done) { R(x, y, w, h, '#3d2112'); R(x, y + h - 1, w, 1, '#2e180c'); }   // the gap
+    else {
+      const c = SPINE[(slug.length * 7 + slug.charCodeAt(0)) % SPINE.length];
+      R(x, y, w, h, c); R(x, y, 1, h, 'rgba(255,255,255,0.18)'); R(x + 1, y + 3, w - 2, 1, '#e6b547'); R(x + 1, y + h - 4, w - 2, 1, '#e6b547');
+    }
+    const k = Math.min(5, talks[slug] || 0);
+    for (let j = 0; j < k; j++) { const t = j % 2 ? 2 : 1; R(x + w + 1 + j * gw, y + t, gw, h - t, GREY[j % 2]); }
   });
 });
 q.hooks.roomMid.push((room, t) => {
@@ -144,7 +104,7 @@ q.hooks.roomSpots.push(room => {
       // a room that painted its own bookshelf has no spine: the spot moves to where the finished book will stand
       const sp = spineAt(room, i), at = sp ? null : standAt(room, slug); if (!sp && !at) return;
       const r = sp ? [sp[0] - 1, sp[1] - 1, sp[2] + 2, sp[3] + 2] : [at[0] - 3, at[1] - 19, 18, 21];
-      out.push({ name: `${who} book (not finished)`, r, walk: { x: Math.max(40, Math.min(300, r[0] + 3)), y: sp ? 132 : 134 }, def: 'read', on: { look: `${nameOf(slug)}'s book. ${Math.min(BOOK, pages[slug] || 0)} of ${BOOK} pages found.`, read: () => openBook(slug) } });
+      out.push({ name: `${who} book (not finished)`, r, walk: { x: Math.max(40, Math.min(300, r[0] + 3)), y: sp ? 132 : 134 }, def: 'read', on: { look: `${nameOf(slug)}'s book. Not written yet. ${talks[slug] || 0} of five ghosts talked with.`, read: () => openBook(slug) } });
     }
   });
   return out;
@@ -152,7 +112,10 @@ q.hooks.roomSpots.push(room => {
 
 /* ---------- reading a book ----------
    A cream page on the dark, one at a time: the cover, then the pages. Arrows or a click on either
-   half to turn, Esc or a click outside to put it down. Pages you have not found yet are blank. */
+   half to turn, Esc or a click outside to put it down. A book by the ghosts is a little wider: each
+   page has its heading, each chapter is in its writer's ink, the other two writers' notes stand in
+   the margin in theirs (the words a note answers underlined in its ink), and the last page credits
+   all five. */
 const css = document.createElement('style');
 css.textContent = `
 .bk-veil { position: absolute; inset: 0; z-index: 7; display: grid; place-items: center; background: rgba(8, 7, 5, 0.82); }
@@ -169,6 +132,16 @@ css.textContent = `
 .bk-blank { margin: auto; color: #a39c8c; font-size: 2.5cqw; text-align: center; }
 .bk-n { position: absolute; right: 2cqw; bottom: 1.2cqw; font-size: 1.9cqw; color: #9a917e; }
 .bk-page.cover .bk-n { color: #9aa2ff; }
+.bk-page.gb { width: 64cqw; height: 49cqw; padding: 2.6cqw 3.2cqw 2.6cqw; gap: 1.2cqw; }
+.bk-page.gb .bk-text { font-size: 2.45cqw; line-height: 1.08; }
+.bk-head { flex: none; font-size: 2cqw; line-height: 1; letter-spacing: 0.04em; color: #8a8273; }
+.bk-body { flex: 1 1 auto; min-height: 0; display: flex; gap: 2cqw; }
+.bk-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1.2cqw; }
+.bk-margin { flex: 0 0 16cqw; display: flex; flex-direction: column; gap: 1.6cqw; padding-left: 1.6cqw; border-left: 0.2cqw solid #d8ccb0; }
+.bk-note { font-size: 2.05cqw; line-height: 1.02; }
+.bk-on { border-bottom: 0.25cqw solid; }
+.bk-cap { font-size: 2.3cqw; line-height: 1.05; text-align: center; color: #5c5442; }
+.bk-lines { display: flex; flex-direction: column; gap: 1.4cqw; font-size: 2.5cqw; line-height: 1.05; margin-top: 1cqw; }
 `;
 document.head.appendChild(css);
 let reader = null;
@@ -180,19 +153,35 @@ function drawArt(art) {
   c.style.aspectRatio = w + ' / ' + h; return c;
 }
 function paint() {
-  const { book, i, el } = reader, pg = el.querySelector('.bk-page'), total = book.pages.length;
-  pg.className = 'bk-page' + (i === 0 ? ' cover' : ''); pg.textContent = '';
-  const add = (cls, text) => { const d = document.createElement('div'); d.className = cls; d.textContent = text; pg.appendChild(d); return d; };
+  const { book, i, el } = reader, pg = el.querySelector('.bk-page'), total = book.pages.length, gb = !!book.ghosts;
+  pg.className = 'bk-page' + (gb ? ' gb' : '') + (i === 0 ? ' cover' : ''); pg.textContent = '';
+  const add = (cls, text, to = pg) => { const d = document.createElement('div'); d.className = cls; if (text) d.textContent = text; to.appendChild(d); return d; };
   if (i === 0) {
     add('bk-form', book.form);
     const t = document.createElement('h2'); t.className = 'bk-title'; t.textContent = book.title; pg.appendChild(t);
     if (book.subtitle) add('bk-sub', book.subtitle);
-    add('bk-by', 'by ' + nameOf(book.character) + (book.unlocked ? '' : ` · ${book.found} of ${BOOK} pages found`));
+    add('bk-by', gb ? 'for ' + nameOf(book.character) : 'by ' + nameOf(book.character) + (book.unlocked ? '' : ' · not finished'));
     if (book.link) { const a = document.createElement('a'); a.className = 'bk-link'; a.href = book.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = book.link.replace('https://', ''); a.addEventListener('click', e => e.stopPropagation()); pg.appendChild(a); }
-  } else {
+  } else if (!gb) {
     const p = book.pages[i - 1];
     if (!p) add('bk-blank', 'Not found yet.');
     else { if (p.art) pg.appendChild(drawArt(p.art)); if (p.text) add('bk-text', p.text); }
+  } else {
+    // a page by the ghosts: heading, the text in its writer's ink, the margin, the credits
+    const p = book.pages[i - 1];
+    if (p.head) { const h = add('bk-head', p.head); if (p.ink) h.style.color = p.ink; }
+    const body = add('bk-body'), main = add('bk-main', '', body);
+    if (p.art) main.appendChild(drawArt(p.art));
+    if (p.text) {
+      const tx = add(p.lines || !p.ink && p.art ? 'bk-text bk-cap' : 'bk-text', '', main); if (p.ink) tx.style.color = p.ink;
+      // the words each margin note answers, underlined in that note's ink
+      const marks = (p.notes || []).filter(n => n.on && p.text.includes(n.on)).map(n => ({ at: p.text.indexOf(n.on), len: n.on.length, ink: n.ink })).sort((a, b) => a.at - b.at);
+      let from = 0;
+      marks.forEach(m => { if (m.at < from) return; tx.appendChild(document.createTextNode(p.text.slice(from, m.at))); const u = document.createElement('span'); u.className = 'bk-on'; u.style.borderBottomColor = m.ink; u.textContent = p.text.slice(m.at, m.at + m.len); tx.appendChild(u); from = m.at + m.len; });
+      tx.appendChild(document.createTextNode(p.text.slice(from)));
+    }
+    if (p.lines) { const ls = add('bk-lines', '', main); p.lines.forEach(l => { const d = add('', l.text, ls); if (l.ink) d.style.color = l.ink; }); }
+    if (p.notes && p.notes.length) { const m = add('bk-margin', '', body); p.notes.forEach(n => { const d = add('bk-note', n.text, m); d.style.color = n.ink; }); }
   }
   add('bk-n', i === 0 ? '' : `${i} / ${total}`);
 }
@@ -216,18 +205,23 @@ q.hooks.keyBlock.push(e => {
   return true;
 });
 
-/* ---------- how you talk: more like the book with every page ---------- */
+/* ---------- how you talk: more like an author with every ghost you really talk with ---------- */
 function reword(text) {
-  const n = mine();
-  if (!n || text.length < 8 || /[\]\)]$/.test(text)) return text;
+  const n = mine(), finished = me() && done.has(me());
+  if ((!n && !finished) || text.length < 8 || /[\]\)]$/.test(text)) return text;
   // one line in five takes each habit, by the line itself, so the same line always comes out the same
   const h = hash(text), k = h % 5;
-  if (n >= BOOK) return k === 0 ? text + ' As I say in the book.' : k === 1 ? `${text} (See chapter ${1 + h % 9}.)` : text;
-  if (n >= 7) return k === 0 ? text + ' (Me, forthcoming.)' : k === 1 ? text + ' Arguably.' : text;
-  if (n >= 4) return k === 1 ? text + ' Arguably.' : k === 2 ? `${text}[${1 + h % n}]` : text;
-  return k === 2 ? `${text}[${1 + h % n}]` : text;
+  if (finished) return k === 0 ? text + ' As I say in the book.' : k === 1 ? `${text} (See chapter ${['I', 'II', 'III'][h % 3]}.)` : text;
+  if (n >= 4) return k === 0 ? text + ' (Me, forthcoming.)' : k === 1 ? text + ' Arguably.' : text;
+  if (n >= 2) return k === 1 ? text + ' Arguably.' : k === 2 ? `${text}[${1 + h % (n * 2)}]` : text;
+  return k === 2 ? `${text}[${1 + h % 3}]` : text;
 }
 q.hooks.sayYou.push(reword);
 
-window.questLeaves = { pages, load, reword, openBook, closeBook, reading: () => (reader ? { who: reader.book.character, i: reader.i } : null), state: () => ({ mine: mine(), leaf: leaf ? { x: leaf.x, y: leaf.y } : null }), dropNow: () => { nextAt = 0; drop(performance.now() / 1000 - (G.calm ? 0 : FALL)); return leaf; } };
+window.questBooks = {
+  done, load, reword, openBook, closeBook,
+  /** a real talk just finished in the browser: the grey spine shows before the next load */
+  talked: n => { if (me()) talks[me()] = Math.max(talks[me()] || 0, n); },
+  talks, reading: () => (reader ? { who: reader.book.character, i: reader.i } : null), state: () => ({ mine: mine(), done: !!(me() && done.has(me())) }),
+};
 })();

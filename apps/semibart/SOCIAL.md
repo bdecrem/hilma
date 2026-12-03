@@ -106,7 +106,7 @@ Daniel's desk, reads and peels it, watches the wire, reads a note on Bart's desk
 confirms there is no spark in someone else's study, and asks the agent one question that
 changes nothing. It deletes the notes and announcements it made. `social-shots.mjs` shoots rooms.
 
-## The dock, the chat line, and loose leaves (2026-11-13, the design pass)
+## The dock and the chat line (2026-11-13, the design pass)
 
 The rules behind these are in `VOICE.md`.
 
@@ -121,40 +121,65 @@ The rules behind these are in `VOICE.md`.
   thing to ask, a different one each time. No suggestion buttons, no speech box.
 - **Hover names** appear only for doors, people and things that open something; scenery and the
   small jokes (anything whose only verb is look, and hotspots marked `quiet`) show none.
-- **Loose leaves** (`leaves.js`, `semibart_pages`, `GET`/`POST /api/semibart/pages`): the one
-  collectible, described in `VOICE.md`. A leaf falls from an oak in view every half minute or so
-  of map time (the first within fifteen seconds), one at a time, until your book is done. The
-  server counts pages (`semibart_pick_leaf`, at most ten, not faster than one in eight seconds)
-  and puts a line on the wire when a book is finished.
+- **Loose leaves** (2026-11-13 to 2026-12-03): no leaf falls any more; books are written by the
+  ghosts (below). `semibart_pages` and `semibart_pick_leaf` (schema 022) are kept as they were and
+  only read: ten pages there still means a finished book.
 
-Checks: `design-shots.mjs` (every screen on one sheet), `wire-shots.mjs`, `leaves-check.mjs`
-(the jokes, a leaf, the stacks, how your lines change); all answer the APIs locally.
+Checks: `design-shots.mjs` (every screen on one sheet), `wire-shots.mjs`; both answer the APIs locally.
 
-## Books (2026-11-13)
+## Books (2026-11-13; written by the ghosts since 2026-12-03)
 
-Every fellow has a book, written ahead of time (`src/lib/semibart/books.ts`, tables
-`semibart_books` and `semibart_book_versions`, schema 023): Opus 5.5 at medium effort, from the
-one line in the game's `FELLOWS` table, in a form chosen for that person from a wide spread (it is
-offered four at random each time, so fifty books are not fifty plays), ten pages of text and pixel
-drawings. `node scripts/semibart/books-generate.ts` writes any that are missing (`--force` to
-rewrite, `--only a,b`); about 70 s and 6,000 output tokens each, four at a time.
+The rules are in `VOICE.md`, "The one collectible". A fellow's book is written by their five ghosts
+once they have had a real talk with each (`src/lib/semibart/ghost-book.ts`, schema
+`026_semibart_ghost_books.sql`, applied 2026-12-03).
 
-- Where it is (`leaves.js`): until it is finished, the book is the first spine on the top shelf
-  of its owner's bookshelf (one spine per person in a shared study), drawn like the books around
-  it; it has no name and does nothing when clicked, except for an admin, who can take it down and
-  read it whole (`GET /api/semibart/books/:who`, `visibleBook` in `social-handlers.ts`). At ten
-  pages it leaves a gap on the shelf and stands face-out on its owner's desk, where anyone can
-  read it. The owner does not read pages early: the pickup lines tell them what they found.
-- Changing: once a book is finished its owner asks the door-frame Claude ("make it a musical");
-  the agent's `change_book` tool calls `reviseBook`, which keeps what was not asked to change;
-  `undo_book` steps back. An admin may change anyone's book in the study they stand in. About a
-  minute a change.
-- The wire names a finished book: `Brian finished their book: "Farewell, My Cookie".`
+- **When.** The line that completes a real talk with the last of a player's five (the ghost route)
+  calls `startIfDue`: if all five of their picks in their own study have three exchanges and their
+  book is not already by those five, it claims a row in `semibart_ghost_books` and the writing runs
+  after the answer has gone out (`after()`, the route's `maxDuration` is 800). An owner's view of
+  their own study (`GET /api/semibart/ghosts`) does the same, which also picks up a job that failed
+  or stopped for five minutes. Changing picks and really talking with all of a new five writes a new
+  book, saved as a new version that replaces the old.
+- **How.** Opus 5.5, one call per contribution, each step stored in `semibart_ghost_books.work` as
+  it is done so a run that dies resumes where it stopped: `plan` (the five's jobs by fit, the title,
+  three chapters with briefs), three `chapter` calls in turn (each ghost writes in its own voice from
+  its note and what the player told it, reading the chapters before), `notes` (the three chapter
+  writers in parallel, one margin note on each other chapter, anchored on a few of its words),
+  `preface` (having read the chapters), `drawings` (four in parallel: one per chapter and a plate
+  with a caption, the pixel format below). The credits are put together in code. Nine pages:
+  preface, two a chapter (a drawing and an opening; the argument with the margin notes), the plate,
+  the credits. Inks: `INKS` (#2b3fff, #7d2e2e, #2f6b45, the cover's blue and two spine colours).
+- **Stored** in `semibart_books` like every book, with `ghosts` (who did what, with their ink) and
+  page fields `head`, `ink`, `notes` (`{ by, ink, on, text }`) and `lines` (the credits). `ghosts`
+  null is a book written ahead of time.
+- **Where it is** (`public/semibart/books.js`, `window.questBooks`): until it is finished, the book is
+  the first spine on the top shelf of its owner's bookshelf (one group per person in a shared study),
+  drawn like the books around it, and beside it a thin grey spine for each ghost really talked with
+  (`GET /api/semibart/pages` → `{ pages, done, talked }`; `talked` is the SQL function
+  `semibart_real_talks`). It has no name and does nothing when clicked, except for an admin, who can
+  read it whole (`GET /api/semibart/books/:who`, `visibleBook` in `social-handlers.ts`). Finished, it
+  leaves a gap on the shelf and stands face-out on its owner's desk, where anyone can read it. The
+  reader shows a ghosts' book a little wider, with headings, each chapter in its writer's ink, the
+  margin notes in theirs (the words a note answers underlined in its ink), and the credits. Its own
+  page, ola.cx/semibart/book/<share>, shows the inks and notes too.
+- **Changing:** its owner asks the door-frame Claude; `change_book` calls `reviseGhostBook` (each
+  part stays with its ghost, drawings kept unless asked) or, for an old book, `reviseBook`;
+  `undo_book` steps back. An admin may change anyone's book in the study they stand in.
+- The wire names it: `Alison's five ghosts wrote Alison's book: "…".` The check account's book stays off it.
+- **The old books** (2026-11-13): written ahead of time by `books.ts` (`BOOK_SYSTEM`, a funny form
+  for everyone) with `scripts/semibart/books-generate.ts`; finished by ten loose leaves. They stay on
+  their owners' desks until the ghosts write a new one.
 
-Checks: `npx tsx scripts/semibart/books-test.ts` (who reads what, the parser; offline);
+**Writing one book from the shell.** Run a dev server on 3277 with the env loaded, then
+`set -a; source ./.env.local; set +a; node scripts/semibart/ghost-book-check.mjs <dir> [url] [--look] [--clean]`:
+as the check-only account it picks five in Study 36, waits for their notes, has three exchanges with
+each through the API, waits for the book, prints its text, time and tokens, and shoots the cover,
+preface, a chapter with margin notes, a drawing, the plate, the credits and a shelf. `--look` only
+opens the check account's existing book; `--clean` takes its picks, turns, book and job out again.
+
+Other checks: `npx tsx scripts/semibart/books-test.ts` (who reads what, the parser; offline);
 `node scripts/semibart/books-check.mjs <dir> [base] [room]` (an admin reads a real book from a
-desk; a fellow's partial manuscript and a visitor, with the APIs answered locally);
-`book-try.ts` and `book-sheet.mjs` to try the prompt and look at the results.
+desk; a fellow's unfinished book and a visitor, with the APIs answered locally).
 
 ## The demo page and the music (2026-11-13)
 
@@ -329,7 +354,9 @@ the inside of its door (x 13-26, y 37-47). Click it and it opens as a sheet: eve
 study, by year, with their field. The people of that study tick up to five each (in a shared study
 each room-mate has their own five; the sheet shows the others' ticks with their names) and can
 change them any time; anyone else sees the ticks and cannot change them. Esc closes it. Rooms with
-no number on the Center's list (016, the 00x offices, 060, the named staff rooms) have no card.
+no number on the Center's list (the 00x offices, 060, the named staff rooms) have no card. Bart's
+study, 16, has one (his account's study is `16`, the list's key is `16`, and ghosts.js maps his room
+to `16`).
 The list is `src/lib/semibart/ghost-roster.json`, 3,140 fellows in 54 studies, built from the
 Center's own data by `node scripts/semibart/ghosts-build.mjs` (id `lastname-firstname-startyear`).
 
@@ -375,6 +402,9 @@ name, picks }], ready: { id: { openers } }, exchanges, talked, writing }`; `POST
 saves the viewer's picks and answers the same. `POST /api/semibart/ghost { ghost, text, opener? }`
 → `{ reply, talked?, of?, real? }` (`opener`: the line the ghost opened this visit with, stored before
 the player's line).
+
+**A ghost's line** asks for 140 characters; one that still runs past 180 is cut at the end of its
+last whole sentence (`trimLine` in `ghosts.ts`), never mid-word.
 
 **For the book and the gong** (functions in `ghost-picks.ts` unless noted): `picksOf(character,
 study?)` a player's five; `ghostNote(id)` the note or null; `conversation(character, ghostId)` the

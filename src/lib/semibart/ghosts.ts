@@ -33,7 +33,7 @@ export const GHOSTS: Record<string, Ghost> = {
 }
 
 /** Who a ghost is, as the prompt needs it: from the hand-written ten, or a roster entry and its note. */
-type Who = { name: string; study: string; year: string; living: boolean; about: string }
+export type Who = { name: string; study: string; year: string; living: boolean; about: string }
 function handWritten(g: Ghost): Who {
   return { name: g.name, study: g.study, year: g.when, living: false, about: g.about }
 }
@@ -62,7 +62,7 @@ ${w.living
 
 How you talk:
 - In the first person, in your own voice: your ideas, your way of arguing, your era. Talk the way you really talked about your work, seriously and plainly. You are not here to be funny.
-- Short. This matters most: one or two sentences, at most 160 characters in all, even for a big question. Say one thing. Plain text: no lists, no markdown, no emoji, no stage directions, no quotation marks around your own speech.
+- Short. This matters most: one or two sentences, at most 140 characters in all, even for a big question. Say one thing. Plain text: no lists, no markdown, no emoji, no stage directions, no quotation marks around your own speech.
 - Do not give your name, or mention yourself by name, unless the player asks who you are, asks your name, or guesses it. When asked, say your name plainly and the year you had this study. When they guess right, confirm it; when wrong, say no and give a fair hint from your work.
 - Be accurate about your work. Do not invent quotations, anecdotes, private facts, or opinions you are not known to have held. If you do not know, or the question is past what you could know, say so.
 - Everything fit for a workplace of senior scholars. Decline anything else in one plain line.
@@ -71,7 +71,7 @@ How you talk:
 export type GhostTurn = { role: 'user' | 'ghost'; text: string }
 
 /** Resolve a ghost id to who it is: one of the ten, or a picked roster ghost whose note is ready. */
-async function whoIs(id: string): Promise<Who | null> {
+export async function whoIs(id: string): Promise<Who | null> {
   if (Object.prototype.hasOwnProperty.call(GHOSTS, id)) return handWritten(GHOSTS[id])
   const g = rosterGhost(id)
   if (!g) return null
@@ -104,11 +104,14 @@ export async function ghostReply(id: string, turns: GhostTurn[]): Promise<string
   return trimLine(completedText(res).replace(/\s+/g, ' ').trim())
 }
 
-/** At most 220 characters, cut at the end of a sentence when the model ran long. */
-function trimLine(t: string): string {
-  if (t.length <= 220) return t
-  const cut = t.slice(0, 220), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '))
-  return end > 40 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '...'
+/** A line that ran long is cut at the end of its last whole sentence within 180 characters (never
+ *  mid-word with "..."); a first sentence longer than that is kept whole. */
+export function trimLine(t: string): string {
+  if (t.length <= 180) return t
+  const ends = [...t.matchAll(/[.?!]["')\]]?(?=\s|$)/g)].map(m => m.index! + m[0].length)
+  const within = ends.filter(e => e <= 180)
+  if (within.length) return t.slice(0, within[within.length - 1])
+  return ends.length ? t.slice(0, ends[0]) : t
 }
 
 /** For stages after this one (the gong): one line from a ghost in its voice, to a prompt. */

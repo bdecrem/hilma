@@ -44,25 +44,34 @@ the thing changes, not the rule.
 
 - **You are one click from the game at all times.** Esc closes anything. Nothing opens by itself.
 - **Nothing asks twice.** No confirmations, no tutorials, no tips. The title card has three lines
-  (the three things worth doing: decorate, leave notes, pick up leaves; the controls left it on
+  (the three things worth doing: decorate, leave notes, talk to your ghosts; the controls left it on
   2026-11-13) and that is all the game ever explains, unless asked: the menu under your
   picture has one Help pane, four short things to do, and it never opens by itself (Bart,
   2026-11-13).
-- **The game rewards looking around,** quietly: a leaf under an oak, a second line at a door. It
-  never points at its own rewards.
+- **The game rewards looking around,** quietly: a grey spine on the shelf, a second line at a door.
+  It never points at its own rewards.
 - **Other people are the point.** What a fellow does shows up for everyone: on their desk, in
   their room, on the wire.
 
 ## The one collectible
 
-Loose leaves and books (`leaves.js`, `books.ts`). Everyone at CASBS is writing a book, and theirs
-is already written: ahead of time, by Opus 5.5, from the one line the game knows about their work,
-in a form nobody would expect for it (a Western about deportation records, letters of complaint
-from a lab rat, the brain's terms of service), ten pages, pixel drawings allowed. Its pages lie
-around campus: now and then a loose leaf falls under an oak, and picking it up adds the next page.
-Until then it sits on the bookshelf as an ordinary spine that nobody can open. At ten it leaves
-the shelf and stands face-out on the owner's desk:
-anyone can read it, the wire names it, and its owner can ask Claude on the door frame to change it.
-Admins can read every book from every desk. The other price is that you start to talk like an
-author: footnotes, then hedges ("Arguably."), then citing yourself ("Me, forthcoming."), then
-mentioning the book. It is the only thing to collect, on purpose.
+Your book, written by your ghosts (2026-12-03; `books.js`, `ghost-book.ts`). Everyone at CASBS is
+writing a book, and theirs gets written by the people who had their study before them. Pick five
+from the Ghosts in the Study card on your door and really talk with each (three exchanges). Nothing
+announces progress: beside your book's spine on the top shelf a thin grey spine appears for each
+ghost you have really talked with. With the fifth, the five write the book together, in the
+background, from the one line the game knows about your work and everything you told each of them:
+one writes the preface, three write a chapter each in turn, each in their own ink, and write notes
+in the margins of each other's chapters, and one draws every picture. A last page credits each as
+"the ghost of <name> (<year>)". The book is sincere, not comedy: what these five would really make
+of your work, in their own voices, nothing invented about real people. It leaves the shelf and stands
+face-out on your desk: anyone can read it, the wire names it, and you can ask Claude on the door frame
+to change it. Pick five others and really talk with all of them, and they write a new one that
+replaces it. Admins can read every book from every desk. The other price is that you start to talk
+like an author, more with every ghost you really talk with: footnotes, then hedges ("Arguably."),
+then citing yourself ("Me, forthcoming."), then mentioning the book. It is the only thing to collect,
+on purpose.
+
+Before 2026-12-03 the book was written ahead of time, in a funny form for everyone, and its pages fell
+as loose leaves under the oaks. No leaf falls any more. A book finished that way stays on its owner's
+desk until their ghosts write a new one; an unfinished one stays a closed spine on the shelf.

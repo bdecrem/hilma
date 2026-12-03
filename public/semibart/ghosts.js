@@ -138,6 +138,7 @@ function closeChat() {
   const cv = document.getElementById('cv'); cv.focus && cv.focus();
   const c = chat.counted; chat.counted = null;
   const W = ['none', 'one', 'two', 'three', 'four', 'five'];
+  if (c && window.questBooks) window.questBooks.talked(c.talked);   // a grey spine on the shelf
   if (c) q.run(() => q.say('you', c.of === 1 ? 'My one ghost. A real conversation.' : c.talked >= c.of ? `All ${W[c.of]} of my ghosts. Real conversations, every one.` : `${W[c.talked].replace(/^./, x => x.toUpperCase())} of my ${W[c.of]} ghosts. Real conversations.`));
   if (id && GHOSTS[id] && !met.has(id)) { met.add(id); saveMet(); const n = met.size; q.run(() => q.say('you', n >= IDS.length ? 'Ten ghosts. That is all of them. I should get out more.' : n === 1 ? 'A ghost. One of ten, if the lists by the doors are right.' : `Ghost ${n} of ten.`)); }
 }

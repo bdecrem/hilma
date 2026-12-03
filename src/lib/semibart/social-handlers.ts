@@ -6,12 +6,13 @@ import { isFailure, sessionUser } from './auth'
 import { leaveNote, removeNote } from './notes'
 import { rosterRoom } from './rooms'
 import { runRoomChat, type ChatTurn } from './social-agent'
-import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, eventsAfter, pickLeaf, roomOf } from './social'
-import { getBook } from './books'
+import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, eventsAfter, roomOf } from './social'
+import { getBook, ghostWritten } from './books'
+import { allRealTalks, startIfDue } from './ghost-book'
 import { MAX_COMMENT, runFlamewar } from './flamewar'
 import { getWreck, sweepWreck } from './seminar'
 import { runGhostChat } from './ghosts'
-import { setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
+import { canPickIn, rosterGhost, setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
 
 const json = (body: unknown, status = 200, cache = 'no-store') =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': cache } })
@@ -82,17 +83,26 @@ export const agent: Handler = guarded(async req => {
 })
 
 /** POST { ghost, text, opener? } (signed in) -> { reply, talked?, of?, real? }: one line to a ghost
- *  in a study (ghosts.ts). The conversation so far is kept on the server. */
-export const ghost: Handler = guarded(async req => {
-  const user = await sessionUser(req)
-  if (!user) return json({ error: 'Sign in first.', reply: 'Sign in first.' }, 401)
-  const b = await readBody(req)
-  const text = typeof b.text === 'string' ? b.text.trim().slice(0, 400) : ''
-  const opener = typeof b.opener === 'string' ? b.opener.trim().slice(0, 240) : undefined
-  const r = await runGhostChat(user, String(b.ghost || '').toLowerCase(), text, opener || undefined)
-  const { status, ...body } = r
-  return json(body, status)
-})
+ *  in a study (ghosts.ts). The conversation so far is kept on the server. The line that completes a
+ *  real talk with the last of a player's five starts their book (ghost-book.ts), handed to `later`. */
+export async function ghost(req: Request, later: (work: () => Promise<void>) => void): Promise<Response> {
+  return guarded(async req => {
+    const user = await sessionUser(req)
+    if (!user) return json({ error: 'Sign in first.', reply: 'Sign in first.' }, 401)
+    const b = await readBody(req)
+    const id = String(b.ghost || '').toLowerCase()
+    const text = typeof b.text === 'string' ? b.text.trim().slice(0, 400) : ''
+    const opener = typeof b.opener === 'string' ? b.opener.trim().slice(0, 240) : undefined
+    const r = await runGhostChat(user, id, text, opener || undefined)
+    const { status, ...body } = r
+    const g = rosterGhost(id)
+    if (r.real && g && r.of && r.talked === r.of && canPickIn(user, g.study)) {
+      const work = await startIfDue(user, g.study)
+      if (work) later(work)
+    }
+    return json(body, status)
+  })(req)
+}
 
 /** The ghosts of one study (ghost-picks.ts). GET ?study=36 -> the card's list, who picked whom,
  *  which picked ghosts are ready to drift in. POST { study, picks: [ids] } -> the same, after saving
@@ -115,33 +125,36 @@ export async function ghosts(req: Request, later: (work: () => Promise<void>) =>
     const s = await studyGhosts(user, study)
     const ids = [...new Set([...toWrite, ...s.toWrite])]
     if (ids.length) later(() => writeNotes(ids))
+    // an owner's view also starts a book that is due, or picks up one whose writing stopped
+    const book = s.body.canPick ? await startIfDue(user, study) : null
+    if (book) later(book)
     return json({ ...s.body, writing: ids })
   })(req)
 }
 
-/** GET -> { pages: { mary: 4 } }: how far everyone's manuscript has got (the stacks on the desks).
- *  POST (signed in) -> { pages, picked }: you picked up a loose leaf. The tenth makes the book. */
+/** GET -> { pages: { mary: 4 }, done: ['mary'], talked: { mary: 2 } }: the shelves. `pages`: how far a
+ *  book written ahead of time got from the loose leaves (no leaf falls since 2026-12-03); `done`:
+ *  whose book stands finished on their desk (ten leaves, or written by their ghosts); `talked`: how
+ *  many of their own five ghosts each player has really talked with (the grey spines). */
 export const pages: Handler = guarded(async req => {
-  if (req.method === 'GET') return json({ pages: await allPages() }, 200, 'public, max-age=0, s-maxage=5, stale-while-revalidate=10')
-  const user = await sessionUser(req)
-  if (!user) return json({ error: 'Sign in first.' }, 401)
-  const n = await pickLeaf(user.character)
-  if (n === BOOK_PAGES) {
-    await announce({ kind: 'system', actor: user.character, room: roomOf(user.character) || '', text: await getBook(user.character).then(b => b ? `${first(user.name)} finished their book: "${b.title}".` : `${first(user.name)} finished their book.`) })
-      .catch(e => console.error('[semibart/social] announce', e))
-  }
-  return json({ pages: n ?? (await allPages())[user.character] ?? 0, picked: n !== null })
+  if (req.method !== 'GET') return json({ error: 'No leaves fall any more.' }, 410)
+  const [found, ghostBooks, talked] = await Promise.all([allPages(), ghostWritten(), allRealTalks()])
+  const done = [...new Set([...Object.keys(found).filter(k => found[k] >= BOOK_PAGES), ...ghostBooks])]
+  return json({ pages: found, done, talked }, 200, 'public, max-age=0, s-maxage=5, stale-while-revalidate=10')
 })
 
+/** Whether a character's book is finished: ten leaves picked up, or written by their ghosts. */
+export const isFinished = (b: { ghosts?: unknown }, found: number) => found >= BOOK_PAGES || !!b.ghosts
+
 /** What of a book a reader may see: an admin, the whole book at any time; anyone else, the
- *  whole book once it is finished (all ten pages found), and nothing before, its owner included. */
-export function visibleBook(b: { form: string; title: string; subtitle: string; pages: unknown[]; version: number; share?: string }, who: string, found: number, viewer: { character: string; role: string }) {
+ *  whole book once it is finished (ten leaves, or written by the ghosts), and nothing before, its owner included. */
+export function visibleBook(b: { form: string; title: string; subtitle: string; pages: unknown[]; version: number; share?: string; ghosts?: unknown }, who: string, found: number, viewer: { character: string; role: string }) {
   found = Math.max(0, Math.min(BOOK_PAGES, found))
-  const unlocked = found >= BOOK_PAGES, admin = viewer.role === 'admin', mine = viewer.character === who
+  const unlocked = isFinished(b, found), admin = viewer.role === 'admin', mine = viewer.character === who
   if (!admin && !unlocked) return null
   // its own page's link: for an admin, and for its owner once it is finished
   const link = b.share && (admin || (mine && unlocked)) ? `https://ola.cx/semibart/book/${b.share}` : null
-  return { character: who, form: b.form, title: b.title, subtitle: b.subtitle, pages: b.pages, found, unlocked, version: b.version, mine, admin, link }
+  return { character: who, form: b.form, title: b.title, subtitle: b.subtitle, pages: b.pages, ghosts: b.ghosts ?? null, found, unlocked, version: b.version, mine, admin, link }
 }
 
 /** GET /api/semibart/books/:who (signed in) -> the book as far as this reader may see it. */

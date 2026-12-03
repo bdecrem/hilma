@@ -13,6 +13,7 @@ import rosterFile from './roster.json'
 
 const SHIPPED_LOOKS = (rosterFile as unknown as { looks?: Record<string, Record<string, unknown>> }).looks || {}
 import { getBook, reviseBook, saveBook, undoBook } from './books'
+import { allRealTalks, reviseGhostBook } from './ghost-book'
 
 const MODEL = 'claude-opus-5-5'
 const MAX_STEPS = 5
@@ -48,7 +49,7 @@ A request about what the fellow is doing usually needs both: draw it (change_roo
 
 4. undo_room steps the room's drawing back one change.
 
-5. The fellow's book: change_book and undo_book. Every fellow has a short, funny book written about their work (the request tells you its title and form, and whether it is finished: they collect its ten pages one at a time). Once it is finished, its owner can ask you to change it: another form, a different joke, more about something, a page rewritten. Pass their request on whole; another model rewrites the book and you say what changed in a line. Before it is finished, it is not theirs to change yet: say so, kindly, and tell them how many pages are still out there. An admin may change anyone's book in the study they are standing in, finished or not.
+5. The fellow's book: change_book and undo_book. A fellow's book is written by their five ghosts (the people who had their study before, picked from the card on the door): once they have had a real conversation with each of the five, the five write it together, one the preface, three a chapter each with notes in each other's margins, one every drawing. Some fellows still have an older book, a funny one written ahead of time and finished with loose leaves (no leaf falls any more). The request tells you each book's title, who wrote it and whether it is finished. Once it is finished, its owner can ask you to change it: a page rewritten, more about something, a drawing redone. Pass their request on whole; another model rewrites the book, keeping each ghost's part in that ghost's voice, and you say what changed in a line. Before it is finished it is not theirs to change yet: say so, kindly, and how many of their five ghosts they have really talked with. An admin may change anyone's book in the study they are standing in, finished or not.
 
 # The ticker
 
@@ -172,8 +173,8 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
   /** Whose lines set_lines changes when it names nobody. */
   const self = lives ? user.character : info.occupants[0]
   const personasNow = await Promise.all(info.occupants.map(async c => [c, await getPersona(c)] as const))
-  const found = await allPages()
-  const booksNow = await Promise.all(info.occupants.map(async c => { const b = await getBook(c); const n = Math.min(BOOK_PAGES, found[c] || 0); return b ? `${c}: "${b.title}" (${b.form}), ${n >= BOOK_PAGES ? 'finished' : `${n} of ${BOOK_PAGES} pages found`}` : `${c}: no book yet` }))
+  const [found, talks] = await Promise.all([allPages(), allRealTalks()])
+  const booksNow = await Promise.all(info.occupants.map(async c => { const b = await getBook(c); const done = !!b && ((found[c] || 0) >= BOOK_PAGES || !!b.ghosts); const t = `${talks[c] || 0} of their five ghosts really talked with`; return b ? `${c}: "${b.title}" (${b.ghosts ? `written by their ghosts: ${b.ghosts.map(g => `${g.name}, ${g.role === 'chapter' ? `chapter ${g.chapter}` : g.role}`).join('; ')}` : b.form}), ${done ? 'finished' : `not finished; ${t}`}` : `${c}: no book yet; ${t}` }))
   const context = [
     `${placeName(info.study)}. It belongs to: ${info.occupants.map((c, i) => `${info.names[i]} (${c})`).join(', ')}.`,
     `Asking: ${first} (${user.character}), ${admin ? 'an admin' : 'a fellow'}${lives ? ', who lives here' : ', who does not live here'}.`,
@@ -236,20 +237,21 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       if (!admin && who !== user.character) return "Not done: a fellow changes only their own book."
       const book = await getBook(who)
       if (!book) return 'Not done: there is no book for them yet.'
-      const n = Math.min(BOOK_PAGES, (await allPages())[who] || 0)
-      if (!admin && n < BOOK_PAGES) return `Not done: the book is not finished. ${n} of ${BOOK_PAGES} pages found; the rest are under the oaks.`
+      const done = ((await allPages())[who] || 0) >= BOOK_PAGES || !!book.ghosts
+      if (!admin && !done) return `Not done: the book is not written yet. Their five ghosts write it once they have really talked with each; ${(await allRealTalks())[who] || 0} of five so far.`
       if (name === 'undo_book') {
         const back = await undoBook(who, user.id)
         if (!back) return 'Nothing changed: this is the first version of the book.'
         out.book = { character: who, version: back.version }
         return `The book is back to "${back.title}" (${back.form}).`
       }
-      const next = await reviseBook({ name: info.names[info.occupants.indexOf(who)], look: book.about || '' }, book, str(input.request).slice(0, 600))
+      const owner = info.names[info.occupants.indexOf(who)]
+      const next = book.ghosts ? await reviseGhostBook(book, owner.split(' ')[0], str(input.request).slice(0, 600)) : await reviseBook({ name: owner, look: book.about || '' }, book, str(input.request).slice(0, 600))
       if (!next) return 'Nothing changed: the rewrite did not come out whole. Ask them to try again, maybe more simply.'
       const version = await saveBook(who, next, str(input.request).slice(0, 600), user.id)
       out.book = { character: who, version }
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${first} rewrote their book.` })
-      return `Saved. The book is now "${next.title}" (${next.form}). Page 1 reads: ${JSON.stringify(next.pages[0].text.slice(0, 160))}`
+      return `Saved. The book is now "${next.title}" (${next.form}). Page 1 reads: ${JSON.stringify((next.pages[0].text || '').slice(0, 160))}`
     }
     if (name === 'announce') {
       if (!admin) return 'Not done: only an admin announces.'

@@ -23,7 +23,10 @@ export async function GET(_req: Request, ctx: { params: Promise<{ id: string }> 
   const b = await getBookByShare(id)
   if (!b) return new Response('No such book.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
   const by = nameOf(b.character), url = `https://ola.cx/semibart/book/${b.share}`
-  const pages = b.pages.map((p, i) => `<section class="pg">${p.art ? `<canvas data-art="${esc(JSON.stringify(p.art))}"></canvas>` : ''}${p.text ? `<p>${esc(p.text)}</p>` : ''}<span class="n">${i + 1}</span></section>`).join('\n')
+  // a book by the ghosts: headings, each chapter in its writer's ink, margin notes in theirs, the credits
+  const ink = (c?: string) => (c && /^#[0-9a-f]{6}$/i.test(c) ? ` style="color:${c}"` : '')
+  const pages = b.pages.map((p, i) => `<section class="pg">${p.head ? `<div class="hd"${ink(p.ink)}>${esc(p.head)}</div>` : ''}${p.art ? `<canvas data-art="${esc(JSON.stringify(p.art))}"></canvas>` : ''}${p.text ? `<p${ink(p.ink)}>${esc(p.text)}</p>` : ''}${(p.lines || []).map(l => `<p class="ln"${ink(l.ink)}>${esc(l.text)}</p>`).join('')}${(p.notes || []).map(n => `<p class="note"${ink(n.ink)}>${esc(n.text)}</p>`).join('')}<span class="n">${i + 1}</span></section>`).join('\n')
+  const byLine = b.ghosts ? `for ${esc(by)}` : `by ${esc(by)}`
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#16121c">
 <title>${esc(b.title)} · by ${esc(by)}</title>
@@ -47,11 +50,14 @@ h1 { margin: 0; font-weight: 400; font-size: 42px; line-height: .95; overflow-wr
 .pg { background: var(--paper); display: flex; flex-direction: column; gap: 14px; min-height: 180px; }
 .pg p { margin: 0; white-space: pre-wrap; font-size: 22px; line-height: 1.12; }
 canvas { image-rendering: pixelated; width: min(100%, 300px); height: auto; align-self: center; }
+.hd { font-size: 15px; letter-spacing: .04em; color: #8a8273; }
+.pg p.ln { font-size: 19px; }
+.pg p.note { font-size: 17px; line-height: 1.05; padding-left: 10px; border-left: 2px solid currentColor; }
 .n { position: absolute; right: 14px; bottom: 8px; font-size: 14px; color: #9a917e; }
 footer { text-align: center; font-size: 17px; color: #8a8273; margin-top: 8px; }
 footer a { color: var(--hot); text-decoration: none; }
 </style></head><body><main>
-<section class="cover"><div class="form">${esc(b.form)}</div><h1>${esc(b.title)}</h1>${b.subtitle ? `<div class="sub">${esc(b.subtitle)}</div>` : ''}<div class="by">by ${esc(by)}</div></section>
+<section class="cover"><div class="form">${esc(b.form)}</div><h1>${esc(b.title)}</h1>${b.subtitle ? `<div class="sub">${esc(b.subtitle)}</div>` : ''}<div class="by">${byLine}</div></section>
 ${pages}
 <footer>A book from <a href="https://ola.cx/semibart">CASBS Quest</a></footer>
 </main>

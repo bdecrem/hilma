@@ -1,9 +1,10 @@
-// CASBS Quest books (schema apps/semibart/schema/023). Every fellow's book is written ahead of
-// time by Opus 5.5 from the one line the game knows about them: something funny and unexpected in
-// whatever form suits them, ten pages, pixel drawings allowed. A fellow reads it a page at a time
-// as they pick up loose leaves (social.ts, semibart_pages); at ten it is unlocked, readable by
-// anyone, and its owner can ask the chat to change it (reviseBook). Admins read every book.
-// Written in advance by scripts/semibart/books-generate.ts. No Next imports.
+// CASBS Quest books (schema apps/semibart/schema/023, 026). Since 2026-12-03 a fellow's book is
+// written by their five ghosts once they have really talked with each (ghost-book.ts); the books
+// in this file were written ahead of time by Opus 5.5 from the one line the game knows about each
+// fellow, a funny form for everyone, and were finished by picking up ten loose leaves (no leaf
+// falls any more). A finished book stands on its owner's desk, readable by anyone, and its owner
+// can ask the chat to change it (reviseBook here, reviseGhostBook for a ghosts' book). Admins read
+// every book. The old ones came from scripts/semibart/books-generate.ts. No Next imports.
 
 import type Anthropic from '@anthropic-ai/sdk'
 import { db } from './db'
@@ -11,8 +12,19 @@ import { db } from './db'
 const MODEL = 'claude-opus-5-5'
 export const BOOK_PAGES = 10
 
-export type BookPage = { text: string; art: { rows: string[]; palette: Record<string, string> } | null }
-export type Book = { form: string; title: string; subtitle: string; pages: BookPage[] }
+export type Art = { rows: string[]; palette: Record<string, string> }
+/** A margin note in a ghosts' book: by one chapter writer, in their ink, on another's page.
+ *  `on`: a few words of the page it answers (underlined in the note's ink), or ''. */
+export type MarginNote = { by: string; ink: string; on: string; text: string }
+export type BookPage = {
+  text: string; art: Art | null
+  /** A ghosts' book only: the page's heading ("I. The Size of a Coalition"), the ink its text is
+   *  written in, notes in its margin, and lines each in their own ink (the credits). */
+  head?: string; ink?: string; notes?: MarginNote[]; lines?: { text: string; ink?: string }[]
+}
+/** Who wrote a ghosts' book, and what each did. */
+export type BookGhost = { id: string; name: string; year: string; role: 'preface' | 'chapter' | 'drawings'; ink?: string; chapter?: number }
+export type Book = { form: string; title: string; subtitle: string; pages: BookPage[]; ghosts?: BookGhost[] | null }
 export type BookRow = Book & { character: string; about: string; share: string; version: number; updated_at: string }
 
 // The spread to choose from. Each book is offered a few of these at random, so that fifty books
@@ -63,20 +75,20 @@ rows
 ... ten <page> blocks. Leave out <text> or <art> on a page that does not have one.`
 
 
+/** The first <art palette="k:#141414 r:#ff5a1f">rows</art> in a reply, or null. */
+export function parseArt(s: string): Art | null {
+  const art = /<art palette="([^"]*)">\s*\n?([\s\S]*?)\s*<\/art>/.exec(s)
+  if (!art) return null
+  const palette: Record<string, string> = {}
+  for (const pair of art[1].trim().split(/\s+/)) { const i = pair.indexOf(':'); if (i === 1 && /^#[0-9a-fA-F]{3,8}$/.test(pair.slice(2))) palette[pair[0]] = pair.slice(2) }
+  const rows = art[2].split('\n').map(r => r.replace(/\s+$/, '')).filter(r => r.length).slice(0, 26).map(r => r.slice(0, 44))
+  return rows.length && Object.keys(palette).length ? { rows, palette } : null
+}
+
 /** Read a reply in the format above. Null when it is not a whole book. */
 export function parseBook(text: string): Book | null {
   const tag = (t: string, s = text) => (new RegExp(`<${t}>([\\s\\S]*?)</${t}>`).exec(s)?.[1] ?? '').trim()
-  const pages = [...text.matchAll(/<page>([\s\S]*?)<\/page>/g)].map(m => {
-    const art = /<art palette="([^"]*)">\s*\n?([\s\S]*?)\s*<\/art>/.exec(m[1])
-    let drawing: BookPage['art'] = null
-    if (art) {
-      const palette: Record<string, string> = {}
-      for (const pair of art[1].trim().split(/\s+/)) { const i = pair.indexOf(':'); if (i === 1 && /^#[0-9a-fA-F]{3,8}$/.test(pair.slice(2))) palette[pair[0]] = pair.slice(2) }
-      const rows = art[2].split('\n').map(r => r.replace(/\s+$/, '')).filter(r => r.length).slice(0, 26).map(r => r.slice(0, 44))
-      if (rows.length && Object.keys(palette).length) drawing = { rows, palette }
-    }
-    return { text: tag('text', m[1]).slice(0, 600), art: drawing }
-  }).filter(p => p.text || p.art)
+  const pages = [...text.matchAll(/<page>([\s\S]*?)<\/page>/g)].map(m => ({ text: tag('text', m[1]).slice(0, 600), art: parseArt(m[1]) })).filter(p => p.text || p.art)
   const title = tag('title').slice(0, 80)
   if (!title || pages.length !== BOOK_PAGES) return null
   return { form: tag('form').slice(0, 80), title, subtitle: tag('subtitle').slice(0, 120), pages }
@@ -120,9 +132,16 @@ export function reviseBook(a: Author, book: Book, request: string): Promise<Book
 /* ---------- storage ---------- */
 
 export async function getBook(character: string): Promise<BookRow | null> {
-  const { data, error } = await db().from('semibart_books').select('character, form, title, subtitle, pages, about, share, version, updated_at').eq('character', character).maybeSingle()
+  const { data, error } = await db().from('semibart_books').select('character, form, title, subtitle, pages, ghosts, about, share, version, updated_at').eq('character', character).maybeSingle()
   if (error) throw new Error(`semibart_books: ${error.message}`)
   return (data as BookRow | null) ?? null
+}
+
+/** Everyone whose book was written by their ghosts. */
+export async function ghostWritten(): Promise<string[]> {
+  const { data, error } = await db().from('semibart_books').select('character').not('ghosts', 'is', null)
+  if (error) throw new Error(`semibart_books: ${error.message}`)
+  return (data || []).map(r => r.character as string)
 }
 
 export async function allBookTitles(): Promise<Record<string, { form: string; title: string }>> {
@@ -137,7 +156,7 @@ export async function saveBook(character: string, book: Book, ask: string, autho
   const version = (now ? now.version : 0) + 1
   const v = await db().from('semibart_book_versions').insert({ character, version, book, ask, author })
   if (v.error) throw new Error(`semibart_book_versions: ${v.error.message}`)
-  const row = { character, form: book.form, title: book.title, subtitle: book.subtitle, pages: book.pages, version, updated_at: new Date().toISOString(), ...(about !== undefined ? { about } : {}) }
+  const row = { character, form: book.form, title: book.title, subtitle: book.subtitle, pages: book.pages, ghosts: book.ghosts ?? null, version, updated_at: new Date().toISOString(), ...(about !== undefined ? { about } : {}) }
   const { error } = await db().from('semibart_books').upsert(row)
   if (error) throw new Error(`semibart_books: ${error.message}`)
   return version
@@ -157,7 +176,7 @@ export async function undoBook(character: string, author: string): Promise<BookR
 /** The book whose own page is ola.cx/semibart/book/<share>. */
 export async function getBookByShare(share: string): Promise<BookRow | null> {
   if (!/^[0-9a-f]{12}$/.test(share)) return null
-  const { data, error } = await db().from('semibart_books').select('character, form, title, subtitle, pages, about, share, version, updated_at').eq('share', share).maybeSingle()
+  const { data, error } = await db().from('semibart_books').select('character, form, title, subtitle, pages, ghosts, about, share, version, updated_at').eq('share', share).maybeSingle()
   if (error) throw new Error(`semibart_books: ${error.message}`)
   return (data as BookRow | null) ?? null
 }
