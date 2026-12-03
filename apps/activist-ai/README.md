@@ -826,6 +826,38 @@ ceiling (it then refuses only anonymous requests; sign-ins with a known passkey 
 - Tried on the live Ola with made-up people who are suspended afterwards: `node web/projects-walk.mjs`,
   `node web/admin-walk.mjs`. Looked at locally: `OLA_DEV_PROJECTS=1 node web/dev.mjs --fake-model`.
 
+## One conversation, the same in every browser (2026-12-02, OLA-594, OLA-593)
+
+Bart, Dec 2: "conversation state is pretty messy from client to client. conversation state should be
+stored on the backend I think and load up on the client". The rule, which is also what small teams
+do (the server keeps every conversation, a client loads it when it opens, a reply in progress is
+streamed and read again after a reconnect; no sync layer): **a browser holds nothing about a
+conversation that Ola's computer does not hold.** The messages already lived there (opencode's
+sessions in the project). What each browser still kept to itself, found by `web/two-clients-walk.mjs`
+on the live site, and what was done:
+
+- **Which conversation is open.** A browser with none of its own (another computer, a phone, a new
+  tab) opened an empty one. Now it opens the conversation used last in the project
+  (`resumeLatest` in `web/src/lib/ola.ts`, after `resumeOpen` for a reload and `resumeWorking`).
+  "New conversation" still starts an empty one.
+- **A request sent from somewhere else.** A browser with the conversation open added the steps and
+  the answer of a request another client sent to the turn before it, and never showed the request.
+  Now a run that starts while the last turn here has ended makes the page read the conversation
+  again and follow the run from there, and read it once more when the run ends (`adopt` in `fold`).
+- **Which files a turn made.** Files made by a program (not a write step) were known only to the page
+  that watched the run. Now every turn's files are the ones Ola made between the turn's start and
+  end, by the times of Ola's computer (`madeIn` in `Drawer.tsx`).
+
+Still decided by the page, not by Ola's computer: what follows a turn (pressing its page, the fix
+turn, the card about the bigger model: `watchStretch`). The page that sent the request does it; a
+page that only watches does not. A request sent from the Mac or the phone gets none of that from a
+browser that watches. Moving it to the front desk is the proper home and is not built.
+
+Your projects (`listProjects` in `frontdesk/projects.mjs`) lists the project changed last first, for
+the website and the apps: a request to Ola, Ola working, a file added or deleted, a big job, a site.
+
+    node web/two-clients-walk.mjs      # one made-up person, two browsers, on the live site
+
 ## Signing in from the Mac app and the command line (2026-11-17)
 
 **What.** A person signs the Ola app for Mac, or Ola on the command line, in to their own Ola account

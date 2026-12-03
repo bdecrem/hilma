@@ -19,6 +19,24 @@ import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { chromium, webkit } from 'playwright'
+
+// A project opens on the conversation used last in it (OLA-594). The checks here were written for a
+// page that opens on an empty conversation, and each leaves one behind (a question unanswered, a
+// refused search), so every browser context starts empty, as before; `resume: true` opens one the
+// way a person's browser does, for the one check of that.
+for (const type of [chromium, webkit]) {
+  const launch = type.launch.bind(type)
+  type.launch = async (...a) => {
+    const b = await launch(...a)
+    const newContext = b.newContext.bind(b)
+    b.newContext = async ({ resume = false, ...o } = {}) => {
+      const c = await newContext(o)
+      if (!resume) await c.addInitScript(() => (window.__olaStartEmpty = true))
+      return c
+    }
+    return b
+  }
+}
 import { publishCard } from './server/cards.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
@@ -162,6 +180,19 @@ await check('a request runs end to end in the drawer, in plain words', async () 
   return words.join(' / ')
 })
 
+
+await check('a second browser opens the project on the conversation used last, not an empty one', async () => {
+  const asked = await lastTurn(page).locator('.said-you, .request').first().innerText().catch(() => '')
+  const c2 = await browser.newContext({ viewport: { width: 1440, height: 900 }, resume: true })
+  const p2 = await c2.newPage()
+  await p2.goto(dev.url)
+  await p2.waitForSelector('.drawer .turn', { timeout: 20_000 })
+  const [n1, n2] = [await page.locator('.drawer .turn').count(), await p2.locator('.drawer .turn').count()]
+  const same = (await lastTurn(p2).innerText()).replace(/\s+/g, ' ').slice(0, 60)
+  await c2.close()
+  assert(n1 === n2 && n2 > 0, `${n1} turn(s) in the first browser, ${n2} in the second`)
+  return `${n2} turn(s) in both: ${same || asked}`
+})
 await check('"Show details" reveals the raw command', async () => {
   const step = lastTurn(page).locator('.step').nth(2)
   await step.getByRole('button', { name: 'Show details' }).click()

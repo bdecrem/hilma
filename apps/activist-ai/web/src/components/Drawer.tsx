@@ -63,11 +63,15 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     const nearBottom = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 160
     if (nearBottom) queueMicrotask(() => scroller && (scroller.scrollTop = scroller.scrollHeight))
   })
-  // Files a run made with a program (a chart from Python, an Excel file) are not in its steps: when
-  // a run ends, the files Ola made since it started are asked for once and listed under its reply,
-  // with Open, beside the ones its own steps wrote (first-user pass: the chart and the .xlsx of a
-  // spreadsheet question had no Open under the reply).
-  const [madeByRun, setMadeByRun] = createSignal<{ turn: string; paths: string[] } | null>(null)
+  // Files a run made with a program (a chart from Python, an Excel file, a page changed by a script)
+  // are not in its steps. They are listed under its reply, with Open, beside the ones its own steps
+  // wrote (first-user pass: the chart and the .xlsx of a spreadsheet question had no Open under the
+  // reply). Which turn a file belongs to is read from Ola's computer, the same for every browser
+  // (OLA-594): the files Ola made whose time there falls between the turn's start and its end, both
+  // times of that computer. Before, only the page that watched the run knew (it compared the folder
+  // before and after), so the same turn had its Open in one browser and not in another, and lost it
+  // on a reload.
+  const [madeFiles, setMadeFiles] = createSignal<{ path: string; at: number }[]>([])
   // When a run ends, what it made (Open, the pictures) appears under the reply: brought into view,
   // unless the person scrolled up to read. Before, the Open button sat hidden under the composer.
   const toEnd = () => {
@@ -75,28 +79,28 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     const nearBottom = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 240
     if (nearBottom) setTimeout(() => scroller && (scroller.scrollTop = scroller.scrollHeight), 60)
   }
-  // What the folder held when the run started: a file is the run's when it is new or changed since.
-  // Comparing times instead missed files when the project's clock ran behind the browser's (second
-  // first-user pass: a chart and an Excel file made by Python, nothing listed under the reply).
-  let before: Promise<Map<string, string> | null> = Promise.resolve(null)
+  const madeIn = (t: Turn, i: number): string[] => {
+    if (!(t.at > 0) || t.status === 'working' || t.status === 'sending') return []
+    const to = (t.ended ?? s().turns[i + 1]?.at ?? Infinity) + 2000
+    return madeFiles().filter((f) => f.at >= t.at - 2000 && f.at <= to).map((f) => f.path)
+  }
+  // Read when a conversation is opened and each time a run in it ends.
   createEffect((prev: string | undefined) => {
     const t = s().turns[s().turns.length - 1]
-    const status = t?.status
-    if (t && (status === 'sending' || status === 'working') && prev !== 'sending' && prev !== 'working')
-      before = desk.files().then((fs) => new Map(fs.map((f) => [f.path, f.modified]))).catch(() => null)
-    if (t && prev && (prev === 'working' || prev === 'sending') && status && status !== prev) {
-      toEnd()
-      const since = t.at - 2000
-      Promise.all([before, desk.files()])
-        .then(([had, fs]) => {
-          const mine = (f: { path: string; modified: string }) => (had ? had.get(f.path) !== f.modified : Date.parse(f.modified) >= since)
-          const paths = fs.filter((f) => f.origin === 'made' && mine(f) && canOpen(f.path) && plainPath(f.path)).map((f) => f.path)
-          setMadeByRun({ turn: t.id, paths })
-          if (paths.length) toEnd()
+    const running = t?.status === 'working' || t?.status === 'sending'
+    const key = `${s().sessionID ?? ''}:${s().turns.length}:${running ? 'running' : (t?.status ?? '')}`
+    if (key !== prev && t && !running) {
+      const ended = !!prev?.endsWith(':running')
+      if (ended) toEnd()
+      desk
+        .files()
+        .then((fs) => {
+          setMadeFiles(fs.filter((f) => f.origin === 'made' && canOpen(f.path) && plainPath(f.path)).map((f) => ({ path: f.path, at: Date.parse(f.modified) })))
+          if (ended) toEnd()
         })
         .catch(() => {})
     }
-    return status
+    return key
   })
 
   // "Compare with Claude" (Compare.tsx): the owner's only. The conversation's comparisons, asked
@@ -233,7 +237,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                   turn={t}
                   now={now()}
                   last={i() === s().turns.length - 1}
-                  alsoMade={madeByRun()?.turn === t.id ? madeByRun()!.paths : []}
+                  alsoMade={madeIn(t, i())}
                   onStop={() => props.ola.stop()}
                   instead={working() || s().suggestion ? [] : insteadOf()}
                   onAsk={(f) => props.ola.askInstead(t.id, f)}

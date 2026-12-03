@@ -189,7 +189,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     if (ask) {
       setDrawer(true)
       void ola.open(ask)
-    } else void ola.resumeOpen().then((opened) => opened || ola.resumeWorking())
+    } else
+      void ola
+        .resumeOpen()
+        .then((opened) => opened || ola.resumeWorking())
+        // check.mjs sets __olaStartEmpty: its checks were written for a page that opens empty.
+        .then((opened) => opened || (window as any).__olaStartEmpty || ola.resumeLatest())
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return
       if (panelOpen()) closePanel()

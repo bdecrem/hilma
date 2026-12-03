@@ -110,8 +110,59 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   let acted = 0
   let streamAbort: AbortController | null = null
 
+  // A request to this conversation that this page did not send: another browser, the Mac or the
+  // phone has the same conversation open and asked (OLA-594; Bart, Dec 2: "conversation state is
+  // pretty messy from client to client"). Its run starts while the last turn here has ended. Before,
+  // its steps and its answer were added to that ended turn and the request itself never showed. Now
+  // the conversation is read again from Ola's computer, which has the new request as its own turn,
+  // and the run is followed live from there; when it ends the conversation is read once more, so
+  // this page shows what the one that asked shows. What follows a turn (pressing its page, the
+  // card about the bigger model) is left to the page that asked: flagged here, never done twice.
+  let adopted: string | null = null
+  let adopting: Promise<void> | null = null
+  const isEnd = (type: string) => type === 'session.execution.succeeded' || type === 'session.execution.failed' || type === 'session.execution.interrupted'
+  const flagLast = (sessionID: string) => {
+    const t = state.turns[state.turns.length - 1]
+    if (t && state.sessionID === sessionID) flagged.add(t.id)
+    return t
+  }
+  const adopt = (sessionID: string) => {
+    adopted = sessionID
+    adopting = (async () => {
+      await resync()
+      // Read before the new request was written down: once more, a moment later.
+      const t = state.turns[state.turns.length - 1]
+      if (state.sessionID === sessionID && (!t || t.status !== 'working')) {
+        await sleep(1500)
+        if (!disposed && state.sessionID === sessionID) await resync()
+      }
+      flagLast(sessionID)
+    })().finally(() => (adopting = null))
+  }
   const fold = (ev: any) => {
+    const sid = ev?.data?.sessionID
+    if (sid && sid === state.sessionID) {
+      const last = state.turns[state.turns.length - 1]
+      const ended = !last || last.status === 'done' || last.status === 'failed' || last.status === 'stopped'
+      if (ended && (ev.type === 'session.inbox.delivered' || ev.type === 'session.execution.started')) {
+        if (!adopting) adopt(sid)
+        return
+      }
+      // While the conversation is being read, what arrives is already in what is read; a run that
+      // ends meanwhile is read once more after it.
+      if (adopting) {
+        if (isEnd(ev.type)) {
+          adopted = null
+          void adopting.then(() => resync()).then(() => flagLast(sid))
+        }
+        return
+      }
+    }
     setState(produce((s) => void applyEvent(s, ev)))
+    if (adopted && sid === adopted && isEnd(ev.type)) {
+      adopted = null
+      void resync().then(() => flagLast(sid))
+    }
     if (ev?.type === 'session.execution.interrupted') void noteCeiling(ev.data?.sessionID ?? null)
     watchStretch()
     // A hosted run that just ended changed this month's use.
@@ -214,8 +265,12 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       const last = turns[turns.length - 1]
       // A turn still running has no idle marker yet: keep it working, the stream will finish it.
       setState('turns', reconcile(turns))
-      if (last && last.status === 'working') setState('answerMessage', null)
-      else void noteCeiling(sessionID)
+      if (last && last.status === 'working') {
+        // Its next words continue the text just read (as in load), instead of starting the answer
+        // over and pushing its start into the notes.
+        const writing = [...((list as any).data ?? [])].filter((m: any) => m.type === 'assistant').sort((a: any, b: any) => (b.time?.created ?? 0) - (a.time?.created ?? 0))[0]
+        setState('answerMessage', writing?.id ?? null)
+      } else void noteCeiling(sessionID)
       const pending = await client.permission.list({ sessionID })
       const p = (pending as any[])[0]
       setState('approval', p ? { id: p.id, sessionID, action: p.action, ...describeApproval(p.action, p.resources ?? [], p.metadata, state.directory), stepID: p.source?.id ?? null } : null)
@@ -809,11 +864,14 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     try {
       const session = await client.session.get({ sessionID: id })
       const list = await client.message.list({ sessionID: id, limit: 200 })
+      const msgs = (list as any).data ?? []
+      const turns = await withClaude(id, turnsFromMessages(msgs, session.location?.directory ?? null))
+      // Everything is read before anything is shown, and then shown in one go (OLA-594): a request
+      // the person sent while this was being read (a project now opens on its last conversation, so
+      // this runs on every opening) is never wiped by the turns arriving after it.
       if (!still()) return
       setState({ ...emptyConversation(), suggestion: null, declined: [], sessionID: id, directory: session.location?.directory ?? null, problem: null, autonomy: (session.metadata as any)?.autonomy === 'ask' ? 'ask' : 'go' })
       remember(id)
-      const msgs = (list as any).data ?? []
-      const turns = await withClaude(id, turnsFromMessages(msgs, session.location?.directory ?? null))
       setState('turns', turns)
       // Opened while a reply is being written (a second tab): its next words continue the text
       // already loaded instead of starting the answer over and pushing the start into the notes.
@@ -904,6 +962,28 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   }
 
   /**
+   * The project opened in a browser that has no conversation of its own open (another computer, a
+   * phone, a new tab): the conversation used last in this project opens, from Ola's computer, so
+   * every browser shows the same one (OLA-594). Before, each opened an empty conversation and the
+   * work sat under "earlier conversations". "New conversation" starts an empty one, as before.
+   * True when it opened one.
+   */
+  async function resumeLatest(): Promise<boolean> {
+    if (state.sessionID) return false
+    const at = acted
+    const still = () => acted === at && !state.sessionID
+    try {
+      const list = await client.session.list({ limit: 20, order: 'desc' })
+      const s = [...list.data].filter((x) => !(x as any).parentID).sort((a, b) => (b.time?.updated ?? 0) - (a.time?.updated ?? 0))[0]
+      if (!s || !still()) return false
+      await load(s.id, still)
+      return state.sessionID === s.id
+    } catch {
+      return false
+    }
+  }
+
+  /**
    * A second tab, or the page opened again, while Ola works (first-user walk J, OLA-87): the
    * conversation that is working right now is opened, so the person sees the run and its end
    * instead of an empty conversation with the work under "earlier conversations". Only the newest
@@ -984,6 +1064,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     open,
     resumeOpen,
     resumeWorking,
+    resumeLatest,
     dispose() {
       disposed = true
       if (lostTimer) clearTimeout(lostTimer)
