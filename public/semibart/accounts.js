@@ -76,7 +76,6 @@
           <input id="sbCode" name="password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Passcode" aria-label="Passcode">
           <button class="sb-btn" type="submit">Sign in</button>
         </form>
-        <p class="sb-hint">First time? Your passcode is your study number. Change it from your picture, bottom left.</p>
         <p class="sb-err" role="alert"></p>`;
       const f = box.querySelector('form'), err = box.querySelector('.sb-err');
       f.addEventListener('submit', async e => {
