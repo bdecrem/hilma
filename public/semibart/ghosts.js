@@ -258,6 +258,8 @@ async function openCard(room) {
   const say = () => { foot.textContent = d.canPick ? (mine.size ? `${mine.size} of ${d.max} picked.` : `Pick up to ${d.max}. They will keep you company.`) : ''; };
   const sync = () => card && card.querySelectorAll('.gc-tick[data-id]').forEach(b => { const on = mine.has(b.dataset.id); b.setAttribute('aria-pressed', on); b.disabled = !on && mine.size >= d.max; b.closest('li').classList.toggle('gc-on', on); });
   say(); sync();
+  // the whole row is the tick: a finger does not hit a small square
+  card.querySelectorAll('.gc-list li').forEach(li => li.addEventListener('click', e => { const b = li.querySelector('.gc-tick[data-id]'); if (b && !b.disabled && !e.target.closest('.gc-tick')) b.click(); }));
   card.querySelectorAll('.gc-tick[data-id]').forEach(b => b.addEventListener('click', async () => {
     const id = b.dataset.id; mine.has(id) ? mine.delete(id) : mine.add(id); sync(); say();
     try {

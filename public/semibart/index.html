@@ -31,6 +31,9 @@ html, body { height: 100%; margin: 0; background: #000; }
 body { height: 100dvh; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
 body { background: var(--black); container-type: size; display: flex; align-items: center; justify-content: center; overflow: hidden; font-family: var(--font); }
 #stage { position: relative; width: min(100cqw, calc(100cqh * 16 / 9)); aspect-ratio: 16 / 9; background: var(--black); overflow: hidden; container-type: inline-size; user-select: none; -webkit-user-select: none; }
+/* the window the picture sits in: the whole stage, except on a phone held upright (phone.js), where the picture is
+   drawn at twice the size and slides behind it */
+#win { position: absolute; inset: 0; overflow: hidden; }
 #cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; image-rendering: crisp-edges; cursor: crosshair; touch-action: none; transform-origin: 73.75% 56.7%; }
 .outlined { text-shadow: 0.22cqw 0 0 #000, -0.22cqw 0 0 #000, 0 0.22cqw 0 #000, 0 -0.22cqw 0 #000, 0.22cqw 0.22cqw 0 #000, -0.22cqw 0.22cqw 0 #000, 0.22cqw -0.22cqw 0 #000, -0.22cqw -0.22cqw 0 #000, 0.15cqw 0.45cqw 0 rgba(0,0,0,0.55); }
 #line { position: absolute; width: 62%; text-align: center; font-size: 3.5cqw; line-height: 1.08; font-weight: 400; letter-spacing: 0.02em; word-spacing: 0.06em; transform: translateY(-100%); pointer-events: none; text-wrap: balance; }
@@ -151,7 +154,7 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 .whoTop { display: flex; align-items: center; justify-content: space-between; padding: 1.2cqw 1.6cqw 0.6cqw; color: var(--hot); font-size: 3.2cqw; }
 #whoClose { color: var(--cyan); font-size: 2.3cqw; }
 #whoClose:hover { color: var(--hot); }
-#whoQ { margin: 0 1.6cqw 0.8cqw; font: inherit; font-size: 2.5cqw; padding: 0.5cqw 0.9cqw; background: #000; color: #fff7e6; border: 0.25cqw solid #4a4436; outline: none; }
+#whoQ { margin: 0 1.6cqw 0.8cqw; font: inherit; font-size: max(16px, 2.5cqw); padding: 0.5cqw 0.9cqw; background: #000; color: #fff7e6; border: 0.25cqw solid #4a4436; outline: none; }
 #whoQ:focus { border-color: var(--hot); }
 #whoList { list-style: none; margin: 0; padding: 0 0.8cqw 1cqw; overflow-y: auto; flex: 1; }
 #whoList button { width: 100%; display: flex; justify-content: space-between; gap: 1.2cqw; padding: 0.3cqw 0.8cqw; font-size: 2.4cqw; color: #fff7e6; text-align: left; }
@@ -163,7 +166,7 @@ button { font: inherit; background: none; border: 0; margin: 0; cursor: pointer;
 </head>
 <body>
 <div id="stage">
-  <canvas id="cv" width="320" height="180" role="img" aria-label="CASBS Quest, a point-and-click game scene"></canvas>
+  <div id="win"><canvas id="cv" width="320" height="180" role="img" aria-label="CASBS Quest, a point-and-click game scene"></canvas></div>
   <div id="line" class="outlined" aria-live="polite"></div>
   <div id="label" class="outlined" hidden></div>
   <div id="choices" hidden></div>
@@ -2036,9 +2039,20 @@ function nearDoor(p) {
     if (d <= NEAR_DOOR && d < bd) { bd = d; best = h; } });
   return best;
 }
+// a finger is wider than a mouse: a tap that lands on nothing, just beside a small thing, counts as a tap on it
+let TOUCH = false;
+window.addEventListener('pointerdown', e => { TOUCH = e.pointerType === 'touch'; }, true);
+function nearSmall(p) {
+  let best = null, bd = 1e9;
+  hotspots().forEach(h => { if (h.r[2] > 26 && h.r[3] > 26) return;
+    const dx = Math.max(h.r[0] - p[0], 0, p[0] - (h.r[0] + h.r[2])), dy = Math.max(h.r[1] - p[1], 0, p[1] - (h.r[1] + h.r[3])), d = Math.max(dx, dy);
+    if (d <= 6 && d < bd) { bd = d; best = h; } });
+  return best;
+}
 function act(e, verb) {
   if (!S.started || S.dragged || WHO_UI.open) return;
   const p = toScene(e); let h = hit(p[0], p[1]);
+  if (!h && TOUCH) h = nearSmall(p) || undefined;
   // a thing marked interrupt (the seminar's question mic) cuts into a running scene instead of waiting for it
   if (h && h.interrupt && S.busy && !S.choices && typeof h.interrupt === 'function' && h.interrupt()) { S.cut = h; skipLine(); return; }
   // a thing that opens something cuts into a conversation (not the one that is about that very thing)
@@ -2112,7 +2126,7 @@ function renderWho() {
 }
 function openWho() {
   if (!S.started || S.scene !== 'map' || S.busy || S.choices) return;
-  WHO_UI.open = true; whoEl.hidden = false; whoQ.value = ''; renderWho(); whoQ.focus({ preventScroll: true }); labelEl.hidden = true;
+  WHO_UI.open = true; whoEl.hidden = false; whoQ.value = ''; renderWho(); if (!TOUCH) whoQ.focus({ preventScroll: true }); labelEl.hidden = true;
 }
 function closeWho() { WHO_UI.open = false; whoEl.hidden = true; cv.focus && cv.focus(); }
 function goFind(d) {
@@ -2207,8 +2221,9 @@ function drawLine() {
   if (!l) { if (lineEl.textContent) lineEl.textContent = ''; return; }
   if (lineEl.textContent !== l.text) lineEl.textContent = l.text;
   const p = speakerPos(l.who), xp = p[0] / W * 100;
-  lineEl.style.left = Math.max(1, Math.min(37, xp - 31)) + '%';
-  lineEl.style.top = Math.max(10, (S.scene === 'map' ? p[1] - S.cam : p[1] + OY) / FH * 100) + '%';
+  const yp = (S.scene === 'map' ? p[1] - S.cam : p[1] + OY) / FH * 100, V = window.questView;
+  if (V && V.tall) { const o = V.line(xp, yp); lineEl.style.left = o.left; lineEl.style.top = o.top; }   // a phone held upright: phone.js
+  else { lineEl.style.left = Math.max(1, Math.min(37, xp - 31)) + '%'; lineEl.style.top = Math.max(10, yp) + '%'; }
   lineEl.style.color = COLORS[l.who] || (LOOKS[l.who] ? ['#7ee0ff', '#b9f27c', '#ffb3d9', '#9ec5ff', '#ffd08a', '#c9a6ff', '#ff9c7a', '#a6ffe0', '#ffe27a'][hashK(l.who) % 9] : '#ffffff');
 }
 /* ---------- small delights: dust, a click mark, glowing doors, the Dish beacon,
@@ -2491,7 +2506,7 @@ function person(slug, x, y, opts) {
   bust(o, x, y, { talk, blink: !!opts.asleep || (!calm && (now + slug.length) % 4.3 < 0.13), down: !!opts.down });
 }
 window.quest = { S, hit, run, doAction, MAP, ROOM, start, hot: hotspots, world, L, DIRECTORY, openWho, goFind, STUDIES,
-  say, wait, choose, skipLine, walkTo, SFX, abort: abortScript, enterSeminar, standUp, PEOPLE, FELLOWS, LOOKS, placeOf, PlaceOf, hooks: HOOKS, me: undefined,
+  say, wait, choose, skipLine, walkTo, speakerPos, SFX, abort: abortScript, enterSeminar, standUp, PEOPLE, FELLOWS, LOOKS, placeOf, PlaceOf, hooks: HOOKS, me: undefined,
   occupants: k => k === 'bart' ? ['bart'] : PEOPLE[k] ? [k].concat(PEOPLE[k].mates || []) : [],
   oaks: OAKS, setMute: m => { audio(); setMute(!!m); }, isMuted: () => muted, fullscreen, lookOf: lookFor,
   sound: () => { audio(); return { ac: AC, master }; },
@@ -2500,6 +2515,7 @@ window.quest = { S, hit, run, doAction, MAP, ROOM, start, hot: hotspots, world, 
   gfx: { g, cv, rect, oval, disc, sprite, dither, rng, LET, DIG, calm, W, H, FH, OY, person, bust, turkey, seminarBare } };
 })();
 </script>
+<script src="/semibart/phone.js"></script>
 <script src="/semibart/music.js"></script>
 <script src="/semibart/one-seed-slide.js"></script>
 <script src="/semibart/slide-pictures.js"></script>

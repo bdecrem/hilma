@@ -148,9 +148,11 @@ function placeFloats() {
   // the newest line sits by its speaker; an older one in its way moves up above it, or goes
   floats.slice().sort((a, b) => b.t0 - a.t0).forEach(f => {
     const p = posOf(f.who); if (!p) { f.el.style.opacity = '0'; return; }
-    const left = Math.max(0.01, Math.min(0.63, p[0] / G.W - 0.18)) * sw, w = 0.36 * sw, h = f.el.offsetHeight;
+    // on a phone held upright the picture is a window at the top of the stage, twice the size (phone.js)
+    const V = window.questView, tall = !!(V && V.tall), w = (tall ? 0.6 : 0.36) * sw, h = f.el.offsetHeight;
+    const left = tall ? Math.max(0.02 * sw, Math.min(0.98 * sw - w, V.sx(p[0]) - w / 2)) : Math.max(0.01, Math.min(0.63, p[0] / G.W - 0.18)) * sw;
     // a long line grows upward from the head (top is its bottom edge, the text is translated up)
-    let bottom = Math.max(h + 4, (p[1] + G.OY) / G.FH * sh);
+    let bottom = Math.max(h + 4, tall ? V.sy(p[1] + G.OY) : (p[1] + G.OY) / G.FH * sh);
     for (let moved = true, n = 0; moved && n < 6; n++) {
       moved = false;
       for (const o of placed) if (left < o.left + o.w && o.left < left + w && bottom - h < o.bottom && o.bottom - o.h < bottom) { bottom = o.bottom - o.h - 4; moved = true; }

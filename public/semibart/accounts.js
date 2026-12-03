@@ -17,7 +17,7 @@
   css.textContent = `
   #title .card [hidden] { display: none !important; }
   .sb-form { display: grid; grid-template-columns: 1fr 0.7fr auto; gap: 1cqw; margin: 0 0 0.6cqw; }
-  .sb-form input, .sb-pane input { font: inherit; font-size: 2.6cqw; padding: 0.6cqw 1cqw; background: #000; color: #fff7e6; border: 0.3cqw solid #4a4436; outline: none; min-width: 0; }
+  .sb-form input, .sb-pane input { font: inherit; font-size: max(16px, 2.6cqw); padding: 0.6cqw 1cqw; background: #000; color: #fff7e6; border: 0.3cqw solid #4a4436; outline: none; min-width: 0; }
   .sb-form input:focus, .sb-pane input:focus { border-color: var(--hot); }
   .sb-btn { background: var(--hot); color: #000; font-size: 2.6cqw; padding: 0.6cqw 2cqw; box-shadow: 0.4cqw 0.4cqw 0 #8a7a1e; letter-spacing: 0.06em; }
   .sb-btn:hover { background: #fff; }
@@ -121,7 +121,7 @@
     menu.appendChild(who);
     const item = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.addEventListener('click', e => { e.stopPropagation(); closeMenu(); fn(); }); menu.appendChild(b); };
     item(Q.isMuted() ? 'Sound: off' : 'Sound: on', () => Q.setMute(!Q.isMuted()));
-    item(document.fullscreenElement ? 'Leave full screen' : 'Full screen', () => Q.fullscreen());
+    if (document.documentElement.requestFullscreen) item(document.fullscreenElement ? 'Leave full screen' : 'Full screen', () => Q.fullscreen());   // an iPhone has none
     item('Help', openHelp);
     item(u.passcodeIsDefault ? 'Set your own passcode' : 'Change passcode', openPasscode);
     if (u.role === 'admin') item('Everyone (admin)', openAdmin);
@@ -146,12 +146,14 @@
 
   // The one place the game explains itself, and only when asked (VOICE.md).
   function openHelp() {
+    const finger = window.matchMedia('(pointer: coarse)').matches;
     openPane(`<h2>Things to do</h2>
       <div class="sb-help">
         <p><b>Talk to your ghosts</b>The card on your door lists everyone who had your study. Pick five and really talk with each. They write your book. Spend the rest of the year on Candy Crush.</p>
-        <p><b>Leave notes</b>Every desk has a pad and a pen. Click it in someone's study.</p>
+        <p><b>Leave notes</b>Every desk has a pad and a pen. ${finger ? 'Tap' : 'Click'} it in someone's study.</p>
         <p><b>Start a flame war</b>Grab the question mic at the seminar. Say anything. It needs very little help.</p>
         <p><b>Redecorate</b>The spark on your door frame is Claude. Ask it to change your study, or what you say.</p>
+        ${finger ? '<p><b>Look around</b>Drag to see the rest of the room. Pinch for all of it at once. Press and hold a thing to look at it.</p>' : ''}
       </div>
       <div class="sb-row"><button class="sb-btn" type="button">Back to work</button></div>`, el => {
       el.style.width = '62cqw'; const b = el.querySelector('button'); b.addEventListener('click', closePane); b.focus({ preventScroll: true });

@@ -59,6 +59,31 @@ the thing changes, not the rule.
 - **Other people are the point.** What a fellow does shows up for everyone: on their desk, in
   their room, on the wire.
 
+## On a phone (2026-12-03, `public/semibart/phone.js`)
+
+Upright is the phone's mode (Bart tried both: sideways, Safari's own bars leave the game 481 x 271 points and
+the keyboard covers what is left; an iPhone has no full screen for a web page). On a narrow upright screen:
+
+- **The picture is close up**, twice the size, in a window at the top; you see half the room. It follows your
+  character; a drag looks around. **Pinch in** for the whole room, small; **pinch out** for close up. Two
+  sizes, nothing in between.
+- **Press and hold is "look"** (a computer's right click), and a thing's name shows while a finger is on it.
+  A tap just beside a small thing counts as a tap on it.
+- **The dock and every line you type on sit right under the picture**, never at the bottom of the screen: the
+  keyboard would cover them. While the keyboard is up the stage is only what is left above it and the picture
+  shrinks to fit, so the reply and the room stay in view.
+- **Every panel has a tall layout** (the one style block in `phone.js`, all under `html.tall`): type of 16
+  points or more, buttons of 44. A new panel gets its tall rules there, and its height is never a percentage
+  (inside a centring grid that puts the panel off the screen).
+- Any field a finger types in is 16 points or more, upright and sideways: under that, Safari zooms the page
+  in and leaves it there.
+- The Help pane has a fifth line on a phone only (drag, pinch, press and hold). Full screen and the map's
+  scroll bar are not offered there.
+
+Look at it with `scripts/semibart/iphone-shots.mjs <dir> [base] [--files]` (pictures in WebKit, real touches in
+Chromium). No headless browser has Safari's bars or its keyboard: after a change to the layout, the keyboard
+and the pinch are tried on a real iPhone.
+
 ## The one collectible
 
 Your book, written by your ghosts (2026-12-03; `books.js`, `ghost-book.ts`). Everyone at CASBS is
