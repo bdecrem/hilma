@@ -89,6 +89,18 @@ passcode in `.env.local` as SEMIBART_CHECK_NAME / SEMIBART_CHECK_PASS and in the
 recreate with `node scripts/semibart/make-check-account.mjs`), never a real fellow, and changes
 no passcode; the point-of-view part pretends in the page to be Inbal, Mikael and a seminar speaker.
 
+## Checks against the live site (2026-12-03)
+
+The live site's session secret is not on any dev machine, so a cookie signed locally opens only
+localhost. `scripts/semibart/check-session.mjs` is how a headless check signs in: on localhost it
+signs a cookie for `check` / `check2`; on a live URL it goes through the real sign-in as `check2`
+and `check3` (role user, study 0, off the roster), whose passcodes it makes the first time and
+keeps in `.env.local` (`SEMIBART_CHECK2_PASS`, `SEMIBART_CHECK3_PASS`). It never touches `check`,
+whose passcode other machines hold. Any account named `check`, `check2`, ... may pick ghosts in any
+study, rings the gong on the check channel and puts nothing on the wire. So both run on the live
+game after a deploy: `ghosts-check.mjs <dir> https://ola.cx/semibart` and
+`gong-check.mjs <dir> https://ola.cx/semibart`.
+
 ## Decided (2026-11-12): sign-in strength stays as is, for now
 
 Names and study numbers are public in the game, and most accounts still use the study number as

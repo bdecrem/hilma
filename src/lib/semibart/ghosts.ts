@@ -81,6 +81,8 @@ export async function whoIs(id: string): Promise<Who | null> {
 
 /** One line from a ghost, in its own voice, after these turns (the last one the player's).
  *  No allowance, nothing stored: the caller decides both. Throws on a refusal or a cut-off reply. */
+const MAX_LINE = 150
+
 export async function ghostReply(id: string, turns: GhostTurn[]): Promise<string> {
   const w = await whoIs(id)
   if (!w) throw new Error(`no ghost ready: ${id}`)
@@ -95,13 +97,23 @@ export async function ghostReply(id: string, turns: GhostTurn[]): Promise<string
     if (messages.length && messages[messages.length - 1].role === role) messages[messages.length - 1].content += '\n' + t.text
     else messages.push({ role, content: t.text })
   }
-  const res = await client.messages.create({
-    model: MODEL, max_tokens: 2048,
-    output_config: { effort: 'low' },
-    system: SYSTEM(w),
-    messages,
-  } as never) as unknown as Parameters<typeof completedText>[0]
-  return trimLine(completedText(res).replace(/\s+/g, ' ').trim())
+  const ask = async (msgs: typeof messages) => {
+    const res = await client.messages.create({
+      model: MODEL, max_tokens: 2048,
+      output_config: { effort: 'low' },
+      system: SYSTEM(w),
+      messages: msgs,
+    } as never) as unknown as Parameters<typeof completedText>[0]
+    return completedText(res).replace(/\s+/g, ' ').trim()
+  }
+  let line = await ask(messages)
+  // Haiku runs long on a big question whatever the prompt says, and a long line covers the room
+  // (eight rows of text over the ghosts, Dec 3). One more try for the same thought, shorter.
+  if (line.length > MAX_LINE) {
+    const shorter = await ask([...messages, { role: 'assistant', content: line }, { role: 'user', content: '(That was too long to say in this room. The same thought again, in at most twenty words.)' }])
+    if (shorter && shorter.length < line.length) line = shorter
+  }
+  return trimLine(line)
 }
 
 /** A line that ran long is cut at the end of its last whole sentence within 180 characters (never
