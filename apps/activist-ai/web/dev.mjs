@@ -361,7 +361,10 @@ const server = http.createServer(async (req, res) => {
     // OLA-603: the full machine's offer of the hosted model (OLA_DEV_FULL_OFFER=1), and the person's
     // yes: the project opens, marked as running on it (server.mjs /api/project/remote).
     if (devFull && DEV_OFFER && p === '/api/project/remote' && req.method === 'POST') return ((devFull = false), (devRemote = true), json(res, 200, { ok: true, remote: true }))
-    if (devFull && (p === '/api/project' || p === '/oc/api/event' || (req.method === 'POST' && (p === '/oc/api/session' || /^\/oc\/api\/session\/[^/]+\/prompt$/.test(p))))) return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.', ...(DEV_OFFER && p === '/api/project' ? { remote: DEV_REMOTE } : {}) })
+    // Reading the list of conversations is refused too, as at the front desk (Dec 3: on the live site
+    // the page said "The conversation could not be read just now." beside the full sentence, and kept
+    // saying it after the project opened).
+    if (devFull && (p === '/api/project' || p === '/oc/api/event' || p === '/oc/api/session' || (req.method === 'POST' && /^\/oc\/api\/session\/[^/]+\/prompt$/.test(p)))) return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.', ...(DEV_OFFER && p === '/api/project' ? { remote: DEV_REMOTE } : {}) })
     if (p === '/oc/api/event') (eventStreams.add(res), (eventOpens += 1), res.on('close', () => eventStreams.delete(res)))
     if (p.startsWith('/oc/')) return await proxy(req, res, p.slice(3), url.search)
     // Fallback to Claude, stood in for (server/claude-standin.mjs; the real one is the front desk's).

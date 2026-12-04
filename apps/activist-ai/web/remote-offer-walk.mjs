@@ -68,6 +68,9 @@ try {
       } catch (e) {
         t(`${name}: the full sentence and the offer`, false, `${e.message}; page: ${text.slice(0, 400)}`)
       }
+      await page.waitForTimeout(1500)
+      text = await body()
+      t(`${name}: no "could not be read" beside the offer`, !/could not be read/.test(text), text.slice(0, 500))
       const yes = page.getByRole('button', { name: 'Open on Together AI' })
       const wait = page.getByRole('button', { name: 'Wait', exact: true })
       t(`${name}: one offer on the page, with its two buttons`, (await yes.count()) === 1 && (await wait.count()) === 1, `${await yes.count()} yes, ${await wait.count()} wait`)
@@ -92,6 +95,9 @@ try {
       } catch (e) {
         t(`${name}: the yes opens the project with its note`, false, `${e.message}; page: ${text.slice(0, 400)}`)
       }
+      await again.waitForTimeout(1500)
+      text = await again.locator('body').innerText()
+      t(`${name}: no "could not be read" after it opened`, !/could not be read/.test(text), text.slice(0, 500))
       if (SHOTS) await again.screenshot({ path: path.join(SHOTS, `${name}-opened-remote.png`), fullPage: true })
       await again.close()
     } finally {

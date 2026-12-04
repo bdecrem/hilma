@@ -330,13 +330,18 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     return choosing
   }
 
+  const UNREAD = 'The conversation could not be read just now.'
+  let unread = false // the conversation was asked for and could not be read
   /** The page opened: the project's one conversation, at its newest words. */
   async function openConversation() {
     try {
       await choose()
       await resync()
     } catch (e) {
-      setState('problem', { text: 'The conversation could not be read just now.', detail: String((e as any)?.message ?? e) })
+      // On a full machine the project's computer is not on, so nothing of it can be read yet: the
+      // page already says why (held), and the conversation is read once the project opens (setHeld).
+      unread = true
+      if (!state.held) setState('problem', { text: UNREAD, detail: String((e as any)?.message ?? e) })
     }
     setState('older', queue.length ? 'more' : 'none')
   }
@@ -1047,7 +1052,19 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     typed,
     clearSaid: () => state.said && setState('said', null),
     /** OLA-299: the page says the machine is full (a sentence) or no longer (null). */
-    setHeld: (sentence: string | null) => state.held !== sentence && setState('held', sentence),
+    setHeld: (sentence: string | null) => {
+      if (state.held === sentence) return
+      const was = state.held
+      setState('held', sentence)
+      // Dec 3, the live site: "The conversation could not be read just now." stood beside the full
+      // machine's sentence, and stayed after the project opened. While the machine is full that is
+      // not a problem to show; when the project opens, the conversation is read again.
+      if (state.problem?.text === UNREAD) setState('problem', null)
+      if (was && !sentence && unread) {
+        unread = false
+        void openConversation()
+      }
+    },
     composer,
     submit,
     sendClaude,
