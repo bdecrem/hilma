@@ -255,7 +255,8 @@ t_envs() {
 # planner: Inkling 2 Small for a long big build's master plan (OLA-582, planner/server.mjs, job cx.ola.planner).
 DRAW_UPSTREAM="draw=http://127.0.0.1:4166/v1,planner=http://127.0.0.1:4167/v1"
 gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell,planner=big"; }
-MINI_ONLY="GATEWAY_QUOTAS|GATEWAY_BACKUP_MODELS|GATEWAY_HOSTED_FILE|GATEWAY_HOSTED_PRICES|HOSTED_[A-Z_]*"
+# The hosted model's settings are no longer among them (Dec 3, see t_gateway_hosted below).
+MINI_ONLY="GATEWAY_QUOTAS|GATEWAY_BACKUP_MODELS"
 t_gateway_local() {
   ! grep -qE "^($MINI_ONLY)=" "$GWENV" 2>/dev/null &&
   [ -f "$GWENV" ] && grep -qx "UPSTREAM_BASE_URL=http://127.0.0.1:$MODEL_PORT/v1" "$GWENV" && grep -qx "GATEWAY_MODELS=$(gw_models)" "$GWENV" && grep -qx "GATEWAY_UPSTREAMS=$DRAW_UPSTREAM" "$GWENV" &&
@@ -272,9 +273,34 @@ d_gateway_local() {
   set_env "$GWENV" GATEWAY_MODELS "$(gw_models)"
   set_env "$GWENV" GATEWAY_UPSTREAMS "$DRAW_UPSTREAM"
   # Settings that are the mini's own and stop the gateway here (Nov 24): a weekly allowance for a caller
-  # that stays on the mini, a backup model the local server does not have, and the hosted fallback
-  # (its models need Bart's yes before they are on this machine). The originals are in .before-studio.
+  # that stays on the mini, and a backup model the local server does not have. The originals are in
+  # .before-studio. (The hosted fallback was among them until Dec 3; see d_gateway_hosted.)
   local tmp; tmp=$(mktemp "$GWENV.XXXX") && chmod 600 "$tmp" && grep -vE "^($MINI_ONLY)=" "$GWENV" > "$tmp"; mv "$tmp" "$GWENV"
+}
+# The hosted model on this machine (OLA-603). Bart, Dec 3: "4 max on the inkmini. next two are offered
+# to run remote OR wait", "use inkling small for the together.ai jobs", and, asked whether the Studio
+# may hold the key: "Of course the fucking studio should have the together key." Until then these
+# settings were stripped here (the Nov 24 rule that Ola's models run on the Studio only), so a full
+# machine could offer nothing. The key is the one the mini's gateway had: still in gateway.env if this
+# machine never stripped it, else in the copy the strip kept, gateway.env.before-studio. It is never
+# printed. The grants file is the front desk's default (~/.ola/gateway-hosted).
+HOSTED_ID=thinkingmachines/Inkling-2-Small
+HOSTED_PRICES="in=0.3,out=1.0" # Together's list price for that id, $ per million tokens (checked Dec 3)
+t_gateway_hosted() {
+  grep -q '^HOSTED_API_KEY=.' "$GWENV" 2>/dev/null && grep -qx 'HOSTED_BASE_URL=https://api.together.xyz/v1' "$GWENV" && grep -qx "HOSTED_MODEL=$HOSTED_ID" "$GWENV" &&
+    grep -qx 'HOSTED_PROVIDER=Together AI' "$GWENV" && grep -qx "GATEWAY_HOSTED_FILE=$OLA/gateway-hosted" "$GWENV" && grep -qx "GATEWAY_HOSTED_PRICES=$HOSTED_PRICES" "$GWENV"
+}
+d_gateway_hosted() {
+  [ -f "$GWENV" ] || return 1
+  local key; key=$(grep '^HOSTED_API_KEY=' "$GWENV" 2>/dev/null | tail -1 | cut -d= -f2-)
+  [ -n "$key" ] || key=$(grep '^HOSTED_API_KEY=' "$GWENV.before-studio" 2>/dev/null | tail -1 | cut -d= -f2-)
+  [ -n "$key" ] || { echo "no Together key here: neither gateway.env nor gateway.env.before-studio has HOSTED_API_KEY (move it from the mini's ~/.ola/gateway.env)" >&2; return 1; }
+  set_env "$GWENV" HOSTED_BASE_URL "https://api.together.xyz/v1"
+  set_env "$GWENV" HOSTED_API_KEY "$key"
+  set_env "$GWENV" HOSTED_MODEL "$HOSTED_ID"
+  set_env "$GWENV" HOSTED_PROVIDER "Together AI"
+  set_env "$GWENV" GATEWAY_HOSTED_FILE "$OLA/gateway-hosted"
+  set_env "$GWENV" GATEWAY_HOSTED_PRICES "$HOSTED_PRICES"
 }
 # The first deploy builds the workspace image, before `install` has made the job that keeps Apple's
 # container services up: start them once here (Nov 24: "Plugins are unavailable", nothing deployed).
@@ -332,6 +358,7 @@ run_ola() {
   step "the model answers as \"$MODEL_ALIAS\"" t_model_up d_model_up
   human "the settings moved from the mini" t_envs "on the iMac: ops/studio/move-env.sh ola@<studio> (README step 6)"
   if t_envs; then step "the gateway uses the local model for: $GATEWAY_NAMES" t_gateway_local d_gateway_local; fi
+  if t_envs; then step "the hosted model for a full machine: Inkling 2 Small at Together (gateway.env; restart the gateway after)" t_gateway_hosted d_gateway_hosted; fi
   step "the health check does not look for the Almanac here (OFF=almanac in ~/.ola/watch.env)" t_watch_off d_watch_off
   human "the key the health check sends with, in ~/.ola/venture.env" t_venture_key "on the iMac: ops/studio/move-env.sh ola@<studio> --key"
   if t_venture_key; then step "the health check sends its alarms and status as the Studio (KEY_FROM, MACHINE in ~/.ola/watch.env)" t_watch_key d_watch_key; fi
