@@ -263,6 +263,14 @@ const foreign = new Set()
 // The project page since OLA-312 (Nov 30; OLA-573 brought this file up to it): on a laptop the conversation is
 // the page, its box #ask-input at the bottom, and what Ola made sits in the "Made by Ola" panel (#/made); a
 // narrower window may still show the Ask Ola bar, which opens the conversation.
+// A project is one conversation (OLA-598): its earlier turns are on the page when a request is sent, so "the last
+// turn" is the new one only once it has appeared. Sends, then waits for it.
+async function enter(page) {
+  await page.waitForFunction(() => document.querySelector('.drawer-body')?.getAttribute('aria-busy') !== 'true', null, { timeout: 30_000 })
+  const n = await page.locator('.drawer .turn').count()
+  await page.press('#ask-input', 'Enter')
+  await page.waitForFunction((n) => document.querySelectorAll('.drawer .turn').length > n, n, { timeout: 30_000 })
+}
 async function openAsk(page) {
   await page.locator('.drawer.open #ask-input, .askbar').locator('visible=true').first().waitFor({ timeout: 30_000 })
   if (!(await page.locator('.drawer.open').count())) await page.getByRole('button', { name: 'Ask Ola' }).first().click()
@@ -2208,7 +2216,7 @@ if (!LIVE) {
         await A.page.locator('#lots-switch').setChecked(false)
       }
       await A.page.fill('#ask-input', 'Count the rows of survey.csv (made up)')
-      await A.page.press('#ask-input', 'Enter')
+      await enter(A.page)
     }
     const csv = 'name,city\nAnn,Springfield\nBo,Shelbyville\n'
     spawnSync(CTR, ['exec', '-i', '--user', '1000', `ola-${FA}`, 'sh', '-c', 'cat > /work/survey.csv'], { input: csv })
@@ -2587,7 +2595,7 @@ await check('in the page: the drawer hands a request to Claude, marks the reply,
   })
   await A.page.locator('fieldset.engine label', { hasText: 'Claude' }).click()
   await A.page.fill('#ask-input', 'write page-claude.txt saying yes')
-  await A.page.press('#ask-input', 'Enter')
+  await enter(A.page)
   await A.page.waitForFunction(() => ['done', 'failed', 'stopped'].includes([...document.querySelectorAll('.drawer .turn')].pop()?.dataset.status), null, { timeout: 120_000 })
   const who = (await A.page.locator('.drawer .turn').last().locator('.said-ola .who').innerText()).replace(/\s+/g, ' ').trim()
   assert(who === 'Claude, outside this machine', `marked: ${who}`)
