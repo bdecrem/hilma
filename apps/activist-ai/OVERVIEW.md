@@ -137,7 +137,8 @@ never holds user data. The install list, and the check that says which of it is 
 
 ## Deploy and operations
 
-- **Deploy:** `node scripts/venture/runner.mjs deploy`, which starts `ola.mjs deploy` on the staging
+- **Deploy:** `node scripts/venture/runner.mjs deploy --on studio` puts main on **app.ola.cx** (the Mac Studio, about
+  4 minutes); `--on mini` is the test server, which nobody uses. It starts `ola.mjs deploy` on that
   machine; `ola.mjs deploy` typed by hand is refused (OLA-279; README, "Deploying staging"). It unpacks the commit into its own release, runs its suites (the test turn,
   gateway, workspace, web, front desk, backup, checks, signers, TLS, restart), and switches
   `current` only if all pass. A failed suite touches nothing that runs. Only the jobs whose code

@@ -102,10 +102,10 @@ test('an ordinary update runs light (OLA-464): quick tests in place of the front
   assert.deepEqual(q(['tickets/batch.mjs', 'tickets/gateway.sh']).big, [])
   // every skipped long suite says why
   assert.ok(q(['frontdesk/server.mjs']).skip.some((x) => x.name === 'frontdesk' && /quick tests/.test(x.why)))
-  // a big change: every suite, in full (an opencode upgrade changes the top packages)
+  // a package change too (Bart, Dec 3): the long suites in their quick form; in full only at night and with --full
   for (const c of [['package.json'], ['package-lock.json', 'web/package.json']]) {
     const p = q(c)
-    assert.ok(p.all && ['workspace', 'web', 'frontdesk'].every((s) => p.run.includes(s)) && !p.quick, `${c}: ${p.run.join(' ')}`)
+    assert.ok(p.quick && !['web', 'frontdesk'].some((s) => p.run.includes(s)) && ['web-unit', 'frontdesk-unit'].every((s) => p.run.includes(s)), `${c}: ${p.run.join(' ')}`)
   }
   // OLA-595: the update tool, or a file the rule cannot place: every suite still, the long ones in their quick
   // form and no project computer (23 minutes on Dec 2); the project computer's own code keeps its suite

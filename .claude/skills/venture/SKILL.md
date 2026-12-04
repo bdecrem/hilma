@@ -47,7 +47,7 @@ commits changing the server's code while they hold it. A refused builder waits w
 priority) instead of a polling loop; `--beside "<folders>"` starts beside the holder when
 its recent commits touch none of them. The one who built a ticket cannot pass its checks:
 the tracker reads which agent runs the command (`scripts/venture/_who.mjs`), not the name.
-The test server is updated only through `runner.mjs deploy` (OLA-272), with no spacing between
+The test server is updated only through `runner.mjs deploy --on mini` (OLA-272; `--on studio` is app.ola.cx), with no spacing between
 updates since OLA-338 (step 4b).
 
 ## 1. Load the state

@@ -135,7 +135,7 @@ export function quickForm(pick, changed) {
   // computers. The long suites run in full every night (`ola.mjs ci --night`), with --full, and when the
   // packages change.
   if (pick.all) {
-    if (changed.some((f) => ALL_IF.includes(f))) return pick
+    // Bart, Dec 3: "cut down on the ridiculous test cycles". No update runs the long suites, a package change included.
     const run = []
     const skip = []
     for (const n of pick.run) {

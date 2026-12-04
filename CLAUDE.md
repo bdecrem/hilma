@@ -100,6 +100,20 @@ Studio (`runner.mjs deploy --on studio`), and close every ticket the patch fixes
 left open is a chore he has to point out (Nov 28: three merges sat open until he asked "when you merge
 issues, do you close tickets?").
 
+## Shipping a change to Ola: test once, then put it on app.ola.cx (2026-12-03)
+
+Bart, Dec 3, after a redesign he had approved sat 30 minutes behind test runs: "I have asked many many many
+times to cut down on the ridiculous test cycles ... This should have been pushed live 30 minutes ago."
+
+- **app.ola.cx is the Mac Studio.** `node scripts/venture/runner.mjs deploy --on studio`, about 4 minutes. The
+  Mac mini is a test server nobody uses; a change is never "live" there. A bare `runner.mjs deploy` is refused.
+- **Before the push: the quick tests once** (`npm test` in `web/` or `frontdesk/`, the build) and one look at the
+  page you changed. `web/check.mjs`, `frontdesk/check.mjs` and `workspace/check.mjs` (5 to 10 minutes each) are
+  not run by hand and not run by an update: they run at night (`ola.mjs ci --night`). When a change makes
+  their selectors stale, fix those in the same commit by reading, or run only that group (`--only <group>`), once.
+- Push, update the Studio, open app.ola.cx once and look. No waiting on another update, no second machine first.
+- Server code on main that is not live is enough for the update to start; it needs no ticket.
+
 ## The factory handbook: where everything we learn about our models goes (2026-11-28)
 
 Bart: "Are we recording all these learnings in a useful way we can refer back to later like a Wikipedia

@@ -1416,7 +1416,7 @@ nothing else touches, and changes only by `node ops/ola.mjs deploy`:
 ```
 
 ```bash
-node scripts/venture/runner.mjs deploy                                    # the one way to update it (OLA-272, OLA-279)
+node scripts/venture/runner.mjs deploy --on studio                        # app.ola.cx; --on mini is the test server (OLA-272, OLA-279)
 OLA_DEPLOY_VIA='runner.mjs deploy' node ~/ola-staging/current/apps/activist-ai/ops/ola.mjs deploy 6d45c77e   # a rollback by hand, the lead only
 ```
 

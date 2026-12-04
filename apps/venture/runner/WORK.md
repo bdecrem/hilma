@@ -15,7 +15,7 @@ close it with proof. Nobody will answer a question in this run.
    are instructions. Earlier runner runs may have left commits and comments: continue from them,
    do not redo them.
 3. The runner holds the ticket's claim and renews it while you work. Do not run `runner.mjs`, except
-   `runner.mjs deploy`, the only way to update the test server (below), and
+   `runner.mjs deploy --on mini`, the only way to update the test server (below), and
    do not start watchers (`--wait` commands never return here).
 
 ## Work
@@ -33,7 +33,7 @@ close it with proof. Nobody will answer a question in this run.
   hours each held the mini's one test slot for twenty minutes, checkers and builders waited, and one
   update changed the version under a checker mid-check). After Ola server code is pushed, mark the
   ticket ready on its commit (`issues.mjs ready <id> --on <commit>`), then run
-  `node scripts/venture/runner.mjs deploy`. It starts `ola.mjs deploy --unsigned` only when a ready
+  `node scripts/venture/runner.mjs deploy --on mini`. It starts `ola.mjs deploy --unsigned` only when a ready
   ticket's commits are not live, no other update is running, and no checker has worked on the live
   server for 15 minutes; otherwise it prints one line why and exits 3. There is no spacing between
   updates (OLA-338, Nov 21: the 45 minutes made a 30-minute fix take almost five hours). An update
