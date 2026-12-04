@@ -22,6 +22,13 @@ const PATHS: Record<string, () => JSX.Element> = {
       <circle cx="15.5" cy="10" r="0.9" fill="currentColor" />
     </>
   ),
+  chat: () => <path d="M3.5 4.5h13v9h-8l-4 3v-3h-1z" />,
+  clock: () => (
+    <>
+      <circle cx="10" cy="10" r="6.5" />
+      <path d="M10 6.5V10l2.5 1.5" />
+    </>
+  ),
   chart: () => <path d="M3.5 3.5v13h13M7 13.5V10M10 13.5V7M13 13.5V9.5" />,
   image: () => (
     <>

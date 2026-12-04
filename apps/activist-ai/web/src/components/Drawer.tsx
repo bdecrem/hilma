@@ -375,106 +375,110 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
             </span>
           </fieldset>
         </Show>
-        <div class="autonomy lots-perms" classList={{ on: s().autonomy === 'go' }}>
-          {/* One switch, not two look-alike buttons (OLA-127: tapping the chosen one seemed to do nothing),
-              under its one name everywhere, "Lots of permissions" (OLA-139; one per runtime, OLA-142). */}
-          <label class="lots-toggle" for="lots-switch">
-            <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => (setSwitchTouched(true), props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask'))} />
-            {/* Drawn like Settings' switches: the knob moves across, the pill turns blue, Off becomes On. */}
-            <span class="switch" aria-hidden="true" aria-checked={s().autonomy === 'go'}>
-              <span class="switch-knob" />
-              <span class="switch-word">{s().autonomy === 'go' ? 'On' : 'Off'}</span>
-            </span>
-            <span class="lots-toggle-label">Lots of permissions</span>
-          </label>
-          <span class="autonomy-hint" classList={{ quiet: (s().turns.length > 0 || !!s().suggestion) && !switchTouched() }}>
-            {s().engine === 'claude' && s().claude?.enabled
-              ? s().autonomy === 'ask'
-                ? 'Claude asks before it runs code or writes a file.'
-                : 'Claude works inside this project without asking. It cannot reach the internet from here.'
-              : s().engine === 'hosted' && s().hosted?.enabled
-                ? s().autonomy === 'ask'
-                  ? 'The hosted open model asks before it runs code or writes a file.'
-                  : 'The hosted open model works inside this project without asking. It cannot reach the internet from here.'
-                : s().autonomy === 'ask'
-                ? 'Ola asks before it runs code or writes a file.'
-                : 'Ola works inside this project without asking, web searches and downloads included.'}
-          </span>
-        </div>
         <Show when={s().said && !menuOpen()}>
           <p class="command-note" role="status">
             {s().said}
           </p>
         </Show>
-        <div class="composer-row">
-          <Show when={menuOpen()}>
-            <div class="command-menu">
-              <Show when={unknownWord()}>
-                <p class="command-none" role="status">No such command</p>
-              </Show>
-              <Show when={matches().length}>
-                <ul id="command-list" role="listbox" aria-label="Commands">
-                  <For each={matches()}>
-                    {(name, i) => (
-                      <li
-                        id={`command-${name}`}
-                        role="option"
-                        aria-selected={i() === active()}
-                        classList={{ active: i() === active() }}
-                        onMouseDown={(e) => e.preventDefault()}
-                        onMouseEnter={() => setActive(i())}
-                        onClick={() => pick(name, false)}
-                      >
-                        <span class="command-name">/{name}</span>
-                        <span class="command-summary">{COMMANDS.find((c) => c.name === name)!.summary}</span>
-                      </li>
-                    )}
-                  </For>
-                </ul>
-              </Show>
-            </div>
-          </Show>
-          <label for="ask-input" class="sr-only">
-            Your request
-          </label>
-          <textarea
-            id="ask-input"
-            ref={(el) => {
-              input = el
-              props.inputRef?.(el)
-            }}
-            rows={2}
-            aria-autocomplete="list"
-            aria-expanded={menuOpen() && matches().length > 0}
-            aria-controls={menuOpen() && matches().length ? 'command-list' : undefined}
-            aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)]}` : undefined}
-            value={props.draft}
-            placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Work is under way. You can write your next request.' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Make something new, or change one of your things…'}
-            onInput={(e) => props.setDraft(e.currentTarget.value)}
-            onKeyDown={onKey}
-          />
-          <Show
-            when={composer().button === 'stop'}
-            fallback={
-              <button
-                type="submit"
-                class="send-button"
-                disabled={!composer().enabled}
-                aria-label={composer().button === 'answer' ? 'Send your answer' : s().engine === 'claude' && s().claude?.enabled ? 'Send to Claude' : s().engine === 'hosted' && s().hosted?.enabled ? 'Send to the hosted open model' : 'Send to Ola'}
-              >
-                <Icon name="up" />
+        <div class="composer-box">
+          <div class="composer-row">
+            <Show when={menuOpen()}>
+              <div class="command-menu">
+                <Show when={unknownWord()}>
+                  <p class="command-none" role="status">No such command</p>
+                </Show>
+                <Show when={matches().length}>
+                  <ul id="command-list" role="listbox" aria-label="Commands">
+                    <For each={matches()}>
+                      {(name, i) => (
+                        <li
+                          id={`command-${name}`}
+                          role="option"
+                          aria-selected={i() === active()}
+                          classList={{ active: i() === active() }}
+                          onMouseDown={(e) => e.preventDefault()}
+                          onMouseEnter={() => setActive(i())}
+                          onClick={() => pick(name, false)}
+                        >
+                          <span class="command-name">/{name}</span>
+                          <span class="command-summary">{COMMANDS.find((c) => c.name === name)!.summary}</span>
+                        </li>
+                      )}
+                    </For>
+                  </ul>
+                </Show>
+              </div>
+            </Show>
+            <label for="ask-input" class="sr-only">
+              Your request
+            </label>
+            <textarea
+              id="ask-input"
+              ref={(el) => {
+                input = el
+                props.inputRef?.(el)
+              }}
+              rows={2}
+              aria-autocomplete="list"
+              aria-expanded={menuOpen() && matches().length > 0}
+              aria-controls={menuOpen() && matches().length ? 'command-list' : undefined}
+              aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)]}` : undefined}
+              value={props.draft}
+              placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Work is under way. You can write your next request.' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Make something new, or change one of your things…'}
+              onInput={(e) => props.setDraft(e.currentTarget.value)}
+              onKeyDown={onKey}
+            />
+            <Show
+              when={composer().button === 'stop'}
+              fallback={
+                <button
+                  type="submit"
+                  class="send-button"
+                  disabled={!composer().enabled}
+                  aria-label={composer().button === 'answer' ? 'Send your answer' : s().engine === 'claude' && s().claude?.enabled ? 'Send to Claude' : s().engine === 'hosted' && s().hosted?.enabled ? 'Send to the hosted open model' : 'Send to Ola'}
+                >
+                  <Icon name="up" />
+                </button>
+              }
+            >
+              <button type="button" class="ghost-button" onClick={() => props.ola.stop()}>
+                <Icon name="stop" size={16} /> Stop
               </button>
-            }
-          >
-            <button type="button" class="ghost-button" onClick={() => props.ola.stop()}>
-              <Icon name="stop" size={16} /> Stop
-            </button>
-          </Show>
-        </div>
-        <div class="composer-foot">
-          <button type="button" class="link-button on-paper" onClick={props.onAddFiles}>
-            <Icon name="plus" size={16} /> Add files
-          </button>
+            </Show>
+          </div>
+          <div class="composer-tools">
+            <div class="composer-foot">
+              <button type="button" class="link-button on-paper" onClick={props.onAddFiles}>
+                <Icon name="plus" size={16} /> Add files
+              </button>
+            </div>
+            <div class="autonomy lots-perms" classList={{ on: s().autonomy === 'go' }}>
+              {/* One switch, not two look-alike buttons (OLA-127: tapping the chosen one seemed to do nothing),
+                  under its one name everywhere, "Lots of permissions" (OLA-139; one per runtime, OLA-142). */}
+              <label class="lots-toggle" for="lots-switch">
+                <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => (setSwitchTouched(true), props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask'))} />
+                {/* Drawn like Settings' switches: the knob moves across, the pill turns blue, Off becomes On. */}
+                <span class="switch" aria-hidden="true" aria-checked={s().autonomy === 'go'}>
+                  <span class="switch-knob" />
+                  <span class="switch-word">{s().autonomy === 'go' ? 'On' : 'Off'}</span>
+                </span>
+                <span class="lots-toggle-label">Lots of permissions</span>
+              </label>
+              <span class="autonomy-hint" classList={{ quiet: (s().turns.length > 0 || !!s().suggestion) && !switchTouched() }}>
+                {s().engine === 'claude' && s().claude?.enabled
+                  ? s().autonomy === 'ask'
+                    ? 'Claude asks before it runs code or writes a file.'
+                    : 'Claude works inside this project without asking. It cannot reach the internet from here.'
+                  : s().engine === 'hosted' && s().hosted?.enabled
+                    ? s().autonomy === 'ask'
+                      ? 'The hosted open model asks before it runs code or writes a file.'
+                      : 'The hosted open model works inside this project without asking. It cannot reach the internet from here.'
+                    : s().autonomy === 'ask'
+                    ? 'Ola asks before it runs code or writes a file.'
+                    : 'Ola works inside this project without asking, web searches and downloads included.'}
+              </span>
+            </div>
+          </div>
         </div>
       </form>
     </aside>
@@ -487,8 +491,9 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
   const byHosted = () => t().engine === 'hosted'
   const name = () => (byClaude() ? 'Claude' : byHosted() ? 'the hosted open model' : 'Ola')
   const running = () => t().status === 'working' || t().status === 'sending'
-  // The newest run stays open when it finishes, so the person sees what was done; older ones fold.
-  const [open, setOpen] = createSignal(props.last)
+  // A run shows its steps while it works and folds into one line when it is done; the line opens
+  // them again (OLA-604, Bart's pick of the workspace look: the answer, not the log, is what stays).
+  const [open, setOpen] = createSignal(false)
   createEffect(() => !props.last && setOpen(false))
   const showSteps = () => running() || open()
   const failedSteps = () => t().steps.filter((st) => st.status === 'failed')

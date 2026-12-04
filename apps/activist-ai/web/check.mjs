@@ -99,7 +99,12 @@ async function newPage(origin, opts = {}) {
 }
 
 // Steps as the person reads them: the sentence in each step row.
-const stepWords = (page) => page.locator('.drawer .turn:last-child .step .step-words').evaluateAll((els) => els.map((e) => e.firstChild ? e.innerText.split(' · ')[0].replace(/\s+waiting for your (yes|answer)$/, '').replace(/\s+\(did not work\)$/, '').trim() : ''))
+// A finished run folds into one line (OLA-604): its steps are opened first, as the person would.
+const stepWords = async (page) => {
+  const fold = page.locator('.drawer .turn:last-child .run-toggle[aria-expanded="false"]')
+  if (await fold.count()) await fold.first().click()
+  return page.locator('.drawer .turn:last-child .step .step-words').evaluateAll((els) => els.map((e) => e.firstChild ? e.innerText.split(' · ')[0].replace(/\s+waiting for your (yes|answer)$/, '').replace(/\s+\(did not work\)$/, '').trim() : ''))
+}
 
 async function send(page, text) {
   const drawerOpen = await page.locator('.drawer.open').count()
@@ -119,7 +124,7 @@ async function askOla(page) {
 // What Ola made: on a laptop in the "Made by Ola" panel beside the conversation, opened from the row.
 async function showMade(page) {
   if (await page.locator('.side-panel .made, .side-panel .empty-project').count()) return
-  const link = page.getByRole('link', { name: /^Made by Ola/ })
+  const link = page.locator('.side-tabs a[href="#/made"]')
   if (await link.count()) await link.click()
 }
 // Opens the project on its conversation at any width: a laptop shows the things and an Ask Ola bar,
@@ -159,10 +164,15 @@ async function fresh(pg) {
   await pg.evaluate(() => document.querySelectorAll('.drawer .turn').forEach((el) => (el.dataset.old = '1')))
 }
 // The check's own last turn: one from before fresh() (marked old) has ended already (OLA-598).
-const waitDone = (page, ms = 60_000) => page.waitForFunction(() => {
-  const t = [...document.querySelectorAll('.drawer .turn:not([data-old])')].pop()
-  return t && ['done', 'failed', 'stopped'].includes(t.dataset.status)
-}, null, { timeout: ms })
+// A finished run folds into one line (OLA-604); the check opens it, as a person would, to read its steps.
+const waitDone = async (page, ms = 60_000) => {
+  await page.waitForFunction(() => {
+    const t = [...document.querySelectorAll('.drawer .turn:not([data-old])')].pop()
+    return t && ['done', 'failed', 'stopped'].includes(t.dataset.status)
+  }, null, { timeout: ms })
+  const fold = page.locator('.drawer .turn:not([data-old])').last().locator('.run-toggle[aria-expanded="false"]')
+  if (await fold.count()) await fold.first().click()
+}
 
 // ---------------------------------------------------------------- the scripted model
 if (want('basics')) {
@@ -170,7 +180,7 @@ console.log('\nwith the scripted model (no model calls):')
 const dev = await startDev(['--fake-model'])
 const { ctx, page } = await newPage(dev.origin)
 
-await check('the home renders the project, its conversation, and its things beside it', async () => {
+await check('the home renders the project, its conversation, and its Artifacts beside it', async () => {
   await page.goto(dev.url)
   await page.waitForSelector('.drawer.open #ask-input')
   await showMade(page)
@@ -179,7 +189,7 @@ await check('the home renders the project, its conversation, and its things besi
   assert(h1 === 'Spring eviction report', `h1 is "${h1}"`)
   const kinds = await page.locator('.thing-slot').evaluateAll((els) => els.map((e) => e.dataset.kind))
   for (const k of ['dashboard', 'document', 'chart', 'table', 'site']) assert(kinds.includes(k), `no ${k}`)
-  assert(await page.getByRole('link', { name: 'What Ola has of yours' }).isVisible(), 'no "What Ola has of yours" in the header')
+  assert(await page.getByRole('link', { name: 'Data' }).first().isVisible(), 'no Data tab beside the conversation')
   assert(await page.getByRole('button', { name: 'Add files' }).first().isVisible(), 'no Add files')
   assert(await page.locator('#ask-input').isVisible(), 'no place to ask on the page')
   return `${kinds.length} things`
@@ -188,7 +198,7 @@ await check('the home renders the project, its conversation, and its things besi
 await check('both typefaces load from our own origin', async () => {
   await page.evaluate(() => document.fonts.ready)
   const fams = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replace(/"/g, '')))
-  assert(fams.includes('Bricolage Grotesque') && fams.includes('Literata'), `loaded: ${fams.join(', ')}`)
+  assert(fams.includes('Inter') && fams.includes('Literata'), `loaded: ${fams.join(', ')}`)
 })
 
 await check('a request runs end to end in the drawer, in plain words', async () => {
@@ -465,7 +475,9 @@ await check('a place opens in the panel beside the conversation; Escape closes i
   await page.waitForSelector('.side-panel #settings-title')
   assert(await page.locator('#ask-input').isVisible(), 'the panel covers the conversation')
   await page.keyboard.press('Escape')
-  await page.waitForSelector('.side-panel', { state: 'detached' })
+  // The panel stays (OLA-604): Escape takes it back to Artifacts.
+  await page.waitForSelector('.side-panel #settings-title', { state: 'detached' })
+  await page.waitForSelector('.side-tabs a[href="#/made"][aria-current="page"]')
   const href = await page.evaluate(() => document.activeElement?.getAttribute('href'))
   assert(href === '#/settings', `focus on ${href}`)
   assert(await page.locator('.drawer.open #ask-input').isVisible(), 'the conversation went away')
@@ -474,7 +486,7 @@ await check('a place opens in the panel beside the conversation; Escape closes i
 const madeFile = path.join(os.tmpdir(), `ola-check-notes-${process.pid}.txt`)
 fs.writeFileSync(madeFile, 'Made-up notes for the upload check.\nNo real person is named here.\n')
 await check('files: list, upload, download, delete', async () => {
-  await page.getByRole('link', { name: 'What Ola has of yours' }).click()
+  await page.getByRole('link', { name: 'Data', exact: true }).first().click()
   await page.waitForSelector('table.files')
   const listed = await page.locator('table.files .file-name').allInnerTexts()
   assert(listed.some((t) => t.includes('survey.csv')), `listed: ${listed}`)
@@ -631,7 +643,7 @@ await check('no sideways scroll at 390 px (home, drawer, files)', async () => {
   await p2.goto(dev.url)
   await p2.waitForSelector('.drawer.open')
   await measure('drawer')
-  await p2.getByRole('tab', { name: /Made by Ola/ }).click()
+  await p2.locator('.phone-tab', { hasText: 'Artifacts' }).click()
   await p2.waitForSelector('.thing')
   await measure('home')
   await p2.goto(`${dev.url}#/files`)
@@ -864,9 +876,10 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     await c2.close()
     assert(!over.length, over.join(', '))
   })
-  // The project page on a phone (OLA-128): which project, the conversation as the page, what Ola
-  // made apart from what it downloaded, one Menu, the "Lots of permissions" switch. Then the laptop.
-  await check(`${engine}: the project page on a phone: its name and the way to the others, the conversation with its composer in view, made apart from sources, the Menu, the switch`, async () => {
+  // The project page on a phone (OLA-128, the bottom bar since OLA-604): which project, the
+  // conversation as the page, Artifacts apart from what Ola downloaded (under Data), the gear's
+  // sheet, the "Lots of permissions" switch. Then the laptop.
+  await check(`${engine}: the project page on a phone: its name and the way to the others, the conversation with its composer in view, the bottom bar, sources under Data, the gear's sheet, the switch`, async () => {
     const SH = process.env.OLA_WEB_SHOTS || null
     const snap = async (page, name) => SH && (await page.waitForTimeout(250), await page.screenshot({ path: path.join(SH, `${engine.toLowerCase()}-${name}.png`) }))
     await pg.evaluate(() => fetch('/__dev/source', { method: 'POST' }))
@@ -880,14 +893,14 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     assert((await p2.locator('h1').innerText()) === 'Spring eviction report', 'the name')
     assert((await p2.getByRole('link', { name: 'Your projects' }).getAttribute('href')) === '/#/projects', 'no way to the other projects')
     assert(!(await p2.locator('.machine-lights, .light').count()), 'the unexplained dots are back')
-    const tabs = await p2.getByRole('tab').allInnerTexts()
-    assert(tabs.length === 3 && /^Conversation/.test(tabs[0]) && /^Made by Ola/.test(tabs[1]) && /^Sources\s*1/.test(tabs[2]), `tabs: ${tabs.join(' | ')}`)
-    assert((await p2.getByRole('tab', { name: 'Conversation' }).getAttribute('aria-selected')) === 'true', 'the phone did not open on the conversation')
-    // The composer is on screen, under the tabs, never over them.
+    const tabs = (await p2.locator('.phone-tab').allInnerTexts()).map((t) => t.trim())
+    assert(tabs.join('|') === 'Chat|Artifacts|Data|Activity', `bottom bar: ${tabs.join(' | ')}`)
+    assert((await p2.locator('.phone-tab', { hasText: 'Chat' }).getAttribute('aria-current')) === 'page', 'the phone did not open on the conversation')
+    // The composer is on screen, under the header and above the bottom bar, never over either.
     const box = async (sel) => p2.locator(sel).first().boundingBox()
-    const [tabsBox, drawerBox, inputBox] = [await box('.tabs'), await box('.drawer'), await box('#ask-input')]
-    assert(drawerBox.y >= tabsBox.y + tabsBox.height - 1, `the conversation starts at ${drawerBox.y}, over the tabs (to ${tabsBox.y + tabsBox.height})`)
-    assert(inputBox.y + inputBox.height <= 844, `the composer ends at ${inputBox.y + inputBox.height}, off the screen`)
+    const [headBox, drawerBox, inputBox, barBox] = [await box('.project-head'), await box('.drawer'), await box('#ask-input'), await box('.phone-tabs')]
+    assert(drawerBox.y >= headBox.y + headBox.height - 1, `the conversation starts at ${drawerBox.y}, over the header (to ${headBox.y + headBox.height})`)
+    assert(inputBox.y + inputBox.height <= barBox.y + 1, `the composer ends at ${inputBox.y + inputBox.height}, under the bottom bar at ${barBox.y}`)
     await snap(p2, 'phone-1-conversation')
     // A request, typed and sent; the steps and the answer in the page.
     await p2.fill('#ask-input', 'Count the rows in survey.csv with a short program and write the number to rows.md.')
@@ -909,38 +922,40 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     assert((await sw.isChecked()) === !was, 'the choice was forgotten when the page was opened again')
     await p2.locator('label.lots-toggle').click()
     assert((await sw.isChecked()) === was, 'the switch did not flip back')
-    // What Ola made: its things; the downloaded page is not among them.
-    await p2.getByRole('tab', { name: /Made by Ola/ }).click()
+    // Artifacts: what Ola made; the downloaded page is not among them.
+    await p2.locator('.phone-tab', { hasText: 'Artifacts' }).click()
     await p2.waitForSelector('.thing-group')
     const made = await p2.locator('.made').innerText()
     assert(!/coastal/i.test(made), 'a downloaded page is shown as made')
-    assert(await p2.locator('#askbar-input').isVisible(), 'no place to type on the Made tab')
     await snap(p2, 'phone-4-made')
     // The bottom bar never hides the last thing: at the end of the page it is above the bar.
     await p2.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
     await p2.waitForTimeout(200)
     const lastBottom = await p2.evaluate(() => [...document.querySelectorAll('.made > *')].pop().getBoundingClientRect().bottom)
-    const dockTop = (await box('.askdock')).y
+    const dockTop = (await box('.phone-tabs')).y
     assert(lastBottom <= dockTop + 1, `the last card ends at ${lastBottom}, under the bar at ${dockTop}`)
-    // Sources: the address it came from, never "a web page Ola made".
-    await p2.getByRole('tab', { name: /Sources/ }).click()
+    // Sources, under Data: the address it came from, never "a web page Ola made".
+    await p2.locator('.phone-tab', { hasText: 'Data' }).click()
     const src = p2.locator('.source-row').first()
-    await src.waitFor()
+    // Its address comes with the project's documents, read after the row itself appears.
+    await src.locator('a.source-address').waitFor({ timeout: 10_000 })
     const srcText = await src.innerText()
     assert(/Coastal adaptation plans, a made-up overview/.test(srcText) && /example\.org\/coastal-plans/.test(srcText) && /Downloaded/.test(srcText) && !/Ola made/.test(srcText), `the source: ${srcText}`)
     assert((await src.locator('a.source-address').getAttribute('href')) === 'https://www.example.org/coastal-plans', 'the address does not link to the original')
     await snap(p2, 'phone-5-sources')
-    // The Menu: every other place, in words; and the way to the other projects.
-    await p2.getByRole('button', { name: 'Menu' }).click()
+    // The gear's sheet: Settings and the rest, in words; and the way to the other projects.
+    await p2.getByRole('button', { name: 'Settings and more' }).click()
     const menu = p2.locator('dialog.menu-sheet[open]')
     await menu.waitFor()
     const items = await menu.locator('.menu-name').allInnerTexts()
-    for (const w of ['Add files', 'What Ola has of yours', 'Data', 'Jobs', 'Settings', 'Your projects', 'Sign out']) assert(items.includes(w), `the Menu has no ${w}: ${items.join(', ')}`)
-    assert(!items.includes('On this machine'), 'the Menu has "On this machine" (OLA-568)')
+    for (const w of ['Add files', 'Settings', 'Your projects', 'Sign out']) assert(items.includes(w), `the sheet has no ${w}: ${items.join(', ')}`)
+    assert(!items.includes('On this machine'), 'the sheet has "On this machine" (OLA-568)')
     await snap(p2, 'phone-6-menu')
-    await menu.getByRole('link', { name: /^Data/ }).click()
+    await menu.getByRole('link', { name: /^Settings/ }).click()
+    await p2.waitForSelector('#settings-title')
+    assert(!(await p2.locator('dialog.menu-sheet[open]').count()), 'the sheet stayed open')
+    await p2.locator('.phone-tab', { hasText: 'Data' }).click()
     await p2.waitForSelector('table.data-tables')
-    assert(!(await p2.locator('dialog.menu-sheet[open]').count()), 'the Menu stayed open')
     const [sw2, cw2] = await p2.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth])
     assert(sw2 <= cw2, `sideways scroll ${sw2}>${cw2}`)
     await c2.close()
@@ -949,14 +964,16 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     const p3 = await c3.newPage()
     await p3.goto(dev.url)
     await p3.waitForSelector('.drawer.open #ask-input')
-    assert(await p3.getByRole('link', { name: 'What Ola has of yours' }).isVisible(), 'no row of links on a laptop')
+    assert(await p3.locator('.side-tabs').getByRole('link', { name: 'Data', exact: true }).isVisible(), 'no Data tab on a laptop')
     await showMade(p3)
     await p3.waitForSelector('.side-panel .thing')
-    assert(!(await p3.getByRole('tab').count()), 'tabs on a laptop')
-    // The list of sources arrives after the things: wait for it, do not read the empty section.
+    assert(!(await p3.locator('.phone-tabs').count()), 'the phone bar on a laptop')
+    // Sources are under Data; the list arrives after the files: wait for it.
+    await p3.locator('.side-tabs').getByRole('link', { name: 'Data', exact: true }).click()
     await p3.locator('.sources', { hasText: 'example.org/coastal-plans' }).waitFor({ timeout: 10_000 }).catch(() => assert(false, 'no Sources on a laptop'))
     await p3.locator('.sources').scrollIntoViewIfNeeded()
     await p3.evaluate(() => window.scrollTo(0, 0))
+    await showMade(p3)
     await snap(p3, 'laptop-1-home')
     await askOla(p3)
     await p3.waitForSelector('.drawer.open')
@@ -1593,9 +1610,10 @@ async function jobsChecks(engine, label) {
     await pg.goto(`${d.url}#/`)
     await pg.waitForSelector('.drawer.open #ask-input, .thing')
     job = (await dev('/__dev/batch?corpus=30')).job
-    await check(`${label}: a proposed job is listed under Jobs, waiting for a look, and nothing has run`, async () => {
+    await check(`${label}: a proposed job is listed under Activity, waiting for a look, and nothing has run`, async () => {
       assert(job, 'no job was proposed')
-      await pg.getByRole('link', { name: 'Jobs' }).click()
+      // Jobs are at the top of Activity (OLA-604).
+      await pg.getByRole('link', { name: 'Activity', exact: true }).first().click()
       await pg.waitForSelector('.job-card')
       const t = await pg.locator('.job-card').first().innerText()
       assert(/Who makes the adaptation decision/.test(t) && /Waiting for your look/.test(t) && /30 documents/.test(t), t)

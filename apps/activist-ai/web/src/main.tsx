@@ -6,5 +6,6 @@ import './styles/open.css'
 import './styles/compare.css'
 import './styles/account.css'
 import './styles/project.css'
+import './styles/workspace.css'
 
 render(() => <Gate />, document.getElementById('root')!)

@@ -43,6 +43,20 @@ Vite + Solid + TypeScript, on `@opencode/client` 2.3.0. No fork of opencode's UI
 analytics, no third-party request of any kind; the page's CSP says `default-src 'self'` and
 `check.mjs` proves it.
 
+## The look (OLA-604, 2026-12-03)
+
+Bart picked the "Workspace" mockup (ola.cx/design/ola-app/a.html, source `public/design/ola-app/a.html`
+in the hilma repo). On a laptop: the projects in a left column (`.rail`, from 1100 px), the project's
+one conversation in the middle, and a panel always open on the right with three tabs, **Artifacts**
+(what Ola made), **Data** (your files, the web pages Ola saved, the database) and **Activity** (jobs
+still running, then everything done in the project). Settings and Quality open in that panel in place
+of the tabs; Escape goes back to Artifacts. On a phone: a slim header (back, name, a gear for the
+sheet with Settings and the rest) and a bottom bar Chat / Artifacts / Data / Activity. A finished run
+folds into one line; its steps open from it. Inter for the interface, neutral grays, the vermilion
+mark; Light / Dark / Match this device in Settings as well as Your account. Layout rules are in
+`src/styles/workspace.css`, loaded last. Look at it with
+`node ../../../scripts/design/ola-web-walk.mjs <dir>` against `node dev.mjs --fake-model`.
+
 ## Run it
 
 ```bash

@@ -1,0 +1,509 @@
+/* The workspace look (OLA-604, Dec 3; mockup at ola.cx/design/ola-app/a.html, Bart's pick):
+   on a laptop the projects in a left column, the project's one conversation in the middle, and
+   Artifacts / Data / Activity always open on the right; on a phone the conversation fills the
+   screen under a slim header, with a bottom bar Chat / Artifacts / Data / Activity.
+   Loaded last; tokens only (tokens.css). */
+
+body {
+  letter-spacing: -0.006em;
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+}
+
+/* ---- laptop and tablet */
+.rail,
+.phone-tabs,
+.phone-head {
+  display: none;
+}
+@media (min-width: 761px) {
+  .app.docked {
+    --rail-w: 0px;
+    --panel-w: 360px;
+  }
+  .app.docked.panel-wide {
+    --panel-w: 60vw;
+  }
+  .app.docked .topbar {
+    margin-left: var(--rail-w);
+    margin-right: var(--panel-w);
+    background: var(--surface);
+    border-bottom: 1px solid var(--hairline);
+  }
+  /* The project's name is the page's heading, read out but not shown: the top bar shows it. */
+  .app.docked .project-head {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .app.docked .drawer {
+    top: var(--bar-h);
+    left: var(--rail-w);
+    right: var(--panel-w);
+    background: var(--surface);
+  }
+  .app.docked .drawer-head,
+  .app.docked .drawer-body,
+  .app.docked .composer {
+    padding-left: max(var(--gutter), calc((100% - 700px) / 2));
+    padding-right: max(var(--gutter), calc((100% - 700px) / 2));
+  }
+  .app.docked .side-panel {
+    top: 0;
+    width: var(--panel-w);
+    background: var(--page);
+    box-shadow: none;
+  }
+  .app.docked .main {
+    margin-right: var(--panel-w);
+  }
+}
+@media (min-width: 1100px) {
+  .app.docked {
+    --rail-w: 232px;
+    --panel-w: 400px;
+  }
+  .app.docked .topbar .brand,
+  .app.docked .topbar-right {
+    display: none;
+  }
+  .app.docked .crumbs a,
+  .app.docked .crumbs .crumb-sep {
+    display: none;
+  }
+  .rail {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--rail-w);
+    z-index: 26;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: var(--s3) var(--s2) var(--s3);
+    background: var(--page);
+    border-right: 1px solid var(--hairline);
+    overflow-y: auto;
+  }
+}
+.rail-brand {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 var(--s2);
+  margin-bottom: var(--s3);
+  color: var(--ink);
+}
+.rail-section {
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  padding: var(--s3) var(--s2) var(--s1);
+}
+.rail-list {
+  display: grid;
+  gap: 2px;
+}
+.rail-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 36px;
+  padding: 6px var(--s2);
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: var(--fs-ui);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.rail-item:hover {
+  background: var(--sunk);
+  color: var(--ink);
+}
+.rail-item[aria-current='page'] {
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 550;
+  box-shadow: 0 0 0 1px var(--hairline), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.rail-quiet {
+  color: var(--ink-3);
+}
+.rail-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rail-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--hairline-strong);
+}
+.rail-dot.working {
+  background: var(--lamp);
+  box-shadow: 0 0 0 3px var(--lamp-wash);
+}
+.rail-dot.asks {
+  background: var(--vermilion);
+}
+.rail-foot {
+  margin-top: auto;
+  display: grid;
+  gap: 2px;
+  padding-top: var(--s3);
+}
+.rail-avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--sunk);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* The right panel's tabs; the panel's own head is then for screen readers only. */
+.side-tabs {
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  min-height: var(--bar-h);
+  padding: 0 var(--s3);
+  border-bottom: 1px solid var(--hairline);
+  flex: none;
+}
+.side-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 10px 12px;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink-3);
+  font-weight: 500;
+  text-decoration: none;
+}
+.side-tab:hover {
+  color: var(--ink);
+}
+.side-tab[aria-current='page'] {
+  color: var(--ink);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+.side-tab .tab-count {
+  color: var(--ink-3);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.side-panel-head.sr-head {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  padding: 0;
+}
+.side-panel-head:not(.sr-head) {
+  min-height: var(--bar-h);
+}
+.side-panel-body {
+  padding: 0 var(--s4) var(--s6) !important;
+}
+/* Two places stacked in one tab: a quiet line between them. */
+.side-panel-body > section + section,
+.side-panel-body > .files-sheet + * {
+  margin-top: var(--s5);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--hairline);
+}
+
+/* ---- the composer: one frame, the text and send on top, Add files and the switch under it */
+.composer {
+  border-top: 0;
+  background: transparent;
+}
+.composer-box {
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-input);
+  background: var(--surface);
+  box-shadow: 0 4px 16px -6px rgba(0, 0, 0, 0.08);
+  transition: border-color var(--t-step) ease, box-shadow var(--t-step) ease;
+}
+.composer-box:focus-within {
+  border-color: var(--ink-3);
+  box-shadow: 0 6px 24px -8px rgba(0, 0, 0, 0.16);
+}
+.composer-box .composer-row,
+.composer-box .composer-row:focus-within {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  padding: var(--s1) var(--s2) 0 var(--s3);
+}
+.composer-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s3);
+  padding: 0 var(--s2) var(--s1) var(--s2);
+}
+.composer-tools .composer-foot .link-button {
+  padding: 6px var(--s2);
+  border-radius: 7px;
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.composer-tools .composer-foot .link-button:hover {
+  background: var(--sunk);
+  color: var(--ink);
+}
+.composer-tools .lots-perms {
+  display: contents;
+}
+.composer-tools .lots-toggle {
+  min-height: 34px !important;
+  padding: 0 var(--s2) !important;
+  border-radius: 7px !important;
+}
+.composer-tools .lots-toggle:hover {
+  background: var(--sunk);
+}
+.composer-tools .lots-toggle .switch {
+  min-height: 0;
+}
+.composer-tools .lots-toggle .switch-knob {
+  width: 30px;
+  height: 18px;
+}
+.composer-tools .lots-toggle .switch-knob::after {
+  width: 14px;
+  height: 14px;
+}
+.composer-tools .lots-toggle .switch[aria-checked='true'] .switch-knob::after {
+  transform: translateX(12px);
+}
+.composer-tools .lots-toggle-label {
+  font-weight: 500;
+  color: var(--ink-2);
+}
+.composer-tools .autonomy-hint {
+  order: 3;
+  padding: 0 var(--s2) var(--s1);
+}
+.composer-tools .autonomy-hint.quiet {
+  display: none;
+}
+.send-button {
+  background: var(--accent-fill);
+  color: var(--on-accent);
+  border-radius: 10px;
+}
+.send-button:disabled {
+  background: var(--sunk);
+  color: var(--ink-3);
+}
+.switch[aria-checked='true'] .switch-knob::after {
+  background: var(--on-accent);
+}
+/* In the side panel a thing Ola made is a small preview, not the whole page. */
+.side-panel .thing-slot .thing-body {
+  max-height: 220px;
+  overflow: hidden;
+  zoom: 0.72;
+  -webkit-mask-image: linear-gradient(#000 70%, transparent);
+  mask-image: linear-gradient(#000 70%, transparent);
+}
+.side-panel .thing-view .thing-body {
+  max-height: none;
+  zoom: 1;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* ---- phone */
+@media (max-width: 760px) {
+  .app .topbar {
+    display: none;
+  }
+  .project-head,
+  .phone-head {
+    position: sticky;
+    top: 0;
+    z-index: 15;
+    display: flex !important;
+    align-items: center;
+    gap: var(--s2);
+    min-height: 52px;
+    padding: calc(var(--s1) + env(safe-area-inset-top)) var(--s2) var(--s1) var(--s1) !important;
+    margin: 0 calc(-1 * var(--gutter)) var(--s3) !important;
+    background: color-mix(in srgb, var(--surface) 90%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .project-head .to-projects,
+  .phone-head .to-projects {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    flex: none;
+  }
+  .project-head .project-sub {
+    display: none;
+  }
+  .project-head .to-projects-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .project-head .project-title,
+  .phone-head .project-title {
+    flex: 1;
+    min-width: 0;
+    font-size: 17px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .head-menu {
+    flex: none;
+  }
+  .menu-button {
+    display: none;
+  }
+  .phone-tabs {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    display: flex;
+    padding: 4px var(--s2) calc(4px + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--hairline);
+  }
+  .phone-tab {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 6px 0;
+    border: 0;
+    background: none;
+    color: var(--ink-3);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 550;
+    cursor: pointer;
+  }
+  .phone-tab[aria-current='page'] {
+    color: var(--ink);
+  }
+  /* Room for the bottom bar: the conversation stops above it, pages scroll clear of it. */
+  .app .drawer {
+    bottom: calc(60px + env(safe-area-inset-bottom)) !important;
+  }
+  .app .composer {
+    padding-bottom: var(--s3) !important;
+  }
+  .app .main {
+    padding-bottom: calc(80px + env(safe-area-inset-bottom)) !important;
+  }
+  .askdock {
+    display: none !important;
+  }
+}
+
+/* ---- the side panel is as narrow as a phone: its tables and lists take the phone's layout */
+.side-panel .files thead {
+  display: none;
+}
+.side-panel .files tr {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  border-bottom: 1px solid var(--hairline);
+  padding: var(--s3) 0;
+}
+.side-panel .files td {
+  border: 0;
+  padding: 2px 0;
+}
+.side-panel .file-when {
+  text-align: right;
+  color: var(--ink-2);
+}
+.side-panel .file-actions {
+  grid-column: 1 / -1;
+  text-align: left;
+  padding-left: 26px !important;
+}
+.side-panel .activity-row {
+  grid-template-columns: 4.8em minmax(0, 1fr);
+}
+.side-panel .activity-tag {
+  grid-column: 2;
+  white-space: normal;
+}
+.side-panel .files-lede,
+.side-panel .activity-lede,
+.side-panel .jobs-lede {
+  color: var(--ink-3);
+}
+
+/* ---- a run: one bordered line, its steps open under it */
+.run {
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.run-head {
+  padding: 6px var(--s3);
+}
+.run .steps {
+  border-top: 1px solid var(--hairline);
+  padding: var(--s2) var(--s3);
+  margin: 0;
+}
+.run-toggle {
+  color: var(--ink-2);
+}
+
+/* ---- the phone's Artifacts: small previews too */
+@media (max-width: 760px) {
+  .made .thing-slot .thing-body {
+    max-height: 260px;
+    overflow: hidden;
+    zoom: 0.8;
+    -webkit-mask-image: linear-gradient(#000 70%, transparent);
+    mask-image: linear-gradient(#000 70%, transparent);
+  }
+}

@@ -15,7 +15,7 @@ export function appearance(): Appearance {
 export function applyAppearance(choice: Appearance = appearance()): void {
   const mode = choice === 'device' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : choice
   document.documentElement.setAttribute('data-theme', mode)
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'dark' ? '#1e1e1e' : '#fbfaf8')
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', mode === 'dark' ? '#111113' : '#fafaf9')
 }
 
 export function setAppearance(choice: Appearance): void {

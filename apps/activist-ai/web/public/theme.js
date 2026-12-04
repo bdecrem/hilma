@@ -11,7 +11,7 @@
     var mode = choice === 'light' || choice === 'dark' ? choice : dark && dark.matches ? 'dark' : 'light'
     document.documentElement.setAttribute('data-theme', mode)
     var meta = document.querySelector('meta[name="theme-color"]')
-    if (meta) meta.setAttribute('content', mode === 'dark' ? '#1e1e1e' : '#fbfaf8')
+    if (meta) meta.setAttribute('content', mode === 'dark' ? '#111113' : '#fafaf9')
   }
   apply()
   if (dark && dark.addEventListener)

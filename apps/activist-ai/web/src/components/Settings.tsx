@@ -5,6 +5,7 @@
 // decide, the default; hand it over without asking, only while a switch is on; never suggest).
 // Below them, web search and downloads (WebSetting.tsx).
 import { createEffect, createResource, createSignal, For, Show, type JSX } from 'solid-js'
+import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
 import type { Ola } from '../lib/ola.ts'
 import type { Fallback, Problem, Stretch } from '../lib/types.ts'
 import { claude, desk, DeskError, fallback, hosted } from '../lib/api.ts'
@@ -120,6 +121,7 @@ function DiskUseView() {
 
 export function SettingsView(props: { ola: Ola; titleRef?: (el: HTMLHeadingElement) => void; canWrite?: boolean; showDevices?: boolean }) {
   const st = () => props.ola.state
+  const [look, setLook] = createSignal<Appearance>(appearance())
   const [busy, setBusy] = createSignal(false)
   const [problem, setProblem] = createSignal<Problem | null>(null)
   const [asking, setAsking] = createSignal<Fallback | null>(null)
@@ -161,6 +163,20 @@ export function SettingsView(props: { ola: Ola; titleRef?: (el: HTMLHeadingEleme
           </div>
         </div>
 
+        {/* This browser's choice (OLA-570), here as well as in Your account (OLA-604). */}
+        <div class="setting appearance-setting">
+          <p class="setting-name" id="appearance-title">Appearance</p>
+          <div class="segmented" role="radiogroup" aria-labelledby="appearance-title">
+            <For each={[['light', 'Light'], ['dark', 'Dark'], ['device', 'Match this device']] as [Appearance, string][]}>
+              {([v, label]) => (
+                <label class="segment" classList={{ on: look() === v }}>
+                  <input type="radio" name="appearance-settings" value={v} checked={look() === v} onChange={() => (setLook(v), setAppearance(v))} />
+                  {label}
+                </label>
+              )}
+            </For>
+          </div>
+        </div>
         <Show when={problem()}>{(p) => <ProblemBox problem={p()} role="alert" />}</Show>
         <Show when={st().claude && st().hosted} fallback={<p class="loading" role="status">Loading the settings…</p>}>
           <div class="setting">

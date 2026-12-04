@@ -7,7 +7,7 @@ import { desk, DeskError, site } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
 import { count, people } from './lib/format.ts'
 import { Icon, Wordmark } from './components/Icon.tsx'
-import { Elsewhere, EmptyProject, groupThings, OtherFiles, Sources, ThingCard } from './components/Things.tsx'
+import { Elsewhere, EmptyProject, groupThings, Sources, ThingCard } from './components/Things.tsx'
 import { Drawer, ProblemBox } from './components/Drawer.tsx'
 import { FilesView } from './components/FilesView.tsx'
 import { ApprovalSheet } from './components/ApprovalSheet.tsx'
@@ -23,6 +23,15 @@ const routeOf = (hash: string): Route => (hash.startsWith('#/made') ? 'made' : h
 // #/jobs/<id> opens one job.
 const jobOf = (hash: string): string | null => /^#\/jobs\/([0-9a-f]{12})$/.exec(hash)?.[1] ?? null
 const ROUTE_TITLE: Record<Route, string> = { home: '', files: 'What Ola has of yours', data: 'Data', settings: 'Settings', jobs: 'Jobs', table: 'Table', quality: 'Quality', activity: 'Activity', made: 'Made by Ola', view: 'Made by Ola' }
+/** The three tabs a project's things sit under (OLA-604): what Ola made, what Ola has from you, and
+ * what has happened in the project. Settings, Quality and an opened thing are pages of their own. */
+type Place = 'art' | 'data' | 'act'
+const placeOf = (r: Route): Place | null => (r === 'home' || r === 'made' ? 'art' : r === 'files' || r === 'data' || r === 'table' ? 'data' : r === 'jobs' || r === 'activity' ? 'act' : null)
+const PLACES: [Place, string, string][] = [
+  ['art', 'Artifacts', '#/made'],
+  ['data', 'Data', '#/data'],
+  ['act', 'Activity', '#/activity'],
+]
 /** `#/view?path=<file>`: a thing Ola made, opened beside the conversation (or full screen on a phone). */
 const viewOf = (hash: string): string | null => (hash.startsWith('#/view') ? new URLSearchParams(hash.split('?')[1] ?? '').get('path') : null)
 /** `#/table?path=<file>`: Open on a CSV or Excel file (frontdesk/views.mjs sends it here). */
@@ -174,7 +183,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // places open in a panel beside it; on a phone they are pages of their own. A viewer, who cannot
   // ask, keeps the page of things.
   const docked = () => !isNarrow() && canRun()
-  const panelOpen = () => docked() && route() !== 'home'
+  const panelOpen = () => docked()
   const [panelWide, setPanelWide] = createSignal(false)
   const navHref = (r: Route) => (r === 'table' ? '#/data' : r === 'view' ? '#/made' : `#/${r}`)
   /** Closes the panel; focus goes back to the place in the row that opened it. */
@@ -182,7 +191,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     const from = route()
     location.hash = '#/'
     setPanelWide(false)
-    setTimeout(() => document.querySelector<HTMLElement>(`.project-links a[href="${navHref(from)}"]`)?.focus(), 0)
+    setTimeout(() => document.querySelector<HTMLElement>(`.rail a[href="${navHref(from)}"], .side-tabs a[href="${navHref(from)}"], .project-links a[href="${navHref(from)}"]`)?.focus(), 0)
   }
   const claudeOn = () => !!ola.state.claude?.enabled
   const hostedOn = () => !!ola.state.hosted?.enabled
@@ -235,7 +244,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     void ola.openConversation()
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return
-      if (panelOpen()) closePanel()
+      if (panelOpen() && route() !== 'home') closePanel()
       else if (drawer()) closeDrawer()
     }
     // Opening a thing Ola made (an answer's Open, a card's Open, a picture) shows it in the panel
@@ -287,14 +296,23 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   const madeThings = () => (project()?.things ?? []).filter((t) => t.kind !== 'source')
   const sources = () => (project()?.things ?? []).filter((t): t is SourceThing => t.kind === 'source')
 
-  // On a phone the project is one of three pages under its name: the conversation (where it
-  // opens), what Ola made, and its sources. The conversation is the drawer, laid in the page.
+  // On a phone the project opens on its conversation (the drawer, laid in the page); Artifacts,
+  // Data and Activity are on the bottom bar (OLA-604).
   const [view, setView] = createSignal<'made' | 'sources'>('made')
   const tab = () => (drawer() && canRun() ? 'talk' : view())
-  const showTab = (t: 'talk' | 'made' | 'sources') => {
-    if (t === 'talk') return openDrawer(false)
-    setView(t)
+  // The phone's bottom bar (OLA-604): Chat, then the three tabs of the side panel.
+  const phoneTab = (): 'chat' | Place => (route() === 'home' ? (drawer() && canRun() ? 'chat' : 'art') : (placeOf(route()) ?? 'art'))
+  const goPhone = (t: 'chat' | Place) => {
+    if (t === 'chat') {
+      if (location.hash !== '#/' && location.hash !== '') location.hash = '#/'
+      return openDrawer(false)
+    }
     setDrawer(false)
+    if (t === 'art') {
+      setView('made')
+      location.hash = '#/'
+    } else location.hash = t === 'data' ? '#/data' : '#/activity'
+    window.scrollTo(0, 0)
   }
   // Where the drawer starts on a phone: under the project's name and the tabs, which stay in view.
   let head: HTMLElement | undefined
@@ -450,17 +468,9 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
             )}
           </For>
           <Show when={!madeThings().length}>
-            <p class="made-none">Ola has not made anything in this project yet. Ask for something and it shows up here.</p>
-          </Show>
-          <Show when={project()!.files?.length}>
-            <OtherFiles files={project()!.files!} total={project()!.otherTotal ?? project()!.files!.length} hasThings={!!project()!.things.length} />
+            <p class="made-none">Nothing yet. Charts, pages, documents and tables Ola makes in this project show up here.</p>
           </Show>
         </div>
-        <Show when={sources().length}>
-          <div classList={{ 'tab-hidden': isNarrow() && tab() !== 'sources' }}>
-            <Sources sources={sources()} />
-          </div>
-        </Show>
       </Show>
       {/* What the project's people already use elsewhere: under what Ola made (on a phone, in its tab and the Menu). */}
       <Show when={project()!.links?.length}>
@@ -473,16 +483,17 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // The project's other places, as a page (a phone) or in the panel (a laptop).
   const RoutePage = () => (
     <>
-    <Show when={route() === 'files'}>
+    {/* Data (OLA-604): everything Ola has from you, your files, the web pages it saved, and the database. */}
+    <Show when={route() === 'files' || route() === 'data'}>
       <FilesView onChanged={() => void refetch()} uploadRef={(el) => (uploadButton = el)} canWrite={canRun()} deleteNotice={props.me.policy.deleteNotice} claudeOn={claudeOn()} hostedOn={hostedOn()} />
-    </Show>
-    <Show when={route() === 'data'}>
+      <Show when={sources().length}>
+        <Sources sources={sources()} />
+      </Show>
       <DataView />
     </Show>
-    <Show when={route() === 'jobs'}>
+    {/* Activity (OLA-604): long work still going, then everything done in the project so far. */}
+    <Show when={route() === 'jobs' || route() === 'activity'}>
       <JobsView jobId={jobId()} />
-    </Show>
-    <Show when={route() === 'activity'}>
       <ActivityView me={props.me.person.name} />
     </Show>
     <Show when={route() === 'table' && tableOf(location.hash)} keyed>
@@ -529,6 +540,61 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
       <a class="skip-link" href="#main">
         Skip to the content
       </a>
+      {/* The laptop's left column (OLA-604): the projects you can open, and you. */}
+      <Show when={docked()}>
+        <nav class="rail" aria-label="Your projects">
+          <a class="rail-brand" href="/#/projects" aria-label="Ola, your projects">
+            <Wordmark />
+          </a>
+          <p class="rail-section">Projects</p>
+          <ul class="rail-list">
+            <For each={props.me.workspaces}>
+              {(w) => (
+                <li>
+                  <a class="rail-item" href={`?w=${encodeURIComponent(w.slug)}#/`} aria-current={w.name === p()?.name ? 'page' : undefined}>
+                    <span class="rail-dot" classList={{ working: w.name === p()?.name && working(), asks: w.name === p()?.name && !!(ola.state.approval || ola.state.question) }} aria-hidden="true" />
+                    <span class="rail-name">{w.name}</span>
+                  </a>
+                </li>
+              )}
+            </For>
+          </ul>
+          <a class="rail-item rail-quiet" href="/#/projects">
+            <Icon name="plus" size={16} /> All projects
+          </a>
+          <div class="rail-foot">
+            <a class="rail-item" href="#/settings" aria-current={route() === 'settings' ? 'page' : undefined}>
+              <Icon name="settings" size={16} /> Settings
+            </a>
+            <Show when={props.me.person.admin}>
+              <a class="rail-item" href="#/quality" aria-current={route() === 'quality' ? 'page' : undefined}>
+                <Icon name="check" size={16} /> Quality
+              </a>
+            </Show>
+            <a class="rail-item" href="/#/account">
+              <span class="rail-avatar" aria-hidden="true">{props.me.person.name.slice(0, 1).toUpperCase()}</span>
+              <span class="rail-name">{props.me.person.name}</span>
+            </a>
+            <button type="button" class="rail-item" onClick={props.onSignOut}>
+              <Icon name="close" size={16} /> Sign out
+            </button>
+          </div>
+        </nav>
+      </Show>
+      <Show when={isNarrow() && project()}>
+        <nav class="phone-tabs" aria-label="This project">
+          <For each={[['chat', 'Chat', 'chat'], ['art', 'Artifacts', 'chart'], ['data', 'Data', 'table'], ['act', 'Activity', 'clock']] as ['chat' | Place, string, string][]}>
+            {([t, label, icon]) => (
+              <Show when={t !== 'chat' || canRun()}>
+                <button type="button" class="phone-tab" aria-current={phoneTab() === t ? 'page' : undefined} onClick={() => goPhone(t)}>
+                  <Icon name={icon as never} size={22} />
+                  <span>{label}</span>
+                </button>
+              </Show>
+            )}
+          </For>
+        </nav>
+      </Show>
       <header class="topbar">
         <a class="brand" href="#/" aria-label="Ola, back to the project">
           <Wordmark />
@@ -579,11 +645,23 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           when={route() === 'home' || docked()}
           fallback={
             <>
-              <ProjectLinks />
-              <a class="back-link" href="#/">
-                {/* "Back to one thing" read oddly in a project full of files (first-user pass). */}
-                <Icon name="back" size={16} /> Back to the project
-              </a>
+              <Show when={isNarrow()} fallback={<>
+                <ProjectLinks />
+                <a class="back-link" href="#/">
+                  {/* "Back to one thing" read oddly in a project full of files (first-user pass). */}
+                  <Icon name="back" size={16} /> Back to the project
+                </a>
+              </>}>
+                <div class="phone-head">
+                  <a class="to-projects" href="/#/projects" aria-label="Your projects">
+                    <Icon name="back" size={20} />
+                  </a>
+                  <p class="project-title">{p()?.name ?? 'Your project'}</p>
+                  <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
+                    <Icon name="gear" size={20} />
+                  </button>
+                </div>
+              </Show>
               {RoutePage()}
             </>
           }
@@ -600,24 +678,13 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 {p()!.group} · {p()!.people.length > 1 ? `with ${people(p()!.people.filter((x) => x !== 'you'))}` : 'just you'}
               </p>
             </Show>
-            <ProjectLinks />
-            {/* On a phone the page is one of three: the conversation, what Ola made, its sources. */}
-            <Show when={project() && isNarrow()}>
-              <div class="tabs" role="tablist" aria-label="Show">
-                <Show when={canRun()}>
-                  <button type="button" role="tab" class="tab" aria-selected={tab() === 'talk'} onClick={() => showTab('talk')}>
-                    Conversation
-                  </button>
-                </Show>
-                <button type="button" role="tab" class="tab" aria-selected={tab() === 'made'} onClick={() => showTab('made')}>
-                  Made by Ola <span class="tab-count">{madeThings().length}</span>
-                </button>
-                <Show when={sources().length}>
-                  <button type="button" role="tab" class="tab" aria-selected={tab() === 'sources'} onClick={() => showTab('sources')}>
-                    Sources <span class="tab-count">{sources().length}</span>
-                  </button>
-                </Show>
-              </div>
+            <Show when={isNarrow()}>
+              <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
+                <Icon name="gear" size={20} />
+              </button>
+            </Show>
+            <Show when={!docked() && !isNarrow()}>
+              <ProjectLinks />
             </Show>
           </section>
           {/* On a laptop what Ola made is in the panel, so the page itself says that it is opening or waking (OLA-573). */}
@@ -632,7 +699,23 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
 
       <Show when={panelOpen()}>
         <aside class="side-panel" aria-labelledby={route() === 'made' || route() === 'view' ? 'panel-title' : undefined} aria-label={route() === 'made' || route() === 'view' ? undefined : ROUTE_TITLE[route()]}>
-          <header class="side-panel-head">
+          <Show when={placeOf(route())}>
+            {(here) => (
+              <nav class="side-tabs" aria-label="This project">
+                <For each={PLACES}>
+                  {([pl, label, href]) => (
+                    <a class="side-tab" href={href} aria-current={here() === pl ? 'page' : undefined}>
+                      {label}
+                      <Show when={pl === 'art' && madeThings().length}>
+                        <span class="tab-count">{madeThings().length}</span>
+                      </Show>
+                    </a>
+                  )}
+                </For>
+              </nav>
+            )}
+          </Show>
+          <header class="side-panel-head" classList={{ 'sr-head': !!placeOf(route()) }}>
             <Show when={route() === 'made' || route() === 'view'} fallback={<p class="side-panel-title">{ROUTE_TITLE[route()]}</p>}>
               <h2 id="panel-title" class="side-panel-title" tabindex="-1">
                 {route() === 'view' ? (viewThing()?.title ?? viewing()?.split('/').pop()) : ROUTE_TITLE.made}
@@ -643,11 +726,14 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 {panelWide() ? 'Narrower' : 'Wider'}
               </button>
             </Show>
-            <button type="button" class="ghost-button quiet small panel-close" onClick={closePanel} aria-label="Close the panel">
+            <button type="button" class="ghost-button quiet small panel-close" onClick={closePanel} aria-label="Back to Artifacts">
               <Icon name="close" size={18} />
             </button>
           </header>
-          <div class="side-panel-body">{RoutePage()}</div>
+          <div class="side-panel-body">
+            <Show when={route() === 'home'}>{MadeContent()}</Show>
+            {RoutePage()}
+          </div>
         </aside>
       </Show>
 
@@ -717,42 +803,6 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 </button>
               </li>
             </Show>
-            <li>
-              <a class="menu-item" href="#/files" onClick={(e) => (e.preventDefault(), go('#/files'))}>
-                <Icon name="eye" size={20} />
-                <span>
-                  <span class="menu-name">What Ola has of yours</span>
-                  <span class="menu-what">Every file in this project, and what Ola can read</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="menu-item" href="#/data" onClick={(e) => (e.preventDefault(), go('#/data'))}>
-                <Icon name="table" size={20} />
-                <span>
-                  <span class="menu-name">Data</span>
-                  <span class="menu-what">The tables and documents Ola keeps for this project</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="menu-item" href="#/jobs" onClick={(e) => (e.preventDefault(), go('#/jobs'))}>
-                <Icon name="run" size={20} />
-                <span>
-                  <span class="menu-name">Jobs</span>
-                  <span class="menu-what">Long work over many documents, started by you</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a class="menu-item" href="#/activity" onClick={(e) => (e.preventDefault(), go('#/activity'))}>
-                <Icon name="look" size={20} />
-                <span>
-                  <span class="menu-name">Activity</span>
-                  <span class="menu-what">Who added, opened or deleted which file, and what Ola read</span>
-                </span>
-              </a>
-            </li>
             <li>
               <a class="menu-item" href="#/settings" onClick={(e) => (e.preventDefault(), go('#/settings'))}>
                 <Icon name="settings" size={20} />
