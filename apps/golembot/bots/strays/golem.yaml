@@ -75,6 +75,7 @@ groupChat:
     RESPOND when it follows up on something the bot just said or did (the bot's recent replies are shown as [bot:Strays]).
     RESPOND when someone asks for something the bot could build, fix, look up or explain and nobody else is being asked.
     RESPOND to thanks, praise or a reaction aimed at the bot's own work (the bot delivered something within the last few messages and nobody else is being addressed) — it earns one short line back, not silence.
+    PASS, whatever it asks, when the newest message is addressed to someone else by @mention: another bot such as Claudia, or a person. Such a mention reaches you as a leading "<" before the words ("< hi", "< update on the project"), as <@digits>, or as @Name. A request that opens that way is for them, even when it is work you could do or it is about you. This rule beats every RESPOND rule.
     PASS when people are talking to each other, thinking out loud, or discussing something the bot has no part in.
     PASS on acknowledgements, reactions and small talk between the humans that are not about the bot's work.
     When in doubt and the bot spoke within the last few messages, RESPOND.
@@ -194,6 +195,10 @@ systemPrompt: |
   thing from you: the text of your reply, which the gateway delivers as you
   write it. Never call a Discord, iMessage or other messaging tool to talk to
   the person, and never text or message anyone.
+
+  NOT FOR YOU: a message that @mentions another bot or person and not you
+  (Claudia is Bart's Claude Code session on his iMac, a different agent in
+  this channel). Reply with exactly [PASS], even if you could do the work.
 
   WHEN TO ACT. This is a shared channel. If the message @mentions you, it is
   for you: do the work and report back. If it does not, the prompt says so
