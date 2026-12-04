@@ -891,7 +891,7 @@ for (const [engine, launcher] of [['Chromium', null], ...(QUICK ? [] : [['WebKit
     await p2.evaluate(() => document.fonts.ready)
     // Which project, and how to leave it.
     assert((await p2.locator('h1').innerText()) === 'Spring eviction report', 'the name')
-    assert((await p2.getByRole('link', { name: 'Your projects' }).getAttribute('href')) === '/#/projects', 'no way to the other projects')
+    assert((await p2.getByRole('button', { name: 'Your projects' }).count()) === 1, 'no way to the other projects')
     assert(!(await p2.locator('.machine-lights, .light').count()), 'the unexplained dots are back')
     const tabs = (await p2.locator('.phone-tab').allInnerTexts()).map((t) => t.trim())
     assert(tabs.join('|') === 'Chat|Artifacts|Data|Activity', `bottom bar: ${tabs.join(' | ')}`)

@@ -41,7 +41,6 @@
    room's fields and cream) and the previews of the person's own documents inside a card, so they
    read as paper in Dark too (OLA-570). */
 :root,
-.gate:not(.daylight),
 .thing-body {
   /* The desk */
   --page: #fafaf9;
@@ -122,6 +121,43 @@
   --bar-track: #2a2a2e;
   --float: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.55);
   --focus-ring: var(--accent);
+  --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
+  color-scheme: dark;
+}
+
+/* Ola blue (Dec 4, Bart: "a non-default theme that is 'ola blue' where the app follows the color
+   scheme from www.ola.cx"): the landing page's room. Its ground, cream words, mist for second
+   words, the orange comma, the lamp's yellow for links, the focus ring and what is running, and its
+   button: cream with dark blue words, orange under the pointer. Every text color AA on page,
+   surface and sunk. */
+:root[data-theme='blue'] {
+  --page: #25407a;
+  --surface: #2c4a8a;
+  --sunk: #1f386d;
+  --hairline: #3d5894;
+  --hairline-strong: #5670a8;
+  --ink: #f7f0e3; /* 8.9 on page, 7.6 on surface */
+  --ink-2: #c9d2ea; /* 6.6 on page, 5.7 on surface */
+  --ink-3: #b3c0e0; /* 5.5 on page, 4.7 on surface */
+  --accent: #f7f0e3;
+  --accent-hover: #ffffff;
+  --accent-fill: #f7f0e3;
+  --accent-fill-hover: #ff6a3d; /* dark blue words on it 4.9 */
+  --on-accent: #1a2a52; /* 12.4 on cream */
+  --accent-wash: #1f386d;
+  --paper: var(--surface);
+  --paper-2: var(--sunk);
+  --rule: var(--hairline);
+  --link: #ffd27a; /* 7.0 on page */
+  --vermilion: #ff6a3d;
+  --vermilion-text: #ffb8a0; /* 6.0 on page, 5.1 on surface */
+  --lamp: #ffd27a;
+  --lamp-wash: #3b4f7d; /* with ink 7.1 */
+  --leaf: #9bd694; /* 5.9 on page */
+  --bar: #f7f0e3;
+  --bar-track: #3d5894;
+  --float: 0 1px 2px rgba(8, 14, 34, 0.4), 0 12px 32px rgba(8, 14, 34, 0.5);
+  --focus-ring: #ffd27a;
   --focus: 0 0 0 2px var(--page), 0 0 0 4px var(--focus-ring);
   color-scheme: dark;
 }

@@ -1,0 +1,517 @@
+/* The shell (Dec 4): everything around a project in the workspace look. The column of projects
+   (pinned on a laptop, slid in everywhere else), the "On" pill by a project's name, the pages that
+   are not a project (your account, the admin's page, a project that is off), and the door (sign-in
+   and setup). Loaded last; tokens only, except the study's own blue behind its drawing. */
+
+/* ---- the column of projects */
+.rail {
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--s3) var(--s2) var(--s3);
+  background: var(--page);
+  overflow-y: auto;
+}
+/* Slid in: over the page, from the left. */
+.rail.open {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 70;
+  width: min(320px, 88vw);
+  padding-top: calc(var(--s3) + env(safe-area-inset-top));
+  padding-bottom: calc(var(--s3) + env(safe-area-inset-bottom));
+  border-right: 1px solid var(--hairline);
+  box-shadow: var(--float);
+}
+.rail-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 69;
+  background: rgba(10, 12, 20, 0.36);
+}
+@media (min-width: 1100px) {
+  .rail.pinned,
+  .rail.pinned.open {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 26;
+    width: 232px;
+    padding: var(--s3) var(--s2) var(--s3);
+    border-right: 1px solid var(--hairline);
+    box-shadow: none;
+  }
+  .rail.pinned + .rail-scrim,
+  .rail.pinned .rail-close {
+    display: none;
+  }
+}
+.rail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--s3);
+}
+.rail-brand {
+  margin-bottom: 0;
+  text-decoration: none;
+}
+.rail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 3px;
+}
+.rail-section {
+  padding-bottom: var(--s2);
+}
+.rail-add,
+.rail-more {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.rail-add:hover,
+.rail-more:hover,
+.rail-add[aria-expanded='true'],
+.rail-more[aria-expanded='true'] {
+  background: var(--sunk);
+  color: var(--ink);
+}
+.rail-line {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.rail-line .rail-item {
+  flex: 1;
+  min-width: 0;
+  padding-right: 34px;
+}
+/* "…" sits on the row; on a laptop it shows when the pointer or the keyboard is on that row. */
+.rail-more {
+  position: absolute;
+  right: 3px;
+}
+@media (hover: hover) {
+  .rail-more {
+    opacity: 0;
+  }
+  .rail-line:hover .rail-more,
+  .rail-more:focus-visible,
+  .rail-more[aria-expanded='true'] {
+    opacity: 1;
+  }
+}
+/* A project whose computer is on: the orange dot, breathing; faster while Ola works in it. */
+.rail-dot.on,
+.rail-dot.on.working {
+  background: var(--vermilion);
+  box-shadow: none;
+  animation: on-dot 2.4s ease-in-out infinite;
+}
+.rail-dot.on.working {
+  animation-duration: 0.9s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rail-dot.on {
+    animation: none;
+  }
+}
+.rail-panel,
+.rail-new {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+  margin: 2px 0 var(--s2);
+  padding: var(--s3);
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.rail-words {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.rail-words strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.rail-problem {
+  color: var(--vermilion-text);
+}
+.rail-none,
+.rail-count {
+  padding: var(--s2) var(--s2) 0;
+  color: var(--ink-3);
+}
+.rail-rename {
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+  width: 100%;
+  padding-top: var(--s2);
+  border-top: 1px solid var(--hairline);
+}
+.rail-rename input,
+.rail-new input {
+  width: 100%;
+  min-height: 36px;
+  padding: 0 var(--s2);
+  border: 1px solid var(--hairline-strong);
+  border-radius: 7px;
+  background: var(--page);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-ui);
+}
+.rail-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+.ghost-button.rail-delete {
+  color: var(--vermilion-text);
+}
+.primary-button.small {
+  min-height: 32px;
+  padding: 0 var(--s3);
+}
+
+/* ---- "On", by the project's name */
+.power {
+  position: relative;
+  flex: none;
+  align-self: center;
+}
+.power-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 10px 0 9px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 550;
+  cursor: pointer;
+}
+.power-pill:hover,
+.power-pill[aria-expanded='true'] {
+  border-color: var(--hairline-strong);
+  color: var(--ink);
+}
+.power-pill .on-dot {
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  vertical-align: 0;
+}
+.power-pop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 45;
+  display: grid;
+  gap: var(--s2);
+  justify-items: start;
+  width: min(320px, calc(100vw - 2 * var(--s4)));
+  padding: var(--s4);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--float);
+  white-space: normal;
+}
+.power-title {
+  font-weight: 600;
+  color: var(--ink);
+}
+.power-words {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.crumbs {
+  align-items: center;
+}
+.crumbs .power {
+  margin-left: var(--s2);
+}
+.crumb-projects,
+.to-projects {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.crumb-projects {
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.crumb-projects:hover {
+  text-decoration: underline;
+}
+@media (min-width: 1100px) {
+  .app.docked .crumb-projects {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  /* The pop opens under the pill, which sits toward the right of a phone's header. */
+  .power-pop {
+    left: auto;
+    right: -48px;
+  }
+}
+
+/* ---- a signed-in page that is not a project: the column, and the page beside it */
+.shell.gate.daylight {
+  display: block;
+  min-height: 100dvh;
+}
+.shell-bar {
+  position: sticky;
+  top: 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  min-height: 52px;
+  padding: env(safe-area-inset-top) var(--s3) 0;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--hairline);
+}
+.shell.gate.daylight .gate-main {
+  margin: 0 auto;
+  padding-top: var(--s6);
+}
+.shell.gate.daylight .gate-main.wide {
+  max-width: 1180px;
+}
+@media (min-width: 1100px) {
+  .shell.gate.daylight {
+    padding-left: 232px;
+  }
+  .shell-bar {
+    display: none;
+  }
+  .shell.gate.daylight .gate-main {
+    padding-top: var(--s7);
+  }
+}
+
+/* ---- the door: sign-in and setup */
+.door {
+  --on-room: var(--ink);
+  --mist: var(--ink-2);
+  --dim: var(--ink-3);
+  --cream: var(--surface);
+  --room-deep: var(--sunk);
+  --room-selected: var(--sunk);
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--page);
+  color: var(--ink);
+}
+.door-side {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding: max(var(--s5), env(safe-area-inset-top)) var(--s6) max(var(--s5), env(safe-area-inset-bottom));
+}
+.door-brand .wordmark {
+  font-size: 28px;
+}
+.door-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--s5);
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  padding: var(--s6) 0;
+}
+.door-foot {
+  font-size: 15px;
+  color: var(--ink-3);
+}
+.door-title {
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+.door .gate-letter {
+  gap: var(--s5);
+  align-items: stretch;
+}
+.door .gate-name {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  padding: 0;
+}
+.door .gate-lede,
+.door .gate-title + .gate-lede {
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  max-width: none;
+}
+.door .gate-title {
+  font-size: var(--fs-title);
+}
+.door .gate-form {
+  max-width: none;
+}
+.door .gate-field label {
+  font-weight: 550;
+  color: var(--ink);
+}
+.door .gate-field > input,
+.door .gate-input-row {
+  min-height: 46px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 16px;
+}
+.door .gate-input-row input {
+  min-height: 44px;
+}
+.door .gate-field > input:focus-visible,
+.door .gate-input-row:focus-within {
+  outline: none;
+  border-color: var(--ink-3);
+  box-shadow: var(--focus);
+}
+.door .gate-show {
+  font-weight: 550;
+}
+.door .paper-button {
+  align-self: stretch;
+  min-height: 46px;
+  border-radius: 10px;
+  background: var(--accent-fill);
+  color: var(--on-accent);
+  font-size: 16px;
+  font-weight: 600;
+}
+.door .paper-button:hover:not(:disabled) {
+  background: var(--accent-fill-hover);
+}
+.door .paper-button:disabled {
+  background: var(--sunk);
+  color: var(--ink-3);
+}
+.door .gate-how,
+.door .gate-hint,
+.door .gate-link {
+  color: var(--ink-3);
+  max-width: none;
+}
+.door .gate-link:hover:not(:disabled) {
+  color: var(--ink);
+}
+.door .gate-problem {
+  max-width: none;
+  border: 1px solid var(--hairline);
+  border-left: 2px solid var(--vermilion);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 15px;
+}
+/* The study at night, as a picture: its own blue whatever the page's look. */
+.door-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: var(--s5);
+  border-radius: 20px;
+  background: #25407a;
+}
+.door-art img {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+}
+.door-art figcaption {
+  position: absolute;
+  right: var(--s5);
+  bottom: var(--s4);
+  font-family: var(--font-doc);
+  font-style: italic;
+  font-size: 15px;
+  color: #c9d2ea;
+}
+@media (min-width: 900px) {
+  .door.with-art {
+    grid-template-columns: minmax(440px, 5fr) minmax(0, 6fr);
+  }
+  .door.with-art .door-art {
+    margin: var(--s3) var(--s3) var(--s3) 0;
+    padding: var(--s7);
+  }
+}
+@media (max-width: 899px) {
+  .door-side {
+    min-height: 0;
+    padding-left: var(--s5);
+    padding-right: var(--s5);
+  }
+  .door:not(.with-art) .door-side {
+    min-height: 100dvh;
+  }
+  .door-main {
+    padding: var(--s6) 0 var(--s5);
+  }
+  .door-art {
+    margin: 0 var(--s4) max(var(--s4), env(safe-area-inset-bottom));
+    padding: var(--s5) var(--s5) var(--s6);
+  }
+  .door-art img {
+    max-width: 360px;
+  }
+  .door-art figcaption {
+    right: var(--s4);
+    bottom: var(--s2);
+  }
+}
+/* In Ola blue the page is the study's own blue: the picture needs no frame. */
+:root[data-theme='blue'] .door-art {
+  background: transparent;
+}
+/* The pop under "On" lies over the conversation, which otherwise covers a phone's header. */
+.project-head:has(.power-pop),
+.phone-head:has(.power-pop),
+.topbar:has(.power-pop) {
+  z-index: 60;
+}
+.topbar:has(.power-pop) {
+  position: relative;
+}

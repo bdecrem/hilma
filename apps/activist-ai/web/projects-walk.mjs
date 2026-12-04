@@ -62,8 +62,8 @@ try {
   await page.goto(link)
   await page.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await page.getByRole('button', { name: 'Make my account' }).click()
-  await page.waitForSelector('.gate-projects', { timeout: 60_000 })
-  console.log(`signed in; projects listed: ${await page.locator('.gate-row').count()}, dots: ${await page.locator('.gate-row .on-dot').count()}`)
+  await page.waitForSelector('.rail-list', { timeout: 60_000 })
+  console.log(`signed in; projects listed: ${await page.locator('.rail-row').count()}, dots: ${await page.locator('.rail-dot.on').count()}`)
   await page.screenshot({ path: path.join(SHOTS, '1-both-off.png') })
 
   // Open project A: its computer turns on (it may wait for a place on a full machine).
@@ -76,16 +76,16 @@ try {
   }
   console.log(`${IDS[0]} is on (${Math.round((Date.now() - t0) / 1000)} s)`)
   await page.goto(`${ORIGIN}/#/projects`)
-  await page.waitForSelector('.gate-row.on .on-dot', { timeout: 30_000 })
-  console.log(`Your projects: dots ${await page.locator('.gate-row .on-dot').count()}; the line above: "${(await page.locator('.gate-on-count').innerText()).trim()}"`)
+  await page.waitForSelector('.rail-dot.on', { timeout: 30_000 })
+  console.log(`Your projects: dots ${await page.locator('.rail-dot.on').count()}; the line above: "${(await page.locator('.rail-count').innerText()).trim()}"`)
   await page.screenshot({ path: path.join(SHOTS, '2-a-on.png') })
 
   await page.getByRole('button', { name: 'More for Made-up project A' }).click()
   await page.screenshot({ path: path.join(SHOTS, '3-more-open.png') })
   await page.getByRole('button', { name: 'Turn off' }).click()
-  await page.waitForSelector('.gate-row .on-dot', { state: 'detached', timeout: 60_000 })
+  await page.waitForSelector('.rail-dot.on', { state: 'detached', timeout: 60_000 })
   const still = running().includes(`ola-${IDS[0]}`)
-  console.log(`after Turn off: dots ${await page.locator('.gate-row .on-dot').count()}; on the server ${IDS[0]} is ${still ? 'STILL RUNNING' : 'off'}`)
+  console.log(`after Turn off: dots ${await page.locator('.rail-dot.on').count()}; on the server ${IDS[0]} is ${still ? 'STILL RUNNING' : 'off'}`)
   await page.screenshot({ path: path.join(SHOTS, '4-off.png') })
   if (still) throw new Error('the computer is still running on the server')
 

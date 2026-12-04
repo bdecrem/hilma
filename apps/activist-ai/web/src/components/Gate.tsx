@@ -1,32 +1,44 @@
 // The way in: who is signed in decides what this tab shows.
-//   - signed out: the sign-in screen (look A, after the mock in 7-letter-and-desk/b2: the room,
-//     the brushed "Ola," greeting, the study at night): a name and a password, nothing else
-//     (2026-11-17: "normal login with an optional passkey"); a quiet "Use a passkey instead" only
-//     in a browser that has used a passkey for Ola before. From an invitation link
-//     (#/invite/<token>), the same screen choosing a password; from the admin's link
-//     (#/reset/<token>), choosing a new password. Passkeys are added in Your account only.
+//   - signed out: the sign-in page (Dec 4: the app's own look, the study at night as a picture
+//     beside it): a name and a password, nothing else (2026-11-17: "normal login with an optional
+//     passkey"); a quiet "Use a passkey instead" only in a browser that has used a passkey for Ola
+//     before. From an invitation link (#/invite/<token>), the same page choosing a password; from
+//     the admin's link (#/reset/<token>), choosing a new password. Passkeys are added in Your
+//     account only.
 //   - #/device?…: the Ola app on a Mac asks to sign in; signed in, the person says yes or not now.
 //   - #/account: the person's own account (password, passkeys, the switch, their Macs).
-//   - signed in, no workspace in the address: the person's projects (one opens directly, unless the
-//     address is #/projects: "Your projects" in a project always shows the list; admins make one there).
-//   - signed in, a workspace in the address that is theirs: the app.
+//   - signed in, no project in the address: the project used last in this browser opens (else the
+//     first). There is no page listing the projects (Dec 4): the column on the left is that list,
+//     on every signed-in page (Rail.tsx); #/projects from an old link slides it in.
+//   - signed in, a project in the address that is theirs: the app; turned off from its own page,
+//     a page that says so and turns it on again.
 // WebAuthn options are fetched before the link is pressed, so the browser's passkey prompt runs
 // straight from the click (Safari requires that); the passkey after a right password is its own click.
 // Nothing asks the browser for a passkey on page load.
-import { createResource, createSignal, For, Match, onCleanup, Show, Switch } from 'solid-js'
+import { createEffect, createResource, createSignal, For, Match, onCleanup, Show, Switch } from 'solid-js'
 import { account, desk, DeskError, passkeys, passkeyUsedHere, projectsApi, setCsrf, setMaxUpload, workspace, type AccountInfo, type Prepared } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
 import { App } from '../App.tsx'
 import { AdminBody } from './Admin.tsx'
-import { Icon, Wordmark } from './Icon.tsx'
-import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
-
-const LOOKS: [Appearance, string][] = [
-  ['light', 'Light'],
-  ['dark', 'Dark'],
-  ['device', 'Match this device'],
-]
+import { Wordmark } from './Icon.tsx'
+import { appearance, LOOKS, setAppearance, type Appearance } from '../lib/appearance.ts'
 import { DeviceSignIn, deviceRequestOf, YourDevices } from './Device.tsx'
+import { openRail, Rail, type RailProps } from './Rail.tsx'
+
+const LAST = 'ola.last'
+const lastProject = () => {
+  try {
+    return localStorage.getItem(LAST)
+  } catch {
+    return null
+  }
+}
+const rememberProject = (slug: string | null) => {
+  try {
+    if (slug) localStorage.setItem(LAST, slug)
+    else localStorage.removeItem(LAST)
+  } catch {}
+}
 
 const inviteOf = () => /^#\/invite\/([A-Za-z0-9_-]{20,100})$/.exec(location.hash)?.[1] ?? null
 const resetOf = () => /^#\/reset\/([A-Za-z0-9_-]{20,100})$/.exec(location.hash)?.[1] ?? null
@@ -39,7 +51,13 @@ const problemOf = (e: unknown, fallback: string): Problem => (e instanceof DeskE
 
 export function Gate() {
   const [hash, setHash] = createSignal(location.hash)
-  const onHash = () => setHash(location.hash)
+  // #/projects was the page listing the projects: now it shows the column that is the list.
+  const fromOldLink = () => {
+    if (location.hash !== '#/projects') return
+    history.replaceState(null, '', `${location.pathname}${location.search}#/`)
+    openRail()
+  }
+  const onHash = () => (fromOldLink(), setHash(location.hash))
   window.addEventListener('hashchange', onHash)
   onCleanup(() => window.removeEventListener('hashchange', onHash))
   const [me, { refetch }] = createResource(async (): Promise<Me | null> => {
@@ -47,8 +65,14 @@ export function Gate() {
       const m = await desk.me()
       setCsrf(m.csrf)
       setMaxUpload(m.policy?.maxUpload)
-      // One project and none named in the address: open it, in place (no reload).
-      if (!workspace() && m.workspaces.length === 1 && !deviceRequestOf(location.hash) && !accountOf() && location.hash !== '#/projects') history.replaceState(null, '', `?w=${encodeURIComponent(m.workspaces[0].slug)}${location.hash || '#/'}`)
+      // No project named in the address: the one used last in this browser opens, in place (no reload).
+      const elsewhere = deviceRequestOf(location.hash) || accountOf() || location.hash === '#/admin'
+      if (!workspace() && m.workspaces.length && !elsewhere) {
+        const open = m.workspaces.find((w) => w.slug === lastProject()) ?? m.workspaces[0]
+        history.replaceState(null, '', `?w=${encodeURIComponent(open.slug)}${location.hash || '#/'}`)
+      }
+      fromOldLink()
+      setHash(location.hash)
       return m
     } catch (e) {
       if (e instanceof DeskError && e.status === 401) return null
@@ -72,60 +96,120 @@ export function Gate() {
   window.addEventListener('ola:signed-out', onSignedOut)
   onCleanup(() => window.removeEventListener('ola:signed-out', onSignedOut))
   const current = () => me()?.workspaces.find((w) => w.slug === workspace())
+  createEffect(() => current() && rememberProject(current()!.slug))
   // An app on another computer asking to sign in (#/device?…): after the person's own sign-in (Device.tsx).
   const deviceAsk = () => (hash(), deviceRequestOf(location.hash))
 
+  // Which of the person's projects have their computer on (OLA-589), asked every 4 seconds while
+  // the tab shows: the dots in the column and the "On" by an open project's name.
+  const [on, { refetch: askOn }] = createResource(
+    () => !!me(),
+    (yes) => (yes ? projectsApi.on().catch(() => null) : null),
+  )
+  const onTimer = setInterval(() => me() && document.visibilityState === 'visible' && void askOn(), 4000)
+  onCleanup(() => clearInterval(onTimer))
+  // A project turned off from its own page: the app is taken away first (every request it makes
+  // would turn the project on again), then the project is turned off.
+  const [off, setOff] = createSignal<string | null>(null)
+  const [offProblem, setOffProblem] = createSignal<string | null>(null)
+  const turnOff = async (slug: string) => {
+    const here = slug === workspace()
+    setOffProblem(null)
+    if (here) {
+      setOff(slug)
+      await new Promise((r) => setTimeout(r, 400))
+    }
+    try {
+      await projectsApi.off(slug)
+    } catch (e) {
+      if (here) {
+        setOff(null) // it is still on: the page comes back and says so
+        setOffProblem(e instanceof DeskError ? e.problem.text : 'Ola’s computer could not turn this project off just now. It is still on.')
+      }
+      throw e
+    } finally {
+      await askOn()
+    }
+  }
+  const rail: RailProps = {
+    get me() {
+      return me()!
+    },
+    on: () => on.latest,
+    onSignOut: signOut,
+    onTurnOff: turnOff,
+    onChanged: (what, slug) => {
+      if (slug !== workspace()) return void refetch()
+      // The open project: its new name is read again; deleted, another one opens.
+      if (what === 'deleted') (rememberProject(null), location.replace('/'))
+      else location.reload()
+    },
+  }
+
   return (
-    <Switch fallback={<Room><p class="gate-lede">Opening…</p></Room>}>
+    <Switch fallback={<Door><p class="gate-lede">Opening…</p></Door>}>
       <Match when={(hash(), resetOf())}>
         <ResetPassword token={resetOf()!} onSignedIn={signedIn} />
       </Match>
       <Match when={me.error}>
-        <Room>
+        <Door>
           <GateProblem problem={me.error instanceof DeskError ? me.error.problem : { text: 'Ola’s computer did not answer. Check your connection and reload.', detail: String(me.error) }} />
-        </Room>
+        </Door>
       </Match>
       <Match when={me() === null}>
         <SignIn invite={inviteOf()} device={deviceAsk()} onSignedIn={signedIn} />
       </Match>
       <Match when={me() && deviceAsk()}>
-        <Room>
+        <Door>
           <DeviceSignIn request={deviceAsk()!} me={me()!} onDone={() => (location.hash = '#/')} />
-        </Room>
+        </Door>
       </Match>
       <Match when={me() && hash() === '#/admin' && me()!.person.admin}>
-        <Room
-          light
-          wide
-          bar={
-            <a class="ghost-button quiet" href="/#/projects">
-              Your projects
-            </a>
-          }
-        >
+        <Shell rail={rail} route="admin" wide>
           <AdminBody />
-        </Room>
+        </Shell>
       </Match>
       <Match when={me() && hash() === '#/account'}>
-        <AccountView me={me()!} onSignOut={signOut} />
+        <AccountView me={me()!} rail={rail} />
+      </Match>
+      <Match when={me() && current() && off() === current()!.slug}>
+        <Shell rail={rail} current={current()!.slug}>
+          <div class="gate-head">
+            <h1 class="gate-title">{current()!.name}</h1>
+          </div>
+          <p class="gate-lede">This project is off. Your files and the conversation are kept on Ola’s computer, and nothing in it is running.</p>
+          <div>
+            <button type="button" class="primary-button" onClick={() => setOff(null)}>
+              Turn on
+            </button>
+          </div>
+        </Shell>
       </Match>
       <Match when={me() && current()}>
         <Notices notices={me()!.notices} />
-        <App me={me()!} role={current()!.role} onSignOut={signOut} />
+        <Show when={offProblem()}>
+          <div class="notice-bar" role="alert">
+            <p>{offProblem()}</p>
+            <button type="button" class="ghost-button" onClick={() => setOffProblem(null)}>
+              Close
+            </button>
+          </div>
+        </Show>
+        <App me={me()!} role={current()!.role} onSignOut={signOut} rail={rail} on={() => on.latest?.on.find((x) => x.slug === current()?.slug)} onTurnOff={() => turnOff(current()!.slug)} />
       </Match>
       <Match when={me()}>
         <Notices notices={me()!.notices} />
-        <Projects
-          me={me()!}
-          unknown={!!workspace()}
-          onSignOut={signOut}
-          onChanged={() => {
-            // The list stays on screen after a rename or a delete: with one project left, reading who
-            // we are again would open that project by itself (first live try of OLA-597).
-            if (location.hash !== '#/projects') history.replaceState(null, '', `${location.pathname}${location.search}#/projects`)
-            void refetch()
-          }}
-        />
+        <Shell rail={rail}>
+          <div class="gate-head">
+            <h1 class="gate-title">Hello, {me()!.person.name}</h1>
+          </div>
+          <Show
+            when={workspace()}
+            fallback={<p class="gate-lede">{me()!.person.admin ? 'You have no project yet. Make one with the + by Projects.' : 'You are signed in, but no project is shared with you yet. Bart will add you to one.'}</p>}
+          >
+            <GateProblem problem={{ text: me()!.workspaces.length ? 'That project is not one of yours, or it is closed. Yours are in the list.' : 'That project is not one of yours, or it is closed.', detail: null }} />
+          </Show>
+        </Shell>
       </Match>
     </Switch>
   )
@@ -146,29 +230,47 @@ function Notices(props: { notices?: Me['notices'] }) {
   )
 }
 
-// The sign-in and setup pages are the door: the blue room, as on ola.cx. The pages after it (your
-// projects, your account) are the desk in daylight, like the app (light).
-// A light page has the app's top bar (the wordmark, then its quiet buttons) and no footer.
-function Room(props: { children: any; wide?: boolean; light?: boolean; bar?: any }) {
+// The door: sign-in, setup, a Mac asking to be let in. The app's own page and type, with the study
+// at night as a picture beside the form (the page a person sees before they have chosen a look).
+function Door(props: { children: any; art?: boolean }) {
   return (
-    <div class="gate" classList={{ daylight: props.light }}>
-      <Show when={props.light}>
-        <header class="topbar">
-          <a class="brand" href="/#/projects" aria-label="Ola, your projects">
-            <Wordmark />
-          </a>
-          <div class="topbar-right">{props.bar}</div>
-        </header>
+    <div class="door" classList={{ 'with-art': props.art }}>
+      <div class="door-side">
+        <span class="door-brand">
+          <Wordmark />
+        </span>
+        <main class="door-main" id="main">
+          {props.children}
+        </main>
+        <p class="door-foot">A private AI agent for activists and academics.</p>
+      </div>
+      <Show when={props.art}>
+        <figure class="door-art">
+          <img src="/desk.svg" alt="The study at night: a desk with Ola’s computer under a lamp, a plant, books, and a window over the rooftops." />
+          <figcaption>Our datacenter.</figcaption>
+        </figure>
       </Show>
+    </div>
+  )
+}
+
+/** A signed-in page that is not a project: the same column of projects, and the page beside it. */
+function Shell(props: { rail: RailProps; children: any; wide?: boolean; current?: string | null; route?: string }) {
+  return (
+    <div class="shell gate daylight">
+      <a class="skip-link" href="#main">
+        Skip to the content
+      </a>
+      <Rail {...props.rail} pinned current={props.current} route={props.route} />
+      <header class="shell-bar">
+        <button type="button" class="ghost-button quiet icon-button" aria-label="Your projects" onClick={openRail}>
+          <span class="menu-lines" aria-hidden="true" />
+        </button>
+        <Wordmark />
+      </header>
       <main class="gate-main" classList={{ wide: props.wide }} id="main">
         {props.children}
       </main>
-      <Show when={!props.light}>
-        <footer class="gate-foot">
-          <img src="/favicon.svg" alt="" width="28" height="28" />
-          <span>A private AI agent for activists and academics.</span>
-        </footer>
-      </Show>
     </div>
   )
 }
@@ -182,26 +284,19 @@ function GateProblem(props: { problem: Problem }) {
   )
 }
 
-/** The letter on the left and the study on the right: every screen before the app. */
-function Letter(props: { name?: string; children: any }) {
+/** The form on the left and the study on the right: every page before the app. */
+function Letter(props: { name?: string; title: string; children: any }) {
   return (
-    <Room wide>
-      <div class="gate-grid">
-        <section class="gate-letter" aria-labelledby="gate-title">
-          <h1 id="gate-title" class="gate-hello">
-            <img class="gate-word" src="/wordmark.svg" alt="Ola," width="215" height="125" />
-            <Show when={props.name}>
-              <span class="gate-name">{props.name}.</span>
-            </Show>
-          </h1>
-          {props.children}
-        </section>
-        <figure class="gate-art">
-          <img src="/desk.svg" alt="The study at night: a desk with Ola’s computer under a lamp, a plant, books, and a window over the rooftops." />
-          <figcaption>Our datacenter.</figcaption>
-        </figure>
-      </div>
-    </Room>
+    <Door art>
+      <section class="gate-letter" aria-labelledby="door-title">
+        <h1 id="door-title" class="door-title">
+          <Show when={props.name} fallback={props.title}>
+            Hello, <span class="gate-name">{props.name}.</span>
+          </Show>
+        </h1>
+        {props.children}
+      </section>
+    </Door>
   )
 }
 
@@ -327,16 +422,16 @@ function SignIn(props: { invite: string | null; device?: ReturnType<typeof devic
   const inviteHandle = () => invite()?.handle
 
   return (
-    <Letter name={props.invite ? name() : undefined}>
-      <p class="gate-lede">
-        {props.invite
-          ? forDevice()
-            ? 'This link adds a passkey for this device to your account.'
-            : 'Bart invited you to Ola. Choose a password, and you are in.'
-          : props.device && props.device !== 'bad'
-            ? `Sign in here first. Then you can let Ola on ${props.device.name} in.`
-            : 'Sign in to Ola'}
-      </p>
+    <Letter name={props.invite ? name() : undefined} title={props.invite ? 'Welcome to Ola' : 'Sign in to Ola'}>
+      <Show when={props.invite || (props.device && props.device !== 'bad')}>
+        <p class="gate-lede">
+          {props.invite
+            ? forDevice()
+              ? 'This link adds a passkey for this device to your account.'
+              : 'Bart invited you to Ola. Choose a password, and you are in.'
+            : `Sign in here first. Then you can let Ola on ${(props.device as { name: string }).name} in.`}
+        </p>
+      </Show>
       <Show when={problem()}>{(p) => <GateProblem problem={p()} />}</Show>
       <Switch>
         <Match when={step()}>
@@ -425,7 +520,7 @@ function ResetPassword(props: { token: string; onSignedIn: () => void }) {
     }
   }
   return (
-    <Letter name={info()?.name.replace(/\.+$/, '')}>
+    <Letter name={info()?.name.replace(/\.+$/, '')} title="Choose a password">
       <p class="gate-lede">{info()?.hasPassword ? 'Choose a new password for Ola.' : 'Choose a password for Ola.'}</p>
       <Show when={problem()}>{(p) => <GateProblem problem={p()} />}</Show>
       <Show when={info()}>
@@ -447,14 +542,13 @@ function ResetPassword(props: { token: string; onSignedIn: () => void }) {
 }
 
 /** The person's own account: password, passkeys, the switch, their Macs, sign out everywhere. */
-function AccountView(props: { me: Me; onSignOut: () => void }) {
+function AccountView(props: { me: Me; rail: RailProps }) {
   const [look, setLook] = createSignal<Appearance>(appearance())
   const [info, { refetch }] = createResource(() => account.get())
   const [said, setSaid] = createSignal<{ text: string; bad?: boolean } | null>(null)
   const [busy, setBusy] = createSignal(false)
   const [current, setCurrent] = createSignal('')
   const [next, setNext] = createSignal('')
-  const back = () => `${location.pathname}${location.search}#/`
   const act = async (fn: () => Promise<unknown>, ok: string) => {
     if (busy()) return false
     setBusy(true)
@@ -479,16 +573,7 @@ function AccountView(props: { me: Me; onSignOut: () => void }) {
     }
   }
   return (
-    <Room
-      light
-      bar={
-        <>
-          <a class="ghost-button quiet" href={back()}>
-            Back to your projects
-          </a>
-        </>
-      }
-    >
+    <Shell rail={props.rail} route="account">
       <div class="gate-head">
         <h1 class="gate-title">Your account</h1>
       </div>
@@ -583,242 +668,6 @@ function AccountView(props: { me: Me; onSignOut: () => void }) {
           </For>
         </div>
       </section>
-    </Room>
-  )
-}
-
-/** "New project" (admins only; the front desk answers anyone else 404): a name, then it opens. */
-function NewProject() {
-  const [name, setName] = createSignal('')
-  const [busy, setBusy] = createSignal(false)
-  const [problem, setProblem] = createSignal<Problem | null>(null)
-  const make = async (e: Event) => {
-    e.preventDefault()
-    if (!name().trim() || busy()) return
-    setBusy(true)
-    setProblem(null)
-    try {
-      const r = await desk.newProject(name().trim())
-      location.assign(`/?w=${encodeURIComponent(r.slug)}#/`)
-    } catch (err) {
-      setProblem(problemOf(err, 'The project could not be made. Nothing was added.'))
-      setBusy(false)
-    }
-  }
-  return (
-    <form class="new-project" onSubmit={make} aria-labelledby="new-project-title">
-      <h2 id="new-project-title" class="new-project-title">
-        New project
-      </h2>
-      <p class="gate-lede">A new project starts empty, with its own files and its own sealed computer. You are its owner.</p>
-      <div class="new-project-row">
-        <label class="sr-only" for="new-project-name">
-          The project's name
-        </label>
-        <input id="new-project-name" type="text" maxlength={80} autocomplete="off" placeholder="The project's name" value={name()} disabled={busy()} onInput={(e) => setName(e.currentTarget.value)} />
-        <button type="submit" class="primary-button" disabled={busy() || !name().trim()}>
-          {busy() ? 'Making it…' : 'Make the project'}
-        </button>
-      </div>
-      <Show when={busy()}>
-        <p class="gate-lede" role="status">
-          Making the project. This takes up to a minute.
-        </p>
-      </Show>
-      <Show when={problem()}>{(p) => <GateProblem problem={p()} />}</Show>
-    </form>
-  )
-}
-
-function Projects(props: { me: Me; unknown: boolean; onSignOut: () => void; onChanged: () => void }) {
-  const roleWords = { owner: 'You run this project', member: 'You work in this project', viewer: 'You can read this project' }
-  // OLA-589: which of these projects have their computer on (asked every 4 seconds while this page
-  // shows), and a "…" on each row that opens "Turn off".
-  const [state, { refetch: again }] = createResource(() => projectsApi.on().catch(() => null))
-  const timer = setInterval(() => document.visibilityState === 'visible' && void again(), 4000)
-  onCleanup(() => clearInterval(timer))
-  const onOf = (slug: string) => state.latest?.on.find((x) => x.slug === slug)
-  const [more, setMore] = createSignal<string | null>(null)
-  const [turning, setTurning] = createSignal<string | null>(null)
-  const [offProblem, setOffProblem] = createSignal<Problem | null>(null)
-  // OLA-597: the same "…" renames a project or deletes it, for its owner.
-  const [newName, setNewName] = createSignal('')
-  const [sure, setSure] = createSignal(false)
-  const [busy, setBusy] = createSignal<'rename' | 'delete' | null>(null)
-  const openMore = (w: { slug: string; name: string }) => {
-    setOffProblem(null)
-    setSure(false)
-    setNewName(w.name)
-    setMore(more() === w.slug ? null : w.slug)
-  }
-  const rename = async (e: Event, slug: string) => {
-    e.preventDefault()
-    if (!newName().trim() || busy()) return
-    setBusy('rename')
-    setOffProblem(null)
-    try {
-      await projectsApi.rename(slug, newName().trim())
-      setMore(null)
-      props.onChanged()
-    } catch (err) {
-      setOffProblem(problemOf(err, 'The name could not be changed. Try again in a moment.'))
-    } finally {
-      setBusy(null)
-    }
-  }
-  const remove = async (slug: string) => {
-    setBusy('delete')
-    setOffProblem(null)
-    try {
-      await projectsApi.remove(slug)
-      setMore(null)
-      props.onChanged()
-    } catch (err) {
-      setOffProblem(problemOf(err, 'The project could not be deleted. It is still here.'))
-    } finally {
-      setBusy(null)
-      setSure(false)
-    }
-  }
-  const turnOff = async (slug: string) => {
-    setTurning(slug)
-    setOffProblem(null)
-    try {
-      await projectsApi.off(slug)
-      setMore(null)
-    } catch (e) {
-      setOffProblem(e instanceof DeskError ? e.problem : { text: 'Ola’s computer did not answer. Try again in a moment.', detail: String(e) })
-    } finally {
-      await again()
-      setTurning(null)
-    }
-  }
-  return (
-    <Room
-      light
-      bar={
-        <>
-          <Show when={props.me.person.admin}>
-            <a class="ghost-button quiet" href="#/admin">
-              Admin
-            </a>
-          </Show>
-          <a class="ghost-button quiet icon-button" href="#/account" aria-label="Your account" title="Your account">
-            <Icon name="gear" size={18} />
-          </a>
-          <button type="button" class="ghost-button quiet" onClick={props.onSignOut}>
-            Sign out
-          </button>
-        </>
-      }
-    >
-      <div class="gate-head">
-        <h1 class="gate-title">Your projects, {props.me.person.name}</h1>
-      </div>
-      <Show when={props.unknown}>
-        {/* With no project left, "Here are the ones you can open" pointed at nothing (first-user pass:
-            a member removed mid-visit read it above "no project is shared with you yet"). */}
-        <GateProblem problem={{ text: props.me.workspaces.length ? 'That project is not one of yours, or it is closed. Here are the ones you can open.' : 'That project is not one of yours, or it is closed.', detail: null }} />
-      </Show>
-      <Show when={props.me.workspaces.length} fallback={<p class="gate-lede">You are signed in, but no project is shared with you yet. Bart will add you to one.</p>}>
-        <Show when={state.latest?.on.length}>
-          <p class="gate-on-count">
-            <span class="on-dot" aria-hidden="true" /> {state.latest!.on.length === 1 ? '1 project is on' : `${state.latest!.on.length} projects are on`}. Ola runs up to {state.latest!.capacity} at a time, for everyone together.
-          </p>
-        </Show>
-        <ul class="gate-projects">
-          <For each={props.me.workspaces}>
-            {(w) => (
-              <li class="gate-row" classList={{ on: !!onOf(w.slug) }}>
-                <div class="gate-row-line">
-                  <a class="gate-project" href={`?w=${encodeURIComponent(w.slug)}#/`}>
-                    <span class="gate-project-name">
-                      <Show when={onOf(w.slug)}>
-                        <span class="on-dot" classList={{ working: onOf(w.slug)!.working }} aria-hidden="true" />
-                      </Show>
-                      {w.name}
-                    </span>
-                    <span class="gate-project-meta">
-                      {w.team} · {roleWords[w.role]}
-                      <Show when={onOf(w.slug)}>{(o) => <span class="gate-project-on"> · {o().working ? 'On, Ola is working' : 'On'}</span>}</Show>
-                    </span>
-                  </a>
-                  <button
-                    type="button"
-                    class="ghost-button quiet icon-button gate-more"
-                    aria-label={`More for ${w.name}`}
-                    title="More"
-                    aria-expanded={more() === w.slug}
-                    onClick={() => openMore(w)}
-                  >
-                    <Icon name="more" size={20} />
-                  </button>
-                </div>
-                <Show when={more() === w.slug}>
-                  <div class="gate-more-panel">
-                    <Show
-                      when={onOf(w.slug)}
-                      fallback={<p class="gate-more-words">This project is off. It turns on when you open it.</p>}
-                    >
-                      {(o) => (
-                        <>
-                          <p class="gate-more-words">
-                            {o().working ? 'Ola is working in this project. Turning it off stops that work. ' : ''}
-                            Your files stay. The project turns on again when you open it.
-                          </p>
-                          <Show
-                            when={w.role !== 'viewer'}
-                            fallback={<p class="gate-more-words">You can read this project, so only its owner can turn it off.</p>}
-                          >
-                            <button type="button" class="ghost-button" disabled={turning() === w.slug} onClick={() => void turnOff(w.slug)}>
-                              {turning() === w.slug ? 'Turning off…' : 'Turn off'}
-                            </button>
-                          </Show>
-                        </>
-                      )}
-                    </Show>
-                    <Show when={w.role === 'owner'}>
-                      <form class="gate-more-row" onSubmit={(e) => void rename(e, w.slug)}>
-                        <label class="sr-only" for={`rename-${w.slug}`}>
-                          The project's name
-                        </label>
-                        <input id={`rename-${w.slug}`} type="text" maxlength={80} autocomplete="off" value={newName()} disabled={!!busy()} onInput={(e) => setNewName(e.currentTarget.value)} />
-                        <button type="submit" class="ghost-button" disabled={!!busy() || !newName().trim() || newName().trim() === w.name}>
-                          {busy() === 'rename' ? 'Renaming…' : 'Rename'}
-                        </button>
-                      </form>
-                      <div class="gate-more-row">
-                        <Show
-                          when={sure()}
-                          fallback={
-                            <button type="button" class="ghost-button gate-delete" disabled={!!busy()} onClick={() => setSure(true)}>
-                              Delete project…
-                            </button>
-                          }
-                        >
-                          <p class="gate-more-words">
-                            Delete “{w.name}”? Its files, its conversations and any pages it published are removed, for everyone in the project. This cannot be undone.
-                          </p>
-                          <button type="button" class="ghost-button gate-delete" disabled={!!busy()} onClick={() => void remove(w.slug)}>
-                            {busy() === 'delete' ? 'Deleting…' : 'Delete it for good'}
-                          </button>
-                          <button type="button" class="ghost-button" disabled={!!busy()} onClick={() => setSure(false)}>
-                            Keep it
-                          </button>
-                        </Show>
-                      </div>
-                    </Show>
-                    <Show when={offProblem()}>{(p) => <GateProblem problem={p()} />}</Show>
-                  </div>
-                </Show>
-              </li>
-            )}
-          </For>
-        </ul>
-      </Show>
-      <Show when={props.me.person.admin}>
-        <NewProject />
-      </Show>
-    </Room>
+    </Shell>
   )
 }

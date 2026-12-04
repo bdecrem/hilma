@@ -7,9 +7,9 @@ the web into `sources/`, each with the address it came from, never shown as some
 Everything else (What Ola has of yours, Data, Jobs, Settings, Quality, On this machine, your
 projects, your account, Sign out) is in one Menu; a laptop shows them as one quiet row of links
 under the name and keeps the things with the bar at the bottom. "Lots of permissions" is one switch, and the choice stays with the project in that browser (a new conversation and a reload start from it; OLA-142).
-`#/projects` always shows the list of projects, even with one, and an admin makes a new project
-there (POST /api/projects, the same code as `admin.mjs create-workspace`). Screens:
-`node scripts/project-shots.mjs <dir>`.
+There is no page listing the projects (since Dec 4, see "The shell" below): the column on the left
+is the list, and an admin makes a new project with its "+" (POST /api/projects, the same code as
+`admin.mjs create-workspace`). Screens: `node scripts/project-shots.mjs <dir>`.
 
 **Also yours (2026-11-20, OLA-103).** A project can link to what its people already use elsewhere:
 the Adaptation Almanac in Frances's project, the MRD law library in Ian's. The admin sets them
@@ -53,9 +53,39 @@ still running, then everything done in the project). Settings and Quality open i
 of the tabs; Escape goes back to Artifacts. On a phone: a slim header (back, name, a gear for the
 sheet with Settings and the rest) and a bottom bar Chat / Artifacts / Data / Activity. A finished run
 folds into one line; its steps open from it. Inter for the interface, neutral grays, the vermilion
-mark; Light / Dark / Match this device in Settings as well as Your account. Layout rules are in
+mark; Light / Dark / Match this device / Ola blue in Settings as well as Your account. Layout rules are in
 `src/styles/workspace.css`, loaded last. Look at it with
 `node ../../../scripts/design/ola-web-walk.mjs <dir>` against `node dev.mjs --fake-model`.
+
+## The shell: the column, On, sign-in, Ola blue (2026-12-04)
+
+Bart, Dec 4: the sign-in and projects pages were still the old design; "if i am logged into
+app.ola.cx already, i'm not sure that projects listings screen needs to exist AT ALL"; show that a
+project's computer is on "with a little orange dot" and "let me turn it off from the project page";
+and "a non-default theme that is 'ola blue'".
+
+- **The column is the list of projects** (`src/components/Rail.tsx`), beside every signed-in page:
+  pinned from 1100 px in a project you can work in, and slid in from "Your projects" (the three
+  lines on a phone) everywhere else. A project whose computer is on has an orange dot that breathes,
+  faster while Ola works in it. "…" on a row: Turn off, Rename, Delete (owner). "+" by Projects: a new
+  project (admins). The "Your projects" page is gone: with no project in the address the one used
+  last in this browser opens (`localStorage ola.last`, else the first), and an old `#/projects` link
+  opens it with the column slid in. Gate.tsx asks `/api/projects/on` every 4 s for the dots.
+- **"On" by the project's name** (`PowerPill`): pressed, it says what that means and turns the
+  project off. The app is taken off the page first (every request it makes would turn the project on
+  again), then `/api/projects/off`; the page then says the project is off, with "Turn on".
+- **Pages that are not a project** (Your account, Admin, a project that is off, no project yet) sit
+  beside the same column (`Shell` in Gate.tsx).
+- **The door** (sign-in, invitation, new password, a Mac asking to be let in; `Door` in Gate.tsx) is
+  the app's own page and type, with the study at night as a framed picture beside the form.
+- **Ola blue** is a fourth Appearance (Settings and Your account): ola.cx's colors as tokens under
+  `:root[data-theme='blue']` in `tokens.css` (its ground, cream, mist, the orange comma, the lamp's
+  yellow for links and focus, the cream button that turns orange under the pointer).
+- Styles: `src/styles/shell.css`, loaded last. Look at all of it against
+  `OLA_DEV_PROJECTS=1 node dev.mjs --fake-model`: `node ../../../scripts/design/ola-shell-shots.mjs <dir>`
+  (every screen, the three looks, laptop and phone; sign-in is shown by answering `/api/me` with 401)
+  and `node ../../../scripts/design/ola-shell-walk.mjs <dir>` (On, Turn off, Turn on, "…", the column
+  on a phone, an old `#/projects` link).
 
 ## Run it
 

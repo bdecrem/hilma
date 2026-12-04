@@ -107,7 +107,7 @@ try {
     await snap('7-account', true)
     await pg.goto(`${url}#/projects`)
     await pg.reload()
-    await pg.waitForSelector('.gate-projects')
+    await pg.waitForSelector('.rail-list')
     await snap('8-projects')
     await pg.route('**/api/me', (r) => r.fulfill(json({ error: 'signed_out' }, 401)))
     await pg.goto(`${url}#/`)

@@ -488,7 +488,7 @@ await check('passwords: nell’s invitation lets her choose a password (a weak o
   assert(/most common/.test(said), said)
   await P.page.getByLabel('Choose a password').fill(PIA_PW)
   await P.page.getByRole('button', { name: 'Make my account' }).click()
-  await P.page.waitForSelector('.gate-title', { timeout: 30_000 })
+  await P.page.waitForSelector('.shell, .app', { timeout: 30_000 })
   const s = await signedIn(P)
   assert(s.me.json.person.handle === 'nell', JSON.stringify(s.me.json))
   return 'weak refused, then in'
@@ -511,7 +511,7 @@ await check('passwords: sign out, then in with name and password in Chromium and
       if (SHOTS && engine === 'webkit') await page.screenshot({ path: path.join(SHOTS, 'signin-wrong-webkit-1280.png') })
       // A capitalized name, as a phone types it: the same account.
       await passwordSignIn(page, engine === 'webkit' ? 'Nell' : 'nell', PIA_PW)
-      await page.waitForSelector('.gate-title', { timeout: 30_000 })
+      await page.waitForSelector('.shell, .app', { timeout: 30_000 })
       const c = (await ctx.cookies(ORIGIN)).find((k) => k.name === CK)
       const me = await api('/api/me', { cookie: c?.value })
       assert(me.status === 200 && me.json.person.handle === 'nell', `${engine}: ${me.status}`)
@@ -587,14 +587,14 @@ await check('passwords: in Your account nell adds a passkey and turns on “Ask 
   assert(!(await cookieOf(P.ctx)) || (await api('/api/me', { cookie: (await cookieOf(P.ctx)).value })).status === 401, 'signed in before the passkey')
   if (SHOTS) await P.page.screenshot({ path: path.join(SHOTS, 'signin-passkey-step-1280.png') })
   await P.page.getByRole('button', { name: 'Use my passkey' }).click()
-  await P.page.waitForSelector('.gate-title', { timeout: 30_000 })
+  await P.page.waitForSelector('.shell, .app', { timeout: 30_000 })
   // And the passkey alone still works, from the quiet link this browser now shows (it has used one).
   await api('/api/signout', { method: 'POST', cookie: (await cookieOf(P.ctx)).value, csrf: (await signedIn(P)).csrf })
   await P.page.goto(`${ORIGIN}/`)
   const pk = P.page.getByRole('button', { name: 'Use a passkey instead' })
   await until(() => pk.isEnabled(), 10_000, 'the passkey button')
   await pk.click()
-  await P.page.waitForSelector('.gate-title', { timeout: 30_000 })
+  await P.page.waitForSelector('.shell, .app', { timeout: 30_000 })
   const rows = JSON.parse(admin('audit', '--limit', '500', '--json')).map((x) => x.action)
   for (const w of ['password_set', 'passkey_added', 'passkey_required_on']) assert(rows.includes(w), `no ${w} row`)
   return 'password, then passkey; passkey alone'
@@ -905,7 +905,7 @@ await check('devices, in Chromium: from the app’s link a signed-out person sig
     assert(me.status === 200 && me.json.person.handle === 'dina' && me.json.device.id === r.json.device.id, `me ${me.status}`)
     // Back at Ola, the request is gone from the address: Back does not offer it again.
     await dina.page.goBack()
-    await dina.page.waitForSelector('.gate-title', { timeout: 10_000 })
+    await dina.page.waitForSelector('.shell, .app', { timeout: 10_000 })
     assert(!(await dina.page.locator('.device-title').count()), 'the request was offered again after Back')
     return `landed on 127.0.0.1:${app.port}/?code=…; redeemed: device #${r.json.device.id} until ${r.json.expires_at.slice(0, 10)}; /api/device/me 200`
   } finally {

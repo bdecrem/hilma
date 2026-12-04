@@ -3,7 +3,7 @@
 // Routes are hash routes (#/ and #/files) so the front desk serves one page for every path.
 import type { Me, Problem, ProjectPayload, RemoteModel, Role, SourceThing } from './lib/types.ts'
 import { createEffect, createResource, createSignal, For, onCleanup, onMount, Show } from 'solid-js'
-import { desk, DeskError, site } from './lib/api.ts'
+import { desk, DeskError, site, workspace } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
 import { count, people } from './lib/format.ts'
 import { Icon, Wordmark } from './components/Icon.tsx'
@@ -17,6 +17,7 @@ import { DataView, FileTableView } from './components/DataView.tsx'
 import { JobsView } from './components/JobsView.tsx'
 import { ActivityView } from './components/ActivityView.tsx'
 import { QualityView } from './components/Compare.tsx'
+import { openRail, PowerPill, Rail, type OnEntry, type RailProps } from './components/Rail.tsx'
 
 type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity' | 'made' | 'view'
 const routeOf = (hash: string): Route => (hash.startsWith('#/made') ? 'made' : hash.startsWith('#/view') ? 'view' : hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
@@ -56,7 +57,7 @@ export const remoteOfferSentence = (r: RemoteModel) =>
 export const remoteNote = (r: RemoteModel) =>
   `This project is running on ${remoteWords(r)}, because Ola’s computer was full when it opened. Your files are on Ola’s computer. It goes back to Ola’s own model the next time it opens with a place free.`
 
-export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
+export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: RailProps; on: () => OnEntry | undefined; onTurnOff: () => Promise<void> }) {
   const canRun = () => props.role !== 'viewer'
   const [route, setRoute] = createSignal<Route>(routeOf(location.hash))
   const [jobId, setJobId] = createSignal<string | null>(jobOf(location.hash))
@@ -407,6 +408,9 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     )
   }
 
+  // By the project's name: its computer is on, and the way to turn it off from here (Dec 4).
+  const Power = () => <PowerPill on={props.on()} canTurnOff={canRun()} onTurnOff={props.onTurnOff} />
+
   // OLA-603: under the full machine's sentence, the choice: the hosted model now, or wait. "Wait"
   // only puts the offer away; the page was waiting all along and opens the project by itself.
   const FullOffer = () => (
@@ -540,47 +544,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
       <a class="skip-link" href="#main">
         Skip to the content
       </a>
-      {/* The laptop's left column (OLA-604): the projects you can open, and you. */}
-      <Show when={docked()}>
-        <nav class="rail" aria-label="Your projects">
-          <a class="rail-brand" href="/#/projects" aria-label="Ola, your projects">
-            <Wordmark />
-          </a>
-          <p class="rail-section">Projects</p>
-          <ul class="rail-list">
-            <For each={props.me.workspaces}>
-              {(w) => (
-                <li>
-                  <a class="rail-item" href={`?w=${encodeURIComponent(w.slug)}#/`} aria-current={w.name === p()?.name ? 'page' : undefined}>
-                    <span class="rail-dot" classList={{ working: w.name === p()?.name && working(), asks: w.name === p()?.name && !!(ola.state.approval || ola.state.question) }} aria-hidden="true" />
-                    <span class="rail-name">{w.name}</span>
-                  </a>
-                </li>
-              )}
-            </For>
-          </ul>
-          <a class="rail-item rail-quiet" href="/#/projects">
-            <Icon name="plus" size={16} /> All projects
-          </a>
-          <div class="rail-foot">
-            <a class="rail-item" href="#/settings" aria-current={route() === 'settings' ? 'page' : undefined}>
-              <Icon name="settings" size={16} /> Settings
-            </a>
-            <Show when={props.me.person.admin}>
-              <a class="rail-item" href="#/quality" aria-current={route() === 'quality' ? 'page' : undefined}>
-                <Icon name="check" size={16} /> Quality
-              </a>
-            </Show>
-            <a class="rail-item" href="/#/account">
-              <span class="rail-avatar" aria-hidden="true">{props.me.person.name.slice(0, 1).toUpperCase()}</span>
-              <span class="rail-name">{props.me.person.name}</span>
-            </a>
-            <button type="button" class="rail-item" onClick={props.onSignOut}>
-              <Icon name="close" size={16} /> Sign out
-            </button>
-          </div>
-        </nav>
-      </Show>
+      {/* The projects, and you: pinned on a laptop, slid in from "Your projects" everywhere else (Rail.tsx). */}
+      <Rail {...props.rail} pinned={docked()} current={workspace()} inProject route={route()} />
       <Show when={isNarrow() && project()}>
         <nav class="phone-tabs" aria-label="This project">
           <For each={[['chat', 'Chat', 'chat'], ['art', 'Artifacts', 'chart'], ['data', 'Data', 'table'], ['act', 'Activity', 'clock']] as ['chat' | Place, string, string][]}>
@@ -602,13 +567,18 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
         <nav class="crumbs" aria-label="Where you are">
           {/* On a laptop the project page says where it is here: Your projects / its name. */}
           <Show when={route() === 'home' || docked()}>
-            <a href="/#/projects">Your projects</a>
+            <button type="button" class="crumb-projects" onClick={openRail}>
+              Your projects
+            </button>
             <span class="crumb-sep" aria-hidden="true">
               /
             </span>
             <span class="crumb-here" aria-current="page">
               {p()?.name ?? 'Your project'}
             </span>
+            <Show when={!isNarrow()}>
+              <Power />
+            </Show>
           </Show>
           <Show when={p() && route() !== 'home' && !docked()}>
             <a href="#/">{p()!.name}</a>
@@ -653,10 +623,11 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
                 </a>
               </>}>
                 <div class="phone-head">
-                  <a class="to-projects" href="/#/projects" aria-label="Your projects">
-                    <Icon name="back" size={20} />
-                  </a>
+                  <button type="button" class="to-projects" aria-label="Your projects" onClick={openRail}>
+                    <span class="menu-lines" aria-hidden="true" />
+                  </button>
                   <p class="project-title">{p()?.name ?? 'Your project'}</p>
+                  <Power />
                   <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
                     <Icon name="gear" size={20} />
                   </button>
@@ -667,12 +638,15 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           }
         >
           <section class="project-head" aria-labelledby="project-title">
-            <a class="to-projects" href="/#/projects">
-              <Icon name="back" size={20} /> <span class="to-projects-word">Your projects</span>
-            </a>
+            <button type="button" class="to-projects" onClick={openRail}>
+              <span class="menu-lines" aria-hidden="true" /> <span class="to-projects-word">Your projects</span>
+            </button>
             <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
               {p()?.name ?? 'Your project'}
             </h1>
+            <Show when={isNarrow()}>
+              <Power />
+            </Show>
             <Show when={p()}>
               <p class="project-sub">
                 {p()!.group} · {p()!.people.length > 1 ? `with ${people(p()!.people.filter((x) => x !== 'you'))}` : 'just you'}
@@ -839,13 +813,13 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           </ul>
           <ul class="menu-list menu-you">
             <li>
-              <a class="menu-item" href="/#/projects">
+              <button type="button" class="menu-item" onClick={() => (setMenu(false), openRail())}>
                 <Icon name="back" size={20} />
                 <span>
                   <span class="menu-name">Your projects</span>
                   <span class="menu-what">{props.me.workspaces.length > 1 ? `All ${count(props.me.workspaces.length, 'project')} you can open` : 'The list of your projects'}</span>
                 </span>
-              </a>
+              </button>
             </li>
             <li>
               <a class="menu-item" href="/#/account">

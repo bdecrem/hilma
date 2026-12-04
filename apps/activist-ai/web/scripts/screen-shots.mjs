@@ -61,7 +61,7 @@ try {
     await snap('12-account')
     await pg.goto(`${url}#/projects`)
     await pg.reload()
-    await pg.waitForSelector('.gate-projects')
+    await pg.waitForSelector('.rail-list')
     await snap('13-projects')
     // The project's other places.
     await pg.goto(url)

@@ -391,6 +391,7 @@ const server = http.createServer(async (req, res) => {
       const r = req.method === 'POST' ? await devFaults.mark(devWs, devPerson, body) : devFaults.unmark(devWs, devPerson, body)
       return json(res, r.status, r.body)
     }
+    if (p === '/api/project' && req.method === 'GET' && !devOn.has('dev')) devOn.set('dev', false) // opened: its computer is on (the dots, Turn off)
     if (p === '/api/project' && req.method === 'GET') return json(res, 200, { ...(await projectPayload(files)), ...(devRemote ? { remote: DEV_REMOTE } : {}) })
     if (p === '/api/site' && req.method === 'GET') return json(res, 200, { published: devSites.status('dev-project'), canPublish: devRole === 'owner', configured: true, origin: fakeVercel.origin, acceptableUse: ACCEPTABLE_USE })
     if (p.startsWith('/api/site/')) {

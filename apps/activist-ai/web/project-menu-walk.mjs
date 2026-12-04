@@ -63,8 +63,8 @@ try {
   await page.goto(link)
   await page.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await page.getByRole('button', { name: 'Make my account' }).click()
-  await page.waitForSelector('.gate-projects', { timeout: 60_000 })
-  const names = async () => (await page.locator('.gate-project-name').allInnerTexts()).map((t) => t.trim())
+  await page.waitForSelector('.rail-list', { timeout: 60_000 })
+  const names = async () => (await page.locator('.rail-name').allInnerTexts()).map((t) => t.trim())
   console.log(`signed in; projects: ${(await names()).join(' | ')}`)
 
   // Rename A from the menu.
@@ -72,7 +72,7 @@ try {
   await page.screenshot({ path: path.join(SHOTS, '1-menu.png') })
   await page.getByLabel("The project's name").first().fill('Tea plans')
   await page.getByRole('button', { name: 'Rename' }).click()
-  await page.waitForFunction(() => [...document.querySelectorAll('.gate-project-name')].some((n) => n.textContent.trim() === 'Tea plans'), null, { timeout: 30_000 })
+  await page.waitForFunction(() => [...document.querySelectorAll('.rail-name')].some((n) => n.textContent.trim() === 'Tea plans'), null, { timeout: 30_000 })
   console.log(`after Rename: ${(await names()).join(' | ')}; the admin's list: ${admin('list').split('\n').find((l) => l.startsWith(`workspace ${IDS[0]} `))?.slice(0, 60)}`)
   await page.screenshot({ path: path.join(SHOTS, '2-renamed.png') })
 
@@ -80,9 +80,9 @@ try {
   await page.getByRole('button', { name: 'More for Tea plans' }).click()
   await page.getByRole('button', { name: 'Delete project…' }).click()
   await page.screenshot({ path: path.join(SHOTS, '3-sure.png') })
-  console.log(`the question: "${(await page.locator('.gate-more-panel .gate-more-words').last().innerText()).trim()}"`)
+  console.log(`the question: "${(await page.locator('.rail-panel .rail-words').last().innerText()).trim()}"`)
   await page.getByRole('button', { name: 'Delete it for good' }).click()
-  await page.waitForFunction(() => ![...document.querySelectorAll('.gate-project-name')].some((n) => n.textContent.trim() === 'Tea plans'), null, { timeout: 180_000 })
+  await page.waitForFunction(() => ![...document.querySelectorAll('.rail-name')].some((n) => n.textContent.trim() === 'Tea plans'), null, { timeout: 180_000 })
   const line = admin('list').split('\n').find((l) => l.startsWith(`workspace ${IDS[0]} `)) ?? ''
   console.log(`after Delete: ${(await names()).join(' | ')}; on the server: its computer ${running().includes(`ola-${IDS[0]}`) ? 'STILL RUNNING' : 'gone'}, its folder ${state(IDS[0]) === '0' ? 'gone' : 'STILL THERE'}, the admin's list: ${line.slice(0, 70)}`)
   await page.screenshot({ path: path.join(SHOTS, '4-deleted.png') })

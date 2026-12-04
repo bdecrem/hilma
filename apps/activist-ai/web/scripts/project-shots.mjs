@@ -63,7 +63,7 @@ try {
   await snap('phone-8-menu')
   await pg.keyboard.press('Escape')
   await pg.goto(new URL('/#/projects', url).href)
-  await pg.waitForSelector('.gate-projects')
+  await pg.waitForSelector('.rail-list')
   await snap('phone-9-projects')
 
   const laptop = await b.newContext({ viewport: { width: 1280, height: 860 } })

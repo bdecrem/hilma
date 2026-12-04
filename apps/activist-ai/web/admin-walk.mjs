@@ -63,7 +63,7 @@ const signIn = async (who) => {
   await page.goto(linkOf(who))
   await page.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await page.getByRole('button', { name: 'Make my account' }).click()
-  await page.waitForSelector('.gate-title, .project-title', { timeout: 60_000 })
+  await page.waitForSelector('.shell, .project-title', { timeout: 60_000 })
   return page
 }
 try {

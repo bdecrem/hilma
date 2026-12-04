@@ -135,8 +135,8 @@ try {
   await a.goto(link)
   await a.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await a.getByRole('button', { name: 'Make my account' }).click()
-  await a.waitForSelector('.gate-projects', { timeout: 60_000 })
-  const names = async (page) => (await page.locator('.gate-project-name').allInnerTexts()).map((s) => s.replace(/\s+/g, ' ').trim())
+  await a.waitForSelector('.rail-list', { timeout: 60_000 })
+  const names = async (page) => (await page.locator('.rail-name').allInnerTexts()).map((s) => s.replace(/\s+/g, ' ').trim())
   say(`Your projects before any request: ${(await names(a)).join(' | ')}`)
 
   await a.goto(`${ORIGIN}/?w=${IDS[0]}`)
@@ -202,7 +202,7 @@ try {
   if (!compare('A (sent it)', a2, 'B (after a reload)', b3)) differences.push('the sender and a reloaded watcher differ')
 
   await a.goto(`${ORIGIN}/#/projects`)
-  await a.waitForSelector('.gate-projects', { timeout: 30_000 })
+  await a.waitForSelector('.rail-list', { timeout: 30_000 })
   const order = await names(a)
   say(`Your projects after the requests in project A: ${order.join(' | ')}`)
   if (!/project A/.test(order[0] ?? '')) differences.push('the project just used is not first on Your projects')

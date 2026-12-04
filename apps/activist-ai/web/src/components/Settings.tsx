@@ -5,7 +5,7 @@
 // decide, the default; hand it over without asking, only while a switch is on; never suggest).
 // Below them, web search and downloads (WebSetting.tsx).
 import { createEffect, createResource, createSignal, For, Show, type JSX } from 'solid-js'
-import { appearance, setAppearance, type Appearance } from '../lib/appearance.ts'
+import { appearance, LOOKS, setAppearance, type Appearance } from '../lib/appearance.ts'
 import type { Ola } from '../lib/ola.ts'
 import type { Fallback, Problem, Stretch } from '../lib/types.ts'
 import { claude, desk, DeskError, fallback, hosted } from '../lib/api.ts'
@@ -167,7 +167,7 @@ export function SettingsView(props: { ola: Ola; titleRef?: (el: HTMLHeadingEleme
         <div class="setting appearance-setting">
           <p class="setting-name" id="appearance-title">Appearance</p>
           <div class="segmented" role="radiogroup" aria-labelledby="appearance-title">
-            <For each={[['light', 'Light'], ['dark', 'Dark'], ['device', 'Match this device']] as [Appearance, string][]}>
+            <For each={LOOKS}>
               {([v, label]) => (
                 <label class="segment" classList={{ on: look() === v }}>
                   <input type="radio" name="appearance-settings" value={v} checked={look() === v} onChange={() => (setLook(v), setAppearance(v))} />

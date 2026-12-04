@@ -444,7 +444,8 @@ code {
   text-decoration: underline;
 }
 /* A preview of the person's own document stays paper in Dark too (tokens.css). */
-:root[data-theme='dark'] .thing-body {
+:root[data-theme='dark'] .thing-body,
+:root[data-theme='blue'] .thing-body {
   background: var(--surface);
   color: var(--ink);
 }

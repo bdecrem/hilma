@@ -63,7 +63,7 @@ try {
   await page.goto(link)
   await page.getByLabel('Choose a password').fill(`made up ${randomBytes(9).toString('base64url')} walk`)
   await page.getByRole('button', { name: 'Make my account' }).click()
-  await page.waitForSelector('.gate-projects, .project-title', { timeout: 60_000 })
+  await page.waitForSelector('.rail-list, .project-title', { timeout: 60_000 })
   const open = async (p) => {
     await p.goto(`${ORIGIN}/?w=${IDS[0]}`)
     await p.waitForSelector('.project-title', { timeout: 420_000 })
