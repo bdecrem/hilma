@@ -110,6 +110,15 @@
     "cached": 0,
     "out": 0
   },
+  "studio-qwen4-35b-a3b": {
+    "id": "big",
+    "provider": "studio",
+    "context": 131072,
+    "build": "Qwen4-35B-A3B, MTPLX Bare Speed, 4-bit (35 GB on disk, about 33 GB in memory)",
+    "in": 0,
+    "cached": 0,
+    "out": 0
+  },
   "studio-inkling-small": {
     "id": "big",
     "provider": "studio",

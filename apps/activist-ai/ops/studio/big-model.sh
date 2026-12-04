@@ -25,6 +25,7 @@ D=gui/$(id -u)
 # name | kind | path (a file, or for a split GGUF its first part; a folder for mtplx) | context | what it is
 MODELS=(
   "qwen|mtplx|$B/Qwen3.8-Flash-Next-MTPLX-Optimized-Speed|131072|Qwen3.8-Flash-Next, 4-bit, 115 GB on disk, about 83 GB in memory"
+  "qwen4|mtplx-beside|$B/Qwen4-35B-A3B-MTPLX-Bare-Speed|131072|Qwen4-35B-A3B, MTPLX Bare Speed, 4-bit, 35 GB on disk, about 33 GB in memory: small enough to run beside Ola's own model"
   "inkling2-small|llama-ssd|$B/Inkling-2-Small/UD-Q3_K_XL/*00001-of-*.gguf|16384|Inkling 2 Small, 3-bit, 285 GB: larger than memory, its experts read from the SSD; slow, for overnight work"
 )
 say() { echo "$(date '+%b %d %H:%M:%S') $*"; }
@@ -51,9 +52,11 @@ serve() {  # name port keyfile id
   local parts=("${(@s:|:)r}"); local kind=$parts[2] p=$(pathof $parts[3]) ctx=$parts[4]
   ondisk $kind $parts[3] || { echo "$name is not on disk yet (or its download is not complete)"; exit 3; }
   [[ -s $HOME/.ola/bigmodel.key ]] || (umask 077; openssl rand -hex 24 > $HOME/.ola/bigmodel.key)
-  stop_big; ola_down
+  stop_big; [[ $kind == mtplx-beside ]] || ola_down   # a small model runs beside Ola's own, so app.ola.cx keeps answering
   local log=$LOGS/bigmodel-$name.log
-  if [[ $kind == mtplx ]]; then
+  if [[ $kind == mtplx-beside ]]; then
+    nohup mtplx serve --model $p --model-id $id --host 127.0.0.1 --port $port --api-key-file $keyf --context-window $ctx --no-stats-footer --ssd-session-cache-max-size 8GB --memory-limit 48G --yes > $log 2>&1 &
+  elif [[ $kind == mtplx ]]; then
     nohup mtplx serve --model $p --model-id $id --host 127.0.0.1 --port $port --api-key-file $keyf --context-window $ctx --no-stats-footer --ssd-session-cache-max-size 8GB --yes > $log 2>&1 &
   elif [[ $kind == llama-ssd ]]; then
     # Larger than memory: the experts stay memory-mapped on the CPU side and are read from the SSD as they
