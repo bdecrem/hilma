@@ -1,8 +1,10 @@
-# MRD on Inkmini: three days, three countries, forward and back
+# MRD at high quality on a budget: Opus with Inkmini
 
-Asked for by Bart on the voice call of Dec 4, 2026. Nothing here has started.
+The brief for whoever runs the next experiments, on any machine. Written Dec 4, 2026, from the
+terminal session on the M4 iMac and Bart's voice call that day. Nothing in "The experiments" has
+started.
 
-## What this is for (Bart, Dec 4)
+## The goal (Bart, Dec 4)
 
 "The current effort underway is to come up with a cost effective strategy for doing the three things
 we want, at high quality: (1) dossiers for new countries (2) updates to existing countries through
@@ -11,80 +13,203 @@ at HIGH QUALITY. The sub-task, current priority: run experiments that help us un
 and come up with the strategy for doing all of this. Sub-sub-current task: figure out how we can
 combine opus + inkling 2 mini to drive down costs."
 
-Where that stands: Opus with Inkmini is measured for (1) only, on the first coding (Chile: $5 in
-place of $20, the same score). For (2) and (3) only Opus alone is measured. The checks that make
-the work high quality (source check, second reader, redo) are most of a country's cost; of those
-only the source check has been tried on Inkmini.
+From the voice call the same day: "it's very easy to come up with a high-quality way of verifying the
+work, double-checking it, escalating to a more expensive model in case of uncertainty ... However,
+the hard part is doing that within a given token constraint. We can easily use ... tens of thousands
+of dollars worth of tokens on this project. ... We don't have that kind of money." And: "no more than
+my allowance on a Max plan as opposed to an Ultra plan ... the bulk of work being done on Inkling."
 
-## The cost, in short
+So the end product is a **strategy**: for each of the three jobs, which model does which step, what
+it costs per country, and what quality it gets, backed by measured runs.
 
-- **Why MRD is expensive.** Every answer is searched, read and decided by a paid Claude model, then
-  checked by two more. The whole plan (25 new countries, 46 brought forward to 2026, 77 taken back in
-  time) is about $19,000 at API prices. A week of the Max plan is about $3,500.
-- **What the two history jobs cost on Opus** (measured Nov 20, Argentina and Chile, all 64 questions):
+## The project in one paragraph
 
-  | job | Opus 5.5, per country | all countries |
-  |---|---|---|
-  | Forward: what changed from January 2023 to January 2026 | $30 to $32 | 46 countries, about $1,400 |
-  | Back: the answer in 2000, 2005, 2010 and 2015 | $37 to $40 | 77 countries, about $3,000 |
+The MRD is Cornell's Migrant Rights Database: countries scored on 64 questions about migrants' rights.
+For each question there is a **protection answer** (what the law says, from a fixed list of options)
+and an **implementation rating** (how the law is applied in practice). Cornell's people coded 46
+countries by hand, as of January 2023 and January 2020. We code more with Claude Code sessions
+(`README.md` in this folder: how a dossier is built, the checks). The three jobs:
 
-- **What Inkmini costs.** Nothing. It runs on the Mac Studio, one job at a time.
-- **How these three days keep the bill near zero.** Inkmini does all the searching and reading.
-  Opus's answers from Nov 20 are the answer key for two countries, so grading them costs nothing.
-  Opus is paid only on day 3, to decide from the passages Inkmini found, with no web. On Chile's
-  first coding that cost $4.96 against $19.55 for Opus alone, with the same score.
-- **Expected paid total: $10 to $30 at API prices, under 1% of a week on the plan.** I stop at $50.
-  The plan's meter stood at 2% of the week this morning.
+1. **New countries**: 25 in Latin America and the Caribbean, coded from scratch (`PLAN.md`, Part 2).
+2. **Forward**: Cornell's 46 brought from January 2023 to January 2026: what was amended, repealed or
+   replaced (`PLAN.md`, Part 3).
+3. **Back**: all 77 countries at earlier dates, from each law's amendment history (`PLAN.md`, Part 4).
+   Which dates the Cornell team (Ian) wants is not settled; the tests so far used 2000, 2005, 2010
+   and 2015, plus 2020.
 
-## What runs
+**High quality means** (`PLAN.md`, "The rule"): no answer is published unless its sources were really
+read and a second reader agrees. The steps that buy this: a **source check** (open every cited page,
+is the quote there at that article), a **second reader** (a fresh model tries to prove the answer
+wrong), a **redo** of shaky answers by a stronger model, and people settling the disagreements.
 
-**Day 1: forward, Argentina and Chile, on Inkmini.** For each of the 64 questions: start from
-Cornell's 2023 answer and the law it cites, and find what was amended, repealed or replaced by
-January 2026. The same job Opus did on Nov 20. Graded against Opus: the same 2026 answer, the three
-changed answers found (two in Argentina, one in Chile), and no changes invented.
+## What is measured so far
 
-**Day 2: back, the same two countries.** The answer in 2000, 2005, 2010 and 2015, from the history
-of each law. Opus found the answer differed across those dates for 7 questions in Argentina and 1
-in Chile. Graded the same way.
+All dollars are API prices. The work runs on the Max login, so what is really spent is the plan's
+weekly limit (about $3,500 of API-price work a week), not cash.
 
-**Day 3: Colombia, forward and back.** A Cornell country nobody has done, so this is new work, not a
-test. Inkmini searches and reads, Opus decides from Inkmini's passages, and Inkmini runs the source
-check on the result (on Costa Rica it agreed with Sonnet on 58 of 64 answers).
+### Job 1, the first coding of a country (Dec 3; handbook 12c, `ink/REPORT*.md`, `ink/COMPARE.md`)
 
-Argentina and Chile repeat work only in this sense: they are the two countries where we already paid
-Opus for the forward and back answers, so they tell us for free whether Inkmini gets them right.
-Those Opus answers were a cost test and are not on the website.
+Graded against Cornell's hand coding for 2023: how many protection answers are the same.
 
-## What we know at the end
+| who | Chile | Argentina | cost per country | time |
+|---|---|---|---|---|
+| Inkmini alone, normal thinking | 48 of 64 | 52 of 63 | $0 | 65 to 67 min |
+| Inkmini alone, more thinking | 50 of 64 | 51 of 63 | $0 | 101 to 108 min |
+| Sonnet 5.5 alone | 47 of 64 | | $8.25 | 39 min |
+| Opus 5.5 alone | 50 of 64 | | $19.55 | 68 min |
+| **Opus deciding from Inkmini's passages, no web** | **50 of 64** | | **$4.96** | 12 min of Opus |
 
-- Whether Inkmini can do forward and back at Opus's quality, alone or with Opus deciding.
-- The price per country for each, and so the price of the 46 forward and the 77 back. If "Inkmini
-  reads, Opus decides" holds, my estimate is $5 to $10 a country for each job in place of $30 to
-  $40: about $600 to $1,200 for all of it in place of $4,400. If Inkmini alone holds, $0.
-- One country, Colombia, done forward and back.
+- A baseline that knows nothing gets 59% (Chile) and 73% (Argentina).
+- 12 of Opus's 14 wrong answers on Chile were wrong for every model: the ceiling against this hand
+  coding is about 80%. Some of those may be Cornell's own errors (an earlier blind review found 11 of
+  48 Cornell answers partly correct or wrong).
+- More thinking is not worth it: 101 of 127 against 100 over both countries, for 60% more time.
+- No model matches the coders on the implementation rating, Opus included.
+- A "packet" (`cc/ink-opus.mjs --mode packet`): for each source Inkmini quoted, a script cuts the page
+  text around the quote; Inkmini's own answers are withheld; Opus decides from that with no web.
 
-## Time
+### The checks (high quality), on Inkmini so far
 
-Opus needed about 2 hours of work per country for forward and 2.5 to 3 for back. On a first coding
-Inkmini took the same time as Opus (65 minutes against 68). So about 5 hours of the Studio per
-country for both jobs, 15 hours for all three countries, my estimate. The first job tells us.
+- **Source check, Costa Rica, 64 answers:** Inkmini gave the same pass or fail as Sonnet 5.5 for 58
+  of 64, no false alarms, 6 misses; 35 minutes, $0 (`ink.py sources`).
+- **Second reader and redo:** never tried on Inkmini.
 
-## What could go wrong
+### What the checks cost on Claude (Nov 17 to 20; `COST-TEST.md`, `CAUGHT.md`)
 
-- **Old law texts are harder to find than current ones.** Back is the job most likely to fail on
-  Inkmini. If it does, day 3 runs forward only and back stays with Opus.
-- **The Studio is shared.** It is also Ola's model server and runs the other Inkmini project that
-  started today. Jobs wait their turn, so 15 hours of work may take the full three days.
-- **Nobody matches Cornell's coders on how the law is applied in practice**, Opus included. These
-  runs will not fix that.
+| step | model | cost |
+|---|---|---|
+| Source check | Sonnet 5.5 low | about $0.45 an answer, $1.61 a chunk |
+| Second reader | Opus 5.5 high | about $1.20 an answer, $4.22 a chunk |
+| Redo of a shaky answer | Fable 5.2 high | about $8 an answer |
+| **All checks on one country** | | **$238 to $281**, half of it the Fable redo |
 
-## Not in these three days
+A country is 18 chunks of 2 to 6 questions. The Nov 17 checks used up the $200 plan and a full reset
+in a few hours; that is why MRD was paused.
 
-The second reader and the redo of shaky answers, which are most of the $110 it costs to check a
-country. Which earlier dates the Cornell team wants is also open; I use 2000, 2005, 2010 and 2015
-because those are the dates Opus already answered.
+### Jobs 2 and 3 on Opus alone (Nov 20; `cost/LOG.md`, `cost/results/`)
 
-## To start
+Argentina and Chile, all 18 chunks, Opus 5.5 high, starting from Cornell's answers:
 
-Before day 1, I add the forward and back jobs to the Inkmini runner (`ink/ink.py`; the questions
-already exist in `history.py`) and a grader against Opus's answers. About two hours.
+| job | Argentina | Chile | per country |
+|---|---|---|---|
+| Forward, 2023 to 2026 | $30.17, 1.8 h, 325 pages | $32.48, 2.1 h, 384 pages | about $31 |
+| Back, 2020 to 2000 | $37.08, 2.5 h, 407 pages | $39.76, 3.0 h, 447 pages | about $38 |
+
+What Opus found: forward, the protection answer changed for 2 questions in Argentina and 1 in Chile
+(most answers do not change); back, the answer differed across 2000 to 2015 for 7 questions in
+Argentina and 1 in Chile. These Opus answers were a cost test and are not on the website. They are
+the free answer key for the experiments below.
+
+### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
+
+About $19,000: 25 new countries coded and checked, the six test countries corrected, 46 forward
+(about $100 a country with checks), 77 back (about $60 a country and date). Five to six weeks of the
+whole Max limit.
+
+## The experiments
+
+Each one gives a number for the strategy. One run each (Bart: "1 quick test, not 30").
+
+**Day 1: forward on Inkmini, Argentina and Chile.** The same job Opus did on Nov 20 (`history.py
+--emit forward` holds the prompt), run on Inkmini with search and the page reader. Graded against
+Opus's answers: the same 2026 answer, the 3 real changes found, no changes invented. Then the same
+with Opus deciding from Inkmini's passages, as on the first coding. Measures: quality and cost of
+forward both ways.
+
+**Day 2: back on Inkmini, the same two countries.** `history.py --emit back2000`. Graded against
+Opus's answers the same way, including the 8 answers that changed over time. Old law texts are
+harder to find than current ones, so this is the job most likely to fail on Inkmini.
+
+**Day 2 or 3: the second reader on Inkmini.** The second reader is the biggest cost after the redo.
+Run Inkmini as second reader (`audit.py`'s verify prompt, as `ink.py sources` does for the source
+check) over Costa Rica's dossier, where Opus's second-reader verdicts from Nov 17 are the key.
+Measures: whether Inkmini can take the checks, or whether it should only escalate its doubts to
+Opus.
+
+**Day 3: Colombia, forward and back.** A Cornell country nobody has done (in `apps/mrd/data/`), with
+whatever recipe won on days 1 and 2: real work, not a test.
+
+**The output:** a strategy table for the three jobs: who does each step, the cost per country, the
+quality measured, and the total for all countries against the $19,000 of Claude alone. If "Inkmini
+reads, Opus decides" holds for forward and back, my estimate is $5 to $10 a country for each in
+place of $31 to $38, about $600 to $1,200 for all countries in place of $4,400.
+
+**Paid budget:** $10 to $30 at API prices, under 1% of a week. Stop at $50 and tell Bart.
+
+## How to run it, on any machine
+
+### Before starting
+
+1. `git pull` in the hilma repo. Then `node scripts/venture/sync.mjs pull` for the private notes
+   (the factory handbook, `apps/venture/private/FACTORY-HANDBOOK.md`, section 12c).
+2. `apps/mrd/.env` must exist (gitignored; copy it from the M4 iMac: `MRD_SUPABASE_URL`,
+   `MRD_SUPABASE_SERVICE_KEY`, `MRD_SUPABASE_ANON_KEY`, `MRD_DB_PASSWORD`; never print the values).
+   The runners only read the database, they never write to it.
+3. ssh to the Studio works without a password: `ssh ola@100.100.60.59 true` (Tailscale).
+4. Claude Code is signed in to the Max login, and `ANTHROPIC_API_KEY` is not set in the shell (the
+   runners strip it so nothing bills the API).
+5. `python3`, and `npm install` in `cc/`.
+
+### The Studio
+
+- Inkmini (Inkling 2 Mini) runs there under MTPLX on 127.0.0.1:8080. `ink.py` opens its own ssh
+  tunnel to it (local port 18080). Searches run on the Studio with its Brave key (`~/mrd-search.sh`
+  there); pages are read on your machine with `compile.py`'s reader.
+- **It does one request at a time and is shared:** it is app.ola.cx's model server, a Qwen4 test
+  server runs beside it, and another Inkmini project started Dec 4 (handbook 12d). Jobs wait.
+- Never restart or kill anything there.
+
+### Commands (from `apps/mrd/dossiers/`)
+
+```
+python3 ink/ink.py code chile [--only labor_a] [--effort high --tag high]   # first coding on Inkmini
+python3 ink/ink.py sources costa_rica [--only labor_c]                     # source check on Inkmini
+python3 ink/grade.py [--tag high|opus|packet|sonnet]                       # grade against Cornell
+node cc/ink-opus.mjs chile --mode packet --tag packet                      # Opus from Inkmini's passages
+node cc/ink-opus.mjs chile --mode scratch --tag opus                       # Opus alone, same tools
+node cc/cost.mjs forward argentina --chunk labor_a --model claude-opus-5-5 --effort high   # Opus history job
+python3 history.py argentina --emit forward <path> --chunk labor_a         # the forward prompt as a job
+```
+
+Long runs: `( nohup python3 ink/ink.py ... > ink/logs/run-<name>.log 2>&1 & )` and read the log.
+
+### To build first (about two hours)
+
+- `ink.py forward` and `ink.py back2000`: the jobs `history.py --emit` already makes, run on Inkmini
+  with the tools `ink.py code` already has.
+- `ink.py verify`: the second reader, the way `ink.py sources` runs the source check.
+- A grader against Opus's Nov 20 answers in `cost/results/` (same answer per date, changes found,
+  changes invented).
+- `cc/ink-opus.mjs` with a packet mode for forward and back.
+- Add `strictMcpConfig: true, settings: { disableClaudeAiConnectors: true }` to `cc/cost.mjs` and
+  `cc/check.mjs`, as `cc/ink-opus.mjs` has: without it an Agent SDK session can carry the account's
+  connectors (Vercel, Drive, Gmail...), and a two-turn job cost $3.20 in place of $0.07 (Dec 3). The
+  Nov 20 runs look clean (about 58,000 tokens read per turn), so their costs stand.
+
+## Rules
+
+- **MRD's pipeline is still paused** (Bart, Nov 18): nothing ingests, publishes or writes to a table.
+  These experiments are what Bart asked for on Dec 4; they read only and write to files in this
+  folder (`ink/results-*`, `cost/results/`).
+- Every model call on the Studio is Inkmini; every Claude call is on the Max login. No other paid
+  service, and no Chinese open-weights model without Bart's explicit yes.
+- Check the plan's meter before a long Opus run (`claude -p /usage` costs nothing). Stop at $50.
+- The same turn a result comes in: put it in the factory handbook, section 12c (a new number
+  replaces the old), then `node scripts/venture/put.mjs doc factory-handbook
+  apps/venture/private/FACTORY-HANDBOOK.md`; update this file; commit and push.
+- Tell Bart the result in two or three plain sentences: the number, what it means for the cost.
+- No tickets (Bart, Dec 3): the commit message is the record.
+
+## Files
+
+| file | what |
+|---|---|
+| `PLAN.md` | the whole MRD plan: the three jobs, the checks, the size |
+| `COST-TEST.md` | the Nov 20 cost tests, what each step costs on Claude |
+| `CAUGHT.md` | what the Nov 17 checks caught, and their cost per country |
+| `cost/LOG.md`, `cost/results/` | every Opus history and check run, with its answers |
+| `ink/REPORT*.md`, `ink/COMPARE.md` | the Inkmini results of Dec 3 |
+| `ink/ink.py`, `ink/grade.py` | the Inkmini runner and the grader |
+| `history.py` | the forward and back prompts, Argentina and Chile's portals and history |
+| `audit.py` | the source check, second reader and redo prompts |
+| `apps/venture/private/FACTORY-HANDBOOK.md` 12c | everything measured about Inkmini on this work |
