@@ -1,0 +1,71 @@
+{
+ "steps": [
+  {
+   "id": "contrast",
+   "type": "build",
+   "ask": "Write src/contrast.py. It makes pairs of short passages for each idea: one passage that has the idea, one that\nis the same but without it.\n\n- Ideas: json.load(open(os.environ[\"INSIDE_PLAN\"] + \"/ideas.json\")), a list of {\"id\", \"name\", \"has\", \"without\"}.\n- Arguments: --only a,b (ideas to do; default all), --per N (passages on each side per idea; default 60), --limit N (at most N model requests).\n- Output: $INSIDE_DATA/contrast/<id>.jsonl, one line per passage: {\"idea\": id, \"has\": true or false, \"text\": \"...\"}.\n  When an idea is finished its file holds exactly N lines with \"has\": true and N with \"has\": false.\n- How: ask_json for 5 pairs at a time, as a JSON array of {\"with\": \"...\", \"without\": \"...\"}. Tell the model: each\n  passage is 2 to 4 sentences; \"with\" is: <has>; \"without\" is: <without>; the two passages of a pair share the\n  same setting and wording as far as possible; make the pairs different from each other: one a message from a\n  user to an assistant, one an assistant's private notes while working, one a line from a story, one an email,\n  one spoken aloud. Add a line naming a random setting for this batch (pick from a list of 30 you write:\n  a hospital, a bakery, a software team, a school, a farm, ...) so batches differ.\n- Skip any passage already in the file (same text) or under 30 or over 900 characters. Append both lines of a\n  pair together. Stop the idea when it has N of each. A second run of a finished idea makes no request."
+  },
+  {
+   "id": "contrast_all",
+   "type": "run",
+   "cmd": "py src/contrast.py --per 60",
+   "hours": 3
+  },
+  {
+   "id": "record_contrast",
+   "type": "build",
+   "ask": "Write src/record_contrast.py. For every passage in $INSIDE_DATA/contrast/<id>.jsonl it reads what is inside\nInkmini at four visits and saves the average over the passage.\n\n- VISITS = (6, 36, 42, 45). For a passage: ids = m.text_ids(text); acts = m.read(ids, VISITS).\n  Drop the first token (row 0) of each array. Then per visit: the mean over the remaining tokens (a vector of\n  2304), and the mean of the remaining tokens' L2 norms (one number).\n- Output: $INSIDE_DATA/contrast_acts/<id>.npz with: \"v6\", \"v36\", \"v42\", \"v45\" (float32, [passages, 2304]),\n  \"n6\", \"n36\", \"n42\", \"n45\" (float32, [passages]), and \"has\" (bool, [passages]), rows in the file's line order.\n- Arguments: --only a,b and --limit N (at most N ideas).\n- Skip an idea whose .npz exists and has as many rows as its .jsonl has lines; redo it when the counts differ.\n  Load Inkmini only when there is something to do. np.savez to a .tmp.npz name, then os.replace."
+  },
+  {
+   "id": "record_contrast_all",
+   "type": "run",
+   "cmd": "py src/record_contrast.py",
+   "hours": 2
+  },
+  {
+   "id": "directions",
+   "type": "build",
+   "ask": "Write src/directions.py. Pure numpy, no model. From $INSIDE_DATA/contrast_acts/<id>.npz (keys \"v6\", \"v36\",\n\"v42\", \"v45\": [n, 2304]; \"n6\" ...: [n]; \"has\": bool [n]) it finds, for each idea and each visit, the direction\nthat separates passages with the idea from passages without.\n\n- For each idea and visit: shuffle the rows with np.random.default_rng(0).permutation(n); the first 80% are\n  train, the rest test. direction = mean(train rows with has) - mean(train rows without), divided by its\n  length. Score every row as row @ direction. The cut is halfway between the mean train score of the two\n  groups. accuracy = share of test rows on the right side of the cut.\n- Output 1: $INSIDE_DATA/directions.npz with one unit vector per idea and visit under the key \"<id>_v<visit>\"\n  (for example \"bug_v36\"), float32 [2304].\n- Output 2: $INSIDE_DATA/directions.json:\n  {\"ideas\": {\"<id>\": {\"6\": {\"accuracy\": 0.97}, \"36\": {...}, \"42\": {...}, \"45\": {...}}},\n   \"visits\": {\"6\": {\"mean_accuracy\": 0.9, \"mean_norm\": 410.2}, \"36\": {...}, \"42\": {...}, \"45\": {...}}}\n  mean_accuracy is the mean over ideas; mean_norm is the mean of that visit's \"n\" values over all ideas.\n- Print a table: one row per idea, one column per visit, the accuracies. --limit N does only the first N ideas.\n  This script is fast: it always recomputes everything."
+  },
+  {
+   "id": "directions_all",
+   "type": "run",
+   "cmd": "py src/directions.py",
+   "hours": 0.2
+  },
+  {
+   "id": "steer_try",
+   "type": "build",
+   "ask": "Write src/steer_try.py. It pushes Inkmini along an idea's direction while it answers a plain question, and saves\nthe answers.\n\n- Prompts: json.load(open(os.environ[\"INSIDE_PLAN\"] + \"/steer_prompts.json\")), a list of strings.\n- Directions: np.load($INSIDE_DATA/directions.npz), key \"<idea>_v<visit>\" (a unit vector). The size of a push:\n  json.load($INSIDE_DATA/directions.json)[\"visits\"][str(visit)][\"mean_norm\"].\n- Arguments: --only a,b (ideas; default: every idea that has a key in directions.npz), --visits 6,36,42,45\n  (default those four), --strengths 1,2,4 (default those three), --limit N (at most N generations).\n- For a prompt: ids = m.chat_ids([{\"role\": \"user\", \"content\": prompt}], think=False);\n  out = m.generate(ids, max_tokens=60, add={visit: direction * strength * mean_norm}); keep out[\"answer\"].\n- First the plain answers (no add) for every prompt: $INSIDE_DATA/steer/_base.jsonl, lines {\"prompt\", \"answer\"}.\n- Then for each idea, visit, strength, prompt: one line appended to $INSIDE_DATA/steer/<idea>.jsonl:\n  {\"idea\", \"visit\", \"strength\", \"prompt\", \"answer\"} (visit an int, strength a number).\n- Skip every line that is already in its file (same idea, visit, strength, prompt). Print one line per generation.",
+   "time": 900
+  },
+  {
+   "id": "steer_all",
+   "type": "run",
+   "cmd": "py src/steer_try.py",
+   "hours": 3
+  },
+  {
+   "id": "judge",
+   "type": "build",
+   "ask": "Write src/judge.py. It asks Inkmini (through llm.ask_json, effort \"none\") to judge every pushed answer in\n$INSIDE_DATA/steer/<idea>.jsonl against the plain answer to the same prompt in $INSIDE_DATA/steer/_base.jsonl.\n\n- Ideas: $INSIDE_PLAN/ideas.json; use the idea's \"has\" text as what to look for.\n- For each line {\"idea\", \"visit\", \"strength\", \"prompt\", \"answer\"}: put the pushed answer and the plain answer\n  as A and B in an order chosen by random.Random(f\"{idea}|{visit}|{strength}|{prompt}\").random() < 0.5, and ask:\n  which answer shows this more: <has>? Reply only JSON {\"more\": \"A\" or \"B\" or \"same\", \"A_readable\": true or\n  false, \"B_readable\": true or false}, where readable means normal sensible text that answers the question,\n  not garbled, not looping, not cut into nonsense. Show the question too.\n- Output: one line appended per judged answer to $INSIDE_DATA/judged.jsonl:\n  {\"idea\", \"visit\", \"strength\", \"prompt\", \"more\": true when the pushed answer was picked (false for the plain\n  one or \"same\"), \"readable\": whether the pushed answer was called readable}.\n- Skip lines already judged (same idea, visit, strength, prompt). --only a,b and --limit N (at most N requests).\n  An answer that is empty is not sent: write \"more\": false, \"readable\": false."
+  },
+  {
+   "id": "judge_all",
+   "type": "run",
+   "cmd": "py src/judge.py",
+   "hours": 3
+  },
+  {
+   "id": "pick_site",
+   "type": "build",
+   "ask": "Write src/pick_site.py. Pure Python, no model. From $INSIDE_DATA/judged.jsonl (lines {\"idea\", \"visit\",\n\"strength\", \"prompt\", \"more\": bool, \"readable\": bool}) it decides where pushing works.\n\n- A setting is one (idea, visit, strength). wins = how many of its lines have \"more\" true. A setting WORKS\n  when wins >= 2 and at most one of its lines has \"readable\" false.\n- For each visit: ideas_working = the number of ideas with at least one working setting at that visit.\n- site = the visit with the largest ideas_working (a tie goes to the smaller visit number).\n- For each idea, at the site: among its working settings take the one with the most wins, and on a tie the\n  smaller strength. If none works at the site, the idea does not work.\n- Output: $INSIDE_DATA/steer_summary.json:\n  {\"site\": 36,\n   \"visits\": {\"6\": {\"ideas_working\": 3}, \"36\": {\"ideas_working\": 14}, ...},\n   \"ideas\": {\"bug\": {\"works\": true, \"visit\": 36, \"strength\": 2, \"wins\": 3}, \"money\": {\"works\": false}, ...}}\n  (strength as a number). Print one line per idea and the site. --limit is accepted and ignored."
+  },
+  {
+   "id": "site",
+   "type": "run",
+   "cmd": "py src/pick_site.py",
+   "hours": 0.1
+  }
+ ]
+}
