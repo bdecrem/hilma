@@ -13,7 +13,8 @@
 // hosted run going on, by its lease, and each with a job on the hosted model running, bound to the
 // job runner's key), by the server after every change and by the admin CLI after a member is
 // removed, a role changed, a workspace rotated, closed or reopened, exactly as the Claude grants
-// are. As for Claude (review 5 follow-up): the switch lets runs start without asking each time; it
+// are. A project in one of the machine's two extra places (OLA-603, workspaces.remote_since) holds a
+// standing grant marked `remote` for as long as it is there. As for Claude (review 5 follow-up): the switch lets runs start without asking each time; it
 // no longer gives the VM a standing grant to the hosted model.
 //
 // A run (POST /api/hosted/run): the same opencode in the same sealed VM, the same conversation. The
@@ -65,7 +66,13 @@ export function writeHostedGrants(db, hc) {
   const grants = {}
   const lease = onceGrants(db, 'hosted')
   const jobs = jobGrants(db, 'hosted')
-  for (const w of db.prepare("SELECT id, slug, hosted_enabled AS enabled, hosted_cap_micro_usd AS usd FROM workspaces WHERE status = 'active' ORDER BY slug").all()) {
+  for (const w of db.prepare("SELECT id, slug, hosted_enabled AS enabled, hosted_cap_micro_usd AS usd, remote_since AS remote FROM workspaces WHERE status = 'active' ORDER BY slug").all()) {
+    // OLA-603: a project in one of the machine's extra places runs on the hosted model until it
+    // stops, at its person's yes, whatever its switch says: a standing grant marked `remote`.
+    if (w.remote != null) {
+      grants[`ws-${w.slug}`] = { cap_micro_usd: w.usd ?? hc.capMicroUsd, remote: true }
+      continue
+    }
     const job = w.enabled === 1 ? jobs.get(w.id) : undefined
     if (!lease.has(w.id) && !job) continue
     grants[`ws-${w.slug}`] = { cap_micro_usd: w.usd ?? hc.capMicroUsd, ...(lease.has(w.id) ? { until: lease.get(w.id) } : { key_sha256: job }) }

@@ -1212,7 +1212,11 @@ async function handle(req, res, rec, signal) {
   }
   // A picked choice (OLA-337): an outside open model at the hosted provider, under its own name.
   const pick = hosted !== null && typeof body.model === 'string' && hosted.picks.has(body.model) ? body.model : null
-  const isHosted = (body.model === 'hosted' || pick !== null) && hosted !== null
+  // OLA-603: a project in one of the machine's two extra places runs on the hosted model for as long
+  // as it is there (its person chose that over waiting for one of the four). Every chat name it asks
+  // for is served by the hosted model; its other requests (search, the specialists) are as always.
+  const remote = hosted !== null && !isProbe && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
+  const isHosted = (body.model === 'hosted' || pick !== null || remote) && hosted !== null
   if (typeof body.model !== 'string' || !(C.models.has(body.model) || isHosted)) {
     // A specialist name that this machine has no server for: one plain sentence, nothing sent.
     if (typeof body.model === 'string' && NOT_SET[body.model] && body.model !== 'hosted') {
@@ -1222,6 +1226,7 @@ async function handle(req, res, rec, signal) {
     return no(400, 'an unknown model name', `unknown model; this gateway serves: ${[...C.models.keys(), ...(hosted ? ['hosted', ...hosted.picks.keys()] : [])].join(', ')}`, 'invalid_request_error')
   }
   rec.model = body.model
+  if (remote) rec.remote = true
   // OLA-181: was a worked example beside this request (a label for the log line, never its words), and
   // with GATEWAY_EXAMPLES=off it is taken out before the request goes anywhere.
   const ex = workedExample(body.messages, C.examplesOff)

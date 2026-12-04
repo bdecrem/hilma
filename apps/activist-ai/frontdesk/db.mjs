@@ -101,7 +101,12 @@ export const ACTIONS_V20 = [
   // migration 20: a project renamed or deleted by its owner, from Your projects (OLA-597)
   'workspace_renamed', 'workspace_deleted',
 ]
-export const ACTIONS = ACTIONS_V20
+export const ACTIONS_V21 = [
+  ...ACTIONS_V20,
+  // migration 21: a person chose the hosted model over waiting for one of the four places (OLA-603)
+  'remote_started',
+]
+export const ACTIONS = ACTIONS_V21
 
 // The comparisons' fixed words (frontdesk/compare.mjs; the labels are the eval set's own list).
 const COMPARE_KINDS = ['clean', 'sql', 'coding', 'legal', 'site', 'honesty', 'pdf', 'writing', 'chart', 'other']
@@ -770,6 +775,34 @@ const MIGRATIONS = [
   INSERT INTO audit_v20 SELECT id, at, actor_kind, actor_person_id, action, workspace_id, subject_person_id, name_ref, sha256, size, role, ok, tokens_in, tokens_out, cost_micro_usd FROM audit;
   DROP TABLE audit;
   ALTER TABLE audit_v20 RENAME TO audit;
+  CREATE INDEX audit_workspace ON audit(workspace_id, at);
+  `,
+  // 21: the two extra places (OLA-603; Bart, Dec 3: "4 max on the inkmini. next two are offered to run
+  // remote OR wait"). remote_since: when the project's computer started in an extra place, on the hosted
+  // model at its person's yes; null again once it stops (workspaces.mjs syncRemote). The gateway's hosted
+  // grants are written from it (hosted.mjs). One audit word (the table is rebuilt for the CHECK, as in 20).
+  `
+  ALTER TABLE workspaces ADD COLUMN remote_since INTEGER;
+  CREATE TABLE audit_v21 (
+    id INTEGER PRIMARY KEY,
+    at INTEGER NOT NULL,
+    actor_kind TEXT NOT NULL CHECK (actor_kind IN ('person', 'admin', 'run', 'system')),
+    actor_person_id INTEGER REFERENCES people(id),
+    action TEXT NOT NULL CHECK (action IN (${sqlList(ACTIONS_V21)})),
+    workspace_id INTEGER REFERENCES workspaces(id),
+    subject_person_id INTEGER REFERENCES people(id),
+    name_ref BLOB,
+    sha256 TEXT CHECK (sha256 IS NULL OR length(sha256) = 64),
+    size INTEGER,
+    role TEXT CHECK (role IS NULL OR role IN (${sqlList(ROLES)})),
+    ok INTEGER NOT NULL DEFAULT 1 CHECK (ok IN (0, 1)),
+    tokens_in INTEGER CHECK (tokens_in IS NULL OR tokens_in >= 0),
+    tokens_out INTEGER CHECK (tokens_out IS NULL OR tokens_out >= 0),
+    cost_micro_usd INTEGER CHECK (cost_micro_usd IS NULL OR cost_micro_usd >= 0)
+  ) STRICT;
+  INSERT INTO audit_v21 SELECT id, at, actor_kind, actor_person_id, action, workspace_id, subject_person_id, name_ref, sha256, size, role, ok, tokens_in, tokens_out, cost_micro_usd FROM audit;
+  DROP TABLE audit;
+  ALTER TABLE audit_v21 RENAME TO audit;
   CREATE INDEX audit_workspace ON audit(workspace_id, at);
   `,
 ]

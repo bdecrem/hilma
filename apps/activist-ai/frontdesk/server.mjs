@@ -191,9 +191,11 @@ export const AASA = { webcredentials: { apps: ['274T5WCVD2.cx.ola.mac'] } }
 const CLOSED = { error: 'closed', message: 'This project is closed for now: Ola’s computer could not finish changing its keys safely, so no one can use it until Ola’s team has checked it. Your files are kept.' }
 // A workspace that could not be started: the machine is full (it starts once a slot frees, on the
 // next request), it is closed, or something else failed. Each says so, with a time to try again.
-function startRefused(res, e) {
+// `remote` (OLA-603, only where a person opens a project): the hosted model's provider and name when
+// the project may run on it now instead of waiting, in one of the machine's two extra places.
+function startRefused(res, e, remote = null) {
   if (e?.code === 'CLOSED') return json(res, 423, CLOSED)
-  if (e?.code === 'MACHINE_BUSY') return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.' }, { 'retry-after': '60' })
+  if (e?.code === 'MACHINE_BUSY') return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.', ...(remote ? { remote } : {}) }, { 'retry-after': '60' })
   return json(res, 503, { error: 'start_failed', message: 'Ola’s computer could not start your project just now. Nothing was changed. Try again in a minute.' }, { 'retry-after': '30' })
 }
 
@@ -305,7 +307,7 @@ export function makeFrontDesk(cfg = config()) {
     // read "Not published" for `ola-publish status 2>&1 | tail -20` as "the page was never published").
     await workspaces.ocCall(slug, 'POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision: 'reject', message: parsed.statusBad ? `Not run: ${why}` : `Not published, and the person was not asked: ${why}` })
   }
-  const workspaces = makeWorkspaces({ db, keys, log, comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
+  const workspaces = makeWorkspaces({ db, keys, log, onRemote: () => hosted.writeGrants(), comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
     madeBy?.ended(slug, sessionID, { interrupted: how !== 'succeeded' })
     // OLA-235: what went wrong in the turn, as labels (faults.mjs); never the request or the answer.
     const wsId = db.prepare('SELECT id FROM workspaces WHERE slug = ?').get(slug)?.id
@@ -406,6 +408,29 @@ export function makeFrontDesk(cfg = config()) {
   const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
+  // OLA-603: projects the database shows in an extra place, checked against the machine once at start.
+  try {
+    const n = workspaces.reconcileRemote()
+    if (n) log(`${n} project${n === 1 ? '' : 's'} no longer in an extra place: the record and the hosted grant were taken back`)
+  } catch (e) {
+    log(`the extra places could not be checked at start (${e?.message ?? e})`)
+  }
+  // What a person on a full machine is offered (OLA-603): the hosted model, by its provider and its
+  // name as people read it, only while an extra place is free, the machine has a hosted model, and
+  // the person may ask Ola to work in the project. Null: nothing to offer, the page says "full".
+  const modelName = (id) => String(id ?? '').split('/').pop().replace(/[-_]+/g, ' ').trim()
+  async function remoteOffer(ws) {
+    if (ws.role !== 'owner' && ws.role !== 'member') return null
+    try {
+      if (!workspaces.remoteFree()) return null
+      const h = await hosted.info(ws)
+      if (!h.configured || !h.provider) return null
+      if (h.month.reported && h.month.used >= h.month.cap) return null
+      return { provider: h.provider, model: modelName(h.model) || null }
+    } catch {
+      return null
+    }
+  }
   // The note at a big build's end (OLA-575): a message the model reads as the server's, not the person's (opencode's
   // synthetic input), in the conversation the yes came from; it wakes Ola there to tell the person. 'gone' when that
   // conversation no longer exists, so the note is not tried for ever.
@@ -616,6 +641,23 @@ export function makeFrontDesk(cfg = config()) {
       return json(res, 200, { web: web.settings(ws) })
     }
 
+    // OLA-603: on a full machine, the person's yes to running this project on the hosted model, in
+    // one of the two extra places, until it stops. Owners and members; the project's hosted switch
+    // is not asked (Bart: "even if the user's settings are set to No"), its month's ceiling still holds.
+    if (p === '/api/project/remote' && req.method === 'POST') {
+      if (!canRun) return json(res, 403, readOnly)
+      if (!workspaces.isReady(ws.slug) && !(await remoteOffer(ws))) return json(res, 409, { error: 'no_remote', message: 'There is no extra place free just now. Your project opens here by itself as soon as one closes.' })
+      try {
+        const was = workspaces.isRemote(ws.slug)
+        await workspaces.chooseRemote(ws.slug)
+        const now = workspaces.isRemote(ws.slug)
+        if (now && !was) audit(db, { actor: sess.personId, action: 'remote_started', workspace: ws.id })
+        return json(res, 200, { ok: true, remote: now })
+      } catch (e) {
+        if (['CLOSED', 'MACHINE_BUSY', 'START_FAILED'].includes(e?.code)) return startRefused(res, e)
+        throw e
+      }
+    }
     if (p === '/api/project' && req.method === 'GET') {
       // A workspace that is not running is started; if that takes longer than wakeWaitMs the page
       // hears "waking" and asks again, instead of waiting on one long request or showing an error.
@@ -624,7 +666,7 @@ export function makeFrontDesk(cfg = config()) {
         waking.catch(() => {})
         const done = await Promise.race([waking.then(() => true, (e) => e), new Promise((r) => setTimeout(() => r(false), cfg.wakeWaitMs))])
         if (done === false) return json(res, 503, { error: 'waking', message: 'Waking your project…' }, { 'retry-after': '1' })
-        if (done !== true) return startRefused(res, done)
+        if (done !== true) return startRefused(res, done, done?.code === 'MACHINE_BUSY' ? await remoteOffer(ws) : null)
       }
       const slot = takeSlot(sess.personId, ws.slug)
       if (!slot) return json(res, 429, tooMany, { 'retry-after': '5' })
@@ -640,6 +682,8 @@ export function makeFrontDesk(cfg = config()) {
       return json(res, 200, {
         project: { id: ws.slug, name: ws.name, group: ws.team, people: ['you', ...members.filter((m) => m.id !== sess.personId).map((m) => m.display_name)], filesUploaded: entries.filter((f) => f.origin === 'uploaded').length },
         machine: { working: working(sess.personId), capacity: cfg.capacity },
+        // OLA-603: this project is in one of the extra places, on the hosted model until it stops.
+        ...(workspaces.isRemote(ws.slug) ? { remote: await hosted.info(ws).then((h) => ({ provider: h.provider, model: modelName(h.model) || null }), () => ({ provider: null, model: null })) } : {}),
         things: made,
         // Everything else in the folder, as it is (the home lists it under the things).
         files: otherFiles(entries, made),

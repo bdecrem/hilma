@@ -4,6 +4,7 @@
 //   node ws.mjs image                      build the workspace image from the Containerfile
 //   node ws.mjs create <id> [--memory 6g] [--disk 50g] [--cpus 4]   (limits can only go down)
 //   node ws.mjs start <id> | stop <id> | status [id]
+//   node ws.mjs start <id> --remote       in one of the two extra places (OLA-603): a 4 GiB ceiling, until it next stops
 //   node ws.mjs rotate <id> [--json]       new opencode password and gateway token: revoke, then restore
 //   node ws.mjs revoke <id> | restore <id> the two phases (see "rotation" below); the admin CLI runs them
 //   node ws.mjs close <id> | reopen <id>   a workspace that could not be made safe; reopen rotates again
@@ -64,6 +65,17 @@ export const LIMITS = { cpus: 4, memory: 6 * GIB, disk: 50 * GIB }
 // At most this many workspaces running on the machine at once (arch: 4 on the Studio).
 const MACHINE_MAX = 4
 const MAX_RUNNING = Math.min(MACHINE_MAX, Number(process.env.OLA_MAX_RUNNING || MACHINE_MAX))
+// OLA-603 (Bart, Dec 3: "4 max on the inkmini. next two are offered to run remote OR wait"): two more
+// places beyond the four, for a project whose person said yes to the hosted model while the four are
+// in use. Such a project's computer runs here like any other (its files never leave this machine);
+// what differs is its smaller memory ceiling and, in the gateway, the model that answers it. The mark
+// `remote` in the workspace's folder says it holds one of these places; it is written by `start
+// --remote` and goes at the next stop or ordinary start. `OLA_REMOTE_MAX` can only lower it (0: none).
+// The memory behind two: 19 GB system and Ola, 64 GB the model at its peak, 4 x 6 GB, 2 x 4 GB = 115
+// of 128 GB (handbook section 1, and a reading on the Studio on Dec 3).
+const REMOTE_MACHINE_MAX = 2
+const REMOTE_MAX = Math.max(0, Math.min(REMOTE_MACHINE_MAX, Number(process.env.OLA_REMOTE_MAX ?? REMOTE_MACHINE_MAX)))
+export const REMOTE = { max: REMOTE_MAX, memory: 4 * GIB }
 // OLA_RUNNING_SCOPE=home (the checks, never the machine's own ~/.ola): OLA_MAX_RUNNING counts only
 // this OLA_HOME's workspaces, so a check's own limit does not depend on who else runs a VM; the
 // machine's 4 still counts every one.
@@ -94,6 +106,8 @@ export function paths(id) {
     closed: path.join(dir, 'closed'),
     // It was running when its secrets were revoked; restore starts it again.
     restart: path.join(dir, 'restart-after-rotation'),
+    // It holds one of the extra places (OLA-603): started with `start --remote`, until it next stops.
+    remote: path.join(dir, 'remote'),
     lock: path.join(dir, 'lock'),
   }
 }
@@ -584,8 +598,17 @@ async function revokeLocked(id) {
 }
 
 // The container, made from the current secrets if it is missing (after a rotation, or a crash in one).
-async function ensureContainer(id) {
-  const had = inspect(id)
+const MIB = 1024 ** 2
+async function ensureContainer(id, { memory } = {}) {
+  let had = inspect(id)
+  // OLA-603: a stopped container whose memory ceiling is not the one this start wants (an extra
+  // place has a smaller one) is made again with it, from the same volume and secrets, as below.
+  const has = had?.configuration?.resources?.memoryInBytes
+  if (had && memory && stateOf(had) !== 'running' && Number.isFinite(has) && Math.floor(has / MIB) !== Math.floor(memory / MIB)) {
+    ctr(['rm', names(id).container])
+    step(`made again with a ${human(memory)} memory ceiling`)
+    had = null
+  }
   // A stopped container made from an older image is made again from the current one, from the
   // same volume and secrets: the root is read-only, so nothing outside /work is lost. A running
   // one keeps its image until it next stops (so a deploy never cuts a run short).
@@ -597,7 +620,7 @@ async function ensureContainer(id) {
   const meta = JSON.parse(readFileSync(paths(id).meta, 'utf8'))
   await openDoor(id) // the mount source must exist when the container is created
   try {
-    ctr(createArgs(id, { cpus: meta.cpus, memory: meta.memory }))
+    ctr(createArgs(id, { cpus: meta.cpus, memory: memory ?? meta.memory }))
   } finally {
     closeDoor(id)
   }
@@ -671,31 +694,60 @@ function noteStop(id) {
 
 function stopQuietly(id) {
   if (inspect(id)) noteStop(id), ctr(['stop', names(id).container], { allowFail: true, timeout: 120_000 })
+  rmSync(paths(id).remote, { force: true })
   closeDoor(id)
   closeRelay('desk', id)
 }
 
-export async function start(id) {
+export async function start(id, { remote = false } = {}) {
   known(id)
-  return withLock(id, () => startLocked(id))
+  return withLock(id, () => startLocked(id, { remote }))
 }
-async function startLocked(id) {
+/** Does this workspace hold one of the extra places (OLA-603)? Only while it runs. */
+export const isRemote = (id) => existsSync(paths(id).remote)
+async function startLocked(id, { remote = false } = {}) {
   if (isClosed(id)) refuse(`workspace ${id} is closed; see: ws.mjs reopen ${id}`, 'CLOSED')
   // A rotation that did not finish is finished first: the old container never runs again.
   if (existsSync(paths(id).next) && (await revokeLocked(id)).state !== 'revoked') refuse(`workspace ${id} is closed; see: ws.mjs reopen ${id}`, 'CLOSED')
   rmSync(paths(id).restart, { force: true })
-  await ensureContainer(id)
+  // The ceiling this start wants: the workspace's own, or an extra place's smaller one. A running
+  // container keeps what it has (ensureContainer never touches one).
+  let own
+  try {
+    own = JSON.parse(readFileSync(paths(id).meta, 'utf8')).memory
+  } catch {}
+  await ensureContainer(id, { memory: Number.isFinite(own) ? (remote ? Math.min(own, REMOTE.memory) : own) : undefined })
   const c = inspect(id) || refuse(`no workspace ${id}`)
   const t0 = Date.now()
   await openDoor(id) // also reopens a door that died while the VM ran
   if (stateOf(c) !== 'running') {
     const others = running().filter((x) => (x.configuration?.id || x.id) !== names(id).container)
     const counted = SCOPE_HOME ? others.filter((x) => existsSync(paths((x.configuration?.id || x.id).slice(4)).meta)) : others
-    if (counted.length >= MAX_RUNNING || others.length >= MACHINE_MAX) {
-      closeDoor(id)
-      refuse(`${Math.max(counted.length, others.length)} workspaces are already running; the machine runs at most ${counted.length >= MAX_RUNNING ? MAX_RUNNING : MACHINE_MAX}`, 'MACHINE_FULL')
+    // The four places and the two extra ones are counted apart (OLA-603): a workspace in an extra
+    // place takes none of the four, and an ordinary start never takes an extra place.
+    const extra = (x) => isRemote((x.configuration?.id || x.id).slice(4))
+    if (remote) {
+      const taken = others.filter(extra).length
+      if (taken >= REMOTE_MAX) {
+        closeDoor(id)
+        refuse(`${taken} workspaces already hold the extra places; the machine has ${REMOTE_MAX}`, 'MACHINE_FULL')
+      }
+      writeFileSync(paths(id).remote, `${new Date().toISOString()}\n`, { mode: 0o600 })
+    } else {
+      rmSync(paths(id).remote, { force: true }) // a mark left by a container that died
+      const mine = counted.filter((x) => !extra(x)).length
+      const all = others.filter((x) => !extra(x)).length
+      if (mine >= MAX_RUNNING || all >= MACHINE_MAX) {
+        closeDoor(id)
+        refuse(`${Math.max(mine, all)} workspaces are already running; the machine runs at most ${mine >= MAX_RUNNING ? MAX_RUNNING : MACHINE_MAX}`, 'MACHINE_FULL')
+      }
     }
-    ctr(['start', names(id).container])
+    try {
+      ctr(['start', names(id).container])
+    } catch (e) {
+      if (remote) rmSync(paths(id).remote, { force: true })
+      throw e
+    }
   }
   await openRelay('desk', id) // the way in to opencode, through `container exec`
   for (let i = 0; i < 300; i++) {
@@ -710,6 +762,7 @@ export function stop(id) {
   known(id)
   // A container a rotation removed and has not made again is already stopped.
   if (inspect(id)) noteStop(id), ctr(['stop', names(id).container], { allowFail: true })
+  rmSync(paths(id).remote, { force: true })
   closeDoor(id)
   closeRelay('desk', id)
 }
@@ -740,6 +793,7 @@ export async function status(id) {
       id: w,
       state: stateOf(c),
       cpus: cfg.resources?.cpus,
+      remote: stateOf(c) === 'running' && isRemote(w),
       memory_limit: cfg.resources?.memoryInBytes,
       memory_used: s?.memoryUsageBytes ?? null,
       disk_limit: v?.configuration?.sizeInBytes ?? null,
@@ -1532,7 +1586,7 @@ async function main(argv) {
   const flags = {}
   const args = []
   for (let i = 0; i < rest.length; i++) {
-    if (rest[i] === '--replace' || rest[i] === '--json' || rest[i] === '--missing') flags[rest[i].slice(2)] = true
+    if (rest[i] === '--replace' || rest[i] === '--json' || rest[i] === '--missing' || rest[i] === '--remote') flags[rest[i].slice(2)] = true
     else if (rest[i].startsWith('--')) flags[rest[i].slice(2)] = rest[++i]
     else args.push(rest[i])
   }
@@ -1546,8 +1600,8 @@ async function main(argv) {
       return console.log(`created ${w.id}: ${w.cpus} CPUs, ${human(w.memory)} memory, ${human(w.disk)} volume, no network`)
     }
     case 'start': {
-      const { ms } = await start(need())
-      return console.log(`${id} is running; opencode answered after ${(ms / 1000).toFixed(1)} s`)
+      const { ms } = await start(need(), { remote: Boolean(flags.remote) })
+      return console.log(`${id} is running${isRemote(id) ? ' in an extra place' : ''}; opencode answered after ${(ms / 1000).toFixed(1)} s`)
     }
     // rotate = revoke, then restore. With --json, one JSON line (the admin CLI reads it); the exit
     // code is 0 whatever the state, which the line says, and 1 only if the command itself failed.

@@ -658,6 +658,38 @@ idle to make room for <new>`), and tries once more; its next request wakes it. O
 running project is in use does the page hear 503 `machine_busy`. The update's restart of projects it
 parked for its tests is not use: they keep their idle clock. Proof: `frontdesk/test/room.test.mjs`.
 
+**Two extra places beyond the four, on the hosted model** (OLA-603, 2026-12-03; Bart: "Keep it simple:
+4 max on the inkmini. next two are offered to run remote OR wait"). When the four places are in use
+(no project idle 5 minutes to stop), `/api/project` still answers 503 `machine_busy`, and for an
+owner or member it now carries `remote: { provider, model }` while an extra place is free and the
+machine has a hosted model within the project's month: the page shows the full sentence, then "Or
+open it now on Inkling 2 Small at Together AI. Your files stay on Ola's computer; what you ask, and
+what Ola reads to answer, goes to Together AI until this project next closes.", with **Open on
+Together AI** and **Wait** (Wait only puts the offer away; the page was waiting all along). The yes
+is `POST /api/project/remote`: it is not the project's hosted switch and does not ask it (Bart: "even
+if the user's settings are set to No"), it is audited `remote_started`, and the project's monthly
+hosted ceiling still holds. What then happens, in four places:
+`ws.mjs start <id> --remote` starts the project's computer in one of two extra places (`REMOTE`,
+`OLA_REMOTE_MAX` can only lower it) with a 4 GiB memory ceiling in place of its own (the stopped
+container is made again with it, and again with its own at its next ordinary start), and leaves the
+mark `~/.ola/ws/<id>/remote` until the next stop; the four and the two are counted apart. The front
+desk records it (`workspaces.remote_since`, migration 21; `workspaces.mjs` `syncRemote`, checked
+against the machine at start) and writes the project a standing hosted grant marked `remote: true`
+(`hosted.mjs`); the gateway serves every chat request of such a caller with the hosted model, whatever
+name it asks for, on the project's hosted month, with `"remote":true` on the log line. The files and
+the agent stay on Ola's computer: only model requests leave. **It stays that way until the project
+next closes** (idle stop, Turn off, an update); its next start is an ordinary one, on Ola's own model,
+if one of the four is free. While it lasts the conversation says "This project is running on Inkling
+2 Small at Together AI, because Ola's computer was full when it opened…". With both extra places
+taken the seventh person gets the full sentence alone, as before (an extra place idle 5 minutes is
+stopped for the next yes, by the same rule as the four). The memory behind two: 19 GB system and Ola,
+64 GB Inkmini at its peak, 4 x 6 GB, 2 x 4 GB = 115 of 128 GB. **The hosted model is Inkling 2 Small
+at Together from now on** (`HOSTED_MODEL=thinkingmachines/Inkling-2-Small`, `GATEWAY_HOSTED_PRICES=in=0.3,out=1.0`
+in the machine's gateway settings; it was GLM-5.3). Proof: `frontdesk/test/room.test.mjs` (the last two
+tests), `gateway/test.mjs` ("OLA-603"), and the page in a browser at two widths, `node
+web/remote-offer-walk.mjs [shots-dir]`. Not yet proven on a real project computer: `start --remote`
+itself (the count, the 4 GiB container), which needs a machine with `container`.
+
 **A run is activity** (2026-11-16; before, a run that outlasted the idle limit with no new request
 from the browser was stopped mid-task). Each sweep (a quarter of the shorter of the idle limit and
 the ceiling, between 1 and 60 s) asks each workspace's opencode, through its desk, which sessions

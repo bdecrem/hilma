@@ -208,6 +208,7 @@ never holds user data. The install list, and the check that says which of it is 
 - **2026-11-19** Publishing: Ola hosts a cloud project's published pages at sites.ola.cx/<project>; for hosting elsewhere Ola recommends Vercel with GitHub; no GitHub Pages.
 - **2026-11-20** A request that fails for a person becomes a permanent test, written from the stored conversation of what they typed when there is one.
 - **2026-11-20** After a failure: learn from it, make the system better so the next round works, then fix the one case.
+- **2026-12-03** Four project computers on Ola's own model, and two extra places beyond them (OLA-603; Bart: "4 max on the inkmini. next two are offered to run remote OR wait"). When the four are in use, the next two people are offered the hosted model (Inkling 2 Small at Together, the default hosted model from now on) or to wait; the offer is made whatever the project's hosted switch says, a project that starts that way stays that way until it next closes, and the seventh person is told the machine is full. The extra project computers run on Ola's computer with a 4 GB ceiling: the files never leave it.
 
 ## Live now, and next
 

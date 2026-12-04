@@ -157,3 +157,89 @@ test('the idle stop leaves a project that is not running alone, forgets a destro
     w.close()
   }
 })
+
+// OLA-603 (Bart, Dec 3: "4 max on the inkmini. next two are offered to run remote OR wait"). The
+// stand-in keeps the four places and the two extra ones apart, as ws.mjs does.
+function deskWithExtra(roomIdleMs) {
+  const up = new Set()
+  const extra = new Set() // the projects in an extra place (ws.mjs's mark)
+  const calls = []
+  const wsRun = async (cmd, slug) => {
+    calls.push(`${cmd} ${slug}`)
+    if (cmd === 'stop') return void (up.delete(slug), extra.delete(slug))
+    if (up.has(slug)) return
+    const full = Object.assign(new Error('full'), { code: 'MACHINE_BUSY' })
+    if (cmd === 'start-remote') {
+      if (extra.size >= 2) throw full
+      extra.add(slug)
+    } else if (up.size - extra.size >= MAX) throw full
+    up.add(slug)
+  }
+  const dir = mkdtempSync(path.join(tmp, 'fd-'))
+  const db = openDb(dir)
+  db.prepare("INSERT INTO teams (slug, name, created_at) VALUES ('tm-x', 'X', 0)").run()
+  for (const s of ['x-a', 'x-b', 'x-c', 'x-d', 'x-e', 'x-f', 'x-g']) db.prepare("INSERT INTO workspaces (slug, name, team_id, status, created_at) VALUES (?, ?, 1, 'active', 0)").run(s, s)
+  const lines = []
+  const told = []
+  const w = makeWorkspaces({ db, keys: loadKeys(dir), log: (m) => lines.push(m), idleStopMs: 0, runCeilingMs: 0, roomIdleMs, wsRun, runningIds: () => [...up], isRemote: (s) => extra.has(s), remoteMax: 2, onRemote: (slug, is) => told.push(`${slug} ${is}`) })
+  return { w, db, dir, up, extra, calls, lines, told }
+}
+
+test('OLA-603: with the four in use, a project waits unless its person says yes; two may run in the extra places, the seventh waits, and a stop takes the record back', async () => {
+  const { w, db, dir, up, extra, calls, told } = deskWithExtra(60_000)
+  const { writeHostedGrants } = await import('../hosted.mjs')
+  const hc = { file: path.join(dir, 'gateway-hosted'), capMicroUsd: 20_000_000, callers: [] }
+  const since = (s) => db.prepare('SELECT remote_since AS at FROM workspaces WHERE slug = ?').get(s).at
+  try {
+    for (const s of ['x-a', 'x-b', 'x-c', 'x-d']) await w.ensureRunning(s)
+    assert.equal(w.remoteFree(), true)
+    // No yes: refused as before, nothing started anywhere, no grant.
+    await assert.rejects(w.ensureRunning('x-e'), (e) => e.code === 'MACHINE_BUSY')
+    assert.ok(!calls.includes('start-remote x-e'), calls.join(', '))
+    assert.deepEqual(writeHostedGrants(db, hc), {})
+    // The yes: it starts in an extra place, the database says so, the gateway's grant is marked remote.
+    await w.chooseRemote('x-e')
+    assert.ok(up.has('x-e') && extra.has('x-e') && w.isRemote('x-e'))
+    assert.equal(typeof since('x-e'), 'number')
+    assert.deepEqual(told, ['x-e true'])
+    assert.deepEqual(writeHostedGrants(db, hc), { 'ws-x-e': { cap_micro_usd: 20_000_000, remote: true } })
+    // One of the four is untouched by all this.
+    assert.equal(since('x-a'), null)
+    assert.equal(w.isRemote('x-a'), false)
+    // The second extra place, then none: the seventh is refused even with a yes (all are in use).
+    await w.chooseRemote('x-f')
+    assert.equal(w.remoteFree(), false)
+    await assert.rejects(w.chooseRemote('x-g'), (e) => e.code === 'MACHINE_BUSY')
+    assert.equal(up.size, 6)
+    assert.ok(!calls.some((c) => c.startsWith('stop')), calls.join(', '))
+    // It stays where it started while it runs (a later request does not move it)...
+    await w.ensureRunning('x-e')
+    assert.ok(extra.has('x-e'))
+    // ...and a stop takes the record and the grant back; its next start is an ordinary one.
+    await w.turnOff('x-e')
+    assert.equal(since('x-e'), null)
+    assert.equal(writeHostedGrants(db, hc)['ws-x-e'], undefined)
+    await w.turnOff('x-a')
+    await pause(2100) // the yes for x-e is long over only in real use; here the refused start is forgotten after 2 s
+    await w.ensureRunning('x-e')
+    assert.ok(up.has('x-e') && !extra.has('x-e') && since('x-e') === null, 'after a stop it starts in one of the four')
+  } finally {
+    w.close()
+  }
+})
+
+test('OLA-603: a project the database still shows in an extra place, whose computer is gone, loses the record before an ordinary start', async () => {
+  const { w, db, up, extra, told } = deskWithExtra(60_000)
+  try {
+    db.prepare("UPDATE workspaces SET remote_since = 1 WHERE slug = 'x-a'").run()
+    assert.equal(w.reconcileRemote(), 1)
+    assert.equal(db.prepare("SELECT remote_since AS at FROM workspaces WHERE slug = 'x-a'").get().at, null)
+    db.prepare("UPDATE workspaces SET remote_since = 1 WHERE slug = 'x-b'").run()
+    await w.ensureRunning('x-b')
+    assert.ok(up.has('x-b') && !extra.has('x-b'))
+    assert.equal(db.prepare("SELECT remote_since AS at FROM workspaces WHERE slug = 'x-b'").get().at, null)
+    assert.ok(told.includes('x-b false'), told.join(', '))
+  } finally {
+    w.close()
+  }
+})

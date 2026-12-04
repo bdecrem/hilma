@@ -9,6 +9,9 @@
 // listed is refused with a plain sentence; an entry with `until` is a one-time grant, for one run
 // the owner handed over without turning the setting on: honored until that moment (epoch ms) even
 // if the front desk never takes it back, and the front desk takes it back when the run ends), and
+// an entry with `remote: true` is a project in one of the machine's two extra places (OLA-603): all
+// its chat requests are served by the hosted model, whatever name they ask for, until the front desk
+// takes the entry back), and
 // a monthly dollar ceiling per project (token counts times
 // GATEWAY_HOSTED_PRICES, $/MTok, default in=2,out=2; set them to the provider's list prices).
 //
@@ -89,7 +92,7 @@ export function makeHosted({ cfg, db }) {
   let seen = ''
   const load = () => {
     const next = readGrants(cfg.file, 'GATEWAY_HOSTED_FILE', seen, (name, g) =>
-      !g || typeof g !== 'object' ? null : { capMicroUsd: Number.isSafeInteger(g.cap_micro_usd) && g.cap_micro_usd >= 0 ? g.cap_micro_usd : 20_000_000, until: g.until === undefined ? null : Number.isSafeInteger(g.until) ? g.until : 0, keySha: jobKeyOf(g) }, ANY_CALLER)
+      !g || typeof g !== 'object' ? null : { capMicroUsd: Number.isSafeInteger(g.cap_micro_usd) && g.cap_micro_usd >= 0 ? g.cap_micro_usd : 20_000_000, until: g.until === undefined ? null : Number.isSafeInteger(g.until) ? g.until : 0, keySha: jobKeyOf(g), remote: g.remote === true }, ANY_CALLER)
     if (!next) return
     seen = next.stamp
     grants = next.grants
@@ -122,6 +125,12 @@ export function makeHosted({ cfg, db }) {
     /** The choices as a caller is told of them: name and how people read it, never the upstream id. */
     pickList: () => [...(cfg.picks ?? new Map()).values()].map((p) => ({ id: p.name, name: p.label, words: p.words })),
     monthOf,
+    /**
+     * OLA-603: is this caller a project in one of the machine's extra places? Its person said yes to
+     * the hosted model for as long as it runs there (the front desk writes `remote: true` on its
+     * grant and takes it back when the project stops), so its everyday requests are served here too.
+     */
+    remote: (caller) => live(caller)?.remote === true,
     /** Null if the caller may use `hosted` now, else the refusal (status, why for the log, message). */
     refusal(caller, req = null) {
       const g = live(caller)

@@ -39,7 +39,14 @@ export const ROOM_IDLE_MS = 5 * 60_000
 export const ceilingMessage = (minutes) =>
   `Ola stopped this after ${minutes >= 60 && minutes % 60 === 0 ? `${minutes / 60} hour${minutes === 60 ? '' : 's'}` : minutes < 1 ? `${Math.round(minutes * 60)} seconds` : `${Math.round(minutes * 10) / 10} minutes`}: that is the longest one request may run, so that no request can hold Ola’s computer for good. What it finished is in the folder. Ask again to carry on, in smaller steps.`
 
-export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCeilingMs = 120 * 60_000, cancelGraceMs = CANCEL_GRACE_MS, webModeOf = () => 'ask', onGoWeb = async () => {}, onPublishAsk = async () => {}, onPrompt = async (slug, sessionID, text) => text, onRunEnded = () => {}, comeBack = false, roomIdleMs = ROOM_IDLE_MS, wsRun = null, runningIds = () => ws.running().map((c) => (c.configuration?.id || c.id || '').slice(4)) }) {
+export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCeilingMs = 120 * 60_000, cancelGraceMs = CANCEL_GRACE_MS, webModeOf = () => 'ask', onGoWeb = async () => {}, onPublishAsk = async () => {}, onPrompt = async (slug, sessionID, text) => text, onRunEnded = () => {}, comeBack = false, roomIdleMs = ROOM_IDLE_MS, wsRun = null, runningIds = () => ws.running().map((c) => (c.configuration?.id || c.id || '').slice(4)), isRemote = ws.isRemote, remoteMax = ws.REMOTE.max, onRemote = () => {} }) {
+  // OLA-603 (Bart, Dec 3: "4 max on the inkmini. next two are offered to run remote OR wait"): when
+  // the four places are in use, a person may say yes to running the project on the hosted model, in
+  // one of the machine's two extra places (ws.mjs `start --remote`). `isRemote` reads ws.mjs's mark;
+  // `workspaces.remote_since` in the database follows it (syncRemote), and `onRemote` is told when it
+  // changes, so the gateway's hosted grants follow too (server.mjs). A project that started this way
+  // stays this way until it stops; its next start is an ordinary one.
+  const wantRemote = new Map() // slug -> until when the person's yes holds for the start under way
   // `onPrompt` and `onRunEnded` (madeby.mjs, OLA-224): a person's prompt is noted as Ola's turn in
   // the VM before it goes on (and may get a note in front of it), and its run's end ends the turn.
   // "Lots of permissions" (autonomy `go`), from the front desk's own rewrite of each conversation's
@@ -79,7 +86,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
   // `wsRun` and `runningIds` stand in for ws.mjs and the container list in frontdesk/test/room.test.mjs.
   const run = wsRun ?? ((cmd, slug) =>
     new Promise((resolve, reject) => {
-      const child = spawn(process.execPath, [WS_CLI, cmd, slug], { stdio: ['ignore', 'ignore', 'pipe'], env: process.env })
+      const child = spawn(process.execPath, cmd === 'start-remote' ? [WS_CLI, 'start', slug, '--remote'] : [WS_CLI, cmd, slug], { stdio: ['ignore', 'ignore', 'pipe'], env: process.env })
       let err = ''
       child.stderr.on('data', (d) => (err = (err + d).slice(-500)))
       // A full machine and a closed workspace are told apart (ws.mjs EXIT), so the page can say so.
@@ -107,6 +114,40 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     proxies.delete(slug)
   }
 
+  // The database's record of which projects hold an extra place, brought in line with ws.mjs's mark.
+  const remoteRow = db.prepare('SELECT remote_since AS at FROM workspaces WHERE slug = ?')
+  const remoteSet = db.prepare('UPDATE workspaces SET remote_since = ? WHERE slug = ?')
+  function syncRemote(slug) {
+    let is = false
+    try {
+      is = Boolean(isRemote(slug))
+    } catch {}
+    const was = remoteRow.get(slug)?.at != null
+    if (is === was) return is
+    remoteSet.run(is ? Date.now() : null, slug)
+    try {
+      onRemote(slug, is)
+    } catch (e) {
+      log(`${slug}: the hosted grants could not be written after its place changed (${e?.message ?? e})`)
+    }
+    return is
+  }
+  const remoteUp = () => [...upNow()].filter((s) => isRemote(s))
+  /** May a project be offered an extra place now? Only while one of them is free. */
+  const remoteFree = () => remoteMax > 0 && remoteUp().length < remoteMax
+  // A start in an extra place, after the four were found full: one of the extra places, or (both
+  // taken) the one idle longest is stopped first, by the same rule as for the four.
+  async function startRemote(slug, e) {
+    if (remoteMax <= 0) throw e
+    try {
+      await run('start-remote', slug)
+    } catch (e2) {
+      if (e2?.code !== 'MACHINE_BUSY' || !(await makeRoom(slug, true))) throw e2
+      await run('start-remote', slug)
+    }
+    log(`${slug}: started in an extra place, on the hosted model, at its person's yes`)
+  }
+
   /**
    * Starts the workspace if it is not running (ws.mjs start is idempotent), at most once at a time.
    * `use: false` (the update's restart of parked projects) starts it without counting as use, so a
@@ -125,12 +166,26 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     const f = refused.get(slug)
     if (!starting.has(slug) && f && Date.now() - f.at < 2000) throw f.e
     if (!starting.has(slug)) {
+      // A project the database still shows in an extra place, whose computer is not on (it died, or
+      // was stopped from outside): the record and its hosted grant go before it starts, so an
+      // ordinary start never runs on the hosted model.
+      if (remoteRow.get(slug)?.at != null) {
+        upCache.at = 0
+        if (!upNow().has(slug)) {
+          remoteSet.run(null, slug)
+          try {
+            onRemote(slug, false)
+          } catch {}
+        }
+      }
       const p = run('start', slug)
         .catch(async (e) => {
-          if (e?.code !== 'MACHINE_BUSY' || !use || !(await makeRoom(slug))) throw e
-          return run('start', slug)
+          if (e?.code !== 'MACHINE_BUSY' || !use) throw e
+          if (await makeRoom(slug)) return run('start', slug)
+          if ((wantRemote.get(slug) ?? 0) > Date.now()) return startRemote(slug, e)
+          throw e
         })
-        .then(() => (ready.set(slug, Date.now()), refused.delete(slug), back.note(slug)), (e) => (refused.set(slug, { e, at: Date.now() }), Promise.reject(e)))
+        .then(() => (wantRemote.delete(slug), (upCache.at = 0), syncRemote(slug), ready.set(slug, Date.now()), refused.delete(slug), back.note(slug)), (e) => (refused.set(slug, { e, at: Date.now() }), Promise.reject(e)))
         .finally(() => starting.delete(slug))
       starting.set(slug, p)
     }
@@ -143,14 +198,16 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
   // way and nothing executing in it, is stopped the idle stop's way (its next request wakes it), and
   // the start is tried once more. Before, a new project waited up to 30 minutes behind idle ones.
   let making = null
-  async function makeRoom(slug) {
-    if (making) return making.then(() => makeRoom(slug)) // one at a time: two starts must not stop the same one
+  async function makeRoom(slug, extra = false) {
+    if (making) return making.then(() => makeRoom(slug, extra)) // one at a time: two starts must not stop the same one
     making = (async () => {
       const up = new Set(runningIds())
       const now = Date.now()
       const idle = []
       for (const s of lastUse.keys()) {
         if (s === slug || !up.has(s) || starting.has(s) || stopping.has(s) || (busy.get(s) ?? 0) > 0) continue
+        // One of the four makes room only for the four, an extra place only for the extra places (OLA-603).
+        if (Boolean(isRemote(s)) !== extra) continue
         const at = Math.max(lastUse.get(s) ?? 0, lastRun.get(s) ?? 0)
         if (now - at >= roomIdleMs) idle.push({ s, idleMs: now - at })
       }
@@ -163,7 +220,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
           return true
         } catch {}
       }
-      log(`${slug}: the machine is full and no running project has been idle for ${Math.round(roomIdleMs / 60_000)} min`)
+      log(`${slug}: ${extra ? 'the extra places are taken' : 'the machine is full'} and no running project has been idle for ${Math.round(roomIdleMs / 60_000)} min`)
       return false
     })()
     try {
@@ -304,7 +361,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
     asleep.add(slug)
     reset(slug)
     const p = run('stop', slug)
-      .then(() => (back.gone(slug), log(`${slug}: ${said}`)))
+      .then(() => (back.gone(slug), (upCache.at = 0), syncRemote(slug), log(`${slug}: ${said}`)))
       .catch((e) => {
         asleep.delete(slug)
         log(`${slug}: ${what} failed (${e.code ?? 'error'})`)
@@ -650,6 +707,35 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
         held: (busy.get(slug) ?? 0) > 0,
       }))
     },
+    /**
+     * OLA-603: the person chose the hosted model over waiting. Their yes holds for the start it
+     * begins (a minute at most); the start takes one of the four if one freed meanwhile.
+     */
+    chooseRemote: (slug) => {
+      wantRemote.set(slug, Date.now() + 60_000)
+      refused.delete(slug)
+      return ensureRunning(slug)
+    },
+    remoteFree,
+    /**
+     * At the front desk's start: a project the database shows in an extra place whose computer is no
+     * longer there loses the record (and so its hosted grant); one still running there keeps it.
+     */
+    reconcileRemote: () => {
+      upCache.at = 0
+      const up = upNow()
+      let changed = 0
+      for (const r of db.prepare('SELECT slug FROM workspaces WHERE remote_since IS NOT NULL').all()) {
+        if (up.has(r.slug) && isRemote(r.slug)) continue
+        remoteSet.run(null, r.slug)
+        changed++
+      }
+      if (changed) onRemote(null, false)
+      return changed
+    },
+    /** Is this project in an extra place now (on the hosted model until it stops)? */
+    isRemote: (slug) => upNow().has(slug) && Boolean(isRemote(slug)),
+    syncRemote,
     /** OLA-589, the Projects page: which of `slugs` have their computer on, and whether Ola is working in each now. */
     onNow: (slugs) => {
       const up = upNow()

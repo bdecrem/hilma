@@ -111,10 +111,18 @@ export interface Project {
 
 export type Role = 'owner' | 'member' | 'viewer'
 
+/** The hosted model a full machine offers instead of waiting (OLA-603): its provider and its name, as people read them. */
+export interface RemoteModel {
+  provider: string | null
+  model: string | null
+}
+
 export interface ProjectPayload {
   project: Project
   /** How many people are working on the machine right now, and how many it can take. Never who. */
   machine: { working: number; capacity: number }
+  /** OLA-603: set while this project runs on the hosted model, in one of the machine's extra places, until it next closes. */
+  remote?: RemoteModel
   things: Thing[]
   /** Everything else in the workspace, not shown as a thing (the first 50). */
   files?: FileEntry[]

@@ -1,7 +1,7 @@
 // The app: a project opens on its things; "Ask Ola" is a bar at the bottom that opens into a
 // drawer with the conversation; "What Ola has of yours" is one click from the header.
 // Routes are hash routes (#/ and #/files) so the front desk serves one page for every path.
-import type { Me, Problem, ProjectPayload, Role, SourceThing } from './lib/types.ts'
+import type { Me, Problem, ProjectPayload, RemoteModel, Role, SourceThing } from './lib/types.ts'
 import { createEffect, createResource, createSignal, For, onCleanup, onMount, Show } from 'solid-js'
 import { desk, DeskError, site } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
@@ -37,6 +37,16 @@ const STILL = new URLSearchParams(location.search).has('still')
 export const fullSentence = (capacity?: number) =>
   `Ola’s computer is running as many projects as it can at once${capacity ? ` (${capacity})` : ''}, so yours cannot open yet. It opens here by itself as soon as one closes; a project nobody has used for 30 minutes closes. You can leave this page open.`
 
+/** The hosted model in words: "Inkling 2 Small at Together AI", or what is known of the two. */
+export const remoteWords = (r: RemoteModel) => (r.model && r.provider ? `${r.model} at ${r.provider}` : (r.model ?? r.provider ?? 'a model outside Ola’s computer'))
+/** OLA-603: what the full machine offers instead of waiting, in one sentence (Bart: "offered to run remote OR wait"). */
+export const remoteOfferSentence = (r: RemoteModel) =>
+  `Or open it now on ${remoteWords(r)}. Your files stay on Ola’s computer; what you ask, and what Ola reads to answer, goes to ${r.provider ?? 'that company'} until this project next closes.`
+
+/** OLA-603: what the conversation says while the project runs on the hosted model. */
+export const remoteNote = (r: RemoteModel) =>
+  `This project is running on ${remoteWords(r)}, because Ola’s computer was full when it opened. Your files are on Ola’s computer. It goes back to Ola’s own model the next time it opens with a place free.`
+
 export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   const canRun = () => props.role !== 'viewer'
   const [route, setRoute] = createSignal<Route>(routeOf(location.hash))
@@ -62,18 +72,50 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // every 10 s, and opens the project by itself once a place frees (the front desk starts it on the
   // next ask). The conversation's "Lost the connection" gives way to the same sentence.
   const [full, setFull] = createSignal<string | null>(null)
+  // OLA-603: what the full machine offers instead of waiting, the person's choice to wait (for this
+  // visit to the page), and the yes under way.
+  const [offer, setOffer] = createSignal<RemoteModel | null>(null)
+  const [waitChosen, setWaitChosen] = createSignal(false)
+  const [goingRemote, setGoingRemote] = createSignal(false)
+  const [remoteProblem, setRemoteProblem] = createSignal<string | null>(null)
+  let wakeLoop: (() => void) | null = null
   // A project that could not be loaded. Kept apart from the resource: Solid throws an errored
   // resource on every read, which froze the page on "Opening your project…" (OLA-299).
   const [loadProblem, setLoadProblem] = createSignal<Problem | null>(null)
   let left = false
   onCleanup(() => (left = true))
-  const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+  // A wait the page can cut short (the person said yes to the offer: ask again now).
+  const sleep = (ms: number) =>
+    new Promise<void>((r) => {
+      const t = setTimeout(done, ms)
+      function done() {
+        clearTimeout(t)
+        if (wakeLoop === done) wakeLoop = null
+        r()
+      }
+      wakeLoop = done
+    })
+  const runRemote = async () => {
+    if (goingRemote()) return
+    setGoingRemote(true)
+    setRemoteProblem(null)
+    try {
+      await desk.runRemote()
+      setOffer(null)
+    } catch (e) {
+      setRemoteProblem(e instanceof DeskError ? e.problem.text : 'That did not work. Your project still opens here by itself as soon as one closes.')
+    } finally {
+      setGoingRemote(false)
+      wakeLoop?.()
+    }
+  }
   const [project, { refetch }] = createResource<ProjectPayload | undefined>(async (_, info) => {
     for (let tries = 0; !left; tries++) {
       try {
         const p = await desk.project()
         setWaking(false)
         setFull(null)
+        setOffer(null)
         ola.setHeld(null)
         setLoadProblem(null)
         return p
@@ -81,6 +123,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
         const d = e instanceof DeskError && e.status === 503 ? (e.problem.detail ?? '') : ''
         if (/machine_busy/.test(d)) {
           const sentence = fullSentence(props.me.machine?.capacity)
+          const r = (e as DeskError).body as { remote?: RemoteModel } | null
+          setOffer(r?.remote && typeof r.remote === 'object' ? { provider: r.remote.provider ?? null, model: r.remote.model ?? null } : null)
           setWaking(false)
           setFull(sentence)
           ola.setHeld(sentence)
@@ -345,6 +389,29 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
     )
   }
 
+  // OLA-603: under the full machine's sentence, the choice: the hosted model now, or wait. "Wait"
+  // only puts the offer away; the page was waiting all along and opens the project by itself.
+  const FullOffer = () => (
+    <Show when={full() && offer() && canRun()}>
+      <div class="full-offer">
+        <Show when={!waitChosen()} fallback={<p class="full-offer-note">Waiting for a place. This page opens your project by itself.</p>}>
+          <p>{remoteOfferSentence(offer()!)}</p>
+          <div class="full-offer-actions">
+            <button type="button" class="primary-button" disabled={goingRemote()} onClick={runRemote}>
+              {goingRemote() ? 'Opening…' : `Open on ${offer()!.provider ?? 'the outside model'}`}
+            </button>
+            <button type="button" class="ghost-button" disabled={goingRemote()} onClick={() => setWaitChosen(true)}>
+              Wait
+            </button>
+          </div>
+        </Show>
+        <Show when={remoteProblem()}>
+          <p class="full-offer-note" role="alert">{remoteProblem()}</p>
+        </Show>
+      </div>
+    </Show>
+  )
+
   // A thing Ola made, opened by its file: its own card, as on the page of things.
   const viewThing = () => madeThings().find((t) => t.file === viewing())
   const ViewActions = () => (
@@ -360,7 +427,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
   // What Ola made, its sources and the project's other files: the page of things (a viewer's and
   // a phone's), or the "Made by Ola" panel on a laptop.
   const MadeContent = () => (
-    <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p></Show>}>
+    <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p><Show when={!docked() && !drawer()}>{FullOffer()}</Show></Show>}>
       <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={<EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
         <div class="made" classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
           {/* What Ola made, by kind: pages, charts and images, tables, documents. */}
@@ -624,7 +691,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void }) {
           </Show>
       </div>
 
-      <Drawer ola={ola} open={drawer()} onClose={closeDrawer} onAddFiles={addFiles} onFiles={showFiles} draft={draft()} setDraft={setDraft} inputRef={(el) => (drawerInput = el)} />
+      <Drawer ola={ola} open={drawer()} onClose={closeDrawer} onAddFiles={addFiles} onFiles={showFiles} draft={draft()} setDraft={setDraft} inputRef={(el) => (drawerInput = el)} heldMore={FullOffer} note={project()?.remote ? remoteNote(project()!.remote!) : null} />
       <ApprovalSheet ola={ola} provider={props.me.policy.searchProvider} />
       <PublishSheet page={publishing()} status={siteStatus()} onClose={() => setPublishing(null)} onChanged={() => void refetchSite()} />
 

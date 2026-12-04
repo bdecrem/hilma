@@ -334,6 +334,38 @@ code {
   max-width: 36em;
   line-height: 1.5;
 }
+/* OLA-603: under that sentence, the choice between the hosted model now and waiting. */
+.full-offer {
+  max-width: 36em;
+  color: var(--ink);
+  line-height: 1.5;
+  font-size: 16px;
+  padding-bottom: var(--s5);
+}
+.full-offer p {
+  margin: 0 0 var(--s3);
+}
+.full-offer-actions {
+  display: flex;
+  gap: var(--s3);
+  flex-wrap: wrap;
+}
+.full-offer-note {
+  color: var(--ink-2);
+}
+.banner .full-offer {
+  padding: var(--s3) 0 0;
+  max-width: none;
+  font-size: inherit;
+}
+.drawer-note {
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0;
+  padding: var(--s3) var(--s5);
+  border-bottom: 1px solid var(--rule);
+}
 .page-problem {
   max-width: 700px;
   margin: var(--s4) auto;

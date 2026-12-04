@@ -1058,6 +1058,41 @@ test('Fallback to Claude: overlapping requests cannot run past the month ceiling
   }
 })
 
+test('OLA-603, a project in an extra place: its everyday requests go to the hosted model while its grant says remote, and to the everyday model before and after', async () => {
+  const up = await fakeUpstream()
+  const hostedUp = await fakeUpstream()
+  const dir = mkdtempSync(path.join(TMP, 'remote-'))
+  const grants = path.join(dir, 'gateway-hosted')
+  writeGrants(grants, {})
+  const HKEY = `hosted-key-${tok()}`
+  const k = { one: tok(), two: tok() }
+  const env = { ...baseEnv(up.url), GATEWAY_TOKENS: `ws-one:${k.one},ws-two:${k.two}`, HOSTED_BASE_URL: hostedUp.url, HOSTED_API_KEY: HKEY, HOSTED_MODEL: 'Big/Open-Model-1', HOSTED_PROVIDER: 'Made-up Cloud', GATEWAY_HOSTED_FILE: grants, GATEWAY_HOSTED_PRICES: 'in=1000,out=1000' }
+  const g = await gateway(env)
+  try {
+    assert.equal((await call(g, k.one, chat({ tag: 'r0' }))).status, 200)
+    assert.deepEqual([up.st.seen.length, hostedUp.st.seen.length], [1, 0], 'before the yes, the everyday model answers')
+    writeGrants(grants, { 'ws-one': { cap_micro_usd: 5000, remote: true } })
+    await waitFor(() => g.lines.some((l) => l.includes('"event":"hosted_grants"') && l.includes('"callers":1')), 5000, 'the hosted grants reload')
+    const r = await call(g, k.one, chat({ tag: 'r1', usage: [1, 0] }))
+    assert.equal(r.status, 200)
+    assert.deepEqual([up.st.seen.length, hostedUp.st.seen.length], [1, 1], 'in an extra place, the hosted model answers a request for the everyday model')
+    assert.equal(hostedUp.st.seen.at(-1).model, 'Big/Open-Model-1')
+    assert.equal(hostedUp.st.seen.at(-1).auth, `Bearer ${HKEY}`)
+    await waitFor(() => g.lines.some((l) => l.includes('"remote":true')), 3000, 'the log line that says the request was served for an extra place')
+    // Another project is untouched, and the month's ceiling holds for the one in the extra place.
+    assert.equal((await call(g, k.two, chat({ tag: 'r2' }))).status, 200)
+    assert.deepEqual([up.st.seen.length, hostedUp.st.seen.length], [2, 1])
+    assert.equal((await call(g, k.one, null, { method: 'GET', path: '/v1/usage' })).json.hosted_month.cost_micro_usd, 1000, 'the request is not on the project’s hosted month')
+    // The project stopped: the front desk takes the entry back, and the everyday model answers again.
+    writeGrants(grants, {})
+    await waitFor(() => g.lines.filter((l) => l.includes('"event":"hosted_grants"') && l.includes('"callers":0')).length >= 2, 5000, 'the hosted grants reload, empty again')
+    assert.equal((await call(g, k.one, chat({ tag: 'r3' }))).status, 200)
+    assert.deepEqual([up.st.seen.length, hostedUp.st.seen.length], [3, 1], 'after the stop, the everyday model answers')
+  } finally {
+    await g.stop()
+  }
+})
+
 test('the hosted open model: refused unless granted; its own upstream, key and model id; the month ceiling holds', async () => {
   const up = await fakeUpstream()
   const hostedUp = await fakeUpstream()

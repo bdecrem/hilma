@@ -2,6 +2,7 @@
 // A request, then the run in plain-word steps (details on request), then the answer. Approvals,
 // errors and a lost connection are said out loud, never swallowed.
 import { createEffect, createResource, createSignal, For, on, onCleanup, Show } from 'solid-js'
+import type { JSX } from 'solid-js'
 import type { Ola } from '../lib/ola.ts'
 import type { CompareInfo, CompareResultLine, Fallback, Problem, Step, Turn } from '../lib/types.ts'
 import { runSummary, stepVerb } from '../lib/conversation.ts'
@@ -18,7 +19,7 @@ import { CompareLine, CompareSheet } from './Compare.tsx'
 
 // Requests that work in any project, empty or not: nothing here names a file the person may not have.
 
-export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; onAddFiles: () => void; onFiles: () => void; draft: string; setDraft: (s: string) => void; inputRef?: (el: HTMLTextAreaElement) => void }) {
+export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; onAddFiles: () => void; onFiles: () => void; draft: string; setDraft: (s: string) => void; inputRef?: (el: HTMLTextAreaElement) => void; heldMore?: () => JSX.Element; note?: string | null }) {
   const s = () => props.ola.state
   // OLA-598: a turn from an older session is never the conversation's running one.
   const here = (t: Turn) => !t.session || t.session === s().sessionID
@@ -263,12 +264,20 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
         </button>
       </header>
 
-      <Show when={s().connection === 'lost'}>
+      {/* A full machine (held) says so at once, with what it offers instead of waiting (OLA-603); a lost connection after its 5 s. */}
+      <Show when={s().connection === 'lost' || s().held}>
         <div class="banner banner-lost" role="alert">
           <Show when={s().held} fallback={<><strong>Lost the connection to Ola’s computer.</strong> Trying again. Work already started keeps going there; this page catches up when the connection is back.</>}>
             {(h) => h()}
           </Show>
+          <Show when={s().held}>{props.heldMore?.()}</Show>
         </div>
+      </Show>
+      {/* OLA-603: the project runs on the hosted model until it next closes. */}
+      <Show when={props.note}>
+        <p class="drawer-note" role="note">
+          {props.note}
+        </p>
       </Show>
       <Show when={s().problem}>{(p) => <ProblemBox problem={p()} role="alert" />}</Show>
 

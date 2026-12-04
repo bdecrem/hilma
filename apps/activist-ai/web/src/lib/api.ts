@@ -11,10 +11,13 @@ import type { ActivityRow } from './activity.ts'
 export class DeskError extends Error {
   problem: Problem
   status: number
-  constructor(problem: Problem, status: number) {
+  /** The reply's own JSON, when it had one (OLA-603: a full machine's reply carries what it offers). */
+  body: unknown
+  constructor(problem: Problem, status: number, body: unknown = null) {
     super(problem.text)
     this.problem = problem
     this.status = status
+    this.body = body
   }
 }
 
@@ -45,7 +48,7 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
   if (res.status === 401 && path !== '/api/me' && !path.startsWith('/api/auth/')) window.dispatchEvent(new Event('ola:signed-out'))
   if (!res.ok) {
     const text = typeof body?.message === 'string' ? body.message : res.status === 404 ? 'That is no longer there.' : 'Ola’s computer could not do that.'
-    throw new DeskError({ text, detail: `${res.status} ${body?.error ?? ''}`.trim() }, res.status)
+    throw new DeskError({ text, detail: `${res.status} ${body?.error ?? ''}`.trim() }, res.status, body)
   }
   return body as T
 }
@@ -60,6 +63,8 @@ export interface FrontDesk {
   me(): Promise<Me>
   signOut(): Promise<void>
   project(): Promise<ProjectPayload>
+  /** OLA-603: on a full machine, the person's yes to running this project on the hosted model until it next closes. */
+  runRemote(): Promise<{ ok: boolean; remote: boolean }>
   /** Admins: a new project, named; it opens at ?w=<slug>. */
   newProject(name: string): Promise<{ slug: string; name: string }>
   /** Runs the front desk stopped at the run ceiling in the last day, and why (the message to show). */
@@ -286,6 +291,7 @@ export const desk: FrontDesk = {
     await call('/api/signout', { method: 'POST' })
   },
   project: () => call<ProjectPayload>('/api/project'),
+  runRemote: () => post<{ ok: boolean; remote: boolean }>('/api/project/remote', {}),
   newProject: (name) => post<{ slug: string; name: string }>('/api/projects', { name }),
   runs: () => call<RunsPayload>('/api/runs'),
   files: async () => (await call<{ files: FileEntry[] }>('/api/files')).files,

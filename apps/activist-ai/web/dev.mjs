@@ -335,6 +335,9 @@ let pagePort = PORT
 const eventStreams = new Set()
 let eventOpens = 0
 let devFull = process.env.OLA_DEV_FULL === '1'
+const DEV_OFFER = process.env.OLA_DEV_FULL_OFFER === '1'
+const DEV_REMOTE = { provider: 'Together AI', model: 'Inkling 2 Small' }
+let devRemote = false
 let devFullSends = false
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url ?? '/', 'http://x')
@@ -355,7 +358,10 @@ const server = http.createServer(async (req, res) => {
     // conversation and a request hear 503, and /api/project says why. POST /__dev/full-sends?on=0|1.
     if (process.env.OLA_DEV_CONTROLS === '1' && p === '/__dev/full-sends' && req.method === 'POST') return ((devFullSends = url.searchParams.get('on') === '1'), json(res, 200, { fullSends: devFullSends }))
     if (devFullSends && (p === '/api/project' || (req.method === 'POST' && (p === '/oc/api/session' || /^\/oc\/api\/session\/[^/]+\/prompt$/.test(p))))) return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.' })
-    if (devFull && (p === '/api/project' || p === '/oc/api/event' || (req.method === 'POST' && (p === '/oc/api/session' || /^\/oc\/api\/session\/[^/]+\/prompt$/.test(p))))) return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.' })
+    // OLA-603: the full machine's offer of the hosted model (OLA_DEV_FULL_OFFER=1), and the person's
+    // yes: the project opens, marked as running on it (server.mjs /api/project/remote).
+    if (devFull && DEV_OFFER && p === '/api/project/remote' && req.method === 'POST') return ((devFull = false), (devRemote = true), json(res, 200, { ok: true, remote: true }))
+    if (devFull && (p === '/api/project' || p === '/oc/api/event' || (req.method === 'POST' && (p === '/oc/api/session' || /^\/oc\/api\/session\/[^/]+\/prompt$/.test(p))))) return json(res, 503, { error: 'machine_busy', message: 'Ola’s computer is running as many projects as it can just now. Try again in a few minutes.', ...(DEV_OFFER && p === '/api/project' ? { remote: DEV_REMOTE } : {}) })
     if (p === '/oc/api/event') (eventStreams.add(res), (eventOpens += 1), res.on('close', () => eventStreams.delete(res)))
     if (p.startsWith('/oc/')) return await proxy(req, res, p.slice(3), url.search)
     // Fallback to Claude, stood in for (server/claude-standin.mjs; the real one is the front desk's).
@@ -380,7 +386,7 @@ const server = http.createServer(async (req, res) => {
       const r = req.method === 'POST' ? await devFaults.mark(devWs, devPerson, body) : devFaults.unmark(devWs, devPerson, body)
       return json(res, r.status, r.body)
     }
-    if (p === '/api/project' && req.method === 'GET') return json(res, 200, await projectPayload(files))
+    if (p === '/api/project' && req.method === 'GET') return json(res, 200, { ...(await projectPayload(files)), ...(devRemote ? { remote: DEV_REMOTE } : {}) })
     if (p === '/api/site' && req.method === 'GET') return json(res, 200, { published: devSites.status('dev-project'), canPublish: devRole === 'owner', configured: true, origin: fakeVercel.origin, acceptableUse: ACCEPTABLE_USE })
     if (p.startsWith('/api/site/')) {
       if (devRole !== 'owner') return json(res, 403, { error: 'owner_only', message: 'Only the project’s owner can publish its pages, or take them down.' })
