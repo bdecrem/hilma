@@ -364,7 +364,7 @@ export function makeFrontDesk(cfg = config()) {
           const t = await claude.turns(row, root.id, { wake: false }).catch(() => null)
           if (t?.status === 200) claudeRuns[root.id] = t.body
         }
-        fs.writeFileSync(lookPath(slug), JSON.stringify({ at: Date.now(), project: { things: made, files: otherFiles(entries, made), otherTotal: otherCount(entries, made), filesUploaded: entries.filter((f) => f.origin === 'uploaded').length }, oc, claude: claudeRuns }), { mode: 0o600 })
+        fs.writeFileSync(lookPath(slug), JSON.stringify({ at: Date.now(), project: { things: made, files: otherFiles(entries, made), otherTotal: otherCount(entries, made), filesUploaded: entries.filter((f) => f.origin === 'uploaded').length }, files: { files: entries.slice(0, MAX_LISTED), ...(entries.length > MAX_LISTED ? { more: entries.length - MAX_LISTED } : {}) }, oc, claude: claudeRuns }), { mode: 0o600 })
       } catch (e) {
         look.drop(slug)
         log(`${slug}: nothing kept to show while it is off (${e?.message ?? e})`)
@@ -1054,6 +1054,11 @@ export function makeFrontDesk(cfg = config()) {
       }
     }
 
+    // The list of files, to a page that only looks while the computer is off: as it was at the stop.
+    if (p === '/api/files' && req.method === 'GET') {
+      const kept = look.of(req, ws.slug)
+      if (kept?.files) return json(res, 200, kept.files)
+    }
     // Every other route runs at least one `container exec`: one transfer slot each.
     const upload = p === '/api/files' && req.method === 'POST'
     let slot = null
