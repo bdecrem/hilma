@@ -1,3 +1,5 @@
+import BartWasHere from './BartWasHere';
+
 const BUILT_ON = '4 December 2026';
 
 // Layout math (portrait phone, 390 wide): one centred column, max 36ch.
@@ -41,6 +43,7 @@ export default function HelloWorld2Page() {
       }}
     >
       <style dangerouslySetInnerHTML={{ __html: css }} />
+      <BartWasHere />
       <p
         style={{
           margin: '0 0 1.25rem',
