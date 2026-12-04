@@ -124,6 +124,11 @@ button{background:none;border:0;cursor:pointer}
 .live{font-size:12.5px;color:var(--live);display:inline-flex;align-items:center;gap:5px}
 .live:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--live)}
 
+.ph{display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin:4px 2px 8px}.ph span{text-transform:none;letter-spacing:0;font-weight:450}
+.tn{font-weight:550;font-family:var(--mono);font-size:13px}.dl{width:28px;height:28px;border-radius:7px;border:1px solid var(--line);color:var(--ink-2)}.dl:hover{background:var(--sunk)}
+.track{height:4px;border-radius:2px;background:var(--sunk);overflow:hidden}.track i{display:block;height:100%;background:var(--run)}
+.feed{list-style:none;padding:0 2px}.feed li{display:grid;grid-template-columns:62px 1fr;gap:8px;font-size:14px;color:var(--ink-2);padding:9px 0;border-top:1px solid var(--line)}.feed li:first-child{border:0}.feed b{color:var(--ink);font-weight:550}.when{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.tab{font:inherit}
 /* toasts */
 .palette{position:fixed;inset:0;background:rgba(24,24,27,.28);display:none;align-items:flex-start;justify-content:center;padding-top:14vh;z-index:9}
 .palette.on{display:flex}
@@ -177,7 +182,7 @@ button{background:none;border:0;cursor:pointer}
   <aside class="rail">
     <div class="brand">Ola<i>,</i></div>
     <button class="cmd" onclick="pal(1)"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>Search or ask<kbd>⌘K</kbd></button>
-    <a class="item"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="11" height="11" rx="2"/><path d="M5.5 10V8M8 10V6M10.5 10V7"/></svg>Everything Ola made<span class="n">23</span></a>
+    <a class="item"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="11" height="11" rx="2"/><path d="M5.5 10V8M8 10V6M10.5 10V7"/></svg>All artifacts<span class="n">23</span></a>
     <div class="sect">Projects</div>
     <a class="item on"><span class="dot run"></span>Tenant survey</a>
     <a class="item" style="color:var(--ink-3)"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>New project</a>
@@ -225,7 +230,7 @@ button{background:none;border:0;cursor:pointer}
               <li>Turnout is low: 47% voted in the last local election, 18% went to a public meeting.</li>
             </ul>
           </div>
-          <div class="made" onclick="show('made')">
+          <div class="made" onclick="show('art')">
             <div class="thumb"><svg width="40" height="26" viewBox="0 0 40 26"><g style="fill:var(--chart-a)"><rect x="3" y="14" width="4" height="12"/><rect x="11" y="6" width="4" height="20"/><rect x="19" y="2" width="4" height="24"/><rect x="27" y="10" width="4" height="16"/></g><g style="fill:var(--chart-b)"><rect x="7" y="10" width="4" height="16"/><rect x="15" y="4" width="4" height="22"/><rect x="23" y="12" width="4" height="14"/><rect x="31" y="20" width="4" height="6"/></g></svg></div>
             <div><div class="nm">Trust, local vs national</div><div class="meta">Chart · PNG, SVG and the numbers as CSV</div></div>
             <span class="go">Open →</span>
@@ -259,8 +264,8 @@ button{background:none;border:0;cursor:pointer}
   </main>
 
   <aside class="side">
-    <div class="tabs"><span class="tab on">Made<span class="n">6</span></span><span class="tab">Files<span class="n">14</span></span><span class="tab">Data</span><span class="tab">Jobs</span></div>
-    <div class="pane">
+    <div class="tabs"><button class="tab on" data-t="art">Artifacts<span class="n">5</span></button><button class="tab" data-t="data">Data<span class="n">7</span></button><button class="tab" data-t="act">Activity</button></div>
+    <div class="pane" data-p="art">
       <div class="card">
         <div class="hd">Trust, local vs national<span>1:19 pm</span></div>
         <div class="pv">
@@ -284,18 +289,47 @@ button{background:none;border:0;cursor:pointer}
       </div>
       <div class="card">
         <div class="row"><span class="ext">XLSX</span>survey-by-neighborhood<span class="meta">now</span></div>
-        <div class="row"><span class="ext">CSV</span>trust-local-vs-national<span class="meta">3m</span></div>
         <div class="row"><span class="ext">DOCX</span>testimony-draft-v2<span class="meta">2d</span></div>
         <div class="row"><span class="ext">DOCX</span>press-note-draft<span class="meta">4d</span></div>
       </div>
     </div>
+    <div class="pane" data-p="data" hidden>
+      <div class="ph">From you<span>4 files</span></div>
+      <div class="card">
+        <div class="row"><span class="ext">XLSX</span>survey.xlsx<span class="meta">Maya · Mon</span></div>
+        <div class="row"><span class="ext">PDF</span>council-minutes-oct.pdf<span class="meta">You · Nov 28</span></div>
+        <div class="row"><span class="ext">PDF</span>lease-template.pdf<span class="meta">You · Nov 21</span></div>
+        <div class="row"><span class="ext">JPG</span>flyer-photo.jpg<span class="meta">Maya · Nov 20</span></div>
+      </div>
+      <div class="ph">Database<span>Download any table</span></div>
+      <div class="card">
+        <div class="row"><b class="tn">survey_answers</b><span class="meta">412 rows</span><button class="dl">↓</button></div>
+        <div class="row"><b class="tn">by_neighborhood</b><span class="meta">6 rows</span><button class="dl">↓</button></div>
+        <div class="row"><b class="tn">council_votes</b><span class="meta">38 rows</span><button class="dl">↓</button></div>
+      </div>
+      <button class="btn" style="width:100%;justify-content:center">+ Add files</button>
+    </div>
+    <div class="pane" data-p="act" hidden>
+      <div class="card run">
+        <div class="hd"><span class="dot run"></span>Pulling the eviction date from 300 court filings<span>212 of 300</span></div>
+        <div class="pv" style="padding:10px 12px"><div class="track"><i style="width:71%"></i></div><div style="font-size:13px;color:var(--ink-3);margin-top:6px">Keeps going when you close this page · about 20 min left</div></div>
+      </div>
+      <ol class="feed">
+        <li><span class="when">1:22 pm</span><span><b>You</b> asked for a handout for Thursday</span></li>
+        <li><span class="when">1:19 pm</span><span><b>Ola</b> made the chart “Trust, local vs national”</span></li>
+        <li><span class="when">1:19 pm</span><span><b>Ola</b> read 412 rows of survey.xlsx</span></li>
+        <li><span class="when">Mon</span><span><b>Maya</b> added survey.xlsx</span></li>
+        <li><span class="when">Nov 28</span><span><b>Ola</b> downloaded the October council minutes</span></li>
+        <li><span class="when">Nov 21</span><span><b>You</b> started the project</span></li>
+      </ol>
+    </div>
   </aside>
 
   <nav class="mtabs">
-    <button class="on" onclick="show('chat')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4z"/></svg>Chat</button>
-    <button onclick="show('made')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>Made</button>
-    <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>Files</button>
-    <button><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Jobs</button>
+    <button class="on" data-m="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4z"/></svg>Chat</button>
+    <button data-m="art"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>Artifacts</button>
+    <button data-m="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</button>
+    <button data-m="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Activity</button>
   </nav>
 </div>
 
@@ -319,7 +353,10 @@ button{background:none;border:0;cursor:pointer}
 </div>
 
 <script>
-function show(v){const a=document.getElementById('app');a.dataset.v=v;document.querySelectorAll('.mtabs button').forEach((b,i)=>b.classList.toggle('on',(v==='chat'&&i===0)||(v==='made'&&i===1)))}
+function tab(t){document.querySelectorAll('.side .tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));document.querySelectorAll('.side .pane').forEach(p=>p.hidden=p.dataset.p!==t)}
+function show(v){const a=document.getElementById('app');a.dataset.v=v==='chat'?'chat':'made';if(v!=='chat')tab(v);document.querySelectorAll('.mtabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===v))}
+document.querySelectorAll('.side .tab').forEach(b=>b.onclick=()=>tab(b.dataset.t))
+document.querySelectorAll('.mtabs button').forEach(b=>b.onclick=()=>show(b.dataset.m))
 function pal(on){document.getElementById('pal').classList.toggle('on',!!on);if(on)document.querySelector('.pal input').focus()}
 addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();pal(1)}if(e.key==='Escape')pal(0)})
 function sett(on){document.getElementById('sett').classList.toggle('on',!!on)}
