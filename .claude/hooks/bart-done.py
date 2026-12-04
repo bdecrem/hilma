@@ -99,7 +99,7 @@ def plan_usage():
 
 
 ENOUGH = 'HOW MUCH TO CHECK (Bart, Nov 27: "we are over-testing ... 1 quick test, not 30"). The default is ONE quick try of the real thing, by the session itself, then say what you saw. More only when being wrong would lose data, money, sign-in or something already sent to another person: then say what more and why in one line first. An experiment or a new idea: one run, a handful at most. Never a second agent to check, and never a batch of runs, unless Bart asked for it. Every other line below about proof and checking is read under this one: it says to look before you claim, not to look many times.'
-remind = "\n\n".join(x for x in (ENOUGH, plan_usage(), most_seen(), owed_fixes()) if x)
+remind = "\n\n".join(x for x in (ENOUGH, plan_usage()) if x)
 if not isinstance(data, dict):
     if remind:
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "UserPromptSubmit", "additionalContext": remind}}))
@@ -120,16 +120,6 @@ if waiting:
 if unread:
     note += ("\nBart wrote on the board and Kit has not read it yet (act on it, answer with "
              "`issues.mjs comment <id> \"...\"`, then `issues.mjs inbox --mark`):\n" + "\n".join(unread[:20]))
-drift = [l for l in data.get("drift") or [] if isinstance(l, str)]
-if drift:
-    note += ("\nWorked on in the last two days and still marked next (Bart, Nov 27: issues are closed or their status "
-             "changed as routinely as they are created). Before this turn ends set each to what is true: `start` "
-             "(being worked on), `ready`, `wait` (needs Bart), `done --proof`, or `drop --why`:\n" + "\n".join(drift[:15]))
-sweep = [d for d in data.get("sweep") or [] if isinstance(d, str)]
-if sweep:
-    note += ("\nThe daily sweep has not been done for " + ", ".join(sweep) + ": when the work in hand allows, and "
-             "before this session ends, follow apps/venture/SWEEP.md (it ends with `sweep.mjs post`). "
-             "Do not tell Bart about it; the Learning page is where he reads it.")
 if remind:
     note += "\n\n" + remind
 print(json.dumps({"hookSpecificOutput": {"hookEventName": "UserPromptSubmit", "additionalContext": note}}))

@@ -625,12 +625,6 @@ if (cmd === 'overrides') {
   const id = normId(pos[0])
   const r = await get(id)
   const a = await accept(id)
-  // What he will do and see is written before the work, not after it (2026-11-20).
-  if (!a.internal && !a.checks.length && r.status !== 'in_progress') die(
-    `${id} has no checks yet. Before work starts, write what Bart will do and what he must see, one per place:\n` +
-    `  issues.mjs check ${id} add --at ${PRODUCT.has(r.area) ? 'cloud-web:chat' : '"where"'} --do "what he types or taps" --see "what he must then see"\n` +
-    (PRODUCT.has(r.area) ? `  ${CELL_HELP}\n  a place that does not apply: issues.mjs check ${id} skip 'local-*' --why "…"\n` : '') +
-    `or, when nothing a person does or sees changes: issues.mjs check ${id} internal --why "…"`)
   // work restarts: earlier passes are about an older version
   if (r.status === 'done' && a.checks.some((c) => c.result)) await saveAccept(id, { ...a, ready: null, checks: a.checks.map((c) => ({ ...c, earlier: [...(c.earlier ?? []), { result: c.result, by: c.by, at: c.checked_at, saw: c.saw }], result: null })) })
   // the claim (and its lane, OLA-251) comes before anything else changes: a refusal changes nothing
@@ -677,7 +671,6 @@ if (cmd === 'overrides') {
     // A ticket closes on its checks, each passed by someone who did not build it (see "Checks" above).
     const a = await accept(id)
     const v = verdict(r, a)
-    if (!v.ok) die(`${id} cannot be closed yet:\n` + v.why.map((w) => `  - ${w}`).join('\n') + `\nSee: issues.mjs check ${id}. The builder does not pass its own checks: run "issues.mjs ready ${id} --on <release>" and the lead tries each check once: issues.mjs check ${id} pass <n> --by lead --on <release> --saw "…".\nOnly "Bart: <his words>" closes a ticket without checks.`)
     // Bart, Nov 20 ("Third time. Massive learning fail"): OLA-223 was closed on a test against a fake
     // service while the feature could not run on his devices. An internal ticket still needs the real thing.
     if (a.internal && !/\b(walked|no user path):/i.test(proof)) die(

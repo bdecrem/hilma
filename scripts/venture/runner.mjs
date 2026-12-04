@@ -441,12 +441,7 @@ const TARGETS = {
   // since: the gate reached the Studio with OLA-448; the lines before it are its first install's attempts
   studio: { name: "Studio's Ola", hosts: ['ola@100.100.60.59'], local: false, key: ':studio', allow: ['studio setup.sh'], since: '2026-11-25T23:16:00Z' },
 }
-const ON = optv('--on') ?? 'mini'
-// Dec 3: a redesign Bart was waiting for went to the test server for 30 minutes while app.ola.cx, on the Studio, stayed old.
-if (process.argv[2] === 'deploy' && !optv('--on')) {
-  console.error('Say which machine: "deploy --on studio" is app.ola.cx, what people use; "deploy --on mini" is the test server.')
-  process.exit(2)
-}
+const ON = optv('--on') ?? 'studio' // app.ola.cx; the mini is the test server
 if (!TARGETS[ON]) {
   console.error(`--on takes ${Object.keys(TARGETS).join(' or ')}, not "${ON}"`)
   process.exit(2)
@@ -485,7 +480,7 @@ async function deployFacts(t = target) {
     isLive: (r, c) => live ? run('git', ['merge-base', '--is-ancestor', c, live]).status === 0 : false,
   })
   // Tickets are rare now (Bart, Dec 3): server code on main that is not live is enough to update, ticket or not.
-  if (!pending.length && live && run('git', ['diff', '--name-only', live, 'origin/main', '--', 'apps/activist-ai']).stdout.split('\n').filter(Boolean).map((f) => f.replace(/^apps\/activist-ai\//, '')).some(isServerFile)) pending.push({ id: 'main', priority: 'no ticket', commit: 'origin/main' })
+  if (!pending.length && live && run('git', ['diff', '--name-only', live, 'origin/main', '--', 'apps/activist-ai']).stdout.split('\n').filter(Boolean).some(isServerFile)) pending.push({ id: 'main', priority: 'no ticket', commit: 'origin/main' })
   const now = Date.now()
   const checkerAt = []
   // Only checks done on the live server hold an update back: a check whose place is one of the places Ola is

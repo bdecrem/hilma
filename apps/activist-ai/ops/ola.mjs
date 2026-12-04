@@ -784,6 +784,15 @@ async function deploy(ref, { unsigned = false, check = false, all = false, base 
   // OLA-464: an ordinary update runs light (quick tests in place of the long suites); a big change,
   // --full, --all and every check (the automatic checks among them) run the suites in full.
   const pick = check || process.argv.includes('--full') ? planned : quickForm(planned, changed)
+  // Bart, Dec 3: "Testing should be cut BY AT LEAST 80%. Fix it by removing rules." An update runs three quick suites;
+  // the rest (17 that ran every time, and the long ones) run at night (ola.mjs ci --night) and with --full.
+  if (!check && !process.argv.includes('--full')) {
+    const KEEP = ['web-unit', 'frontdesk-unit', 'gateway']
+    pick.skip = [...pick.skip, ...pick.run.filter((n) => !KEEP.includes(n)).map((name) => ({ name, why: 'runs at night and with --full' }))]
+    pick.run = pick.run.filter((n) => KEEP.includes(n))
+    pick.all = null
+    pick.why = Object.fromEntries(pick.run.map((n) => [n, pick.why?.[n] ?? 'its code changed']))
+  }
   if (pick.quick) say('an ordinary update: the long suites run in their quick form (--full, a big change and the automatic checks run them in full)')
   const since = baseCommit ? ` since ${baseCommit.slice(0, 12)}` : ''
   if (pick.all) say(`suites: all ${names.length} (${pick.all}${changed ? `; ${changed.length} file(s) changed${since}` : ''})`)
