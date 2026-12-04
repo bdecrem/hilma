@@ -119,6 +119,8 @@ export interface RemoteModel {
 
 export interface ProjectPayload {
   project: Project
+  /** The project's computer is off: this is what was kept when it stopped. */
+  off?: boolean
   /** How many people are working on the machine right now, and how many it can take. Never who. */
   machine: { working: number; capacity: number }
   /** OLA-603: set while this project runs on the hosted model, in one of the machine's extra places, until it next closes. */

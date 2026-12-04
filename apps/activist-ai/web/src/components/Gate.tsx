@@ -108,25 +108,10 @@ export function Gate() {
   )
   const onTimer = setInterval(() => me() && document.visibilityState === 'visible' && void askOn(), 4000)
   onCleanup(() => clearInterval(onTimer))
-  // A project turned off from its own page: the app is taken away first (every request it makes
-  // would turn the project on again), then the project is turned off.
-  const [off, setOff] = createSignal<string | null>(null)
-  const [offProblem, setOffProblem] = createSignal<string | null>(null)
+  // A project turned off (from its own page or the list): it stays open and readable, its computer off.
   const turnOff = async (slug: string) => {
-    const here = slug === workspace()
-    setOffProblem(null)
-    if (here) {
-      setOff(slug)
-      await new Promise((r) => setTimeout(r, 400))
-    }
     try {
       await projectsApi.off(slug)
-    } catch (e) {
-      if (here) {
-        setOff(null) // it is still on: the page comes back and says so
-        setOffProblem(e instanceof DeskError ? e.problem.text : 'Ola’s computer could not turn this project off just now. It is still on.')
-      }
-      throw e
     } finally {
       await askOn()
     }
@@ -172,29 +157,8 @@ export function Gate() {
       <Match when={me() && hash() === '#/account'}>
         <AccountView me={me()!} rail={rail} />
       </Match>
-      <Match when={me() && current() && off() === current()!.slug}>
-        <Shell rail={rail} current={current()!.slug}>
-          <div class="gate-head">
-            <h1 class="gate-title">{current()!.name}</h1>
-          </div>
-          <p class="gate-lede">This project is off. Your files and the conversation are kept on Ola’s computer, and nothing in it is running.</p>
-          <div>
-            <button type="button" class="primary-button" onClick={() => setOff(null)}>
-              Turn on
-            </button>
-          </div>
-        </Shell>
-      </Match>
       <Match when={me() && current()}>
         <Notices notices={me()!.notices} />
-        <Show when={offProblem()}>
-          <div class="notice-bar" role="alert">
-            <p>{offProblem()}</p>
-            <button type="button" class="ghost-button" onClick={() => setOffProblem(null)}>
-              Close
-            </button>
-          </div>
-        </Show>
         <App me={me()!} role={current()!.role} onSignOut={signOut} rail={rail} on={() => on.latest?.on.find((x) => x.slug === current()?.slug)} onTurnOff={() => turnOff(current()!.slug)} />
       </Match>
       <Match when={me()}>

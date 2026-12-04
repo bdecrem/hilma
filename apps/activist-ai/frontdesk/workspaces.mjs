@@ -39,7 +39,7 @@ export const ROOM_IDLE_MS = 5 * 60_000
 export const ceilingMessage = (minutes) =>
   `Ola stopped this after ${minutes >= 60 && minutes % 60 === 0 ? `${minutes / 60} hour${minutes === 60 ? '' : 's'}` : minutes < 1 ? `${Math.round(minutes * 60)} seconds` : `${Math.round(minutes * 10) / 10} minutes`}: that is the longest one request may run, so that no request can hold Ola’s computer for good. What it finished is in the folder. Ask again to carry on, in smaller steps.`
 
-export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCeilingMs = 120 * 60_000, cancelGraceMs = CANCEL_GRACE_MS, webModeOf = () => 'ask', onGoWeb = async () => {}, onPublishAsk = async () => {}, onPrompt = async (slug, sessionID, text) => text, onRunEnded = () => {}, comeBack = false, roomIdleMs = ROOM_IDLE_MS, wsRun = null, runningIds = () => ws.running().map((c) => (c.configuration?.id || c.id || '').slice(4)), isRemote = ws.isRemote, remoteMax = ws.REMOTE.max, onRemote = () => {} }) {
+export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCeilingMs = 120 * 60_000, cancelGraceMs = CANCEL_GRACE_MS, webModeOf = () => 'ask', onGoWeb = async () => {}, onPublishAsk = async () => {}, onPrompt = async (slug, sessionID, text) => text, onRunEnded = () => {}, comeBack = false, roomIdleMs = ROOM_IDLE_MS, wsRun = null, runningIds = () => ws.running().map((c) => (c.configuration?.id || c.id || '').slice(4)), isRemote = ws.isRemote, remoteMax = ws.REMOTE.max, onRemote = () => {}, beforeStop = async () => {}, onStarted = () => {} }) {
   // OLA-603 (Bart, Dec 3: "4 max on the inkmini. next two are offered to run remote OR wait"): when
   // the four places are in use, a person may say yes to running the project on the hosted model, in
   // one of the machine's two extra places (ws.mjs `start --remote`). `isRemote` reads ws.mjs's mark;
@@ -185,7 +185,7 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
           if ((wantRemote.get(slug) ?? 0) > Date.now()) return startRemote(slug, e)
           throw e
         })
-        .then(() => (wantRemote.delete(slug), (upCache.at = 0), syncRemote(slug), ready.set(slug, Date.now()), refused.delete(slug), back.note(slug)), (e) => (refused.set(slug, { e, at: Date.now() }), Promise.reject(e)))
+        .then(() => (wantRemote.delete(slug), (upCache.at = 0), syncRemote(slug), ready.set(slug, Date.now()), refused.delete(slug), back.note(slug), started(slug)), (e) => (refused.set(slug, { e, at: Date.now() }), Promise.reject(e)))
         .finally(() => starting.delete(slug))
       starting.set(slug, p)
     }
@@ -357,10 +357,19 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
   // Stopped here, the idle stop's way: its event stream does not wake it, the next request does.
   // `what` names the stop in a failure's log line: 'idle stop' for the idle stop, as before OLA-240
   // (frontdesk/test/hostile-active.mjs counts a stop attempt by that line).
+  // Before a stop, the server keeps what the page shows of the project (`beforeStop`, server.mjs
+  // "look"), so the project can be opened and read with its computer off (Bart, Dec 4). At most 12 s.
+  const started = (slug) => {
+    try {
+      onStarted(slug)
+    } catch {}
+  }
   function sleep(slug, said, what = 'idle stop') {
     asleep.add(slug)
-    reset(slug)
-    const p = run('stop', slug)
+    ready.delete(slug)
+    const kept = Promise.race([Promise.resolve().then(() => beforeStop(slug)).catch(() => {}), new Promise((r) => setTimeout(r, 12_000).unref?.())])
+    const p = kept
+      .then(() => (reset(slug), run('stop', slug)))
       .then(() => (back.gone(slug), (upCache.at = 0), syncRemote(slug), log(`${slug}: ${said}`)))
       .catch((e) => {
         asleep.delete(slug)
@@ -745,6 +754,11 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
      * OLA-589: a person turns their project's computer off. Stopped the idle stop's way: nothing is
      * deleted, and the project's next request turns it on again. False when it was already off.
      */
+    /** Its computer is not on (or is being stopped) and nothing is starting it. */
+    isOff: (slug) => stopping.has(slug) || (!starting.has(slug) && !upNow().has(slug)),
+    stateDir: (slug) => ws.paths(slug).dir,
+    /** One read from the workspace's opencode, as large as a page of a conversation can be. */
+    ocRead: (slug, pathname) => opencodeCall({ socketPath: ws.paths(slug).opencode, agent: agentFor(slug), authorization: authorization(slug) }, 'GET', pathname, undefined, { ms: 8000, max: 32 * 1024 * 1024 }),
     turnOff: async (slug, by = 'a person, from the Projects page') => {
       if (stopping.has(slug)) return stopping.get(slug).then(() => true)
       upCache.at = 0

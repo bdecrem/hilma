@@ -511,9 +511,10 @@ export function makeClaude({ db, cc, container, workspaces, runCeilingMs, log, m
   }
 
   /** GET /api/claude/turns?conversation=: the conversation's Claude runs, from their record in the VM. */
-  async function turns(ws, conv) {
+  async function turns(ws, conv, { wake = true } = {}) {
     if (typeof conv !== 'string' || !ID.test(conv)) return { status: 400, body: { error: 'bad_request' } }
-    await workspaces.ensureRunning(ws.slug)
+    // `wake: false`: read just before a stop (server.mjs "look"); starting it then would wait on that stop.
+    if (wake) await workspaces.ensureRunning(ws.slug)
     const text = await new Promise((resolve) => {
       const c = spawn(container, ['exec', `ola-${ws.slug}`, '/opt/ola/bin/ola-claude', 'log', conv], { stdio: ['ignore', 'pipe', 'ignore'] })
       let t = ''

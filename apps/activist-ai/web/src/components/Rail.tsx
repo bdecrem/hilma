@@ -272,8 +272,12 @@ function NewProject() {
   )
 }
 
-/** By the project's name: "On", with a dot that breathes. Pressed, it says what that means and turns the project off. */
-export function PowerPill(props: { on?: OnEntry; canTurnOff: boolean; onTurnOff: () => Promise<void> }) {
+/**
+ * By the project's name: its computer, "On" with a dot that breathes or "Off" in gray. Pressed, it says
+ * what that means and turns it off or on. Off is the usual state of a project just opened: it turns on
+ * by itself with the first request (Bart, Dec 4).
+ */
+export function PowerPill(props: { on?: OnEntry; off: boolean; waking: boolean; canTurnOff: boolean; onTurnOff: () => Promise<void>; onTurnOn: () => Promise<void> }) {
   const [open, setOpen] = createSignal(false)
   const [busy, setBusy] = createSignal(false)
   const [problem, setProblem] = createSignal<string | null>(null)
@@ -288,45 +292,70 @@ export function PowerPill(props: { on?: OnEntry; canTurnOff: boolean; onTurnOff:
   document.addEventListener('click', outside)
   window.addEventListener('keydown', onKey, true)
   onCleanup(() => (document.removeEventListener('click', outside), window.removeEventListener('keydown', onKey, true)))
-  const off = async () => {
+  const act = async (f: () => Promise<void>) => {
     setBusy(true)
     setProblem(null)
     try {
-      await props.onTurnOff()
+      await f()
+      setOpen(false)
     } catch (e) {
       setProblem(problemOf(e, 'Ola’s computer did not answer. Try again in a moment.').text)
+    } finally {
       setBusy(false)
     }
   }
+  const isOff = () => props.off || props.waking
+  const working = () => !isOff() && !!props.on?.working
   return (
-    <Show when={props.on}>
-      {(o) => (
-        <div class="power" ref={root}>
-          <button type="button" class="power-pill" aria-haspopup="dialog" aria-expanded={open()} aria-label={o().working ? 'This project is on, Ola is working' : 'This project is on'} onClick={() => setOpen(!open())}>
-            <span class="on-dot" classList={{ working: o().working }} aria-hidden="true" />
-            <span class="power-word">On</span>
-          </button>
-          <Show when={open()}>
-            <div class="power-pop" role="dialog" aria-label="This project’s computer">
+    <Show when={props.on || isOff()}>
+      <div class="power" ref={root}>
+        <button
+          type="button"
+          class="power-pill"
+          classList={{ off: isOff() }}
+          aria-haspopup="dialog"
+          aria-expanded={open()}
+          aria-label={props.waking ? 'This project’s computer is turning on' : isOff() ? 'This project’s computer is off' : working() ? 'This project is on, Ola is working' : 'This project is on'}
+          onClick={() => setOpen(!open())}
+        >
+          <span class="on-dot" classList={{ working: working(), off: props.off && !props.waking }} aria-hidden="true" />
+          <span class="power-word">{props.waking ? 'Turning on' : props.off ? 'Off' : 'On'}</span>
+        </button>
+        <Show when={open()}>
+          <div class="power-pop" role="dialog" aria-label="This project’s computer">
+            <Show
+              when={!isOff()}
+              fallback={
+                <>
+                  <p class="power-title">{props.waking ? 'This project’s computer is turning on' : 'This project’s computer is off'}</p>
+                  <p class="power-words">Your files and the conversation are here to read. It turns on by itself when you send a request or open a file.</p>
+                  <Show when={!props.waking}>
+                    <button type="button" class="ghost-button small" disabled={busy()} onClick={() => void act(props.onTurnOn)}>
+                      {busy() ? 'Turning on…' : 'Turn on now'}
+                    </button>
+                  </Show>
+                </>
+              }
+            >
               <p class="power-title">This project’s computer is on</p>
               <p class="power-words">
-                {o().working ? 'Ola is working in it now. Turning it off stops that work. ' : ''}
-                Off, it frees a place for someone else. Your files and the conversation stay, and it turns on again when you open it.
+                {working() ? 'Ola is working in it now. Turning it off stops that work. ' : ''}
+                Off, it frees a place for someone else. Your files and the conversation stay, and it turns on again with your next request.
               </p>
               <Show when={props.canTurnOff} fallback={<p class="power-words">You can read this project, so only its owner can turn it off.</p>}>
-                <button type="button" class="ghost-button small" disabled={busy()} onClick={() => void off()}>
+                <button type="button" class="ghost-button small" disabled={busy()} onClick={() => void act(props.onTurnOff)}>
                   {busy() ? 'Turning off…' : 'Turn off'}
                 </button>
               </Show>
-              <Show when={problem()}>
-                <p class="power-words rail-problem" role="alert">
-                  {problem()}
-                </p>
-              </Show>
-            </div>
-          </Show>
-        </div>
-      )}
+            </Show>
+            <Show when={problem()}>
+              <p class="power-words rail-problem" role="alert">
+                {problem()}
+              </p>
+            </Show>
+          </div>
+        </Show>
+      </div>
     </Show>
   )
 }

@@ -38,6 +38,7 @@ import { startFakeVercel } from './server/fake-vercel.mjs'
 const fixtureName = fixture.project.name
 // OLA_DEV_PROJECTS=1: more made-up projects on the Projects page, some with their computer on.
 const devMore = process.env.OLA_DEV_PROJECTS === '1' ? [{ slug: 'night-sky', name: 'Night sky', team: 'Dev', role: 'owner' }, { slug: 'city-builder', name: 'City builder', team: 'Dev', role: 'owner' }, { slug: 'reading-group', name: 'Reading group', team: 'Lina’s team', role: 'viewer' }] : []
+let devOffed = process.env.OLA_DEV_OFF === '1'
 const devOn = new Map(process.env.OLA_DEV_PROJECTS === '1' ? [['night-sky', false], ['city-builder', true], ['reading-group', false]] : [])
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
@@ -391,8 +392,14 @@ const server = http.createServer(async (req, res) => {
       const r = req.method === 'POST' ? await devFaults.mark(devWs, devPerson, body) : devFaults.unmark(devWs, devPerson, body)
       return json(res, r.status, r.body)
     }
-    if (p === '/api/project' && req.method === 'GET' && !devOn.has('dev')) devOn.set('dev', false) // opened: its computer is on (the dots, Turn off)
-    if (p === '/api/project' && req.method === 'GET') return json(res, 200, { ...(await projectPayload(files)), ...(devRemote ? { remote: DEV_REMOTE } : {}) })
+    // Its computer is off (turned off here, or OLA_DEV_OFF=1): the page's looks leave it off, as the
+    // app server does; a request sent or /api/project/wake turns it on.
+    const looksOff = devOffed && req.method === 'GET' && req.headers['x-ola-look'] === '1'
+    if (devOffed && (p === '/api/project/wake' || /^\/oc\/api\/session(\/[^/]+\/prompt)?$/.test(p)) && req.method === 'POST') (devOffed = false), devOn.set('dev', false)
+    if (p === '/api/project/wake' && req.method === 'POST') return setTimeout(() => json(res, 200, { ok: true }), 900)
+    if (looksOff && p === '/oc/api/event') return json(res, 503, { error: 'asleep' })
+    if (p === '/api/project' && req.method === 'GET' && !looksOff && !devOn.has('dev')) (devOffed = false), devOn.set('dev', false) // opened: its computer is on (the dots, Turn off)
+    if (p === '/api/project' && req.method === 'GET') return json(res, 200, { ...(await projectPayload(files)), ...(looksOff ? { off: true } : {}), ...(devRemote ? { remote: DEV_REMOTE } : {}) })
     if (p === '/api/site' && req.method === 'GET') return json(res, 200, { published: devSites.status('dev-project'), canPublish: devRole === 'owner', configured: true, origin: fakeVercel.origin, acceptableUse: ACCEPTABLE_USE })
     if (p.startsWith('/api/site/')) {
       if (devRole !== 'owner') return json(res, 403, { error: 'owner_only', message: 'Only the project’s owner can publish its pages, or take them down.' })
@@ -487,6 +494,7 @@ const server = http.createServer(async (req, res) => {
     if (p === '/api/admin/off' && req.method === 'POST') {
       let raw = ''
       for await (const c of req) raw += c
+      if (JSON.parse(raw || '{}').slug === 'dev') devOffed = true
       return json(res, 200, { ok: true, was: devOn.delete(JSON.parse(raw || '{}').slug) ? 'on' : 'off' })
     }
     // The Projects page's dots and "Turn off" (OLA-589), with OLA_DEV_PROJECTS=1: made-up projects, on or off in memory.
@@ -495,6 +503,7 @@ const server = http.createServer(async (req, res) => {
       let raw = ''
       for await (const c of req) raw += c
       const body = JSON.parse(raw || '{}')
+      if (body.slug === 'dev') devOffed = true
       return json(res, 200, { ok: true, was: devOn.delete(body.slug) ? 'on' : 'off' })
     }
     if (p === '/api/signout' && req.method === 'POST') return json(res, 200, { ok: true })

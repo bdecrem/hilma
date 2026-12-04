@@ -310,7 +310,8 @@ export function makeFrontDesk(cfg = config()) {
     // read "Not published" for `ola-publish status 2>&1 | tail -20` as "the page was never published").
     await workspaces.ocCall(slug, 'POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision: 'reject', message: parsed.statusBad ? `Not run: ${why}` : `Not published, and the person was not asked: ${why}` })
   }
-  const workspaces = makeWorkspaces({ db, keys, log, onRemote: () => hosted.writeGrants(), comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
+  let look = null
+  const workspaces = makeWorkspaces({ db, keys, log, beforeStop: (slug) => look?.save(slug), onStarted: (slug) => look?.drop(slug), onRemote: () => hosted.writeGrants(), comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
     madeBy?.ended(slug, sessionID, { interrupted: how !== 'succeeded' })
     // OLA-235: what went wrong in the turn, as labels (faults.mjs); never the request or the answer.
     const wsId = db.prepare('SELECT id FROM workspaces WHERE slug = ?').get(slug)?.id
@@ -320,6 +321,62 @@ export function makeFrontDesk(cfg = config()) {
   } })
   faults = makeFaults({ db, workspaces, log })
   examples = makeExamples({ workspaces, log })
+  // Looking at a project whose computer is off (Bart, Dec 4: "let a user jump into any project on
+  // their project list, and view the chat, but when they try to chat, THEN it turns on the virtual
+  // machine"). The conversation and the files live inside the project's computer, so just before a
+  // stop the app server keeps what the page shows when it opens: the things and files, the list of
+  // conversations, the newest page of the conversation, its Claude turns. It is one file in the
+  // project's own state folder (mode 600, removed with the project), dropped when the computer next
+  // starts, so it is never older than the last stop. The web page marks the reads it makes just to
+  // show the project (x-ola-look); those are answered from the file while the computer is off.
+  // Sending a request, opening a file, or POST /api/project/wake turns it on, as before. Other
+  // clients send no mark and wake the project by reading, as before.
+  const lookPath = (slug) => path.join(workspaces.stateDir(slug), 'look.json')
+  look = {
+    async save(slug) {
+      try {
+        const row = db.prepare('SELECT id, slug FROM workspaces WHERE slug = ?').get(slug)
+        if (!row) return
+        const entries = await fileEntries(row)
+        const made = await madeThings(row, entries)
+        const oc = {}
+        const claudeRuns = {}
+        const list = await workspaces.ocRead(slug, '/api/session?limit=100&order=desc')
+        if (list.status !== 200 || !list.json) throw new Error(`the conversations were not read (${list.status})`)
+        // One page of the list is all the page gets while the computer is off.
+        oc['/api/session'] = { ...list.json, cursor: {} }
+        const root = (list.json.data ?? []).filter((x) => !x.parentID).sort((a, b) => (b.time?.updated ?? 0) - (a.time?.updated ?? 0))[0]
+        if (root && /^[A-Za-z0-9_-]{1,80}$/.test(root.id)) {
+          for (const [key, q] of [['', ''], ['/message', '?limit=60&order=desc'], ['/permission', ''], ['/form', ''], ['/context', '']]) {
+            const r = await workspaces.ocRead(slug, `/api/session/${root.id}${key}${q}`)
+            if (r.status === 200 && r.json != null) oc[`/api/session/${root.id}${key}`] = r.json
+            else if (key === '/message') throw new Error(`the conversation was not read (${r.status})`)
+          }
+          const t = await claude.turns(row, root.id, { wake: false }).catch(() => null)
+          if (t?.status === 200) claudeRuns[root.id] = t.body
+        }
+        fs.writeFileSync(lookPath(slug), JSON.stringify({ at: Date.now(), project: { things: made, files: otherFiles(entries, made), otherTotal: otherCount(entries, made), filesUploaded: entries.filter((f) => f.origin === 'uploaded').length }, oc, claude: claudeRuns }), { mode: 0o600 })
+      } catch (e) {
+        look.drop(slug)
+        log(`${slug}: nothing kept to show while it is off (${e?.message ?? e})`)
+      }
+    },
+    drop(slug) {
+      try {
+        fs.rmSync(lookPath(slug), { force: true })
+      } catch {}
+    },
+    /** What was kept, when this request only looks and the project's computer is off. */
+    of(req, slug) {
+      if (req.method !== 'GET' || req.headers['x-ola-look'] !== '1' || !workspaces.isOff(slug)) return null
+      try {
+        return JSON.parse(fs.readFileSync(lookPath(slug), 'utf8'))
+      } catch {
+        return null
+      }
+    },
+  }
+  const OFF = { error: 'off', message: 'This project’s computer is off.' }
   // Until image 2.3.2-62 one person's kept requests were copied to <ws HOME>/examples and shown in every
   // project. Examples now stay inside their own project, so that copy is removed (the kept turns stay).
   try {
@@ -588,6 +645,12 @@ export function makeFrontDesk(cfg = config()) {
       if (need === 'run' && !canRun) return json(res, 403, readOnly)
       // An open tab's event stream does not wake a workspace stopped for idleness; opening the
       // project (or any other request) does.
+      const kept = look.of(req, ws.slug)
+      if (kept) {
+        if (p === '/oc/api/event') return json(res, 503, { error: 'asleep', message: 'Your workspace is resting. Open the project to wake it.' }, { 'retry-after': '30' })
+        const hit = url.searchParams.has('cursor') ? null : kept.oc?.[p.slice(3)]
+        return hit ? json(res, 200, hit) : json(res, 503, OFF)
+      }
       if (p === '/oc/api/event' && workspaces.isAsleep(ws.slug)) return json(res, 503, { error: 'asleep', message: 'Your workspace is resting. Open the project to wake it.' }, { 'retry-after': '30' })
       // While the hosted open model or the second model works on a request in a conversation, that
       // conversation runs on it: a prompt the page sends there meanwhile would too, so it waits (hosted.mjs).
@@ -663,36 +726,51 @@ export function makeFrontDesk(cfg = config()) {
         throw e
       }
     }
+    // The page turns the project's computer on (a first message, "Turn on"): the answer is ok, or
+    // "waking" to ask again, or why it cannot start, as /api/project says it.
+    if (p === '/api/project/wake' && req.method === 'POST') {
+      const waking = workspaces.ensureRunning(ws.slug)
+      waking.catch(() => {})
+      const done = await Promise.race([waking.then(() => true, (e) => e), new Promise((r) => setTimeout(() => r(false), cfg.wakeWaitMs))])
+      if (done === false) return json(res, 503, { error: 'waking', message: 'Waking your project…' }, { 'retry-after': '1' })
+      if (done !== true) return startRefused(res, done, done?.code === 'MACHINE_BUSY' ? await remoteOffer(ws) : null)
+      return json(res, 200, { ok: true })
+    }
     if (p === '/api/project' && req.method === 'GET') {
+      // The page only looks and the computer is off: what was kept at the stop, and it stays off.
+      const kept = look.of(req, ws.slug)
       // A workspace that is not running is started; if that takes longer than wakeWaitMs the page
       // hears "waking" and asks again, instead of waiting on one long request or showing an error.
-      if (!workspaces.isReady(ws.slug)) {
+      if (!kept && !workspaces.isReady(ws.slug)) {
         const waking = workspaces.ensureRunning(ws.slug)
         waking.catch(() => {})
         const done = await Promise.race([waking.then(() => true, (e) => e), new Promise((r) => setTimeout(() => r(false), cfg.wakeWaitMs))])
         if (done === false) return json(res, 503, { error: 'waking', message: 'Waking your project…' }, { 'retry-after': '1' })
         if (done !== true) return startRefused(res, done, done?.code === 'MACHINE_BUSY' ? await remoteOffer(ws) : null)
       }
-      const slot = takeSlot(sess.personId, ws.slug)
-      if (!slot) return json(res, 429, tooMany, { 'retry-after': '5' })
       let entries, made
-      try {
-        await workspaces.ensureRunning(ws.slug)
-        entries = await fileEntries(ws)
-        made = await madeThings(ws, entries)
-      } finally {
-        slot.release()
+      if (!kept) {
+        const slot = takeSlot(sess.personId, ws.slug)
+        if (!slot) return json(res, 429, tooMany, { 'retry-after': '5' })
+        try {
+          await workspaces.ensureRunning(ws.slug)
+          entries = await fileEntries(ws)
+          made = await madeThings(ws, entries)
+        } finally {
+          slot.release()
+        }
       }
       const members = db.prepare('SELECT p.id, p.display_name FROM memberships m JOIN people p ON p.id = m.person_id JOIN workspaces w ON w.team_id = m.team_id WHERE w.id = ? ORDER BY p.display_name').all(ws.id)
       return json(res, 200, {
-        project: { id: ws.slug, name: ws.name, group: ws.team, people: ['you', ...members.filter((m) => m.id !== sess.personId).map((m) => m.display_name)], filesUploaded: entries.filter((f) => f.origin === 'uploaded').length },
+        project: { id: ws.slug, name: ws.name, group: ws.team, people: ['you', ...members.filter((m) => m.id !== sess.personId).map((m) => m.display_name)], filesUploaded: kept ? kept.project.filesUploaded : entries.filter((f) => f.origin === 'uploaded').length },
+        ...(kept ? { off: true } : {}),
         machine: { working: working(sess.personId), capacity: cfg.capacity },
         // OLA-603: this project is in one of the extra places, on the hosted model until it stops.
         ...(workspaces.isRemote(ws.slug) ? { remote: await hosted.info(ws).then((h) => ({ provider: h.provider, model: modelName(h.model) || null }), () => ({ provider: null, model: null })) } : {}),
-        things: made,
+        things: kept ? kept.project.things : made,
         // Everything else in the folder, as it is (the home lists it under the things).
-        files: otherFiles(entries, made),
-        otherTotal: otherCount(entries, made),
+        files: kept ? kept.project.files : otherFiles(entries, made),
+        otherTotal: kept ? kept.project.otherTotal : otherCount(entries, made),
         role: ws.role,
         // What its people already use elsewhere (links.mjs): shown, never fetched.
         links: linksOf(db, ws.id).map(({ label, url, note }) => ({ label, url, ...(note ? { note } : {}) })),
@@ -735,6 +813,8 @@ export function makeFrontDesk(cfg = config()) {
     if (p.startsWith('/api/claude/')) {
       const what = p.slice('/api/claude/'.length)
       if (what === 'turns' && req.method === 'GET') {
+        const kept = look.of(req, ws.slug)
+        if (kept) return json(res, 200, kept.claude?.[url.searchParams.get('conversation') ?? ''] ?? { runs: [] })
         const r = await claude.turns(ws, url.searchParams.get('conversation'))
         return json(res, r.status, r.body)
       }
@@ -903,6 +983,8 @@ export function makeFrontDesk(cfg = config()) {
 
     // Reading real documents and Open for every kind (2026-11-17): a table's rows, a thumbnail,
     // the project's disk, and uploads in pieces. Each holds one transfer slot while it runs.
+    // A card's small picture is not a reason to turn the computer on.
+    if (p === '/api/thumb' && url.searchParams.get('look') === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
     if (p === '/api/view/table' || p === '/api/thumb' || p === '/api/disk' || p.startsWith('/api/uploads')) {
       if (p.startsWith('/api/uploads') && !canRun) return json(res, 403, readOnly)
       const piece = p.startsWith('/api/uploads/') && req.method === 'PUT'

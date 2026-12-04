@@ -515,3 +515,14 @@
 .topbar:has(.power-pop) {
   position: relative;
 }
+
+/* The project's computer is off: the same pill, gray and still. */
+.power-pill.off .power-word {
+  color: var(--ink-3);
+}
+.on-dot.off {
+  background: var(--ink-3);
+  opacity: 0.55;
+  animation: none;
+  box-shadow: none;
+}

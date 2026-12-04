@@ -2,7 +2,7 @@
 // drawer with the conversation; "What Ola has of yours" is one click from the header.
 // Routes are hash routes (#/ and #/files) so the front desk serves one page for every path.
 import type { Me, Problem, ProjectPayload, RemoteModel, Role, SourceThing } from './lib/types.ts'
-import { createEffect, createResource, createSignal, For, onCleanup, onMount, Show } from 'solid-js'
+import { createEffect, createResource, createSignal, For, on as onChange, onCleanup, onMount, Show } from 'solid-js'
 import { desk, DeskError, site, workspace } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
 import { count, people } from './lib/format.ts'
@@ -123,6 +123,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
     for (let tries = 0; !left; tries++) {
       try {
         const p = await desk.project()
+        ola.setOff(!!p.off)
         setWaking(false)
         setFull(null)
         setOffer(null)
@@ -409,7 +410,34 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   }
 
   // By the project's name: its computer is on, and the way to turn it off from here (Dec 4).
-  const Power = () => <PowerPill on={props.on()} canTurnOff={canRun()} onTurnOff={props.onTurnOff} />
+  // The project's computer: off when the page opened it off or turned it off, on once anything
+  // (a request here, another device) has turned it on. The list's status read (props.on) says when.
+  const turnOff = async () => {
+    turningOff = true
+    ola.setOff(true) // first: the page stops asking, so nothing it does turns it on again
+    try {
+      await props.onTurnOff() // comes back once the status read says off
+    } catch (e) {
+      ola.setOff(false)
+      throw e
+    } finally {
+      turningOff = false
+    }
+  }
+  let turningOff = false
+  let wasOn = false
+  createEffect(() => {
+    const isOn = !!props.on()
+    const off = ola.state.off
+    if (turningOff) return
+    if (isOn && off && !ola.state.waking) ola.setOff(false)
+    // It was on and the status read no longer lists it: stopped after sitting idle, or from elsewhere.
+    else if (!isOn && wasOn && !off && Date.now() - ola.wokeAt() > 15_000) ola.setOff(true)
+    wasOn = isOn
+  })
+  // On again: the things and files as they are now.
+  createEffect(onChange(() => ola.state.off, (off, was) => was === true && !off && void refetch(), { defer: true }))
+  const Power = () => <PowerPill on={props.on()} off={ola.state.off} waking={ola.state.waking} canTurnOff={canRun()} onTurnOff={turnOff} onTurnOn={() => ola.wakeUp()} />
 
   // OLA-603: under the full machine's sentence, the choice: the hosted model now, or wait. "Wait"
   // only puts the offer away; the page was waiting all along and opens the project by itself.

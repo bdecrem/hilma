@@ -7,7 +7,7 @@ import { createStore, produce, reconcile } from 'solid-js/store'
 import { applyClaudeEvent, applyEvent, contextOf, emptyConversation, mergeResync, NO_LONGER_NEEDED, questionOf, startClaudeTurn, startTurn, switchOf, turnFromClaudeRun, turnsFromMessages, type ConversationState } from './conversation.ts'
 import { describeApproval, handoffPrompt, handoffWords, precheck, STRETCH_CHECKS, stuckReason, type Stuck } from './steps.ts'
 import type { AskTarget, Autonomy, ClaudeInfo, Connection, Engine, Fallback, HostedInfo, Problem, SecondInfo, Stretch, StretchReason, Suggestion, Turn } from './types.ts'
-import { claude, desk, DeskError, deskHeaders, fallback, hosted, second, workspace } from './api.ts'
+import { claude, desk, DeskError, deskHeaders, fallback, hosted, LOOK, second, workspace } from './api.ts'
 import { parseCommand } from './commands.ts'
 import { deadAnswer, deadQuestion, isDeadHandoff, isHostedPokeFix, isPokeFix, pokeAfter, pokeAgain, pokeHosted, type Dead } from './poke.ts'
 import { answerFromWords, composerState, type ComposerState } from './composer.ts'
@@ -55,6 +55,10 @@ export interface OlaState extends ConversationState {
   answering: boolean
   /** The project cannot open yet: the machine runs as many projects as it can (OLA-299). The page's sentence, said where "Lost the connection" would be. */
   held: string | null
+  /** The project's computer is off: the page shows what was kept, and the first request turns it on. */
+  off: boolean
+  /** It is being turned on. */
+  waking: boolean
 }
 
 /** What the page does after something typed: keep the text in the composer, or show the files. */
@@ -69,6 +73,7 @@ const QUIET_MS = 60_000
 export const LOST_AFTER_MS = 5_000
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 /** OLA-489: what a request says while it waits for a place on a full machine, how often it asks, how long. */
+export const TURNING_ON = 'Turning on this project’s computer. This takes a few seconds…'
 export const WAITING_FOR_ROOM = 'Ola’s computer is running as many projects as it can just now, so this waits here. It goes by itself as soon as a place frees; you can leave the page open.'
 const ROOM_ASK_MS = 10_000
 const ROOM_WAIT_MS = 15 * 60_000
@@ -80,7 +85,9 @@ const ROOM_WAIT_MS = 15 * 60_000
  */
 export function createOla({ baseUrl = new URL('/oc', location.origin).href, live = true }: { baseUrl?: string; live?: boolean } = {}) {
   // The workspace and the CSRF token ride on every request; the front desk checks both.
-  const client = OpenCode.make({ baseUrl, headers: deskHeaders() })
+  // Every read is marked as a look (api.ts LOOK): with the project's computer off they are answered
+  // from what was kept and do not turn it on. A request sent (a POST) turns it on.
+  const client = OpenCode.make({ baseUrl, headers: { ...deskHeaders(), ...LOOK } })
   // "Lots of permissions" stays as the person left it in this project (OLA-142: the setting follows
   // the runtime, not the conversation): the project's conversation, when it is first made, starts
   // from the last choice; once made it opens on its own (OLA-598).
@@ -92,7 +99,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       return 'go'
     }
   }
-  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, autonomy: rememberedAutonomy(), problem: null, older: 'loading', claude: null, hosted: null, second: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
+  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, off: false, waking: false, autonomy: rememberedAutonomy(), problem: null, older: 'loading', claude: null, hosted: null, second: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
   let disposed = false
   let streamAbort: AbortController | null = null
 
@@ -201,6 +208,11 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     let backoff = 250
     let everOpen = false
     while (!disposed) {
+      // Off: there is nothing to listen to, and asking would only be refused.
+      if (state.off) {
+        await sleep(400)
+        continue
+      }
       streamAbort = new AbortController()
       try {
         if (state.connection !== 'lost') setState('connection', 'connecting')
@@ -229,6 +241,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
         throw new Error('the event stream ended')
       } catch {
         if (disposed) return
+        if (state.off) continue
         markGone()
         // The stream is also cut when the person is taken off the project: if this project is no
         // longer theirs, the page says so now instead of retrying until a reload (first-user pass, B11).
@@ -354,6 +367,8 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
    */
   async function loadOlder(): Promise<boolean> {
     if (state.older !== 'more') return true
+    // Off: only the newest part was kept. The older part is read once the computer is on.
+    if (state.off) return false
     setState('older', 'loading')
     try {
       const before = state.turns.length
@@ -440,6 +455,34 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     }
   }
 
+  // The project's computer is off (Bart, Dec 4: open any project and read it; "when they try to
+  // chat, THEN it turns on"). The page was told by /api/project (`off`), shows what was kept, and
+  // listens to nothing. wakeUp turns the computer on (a request sent, "Turn on") and reads again.
+  let wakingUp: Promise<void> | null = null
+  let wokeAt = 0
+  function setOff(off: boolean) {
+    if (state.off === off) return
+    setState('off', off)
+    if (off) {
+      if (lostTimer) clearTimeout(lostTimer)
+      lostTimer = null
+      setState({ connection: 'open', lostSince: null })
+      streamAbort?.abort()
+    } else {
+      wokeAt = Date.now()
+      void openConversation()
+    }
+  }
+  function wakeUp(): Promise<void> {
+    if (!state.off) return Promise.resolve()
+    setState('waking', true)
+    wakingUp ??= desk
+      .wake()
+      .then(() => setOff(false))
+      .finally(() => ((wakingUp = null), setState('waking', false)))
+    return wakingUp
+  }
+
   /** The conversation to send to: the project's one, made only when the project has none. */
   let creating: Promise<string> | null = null
   async function ensureSession(firstRequest: string): Promise<string> {
@@ -461,6 +504,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     const request = text.trim()
     if (!request) return
     setState({ suggestion: null, said: null, help: false }) // a new request answers an open card by moving on
+    if (state.off && via !== 'ola') void wakeUp().catch(() => {}) // the run itself turns it on; this makes the page listen
     if (state.claude?.enabled && via === 'claude') return sendClaude(request, 'asked')
     if (state.hosted?.enabled && via === 'hosted') return sendHosted(request)
     // Before a run: a few cheap checks on the request alone (steps.ts precheck). The project's
@@ -530,6 +574,13 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
             : { text: 'Your request did not reach Ola’s computer. Nothing was done; send it again when the connection is back.', detail: String((detail as any)?.message ?? detail) }
         }),
       )
+    if (state.off) {
+      const mine = (f: (t: Turn) => void) => setState(produce((s) => void s.turns.filter((t) => t.at === at && t.status === 'sending').forEach(f)))
+      mine((t) => void (t.notice = TURNING_ON))
+      // If it cannot start (a full machine), the request itself asks again and says why (whenRoom).
+      await wakeUp().catch(() => {})
+      mine((t) => void Object.assign(t, { notice: null, sent: Date.now() }))
+    }
     try {
       sessionID = await whenRoom(at, () => ensureSession(request))
     } catch (e) {
@@ -1088,6 +1139,10 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
         void openConversation()
       }
     },
+    setOff,
+    wakeUp,
+    /** When the page last heard the computer come on (a status read just before may still say off). */
+    wokeAt: () => wokeAt,
     composer,
     submit,
     sendClaude,

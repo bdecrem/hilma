@@ -36,6 +36,8 @@ const tooLarge = (max: number) => `That file is larger than ${Math.round((max / 
 /** Headers for every request to the front desk (the opencode client gets them too). */
 export const deskHeaders = (): Record<string, string> => ({ ...(workspace() ? { 'x-ola-workspace': workspace()! } : {}), ...(csrf ? { 'x-ola-csrf': csrf } : {}) })
 
+/** The mark on a read made only to show the project: it does not turn the project's computer on. */
+export const LOOK = { 'x-ola-look': '1' }
 async function call<T>(path: string, init?: RequestInit): Promise<T> {
   let res: Response
   try {
@@ -63,6 +65,8 @@ export interface FrontDesk {
   me(): Promise<Me>
   signOut(): Promise<void>
   project(): Promise<ProjectPayload>
+  /** Turns the project's computer on, and comes back when it is. */
+  wake(): Promise<void>
   /** OLA-603: on a full machine, the person's yes to running this project on the hosted model until it next closes. */
   runRemote(): Promise<{ ok: boolean; remote: boolean }>
   /** Admins: a new project, named; it opens at ?w=<slug>. */
@@ -202,7 +206,7 @@ export const claude = {
   follow: (run: string, onEvent: (e: any) => void, signal?: AbortSignal) => stream(`/api/claude/follow?run=${encodeURIComponent(run)}`, { signal }, onEvent),
   answer: (run: string, requestId: string, decision: 'once' | 'always' | 'reject') => post('/api/claude/answer', { run, request_id: requestId, decision }),
   stop: (run: string) => post('/api/claude/stop', { run }),
-  turns: async (conversation: string) => (await call<{ runs: ClaudeRunRecord[] }>(`/api/claude/turns?conversation=${encodeURIComponent(conversation)}`)).runs,
+  turns: async (conversation: string) => (await call<{ runs: ClaudeRunRecord[] }>(`/api/claude/turns?conversation=${encodeURIComponent(conversation)}`, { headers: LOOK })).runs,
 }
 
 // ---------------------------------------------------------------- both fallbacks, and the hosted open model
@@ -294,7 +298,20 @@ export const desk: FrontDesk = {
   signOut: async () => {
     await call('/api/signout', { method: 'POST' })
   },
-  project: () => call<ProjectPayload>('/api/project'),
+  // A read made just to show the project says so (LOOK): with its computer off, the app server
+  // answers from what it kept at the stop and the computer stays off.
+  project: () => call<ProjectPayload>('/api/project', { headers: LOOK }),
+  wake: async () => {
+    for (let tries = 0; ; tries++) {
+      try {
+        await post('/api/project/wake', {})
+        return
+      } catch (e) {
+        if (!(e instanceof DeskError && e.status === 503 && /waking/.test(e.problem.detail ?? '')) || tries > 90) throw e
+        await new Promise((r) => setTimeout(r, 1000))
+      }
+    }
+  },
   runRemote: () => post<{ ok: boolean; remote: boolean }>('/api/project/remote', {}),
   newProject: (name) => post<{ slug: string; name: string }>('/api/projects', { name }),
   runs: () => call<RunsPayload>('/api/runs'),
@@ -346,7 +363,7 @@ export const desk: FrontDesk = {
     return call<UploadResult>(`/api/uploads/${start.id}/finish`, { method: 'POST', body: '{}', headers: { 'content-type': 'application/json' } })
   },
   viewTable: (path, o) => call(`/api/view/table?${qs({ path, offset: o.offset, limit: o.limit, sort: o.sort, dir: o.dir, q: o.q, sheet: o.sheet, first: o.first ? 1 : undefined })}`),
-  thumbUrl: (path) => `/api/thumb?${qs({ w: workspace() ?? '', path })}`,
+  thumbUrl: (path) => `/api/thumb?${qs({ w: workspace() ?? '', path, look: 1 })}`,
   disk: () => call<DiskUse>('/api/disk'),
   remove: async (path) => {
     await call(filePath(path), { method: 'DELETE' })
