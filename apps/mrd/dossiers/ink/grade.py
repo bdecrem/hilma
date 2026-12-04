@@ -20,7 +20,7 @@ import audit as A            # noqa: E402
 TAG = sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else ""
 RESULTS = os.path.join(HERE, "results" + (f"-{TAG}" if TAG else ""))
 Q = C.Q
-WHO = {"opus": "Opus", "packet": "Opus on Inkmini's packets"}.get(TAG, "Inkmini")
+WHO = {"opus": "Opus", "sonnet": "Sonnet", "packet": "Opus on Inkmini's packets"}.get(TAG, "Inkmini")
 CHUNKS = C.CODEBOOK["chunks"]
 out_lines = []
 
@@ -236,7 +236,7 @@ def main():
     p("Inkling 2 Mini on the Mac Studio, OLA-601. Written by `ink/grade.py` from `" + os.path.relpath(RESULTS, D) + "/`.")
     rows = []
     for slug in ("chile", "argentina"):
-        if TAG in ("high", "opus", "packet") and slug != "chile":
+        if TAG and not any(f.startswith(f"code-{slug}-") for f in os.listdir(RESULTS)):
             continue
         rows += grade_code(slug)
     if not TAG:
