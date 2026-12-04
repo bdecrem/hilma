@@ -240,7 +240,7 @@ q.hooks.roomSpots.push(room => {
     const look = m.looked && typeof q.say === 'function'
       ? async () => { try { m.looked(name, frameT); } catch (e) { if (++m.errors >= 3) kill(room, m, e); } await q.say('you', line); }
       : line;
-    out.push({ name: name.slice(0, 40), r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, x + w / 2)), y: 134 }, def: 'look', on: { look } });
+    out.push({ name: name.slice(0, 40), r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, ok(s.walk) ? Math.round(s.walk) : x + w / 2)), y: 134 }, def: 'look', on: { look } });
   }
   return out;
 });

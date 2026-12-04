@@ -106,6 +106,7 @@ const HARNESS = `(function () {
       if (typeof s.look !== 'string' || !s.look || s.look.length > 220) throw new Error('every spot needs a look line of 1 to 220 characters');
       if (!Array.isArray(s.r) || s.r.length !== 4 || !s.r.every(num)) throw new Error('every spot needs r: [x, y, w, h] in numbers');
       if (s.r[2] < 3 || s.r[3] < 3) throw new Error('a spot is at least 3 by 3');
+      if (s.walk !== undefined && (!num(s.walk) || s.walk < 40 || s.walk > 300)) throw new Error('walk is the x where the visitor stands to look, 40 to 300');
     }
     return list.length;
   }
