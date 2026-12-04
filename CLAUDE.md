@@ -70,6 +70,27 @@ This rule came from 2026-09-11: "add the twelve voices" was called a
 one-line change, then grew into twenty minutes of probes, fallbacks and
 audio regeneration. Bart missed his train.
 
+## Tickets: rarely. Speed over bureaucracy (2026-12-03)
+
+Bart: "stop filing tickets left and right. Instead: ask if I want something fixed, spin up a subagent
+and use commit messages", "file tickets when it's important. Not sure when, if ever, that is", "We need
+more speed, less bureaucracy." That day a design question he was talking through was answered with a
+ticket nobody asked for ("AWFUL shit you are doing instead of talking to me. all kinds of ticket work").
+This replaces the older rules that every piece of Ola work and every aside is a ticket.
+
+- **No ticket by default.** Not for something he mentions, not for a bug found on the way, not before
+  starting work. When he is talking something through, talk; do not open the tracker.
+- **Something outside what he asked that looks worth fixing: ask once, in one line** ("X is broken:
+  fix it?"). On a yes, a subagent does it. What he asked for is still simply done, without asking.
+- **The commit message is the record**: what changed, why, in his words where he gave them. A commit
+  needs no issue id (the issue guard no longer refuses one without).
+- **A ticket only when it is important, and only with his yes.** When that is, is not settled: if
+  something seems to need one (it cannot be done now and would be lost, or it waits on him for days),
+  say so in one line and let him decide. Never file first.
+- **Existing tickets are kept current when it costs nothing**: he says a thing is done, close it; a
+  commit that finishes one names it. No tracker lines in replies ("No tracker issues closed" was
+  noise); mention the tracker only when a ticket was actually closed or changed.
+
 ## "Merge <ticket>" means merge AND close the ticket (2026-11-28)
 
 When Bart says "merge OLA-n" (a reviewed patch, e.g. from `apps/activist-ai/tickets/patches/ready/`), the

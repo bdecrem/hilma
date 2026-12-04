@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""PreToolUse guard for Bash: a commit that changes Ola must name its tracker issue.
+"""PreToolUse guard for Bash. Since 2026-12-03 it no longer refuses an Ola commit without a tracker
+issue (Bart: "stop filing tickets left and right ... use commit messages"); it still records who runs
+the tracker and refuses an old copy of it. What follows describes the policy of Nov 17, now off.
+
+Was: a commit that changes Ola must name its tracker issue.
 
 Why (Bart, 2026-11-17): "should we have a ticket for each significant code change we make? time to make
 a policy for that, no?" On that day 3 of 170 Ola commits named an issue, so the board's "Done" could not
@@ -113,6 +117,10 @@ def check() -> int:
     if old:
         sys.stderr.write(old)
         return 2
+    # Bart, 2026-12-03: "stop filing tickets left and right ... use commit messages ... We need more
+    # speed, less bureaucracy." A commit that changes Ola no longer has to name a tracker issue: the
+    # refusal below is off. The code stays so the policy can come back by deleting this return.
+    return 0
     if not re.search(r"\bgit\b[^\n;&|]*\bcommit\b", cmd) or "--amend" in cmd:
         return 0
     if re.search(r"OLA-\d+|\[no-issue\]", cmd):

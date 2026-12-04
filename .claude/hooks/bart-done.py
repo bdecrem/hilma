@@ -105,11 +105,14 @@ if not isinstance(data, dict):
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "UserPromptSubmit", "additionalContext": remind}}))
     sys.exit(0)
 
-note = ("Tracker rule (Bart, Nov 17): if this message says Bart did something, or that an issue is "
-        "done, changed or not wanted, update the tracker FIRST with `node scripts/venture/issues.mjs "
-        "done <id> --proof \"Bart: <his words>; checked: <what you verified>\"` (or edit/drop), "
-        "then reply, saying in one line which issues you closed. This applies to things he says "
-        "he did in voice transcripts and texts too.")
+note = ("Tickets (Bart, Dec 3: \"stop filing tickets left and right ... ask if I want something fixed, "
+        "spin up a subagent and use commit messages ... more speed, less bureaucracy\"): do NOT open a "
+        "ticket for what he mentions or for work you start; talk to him, ask once whether he wants a "
+        "thing fixed, and let the commit message be the record. A ticket only when it is important and "
+        "he says yes. Existing ones stay current when it costs nothing: if this message says an issue "
+        "is done, changed or not wanted, run `node scripts/venture/issues.mjs done <id> --proof "
+        "\"Bart: <his words>\"` (or edit/drop). Say nothing about the tracker in the reply unless you "
+        "closed or changed one.")
 waiting = [l for l in data.get("waiting") or [] if isinstance(l, str)]
 unread = [l for l in data.get("unread") or [] if isinstance(l, str)]
 if waiting:
