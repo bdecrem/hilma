@@ -2,6 +2,20 @@
 
 Asked for by Bart on the voice call of Dec 4, 2026. Nothing here has started.
 
+## What this is for (Bart, Dec 4)
+
+"The current effort underway is to come up with a cost effective strategy for doing the three things
+we want, at high quality: (1) dossiers for new countries (2) updates to existing countries through
+january 2026 (3) going back in time for legislative histories for each country ... and all of that
+at HIGH QUALITY. The sub-task, current priority: run experiments that help us understand cost issues
+and come up with the strategy for doing all of this. Sub-sub-current task: figure out how we can
+combine opus + inkling 2 mini to drive down costs."
+
+Where that stands: Opus with Inkmini is measured for (1) only, on the first coding (Chile: $5 in
+place of $20, the same score). For (2) and (3) only Opus alone is measured. The checks that make
+the work high quality (source check, second reader, redo) are most of a country's cost; of those
+only the source check has been tried on Inkmini.
+
 ## The cost, in short
 
 - **Why MRD is expensive.** Every answer is searched, read and decided by a paid Claude model, then
