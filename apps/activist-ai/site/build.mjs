@@ -96,6 +96,11 @@ const btn = (text, href) => `<a class="paint" href="${href}"><svg viewBox="0 0 3
 // letter's box dissolves (display:contents) and the drawing is ordered in under the name.
 const LANDING_CSS = `
 .page{max-width:1360px;min-height:100dvh;margin:0 auto;padding:26px 0 26px 56px;display:grid;grid-template-columns:minmax(0,540px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:40px}
+/* For people who already have an account: one quiet link in the corner where a sign-in is looked for.
+   No bar: the page is a letter, and this is not part of it. */
+.page{position:relative}
+.in{position:absolute;top:24px;right:32px;z-index:2;font-family:var(--grot);font-weight:650;font-size:15.5px;color:var(--text);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--comma);text-decoration-thickness:1.5px;padding:6px 2px}
+.in:hover{color:var(--link);text-decoration-color:var(--link)}
 .letter{grid-column:1;grid-row:2;align-self:center;padding:4px 0}
 .hello{display:block;width:236px;height:auto;margin:0 0 14px -7px;overflow:visible}
 h1{margin:0 0 16px;font-weight:400}
@@ -119,6 +124,7 @@ figcaption{font-style:italic;font-size:14.5px;color:var(--text2);margin-top:4px;
   body{font-size:17px}
   .page{display:flex;flex-direction:column;padding:18px 20px 40px}
   .letter{display:contents}
+  .in{top:calc(34px + env(safe-area-inset-top));right:20px}
   .hello{order:1;align-self:flex-start;width:172px;margin-top:20px}
   .art{order:2;display:block;align-self:stretch;margin:0 -6px 18px}
   .art svg{width:100%;max-width:none;max-height:none}
@@ -208,6 +214,7 @@ function landing(alt = HERO) {
 ` })}
 <body>
 <main class="page">
+  <a class="in" href="https://app.ola.cx/">Sign in</a>
   <div class="letter">
     ${word('display', { cls: 'hello', label: 'Ola' })}
     <h1><span class="h">An AI agent for activists and academics</span></h1>

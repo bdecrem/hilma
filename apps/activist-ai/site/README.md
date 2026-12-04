@@ -3,7 +3,9 @@
 The front door of Ola: a private AI agent for activists and academics, on one computer Bart owns.
 The page is a letter from Bart's office beside a drawing of the study where the computer sits.
 It is a static page with no JavaScript, no cookies, no analytics, and no request to any other origin.
-The fonts are self-hosted, and the only link off the page is the `mailto:`.
+The fonts are self-hosted, and the only links off the page are the `mailto:` and, since 2026-12-04, a quiet
+"Sign in" in the top right corner to app.ola.cx for people who already have an account (one link, no
+bar: the page is a letter).
 
 **Under Ask to join, three small links (2026-11-30, OLA-572):** "On the web", "for Mac" and "for iPhone"
 each open a screenshot of that front end on the page's blue with a Back button. Those three pages are
