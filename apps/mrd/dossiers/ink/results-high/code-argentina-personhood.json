@@ -1,0 +1,234 @@
+{
+ "name": "code-argentina-personhood",
+ "output": {
+  "q27": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the International Convention on the Protection of the Rights of All Migrant Workers and Their Families (ICRMW, Ley 26.202, ratified 2007; constitutional rank under Art. 75, inc. 22 of the Constitution). Article 21 states: \"Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo.\" In the same sense, the Penal Code (Código Penal, Ley 11.179) punishes destruction of documents: art. 294 — \"El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores, en los casos respectivos\" — with identity documents and certificates of birth among the aggravated categories (arts. 292-293). The Migration Law (Ley 25.871, Art. 56) expressly bars employer liability being avoided just because of the worker's migratory condition, underscoring that migrant workers are not subject to less protection than nationals. Scope and limits: the protection expressly covers workers migratorios and their familiares; it applies to identity documents of all migrants. The treaty's protection is directly applicable (constitutional rank); Ley 26.202 incorporated it by statute. It does not itself define a criminal penalty, so enforcement leans on the Penal Code.",
+   "confidence": "medium",
+   "evidence": "Documented labor-exploitation/trafficking cases show migrant workers deprived of personal documents (Protex 2018 report on trafficking for labor exploitation; 2023 case of an Asian labor-exploitation network where victims were 'despojados de sus documentos personales'; InfoBaires24/resumen on migration-related abuses). Enforcement is limited and anecdotal; no systematic complaint/charging data on confiscation was found. This evidence covers exploited workers/victims of trafficking; no source covers ordinary regular migrant workers.",
+   "evidence_sources": [
+    {
+     "title": "La trata de personas con fines de explotación laboral (Protex, 2018)",
+     "url": "https://www.mpf.gob.ar/protex/files/2018/02/Informe_Protex_Trata_de_personas_2018.pdf",
+     "year": 2018
+    },
+    {
+     "title": "El DFI de la PFA desarticuló una red asiática dedicada a la explotación laboral (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/noticias/el-dfi-de-la-pfa-desarticulo-una-red-asiatica-dedicada-la-explotacion-laboral",
+     "year": 2023
+    }
+   ],
+   "implementation": "Rarely",
+   "international": "ICRMW (Ley 26.202, 2007); directly applicable by Art. 75.22 of the Constitution. CADH and ICCPR (arts. 5, 11) also reinforce.",
+   "notes": "Protection covers all migrant workers and family members. Confiscation by employers is documented in trafficking cases; no evidence of systematic confiscation by lawful employers of ordinary workers. No statistic on charging/prosecution for confiscation found; court-based evidence unavailable for this group.",
+   "question_id": 27,
+   "sources": [
+    {
+     "instrument": "International Convention on the Protection of the Rights of All Migrant Workers and Their Families (Ley 26.202)",
+     "article": "Article 21",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+     "quote": "Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo.",
+     "quote_original": "Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo."
+    },
+    {
+     "instrument": "Código Penal de la Nación (Ley 11.179)",
+     "article": "Article 294",
+     "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-292-299",
+     "quote": "The person who suppresses or destroys, in whole or in part, a document in such a way that perjuicio might result shall be punished with the penalties set forth in the preceding articles, in the respective cases.",
+     "quote_original": "El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores, en los casos respectivos."
+    }
+   ]
+  },
+  "q29": {
+   "answer": "Yes",
+   "citation": "National law in Argentina requires birth registration of children of migrants regardless of their migratory status. Ley 26.061 (Integral Protection of the Rights of Children and Adolescents, 2005), Art. 12: \"Los organismos del Estado deben garantizar procedimientos sencillos y rápidos para que los recién nacidos sean identificados en forma gratuita, obligatoria, oportuna e inmediatamente después de su nacimiento, estableciendo el vínculo filial con la madre, conforme al procedimiento previsto en la ley 24540.\" Art. 11 grants every child a name and nationality; Art. 13 grants children and undocumented mothers documentation. Ley 26.413 (2006), Art. 1: \"Todos los actos o hechos que den origen, alteren o modifiquen el estado civil y la capacidad de las personas, deberán inscribirse en los correspondientes registros de las provincias y a su vez, en el Registro del Estado Civil y Capacidad de las Personas.\" The DNU 406/2015 (Registro del Estado Civil y Capacidad de las Personas) implements this. Art. 6 of Ley 25.871 guarantees equal treatment for inmigrantes and their families (including irregular). Note that the right is directed at ALL children as children; no specific provision singles out migrant children, and the mechanism is the same one for nationals, so there is no residency/status condition. For migrant families, births are registered in hospitals under this procedure.",
+   "confidence": "medium",
+   "evidence": "UNICEF's 2018 'Registro de Nacimientos en Argentina' study and CAREF/UNICEF 2024 reports on migrant, refugee and asylum-seeking children document gratuitous immediate registration but also gaps: families with VENEZOLAN children carrying only partidas de nacimiento and returning undocumented; reported difficulties with documentary proof in specific local jurisdictions. No court or ombudsman decisions on non-registration of a migrant child were found; evidence focuses on regular/family-linked migrant children, not on clandestine births.",
+   "evidence_sources": [
+    {
+     "title": "Registro de nacimientos en Argentina (UNICEF)",
+     "url": "https://www.unicef.org/argentina/media/751/file/Registro%20de%20nacimientos.pdf",
+     "year": 2018
+    },
+    {
+     "title": "El acceso a la documentación de la niñez migrante, refugiada y solicitante de asilo (CAREF/UNICEF, 2024)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/11/04-El-acceso-a-la-documentacion-de-la-ninez-migrante-refugiada-y-solicitante-de-asilo_final.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "CADH (arts. 1, 19, 24) and CRC Art. 7 are constitutionally entrenched (constitutional rank under Art. 75.22). Ley 26.061 applies to all children without distinction.",
+   "notes": "Registration is mandated for all children; no separate migrant-specific provision, but nothing in the law excludes children of migrants.",
+   "question_id": 29,
+   "sources": [
+    {
+     "instrument": "Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes (26.061)",
+     "article": "Article 12",
+     "url": "https://www.trabajo.gba.gov.ar/documentos/legislacion/copreti/ley26061.pdf",
+     "quote": "The State agencies must guarantee simple and rapid procedures so that newborns are identified in a free, mandatory, timely and immediate manner immediately after birth, establishing the filial bond with the mother, according to the procedure established in law 24540.",
+     "quote_original": "Los organismos del Estado deben garantizar procedimientos sencillos y rápidos para que los recién nacidos sean identificados en forma gratuita, obligatoria, oportuna e inmediatamente después de su nacimiento, estableciendo el vínculo filial con la madre, conforme al procedimiento previsto en la ley 24540."
+    },
+    {
+     "instrument": "Ley 26.413 (Registro del Estado Civil y Capacidad de las Personas)",
+     "article": "Article 1",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+     "quote": "All acts or facts that give rise to, alter or modify the civil status and capacity of persons must be registered in the corresponding registers of the provinces and, in turn, in the Register of Civil Status and Capacity of Persons.",
+     "quote_original": "Todos los actos o hechos que den origen, alteren o modifiquen el estado civil y la capacidad de las personas, deberán inscribirse en los correspondientes registros de las provincias y a su vez, en el Registro del Estado Civil y Capacidad de las Personas."
+    }
+   ]
+  },
+  "q31": {
+   "answer": "Yes",
+   "citation": "National law in Argentina mandates the issuance of documents recognizing migrants' identity and residency status: Ley 25.871 (Migration Law, 2003), Chapter III (De los documentos). Art. 30: \"Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria.\" Art. 31: asylum-seekers and refugees with a precarious-residence authorization may obtain their Documento Nacional de Identidad once recognized as refugees or asylum seekers. Art. 32: for temporary residents, the DNI is issued for the same term as the migratory subcategory, renewable as authorized. Art. 33: in the identification document, there shall be an express and visible record of (a) the holder's nationality; (b) the permanent or temporary character of the residence; (c) the resolution actuation and number granting the benefit; and (d) the term and expiration of the authorized residence. Art. 23 registers residence categories (permanent, temporary, transitory, precarious). Regulation Decreto 616/2010 provides procedures. Equal treatment: Art. 6 guarantees ingress and access on equal terms. Limits: irregular migrants without any authorized residence do NOT obtain a DNI or residency document (Art. 30-31 coverage: permanent or temporary residents / recognized refugees), and there is no document separate from the DNI that would, by itself, evidence a work permit — the DNI does not expressly state work status.",
+   "confidence": "medium",
+   "evidence": "The Dirección Nacional de Migraciones issues these documents through a standardized procedure (see CIM/migraciones.gob.ar, certificates of migration movements and residence issued on demand). Practice evidence focuses on regular migrants and their access difficulties in specific jurisdictions; irregular migrants cannot obtain the DNI. No audit or court evidence confirming denial by the DNI issuer was found.",
+   "evidence_sources": [
+    {
+     "title": "Certificaciones (Argentina.gob.ar — migraciones)",
+     "url": "https://www.argentina.gob.ar/servicio/certificaciones",
+     "year": 2023
+    },
+    {
+     "title": "El acceso a la documentación de la niñez migrante, refugiada y solicitante de asilo (CAREF/UNICEF, 2024)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/11/04-El-acceso-a-la-documentacion-de-la-ninez-migrante-refugiada-y-solicitante-de-asilo_final.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICRMW Art. 25 (rights to identity document, residence and right of stay); CADH Art. 30 and CRC Arts. 7-8; plainly relevant to family reunification and regularization.",
+   "notes": "Answer 'Yes' covers identity and residency status (Art. 30-33); work status is NOT separately documented — the DNI does not expressly evidence a work permit; Art. 56 of Ley 25.871 forbids employer-based discrimination (equal labor rights irrespective of migratory condition).",
+   "question_id": 31,
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina)",
+     "article": "Articles 30, 31, 32, 33",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "Foreigners with permanent or temporary residence may obtain the National Identity Document.",
+     "quote_original": "Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria."
+    },
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina)",
+     "article": "Articles 30, 31, 32, 33",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "In the cases preceding, the identification document to be issued must have an express and visible record of: a) the nationality of the holder; b) the permanent or temporary character of the residence; c) the resolution granting the benefit and number of resolution; d) the term of the authorized residence and its expiration.",
+     "quote_original": "En los casos precedentes, en el documento identificatorio a otorgarse, deberá dejarse expresa y visible constancia de: a) La nacionalidad del titular; b) El carácter permanente o temporario de la residencia en el país; c) Actuación en la que se otorgó el beneficio y número de resolución; d) Plazo de la residencia autorizada y vencimiento."
+    }
+   ]
+  },
+  "q33": {
+   "answer": "Yes",
+   "citation": "National law in Argentina makes it illegal for anyone to destroy documents that recognize migrants' residency status, work status and identity. The Migration Law (Ley 25.871, art. 33) requires the identification document to be issued with express, visible record of the holder's nationality, the permanent/temporary character of the residence, the resolution actuation granting the benefit and number, and the term/expiration of the residence — a document specifically designed to recognize these statuses. The ICRMW (Ley 26.202), Art. 21 expressly prohibits any person other than a public official duly authorized by law from confiscating, destroying or attempting to destroy identity documents, entry permits, residence or permanence authorization, or work permits, and forbids the destruction of the passport or equivalent document of any migrant worker or family member. The Penal Code (Código Penal, Ley 11.179) Art. 294 punishes suppression or destruction of a document in whole or in part where perjuicio could result, with identity documents, land titles and auto-circulation licenses, and birth/death certificates, among the aggravating categories (arts. 292-293, citing the list in art. 292 incl. 'certificados de parto y de nacimiento'). Scope: protection applies to all migrant workers and family members under the ICRMW; the penal provisions are fully general.",
+   "confidence": "medium",
+   "evidence": "No specific enforcement action or court decision protecting identity-document holders was found in the 2019-2023 record. The exploitation/trafficking cases documented (e.g. Asian labor-exploitation network in 2023; Protex 2018 labor trafficking report) show employers depriving victims of their documents, but no confiscation/destruction prosecutions were identified. Evidence covers exploited workers; no source covers ordinary regular/temporary workers.",
+   "evidence_sources": [
+    {
+     "title": "El DFI de la PFA desarticuló una red asiática dedicada a la explotación laboral (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/noticias/el-dfi-de-la-pfa-desarticulo-una-red-asiatica-dedicada-la-explotacion-laboral",
+     "year": 2023
+    },
+    {
+     "title": "La trata de personas con fines de explotación laboral (Protex, 2018)",
+     "url": "https://www.mpf.gob.ar/protex/files/2018/02/Informe_Protex_Trata_de_personas_2018.pdf",
+     "year": 2018
+    }
+   ],
+   "implementation": "Rarely",
+   "international": "ICRMW Art. 21; CADH Art. 5 (integrity of the person).",
+   "notes": "No specific migrant-law criminal penalty for destroying migrant-residency documents exists beyond the general penal provisions; no prosecution data found.",
+   "question_id": 33,
+   "sources": [
+    {
+     "instrument": "Código Penal de la Nación (Ley 11.179)",
+     "article": "Article 294",
+     "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-292-299",
+     "quote": "The person who suppresses or destroys, in whole or in part, a document in such a way that perjuicio might result shall be punished with the penalties set forth in the preceding articles, in the respective cases.",
+     "quote_original": "El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores, en los casos respectivos."
+    },
+    {
+     "instrument": "International Convention on the Protection of the Rights of All Migrant Workers and Their Families (Ley 26.202)",
+     "article": "Article 21",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+     "quote": "No person other than a public official duly authorized by law may confiscate, destroy or attempt to destroy identity documents, entry permits, residence authorization or permanence in a country's territory or work permits. In any case, it shall not be permitted to destroy the passport or equivalent document of a migrant worker or family member.",
+     "quote_original": "En ningún caso estará permitido destruir el pasaporte o documento equivalente de un trabajador migratorio o de un familiar suyo."
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 19,
+  "calls": 23,
+  "searches": 11,
+  "reads": 12,
+  "out_tokens": 12541,
+  "peak_context": 36844,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 227
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 30 | ARTICULO 31 | ARTICULO 32 | hasta"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 55 | ARTICULO 56 | ARTICULO 57 | ARTICULO 58 | ARTICULO 59 | ARTICULO 60"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+   "find": "confiscar | destruir | documentos de identidad | Artículo 15 | Artículo 16 | Artículo 18"
+  },
+  {
+   "url": "https://www.trabajo.gba.gov.ar/documentos/legislacion/copreti/ley26061.pdf",
+   "find": "Artículo 12 | Artículo 13 | INSCRIPCION EN EL REGISTRO"
+  },
+  {
+   "url": "https://www.trabajo.gba.gov.ar/documentos/legislacion/copreti/ley26061.pdf",
+   "find": "Art. 13 | derecho a la identidad | documentación"
+  },
+  {
+   "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-292-299",
+   "find": "destrucción | destruye | ocultare | Art. 293 | Art. 294 | Art. 295"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 10 | ARTICULO 11 | ARTICULO 13"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 30 | ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 6° | ARTICULO 7° | ARTICULO 8°"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546/texto",
+   "find": "ARTICULO 292 | ARTICULO 293 | ARTICULO 294"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/93068/texact.htm",
+   "find": "ARTICULO 294 | ARTICULO 292 | ARTICULO 293"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/11/04-El-acceso-a-la-documentacion-de-la-ninez-migrante-refugiada-y-solicitante-de-asilo_final.pdf",
+   "find": "nacimiento | inscripción | registro | certificado"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto actualizado artículos documentos identidad",
+  "Argentina ley de maternidad/maternidad argentina inscripción nacimiento Ley 26.061 artículos",
+  "Argentina Código Penal destrucción falsificación documentos 403? identidad trabajador migrante",
+  "Argentina Código Penal \"confiscar\" documentos identidad persona derecho",
+  "Ley 26.061 artículo 12 inscripción registro estado capacidad personas nacimiento",
+  "Argentina Dirección Nacional de Migraciones tarjeta de residencia documento migrante título habilitante",
+  "Código Penal Argentina \"destruir\" documentos identidad artículo 292 293",
+  "Argentina migrantes empleador retención documentos identidad legislación",
+  "infoleg 11179 ARTICULO 294 \"Supresión o destrucción de documento\"",
+  "Argentina niños migrantes inscripción nacimiento Registro Identidad Consejo de Derechos NIJ niñez",
+  "Argentina confiscación documentos trabajadores migrantes prácticas detención cheques explotación"
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "name": "code-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right through the Vienna Convention on Consular Relations, 1963, approved and promulgated by Decreto 709 of the Ministry of Foreign Affairs (promulgated 28 Nov. 1967, published in the Diario Oficial 5 Mar. 1968), Article 36. Article 36(1)(a) provides that consular officials may communicate freely with nationals of the sending State and visit them, and that nationals of the sending State \"shall have the same freedom\" to communicate with and visit consular officials. Article 36(1)(b) requires the authorities, if the person so requests, to inform the consular post \"without delay\" when a national is arrested, detained or held in pre-trial custody, to forward without delay any communication the detainee addresses to the consular post, and to inform the person of these rights. Article 36(1)(c) gives consular officials the right to visit and converse with detained nationals and arrange their legal representation, unless the detainee objects. Under Article 5 para. 2 of the Constitution and the promulgation and publication of the decree, the Convention is in force as domestic law. Ley 21.325 (Migration Law) does not itself contain a consular-communication clause: it refers to Chilean consulates only for visas, notices and appeals from abroad. The right applies to all foreign nationals arrested or detained, regardless of migration status, and is exercised under local laws, provided those laws allow the Article 36 rights to take full effect (Art. 36(2)).",
+   "sources": [
+    {
+     "instrument": "Decreto 709 que aprueba la Convención de Viena sobre Relaciones Consulares (Decree 709 approving the Vienna Convention on Consular Relations), Ministerio de Relaciones Exteriores, 1968",
+     "article": "Convention Art. 36(1)(a)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=400568&idParte=&idVersion=1968-03-05",
+     "quote": "Nationals of the sending State shall have the same freedom to communicate with and visit consular officials of that State.",
+     "quote_original": "Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos."
+    },
+    {
+     "instrument": "Decreto 709 que aprueba la Convención de Viena sobre Relaciones Consulares (Decree 709), Ministerio de Relaciones Exteriores, 1968",
+     "article": "Convention Art. 36(1)(b)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=400568&idParte=&idVersion=1968-03-05",
+     "quote": "if the person concerned so requests, the competent authorities of the receiving State shall inform the consular post without delay when a national is arrested or detained.",
+     "quote_original": "si el interesado lo solicita, las autoridades competentes del Estado receptor deberán informar sin retraso alguno a la oficina consular competente en ese Estado cuando, en su circunscripción, un nacional del Estado que envía sea arrestado de cualquier forma, detenido o puesto en prisión preventiva."
+    }
+   ],
+   "international": "Chile is party to the 1963 Vienna Convention on Consular Relations (Decreto 709 of 1967, published 1968), which is in force as domestic law through promulgation and publication (Constitution Art. 5 para. 2, Art. 54 No. 1). The Migrant Workers Convention (ratified 2005) also has a consular-communication article, but I did not read it for this answer.",
+   "implementation": "Usually",
+   "evidence": "The Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros (Ministerio Público, Defensoría Penal Pública, police, Foreign Ministry) reports a single arrest form (acta única) and a computerised consular-assistance notification system, translated into several languages and available in any police unit or border post, which routes detentions of foreigners who want consular help to the Foreign Ministry's consular directorate and then to the Defensoría or Fiscalía (PDI Boletín N°2, Acceso a la Justicia de Migrantes y Extranjeros). The Comité para la Prevención de la Tortura (MNPT) lists the right to contact consular authorities among the standards for migrants in its 2023 northern-border mission report, and its 2022 Colchane/Huara police-unit visit noted posted rights information for detainees and migrants in several languages. I found no systematic study of whether notification is made in each case, so the rating rests on the institutional mechanism, not an audit of compliance.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico N°2, Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros (PDI)",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": null
+    },
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, custodia y cuidado (Comité para la Prevención de la Tortura / MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe de Visita a Subcomisaría de Colchane y Tenencia de Huara (CPT/MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/02/INFORME-HUARA-y-COLCHANE-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection rests on a ratified treaty published by decree, not on the Migration Law itself. I did not read a court decision on it and did not check the Código Procesal Penal for a parallel consular-notification rule. The publication year of the PDI bulletin was not visible in the text read. Practice evidence is institutional (a notification mechanism), not a compliance audit."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "Yes",
+   "citation": "National law in Chile does not prohibit child migrant detention in a single express clause, but the Migration Law (Ley 21.325 de Migración y Extranjería, 2021, version in force on 31 Dec. 2023) closes off migration-status detention for children in several provisions. Article 4 requires the State to ensure children's rights from their entry into the country \"whatever the migration status of their parents\" and provides that foreign children who commit a migration infraction \"shall not be subject to the sanctions provided in this law.\" Article 9 states that irregular migration \"is not constitutive of a crime.\" The only administrative control measures the law allows for migration infractions are taking a statement, fixing a domicile and periodic reporting (Art. 137), and during an expulsion appeal measures must not \"imply a deprivation or restriction of personal liberty\" (Art. 142). Art. 28 provides that unaccompanied children arriving without documents are placed in the care of the competent authority, with the child's best interests as the guide, not detained. These provisions apply to all children regardless of status. The prohibition is inferred from the closed list of non-custodial measures and the child-specific exemption from sanctions, not from a sentence saying children may not be detained for being migrants. Children may still be taken into custody under general criminal-procedure or child-protection rules if the usual conditions are met.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration Law 21.325), version of 31 Dec. 2023",
+     "article": "Art. 4",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreign children and adolescents who commit a migration infraction shall not be subject to the sanctions provided in this law.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, version of 31 Dec. 2023",
+     "article": "Art. 137",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "1. Take the relevant statement. 2. Fixing of domicile. 3. Periodic reporting at their offices.",
+     "quote_original": "1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, version of 31 Dec. 2023",
+     "article": "Art. 142",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "provided these do not imply a deprivation or restriction of personal liberty.",
+     "quote_original": "siempre que estas no impliquen una privación o restricción de su libertad personal."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, version of 31 Dec. 2023",
+     "article": "Art. 28",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "...always seeking the best interests of the child and their placement in the care of the competent authority.",
+     "quote_original": "procurando en todo momento el interés superior del niño, niña o adolescente y su puesta en cuidado de la autoridad competente."
+    }
+   ],
+   "international": "Chile ratified the Convention on the Rights of the Child (1990) and the Migrant Workers Convention (2005); Ley 21.325 Arts. 3-4 and 11 direct authorities to apply ratified treaties, but I did not read a court decision applying them to child migrant detention.",
+   "implementation": "Usually",
+   "evidence": "I found no documented pattern of children being held in migration detention: the Migration Law does not provide for administrative detention, and the Comité para la Prevención de la Tortura's 2023 northern-border report describes children (about 30% of arrivals at the Lobito transit site) being housed in transit devices, family shelters and child-protection residences, not migration detention centres. The same report covers children in prison mother-and-child sections because their mothers are held, which is incidental. Police-unit detention at Colchane in 2022 is described in the CPT's visit report, but I did not confirm any case of a child detained for migration status. This is indirect evidence, and no source I read assesses child-specific detention directly.",
+   "evidence_sources": [
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, custodia y cuidado (CPT/MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe de Visita a Subcomisaría de Colchane y Tenencia de Huara (CPT/MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/02/INFORME-HUARA-y-COLCHANE-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "low",
+   "notes": "Judgement call: the statute has no sentence saying children may not be detained for migrant status, so a stricter coder could answer No. I answered Yes because the law offers only non-custodial control measures, exempts children from migration sanctions, and mandates care placement. I did not read Ley 21.430 (child rights) or any court decision. The practice rating is inferred from the absence of reported child migration detention and is low confidence."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "Yes",
+   "citation": "National law in Chile removes administrative detention from the migration regime in the Migration Law (Ley 21.325 de Migración y Extranjería, 2021, version in force on 31 Dec. 2023), Articles 9, 137 and 142. Article 9 states that irregular migration \"is not constitutive of a crime.\" Article 137 allows the authorities to adopt, for foreigners who breach the law, only three control measures: taking a statement, fixing a domicile, and periodic reporting; breach is punished by a fine, not custody. Where a person challenges an expulsion before the Court of Appeals (Art. 141), Article 142 allows control measures to guarantee execution of the expulsion, but only measures that do not \"imply a deprivation or restriction of personal liberty.\" The expulsion regime (Arts. 126-132) and immediate return (Art. 131) contain no power to detain a person for being irregular or awaiting expulsion. Ley 21.325 replaced Decreto Ley 1.094 of 1975. The prohibition is implied by the closed list of non-custodial measures and by the Art. 142 exclusion, not stated as a general ban. It does not bar detention under general criminal-procedure rules (for example flagrant offences or identity control), and a sentenced foreigner may be held in prison while an expulsion is pending.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration Law 21.325), version of 31 Dec. 2023",
+     "article": "Art. 9",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Irregular migration is not constitutive of a crime.",
+     "quote_original": "La migración irregular no es constitutiva de delito."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, version of 31 Dec. 2023",
+     "article": "Art. 137",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "1. Take the relevant statement. 2. Fixing of domicile. 3. Periodic reporting at their offices.",
+     "quote_original": "1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, version of 31 Dec. 2023",
+     "article": "Art. 142",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Other measures that guarantee execution of the expulsion, provided these do not imply a deprivation or restriction of personal liberty.",
+     "quote_original": "Otras medidas que garanticen la ejecución de la medida de expulsión, siempre que estas no impliquen una privación o restricción de su libertad personal."
+    }
+   ],
+   "international": "Chile ratified the ICCPR (1972), the American Convention on Human Rights (1990) and the Migrant Workers Convention (2005); Ley 21.325 Arts. 3 and 11 tell authorities to apply ratified treaties, but I did not read a decision applying them to migration detention.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "No immigration detention centres operate, and the Comité para la Prevención de la Tortura's 2023 northern-border report records migrants housed in open transit sites (Colchane, Lobito), with a separate concern about foreigners held in prison awaiting expulsion after criminal sentences (137 cases examined). It also reports a prosecution-service guideline (\"criterio Valencia\") under which undocumented detained migrants without ID face a request for pre-trial detention to verify identity, and UN special procedures wrote to Chile in May 2023 about arbitrary detention risks. The CPT's 2022 Colchane/Huara visit examined police-cell detention of migrants (under 24 hours in the registers reviewed). Together these show detention is not used as a general migration measure, but identity-related and border-related custody does occur. I did not review Supreme Court amparo decisions on migration detention.",
+   "evidence_sources": [
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, custodia y cuidado (CPT/MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe de Visita a Subcomisaría de Colchane y Tenencia de Huara (CPT/MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/02/INFORME-HUARA-y-COLCHANE-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Judgement call: the Migration Law has no express sentence banning detention for migrant status; the Yes rests on the closed list of non-custodial measures (Arts. 137, 142) and Art. 9. A stricter coder could answer No, as in the Colombia example, because detention under general criminal-procedure rules (identity control, flagrancy, pre-trial custody) remains possible. I did not read Constitutional Court Rol 9930-20 or Supreme Court amparo rulings, and I did not verify that Art. 131 return operations involve no holding period."
+  }
+ },
+ "meta": {
+  "turns": 19,
+  "calls": 15,
+  "searches": 5,
+  "reads": 10,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 121,
+  "out_tokens": 18549,
+  "tokens": {
+   "input": 1218,
+   "output": 18549,
+   "cache_read": 442726,
+   "cache_write": 73404
+  },
+  "cost_usd": 0.5233
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "consular | consulado | niños, niñas y adolescentes | privación de libertad | medidas de control | Artículo 137 | Artículo 138 | Artículo 139 | Artículo 140"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 127 | Artículo 128 | Artículo 129 | Artículo 131 | Artículo 137 | Artículo 138 | Artículo 139 | Artículo 140 | Artículo 142 | Artículo 143 | Artículo 144 | Artículo 145 | Artículo 9.- | embajada | cónsul"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Tomar la declaración pert | Artículo 138.- | Artículo 142.- | Artículo 143.- | Artículo 144.- | Artículo 141.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 21.- Debido proceso | Artículo 131.- Reconducción | Artículo 132.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "debiendo en este último caso informar a la autoridad contralora"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=400568&idParte=&idVersion=1968-03-05",
+   "find": "sin dilación | Artículo 36 | Decreto 709 | arrestada, detenida"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "consular | niños, niñas | privación de libertad | detención | retenidos"
+  },
+  {
+   "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+   "find": "consular | Convención de Viena"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/02/INFORME-HUARA-y-COLCHANE-2022.pdf",
+   "find": "niños, niñas | privación de libertad | detenidos | Ley 21.325 | consular"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "no puede ser privado | no es una medida privativa | privados de libertad por su condición | dispositivos transitorios | albergue | notificación consular | cónsul"
+  }
+ ],
+ "searches": [
+  "Chile Convención de Viena Relaciones Consulares notificación consular detenido extranjero Ministerio Público instructivo derecho comunicarse con cónsul",
+  "Chile Ley 21.325 prohíbe detención administrativa migrantes niños niñas Corte Suprema amparo detención migrantes",
+  "INDH informe detención migrantes Chile niños niñas cuartel PDI privación de libertad migrantes irregulares 2022 2023 Colchane",
+  "Chile extranjeros detenidos notificación consular Convención de Viena Ministerio Público Defensoría Penal Pública cónsul práctica",
+  "Ley 21.430 garantías niñez artículo niños migrantes \"no podrán ser privados de libertad\" condición migratoria"
+ ]
+}

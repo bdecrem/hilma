@@ -1,0 +1,380 @@
+{
+ "name": "code-argentina-map",
+ "output": {
+  "instruments": [
+   {
+    "covers": "Framework for migrant rights: art 75.22 constitutionalization of human-rights treaties; igualdad (arts 19, 20)",
+    "kind": "constitution",
+    "name_en": "Constitution of the Argentine Nation (1994)",
+    "name_official": "Constitución de la Nación Argentina",
+    "number": null,
+    "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+    "year": 1994
+   },
+   {
+    "covers": "Rights of foreigners: equal treatment (art 6), education for irregular migrants (art 7), health emergencies (art 8), information (art 9), family reunification (art 10), political participation (art 11), discrimination (art 13), integration (art 14), work (art 16), regularisation facilitation (art 17), admission categories (arts 20-23), employment rights (arts 51-52), family housing/employers' duties (arts 55-60), illegality and cancellation (arts 61-65)",
+    "kind": "statute",
+    "name_en": "Migration Law",
+    "name_official": "Ley 25.871 — Política Migratoria Argentina. Derechos y obligaciones de los extranjeros",
+    "number": "25.871",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+    "year": 2003
+   },
+   {
+    "covers": "Procedures and requirements for admission, residence categories, family reunification authority criteria, appeals",
+    "kind": "decree",
+    "name_en": "Regulation of the Migration Law",
+    "name_official": "Decreto 616/2010 — Reglamentación de la Ley de Migraciones Nº 25.871",
+    "number": "616/2010",
+    "url": null,
+    "year": 2010
+   },
+   {
+    "covers": "Refugee protection: non-refoulement (arts 2, 7-8), family unity (arts 4-6), exclusion grounds (art 9), no international protection (art 10), CONARE, procedures, rights of asylum seekers (arts 31-40), judicial appeal (art 50)",
+    "kind": "statute",
+    "name_en": "General Law on Recognition and Protection of Refugees",
+    "name_official": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado",
+    "number": "26.165",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+    "year": 2006
+   },
+   {
+    "covers": "Incorporation of the 1951 Convention Relating to the Status of Refugees (1961, formula a/Europe)",
+    "kind": "statute",
+    "name_en": "Statutes of the Refugees",
+    "name_official": "Ley 15.869 — Estatutos de los Refugiados",
+    "number": "15.869",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-15869-205115/texto",
+    "year": 1961
+   },
+   {
+    "covers": "Incorporation of the 1967 Protocol Relating to the Status of Refugees",
+    "kind": "statute",
+    "name_en": "Statutes of the Refugees / 1967 Protocol",
+    "name_official": "Ley 17.468 — Protocolo sobre el Estatuto de los Refugiados (1967)",
+    "number": "17.468",
+    "url": null,
+    "year": null
+   },
+   {
+    "covers": "Incorporation of the American Convention on Human Rights (Pacto de San José de Costa Rica)",
+    "kind": "statute",
+    "name_en": "Pacto de San José de Costa Rica",
+    "name_official": "Ley 23.054 — Convención Americana sobre Derechos Humanos",
+    "number": "23.054",
+    "url": null,
+    "year": 1984
+   },
+   {
+    "covers": "Incorporation of the ICCPR and the ICESCR (1986; reserba art 15; dotation CDF)",
+    "kind": "statute",
+    "name_en": "Adhesión a los Pactos de 1966",
+    "name_official": "Ley 23.313 — Adhesión al Pacto Internacional de Derechos Económicos, Sociales y Culturales y al Pacto Internacional de Derechos Civiles y Políticos",
+    "number": "23.313",
+    "url": null,
+    "year": 1986
+   },
+   {
+    "covers": "Children's rights: education access without restriction (art 15), family/reunification (arts 8-11), non-discrimination (art 9)",
+    "kind": "statute",
+    "name_en": "Integral Protection of the Rights of Children and Adolescents",
+    "name_official": "Ley 26.061 — Protección Integral de los Derechos de las Niñas, Niños y Adolescentes",
+    "number": "26.061",
+    "url": null,
+    "year": 2005
+   },
+   {
+    "covers": "Education rights and prohibition of discrimination in access (art 2, 5, 14)",
+    "kind": "statute",
+    "name_en": "National Education Law",
+    "name_official": "Ley 26.206 — Ley de Educación Nacional",
+    "number": "26.206",
+    "url": null,
+    "year": 2006
+   },
+   {
+    "covers": "Labor rights: employment conditions, remuneration, freedom of association (collective bargaining)",
+    "kind": "statute",
+    "name_en": "Labor Contract Regime",
+    "name_official": "Ley 20.744 — Régimen de Contrato de Trabajo (t.o. Decreto 390/1976)",
+    "number": "20.744",
+    "url": null,
+    "year": 1974
+   },
+   {
+    "covers": "Trafficking in persons: rights and protection of victims (arts 1-5), criminalization (arts 6-8)",
+    "kind": "statute",
+    "name_en": "Prevention and Punishment of Trafficking in Persons and Assistance to Victims",
+    "name_official": "Ley 26.364 — Prevención y sanción de la trata de personas y asistencia a sus víctimas",
+    "number": "26.364",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=140100",
+    "year": 2008
+   },
+   {
+    "covers": "Modification of Ley 26.364 (definition art 2)",
+    "kind": "statute",
+    "name_en": "Modification of Anti-Trafficking Law",
+    "name_official": "Ley 26.842 — Ley 26.364 (modificación)",
+    "number": "26.842",
+    "url": null,
+    "year": null
+   },
+   {
+    "covers": "Protection of trafficking victims: assistance program, shelter, social work (Decreto 111/2015)",
+    "kind": "decree",
+    "name_en": "Regulation of the Anti-Trafficking Law",
+    "name_official": "Decreto 111/2015 — Reglamentación Ley 26.364 y su modificatoria 26.842",
+    "number": "111/2015",
+    "url": null,
+    "year": 2015
+   },
+   {
+    "covers": "Expulsion of foreigners after serving sentences; art 17 legal conditions for expulsion",
+    "kind": "statute",
+    "name_en": "Execution of the Penal Sentence",
+    "name_official": "Ley 24.660 — Ejecución de la Pena Privativa de la Libertad",
+    "number": "24.660",
+    "url": null,
+    "year": 1996
+   },
+   {
+    "covers": "Citizenship and naturalization of foreigners (Ley de Ciudadanía)",
+    "kind": "statute",
+    "name_en": "Citizenship Law",
+    "name_official": "Ley 346 — Ciudadanía",
+    "number": "346",
+    "url": null,
+    "year": null
+   }
+  ],
+  "overview": "Argentina is a federal republic with a human-rights-oriented migration framework anchored in its 1994 Constitution. The Ley de Migraciones (25.871, enacted December 2003, in force 20 January 2004) is the central instrument: it incorporates the principle that migration is essential and inalienable (art 4), institutes equal treatment for foreigners in rights and services (art 6), guarantees school admission for irregular migrants (art 7), requires uninterrupted emergency social/health services for all foreigners regardless of migratory situation (art 8), guarantees family reunification (art 10, in the admission categories including \"reunificación familiar\"), facilitates consultations and local political participation (art 11), prohibits discrimination (art 13), and provides for equal labour rights for permanent residents (arts 51-52), employer and housing responsibilities and sanctions (arts 55-60), and the administrative procedure for illegality and expulsion (arts 61-65). The 2023 version of the migrant-related law must be distinguished from the official portal text, which now reflects 2025 amendments (Decreto 366/2025, Boletín Oficial 29/5/2025; Decreto 138/2021; Decreto 942/2024 on asylum law); the MRD coding must apply the pre-31-December-2023 text. Refugee protection is the most mature tool: Ley 26.165 (2006), General Law on Recognition and Protection of Refugees, guarantees non-refoulement, non-rejection at frontier, non-punishment for illegal entry, family unity, and privileges enforceable by the CONARE, implementing the 1951 Convention (Ley 15.869, 1961, with formula a/Europe) and its 1967 Protocol (Ley 17.468). Children's rights rest on Ley 26.061 (2005) and education on Ley 26.206 (2006), including irregular migrants (Ley 25.871 art 7). Labour protection relies on Ley 20.744 and Ley 25.871 (equal treatment, employer duties); there is no dedicated migrant-workers statute, even though ICRMW (2007) was ratified. Anti-trafficking protection is under Ley 26.364 (2008, modified by Ley 26.842) with Decreto 111/2015. Expulsion is regulated by Ley 25.871 arts 61-65 and Ley 24.660 (art 17); post-sentence expulsion is executed by Dirección Nacional de Migraciones. Nationality is governed by Ley 346 (naturalization) plus the Civil Code (articles on nationality). Crucially, the 1994 Constitution (art 75.22) gives constitutional status and direct applicability to CADH, ICCPR, ICESCR, CAT, CRC and other human-rights treaties; they are directly applicable in courts and administrations. As of 31 December 2023, Argentina had NOT implemented a 2019-2023 dedicated framework for irregular migrants/detention beyond arts 55-65 of Ley 25.871 or a migrant-workers statute, with trafficking protection for all victims.",
+  "portals": [
+   {
+    "how": "Argentina's official normative platform: for each norm, 'texto actualizado' (consolidated text) and 'texto original'; use search by number (e.g. 25.871, 26.165)",
+    "name": "Argentina.gob.ar — Normativa (official)",
+    "url": "https://www.argentina.gob.ar/normativa"
+   },
+   {
+    "how": "InfoLeg: for each norm, the link 'texto actualizado'; also shows norms that amend it; base URL servicios.infoleg.gob.ar",
+    "name": "InfoLEG (Ministerio de Justicia y Derechos Humanos)",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+   },
+   {
+    "how": "SAIJ: central index of legislation, jurisprudence and doctrine (legislation alphanumeric by norm and date)",
+    "name": "SAIJ (Secretaría de Innovación y Políticas Públicas)",
+    "url": "https://www.saij.gob.ar/"
+   },
+   {
+    "how": "Official gazette (BO): primary source of original publication and amendments (número, fecha, página)",
+    "name": "Boletín Oficial",
+    "url": "https://www.boletinoficial.gob.ar/"
+   },
+   {
+    "how": "Corte Suprema de Justicia de la Nación: decisions and pending cases on migration/refugee law (JGRI/CSJN)",
+    "name": "CSJN — Corte Suprema de Justicia de la Nación",
+    "url": "https://www.csjn.gov.ar/"
+   },
+   {
+    "how": "Dirección Nacional de Migraciones (migration authority): policies, Decreto 616/2010, publications on migrants",
+    "name": "Dirección Nacional de Migraciones",
+    "url": "https://www.migraciones.gob.ar/"
+   },
+   {
+    "how": "Congreso de la Nación: full texts of laws and constitutional reforms (Ley 24.430/1994)",
+    "name": "HCDN — Honorable Cámara de Diputados de la Nación Argentina",
+    "url": "https://www.hcdn.gob.ar/"
+   },
+   {
+    "how": "UPR documents and OHCHR data on Argentina (ratifications, reporting by treaty bodies) — for practice evidence and implementation mapping",
+    "name": "UPR-INFO/OHCHR and Treaty Body Database",
+    "url": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=7&Lang=EN"
+   }
+  ],
+  "treaties": [
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención Americana sobre Derechos Humanos (Pacto de San José de Costa Rica)",
+    "status": "ratified",
+    "year": 1984
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Pacto Internacional de Derechos Civiles y Políticos (ICCPR)",
+    "status": "ratified",
+    "year": 1986
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Pacto Internacional de Derechos Económicos, Sociales y Culturales (ICESCR)",
+    "status": "ratified",
+    "year": 1986
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención Internacional sobre la Eliminación de todas las Formas de Discriminación Racial (ICERD)",
+    "status": "ratified",
+    "year": 1968
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer (CEDAW)",
+    "status": "ratified",
+    "year": 1985
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención sobre los Derechos del Niño (CRC)",
+    "status": "ratified",
+    "year": 1990
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes (CAT)",
+    "status": "ratified",
+    "year": 1986
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención sobre los Derechos de las Personas con Discapacidad (CRPD)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención Internacional contra la Desaparición Forzada de Personas (ICPPED)",
+    "status": "ratified",
+    "year": 2007
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convención sobre la Protección de los Derechos de Todos los Trabajadores Migrantes y de sus Familiares (ICRMW)",
+    "status": "ratified",
+    "year": 2007
+   },
+   {
+    "domestic_effect": "incorporated by statute",
+    "name": "Convención relativa al Estatuto de los Refugiados (1951), Ley 15.869",
+    "status": "ratified",
+    "year": 1961
+   },
+   {
+    "domestic_effect": "incorporated by statute",
+    "name": "Protocolo sobre el Estatuto de los Refugiados (1967), Ley 17.468",
+    "status": "ratified",
+    "year": 1969
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Protocolo de Palermo sobre Tráfico de Personas (2000)",
+    "status": "ratified",
+    "year": null
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Estatuto de Roma (Rome Statute of the ICC)",
+    "status": "ratified",
+    "year": 1998
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Convención sobre la Eliminación de la Discriminación en la Educación (1960)",
+    "status": "ratified",
+    "year": null
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Convenio ILO 169 sobre Pueblos Indígenas (1989)",
+    "status": "ratified",
+    "year": null
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Convenio ILO 189 sobre los Trabajadores Domésticos (2011)",
+    "status": "ratified",
+    "year": null
+   },
+   {
+    "domestic_effect": "dualist, needs legislation",
+    "name": "Convenio ILO 190 sobre la Eliminación de la Violencia y el Acoso en el Mundo del Trabajo (2019)",
+    "status": "ratified",
+    "year": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 22,
+  "calls": 28,
+  "searches": 18,
+  "reads": 10,
+  "out_tokens": 28316,
+  "peak_context": 50043,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 455
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 10 | ARTICULO 11 | ARTICULO 12 | reagrupación | reunificación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 15 | ARTICULO 16 | ARTICULO 17 | ARTICULO 18 | ARTICULO 19 | ARTICULO 20 | ARTICULO 21 | ARTICULO 22"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-15869-205115/texto",
+   "find": null
+  },
+  {
+   "url": "https://upr-info.org/sites/default/files/country-document/2023-02/UN_Compilation_42_AR_E_Annex.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "ARTICULO 20 | ARTICULO 23 | ARTICULO 24 | ARTICULO 75 | inciso 22"
+  },
+  {
+   "url": "https://www.rpba.gob.ar/files/Normas/Leyes/CNA-1994-075.pdf",
+   "find": "22 | ARTICULO 75 | ARTICULO 24 | igualdad"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 59 | ARTICULO 60 | ARTICULO 61 | ARTICULO 62 | cancelación"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 2 | ARTICULO 3 | ARTICULO 4 | ARTICULO 5 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 10"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=140100",
+   "find": "DERECHOS DE LAS VICTIMAS | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9"
+  }
+ ],
+ "searches": [
+  "Argentina Ley de Migraciones 25.871 texto actualizado InfoLEG",
+  "Argentina Ley refugee asylum convention 1951 ratification law",
+  "Argentina Ley de Nacionalidad naturalización Ley 346 texto actualizado",
+  "Argentina Pacto de San José Decreto Ley 23.054 texto actualizado",
+  "Argentina ratified treaties list UN OHCHR human rights 2023",
+  "Argentina ratified International Convention migrant workers ICRMW 2007 ley",
+  "InfoLEG Ley 26.364 trata personas texto actualizado",
+  "Constitution Nacional Argentina texto 1994 art 75 inciso 22 texto actualizado argentina.gob.ar",
+  "Decreto 616/2010 reglamentacion Ley de Migraciones texto actualizado InfoLEG",
+  "Ley 24.660 Argentina expulsion extranjeros",
+  "InfoLEG Ley 26.061 niñez texto actualizado",
+  "InfoLEG Ley 26.206 educacion nacional texto actualizado",
+  "InfoLEG Ley 20.744 contrato de trabajo texto actualizado",
+  "InfoLEG Ley 26.364 texto actualizado tabla",
+  "Argentina Ley 23.313 Pacto Internacional derechos civiles politicos 1986 adhesión",
+  "Argentina Convención sobre Estadolessness stateless persons 1954 adhesión Ley",
+  "Argentina adhesión Protocolo 1967 Estatuto de los Refugiados ley",
+  "Ley 26.165 protección personas refugiadas texto actualizado Argentina.gob.ar"
+ ]
+}

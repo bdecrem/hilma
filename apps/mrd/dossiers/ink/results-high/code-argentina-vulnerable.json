@@ -1,0 +1,291 @@
+{
+ "name": "code-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley 25.871, 2003, Política Migratoria Argentina. Derechos y obligaciones de los extranjeros) — arts. 3(d), 7, 10, 23 and 51–65; the General Law on Recognition and Protection of Refugees (Ley 26.165, 2006) — arts. 1–11 and 38–53; the integral Children's Rights Law (Ley 26.061, 2005) — arts. 1, 10–15; the anti-trafficking law (Ley 26.364, 2008) — arts. 3–6; and Disposición 2656/2011 (Dirección Nacional de Migraciones) on exit authorizations for minors. Ley 25.871 art. 7 states: 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.' Art. 10: 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.' Ley 26.061 art. 1 applies to any 'niñas, niños y adolescentes que se encuentren en el territorio de la República Argentina', with no status condition, and art. 15 guarantees education, including provisory registration for children lacking identity documents. Ley 26.165 art. 53 directs the Comisión Nacional para los Refugiados to procure specialised psychological care, observing UNHCR guidelines, for 'mujeres o menores ... en especial si no están acompañados' who were victims of violence. Ley 26.364 arts. 3–5 grants minors special protections (no consent, no punibility). Disposición 2656/2011 obliges minors (Argentine or foreign, residing precariously/permanently/temporarily) to obtain authorisation to depart. Children are thus protected irrespective of migratory status, with dedicated procedural tools for child migrants (exit authorisation); no blanket detention of migrant children.",
+   "confidence": "medium",
+   "evidence": "CAREF/SENAF (2023) and the CAREF/UNICEF 2024 education report document functioning protections for child migrants (formal education access irrespective of status, provisory registration, refugee-child care) but residual gaps: average ~6% education gap in compulsory-education ages, 2015–2019 rise in deportation orders (1,900→4,900) that can leave children without protection, and the 2020–2021 COVID border closure that blocked regular entry for families. Refugee children are the best-covered group (arts. 41–51, 53). The laws cover all children in the territory (Ley 26.061), so irregular-child protections are in principle reliably publicized; implementation diverges at the margins (registration, reunification paperwork).",
+   "evidence_sources": [
+    {
+     "title": "Niñez migrante, refugiada y solicitante de asilo en Argentina: avances y desafíos en el encuadre normativo para el acceso a derechos: 2004-2023 (CAREF/SENAF, 2023)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/06/Ninez-migrante-refugiada-y-solicitante-de-asilo-en-Argentina.pdf",
+     "year": 2023
+    },
+    {
+     "title": "El acceso a la educación de niños, niñas y adolescentes migrantes. Informe Nº 3 (CAREF/UNICEF, 2024)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Revista Migraciones Internacionales n. 9 (IOM, 2023) — inclusión y permanencia de menores migrantes",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2023-12/revista-migraciones-internacionales-num.-9-2023.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "CRC (1989, Ley 23.849) is directly applicable under Constitution art. 75.22; Ley 26.061 arts. 1–2 incorporate it as mandatory. CADH and ICCPR (ratified 1984/1986) are directly applicable; 1951 Convention + 1967 Protocol (Ley 15.869/17.468) underpin refugee-child protections.",
+   "notes": "Text cited is the pre-31-December-2023 version of Ley 25.871 (Arts. 6–8 were later re-written by Decreto 366/2025, BO 29/5/2025). Exception to general protection: refugee/consular status is not a precondition for child-migrant protection; no separate detention regime for child migrants exists.",
+   "question_id": 3,
+   "sources": [
+    {
+     "article": "art. 7",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "Irregular migration status can never keep a foreigner from being admitted as a student, in a public or private establishment, national, provincial or municipal; primary, secondary, tertiary or university.",
+     "quote_original": "En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "art. 10",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "The State guarantees the right of family reunification of immigrants with their parents, spouses, minor unmarried children or adult children with different capacities.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "art. 1; art. 15",
+     "instrument": "Ley 26.061 — Protección Integral de los Derechos de las Niñas, Niños y Adolescentes (2005)",
+     "quote": "The purpose of this law is the integral protection of the rights of children and adolescents in the territory of the Argentine Republic; art. 15 guarantees education.",
+     "quote_original": "Esta ley tiene por objeto la protección integral de los derechos de las niñas, niños y adolescentes que se encuentren en el territorio de la República Argentina",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/110778/texto"
+    },
+    {
+     "article": "art. 53",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "The Commission shall procure, for women or minors especially if unaccompanied and victims of violence, specialised psychological care; UNHCR guidelines on protection of refugee women and gender persecution are observed.",
+     "quote_original": "La Comisión procurará cuando se tratare de mujeres o menores en especial si no están acompañados, que hubieren sido víctimas de violencia, la atención psicológica especializada de los mismos, y durante el procedimiento, se observará las recomendaciones del ACNUR formuladas en las Guías para la protección de mujeres refugiadas y las directrices sobre persecución por motivos de género.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto"
+    },
+    {
+     "article": "art. 1 (annex I)",
+     "instrument": "Disposición 2656/2011 (Dirección Nacional de Migraciones)",
+     "quote": "Children under 18 require authorisation to depart, whether Argentine or foreign residents.",
+     "quote_original": "Necesitan autorización para egresar del país los niños, niñas y adolescentes (en adelante NNyA) que no hayan alcanzado los DIECIOCHO (18) años de edad, sean de nacionalidad argentina o extranjeros que sean beneficiarios de una residencia permanente, temporaria o precaria en la REPÚBLICA ARGENTINA",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/185000-189999/189350/texact.htm"
+    }
+   ]
+  },
+  "q5": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley 25.871, 2003) — arts. 13 (discrimination on the basis of sex and gender is prohibited) and 22 (permanent residence for Argentine citizens' spouses, parents and children, including children born abroad); the General Law on Recognition and Protection of Refugees (Ley 26.165, 2006) — arts. 5–6 (family unity; extension of recognition by family membership regardless of legal recognition of relationships), arts. 38–42 and 51 (provisional residence, remunerated work, education/health/social benefits, legal advice and qualified interpreters for applicants and their families) and art. 53 (specialised care for women and minors, especially unaccompanied, who have been victims of violence, applying UNHCR guidelines — 'Guías para la protección de mujeres refugiadas y las directrices sobre persecución por motivos de género'); the anti-trafficking law (Ley 26.364, 2008, modified by Ley 26.842) — arts. 5–6 (victims are not punishable for migration-related offenses arising from the offence; housing, care, identity protection, residence and privacy); and the integral Children's Law (Ley 26.061, 2005). Constitution art. 75.22 (1994) gives direct applicability to CADH, ICCPR, ICESCR, ICERD, CRC and CEDAW and other human-rights treaties. No dedicated statute for migrant women exists; protection is dispersed across those instruments.",
+   "confidence": "medium",
+   "evidence": "CONARE gender data (2018–2022) show women comprising roughly 30–45% of applications each year, with refugee status granted speedily on the basis of family unity and non-discrimination; arts. 51 and 42 require residence documents and access to education/health for applicants and their families; art. 53 mandates UNHCR-guideline-based specialised care for women victims of violence. Government-reported trafficking data (2023 TIP report): 635 female victims assisted in 2022 (542 male, 6 transgender); 5,075 victims rescued between Nov 2020 and Oct 2023, with 3,244 women/LGBTI+ victims placed in the protection program. Refugee women are the best-covered group; dedicated implementation records for non-refugee migrant women (non-child, non-trafficking victims) are thin in 2019–2023 sources.",
+   "evidence_sources": [
+    {
+     "title": "Estadísticas 2018-2022 CoNaRe (Argentina.gob.ar, 2023)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/estadisticas_conare-2018-2022-rectificado_07-07.pdf",
+     "year": 2023
+    },
+    {
+     "title": "2023 Trafficking in Persons Report — Argentina (US State Department, 2023)",
+     "url": "https://www.state.gov/reports/2023-trafficking-in-persons-report/argentina",
+     "year": 2023
+    },
+    {
+     "title": "5075 víctimas de trata fueron rescatadas en la Argentina entre 2020 y octubre de 2023 (Argentina.gob.ar, 2023)",
+     "url": "https://www.argentina.gob.ar/noticias/5075-victimas-de-trata-fueron-rescatadas-en-la-argentina-entre-2020-y-octubre-de-2023",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "CEDAW (ratified 1985), CRC (1990), ICCPR (1986), ICERD (1968) and CADH (1984) are directly applicable under Constitution art. 75.22. 1951 Convention/1967 Protocol (Ley 15.869/17.468) provide family-unity and non-discrimination protections.",
+   "notes": "No special 'migrant-women' ordinance exists; protection is dispersed. Prohibition of discrimination on the basis of sex/gender (art. 13) is generic; articles 6 and 51 are refugee-specific, so the rating partly reflects the well-functioning refugee scheme that covers women prominently. The 2025 Decreto 366/2025 (arts. 6–8) was not applied here.",
+   "question_id": 5,
+   "sources": [
+    {
+     "article": "art. 13",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "Prohibited discrimination includes acts or omissions motivated by ethnicity, religion, nationality, ideology, opinions, economic position or sex.",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "art. 53",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "Specialised psychological care for women (and minors, especially unaccompanied) who have been victims of violence; UNHCR guidelines observed.",
+     "quote_original": "La Comisión procurará cuando se tratare de mujeres o menores en especial si no están acompañados, que hubieren sido víctimas de violencia, la atención psicológica especializada de los mismos, y durante el procedimiento, se observará las recomendaciones del ACNUR formuladas en las Guías para la protección de mujeres refugiadas y las directrices sobre persecución por motivos de género.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto"
+    },
+    {
+     "article": "arts. 6 and 51",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "Recognition is extended to spouse or cohabiting partner ligated by affective and convivial reasons, ascendants, descendants and first-degree collaterals who depend on them; art. 51 grants a provisional document allowing residence, remunerated work and access to social, health and education benefits.",
+     "quote_original": "los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto"
+    },
+    {
+     "article": "art. 5",
+     "instrument": "Ley 26.364 — Prevención y sanción de la trata de personas y asistencia a sus víctimas (2008)",
+     "quote": "Victims of trafficking are not punishable for any crime directly resulting from being trafficked, and migration sanctions are not applicable when the infraction is the result of the underlying activity.",
+     "quote_original": "Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/140100/texto"
+    },
+    {
+     "article": "art. 22",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "Permanent residence for immigrant spouses, parents and children of Argentine natives or by option; children born abroad are recognised as permanent residents.",
+     "quote_original": "Asimismo, se considerarán residentes permanentes los inmigrantes parientes de ciudadanos argentinos, nativos o por opción, entendiéndose como tales al cónyuge, hijos y padres.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ]
+  },
+  "q7": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley 25.871, 2003) — art. 10 (reunification for 'hijos mayores con capacidades diferentes') and art. 23, inc. h (medical treatment authorisations for children, disabled or ill persons, and for them an extension of the authorisation to direct relatives, legal representative or guardian); the Migration Regulation (Decreto 616/2010, Reglamento de Migraciones) — art. 10 (family reunification, incl. reference to ICRMW art. 44), art. 20, inc. c (persons with 'capacidades diferentes', of whatever age, are granted the same category of residence as their parents, children or spouses), art. 22, inc. b (permanent residence for a spouse, parent, unmarried son/daughter under 18 or a major with different capacity of a permanent resident) and art. 23 (temporary residence for the same); and the refugee law (Ley 26.165, 2006) — arts. 5–6 on family unity without an age-based exclusion. Constitution art. 75.22 gives direct applicability to the CRPD (ratified 2008). The disability-linked provisions are family-unity/accompaniment provisions, not a disability-specific migration scheme; no migrant-disability statute exists.",
+   "confidence": "low",
+   "evidence": "The direct disability-linked provisions are narrow family-reunification/accompaniment provisions applied case-by-case (equal category of residence; temporary residence for 'mayor con capacidades diferentes'); no 2019–2023 published statistics on disability-specific migration grants or a migrant-disability implementation record were located. IOM (2022) documents the inclusion of Venezuelan migrants with disabilities as a documented challenge and a CELS/Red por los Derechos de las Personas con Discapacidad report flags migrants with disabilities as a niche gap. Persons with disabilities covered by the provisions (children and adult children) are also covered by Ley 26.061 as children, but disability itself is not a separate protection category in the migration framework. Rated 'Sometimes' on a thin evidence base.",
+   "evidence_sources": [
+    {
+     "title": "Inclusión laboral de las personas migrantes con discapacidad: el caso de las venezolanas con discapacidad en Argentina (IOM, 2022)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/inclusion-laboral-de-las-personas-migrantes-actualizado-al-2022-05-10.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Informe Alternativo sobre la situación de las personas con discapacidad en Argentina (CELS/Red de Personas con Discapacidad, 2022/2023)",
+     "url": "https://www.cels.org.ar/common/documentos/cerd_personas_discapacidad.pdf",
+     "year": 2022
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "CRPD (2008) is directly applicable under Constitution art. 75.22 and is the governing disability treaty. 1951 Convention + 1967 Protocol (Ley 15.869/17.468) and ICRMW (2007, art. 44 on family unity) are also directly applicable; ICRMW is cited by Decreto 616/2010 art. 10.",
+   "notes": "No disability-specific migration statute exists; all disability provisions are family-unity/accompaniment flavored. Ley 24.901 (disability rights) and the CRPD were not read directly — only the migration-law and regulation provisions are cited; Ley 26.061 applies to migrant-child persons with disabilities as children. Pre-31-Dec-2023 text used.",
+   "question_id": 7,
+   "sources": [
+    {
+     "article": "art. 10",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "The State guarantees the right of family reunification of immigrants with their parents, spouses, minor unmarried children or adult children with different capacities.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "art. 23, inc. h",
+     "instrument": "Ley 25.871 — Ley de Migraciones (2003)",
+     "quote": "For medical treatment authorisations, where persons are minors, disabled or ill and require to stay with companions, the authorisation extends to direct relatives, legal representative or guardian.",
+     "quote_original": "En caso de personas menores de edad, discapacitados o enfermos que por la importancia de su patología debieran permanecer con acompañantes, esta autorización se hará extensiva a los familiares directos, representante legal o curador",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "art. 20, inc. c",
+     "instrument": "Decreto 616/2010 — Reglamento de Migraciones",
+     "quote": "Persons with different capacities, regardless of their age, shall receive the same category of residence as their parents, children or spouses.",
+     "quote_original": "c) Capacidades diferentes: A los extranjeros con capacidades diferentes, cualquiera fuera su edad, les corresponderá igual categoría de residencia que la otorgada a sus padres, hijos o cónyuges.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "article": "art. 22, inc. b",
+     "instrument": "Decreto 616/2010 — Reglamento de Migraciones",
+     "quote": "Permanent residence for a spouse, parent, unmarried son/daughter under 18 or a major with different capacity of a permanent resident.",
+     "quote_original": "b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente, teniendo en cuenta principios de unidad, sostén y con el alcance del derecho de reunificación familiar establecido en la legislación pertinente y en el artículo 10 de la presente Reglamentación.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "article": "art. 23 (final paragraph)",
+     "instrument": "Decreto 616/2010 — Reglamento de Migraciones",
+     "quote": "The DIRECCION NACIONAL DE MIGRACIONES shall grant temporary residence to those who prove to be spouse, parent or unmarried son/daughter under 18 or a major with different capacity of an immigrant with temporary residence.",
+     "quote_original": "la DIRECCION NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 30,
+  "searches": 13,
+  "reads": 17,
+  "out_tokens": 29668,
+  "peak_context": 73070,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 446
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 3 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 10 | menores | discapacidad | mujer"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "mujeres | género | género | infancia | familia | discapacidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 22 | ARTICULO 23 | reunificación | menores | discapacidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 23 | ARTICULO 51 | ARTICULO 55 | ARTICULO 61 | reunificación | categoría"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "NORMAS QUE MODIFICAN | modificatoria"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "Modificada | T.O. | sustituida"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/110778/texto",
+   "find": "objeto | extranjero | territorio de la República | educación | ejercicio"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/110778/texto",
+   "find": "ARTICULO 12 | ARTICULO 13 | ARTICULO 15"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto",
+   "find": "ARTICULO 4 | ARTICULO 5 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | menores | discapacidad | mujeres"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto",
+   "find": "ARTICULO 52 | ARTICULO 53 | ARTICULO 54 | ARTICULO 55 | menores no acompañados"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "reunificación familiar | capacidades diferentes | niños | menores | mujeres"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/185000-189999/189350/texact.htm",
+   "find": "PRINCIPIO | AUSTRALIA | AUTORIZACIÓN | ARTICULO 1 | ARTICULO 2 | menores"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/140100/texto",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 4 | ARTICULO 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 16 | ARTICULO 17 | ARTICULO 18 | Capacidades diferentes | ARTICULO 13"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/06/Ninez-migrante-refugiada-y-solicitante-de-asilo-en-Argentina.pdf",
+   "find": "educación | menores | refugiados | ley 26.061 | CONARE"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/estadisticas_conare-2018-2022-rectificado_07-07.pdf",
+   "find": "mujeres | niños | niñas | menores | menores de edad"
+  },
+  {
+   "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/inclusion-laboral-de-las-personas-migrantes-actualizado-al-2022-05-10.pdf",
+   "find": "discapacidad | migrantes | Argentina | venezolanas"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto actualizado extranjeros menores discapacidad",
+  "Argentina Ley 26.061 niñas niños adolescentes extranjeros migrantes",
+  "\"Ley 25.871\" normas que modifican 2003 2023 articulos modificados",
+  "Ley 26.061 Argentina \"niñas\" \"extranjeros\" texto actualizado territorio",
+  "Ley 26.165 Argentina refugiado familia reunificación menores discapacidad género",
+  "Decreto 616/2010 Argentina reunificación familiar hijos mayores capacidades diferentes",
+  "Ley 26.485 Argentina mujeres violencia objeto \"toda mujer\" extranjeras",
+  "Ley 26.364 Argentina trata personas protección víctimas artículos texto",
+  "Argentina 2022 2023 menores extranjeros educación irregular migrantes informe",
+  "Argentina CONARE mujeres refugiadas violentas 2019 2022 informe",
+  "Argentina conare mujeres refugiadas 2022 menores no acompañados estadísticas",
+  "Argentina discapacidad migrantes legislación 2022 informe personas con discapacidad migrantes",
+  "Argentina trata de personas informe 2022 2023 víctimas mujeres migrantes CONARE defensoría"
+ ]
+}

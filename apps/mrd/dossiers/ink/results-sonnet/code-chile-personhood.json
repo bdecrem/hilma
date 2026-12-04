@@ -1,0 +1,264 @@
+{
+ "name": "code-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. I found no provision in the Constitution, the Migration Law or the Labour Code that bars employers or other private persons from confiscating a migrant worker's identity documents. Ley 21.325 on Migration and Extranjería (Ley 21.325 de Migración y Extranjería), Article 14, gives foreigners \"the same labour rights as Chileans\" and requires every employer to meet its labour obligations \"regardless of the irregular migration status of the foreigner hired\". It says nothing about passports or identity cards. The Regulation (Decreto 296 de 2022, the article before Art. 144) goes the other way: it lets the migration authority \"retain any travel document of a foreigner\" to carry out an expulsion order, which is a power for public officials only. Trafficking (Código Penal Art. 411 quáter, Ley 20.507) is criminalised, but its text does not name document retention. General property and coercion offences in the Criminal Code could reach a private person who withholds a passport or identity card. I did not read those articles, and they do not specifically protect migrant workers' identity documents. The Migrant Workers Convention (Art. 21 of that treaty bans confiscation by anyone but an authorised public official) is ratified, but I did not verify that Chilean courts apply it directly. So I code No and flag it for review.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 14",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners shall enjoy the same labour rights as Chileans... Every employer must comply with its legal labour obligations, regardless of the foreigner's irregular migration status.",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos"
+    },
+    {
+     "instrument": "Decreto 296 que aprueba Reglamento de la Ley 21.325 (Regulation of the Migration Law)",
+     "article": "Article immediately before Art. 144 (expulsion enforcement)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idVersion=2023-12-31",
+     "quote": "The controlling authority may retain any travel document of a foreigner, in order to carry out an expulsion measure issued against him or her.",
+     "quote_original": "La autoridad contralora podrá retener cualquier documento de viaje de un extranjero, para efectos de dar cumplimiento a una medida de expulsión dictada en su contra."
+    }
+   ],
+   "international": "Chile ratified the Migrant Workers Convention in 2005 (Decreto 84 of 2005). Its Art. 21 bans confiscation of identity documents by anyone other than an authorised public official. I did not verify that courts apply it directly, so I did not rely on it.",
+   "implementation": "Does Not Apply",
+   "evidence": "Rated Does Not Apply because the protection answer is No. Practice documents show employer pressure on migrant workers, for example the INDH reports on migrant working conditions, but I read no source on document confiscation specifically.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "Reviewer check: the Migrant Workers Convention Art. 21 matches the MRD question word for word. If the reviewer treats Chilean ratification plus Constitution Art. 5 para. 2 as direct applicability, this could be Yes. A non-official consumer-law blog says withholding an identity card is fined, but I could not verify any statutory basis, so I did not use it. I did not read Código Penal theft or coercion offences, so I cite no article numbers for them."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer": "Yes",
+   "citation": "National law in Chile requires birth registration of every child born in the country, whatever the parents' status, in the Civil Registry Law (Ley 4.808 sobre Registro Civil), Articles 28-29. Article 28 states that \"within sixty days from the date of the birth, the registration of the newborn must be made\". Article 29 lists those \"obliged to request the registration\": the father, the nearest adult relative, the doctor or midwife who attended the birth, the head of the establishment where it happened, and the mother. The obligation does not depend on nationality or migration status. Ley 21.325 on Migration and Extranjería (Ley 21.325 de Migración y Extranjería), Article 173, addresses statelessness. It defines the \"transient foreigner\" as someone in a transitory-stay permit subcategory. It also provides that a person born in Chile who would otherwise be stateless \"shall be considered Chilean by birth\". Article 41 says the irregular status of a child's parents or guardian does not prevent the child from getting a residence permit. Registration gives the child a national ID number (RUN) and a birth certificate (ChileAtiende). Children of foreign parents who are only in transit are registered as \"hijo de extranjero transeúnte\", but they are still registered.",
+   "sources": [
+    {
+     "instrument": "Ley 4.808 sobre Registro Civil (Civil Registry Law)",
+     "article": "Arts. 28 and 29",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=24928",
+     "quote": "Within sixty days from the date of the birth, the registration of the newborn must be made",
+     "quote_original": "Dentro del término de sesenta días, contado desde la fecha en que hubiere ocurrido el nacimiento, deberá hacerse la inscripción del recién nacido"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 173",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Any person born in the national territory who... would otherwise be stateless, shall be considered Chilean by birth.",
+     "quote_original": "será considerada como chilena por nacimiento"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 41",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The irregular migration status of the father, mother, guardian or person in charge of care shall not prevent the grant of the residence permit to the child.",
+     "quote_original": "La condición migratoria irregular del padre, madre, guardador o persona encargada del cuidado personal, no obstará la entrega del permiso de residencia"
+    }
+   ],
+   "international": "Chile ratified the Convention on the Rights of the Child in 1990, and its Art. 7 requires immediate birth registration. Chile is also a party to the 1961 Convention on the Reduction of Statelessness (accession 2018) and to the Migrant Workers Convention (Art. 29), which Ley 21.325 Art. 173 helps implement.",
+   "implementation": "Usually",
+   "evidence": "Registration of births in hospitals and Civil Registry offices is routine and gives every child a RUN and a birth certificate. UNICEF/UNHCR report that from 1995 to 2014 the administration treated children of irregular migrants as \"transeúntes\", exposing thousands to statelessness. Resolution 3909 of 2014 narrowed this, and the Supreme Court ordered corrections. Some children of irregular parents are still registered as transeúntes. A 2021 Colectivo Sin Fronteras survey, reported by Revista Sur (2022), found 2% of 731 migrant children lacked a birth certificate, mostly children who arrived from abroad. Overall it is honoured with known gaps.",
+   "evidence_sources": [
+    {
+     "title": "UNHCR-UNICEF working paper No. 6: Derecho a la nacionalidad y la prevención y resolución de la apatridia",
+     "url": "https://www.unicef.org/chile/media/6611/file/derecho%20a%20la%20nacionalidad.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Revista Sur: Sin cédula de identidad: la desprotección de la infancia no regularizada en Chile",
+     "url": "https://www.revistasur.cl/revistasur.cl/2022/10/sin-cedula-de-identidad-la-desproteccion-de-la-infancia-no-regularizada-en-chile/",
+     "year": 2022
+    },
+    {
+     "title": "ChileAtiende: Inscripción de nacimiento",
+     "url": "https://www.chileatiende.gob.cl/fichas/3394-inscripcion-de-nacimiento",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ley 4.808 was read in the consolidated print view (last modified 2004). The Registro Civil Circular 14/2026 on children of transient foreigners post-dates 31 Dec 2023 and is ignored. The 60-day deadline and the list of obliged persons are general and do not mention nationality or status. Statistics on late or missing registration of migrant births were not found."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer": "Yes",
+   "citation": "National law in Chile mandates documents recognising migrants' residency, work status and identity in Ley 21.325 on Migration and Extranjería (Ley 21.325 de Migración y Extranjería), Articles 43 and 45 and the definitions article (No. 13), and in its Regulation (Decreto 296 de 2022), Article 45. The residence permit is defined as an authorisation that \"enables legal residence in Chile and defines the type of activities its holder may carry out\", \"materialised in a document or register\". Article 43 requires temporary and permanent residents to obtain an identity card from the Civil Registry within thirty days of the permit taking effect, issued with the names and validity of the permit. Article 45 provides that the identity card \"shall be sufficient to prove\" regular residence status, and that the permit can also be recorded in the passport. Regulation Art. 45 requires the Service to issue a \"certificate of residence in process\" to applicants. This certificate can authorise paid work where the subcategory allows it, and the work authorisation must be recorded in the National Registry of Foreigners. The mandate covers regular migrants. Irregular migrants are not issued such documents, although children and some vulnerable groups can get permits (Art. 41).",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 3 No. 13 (definitions article, 'Permiso de Residencia')",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Authorisation that enables legal residence in Chile and defines the type of activities its holder may carry out, which shall be materialised in a document or register.",
+     "quote_original": "Autorización que habilita la residencia legal en Chile y que define el tipo de actividades que se permite realizar a su portador, la que se materializará en un documento o registro."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 43 and 45",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Temporary and permanent residents must apply for an identity card with the Civil Registry within thirty days... the valid identity card shall be sufficient to prove their status as regular resident.",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días"
+    },
+    {
+     "instrument": "Decreto 296 que aprueba Reglamento de la Ley 21.325 (Regulation of the Migration Law)",
+     "article": "Art. 45",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idVersion=2023-12-31",
+     "quote": "The Service shall grant a certificate of residence in process, which may enable the foreigner to carry out paid activities.",
+     "quote_original": "el Servicio le otorgará un certificado de residencia en trámite que dará cuenta del inicio del proceso de tramitación respectivo"
+    }
+   ],
+   "international": "The Migrant Workers Convention, ratified in 2005 (Art. 22(7) on documents of authorisation), points the same way, but I rely on the domestic statute.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "Documents are issued once a permit is granted: regular residents receive the Civil Registry card, which the law treats as proof of status. Long processing delays are documented. The Colectivo Sin Fronteras report, cited in Revista Sur (2022), speaks of \"delays of years in the delivery of visas and residences\", which leaves many children and adults without an ID number or card for long periods. Irregular migrants are outside the mandate. I read only this press and NGO account and the law, not SERMIG backlog statistics or audit reports.",
+   "evidence_sources": [
+    {
+     "title": "Revista Sur: Sin cédula de identidad: la desprotección de la infancia no regularizada en Chile (citing Colectivo Sin Fronteras report)",
+     "url": "https://www.revistasur.cl/revistasur.cl/2022/10/sin-cedula-de-identidad-la-desproteccion-de-la-infancia-no-regularizada-en-chile/",
+     "year": 2022
+    }
+   ],
+   "confidence": "low",
+   "notes": "Practice evidence is thin: one NGO report relayed by the press. Backlog figures from SERMIG or Contraloría were not read. The article number for the definitions provision was not seen in the text I read, so it is cited by its numeral 13 only."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer": "Yes",
+   "citation": "National law in Chile makes the destruction of documents punishable in the Criminal Code (Código Penal), Articles 242, 245, 193 No. 8 and 484, which cover migrants' residence and identity documents among others. Article 242 punishes the public official who \"steals or destroys documents or papers entrusted to him by reason of his office\". Article 245 extends this to private persons temporarily put in charge of documents. Article 193 No. 8 punishes a public official who conceals \"any official document\" to the prejudice of the State or an individual. Article 484 makes it the offence of damage for anyone to cause harm in another's property, which would reach a private person destroying a migrant's card or passport. There is no provision aimed specifically at destroying migrants' identity, residence or work documents. Protection comes from general rules on public documents, property damage and falsification (Art. 194 punishes falsification by private persons). Migration Law Article 44 applies the Criminal Code falsification penalties (Arts. 193-194) to false statements in obtaining the national ID number.",
+   "sources": [
+    {
+     "instrument": "Código Penal (Criminal Code)",
+     "article": "Art. 242",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+     "quote": "The ecclesiastic or public employee who steals or destroys documents or papers entrusted to him by reason of his office",
+     "quote_original": "El eclesiástico o empleado público que sustraiga o destruya documentos o papeles que le estuvieren confiados por razón de su cargo"
+    },
+    {
+     "instrument": "Código Penal (Criminal Code)",
+     "article": "Art. 245",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+     "quote": "The penalties... apply to private persons accidentally put in charge of the dispatch or custody of documents or papers",
+     "quote_original": "son aplicables a los particulares encargados accidentalmente del despacho o custodia de documentos o papeles"
+    },
+    {
+     "instrument": "Código Penal (Criminal Code)",
+     "article": "Art. 193 No. 8",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+     "quote": "Concealing, to the prejudice of the State or an individual, any official document.",
+     "quote_original": "Ocultando en perjuicio del Estado o de un particular cualquier documento oficial."
+    },
+    {
+     "instrument": "Código Penal (Criminal Code)",
+     "article": "Art. 484",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+     "quote": "Those who cause damage in another's property are guilty of the offence of damage.",
+     "quote_original": "Incurren en el delito de daños y están sujetos a las penas de este párrafo, los que en la propiedad ajena causaren alguno"
+    }
+   ],
+   "international": "The Migrant Workers Convention (ratified 2005) addresses destruction of identity and residence documents in its Art. 21. I did not verify its direct application and did not rely on it.",
+   "implementation": "Usually",
+   "evidence": "I found no report on destruction of migrants' documents being prosecuted or going unpunished, nor on its occurrence. The official-custody offences operate through the ordinary criminal courts and the Public Prosecutor. This rating is inferred from the general functioning of the criminal justice system and from the absence of any documented pattern of breach. It is not based on case data.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "The Yes rests on general offences (officials destroying documents in custody; damage to another's property) rather than a provision aimed at migrants' status documents. A stricter reviewer could code No, since Art. 484 is not document-specific. I did not find the dedicated offence of destruction of private documents. Implementation is unverified and the confidence is low."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 26,
+  "searches": 9,
+  "reads": 17,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 166,
+  "out_tokens": 18015,
+  "tokens": {
+   "input": 1229,
+   "output": 18015,
+   "cache_read": 734299,
+   "cache_write": 89852
+  },
+  "cost_usd": 0.6084
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "retener | retención | documentos de identidad | nacido en Chile | hijos de extranjeros | cédula de identidad | Registro Civil"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+   "find": "extranjeros transeúntes | Artículo 28 | Artículo 29 | Artículo 30 | Artículo 31 | Artículo 32 | Artículo 6"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=24928",
+   "find": "Artículo 28 | Artículo 29 | Artículo 30 | extranjeros | Artículo 31"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "hijo de extranjero | transeúnte | Rol Único Nacional | nacimiento | certificado de residencia | Artículo 33 | Artículo 34"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=24928",
+   "find": "Art. 28 | Art. 29 | Art. 30 | Art. 31 | transeúnte | Art. 32"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "retenga | retenido | retuviere | pasaporte | Artículo 118 | Artículo 117 | Artículo 31."
+  },
+  {
+   "url": "https://www.conceptosjuridicos.com/cl/codigo-penal-articulo-242/",
+   "find": null
+  },
+  {
+   "url": "https://www.conceptosjuridicos.com/cl/codigo-penal-articulo-243/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+   "find": "destruyere | sustrajere | ocultare | Artículo 193 | Artículo 195 | Artículo 196 | Artículo 197 | Artículo 198"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/6611/file/derecho%20a%20la%20nacionalidad.pdf",
+   "find": "inscripci | Registro Civil | apatridia"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idVersion=2023-12-31",
+   "find": "ART. 193 | ART. 242 | ART. 244 | ART. 484 | ART. 487 | documentos de identidad | 411 quáter"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 14.- | Artículo 173 | Artículo 41.- | Artículo 42.-"
+  },
+  {
+   "url": "https://www.misabogados.com/blog/es/pueden-retener-mi-cedula-de-identidad",
+   "find": null
+  },
+  {
+   "url": "https://www.elmartutino.cl/noticia/sociedad/quienes-pueden-solicitar-tu-cedula-de-identidad",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idVersion=2023-12-31",
+   "find": "retener | retención de documentos | pasaporte del | certificado de residencia | inscripción de nacimiento | hijos de extranjeros | actividades remuneradas"
+  },
+  {
+   "url": "https://www.revistasur.cl/revistasur.cl/2022/10/sin-cedula-de-identidad-la-desproteccion-de-la-infancia-no-regularizada-en-chile/",
+   "find": null
+  },
+  {
+   "url": "https://www.chileatiende.gob.cl/fichas/3394-inscripcion-de-nacimiento",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 4.808 Registro Civil inscripción nacimiento hijo de extranjero transeúnte Chile obligatoria artículo 4 31",
+  "retención de pasaporte o documentos de identidad de trabajador extranjero por empleador Chile delito sanción Ley 21.325 Dirección del Trabajo",
+  "Código Penal Chile artículo 193 falsificación documento público; destrucción de documentos \"artículo 242\" \"artículo 243\" particular sustrajere destruyere documentos",
+  "trabajadores migrantes retención de pasaporte empleador Chile informe Dirección del Trabajo INDH retienen documentos migrantes",
+  "Chile hijos de extranjeros en situación irregular inscripción de nacimiento Registro Civil apatridia hijo de extranjero transeúnte Ley 21.325",
+  "Chile ley prohíbe retener documentos de identidad pasaporte cédula \"retener\" documentos extranjero empleador trata de personas Código Penal 411 quáter retención",
+  "retener cédula de identidad como garantía multa 1 a 20 UTM artículo ley Registro Civil \"cédula de identidad\" prohibición retener Chile norma",
+  "Chile trabajadores migrantes empleadores retienen pasaporte o cédula informe OIT INDH OIM trabajo forzoso trata laboral retención de documentos",
+  "Registro Civil inscripción nacimientos hijos de migrantes irregulares Chile RUN provisorio niños sin documentos retrasos cédula migrantes Servicio Migraciones demoras 2022 2023 informe"
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "name": "code-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Decreto 100 of 2005, consolidated text), Article 19 No. 6, and in the Migration and Extranjería Law (Ley 21.325), Articles 3, 6 and 13. Article 19 opens by providing that \"The Constitution assures to all persons\" the listed rights. No. 6 guarantees \"freedom of conscience, the manifestation of all beliefs and the free exercise of all cults that are not opposed to morals, good customs or public order\". The guarantee is not limited to citizens, and it is enforceable by the protección action (Art. 20). Ley 21.325 Art. 3 obliges the State to \"protect and respect the human rights of foreign persons in Chile, regardless of their migration status\" and to ensure \"equality before the law and non-discrimination\". Art. 6 requires the State to \"recognise and respect\" migrants' \"cultures, languages, traditions, beliefs and religions\". Art. 13 guarantees every foreigner \"equality in the exercise of rights\", subject only to requirements and sanctions the law sets for specific cases. Art. 1 No. 7 lists \"religion or belief\" among the grounds of arbitrary discrimination. The limits (morals, good customs, public order) apply equally to citizens. Coverage extends to regular and irregular migrants alike.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 (intro) and No. 6",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "free exercise of all cults that are not opposed to morals, good customs or public order",
+     "quote_original": "y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden público"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 3, 6, 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "recognise and respect their different cultures, languages, traditions, beliefs and religions",
+     "quote_original": "reconocer y respetar sus distintas culturas, idiomas, tradiciones, creencias y religiones"
+    }
+   ],
+   "international": "ICCPR Art. 18, ICESCR/CERD and the Migrant Workers Convention (Decreto 84 of 2005) are ratified; under Constitution Art. 5 para. 2 and Ley 21.325 Arts. 3 and 11 they bind State organs, but the constitutional and statutory text is sufficient here.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "No documented pattern of restrictions on the religious freedom or conscience of migrants in Chile. The US State Department 2023 Human Rights Report says the law provided for these freedoms and the government generally respected them, with the societal xenophobia it records not tied to religion. No source I found specifically assesses migrants' religious freedom, so the rating is inferred from general practice.",
+   "evidence_sources": [
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Constitution version read is the one in force 7 Nov 2023 to 18 Jan 2024, which covers 31 Dec 2023. Practice evidence is general, not migrant-specific. Treaty articles were not read; I rely on the constitutional and statutory text."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Decreto 100 of 2005, consolidated text), Article 19 (intro) and No. 12, and in the Migration and Extranjería Law (Ley 21.325), Articles 3 and 13. Article 19 \"assures to all persons\" the freedom \"to express opinion and to inform, without prior censorship, in any form and by any means\", subject only to liability for offences and abuses under a qualified-quorum law. The text does not distinguish between citizens and foreigners, and the protección action (Art. 20) is available for No. 12. Ley 21.325 Art. 3 requires the State to protect migrants' human rights \"regardless of their migration status\", and Art. 13 guarantees every foreigner \"equality in the exercise of rights\". Art. 1 No. 7 includes \"ideology or political opinion\" among the grounds of prohibited arbitrary discrimination. Ley 20.609 Art. 2 does the same for everyone. No provision in the statutes read subjects migrants to special restrictions on holding opinions, so protection is commensurate with that of citizens for regular and irregular migrants.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 (intro) and No. 12",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "to express opinion and to inform, without prior censorship, in any form and by any means",
+     "quote_original": "opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 1 No. 7, 3, 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The State shall protect and respect the human rights of foreign persons who are in Chile, regardless of their migration status",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    }
+   ],
+   "international": "ICCPR Art. 19 and the Migrant Workers Convention (Decreto 84 of 2005) are ratified and bind State organs through Constitution Art. 5 para. 2; I did not read the treaty articles.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "The US State Department 2023 report says the constitution provided for freedom of expression and the government generally respected it, with no restriction of internet content. No documented state interference with migrants' holding of opinions was found. This is general evidence, not migrant-specific.",
+   "evidence_sources": [
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Chile's Constitution protects the freedom to hold and express opinion in one clause (Art. 19 No. 12), so q83 and q85 rest on the same text. Practice evidence is not migrant-specific."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Decreto 100 of 2005, consolidated text), Article 19 (intro) and No. 12, and in the Migration and Extranjería Law (Ley 21.325), Articles 3 and 13. Article 19 \"assures to all persons\" the freedom \"to express opinion and to inform, without prior censorship, in any form and by any means\". Abuses are punished afterwards by law, but the State may not establish a monopoly over the media. The clause applies to \"all persons\", with no distinction by nationality or status, and violations can be challenged through the protección action (Art. 20). Ley 21.325 Art. 3 obliges the State to protect the human rights of foreigners \"regardless of their migration status\", and Art. 13 guarantees every foreigner equality in the exercise of rights, subject only to requirements and sanctions set by law for specific cases. Art. 6 commits the State to promote migrants' participation in the country's social, cultural and political life. The statutes read impose no special restrictions on migrants' speech, and the protection covers regular and irregular migrants.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 (intro) and No. 12",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "to express opinion and to inform, without prior censorship, in any form and by any means",
+     "quote_original": "opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 3, 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The State shall guarantee, with respect to every foreigner, equality in the exercise of rights",
+     "quote_original": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos"
+    }
+   ],
+   "international": "ICCPR Art. 19 and Migrant Workers Convention Art. 13 (Decreto 84 of 2005) are ratified and bind State organs through Constitution Art. 5 para. 2; I did not read the treaty articles.",
+   "implementation": "Usually",
+   "evidence": "The US State Department 2023 report finds the government generally respected freedom of expression and that independent media and courts supported it. The IACHR Special Rapporteur reports rising hate speech and xenophobic rhetoric directed at migrants, which is societal rather than state restriction. I found no documented pattern of authorities censoring or punishing migrants' speech, but the evidence is general rather than migrant-specific.",
+   "evidence_sources": [
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Libertad de expresión en Chile: discursos de odio, migración y el rol de los medios (Periodistas Migrantes, citing the IACHR Special Rapporteur)",
+     "url": "https://periodistasmigrantes.org/2026/01/22/libertad-de-expresion-en-chile-discursos-de-odio-migracion-y-el-rol-de-los-medios-bajo-la-lupa-internacional/",
+     "year": 2026
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The Periodistas Migrantes item is dated 2026 and was seen only in the search snippet; it is context, not 2019-2023 evidence. Practice evidence is general, not migrant-specific."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Decreto 100 of 2005, consolidated text), Article 19 (intro), No. 15 and No. 19, and in the Labour Code (Código del Trabajo, DFL 1 of 2002), Articles 212-214. Article 19 No. 15 guarantees \"the right to associate without prior permission\" to \"all persons\". Legal personality requires constituting the association under the law. No. 19 guarantees \"the right to unionise in the cases and manner the law specifies\" and provides that \"union membership shall always be voluntary\". Labour Code Art. 212 recognises for workers of the private sector and State enterprises \"the right to constitute, without prior authorisation, the trade unions they consider appropriate\". Art. 213 allows federations, confederations and international affiliation. These provisions are framed by activity, not nationality. Ley 21.325 Art. 14 gives foreigners \"the same labour rights as Chileans\" and requires employers to meet their labour obligations regardless of the worker's irregular status. Art. 1 No. 7 names union participation and migration status among prohibited discrimination grounds. The Labour Code's 85% Chilean-staff rule (Arts. 19-20) does not limit association. I did not check rules on eligibility of foreigners as union officers or public-sector association statutes.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 Nos. 15 and 19",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "the right to unionise in the cases and manner the law specifies. Union membership shall always be voluntary",
+     "quote_original": "asos y forma que señale la ley. La afiliación sindical será siempre voluntaria."
+    },
+    {
+     "instrument": "Código del Trabajo (DFL 1 de 2002) (Labour Code)",
+     "article": "Arts. 212-213",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=207436&idVersion=2023-12-31",
+     "quote": "the right to constitute, without prior authorisation, the trade unions they consider appropriate",
+     "quote_original": "el derecho de constituir, sin autorización previa, las organizaciones sindicales que estimen convenientes"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 14",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners shall enjoy the same labour rights as Chileans",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos"
+    }
+   ],
+   "international": "ICCPR Art. 22 and Migrant Workers Convention Art. 26 are ratified and bind State organs under Constitution Art. 5 para. 2; Chile has not ratified ILO C97 or C143, and I did not verify other ILO ratifications.",
+   "implementation": "Usually",
+   "evidence": "The Dirección del Trabajo states that migrant workers have the same labour rights as Chileans, including forming and joining unions and bargaining collectively, and it receives and sanctions complaints involving foreign workers (about 15% of complaints). Trade-union bodies and the ILO have pursued migrant inclusion in unions, which indicates that migrants organise. Practical barriers for informal and irregular workers (lack of contracts, fear of status consequences) are documented in labour studies. The US State Department 2023 report says the government generally respected freedom of association. I found no migrant-specific data on union membership.",
+   "evidence_sources": [
+    {
+     "title": "Migrantes (Dirección del Trabajo)",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+     "year": 2020
+    },
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Dificultades para la inclusión laboral de migrantes en Chile (CENEM Universidad de Talca)",
+     "url": "http://www.cenem.utalca.cl/docs/publicaciones/Informe%20Dificultades%20para%20la%20inclusion%20laboral%20de%20%20los%20migrantes%20en%20Chile.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The Labour Code print was long and I read only Arts. 19-20 and 212-214. I did not check whether foreigners can stand as union officers, nor public-sector associations. Search snippets for the CENEM report were not opened. The DT page is an official statement of rights, not practice evidence on its own."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Decreto 100 of 2005, consolidated text), Article 19 (intro) and No. 13, and in the Migration and Extranjería Law (Ley 21.325), Articles 3 and 13. Article 19 \"assures to all persons\" No. 13, \"the right to assemble peacefully without prior permission and without arms\". Meetings in squares, streets and other public places are governed by the general police provisions. The right is extended to \"all persons\" and is enforceable through the protección action (Art. 20), which lists No. 13. Ley 21.325 Art. 3 obliges the State to protect and respect the human rights of foreigners in Chile \"regardless of their migration status\", and Art. 13 guarantees every foreigner \"equality in the exercise of rights\", subject only to requirements and sanctions that the law establishes for specific cases. The statutes read contain no special restriction on migrants' participation in assemblies, so the protection is commensurate with that of citizens and covers regular and irregular migrants. General police rules on public gatherings apply equally to nationals and foreigners.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 (intro) and No. 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "the right to assemble peacefully without prior permission and without arms",
+     "quote_original": "sin permiso previo y sin armas"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 3, 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "regardless of their migration status",
+     "quote_original": "sin importar su condición migratoria"
+    }
+   ],
+   "international": "ICCPR Art. 21 and Migrant Workers Convention (Decreto 84 of 2005) are ratified and bind State organs under Constitution Art. 5 para. 2; I did not read the treaty articles.",
+   "implementation": "Usually",
+   "evidence": "The US State Department 2023 report says the law provided for freedom of peaceful assembly and the government generally respected it. HRW's World Report 2023 documents excessive police force against protesters (2019 onward) and discriminatory use of Carabineros' detention powers against migrants, women and poor people. Migrants have been targets of anti-immigrant demonstrations (Iquique, Feb. 2023) but I found no documented systematic restriction on migrants' own assemblies. Evidence is general and not migrant-specific.",
+   "evidence_sources": [
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    },
+    {
+     "title": "World Report 2023: Chile (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Practice evidence is general; I found no migrant-specific assessment of assembly rights. Art. 19 No. 13 quote begins mid-sentence because the BCN print interleaves annotations in the text."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Extranjería Law (Ley 21.325), Articles 1 No. 7, 3 and 13, the Anti-Discrimination Law (Ley 20.609), Article 2, and the Political Constitution of the Republic, Article 19 No. 2. Ley 21.325 Art. 1 No. 7 defines arbitrary discrimination as any distinction, exclusion or restriction without reasonable justification that disturbs the exercise of fundamental rights, \"in particular when based on grounds such as race or ethnicity, nationality, migration status\" and others. Art. 3 states \"the State shall ensure foreigners equality before the law and non-discrimination\". Art. 13 guarantees \"equality in the exercise of rights\" for every foreigner, directs the State to protect against discrimination, and allows affected foreigners to bring the corresponding actions. Art. 14 gives foreigners the same labour rights as Chileans, and Art. 15 gives access to health \"in equal conditions as nationals\" to residents and irregular migrants alike. Ley 20.609 Art. 2 lists nationality among prohibited grounds and creates a judicial remedy. Constitution Art. 19 No. 2 bars arbitrary differences by law or authority. Equality is \"without prejudice to the requirements and sanctions\" the law sets in specific cases, so differences in treatment on migration status remain in some areas (e.g. entry, residence, some benefits).",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 1 No. 7; Arts. 3, 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "in particular when based on grounds such as race or ethnicity, nationality, migration status",
+     "quote_original": "en particular, cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria"
+    },
+    {
+     "instrument": "Ley 20.609 que establece medidas contra la discriminación (Anti-Discrimination Law)",
+     "article": "Art. 2",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1042092&idVersion=2023-12-31",
+     "quote": "in particular when based on grounds such as race or ethnicity, nationality, socioeconomic situation, language, political ideology or opinion, religion or belief",
+     "quote_original": "la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of Chile)",
+     "article": "Art. 19 No. 2",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "neither the law nor any authority may establish arbitrary differences",
+     "quote_original": "podrán establecer diferencias arbitrarias"
+    }
+   ],
+   "international": "CERD (1971), ICCPR, ICESCR and the Migrant Workers Convention (Decreto 84 of 2005) are ratified and bind State organs through Constitution Art. 5 para. 2; Ley 21.325 Arts. 3 and 11 require interpretation in line with them.",
+   "implementation": "Sometimes",
+   "evidence": "The US State Department 2023 report states that equal treatment and non-discrimination are protected in law but \"the government did not enforce the law effectively\", citing discrimination against immigrants in public health, employment and education, and xenophobia against Haitian and Venezuelan migrants, including an anti-immigrant demonstration in Iquique on 1 Feb. 2023. HRW's World Report 2023 reports that Carabineros' detention powers may have been used in a discriminatory way against migrants. Civil society complained to the migration service of rising racism and xenophobia (Dec. 2022), and the Dirección del Trabajo reports that foreign workers file around 13-16% of labour complaints. Courts and labour inspectors do provide remedies, so the law is applied in part, with documented gaps.",
+   "evidence_sources": [
+    {
+     "title": "Country Reports on Human Rights Practices for 2023: Chile (US Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2024
+    },
+    {
+     "title": "World Report 2023: Chile (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "Chile. Denuncian ante el Servicio Nacional de Migrantes aumento de racismo y xenofobia (Resumen Latinoamericano)",
+     "url": "https://www.resumenlatinoamericano.org/2022/12/20/chile-denuncian-ante-el-servicio-nacional-de-migrantes-aumento-de-racismo-y-xenofobia/",
+     "year": 2022
+    },
+    {
+     "title": "Migrantes (Dirección del Trabajo)",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+     "year": 2020
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Art. 1 No. 7 of Ley 21.325 is the definitions article (Art. 13 itself refers to it as 'numeral 7 del artículo 1'). Ley 20.609 Art. 2 lists nationality but not migration status expressly; Ley 21.325 does. The Resumen Latinoamericano item was seen only as a search snippet. No court decision was relied on."
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 18,
+  "searches": 6,
+  "reads": 12,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 94,
+  "out_tokens": 14669,
+  "tokens": {
+   "input": 1223,
+   "output": 14669,
+   "cache_read": 354850,
+   "cache_write": 65616
+  },
+  "cost_usd": 0.4424
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 19 | La libertad de conciencia | La libertad de emitir opinión | El derecho a reunirse | El derecho de asociarse | La igualdad ante la ley | sindicación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 13 | Artículo 14 | Artículo 3 | discriminación | sindic"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "12º.- La libertad de emitir | 16º.- La libertad de trabajo | afiliación sindical"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "actividades políticas | asociación | reunión | libertad de expresión | religi | culto | opinión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "emitir opinión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "sin censura previa"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1042092&idVersion=2023-12-31",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=207436&idVersion=2023-12-31",
+   "find": "Artículo 212 | Artículo 214 | nacionalidad chilena | Los trabajadores del sector privado"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=207436&idVersion=2023-12-31",
+   "find": "Art. 212 | Art. 214 | sin autorización previa"
+  },
+  {
+   "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+   "find": null
+  },
+  {
+   "url": "https://www.state.gov/wp-content/uploads/2024/02/528267_CHILE-2023-HUMAN-RIGHTS-REPORT.pdf",
+   "find": "Freedom of Peaceful Assembly | Freedom of Association | Freedom of Expression | Freedom of Religion | migrants | Discrimination"
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+   "find": "migrant | Venezuelan | expel"
+  }
+ ],
+ "searches": [
+  "migrantes Chile libertad de expresión protesta manifestación expulsión extranjeros participación política 2023 INDH informe",
+  "Chile migrantes sindicalización derecho a sindicarse trabajadores migrantes Dirección del Trabajo discriminación informe INDH 2022",
+  "Código del Trabajo organizaciones sindicales trabajadores extranjeros pueden constituir sindicato dirigentes sindicales extranjeros requisito nacionalidad",
+  "trabajadores migrantes Chile sindicatos participación sindical migrantes obstáculos dirigentes sindicales extranjeros CUT Dirección del Trabajo",
+  "CERD Chile observaciones finales 2024 OR 2022 migrantes discriminación xenofobia discurso de odio migrantes irregulares",
+  "Human Rights Watch World Report 2023 Chile migrants expulsions Venezuelan xenophobia protest Iquique"
+ ]
+}

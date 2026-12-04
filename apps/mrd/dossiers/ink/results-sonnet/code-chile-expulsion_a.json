@@ -1,0 +1,256 @@
+{
+ "name": "code-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "citation": "National law in Chile regulates the effect of convictions on residence status in the Migration and Extranjería Law (Ley 21.325 de Migración y Extranjería), Articles 32, 33, 89, 90, 128 and 129. Article 89 requires revocation of residence or permanence permits of those caught by the mandatory entry prohibitions of Article 32 (except No. 2, health). Those prohibitions include persons \"convicted in Chile of a crimen or simple delito whose sentence has not prescribed or has not been effectively served\" (Art. 32 No. 6) and persons convicted in Chile or abroad of listed serious offences such as drug or arms trafficking, money laundering, migrant smuggling, trafficking in persons, homicide, kidnapping, armed robbery and sexual offences (Art. 32 No. 5). Article 90 No. 1 makes revocation optional for the discretionary grounds of Article 33, which include foreign convictions within the last ten years (crimen) or five years (simple delito). Article 128 lists the grounds for expelling residents and picks up Article 32 No. 5 convictions, and Article 126 allows criminal courts to impose expulsion as a substitute penalty under Ley 18.216. Before ordering expulsion the Service must weigh the gravity of the facts, criminal record, years of regular residence, Chilean or settled family, the best interests of the child and contributions to Chile (Art. 129). Convictions for minor infractions (faltas) and administrative migration offences, which are punished with fines or warnings, do not by themselves cost residence status. Only crimen/simple delito convictions do, so the protection is partial.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 32 No. 6 and No. 5",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Persons who have been convicted in Chile of a crimen or simple delito, whose sentence has not prescribed or has not been effectively served.",
+     "quote_original": "Hayan sido condenados en Chile por crimen o simple delito, cuya pena no esté prescrita, o no haya sido efectivamente cumplida"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 89 No. 1",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Residences or permanences shall be revoked of those who fall under any of the prohibitions of Article 32, except No. 2.",
+     "quote_original": "Se revocarán las residencias o permanencias de quienes: 1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32, con excepción de su numeral 2."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 129",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Before issuing an expulsion measure, the Service shall consider the gravity of the facts, criminal record, period of regular residence, family ties.",
+     "quote_original": "Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado: 1. La gravedad de los hechos en los que se sustenta la causal de expulsión. 2. Los antecedentes delictuales que pudiera tener."
+    }
+   ],
+   "international": "ICCPR Art. 13 and the American Convention apply through Constitution Art. 5 para. 2; Ley 21.325 Arts. 11-12 require interpretation in line with ratified treaties and the more restrictive reading of limits on rights.",
+   "implementation": "Sometimes",
+   "evidence": "HRW (World Report 2023) reports that the Migration Service continues to deport people \"who have committed a crime and have a criminal record\", so convicted migrants do lose status in practice. The Supreme Court (Segunda Sala, e.g. amparo of 13 Nov 2023 on a Venezuelan with family and work ties) and appeals courts have annulled expulsion orders made without a hearing, proportionality or the Art. 129 considerations. HRW also notes 2021 rulings that exposed due-process violations in hundreds of deportations. The record is mixed: authorities act on convictions, courts correct disproportionate cases, and only press summaries of the rulings were read.",
+   "evidence_sources": [
+    {
+     "title": "Human Rights Watch, World Report 2023: Chile",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "Poder Judicial: Corte Suprema deja sin efecto resolución de expulsión de ciudadano venezolano con arraigo en Chile",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101219",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The MRD options fit imperfectly. Chilean law ties status loss to crimen/simple delito convictions (and listed serious crimes) and not to faltas or administrative offences, so I coded the middle option. Revocation under Art. 89 is mandatory for Art. 32 No. 6, but Art. 128 does not list No. 6 as an expulsion ground for residents. I did not read court judgments in full, only PJUD press notes, so they are practice evidence only."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement to a risk of torture or cruel, inhuman or degrading treatment in the Refugee Protection Law (Ley 20.430 que establece disposiciones sobre protección de refugiados), Articles 3 and 4. Article 4 provides that no expulsion or \"any measure that has the effect of return, including rejection at the border\" of an asylum seeker or refugee may be taken to a country where life or liberty is endangered. It adds that this protection covers any form of return to a country's frontiers where \"there are well-founded reasons to believe that [the person] could be subjected to torture, or cruel, inhuman or degrading treatment or punishment\", taking into account persistent situations of massive human rights violations. The Migration Law (Ley 21.325), Article 3, requires respect for the human rights of all foreigners regardless of status, and Articles 11-12 require interpretation consistent with ratified human rights treaties (including the CAT) and the pro homine rule. Article 10 bars return of holders of complementary protection to places where life or physical integrity is at risk. The statutory text is explicit only for refugees and asylum seekers. For other migrants the ban rests on the Convention against Torture, Art. 3, applied through Constitution Art. 5 para. 2, and on Ley 21.325 Arts. 3 and 11.",
+   "sources": [
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (Refugee Protection Law)",
+     "article": "Art. 4",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "there are well-founded reasons to believe that [the person] could be subjected to torture, or cruel, inhuman or degrading treatment or punishment",
+     "quote_original": "existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 10; Art. 11",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "No holder of complementary protection may be expelled or returned to the country where their right to life, physical integrity or personal liberty is at risk.",
+     "quote_original": "Ningún extranjero titular de protección complementaria podrá ser expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas"
+    }
+   ],
+   "international": "CAT (ratified 1988) Art. 3, the ICCPR and the American Convention are in force through promulgating decrees and Constitution Art. 5 para. 2. Courts invoke the non-refoulement principle directly in amparo rulings.",
+   "implementation": "Sometimes",
+   "evidence": "Amnesty International (2023, 'No one wants to live in secrecy') documents that Venezuelans face border denials, a self-reporting requirement for irregular entry that obstructs asylum, and risk of expulsion contrary to non-refoulement. HRW (2023) notes that the law allows immediate expulsion of those crossing the border, raising due-process concerns, and that collective expulsions occurred in 2018-22. The Supreme Court has applied non-refoulement and non-rejection at the border as binding principles, whether or not refugee status is recognised, and has annulled expulsions (amparo of 13 Nov 2023). The sources focus on Venezuelans and asylum seekers, so they say little about other groups.",
+   "evidence_sources": [
+    {
+     "title": "Amnesty International, 'No one wants to live in secrecy': Lack of protection for Venezuelan refugees in Chile",
+     "url": "https://www.amnesty.org/en/latest/news/2023/03/chile-women-lack-protection-venezuelans/",
+     "year": 2023
+    },
+    {
+     "title": "Human Rights Watch, World Report 2023: Chile",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "Poder Judicial: Corte Suprema deja sin efecto resolución de expulsión de ciudadano venezolano con arraigo en Chile",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101219",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Express statutory torture/CIDT language is in Ley 20.430 Art. 4, which covers refugees and asylum seekers only. Non-refoulement for other migrants rests on treaty incorporation and interpretation clauses. I did not read a court judgment in full, only the PJUD press note, so I did not rely on court decisions for the protection answer."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement to a risk of persecution in the Refugee Protection Law (Ley 20.430), Articles 2-4, and the Migration Law (Ley 21.325), Articles 10 and 97. Ley 20.430 Article 4 provides: \"No expulsion or any measure having the effect of return, including rejection at the border, of an applicant for refugee status or refugee shall proceed to the country where his life or personal liberty is endangered.\" Article 3 lists non-refoulement (including the ban on rejection at the border) among the fundamental principles of protection. Article 2 adopts the 1951 Convention definition, with persecution grounds, and the broader Cartagena-type definition. Ley 21.325 Article 10 bars expulsion or return of holders of complementary protection to a country where life, integrity or liberty are at risk on grounds of \"race or ethnicity, nationality, religion or belief, social condition, ideology or political opinion, sexual orientation or gender identity\". Article 97 provides that a political asylee \"may not be expelled to the country where his liberty is endangered because of his race, religion, nationality, membership of certain social groups or political opinions\". Exceptions apply to those convicted of crimes or considered a security danger (Art. 10). Protection applies to refugees, asylum seekers, complementary-protection holders and political asylees, not expressly to all migrants.",
+   "sources": [
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (Refugee Protection Law)",
+     "article": "Art. 4",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "No expulsion or any measure having the effect of return shall proceed to the country where his life or personal liberty are endangered.",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 97",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "A political asylee may not be expelled to the country where his liberty is endangered because of his race, religion, nationality, membership of certain social groups or political opinions.",
+     "quote_original": "Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 10",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "on grounds of race or ethnicity, nationality, religion or belief, social condition, ideology or political opinion",
+     "quote_original": "en razón de su raza o etnia, nacionalidad, religión o creencia, condición social, ideología u opinión política"
+    }
+   ],
+   "international": "Chile acceded to the 1951 Convention and 1967 Protocol; Ley 20.430 implements them (Art. 10 requires interpretation in line with them). The American Convention Art. 22(8) applies through Constitution Art. 5 para. 2.",
+   "implementation": "Sometimes",
+   "evidence": "Amnesty International (2023) found that Venezuelan asylum seekers face border denials, impossible visa requirements, and a self-reporting requirement that exposes them to expulsion contrary to non-refoulement. HRW (2023) reports that of almost 22,000 refugee applications (2010-21) about 701 were granted, and that the law allows immediate expulsion of those crossing the border. Courts have applied non-refoulement and non-rejection at the border in amparo rulings (Supreme Court, Nov 2023). The sources centre on Venezuelans and asylum seekers.",
+   "evidence_sources": [
+    {
+     "title": "Amnesty International, 'No one wants to live in secrecy': Lack of protection for Venezuelan refugees in Chile",
+     "url": "https://www.amnesty.org/en/latest/news/2023/03/chile-women-lack-protection-venezuelans/",
+     "year": 2023
+    },
+    {
+     "title": "Human Rights Watch, World Report 2023: Chile",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "Poder Judicial: Corte Suprema deja sin efecto resolución de expulsión de ciudadano venezolano con arraigo en Chile",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101219",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Statutory text was read in the 31 Dec 2023 versions. The first part of Ley 20.430 Art. 2 (refugee definition with persecution grounds) was seen only in part in the search output, so I rely on Art. 4, Ley 21.325 Arts. 10 and 97 for quotes. Court practice was read only through a PJUD press note."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement on the basis of a risk of serious deprivations of fundamental human rights in the Refugee Protection Law (Ley 20.430), Articles 2 and 4, and the Migration Law (Ley 21.325), Article 10. Ley 20.430 Article 4 bars any expulsion or return \"to the country where [the person's] life or personal liberty are endangered\". It also covers return to a country where personal security is in danger, taking into account \"a persistent situation of manifest, patent or massive violation of human rights\". Article 2 No. 2 extends refugee status to those who fled because their life, security or freedom were threatened by generalised violence, foreign aggression, internal conflict or massive human rights violations. Ley 21.325 Article 10 prohibits expelling or returning a holder of complementary protection to a country where their \"right to life, physical integrity or personal liberty\" is at risk. Article 131 of the same Law bars the immediate return of people showing signs of being victims of trafficking, kidnapping or another crime that endangers their life. Protection is tied to refugee, asylum-seeker and complementary-protection status. It excludes those convicted of crimes or considered a security danger (Art. 10).",
+   "sources": [
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (Refugee Protection Law)",
+     "article": "Art. 4",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "a persistent situation of manifest, patent or massive violation of human rights",
+     "quote_original": "una situación persistente de violación manifiesta, patente o masiva de los derechos humanos"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 10",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "expelled or returned to the country where his right to life, physical integrity or personal liberty are at risk of being violated",
+     "quote_original": "expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 131",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Persons showing signs of being victims of trafficking, kidnapping or any other crime that puts their life at risk shall not be returned.",
+     "quote_original": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida."
+    }
+   ],
+   "international": "ICCPR (Art. 6-7), CAT and the American Convention apply through Constitution Art. 5 para. 2. The Supreme Court has treated non-refoulement as binding by reference to the 1951 Convention, the Cartagena Declaration and ius cogens.",
+   "implementation": "Sometimes",
+   "evidence": "Amnesty International (2023) documents risks of expulsion to places where lives and rights are endangered, because of access barriers and expedited return rules. HRW (2023) notes that the law allows immediate expulsion of those crossing the border, and that collective expulsions occurred under the previous administration. The Supreme Court's amparo rulings (e.g. 13 Nov 2023) cite non-refoulement and Cartagena-type protections to annul expulsions, which shows that judicial review gives effect to the ban in some cases. The evidence centres on Venezuelan and asylum-seeking groups.",
+   "evidence_sources": [
+    {
+     "title": "Amnesty International, 'No one wants to live in secrecy': Lack of protection for Venezuelan refugees in Chile",
+     "url": "https://www.amnesty.org/en/latest/news/2023/03/chile-women-lack-protection-venezuelans/",
+     "year": 2023
+    },
+    {
+     "title": "Human Rights Watch, World Report 2023: Chile",
+     "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "Poder Judicial: Corte Suprema deja sin efecto resolución de expulsión de ciudadano venezolano con arraigo en Chile",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101219",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection is status-based (refugees, applicants, complementary protection, trafficking victims at Art. 131), with no general clause for all migrants beyond treaty incorporation. Court practice was read only through a PJUD press note, so court decisions are practice evidence, not the basis for the protection answer."
+  }
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 12,
+  "searches": 3,
+  "reads": 9,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 85,
+  "out_tokens": 11720,
+  "tokens": {
+   "input": 1215,
+   "output": 11720,
+   "cache_read": 286055,
+   "cache_write": 60034
+  },
+  "cost_usd": 0.3859
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 33 | Artículo 34 | Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | no podrá ser expulsado | devuelto"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+   "find": "Artículo 4 | Artículo 5 | Artículo 3 | Artículo 6 | tortura"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 126.- | Artículo 127.- | Artículo 128.- | Artículo 129.- | Artículo 130.- | Artículo 131.- | Artículo 7.- | Artículo 12.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 32.- | debiendo en este último caso informar | Artículo 132.- | Artículo 133.- | Artículo 134.- | Artículo 135.- | Artículo 136.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "3. Intenten ingresar | 5. Hayan sido condenados | no devolución | Artículo 141.- | Artículo 4.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idVersion=2023-12-31",
+   "find": "no devolución | no podrá ser expulsado | protección complementaria | tortura"
+  },
+  {
+   "url": "https://www.amnesty.org/en/latest/news/2023/03/chile-women-lack-protection-venezuelans/",
+   "find": null
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2023/country-chapters/chile",
+   "find": "expulsion | refoulement | asylum"
+  },
+  {
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101219",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 20.968 tortura \"no se concederá la extradición\" OR \"no procederá la expulsión\" peligro de ser sometida a tortura Código Procesal Penal",
+  "Chile Corte Suprema amparo expulsión principio de no devolución riesgo tortura persecución migrantes 2023 rechaza expulsión",
+  "Human Rights Watch OR Amnesty Chile 2023 expulsions Venezuelans non-refoulement asylum seekers border Colchane collective expulsions"
+ ]
+}

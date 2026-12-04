@@ -1,0 +1,122 @@
+{
+ "name": "code-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "citation": "National law in Chile protects this right in the Migration and Extranjería Law (Ley 21.325 de Migración y Extranjería), Article 15, supported by Health Ministry Decree 67 of 2015 (Decreto 67, modifying Decreto 110 of 2004). Article 15, 'Derecho al acceso a la salud', provides that foreigners 'residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales.' It also says all foreigners are subject to the public-health measures of the Sanitary Code in the same way as nationals. The text expressly covers irregular migrants, so the guarantee is not limited to particular visa types. Access is 'conforme a los requisitos que la autoridad de salud establezca', so it depends on administrative requirements. For irregular migrants, Decreto 67 of 2015 treats a person without documents or a residence permit who declares no resources as an accredited indigent circumstance. That entitles them to enrol in the public insurer FONASA, in the same way as nationals without resources. Chile's constitutional and treaty framework (Constitution Art. 5 para. 2; ICESCR Art. 12; CRC; ICMW) supports this, but the statute and decree are the operative provisions.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Article 15",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners who are residents or in an irregular migration condition, whether as holders or dependents, shall have access to health under the requirements set by the health authority, on equal terms with nationals.",
+     "quote_original": "Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales."
+    }
+   ],
+   "international": "Chile is party to the ICESCR (Art. 12), CRC and ICMW (Decreto 84 of 2005), which apply through Constitution Art. 5 para. 2; Ley 21.325 Arts. 3 and 11 direct authorities to interpret it in line with ratified treaties.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "Decreto 67 and Art. 15 opened access formally for irregular migrants, and MINSAL guidance (Lineamientos de atención a población migrante) and Salud Responde describe it as applied, including urgent care that cannot be refused. Academic and NGO sources (U. de Chile analysis 2020; Servicio Jesuita a Migrantes CASEN y Salud III, 2024) document persistent barriers: language, discriminatory treatment, lack of guidance for applying Decreto 67, and low enrolment among children and pregnant women. Evidence on irregular migrants is mostly second-hand and I did not find audit data from 2019 to 2023.",
+   "evidence_sources": [
+    {
+     "title": "Cuando la ley se queda corta: la accesibilidad al sistema de salud para las personas migradas en Chile (Universidad de Chile)",
+     "url": "https://uchile.cl/noticias/169855/la-accesibilidad-a-los-servicios-de-salud-para-personas-migradas",
+     "year": 2020
+    },
+    {
+     "title": "CASEN y Salud III (Servicio Jesuita a Migrantes)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+     "year": 2024
+    },
+    {
+     "title": "MINSAL, RPE Nº2 Lineamientos de atención a población migrante",
+     "url": "https://www.minsal.cl/wp-content/uploads/2021/09/RPE-N%C2%B02-Lineamientos-de-atencion-a-poblacion-migrante.pdf",
+     "year": 2021
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Decreto 67 was not re-read in this pass; the description relies on the law map and search snippets. The practice sources were only partly read (the U. de Chile piece was read; the SJM and MINSAL documents were seen in search results only)."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right only for permanent residents, in the Migration and Extranjería Law (Ley 21.325 de Migración y Extranjería), Article 18, 'Derecho de acceso a la vivienda propia': 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales.' Only holders of definitive residence are therefore guaranteed equal treatment in housing. Temporary residents, transitory-stay holders and irregular migrants are not covered. Article 16 separately gives foreigners access to 'beneficios de cargo fiscal' on equal terms with nationals if they meet the requirements of the relevant laws, but it also makes some fiscally funded non-contributory cash transfers conditional on a minimum period of residence. The Housing Ministry (MINVU) applies the Article 18 restriction in its subsidy programmes. For the D.S. 1 purchase subsidy it requires that foreign applicants hold an identity card for foreigners 'en ella deberá constar su residencia definitiva'. Similar wording appears in the D.S. 49 Fondo Solidario rules. The earlier five-year residence requirement was removed, but definitive residence was kept (CEP, Inmigración, vivienda y territorio). Access is therefore protected for regular migrants with definitive residence only.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Article 18",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners holding definitive residence shall enjoy the same rights as nationals regarding home ownership, meeting the other legal requirements.",
+     "quote_original": "Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales."
+    },
+    {
+     "instrument": "MINVU, Subsidio habitacional D.S. 1 (Tramo 1) requirements",
+     "article": "Requisitos generales para postular",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+     "quote": "Foreign applicants must hold a valid foreigner identity card, which must show their definitive residence.",
+     "quote_original": "Las personas postulantes extranjeras deberán contar con su Cédula de Identidad para extranjeros vigente al momento de la postulación y en ella deberá constar su residencia definitiva"
+    }
+   ],
+   "international": "ICESCR Art. 11 (housing) and ICMW apply through Constitution Art. 5 para. 2, but they have not been read as overriding the statutory definitive-residence requirement.",
+   "implementation": "Sometimes",
+   "evidence": "MINVU applies the definitive-residence requirement in its programmes (D.S. 1, D.S. 49), so access matches the legal restriction. The legal restriction excludes most recent migrants, since many hold temporary residence or are irregular. Servicio Jesuita a Migrantes (Acceso a la vivienda y condiciones de habitabilidad de la población migrante, 2020) and the CEP book on immigration and housing report that migrants face overcrowding, informal rentals and campamentos. I did not read these in full. Practice for the eligible group (definitive residents) is not well documented.",
+   "evidence_sources": [
+    {
+     "title": "MINVU, Subsidio habitacional D.S.1 Tramo 1",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+     "year": 2023
+    },
+    {
+     "title": "Acceso a la vivienda y condiciones de habitabilidad de la población migrante (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf",
+     "year": 2020
+    },
+    {
+     "title": "Inmigración, vivienda y territorio (CEP)",
+     "url": "https://static.cepchile.cl/uploads/cepchile/2022/09/libro_inmigracion_vivienda.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The MINVU page was read but may reflect a later version than 31 Dec 2023. The D.S. 49 and CEP details come from search snippets. Rental subsidy and other programmes were not checked individually. Art. 18 speaks of 'vivienda propia' (owned housing), so the rules for rental subsidies depend on MINVU regulations."
+  }
+ },
+ "meta": {
+  "turns": 7,
+  "calls": 5,
+  "searches": 2,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 31,
+  "out_tokens": 4268,
+  "tokens": {
+   "input": 1201,
+   "output": 4268,
+   "cache_read": 73860,
+   "cache_write": 26964
+  },
+  "cost_usd": 0.1579
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 15 | Artículo 18 | Artículo 16 | vivienda | subsidio"
+  },
+  {
+   "url": "https://uchile.cl/noticias/169855/la-accesibilidad-a-los-servicios-de-salud-para-personas-migradas",
+   "find": null
+  },
+  {
+   "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+   "find": "residencia definitiva | extranjer"
+  }
+ ],
+ "searches": [
+  "migrantes irregulares acceso salud Chile FONASA barreras informe 2022 Ley 21.325 artículo 15 Decreto 67 práctica",
+  "subsidio habitacional extranjeros residencia definitiva Minvu requisito Ley 21.325 artículo 18 migrantes campamentos acceso vivienda"
+ ]
+}

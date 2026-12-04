@@ -1,0 +1,243 @@
+{
+ "name": "code-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. Neither Ley 21.325 on Migration and Extranjería nor Ley 20.430 on refugee protection requires an authority to tell a person that asylum may be available before expelling them or refusing entry. The closest provisions are narrower. Ley 21.325 Art. 131 covers summary return (reconducción or reembarco) at the border. It gives the person the right \"to be heard by the controlling authority before the measure is carried out, to be informed of the return or re-embarkation procedure to which they will be subjected and of the remedies available against it\", and to an interpreter. That information concerns the return procedure and its remedies, not asylum. Art. 5 of the same law is a general duty to give migrants information on their rights and on admission, stay and exit procedures, without mentioning asylum. Ley 20.430 Art. 26 lets a person apply for refugee status at a border crossing, and the migration authority there \"will provide the necessary information on the procedure\". Art. 29 requires information on the procedure and on contacting UNHCR once an application has been filed. Both provisions apply to people who have already asked for protection. Decreto 837 Art. 6 applies non-refoulement from the moment a person says orally or in writing that they intend to apply. This protects those who ask, but it does not oblige officials to inform. Courts have annulled returns and expulsions that ignored non-refoulement, but I found no general rule requiring advice about asylum.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law), Art. 131",
+     "article": "Art. 131 (final paragraphs)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "entitled to be heard by the controlling authority before the measure is carried out, to be informed of the return or re-embarkation procedure ... and the remedies available against it",
+     "quote_original": "tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento de reconducción o reembarco al que será sometido y los recursos procedentes contra el mismo"
+    },
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (Refugee Protection Law)",
+     "article": "Art. 26",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "On entering the territory, foreigners may also apply before the migration authority at a border crossing, who will provide the necessary information on the procedure.",
+     "quote_original": "Al ingresar a territorio nacional, los extranjeros también podrán hacerlo ante la autoridad migratoria que se encuentre en un paso habilitado de la frontera, quien le proporcionará la información necesaria sobre el procedimiento."
+    },
+    {
+     "instrument": "Decreto 837 que aprueba Reglamento de la Ley 20.430 (Regulation of the Refugee Law)",
+     "article": "Art. 6",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1023156&idVersion=2023-12-31",
+     "quote": "Non-refoulement applies from the moment the foreigner states, orally or in writing, before the border control authority ... their intention to formalise an application for refugee status.",
+     "quote_original": "El principio de no devolución se aplicará desde el momento en que el extranjero manifieste de forma oral o escrita ante la autoridad contralora de frontera"
+    }
+   ],
+   "international": "Chile is party to the 1951 Refugee Convention and 1967 Protocol, implemented by Ley 20.430. None of these instruments creates a duty to advise people of asylum before expulsion, and Chile has not acceded to a binding instrument that does.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is No, so implementation is not rated. For context, the CPM/UNHCR study of 70 superior-court cases from 2018 to 2023 found courts protecting the right to seek asylum, including access to territory and non-refoulement, and the Supreme Court upheld about 62% of applicants' actions (UNHCR, 2024).",
+   "evidence_sources": [
+    {
+     "title": "UNHCR Chile: Centro de Políticas Migratorias report on superior-court case law on international protection",
+     "url": "https://www.acnur.org/noticias/avisos/chile-el-centro-de-politicas-migratorias-publica-un-informe-que-destaca-la-labor",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Judgment call: Art. 26 of Ley 20.430 and Art. 131 of Ley 21.325 give information duties, but only on the application or return procedure, and the former only for people who apply. I read no provision requiring officials to advise of asylum before expulsion or refusal of entry. Decreto 296 (the regulation of Ley 21.325) was searched for refugio terms with no hit, but only part of it was read."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. Chilean law bars return to a country where the person faces danger, but it does not ban expulsion to a country where they risk a further, indirect return. Ley 20.430 Art. 4 provides that expulsion or \"any measure having the effect of return\" may not apply to an asylum seeker or refugee to a country where life or liberty is at risk. It adds that the protection covers \"any form of return to the borders of a country where the person's safety would be in danger\" or where there are grounds to believe they would face torture or cruel, inhuman or degrading treatment. Decreto 837 Art. 6 repeats this. Ley 21.325 Art. 10 bars the expulsion or return of a holder of complementary protection \"to the country where their right to life, physical integrity or personal liberty is at risk\". Art. 130 bans collective expulsions. These provisions look at danger in the receiving country. None refers to a risk of onward or chain refoulement, and none requires the authority to assess whether the destination would send the person on to a third country. The protections also cover only asylum seekers, refugees and complementary-protection holders, not migrants generally. Chile is bound by the Refugee Convention and the Convention against Torture, but I found no statutory ban on chain refoulement.",
+   "sources": [
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (Refugee Protection Law)",
+     "article": "Art. 4",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "The protection ... shall also cover any form of return to the borders of a country where the person's safety would be in danger or where there are substantial grounds for believing they would be subjected to torture",
+     "quote_original": "cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 10",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "No foreigner holding complementary protection may be expelled or returned to the country where their right to life, physical integrity or personal liberty is at risk",
+     "quote_original": "Ningún extranjero titular de protección complementaria podrá ser expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas"
+    }
+   ],
+   "international": "Chile has ratified the 1951 Convention and 1967 Protocol and the Convention against Torture. Non-refoulement is applied domestically through Ley 20.430, and courts have invoked it directly in amparo rulings.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is No, so implementation is not rated.",
+   "evidence_sources": [],
+   "confidence": "medium",
+   "notes": "Borderline. Art. 4 of Ley 20.430 (\"any form of return ... to the borders of a country\") could be read to cover indirect return to third countries, and courts apply the non-refoulement principle broadly (for example Supreme Court Rol 242.545-2023, read only through a PJUD press note). Because the text does not mention onward or chain refoulement, I coded No. A reviewer taking a broad reading of Art. 4 could code Yes."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in Ley 21.325 on Migration and Extranjería, Arts. 126, 127-130 and 132, and Ley 20.430, Art. 5. Art. 126 defines expulsion as a measure ordered by the competent authority against a foreigner \"who incurs one of the grounds provided by law\". It may be imposed only by a reasoned resolution of the administrative authority or by the criminal court. Arts. 127 and 128 list closed grounds of expulsion, one list for holders of transitory permanence or people without a permit and one for residents. Art. 129 requires the Service, before ordering expulsion, to weigh individual factors in its reasoning: the gravity of the facts, criminal record, repeated infractions, years of regular residence, Chilean or settled spouse or parents, children (with the child's best interests and right to be heard), and the person's contributions. Art. 130 bans collective expulsions: \"each case must be analysed and decided individually\". Art. 132 requires a reasoned resolution of the National Director of the Service, issued after notice and an opportunity to respond. Judicial review before the Court of Appeals is available under Art. 141. For refugees and asylum seekers, Ley 20.430 Art. 5 allows expulsion only exceptionally, for national security or public order, under the legal procedures. The rules cover all foreigners, regular and irregular. Summary return of people caught entering irregularly (Art. 131) and security expulsions ordered by the Undersecretary of the Interior (Art. 132) are exceptions with fewer guarantees. I relied on the statute and did not read a court decision.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Arts. 126, 129, 130, 132",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Before issuing an expulsion measure, in its reasoning the Service shall consider with respect to the affected foreigner: 1. The gravity of the facts on which the ground for expulsion is based.",
+     "quote_original": "Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado: 1. La gravedad de los hechos en los que se sustenta la causal de expulsión."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 130",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners and their family members may not be subject to collective expulsion measures; each case must be analysed and decided individually.",
+     "quote_original": "no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    },
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "Art. 5",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "Expulsion of an asylum seeker or refugee may be ordered only exceptionally, when reasons of national security or public order so justify.",
+     "quote_original": "no podrá disponerse sino de manera excepcional, cuando razones de seguridad nacional o de orden público así lo justifiquen."
+    }
+   ],
+   "international": "The ICCPR (Art. 13), the Migrant Workers Convention (Art. 22) and the American Convention are ratified and, under Constitution Art. 5 para. 2 and Ley 21.325 Arts. 11-12, are applied by courts as binding standards on individualised expulsion decisions.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "Practice is uneven. In 2021 the 'Plan Colchane' saw hundreds of expulsion orders issued in bulk for irregular entry, based on a short police report, and a UDP human-rights report documents many orders annulled by courts (UDP, Informe Anual DDHH 2021, under the old Decreto Ley 1.094). Under Ley 21.325, the Supreme Court has still annulled expulsions adopted after an insufficient procedure that lacked reasoning and proportionality, for example Rol 242.545-2023 (PJUD press note, Nov 2023). The statutory procedure is generally followed, but the need for frequent judicial correction shows recurring gaps. These sources are mainly about irregular entrants and cover regular residents little.",
+   "evidence_sources": [
+    {
+     "title": "UDP, Informe Anual de Derechos Humanos 2021, ch. 'Derechos de las personas migrantes y refugiadas: la desprotección colectiva'",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2021/12/DDHH2021-Definitivo-305-346.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Poder Judicial: Corte Suprema acoge recurso de amparo y deja sin efecto expulsión del país de ciudadano dominicano (Rol 242.545-2023)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101387",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Protection rests on the statute (version of 31 Dec 2023, including the Ley 21.589 changes to Art. 132). The Supreme Court ruling is known only through a PJUD press note, so it is practice evidence only. Art. 129 states factors to weigh, not an express rule that facts must be individual, but Arts. 126-130 together require reasoned individual decisions. Summary return under Art. 131 is a lower-guarantee route."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in Ley 21.325 on Migration and Extranjería, Arts. 91, 131, 132 and 141, and Ley 20.430, Art. 5. Under Art. 132 the foreigner must be notified before an expulsion measure is issued, personally, by registered letter or by email since Ley 21.589 (2023). Once notified, \"they will have ten days to submit their defences regarding the ground of expulsion invoked\". Art. 91 gives residents the same chance to respond when a permit is rejected or revoked. Art. 141 allows the person, or anyone on their behalf, to challenge the expulsion before the Court of Appeals within ten days of notification. The court must decide within three days, and filing suspends execution of the expulsion order. Foreigners also have the right to legal defence through the Corporaciones de Asistencia Judicial on equal terms with nationals. Art. 131 gives anyone at the border facing summary return the right \"to be heard by the controlling authority before the measure is carried out\", with a consular appeal that does not suspend the measure. Ley 20.430 Art. 5 gives refugees the right to present exculpatory evidence, appeal by administrative and judicial routes and have thirty days to seek admission elsewhere. Limits: notice may be given by registered letter or email, which can fail to reach the person. Security expulsions ordered by the Undersecretary of the Interior and summary returns have thinner guarantees.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 132",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Once this notification is made, they will have a period of ten days to submit their defences regarding the ground of expulsion invoked.",
+     "quote_original": "Efectuada dicha notificación tendrá un plazo de diez días para presentar sus descargos respecto de la causal de expulsión invocada."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 141",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The person affected by an expulsion measure may file a claim ... before the Court of Appeals ... within ten days ... Its filing shall suspend execution of the expulsion order.",
+     "quote_original": "Su interposición suspenderá la ejecución de la orden de expulsión."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 131",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "A foreigner at the border facing return or re-embarkation shall have the right to be heard by the controlling authority before the measure is carried out",
+     "quote_original": "tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida"
+    },
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "Art. 5",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+     "quote": "In any case, the refugee shall have the right to present all kinds of exculpatory evidence and to appeal the measure by administrative and judicial routes.",
+     "quote_original": "En cualquier caso, el refugiado tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir a la medida por vía administrativa y judicial."
+    }
+   ],
+   "international": "The ICCPR (Art. 13) and the Migrant Workers Convention (Art. 22) are ratified and applied by courts through Constitution Art. 5 para. 2 and Ley 21.325 Arts. 11-12.",
+   "implementation": "Usually",
+   "evidence": "Judicial review works in practice. Art. 141 claims and amparo actions regularly reach the Courts of Appeals and the Supreme Court, which annul expulsions adopted without hearing the person or without reasons. Rol 242.545-2023 found the person was not heard on his request not to be expelled (PJUD press note, Nov 2023). A UDP human-rights report documents that in 2021 many orders for irregular entry were annulled after being issued on summary police reports. UNHCR and CPM report that the Supreme Court upheld about 62% of asylum-related actions in 2018 to 2023. Rights are honoured in the main, but with known gaps in notification and in summary returns at the northern border.",
+   "evidence_sources": [
+    {
+     "title": "Poder Judicial: Corte Suprema acoge recurso de amparo y deja sin efecto expulsión del país de ciudadano dominicano (Rol 242.545-2023)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101387",
+     "year": 2023
+    },
+    {
+     "title": "UDP, Informe Anual de Derechos Humanos 2021, ch. on migrants and refugees (expulsiones colectivas, Plan Colchane)",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2021/12/DDHH2021-Definitivo-305-346.pdf",
+     "year": 2021
+    },
+    {
+     "title": "UNHCR Chile: report on superior-court case law on international protection (CPM)",
+     "url": "https://www.acnur.org/noticias/avisos/chile-el-centro-de-politicas-migratorias-publica-un-informe-que-destaca-la-labor",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Protection is based on the statute (version of 31 Dec 2023, including the Ley 21.589 notification changes). The Supreme Court ruling was seen only through a PJUD press note, so it is practice evidence and the protection answer rests on the statute. Practice evidence relates mostly to irregular entrants and asylum seekers, and I found little on regular residents."
+  }
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 12,
+  "searches": 1,
+  "reads": 11,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 87,
+  "out_tokens": 11508,
+  "tokens": {
+   "input": 1217,
+   "output": 11508,
+   "cache_read": 333374,
+   "cache_write": 60832
+  },
+  "cost_usd": 0.3892
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 141 | Artículo 10.- | Artículo 94"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1012435&idVersion=2023-12-31",
+   "find": "Artículo 4 | Artículo 5 | Artículo 26 | Artículo 29 | Artículo 6"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 5.- | Artículo 131.- | Artículo 133.- | Artículo 134.- | Artículo 141.- | solicitar refugio | condición de refugiado | Artículo 33.- | Artículo 34.-"
+  },
+  {
+   "url": "https://www.bcn.cally/placeholder",
+   "find": "x"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "debiendo en este último caso informar | tendrá un plaz | Artículo 91.- | Artículo 135.- | defensa jurídica"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "será de quince días, a contar"
+  },
+  {
+   "url": "https://www.acnur.org/noticias/avisos/chile-el-centro-de-politicas-migratorias-publica-un-informe-que-destaca-la-labor",
+   "find": null
+  },
+  {
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/101387",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idVersion=2023-12-31",
+   "find": "solicitar refugio | condición de refugiado | solicitud de refugio | reconducción"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1023156&idVersion=2023-12-31",
+   "find": "frontera | informar | Artículo 6"
+  },
+  {
+   "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2021/12/DDHH2021-Definitivo-305-346.pdf",
+   "find": "expulsiones colectivas | Corte Suprema | amparo | vuelos"
+  }
+ ],
+ "searches": [
+  "Chile solicitantes de asilo frontera devoluciones expulsiones colectivas Corte Suprema amparo no devolución 2023 ACNUR Colchane"
+ ]
+}

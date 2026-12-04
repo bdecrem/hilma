@@ -1,0 +1,180 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in national elections",
+   "citation": "National law in Chile protects this right, for long-term residents, in the Political Constitution of the Republic (Decreto 100, texto refundido 2005), Article 14; Ley 21.325 on Migration and Extranjería, Article 174; Ley Orgánica Constitucional 18.556 on the Electoral Registry (DFL 5 of 2017), Article 6; and Ley Orgánica Constitucional 18.700 on Popular Votes and Scrutinies (DFL 2 of 2017), Article 60. Article 14 of the Constitution provides that foreigners 'avecindados en Chile por más de cinco años', who are 18 and have no afflictive-penalty conviction, may exercise the right to vote 'en los casos y formas que determine la ley'. Ley 21.325 Art. 174 says that residence for voting purposes is counted 'desde que el extranjero obtiene un permiso de residencia temporal'. Ley 18.556 Art. 6 enters such foreigners in the Electoral Registry, automatically where Servel has the residence data. Ley 18.700 Art. 60 makes 'los ciudadanos con derecho a sufragio y extranjeros que figuren en los Padrones de Mesa' electors. The right is not limited to local elections: the register serves every popular election (presidential, parliamentary, regional and municipal) and plebiscites. The right is conditional. Lawful presence alone is not enough: the migrant needs five years counted from the grant of a temporary residence permit, so recent arrivals and irregular migrants are excluded. Foreigners cannot be elected (see q93).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 14",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "Foreigners resident in Chile for more than five years, who meet the requirements of the first paragraph of Article 13, may exercise the right to vote in the cases and forms determined by law.",
+     "quote_original": "extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 174",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "For the purposes of exercising the right to vote under Article 14 of the Constitution, residence is counted from when the foreigner obtains a temporary residence permit.",
+     "quote_original": "el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal"
+    },
+    {
+     "instrument": "Ley 18.700 Orgánica Constitucional sobre Votaciones Populares y Escrutinios (DFL 2 de 2017) (Organic Law on Popular Votes and Scrutinies)",
+     "article": "Art. 60",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=30082&idVersion=2023-12-31",
+     "quote": "Electors are citizens with the right to vote and foreigners who appear on the polling-table rolls and are 18 on voting day.",
+     "quote_original": "Son electores, para los efectos de esta ley, los ciudadanos con derecho a sufragio y extranjeros que figuren en los Padrones de Mesa y que tengan cumplidos dieciocho años de edad el día de la votación."
+    },
+    {
+     "instrument": "Ley 18.556 Orgánica Constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral (DFL 5 de 2017) (Organic Law on the Electoral Registration System)",
+     "article": "Art. 6",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=29951&idVersion=2023-12-31",
+     "quote": "Registration is automatic where Servel has access to the information proving the residence requirement.",
+     "quote_original": "La inscripción procederá de forma automática en la medida que el Servicio Electoral tenga acceso a la información que acredite el cumplimiento del requisito de avecindamiento."
+    }
+   ],
+   "international": "Chile is party to the ICCPR, the ICRMW (Decreto 84 of 2005) and the ICERD, which enter domestic law through Constitution Art. 5 para. 2 and promulgation. None of them was shown to give migrants a directly applicable right to vote in Chile, so the constitutional and electoral rules above govern.",
+   "implementation": "Usually",
+   "evidence": "Servel registers eligible foreigners automatically using residence data from the Servicio Nacional de Migraciones. A Servel statement reported on 15 July 2024 (RVL, Universidad de Valparaíso) gave the foreign electorate as 378,829 for the 2020 plebiscite, 414,920 in May 2021, 449,919 in November 2021 and 514,623 for the 2022 plebiscite. Servel also said claims that foreigners with under five years' residence were on the roll were false. Gaps: a former Constitutional Court judge's column in CIPER (July 2024) says the residence clock was a matter of dispute (STC 9930), and reader comments there report long-term residents who could not vote. This evidence concerns foreigners with five years of residence. I found no systematic study of wrongful exclusions.",
+   "evidence_sources": [
+    {
+     "title": "SERVEL: la información que existe sobre el voto de los electores extranjeros en Chile (RVL, Universidad de Valparaíso)",
+     "url": "https://rvl.uv.cl/noticias/9037-servel-la-informacion-que-existe-sobre-el-voto-de-los-electores-extranjeros-en-chile",
+     "year": 2024
+    },
+    {
+     "title": "Sufragio, extranjeros y sanciones (CIPER Chile, Gonzalo García Pino)",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    },
+    {
+     "title": "Cómo votar - Ley Fácil (Biblioteca del Congreso Nacional)",
+     "url": "https://www.bcn.cl/portal/leyfacil/recurso/como-votar",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The right is for foreigners with 5+ years of residence counted from a temporary permit, not for all lawfully present migrants. The nearest MRD option is 'national elections' because the constitutional right covers every popular election, not only local ones. Reforms after 31 Dec 2023 (Ley 21.773 of Oct 2025, ten-year residence from 2026) are ignored. Constitutional Court Rol 9930-20 was not read, and only a commentary was seen. Practice evidence is dated 2024 (it describes 2020-2022 rolls)."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right in Chile. Article 13 of the Political Constitution of the Republic (Decreto 100, texto refundido 2005) says that 'La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular', and citizens are Chileans only. Article 14 lets long-resident foreigners vote but gives them no right to stand: it gives eligibility only to naturalised persons, and only after five years with their naturalisation letter. The qualifications for office point the same way. A deputy (Art. 48) and a senator (Art. 50) must be 'ciudadano con derecho a sufragio', and the President (Art. 25) must have Chilean nationality under Art. 10 Nos. 1 or 2. For local office, Ley Orgánica Constitucional 18.695 on Municipalities (texto refundido), Article 60, requires councillors to be 'ciudadano con derecho a sufragio'. Servel's published guidance reads these rules to mean that 'los extranjeros no pueden postular a cargos de elección popular, aún cuando se encuentren habilitados para sufragar'. Lawfully present foreigners, including those with long residence who can vote, therefore cannot run in national, regional or local elections.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Arts. 13, 14, 25, 48, 50",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "The status of citizen confers the rights of suffrage and of standing for elected office.",
+     "quote_original": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 14 para. 2",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "Those naturalised may stand for elected public office only after five years in possession of their naturalisation letters.",
+     "quote_original": "tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Decreto 100, texto refundido 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 48",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "To be elected deputy one must be a citizen with the right to vote.",
+     "quote_original": "Para ser elegido diputado se requiere ser ciudadano con derecho a sufragio"
+    },
+    {
+     "instrument": "Ley 18.695 Orgánica Constitucional de Municipalidades (texto refundido) (Organic Law on Municipalities)",
+     "article": "Art. 60",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=30077&idVersion=2023-12-31",
+     "quote": "To be elected councillor one must: a) Be a citizen with the right to vote.",
+     "quote_original": "Para ser elegido concejal se requiere: a) Ser ciudadano con derecho a sufragio"
+    },
+    {
+     "instrument": "Servicio Electoral de Chile (Servel), Preguntas frecuentes (Servel FAQ)",
+     "article": "Candidate requirements",
+     "url": "https://www.servel.cl/partidos-politicos/partidos-politicos-preguntas-frecuentes/",
+     "quote": "Foreigners cannot stand for elected office, even when they are entitled to vote.",
+     "quote_original": "los extranjeros no pueden postular a cargos de elección popular, aún cuando se encuentren habilitados para sufragar"
+    }
+   ],
+   "international": "Chile is party to the ICCPR (Art. 25 reserves the right to be elected to citizens) and the ICRMW (ratified 2005), which enter domestic law through Constitution Art. 5 para. 2 and promulgation. Neither was shown to give foreigners a right to stand for election in Chile.",
+   "implementation": "Does Not Apply",
+   "evidence": "Not applicable because the protection answer is the lowest option. Servel's guidance to candidates and parties states that foreigners cannot stand, which matches the legal rule.",
+   "evidence_sources": [
+    {
+     "title": "Servel, Partidos Políticos: preguntas frecuentes",
+     "url": "https://www.servel.cl/partidos-politicos/partidos-politicos-preguntas-frecuentes/",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "The 'ciudadano con derecho a sufragio' wording in the regional and mayoral rules was read in Servel guidance, not in the Ley 19.175 text. Councillor Art. 60 of Ley 18.695 was read in the 31 Dec 2023 version. Only naturalised Chileans (after five years) can run, and they are not migrants for this indicator. The Servel FAQ page is undated, so the year is approximate."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 13,
+  "searches": 4,
+  "reads": 9,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 99,
+  "out_tokens": 10562,
+  "tokens": {
+   "input": 1209,
+   "output": 10562,
+   "cache_read": 251542,
+   "cache_write": 48878
+  },
+  "cost_usd": 0.3243
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 14 | Artículo 13 | Artículo 25 | Artículo 48 | Artículo 50"
+  },
+  {
+   "url": "https://www.bcn.cl/portal/leyfacil/recurso/como-votar",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=30077&idVersion=2023-12-31",
+   "find": "Para ser elegido concejal | Para ser elegido alcalde | ciudadano con derecho a sufragio"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=30082&idVersion=2023-12-31",
+   "find": "extranjero | avecindad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=29951&idVersion=2023-12-31",
+   "find": "extranjeros | avecindados"
+  },
+  {
+   "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+   "find": null
+  },
+  {
+   "url": "https://rvl.uv.cl/noticias/9037-servel-la-informacion-que-existe-sobre-el-voto-de-los-electores-extranjeros-en-chile",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "avecindamiento | derecho de sufragio"
+  },
+  {
+   "url": "https://www.servel.cl/partidos-politicos/partidos-politicos-preguntas-frecuentes/",
+   "find": "extranjeros no pueden"
+  }
+ ],
+ "searches": [
+  "Ley 18.700 votaciones populares y escrutinios extranjeros avecindados más de cinco años derecho a sufragio artículo 60 inscripción",
+  "Ley 18.695 municipalidades requisitos para ser elegido alcalde concejal \"ciudadano con derecho a sufragio\" extranjeros",
+  "Ley 18.556 inscripciones electorales extranjeros \"avecindados\" \"cinco años\" inscripción automática extranjeros padrón electoral Servel elecciones 2021 2023",
+  "extranjeros avecindados no pueden ser candidatos concejal alcalde Chile Servel candidatura extranjero residente definitiva requisito ciudadano"
+ ]
+}

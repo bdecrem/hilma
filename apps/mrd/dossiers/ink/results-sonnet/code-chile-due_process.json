@@ -1,0 +1,322 @@
+{
+ "name": "code-chile-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in 1) the Political Constitution of the Republic (Decreto 100 of 2005), Article 19 Nos. 2 and 3, and 2) the Migration and Extranjería Law (Ley 21.325), Articles 3, 13 and 21. Article 19 guarantees to \"todas las personas\" equality before the law and equal protection of the law in the exercise of their rights. Article 19 No. 3 adds that \"everyone has the right to legal defence in the manner the law provides\". Article 21 of Ley 21.325, headed \"Debido proceso\", states that \"the State shall ensure to foreigners the equal protection of the rights established in the law, the Constitution and the ratified international human rights treaties\". It also requires \"a rational and fair procedure and investigation\" for sanctions under the migration law, with special regard to Article 19 No. 3. Article 13 guarantees foreigners equality in the exercise of rights and lets those affected by arbitrary discrimination bring the actions appropriate to the right affected. Article 3 adds that the State \"shall ensure to foreigners equality before the law and non-discrimination\". Articles 11 and 12 require the statute to be read in line with ratified human-rights treaties and the pro homine rule. The coverage is general: migrants regardless of status (Art. 3), and the guarantee applies in administrative, civil and criminal proceedings. The Code of Criminal Procedure (Ley 19.696) also draws no nationality distinction among those involved in proceedings.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100, texto refundido 2005) (Political Constitution of the Republic)",
+     "article": "Art. 19 No. 3",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "Everyone has the right to legal defence in the manner the law provides",
+     "quote_original": "Toda persona tiene derecho a defensa jurídica en la forma que la ley señale"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 21",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The State shall ensure to foreigners the equal protection of the rights established in the law",
+     "quote_original": "El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley"
+    }
+   ],
+   "international": "ICCPR (ratified 1972), the American Convention (1990) and the Migrant Workers Convention (2005) guarantee equality before courts and are applied through Constitution Art. 5 para. 2 and Ley 21.325 Arts. 11-12.",
+   "implementation": "Usually",
+   "evidence": "Chilean courts routinely hear migrants' amparo and Art. 141 expulsion claims, and the Supreme Court has repeatedly annulled expulsions imposed without due process (reported by the UDP migrants clinic, 2021). Civil society nonetheless documents procedural gaps: expulsions without notice or a hearing, and difficulty reaching counsel within short deadlines (UDP clinic column, 2021; Servicio Jesuita a Migrantes monitoring report, 2023). Much of the documented failure concerns administrative procedures and irregular entrants rather than ordinary civil and criminal courts, where the law is honoured in the main.",
+   "evidence_sources": [
+    {
+     "title": "Expulsión de migrantes en Chile: Tres niveles de ilegalidades y desprotección (UDP)",
+     "url": "https://derecho.udp.cl/expulsion-de-migrantes-en-chile-tres-niveles-de-ilegalidades-y-desproteccion/",
+     "year": 2021
+    },
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Protection read in the 31 Dec 2023 consolidated texts. The practice evidence is partly pre-Ley 21.325 (2021) and concentrates on administrative expulsion. No court decision was relied on for the protection answer."
+  },
+  "q37": {
+   "question_id": 37,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in 1) the Political Constitution of the Republic, Article 19 No. 3, and 2) the Migration and Extranjería Law (Ley 21.325), Articles 21 and 141. Article 19 No. 3 provides that \"the law shall provide the means to grant legal advice and defence to those who cannot obtain them for themselves\". Article 21 of Ley 21.325 requires the State to \"arrange the necessary means to grant legal advice and defence to those foreigners who cannot obtain them for themselves\". Article 141, on the judicial remedy against expulsion, specifically states that \"foreigners affected by an expulsion measure shall have the right to legal defence through the Corporaciones de Asistencia Judicial, on equal terms with nationals\". Under Article 134, persons held to carry out expulsion may contact lawyers, and the up-to-date contact details of the competent Corporación de Asistencia Judicial must be kept in view. The right covers expulsion, the main status-related proceeding. For other status procedures (permit refusal or revocation under Art. 91, fines) the law only sets a general duty to arrange legal advice for those without means. It does not create an individual entitlement to an appointed lawyer in those procedures, and the Corporaciones' service depends on their capacity. The coverage is all foreigners without means, including irregular migrants.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 141",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners affected by an expulsion measure shall have the right to legal defence through the Corporaciones de Asistencia Judicial, on equal terms with nationals",
+     "quote_original": "Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 21",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "arrange the necessary means to grant legal advice and defence to those foreigners who cannot obtain them for themselves",
+     "quote_original": "deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica a aquellos extranjeros que no puedan procurárselos por sí mismos"
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100, texto refundido 2005)",
+     "article": "Art. 19 No. 3",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+     "quote": "The law shall provide the means to grant legal advice and defence to those who cannot obtain them for themselves.",
+     "quote_original": "La ley arbitrará los medios para otorgar asesoramiento y defensa jurídica a quienes no puedan procurárselos por sí mismos."
+    }
+   ],
+   "international": "ICCPR Art. 13 and the Migrant Workers Convention (2005) support representation in expulsion proceedings. They apply through Constitution Art. 5 para. 2 and Ley 21.325 Art. 11.",
+   "implementation": "Sometimes",
+   "evidence": "The right exists on paper, but documented practice shows it is hard to use. Clinics at the Universidad Diego Portales and Universidad Alberto Hurtado report that migrants notified of expulsion in 2021 had almost no chance to obtain legal advice within the short deadline for challenging the order. Defence reached many only through NGOs or clinics, and the Supreme Court annulled expulsions imposed without a hearing. The Servicio Jesuita a Migrantes (2023) also reports obstacles to due-process guarantees. These sources partly predate Ley 21.325 and the 2023 reforms (Ley 21.589), so the rating is cautious.",
+   "evidence_sources": [
+    {
+     "title": "Expulsión de migrantes en Chile: Tres niveles de ilegalidades y desprotección (UDP / UAH clinics)",
+     "url": "https://derecho.udp.cl/expulsion-de-migrantes-en-chile-tres-niveles-de-ilegalidades-y-desproteccion/",
+     "year": 2021
+    },
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "Protection read in the 31 Dec 2023 texts. The 'Sometimes' rating rests on clinic and NGO accounts that are partly pre-Ley 21.325; I did not find 2022-23 data on how often the Corporaciones de Asistencia Judicial represent expellees. I did not read court decisions. Treated as Yes because Art. 141 expressly grants state-funded defence in expulsion proceedings."
+  },
+  "q39": {
+   "question_id": 39,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in 1) the Code of Criminal Procedure (Ley 19.696), Article 291, and the provision on the accused's judicial statement, which sends non-Spanish speakers to Article 291, 2) the Constitution, Article 19 No. 3, and 3) the Migration and Extranjería Law (Ley 21.325), Articles 21 and 134. Article 291 provides that \"the accused who is deaf or cannot understand the Spanish language shall be assisted by an interpreter who will communicate to him the content of the acts of the trial\", and that those who cannot speak Spanish \"shall intervene in writing or by means of interpreters\". The Code's rule on the accused's judicial statement likewise provides that if the accused does not know Spanish, the statement is taken in accordance with Article 291. The interpreter is provided in the criminal process itself, so the cost falls on the State. The Constitution guarantees every person charged with a crime a State-provided defence lawyer (Art. 19 No. 3). Ley 21.325 Art. 134 gives foreigners held for expulsion the right to \"request an interpreter if they do not speak or understand Spanish\". The rules apply to every accused person, whatever their migration status. The Code states the right in terms of trial and judicial statements, and does not expressly extend it to every earlier police or prosecution stage.",
+   "sources": [
+    {
+     "instrument": "Código Procesal Penal (Ley 19.696) (Code of Criminal Procedure)",
+     "article": "Art. 291",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=176595&idVersion=2023-12-31",
+     "quote": "The accused who is deaf or cannot understand the Spanish language shall be assisted by an interpreter who will communicate to him the content of the acts of the trial.",
+     "quote_original": "El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete que le comunicará el contenido de los actos del juicio."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 134 (right to request an interpreter, persons held for expulsion)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Request an interpreter, if he or she does not speak or understand Spanish.",
+     "quote_original": "Solicitar un intérprete, si no habla o entiende el castellano."
+    }
+   ],
+   "international": "ICCPR Art. 14(3)(f), ACHR Art. 8(2)(a) and Migrant Workers Convention Art. 18(3)(f) guarantee free interpretation. They apply through Constitution Art. 5 para. 2.",
+   "implementation": "Usually",
+   "evidence": "The inter-institutional access-to-justice group of migrants (Foreign Ministry, Defensoría Penal Pública, Ministerio Público, police, INDH) reported that police rights forms were translated into English, French, German, Portuguese and Quechua, and the Defensoría has distributed a charter of rights translated into Haitian Creole. Defensoría guidance for defenders of foreign accused also covers interpretation. Gaps remain for less common languages, especially in remote regions, which the group itself flagged. The documentary evidence mostly predates 2019 or is institutional rather than independent monitoring.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico Nº2, Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    },
+    {
+     "title": "Defensoría Penal Pública: Defensa de personas extranjeras y migrantes",
+     "url": "https://www.dpp.cl/pag/169/381/defensa_de_personas_extranjeras_y_migrantes",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The Code's article on the accused's judicial statement sits just before Art. 99 and was read without seeing its number, so I did not cite a number. The practice evidence is institutional and partly pre-2019; no independent 2019-2023 audit of criminal-court interpretation was found."
+  },
+  "q41": {
+   "question_id": 41,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Extranjería Law (Ley 21.325), Articles 9 and 175 No. 1. Article 9, on non-criminalisation, states simply: \"Irregular migration is not constitutive of a crime.\" Article 175 No. 1 repealed Decreto Ley 1.094 of 1975, the earlier foreigners' statute, which contained the offences for clandestine entry and re-entry. Unauthorised entry is now handled administratively. Entering or leaving \"by an unauthorised crossing, evading migration control\" triggers an entry ban (Art. 32 No. 3) and can be a ground for expulsion (Arts. 127-128). Arts. 107 and 119 fine those who overstay. Administrative sanctions remain, and the expulsion and fines mean the exemption covers criminal sanctions only. Migrants who use forged documents or commit other offences can still be prosecuted under the general Criminal Code, and the law does not exempt them. Article 4 exempts migrant children from the migration law's sanctions. The Migration Law has no criminal offence for entry by a non-authorised crossing for adults or children, and in 2023 Congress was still debating bills to create one, which were not law at 31 December 2023.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 9",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Irregular migration is not constitutive of a crime.",
+     "quote_original": "La migración irregular no es constitutiva de delito."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 175 No. 1",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Decreto Ley 1.094 of 1975 is repealed.",
+     "quote_original": "Derógase el decreto ley Nº 1.094, de 1975, del Ministerio del Interior"
+    }
+   ],
+   "international": "1951 Refugee Convention Art. 31 (acceded 1972) is implemented by Ley 20.430, which bars penalties for irregular entry by asylum seekers.",
+   "implementation": "Usually",
+   "evidence": "After Ley 21.325 entered into force in 2021, irregular entry is handled through administrative expulsion rather than criminal prosecution. Before the law, the authorities used a police report and a criminal complaint to expel Venezuelans entering by unauthorised crossings, and the Supreme Court annulled those expulsions (UDP and UAH clinics, 2021). The Servicio Jesuita a Migrantes (2023) records that Congress was debating criminalising unauthorised entry, which had not yet passed. Sanctions in the form of expulsion and entry bans do apply to irregular entrants, so the exemption covers criminal sanctions only.",
+   "evidence_sources": [
+    {
+     "title": "Expulsión de migrantes en Chile: Tres niveles de ilegalidades y desprotección (UDP / UAH clinics)",
+     "url": "https://derecho.udp.cl/expulsion-de-migrantes-en-chile-tres-niveles-de-ilegalidades-y-desproteccion/",
+     "year": 2021
+    },
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The old Decreto Ley 1.094 offence text was not read. I relied on its repeal in Art. 175 No. 1 and the UDP column for what it provided. Civil/administrative sanctions (expulsion, fines, entry bans) remain, so the 'Yes' concerns criminal sanctions only."
+  },
+  "q43": {
+   "question_id": 43,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in 1) the Code of Criminal Procedure (Ley 19.696), Articles 6, 108, 109 and 111, 2) the Constitution, Article 19 No. 3, and 3) the Migration and Extranjería Law (Ley 21.325), Articles 3, 13 and 21. Article 108 defines the victim as \"the person offended by the crime\", with no condition of nationality or status. Article 109 provides that the victim \"may intervene in the criminal procedure\" and has the right, among others, to file a complaint (querella), to seek protection measures, to bring civil claims against the accused, to be heard before suspension or termination of the case, and to challenge dismissal or acquittal. Article 111 lets the victim file the querella, and Article 6 obliges the public prosecutor to protect the victim at every stage. Article 19 No. 3 of the Constitution says the law must set out how victims of crime receive free legal advice and defence to pursue the criminal action. Ley 21.325 Art. 21 secures \"equal protection of the rights\" for foreigners, and Art. 13 gives a special regime to migrant women who are victims of trafficking, smuggling or violence. The access applies to all migrants, regular or irregular, on the same terms as citizens.",
+   "sources": [
+    {
+     "instrument": "Código Procesal Penal (Ley 19.696) (Code of Criminal Procedure)",
+     "article": "Arts. 108, 109, 111",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=176595&idVersion=2023-12-31",
+     "quote": "The victim may intervene in the criminal procedure in accordance with this Code",
+     "quote_original": "La víctima podrá intervenir en el procedimiento penal conforme a lo establecido en este Código"
+    },
+    {
+     "instrument": "Código Procesal Penal (Ley 19.696) (Code of Criminal Procedure)",
+     "article": "Art. 111",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=176595&idVersion=2023-12-31",
+     "quote": "The complaint may be filed by the victim, his or her legal representative or testamentary heir.",
+     "quote_original": "La querella podrá ser interpuesta por la víctima, su representante legal o su heredero testamentario."
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 21",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The State shall ensure to foreigners the equal protection of the rights established in the law",
+     "quote_original": "El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley"
+    }
+   ],
+   "international": "ICCPR, ACHR Art. 25 and the Migrant Workers Convention (2005) support access to justice for victims. They apply through Constitution Art. 5 para. 2.",
+   "implementation": "Usually",
+   "evidence": "The inter-institutional access-to-justice group (Foreign Ministry, Ministerio Público, Defensoría, police, INDH) set up translated police forms and a consular-notification system so that foreign victims can be informed and assisted. The Servicio Jesuita a Migrantes (2023) and Chilean women's-rights lawyers describe barriers for migrant women victims of violence, including fear of reporting while irregular. The evidence documents barriers but no systematic refusal to receive complaints, and is not recent enough to measure 2019-2023 rates.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico Nº2, Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    },
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Article 108 and 109 quotes were read in the BCN Code of Criminal Procedure. The 'Usually' rating uses institutional evidence from 2016 and limited 2023 NGO material, so it is partly second-hand."
+  },
+  "q45": {
+   "question_id": 45,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Extranjería Law (Ley 21.325), Articles 13, 70 No. 8, 71 and 131, and in the provision on dependent temporary residents immediately preceding Article 78. Article 71 says that foreign victims of the trafficking offence in Criminal Code Art. 411 quáter \"shall have the right to apply for authorisation of a temporary residence for a minimum period of twelve months\", during which they may decide whether to bring criminal and civil actions or begin the steps to regularise their residence. It adds that repatriation cannot be ordered if there is serious danger to their physical or mental integrity. Article 13 lets the Servicio Nacional de Migraciones \"issue a visa that regulates their stay\" for migrant women who are pregnant or victims of trafficking, gender or domestic violence, or smuggling. Article 131 bars summary return of people with indications of being victims of trafficking, kidnapping or another crime that endangers life. The dependent-residents provision gives dependent temporary residents who are victims of domestic violence and have begun judicial proceedings a residence permit in their own name. Article 70 No. 8 lists humanitarian residence among the temporary subcategories. Protection is limited to victims of trafficking, smuggling and domestic or gender violence; victims of crimes in general have no equivalent route, and the permits are linked to a judicial process.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 71",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "shall have the right to apply for authorisation of a temporary residence for a minimum period of twelve months",
+     "quote_original": "tendrán derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de doce meses"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 13",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "the National Migration Service may issue a visa that regulates their stay",
+     "quote_original": "el Servicio Nacional de Migraciones podrá entregar una visa que regule su permanencia"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law)",
+     "article": "Art. 131",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Persons who show signs of being victims of trafficking, kidnapping or any other crime that puts their life at risk shall not be returned by boat.",
+     "quote_original": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida."
+    }
+   ],
+   "international": "The Palermo Protocols (ratified 2004) and the Migrant Workers Convention (2005) are implemented through Ley 20.507 and Ley 21.325 Art. 7.",
+   "implementation": "Rarely; Sometimes",
+   "evidence": "Numbers of grants are very low. The Servicio Jesuita a Migrantes report (2023-24, from transparency requests to the migration service) records only a handful of humanitarian residence requests for trafficking victims, of which almost all were granted. Visas for victims of trafficking, smuggling and domestic violence can only be requested by a public institution, such as the Ministerio Público, not by the victim, which limits use. The Interior Ministry's trafficking statistics 2011-2022 could not be opened. The ratio of permits to estimated victims is low, and no source covers other crime victims.",
+   "evidence_sources": [
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The trafficking-visa figure (7 requests, 6 granted) was seen in a search snippet of the SJM report and its period is unclear. I read the report's description of who may apply for humanitarian visas, but not the table itself. The Interior Ministry trafficking-statistics PDF could not be opened. The article number of the domestic-violence dependents provision (immediately before Art. 78) was not seen, so it is not cited by number."
+  }
+ },
+ "meta": {
+  "turns": 18,
+  "calls": 16,
+  "searches": 5,
+  "reads": 11,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 197,
+  "out_tokens": 18271,
+  "tokens": {
+   "input": 1227,
+   "output": 18271,
+   "cache_read": 597424,
+   "cache_write": 90559
+  },
+  "cost_usd": 0.6022
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 9 | Artículo 16 | Artículo 13.- | Artículo 3.- | Artículo 7 | víctimas | asistencia jurídica | intérprete | Corporación de Asistencia Judicial | Artículo 141"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 70.- Subcategorías | defensa jurídica | Defensoría | abogado | traductor | Artículo 19.- | Artículo 20.- | Artículo 142 | Artículo 131.- | Artículo 132.- | Artículo 33 bis | ingreso clandestino | Artículo 31"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 5.- | Artículo 70.- Subcategorías | Artículo 118 | Artículo 119 | Artículo 120 | Artículo 121 | Artículo 123 | Artículo 124 | Artículo 125 | delito | violencia"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=176595&idVersion=2023-12-31",
+   "find": "Artículo 6º.- Protección de la víctima | Artículo 8º.- Ámbito | Artículo 12.- Intervinientes | Artículo 108.- Concepto de víctima | Artículo 109.- Derechos de la víctima | Artículo 111.- Querellante | Artículo 291 | Artículo 102 | Artículo 113"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Título VII | Artículo 112.- | Artículo 127.- | Artículo 128.- | 411 quáter | Artículo 176 | derógase"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "2. Extranjeros que | 8. Extranjeros | interpréte | Artículo 129.- | Artículo 91.-"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+   "find": "víctimas de trata | acceso a la justicia | intérprete | defensa jurídica | Corporación de Asistencia Judicial"
+  },
+  {
+   "url": "http://tratadepersonas.subinterior.gov.cl/media/2023/05/Informe-estad%C3%ADstico-Trata-de-Personas-2011-2022-MITP.pdf",
+   "find": "visas | víctimas extranjeras | Servicio Nacional de Migraciones"
+  },
+  {
+   "url": "https://derecho.udp.cl/expulsion-de-migrantes-en-chile-tres-niveles-de-ilegalidades-y-desproteccion/",
+   "find": null
+  },
+  {
+   "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=242302&idVersion=2023-12-31",
+   "find": "igual protección de la ley en el ejercicio | Toda persona imputada de delito tiene derecho irrenunciable | asesoramiento y defensa | La Constitución asegura a todas las personas"
+  }
+ ],
+ "searches": [
+  "Código Procesal Penal Chile artículo 291 intérprete imputado extranjero no hable castellano; artículo 8 derecho a defensa",
+  "defensa jurídica gratuita migrantes expulsión Corporación de Asistencia Judicial Defensoría Penal Pública intérprete extranjeros informe INDH 2022 acceso a la justicia",
+  "Chile víctimas de trata visa residencia temporal otorgadas Servicio Nacional de Migraciones migrantes víctimas de delitos acceso a la justicia temor denuncia irregular informe",
+  "Defensoría Penal Pública intérprete creole imputados extranjeros Chile defensa penal migrantes intérpretes dificultades",
+  "expulsiones migrantes Chile Corporación de Asistencia Judicial defensa reclamación Corte de Apelaciones falta de asesoría jurídica informe INDH Clínica Jurídica UDP 2023"
+ ]
+}

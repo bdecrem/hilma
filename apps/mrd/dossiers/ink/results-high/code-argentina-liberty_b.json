@@ -1,0 +1,224 @@
+{
+ "name": "code-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Nation (1994), art 43 (hábeas corpus, for the protection of 'libertad física' and against 'agravamiento ilegítimo en la forma o condiciones de detención', 'por el afectado o por cualquiera en su favor'), in Ley 25.871 (2003) art 61 — the Dirección Nacional de Migraciones, upon finding an irregular stay, must 'conminar' the foreigner to regularize within a peremptory deadline and, once that deadline passes, decretar su expulsión with suspended effects and 'actuará como parte ante el Juez o Tribunal con competencia' for 'la revisión de la decisión administrativa de expulsión' — and in arts 74–84 of that law, under which the decision to conminar abandono del país or decretar expulsión is reviewable administratively (recurso de reconsideración, jerárquico, alzada) and judicially, with interposition suspending execution until the decision is final (art 82). Decreto 616/2010 (Reglamentación de la Ley 25.871) art 70 regulates the resulting 'retención': only after the expulsion order is 'firme y consentida', at the judge's order requested by the Ministry or the DNM, with a maximum of 15 days, extendable (only on judicial request) by up to 30 further days, with periodic reports to the judicial authority every ten days, and only when the order is not final, only if there are 'circunstancias objetivas' suggesting an escape risk. Art 72 requires suitable accommodation, separate from penal detainees, with medical referrals for those needing attention. Scope: anyone facing expulsion/retención under the migration regime (in practice, irregular and irregular-status migrants), persons deprived of liberty by administrative orders; the appeal regime is tied to those expulsion decisions, not to general criminal detention. Habeas corpus in art 43 of the Constitution covers the legality, conditions and length of detention in a generic way across the three components.",
+   "sources": [
+    {
+     "instrument": "Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994)",
+     "article": "Art. 43",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "When the right harmed, restricted, altered or threatened is the physical freedom, or in case of illegitimate aggravation in the manner or conditions of detention, or in the case of forced disappearance of persons, the action of habeas corpus may be interposed by the affected party or by anyone on his behalf and the judge shall decide immediately, even during the validity of a state of siege.",
+     "quote_original": "Cuando el derecho lesionado, restringido, alterado o amenazado fuera la libertad física, o en caso de agravamiento ilegítimo en la forma o condiciones de detención, o en el de desaparición forzada de personas, la acción de hábeas corpus podrá ser interpuesta por el afectado o por cualquiera en su favor"
+    },
+    {
+     "instrument": "Migration Law (Ley 25.871 — Política Migratoria Argentina. Derechos y obligaciones de los extranjeros, 25.871, 2003)",
+     "article": "Arts. 61, 74, 75-82",
+     "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+     "quote": "Vencido el plazo sin que se regularice la situación, la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión.",
+     "quote_original": "Vencido el plazo sin que se regularice la situación, la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión."
+    },
+    {
+     "instrument": "Decree 616/2010 (Reglamentación de la Ley 25.871, 616/2010, 2010)",
+     "article": "Art. 70; art. 72",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Cuando la orden de expulsión de un extranjero se encuentre firme y consentida, el MINISTERIO DEL INTERIOR o la DIRECCION NACIONAL DE MIGRACIONES solicitarán a la autoridad judicial competente que ordene su retención al solo efecto de cumplir con aquélla.",
+     "quote_original": "Cuando la orden de expulsión de un extranjero se encuentre firme y consentida, el MINISTERIO DEL INTERIOR o la DIRECCION NACIONAL DE MIGRACIONES solicitarán a la autoridad judicial competente que ordene su retención al solo efecto de cumplir con aquélla."
+    }
+   ],
+   "international": "ICCPR (ley 23.313/1986) art. 9 and CADH (ley 23.054/1984) art. 7 are directly applicable by virtue of Constitution art 75.22 (incorporation of human-rights treaties).",
+   "implementation": "Sometimes",
+   "evidence": "Practice documents both the remedy working and its failure. A 2016 habeas corpus plan admitted by the Federal Casación Penal (Sala 4) for three Chinese nationals retained for over 150 days without an order in force, interpreter or consular protection, and a 2016 CELS/UNLa/CAREF amicus curiae, show that — when challenged — courts do suspend detention and order release; the EPU 4th Cycle (2023) records that the Supreme Court of Justice decreed expulsions on 7, 16, 21 and 28 December 2021 for 114 migrants, 109 of whom had minor irregularities. Retention regime misuse, detention in police stations and failure to respect the 15/30-day limits are documented repeatedly. Implementation therefore oscillates: sometimes available, often ignored. Coverage: irregular/undocumented migrants in expulsion proceedings, not routine criminal detention.",
+   "evidence_sources": [
+    {
+     "title": "Derechos de las personas migrantes en Argentina (CELS / CAREF / IJDHUNLa), UPR 4th Cycle, 2022",
+     "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Situación de los derechos humanos de las personas migrantes en la Argentina (CELS), 2016",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2016
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Protection answer relies on the 2003 law text as consolidated pre-31 December 2023 (Decreto 60/2021 restored Decreto 138/2021 art. 2 corrections, but arts. 61/66/74-84 of Ley 25.871 and arts. 70-72 of Decreto 616/2010 were unaffected). I did not read specific court decisions on appeal; implementation rests on NGO/EPU reports. Habeas corpus (Constitution art. 43) is the hook for conditions and length."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Argentina requires an individualized determination for the detention of a migrant. Ley 25.871 art 66: 'Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente'. Art 61 requires individualized analysis of profession, kinship, elapsed time and personal situation before a conmination/expulsion decision. Decreto 616/2010 art 70, which regulates the only case in which a migrant may be retained ('retención'), expressly requires a judicial order which identifies the person 'precisamente' and 'acrediten que ésta se encuentra firme y consentida', and, when the order is not yet final, only justifies a retención request on the basis of 'circunstancias objetivas que hagan presumir que eludirá la medida' — considering arraigo, the nature of the offence and the foreigner's conduct. The process is thus individualized for every migrant facing detention/expulsion, whether regular or irregular. No blanket detention by migratory status exists; retention is forbidden for non-expulsion purposes.",
+   "sources": [
+    {
+     "instrument": "Migration Law (Ley 25.871 — Política Migratoria Argentina. Derechos y obligaciones de los extranjeros, 25.871, 2003)",
+     "article": "Art. 66",
+     "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+     "quote": "Ningún extranjero o familiar suyo será privado de su autorización de residencia ni expulsado por el solo hecho de no cumplir una obligación emanada de un contrato de trabajo, a menos que el cumplimiento de esa obligación constituya condición necesaria para dicha autorización o permiso.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente."
+    },
+    {
+     "instrument": "Decree 616/2010 (Reglamentación de la Ley 25.871, 616/2010, 2010)",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Cuando la orden de expulsión de un extranjero no se encuentre firme y consentida, el MINISTERIO DEL INTERIOR o la DIRECCION NACIONAL DE MIGRACIONES sólo podrán solicitar su retención si existen circunstancias objetivas que hagan presumir que eludirá la medida,",
+     "quote_original": "Cuando la orden de expulsión de un extranjero no se encuentre firme y consentida, el MINISTERIO DEL INTERIOR o la DIRECCION NACIONAL DE MIGRACIONES sólo podrán solicitar su retención si existen circunstancias objetivas que hagan presumir que eludirá la medida."
+    }
+   ],
+   "international": "ICCPR (ley 23.313) art. 9 and CADH (ley 23.054) art. 7 are directly applicable by virtue of Constitution art 75.22.",
+   "implementation": "Sometimes",
+   "evidence": "Despite the individualization requirement, the 2023 UPR contribution (CELS/CAREF/IJDHUNLa) reports that expulsions are being decided through mass administrative decisions (Dec. 2021, 114 expulsions; 109 for minor irregularities) and that retention is being applied outside the legal framework — CELS, 2016, documents detention in police stations without interpreter, consular protection or a final expulsion order, with retention exceeding the legal limit. Individualization is thus observed in the law but not consistently in practice. Both legal and practice sources cover irregular/expulsion-facing migrants.",
+   "evidence_sources": [
+    {
+     "title": "Derechos de las personas migrantes en Argentina (UPR 4th Cycle) (CELS/CAREF/IJDHUNLa) 2022",
+     "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Situación de los derechos humanos de las personas migrantes en la Argentina (CELS), 2016",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2016
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Art 66 (individual expulsion) is clear on paper; Decreto 616/2010 art 70 requires judicial, individualized retención decisions. Court decisions are not cited for this indicator; implementation rests on NGO/EPU reports (2016–2022). 2024/2025 amendments (Decreto 366/2025) were ignored."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Argentina provides that migrants are free from torture and from cruel, inhuman or degrading treatment. Constitution of the Nation art. 18: 'toda especie de tormento y los azotes' are abolido for always, 'Las cárceles de la Nación serán sanas y limpias, para seguridad y no para castigo de los reos detenidos en ellas, y toda medida que a pretexto de precaución conduzca a mortificarlos más allá de lo que aquélla exija, hará responsable al juez que la autorice'. Art. 19 guarantees inviolability of life, liberty, security, property and the integrity (physical, psychic and moral) of the person. These guarantees are expressly extended, under art. 20 and Ley 25.871 art. 5, to foreigners/extranjeros on the territory. CAT (ley 23.338, 1986), CADH art. 5 and ICCPR art. 7 are directly applicable by virtue of art. 75.22 of the Constitution. Scope: all persons in Argentina, nationals and foreigners alike, including irregular migrants and detainees. No migration-specific exemption or exception for foreigners.",
+   "sources": [
+    {
+     "instrument": "Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994)",
+     "article": "Arts. 18, 19",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "All kinds of torture and whips are abolished forever. The prisons of the Nation shall be clean and hygienic, for security and not for punishment of the offenders detained in them, and any measure which, under the pretext of precaution, leads to torturing them further than that required shall render responsible the judge who authorizes it.",
+     "quote_original": "Quedan abolidos para siempre la pena de muerte por causas políticas, toda especie de tormento y los azotes. Las cárceles de la Nación serán sanas y limpias, para seguridad y no para castigo de los reos detenidos en ellas, y toda medida que a pretexto de precaución conduzca a mortificarlos más allá de lo que aquélla exija, hará responsable al juez que la autorice."
+    },
+    {
+     "instrument": "Migration Law (Ley 25.871 — Política Migratoria Argentina. Derechos y obligaciones de los extranjeros, 25.871, 2003)",
+     "article": "Art. 5",
+     "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+     "quote": "El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos y cumplir con sus obligaciones",
+     "quote_original": "El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos y cumplir con sus obligaciones"
+    }
+   ],
+   "international": "CAT (ley 23.338/1986), CADH (ley 23.054/1984) art. 5 and ICCPR (ley 23.313/1986) art. 7 are directly applicable by virtue of Constitution art 75.22.",
+   "implementation": "Usually",
+   "evidence": "The 2023 U.S. Department of State Human Rights Report records that government officials mistreated detainees: between January and June 2023 the Prison Ombudsperson's National Office recorded 117 cases of abuse or mistreatment, with 103 victims, and the Commission for Memory of Buenos Aires and NGOs reported similar complaints in provincial and federal prisons. The Registrar of Torture and/or Bad Treatment Cases notes that some 16,000 victims and over 57,000 described cases have been registered across 106 facilities since 2011. No migrant-specific dataset was found; migrant detainees share the prison/detention regime, so these numbers are relevant but not dispositive. Torture is also documented for routine detention and prison contexts generally rather than for the migrant population specifically.",
+   "evidence_sources": [
+    {
+     "title": "Argentina 2023 Human Rights Report (U.S. Department of State)",
+     "url": "https://www.state.gov/wp-content/uploads/2024/02/528267-ARGENTINA-2023-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe Anual 2023 del Registro Nacional de Casos de Tortura y/o Malos Tratos (PPN)",
+     "url": "https://ppn.gov.ar/index.php/institucional/noticias/3683-se-publico-el-informe-anual-2023-del-registro-nacional-de-casos-de-tortura-y-o-malos-tratos",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Protection answer grounded in the read Constitution provisions; CAT text cited by name only, not read in detail. Implementation data covers prisons and detention generally, not migrants specifically — confidence medium. Migration-specific mistreatment is documented in the EPU 2023 contribution and CELS 2016 report but is not torture-specific."
+  }
+ },
+ "meta": {
+  "turns": 24,
+  "calls": 29,
+  "searches": 12,
+  "reads": 17,
+  "out_tokens": 15061,
+  "peak_context": 53136,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 270
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 55 | ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65 | internamiento | expulsión"
+  },
+  {
+   "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+   "find": "ARTICULO 55 | ARTICULO 56 | ARTICULO 57 | ARTICULO 58 | ARTICULO 59 | ARTICULO 60 | ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65"
+  },
+  {
+   "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+   "find": "ARTICULO 64 | ARTICULO 65 | reclusión | detención | traslado | revisión judicial de expulsión"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO | revisión | caución | apel | liberación | detención"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "procedimiento de expulsión | caución | apelación | VIA RECURSAL | impugnaci"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "reteni | retenci | libertad provisoria | salida del país | plazo de la retención | orden de expulsión"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 73 | ARTICULO 70 | ARTICULO 71 | ARTICULO 72"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "DEL REGIMEN DE LOS RECURSOS | recurso | revocatoria | apel"
+  },
+  {
+   "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+   "find": "ARTICULO 74 | ARTICULO 75 | ARTICULO 76 | ARTICULO 77 | RECURSO | revocat"
+  },
+  {
+   "url": "https://www.mpba.gov.ar/files/documents/ARG_Ley_25.871_de_Migracion.pdf",
+   "find": "ARTICULO 74 | ARTICULO 75 | ARTICULO 76 | ARTICULO 77 | ARTICULO 78 | ARTICULO 79 | ARTICULO 80"
+  },
+  {
+   "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
+   "find": "detención | retención | migrantes | expulsión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "Artículo 43"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "habeas corpus | acción"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=23568",
+   "find": "ARTICULO 1er | ARTICULO 2 | tortura"
+  },
+  {
+   "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+   "find": "retenc | deportac | detenc | condiciones"
+  },
+  {
+   "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
+   "find": "expulsión | Corte Suprema | 2021 | CELS"
+  },
+  {
+   "url": "https://www.state.gov/wp-content/uploads/2024/02/528267-ARGENTINA-2023-HUMAN-RIGHTS-REPORT.pdf",
+   "find": "torture | cruel, inhuman"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina artículos 55-65 internamiento extranjeros deportación",
+  "Argentina Ley 25.871 internamiento migrantes apelación medidas administrativas art 61",
+  "Decreto 138/2021 Ley 25.871 migraciones modificaciones texto",
+  "Ley 25.871 modificaciones 2021 2022 2023 Argentina texto actualizado antes 2024",
+  "Argentina Ley 25.871 detención migrantes \"internamiento\" decreto 616/2010",
+  "Decreto 616/2010 reglamentación Ley 25.871 detención de extranjeros expulsión",
+  "Argentina Convención contra la Tortura Ley 23.240",
+  "Argentina migrantes detención retención 2022 2023 informe Amnesty CELS Centro de Estudios Legales y Sociales",
+  "Argentina retención extranjeros art 70 decreto 616/2010 prácticas denuncias",
+  "Argentina Ley 23.240 convención tortura convención internacional",
+  "Argentina informe 2023 torturas prisiones migrantes US Human Rights Report",
+  "Ley 23.338 texto \"CONVENCION CONTRA LA TORTURA\" art. 1"
+ ]
+}

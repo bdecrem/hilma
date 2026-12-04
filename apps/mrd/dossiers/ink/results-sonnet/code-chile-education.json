@@ -1,0 +1,138 @@
+{
+ "name": "code-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer": "Yes (including irregular migrants)",
+   "citation": "National law in Chile protects this right for all migrant children, regardless of status, in the Migration and Extranjería Law (Ley 21.325 de Migración y Extranjería), Article 17. The article provides: \"The State will guarantee access to preschool, primary and secondary education for foreign minors established in Chile, under the same conditions as nationals. This right may not be denied or limited because of their irregular migration status or that of either parent, or of the person who has care of the child or adolescent.\" It therefore covers primary education expressly and does not depend on visa type, so it covers irregular children and children of irregular parents. Article 16 (last paragraph, as seen in the text) adds that the social-security restrictions for migrants do not apply to children in the care of their parents or guardians, who get the same benefits as nationals whatever the adults' status. Article 17 also removes the residence requirement for state scholarships and grants for primary and secondary students, and obliges state-funded schools to publish the information needed to exercise the right. The text refers to the same conditions as nationals, so the education is free where it is free for citizens (municipal and subsidised schools). The rule is backed by Constitution Art. 5 para. 2 and by the ratified Convention on the Rights of the Child and the Migrant Workers Convention (Decreto 84 of 2005). Ministry of Education practice (provisional enrolment and a provisional school ID, IPE) gives effect to the rule.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law), version of 31 Dec 2023",
+     "article": "Article 17",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "The State will guarantee access to preschool, primary and secondary education for foreign minors established in Chile, under the same conditions as nationals. This right may not be denied or limited because of their irregular migration status.",
+     "quote_original": "El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular"
+    }
+   ],
+   "international": "Chile ratified the CRC (1990), the ICESCR (1972) and the Migrant Workers Convention (2005, Decreto 84); under Constitution Art. 5 para. 2 and Ley 21.325 Arts. 3 and 11 they bind State organs, but the right is fully set out in domestic statute.",
+   "implementation": "Usually",
+   "evidence": "Mineduc guidance (Política Nacional de Estudiantes Extranjeros, ayuda.mineduc.cl and Servicio Jesuita a Migrantes guide of 2024) states that irregular children are enrolled provisionally with a provisional school ID (IPE) and receive state school benefits. Enrolment is widespread: the CEP study reported by El País (2024) counts 314,391 migrant minors in 2022, in most schools in the northern regions. Gaps remain. Fundación Gesta's study of Mineduc data for 2019-2022 (reported Dec 2023) found about 38% of migrant first-graders of 2019 absent from the system by 2022, against 1.7% of Chileans, and early gender imbalances. The CEP found migrants concentrated in more vulnerable state schools, with lower attendance and scores. These sources cover enrolment in general and say little about irregular children specifically, so documented access is good and the gaps are of continuity and quality.",
+   "evidence_sources": [
+    {
+     "title": "Fundación Gesta study on migrant children in the Chilean school system (reported by Radio Universidad de Chile)",
+     "url": "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+     "year": 2023
+    },
+    {
+     "title": "El País Chile: Norte de Chile: aumenta la brecha entre los escolares migrantes y sus pares chilenos (CEP study)",
+     "url": "https://elpais.com/chile/2024-05-14/norte-de-chile-aumenta-la-brecha-entre-los-escolares-migrantes-y-sus-pares-chilenos-en-los-ultimos-cuatro-anos.html",
+     "year": 2024
+    },
+    {
+     "title": "Servicio Jesuita a Migrantes, Derecho a la Educación de Familias Migrantes (guide)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Derecho-a-la-Educacion-Familias-Migrantes-1.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Only Ley 21.325 Art. 17 was read in full; the General Education Law (Ley 20.370) was not opened. Practice evidence is mostly on migrant students generally, not irregular children specifically."
+  },
+  "q127": {
+   "question_id": 127,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right only in part, in the Migration and Extranjería Law (Ley 21.325 de Migración y Extranjería), Article 17, and the Higher Education Law (Ley 21.091 sobre Educación Superior), Article 103. Article 17 provides: \"Foreigners may access higher education institutions on equal terms with nationals. Likewise, they may opt for university free tuition (gratuidad) in accordance with letter a) of article 103 of Law No. 21.091.\" The access clause has no status qualifier, but the free-tuition entitlement is limited by Law 21.091 Art. 103(a) to those who are \"Chilean, a foreigner with permanent residence, or a foreigner with residence, and in the latter case, who has completed all of secondary school in Chile.\" Irregular migrants and holders of residence who did not finish secondary school in Chile are therefore excluded from free tuition. Article 17's school-level guarantee covers only minors, so the text read does not itself guarantee adult basic or secondary education or vocational training. This answer therefore rests on the Article 17 higher-education clause and the status-linked free tuition. Adult education statutes (Ley 20.370) were not read. The strongest equal-access guarantee is for regular migrants; in practice irregular applicants are told they must obtain a visa to be enrolled in some programmes.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Migration and Extranjería Law), version of 31 Dec 2023",
+     "article": "Article 17 (fourth and fifth paragraphs)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+     "quote": "Foreigners may access higher education institutions on equal terms with nationals. Likewise, they may opt for university free tuition in accordance with letter a) of article 103 of Law No. 21.091.",
+     "quote_original": "Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales. Asimismo, podrán optar a la gratuidad universitaria, conforme a lo dispuesto en la letra a) del artículo 103 de la ley Nº 21.091"
+    },
+    {
+     "instrument": "Ley 21.091 sobre Educación Superior (Higher Education Law)",
+     "article": "Article 103 letter a)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991&idParte=10069912",
+     "quote": "Be Chilean, a foreigner with permanent residence, or a foreigner with residence, and in the latter case, who has completed all of secondary school in Chile.",
+     "quote_original": "Ser chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile."
+    }
+   ],
+   "international": "The ICESCR (Art. 13, ratified 1972) and the Migrant Workers Convention (2005) bind Chile through Constitution Art. 5 para. 2, but the domestic statute sets the conditions here.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The Servicio Jesuita a Migrantes guide (2024), validated by Mineduc staff, says higher education is not recognised as a right. Its flowchart tells applicants without a RUT or visa (irregular situation) to apply for a temporary visa first, because they may not enrol in some programmes, and that free tuition needs residence. Mineduc's Política Nacional de Estudiantes Extranjeros includes adult education (EPJA), and regular migrants are admitted to higher education in large numbers, but I found no systematic data on adult-education or vocational-training access by status. The Gesta study (2023) notes continuity problems for migrant students including in higher education. Evidence is therefore limited, mostly on regular migrants, and says little about irregular adults.",
+   "evidence_sources": [
+    {
+     "title": "Servicio Jesuita a Migrantes, Derecho a la Educación de Familias Migrantes (guide)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Derecho-a-la-Educacion-Familias-Migrantes-1.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Fundación Gesta study on migrant students (reported by Radio Universidad de Chile)",
+     "url": "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The option choice is a judgement call: Art. 17 grants equal access to higher education with no status condition, but free tuition is status-conditioned and the school-level guarantee covers minors only. A coder could choose 'Yes (including irregular migrants)' for access alone. Ley 20.370 (adult basic and secondary education) and vocational-training (SENCE) rules were not read. Practice evidence is thin."
+  }
+ },
+ "meta": {
+  "turns": 13,
+  "calls": 11,
+  "searches": 3,
+  "reads": 8,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 221,
+  "out_tokens": 6556,
+  "tokens": {
+   "input": 1207,
+   "output": 6556,
+   "cache_read": 173143,
+   "cache_write": 37121
+  },
+  "cost_usd": 0.2299
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2023-12-31",
+   "find": "Artículo 17 | educación | Artículo 18"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1118991&idVersion=2023-12-31",
+   "find": "Artículo 103 | extranjeros | permanente"
+  },
+  {
+   "url": "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+   "find": null
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/01/Derecho-a-la-Educacion-Familias-Migrantes-1.pdf",
+   "find": "adultas | irregular | superior | obstáculos | dificultades"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991&idParte=10069912",
+   "find": "Ser chileno, extranjero"
+  },
+  {
+   "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf",
+   "find": "acceso | barreras | matrícula provisoria | Identificador Provisorio | fuera del sistema"
+  },
+  {
+   "url": "https://publications.iadb.org/publications/spanish/document/Admision-escolar-centralizada-y-migrantes-El-caso-de-Chile.pdf",
+   "find": "irregular | IPE | barreras | sin matrícula | fuera del sistema"
+  },
+  {
+   "url": "https://elpais.com/chile/2024-05-14/norte-de-chile-aumenta-la-brecha-entre-los-escolares-migrantes-y-sus-pares-chilenos-en-los-ultimos-cuatro-anos.html",
+   "find": null
+  }
+ ],
+ "searches": [
+  "niños migrantes irregulares acceso educación Chile matrícula provisoria Mineduc brechas informe 2022",
+  "Ley 21.091 artículo 103 letra a) gratuidad extranjeros residencia definitiva permanencia estudiantes migrantes educación superior situación irregular matrícula",
+  "educación de adultos migrantes Chile CEIA matrícula extranjeros sin documentos Mineduc educación de personas jóvenes y adultas"
+ ]
+}
