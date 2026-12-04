@@ -60,19 +60,19 @@ Where it differs from the human coders:
 
 ## Argentina: coded from scratch, against the MRD's hand coding (2023)
 
-- Chunks finished: 17 of 18; indicators graded: 61 of 64; time 69 min; 240,252 tokens written. Failed: political (RuntimeError: six turns without a tool call).
-- **Protection answer the same as the human coders: 52 of 61 (85%).** A know-nothing baseline (the most common answer among the other coded countries): 44 of 61 (72%).
+- Chunks finished: 18 of 18; indicators graded: 63 of 64; time 67 min; 223,337 tokens written.
+- **Protection answer the same as the human coders: 52 of 63 (83%).** A know-nothing baseline (the most common answer among the other coded countries): 46 of 63 (73%).
   - indicators with 2 options: 37 of 43 (86%)
-  - indicators with 3 options: 11 of 14 (79%)
+  - indicators with 3 options: 11 of 16 (69%)
   - indicators with 4 options: 4 of 4 (100%)
-  - where it differs: Inkmini more generous to the country in 6, stricter in 3; mean distance over all indicators 12.3 points of 100.
-- Implementation rating within half a step of the humans': 38 of 61 (62%); both answers right together: 37 of 61 (61%).
+  - where it differs: Inkmini more generous to the country in 8, stricter in 3; mean distance over all indicators 13.5 points of 100.
+- Implementation rating within half a step of the humans': 38 of 63 (60%); both answers right together: 37 of 63 (59%).
   - when Inkmini said confidence high: 14 of 16 (88%) right
-  - when Inkmini said confidence medium: 38 of 43 (88%) right
-  - when Inkmini said confidence low: 0 of 2 (0%) right
-- Its citations, checked by script: 151 legal sources; with a URL 151 of 151 (100%); the page was opened in that session 137 of 151 (91%); the quoted original words are on a page it read: fully 142 of 151 (94%) (2 of them on another page of that session than the one cited), partly 3, not found 6.
-  - indicators with no legal source at all: 0; indicators where every quote was found: 53 of 61 (87%).
-- Cites at least one of the same laws as the human coders (by law number): 55 of 56 (98%).
+  - when Inkmini said confidence medium: 38 of 44 (86%) right
+  - when Inkmini said confidence low: 0 of 3 (0%) right
+- Its citations, checked by script: 157 legal sources; with a URL 157 of 157 (100%); the page was opened in that session 143 of 157 (91%); the quoted original words are on a page it read: fully 148 of 157 (94%) (2 of them on another page of that session than the one cited), partly 3, not found 6.
+  - indicators with no legal source at all: 0; indicators where every quote was found: 55 of 63 (87%).
+- Cites at least one of the same laws as the human coders (by law number): 57 of 58 (98%).
 
 | chunk | same answer | implementation | quotes found |
 |---|---|---|---|
@@ -88,6 +88,7 @@ Where it differs from the human coders:
 | Nationality: dual nationality, regularisation, statelessness | 3/3 | 2/3 | 7/7 |
 | Family reunification | 3/4 | 4/4 | 9/10 |
 | Religion, opinion, expression, association, assembly, equal protection | 6/6 | 2/6 | 18/18 |
+| Civil and political life: voting, standing for election | 0/2 | 0/2 | 6/6 |
 | Labor: pay, choice of employment, spouses, conditions, discrimination | 5/5 | 3/5 | 18/18 |
 | Labor: status after job loss, settlement, contract redress | 4/4 | 4/4 | 7/7 |
 | Labor: social security, unemployment benefits | 2/2 | 1/2 | 3/4 |
@@ -104,6 +105,8 @@ Where it differs from the human coders:
 - q33 Right against destruction of document recognizing residency, work stat: humans "Yes", Inkmini "No" (medium)
 - q41 Right to be protected from prosecution for unauthorized entry.: humans "No", Inkmini "Yes" (high)
 - q73 Right of settled migrants to family reunification.: humans "Yes", Inkmini "Conditional" (medium)
+- q91 Right of regular migrants to vote in local and/or regional elections.: humans "No right to vote in any election", Inkmini "Right to vote in local or regional elections" (medium)
+- q93 Right of regular migrants to stand for election.: humans "No right to run for public office in any election", Inkmini "Right to run for public office in local or regional elections" (low)
 - q123 Right of access to public housing programs.: humans "Yes, but only for certain visa types and migrant statuses (e.g., econo", Inkmini "Yes (including irregular migrants)" (medium)
 
 ## Costa Rica: the source check, against Sonnet 5.5's on the same answers

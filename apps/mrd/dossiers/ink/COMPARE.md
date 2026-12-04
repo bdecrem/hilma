@@ -5,7 +5,7 @@ OLA-601. Written by `ink/compare.py`. Graded against the MRD's hand coding of 20
 | who | answers the same as the coders | implementation within half a step | cost | minutes of model time |
 |---|---|---|---|---|
 | Inkmini alone | 48 of 64 (75%) | 19 of 64 (30%) | none (Studio) | 65 |
-| Inkmini alone, more thinking | 49 of 62 (79%) | 25 of 62 (40%) | none (Studio) | 92 |
+| Inkmini alone, more thinking | 50 of 64 (78%) | 26 of 64 (41%) | none (Studio) | 101 |
 | Opus alone | 50 of 64 (78%) | 22 of 64 (34%) | $19.55 | 68 |
 | Opus on Inkmini's packets | 50 of 64 (78%) | 25 of 64 (39%) | $4.96 | 12 |
 

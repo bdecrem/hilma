@@ -1,19 +1,120 @@
 {
  "name": "code-argentina-political",
- "output": null,
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in local or regional elections",
+   "citation": "National law in Argentina does not give lawfully present migrants a right to vote in national elections, but it does in local and regional (provincial and municipal) elections in some form. The Código Nacional Electoral, art. 1 (Ley 19.945, as ordered by Decreto 151/72 and amended) establishes that 'Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad, y los argentinos naturalizados, desde los dieciocho (18) años de edad' — only Argentine citizens are national electors; foreigners are not included. The right exists for migrants only at provincial/municipal level, where it is 'garantizado por Ley en todo el país, a excepción de la provincia de Formosa' (Dirección Nacional Electoral, Observatorio Político Electoral). Examples: Ley 11.700 de la Provincia de Buenos Aires, art. 1: 'Los extranjeros, de ambos sexos, mayores de edad, que sepan leer y escribir en idioma nacional, con dos años de residencia inmediata en el territorio de la Provincia de Buenos Aires, podrán ser electores en todos los comicios que se realicen para elegir Gobernador, Vicegobernador, Legisladores Provinciales, Intendentes Municipales, Concejales, Consejeros Escolares y Diputados Constituyentes...' (in force since 1995); in the Ciudad Autónoma de Buenos Aires, art. 10 of the Código Electoral of the CABA and art. 62 of its Constitution guarantee a vote to resident foreigners from age 16, with permanent-residency and DNI-extranjero requirements. Requirements in general: permanent residency (at least 2 years), updated DNI with domicilio in the jurisdiction, age 18+ (some jurisdictions 16). Not irregular migrants — only regular (permanent-resident) migrants.",
+   "sources": [
+    {
+     "instrument": "Código Nacional Electoral (Ley 19.945, texto ordenado, Decreto 151/72; arts. 1 y 2)",
+     "article": "art. 1",
+     "quote": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad, y los argentinos naturalizados, desde los dieciocho (18) años de edad",
+     "quote_original": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad, y los argentinos naturalizados, desde los dieciocho (18) años de edad",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm"
+    },
+    {
+     "instrument": "Ley 11.700 — Provincia de Buenos Aires (Extranjeros – Régimen Electoral, 1995)",
+     "article": "art. 1",
+     "quote": "Foreigners, of both sexes, over the age of majority, who can read and write in the national language, with two years of immediate residence in the territory of the Province of Buenos Aires, may be electors in all the elections held to choose Governor, Vice Governor, Provincial Legislators, Municipal Mayors, Councillors, School Counsellors and Constitutional Deputies...",
+     "quote_original": "Los extranjeros, de ambos sexos, mayores de edad, que sepan leer y escribir en idioma nacional, con dos años de residencia inmediata en el territorio de la Provincia de Buenos Aires, podrán ser electores en todos los comicios que se realicen para elegir Gobernador, Vicegobernador, Legisladores Provinciales, Intendentes Municipales, Concejales, Consejeros Escolares y Diputados Constituyentes",
+     "url": "https://www.argentina.gob.ar/sites/default/files/pba-04-ley_11.700.pdf"
+    },
+    {
+     "instrument": "Dirección Nacional Electoral, Observatorio Político Electoral — Voto de extranjeros residentes en Argentina (Argentina.gob.ar)",
+     "article": "—",
+     "quote": "Foreigners resident in our country cannot exercise the right to vote in national elections, but they are authorized to vote in provincial and/or municipal elections according to the legislation in force in each province. Currently this right is guaranteed by law throughout the country, with the exception of the province of Formosa, which does not allow the vote for any elective office.",
+     "quote_original": "Los extranjeros residentes en nuestro país no pueden ejercer el derecho al voto en elecciones nacionales, pero sí están habilitados para hacerlo en elecciones provinciales y/o municipales según lo establezca la normativa vigente de cada provincia. Actualmente este derecho está garantizado por Ley en todo el país, a excepción de la provincia de Formosa que no permite el voto para ningún cargo electivo.",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina"
+    }
+   ],
+   "international": "Argentina ratified the 1966 International Covenant on Civil and Political Rights and the 1969 American Convention on Human Rights, both at constitutional rank via Constitution art. 75, inc. 22, which guarantee the right of all legal persons to participate in public affairs and free, universal, secret elections — but they do not by themselves create an unconditional local-vote right; application is made through provincial law.",
+   "implementation": "Usually",
+   "evidence": "Practical exercise is well documented: by August 2022, ~3.03 million foreign-born persons with a DNI and residence in Argentina (Dir. Nacional de Población); in the 22 October 2023 elections foreigners only voted in provincial/municipal races, and the CABA electoral roll for foreigners was expanded in 2023 through an automatic empadronamiento for residents who had not previously completed the registration — registering and verifying updated domicilio are the main documented barriers, plus, in Buenos Aires, the requirement to pay annual municipal/fiscal taxes. Marginal/sporadic registration gaps remain, but the right is broadly available and exercised. Evidence covers mainly regular (permanent-resident) foreigners; irregular migrants are excluded by these registry requirements.",
+   "evidence_sources": [
+    {
+     "title": "Voto de extranjeros residentes en Argentina (Argentina.gob.ar, 2023)",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+     "year": 2023
+    },
+    {
+     "title": "Elecciones 2023: ¿los extranjeros pueden votar hoy? (Infobae)",
+     "url": "https://www.infobae.com/politica/2023/08/01/elecciones-2023-los-extranjeros-pueden-votar-en-argentina/",
+     "year": 2023
+    },
+    {
+     "title": "Decreto 403/2017 y Observatorio Electoral (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/noticias/conoce-las-regulaciones-que-atraviesan-una-eleccion",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Option 'Right to vote in local or regional elections' fits: national-election franchise is reserved to Argentine citizens; provinces except Formosa (and CABA and province of Buenos Aires, among them) provide a local/municipal franchise to regular foreign residents. Coverage limited to permanent-resident foreigners — irregular migrants are not included. The 2023 cut-off is respected: no 2024/2025 electoral reforms were considered."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "Right to run for public office in local or regional elections",
+   "citation": "National law in Argentina does not provide for foreign (regular, non-citizen) migrants to stand for national elections — Código Nacional Electoral art. 1 and the related candidacy rules restrict elective office to Argentine citizens (nativos, por opción and naturalized), as do Art. 37/38 constitutional assurances of political rights tied to citizenship. Local and regional franchises for candidacy exist in some provinces. In the province of Buenos Aires, the Junta Electoral's candidacy requirements show: Concejales (city councilors) — 'Ciudadanos o Extranjeros. Edad Mínima: veinticinco años. Residencia: Vecino del distrito con antigüedad de un año... y si son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial' (C.P.B.A. art. 191 inc. 3; CABA Constitución art. 62 and Código Electoral art. 10 provide an analogous right to resident foreigners at the CABA local/regional level). For national/provincial executive and legislative offices (Gobernador, Vicegobernador, Senadores, Diputados provinciales, Intendentes) candidacy requires Argentine citizenship or nativity — e.g. Gobernador requires being born in Argentina or having a nativo-born parent and 5 years' residence, Senadores require 'ciudadanía natural en ejercicio, o legal después de cinco años de obtenida'. Hence foreigners can stand only for certain local/municipal offices (e.g., concejales) in at least the province of Buenos Aires and, analogously, the CABA, subject to age 25, five years' residence, registration in the special registry, read/write skill, and tax/DNI requirements. No national candidacy right; scope limited to regular (permanent-resident) foreigners.",
+   "sources": [
+    {
+     "instrument": "Código Electoral Nacional — Ley 19.945 (texto ordenado, art. 1)",
+     "article": "art. 1",
+     "quote": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad, y los argentinos naturalizados, desde los dieciocho (18) años de edad",
+     "quote_original": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad, y los argentinos naturalizados, desde los dieciocho (18) años de edad",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm"
+    },
+    {
+     "instrument": "Junta Electoral de la Provincia de Buenos Aires — Requisitos para ser Candidato (Ley 5.109, Constitución Provincial arts. 76, 71, 121, 191)",
+     "article": "Concejales — Art. 191 inc. 3 y 5 Constitución de la Pcia. de Buenos Aires",
+     "quote": "Ciudadanos o Extranjeros. Edad Mínima: veinticinco años. Residencia: Vecino del distrito con antigüedad de un año de domicilio anterior a la elección y si son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial.",
+     "quote_original": "Ciudadanos o Extranjeros. Edad Mínima: veinticinco años. Residencia: Vecino del distrito con antigüedad de un año de domicilio anterior a la elección y si son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial.",
+     "url": "https://www.juntaelectoral.gba.gov.ar/requisitos-candidato.php"
+    },
+    {
+     "instrument": "Dirección Nacional Electoral, Observatorio Político Electoral — Voto de extranjeros residentes en Argentina",
+     "article": "—",
+     "quote": "Los extranjeros residentes en nuestro país no pueden ejercer el derecho al voto en elecciones nacionales, pero sí están habilitados para hacerlo en elecciones provinciales y/o municipales.",
+     "quote_original": "Los extranjeros residentes en nuestro país no pueden ejercer el derecho al voto en elecciones nacionales, pero sí están habilitados para hacerlo en elecciones provinciales y/o municipales",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina"
+    }
+   ],
+   "international": "The 1966 International Covenant on Civil and Political Rights and the 1969 American Convention on Human Rights guarantee the right of nationals and permanent residents to participate in public affairs democratically (arts. 25 and 23, respectively), but they do not impose a candidacy right for foreigners; the local candidacy right described is a provincial/municipal creation.",
+   "implementation": "Rarely",
+   "evidence": "Documented practice is scarce and fragmented: Buenos Aires candidacy requirements (Concejales) explicitly include foreigners, and the official CABA and provincial registrations document registration-based participation, but there is no systematic 2019–2023 dataset of foreign candidates, and no verified cases published reliably; electoral rolls and reports concentrate on the franchise side. Most jurisdictions bar foreign candidates entirely (notably Buenos Aires for executive/legislative offices, and all national offices). Practice evidence covers only regular resident foreigners; irregular migrants are excluded entirely from candidacy and franchise.",
+   "evidence_sources": [
+    {
+     "title": "Junta Electoral de la Provincia de Buenos Aires — Requisitos para ser Candidato",
+     "url": "https://www.juntaelectoral.gba.gov.ar/requisitos-candidato.php",
+     "year": 2023
+    },
+    {
+     "title": "Dirección Nacional Electoral (Argentina.gob.ar) — Voto de extranjeros residentes en Argentina",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+     "year": 2023
+    },
+    {
+     "title": "Infobae — Elecciones 2023: ¿los extranjeros pueden votar hoy?",
+     "url": "https://www.infobae.com/politica/2023/08/01/elecciones-2023-los-extranjeros-pueden-votar-en-argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The right is genuinely local/regional only (concejales in Pcia. de Buenos Aires; analogous rules in CABA), limited to permanent-resident foreigners; no national-candidacy right exists (Q93 national option not chosen). Implementation evidence is thin and largely unaudited — low confidence. A reviewer should know the local candidacy right is marginal and concentrated in one province/city and does not extend to state or federal office."
+  }
+ },
  "meta": {
-  "turns": 16,
-  "calls": 14,
+  "turns": 19,
+  "calls": 19,
   "searches": 8,
-  "reads": 6,
-  "out_tokens": 24781,
-  "peak_context": 40724,
-  "nudges": 7,
+  "reads": 11,
+  "out_tokens": 7866,
+  "peak_context": 32568,
+  "nudges": 0,
   "rejected": 0,
   "trims": 0,
-  "error": "RuntimeError: six turns without a tool call",
+  "error": null,
   "effort": "medium",
-  "seconds": 228
+  "seconds": 158
  },
  "opened": [
   {
@@ -21,34 +122,54 @@
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/texto",
-   "find": "candidato|candidatos|elector"
+   "url": "https://www.argentina.gob.ar/dine/extranjeros-residentes-en-argentina/buenos-aires",
+   "find": null
   },
   {
    "url": "https://www.argentina.gob.ar/sites/default/files/pba-04-ley_11.700.pdf",
    "find": null
   },
   {
+   "url": "https://www.argentina.gob.ar/sites/default/files/pba-02-ley_5109.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/pba-02-ley_5109.pdf",
+   "find": "extranjeros"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/pba-02-ley_5109.pdf",
+   "find": "elegible | elegibles | candid"
+  },
+  {
    "url": "https://www.juntaelectoral.gba.gov.ar/requisitos-candidato.php",
    "find": null
   },
   {
-   "url": "https://www.electoralmisiones.gov.ar/requisitos-para-ser-candidato/",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm",
+   "find": "ciudadanos | extranjeros | artículo 17 | candidato | electores"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/47989/norma.htm",
+   "find": "candidatos | ciudadano"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/elecciones-2023/lo-que-hay-que-saber-sobre-las-elecciones/electoras-electores-y-los-padrones",
    "find": null
   },
   {
-   "url": "https://cnnespanol.cnn.com/2023/09/02/elecciones-argentina-participacion-inmigrantes-baja-orix-arg",
+   "url": "https://www.infobae.com/politica/2023/08/01/elecciones-2023-los-extranjeros-pueden-votar-en-argentina/",
    "find": null
   }
  ],
  "searches": [
-  "Argentina ley electoral extranjeros votar derecho sufragio residencia",
-  "Argentina Constitución art. 37 electores ciudadanos extranjeros",
-  "Argentina extranjeros cargo público elecciones nacional derecho ser candidato Código Nacional Electoral",
-  "Código Electoral Nacional Argentina art candidatos extranjeros requisitos ser candidato",
-  "exigibilidad candidato extranjero Argentina municipal provincia cargo elección",
-  "extranjeros votan elección provincial Buenos Aires registro especial electores estadísticas",
-  "extranjeros concejales concejal argentina elección municipal consejo",
-  "elecciones 2023 Buenos Aires extranjeros habilitados votar cantidad"
+  "Argentina extranjeros derecho al voto elecciones Constitución artículo 37",
+  "Argentina ley electoral extranjeros votar 2017 derecho al sufragio",
+  "Argentina extranjeros pueden presentarse como candidatos elecciones provinciales municipales",
+  "Argentina extranjeros candidatos elecciones requisitos nacionalidad provincial municipal",
+  "\"5.109\" Ley Electoral Buenos Aires extranjeros elegibles candidatos",
+  "Constitución Argentina artículo 38 extranjeros presidencia gobernador mandato",
+  "Código Nacional Electoral Argentina candidatos argentinos ciudadanía artículo",
+  "electores extranjeros registro nacional elecciones 2023 Argentina estadísticas"
  ]
 }
