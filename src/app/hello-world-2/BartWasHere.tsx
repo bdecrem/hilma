@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { COLORS, DUST, FRAMES, INK, SPRITE_H, SPRITE_W, TEXT } from './sprite';
 
 // A little pixel runner carrying "bart was here" across the screen, once per load.
 // Everything is drawn 1 unit = 1 pixel on a small canvas and blitted at SCALE with
@@ -8,75 +9,6 @@ import { useEffect } from 'react';
 const SCALE = 4;
 const DURATION = 3.5; // seconds for the whole crossing, whatever the screen width
 const START_DELAY = 1.3; // after the page's rise-in has finished
-const INK = '#1a1714';
-const RUST = '#b8552c';
-const SKIN = '#f0c9a0';
-
-// 9 wide × 12 tall. k ink, r rust shirt, s skin, . empty. Four frames: a run cycle
-// with the arms swinging over the head, which is as much dancing as a runner can do.
-const FRAMES = [
-  [
-    'k.......k',
-    '.k.sss.k.',
-    '..ksssk..',
-    '...sss...',
-    '...rrr...',
-    '..rrrrr..',
-    '..rrrrr..',
-    '...rrr...',
-    '...k.k...',
-    '..k...k..',
-    '.k.....k.',
-    'kk.....kk',
-  ],
-  [
-    '.........',
-    '...sss...',
-    '.k.sss.k.',
-    '..ksssk..',
-    '...rrr...',
-    '..rrrrr..',
-    '..rrrrr..',
-    '...rrr...',
-    '...k.k...',
-    '...k.k...',
-    '...k.k...',
-    '..kk.kk..',
-  ],
-  [
-    '....k....',
-    '...sss...',
-    '...sss.k.',
-    '.k.sssk..',
-    '..krrr...',
-    '..rrrrr..',
-    '..rrrrr..',
-    '...rrr...',
-    '...k.k...',
-    '..k...k..',
-    '.k.....k.',
-    'kk.....kk',
-  ],
-  [
-    '.........',
-    '...sss...',
-    '...sss...',
-    '.k.sss.k.',
-    '..krrrk..',
-    '..rrrrr..',
-    '..rrrrr..',
-    '...rrr...',
-    '...k.k...',
-    '...k.k...',
-    '...k.k...',
-    '..kk.kk..',
-  ],
-];
-const COLORS: Record<string, string> = { k: INK, r: RUST, s: SKIN };
-const SPRITE_W = 9;
-const SPRITE_H = 12;
-const TEXT = 'bart was here';
-
 export default function BartWasHere() {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -146,7 +78,7 @@ export default function BartWasHere() {
       }
       // Dust
       if (bob === 0 && Math.floor(t * 9) % 2 === 0) {
-        sctx.fillStyle = '#d9c6b2';
+        sctx.fillStyle = DUST;
         sctx.fillRect(sx - 2, baseline - 1, 1, 1);
         sctx.fillRect(sx - 4, baseline - 2, 1, 1);
       }
