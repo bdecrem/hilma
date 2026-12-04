@@ -60,6 +60,16 @@ When the setup changes (a machine, a domain, a new service on the mini), change 
 `setup-mini.sh strays`. It has no login to the Studio and no private notes: both are Bart's call,
 because anyone in the Discord server can ask it things.
 
+## Who Strays hears (2026-12-04)
+
+Bart: "set Stray so it only responds to and listens to you, Claudia, and me, Bart, and also this Luke
+person". `channels.discord.allowFrom` in `bots/strays/golem.yaml` lists Discord user ids;
+`patches/discord-allow-from.mjs` makes the adapter drop everyone else before the first check. Claudia
+(the bot of Bart's Claude Code session on the iMac, id ending 6357) is on the list and is heard only
+when she @mentions Strays. To add a person: their id (Discord, Developer Mode, Copy User ID, or the
+author id of one of their messages), a line in the list, `setup-mini.sh strays`. A message that
+mentions someone else and not Strays is a PASS (a first-check rule and a persona line, same day).
+
 ## Reliability (2026-09-13) — why the same model was worse here than in Claude Code
 
 Onething (2026-09-12/13) shipped from Strays with six behaviour bugs that an

@@ -47,6 +47,14 @@ channels:
     botToken: ${DISCORD_BOT_TOKEN}
     # Must equal `name` above, or the gateway can't detect @mentions in guild channels.
     botName: Strays
+    # Who Strays hears (patches/discord-allow-from.mjs), by Discord user id.
+    # Bart, 2026-12-04: only him, Claudia and Luke. Everyone else is dropped
+    # before the first check. Claudia is a bot: she is heard only when she
+    # @mentions Strays.
+    allowFrom:
+      - "143014170252541952"    # bartdecrem
+      - "1054897230177386596"   # lmiratrix (Luke M)
+      - "1472651071187976357"   # Claudia (Bart's Claude Code session on the iMac)
 
 gateway:
   port: 3002
