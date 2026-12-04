@@ -1,0 +1,138 @@
+{
+ "name": "code-chile-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "Law on Migration and Foreigners (Ley de Migración y Extranjería, Ley N° 21.325), Art. 19, provides that \"residents may request family reunification with their spouse or with the person in a relationship that, under the applicable law, produces effects equivalent to marriage, parents, minor children, children with disabilities, unmarried children under 24 who are studying and minors under their personal care or guardianship\". Decree No. 177 of 2022 (Decreto N° 177), Art. 12, makes this a temporary residence permit for family reunification, open to relatives of a holder of permanent residence (residencia definitiva), so it covers settled migrants. As in the Argentine example, immediate family is covered, and parents are included without a dependency test, but other non-dependent relatives (siblings, adult children who are not studying) are not; temporary residents rely on dependent permits instead (Decree 177, Art. 12, final paragraph). On practice, the appeals court and Supreme Court ruling (Rol 11130-2024, as reported by ImmiChile) shows a 2023 reunification application still undecided after more than a year. Reports in 2023 that Sermig refused entry to Haitian children for reunification are known only from headlines. The avenue therefore works, but with serious delays and some refusals.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2",
+    "E4"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 19 Ley 21.325",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Residents may request family reunification with their spouse or equivalent partner, parents, minor children, children with disability, single children under 24 studying, and minors under their personal care or guardianship; requests for reunification of children/adolescents with resident foreigners are processed with priority.",
+     "quote_original": "Los residentes podrán solicitar la reunificación familiar con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio, padres, hijos menores de edad, hijos con discapacidad, hijos solteros menores de 24 años que se encuentren estudiando y menores de edad que se encuentren bajo su cuidado personal o curaduría",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "article": "Párrafo Primero arts. 12–14, Decreto 177/2022; art. 50 Decreto 296/2022",
+     "instrument": "Decreto N° 177 (2022) — Subcategorías migratorias de Residencia Temporal, Ministerio del Interior y Seguridad Pública",
+     "quote": "The foreigner who certifies the link to a Chilean citizen or a foreigner with Residencia Definitiva (spouse/equivalent partner, parent, minor child, disabled child, single child under 24 studying, minor under personal care or guardianship) may access the Residencia Temporal por reunificación familiar; the sponsor, for reunification, must hold Residencia Definitiva.",
+     "quote_original": "Aquel extranjero que acredite, en la forma regulada en este párrafo, tener alguno de los vínculos que se señalan a continuación con un chileno o con un extranjero titular de un permiso de residencia definitiva, podrá acceder a un permiso de residencia temporal por reunificación familiar",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733"
+    }
+   ],
+   "citation": "Law on Migration and Foreigners (Ley de Migración y Extranjería, Ley N° 21.325), Art. 19, provides that \"residents may request family reunification with their spouse or with the person in a relationship that, under the applicable law, produces effects equivalent to marriage, parents, minor children, children with disabilities, unmarried children under 24 who are studying and minors under their personal care or guardianship\". Decree No. 177 of 2022 (Decreto N° 177), Art. 12, makes this a temporary residence permit for family reunification, open to relatives of a holder of permanent residence (residencia definitiva), so it covers settled migrants. As in the Argentine example, immediate family is covered, and parents are included without a dependency test, but other non-dependent relatives (siblings, adult children who are not studying) are not; temporary residents rely on dependent permits instead (Decree 177, Art. 12, final paragraph). On practice, the appeals court and Supreme Court ruling (Rol 11130-2024, as reported by ImmiChile) shows a 2023 reunification application still undecided after more than a year. Reports in 2023 that Sermig refused entry to Haitian children for reunification are known only from headlines. The avenue therefore works, but with serious delays and some refusals."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer": "Conditional",
+   "implementation": "Sometimes",
+   "reason": "Ley 21.325, Art. 139, gives migrants affected by any act or decision under the law, except expulsion, only the administrative appeals of Law No. 19.880 (Ley Nº 19.880), \"without prejudice to the other judicial remedies and actions that may apply\". A specific judicial appeal to the Court of Appeals exists only for expulsion (Art. 141). Refusals of family reunification therefore reach the courts only through the general constitutional actions (recurso de protección or amparo), which require showing that a guaranteed constitutional right was illegally or arbitrarily affected. That makes the remedy conditional, like the Colombian tutela example. In practice the Santiago Court of Appeals and the Supreme Court (Rol Amparo-610-2024 / 11130-2024) dismissed an amparo over a reunification application left undecided for more than a year; the 90-day orders the researcher cites are not shown in the passages.",
+   "relied_on": [
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Text of Constitution Arts. 20–21 as in force in 2023, and actual court rulings (e.g., Rol 115.064-2022 or protección rulings) that reviewed Sermig refusals of reunification on the merits, to confirm the scope of judicial review and how often it succeeds.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 139–140 Ley 21.325; Ley 19.880",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Migrants adversely affected by acts or resolutions under the law, except expulsion, may interpose the appeals provided in Law 19.880; interposition of these appeals suspends the effects of the impugned act. Other judicial resources and actions apply.",
+     "quote_original": "Los extranjeros afectados por alguno de los actos y o resoluciones establecidas en la presente ley, exceptuando la medida de expulsión, podrán interponer los recursos establecidos en la ley Nº 19.880",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "citation": "Ley 21.325, Art. 139, gives migrants affected by any act or decision under the law, except expulsion, only the administrative appeals of Law No. 19.880 (Ley Nº 19.880), \"without prejudice to the other judicial remedies and actions that may apply\". A specific judicial appeal to the Court of Appeals exists only for expulsion (Art. 141). Refusals of family reunification therefore reach the courts only through the general constitutional actions (recurso de protección or amparo), which require showing that a guaranteed constitutional right was illegally or arbitrarily affected. That makes the remedy conditional, like the Colombian tutela example. In practice the Santiago Court of Appeals and the Supreme Court (Rol Amparo-610-2024 / 11130-2024) dismissed an amparo over a reunification application left undecided for more than a year; the 90-day orders the researcher cites are not shown in the passages."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 21.325, Art. 19, and Decree 177/2022, Art. 12(a), cover the \"spouse\" and any relationship that \"under the applicable law, produces effects equivalent to marriage\". Law No. 21.400 (Ley N° 21.400, published 10 December 2021, in force March 2022) regulates \"marriage between persons of the same sex, under equal conditions\" and replaces \"husband or wife\" with \"spouse\" (cónyuge) in the Civil Code. Same-sex spouses, and registered partners whose relationship has equivalent effects, therefore fall within the reunification framework. Sermig's reunification page also lists civil-union partners of Chilean citizens. No documented same-sex refusal was found, but there is no published practice evidence specific to same-sex couples either.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E3"
+   ],
+   "packet": "thin",
+   "missing": "Ley 19.947 Art. 80 as amended by Ley 21.400 (recognition of foreign same-sex marriages), Ley 20.830 on civil unions, and any Sermig or NGO (Movilh) practice data on same-sex reunification applications 2022–2023.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 19 Ley 21.325; arts. 12–16 Decreto 177/2022",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) / Decreto N° 177 (2022)",
+     "quote": "The framework covers the spouse 'or a person who maintains a relationship that, under the applicable law, produces effects equivalent to marriage' — same-sex couples are covered on equal terms (marriage from 10 March 2022, Ley 21.400; civil unions, Ley 20.830).",
+     "quote_original": "con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "article": "Ley 21.400",
+     "instrument": "Ley N° 21.400 — Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio entre personas del mismo sexo",
+     "quote": "Regulates the marriage between persons of the same sex, on equal conditions, with the rest of the civil-legal instruments that follow from marriage.",
+     "quote_original": "MODIFICA DIVERSOS CUERPOS LEGALES PARA REGULAR, EN IGUALDAD DE CONDICIONES, EL MATRIMONIO ENTRE PERSONAS DEL MISMO SEXO",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1169572"
+    }
+   ],
+   "citation": "Ley 21.325, Art. 19, and Decree 177/2022, Art. 12(a), cover the \"spouse\" and any relationship that \"under the applicable law, produces effects equivalent to marriage\". Law No. 21.400 (Ley N° 21.400, published 10 December 2021, in force March 2022) regulates \"marriage between persons of the same sex, under equal conditions\" and replaces \"husband or wife\" with \"spouse\" (cónyuge) in the Civil Code. Same-sex spouses, and registered partners whose relationship has equivalent effects, therefore fall within the reunification framework. Sermig's reunification page also lists civil-union partners of Chilean citizens. No documented same-sex refusal was found, but there is no published practice evidence specific to same-sex couples either."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Decree 177/2022, Arts. 12–13, and Decree No. 296 of 2022 (Decreto N° 296), Art. 50, set the conditions for reunification. The sponsor must hold permanent residence, and the applicant must prove the family link (marriage, civil-union or birth certificate) and provide a criminal-record certificate. None of the text shown requires income, insurance or means. Sermig's own requirements page for the reunification subcategory lists only identity documents, a criminal record certificate, a photo and the certificate proving the link. The income-linked dependent route for temporary residents (Art. 74 of Ley 21.325) is separate. Practice evidence on resource demands specifically is lacking; the documented problems are delays, not income tests.",
+   "relied_on": [
+    "L1",
+    "E1",
+    "E3"
+   ],
+   "packet": "thin",
+   "missing": "Full text of Decree 177/2022 Arts. 14–16 and the 'other requirements' referred to in Decree 296 Art. 50, plus Sermig's 2023 version of the requirements page (the version shown was updated in 2026), to confirm no economic-means condition applied on 31 December 2023.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 19 Ley 21.325; arts. 12–16 Decreto 177/2022; art. 50 Decreto 296/2022",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) / Decreto N° 177 (2022) / Decreto N° 296 (2022)",
+     "quote": "No income, insurance or other resource conditions are imposed; the sponsor must hold definitive residence (arts. 69–70 Ley 21.325) and the link, criminal record, and guardianship documents must be certified.",
+     "quote_original": "Cuando dicho permiso se solicite en virtud de la reunificación familiar referida en el artículo 19 de la ley Nº 21.325, el residente respecto del cual se invoca deberá contar con residencia definitiva",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/02/12/43177/01/2086865.pdf"
+    }
+   ],
+   "citation": "Decree 177/2022, Arts. 12–13, and Decree No. 296 of 2022 (Decreto N° 296), Art. 50, set the conditions for reunification. The sponsor must hold permanent residence, and the applicant must prove the family link (marriage, civil-union or birth certificate) and provide a criminal-record certificate. None of the text shown requires income, insurance or means. Sermig's own requirements page for the reunification subcategory lists only identity documents, a criminal record certificate, a photo and the certificate proving the link. The income-linked dependent route for temporary residents (Art. 74 of Ley 21.325) is separate. Practice evidence on resource demands specifically is lacking; the documented problems are delays, not income tests."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 37,
+  "out_tokens": 4003,
+  "tokens": {
+   "input": 1209,
+   "output": 4003,
+   "cache_read": 23124,
+   "cache_write": 27127
+  },
+  "cost_usd": 0.3013
+ },
+ "opened": [],
+ "searches": []
+}

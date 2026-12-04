@@ -1,0 +1,97 @@
+{
+ "name": "code-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "implementation": "Usually",
+   "reason": "Law No. 21.325 on Migration and Foreigners (Ley de Migración y Extranjería), Art. 16(1), gives foreigners access to social security benefits \"on equal terms with nationals, provided they meet the requirements established by the laws governing those matters\", so contributory schemes (pensions, unemployment insurance) apply from the start. Art. 16(2) adds a condition for non-contributory benefits that are fully funded by the state and paid as direct cash transfers, where the benefit's own law sets no minimum-stay rule: only \"Residents ... who have remained in Chile, in that capacity, for a minimum period of twenty-four months\" are entitled. That waiting period can be waived on humanitarian or health-alert grounds (Art. 16(3)) and does not apply to children (Art. 16(5)). Full equality therefore comes only after a period of residence, which fits the 75 option. The only practice evidence is the unemployment-insurance administrator's (AFC's) guidance: foreign workers on a Labour Code contract are affiliated with the same rights as nationals, and a temporary contribution number (NIC) is used until they receive their permanent tax ID (RUT). By the researcher's account, informality and documentation hurdles leave gaps, which supports 'Usually'.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "1) The LeyChile version history of Law No. 21.325, to confirm Art. 16 was unchanged as of 31 Dec 2023 (the text supplied was generated on 02-Aug-2021). 2) Real practice evidence for 2019-2023, which the packet lacks: Superintendencia de Pensiones data on migrant contributors, the Asociación de AFP report (E2) and Superintendencia de Pensiones page (E3), neither of which was opened, plus findings by the national human-rights institute (INDH), the UN Committee on Migrant Workers (CMW) or the ILO on migrants' access to contributory and non-contributory benefits, including the Universal Guaranteed Pension (PGU, Law No. 21.419) and its residence requirements. 3) The constitutional social-security guarantee (Art. 19 No. 18), which is not in the packet. The Art. 19 No. 2 quote could not be found in the source and was not used.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 14, art. 15, art. 16 (as in force on 31 Dec 2023)",
+     "quote": "Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias",
+     "quote_original": "Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 16 (segundo inciso)",
+     "quote": "Respecto de aquellas prestaciones y beneficios de seguridad social no contributivos financiados en su totalidad con recursos fiscales... se entenderá que sólo tendrán derecho a ellas aquellos Residentes... que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses",
+     "quote_original": "Respecto de aquellas prestaciones y beneficios de seguridad social no contributivos financiados en su totalidad con recursos fiscales, que impliquen transferencias monetarias directas, respecto de los cuales no se establezcan, en forma directa o indirecta, requisitos de acceso que involucren una cierta permanencia mínima en el país, se entenderá que sólo tendrán derecho a ellas aquellos Residentes, ya sea en su calidad de titular o dependientes, que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "citation": "Law No. 21.325 on Migration and Foreigners (Ley de Migración y Extranjería), Art. 16(1), gives foreigners access to social security benefits \"on equal terms with nationals, provided they meet the requirements established by the laws governing those matters\", so contributory schemes (pensions, unemployment insurance) apply from the start. Art. 16(2) adds a condition for non-contributory benefits that are fully funded by the state and paid as direct cash transfers, where the benefit's own law sets no minimum-stay rule: only \"Residents ... who have remained in Chile, in that capacity, for a minimum period of twenty-four months\" are entitled. That waiting period can be waived on humanitarian or health-alert grounds (Art. 16(3)) and does not apply to children (Art. 16(5)). Full equality therefore comes only after a period of residence, which fits the 75 option. The only practice evidence is the unemployment-insurance administrator's (AFC's) guidance: foreign workers on a Labour Code contract are affiliated with the same rights as nationals, and a temporary contribution number (NIC) is used until they receive their permanent tax ID (RUT). By the researcher's account, informality and documentation hurdles leave gaps, which supports 'Usually'."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation": "Usually",
+   "reason": "Law No. 19.728 establishing unemployment insurance (Ley que establece un Seguro de Desempleo), Art. 1, sets up a compulsory unemployment insurance \"in favour of dependent workers governed by the Labour Code\". Under Art. 2, every new employment relationship brings automatic affiliation. The only exclusions are apprentices, people under 18 and some pensioners; nationality and length of stay play no part. Law No. 21.325, Art. 14, gives foreigners \"the same labour rights as Chileans\", and Art. 16(1) gives them equal access to social security benefits. The 24-month residence rule in Art. 16(2) covers only non-contributory, fully state-funded cash transfers, so it does not reach this contributory insurance. AFC's guidance confirms that foreign workers on a Labour Code contract have \"exactly the same rights to the Insurance as any national worker\". The practice evidence is thin (only agency guidance). It points to administrative friction around registration and tax IDs (NIC/RUT), not exclusion, so 'Usually'.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "1) The version of Law No. 19.728 in force on 31 Dec 2023: the text supplied is the latest version (last amended 2025), though Arts. 1-2 as quoted reflect the 2020 amendment by Law No. 21.269. 2) Any separate unemployment subsidy outside the insurance scheme, checked for nationality conditions. 3) Practice evidence for 2019-2023: AFC or Superintendencia de Pensiones statistics on claims paid to foreign workers, the payment rules under the COVID-era Employment Protection Law (Law No. 21.227) applied to migrants, and any INDH or ILO findings on obstacles to claiming.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 14",
+     "quote": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "instrument": "AFC Chile (Seguro de Cesantía — trabajadores extranjeros)",
+     "article": "¿Tengo derecho al Seguro de Cesantía?",
+     "quote": "Si usted cuenta con un contrato regido por el Código del Trabajo, tiene exactamente los mismos derechos al Seguro que cualquier trabajador nacional.",
+     "quote_original": "Si usted cuenta con un contrato regido por el Código del Trabajo, tiene exactamente los mismos derechos al Seguro que cualquier trabajador nacional.",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/"
+    },
+    {
+     "instrument": "Ley N° 19.728 de 2001 (Seguro de Desempleo)",
+     "article": "Art. 1",
+     "quote": "Establécese un seguro obligatorio de cesantía... en favor de los trabajadores dependientes regidos por el Código del Trabajo...",
+     "quote_original": "Establécese un seguro obligatorio de cesantía, en adelante “el Seguro”, en favor de los trabajadores dependientes regidos por el Código del...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    }
+   ],
+   "citation": "Law No. 19.728 establishing unemployment insurance (Ley que establece un Seguro de Desempleo), Art. 1, sets up a compulsory unemployment insurance \"in favour of dependent workers governed by the Labour Code\". Under Art. 2, every new employment relationship brings automatic affiliation. The only exclusions are apprentices, people under 18 and some pensioners; nationality and length of stay play no part. Law No. 21.325, Art. 14, gives foreigners \"the same labour rights as Chileans\", and Art. 16(1) gives them equal access to social security benefits. The 24-month residence rule in Art. 16(2) covers only non-contributory, fully state-funded cash transfers, so it does not reach this contributory insurance. AFC's guidance confirms that foreign workers on a Labour Code contract have \"exactly the same rights to the Insurance as any national worker\". The practice evidence is thin (only agency guidance). It points to administrative friction around registration and tax IDs (NIC/RUT), not exclusion, so 'Usually'."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 25,
+  "out_tokens": 2628,
+  "tokens": {
+   "input": 1203,
+   "output": 2628,
+   "cache_read": 33370,
+   "cache_write": 2634
+  },
+  "cost_usd": 0.0801
+ },
+ "opened": [],
+ "searches": []
+}

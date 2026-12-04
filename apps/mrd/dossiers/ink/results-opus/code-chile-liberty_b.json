@@ -1,0 +1,309 @@
+{
+ "name": "code-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República, texto refundido por Decreto 100 de 2005), Articles 19 and 21, and in the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Articles 3, 134 and 141 (version in force 22 September 2023 to 19 February 2024). Article 21 of the Constitution creates the amparo (habeas corpus) action. Anyone 'arrested, detained or imprisoned in breach of the Constitution or the laws' may go to the court themselves or through anyone acting for them, so that the court 'adopts immediately the measures it deems necessary to restore the rule of law and ensure the due protection of the person affected'. The court may order the person brought before it and order release. The same action covers 'any other deprivation, disturbance or threat' to personal liberty and security. Article 19 guarantees these rights to 'todas las personas'. Article 3 of Ley 21.325 extends human-rights protection to foreigners 'whatever their migration status'. Detention for expulsion is capped by statute. Under Article 134, as amended by Ley N° 21.590 of 2023, a person may be deprived of liberty 'only to carry out the expulsion, for a maximum of five calendar days'. It may take place only at home or in specially equipped police premises, separate from other detainees, and must meet health, hygiene and habitability standards. Children may never be detained. Detention beyond five days, or in conditions that breach Article 134, is detention 'in breach of the laws' and can be challenged by amparo. Conditions that affect physical and mental integrity (Constitution Article 19 No. 1) can also be challenged through the protection action (recurso de protección) under Article 20. Separately, Article 141 of Ley 21.325 gives a judicial appeal against the expulsion order to the Court of Appeals, with legal aid, and filing it suspends enforcement. These remedies reach all migrants, regular and irregular, and asylum seekers.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 21",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "may apply, personally or through anyone on their behalf, to the court designated by law, so that it orders the legal formalities observed and immediately adopts the measures it deems necessary to restore the rule of law and ensure the due protection of the person affected.",
+     "quote_original": "podrá ocurrir por sí, o por cualquiera a su nombre, a la magistratura que señale la ley, a fin de que ésta ordene se guarden las formalidades legales y adopte de inmediato las providencias que juzgue necesarias para restablecer el imperio del derecho y asegurar la debida protección del afectado."
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 21, third paragraph",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "The same action may be brought in favour of any person who unlawfully suffers any other deprivation, disturbance or threat to their right to personal liberty and individual security.",
+     "quote_original": "El mismo recurso, y en igual forma, podrá ser deducido en favor de toda persona que ilegalmente sufra cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 134",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "In any case, the person concerned may be deprived of liberty only to carry out the expulsion, for a maximum period of five calendar days.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 141",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Filing it [the appeal to the Court of Appeals against expulsion] shall suspend enforcement of the expulsion order.",
+     "quote_original": "Su interposición suspenderá la ejecución de la orden de expulsión."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall protect and respect the human rights of foreign persons in Chile, whatever their migration status",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    }
+   ],
+   "international": "ICCPR art. 9(4), ACHR art. 7(6) and ICRMW art. 16(8) (all ratified) are binding through Constitution art. 5(2), and Chilean courts invoke them in amparo cases on migrants.",
+   "implementation": "Usually",
+   "evidence": "Appeals courts and the Corte Suprema regularly hear amparo actions brought for migrants facing expulsion and detention, and they often grant them. In Rol 45.056-2021 (Poder Judicial press release, August 2021) the Supreme Court annulled an expulsion on amparo, finding the procedure unlawful and disproportionate. In October 2021 the Santiago Court of Appeals granted an INDH amparo for Venezuelan asylum seekers turned back at the airport. There are gaps. In April 2021 the Servicio Jesuita a Migrantes filed legal actions over migrants detained in Arica and Iquique who were held beyond the legal time limit and denied access to lawyers (reported by the Global Detention Project). The CPT (Chile's national preventive mechanism) monitored PDI custody of people being expelled from November 2023 onwards. It recommended better written and oral information on detainees' rights, interpreters, and contact with legal-aid bodies, which suggests that access to these remedies depends on practice. The evidence covers irregular migrants and asylum seekers facing expulsion, the group this kind of detention affects.",
+   "evidence_sources": [
+    {
+     "title": "Corte Suprema confirma fallo que acogió recurso de amparo y anuló expulsión de ciudadano colombiano (Rol 45.056-2021)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/60637",
+     "year": 2021
+    },
+    {
+     "title": "INDH: Corte de Apelaciones acoge recurso de amparo presentado por INDH en favor de migrantes venezolanos",
+     "url": "https://www.indh.cl/corte-de-apelaciones-acoge-recurso-de-amparo-presentado-por-indh-en-favor-de-migrantes-venezolanos/",
+     "year": 2021
+    },
+    {
+     "title": "Global Detention Project, Chile country page (SJM complaints, Arica/Iquique, April 2021)",
+     "url": "https://www.globaldetentionproject.org/countries/americas/chile",
+     "year": 2021
+    },
+    {
+     "title": "CPT Chile, Cuarto Informe Anual – recomendaciones monitoreo de expulsiones administrativas",
+     "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on the constitution and statutes, not on court decisions, for the protection answer. Legality and length are clearly covered: amparo applies to detention 'in breach of the laws', including beyond the five-day cap in art. 134. The conditions limb rests on the wording of art. 21 ('asegurar la debida protección del afectado', 'cualquiera otra privación, perturbación') and on recurso de protección (art. 20) for physical integrity. There is no dedicated migration remedy for conditions. Decreto 296 art. 143 still says 48 hours, but Ley 21.590 (August 2023) raised the statutory limit to five days and the statute prevails. The CPT expulsion-monitoring visits ran from November 2023 to October 2024, partly outside the 2019-2023 window."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Articles 129, 130 and 134, read with the Political Constitution (Constitución Política de la República, Decreto 100 de 2005), Article 19 No. 7. Under Ley 21.325, detention of a migrant is possible only to carry out an expulsion order that is 'firm and enforceable'. Article 134 provides that once that resolution exists 'the person concerned may be subjected to restrictions and deprivations of liberty'. This is a discretionary power ('podrá') tied to a specific individual resolution, capped at five days and barred for children. The expulsion order itself must be decided individually. Article 130 bans collective expulsions, 'each case having to be analysed and decided individually'. Article 129 requires the Servicio Nacional de Migraciones to weigh, 'before issuing an expulsion measure', the person's circumstances: seriousness of the facts, criminal record, length of regular residence, family ties and children's best interests, and contributions to the country. Article 19 No. 7(b)-(c) of the Constitution guarantees to everyone that no one may be deprived of liberty except 'in the cases and in the manner' set by law and by order of an official expressly empowered by law. It also says the 48-hour rule does not apply to administrative expulsions, for which the law sets the maximum. Detention therefore rests on an individualised, reasoned administrative decision about the particular person. The law does not, however, set out a separate test of necessity or proportionality for the detention itself, apart from the expulsion decision. The rule covers all migrants subject to expulsion, regular and irregular.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 130",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Foreigners and their family members may not be subject to collective expulsion measures, each case having to be analysed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 129",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Before issuing an expulsion measure, in its reasoning the Service shall consider with regard to the foreigner concerned:",
+     "quote_original": "Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado:"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 134",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Once the resolution ordering expulsion is firm and enforceable, the person concerned may be subjected to restrictions and deprivations of liberty.",
+     "quote_original": "Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad."
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 19 No. 7(b)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "No one may be deprived of personal liberty or have it restricted except in the cases and in the manner determined by the Constitution and the laws",
+     "quote_original": "Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes"
+    }
+   ],
+   "international": "ICRMW art. 22(1) (individual decisions on expulsion) and art. 16(4), ICCPR art. 9 and ACHR arts. 7 and 22(9) are binding through Constitution art. 5(2). Ley 21.325 art. 130 mirrors ICRMW art. 22(1).",
+   "implementation": "Sometimes; Usually",
+   "evidence": "In April 2021 the UN Committee on Migrant Workers (CMW/C/CHL/CO/2, OHCHR summary) criticised the February 2021 mass expulsion flights of hundreds of people, mostly Venezuelans. It stressed that each expulsion must be examined individually. The Corte Suprema repeatedly annulled expulsion orders for lacking proportionality and individual reasons, for example Rol 45.056-2021, where the person 'was not heard' and the decision had no proportionality analysis. This shows the administration often fails to individualise the decision on which detention rests, though courts correct it. Under Ley 21.325 (from 2022), detention follows individual expulsion resolutions. The CPT's 2023-2024 monitoring of PDI custody nonetheless recommended protocols so that custody conditions 'do not depend on the will of an official', which points to a case-by-case process that is uneven in practice.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on Migrant Workers issues findings on Chile (CMW/C/CHL/CO/2)",
+     "url": "https://reliefweb.int/report/chile/un-committee-migrant-workers-issues-findings-chile",
+     "year": 2021
+    },
+    {
+     "title": "Corte Suprema confirma fallo que acogió recurso de amparo y anuló expulsión de ciudadano colombiano (Rol 45.056-2021)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/60637",
+     "year": 2021
+    },
+    {
+     "title": "CPT Chile, Cuarto Informe Anual – recomendaciones monitoreo de expulsiones administrativas",
+     "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Coded Yes because migration detention can only follow an individual, reasoned expulsion resolution (arts. 129-130) and is discretionary ('podrá'), which is similar to how the MRD coded Argentina. A reviewer could reasonably code No: Chilean law has no separate necessity or proportionality test for the detention decision itself, and once expulsion is final, detention for up to five days follows without a specific detention order. Court rulings were used only as practice evidence. Most of the practice evidence is from 2021, under DL 1094, before Ley 21.325 took effect."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República, Decreto 100 de 2005), Article 19 No. 1, and in the Penal Code (Código Penal), Articles 150 A to 150 D as amended by Ley N° 20.968 (2016). It is reinforced by the Migration and Aliens Act (Ley N° 21.325), Articles 3 and 134, and its Regulation (Decreto N° 296 de 2022), Article 143. Article 19 of the Constitution 'guarantees to all persons' the right to life and to physical and mental integrity. It provides that 'the application of any unlawful coercion is prohibited' ('todo apremio ilegítimo'). The Penal Code makes it a crime for a public official to apply, order or consent to torture (Article 150 A). Article 150 D makes it a crime for an official to 'apply, order or consent to the application of unlawful coercion or other cruel, inhuman or degrading treatment that does not amount to torture'. Article 150 C aggravates the penalty when the victim is deprived of liberty. These rules protect everyone, whatever their nationality. Ley 21.325 Article 3 obliges the State to protect the human rights of foreigners 'whatever their migration status'. For migrants held pending expulsion, Article 143 of Decreto 296 requires detention places to meet health, hygiene and habitability standards that 'ensure dignified treatment and guarantee their physical and mental integrity'. Article 134 of Ley 21.325 bars detaining children. The Convention against Torture and the American Convention are also binding through Constitution Article 5(2). The protection therefore covers both torture and cruel, inhuman or degrading treatment for all migrants, regular and irregular, asylum seekers and refugees.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 19 No. 1",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "The application of any unlawful coercion is prohibited.",
+     "quote_original": "Se prohíbe la aplicación de todo apremio ilegítimo."
+    },
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 150 D",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "[the public official who] applies, orders or consents to the application of unlawful coercion or other cruel, inhuman or degrading treatment that does not amount in gravity to torture",
+     "quote_original": "aplique, ordene o consienta en que se apliquen apremios ilegítimos u otros tratos crueles, inhumanos o degradantes, que no alcancen por su gravedad a constituir tortura"
+    },
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 150 A",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "[The public official who, abusing office,] applies, orders or consents to the application of torture shall be punished with major imprisonment in its minimum degree.",
+     "quote_original": "aplicare, ordenare o consintiere en que se aplique tortura, será penado con presidio mayor en su grado mínimo."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall protect and respect the human rights of foreign persons in Chile, whatever their migration status",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    },
+    {
+     "instrument": "Decreto N° 296 de 2022, Reglamento de la Ley N° 21.325 (Regulation of the Migration and Aliens Act)",
+     "article": "Art. 143",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+     "quote": "complying with health, hygiene and habitability standards that ensure dignified treatment and guarantee their physical and mental integrity",
+     "quote_original": "dando cumplimiento a los estándares de salud, higiene y habitabilidad que aseguren un trato digno y, garanticen su indemnidad física y síquica"
+    }
+   ],
+   "international": "The Convention against Torture and its Optional Protocol, ICCPR art. 7, ACHR art. 5 and the Inter-American Convention to Prevent and Punish Torture are all ratified and binding through Constitution art. 5(2). Under OPCAT, Ley 21.154 (2019) designated the INDH, acting through the CPT, as the national preventive mechanism.",
+   "implementation": "Usually",
+   "evidence": "There is no documented systematic torture of migrants in 2019-2023, but there are recorded risks and incidents of ill-treatment. In April 2021 the Servicio Jesuita a Migrantes filed legal actions over improper body searches, denial of lawyers and over-long custody of migrants detained by police in Arica and Iquique (reported by the Global Detention Project). The CPT's 2023 'Misión de Observación Migrante' in northern Chile and its PDI custody reports (2022) identified structural risk factors for torture and ill-treatment of migrants: language barriers, no information in Creole or other languages, and proportional use of force on arrest. Its monitoring of expulsion custody (November 2023-October 2024) found practices that 'could constitute' cruel or inhuman treatment and recommended safeguards. HRW (World Report 2024) notes that the armed forces have been detaining irregular border-crossers since February 2023, in a context of weak police accountability.",
+   "evidence_sources": [
+    {
+     "title": "CPT Chile, Informe Misión de Observación Migrante: Interculturalidad, Custodia y Cuidado de Personas Migrantes en el norte de Chile",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CPT Chile, Informe de Visitas Preventivas a Cuarteles PDI 2022",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/07/INFORME-DE-VISITAS-PREVENTIVAS-PDI-2022.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Diario Constitucional: Informe de visita del CPT 'Privación de libertad de personas migrantes en proceso de expulsión administrativa'",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "year": 2025
+    },
+    {
+     "title": "Global Detention Project, Chile country page",
+     "url": "https://www.globaldetentionproject.org/countries/americas/chile",
+     "year": 2021
+    },
+    {
+     "title": "Human Rights Watch, World Report 2024: Chile",
+     "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection answer rests on the Constitution and the Penal Code. 'Apremio ilegítimo' in art. 19 No. 1 is read together with Penal Code art. 150 D, which expressly covers cruel, inhuman or degrading treatment; no court decision was relied on. The practice evidence is mostly risk-based monitoring (CPT) and NGO complaints, not findings of torture. The CPT expulsion-monitoring report covers November 2023-October 2024, partly outside the window. Decreto 296 art. 143 still says 48 hours, which Ley 21.590 has superseded."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 26,
+  "searches": 8,
+  "reads": 18,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 187,
+  "out_tokens": 16511,
+  "tokens": {
+   "input": 1228,
+   "output": 16511,
+   "cache_read": 826710,
+   "cache_write": 82525
+  },
+  "cost_usd": 1.1556
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 134 | Artículo 141 | Artículo 3.- | tratos crueles | Artículo 129 | Artículo 130 | Artículo 135 | recurso de amparo | Artículo 21"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "apremio ilegítimo | Artículo 21.- | integridad física y psíquica | Artículo 5º"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "cualquiera otra privación, perturbación o amenaza | Nadie puede ser arrestado o detenido sino por orden"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+   "find": "privación de libertad | privados de libertad | habitabilidad | recinto"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+   "find": "Art. 150 A | Art. 150 D | tratos crueles, inhumanos o degradantes"
+  },
+  {
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/60637",
+   "find": null
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "expulsión | privación de libertad | condiciones | amparo | malos tratos | recomendaciones"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/07/INFORME-DE-VISITAS-PREVENTIVAS-PDI-2022.pdf",
+   "find": "migrantes | expulsión | extranjeros | 48 horas | Borgoño"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/CHL/CO/2",
+   "find": "detention | detained | deprivation of liberty | ill-treatment | expulsion"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/chile",
+   "find": "amparo | conditions | 2023 | five days | INDH | Borgoño"
+  },
+  {
+   "url": "https://reliefweb.int/report/chile/un-committee-migrant-workers-issues-findings-chile",
+   "find": null
+  },
+  {
+   "url": "https://www.indh.cl/corte-de-apelaciones-acoge-recurso-de-amparo-presentado-por-indh-en-favor-de-migrantes-venezolanos/",
+   "find": null
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+   "find": null
+  },
+  {
+   "url": "https://mnpt.cl/seguimiento-recomendaciones/",
+   "find": "expulsión administrativa"
+  },
+  {
+   "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+   "find": null
+  },
+  {
+   "url": "https://mnpt.cl/informe2025/files/basic-html/page141.html",
+   "find": null
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/chile",
+   "find": "mistreatment | Arica | detained by police"
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+   "find": "migrant | expel | torture | police"
+  }
+ ],
+ "searches": [
+  "Corte Suprema acoge amparo expulsión migrantes privación de libertad ilegal 2021 vuelo expulsados",
+  "INDH informe anual 2022 migrantes expulsiones privación de libertad condiciones cuartel PDI",
+  "Comité para la Prevención de la Tortura Chile informe migrantes privados de libertad expulsión cuartel PDI condiciones",
+  "CMW/C/CHL/CO/2 concluding observations Chile 2021 migrant workers detention expulsion",
+  "INDH Corte de Apelaciones amparo migrantes detenidos expulsión 2023 cinco días Ley 21.590 acoge",
+  "mnpt.cl \"Privación de libertad de personas migrantes en proceso de expulsión administrativa\" informe pdf",
+  "CPT Chile informe visita migrantes expulsión administrativa cuarteles PDI hallazgos plazo amparo información derechos 2025",
+  "Human Rights Watch World Report 2024 Chile migrants expulsions police abuse Colchane"
+ ]
+}

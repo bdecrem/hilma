@@ -1,0 +1,81 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in national elections",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 14 provides that \"foreigners residing [avecindados] in Chile for more than five years, and who meet the requirements of the first paragraph of Article 13 [age 18, no conviction to an afflictive penalty], may exercise the right of suffrage in the cases and forms determined by law.\" The provision does not limit this to local elections, so it covers national elections too. Ley Nº 21.325, Art. 174 adds that for Art. 14 purposes residence \"shall be counted from when the foreigner obtains a temporary residence permit\", which means the right belongs to lawfully resident migrants. On practice, DecideChile (E1), working from Servel rolls, shows foreigners automatically on the electoral roll (2.8% of the roll in 2021, 3.4% in 2023) and voting in large numbers (66,710 in the 2021 municipal and constituent-assembly elections, 315,537 in the 2022 plebiscite). Roll-completeness complaints are reported but not documented in the packet, so the rating is Usually rather than Effectively Always.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980, con modificaciones)",
+     "article": "Art. 14",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Foreigners with five or more years of residence in Chile, who satisfy the requirements of the first paragraph of article 13, may exercise the right to vote, in the cases and forms determined by law.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley Nº 21.325)",
+     "article": "Art. 174",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "quote": "For the purposes of exercising the right to vote under article 14 of the Constitution, avecindamiento shall be counted from the time the foreigner obtains a temporary residence permit.",
+     "quote_original": "Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal."
+    }
+   ],
+   "citation": "Constitution Art. 14 provides that \"foreigners residing [avecindados] in Chile for more than five years, and who meet the requirements of the first paragraph of Article 13 [age 18, no conviction to an afflictive penalty], may exercise the right of suffrage in the cases and forms determined by law.\" The provision does not limit this to local elections, so it covers national elections too. Ley Nº 21.325, Art. 174 adds that for Art. 14 purposes residence \"shall be counted from when the foreigner obtains a temporary residence permit\", which means the right belongs to lawfully resident migrants. On practice, DecideChile (E1), working from Servel rolls, shows foreigners automatically on the electoral roll (2.8% of the roll in 2021, 3.4% in 2023) and voting in large numbers (66,710 in the 2021 municipal and constituent-assembly elections, 315,537 in the 2022 plebiscite). Roll-completeness complaints are reported but not documented in the packet, so the rating is Usually rather than Effectively Always."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "implementation": "Does Not Apply",
+   "reason": "Constitution Art. 13 gives the right \"to stand for popular elective office\" only to citizens, and citizens are defined as \"Chileans\" aged 18. Art. 14 gives resident foreigners only \"the right of suffrage\". Its second paragraph lets naturalized persons stand only \"after five years of holding their naturalization papers\", which confirms that foreigners as such cannot stand at any level. Ley 21.325 Art. 174 concerns suffrage only. Because the protection answer is the lowest option, implementation does not apply.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "enough",
+   "missing": "For completeness, the candidate-eligibility articles of the organic laws on Municipalities (Ley 18.695) and on Regional Government (Ley 19.175), which are expected to require citizenship; these were not in the packet.",
+   "confidence": "high",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980, con modificaciones)",
+     "article": "Art. 14 (second paragraph)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Naturalized under paragraph 3 of article 10 shall have the option to stand for popular office only after five years of having the naturalization cards in their possession.",
+     "quote_original": "Los nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización."
+    }
+   ],
+   "citation": "Constitution Art. 13 gives the right \"to stand for popular elective office\" only to citizens, and citizens are defined as \"Chileans\" aged 18. Art. 14 gives resident foreigners only \"the right of suffrage\". Its second paragraph lets naturalized persons stand only \"after five years of holding their naturalization papers\", which confirms that foreigners as such cannot stand at any level. Ley 21.325 Art. 174 concerns suffrage only. Because the protection answer is the lowest option, implementation does not apply."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 16,
+  "out_tokens": 1690,
+  "tokens": {
+   "input": 1203,
+   "output": 1690,
+   "cache_read": 14197,
+   "cache_write": 15697
+  },
+  "cost_usd": 0.1581
+ },
+ "opened": [],
+ "searches": []
+}

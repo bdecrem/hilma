@@ -1,0 +1,340 @@
+{
+ "name": "code-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "citation": "National law in Chile protects this right in the Migration and Foreigners Law, Ley 21.325 (Ley de Migración y Extranjería), arts. 32, 89, 91, 126-130, and 136. Criminal convictions can lawfully lead to loss of residence status: Art. 32 no. 6 prohibits entry to '[a]nyone convicted in Chile for a crime or misdemeanor (crimen o simple delito) whose sentence has not been prescribed or fully served' (excepción: reingreso para cumplimiento de condena). Article 89 no. 1 (revocación imperativa) provides that residence/permanence permits are revoked for everyone included in any of the entry prohibitions in Art. 32, except numeral 2 — so any criminal conviction in Chile triggers mandatory revocation of the residence permit (numeral 6), with revocation followed by a resolution-based abandonment order (Art. 91) and, if not complied with, expulsion (Art. 128 no. 3; Art. 127 no. 3 for temporary permanence). Expulsion for residents is nonetheless restricted to serious cause-lists: Art. 128 no. 2 limits expulsion to acts/omissions in Art. 32 nos. 1, 5 and 8 (terrorism/security; serious crimes such as drug trafficking, human trafficking, terrorism, homicide, femicide, robbery and related offences; and entry-requirement non-compliance) — ordinary criminal convictions of the Art. 32 no. 6 type lead to revocation rather than to expulsion of residents. Transitory-permanence holders and persons without any permit face expulsion for essentially any Art. 32 cause other than numeral 2, including the no. 6 conviction (Art. 127 nos. 1-2), except cases governed by inciso séptimo of Art. 131 (notably asylum-seekers/refugees). Before expulsion the authority must weigh: gravity of the facts, criminal antecedents, migratory-infraction recidivism, period of regular residence, spouse/children ties and the child's best interest, and the person's contributions (Art. 129); Art. 130 forbids collective expulsion and Art. 126 defines expulsion as forced exit by resolution of competent authority. Administrative offenses (fines, minor migratory infractions) do not, by themselves, lead to loss of status: non-payment of fines for serious infractions may trigger facultative revocation (Art. 90 no. 4) but a mere multa is not a conviction-cause.",
+   "sources": [
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 32, No 6",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "Anyone convicted in Chile for a crime or misdemeanor (crimen o simple delito) whose sentence has not been prescribed or fully served (con exception to cases requiring re-entry to serve the sentence).",
+     "quote_original": "6. Hayan sido condenados en Chile por crimen o simple delito, cuya pena no esté prescrita, o no haya sido efectivamente cumplida, con excepción de aquellos casos en que deban reingresar al país para efectos de dar cumplimiento a la condena."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 89, No 1",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "Residences or permanences of those who fall within any of the prohibitions of Art. 32, except its numeral 2, shall be revoked.",
+     "quote_original": "1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32, con excepción de su numeral 2."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 128, No 2",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "Incurrence, during residence in the country, of acts/omissions in Art. 32 nos. 1, 5 and 8 (among residents).",
+     "quote_original": "2. Incurrir durante su residencia en el país en alguno de los actos u omisiones señalados en los números 1, 5 u 8 del artículo 32."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 130",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "Foreigners and their family members shall not be subject to collective expulsion measures; each case shall be analyzed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    }
+   ],
+   "international": "The 1951 Refugee Convention (ratified by Chile in 1972) and ICCPR Art. 12(2) (arbitrary deprivation of exit? Actually incorporates freedom of movement claims) and ICCPR Art. 14 are directly applicable via Constitution Art. 5; but the criminal-conviction rule in Ley 21.325 applies regardless of treaty protections.",
+   "implementation": "Rarely; Sometimes",
+   "evidence": "Documented practice is thin for ordinary criminal convictions. SERMIG data (2023) show roughly 35,000 irregular entries but only 187 expulsion decrees (BiobioChile, 25 Sep 2023), about 600% more than the 31 of 2022 — i.e., very few expulsions in the aggregate. Convictions of the Art. 32 no. 6 type mandate revocation of the permit by law (Art. 89 no. 1), so authorities do not generally refrain from applying loss of status; the law is honoured (expulsions/revocations applied) rather than the protection it implies. Mitigating considerations of Art. 129 and the individualized analysis of Art. 130 are applied on paper but their actual exercise for ordinary convictions is undocumented; well-documented practice exists for terrorism/security convictions (entry bans of 20-25 years imposed by courts/authorities). Evidence covers migrants generally and refugees/asylum seekers only partially; no direct case-law data found for ordinary simple-delito convictions.",
+   "evidence_sources": [
+    {
+     "title": "Casi 35 mil migrantes han ingresado de forma clandestina a Chile en 2023: solo 187 han sido expulsados — BiobioChile",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/09/25/casi-35-mil-migrantes-han-ingresado-de-forma-clandestina-a-chile-en-2023-solo-187-han-sido-expulsados.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Reporte 1 Estadísticas Generales Registro Administrativo SERMIG (2023)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/05/230529-Reporte-1-Estadisticas-SERMIG.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Anuario Migratorio 2022 (SJM Chile)",
+     "url": "https://sjmchile.org/wp-content/uploads/2023/12/Anuario-Migratorio-2022.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe Final Gestión 2022-2026 Servicio Nacional de Migraciones (SERMIG)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "year": 2026
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The answer rests on Ley 21.325 as consolidated 28-Nov-2023 (in force on 31 Dec 2023). Note: Article 89(1) makes revocation mandatory for Art. 32 no. 6 convictions, so criminal convictions ARE sanctioned for purposes of loss of residence status; only administrative offenses escape that. No 2023-year amendment to the sector was found before the cut-off. Caution: expulsion of residents (Art. 128) is narrower (no. 1, 5, 8 only) than revocation (Art. 89(1) covers all of Art. 32), so the practical effect of an ordinary conviction is revocation → abandonment order → conditional expulsion, not direct expulsion. Confidence medium because practice for ordinary convictions is undocumented. Asylum seekers/refugees are governed by Arts. 131 and Ley 20.430 and are not subject to loss of residence on these grounds."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment in the Refugee Protection Law, Ley 20.430 (2010), arts. 3-5. Art. 3 enunciates the protective principles: 'La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera; de no sanción por ingreso ilegal; de confidencialidad; de no discriminación; de trato más favorable posible; y de unidad de la familia.' Art. 4 (No Devolución) provides: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes.' (with Art. 4's continuation weighing, inter alia, persistent widespread human-rights violations). The law thus covers not only torture but any cruel, inhuman or degrading treatment or punishment, at the border or in the destination country, and, importantly, for both the applicant and the recognized refugee. Article 5 restricts expulsion to a 'exceptional' measure adopted 'cuando razones de seguridad nacional o de orden público así lo justifiquen', with an opportunity for the person to present exculpatory evidence (and to appeal, including before the courts) and a 30-day window to seek admission elsewhere. Ley 21.325 confirms the principle by requiring individualized analysis (Art. 130) and weighing family/best-interest and contribution factors (Art. 129) before expulsion, and renders the ordinary expulsion causales inapplicable to asylum-related categories (Art. 127's exceptio, Art. 131 inciso séptimo). Ratified treaty (1951 Refugee Convention and 1967 Protocol, 1972) is directly applicable under Constitution Art. 5. Territorial scope: applies to solicitantes and refugiados; the general refugee definition (Art. 2) and the 'no sanción por ingreso ilegal' principle of Art. 3 are incompatible with refoulement of irregular arrivals invoking international protection.",
+   "sources": [
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 4°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "No expulsion or measure of return shall be decreed against an applicant or refugee to the country where his/her life or personal freedom would be endangered. Such protection also covers return toward the border of a country where his/her security is perilous or where there are well-founded reasons to believe he/she could be subjected to torture or cruel, inhuman or degrading treatment or punishment.",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes."
+    },
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 5°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "Expulsion of an applicant/refugee shall only be ordered exceptionally, where reasons of national security or public order so justify.",
+     "quote_original": "La expulsión de un solicitante de la condición de refugiado o refugiado que se halle en el territorio nacional, no podrá disponerse sino de manera excepcional, cuando razones de seguridad nacional o de orden público así lo justifiquen."
+    },
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 3°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "Protection of asylum-seekers and refugees shall be governed by the principles of non-refoulement (including border rejection prohibition); non-penalty for irregular entry; confidentiality; non-discrimination; most favorable treatment; and family unity.",
+     "quote_original": "La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera; de no sanción por ingreso ilegal; de confidencialidad; de no discriminación; de trato más favorable posible; y de unidad de la familia."
+    }
+   ],
+   "international": "The 1951 Refugee Convention and its 1967 Protocol were ratified by Chile in 1972 and are directly applicable in Chilean law (Constitution Art. 5 incorporation), banning refoulement to torture for refugees and applicants; note Chile's regional preference for expanded protection via Ley 20.430 (Cartagena criteria).",
+   "implementation": "Usually",
+   "evidence": "Chile's law has been and remains strong on non-refoulement; no documented pattern of refoulement in 2019-2023 is publicly reported. SERMIG's 2023 stats (approx. 187 expulsions of irregular entrants vs. ~35,000 clandestine entries, BiobioChile, 25 Sep 2023) confirm that expulsions of refugee-claimants or people at risk of torture are exceedingly rare. UNHCR-recognized protection in Chile has expanded (Venezuelan and Haitian arrivals) without documented wholesale returns. Jurisdictional gap: evidence does not cover any specific recorded torture-related case; implementation is inferred from the near-absence of refoulement decisions plus the law's rigor.",
+   "evidence_sources": [
+    {
+     "title": "Casi 35 mil migrantes han ingresado de forma clandestina a Chile en 2023: solo 187 han sido expulsados — BiobioChile",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/09/25/casi-35-mil-migrantes-han-ingresado-de-forma-clandestina-a-chile-en-2023-solo-187-han-sido-expulsados.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Informe Monitoreo del Estado de la Movilidad Humana y la Protección (SJM Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Anuario Migratorio 2022 (SJM Chile)",
+     "url": "https://sjmchile.org/wp-content/uploads/2023/12/Anuario-Migratorio-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Eligibility for protection under the ban is limited to asylum-seekers/refugees and, in practice, any irregular arrival invoking protection. Evidence covers both groups; no direct case study of torture-based return was found. 'Usually' rather than 'Effectively Always' because no documented torture-based refoulement and only indirect aggregate statistics are available."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement on the basis of a risk of return to persecution (race, religion, nationality, membership of a particular social group, or political opinion) in the Refugee Protection Law, Ley 20.430 (2010), arts. 2-5, 13, and in arts. 73, 94-97 of the Migration and Foreigners Law, Ley 21.325 (2021) (political asylum), together with the classic definition of refugee (treaty incorporation). Art. 3 enunciates no-devolución (including border-rejection prohibition) and non-penalty for irregular entry. Art. 4 prohibits expulsion or any measure with an equivalent restorative effect within the country, and any form of return at the frontier, of an applicant or refugee where life or personal freedom would be endangered: the refugee definition (Art. 2) expressly reaches those who, for well-founded fear of being persecuted on grounds of race, religion, nationality, membership of a particular social group or political opinion, are outside their country and cannot or are unwilling to seek protection from it. Art. 5 restricts expulsion to exceptional measures adopted only where national security or public order so require, with exculpatory-evidence presentation, appeal and a 30-day window to seek admission elsewhere. This ban reaches both recognised refugees and asylum-seekers, including irregular arrivals, and prohibits the expulsion/return not only on a race/religion/nationality/social-group/political-opinion ground (per the refugee definition) but also more generally wherever life or personal freedom is at risk. Ley 21.325 confirms the principle by requiring individualized consideration of each case (Art. 130, no collective expulsions) and of family- and best-interest factors (Art. 129(6)). Treaty basis: the 1951 Refugee Convention and 1967 Protocol, ratified by Chile in 1972, and ICCPR Art. 13.",
+   "sources": [
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 4°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "No expulsion or measure with equivalent restorative effect shall be decreed against an applicant or refugee to the country where his/her life or personal freedom would be endangered; such protection also covers any form of return to the border of a country where security is perilous or where there are well-founded reasons to believe he/she could be subjected to torture or cruel, inhuman or degrading treatment or punishment.",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes."
+    },
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 3°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "Protection of asylum-seekers and refugees shall be governed by the principle of non-refoulement (incl. the border-rejection ban), no penalty for irregular entry, confidentiality, non-discrimination, most favourable treatment and family unity.",
+     "quote_original": "La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera; de no sanción por ingreso ilegal; de confidencialidad; de no discriminación; de trato más favorable posible; y de unidad de la familia."
+    },
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 5°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "Expulsion of an applicant or refugee is exceptional only when national security or public order so justify it.",
+     "quote_original": "La expulsión de un solicitante de la condición de refugiado o refugiado que se halle en el territorio nacional, no podrá disponerse sino de manera excepcional, cuando razones de seguridad nacional o de orden público así lo justifiquen."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 130",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "No collective expulsion measures; each case shall be analyzed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    }
+   ],
+   "international": "1951 Refugee Convention and 1967 Protocol ratified 1972 by Chile (directly applicable under Constitution Art. 5); also the principle is incorporated into Ley 20.430 arts. 2-5 and Substituted by Ley 21.325 arts. 1-12 (pro homine interpretation of arts. 11-12).",
+   "implementation": "Usually",
+   "evidence": "No documented practice of refoulement to persecution in 2019-2023. SERMIG practice in 2023: ~35,000 clandestine/irregular entries but only 187 expulsions (BiobioChile, 25 Sep 2023); asylum applications and Venezuela/Haiti protection expansions without recorded returns. UNHCR and Chile observed the non-refoulement framework (Ley 20.430 strengthening). Known gap: border-entry refusals for irregular arrivals without international-protection claims; most expulsions (187) were to irregular arrivals, not to people at risk of persecution, which is the right pattern. Limited evidentiary base for persecution-specific cases.",
+   "evidence_sources": [
+    {
+     "title": "Casi 35 mil migrantes han ingresado de forma clandestina a Chile en 2023: solo 187 han sido expulsados — BiobioChile",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/09/25/casi-35-mil-migrantes-han-ingresado-de-forma-clandestina-a-chile-en-2023-solo-187-han-sido-expulsados.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Informe Monitoreo del Estado de la Movilidad Humana y la Protección (SJM Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Scope: the ban applies to solicitantes/refugiados (per Ley 20.430); for asylum seekers and recognised refugees, the framework is unambiguous. General irregular migrants are not automatically entitled to international protection unless they invoke it; Ley 20.430's non-refoulement applies to their protection status once invoked. The 2023- consolidated text also requires individual analysis (Art. 130) for expulsion generally. Interpretation note: expulsion exception under Art. 5 is tightly limited (national security/public order)."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer": "Yes",
+   "citation": "National law in Chile bans refoulement on the basis of a risk of serious deprivations of fundamental human rights (including the right to life) under the Refugee Protection Law, Ley 20.430 (2010), arts. 3-5 and 13 (right to personal liberty; fair-trial due process), and the Migration and Foreigners Law, Ley 21.325 (2021), arts. 129-131 and 136 (individual expulsion with human-rights considerations). Art. 4 of Ley 20.430 expressly prohibits not only expulsion of a solicitante or refugiado where his/her life or personal freedom would be endangered at the destination, but also any form of return to the border of a country where security is perilous or where there are well-founded reasons to fear torture or cruel, inhuman or degrading treatment — 'La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes.' Article 5 requires expulsion of an applicant/refugee to be exceptional (national security/public order), with exculpatory-evidence presentation, appeal and a 30-day seek-admission window. Article 3 sets the no-devolución principle and the ban on border rejection. Ley 21.325, Art. 129 requires prior consideration of gravity, family ties/children's best interest and contributions; Art. 130 prohibits collective expulsion; and Art. 131 ensures the exceptional removals dictated by instruments are applied to individuals, with the principle being applied with pro homine interpretation (Ley 21.325 arts. 11-12). Constitutional Arts. 5 and 19 indirectly support; the right to life is also protected under the 1951 Refugee Convention and ICCPR, both directly applicable under Art. 5.",
+   "sources": [
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 4°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "No expulsion or measure with an equivalent restorative effect shall be decreed against an applicant or refugee; any form of return towards the border of a country where security is perilous or where it is well-founded to fear torture or cruel, inhuman or degrading treatment is also prohibited.",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes."
+    },
+    {
+     "instrument": "Refugee Protection Law (Ley 20.430)",
+     "article": "Artículo 3°",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "quote": "No-refoulement, including the border-rejection prohibition, is a governing principle; no penalty for irregular entry; confidentiality; non-discrimination; most favourable treatment; family unity.",
+     "quote_original": "La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera; de no sanción por ingreso ilegal; de confidencialidad; de no discriminación; de trato más favorable posible; y de unidad de la familia."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 130",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "No collective expulsion measures; each case shall be analyzed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley de Migración y Extranjería, Ley 21.325)",
+     "article": "Artículo 129",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+     "quote": "Before applying expulsion, the Servicio shall consider the seriousness of the facts, the person's criminal antecedents, migratory recidivism, period of regular residency, spouse/children/family ties and the best interest of the child, and contributions made.",
+     "quote_original": "Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado:"
+    }
+   ],
+   "international": "The 1951 Refugee Convention and 1967 Protocol, ratified by Chile in 1972, prohibit refoulement to the risk of threats to life/freedom (directly applicable by virtue of Constitution Art. 5); ICCPR and, for torture, CAT (ratified 1988) also apply; protection is provided for refugees and asylum-seekers.",
+   "implementation": "Usually",
+   "evidence": "No documented refoulement based on right-to-life/human-rights risk in 2019-2023; exceptionally and for exceptional reasons (national security/public order) the only lawful exception remains. SERMIG 2023 statistics (187 expulsions vs. ~35,000 irregular entries, BiobioChile, 25 Sep 2023) and monitoring reports (SJM Chile, 2024) show the framework essentially honoured; the only substantive gap is administrative backlog (long asylum processing times), which is a procedural, not non-refoulement, issue.",
+   "evidence_sources": [
+    {
+     "title": "Casi 35 mil migrantes han ingresado de forma clandestina a Chile en 2023: solo 187 han sido expulsados — BiobioChile",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/09/25/casi-35-mil-migrantes-han-ingresado-de-forma-clandestina-a-chile-en-2023-solo-187-han-sido-expulsados.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Informe Monitoreo del Estado de la Movilidad Humana y la Protección (SJM Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Reporte 1 Estadísticas Generales Registro Administrativo SERMIG (2023)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/05/230529-Reporte-1-Estadisticas-SERMIG.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Coverage: the ban is explicit and obligations legally binding for asylum-seekers/refugees; no documented right-to-life refoulement found in 2019-2023. 'Usually' is a fair aggregate reading; not 'Effectively Always' because direct refugee-case evidence is sparse."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 30,
+  "searches": 8,
+  "reads": 22,
+  "out_tokens": 24646,
+  "peak_context": 45416,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 462
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 126 | Artículo 127 | Artículo 129 | Artículo 130"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 32"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "5."
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 32.- Prohibiciones imperativas"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 32.- Prohibiciones imperativas"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/32.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 32"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "condenados"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 127"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 128"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2010/7733.pdf",
+   "find": null
+  },
+  {
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F4756%2F1%2FHL20430.pdf",
+   "find": null
+  },
+  {
+   "url": "https://derecho.udp.cl/wp-content/uploads/2016/08/refugiados_ley.pdf",
+   "find": "Artículo 4 | Artículo 5 | Artículo 10"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2011/7411.pdf",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/historia-de-la-ley/vista-expandida/4812/",
+   "find": "Artículo 4°"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+   "find": "devolución"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+   "find": "Artículo 5°.- La Expulsión"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 131"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Séptimo"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 expulsión artículos 126 136 infracción delito sentencia",
+  "Chile Ley 20.430 refugiados no devolución artículo",
+  "\"Artículo 32\" ley 21.325 \"condenado\" Chile prohibiciones ingreso",
+  "Ley 21.325 version diciembre 2023 modificación 2022",
+  "Ley 20.430 \"Artículo 4\" \"No Devolución\" solicitante refugiado expulsión",
+  "Ley 20.430 texto completo \"Artículo 4\" \"No Devolución\" legislación chilena",
+  "\"No procederá la expulsión\" \"Artículo 4\" refugiado Chile texto",
+  "Chile SERMIG expulsiones 2022 2023 refugiados no devolución reporte"
+ ]
+}

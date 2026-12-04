@@ -1,0 +1,235 @@
+{
+ "name": "code-chile-vulnerable",
+ "output": {
+  "q3": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Foreigners Law (Ley 21.325, 21.325, 2021; statute), Articles 4, 16, 17, 19, 28, 41 and 22, together with the Constitution (Arts. 5, 19), and the Regulation (Decreto 296, 2022) and the Residencia Temporal subcategorías (Decreto 177, 2022). Art. 4 provides that the State 'adoptará todas las medidas administrativas, legislativas y judiciales necesarias para asegurar el pleno ejercicio y goce de los derechos de los niños, niñas y adolescentes... desde su ingreso al país y cualquiera sea la situación migratoria de sus padres o de los adultos que los tengan a su cuidado', and that foreign children who incur in a migratory infringement 'no estarán sujetos a las sanciones previstas en esta ley'. Art. 41 (children's residence permits) provides that children applying for temporary residence 'se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre, guardador o persona encargada de su cuidado personal', and that unaccompanied children are referred to the competent protection authority; the permits are not extensible to irregular caregivers. Art. 17 guarantees access to preschool, basic and secondary education 'en las mismas condiciones que los nacionales', regardless of the minor's irregular status or that of the parents or caregiver, with the social-security residency requirement of Art. 16 inapplicable to school-related fiscal benefits. Art. 19 allows family reunification with children, including children with disabilities, and provides that reunification requests of children with foreign residents 'se tramitarán de manera prioritaria'. Art. 28 regulates the entry/exit of children (accompanied or with consular authorization; unaccompanied children handled per their best interests, with tribunal-authorized exit). Art. 22 establishes 'especial preocupación por grupos vulnerables como niños, niñas, adolescentes'. The Regulation (Decreto 296, 2022) and Decreto 177 (2022) establish the humanitarian-residence subcategory for children and adolescents (free, independent of caregivers' status). Chile separately enshrined the CRC (ratified 1990, directly applicable), and 2023 UNICEF–INE/SERMIG statistics recognise children's specific vulnerability. Special protections are decidedly stronger for children than for adults: sanctions waiver, immediate issuance, priority reunification, unaccompanied-minor procedure and education/health guarantees regardless of migratory status.",
+   "confidence": "high",
+   "evidence": "SERMIG's Niñez Migrante Program guarantees free, immediate, fully valid humanitarian residence for children and adolescents (independent of caregiver status), plus guaranteed access to health (Art. 15), preschool/basic/secondary education (Art. 17) and specialised protection systems; unaccompanied children are referred to the competent authority and exempt from migration sanctions (Anuario 2023, Table 12: 28,285 humanitarian-visa applications accepted and 28,558 granted for children in 2022–H1 2023; SJM Informe monitoreo 2023: children absent from irregular-entry reporting). UNICEF–INE–SERMIG 2023 statistics and 2023–2023 UNICEF protocol for unaccompanied/separated migrant children confirm continued implementation of the children regime through 2023. Residual weaknesses (access-to-protection gaps, processing bottlenecks, referencing to tribunal for exit) are documented but not systematic.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "SERMIG — Migrant childhood program",
+     "url": "https://serviciomigraciones.cl/en/children-and-adolescents/",
+     "year": 2023
+    },
+    {
+     "title": "UNICEF — INE/UNICEF estadísticas sobre niñez y adolescencia migrante en Chile",
+     "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2023/07/12/ine-y-unicef-presentan-estad%C3%ADsticas-sobre-ni%C3%B1ez-y-adolescencia-migrante-en-chile",
+     "year": 2023
+    },
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección internacional en Chile (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "CRC (ratified 1990, directly applicable by Art. 5 of the Constitution); ICESCR/ICCPR (ratified 1972). CRC Art. 3 (best interest) and Art. 20 (children without family protection) are reflected in Ley 21.325 Arts. 4, 41 and 28.",
+   "notes": "Coded against the pre-2023 version: Ley 21.325 was unamended between 2022 and 31 Dec 2023 (consolidated texts online (2026) include Ley 21.816 (2026) changes, not applied). Children are treated under Art. 4 (sanctions waiver), Art. 41 (immediate, full-validity residence), Art. 17/16 (education and fiscal benefits regardless of caregiver status), Art. 19/19(related) (priority reunification) and Art. 28 (unaccompanied/separates). Decreto 177 (2022) creates the children subcategory, not a 2026 amendment.",
+   "question_id": 3,
+   "sources": [
+    {
+     "article": "Art. 4",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The State shall adopt all administrative, legislative and judicial measures necessary to ensure the full exercise and enjoyment of the rights of children, from their entry into the country and regardless of the migratory status of their parents or the adults who care for them; foreign children incurring migration infringements are not subject to this law's sanctions.",
+     "quote_original": "El Estado adoptará todas las medidas administrativas, legislativas y judiciales necesarias para asegurar el pleno ejercicio y goce de los derechos de los niños, niñas y adolescentes, consagrados en la Constitución Política de la República, las leyes y los tratados internacionales ratificados por Chile y que se encuentren vigentes, desde su ingreso al país y cualquiera sea la situación migratoria de sus padres o de los adultos que los tengan a su cuidado.\n     Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 41",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Foreign children applying for a temporary residence permit shall be granted it immediately and with full validity, regardless of the migratory status of the parent, caregiver or person responsible for their care.",
+     "quote_original": "A los niños, niñas y adolescentes que soliciten permiso de residencia temporal se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre, guardador o persona encargada de su cuidado personal.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 17",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The State guarantees access to preschool, basic and secondary education for foreign minors established in Chile, in the same conditions as nationals; the right may not be denied or limited because of their irregular migratory status or that of the parents or caregiver.",
+     "quote_original": "El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres, o la de quien tenga el cuidado del niño, niña o adolescente.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 19",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Reunification-family requests for children and adolescents with foreign residents shall be processed with priority.",
+     "quote_original": "Las solicitudes de reunificación familiar de niños, niñas y adolescentes con extranjeros residentes se tramitarán de manera prioritaria.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  },
+  "q5": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Foreigners Law (Ley 21.325, 2021), Articles 13, 22, 14 and 41 (read with the 2023 Migration and Foreigners National Policy), and the Regulation establishing Residencia Temporal subcategorías (Decreto 177, 2022). Art. 13 provides that 'El Estado promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria, para que en todas las etapas de su proceso migratorio no sea discriminada ni violentada en razón de su género'; that 'las mujeres migrantes tendrán acceso a todas las instituciones y mecanismos que resguarden su bienestar'; and that 'las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar, u objeto de tráfico de migrantes, tendrán un trato especial por el Estado', which entitles them to a humanitarian visa regulated through the Servicio Nacional de Migraciones. Art. 22 mandates that the national migration policy take into account vulnerable groups 'como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores'. Decreto 177 (2022) creates specific humanitarian-residence subcategorías for pregnant women, victims of trafficking, and intrafamiliar/gender-violence survivors. Ley 21.325 also prohibits arbitrary discrimination on the grounds of sex (Arts. 1, 13), and labour protection (Art. 14) is sex-neutral. The Constitution (Art. 19, no discrimination by sex) and CEDAW (ratified 1989, directly applicable; ICMW Art. 10) provide further support. Scope: any foreign woman, regardless of migratory status, though the special-track provisions (pregnancy, trafficking, violence) are discreet and are exercised by SERMIG through visa issuance; Art. 13's protective language does not by itself create stand-alone grounds for abortion or reproductive health for undocumented women and is limited to 'trato especial' in the migration process.",
+   "confidence": "medium",
+   "evidence": "Pregnancy-related humanitarian visas increased sharply (50 applications accepted / 21 granted in all of 2022 vs. 314/282 in the first semester of 2023) per Anuario 2023 (SJM, Table 12), indicating the pregnancy visas are used. By contrast, gender-violence-based humanitarian visas were rare — only 9 accepted 2022–H1 2023 (of a total of 38 accepted, including 23 trafficking and 6 illegal-traffic victims) — and access is tied strictly to accreditation by tribunal de familia or Ministerio Público, leaving many survivors without protection (Feb 2023 letter from civil-society organisations to SERMIG/SERNAMEG). Pregnancy visas are well implemented; violence and trafficking visas are sparsely so.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 (SJM)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Urge la regularización migratoria para mujeres sobrevivientes de violencia de género (Revista Sur, 2023)",
+     "url": "https://www.revistasur.cl/revistasur.cl/2023/02/urge-la-regularizacion-migratoria-para-mujeres-sobrevivientes-de-violencia-de-genero/",
+     "year": 2023
+    },
+    {
+     "title": "SERMIG — Residence for victims of domestic or gender-based violence",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/vif/",
+     "year": 2023
+    }
+   ],
+   "implementation": "Rarely; Sometimes",
+   "international": "CEDAW (ratified 1989, directly applicable); ICMW (ratified 2005). ICMW Art. 10 (equality for female migrant workers) and CEDAW Art. 6 (trafficking of women) are reflections of the statutory special treatment.",
+   "notes": "The protection is robust in drafting but uneven in practice: pregnancy-related visas are actively granted (~0.3% of migration permits are gender/violence-related), while gender-violence/trafficking visas are rarely issued (9 accepted in 2022–H1 2023) and require narrow accreditation by tribunal de familia/Ministerio Público. The provision is not equivalent to a stand-alone anti-violence scheme; implementation rests with the SERMIG visa track and with SERNAMEG/tribunal-mediated accreditation. Coded to the pre-2023 version; no post-2023 amendments.",
+   "question_id": 5,
+   "sources": [
+    {
+     "article": "Art. 13",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The State will promote respect and protection for the foreign woman, regardless of her migratory status, so that in all stages of her migration process she is not discriminated against or violent against because of her gender; migrant women shall have access to all institutions and mechanisms that protect their well-being; pregnant women, victims of trafficking, of gender or intrafamiliar violence, or objects of illegal migration-trafficking, shall receive special treatment from the State.",
+     "quote_original": "El Estado promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria, para que en todas las etapas de su proceso migratorio no sea discriminada ni violentada en razón de su género. Las mujeres migrantes tendrán acceso a todas las instituciones y mecanismos que resguarden su bienestar. Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar, u objeto de tráfico de migrantes, tendrán un trato especial por el Estado.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 22",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The national migration policy shall take into account special concern for vulnerable groups such as children, women, persons with disabilities and older persons.",
+     "quote_original": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  },
+  "q7": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Foreigners Law (Ley 21.325, 2021), Article 42, read with Arts. 22, 19 and Art. 1 (discrimination on grounds of disability), and with the Law on Equal Opportunity for Persons with Disabilities (Ley 20.422, 2010). Art. 42 provides that 'El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422... soliciten sus permisos de residencia'; that where disability makes direct application impossible, the person may apply 'a través de su cuidador, guardador o representante legal... o de un mandatario especialmente designado al efecto'; and that where there is abandonment or absence of any caregiver, guard or representative, 'el Estado procurará una ayuda prioritaria y establecerá los mecanismos para auxiliar y apoyar en la tramitación de sus permisos de residencia o sus prórrogas'. Art. 19 allows reunification with 'hijos con discapacidad'. Art. 22 establishes 'especial preocupación por... personas con discapacidad' among vulnerable groups. Ley 20.422 (2010) — which governs the right to equal opportunity and social inclusion without distinguishing nationals and foreigners — applies to both. The 2023 Migration and Foreigners National Policy expressly includes 'personas con discapacidad' among vulnerable groups and mandates protection and assistance mechanisms for them. The 2021 law also applies Art. 37-42-type priority procedures, but no specific category (e.g. residence for disabled) is created beyond Art. 42's conditions; its scope is principally the application process, not a stand-alone category.",
+   "confidence": "medium",
+   "evidence": "There are no published disability-specific humanitarian-visa statistics and no reported case-level practice for disability (unlike children or women). What exists is the statutory framework (Art. 42), the PNME 2023 commitment to personas con discapacidad, and the Oficio Ordinario 13.525 protocol (social-risk cases) under Ley 20.422 (referenced by Infomigra and the PNME documentation). Implementation cannot be verified to a substantial degree. Women/visibility for children/disability in the PNME and the 2022–2023 reporting (Chile's national migration sector) is recognised but undocumented for disabled migrants; the protection therefore likely works well-enough in a general sense (equal opportunity access per Ley 20.422 and equal application under Ley 21.325) but has no published disability-specific practice record.",
+   "evidence_sources": [
+    {
+     "title": "Derechos de personas extranjeras en situación de discapacidad en Chile (Infomigra, 2022)",
+     "url": "https://www.infomigra.org/derechos-de-personas-extranjeras-en-situacion-de-discapacidad-en-chile/",
+     "year": 2022
+    },
+    {
+     "title": "Informe seguimiento a la Política Nacional de Migraciones y la Ley de Refugio en Chile (SJM, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-seguimiento-politica-migraciones-y-ley-de-refugio.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Rarely; Sometimes",
+   "international": "CRPD (ratified 2008, directly applicable); ICRMW (ratified 2005). CRPD Arts. 1, 3, 9 and 12 (equal access, family life, equal opportunity, individualised decision-making) underlie Art. 42's mechanism.",
+   "notes": "No published data on disability-specific visas or grants; protection is procedural and broad. Ley 20.422 is referenced, without changes, in the 2021 law. Coded pre-2023; no post-2023 amendments in force.",
+   "question_id": 7,
+   "sources": [
+    {
+     "article": "Art. 42",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The State will endeavour to create all conditions necessary for people with disabilities under Law 20.422 to apply for residence permits; persons whose disability prevents them from applying personally may apply through their caregiver, guard or legal representative, or through a specially designated mandatary; and, in the case of abandonment or absence of any such person, the State will provide priority help and establish mechanisms to assist and support them in processing their permits.",
+     "quote_original": "El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422, que establece normas sobre igualdad de oportunidades e inclusión social de personas con discapacidad, soliciten sus permisos de residencia. En el evento de que su situación de discapacidad les impida solicitar personalmente su respectivo permiso de residencia, podrá requerirlo a través de su cuidador, guardador o representante legal, si tuviere, o de un mandatario especialmente designado al efecto.\n     Con todo lo anterior, de verificarse una situación de abandono, o bien, de no existir un guardador, representante legal o cuidador, en los términos establecidos en la letra d) del artículo 6 de la ley Nº 20.422, el Estado procurará una ayuda prioritaria y establecerá los mecanismos para auxiliar y apoyar en la tramitación de sus permisos de residencia o sus prórrogas.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 19",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Residents may request family reunification with their spouse or with a person with whom they have a relationship legally equivalent to marriage, parents, minor children, disabled children, single children under 24 years of age who are studying, and minor children under their personal care or curatorship.",
+     "quote_original": "Los residentes podrán solicitar la reunificación familiar con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio, padres, hijos menores de edad, hijos con discapacidad, hijos solteros menores de 24 años que se encuentren estudiando y menores de edad que se encuentren bajo su cuidado personal o curaduría, debiendo el Estado promover la protección de la unidad de la familia.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 22",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "The national migration policy shall take into account special concern for vulnerable groups such as children, women, persons with disabilities and older persons.",
+     "quote_original": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 23,
+  "searches": 10,
+  "reads": 13,
+  "out_tokens": 19025,
+  "peak_context": 49590,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 289
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13 | Artículo 17 | Artículo 19"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 13 | Artículo 16 | Artículo 17 | Artículo 19 | Artículo 21"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 22 | Artículo 13 | Artículo 16 | Artículo 17 | Artículo 19 | Artículo 4"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "mujer | discapacidad | discapacidad"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 41 | Artículo 42 | Artículo 43"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+   "find": "niños | mujer | discapacidad | adolescen"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/children-and-adolescents/",
+   "find": "niños | mujeres | discapacidad | prioridad"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-seguimiento-politica-migraciones-y-ley-de-refugio.pdf",
+   "find": "mujeres | discapacidad | niños | violencia de gén"
+  },
+  {
+   "url": "https://www.revistasur.cl/revistasur.cl/2023/02/urge-la-regularizacion-migratoria-para-mujeres-sobrevivientes-de-violencia-de-genero/",
+   "find": null
+  },
+  {
+   "url": "https://www.infomigra.org/derechos-de-personas-extranjeras-en-situacion-de-discapacidad-en-chile/",
+   "find": null
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "visado humanitario | niños | mujeres | discapacidad"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "Tabla 12"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 13 extranjeros menores mujeres",
+  "\"Ley 21325\" 2021 \"grupos vulnerables\" niños niñas adolescentes mujeres discapacidad",
+  "\"Ley 21.325\" modificada 2022 OR 2023",
+  "Chile niños migrantes no acompañados protección 2022 2023 SERMIG",
+  "Chile mujeres migrantes violencia trata especial protección SERMIG 2022 2023 ejecución",
+  "Chile personas con discapacidad migrantes protección acceso 2022 2023",
+  "Chile discapacidad migrantes \"discapacidad\" política pública implementación 2022 2023 infancia",
+  "Chile programa Niñez Migrante SERMIG niños no acompañados resultados 2023",
+  "anuario estadístico movilidad humana 2023 Chile visados humanitarios niños mujeres",
+  "Chile visado humanitario discapacidad \"persona con discapacidad\" residencia 2022 OR 2023"
+ ]
+}

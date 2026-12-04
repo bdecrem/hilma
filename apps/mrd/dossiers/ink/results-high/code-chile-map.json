@@ -1,0 +1,328 @@
+{
+ "name": "code-chile-map",
+ "output": {
+  "instruments": [
+   {
+    "covers": "life, liberty/detention, due process, opinion/expression/assembly/religion, equal protection, nationality, education/health baseline, free movement/exit of persons",
+    "kind": "constitution",
+    "name_en": "Constitution of the Republic of Chile",
+    "name_official": "Constitución Política de la República de Chile",
+    "number": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=869",
+    "year": 1980
+   },
+   {
+    "covers": "equal protection (Art 13), vulnerable migrants (Art 13: women; Art 16 socio-fiscal relief for children; Art 17: children in education; Art 19 prioritised family reunification of minors); labor (Art 14); health (Art 15); education (Art 17); housing (Art 18); family reunification (Art 19); due process (Art 21); international human-rights interpretation (Art 11), pro homine (Art 12); asilo político (arts 94-102); infracciones (arts 105-125); expulsión (arts 126-136); admin. services/nationality-type provisions (arts 149-155)",
+    "kind": "statute",
+    "name_en": "Migration and Foreigners Law (2021)",
+    "name_official": "Ley 21.325, Ley de Migración y Extranjería",
+    "number": "21.325",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "year": 2021
+   },
+   {
+    "covers": "subcategorías de permanencia transitoria/residencia; residencia en trámite certificado; procedures for arts. 59-93 of Ley 21.325; notification and authority channels",
+    "kind": "regulation",
+    "name_en": "Regulation of the Migration and Foreigners Law",
+    "name_official": "Decreto 296 (12-feb-2022), Reglamentación de la Ley 21.325",
+    "number": "296",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573",
+    "year": 2022
+   },
+   {
+    "covers": "asylum and refugee protection, non-refoulement, protection of solicitante/refugiado; irregular entry/residence not penalised; dependientes",
+    "kind": "statute",
+    "name_en": "Law on Refugee Protection (2010)",
+    "name_official": "Ley 20.430, que establece disposiciones sobre protección de refugiados",
+    "number": "20.430",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+    "year": 2010
+   },
+   {
+    "covers": "procedure for refugee/solicitante requests; conditions of dependientes; by-laws for Ley 20.430",
+    "kind": "regulation",
+    "name_en": "Regulation of Refugee Protection Law",
+    "name_official": "Decreto 837 (17-feb-2011), Aprueba Reglamento de la Ley 20.430",
+    "number": "837",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156",
+    "year": 2011
+   },
+   {
+    "covers": "nationality acquisition and loss (Arts 10-14)",
+    "kind": "constitution",
+    "name_en": "Nationality and citizenship provisions, in the Constitution",
+    "name_official": "Constitución Política de la República de Chile, Arts. 10-14",
+    "number": null,
+    "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+    "year": 1980
+   },
+   {
+    "covers": "life (Torture and cruel treatment, in human-rights category); crime/penalty provisions for migrants (expulsion grounds cite it)",
+    "kind": "statute",
+    "name_en": "Torture and cruel treatment (as amended into the Penal Code)",
+    "name_official": "Ley 20.968, que tipifica delitos de tortura y de tratos crueles, inhumanos y degradantes",
+    "number": "20.968",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847",
+    "year": 2016
+   },
+   {
+    "covers": "due process and victims/crime (formal process; rights of victims)",
+    "kind": "statute",
+    "name_en": "Criminal Procedure Code (Chile)",
+    "name_official": "Código Procesal Penal de Chile",
+    "number": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=661",
+    "year": 2000
+   },
+   {
+    "covers": "health protection for migrants (Art 15 Ley 21325); public health",
+    "kind": "statute",
+    "name_en": "Sanitary Code (Chile)",
+    "name_official": "Código Sanitario (Ley 16.582/1967)",
+    "number": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=239557",
+    "year": 1967
+   },
+   {
+    "covers": "labour rights for migrants (Art 14 Ley 21325; general labour law)",
+    "kind": "statute",
+    "name_en": "Labour Code (Chile)",
+    "name_official": "Código del Trabajo",
+    "number": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=480",
+    "year": 1980
+   },
+   {
+    "covers": "asylum/refuge law interpretation; ranks under 'derecho interno'",
+    "kind": "statute",
+    "name_en": "Framework treaty integration (Art 5)",
+    "name_official": "Constitución Política de la República de Chile, Art. 5",
+    "number": null,
+    "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+    "year": 1980
+   },
+   {
+    "covers": "immigration authority data/services; no coverage beyond portal",
+    "kind": "other",
+    "name_en": "Immigration service portal (not a legal instrument)",
+    "name_official": "Servicio Nacional de Migraciones (SERMIG)",
+    "number": null,
+    "url": "https://www.serviciomigraciones.cl",
+    "year": null
+   }
+  ],
+  "overview": "Chile operates a migration and foreigners-rights framework anchored on the 1980 Constitution and the 2021 Migration and Foreigners Law (Ley 21.325), itself amended by Decreto 296 of 2022 instituting its regulatory framework. The Constitution (arts. 5 and 19; nationality arts. 10-14; citizenship arts. 13-14) ensures migrants the same rights as nationals (life, freedom, equality, due process, health, education), while Ley 21.325 adds rights-specific provisions: anti-discrimination (Art 13), equal labour rights (Art 14), health access for residentes and irregular migrants (Art 15), fiscal social benefits for residentes (Art 16), access to pre-school/basic/secondary education for minors regardless of migratory status (Art 17), housing rights for permanent residents (Art 18), family reunification with priority for children (Art 19), remittances (Art 20), due process (Art 21), plus pro homine/legal interpretation (arts. 11-12, 3). Foreigners are also entitled to family-reunification of asylum seekers; asylum/refugee protection (arts. 73, 94-97 of the law and Ley 20.430 of 2010, with Decreto 837 of 2011, instituting the refugee-protection system and non-refoulement, including for applicants) is handled by the Servicio Nacional de Migraciones (SERMIG) and the Ministry of Foreign Affairs. Expulsion is regulated in Título VIII (arts. 126-136), including exhaustion of administrative remedies and time-limited abandonment, plus Título V on political asylum. The 2021 Ley 21.325 was a major reform replacing the previous 1975 framework; on 31 Dec 2023 the applicable version is the 2021 version consolidated (critically, not the 2026 one, since Ley 21.816 of 2026 modifies it — indicators should be coded against the pre-2023 text). Chile had a major migrant-arrival surge between 2022 and 2023 (Venezuelan and Haitian migrants) driving administrative immigration capacity and the SERMIG workload (documenting thousands of regular stays; see SERMIG/UNHCR figures). Distinctive: freedom of movement/exit for legal migrants, special treatment for women migrants (Art 13), priority for minors (Art 17/19), expulsion not possible before cumplir terms of art 128 (3 months?), irregular migrants get health and education, not housing or social benefits. Note: Ley 21.325 as of 31 December 2023 was in force without later amendments in 2023; later consolidation online (2026) is largely after the cut-off. Statutory texts available from LeyChile (bcn.cl), Diario Oficial, pjud.cl, tribunalconstitucional.cl; treaties are directly applicable in Chile (Art 5) and prevail over ordinary law.",
+  "portals": [
+   {
+    "how": "search LEX/norma → versiones → 31 Dec 2023 version",
+    "name": "LeyChile (Biblioteca del Congreso Nacional, BCN)",
+    "url": "https://www.bcn.cl/leychile"
+   },
+   {
+    "how": "search publica ción por fecha",
+    "name": "Diario Oficial (Interior Ministry)",
+    "url": "https://www.diariooficial.interior.gob.cl"
+   },
+   {
+    "how": "search pjud pages; judicial decisions",
+    "name": "Poder Judicial (Corte Suprema, appeals courts)",
+    "url": "https://www.pjud.cl"
+   },
+   {
+    "how": "Tribunal Constitucional decisions",
+    "name": "Tribunal Constitucional",
+    "url": "https://www.tribunconstitucional.cl"
+   },
+   {
+    "how": "SERMIG pages on permits/visa/in-trámite",
+    "name": "Servicio Nacional de Migraciones (SERMIG)",
+    "url": "https://www.serviciomigraciones.cl"
+   },
+   {
+    "how": "identity/registry concepts via Ley 21325",
+    "name": "Ministerio del Interior y Seguridad Pública",
+    "url": "https://www.interior.gob.cl"
+   }
+  ],
+  "treaties": [
+   {
+    "domestic_effect": "directly applicable; incorporated by Art 5 Constitution & courts treat ratified treaties as superior to ordinary law",
+    "name": "International Covenant on Civil and Political Rights (ICCPR)",
+    "status": "ratified",
+    "year": 1972
+   },
+   {
+    "domestic_effect": "directly applicable; incorporated by Art 5 Constitution & courts treat ratified treaties as superior to ordinary law",
+    "name": "International Covenant on Economic, Social and Cultural Rights (ICESCR)",
+    "status": "ratified",
+    "year": 1972
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "International Convention on the Elimination of all Forms of Racial Discrimination (ICERD)",
+    "status": "ratified",
+    "year": 1971
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convention on the Elimination of Discrimination Against Women (CEDAW)",
+    "status": "ratified",
+    "year": 1989
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convention Relating to the Status of Refugees (1951) & its Protocol (1967); Chile is also party to OP-CRC etc.",
+    "status": "ratified",
+    "year": 2005
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convention Against Torture and Cruel, Inhuman or Degrading Treatment or Punishment (CAT)",
+    "status": "ratified",
+    "year": 1988
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "CRC (Convention on the Rights of the Child)",
+    "status": "ratified",
+    "year": 1990
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Convention on the Rights of Migrant Workers (ICRMW)",
+    "status": "ratified",
+    "year": 2005
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "CRPD (Convention on the Rights of Persons with Disabilities)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "ICPPED (International Convention for the Protection of All Persons from Enforced Disappearance)",
+    "status": "ratified",
+    "year": 2009
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Optional Protocol to the ICCPR (ICCPR-OP1)",
+    "status": "ratified",
+    "year": 1992
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Optional Protocol to the ICCPR aimed at abolishing the death penalty (ICCPR-OP2)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Optional Protocol to CAT (OP-CAT)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "directly applicable",
+    "name": "Optional Protocol to the Convention on the Rights of the Child (OP-CRC-IC) (communications)",
+    "status": "ratified",
+    "year": 2015
+   },
+   {
+    "domestic_effect": "directly applicable (signature/reservation noted)",
+    "name": "Optional Protocol to the ICCPR (abolition) with reservation on art. 2(1)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "directly applicable (signature only)",
+    "name": "Optional Protocol to ICESCR",
+    "status": "signed only",
+    "year": 2009
+   },
+   {
+    "domestic_effect": "directly applicable (signature only)",
+    "name": "Optional Protocol to CEDAW",
+    "status": "signed only",
+    "year": 1999
+   }
+  ]
+ },
+ "meta": {
+  "turns": 18,
+  "calls": 22,
+  "searches": 10,
+  "reads": 12,
+  "out_tokens": 14867,
+  "peak_context": 37376,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 248
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13 | integración | derechos"
+  },
+  {
+   "url": "https://www.camara.cl/camara/doc/leyes_normas/constitucion_politica.pdf",
+   "find": "Artículo 19 | igualdad ante la ley | extranjeros"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Artículo 10 | Artículo 11 | Artículo 13 | Artículo 19 | extranjeros"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Artículo 19. La Constitución asegura"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "asilo | refugiado | refugiados"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 13.- | Artículo 14.- | Artículo 17.- | Artículo 21.-"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 126.- | Artículo 128.- | Artículo 132 | expulsión"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "EXPULSION | Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 131"
+  },
+  {
+   "url": "https://upr-info.org/sites/default/files/documents/2018-12/a_hrc_wg.6_32_chl_2_chile_annex_e.pdf",
+   "find": "International human rights treaties | ICCPR | ICESCR | CAT | CRC | CEDAW | CRPD"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Artículo 5. | tratados internacionales"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "reunific | reunificación"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 15.- | Artículo 16.-"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 extranjería texto refundido estableciendo Ley de Migración y Extranjería",
+  "Chile Constitución articulo 13 extraños derechos",
+  "Chile Constitución política 2023 articulo 19 derechos extranjeros igualdad",
+  "Chile ley refugiados protección internacional Ley 20.885 asylum",
+  "Chile Decreto 296 Reglamento Ley 21325 extranjería",
+  "Chile Constitución articulo 10 nacionalidad definición chileno artículo 12",
+  "Ley 20.430 Chile protección refugiados 2015 texto",
+  "Ley 20.968 víctimas Chile testo refundido",
+  "Chile Decreto 296 2022 reglamento Ley 21325 contenido subcategorías",
+  "Chile ratified international human rights treaties ICCPR ICESCR CEDAW CRC CAT 2023"
+ ]
+}

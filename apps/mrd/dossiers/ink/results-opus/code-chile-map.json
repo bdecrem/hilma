@@ -1,0 +1,424 @@
+{
+ "name": "code-chile-map",
+ "output": {
+  "overview": "Chile's migration law is set by the Constitution and two statutes. Article 5(2) of the Constitution makes the rights in ratified treaties that are in force a limit on sovereignty. Article 19 guarantees its rights to 'todas las personas', and Article 14 lets foreigners who have been settled ('avecindados') in Chile for more than five years vote. Ley 21.325 de Migración y Extranjería (published 20 April 2021) replaced DL 1094 of 1975. It took effect on 12 February 2022, when its regulation, Decreto 296, was published. Ley 21.325 has a broad catalogue of rights. Article 3 protects foreigners' human rights 'sin importar su condición migratoria'. Article 9 states that irregular migration is not a crime. Articles 13-17 give equal labour rights (even where the worker is irregular), health access for residents and irregular migrants, and pre-school to secondary education whatever the child's or parents' status. Article 19 covers family reunification for residents, Article 21 due process and legal aid, Article 130 bans collective expulsion, and Article 141 gives a judicial appeal against expulsion that suspends it. Ley 20.430 (2010) and Decreto 837 govern asylum. They guarantee non-refoulement, including no rejection at the border, and no penalty for irregular entry. Article 10 of Ley 21.325 adds complementary protection. The permit system has three tiers: transitory stay, temporary residence (subcategories set by supreme decree under Article 70) and definitive residence. Nationality is by naturalisation under DS 5142 of 1960 after five years with definitive residence. Children born in Chile get nationality by jus soli, except children of foreigners in their government's service and children of 'transeúntes'. In 2023 the law got stricter. Ley 21.590 (7 August 2023) raised the maximum detention before expulsion under Article 134 from 48 hours to five days. Ley 21.589 (18 August 2023) added duties to report an address or email to the police and new notification rules. Ley 21.610 (22 September 2023) also amended the law. Ley 21.655 (February 2024) and later amendments must be ignored for the 31 December 2023 cut-off. The version in force on that date is the 22 September 2023 to 19 February 2024 version. Not every protection reaches every migrant. Under Decreto 296 Article 50, family reunification under Article 19 requires the sponsor to hold definitive residence. Article 16 limits non-contributory cash benefits to residents with a minimum period of residence. Article 18 gives equal home-ownership rights only to definitive residents. Labour Code Article 19 still requires 85% of an employer's workforce to be Chilean when the employer has more than 25 workers. Ley 21.325 Article 131 allows immediate 'reconducción' of people caught entering irregularly. INE and SERMIG estimated 1,625,074 foreign residents on 31 December 2022, about 6.6% of them irregular. The main origins were Venezuela (32.8%), Peru (15.4%), Colombia (11.7%), Haiti (11.4%), Bolivia (9.1%) and Argentina (4.9%), and 57.8% lived in the Santiago Metropolitan Region. Irregular entries through the northern border have been large since 2019. Chile is distinctive in three ways: the long statutory rights catalogue in a single migration act, the vote for long-settled non-citizens, and frequent court review of expulsions through amparo and protección actions before the appeals courts and the Corte Suprema.",
+  "instruments": [
+   {
+    "name_official": "Constitución Política de la República (texto refundido, coordinado y sistematizado, Decreto 100 de 2005, Ministerio Secretaría General de la Presidencia)",
+    "name_en": "Political Constitution of the Republic of Chile",
+    "number": "Decreto 100",
+    "year": 2005,
+    "kind": "constitution",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "covers": "Treaty rights as a limit on sovereignty (art. 5(2)). Nationality by jus soli with the 'transeúntes' exception and by naturalisation (art. 10). Foreigners' vote after 5 years (art. 14). Rights 'a todas las personas': life and integrity, equality, due process and legal aid (art. 19 nos. 1-3), plus religion, expression, assembly, association, work, health and education (art. 19). Protection writ (art. 20) and amparo/habeas corpus (art. 21). Read: arts. 5, 10, 13, 14, 19, 20, 21."
+   },
+   {
+    "name_official": "Ley N° 21.325, de Migración y Extranjería",
+    "name_en": "Migration and Aliens Act",
+    "number": "21.325",
+    "year": 2021,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "covers": "Core statute for nearly every MRD category. Rights regardless of status (art. 3). Best interests of the child (art. 4). Information in Spanish, English and sign language (art. 5). Irregular migration is not a crime (art. 9). Complementary protection and non-return (art. 10). Equality, non-discrimination, migrant women, and a visa for trafficking/gender-violence victims (art. 13). Labour (art. 14), health (art. 15), social security (art. 16), education (art. 17), housing (art. 18), family reunification (art. 19), remittances (art. 20), due process and legal aid (art. 21). Identity cards and RUN numbers (arts. 43-44). Temporary-residence subcategories (art. 70). Trafficking victims' 12-month residence (art. 71). Naturalisation (arts. 84-85). Expulsion grounds and proportionality factors (arts. 126-129). Ban on collective expulsion (art. 130). Reconducción at the border (art. 131). Detention pending expulsion and detainees' rights (art. 134, up to 5 days after Ley 21.590). Control measures (art. 137). Remedies, including a suspensive appeal to the Court of Appeals and legal aid (arts. 139-141). 2021 regularisation (transitional art. 8). Use the version of 22-Sep-2023 to 19-Feb-2024."
+   },
+   {
+    "name_official": "Decreto N° 296 de 2022, Ministerio del Interior y Seguridad Pública, que aprueba Reglamento de la Ley N° 21.325, de Migración y Extranjería",
+    "name_en": "Regulation of the Migration and Aliens Act",
+    "number": "Decreto 296",
+    "year": 2022,
+    "kind": "regulation",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+    "covers": "Humanitarian entry at the border (arts. 16-17). Family reunification under art. 19 of the Act requires the sponsor to hold definitive residence (art. 50). Expulsion procedure, Subsecretaría expulsions (arts. 149-151), reconducción and reembarco (art. 152 ff.). Detention standards. Travel documents for asylees (art. 10)."
+   },
+   {
+    "name_official": "Ley N° 20.430, que establece disposiciones sobre protección de refugiados",
+    "name_en": "Refugee Protection Act",
+    "number": "20.430",
+    "year": 2010,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+    "covers": "Asylum and non-refoulement. Principles: non-return including no rejection at the border, no penalty for illegal entry, confidentiality, family unity (art. 3). Non-refoulement extending to torture risk (art. 4). Exceptional expulsion (art. 5). No sanction for irregular entry if the person reports within 10 days (art. 6). Non-discrimination (art. 8). Derivative status for family (art. 9). Same rights as other foreigners to health, education, housing and work (art. 13). Text version dated 20-Apr-2021, as amended by Ley 21.325."
+   },
+   {
+    "name_official": "Decreto N° 837 de 2011, Ministerio del Interior, que aprueba Reglamento de la Ley N° 20.430",
+    "name_en": "Regulation of the Refugee Protection Act",
+    "number": "Decreto 837",
+    "year": 2011,
+    "kind": "regulation",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023156&idVersion=2023-12-31",
+    "covers": "Asylum procedure. Free procedure and best interests of the child (art. 5). Non-refoulement applies from an oral or written expression of intent to claim at the border or to SERMIG (art. 6). Exceptional expulsion (art. 7). Applications by irregular residents (art. 34)."
+   },
+   {
+    "name_official": "Decreto N° 5.142 de 1960, Ministerio del Interior, que fija el texto refundido de las disposiciones sobre nacionalización de extranjeros",
+    "name_en": "Consolidated Rules on Naturalisation of Foreigners",
+    "number": "Decreto 5142",
+    "year": 1960,
+    "kind": "decree",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+    "covers": "Nationality. Naturalisation for adults with more than 5 years' residence and definitive residence. The text still requires renouncing the prior nationality. Minors from age 14 may apply. Children of refugees naturalise when a parent does (art. 2). Read with Ley 21.325 arts. 84-87 (qualified naturalisation after 2 years for spouses and relatives)."
+   },
+   {
+    "name_official": "Ley N° 20.609, que establece medidas contra la discriminación (Ley Zamudio)",
+    "name_en": "Anti-Discrimination Act",
+    "number": "20.609",
+    "year": 2012,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+    "covers": "Equal protection. 'Arbitrary discrimination' defined to include race or ethnicity, nationality and language (art. 2). Judicial action against arbitrary discrimination (arts. 3 ff.)."
+   },
+   {
+    "name_official": "Código del Trabajo (DFL N° 1 de 2002, Ministerio del Trabajo y Previsión Social, texto refundido)",
+    "name_en": "Labour Code",
+    "number": "DFL 1",
+    "year": 2003,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+    "covers": "Labour. Ban on employment discrimination including by nationality and national extraction (art. 2). 85% Chilean-workforce quota for employers with more than 25 workers, with foreigners counted as Chilean after 5 years' residence or through family ties (arts. 19-20). General labour, union and social-security rights."
+   },
+   {
+    "name_official": "DFL N° 5 de 2017, Ministerio Secretaría General de la Presidencia, que fija texto refundido de la Ley N° 18.556, orgánica constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral",
+    "name_en": "Electoral Registration and Electoral Service Act (consolidated)",
+    "number": "DFL 5 (Ley 18.556)",
+    "year": 2017,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+    "covers": "Political participation. Foreigners who meet Constitution art. 14 are included in the Electoral Register (art. 3). Registration is automatic or by application with a certificate of settlement ('avecindamiento') (art. 6)."
+   },
+   {
+    "name_official": "Ley N° 20.507, que tipifica los delitos de tráfico ilícito de migrantes y trata de personas y establece normas para su prevención y más efectiva persecución criminal",
+    "name_en": "Migrant Smuggling and Human Trafficking Act",
+    "number": "20.507",
+    "year": 2011,
+    "kind": "statute",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1024319",
+    "covers": "Victims of crime and vulnerable migrants. Inserted Penal Code arts. 411 bis (smuggling), 411 ter and 411 quáter (trafficking for sexual or labour exploitation, servitude or organ removal), with protection and investigative measures. The victim-residence rule now sits in Ley 21.325 art. 71. Amending law: check the consolidated Código Penal for the 2023 text."
+   },
+   {
+    "name_official": "Decreto N° 67 de 2015 (publicado 2016), Ministerio de Salud, que modifica el Decreto N° 110 de 2004 que fija circunstancias y mecanismos para acreditar a las personas como carentes de recursos o indigentes",
+    "name_en": "Health Decree on access to public health care for undocumented migrants without means",
+    "number": "Decreto 67",
+    "year": 2016,
+    "kind": "regulation",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1088253",
+    "covers": "Health. Adds 'Circunstancia Nº 4': an immigrant without documents or residence permit who signs a declaration of lack of means is treated as indigent, giving free FONASA tramo A coverage."
+   },
+   {
+    "name_official": "Ley N° 21.590, que modifica el artículo 134 de la Ley N° 21.325",
+    "name_en": "Act amending art. 134 of the Migration Act (detention pending expulsion)",
+    "number": "21.590",
+    "year": 2023,
+    "kind": "statute",
+    "url": null,
+    "covers": "Liberty and detention. Raised the maximum administrative detention for executing an expulsion from 48 hours to 5 days (in force 7-Aug-2023). Not read separately; the change is reflected in the consolidated Ley 21.325 version history. LeyChile idNorma=1194911."
+   },
+   {
+    "name_official": "Ley N° 21.589, que modifica la Ley N° 21.325 (arts. 5, 132, 147, 166)",
+    "name_en": "Act amending the Migration Act on address reporting and notification",
+    "number": "21.589",
+    "year": 2023,
+    "kind": "statute",
+    "url": null,
+    "covers": "Due process and expulsion. Duty to report an address or email to the controlling authority, valid notice by registered letter or email, and police starting expulsion for clandestine entry (art. 132 bis) (in force 18-Aug-2023). Text seen inside the consolidated Ley 21.325, not read separately."
+   },
+   {
+    "name_official": "Ley N° 21.430, sobre garantías y protección integral de los derechos de la niñez y adolescencia",
+    "name_en": "Act on Guarantees and Comprehensive Protection of the Rights of Children and Adolescents",
+    "number": "21.430",
+    "year": 2022,
+    "kind": "statute",
+    "url": null,
+    "covers": "Vulnerable migrants (children). Equal rights of children and non-discrimination including by migration status, health and education. Not read: verify text and article numbers on LeyChile."
+   },
+   {
+    "name_official": "Ley N° 20.584, que regula los derechos y deberes que tienen las personas en relación con acciones vinculadas a su atención en salud",
+    "name_en": "Patients' Rights and Duties Act",
+    "number": "20.584",
+    "year": 2012,
+    "kind": "statute",
+    "url": null,
+    "covers": "Health. Rights of all persons receiving care, including emergency care and interpreters or information. Not read: verify."
+   },
+   {
+    "name_official": "Ley N° 19.880, que establece bases de los procedimientos administrativos",
+    "name_en": "Administrative Procedure Act",
+    "number": "19.880",
+    "year": 2003,
+    "kind": "statute",
+    "url": null,
+    "covers": "Due process. Administrative appeals against migration decisions other than expulsion, to which Ley 21.325 art. 139 refers. Not read: verify."
+   },
+   {
+    "name_official": "Ley N° 19.638 (libertad religiosa y de culto); Ley N° 20.500 (asociaciones y participación ciudadana); Decreto Supremo N° 1.086 de 1983 (reuniones públicas)",
+    "name_en": "Religious Freedom Act; Associations and Citizen Participation Act; Public Assembly Decree",
+    "number": "19.638; 20.500; DS 1086",
+    "year": null,
+    "kind": "statute",
+    "url": null,
+    "covers": "Religion, association and assembly. General rules applying to 'todas las personas', with no nationality limits known. Not read: verify before coding."
+   },
+   {
+    "name_official": "Tribunal Constitucional, Rol N° 9939-20, control de constitucionalidad del proyecto de ley de Migración y Extranjería (Boletín 8970-06)",
+    "name_en": "Constitutional Court preventive review of the Migration Act bill",
+    "number": "Rol 9939-20",
+    "year": 2021,
+    "kind": "court_decision",
+    "url": null,
+    "covers": "Constitutionality of Ley 21.325 provisions on expulsion, reconducción and rights. Listed on the LeyChile page for Ley 21.325. Decision not read: consult tribunalconstitucional.cl before relying on it."
+   }
+  ],
+  "treaties": [
+   {
+    "name": "International Covenant on Civil and Political Rights (and First Optional Protocol, 1992)",
+    "status": "ratified",
+    "year": 1972,
+    "domestic_effect": "Approved by Congress and promulgated (Decreto 778 of 1989). Under Constitution art. 5(2), state organs must respect and promote rights guaranteed by ratified treaties in force. Self-executing provisions are applied directly by courts. Ley 21.325 art. 11 requires the migration law to be interpreted consistently with them."
+   },
+   {
+    "name": "International Covenant on Economic, Social and Cultural Rights",
+    "status": "ratified",
+    "year": 1972,
+    "domestic_effect": "Promulgated in 1989. Binding via Constitution art. 5(2). Ley 21.325 art. 3 commits the State to progressive realisation of ESC rights for foreigners."
+   },
+   {
+    "name": "International Convention on the Elimination of All Forms of Racial Discrimination",
+    "status": "ratified",
+    "year": 1971,
+    "domestic_effect": "Binding via art. 5(2). Implemented in part by Ley 20.609."
+   },
+   {
+    "name": "Convention on the Elimination of All Forms of Discrimination against Women (Optional Protocol ratified 2020)",
+    "status": "ratified",
+    "year": 1989,
+    "domestic_effect": "Binding via art. 5(2)."
+   },
+   {
+    "name": "Convention against Torture (and OP-CAT, 2008)",
+    "status": "ratified",
+    "year": 1988,
+    "domestic_effect": "Binding via art. 5(2). The non-refoulement standard is incorporated in Ley 20.430 art. 4."
+   },
+   {
+    "name": "Convention on the Rights of the Child",
+    "status": "ratified",
+    "year": 1990,
+    "domestic_effect": "Binding via art. 5(2). Best interests incorporated in Ley 21.325 art. 4 and Ley 21.430."
+   },
+   {
+    "name": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families",
+    "status": "ratified",
+    "year": 2005,
+    "domestic_effect": "Binding via art. 5(2). Several Ley 21.325 provisions mirror it (arts. 14, 20, 130). Ley 21.325 art. 11 requires consistent interpretation."
+   },
+   {
+    "name": "Convention on the Rights of Persons with Disabilities",
+    "status": "ratified",
+    "year": 2008,
+    "domestic_effect": "Binding via art. 5(2)."
+   },
+   {
+    "name": "International Convention for the Protection of All Persons from Enforced Disappearance",
+    "status": "ratified",
+    "year": 2009,
+    "domestic_effect": "Binding via art. 5(2)."
+   },
+   {
+    "name": "1951 Convention relating to the Status of Refugees",
+    "status": "acceded",
+    "year": 1972,
+    "domestic_effect": "Incorporated by statute: Ley 20.430 art. 13 expressly guarantees refugees the rights of the 1951 Convention and its Protocol, and Ley 20.430 also adopts the Cartagena-type definition."
+   },
+   {
+    "name": "1967 Protocol relating to the Status of Refugees",
+    "status": "acceded",
+    "year": 1972,
+    "domestic_effect": "Incorporated by statute via Ley 20.430 art. 13."
+   },
+   {
+    "name": "1954 Convention relating to the Status of Stateless Persons",
+    "status": "acceded",
+    "year": 2018,
+    "domestic_effect": "Binding via art. 5(2). Ley 21.325 defines 'apátrida' (art. 1)."
+   },
+   {
+    "name": "1961 Convention on the Reduction of Statelessness",
+    "status": "acceded",
+    "year": 2018,
+    "domestic_effect": "Binding via art. 5(2). Interacts with the 'transeúnte' exception in Constitution art. 10."
+   },
+   {
+    "name": "American Convention on Human Rights",
+    "status": "ratified",
+    "year": 1990,
+    "domestic_effect": "Binding via art. 5(2). Chile accepts the Inter-American Court's jurisdiction, and courts invoke the Convention in amparo and expulsion cases."
+   },
+   {
+    "name": "Inter-American Convention on the Prevention, Punishment and Eradication of Violence against Women (Belém do Pará)",
+    "status": "ratified",
+    "year": 1996,
+    "domestic_effect": "Binding via art. 5(2)."
+   },
+   {
+    "name": "UN Protocol to Prevent, Suppress and Punish Trafficking in Persons (Palermo) and Protocol against the Smuggling of Migrants",
+    "status": "ratified",
+    "year": 2004,
+    "domestic_effect": "Implemented by statute: Ley 20.507 (Penal Code arts. 411 bis-quater) and Ley 21.325 arts. 13 and 71."
+   },
+   {
+    "name": "ILO Migration for Employment Convention, 1949 (No. 97) and Migrant Workers (Supplementary Provisions) Convention, 1975 (No. 143)",
+    "status": "not party",
+    "year": null,
+    "domestic_effect": "Not applicable."
+   },
+   {
+    "name": "ILO Domestic Workers Convention, 2011 (No. 189)",
+    "status": "ratified",
+    "year": 2015,
+    "domestic_effect": "Binding via art. 5(2). Domestic workers covered by the Labour Code."
+   }
+  ],
+  "portals": [
+   {
+    "name": "LeyChile – Biblioteca del Congreso Nacional (BCN)",
+    "url": "https://www.bcn.cl/leychile",
+    "how": "Open navegar?idNorma=<id> (e.g. 1158549 for Ley 21.325) and pick the version in force on 31-12-2023 in 'Versiones'. For full text, use https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=<id>&idVersion=<YYYY-MM-DD>, because the browser page only loads part of the text."
+   },
+   {
+    "name": "Diario Oficial de la República de Chile",
+    "url": "https://www.diariooficial.interior.gob.cl",
+    "how": "Search 'Publicaciones' by date for the original as-published PDF of a law or decree, e.g. the 12-Feb-2022 edition for Decreto 296. Not consolidated."
+   },
+   {
+    "name": "Poder Judicial – Oficina Judicial Virtual / Buscador de jurisprudencia",
+    "url": "https://www.pjud.cl",
+    "how": "Search Corte Suprema and Cortes de Apelaciones rulings (amparo, protección, reclamación de expulsión) by rol number or keywords; LeyChile also links case law under each norm's 'Jurisprudencia'."
+   },
+   {
+    "name": "Tribunal Constitucional",
+    "url": "https://www.tribunalconstitucional.cl",
+    "how": "Search sentencias by rol number (e.g. 9939-20 on the Migration Act) for constitutional control and inaplicabilidad decisions."
+   },
+   {
+    "name": "Servicio Nacional de Migraciones (SERMIG)",
+    "url": "https://serviciomigraciones.cl/en/immigration-regulations/",
+    "how": "Lists the migration laws, regulations, subcategory decrees and the Política Nacional de Migración, with links to LeyChile texts. Also publishes the INE-SERMIG population estimates."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 30,
+  "searches": 9,
+  "reads": 21,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 291,
+  "out_tokens": 22102,
+  "tokens": {
+   "input": 1228,
+   "output": 22102,
+   "cache_read": 1135909,
+   "cache_write": 91004
+  },
+  "cost_usd": 1.3973
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 3 | Artículo 9 | Artículo 13 | Artículo 15 | Artículo 16 | Artículo 17 | Artículo 19 | Artículo 126 | Artículo 131 | Artículo 10"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 4.- | Artículo 10.- | Artículo 13.- | Artículo 14.- | Artículo 15.- | Artículo 16.- | Artículo 17.- | Artículo 19.- | Versión | Ley 21589 | Ley 21655"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 15.- | Artículo 16.- | Artículo 17.- | Artículo 132 bis | Artículo 9.- | Artículo 13.- | Artículo 19.-"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 13.- | Artículo 15.- | Artículo 16.- | Artículo 17.- | Artículo 19.- | Artículo 9.- | Artículo 10.- | Artículo 132 bis"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 21.- | Artículo 126.- | Artículo 128.- | Artículo 129.- | Artículo 131.- | Artículo 136.- | Artículo 141.- | Artículo 84.- | Artículo 70.-"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 134.- | Artículo 137.- | Artículo 43.- | Artículo 44.- | Artículo 8.- Transitorio | Artículo octavo"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "Art. 5º | Artículo 10 | Art. 14 | Art. 19 | Art. 20"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 5º | tratados internacionales ratificados por Chile | Artículo 21.- | Artículo 54 | 7º.- El derecho a la libertad personal"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+   "find": "Artículo 3.- | Artículo 4.- | Artículo 8.- | Artículo 9.- | Artículo 13.- | Artículo 2.-"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+   "find": "devolución | clandestin | reunificación | Unidad de la familia | Promulgación | Fecha Publicacion"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+   "find": "fechaVersion= | privación de libertad | Artículo 150 | Artículo 6.- | salud | reunificación"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+   "find": "Art. 19. | Art. 20. | nacionalidad | Art. 2°"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+   "find": "Artículo 2º | Artículo 2.- | nacionalidad | Artículo 3º"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+   "find": "extranjeros | avecindamiento"
+  },
+  {
+   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=25059&tipodoc=docto_comision",
+   "find": "21.589 | 21.590 | 21.655 | 21.542"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "cinco días | intérprete | Artículo 33 bis | víctimas de trata"
+  },
+  {
+   "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2023/12/29/poblaci%C3%B3n-extranjera-residente-en-chile-super%C3%B3-los-1-6-millones-de-personas-en-2022-con-un-6-6-de-ellas-en-situaci%C3%B3n-irregular",
+   "find": "Venezuela | Perú | irregular"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+   "find": "Artículo 2 | cinco años | Art. 2"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023156&idVersion=2023-12-31",
+   "find": "fechaVersion | Artículo 36 | frontera | intérprete"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1088253",
+   "find": "inmigrantes | documentos | Artículo único"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1024319",
+   "find": "411 quáter | víctimas | 411 bis"
+  }
+ ],
+ "searches": [
+  "bcn.cl leychile Decreto 296 2022 reglamento ley 21.325 migración idNorma",
+  "leychile texto refundido ley 18.556 sistema de inscripciones electorales extranjeros avecindados cinco años certificado de avecindamiento artículo",
+  "\"Ley 21.589\" \"Ley 21.590\" migración 2023 modifica ley 21.325 expulsión notificación",
+  "Ley 21590 agosto 2023 Ministerio del Interior modifica ley 21.325",
+  "INE SERMIG estimación personas extranjeras residentes en Chile 31 diciembre 2022 1.625.074 Venezuela Perú Colombia",
+  "leychile Decreto 5142 1960 texto refundido disposiciones sobre nacionalización de extranjeros idNorma",
+  "leychile Decreto 837 2011 reglamento ley 20.430 refugiados idNorma; Ley 20507 trata de personas idNorma",
+  "leychile Decreto 67 2015 Ministerio de Salud modifica decreto 110 inmigrantes carentes de recursos atención salud migrantes irregulares",
+  "leychile Ley 20507 tipifica delitos de tráfico de migrantes y trata de personas idNorma 1024"
+ ]
+}

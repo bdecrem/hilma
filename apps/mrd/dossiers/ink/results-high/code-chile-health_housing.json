@@ -1,0 +1,135 @@
+{
+ "name": "code-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "citation": "National law in Chile protects this right for all migrants, including irregular ones. The Constitution of Chile (Constitución Política de la República, 1980) guarantees 'El derecho a la protección de la salud' and 'el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud' in favour of 'todas las personas' (Art. 19, Nº 9). Ley 21.325 (Ley de Migración y Extranjería, 21.325, 2021), amended by Decreto 296 of 2022 in its application (not in this provision), Art. 15 ('Derecho al acceso a la salud') states: 'Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales.' It further requires that all foreigners be subject to the public-health actions of the Sanitary Code (Ley 16.582), as nationals. In practice, regular and in-regular migrants are covered: by Decreto Supremo N°67 (2016) and Circular N°A15, N°4/2016 and N°A15, N°5/2023, irregular or undocumented migrants lacking resources are entitled to FONASA Tramo A access in equal conditions with nationals; minors under 18 and pregnant/postpartum women in irregular status access full public health care; asylum seekers and refugees are covered through the special FONASA/Ministry of Interior mechanism; emergency care cannot be denied for irregular status. Health access is therefore universal in coverage, subject to the administrative requirements set by the health authority, and is not limited to specific visa types.",
+   "sources": [
+    {
+     "instrument": "Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980)",
+     "article": "Art. 19, Nº 9",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=869",
+     "quote": "El derecho a la protección de la salud. El Estado protege el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación del individuo.",
+     "quote_original": "9º.- El derecho a la protección de la salud. El Estado protege el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud y de rehabilitación del individuo."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325, 21.325, 2021)",
+     "article": "Art. 15",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales.",
+     "quote_original": "Artículo 15.- Derecho al acceso a la salud. Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales."
+    }
+   ],
+   "international": "ICCPR (Art. 12, health) and ICESCR (Art. 12, health) — both ratified by Chile in 1972 and directly applicable under Art. 5 of the Constitution (treaties superior to ordinary law); the Constitution's Art. 19 Nº 9 also ensures equality in health access.",
+   "implementation": "Usually",
+   "evidence": "Implementation is in the main honoured but with documented gaps: the Ministry of Health implements Decreto Supremo Nº67 (2016) and Circular A15/Nº5 (3 March 2023), giving irregular/undocumented migrants who lack resources FONASA Tramo A access and all migrants the right to public-health services; asylum seekers/refugees are covered by a special FONASA-Ministry of Interior mechanism, and minors and pregnant/postpartum women have universal access. However, Minsal itself acknowledges that barriers and discrimination persist, particularly against irregular/undocumented people, and the IOM folleto notes implementation is still uneven — e.g., access to private-sector care is excluded (only the public network) and migrants are given guidance to regularize, not as a condition of care. Evidence covers migrants generally (regular and irregular) in Santiago and the north; it is stronger for access to public hospitals and primary care than for private services, which are not promised.",
+   "evidence_sources": [
+    {
+     "title": "Salud del Inmigrante - Ministerio de Salud de Chile",
+     "url": "https://www.minsal.cl/salud-del-inmigrante/",
+     "year": null
+    },
+    {
+     "title": "Folleto IOM - ¿Qué debes saber sobre acceso a la salud?",
+     "url": "https://chile.iom.int/sites/g/files/tmzbdl906/files/documents/2024-08/folletooim-derechosaludeducacion.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Circular N°A15-N°05 de 03-03-2023 (ssbiobio.cl copy)",
+     "url": "https://www.ssbiobio.cl/Archivos/Documentacion/Participacion_ciudadana/Migrantes/Circular%20N%C2%B0A15-N%C2%B005%20de%2003-03-2023.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "Note: Art. 15 conditions access 'conforme a los requisitos que la autoridad de salud establezca' — coverage is equal in principle but implementation relies on health-authority administrative rules (e.g., FONASA Tramo A accreditation). Health access is only in the public network (public centers, emergencies, hospitals); private-health access is not guaranteed. Irregular migrants without resources receive FONASA Tramo A; regular migrants have FONASA/ISAPRE access. The 2024-02-20 consolidated version was identical to the original 2021 text at the 31 Dec 2023 cut-off (the only post-cut-off modification is Ley 21.816 of June 2026). Confidence high on the law; implementation is a judgment call from documented barriers."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right only for permanent residents. Ley 21.325 (Ley de Migración y Extranjería, 21.325, 2021), Art. 18 ('Derecho de acceso a la vivienda propia'): 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales.' Coverage is limited to holders of residencia definitiva; temporary residents, transitory holders, irregular migrants and asylum seekers receive no such guarantee, and the right is subject to the same legal requirements as nationals. This is consistent with administration of the public-housing system: Minvu housing-buy subsidy programs require residencia definitiva, while the housing-rent subsidy requires residencia temporal; foreigners lacking this status are excluded, and the Registro Social de Hogares (RSH) refuses registration to foreigners without a national identity card (RUN), a documented exclusion without legal foundation. Foreigners who hold residencia definitiva are therefore entitled to the same housing-owning rights (including the statutory requirement that they otherwise meet the legal conditions), but access to subsidized housing in practice depends on the residency category and administrative registration, which only some categories can meet. Housing is not a constitutional right in Chile; Art. 18 of Ley 21.325 is the specific source. Adequate/access housing is not otherwise guaranteed to any other migrant group, including irregular migrants.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325, 21.325, 2021)",
+     "article": "Art. 18",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales.",
+     "quote_original": "Artículo 18.- Derecho de acceso a la vivienda propia. Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales."
+    }
+   ],
+   "international": "No treaty directly guarantees housing to migrants in Chile; ICESCR Art. 11 (adequate housing) is ratified and directly applicable but not incorporated as an express housing-right statute for migrants (general ICESCR application).",
+   "implementation": "Rarely",
+   "evidence": "The protection reaches only permanent residents, and documented practice shows persistent exclusion of other groups. Servicio Jesuita a Migrantes (Informe N°3, Feb 2020) found that formal housing access is blocked by administrative requirements tied to migratory situation — migrants in irregular status and single-person households are excluded from state housing subsidies; nearly 30% of Minvu-catalogued campamentos residents were migrants. The INDH (Insiders' migration chapter, data on Minvu 2020-2024 beneficiaries) reports only 6.7% of housing-buy-subsidy beneficiaries were foreigners, rising to 14% for rent subsidies in 2024, with CASEN 2022 showing 38.8% of migrant households spending more than 30% of income on housing and 18.5% in overcrowding vs. 3.3% for other households; RSH exclusion of foreigners without RUN is documented as a first barrier. For permanent residents themselves, access is real but limited by category/registration and the low foreign-beneficiary rates — 'Rarely' fits.",
+   "evidence_sources": [
+    {
+     "title": "Informe N°3: Acceso a la vivienda y condiciones de habitabilidad de la población migrante en Chile (Servicio Jesuita a Migrantes, Feb 2020)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf",
+     "year": 2020
+    },
+    {
+     "title": "INDH - Migración y acceso a derechos económicos y sociales (Informe Anual, 18/12/2025; data 2020-2024 Minvu and CASEN 2022)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Coverage is only residencia definitiva holders; housing-buy subsidies require residencia definitiva and rent-subsidies residencia temporal — irregular/transitory migrants cannot access either, despite being protected by Art. 15 (health) and Art. 17 (education). RSH exclusion of foreigners without RUN (since Mar 2022) blocks even residencia definitiva holders in practice. INDH 2025-report citation is used for its underlying 2020-2022 data; the in-window practice is best documented by the Feb 2020 Servicio Jesuita informe. Confidence medium because housing-program practice for permanent residents specifically is thinner than for irregular migrants. The 2024-02-20 consolidated version of Ley 21.325 matched the 2021 original at the cut-off (only post-cut-off change: Ley 21.816, June 2026)."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 17,
+  "searches": 10,
+  "reads": 7,
+  "out_tokens": 7216,
+  "peak_context": 28705,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 118
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.minsal.cl/salud-del-inmigrante/",
+   "find": null
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf",
+   "find": "acceso a la vivienda | requisitos | residencia"
+  },
+  {
+   "url": "https://www.minsal.cl/salud-del-inmigrante/",
+   "find": "barreras | discriminación | evidencia"
+  },
+  {
+   "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 artículo 15 salud extranjeros \"Artículo 15\" texto",
+  "Ley 21.325 artículo 18 vivienda extranjeros",
+  "Chile salud acceso migrantes irregulares 2022 2023 Seguro Público de Salud",
+  "Chile vivienda propia migrantes residencia definitiva Ley 21.325 vivienda",
+  "Chile vivienda migrantes residencia definitiva FONAPER SERVIU requisitos extranjeros 2022 INDH",
+  "Instituto Nacional de Derechos Humanos INDH migrantes vivienda 2022 informe extranjeros",
+  "INDH \"migración\" informe anual 2022 vivienda derechos económicos sociales acceso",
+  "INDH \"informe anual\" 2022 migrantes informe acceso vivienda chile características",
+  "Circular A15 N°5 marzo 2023 salud migrantes acceso",
+  "Constitución Política Chile artículo 19 número 9 derecho a la salud texto"
+ ]
+}

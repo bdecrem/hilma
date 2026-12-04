@@ -1,0 +1,259 @@
+{
+ "name": "code-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. No national law prohibits officers or agents from using force to stop migrants entering Chile. The closest instrument is the Decree with Force of Law on Safeguarding Border Zone Areas (Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas). It was issued under Constitution art. 32 no. 21 and the 53rd transitory provision, both added by constitutional reform Ley N° 21.542 of 2023. It regulates rather than bans force. When the Armed Forces and police are deployed in border areas (delimited by Decreto N° 78 de 2023 and extended throughout 2023), they may carry out identity checks, searches and detentions, and they must hand over anyone they catch 'entering or leaving the national territory through an unauthorised crossing' (art. 7). Article 10 sets the principles of legality, necessity, proportionality and gradualness, and it allows force 'only when strictly necessary to fulfil the duty' of safeguarding the border zones. Article 11 sets out a graded ladder of rules of force: dissuasive deployment, chemical irritants, non-lethal weapons, riot weapons, warning shots and, as a last resort, firearms. Article 3 requires the forces to respect human rights and bans torture and ill-treatment. Force is therefore a permitted tool of border control, limited by necessity and proportionality. The Constitution's guarantee of physical integrity (art. 19 no. 1) and Ley 21.325's statement that irregular migration is not a crime (art. 9) do not amount to a specific ban on using force to prevent entry. The asylum non-rejection rule in Ley 20.430 deals with refoulement, not with force.",
+   "sources": [
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas (Decree with Force of Law No. 1 of 2023 on Safeguarding Border Zone Areas)",
+     "article": "Art. 10(b)",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+     "quote": "In safeguarding the border zone areas, force may be used only when strictly necessary to fulfil the duty",
+     "quote_original": "Áreas de zonas fronterizas se puede utilizar la fuerza solo cuando sea estrictamente necesaria"
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas (Decree with Force of Law No. 1 of 2023 on Safeguarding Border Zone Areas)",
+     "article": "Art. 7",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+     "quote": "[Forces that catch] a person entering or leaving the national territory through an unauthorised crossing",
+     "quote_original": "a una persona ingresando o egresando del territorio nacional por un paso no habilitado"
+    }
+   ],
+   "international": "Chile is party to the ICCPR, the American Convention on Human Rights and the Convention against Torture, all binding through Constitution art. 5(2). Article 3 of DFL 1/2023 refers to them, but none of them contains a specific ban on using force to prevent entry.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is the lowest option, so implementation does not apply. For context, the Armed Forces were deployed from February 2023 to monitor and detain people crossing the northern border irregularly, and the deployment was extended through the year (Human Rights Watch, World Report 2024). In November 2023 three soldiers were arrested for allegedly assaulting and robbing a Bolivian man who was crossing at Colchane (BioBioChile).",
+   "evidence_sources": [
+    {
+     "title": "World Report 2024: Chile",
+     "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+     "year": 2024
+    },
+    {
+     "title": "3 militares detenidos por presunto asalto a migrante irregular que cruzaba la frontera de Chile (BioBioChile)",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2023/11/23/3-militares-detenidos-por-presunto-asalto-a-migrante-irregular-que-cruzaba-la-frontera-de-chile.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "Coded from the statutory texts. DFL 1/2023 was read in its Diario Oficial original (20 Feb 2023). It applies while a border deployment decree under Constitution art. 32 no. 21 is in force, which was the case throughout 2023 (Decreto 78/2023 and its extensions). The general Carabineros and PDI use-of-force protocols were not read. They are not known to contain a border-specific ban."
+  },
+  "q11": {
+   "question_id": 11,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Decree with Force of Law on Safeguarding Border Zone Areas (Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública), articles 3, 10 and 11. This decree has force of law and was adopted under Constitution art. 32 no. 21 and the 53rd transitory provision, both added by Ley N° 21.542. It governs the Armed Forces and the police deployed to safeguard border areas, whose task is to help with migration control. Article 11, Rule No. 8, allows firearms only 'as a last resort, when the preceding measures prove insufficient, and only in the case of confrontation with persons who use or are about to use firearms or other lethal weapons, or otherwise endanger the lives of other persons', and only where the person cannot be stopped by less extreme means. It adds that firearms must be avoided especially when minors are present. Warning shots must not be aimed at people (Rule 7), and every use of force must be reported (Rule 9). Article 10 subjects all force to legality, necessity, proportionality and gradualness. Article 3 requires respect for human rights. Constitution art. 32 no. 21, as amended by Ley 21.542, states that a deployment does not suspend or restrict constitutional or treaty rights. Lethal force is therefore lawful only against a threat to life, and an unauthorised crossing on its own can never justify it. Limits: the rule covers forces acting under DFL 1 in the border areas delimited by deployment decrees (Decreto 78/2023, extended throughout 2023). Article 10(h) preserves self-defence and the justification of acting in the performance of duty. Police acting outside the deployment are governed by general use-of-force protocols.",
+   "sources": [
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas (Decree with Force of Law No. 1 of 2023 on Safeguarding Border Zone Areas)",
+     "article": "Art. 11, Rule No. 8",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+     "quote": "Use firearms as a last resort, when the preceding measures prove insufficient",
+     "quote_original": "Usar armas de fuego como último recurso, cuando las medidas anteriormente"
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas (Decree with Force of Law No. 1 of 2023 on Safeguarding Border Zone Areas)",
+     "article": "Art. 11, Rule No. 8",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+     "quote": "[only against persons who use] or are about to use firearms or other lethal weapons, or otherwise endanger [the lives of others]",
+     "quote_original": "o se apresten a utilizar armas de fuego u otras armas letales, o pongan en peligro, de algún otro"
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas (Decree with Force of Law No. 1 of 2023 on Safeguarding Border Zone Areas)",
+     "article": "Art. 3",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+     "quote": "[The Forces] must respect and protect human rights and fundamental freedoms",
+     "quote_original": "en el artículo 1º, deberán respetar y proteger los derechos humanos y las libertades"
+    },
+    {
+     "instrument": "Ley N° 21.542, reforma constitucional que permite la protección de infraestructura crítica por parte de las Fuerzas Armadas (Constitutional Reform Act No. 21.542), inserting Constitution art. 32 no. 21",
+     "article": "Art. 1 (Constitution art. 32 no. 21)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1188583",
+     "quote": "The exercise of this power shall not entail the suspension, restriction or limitation of the rights and guarantees enshrined in this Constitution",
+     "quote_original": "El ejercicio de esta atribución no implicará la suspensión, restricción o limitación de los derechos y garantías consagrados en esta Constitución"
+    }
+   ],
+   "international": "Chile is party to the ICCPR (art. 6) and the American Convention on Human Rights (art. 4), both binding through Constitution art. 5(2). Rule No. 8 of DFL 1/2023 follows the UN Basic Principles on the Use of Force and Firearms standard that firearms may be used only against a threat to life.",
+   "implementation": "Usually",
+   "evidence": "Human Rights Watch's World Report 2024 records that from February 2023 the armed forces were put in charge of monitoring and detaining people crossing the northern border irregularly, and that 13,256 people were detained from January to July. It reports no killings or shootings of migrants by border forces. The National Preventive Mechanism against Torture's 2023 observation mission to the north mainly raised concerns about custody conditions and the under-identification of trafficking victims, not lethal force at the border. Abuse did occur: in November 2023 three soldiers at Colchane were arrested and prosecuted for allegedly beating and robbing a Bolivian man crossing irregularly (BioBioChile). That was non-lethal force, and it was referred to the criminal justice system. HRW also criticises the 2023 law creating a presumption of self-defence for police as weakening accountability. No documented use of lethal force to prevent entry was found for 2019-2023, so the rating is 'Usually' rather than 'Effectively Always', given the abuse incident and the thin monitoring.",
+   "evidence_sources": [
+    {
+     "title": "World Report 2024: Chile",
+     "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+     "year": 2024
+    },
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, custodia y cuidado (Comité para la Prevención de la Tortura / MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "3 militares detenidos por presunto asalto a migrante irregular que cruzaba la frontera de Chile (BioBioChile)",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2023/11/23/3-militares-detenidos-por-presunto-asalto-a-migrante-irregular-que-cruzaba-la-frontera-de-chile.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The 'Yes' follows the MRD's Peru and Colombia examples, where a use-of-force law limiting firearms to threats to life was coded as a prohibition on lethal force to prevent entry. There is no express statutory phrase saying 'lethal force may not be used to prevent entry'. DFL 1/2023 is temporary: it governs while a border deployment decree is in force (Decreto 78/2023 and its extensions covered all of 2023). It binds the Armed Forces and the police acting under the deployment in the delimited areas. The general Carabineros and PDI protocols, and Ley 21.560 (2023, presumption of police self-defence), were not read. The implementation rating rests largely on the absence of reported incidents, not on positive monitoring data."
+  },
+  "q13": {
+   "question_id": 13,
+   "answer": "No, government may punish trafficked or smuggled migrants",
+   "citation": "No protection of this right in Chile. No national law exempts trafficked or smuggled migrants from criminal prosecution for offences committed as a result of their trafficking or smuggling. The Penal Code (Código Penal), arts. 411 bis to 411 octies (inserted by Ley N° 20.507 of 2011), punishes the smuggler, defined as 'whoever, for profit, facilitates or promotes the illegal entry into the country' of a non-national (art. 411 bis). It also punishes the trafficker (art. 411 quáter). It contains no non-punishment clause for victims. The only leniency it offers is a sentence reduction of up to two degrees for an accused person who gives 'effective cooperation' (art. 411 sexies). Smuggled migrants are protected indirectly: the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), art. 9, states that 'irregular migration is not a crime', so the irregular entry itself is not prosecuted. That does not cover other offences, such as the use of false documents. For trafficking victims, Ley 21.325 art. 71 gives foreign victims of the art. 411 quáter offence a right to apply for temporary residence of at least 12 months and bars their repatriation where their safety is at risk. Article 13 promises 'special treatment' and a possible visa for trafficked and smuggled women. Article 7 says the State will seek the regularisation of trafficking victims. These are migration-status protections, not an exemption from criminal liability. Victims can rely only on general criminal-law defences.",
+   "sources": [
+    {
+     "instrument": "Código Penal (Penal Code), as amended by Ley N° 20.507",
+     "article": "Art. 411 bis",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "Whoever, for profit, facilitates or promotes the illegal entry into the country of a person who is not a national or resident shall be punished",
+     "quote_original": "El que con ánimo de lucro facilite o promueva la entrada ilegal al país de una persona que no sea nacional o residente, será castigado"
+    },
+    {
+     "instrument": "Código Penal (Penal Code), as amended by Ley N° 20.507",
+     "article": "Art. 411 sexies",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "The court may reduce the penalty by two degrees for an accused who provides effective cooperation",
+     "quote_original": "El tribunal podrá reducir la pena en dos grados al imputado o acusado que prestare cooperación eficaz"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 9",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Non-criminalisation. Irregular migration is not a crime.",
+     "quote_original": "irregular no es constitutiva de delito"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 71",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Victims of trafficking ... shall have the right to submit an application for authorisation of temporary residence for at least twelve months",
+     "quote_original": "tendrán derecho a presentar una solicitud de"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 13",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "[women victims of trafficking or] subject to migrant smuggling shall receive special treatment by the State",
+     "quote_original": "de migrantes, tendrán un trato especial por el Estado"
+    }
+   ],
+   "international": "Chile ratified the Palermo Trafficking Protocol and the Smuggling of Migrants Protocol in 2004. The Smuggling Protocol (art. 5) requires that migrants not be liable to prosecution for having been smuggled. Chile implemented the Protocols through Ley 20.507 (Penal Code arts. 411 bis-octies) and Ley 21.325, but no statute adopts a non-punishment clause.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is the lowest option, so implementation does not apply. For context, the 2023 US Trafficking in Persons Report notes that Chilean law bars deporting identified trafficking victims and that Chile issued 13 victim visas in 2022, but it recommends more active screening for victims among vulnerable migrant groups. The 2023 National Preventive Mechanism mission to northern Chile reported very few trafficking victims registered by the police, despite civil-society reports of rising cases. It warned of under-registration, and it described a prosecutorial guideline (the 'criterio Valencia') to seek pre-trial detention of detained migrants without identification.",
+   "evidence_sources": [
+    {
+     "title": "2023 Trafficking in Persons Report: Chile (US Department of State)",
+     "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/chile",
+     "year": 2023
+    },
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, custodia y cuidado (Comité para la Prevención de la Tortura / MNPT)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "Coded 'No' because the indicator requires an exemption for both trafficked and smuggled migrants (as in the MRD's Argentina example), and Chile has no express non-punishment provision for either group. Smuggled migrants benefit in part from Ley 21.325 art. 9, which decriminalises irregular entry, and from the fact that art. 411 bis criminalises only the smuggler. A reviewer could treat this as partial protection, but it does not reach related offences, and trafficking victims have no exemption. The 2023 text of Penal Code arts. 411 bis-octies was checked (version 2023-12-31). Ley 21.325 was read in the 22-Sep-2023 version."
+  }
+ },
+ "meta": {
+  "turns": 27,
+  "calls": 25,
+  "searches": 8,
+  "reads": 17,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 180,
+  "out_tokens": 16374,
+  "tokens": {
+   "input": 1240,
+   "output": 16374,
+   "cache_read": 1119532,
+   "cache_write": 82693
+  },
+  "cost_usd": 1.2128
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 9 | víctimas de trata | tráfico de migrantes | Artículo 131 | fuerza | no serán sancionad"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1188583",
+   "find": "zonas fronterizas | uso de la fuerza | reglas"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1189669",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1189669",
+   "find": "uso de la fuerza | armas de fuego | legítima defensa | letal"
+  },
+  {
+   "url": "https://aldiachile.microjuris.com/2023/02/21/decreto-con-fuerza-de-ley-no-1-dicta-normas-para-el-resguardo-de-las-areas-de-zonas-fronterizas/",
+   "find": "fuerza | armas | letal | defensa"
+  },
+  {
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F37831%2F1%2FInforme_BCN_FF.AA._y_resguardo_de_areas_de_zonas_fronterizas.pdf",
+   "find": "idNorma | Regla | uso de la fuerza | bcn.cl/leychile"
+  },
+  {
+   "url": "https://vlex.cl/vid/decreto-fuerza-ley-numero-923746093",
+   "find": "Regla Nº 8 | Artículo 3 | Artículo 4 | uso de la fuerza | paso no habilitado"
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+   "find": "Regla Nº 8 | Principio de necesidad | Principio de proporcionalidad | uso de la fuerza | paso no habilitado"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/chile",
+   "find": "penaliz | unlawful acts | immigration violations | deport | smuggl"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/chile",
+   "find": "inappropriately | penalized | screen | as a direct result"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+   "find": "Art. 411 bis | Art. 411 quáter | Art. 411 octies | no será punible | víctima de trata"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+   "find": "Por entrada ilegal | ART. 411 quinquies | ART. 411 sexies | ART. 411 septies | ART. 411 octies"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "uso de la fuerza | militares | armas | reconducción | Fuerzas Armadas | violencia"
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2023/11/23/3-militares-detenidos-por-presunto-asalto-a-migrante-irregular-que-cruzaba-la-frontera-de-chile.shtml",
+   "find": null
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+   "find": "northern border | armed forces | Peru | migrants"
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/chile",
+   "find": "Migrants’ and Asylum Seekers’ Rights | patrol | Bolivia | expel"
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+   "find": "Artículo 11 | Artículo 3º | Artículo 6º | Regla Nº 1"
+  }
+ ],
+ "searches": [
+  "decreto reglas del uso de la fuerza Fuerzas Armadas frontera 2023 Ley 21.542 infraestructura crítica zonas fronterizas",
+  "decreto con fuerza de ley N° 1 de 2023 Ministerio del Interior resguardo de las áreas de zonas fronterizas reglas del uso de la fuerza leychile",
+  "\"DFL 1\" 2023 \"resguardo de las áreas de zonas fronterizas\" bcn.cl leychile navegar idNorma",
+  "\"Decreto con Fuerza de Ley 1\" \"20-FEB-2023\" MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA zonas fronterizas",
+  "2023 Trafficking in Persons Report Chile victims penalized unlawful acts traffickers compelled non-punishment",
+  "INDH Colchane frontera norte militares migrantes uso de la fuerza 2023 informe derechos humanos despliegue",
+  "militares disparos migrantes paso no habilitado Colchane 2023 herido frontera Chile",
+  "Human Rights Watch World Report 2024 Chile migrants border military deployment Colchane expulsions"
+ ]
+}

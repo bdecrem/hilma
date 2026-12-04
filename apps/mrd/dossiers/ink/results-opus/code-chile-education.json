@@ -1,0 +1,204 @@
+{
+ "name": "code-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer": "Yes (including irregular migrants)",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Article 17, read with the Political Constitution of the Republic (Constitución Política de la República, Decreto 100 de 2005), Article 19 No. 10. Article 17 of Ley 21.325 provides that \"the State shall guarantee access to pre-school, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals\". It adds that this right \"may not be denied or limited because of their irregular migration status or that of either parent, or of the person who has care of the child\". The 24-month residence requirement that Article 16 sets for tax-funded cash benefits does not apply to grants and bonuses for basic- and secondary-school students. Article 19 No. 10 of the Constitution, which protects 'todas las personas', makes basic and secondary education compulsory. It obliges the State to finance \"a single free system\" to ensure access for \"the whole population\". Article 3 of Ley 21.325 also obliges the State to protect and respect foreigners' human rights \"regardless of their migration status\". The protection therefore reaches all migrant children equally with nationals, whether they are regular or irregular, asylum-seeking or refugee. Children without a national identity number (RUN) are enrolled through the Ministry of Education's Provisional School Identifier (Identificador Provisorio Escolar, IPE). This is an administrative tool, not a statutory one. Some benefits tied to the Social Household Registry (Registro Social de Hogares), such as the preferential school subsidy and meal grants, are not available to IPE students whose parents are irregular. The guarantee of free schooling on equal terms applies to everyone. Chile is also bound by the CRC (Article 28) and the ICRMW (Article 30) through Constitution Article 5(2).",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act), version in force 22-09-2023",
+     "article": "Article 17",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall guarantee access to pre-school, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals. This right may not be denied or limited because of their irregular migration status or that of either parent",
+     "quote_original": "El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Article 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall protect and respect the human rights of foreign persons who are in Chile, regardless of their migration status",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic)",
+     "article": "Article 19 No. 10",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "[basic and secondary education are compulsory,] the State being obliged to finance a single free system for that purpose, designed to ensure access to them for the whole population",
+     "quote_original": "debiendo el Estado financiar un sistema único gratuito con tal objeto, destinado a asegurar el acceso a"
+    }
+   ],
+   "international": "Chile has ratified the CRC (Article 28) and the ICRMW (Article 30, which covers children of migrant workers regardless of status). Both bind state organs through Constitution Article 5(2), and Ley 21.325 Article 11 requires the migration law to be interpreted consistently with them.",
+   "implementation": "Usually",
+   "evidence": "Undocumented children are in fact enrolled on a large scale. According to Mineduc figures reported by BioBioChile (March 2023), there were 116,142 foreign pupils with a RUN in 2022, plus 124,444 more enrolled with an IPE because they did not yet have a RUN. The documented gaps are of three kinds. First, school places are scarce in the northern regions (Antofagasta, Tarapacá, Alto Hospicio), where municipal authorities reported no vacancies for some grades in 2023. Second, a 2021 study by Inmigrantes de Chile and Colectivo Sin Fronteras on children with irregular status (summarised in an R4V/ReliefWeb situation report) found 28% not enrolled, mainly because no vacancies could be found. Third, UNICEF Chile (2024, reviewing 2020-2023 data) reports that IPE students whose families are irregular cannot reach benefits linked to the Social Household Registry (SEP subsidy, JUNAEB meal grants), and that documentation and recognition of previous studies remain barriers. The law is honoured in the main, but there are known access and equal-treatment gaps.",
+   "evidence_sources": [
+    {
+     "title": "Aumento de población migrante provoca colapso en matrículas escolares de la Macrozona Norte (BioBioChile)",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2023/03/20/aumento-de-poblacion-migrante-provoca-colapso-en-matriculas-escolares-de-la-macrozona-norte.shtml",
+     "year": 2023
+    },
+    {
+     "title": "UNICEF Chile, Educación y Derechos del Niño Nº 4: Derecho a la educación de la niñez y adolescencia en contextos de movilidad humana",
+     "url": "https://www.unicef.org/chile/media/10071/file/Educacio%CC%81n%20y%20derechos%20N%C2%BA4_WEB.pdf.pdf",
+     "year": 2024
+    },
+    {
+     "title": "R4V/ReliefWeb, Chile: Situation Report - August 2021 (citing Inmigrantes de Chile and Colectivo Sin Fronteras study on migrant children with irregular status)",
+     "url": "https://reliefweb.int/report/chile/chile-situation-report-august-2021",
+     "year": 2021
+    }
+   ],
+   "confidence": "high",
+   "notes": "Coded on statute and Constitution. No court decision relied on. The IPE mechanism is administrative practice (Mineduc), not law. The answer rests on Ley 21.325 Article 17, which expressly covers irregular children. The UNICEF report was published in June 2024 but describes 2018-2023 conditions."
+  },
+  "q127": {
+   "question_id": 127,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right only in part, in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Article 17(2), and the Higher Education Act (Ley N° 21.091, sobre Educación Superior), Article 103(a). Article 17(2) of Ley 21.325 provides that \"foreigners may access higher education institutions on equal terms with nationals\". It adds that they \"may opt for free university tuition\" in accordance with Article 103(a) of Ley 21.091 and the other legal requirements. Article 103(a) of Ley 21.091, however, limits free tuition (gratuidad) in state-funded institutions to students who are \"Chilean, foreigners with definitive residence, or foreigners with residence\" who \"completed secondary education in Chile\". Admission is formally open to foreigners. Access to public higher education commensurate with citizens, meaning on the same free terms, is therefore available only to definitive residents and to residents who finished school in Chile. It is not available to temporary residents educated abroad, holders of transitory stay permits, or irregular migrants. The statutory guarantee in Article 17(1) covering basic and secondary education regardless of status is limited to minors. No statute guarantees adult basic or secondary education (youth and adult education, EPJA), or vocational training, to migrants on equal terms. Constitution Article 19 No. 10 makes basic and secondary education free, with the secondary system extending to age 21. The Ministry of Education's practice of issuing a provisional identifier (IPE) to adults without a RUN so they can enrol in adult education or validate studies is administrative, not statutory. Article 3 of Ley 21.325 commits the State to respect foreigners' rights regardless of status. That general clause does not create a specific equal entitlement. Because the right to equal, free access depends on residence status, Chile meets the partial standard.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act), version in force 22-09-2023",
+     "article": "Article 17, second paragraph",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Foreigners may access higher education institutions on equal terms with nationals. They may also opt for free university tuition, in accordance with letter a) of article 103 of Law No. 21.091",
+     "quote_original": "Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales. Asimismo, podrán optar a la gratuidad universitaria, conforme a lo dispuesto en la letra a) del artículo 103 de la ley Nº 21.091"
+    },
+    {
+     "instrument": "Ley N° 21.091, sobre Educación Superior (Higher Education Act), version in force 31-12-2023",
+     "article": "Article 103(a)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+     "quote": "Be Chilean, a foreigner with definitive permanence, or a foreigner with residence, and in the latter case, have completed full secondary education in Chile.",
+     "quote_original": "Ser chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Article 17, first paragraph (scope limited to minors)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall guarantee access to pre-school, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals.",
+     "quote_original": "El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales."
+    }
+   ],
+   "international": "Chile is bound through Constitution Article 5(2) by ICESCR Article 13(2)(c)-(e) and ICRMW Articles 30 and 43(1)(a)-(c). ICRMW Article 43 guarantees equal access to vocational and higher education only to migrant workers in a regular situation.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "UNICEF Chile (2024, citing Servicio Jesuita a Migrantes 2023) reports that foreigners were only 2.7% of higher-education enrolment in 2022, well below their share of the population. The barriers it names are the requirement of a national identity card (the IPE is not accepted for higher education), limited scholarships, and economic pressure to work. It also identifies slow recognition of foreign degrees as a critical bottleneck. The identity-card barrier mainly affects irregular migrants and those awaiting documents, who fall outside the coded protection. For regular residents, enrolment is open, but the free-tuition and scholarship limits fall on temporary residents educated abroad. Ministry of Education adult-education (EPJA) materials show that adults without a RUN can enrol in adult schooling and study validation through an IPE. No systematic evaluation of adult education or vocational training for migrants for 2019-2023 was found.",
+   "evidence_sources": [
+    {
+     "title": "UNICEF Chile, Educación y Derechos del Niño Nº 4: Derecho a la educación de la niñez y adolescencia en contextos de movilidad humana",
+     "url": "https://www.unicef.org/chile/media/10071/file/Educacio%CC%81n%20y%20derechos%20N%C2%BA4_WEB.pdf.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Mineduc EPJA: ¿Cómo me puedo inscribir si soy extranjero y no tengo RUN chileno? (search snippet only; page not loaded)",
+     "url": "https://epja.mineduc.cl/como-me-puedo-inscribir-si-soy-extranjero-y-no-tengo-run-chileno/",
+     "year": null
+    }
+   ],
+   "confidence": "low",
+   "notes": "The legal answer is read from the statutes, with high confidence on the law. Implementation is rated low because the practice evidence is thin and mostly about higher education. Nothing specific was found on SENCE vocational training or EPJA outcomes for migrants. The 'Yes for certain statuses' option is chosen even though Article 17(2) opens admission to all 'extranjeros'. Equal terms with citizens (free tuition) depend on definitive residence, or on residence plus Chilean secondary schooling. In practice a cédula (and therefore regular status) is needed to enrol. Vocational training (Ley 19.518, SENCE) was not read. Ley 21.091 still says 'permanencia definitiva', the pre-2021 term for definitive residence."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 26,
+  "searches": 8,
+  "reads": 18,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 645,
+  "out_tokens": 11852,
+  "tokens": {
+   "input": 1237,
+   "output": 11852,
+   "cache_read": 748314,
+   "cache_write": 55830
+  },
+  "cost_usd": 0.8333
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 17 | educación | Artículo 3"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1111237&idVersion=2023-12-31",
+   "find": "Artículo 103 | residencia definitiva"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+   "find": "Artículo 103 | residencia definitiva | extranjero"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+   "find": "Artículo 103.- | residente | nacionalidad chilena"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+   "find": "permanencia definitiva"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "La educación básica y la educación media son obligatorias | gratuito"
+  },
+  {
+   "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf",
+   "find": "barreras | matrícula | IPE | adultos | cupos"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/13401/file/Nota%20Tecnica%20Refugiados%20y%20Migrantes.pdf.pdf",
+   "find": "subvención | fuera de la escuela | barreras | IPE | cupos"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/10071/file/Educacio%CC%81n%20y%20derechos%20N%C2%BA4_WEB.pdf.pdf",
+   "find": "IPE | barreras | cupos | fuera del sistema | adultos | 2022"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/10071/file/Educacio%CC%81n%20y%20derechos%20N%C2%BA4_WEB.pdf.pdf",
+   "find": "Comité de Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares ( | CMW/C/CHL | Santiago, | ISBN"
+  },
+  {
+   "url": "https://migrantes.mineduc.cl/wp-content/uploads/sites/88/2020/05/IDENTIFICADOR-PROVISORIO-ESCOLAR.pdf",
+   "find": "adultos | educación superior | Ordinario | gratuita"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/10071/file/Educacio%CC%81n%20y%20derechos%20N%C2%BA4_WEB.pdf.pdf",
+   "find": "Observaciones finales del Comité de Protección | 2021 | matrícula de estudiantes extranjeros"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/CHL/CO/2",
+   "find": "education | Education | school"
+  },
+  {
+   "url": "https://uhri.ohchr.org/en/document/752db5b4-90d4-4c53-aaea-9709abaa3ee7",
+   "find": "education | school"
+  },
+  {
+   "url": "https://reliefweb.int/report/chile/chile-situation-report-august-2021",
+   "find": "education | enrolled | schools"
+  },
+  {
+   "url": "https://migrantes.mineduc.cl/wp-content/uploads/sites/88/2022/11/Escolaridad-y-flujos-migratorios_Una-oportunidad-para-la-educacio%CC%81n-Inclusiva_DEG.pdf",
+   "find": "personas adultas | IPE | matrícula | barreras"
+  },
+  {
+   "url": "https://epja.mineduc.cl/como-me-puedo-inscribir-si-soy-extranjero-y-no-tengo-run-chileno/",
+   "find": "IPE | extranjero"
+  },
+  {
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2023/03/20/aumento-de-poblacion-migrante-provoca-colapso-en-matriculas-escolares-de-la-macrozona-norte.shtml",
+   "find": "migrante | cupos | sin matrícula | estudiantes"
+  }
+ ],
+ "searches": [
+  "Ley 21.091 artículo 103 gratuidad \"extranjeros con residencia definitiva\" \"enseñanza media completa cursada en Chile\"",
+  "leychile Ley 21.091 sobre Educación Superior idNorma",
+  "\"artículo 103\" ley 21.091 gratuidad requisitos \"extranjero\" \"residencia\" estudiantes migrantes",
+  "educación de adultos migrantes Chile identificador provisorio escolar IPE educación de personas jóvenes y adultas extranjeros sin RUN",
+  "estudiantes extranjeros matrícula 2023 Mineduc barreras acceso escuela migrantes cupos Defensoría de la Niñez informe",
+  "CMW/C/CHL/CO/2 concluding observations Chile 2021 education migrant children irregular enrolment",
+  "migrantes educación de personas jóvenes y adultas EPJA Chile extranjeros sin RUN matrícula validación de estudios 2022 2023 barreras",
+  "2023 niños migrantes sin matrícula falta de cupos Tarapacá Antofagasta estudiantes extranjeros lista de espera colegios"
+ ]
+}

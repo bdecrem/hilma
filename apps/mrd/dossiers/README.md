@@ -130,14 +130,19 @@ tool goes through `history.py --read`. Two runs can go side by side: the LOG row
 
 Can Inkling 2 Mini on the Mac Studio do some of this work? `ink/` holds the test and `ink/REPORT.md` the
 result: Chile and Argentina coded from scratch and graded against the MRD's hand coding (the answer the
-same for 100 of 125 indicators, 94% of quotes found on a page it read, the implementation rating not
-usable), and the source check of Costa Rica against Sonnet's (the same verdict for 58 of 64 answers).
+same for 100 of 125 indicators, 94% of quotes found on a page it read, the implementation rating
+the same for no model, Opus included), and the source check of Costa Rica against Sonnet's (the same
+verdict for 58 of 64 answers). `ink/COMPARE.md` is Chile three ways: Inkmini alone 48 of 64, Opus alone
+50 of 64 for $19.55, Opus deciding from Inkmini's passages with no web 50 of 64 for $4.96
+(`cc/ink-opus.mjs`; a packet is the page text a script cuts around each of Inkmini's quotes).
 Nothing is ingested or written to a table.
 
 ```bash
 python3 ink/ink.py code chile [--only labor_a] [--effort high --tag high] [--redo]   # needs the tunnel to the Studio, see ink.py
 python3 ink/ink.py sources costa_rica
-python3 ink/grade.py [--tag high]        # REPORT.md and REPORT.csv
+python3 ink/grade.py [--tag high|opus|packet]        # REPORT[-tag].md and .csv
+node cc/ink-opus.mjs chile --mode scratch --tag opus     # Opus alone, same brief and tools; --mode packet --tag packet: from Inkmini's passages
+python3 ink/compare.py                   # COMPARE.md
 ```
 
 ## What the data taught us

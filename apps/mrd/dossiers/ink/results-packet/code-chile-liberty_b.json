@@ -1,0 +1,142 @@
+{
+ "name": "code-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 21 lets anyone 'arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes' go to court, which may order immediate release or 'que se reparen los defectos legales'. Its third paragraph extends the remedy to 'cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual', which reaches unlawful conditions. Art. 134 of Ley 21.325 sets a 48-hour maximum and fixed conditions for detention for expulsion, so detention that runs longer or breaks those conditions becomes unlawful and can be challenged through amparo. Art. 141 adds a suspensive court appeal against the expulsion itself.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Articles 19 N°7 and 21, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 134 and 141. Under Article 19 N°7(b), 'no one may be deprived of personal liberty nor have it restricted except in the cases and in the manner determined by the Constitution and the laws.' Article 21 (amparo/habeas corpus) allows 'every individual who is arrested, detained or imprisoned in breach of the Constitution or the laws' to apply, personally or through anyone on their behalf, to the court. The court may have the person brought before it and 'shall decree their immediate release or have the legal defects repaired.' The same remedy covers anyone who 'unlawfully suffers any other deprivation, disturbance or threat to their right to personal liberty and individual security.' This reaches the legality of detention and unlawful conditions. Under Article 134 of Ley 21.325, a person may be detained to carry out an expulsion only once the order is final, 'for a maximum period of forty-eight hours.' The detention must take place at home or in specially equipped police premises, kept separate from other detainees and meeting health, hygiene and habitability standards. No child may be detained. Detention beyond 48 hours or in breach of these conditions is unlawful and can be challenged through amparo. Article 141 adds a court appeal against the expulsion order before the Court of Appeals, filed within ten days, which suspends enforcement, with free legal aid 'on equal terms with nationals'. Amparo is open to every person, including irregular migrants.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence for 2019-2023: the 2023 Corte Suprema amparo ruling (E2) itself, Defensoría de la Niñez and INDH reports on the 2021 expulsion operations and the amparos filed against them, and any court ruling applying amparo to the conditions of migration detention.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 21 (recurso de amparo/habeas corpus)",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "Any person who is arrested, detained or imprisoned in violation of the Constitution or the law may apply, personally or through any other person on his behalf, to the court designated by law, so that it orders compliance with legal formalities and adopts immediately the measures it deems necessary to restore the rule of law and ensure the affected person is duly protected.",
+     "quote_original": "Todo individuo que se hallare arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes, podrá ocurrir por sí, o por cualquiera a su nombre, a la magistratura que señale la ley, a fin de que ésta ordene se guarden las formalidades legales"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 N°7 (b)",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "No one may be deprived of his personal liberty or have it restricted except in the cases and in the manner determined by the Constitution and the laws.",
+     "quote_original": "Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 141 (recurso judicial)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The person affected by an expulsion measure may, by himself or on behalf of any other person, appeal before the Appeals Court at the applicant's address, within ten calendar days from notification of the resolution.",
+     "quote_original": "El afectado por una medida de expulsión podrá reclamar por sí o por cualquier persona en su nombre, ante la Corte de Apelaciones del domicilio del reclamante, dentro del plazo de diez días corridos"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 134 (ejecución de la medida de expulsión)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "In any case, the affected person may be deprived of liberty only to make the expulsion effective, for a maximum of forty-eight hours.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas"
+    }
+   ],
+   "citation": "Constitution Art. 21 lets anyone 'arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes' go to court, which may order immediate release or 'que se reparen los defectos legales'. Its third paragraph extends the remedy to 'cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual', which reaches unlawful conditions. Art. 134 of Ley 21.325 sets a 48-hour maximum and fixed conditions for detention for expulsion, so detention that runs longer or breaks those conditions becomes unlawful and can be challenged through amparo. Art. 141 adds a suspensive court appeal against the expulsion itself.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Articles 19 N°7 and 21, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 134 and 141. Under Article 19 N°7(b), 'no one may be deprived of personal liberty nor have it restricted except in the cases and in the manner determined by the Constitution and the laws.' Article 21 (amparo/habeas corpus) allows 'every individual who is arrested, detained or imprisoned in breach of the Constitution or the laws' to apply, personally or through anyone on their behalf, to the court. The court may have the person brought before it and 'shall decree their immediate release or have the legal defects repaired.' The same remedy covers anyone who 'unlawfully suffers any other deprivation, disturbance or threat to their right to personal liberty and individual security.' This reaches the legality of detention and unlawful conditions. Under Article 134 of Ley 21.325, a person may be detained to carry out an expulsion only once the order is final, 'for a maximum period of forty-eight hours.' The detention must take place at home or in specially equipped police premises, kept separate from other detainees and meeting health, hygiene and habitability standards. No child may be detained. Detention beyond 48 hours or in breach of these conditions is unlawful and can be challenged through amparo. Article 141 adds a court appeal against the expulsion order before the Court of Appeals, filed within ten days, which suspends enforcement, with free legal aid 'on equal terms with nationals'. Amparo is open to every person, including irregular migrants."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "Ley 21.325 Art. 130 bans collective expulsions, 'debiéndose analizar y decidir cada caso en forma individual'. Art. 126 requires a 'resolución fundada' for each expulsion. Under Art. 134, detention ('se podrá someter al afectado a restricciones y privaciones de libertad') is discretionary and only possible once that individual expulsion order is final. Following the MRD's own Argentina coding, this counts as an individualized determination, but no provision requires a separate, reasoned finding that detention itself is necessary.\n\nCitation: National law in Chile protects this right in the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 126, 130 and 134. Article 130 provides that 'foreigners and their family members may not be subject to collective expulsion measures, each case having to be analysed and decided individually.' Article 126 provides that expulsion 'may be decreed by a reasoned resolution of the competent administrative authority, or by the court with criminal jurisdiction.' Under Article 134, detention depends on that individual decision: only 'once the resolution ordering the expulsion is final and enforceable' may the person concerned be subjected to 'restrictions and deprivations of liberty.' The power is optional ('podrá'), so it is exercised case by case. Detention is limited to 48 hours and 'in no case shall this measure be applied to children or adolescents.' The Political Constitution (Constitución Política de la República), Article 19 N°7(c), also requires that no one be arrested or detained except 'by order of a public official expressly empowered by law' and served in legal form. The individual assessment the law requires attaches to the expulsion decision. No provision demands a separate reasoned finding that detention itself is necessary or proportionate in the individual case. The protection covers all foreigners subject to expulsion, including irregular migrants and holders of transitory permits.",
+   "relied_on": [
+    "L1",
+    "L3",
+    "L4"
+   ],
+   "packet": "thin",
+   "missing": "Ley 21.325 Art. 132 as in force on 31 Dec 2023 (the 'resolución fundada' quote was not verified). For practice: the Cámara de Diputados and SciELO expulsion studies (E1, E2), and INDH, Defensoría or Corte Suprema findings on the 2021-2023 group expulsion flights and whether individual assessment was carried out.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 130 (prohibición de expulsiones colectivas)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreigners and their families may not be the object of collective expulsion measures; each case must be analyzed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 134 (ejecución de la medida de expulsión)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Only after the order of expulsion becomes firm and executory may the affected person be subjected to restrictions and deprivation of freedom. This measure may only be practiced at the affected person's home or in police premises habilitated for the purpose. It is never applied to children, minors or adolescents.",
+     "quote_original": "Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 126 (expulsión del territorio)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The expulsion measure may be decreed by reasoned decision of the competent administrative authority, or by the criminal court, in accordance with the legal order.",
+     "quote_original": "La medida de expulsión puede ser decretada por resolución fundada de la autoridad administrativa correspondiente, o por el tribunal con competencia penal"
+    }
+   ],
+   "citation": "Ley 21.325 Art. 130 bans collective expulsions, 'debiéndose analizar y decidir cada caso en forma individual'. Art. 126 requires a 'resolución fundada' for each expulsion. Under Art. 134, detention ('se podrá someter al afectado a restricciones y privaciones de libertad') is discretionary and only possible once that individual expulsion order is final. Following the MRD's own Argentina coding, this counts as an individualized determination, but no provision requires a separate, reasoned finding that detention itself is necessary.\n\nCitation: National law in Chile protects this right in the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 126, 130 and 134. Article 130 provides that 'foreigners and their family members may not be subject to collective expulsion measures, each case having to be analysed and decided individually.' Article 126 provides that expulsion 'may be decreed by a reasoned resolution of the competent administrative authority, or by the court with criminal jurisdiction.' Under Article 134, detention depends on that individual decision: only 'once the resolution ordering the expulsion is final and enforceable' may the person concerned be subjected to 'restrictions and deprivations of liberty.' The power is optional ('podrá'), so it is exercised case by case. Detention is limited to 48 hours and 'in no case shall this measure be applied to children or adolescents.' The Political Constitution (Constitución Política de la República), Article 19 N°7(c), also requires that no one be arrested or detained except 'by order of a public official expressly empowered by law' and served in legal form. The individual assessment the law requires attaches to the expulsion decision. No provision demands a separate reasoned finding that detention itself is necessary or proportionate in the individual case. The protection covers all foreigners subject to expulsion, including irregular migrants and holders of transitory permits."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 19 assures 'a todas las personas' the right to 'integridad física y psíquica' and states 'Se prohíbe la aplicación de todo apremio ilegítimo'. 'Apremio ilegítimo' means any unlawful coercion or ill-treatment, so the clause covers both torture and lesser cruel, inhuman or degrading treatment, and it applies to everyone regardless of nationality. Ley 21.325 Art. 3 requires the State to protect migrants' human rights 'sin importar su condición migratoria'. The Criminal Code offences of torture and cruel treatment were cited by the researcher but the quote was not verified, so I do not rely on them.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Article 19 N°1, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 3. Article 19 'assures to all persons' 'the right to life and to the physical and psychological integrity of the person' and provides that 'the application of any illegitimate coercion is prohibited' ('se prohíbe la aplicación de todo apremio ilegítimo'). The ban is not limited to torture: it covers every form of unlawful coercion or ill-treatment, which includes cruel, inhuman or degrading treatment. Because it is assured to 'all persons', it applies to nationals and foreigners alike. Article 3 of Ley 21.325 provides that 'the State shall protect and respect the human rights of foreign persons who are in Chile, regardless of their migratory status, including those covered by Law N° 20.430' (refugees and asylum seekers). It also binds the State to guarantee the rights in the Constitution and in ratified human rights treaties in force, which include the UN Convention against Torture. Article 134 of the same law adds specific safeguards for migrants held for expulsion: health, hygiene and habitability standards, medical treatment, contact with lawyers and consular representatives, and an interpreter. The Criminal Code also criminalises torture and cruel, inhuman or degrading treatment, but that text was not verified for this coding. The protection covers all migrants, regular and irregular, and asylum seekers and refugees.",
+   "relied_on": [
+    "L1",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Criminal Code torture provisions (Ley 20.968 amendments) as in force on 31 Dec 2023. For practice: the INDH 2022 report (E1), the US State Department 2022 report (E2), the Committee against Torture's concluding observations on Chile, and INDH or press reporting on treatment of migrants at the Colchane border and during the 2021 expulsion operations.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 N°1",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "The Constitution guarantees to every person: 1° the right to life and to physical and mental integrity; ... the prohibition of any illegitimate coercion.",
+     "quote_original": "1°. El derecho a la vida y a la integridad física y psíquica de la persona. La ley protege la vida del que está por nacer. 27 La pena de muerte sólo podrá establecerse por delito contemplado en ley aprobada con quórum calificado. 28 Se prohíbe la aplicación de todo apremio ilegítimo"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Artículo 3 (promoción, respeto y garantía de derechos)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The State must protect and respect the human rights of foreign persons in Chile, regardless of their migration status.",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    }
+   ],
+   "citation": "Constitution Art. 19 assures 'a todas las personas' the right to 'integridad física y psíquica' and states 'Se prohíbe la aplicación de todo apremio ilegítimo'. 'Apremio ilegítimo' means any unlawful coercion or ill-treatment, so the clause covers both torture and lesser cruel, inhuman or degrading treatment, and it applies to everyone regardless of nationality. Ley 21.325 Art. 3 requires the State to protect migrants' human rights 'sin importar su condición migratoria'. The Criminal Code offences of torture and cruel treatment were cited by the researcher but the quote was not verified, so I do not rely on them.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Article 19 N°1, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 3. Article 19 'assures to all persons' 'the right to life and to the physical and psychological integrity of the person' and provides that 'the application of any illegitimate coercion is prohibited' ('se prohíbe la aplicación de todo apremio ilegítimo'). The ban is not limited to torture: it covers every form of unlawful coercion or ill-treatment, which includes cruel, inhuman or degrading treatment. Because it is assured to 'all persons', it applies to nationals and foreigners alike. Article 3 of Ley 21.325 provides that 'the State shall protect and respect the human rights of foreign persons who are in Chile, regardless of their migratory status, including those covered by Law N° 20.430' (refugees and asylum seekers). It also binds the State to guarantee the rights in the Constitution and in ratified human rights treaties in force, which include the UN Convention against Torture. Article 134 of the same law adds specific safeguards for migrants held for expulsion: health, hygiene and habitability standards, medical treatment, contact with lawyers and consular representatives, and an interpreter. The Criminal Code also criminalises torture and cruel, inhuman or degrading treatment, but that text was not verified for this coding. The protection covers all migrants, regular and irregular, and asylum seekers and refugees."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 47,
+  "out_tokens": 5014,
+  "tokens": {
+   "input": 1206,
+   "output": 5014,
+   "cache_read": 21463,
+   "cache_write": 26480
+  },
+  "cost_usd": 0.3161
+ },
+ "opened": [],
+ "searches": []
+}

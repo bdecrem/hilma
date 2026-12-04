@@ -1,0 +1,200 @@
+{
+ "name": "code-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Articles 14 and 16, in the version in force on 31 December 2023. Article 14 gives foreigners \"the same rights in labour matters as Chileans\". It also requires employers to meet their legal labour obligations even when the worker's migration status is irregular. Article 16 provides that foreigners \"may access [social security benefits and state-funded benefits] on equal terms with nationals\" if they meet the requirements of the laws governing each benefit. Contributory schemes therefore apply to migrant employees from their first contract in the same way as to Chileans. These are pensions (DL 3500), health contributions (FONASA/ISAPRE), work-accident insurance (Ley 16.744) and unemployment insurance (Ley 19.728). Article 16(2) adds a limit. Fully state-funded, non-contributory cash transfers that set no minimum-stay requirement of their own are available only to \"Residentes\" who have lived in Chile as residents for at least 24 months. That period can be waived on well-founded humanitarian grounds or during a health alert. The limit does not apply to children, who have equal access from the day they enter Chile, whatever their parents' status. Some benefits set their own residence condition, which applies to nationals and foreigners alike. For example, the Universal Guaranteed Pension (Ley 21.419) requires 20 years' residence in Chile from age 20, including four of the last five years. Ley 18.156 lets qualifying foreign technical workers opt out of pension and health contributions, but not unemployment insurance, if they are covered abroad. Article 16 also commits the State to negotiate social security totalisation agreements. Overall, migrant workers with valid permits have equal contributory protection at once, and equal access to non-contributory cash benefits only after a qualifying period of residence.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 16",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "For social security benefits and access to state-funded benefits, foreigners may access them on equal terms with nationals, provided they meet the requirements set by the laws regulating those matters",
+     "quote_original": "los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 16, second paragraph",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "only those Residents ... who have remained in Chile, in that capacity, for a minimum period of twenty-four months shall be entitled to them [non-contributory, fully state-funded cash transfers]",
+     "quote_original": "sólo tendrán derecho a ellas aquellos Residentes, ya sea en su calidad de titular o dependientes, que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 14",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Foreigners shall enjoy the same rights in labour matters as Chileans",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos"
+    },
+    {
+     "instrument": "Ley N° 21.419, que crea la Pensión Garantizada Universal (Universal Guaranteed Pension Act), as set out in the Superintendencia de Pensiones Compendium",
+     "article": "Requirements (Compendio Libro III, Título XVII, Letra B, Cap. III)",
+     "url": "https://www.spensiones.cl/portal/compendio/596/w3-propertyvalue-10679.html",
+     "quote": "Prove residence in the territory of the Republic of Chile for not less than twenty years, continuous or discontinuous, counted from when the applicant turned twenty",
+     "quote_original": "Acreditar residencia en el territorio de la República de Chile por un lapso no inferior a veinte años continuos o discontinuos, contados desde que el peticionario haya cumplido veinte años de edad"
+    }
+   ],
+   "international": "Chile ratified the ICESCR (art. 9) and the Migrant Workers Convention (art. 27, equal treatment in social security), and both bind via Constitution art. 5(2). Ley 21.325 art. 11 requires the Act to be interpreted consistently with them. Chile has bilateral social security agreements with 27 countries and has joined the Ibero-American Multilateral Agreement.",
+   "implementation": "Usually",
+   "evidence": "The Subsecretaría de Previsión Social's 2023 guide for migrants says the law does not distinguish between Chileans and migrants in social security matters. New migrant employees are enrolled automatically in an AFP, and those without a RUT get a temporary internal number. The Dirección del Trabajo enforces contributions for foreign workers, including those without a work visa (Ord. 1539/17). The main gap is informality, which excludes many migrants in practice. Servicio Jesuita a Migrantes' Anuario 2023, using INE's ENE survey, puts the informal employment rate of migrants, meaning no pension or health contributions, at 34.1% in 2022, up from 29.1% in 2018. Access to non-contributory cash benefits is further limited by the 24-month and 20-year residence requirements. These sources cover migrants generally, both regular and irregular. None isolates permit holders, for whom formal affiliation is the norm.",
+   "evidence_sources": [
+    {
+     "title": "Personas Migrantes y Sistema Previsional (Subsecretaría de Previsión Social, Unidad de Educación Previsional)",
+     "url": "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Anuario Estadístico de Movilidad Humana 2023 en Chile (Servicio Jesuita a Migrantes)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Dirección del Trabajo, dictámenes on Ley 18.156 and foreign workers' contributions",
+     "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-86054.html",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I read Ley 21.325 art. 16 in the 22-Sep-2023 version. LeyChile's XML did not return Ley 21.419 or Ley 18.156, so for those I relied on the Superintendencia de Pensiones compendium and the Dirección del Trabajo dictámenes. I chose 75 rather than 100 because non-contributory cash transfers need 24 months of residence (art. 16(2)), and the PGU needs 20 years of residence (a rule that also applies to nationals). Contributory schemes are equal from the start. Holders of transitory stay permits are not 'Residentes', so the art. 16(2) benefits never reach them. No court decision was relied on. Practice evidence does not separate permit holders from irregular migrants."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer": "Yes, immediate equal access to all types of unemployment benefits",
+   "citation": "National law in Chile protects this right in the Unemployment Insurance Act (Ley N° 19.728, que establece un Seguro de Desempleo), Articles 1, 2, 12 and 24, read with the Migration and Aliens Act (Ley N° 21.325), Articles 14 and 16. Article 1 of Ley 19.728 sets up a compulsory unemployment insurance scheme \"in favour of dependent workers governed by the Labour Code\". Article 2 makes enrolment automatic when any employment relationship begins. The only exclusions are apprentices, under-18s and pensioners, and none of them turns on nationality or migration status. Benefits come from the worker's Individual Unemployment Account (art. 12) and the partly state-funded Solidarity Unemployment Fund (art. 24). Both depend only on the reason the contract ended and on a minimum number of monthly contributions, for example 10 contributions for open-ended contracts. Chilean and foreign workers must meet the same requirements. Article 14 of Ley 21.325 gives foreigners \"the same rights in labour matters as Chileans\". Article 16 gives equal access to social security benefits on the terms set by the governing law. The 24-month residence requirement in Article 16(2) covers only fully state-funded, non-contributory direct cash transfers, so it does not reach this contributory scheme. The Dirección del Trabajo has ruled that foreign workers must contribute to unemployment insurance even when they use the Ley 18.156 exemption from pension contributions. It has also ruled that the duty applies to workers without a work visa, so migrant workers are covered on the same basis as Chileans. Migrant workers with valid permits therefore have immediate access to unemployment insurance on the same terms as nationals. Like nationals, they need the minimum contribution record, and self-employed and public-sector workers outside the Labour Code are outside the scheme.",
+   "sources": [
+    {
+     "instrument": "Ley N° 19.728, que establece un Seguro de Desempleo (Unemployment Insurance Act)",
+     "article": "Art. 1",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979&idVersion=2023-12-31",
+     "quote": "A compulsory unemployment insurance is established ... in favour of dependent workers governed by the Labour Code",
+     "quote_original": "Establécese un seguro obligatorio de cesantía, en adelante \"el Seguro\", en favor de los trabajadores dependientes regidos por el Código del Trabajo"
+    },
+    {
+     "instrument": "Ley N° 19.728, que establece un Seguro de Desempleo (Unemployment Insurance Act)",
+     "article": "Art. 2",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979&idVersion=2023-12-31",
+     "quote": "The start of a worker's employment relationship ... shall generate automatic incorporation into the Insurance and the obligation to contribute",
+     "quote_original": "generará la incorporación automática a éste y la obligación de cotizar"
+    },
+    {
+     "instrument": "Ley N° 19.728, que establece un Seguro de Desempleo (Unemployment Insurance Act)",
+     "article": "Art. 12",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979&idVersion=2023-12-31",
+     "quote": "Affiliates shall be entitled to an unemployment benefit ... provided they meet the following requirements",
+     "quote_original": "Los afiliados tendrán derecho a una prestación por cesantía"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 16",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "foreigners may access them on equal terms with nationals, provided they meet the requirements set by the laws regulating those matters",
+     "quote_original": "los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias"
+    }
+   ],
+   "international": "ICESCR art. 9 and Migrant Workers Convention arts. 27 and 54(1)(c) (equal treatment for unemployment protection) are ratified and bind via Constitution art. 5(2). Ley 21.325 art. 11 requires the Act to be interpreted consistently with them.",
+   "implementation": "Usually",
+   "evidence": "The Comisión de Usuarios del Seguro de Cesantía's 2023-2024 report gives AFC figures. About 61,490 foreigners joined the unemployment insurance in 2020, 97,396 in 2022 and 94,028 in 2023, nearly 300,000 since 2020. The report notes that contributors are not required to report nationality. The Subsecretaría de Previsión Social's 2023 guide confirms migrant employees are enrolled automatically on the same terms as Chileans. Dirección del Trabajo dictámenes require unemployment-insurance contributions for foreign technicians and for workers without a work visa. The main gap is informal employment. SJM's Anuario 2023, using INE data, reports that 34.1% of employed migrants had no social security contributions in 2022, which keeps many out of the scheme. These sources cover migrant workers generally. None isolates permit holders.",
+   "evidence_sources": [
+    {
+     "title": "Informe 2023-2024 Comisión de Usuarios del Seguro de Cesantía",
+     "url": "https://www.comisionsegurodecesantia.cl/wp-content/uploads/2024/12/Informe-Comision-de-Usuarios-Seguro-de-Cesantia-2023-2024.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Personas Migrantes y Sistema Previsional (Subsecretaría de Previsión Social)",
+     "url": "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Anuario Estadístico de Movilidad Humana 2023 en Chile (Servicio Jesuita a Migrantes)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Dirección del Trabajo, dictámenes on foreign workers and Seguro de Cesantía (Ord. 1539/17 of 2012)",
+     "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-86054.html",
+     "year": 2012
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I read Ley 19.728 arts. 1, 2, 12 and 24 in the version in force on 31-12-2023. I relied on statutes and administrative dictámenes, not court decisions. The residual DFL 150 subsidio de cesantía, a state-funded scheme for workers outside Ley 19.728, was not read. As a non-contributory cash transfer it could fall under the 24-month residence rule in Ley 21.325 art. 16(2), but it is now marginal. Fixed-term workers get smaller benefits, but this applies equally to Chileans. Practice data on foreign affiliates is incomplete because nationality is not compulsorily reported."
+  }
+ },
+ "meta": {
+  "turns": 18,
+  "calls": 16,
+  "searches": 4,
+  "reads": 12,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 163,
+  "out_tokens": 10396,
+  "tokens": {
+   "input": 1221,
+   "output": 10396,
+   "cache_read": 414523,
+   "cache_write": 47933
+  },
+  "cost_usd": 0.6741
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 16.- | Artículo 14.- | Artículo 3.-"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "por un período mínim"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=185443&idVersion=2023-12-31",
+   "find": "Artículo 1° | Artículo 2° | Artículo 12"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Las restricciones establecidas en este artículo no"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979&idVersion=2023-12-31",
+   "find": "Artículo 1º.- | Artículo 2º.- | Artículo 12.- | Artículo 24.-"
+  },
+  {
+   "url": "https://www.comisionsegurodecesantia.cl/wp-content/uploads/2024/12/Informe-Comision-de-Usuarios-Seguro-de-Cesantia-2023-2024.pdf",
+   "find": "nacionalidad | extranjeros | migrantes"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "informal | cotizantes extranjeros | seguridad social | previsión"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "Tabla 14 | ocupación informal | Tabla 17 | cotizantes"
+  },
+  {
+   "url": "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf",
+   "find": "18.156 | PGU | 20 años | cesantía | convenio | RUT provisorio"
+  },
+  {
+   "url": "https://www.spensiones.cl/portal/compendio/596/w3-propertyvalue-10679.html",
+   "find": "veinte años | Ley N° 21.419"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=29579&idVersion=2023-12-31",
+   "find": "Artículo 1° | exentos"
+  },
+  {
+   "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-86054.html",
+   "find": "exceptuarse | requisitos"
+  }
+ ],
+ "searches": [
+  "Ley 19.728 seguro de cesantía leychile idNorma \"Artículo 1\" trabajadores dependientes régimen Código del Trabajo",
+  "trabajadores migrantes Chile cotizantes seguro de cesantía AFP informalidad extranjeros 2022 2023 informe",
+  "Ley 21.419 Pensión Garantizada Universal artículo 3 requisitos \"residencia en el territorio de la República de Chile por un lapso no inferior a veinte años\"",
+  "Ley 18.156 exime de cotizaciones previsionales a los técnicos extranjeros artículo 1 leychile"
+ ]
+}

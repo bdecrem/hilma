@@ -1,0 +1,166 @@
+{
+ "name": "code-chile-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation": "Usually",
+   "reason": "Decreto 177, art. 19 says that the end of the contract on which the permit was granted \"will not by itself be grounds for its revocation\", and the holder \"may change employer without informing\" the Servicio Nacional de Migraciones (SERMIG). However, art. 21(a) makes renewal of the work permit depend on having \"a current employment relationship at the time of application\" and on having worked for \"at least 60% of the period\" of the permit. So a worker who does not find new work before the permit runs out cannot renew on that basis, which is the Peru-style 50 option; permits not tied to employment are unaffected. Ley 21.325, art. 90(2) only allows (does not require) revocation for failing the conditions to keep a permit. No practice evidence was found, so the 'Usually' rating rests only on the absence of any documented pattern of breach.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Decreto 177 art. 18, second paragraph (the 90-day permit exception referred to in art. 19) and arts. 28-30 (labour-opportunities permit); any SERMIG, INDH, Defensoría or NGO material from 2019-2023 on revocations or refused renewals after job loss.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (Establishing the Subcategorías Migratorias de Residencia Temporal)",
+     "article": "art. 19",
+     "quote": "'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones'",
+     "quote_original": "el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública",
+     "article": "art. 21",
+     "quote": "renewal must be awarded to workers who 'tener una relación laboral vigente al momento de la postulación' and whose employment covered at least 60% of the period granted",
+     "quote_original": "En caso de trabajadores bajo vínculo de subordinación o dependencia, deberán tener una relación laboral vigente al momento de la postulación y acreditar que, durante al menos el 60% del periodo por el cual se le otorgó la residencia, se encontraba desarrollando actividades lícitas remuneradas bajo el régimen de contratación del Código del Trabajo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "arts. 90 (revocation facultative) and 14 (labor rights)",
+     "quote": "permits may be revoked on failure to comply with requirements for obtaining or keeping them; foreigners enjoy the same labor rights as Chileans",
+     "quote_original": "2. No cumplan con los requisitos que habilitan para obtener o conservar los permisos de residencia o permanencia establecidos en esta ley, su reglamento y los decretos respectivos que fijen las subcategorías migratorias.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "citation": "Decreto 177, art. 19 says that the end of the contract on which the permit was granted \"will not by itself be grounds for its revocation\", and the holder \"may change employer without informing\" the Servicio Nacional de Migraciones (SERMIG). However, art. 21(a) makes renewal of the work permit depend on having \"a current employment relationship at the time of application\" and on having worked for \"at least 60% of the period\" of the permit. So a worker who does not find new work before the permit runs out cannot renew on that basis, which is the Peru-style 50 option; permits not tied to employment are unaffected. Ley 21.325, art. 90(2) only allows (does not require) revocation for failing the conditions to keep a permit. No practice evidence was found, so the 'Usually' rating rests only on the absence of any documented pattern of breach."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation": "Usually",
+   "reason": "Ley 21.325, art. 75 lets temporary residents apply for definitive residence \"only if the migratory subcategory they hold allows it\", once the period set for that subcategory has been completed. Decreto 177, art. 10 says the holders of the listed permits \"will be entitled to apply for definitive residence\", and the work permit for paid activities (letter b) is not among the exclusions (d, f, g, k). The legal route therefore exists for most temporary migrant workers, seasonal workers excepted. The 'Usually' rating rests on the researcher's unopened report of large numbers of definitive-residence grants by SERMIG (e.g. 2022); known processing backlogs keep it below 'Effectively Always'.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The SERMIG 2023 statistics report itself (definitive-residence grants and rejections for work-permit holders) and any audit or NGO reporting on processing backlogs; the article setting the qualifying residence period for the work subcategory.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 75 and 79",
+     "quote": "holders of an eligible residencia temporal may apply for definitiva, after at least 24 months in Chile in such capacity",
+     "quote_original": "Los poseedores de residencia temporal podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10",
+     "quote": "holders of these permits 'estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k)'",
+     "quote_original": "Los titulares de estos permisos estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10, letter b",
+     "quote": "the work subcategoría is 'Permiso para extranjeros que desarrollan actividades lícitas remuneradas'",
+     "quote_original": "b) Permiso para extranjeros que desarrollan actividades lícitas remuneradas.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "citation": "Ley 21.325, art. 75 lets temporary residents apply for definitive residence \"only if the migratory subcategory they hold allows it\", once the period set for that subcategory has been completed. Decreto 177, art. 10 says the holders of the listed permits \"will be entitled to apply for definitive residence\", and the work permit for paid activities (letter b) is not among the exclusions (d, f, g, k). The legal route therefore exists for most temporary migrant workers, seasonal workers excepted. The 'Usually' rating rests on the researcher's unopened report of large numbers of definitive-residence grants by SERMIG (e.g. 2022); known processing backlogs keep it below 'Effectively Always'."
+  },
+  "q115": {
+   "question_id": 115,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "Ley 21.325, art. 75 makes the route to definitive residence depend on whether \"the migratory subcategory ... allows it\". Decreto 177, art. 10 excludes the permits in letters d), f), g) and k), and letter d) is the permit for seasonal workers. The chance to switch to permanent status therefore depends on the type of visa.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high",
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 75",
+     "quote": "holders of residencia temporal may apply for definitiva only if the subcategoría of the permit so admits",
+     "quote_original": "Los poseedores de residencia temporal podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10",
+     "quote": "holders of these permits are habilitated for definitiva postulation, except those holding letter d), f), g), and k) permits",
+     "quote_original": "Los titulares de estos permisos estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "citation": "Ley 21.325, art. 75 makes the route to definitive residence depend on whether \"the migratory subcategory ... allows it\". Decreto 177, art. 10 excludes the permits in letters d), f), g) and k), and letter d) is the permit for seasonal workers. The chance to switch to permanent status therefore depends on the type of visa."
+  },
+  "q117": {
+   "question_id": 117,
+   "answer": "Yes, same as citizens",
+   "implementation": "Sometimes; Usually",
+   "reason": "Ley 21.325, art. 14: \"Foreigners shall enjoy the same labour rights as Chileans\", and every employer must meet its legal labour obligations \"regardless of the irregular migratory status of the foreign worker hired\". Migrant workers therefore have the same contractual remedies as nationals (Inspección del Trabajo, labour courts), whatever their status. On practice, the researcher reports (unopened) Dirección del Trabajo data showing about 7,264 complaints by migrants in 2022, which shows the mechanism is used. Nothing was found on how those complaints were resolved, or on barriers for irregular or informal workers, hence 'Sometimes; Usually'.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The Dirección del Trabajo 2022 annual report on foreign workers (complaint outcomes and inspection results), the Labour Code provisions on contract-breach claims (e.g. arts. 10, 168, 420), and INDH, UN CMW or NGO reports from 2019-2023 on migrants' access to labour justice, especially irregular workers.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 14",
+     "quote": "foreigners enjoy the same labor rights as Chileans; employers must fulfill legal labor obligations without regard to the irregular migratory condition of the foreign worker",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 19",
+     "quote": "employment contract for work-subcategoría holders must comply with the Código del Trabajo",
+     "quote_original": "La forma y contenido del contrato de trabajo deberá ajustarse a lo dispuesto en el Código del Trabajo, especialmente a lo establecido en su artículo 10",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "citation": "Ley 21.325, art. 14: \"Foreigners shall enjoy the same labour rights as Chileans\", and every employer must meet its legal labour obligations \"regardless of the irregular migratory status of the foreign worker hired\". Migrant workers therefore have the same contractual remedies as nationals (Inspección del Trabajo, labour courts), whatever their status. On practice, the researcher reports (unopened) Dirección del Trabajo data showing about 7,264 complaints by migrants in 2022, which shows the mechanism is used. Nothing was found on how those complaints were resolved, or on barriers for irregular or informal workers, hence 'Sometimes; Usually'."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 29,
+  "out_tokens": 2935,
+  "tokens": {
+   "input": 1209,
+   "output": 2935,
+   "cache_read": 24326,
+   "cache_write": 27261
+  },
+  "cost_usd": 0.2813
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,205 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "answer": "Right to vote in national elections",
+   "citation": "National law in Chile protects this right. The Constitution (Arts. 13–15, as amended by Ley 21.524 of 4 January 2023) provides that citizens are Chileans over 18 who have not been convicted of a pena aflictiva (arts. 13–16): 'Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva,' and that citizenship 'otorga los derechos de sufragio, de optar a cargos de elección popular'. Non-citizens with more than five years of avecindamiento in Chile 'y cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley' (Constitución Art. 14; since 4 January 2023, Arts. 15–16 of the Constitution make the vote obligatory for electors in all elections and plebiscitos, except primary elections). For the suffrage right, 'avecindamiento' is counted from the moment the foreigner obtains a temporary residence permit (Ley 21.325, Ley de Migración y Extranjería, 20 April 2021, Art. 174). The electorate for national votaciones populares is defined in the organic constitutional law on popular elections and ballots (Ley 18.700, 6 May 1988, Art. 60) as 'los ciudadanos y extranjeros que figuren con inscripción vigente en los Registros Electorales y que tengan cumplidos dieciocho años de edad el día de la votación,' and the Registro Electoral created by DFL 5/2017 (Ley 18.556, Art. 3) includes 'los demás chilenos y extranjeros mayores de 17 años, que cumplan con los requisitos para sufragar establecidos en los artículos 13 y 14 de la Constitución,' including those with the right to suffrage suspended. Thus a regular migrant with a temporary residence permit plus at least five years of avecindamiento, aged 18+ and not suspended (no pena aflictiva conviction), has a legal right to vote in Chilean elections (national/presidential/parliamentary elections and plebiscitos governed by Ley 18.700; the same registration and 2023 mandatory-vote rules cover municipal elections under the same statutes). It is not a right of undocumented/irregular migrants: the right hinges on residencia and registration.",
+   "confidence": "medium",
+   "evidence": "Documented participation: DecideChile records that ~66,710 foreigners voted in the 2021 municipal/constituent election (2.8% of the padrón) and 315,537 in the 2022 constitutional plebiscite (~61% participation, vs 44% nationals in 2021); by 2023 foreigners were 3.4% of the padrón (2021→2023). Automatic registration and mandatory voting (Ley 21.524, Jan. 2023) remove separate registration barriers, but CIPER (July 2024) documents technical difficulties in getting foreigners into the register and records a then-live debate on exempting them from non-voting penalties — evidence that the right is implemented but not fully effective; participation remains far below national levels. No documented case of systematic exclusion in 2019–2023.",
+   "evidence_sources": [
+    {
+     "title": "Voto de extranjeros: evolución, participación y cifras clave (DecideChile)",
+     "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+     "year": 2023
+    },
+    {
+     "title": "Sufragio, extranjeros y sanciones (CIPER)",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICCPR art. 25 guarantees universal suffrage to citizens (not third countries' nationals); Chile has no treaty obligation extending voting rights to migrants. The right rests on Art. 14 of the Constitution and the electoral laws.",
+   "notes": "Answer sits at the national-elections level: Ley 18.700 Art. 60 expressly includes foreigners as electores for national votaciones; the identical electorate and automatic registration (Ley 18.556/2017, DFL 5, art. 3; Ley 21.524) also cover municipal elections, but the decisive text is the national-elections statute. Mandatory-vote application to foreigners is legally contested as of 2023–2024 (CIPER column); confirmed registration/participation practice shows the right is exercised. 'Nacionalidad/avecindamiento' cut-off counted under Ley 21.325 Art. 174 from temporary residence permit.",
+   "question_id": 91,
+   "sources": [
+    {
+     "article": "Artículo 13; Artículo 14; Artículo 15",
+     "instrument": "Constitución Política de la República de Chile (1980; constitution; amended 4 Jan 2023 by Ley 21.524)",
+     "quote": "Foreigners avecindados in Chile for more than five years and who meet the requirements of the first paragraph of Article 13 of the Constitution may exercise the right to suffrage in the cases and forms determined by law.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley.",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "article": "Artículo único (nuevo inciso segundo del Artículo 15)",
+     "instrument": "Ley 21.524 (Modifica la Carta Fundamental para restablecer el voto obligatorio en las elecciones populares, 4 enero 2023; statute)",
+     "quote": "The franchise shall be mandatory for electors in all elections and plebiscites, except primary elections.",
+     "quote_original": "El sufragio será obligatorio para los electores en todas las elecciones y plebiscitos, salvo en las elecciones primarias.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1187324"
+    },
+    {
+     "article": "Artículo 60",
+     "instrument": "Ley 18.700 Orgánica Constitucional sobre Votaciones Populares y Escrutinios (6 mayo 1988; statute)",
+     "quote": "Voters for the purposes of this law are citizens and foreigners who appear with current registration in the Electoral Registers and who have reached 18 years of age on the day of the vote.",
+     "quote_original": "Son electores, para los efectos de esta ley, los ciudadanos y extranjeros que figuren con inscripción vigente en los Registros Electorales y que tengan cumplidos dieciocho años de edad el día de la votación.",
+     "url": "https://chile.justia.com/nacionales/leyes-organicas-constitucionales/ley-n-18-700/gdoc/"
+    },
+    {
+     "article": "Artículo 3",
+     "instrument": "DFL 5 (6 septiembre 2017; statute, replaces Ley 18.556)",
+     "quote": "The Electoral Register shall also contain the list of other Chileans and foreigners over 17 years of age who meet the requirements for voting established in articles 13 and 14 of the Constitution.",
+     "quote_original": "El Registro Electoral contendrá también la nómina de los demás chilenos y extranjeros mayores de 17 años, que cumplan con los requisitos para sufragar establecidos en los artículos 13 y 14 de la Constitución Política de la República.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1107717"
+    },
+    {
+     "article": "Artículo 174",
+     "instrument": "Ley 21.325 Ley de Migración y Extranjería (20 abril 2021; statute)",
+     "quote": "For the purpose of exercising the right to suffrage under article 14 of the Constitution, avecindamiento is counted from when the foreigner obtains a temporary residence permit.",
+     "quote_original": "Artículo 174.- Del avecindamiento. Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ]
+  },
+  "q93": {
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right in Chile for migrants. The Constitution (Arts. 13–14) defines citizens as Chileans over 18 not convicted of a pena aflictiva (Art. 13: 'Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva') and states that citizenship 'otorga los derechos de sufragio, de optar a cargos de elección popular'. Foreigners with more than five years of avecindamiento may exercise the right to suffrage but are not citizens. The same article excludes foreign nationals from candidacy: 'Los nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización.' (Art. 14). In municipal elections, the organic constitutional law (Ley 18.695, DFL 1-1974; articles 73 and 74) requires candidates for alcalde and concejal to 'ser ciudadano con derecho a sufragio' ('Ser ciudadano con derecho a sufragio'). Thus, being lawfully present does not entitle a migrant to run for public office in any election; only Chilean citizens (or foreigners who have been nationalized and held the cartas de nacionalización for at least five years) may stand. Migrants—regular, temporary or permanent residents—are subject to the same citizenship requirement as at the national level.",
+   "confidence": "medium",
+   "evidence": "No candidacy evidence in 2019–2023 that would expand the right: candidates registered for municipal elections are required to be citizens and are vetted (servel/Tribunal Electoral Regional, inhabilidades). The 2021 municipal election and 2022 plebiscitary changes did not extend candidacy to foreigners; CIPER (2024) confirms the national-candidacy restriction remains in force. There is no documented court decision granting foreigners the right to run.",
+   "evidence_sources": [
+    {
+     "title": "Elecciones municipales — Ley Fácil (BCN)",
+     "url": "https://www.bcn.cl/portal/leyfacil/recurso/elecciones-municipales&gsessionid=SkQxLW_khk06VeNVbr8MorcGdSzlIzDnksy3m8MlA5QzkRpLdk0hAw",
+     "year": 2021
+    },
+    {
+     "title": "Sufragio, extranjeros y sanciones (CIPER, 2024)",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "No treaty obligation extends the right to stand for public office to migrants; CEDAW art. 7 and ICCPR art. 25 grant voting/candidacy to citizens.",
+   "notes": "Answer rests on the Constitution (Arts. 13–14) plus municipal-election statutes (Ley 18.695); candidacy provisions for national-elections (Ley 18.700) not re-read, but the constitutional citizenship requirement controls. Post-cutoff: 2025/2026 political proposals limit foreign voting (not candidacy); they were not in force on 31 Dec 2023.",
+   "question_id": 93,
+   "sources": [
+    {
+     "article": "Artículo 13; Artículo 14",
+     "instrument": "Constitución Política de la República de Chile (1980; constitution)",
+     "quote": "Citizens are Chileans who have reached 18 years of age and have not been convicted of a pena aflictiva; citizenship confers the rights of suffrage and of opting for popular election office. Foreign nationalized under Article 10 No. 3 have the right to choose popular public office only after five years in possession of their cartas de nacionalización.",
+     "quote_original": "Los nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización.",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "article": "Artículos 73 y 74",
+     "instrument": "Ley 18.695 Orgánica Constitucional de Municipalidades (DFL 1-1974; municipal elections)",
+     "quote": "To be elected as a concejal, one must be a citizen with the right to suffrage; the same requirement applies to alcalde.",
+     "quote_original": "ARTÍCULO 73. Para ser elegido concejal se requiere:",
+     "url": "https://www.achm.cl/wp-content/uploads/2025/03/Ley-18.695.pdf"
+    },
+    {
+     "article": "Requisitos alcalde/concejal",
+     "instrument": "BCN Ley Fácil — Elecciones municipales (Ley 18.695)",
+     "quote": "To be a candidate for alcalde requires being a citizen with the right to suffrage (Ser ciudadano con derecho a sufragio).",
+     "quote_original": "Ser ciudadano con derecho a sufragio.",
+     "url": "https://www.bcn.cl/portal/leyfacil/recurso/elecciones-municipales&gsessionid=SkQxLW_khk06VeNVbr8MorcGdSzlIzDnksy3m8MlA5QzkRpLdk0hAw"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 30,
+  "searches": 14,
+  "reads": 16,
+  "out_tokens": 17646,
+  "peak_context": 41583,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 371
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/portal/leyfacil/recurso/elecciones-municipales&gsessionid=SkQxLW_khk06VeNVbr8MorcGdSzlIzDnksy3m8MlA5QzkRpLdk0hAw",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=869",
+   "find": "derecho a sufragio | extranjeros | artículo 15"
+  },
+  {
+   "url": "https://www.camara.cl/camara/doc/leyes_normas/constitucion_politica.pdf",
+   "find": "Artículo 15"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Artículo 15 | sufragio | extranjeros"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=30082",
+   "find": "extranjero"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/leyes-organicas-constitucionales/ley-n-18-700/gdoc/",
+   "find": "extranjero"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1187324",
+   "find": "extranjero | voluntario | obligatorio"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/leyes-organicas-constitucionales/ley-n-18-695/gdoc/",
+   "find": "ser candidato"
+  },
+  {
+   "url": "https://www.subdere.gov.cl/sites/default/files/documentos/ley_18.695_municipalidades_-_abril_2010_5a_ed.pdf",
+   "find": "ser candidato a alcalde | ciudadano"
+  },
+  {
+   "url": "https://asemuch.cl/wp-content/uploads/2022/12/Ley-18695-Ley-Organica-Constitucional-de-Municipalidades-31-03-1988.pdf",
+   "find": "candidato | ciudadano"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1107717",
+   "find": "extranjeros"
+  },
+  {
+   "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+   "find": null
+  },
+  {
+   "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 174"
+  },
+  {
+   "url": "https://www.achm.cl/wp-content/uploads/2025/03/Ley-18.695.pdf",
+   "find": "electores"
+  }
+ ],
+ "searches": [
+  "Chile derecho de voto extranjeros elecciones municipales Ley 18.695",
+  "foreigners right to vote local elections Chile 2023",
+  "Constitución Política Chile artículo 15 derecho sufragio extranjeros avecindados",
+  "Ley 18.695 extranjeros derecho a sufragio municipales avecindados diez años",
+  "Ley 18.700 elecciones parlamentarias extranjeros derecho sufragio",
+  "voto obligatorio inscripción automática Ley 2023 Chile",
+  "Ley 18.695 artículo 37 requisitos candidato alcalde concejal ciudadano",
+  "\"para ser elegido alcalde\" \"ciudadano con derecho a sufragio\" Ley 18.695",
+  "Ley 18.695 artículo \"electores\" extranjeros avecindados municipalidades",
+  "Ley 18.695 gestión electoral inscripción registro electoral electores artículo 99",
+  "Chile extranjeros votan elección presidencial 2021 derecho sufragio congresos",
+  "\"avecind\" \"18.695\" OR \"18.700\" extranjeros",
+  "Ley 21.325 avecindamiento sufragio residencia temporal",
+  "Ley 18.695 \"son electores\" OR \"elecciones municipales\" extranjeros"
+ ]
+}

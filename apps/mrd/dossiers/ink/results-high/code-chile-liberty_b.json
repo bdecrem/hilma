@@ -1,0 +1,273 @@
+{
+ "name": "code-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Constitution of Chile (Constitución Política de la República de Chile, art. 19 N°7 and art. 21) and in the Migration and Foreigners Law (Ley N° 21.325, art. 139-142). Art. 19 N°7 provides that every person has the right to 'libertad personal y seguridad individual' and art. 19 N°7(c) limits arrest/detention to orders by an authorized public official and its timing; art. 21 grants habeas-corpus-style amparo (recurso de amparo) to 'Todo individuo que se hallare arrestado, detenido o preso' and to any person suffering any 'privación, perturbación o amenaza' to personal liberty, requiring the magistrado to decide immediately, 'breve y sumariamente', and to release the person 'inmediata' or fix defectos legales — a remedy that reaches legality, conditions, and length of detention, for migrants as well as nationals, with no nationality qualifier. The Migration and Foreigners Law further gives any person affected by a migratory decision (arts. 105-143) a right to appeal via the administrative-procedure remedy of Law N° 19.880, and for expulsion measures, a judicial appeal — art. 141 — within ten days in Court of Appeals, 'la Corte de Apelaciones respectiva fallará la reclamación… Su interposición suspenderá la ejecución de la orden de expulsión'. Art. 142 adds that, during such judicial appeal, control may not amount to detention: the authority 'podrá establecer las siguientes medidas de control: 1. Fijación de domicilio. 2. Presentación periódica…. 3. Otras medidas que garanticen la ejecución de la medida de expulsión, siempre que estas no impliquen una privación o restricción de su libertad personal.' This 2021 text was in force on 31 December 2023; the only relevant 2023 change (Ley N° 21.568, in force 3 May 2023) was a constitutional amendment confirming that the regular detention clock ('cuarenta y ocho horas') is disregarded for administrative expulsions and leaving to the law a separate expulsion-materialization period capped at five days ('este último caso… el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos'). Chile thus has no general administrative migratory detention; detention of a migrant occurs either for criminal reasons (same rights as nationals, art. 19 N°7/21) or, very briefly (max 5 days), for administrative-expulsion materialization, which is appealable through ordinary habeas remedy and, as to the underlying expulsion decision, art. 141 judicial appeal.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 19 N°7 (libertad personal y seguridad individual); Art. 21 (recurso de amparo)",
+     "quote": "Todo individuo que se hallare arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes, podrá ocurrir por sí, o por cualquiera a su nombre, a la magistratura que señale la ley, a fin de que ésta ordene se guarden las formalidades legales…",
+     "quote_original": "Todo individuo que se hallare arrestado,\\n detenido o preso con\\n infracción de lo dispuesto en la\\n Constitución o en las leyes,\\n podrá ocurrir por sí, o por\\n cualquiera a su nombre, a la\\n magistratura que señale la ley",
+     "url": "https://iura.cl/cpr/21"
+    },
+    {
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería, 2021)",
+     "article": "Arts. 139-142",
+     "quote": "El afectado por una medida de expulsión podrá reclamar por sí o por cualquier persona en su nombre, ante la Corte de Apelaciones del domicilio del reclamante, dentro del plazo de diez días corridos, contado desde la notificación de la resolución respectiva.",
+     "quote_original": "Artículo 141.- Recurso judicial. El afectado por una medida de expulsión podrá reclamar por sí o por cualquier persona en su nombre, ante la Corte de Apelaciones del domicilio del reclamante, dentro del plazo de diez días corridos, contado desde la notificación de la resolución respectiva.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "instrument": "Ley 21.568 (2023, reforma constitucional en materia migratoria)",
+     "article": "Art. único",
+     "quote": "Este lapso de cuarenta y ocho horas no se considerará para efectos de materialización de expulsiones administrativas. En este último caso, corresponderá a la ley fijar el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos.",
+     "quote_original": "Este lapso de cuarenta y ocho horas no se considerará para efectos de materialización de expulsiones administrativas. En este último caso, corresponderá a la ley fijar el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos;",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1191770&idVersion=2023-05-03"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 19 N°7, letra a y c",
+     "quote": "b) Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes; c) Nadie puede ser arrestado o detenido sino por orden de funcionario público expresamente facultado por la ley…",
+     "quote_original": "b) Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes;",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    }
+   ],
+   "international": "Chile has ratified ICCPR and CAT (both directly applicable by reference to Art. 5 of the Constitution, which elevates ratified human-rights treaties to the level of ordinary internal law superior to lower norms). ICCPR Arts. 9-10 apply to migrants.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "De 2019 a 2023, administrative-expulsion-related detention is very rare and time-limited; expulsions are individually decided and the judicial appeal under art. 141 is enforced (mass expulsion flights still happened in 2022-2023, but decisions are individual). Chisinau rules and court practice in the administrative field show recours and amparo rulings being granted; amparo/habeas in general is used widely. Coverage is not specifically documented for migrants; criminal-detention appeals for migrants follow the same CPP rules as nationals. Evidence covers migrants in material/criminal custody broadly; no migrant-specific amparo-appeal statistics were found.",
+   "evidence_sources": [
+    {
+     "title": "UDP/INDH Informe Anual — Migrantes (2022): expulsiones, redéchas, restricciones",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2022/11/DDHH2022_08_MIgrantes.pdf",
+     "year": 2022
+    },
+    {
+     "title": "T13/Ex-ante — casos de expulsión de migrantes detenidos, Puerto Montt (2023)",
+     "url": "https://www.t13.cl/amp/noticia/ex-ante/politica/dos-personas-profugas-y-inubicable-quedo-expulsion-12-migrantes-detenidos",
+     "year": 2023
+    },
+    {
+     "title": "SWI Swissinfo — Chile extiende prisión preventiva para migrantes detenidos sin documentos (2023)",
+     "url": "https://www.swissinfo.ch/spa/chile-extiende-la-prisi%C3%B3n-preventiva-para-migrantes-detenidos-sin-documentos/48426536",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Chile has no dedicated administrative migratory detention in the main law as of 31 Dec 2023; the only migration-related detention-type measure is the up-to-5-day materialization detention under the 2023 constitutional amendment (Ley 21.568) and the expulsion-related measures. Appeal of that detention rests on the general amparo remedy (art. 21 CPC) plus judicial appeal (art. 141) of the underlying expulsion decision. Practice evidence for migrant-specific amparo/appeal usage was not found; rating is cautious."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Chile requires an individual determination for the detention of a migrant. First, the Migration and Foreigners Law (Ley N° 21.325, Título VIII) itself demands that any expulsion — the only migration-related measure that may follow a period of constraint immediately on the expelled person — be individually decided: Art. 130 prohibits collective expulsions, stating 'Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual.' Art. 129 requires the Servicio (SERMIG), 'previamente a dictar una medida de expulsión', to consider the individual's gravity of facts, criminal antecedents, repeated infractions, period of regular residence, family ties (spouse, children) and contributions to Chile. The expulsion measures themselves are adopted by individual resolution (art. 126: 'La medida de expulsión puede ser decretada por resolución fundada de la autoridad administrativa correspondiente'). Any individual constraint under the 2023 constitutional arrangement (Ley 21.568, 3-May-2023) is a measure applied under that individually-decided expulsion order. For criminal detention, art. 19 N°7, letter c of the Constitution and the same constitutional amparo clause require individual, documented orders (the detener must be ordered by an authorized official, with detentions of citizens and migrants alike). There is a 2023 constitutional-change note: Ley 21.568 extended the expulsion-materialization period to 5 days 'corridos' but left the underlying legality and justification of detention to the individual decision — and at least the expulsion itself must remain individually decided; the individual identity and facts of each affected person are a statutory prerequisite, not a general policy.",
+   "sources": [
+    {
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería, 2021)",
+     "article": "Art. 130 (prohibición de expulsión colectiva)",
+     "quote": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual.",
+     "quote_original": "Artículo 130.- Prohibición de expulsiones colectivas. Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería, 2021)",
+     "article": "Art. 129 (consideraciones previas a dictar expulsión)",
+     "quote": "Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado: 1. La gravedad de los hechos… 2. Los antecedentes delictuales que pudiera tener. 3. La reiteración de infracciones migratorias. 4. El período de residencia regular en Chile. 5. Tener cónyuge, conviviente o padres chilenos… 6. Tener hijos chilenos o extranjeros… 7. Las contribuciones de índole social, política, cultural, artística, científica o económica realizadas por el extranjero durante su estadía en el territorio nacional.",
+     "quote_original": "Artículo 129.- Consideraciones. Previamente a dictar una medida de expulsión, en su fundamentación el Servicio considerará respecto del extranjero afectado:",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 19 N°7 (libertad personal)",
+     "quote": "c) Nadie puede ser arrestado o detenido sino por orden de funcionario público expresamente facultado por la ley y después de que dicha orden le sea intimada en forma legal.",
+     "quote_original": "c) Nadie puede ser arrestado o detenido sino por orden de funcionario público expresamente facultado por la ley",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "instrument": "Ley 21.568 (2023)",
+     "article": "Art. único",
+     "quote": "Este lapso de cuarenta y ocho horas no se considerará para efectos de materialización de expulsiones administrativas… corresponderá a la ley fijar el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos.",
+     "quote_original": "Este lapso de cuarenta y ocho horas no se considerará para efectos de materialización de expulsiones administrativas. En este último caso, corresponderá a la ley fijar el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos;",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1191770&idVersion=2023-05-03"
+    }
+   ],
+   "international": "Chile has ratified CAT (directly applicable by Art. 5 of the Constitution) and the ICCPR (Arts. 9-10, individualized detention) — both apply to migrants.",
+   "implementation": "Usually",
+   "evidence": "Individual-decision requirement is well-documented as policy: SERMIG statistics and 2022-2023 expulsion flights involved individual notifications and orders (e.g., Puerto Montt case, with individual review and habeas-style objection); a 2023 INDH/UDP report documents expulsion discipline applied on individual bases even when many flights departed (e.g., 12 migrants in Puerto Montt, 22 in a Dec. 2023 mass expulsion). The individual consideration (art. 129) is reportedly applied by SERMIG/Subsecretaría del Interior in practice, though there is no systematic statistical audit.",
+   "evidence_sources": [
+    {
+     "title": "T13 — expulsión de 12 migrantes detenidos; caso Puerto Montt (2023)",
+     "url": "https://www.t13.cl/amp/noticia/ex-ante/politica/dos-personas-profugas-y-inubicable-quedo-expulsion-12-migrantes-detenidos",
+     "year": 2023
+    },
+    {
+     "title": "ADN Radio — última expulsión masiva (16 personas, Dec. 2023)",
+     "url": "https://www.adnradio.cl/2023/12/29/realizan-ultima-expulsion-masiva-de-migrantes-del-ano-total-de-salidas-corresponde-a-un-12-menos-que-las-de-2022/",
+     "year": 2023
+    },
+    {
+     "title": "SJM Chile — informe de monitoreo de movilidad humana y protección (2023/2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The legal requirement of individualized detention follows from art. 130 (no collective expulsions) + art. 129 (individual review) + the constitutional/jurisprudential rule that any detention is ordered by an individualized official — but note that Ley 21.568 itself (the sole 2023 constitutional amendment touching migratory detention) was not read in detail here; the five-day materialization-detention regime is governed by the law rather than by the constitutional provision itself. No read of a dedicated administrative-detention statute was possible within budget."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right (torture and cruel, inhuman, or degrading treatment) in the Constitution of Chile and the Penal Code. Art. 19 N°1 of the Constitution states that the constitution assures 'El derecho a la vida y a la integridad física y psíquica de la persona… Se prohíbe la aplicación de todo apremio ilegítimo'; art. 19 N°7 (libertad personal y seguridad individual) excludes arbitrary detention and restricts arrest/detention to officially-ordered circumstances, art. 19 N°1 also covers life. These constitutional prohibitions apply to all persons including migrants, with no nationality distinction; art. 19 N°2 bars discriminatory treatment and the equality/dignity provisions (arts. 13-14 Ley 21.325) confirm migrants receive the same protections as nationals. Ley 20.968 (2016), which amended the Penal Code, criminalizes torture (art. 150 A: 'El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se aplique tortura, será penado con presidio mayor en su grado mínimo') and, in art. 150 D, 'apremios ilegítimos u otros tratos crueles, inhumanos o degradantes, que no alcancen a constituir tortura', penalizing those with presidio menor in degrees medio a máximo, with increased sentences for minors or persons in disability/health/age vulnerability ('los tratos crueles… el que… se cometiere en contra de una persona menor de edad o en situación de vulnerabilidad por discapacidad, enfermedad o vejez; o en contra de una persona que se encuentre bajo el cuidado, custodia o control del empleado público, la pena se aumentará'). The prohibition extends to anyone 'bajo el cuidado, custodia o control' of an official. CAT was ratified by Chile in 1988 and is directly applicable by Art. 5 of the Constitution (which makes ratified treaties superior to ordinary law). No discriminatory or migrant-specific exclusion exists. Torture/maltreatment is thus legally punishable and constitutional for migrants alike.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 19 N°1",
+     "quote": "1°. El derecho a la vida y a la integridad física y psíquica de la persona. La ley protege la vida del que está por nacer. La pena de muerte sólo podrá establecerse… Se prohíbe la aplicación de todo apremio ilegítimo.",
+     "quote_original": "1°. El derecho a la vida y a la integridad física y psíquica de la persona.\nLa ley protege la vida del que está por nacer.",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "instrument": "Ley 20.968 (2016) — Modifica el Código Penal en materia de tortura",
+     "article": "Art. 150 A (tipificación de tortura)",
+     "quote": "Artículo 150 A.- El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se aplique tortura, será penado con presidio mayor en su grado mínimo.",
+     "quote_original": "Artículo 150 A.- El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se aplique tortura, será penado con presidio mayor en su grado mínimo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847"
+    },
+    {
+     "instrument": "Ley 20.968 (2016)",
+     "article": "Art. 150 D (tratos crueles, inhumanos o degradantes)",
+     "quote": "El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se apliquen apremios ilegítimos u otros tratos crueles, inhumanos o degradantes, que no alcancen a constituir tortura, será castigado con las penas de presidio menor en sus grados medio a máximo y la accesoria correspondiente.",
+     "quote_original": "Artículo 150 D.- El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se apliquen apremios ilegítimos u otros tratos crueles, inhumanos o degradantes, que no alcancen a constituir tortura, será castigado con las penas de presidio menor en sus grados medio a máximo y la accesoria correspondiente.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847"
+    }
+   ],
+   "international": "CAT ratified by Chile in 1988 (directly applicable by Art. 5 of the Constitution, treating ratified human-rights treaties as superior to ordinary law).",
+   "implementation": "Sometimes; Usually",
+   "evidence": "Documented practice in 2019-2023: U.S. State Department 2022 and 2023 country reports mention INDH querellas and Carabineros abuse allegations (e.g., choking allegations, a detainee who died after choking/beating and leaving a cell unconscious, INDH complaints in 2023-2024 in Alto Hospicio — five Carabineros querellas for torture by a golpiza), and general INDH annual reports of 2022 on prison conditions (cells, overcrowding, beatings). No source covering torture/inhuman treatment of migrants specifically was found; the evidence is general-prisoner and general-detainee practice. Criminal detention of migrants (expulsions, prison for delitos) carries the same risks as general detainees.",
+   "evidence_sources": [
+    {
+     "title": "U.S. State Dept. 2022 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "year": 2022
+    },
+    {
+     "title": "U.S. State Dept. 2023 Country Reports on Human Rights Practices: Chile (allegations of choking/death)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    },
+    {
+     "title": "INDH — querella por torturas de 5 carabineros en Alto Hospicio (2023/2024)",
+     "url": "https://www.indh.cl/indh-de-tarapaca-presento-querella-por-torturas-en-contra-de-cinco-carabineros-por-golpiza-perpetrada-en-alto-hospicio-en-2023/",
+     "year": 2023
+    },
+    {
+     "title": "INDH Informe Anual 2022 — situación de derechos humanos en Chile",
+     "url": "https://www.indh.cl/informeddhh2022/",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Provisions are solid and in force on 31 Dec 2023; no migrant-specific torture reports found; implementation rating relies on general-detainee evidence, not a migrant-specific survey."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 30,
+  "searches": 13,
+  "reads": 17,
+  "out_tokens": 13792,
+  "peak_context": 43293,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 311
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 137 | Artículo 138 | Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 137 | Artículo 138 | Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "detención | detenido | detener | Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=869",
+   "find": "Artículo 21 | Libertad personal | Artículo 19"
+  },
+  {
+   "url": "https://www.camara.cl/camara/doc/leyes_normas/constitucion_politica.pdf",
+   "find": "Artículo 21 | N° 7 | libertad personal"
+  },
+  {
+   "url": "https://iura.cl/cpr/21",
+   "find": null
+  },
+  {
+   "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/",
+   "find": "1. | 7. | tortura"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+   "find": "19. | apremios ilegítimos | tortura | libertad personal"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+   "find": "1. El derecho a la vida"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+   "find": "El derecho a la vida y a la integridad física"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847",
+   "find": "Artículo 150 A | Artículo 150 D"
+  },
+  {
+   "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2022/11/DDHH2022_08_MIgrantes.pdf",
+   "find": "detención | expulsión | centros de detención"
+  },
+  {
+   "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2022/11/DDHH2022_08_MIgrantes.pdf",
+   "find": "prisión preventiva | detención de migrantes | medidas de control"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1191770&idVersion=2023-05-03",
+   "find": null
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/27/43735-B/01/2429646.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194467&idVersion=2023-04-29",
+   "find": "detención | expulsión | detenido"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 art. 125 infracciones detención requerido comparecer cedula",
+  "Chile Constitución 19 habeen corpus acción de amparo extranjeros detención 2023",
+  "Constitución Chile artículo 21 recurso de amparo habeas corpus texto",
+  "Chile Ley 20.968 tortura tratos crueles inhumanos degradantes articulo 150",
+  "Constitución República de Chile artículo 21 \"todo individuo\" arrestado detenido preso recurso de amparo",
+  "Constitución Chile artículo 19 N°7 libertad personal texto \"toda persona\"",
+  "Constitución Chile \"tortura\" artículo 19 número",
+  "Chile migrantes detención preventiva 2022 2023 SERMIG expulsión",
+  "Chile centros de detención migrantes expulsión 2022 INDH informe",
+  "INDH migrantes tortura Chile 2022 informe",
+  "migrantes tortura Chile Carabineros INDH quejas 2022 2023",
+  "Chile centros de detención migratoria 2023 construcción expulsión",
+  "Chile ley control policial migratorio detención extranjeros expulsión 2023 publicación Diario Oficial"
+ ]
+}

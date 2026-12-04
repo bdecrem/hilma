@@ -1,0 +1,113 @@
+{
+ "name": "code-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "Ley 21.325 Art. 134 gives foreigners deprived of liberty to execute an expulsion the right to '4. Comunicarse con su representante consular' (communicate with their consular representative). This is a specific statutory duty to allow consular communication for detained migrants, so the answer is Yes. For implementation, the researcher's sources only show that few expulsions took place (about 735 in 2023). None of them document whether consular contact is actually provided, so the rating is inferred.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134. Once an expulsion order is final, the affected person may be subjected to restrictions and deprivation of liberty to carry it out. Foreigners deprived of liberty in this way have the right, among others, to '4. Communicate with their consular representative.' They also have the right to contact family members, legal representatives and lawyers (no. 1), to be informed in writing within two hours of their rights under the law, the Constitution and ratified human rights treaties (no. 2), and to request an interpreter (no. 5). The statutory guarantee covers migrants held under the only form of immigration detention the law provides, the detention to execute a final expulsion. Chile is also a party to the 1963 Vienna Convention on Consular Relations, whose Article 36 sets out the general obligation. However, its promulgating decree was not reviewed here, so this coding rests on the statute. The text reviewed is the 2021 consolidated version. Art. 134 was later amended in 2023 (detention period), but nothing reviewed suggests that numeral 4 changed.",
+   "relied_on": [
+    "L1",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The version of Art. 134 in force on 31 Dec 2023 (LeyChile version after Ley 21.590). The decree promulgating the Vienna Convention on Consular Relations in Chile. Practice evidence on consular notification and access during expulsion detentions, 2019-2023: INDH reports on the 2021 expulsion flights, Defensoría de la Niñez/INDH monitoring of PDI facilities, UN CMW/CAT concluding observations on Chile.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 134, numeral 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Comunicarse con su representante consular.",
+     "quote_original": "Comunicarse con su representante consular."
+    }
+   ],
+   "citation": "Ley 21.325 Art. 134 gives foreigners deprived of liberty to execute an expulsion the right to '4. Comunicarse con su representante consular' (communicate with their consular representative). This is a specific statutory duty to allow consular communication for detained migrants, so the answer is Yes. For implementation, the researcher's sources only show that few expulsions took place (about 735 in 2023). None of them document whether consular contact is actually provided, so the rating is inferred.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134. Once an expulsion order is final, the affected person may be subjected to restrictions and deprivation of liberty to carry it out. Foreigners deprived of liberty in this way have the right, among others, to '4. Communicate with their consular representative.' They also have the right to contact family members, legal representatives and lawyers (no. 1), to be informed in writing within two hours of their rights under the law, the Constitution and ratified human rights treaties (no. 2), and to request an interpreter (no. 5). The statutory guarantee covers migrants held under the only form of immigration detention the law provides, the detention to execute a final expulsion. Chile is also a party to the 1963 Vienna Convention on Consular Relations, whose Article 36 sets out the general obligation. However, its promulgating decree was not reviewed here, so this coding rests on the statute. The text reviewed is the 2021 consolidated version. Art. 134 was later amended in 2023 (detention period), but nothing reviewed suggests that numeral 4 changed."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 21.325 Art. 134 says of the only immigration deprivation-of-liberty measure: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' (in no case will this measure be applied to children or adolescents). Art. 4 adds that foreign children who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley' (will not be subject to the sanctions in this law). Together these are an express prohibition, so the answer is Yes. The implementation rating relies on the researcher's unopened summaries that no child immigration detention was documented, so confidence is low.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 4 and 134. Article 134 allows a foreigner subject to a final expulsion order to be subjected to 'restrictions and deprivations of liberty' in order to carry out the expulsion. It then states that 'in no case will this measure be applied to children or adolescents.' Article 4 (best interests of the child) requires the State to ensure the full exercise of children's rights 'regardless of the migration status of their parents or of the adults who care for them.' It also provides that 'foreign children and adolescents who commit a migration infraction will not be subject to the sanctions provided for in this law.' Because detention for executing an expulsion is the only form of immigration detention the law provides, and the law excludes children from it, Chilean law prohibits detaining children on the basis of their migration status. The prohibition covers all migrant children, whatever their status or that of their parents. The text reviewed is the 2021 consolidated version. Art. 134 was amended in 2023, but nothing reviewed suggests the exclusion of children was removed.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The version of Art. 134 in force on 31 Dec 2023. Opened practice sources on children at the northern border (Colchane) and in expulsion or reconduction procedures, 2019-2023: Defensoría de la Niñez reports, INDH annual reports, UNICEF/UNHCR Chile, CRC concluding observations.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "quote_original": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley."
+    }
+   ],
+   "citation": "Ley 21.325 Art. 134 says of the only immigration deprivation-of-liberty measure: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' (in no case will this measure be applied to children or adolescents). Art. 4 adds that foreign children who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley' (will not be subject to the sanctions in this law). Together these are an express prohibition, so the answer is Yes. The implementation rating relies on the researcher's unopened summaries that no child immigration detention was documented, so confidence is low.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 4 and 134. Article 134 allows a foreigner subject to a final expulsion order to be subjected to 'restrictions and deprivations of liberty' in order to carry out the expulsion. It then states that 'in no case will this measure be applied to children or adolescents.' Article 4 (best interests of the child) requires the State to ensure the full exercise of children's rights 'regardless of the migration status of their parents or of the adults who care for them.' It also provides that 'foreign children and adolescents who commit a migration infraction will not be subject to the sanctions provided for in this law.' Because detention for executing an expulsion is the only form of immigration detention the law provides, and the law excludes children from it, Chilean law prohibits detaining children on the basis of their migration status. The prohibition covers all migrant children, whatever their status or that of their parents. The text reviewed is the 2021 consolidated version. Art. 134 was amended in 2023, but nothing reviewed suggests the exclusion of children was removed."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "Ley 21.325 Art. 134 expressly allows a foreigner with a final expulsion order to be subjected to 'restricciones y privaciones de libertad' (restrictions and deprivations of liberty), limited to 'un plazo máximo de cuarenta y ocho horas' (a maximum of forty-eight hours) in the 2021 text. The researcher says the 2023 amendment raised this to five days. Either way, the law allows detention on immigration grounds rather than prohibiting it, so the answer is No and implementation is Does Not Apply.\n\nCitation: No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, provides that 'once the resolution ordering the expulsion is final, the affected person may be subjected to restrictions and deprivations of liberty.' This may take place only at the person's home or in police premises specially set up for the purpose, kept apart from people detained for other legal reasons. The 2021 text sets the limit as follows: 'the affected person may be deprived of liberty solely to carry out the expulsion for a maximum period of forty-eight hours.' According to the researcher, Ley 21.590 (2023) extended this maximum to five calendar days. That amended text was not reviewed here, but the change does not affect the answer. Article 137 limits the administrative control measures for other breaches of the law to taking a statement, fixing a place of residence and periodic reporting, all of which are non-custodial. Detention is therefore restricted to the execution stage and accompanied by safeguards (Art. 134, nos. 1-6). Children are excluded. National law still permits migrants to be deprived of liberty solely on the basis of their immigration situation, so it does not prohibit migrant detention.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325), as amended by Ley 21.590 (7-ago-2023)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 137",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Tomar la declaración pertinente. Fijación de domicilio. Presentación periódica en sus dependencias.",
+     "quote_original": "Tomar la declaración pertinente.\n     2. Fijación de domicilio.\n     3. Presentación periódica en sus dependencias."
+    }
+   ],
+   "citation": "Ley 21.325 Art. 134 expressly allows a foreigner with a final expulsion order to be subjected to 'restricciones y privaciones de libertad' (restrictions and deprivations of liberty), limited to 'un plazo máximo de cuarenta y ocho horas' (a maximum of forty-eight hours) in the 2021 text. The researcher says the 2023 amendment raised this to five days. Either way, the law allows detention on immigration grounds rather than prohibiting it, so the answer is No and implementation is Does Not Apply.\n\nCitation: No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, provides that 'once the resolution ordering the expulsion is final, the affected person may be subjected to restrictions and deprivations of liberty.' This may take place only at the person's home or in police premises specially set up for the purpose, kept apart from people detained for other legal reasons. The 2021 text sets the limit as follows: 'the affected person may be deprived of liberty solely to carry out the expulsion for a maximum period of forty-eight hours.' According to the researcher, Ley 21.590 (2023) extended this maximum to five calendar days. That amended text was not reviewed here, but the change does not affect the answer. Article 137 limits the administrative control measures for other breaches of the law to taking a statement, fixing a place of residence and periodic reporting, all of which are non-custodial. Detention is therefore restricted to the execution stage and accompanied by safeguards (Art. 134, nos. 1-6). Children are excluded. National law still permits migrants to be deprived of liberty solely on the basis of their immigration situation, so it does not prohibit migrant detention."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 30,
+  "out_tokens": 3195,
+  "tokens": {
+   "input": 1206,
+   "output": 3195,
+   "cache_read": 14226,
+   "cache_write": 15346
+  },
+  "cost_usd": 0.1892
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,213 @@
+{
+ "name": "code-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer": "Yes",
+   "implementation": "Effectively Always",
+   "reason": "Constitution Art. 19 No. 6 guarantees \"freedom of conscience, the manifestation of all beliefs and the free exercise of all cults\" that do not offend morals, good customs or public order. Nothing in the text limits this to citizens. Law No. 21.325, Art. 13 makes it binding for migrants: \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\". Art. 1 No. 7 of the same law names \"religion or belief\" as a ground of arbitrary discrimination. The 2023 State Department report notes no problems, and no source reports state interference with migrants' religion. The practice evidence is general rather than specific to migrants, and the religious-freedom report itself was not opened.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Artículo 19, N° 6",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "La libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden público.",
+     "quote_original": "La libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Discriminación arbitraria ... cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria, ... la religión o creencia, ...",
+     "quote_original": "cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia,"
+    }
+   ],
+   "citation": "Constitution Art. 19 No. 6 guarantees \"freedom of conscience, the manifestation of all beliefs and the free exercise of all cults\" that do not offend morals, good customs or public order. Nothing in the text limits this to citizens. Law No. 21.325, Art. 13 makes it binding for migrants: \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\". Art. 1 No. 7 of the same law names \"religion or belief\" as a ground of arbitrary discrimination. The 2023 State Department report notes no problems, and no source reports state interference with migrants' religion. The practice evidence is general rather than specific to migrants, and the religious-freedom report itself was not opened."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer": "Yes",
+   "implementation": "Effectively Always",
+   "reason": "Constitution Art. 19 No. 12 guarantees \"the freedom to express opinion and to inform, without prior censorship, in any form and by any medium\", with no restriction by nationality. Law No. 21.325, Art. 1 No. 7 lists \"ideology or political opinion\" among the grounds of arbitrary discrimination, which covers migrants whatever their status. Art. 13 guarantees every foreigner equality in exercising rights. The 2023 State Department report says the government generally respected these freedoms, and no source reports migrants being targeted for their opinions. That evidence is general, not specific to migrants.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Artículo 19, N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio...",
+     "quote_original": "12°. La libertad de emitir opinión y la de informar, sin censura previa, en cualquier"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "... cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria, ... la ideología u opinión política...",
+     "quote_original": "la ideología u opinión política, la religión o creencia,"
+    }
+   ],
+   "citation": "Constitution Art. 19 No. 12 guarantees \"the freedom to express opinion and to inform, without prior censorship, in any form and by any medium\", with no restriction by nationality. Law No. 21.325, Art. 1 No. 7 lists \"ideology or political opinion\" among the grounds of arbitrary discrimination, which covers migrants whatever their status. Art. 13 guarantees every foreigner equality in exercising rights. The 2023 State Department report says the government generally respected these freedoms, and no source reports migrants being targeted for their opinions. That evidence is general, not specific to migrants."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 19 No. 12 protects the freedom \"to express opinion and to inform, without prior censorship, in any form and by any medium\", subject to liability under a qualified-quorum law. Law No. 21.325, Art. 13 provides that \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\", which applies this to all migrants. The 2023 State Department report says the government \"generally respected this right\", but its evidence is not about migrants. I rate Usually rather than Always because migrant-specific monitoring is missing. Media laws (e.g. any nationality requirement for media directors under Law 19.733) were not checked.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Law No. 19.733 (press freedom law), for any nationality requirements for media directors or owners; practice evidence specific to migrants (INDH reports, migrant organisations).",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Artículo 19, N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio de responder de los delitos y abusos que se cometan...",
+     "quote_original": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos...",
+     "quote_original": "El Estado garantizará,\n        respecto de todo extranjero, la igualdad en el ejercicio de los derechos,"
+    }
+   ],
+   "citation": "Constitution Art. 19 No. 12 protects the freedom \"to express opinion and to inform, without prior censorship, in any form and by any medium\", subject to liability under a qualified-quorum law. Law No. 21.325, Art. 13 provides that \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\", which applies this to all migrants. The 2023 State Department report says the government \"generally respected this right\", but its evidence is not about migrants. I rate Usually rather than Always because migrant-specific monitoring is missing. Media laws (e.g. any nationality requirement for media directors under Law 19.733) were not checked."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 19 No. 15 guarantees \"the right to associate without prior permission\" to all persons. Law No. 21.325, Art. 14 makes the union side equal: \"Foreigners shall enjoy the same rights in labour matters as Chileans\", and employers must meet their labour obligations \"regardless of the irregular migration status of the foreigner hired\". Art. 1 No. 7 lists unionisation as a protected ground. The State Department says the freedoms of association were \"generally respected\", but the packet has no evidence on migrant workers specifically: the ILO source was not opened. The researcher cited Art. 19 No. 19 (the right to unionise), but that text does not appear in the passage.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Constitution Art. 19 No. 19 (as in force in 2023) and the Labour Code union provisions (Book III), to confirm there is no nationality requirement for union membership or leadership; practice evidence on migrant workers' unionisation (Dirección del Trabajo, ILO supervisory comments).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Artículo 19, N° 15 y N° 19",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "El derecho de asociarse sin permiso previo. ... El derecho de sindicarse en los casos y forma que señale la ley. La afiliación sindical será siempre voluntaria.",
+     "quote_original": "15°. El derecho de asociarse sin permiso previo."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 14",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos...",
+     "quote_original": "Los extranjeros gozarán de los mismos\n        derechos en materia laboral que los chilenos,"
+    }
+   ],
+   "citation": "Constitution Art. 19 No. 15 guarantees \"the right to associate without prior permission\" to all persons. Law No. 21.325, Art. 14 makes the union side equal: \"Foreigners shall enjoy the same rights in labour matters as Chileans\", and employers must meet their labour obligations \"regardless of the irregular migration status of the foreigner hired\". Art. 1 No. 7 lists unionisation as a protected ground. The State Department says the freedoms of association were \"generally respected\", but the packet has no evidence on migrant workers specifically: the ILO source was not opened. The researcher cited Art. 19 No. 19 (the right to unionise), but that text does not appear in the passage."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Constitution Art. 19 No. 13 guarantees \"the right to assemble peacefully without prior permission and without arms\". Gatherings in public places are governed by general police regulations, and nothing restricts the right by nationality. Law No. 21.325, Art. 13 guarantees \"every foreigner equality in the exercise of rights\". The State Department report says the right was generally respected, but nothing in the packet is specific to migrants. Migrants' exposure to expulsion over public-order conduct (not examined here) argues against rating Always.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence specific to migrants (e.g. INDH reports on expulsions of foreigners after protests in 2019–2020); the Freedom House 2023 report was not opened.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Artículo 19, N° 13",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "El derecho a reunirse pacíficamente sin permiso previo y sin armas.",
+     "quote_original": "13°. El derecho a reunirse pacíficamente sin permiso previo y sin armas."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos...",
+     "quote_original": "El Estado garantizará,\n        respecto de todo extranjero, la igualdad en el ejercicio de los derechos,"
+    }
+   ],
+   "citation": "Constitution Art. 19 No. 13 guarantees \"the right to assemble peacefully without prior permission and without arms\". Gatherings in public places are governed by general police regulations, and nothing restricts the right by nationality. Law No. 21.325, Art. 13 guarantees \"every foreigner equality in the exercise of rights\". The State Department report says the right was generally respected, but nothing in the packet is specific to migrants. Migrants' exposure to expulsion over public-order conduct (not examined here) argues against rating Always."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "Law No. 21.325, Art. 1 No. 7 defines arbitrary discrimination by state agents or private parties as including discrimination based on \"nationality, migration status (situación migratoria)\". Art. 13 says the State \"shall promote due protection against discrimination\" and that \"foreigners affected by an act or omission amounting to arbitrary discrimination may bring the corresponding actions\". Law No. 20.609, Art. 2 also lists \"nationality\" and provides a court action against discrimination. On practice, the researcher reports that the State Department found discrimination against immigrants in health, employment and education, xenophobia against Haitians and Venezuelans, and the 2023 anti-immigrant march in Iquique. That suggests a pattern of breach, but those passages and the Ombudsman report were not actually shown.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The discrimination section of the 2023 State Department report (not in the excerpt); INDH annual reports and court rulings under Law 20.609 involving migrants; the Defensor del Pueblo report cited (it is not a Chilean institution and should be verified).",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley 20.609 (Ley que Establece Medidas contra la Discriminación, 2012)",
+     "article": "Artículo 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "discriminación arbitraria toda distinción, exclusión o restricción que carezca de justificación razonable ... en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad, ...",
+     "quote_original": "la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia, la sindicación o participación en organizaciones gremiales o la falta de ellas, el sexo,"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Discriminación arbitraria: Toda distinción, exclusión o restricción que carezca de justificación razonable ... cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria...",
+     "quote_original": "la nacionalidad, situación migratoria, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia, la sindicación o participación en organizaciones gremiales o la falta de ellas"
+    }
+   ],
+   "citation": "Law No. 21.325, Art. 1 No. 7 defines arbitrary discrimination by state agents or private parties as including discrimination based on \"nationality, migration status (situación migratoria)\". Art. 13 says the State \"shall promote due protection against discrimination\" and that \"foreigners affected by an act or omission amounting to arbitrary discrimination may bring the corresponding actions\". Law No. 20.609, Art. 2 also lists \"nationality\" and provides a court action against discrimination. On practice, the researcher reports that the State Department found discrimination against immigrants in health, employment and education, xenophobia against Haitians and Venezuelans, and the 2023 anti-immigrant march in Iquique. That suggests a pattern of breach, but those passages and the Ombudsman report were not actually shown."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 36,
+  "out_tokens": 3859,
+  "tokens": {
+   "input": 1215,
+   "output": 3859,
+   "cache_read": 33294,
+   "cache_write": 35069
+  },
+  "cost_usd": 0.3639
+ },
+ "opened": [],
+ "searches": []
+}

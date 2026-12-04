@@ -1,0 +1,148 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in national elections",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República, texto refundido por Decreto 100 de 2005), Article 14, and in the Electoral Registration and Electoral Service Act (DFL N° 5 de 2017, texto refundido de la Ley N° 18.556), Articles 3 and 6. Article 14 of the Constitution provides that \"foreigners settled in Chile for more than five years\" who meet the requirements of Article 13(1) (they must be 18 or older and must not have been sentenced to an afflictive penalty) \"may exercise the right of suffrage in the cases and forms determined by law\". The vote is not limited to municipal or regional elections. Article 3 of DFL 5 places these foreigners on the permanent Electoral Register alongside Chilean citizens. That register is the basis for the rolls for every election and plebiscite, which means presidential, parliamentary, regional and municipal elections and national plebiscites. Under Article 6, foreigners covered by Article 14 are registered automatically once the Electoral Service has information proving their settlement ('avecindamiento'). They can also apply with a certificate of settlement issued by the migration authorities. Because voting is compulsory under Article 15 of the Constitution, registered foreign voters are under the same duty to vote as citizens. The right has a condition: it covers only migrants who have been settled in Chile for more than five years. In practice settlement is counted from the person's lawful residence as reported by the migration service. Newly arrived regular migrants, temporary-stay visitors and irregular migrants cannot vote. Those who qualify can vote in national elections as well as local ones, which is why the top option applies.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 14",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "Foreigners settled in Chile for more than five years, and who meet the requirements set out in the first paragraph of article 13, may exercise the right of suffrage in the cases and forms determined by law.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley."
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 5 de 2017, texto refundido de la Ley N° 18.556, orgánica constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral (Electoral Registration and Electoral Service Act)",
+     "article": "Art. 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+     "quote": "The Electoral Register shall also contain the list of the other Chileans and foreigners over 17 years of age who meet the requirements to vote established in articles 13 and 14 of the Constitution.",
+     "quote_original": "El Registro Electoral contendrá también la nómina de\nlos demás chilenos y extranjeros mayores de 17 años, que\ncumplan con los requisitos para sufragar establecidos en los\nartículos 13 y 14 de la Constitución Política de la\nRepública."
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley N° 5 de 2017 (Ley N° 18.556) (Electoral Registration and Electoral Service Act)",
+     "article": "Art. 6",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+     "quote": "Registration shall take place automatically insofar as the Electoral Service has access to the information proving compliance with the settlement requirement.",
+     "quote_original": "La inscripción procederá de forma automática en la\nmedida que el Servicio Electoral tenga acceso a la\ninformación que acredite el cumplimiento del requisito de\navecindamiento."
+    }
+   ],
+   "international": "ICCPR Article 25 and the Migrant Workers Convention (ratified 2005, binding through Constitution Article 5(2)) do not require states to give non-citizens the vote. Article 42(3) of the Migrant Workers Convention only allows it. Chile's vote for foreigners rests on its own Constitution.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "The Electoral Service (SERVEL) registers foreigners automatically from settlement data sent by the National Migration Service, SERMIG (Mala Espina fact-check citing SERVEL, June 2022). Press reports of SERVEL figures (Radio Universidad de Chile / ATON, El Mercurio, Emol, October 2023) show the number of foreigners entitled to vote rising from 378,829 at the 2020 entry plebiscite to 514,623 in 2022 and 676,028 for the 17 December 2023 plebiscite, about 4.4% of the roll. In public statements SERVEL rejected claims that foreigners with less than five years' settlement had been enrolled. I found no documented pattern of qualifying foreigners being kept off the roll or turned away at the polls. The evidence covers long-settled regular residents, who are the only group entitled to vote.",
+   "evidence_sources": [
+    {
+     "title": "Extranjeros en padrón suben 31% y suman 161 mil votantes para plebiscito (Diario y Radio Universidad de Chile / ATON)",
+     "url": "https://radio.uchile.cl/2023/10/23/extranjeros-en-padron-suben-31-y-suman-161-mil-votantes-para-plebiscito/",
+     "year": 2023
+    },
+    {
+     "title": "Los extranjeros en Chile solo pueden votar tras cinco años en el país (Mala Espina Check)",
+     "url": "https://www.malaespinacheck.cl/pais/2022/06/18/los-extranjeros-en-chile-solo-pueden-votar-tras-cinco-anos-en-el-pais/",
+     "year": 2022
+    },
+    {
+     "title": "Extranjeros en padrón electoral suben en 31% (Emol)",
+     "url": "https://www.emol.com/noticias/Nacional/2023/10/23/1110753/extranjero-padron-electoral-plebiscito-constitucional.html",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The right depends on more than five years of settlement ('avecindamiento'), not on lawful presence alone. I chose the top option because qualifying migrants vote in every election, national ones included, not just local ones. The practice evidence is press coverage of SERVEL figures; I did not read SERVEL's own statistics. Post-2023 proposals to restrict the foreign vote (2024-2025) are outside the cut-off and do not affect this coding."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right in Chile. Under the Political Constitution of the Republic (Constitución Política de la República, texto refundido por Decreto 100 de 2005), Article 13, the right 'to stand for popularly elected office' comes with citizenship, and only Chileans can be citizens. Article 14 lets foreigners settled in Chile for more than five years vote, but it gives them no right to stand. The same article says that even naturalised Chileans 'may stand for popularly elected public office only after five years of holding their naturalisation papers'. Each elected office requires citizenship. To be elected deputy, Article 48 of the Constitution requires the candidate to be 'a citizen with the right of suffrage'. At local level, the Constitutional Organic Law on Municipalities (Ley N° 18.695, texto refundido DFL N° 1 de 2006), Article 73(a), makes being 'a citizen with the right of suffrage' a requirement to be elected councillor. Article 57 applies the Article 73 requirements to mayoral candidates. A foreign national cannot stand for national, regional or municipal office, however long or lawfully they have lived in Chile. Running for office is possible only after naturalisation under Decreto 5142 of 1960 and Ley 21.325, and then only after the further five-year wait in Article 14.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 13",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "Citizens are Chileans who have reached eighteen years of age... Citizenship grants the rights of suffrage, to stand for popularly elected office and the others conferred by the Constitution or law.",
+     "quote_original": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran."
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 14",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "Those naturalised under No. 3 of article 10 may stand for popularly elected public office only after five years of holding their naturalisation papers.",
+     "quote_original": "tendrán opción a cargos públicos de 1° N° 7 elección popular sólo después de cinco años de estar en"
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 48",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "To be elected deputy one must be a citizen with the right of suffrage.",
+     "quote_original": "ser ciudadano con derecho a sufragio, tener cumplidos 24.10.1980 veintiún años de edad"
+    },
+    {
+     "instrument": "Ley N° 18.695, Orgánica Constitucional de Municipalidades (texto refundido DFL N° 1 de 2006) (Constitutional Organic Law on Municipalities)",
+     "article": "Arts. 57, 73",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693&idVersion=2023-12-31",
+     "quote": "To be elected councillor the following is required: a) To be a citizen with the right of suffrage.",
+     "quote_original": "Artículo 73.- Para ser elegido concejal se requiere: a) Ser ciudadano con derecho a sufragio;"
+    }
+   ],
+   "international": "ICCPR Article 25 limits the right to be elected to citizens. No treaty Chile has ratified requires it to let non-citizens stand for office.",
+   "implementation": "Does Not Apply",
+   "evidence": "Not applicable: national law gives migrants no right to stand for election. Commentary on the 2024 municipal elections (CIPER Chile, July 2024) confirms that foreigners may vote but can stand for office only after naturalisation plus five years.",
+   "evidence_sources": [
+    {
+     "title": "Sufragio, extranjeros y sanciones (CIPER Chile, Gonzalo García)",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    }
+   ],
+   "confidence": "high",
+   "notes": "The exclusion follows from the citizenship requirement in Constitution Article 13 combined with the office-specific rules: Article 48 for deputies, and Articles 57 and 73 of Ley 18.695 for mayors and councillors. I did not separately read the rules for senators or regional governors (Ley 19.175), but they also require citizenship. Naturalised Chileans are citizens, not migrants, and face an extra five-year wait."
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 2,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 65,
+  "out_tokens": 6205,
+  "tokens": {
+   "input": 1205,
+   "output": 6205,
+   "cache_read": 150140,
+   "cache_write": 36087
+  },
+  "cost_usd": 0.4426
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 13 | Artículo 14 | Los extranjeros avecindados | Artículo 48 | Artículo 124 | Artículo 119 | cargos públicos de elección popular"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+   "find": "extranjeros | avecindamiento | Artículo 3 | Artículo 6"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693&idVersion=2023-12-31",
+   "find": "Artículo 73 | ser ciudadano con derecho a sufragio | Artículo 57"
+  },
+  {
+   "url": "https://radio.uchile.cl/2023/10/23/extranjeros-en-padron-suben-31-y-suman-161-mil-votantes-para-plebiscito/",
+   "find": null
+  },
+  {
+   "url": "https://www.malaespinacheck.cl/pais/2022/06/18/los-extranjeros-en-chile-solo-pueden-votar-tras-cinco-anos-en-el-pais/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Servel extranjeros habilitados para votar plebiscito 2023 padrón electoral extranjeros cifra",
+  "extranjeros votar Chile problemas inscripción Servel avecindamiento cinco años reclamos padrón extranjeros 2022"
+ ]
+}

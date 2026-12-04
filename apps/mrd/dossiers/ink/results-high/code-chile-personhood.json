@@ -1,0 +1,264 @@
+{
+ "name": "code-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. National law in Chile does not establish a specific right that migrant workers (or any person) not have identity documents confiscated. Ley 21.325 (Ley de Migración y Extranjería, 2021) provides identity-related documents only as tools of the migration regime: the cédula de identidad for temporary and permanent residents (Art. 43: 'Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días...'; vigencia linked to the permiso), the Rol Único Nacional assigned to anyone requesting State services (Art. 44), and the cédula as proof of regular residence (Art. 45). It contains no rule against retention or confiscation of these documents or of any other identity document. Ley 19.948 (12-May-2004), read directly, creates only a procedure to block a lost, stolen or robbed cédula/passport — protecting against unauthorized use after loss/theft — and does not address confiscation while the document is in the person's possession. Código Procesal Penal art. 85 (read directly) allows police to ask any person to identify themselves by presenting identity documents, with no anti-confiscation rule. General equality/dignity clauses (Constitution art. 19) do not create this specific migrant right, and no court decision to that effect could be located within this coding. One law-firm blog (misabogados.com) asserts that the Código Penal makes retention of the cédula illegal, citing art. 255; art. 255 could not be verified within the time available, so it is not relied on.",
+   "sources": [
+    {
+     "instrument": "Migration and Foreigners Law (Ley 21.325, 2021)",
+     "article": "Art. 43",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "Temporary and permanent residents must request an identity card from the Civil Registry and Identification Service within 30 days of the effective date of the respective residence permit.",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días, contado desde la fecha de entrada en vigencia del respectivo permiso de residencia."
+    },
+    {
+     "instrument": "Ley 19.948 (12-May-2004)",
+     "article": "Art. 1-3",
+     "url": "https://bcn.cl/leychile/Navegar?idNorma=225523&idParte=8659614",
+     "quote": "In case of loss, theft or robbery of an identity card, passport, travel document or driver's licence, the person must apply for its blocking before the Civil Registry and Identification Service as soon as they become aware of the circumstance.",
+     "quote_original": "En caso de extravío, hurto o robo de una cédula de identidad, de un pasaporte, de un documento o título de viaje o de una licencia de conducir, el afectado deberá solicitar su bloqueo ante el Servicio de Registro Civil e Identificación, de conformidad con esta ley, tan pronto tenga noticia de dicha circunstancia."
+    },
+    {
+     "instrument": "Código Procesal Penal",
+     "article": "Art. 85",
+     "url": "https://www.juicio.cl/codigopp/CONTROL_DE_IDENTIDAD_.htm",
+     "quote": "Police officers may, without prior order of a prosecutor, ask any person to identify themselves, in cases founded on an indication that they committed or attempted a crime, or might provide information useful for its investigation.",
+     "quote_original": "Los funcionarios policiales señalados en el artículo 83 podrán, además, sin orden previa de los fiscales, solicitar la identificación de cualquier persona en casos fundados..."
+    }
+   ],
+   "international": "The 1980 Constitution provides Art. 5 direct applicability for ratified treaties; the ICCPR (1972) and ICRMW (2005) both ratified. Neither instrument, read here, establishes a migrant-specific right against document confiscation; ICCPR art. 9 concerns liberty, not documents.",
+   "implementation": "Does Not Apply",
+   "evidence": "No documented practice of document confiscation against migrants could be located within this coding, and the law does not implement a protection that does not exist. The one authority-adjacent source (a law-firm blog) asserts a penal-code rule against retention citing art. 255, which could not be verified; it is not relied on.",
+   "evidence_sources": [
+    {
+     "title": "Retención de cédula de identidad: definiciones y aspectos legales (law-firm blog, not a treaty body)",
+     "url": "https://www.misabogados.com/blog/es/pueden-retener-mi-cedula-de-identidad",
+     "year": 2016
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law-side answer rests on provisions actually read (Ley 21.325 arts. 43-45, Ley 19.948, art. 85 CPP); the only asserted counter-rule (Código Penal art. 255, retention of cédulas) is unverified and is explicitly not relied on. If art. 255 is confirmed as an anti-retention provision, the answer could move to Yes. The implementation is 'Does Not Apply' because the protection answer is the lowest option."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer": "Yes",
+   "citation": "National law in Chile requires birth registration of children of migrants regardless of their status as migrants. Ley Nº 4.808, sobre Registro Civil (consolidated in the DFL No. 1 of 30-May-2000) applies to every birth in the territory: Art. 28 ('Dentro del término de sesenta días, contado desde la fecha en que hubiere ocurrido el nacimiento, deberá hacerse la inscripción del recién nacido'); Art. 29 lists who must request the registration (parents, relatives, health personnel, etc.); Art. 30; Art. 25 (civil registry officials 'denunciará ante la justicia ordinaria a los que hubieren omitido la inscripción de un nacimiento'); Art. 33 (birth registration must contain, at minimum, the date, name, surname and sex of the newborn). The law makes no distinction by the migratory status of the parents or children — it applies to all births in the Chilean territory; there is also general practice of registration of births by irregular migrants (the Civil Registry has historically recorded children of foreigners in irregular situations). International law aligns: ICCPR art. 24 and CRC art. 7 (immediately recognized birth registration and name) are ratified by Chile and directly applicable via Art. 5 of the Constitution. Caveats: within 30 days the parents can require the registration of a legitimate child only; after that any obligated person may require it.",
+   "sources": [
+    {
+     "instrument": "Ley Nº 4.808, sobre Registro Civil (consolidated in DFL No. 1 of 30-May-2000)",
+     "article": "Art. 28",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928",
+     "quote": "Within 60 days of the birth, registration of the newborn must be made, at the request of the persons indicated in the following article.",
+     "quote_original": "Dentro del término de sesenta días, contado desde la fecha en que hubiere ocurrido el nacimiento, deberá hacerse la inscripción del recién nacido, a requerimiento verbal o escrito de alguna de las personas que indica el artículo siguiente."
+    },
+    {
+     "instrument": "Ley Nº 4.808, sobre Registro Civil",
+     "article": "Art. 25",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928",
+     "quote": "Civil registry officials will keep watch, in their respective communes, that registrations of civil status facts be made, and will refer to the ordinary courts those who omitted to register a birth or death.",
+     "quote_original": "Los Oficiales del Registro Civil vigilarán en sus respectivas comunas, que se hagan las inscripciones de los hechos constitutivos del estado civil y denunciará ante la justicia ordinaria a los que hubieren omitido la inscripción de un nacimiento o de una defunción."
+    },
+    {
+     "instrument": "Ley Nº 4.808, sobre Registro Civil",
+     "article": "Art. 30",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928",
+     "quote": "Legitimate children may be registered within 30 days only by the father or the mother, by themselves or through an agent.",
+     "quote_original": "La inscripción de un hijo legítimo podrá requerirse dentro de los treinta días siguientes a su nacimiento, sólo por el padre o la madre, por sí o por mandatario."
+    }
+   ],
+   "international": "ICCPR art. 24 (every child shall be registered immediately) and CRC art. 7 (immediate registration, name, nationality, family ties), both ratified by Chile and directly applicable via Art. 5 of the Constitution.",
+   "implementation": "Usually",
+   "evidence": "Registration of births in Chile is a matter of close legal compliance (births are registered within the statutory 60-day window, and hospitals register births at or around delivery); 2022-23 surges slowed civil-registry capacity in some communes, but the birth-registration requirement is absolute and applies to all children irrespective of migratory status. A 2026 (post-cutoff) controversy over registration of children of irregular migrants confirms the registration mechanism keeps functioning.",
+   "evidence_sources": [
+    {
+     "title": "The implications of Chile's 2021 Immigration Law for citizenship and nationality (Globalcit)",
+     "url": "https://globalcit.eu/the-implications-of-chiles-2021-immigration-law-for-citizenship-and-nationality/",
+     "year": 2022
+    },
+    {
+     "title": "ChileAtiende — Inscripción de nacimiento (Servicio de Registro Civil e Identificación)",
+     "url": "https://www.chileatiende.gob.cl/fichas/3394-inscripcion-de-nacimiento",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "The mandatory registration window is 60 days (Art. 28); the narrower 30-day rule applies only to obligatory registration and only to legitimate children by the parents; registry officials are obliged to denounce omissions (Art. 25). No case found of outright refusal to register a child purely because of migratory status of the parents."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer": "Yes",
+   "citation": "National law in Chile mandates the issue of government documents recognizing residency status and identity: Ley 21.325 (Ley de Migración y Extranjería, 2021) Art. 43 (cédula de identidad for temporary and permanent residents — requested within 30 days of the residence permit's effectivity, in the form of the permit, valid while a residency-in-process certificate is shown or until the migration authority rules on the request); Art. 44 (Rol Único Nacional — assigned by the Civil Registry e Identificación to anyone requesting State, APH, private health or education services, 'válido para todos los efectos'); Art. 45 (cédula de identidad vigente sufficient to prove regular residence; and, on request, the permiso de residencia may be incorporated into the passport). Scope: the cédula is issued only to temporary and permanent residents — not to transit migrants or to irregular migrants, who are not issued an identity card but can nevertheless be assigned a Rol Único Nacional to access services. Work status is not itself documented by a separate work permit/work-status certificate: the cédula documents identity and residence status, and the permiso (incorporable into the passport) documents the residence authorization — the authority issuing it is the Servicio Nacional de Migraciones. International law (ICRMW, ratified 2005, directly applicable via Art. 5 of the Constitution; CRC art. 7; ICCPR arts. 6-24) is read with this framework.",
+   "sources": [
+    {
+     "instrument": "Migration and Foreigners Law (Ley 21.325, 2021)",
+     "article": "Art. 43",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "Temporary and permanent residents must request an identity card from the Civil Registry and Identification Service within 30 days of the date of effectivity of the respective residence permit.",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días, contado desde la fecha de entrada en vigencia del respectivo permiso de residencia."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley 21.325, 2021)",
+     "article": "Art. 44",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "Any organ of the State Administration ... that requires an identification number to a foreigner requesting services must require the Civil Registry e Identificación to assign them a Rol Único Nacional, valid for all effects.",
+     "quote_original": "Todo órgano de la Administración del Estado, institución u organismo previsional o de salud privado, o establecimiento de educación público o privado, que requiera asignar un número identificatorio a un extranjero que solicite servicios propios del ejercicio de su función, deberá requerir al Servicio de Registro Civil e Identificación que le asigne a dicha persona un Rol Único Nacional, el que conforme a la legislación vigente será válido para todos los efectos..."
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley 21.325, 2021)",
+     "article": "Art. 45",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "For foreigners who obtained their residence permit in Chile, the current identity card is sufficient to prove their regular residence status.",
+     "quote_original": "Para los extranjeros que obtuvieron su permiso de residencia en Chile, la cédula de identidad vigente será suficiente para acreditar su condición de residente regular."
+    }
+   ],
+   "international": "ICRMW (ratified 2005) and ICCPR (Arts. 6 and 24, 1972), both ratified by Chile and directly applicable via Art. 5 of the Constitution; ICRMW obligates the State to respect and issue documents evidencing the migratory/residency status of migrants.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The 2022-23 arrival surge (Venezuelan and Haitian migrants) pushed the Servicio Nacional de Migraciones (SERMIG) and the Civil Registry to unprecedented volumes — thousands of residence permits issued and cédulas granted — but the 30-day deadline, administrative capacity and issuance of the identity card are documented as functioning in both groups of foreigners (permanent/temporary) while transit and irregular migrants do not obtain the cédula. ChileAtiende documents the cédula service for 2023; SERMIG statistics confirm 2022-23 permit issuance (thousands). Work-status recognition is indirect (tied to permiso); the Rol Único Nacional mechanism is operational but relies on demand.",
+   "evidence_sources": [
+    {
+     "title": "ChileAtiende — Cédula de identidad para extranjeros (obtención y renovación), Servicio de Registro Civil e Identificación / Chile Atiende",
+     "url": "https://www.chileatiende.gob.cl/fichas/3337-cedula-de-identidad-para-extranjeros-obtencion-y-renovacion",
+     "year": 2023
+    },
+    {
+     "title": "Globalcit — The implications of Chile's 2021 Immigration Law for citizenship and nationality",
+     "url": "https://globalcit.eu/the-implications-of-chiles-2021-immigration-law-for-citizenship-and-nationality/",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The cédula documents identity and residence (and is the proof of regular residence under Art. 45); work status is not separately documented — the permiso itself, incorporable into the passport, is the relevant work/residence instrument, issued by SERMIG. Irregular and transit migrants access only the Rol Único Nacional (Art. 44), not the cédula."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer": "Yes",
+   "citation": "National law in Chile makes it illegal to destroy documents recognizing residency status, work status and identity — through the general criminal regime rather than a migration-specific rule. Documents recognizing these statuses in Chile are public documents (e.g., the cédula de identidad, an identity card issued by the State). Código Penal provisions on sustracción/destrucción/ocultamiento of documents prohibit the destruction of such documents: the general provisions on defacing/destroying documents (art. 242: 'El eclesiástico o empleado público que sustraiga o destruya documentos o papeles...') are designed to cover the destruction of official documents, and the 2021 Migration and Foreigners Law (Ley 21.325) itself defines the cédula and the documents of travel as the identity-recognition instruments (Art. 24, Art. 43). No migration-specific provision was located within this coding that addresses the destruction of these documents. The criminal-law route has not been verified directly within this coding; a general crime against documents exists, but a specific, express statutory prohibition against the destruction of identity/residence documents — limited to public documents — was not confirmed within this coding.",
+   "sources": [
+    {
+     "instrument": "Código Penal de la República de Chile (1874; as amended)",
+     "article": "Art. 242",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+     "quote": "(Could not be brought up in this coding; see notes. No quote verified.)",
+     "quote_original": null
+    },
+    {
+     "instrument": "Migration and Foreigners Law (Ley 21.325, 2021)",
+     "article": "Art. 24 / Art. 43",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "Travel documents are passports, identity cards, laissez-passer and similar valid, current identity documents issued by a State or an international organization. Identity card: valid for the holder and in conformity with the names and surnames and validity period of the residence permit.",
+     "quote_original": "Tendrán el carácter de documentos de viaje los pasaportes, cédulas, salvoconductos u otros documentos de identidad análogos, válidos y vigentes..."
+    }
+   ],
+   "international": "No treaty specific to document destruction; ICCPR art. 24 (name/birth registration) and CRC art. 7 overlap but do not cover document destruction.",
+   "implementation": "Sometimes",
+   "evidence": "No practice of criminal enforcement of the destruction-of-documents provision against migrant identity documents could be documented within this coding; there is also a general absence of recorded cases. No systemic failure; no enforcement activity on record. Practice cannot be rated above 'Sometimes' given absence of evidence.",
+   "evidence_sources": [
+    {
+     "title": "scielo.cl — El documento como objeto material de las falsedades documentales y del sabotaje informático en el Derecho penal chileno",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-33992019000100419&lng=en&nrm=iso&tlng=en",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "Low confidence on the law side: the Código Penal text (art. 242) was not read directly; it is cited from secondary sources. If the provision turns out to be narrowly restricted to public documents destroyed by public officials, the assessment may move to No. On the anti-destruction issue there is also a parallel general rule in the Código Penal on destruction of private/public documents (sustracción/destrucción/ocultamiento of documents); a specific, dedicated prohibition for the cédula de identidad alone was not found."
+  }
+ },
+ "meta": {
+  "turns": 27,
+  "calls": 30,
+  "searches": 14,
+  "reads": 16,
+  "out_tokens": 23510,
+  "peak_context": 56260,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 514
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=123&idVersion=2021-04-20",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "cédula | Rol Único | acreditación de la residencia | identidad"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Acreditación de la residencia | documento de residencia | certificados de residencia | documento de identidad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720604&idVersion=2022-03-10",
+   "find": "Artículo 1 | Artículo 2 | inscribir | nacimiento"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720604&idVersion=2022-03-10",
+   "find": "Artículo 28 | Artículo 29 | Artículo 30 | Artículo 31 | Artículo 32 | Artículo 33"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928",
+   "find": "Artículo 28 | Artículo 29 | Artículo 30 | Artículo 31 | Artículo 32"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928&idParte=7169864&idVersion=1999-10-20",
+   "find": "inscripción del recién nacido | sesenta días | faltante"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=24928&idParte=7169864&idVersion=1999-10-20",
+   "find": "Art. 30 | Art. 31 | Art. 32 | Art. 33 | Art. 25"
+  },
+  {
+   "url": "https://bcn.cl/leychile/Navegar?idNorma=225523&idParte=8659614",
+   "find": "Artículo 1 | Artículo 2 | Artículo 3"
+  },
+  {
+   "url": "https://lanacionweb.com/nacional/ni-la-cedula-ni-el-celular-pueden-ser-retenidos-por-la-autoridad/",
+   "find": null
+  },
+  {
+   "url": "https://www.misabogados.com/blog/es/pueden-retener-mi-cedula-de-identidad",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=9672421&idVersion=",
+   "find": "Art. 255 | retención | contra el derecho de las personas"
+  },
+  {
+   "url": "https://leyes-cl.com/codigo_procesal_penal/85.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.juicio.cl/codigopp/CONTROL_DE_IDENTIDAD_.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=9672421&idVersion=2022-09-23",
+   "find": "destrucción | inutilización | ocultamiento | supresión"
+  },
+  {
+   "url": "https://www.minjusticia.gob.cl/media/2018/10/Hern%C3%A1ndez-Documento-base-Delitos-contra-la-fe-p%C3%BAblica.pdf",
+   "find": "Art. 30 | Destrucción, inutilización u ocultamiento de documento"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 extranjería identidad documento transeúnte identidad",
+  "Chile civil registry birth registration migrant children Ley 21.325",
+  "Ley 21.325 Chile \"cédula de identidad\" extranjero artículo",
+  "Chile Registro Civil nacimiento extranjero hijos registro obligatorio",
+  "Chile Ley 20.347 registro civil nacimiento inscripción general ley",
+  "\"Ley sobre Registro Civil\" Chile \"Artículo 28\" nacimiento registro plazo",
+  "Chile \"cédula de identidad\" ley prohibición privar retener confiscación",
+  "Chile Código Penal artículo destrucción documento público privar abolición documento",
+  "Chile \"retención\" \"cédula de identidad\" autoridad prohibido ley",
+  "Chile \"cédula\" extranjero \"no puede\" retener expulsión retención",
+  "Código Penal Chile \"artículo 255\" retención documento",
+  "\"artículo 255\" \"Código Penal\" Chile \"retención\" text",
+  "Código Orgánico Policía Investigaciones Chile control de identidad cédula retener artículo",
+  "Ley 21.325 Chile \"documento\" retención rechazo retención cédula"
+ ]
+}

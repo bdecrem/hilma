@@ -1,0 +1,122 @@
+{
+ "name": "code-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "Law No. 21.325 (Ley de Migración y Extranjería), Art. 41, says children and adolescents who apply for temporary residence \"se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre\" (shall be granted it immediately and with full validity, whatever the migration status of their parents). Unaccompanied children must be referred to the child-protection authority \"con el objeto de resguardar sus derechos\" (to safeguard their rights). Other provisions give children more than adults: Art. 16 grants equal benefits from the day they enter the country whatever the parents' status, Art. 19 gives priority to child family-reunification requests, and Art. 19 of the Children's Code (Law No. 21.430) grants foreign children the same rights as Chilean children \"con independencia de su situación administrativa\" (whatever their administrative status). I read these from a LeyChile version dated 20 February 2024; I assume these articles were not changed in the seven weeks after 31 December 2023. For implementation, the researcher reports over 10,000 humanitarian visas for children in 2022 and Supreme Court orders making the migration service (SERMIG) resume children's regularisation cases, but also gaps at the border and for unaccompanied children; none of these sources were opened.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "packet": "thin",
+   "missing": "The practice sources themselves: the SJM 2023 report on humanitarian visas, the actual Supreme Court amparo rulings (not the press-office note), and the SJM 2024 monitoring report on unaccompanied children at the border. Also confirmation that Arts. 16, 19 and 41 read the same on 31 December 2023.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Articles 28, 41, 17, 19, 22.2",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "A los niños, niñas y adolescentes que soliciten permiso de residencia temporal se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre, guardador o persona encargada de su cuidado personal.",
+     "quote_original": "A los niños, niñas y adolescentes que soliciten permiso de residencia temporal se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre, guardador o persona encargada de su cuidado personal.",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "article": "Article 19",
+     "instrument": "Código de la Niñez y la Adolescencia (Ley N° 21.430)",
+     "quote": "Migrant children in Chile, regardless of administrative status, enjoy the same rights as national children.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que se encuentren en territorio chileno, con independencia de su situación administrativa, deben disfrutar de los mismos derechos que los niños, niñas y adolescentes nacionales.",
+     "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf"
+    }
+   ],
+   "citation": "Law No. 21.325 (Ley de Migración y Extranjería), Art. 41, says children and adolescents who apply for temporary residence \"se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre\" (shall be granted it immediately and with full validity, whatever the migration status of their parents). Unaccompanied children must be referred to the child-protection authority \"con el objeto de resguardar sus derechos\" (to safeguard their rights). Other provisions give children more than adults: Art. 16 grants equal benefits from the day they enter the country whatever the parents' status, Art. 19 gives priority to child family-reunification requests, and Art. 19 of the Children's Code (Law No. 21.430) grants foreign children the same rights as Chilean children \"con independencia de su situación administrativa\" (whatever their administrative status). I read these from a LeyChile version dated 20 February 2024; I assume these articles were not changed in the seven weeks after 31 December 2023. For implementation, the researcher reports over 10,000 humanitarian visas for children in 2022 and Supreme Court orders making the migration service (SERMIG) resume children's regularisation cases, but also gaps at the border and for unaccompanied children; none of these sources were opened."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer": "Yes",
+   "implementation": "Rarely; Sometimes",
+   "reason": "Law No. 21.325, Art. 13, requires the State to protect foreign women \"cualquiera que sea su situación migratoria\" (whatever their migration status), so that they suffer no gender-based discrimination or violence. It also gives \"Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar\" (pregnant women and victims of trafficking or of gender or domestic violence) \"un trato especial por el Estado\" (special treatment by the State), and lets the migration service grant them a visa regulating their stay. Art. 22.2 names women among the vulnerable groups the National Migration Policy must address. For implementation, the researcher reports that very few such visas were granted (about one per year for violence victims in 2022–2023, 77 for pregnant women and 17 for trafficking victims in 2022) and that access is barred by the need to apply through a public institution; this is unchecked and second-hand.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The Asociación de Magistradas Chilenas 2024 article and the SJM report giving visa counts for violence and trafficking victims and pregnant women; SERMIG statistics on Art. 13 visas for 2022–2023.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Article 13",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Pregnant women, victims of trafficking, of gender or domestic violence, and victims of migrant smuggling shall receive special treatment from the State.",
+     "quote_original": "Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar, u objeto de tráfico de migrantes, tendrán un trato especial por el Estado.",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "article": "Article 22.2",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Conduct the National Migration and Foreigners Policy 'con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores.'",
+     "quote_original": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "citation": "Law No. 21.325, Art. 13, requires the State to protect foreign women \"cualquiera que sea su situación migratoria\" (whatever their migration status), so that they suffer no gender-based discrimination or violence. It also gives \"Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar\" (pregnant women and victims of trafficking or of gender or domestic violence) \"un trato especial por el Estado\" (special treatment by the State), and lets the migration service grant them a visa regulating their stay. Art. 22.2 names women among the vulnerable groups the National Migration Policy must address. For implementation, the researcher reports that very few such visas were granted (about one per year for violence victims in 2022–2023, 77 for pregnant women and 17 for trafficking victims in 2022) and that access is barred by the need to apply through a public institution; this is unchecked and second-hand."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "Law No. 21.325, Art. 42 (\"Personas con discapacidad\", persons with disabilities), says the State \"propenderá a crear todas las condiciones necesarias\" (shall strive to create all the conditions needed) so that people with disabilities can apply for residence permits. They may apply through a caregiver, guardian or specially appointed agent, and where they are abandoned or have no representative the State \"procurará una ayuda prioritaria\" (shall seek to provide priority help) with their permits. Art. 19 also allows family reunification with \"hijos con discapacidad\" (children with disabilities) of any age, and Art. 22.2 names persons with disabilities as a vulnerable group for the migration policy. The researcher found no documented practice for 2019–2023, so the rating is a middle-level inference and not based on evidence of breach or of compliance.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "Any practice evidence: SERMIG data on permits requested through representatives under Art. 42 or on reunification with children with disabilities, and reports by the National Disability Service (SENADIS), the national human-rights institute (INDH), SJM or the UN Committee on the Rights of Persons with Disabilities on migrants with disabilities in Chile.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Article 42",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "The State will strive to create all the conditions needed for persons with disabilities covered by Law 20.422 to request their residence permits.",
+     "quote_original": "El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "article": "Article 19",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Residents may request family reunification with spouses/equivalent relationships, parents, minor children, children with disabilities, single under-24-year-old children studying, and minors under their personal care or custody.",
+     "quote_original": "Los residentes podrán solicitar la reunificación familiar con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio, padres, hijos menores de edad, hijos con discapacidad, hijos solteros menores de 24 años que se encuentren estudiando y menores de edad que se encuentren bajo su cuidado personal o curaduría",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "citation": "Law No. 21.325, Art. 42 (\"Personas con discapacidad\", persons with disabilities), says the State \"propenderá a crear todas las condiciones necesarias\" (shall strive to create all the conditions needed) so that people with disabilities can apply for residence permits. They may apply through a caregiver, guardian or specially appointed agent, and where they are abandoned or have no representative the State \"procurará una ayuda prioritaria\" (shall seek to provide priority help) with their permits. Art. 19 also allows family reunification with \"hijos con discapacidad\" (children with disabilities) of any age, and Art. 22.2 names persons with disabilities as a vulnerable group for the migration policy. The researcher found no documented practice for 2019–2023, so the rating is a middle-level inference and not based on evidence of breach or of compliance."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 23,
+  "out_tokens": 2465,
+  "tokens": {
+   "input": 1206,
+   "output": 2465,
+   "cache_read": 18750,
+   "cache_write": 21218
+  },
+  "cost_usd": 0.2225
+ },
+ "opened": [],
+ "searches": []
+}

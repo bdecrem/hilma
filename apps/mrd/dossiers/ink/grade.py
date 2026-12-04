@@ -20,6 +20,7 @@ import audit as A            # noqa: E402
 TAG = sys.argv[sys.argv.index("--tag") + 1] if "--tag" in sys.argv else ""
 RESULTS = os.path.join(HERE, "results" + (f"-{TAG}" if TAG else ""))
 Q = C.Q
+WHO = {"opus": "Opus", "packet": "Opus on Inkmini's packets"}.get(TAG, "Inkmini")
 CHUNKS = C.CODEBOOK["chunks"]
 out_lines = []
 
@@ -72,15 +73,18 @@ def grade_code(slug):
     ans, cit, _ = H.load_rows(c, allq, None)
     human, missing = H.starting_answers(c, allq, ans, cit, year=2023)
     human = {h["question_id"]: h for h in human}
-    rows, secs, toks, failed, done_chunks = [], 0, 0, [], 0
+    rows, secs, toks, failed, done_chunks, cost, thin = [], 0, 0, [], 0, 0.0, {}
     m = load(f"code-{slug}-map")
     if m:
-        secs += m["meta"]["seconds"]; toks += m["meta"]["out_tokens"]
+        secs += m["meta"]["seconds"]; toks += m["meta"]["out_tokens"]; cost += m["meta"].get("cost_usd") or 0
     for ch in CHUNKS:
         d = load(f"code-{slug}-{ch['key']}")
         if not d:
             continue
-        secs += d["meta"]["seconds"]; toks += d["meta"]["out_tokens"]
+        secs += d["meta"]["seconds"]; toks += d["meta"]["out_tokens"]; cost += d["meta"].get("cost_usd") or 0
+        if TAG == "packet":           # the pages are the ones Inkmini opened
+            ink = json.load(open(os.path.join(HERE, "results", f"code-{slug}-{ch['key']}.json"), encoding="utf-8"))
+            d["opened"] = ink["opened"]
         if d["output"] is None:
             failed.append(f"{ch['key']} ({d['meta'].get('error')})"); continue
         done_chunks += 1
@@ -95,6 +99,8 @@ def grade_code(slug):
             base = collections.Counter(ex).most_common(1)[0][0] if ex else None
             hs, ms = score.get(h["answer"]), score.get(a["answer"])
             src = a.get("sources") or []
+            if a.get("packet"):
+                thin[qid] = a["packet"] == "thin"
             n_url = n_open = n_quote = n_quote_yes = n_quote_part = n_else = 0
             for s in src:
                 if not s.get("url"):
@@ -129,6 +135,11 @@ def grade_code(slug):
     p(f"- Chunks finished: {done_chunks} of {len(CHUNKS)}; indicators graded: {n} of {len(allq)}; time {round(secs / 60)} min; {toks:,} tokens written." + (f" Failed: {'; '.join(failed)}." if failed else ""))
     if not n:
         return rows
+    if cost:
+        p(f"- Cost at API prices: ${cost:.2f} for the country (${cost / n:.2f} an answer); it ran on the plan's login.")
+    if thin:
+        en = [r for r in rows if not thin.get(r["qid"])]; th = [r for r in rows if thin.get(r["qid"])]
+        p(f"- Opus called the packet enough for {len(en)} answers ({pct(sum(r['same'] for r in en), len(en))} right) and thin for {len(th)} ({pct(sum(r['same'] for r in th), len(th))} right).")
     same = sum(r["same"] for r in rows)
     p(f"- **Protection answer the same as the human coders: {pct(same, n)}.** A know-nothing baseline (the most common answer among the other coded countries): {pct(sum(bool(r['baseline_same']) for r in rows), n)}.")
     for k in sorted({r["n_options"] for r in rows}):
@@ -136,12 +147,12 @@ def grade_code(slug):
         p(f"  - indicators with {k} options: {pct(sum(r['same'] for r in rs), len(rs))}")
     diff = [r for r in rows if not r["same"] and r["human_score"] is not None and r["inkmini_score"] is not None]
     more = sum(1 for r in diff if r["inkmini_score"] > r["human_score"]); less = sum(1 for r in diff if r["inkmini_score"] < r["human_score"])
-    p(f"  - where it differs: Inkmini more generous to the country in {more}, stricter in {less}; mean distance over all indicators {sum(abs(r['inkmini_score'] - r['human_score']) for r in rows if r['human_score'] is not None and r['inkmini_score'] is not None) / n:.1f} points of 100.")
+    p(f"  - where it differs: {WHO} more generous to the country in {more}, stricter in {less}; mean distance over all indicators {sum(abs(r['inkmini_score'] - r['human_score']) for r in rows if r['human_score'] is not None and r['inkmini_score'] is not None) / n:.1f} points of 100.")
     p(f"- Implementation rating within half a step of the humans': {pct(sum(r['impl_same'] for r in rows), n)}; both answers right together: {pct(sum(r['same'] and r['impl_same'] for r in rows), n)}.")
     for conf in ("high", "medium", "low"):
         rs = [r for r in rows if r["confidence"] == conf]
         if rs:
-            p(f"  - when Inkmini said confidence {conf}: {pct(sum(r['same'] for r in rs), len(rs))} right")
+            p(f"  - when {WHO} said confidence {conf}: {pct(sum(r['same'] for r in rs), len(rs))} right")
     S = lambda k: sum(r[k] for r in rows)
     p(f"- Its citations, checked by script: {S('sources')} legal sources; with a URL {pct(S('with_url'), S('sources'))}; the page was opened in that session {pct(S('opened'), S('with_url'))}; "
       f"the quoted original words are on a page it read: fully {pct(S('quote_found'), S('quotes'))} ({S('quote_on_other_page')} of them on another page of that session than the one cited), partly {S('quote_partly')}, not found {S('quotes') - S('quote_found') - S('quote_partly')}.")
@@ -157,7 +168,7 @@ def grade_code(slug):
     p("\nWhere it differs from the human coders:\n")
     for r in rows:
         if not r["same"]:
-            p(f"- q{r['qid']} {r['indicator']}: humans \"{r['human'][:70]}\", Inkmini \"{r['inkmini'][:70]}\" ({r['confidence']})")
+            p(f"- q{r['qid']} {r['indicator']}: humans \"{r['human'][:70]}\", {WHO} \"{r['inkmini'][:70]}\" ({r['confidence']})")
     return rows
 
 
@@ -225,8 +236,11 @@ def main():
     p("Inkling 2 Mini on the Mac Studio, OLA-601. Written by `ink/grade.py` from `" + os.path.relpath(RESULTS, D) + "/`.")
     rows = []
     for slug in ("chile", "argentina"):
+        if TAG in ("high", "opus", "packet") and slug != "chile":
+            continue
         rows += grade_code(slug)
-    grade_sources("costa_rica")
+    if not TAG:
+        grade_sources("costa_rica")
     name = "REPORT" + (f"-{TAG}" if TAG else "")
     open(os.path.join(HERE, name + ".md"), "w", encoding="utf-8").write("\n".join(out_lines) + "\n")
     if rows:

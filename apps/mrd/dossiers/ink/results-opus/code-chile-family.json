@@ -1,0 +1,307 @@
+{
+ "name": "code-chile-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Articles 19, 69 and 74, read with the Regulation of the Act (Decreto N° 296 de 2022), Article 50, and the Decree on temporary-residence subcategories (Decreto N° 177 de 2022), Articles 10 and 12-16. Article 19 provides that \"residents may request family reunification with their spouse or with a person in a relationship that, under the applicable law, produces effects equivalent to marriage, parents, minor children, children with disabilities, unmarried children under 24 who are studying and minors under their personal care or guardianship\". It adds that the State must promote family unity and that applications concerning children are processed as a priority. Decreto 296, Article 50, limits the Article 19 route to sponsors who hold definitive residence. Decreto 177, Article 12, creates a temporary residence permit for family reunification with the same list of relatives. Under Article 16 the definitive resident files the application online, and under Article 4 it can be filed from abroad or inside Chile. Family members admitted this way may work (Decreto 177, Article 15). Holders of temporary residence are also covered: under Article 74 of the Act and Decreto 296, Article 50(3), their spouse or partner and children (under 18, disabled, or students aged 18-23) \"may always apply\" as dependants. That route requires the principal to prove stable income. Adult non-student children, siblings and other non-dependent relatives (apart from parents) have no reunification avenue.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 19",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Residents may request family reunification with their spouse or with a person in a relationship that, under the applicable law, produces effects equivalent to marriage, parents, minor children, children with disabilities, unmarried children under 24 who are studying...",
+     "quote_original": "Los residentes podrán solicitar la reunificación familiar con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio, padres, hijos menores de edad, hijos con discapacidad"
+    },
+    {
+     "instrument": "Decreto N° 296 de 2022, Reglamento de la Ley N° 21.325 (Regulation of the Migration and Aliens Act)",
+     "article": "Art. 50",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+     "quote": "When the permit is requested on the basis of the family reunification referred to in article 19 of Law 21.325, the resident on whom it is based must hold definitive residence",
+     "quote_original": "Cuando dicho permiso se solicite en virtud de la reunificación familiar referida en el artículo 19 de la ley Nº 21.325, el residente respecto del cual se invoca deberá contar con residencia definitiva"
+    },
+    {
+     "instrument": "Decreto N° 177 de 2022, establece las subcategorías migratorias de residencia temporal (Decree on temporary-residence subcategories)",
+     "article": "Art. 12",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+     "quote": "A foreigner who proves one of the following ties with a Chilean or with a foreigner holding definitive residence may obtain a temporary residence permit for family reunification.",
+     "quote_original": "Aquel extranjero que acredite, en la forma regulada en este párrafo, tener alguno de los vínculos que se señalan a continuación con un chileno o con un extranjero titular de un permiso de residencia definitiva, podrá acceder a un permiso de residencia temporal por reunificación familiar."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 74",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The following may apply for temporary residence as dependants: 1. The spouse or partner of the temporary resident.",
+     "quote_original": "Podrán postular a residencia temporal en calidad de dependiente las siguientes personas:"
+    }
+   ],
+   "international": "The Migrant Workers Convention (ratified 2005, art. 44) and the CRC (arts. 9-10) are binding through Constitution art. 5(2). Ley 21.325 art. 11 requires the Act to be interpreted consistently with ratified treaties.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "SERMIG runs a dedicated online family-reunification subcategory for relatives of Chileans and definitive residents. The courts treat refusals and delays as reviewable. For example, the Corte Suprema (Rol 10.683-2024, 2024) ordered SERMIG to decide a reunification application it had left undecided, and in Rol 28.744-2024 (2024) it upheld an order to re-decide an inadmissibility ruling that gave no reasons, in a case involving a civil-union partner. However, a Contraloría audit (Informe 718/2022, reported by BioBioChile in May 2023) found that 58% of the temporary-residence applications filed between 2019 and May 2022 took 180-990 days to process and that thousands had not been started. This delay pattern affects reunification applicants, so the avenue exists and is used but is often slow.",
+   "evidence_sources": [
+    {
+     "title": "Contraloría instruye sumario en Migraciones por demora en tramitación de residencias para extranjeros (BioBioChile, on CGR Informe de Auditoría 718/2022)",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Corte Suprema acoge recurso de protección por demora de SERMIG en resolver solicitud de residencia temporal por reunificación familiar (Rol 10.683-2024)",
+     "url": "https://immichile.cl/corte-suprema-acoge-recurso-de-proteccion-interpuesto-por-la-demora-del-servicio-nacional-de-migraciones-en-resolver-una-solicitud-de-residencia-temporal-por-reunificacion-familiar-realizada-desde-fue/",
+     "year": 2024
+    },
+    {
+     "title": "SERMIG – Family reunification (Residencia Temporal subcategory 1)",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "year": null
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Argentina's example was coded 'Yes' even though non-dependent relatives are excluded, and Chile is coded the same way. Chile covers spouses or partners, parents (with no dependency test), minor and disabled children, student children under 24 and wards. The Art. 19 route requires definitive residence. Temporary residents can bring only a spouse or partner and children, and only on proof of income (art. 74). A reviewer preferring Colombia's approach (dependent relatives only, or a status condition) might code 'Conditional'. The court cases cited were decided in 2024, just after the 2019-2023 window, and were read from legal-news reproductions of the rulings."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Articles 139-140, and the Political Constitution of the Republic (Constitución Política de la República, Decreto 100 de 2005), Articles 20 and 21. Under Article 139, foreigners affected by any act or decision taken under the Act, other than expulsion, may lodge the administrative appeals of the Administrative Procedure Act (Ley N° 19.880). This is \"without prejudice to the other appeals and judicial actions that apply\". Under Article 140, an administrative appeal suspends the contested decision. The judicial remedy is the constitutional protection writ (recurso de protección, Article 20). Anyone suffering an arbitrary or illegal act or omission that disturbs a right listed in it, including equality before the law (Art. 19 No. 2) and respect for private and family life (Art. 19 No. 4), \"may apply, personally or through anyone on their behalf, to the respective Court of Appeals\". That court must take the measures needed to restore the rule of law, and its ruling can be appealed to the Supreme Court. The constitutional amparo (Article 21) has also been accepted where a refusal comes with an order to leave the country. Neither the Act nor the Code of Civil Procedure creates a specific judicial appeal against refusal of family reunification, as Article 141 does for expulsion. Judicial review therefore runs through these general constitutional actions and is limited to illegality or arbitrariness. Courts usually order the agency to decide again rather than grant the permit themselves.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 139",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Foreigners affected by any of the acts or decisions in this law, except expulsion, may lodge the appeals of Law 19.880 ... without prejudice to the other appeals and judicial actions that apply.",
+     "quote_original": "Ello, sin perjuicio de los demás recursos y acciones judiciales que procedan."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 140",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Lodging the administrative appeals shall suspend the effects of the contested act or decision.",
+     "quote_original": "La interposición de los recursos administrativos señalados en el artículo anterior suspenderá los efectos del acto o resolución impugnada."
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic)",
+     "article": "Art. 20",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "may apply personally or through anyone on their behalf to the respective Court of Appeals, which shall immediately adopt the measures it deems necessary to restore the rule of law",
+     "quote_original": "podrá ocurrir por sí o por cualquiera a su nombre, a la Corte de Apelaciones respectiva, la que adoptará de inmediato las providencias que juzgue necesarias para restablecer el imperio del derecho"
+    }
+   ],
+   "international": "The ICCPR (art. 2(3)) and the American Convention on Human Rights (arts. 8 and 25) require an effective remedy. Both are binding through Constitution art. 5(2), and Chilean courts invoke them in migration cases.",
+   "implementation": "Usually",
+   "evidence": "The courts regularly hear protection and amparo actions against SERMIG decisions on family-reunification permits. In Rol 10.683-2024 the Corte Suprema found SERMIG's delay illegal and arbitrary and ordered a decision within 60 days. In Rol 28.744-2024 it upheld a Santiago Court of Appeals order that SERMIG re-decide an unreasoned inadmissibility ruling on a reunification application based on a civil union. Remedies are often limited to ordering a new decision, and some actions are dismissed. The Contraloría's 2023 audit of residence processing (Informe 718/2022) shows why litigation is common: large backlogs and delays of up to 990 days.",
+   "evidence_sources": [
+    {
+     "title": "Corte Suprema ordenó al Servicio Nacional de Migraciones emitir un nuevo acto administrativo sobre solicitud de residencia temporal por reunificación familiar (Rol 28.744-2024)",
+     "url": "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/",
+     "year": 2024
+    },
+    {
+     "title": "Corte Suprema acoge recurso de protección por demora de SERMIG en reunificación familiar (Rol 10.683-2024)",
+     "url": "https://immichile.cl/corte-suprema-acoge-recurso-de-proteccion-interpuesto-por-la-demora-del-servicio-nacional-de-migraciones-en-resolver-una-solicitud-de-residencia-temporal-por-reunificacion-familiar-realizada-desde-fue/",
+     "year": 2024
+    },
+    {
+     "title": "Contraloría instruye sumario en Migraciones por demora en tramitación de residencias (BioBioChile)",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The answer rests on the statutes and the Constitution, not on the court decisions. The decisions are practice evidence only, were read through legal-news reproductions, and date from 2024, just after the window. There is no specific statutory judicial appeal against reunification refusals; the remedy is the general constitutional writ, limited to arbitrariness or illegality. Under Colombia's example (tutela coded 'Conditional'), a reviewer could code 'Conditional'. 'Yes' follows Peru's example, where a general judicial review route sufficed. Ley 19.880 was not read separately."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer": "Yes",
+   "citation": "National law in Chile recognises same-sex marital relationships in the family-reunification framework. Article 19 of the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería) lets residents seek reunification with their \"spouse or with a person in a relationship that, under the applicable law, produces effects equivalent to marriage\". The same wording appears in Article 12(a) of the Decree on temporary-residence subcategories (Decreto N° 177 de 2022), which under Article 13 is proved by a \"marriage certificate or certificate of the civilly equivalent figure\". Article 74 of the Act likewise covers the \"spouse or partner\" (cónyuge o conviviente) of a temporary resident. Since the 2021 equal-marriage reform took effect in March 2022, Article 102 of the Civil Code (Código Civil) defines marriage as a solemn contract by which \"two persons\" unite, with no reference to sex. Under Article 80 of the Civil Marriage Act (Ley N° 19.947), a marriage celebrated abroad under that country's law \"shall produce in Chile the same effects as if it had been celebrated in Chilean territory\". Same-sex spouses married in Chile or abroad are therefore \"spouses\" for Article 19. Same-sex civil-union partners (acuerdo de unión civil) can rely on the \"equivalent figure\" wording. These partners still face the general conditions on reunification: the sponsor must hold definitive residence (Decreto 296, Article 50), or, for temporary residents' dependants, must prove income (Act, Article 74).",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 19",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "with their spouse or with a person in a relationship that, under the applicable law, produces effects equivalent to marriage",
+     "quote_original": "con su cónyuge o con aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio"
+    },
+    {
+     "instrument": "Código Civil (Civil Code)",
+     "article": "Art. 102",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986&idVersion=2023-12-31",
+     "quote": "Marriage is a solemn contract by which two persons unite presently and indissolubly, and for life",
+     "quote_original": "El matrimonio es un contrato solemne por el cual dos personas se unen actual e indisolublemente, y por toda la vida"
+    },
+    {
+     "instrument": "Ley N° 19.947, de Matrimonio Civil (Civil Marriage Act)",
+     "article": "Art. 80",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+     "quote": "a marriage celebrated in a foreign country, in accordance with its laws, shall produce in Chile the same effects as if it had been celebrated in Chilean territory",
+     "quote_original": "el matrimonio celebrado en país extranjero, en conformidad con las leyes del mismo país, producirá en Chile los mismos efectos que si se hubiere celebrado en territorio chileno"
+    },
+    {
+     "instrument": "Decreto N° 177 de 2022, establece las subcategorías migratorias de residencia temporal (Decree on temporary-residence subcategories)",
+     "article": "Arts. 12(a), 13",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+     "quote": "as regards letter a), a marriage certificate or certificate of the civilly equivalent figure",
+     "quote_original": "Respecto del literal a), certificado de matrimonio o de la figura civilmente homologable."
+    }
+   ],
+   "international": "The American Convention on Human Rights (arts. 11, 17, 24), as interpreted by the Inter-American Court in Advisory Opinion OC-24/17, is binding through Constitution art. 5(2) and supports equal recognition of same-sex couples.",
+   "implementation": "Usually",
+   "evidence": "SERMIG's family-reunification page lists \"spouse or other comparable role\" and accepts marriage or civil-union certificates without distinguishing by sex. Movilh, the national LGBTI rights organisation, tells foreign same-sex couples they can use Article 19 reunification. In Rol 28.744-2024 (2024) the courts reviewed a reunification application based on a civil union (the partners' sexes are not stated) and found nothing wrong with relying on the civil-union tie. No documented case of SERMIG refusing same-sex spouses was found. The general processing delays documented by the Contraloría (2023) affect these applicants as they affect all others.",
+   "evidence_sources": [
+    {
+     "title": "SERMIG – Family reunification (Residencia Temporal subcategory 1)",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "year": null
+    },
+    {
+     "title": "Movilh – Matrimonio igualitario: preguntas frecuentes (Extranjeros/as y matrimonio)",
+     "url": "https://www.movilh.cl/matrimonioigualitario/preguntas-frecuentes/",
+     "year": null
+    },
+    {
+     "title": "Corte Suprema Rol 28.744-2024 (Actualidad Jurídica DOE)",
+     "url": "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The equal-marriage statute itself (Ley 21.400, 2021) and the Civil Union Act (Ley 20.830) were not read separately. The coding relies on the consolidated Civil Code art. 102 and Ley 19.947 art. 80 as they stood on 31-12-2023. Practice evidence on same-sex couples is thin: no report of systematic refusal was found, but no study of their treatment either."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Article 19, and the Decree on temporary-residence subcategories (Decreto N° 177 de 2022), Articles 12-16. Article 19 gives residents the right to seek family reunification with a spouse or equivalent partner, parents, minor or disabled children, student children under 24 and wards. Article 12 of Decreto 177 grants the reunification permit to a foreigner \"who proves\" one of those ties with a Chilean or a definitive resident. Article 13 lists the evidence required, which is documents proving the family tie (marriage, birth, guardianship or disability certificates). Article 16 requires the sponsor to file the application online. None of these provisions requires proof of income, health insurance or accommodation. Article 5 of Decreto 177 applies a means-of-subsistence test only \"in the cases where it is required for the corresponding subcategory\", and the reunification subcategory does not require it. The limits are that the Article 19 route requires the sponsor to hold definitive residence (Regulation, Decreto N° 296 de 2022, Article 50), and that the separate dependant route for temporary residents does impose a resource condition. Under Article 74 of the Act, \"the principal must prove economic activity or stable income allowing the maintenance\" of the dependants, as repeated in Decreto 177, Article 72. In addition, Article 88 No. 4 of the Act allows any residence application to be refused where the applicant cannot work and lacks means of support, but reunification permit holders are allowed to work (Decreto 177, Article 15).",
+   "sources": [
+    {
+     "instrument": "Decreto N° 177 de 2022, establece las subcategorías migratorias de residencia temporal (Decree on temporary-residence subcategories)",
+     "article": "Art. 5",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+     "quote": "Sufficiency of means of subsistence ... in the cases where it is required for the corresponding migration subcategory, shall be determined according to income",
+     "quote_original": "en los casos que fuese exigido para la subcategoría migratoria correspondiente"
+    },
+    {
+     "instrument": "Decreto N° 177 de 2022, establece las subcategorías migratorias de residencia temporal (Decree on temporary-residence subcategories)",
+     "article": "Art. 12",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+     "quote": "A foreigner who proves one of the following ties with a Chilean or with a foreigner holding definitive residence may obtain a temporary residence permit for family reunification.",
+     "quote_original": "Aquel extranjero que acredite, en la forma regulada en este párrafo, tener alguno de los vínculos que se señalan a continuación con un chileno o con un extranjero titular de un permiso de residencia definitiva, podrá acceder a un permiso de residencia temporal por reunificación familiar."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 74 (limit for temporary residents' dependants)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The principal must prove economic activity or stable income allowing the maintenance of those applying for temporary residence as his or her dependants.",
+     "quote_original": "El titular deberá acreditar actividad económica o ingresos estables que permitan la manutención de quienes postulen a la residencia temporal en calidad de dependientes suyos."
+    }
+   ],
+   "international": "The Migrant Workers Convention (art. 44) and the CRC (art. 10), both binding through Constitution art. 5(2), call for facilitating reunification and for handling child-related applications in a positive and humane way.",
+   "implementation": "Usually",
+   "evidence": "SERMIG's published requirements for reunification with a Chilean or a definitive resident cover only identity, criminal-record and family-tie documents. They include no proof of income or insurance, which suggests the no-resources rule is followed in practice. The Contraloría audit reported in 2023 (Informe 718/2022) documents delays of 180-990 days across temporary-residence processing from 2019 to 2022, and the courts have had to order SERMIG to decide reunification files (Corte Suprema Rol 10.683-2024). No source documents resource-based refusals of Article 19 applications. Dependants of temporary residents, by contrast, do face an income test.",
+   "evidence_sources": [
+    {
+     "title": "SERMIG – Family reunification (Residencia Temporal subcategory 1): requirements",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "year": null
+    },
+    {
+     "title": "Contraloría instruye sumario en Migraciones por demora en tramitación de residencias (BioBioChile)",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "This is a close binary call. The statutory 'reunificación familiar' right (Art. 19 / Decreto 177 subcategory a) has no resource condition, which supports 'Yes'. But temporary residents, the majority of recent migrants, can bring their family only as dependants under Art. 74, which requires proof of stable income; a reviewer reading 'migrants' broadly could code 'No'. The SERMIG requirements page was last updated in 2026, and the 2023 requirements are assumed to be the same."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 21,
+  "searches": 5,
+  "reads": 16,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 162,
+  "out_tokens": 16802,
+  "tokens": {
+   "input": 1225,
+   "output": 16802,
+   "cache_read": 572512,
+   "cache_write": 72281
+  },
+  "cost_usd": 1.0285
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 19.- | reunificación familiar | Artículo 139 | Artículo 140 | conviviente civil | dependientes"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+   "find": "Artículo 50 | reunificación familiar | conviviente civil | medios de subsistencia | solvencia"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 74 | Artículo 70.- | Artículo 69.- | Artículo 29 | medios de vida"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+   "find": "reunificación familiar | Artículo 15 | Artículo 16 | Artículo 17 | conviviente | Artículo 4º"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "El titular deberá acreditar | Artículo 75 | Artículo 88"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+   "find": "Artículo 13 | título tercero | Artículo 5º | Artículo 6º"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986&idVersion=2023-12-31",
+   "find": "Art. 102 | Art. 80"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+   "find": "Artículo 80"
+  },
+  {
+   "url": "https://immichile.cl/corte-suprema-acoge-recurso-de-proteccion-interpuesto-por-la-demora-del-servicio-nacional-de-migraciones-en-resolver-una-solicitud-de-residencia-temporal-por-reunificacion-familiar-realizada-desde-fue/",
+   "find": null
+  },
+  {
+   "url": "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/",
+   "find": null
+  },
+  {
+   "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+   "find": null
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/CHL/CO/2",
+   "find": "family reunification | reunificación | regularization"
+  },
+  {
+   "url": "https://www.movilh.cl/matrimonioigualitario/preguntas-frecuentes/",
+   "find": "reunificación | migra | extranjero"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+   "find": null
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+   "find": "income | means of | solvency | economic | Residencia Definitiva permit holder | Spouse of foreign"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 20.- | Artículo 21.-"
+  }
+ ],
+ "searches": [
+  "decreto 177 2022 subcategorías migratorias residencia temporal reunificación familiar residente definitivo requisitos",
+  "Corte Suprema recurso de protección rechazo residencia temporal reunificación familiar Servicio Nacional de Migraciones 2023 acoge",
+  "Servicio Nacional de Migraciones 2023 solicitudes pendientes residencia temporal demora reunificación familiar meses",
+  "CMW concluding observations Chile 2021 family reunification CMW/C/CHL/CO/2",
+  "Migraciones Chile visa pareja mismo sexo matrimonio igualitario acuerdo de unión civil reunificación familiar extranjero"
+ ]
+}

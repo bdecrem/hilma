@@ -1,0 +1,150 @@
+{
+ "name": "code-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "No protection of this right in Chile. Under Art. 131 of the Migration and Aliens Law (Ley N° 21.325), a migrant facing reconducción or reembarco at the border is entitled 'a ser oído… a ser informado del procedimiento de reconducción o reembarco… y los recursos procedentes', but the article says nothing about being told that asylum may be available. The duty in Art. 26 of the Refugee Protection Law (Ley N° 20.430) to inform the person 'acerca del procedimiento' applies, as the researcher's secondary source describes it, only after the person has already expressed a wish to seek asylum. So the law has no duty to advise anyone of asylum before expulsion or refusal of entry.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The text of Ley 20.430 Art. 26 itself (seen only as paraphrased in the 2023 Valdivia article), and the refugee regulation (DS 837/2010, Arts. 36–37). Also the general information-duty articles of Ley 21.325 and its regulation, to confirm that none of them requires advice on asylum before expulsion or refusal of entry.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 131 (Reconducción o devolución inmediata)",
+     "instrument": "Ley N° 21.325 (Ley de Migración y Extranjería), 21.325, 2021",
+     "quote": "A border person taken for reconduction/reembarco has the right to be heard by the immigration authority before execution, to be informed of the procedure he will be subject to and of the appeals available, to communicate with his family and to be assisted by an interpreter.",
+     "quote_original": "El extranjero que se encuentre en la frontera en situación de ser reconducido o reembarcado tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento de reconducción o reembarco al que será sometido y los recursos procedentes contra el mismo",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "article": "Art. 26 (Ingreso al Territorio y Presentación de la Solicitud)",
+     "instrument": "Ley N° 20.430 (Establece disposiciones sobre protección de refugiados), 20.430, 2010",
+     "quote": "A person may present an asylum request before any migration authority at a border post, which will inform him of the procedure (declaration of reasons for leaving the country, statement taken without analysis, then informative).",
+     "quote_original": "declarar las razones que lo forzaron a dejar su país de origen, tomando entonces una declaración -sin analizarla-, e informando a la persona acerca del procedimiento (artículo 26 de la ley)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502023000100137&lng=en&nrm=iso&tlng=en"
+    }
+   ],
+   "citation": "No protection of this right in Chile. Under Art. 131 of the Migration and Aliens Law (Ley N° 21.325), a migrant facing reconducción or reembarco at the border is entitled 'a ser oído… a ser informado del procedimiento de reconducción o reembarco… y los recursos procedentes', but the article says nothing about being told that asylum may be available. The duty in Art. 26 of the Refugee Protection Law (Ley N° 20.430) to inform the person 'acerca del procedimiento' applies, as the researcher's secondary source describes it, only after the person has already expressed a wish to seek asylum. So the law has no duty to advise anyone of asylum before expulsion or refusal of entry."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "No protection of this right in Chile. Art. 4 of the Refugee Protection Law (Ley 20.430), in force on 31 Dec 2023 (the Ley 21.655 amendment of Feb 2024 visibly touches Art. 3, not Art. 4), bars 'la expulsión o cualquier medida que tenga por efecto la devolución… al país donde su vida o libertad personal peligren'. It also bars return 'hacia las fronteras de un país' where the person risks torture or ill-treatment. Art. 97 of Ley 21.325 likewise bars expelling a political asylee 'hacia el país donde su libertad peligre'. These are direct non-refoulement rules, limited to asylum seekers, refugees and asylees. Neither law forbids expulsion to a third country likely to refoule the person onward; Art. 5 of Ley 20.430 even gives refugees 30 days to obtain admission to 'otro país' without requiring that country to protect them. This matches the MRD's Colombia coding, where a broad non-refoulement rule was coded 'No'.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 4 (No Devolución)",
+     "instrument": "Ley N° 20.430 (Establece disposiciones sobre protección de refugiados), 20.430, 2010",
+     "quote": "No expulsion or measure with the effect of returning a refugee applicant or refugee to the country where his life or freedom would be in danger (including border entry-refusal). Protection also covers any form of return to the borders of a country where his security is endangered or where there are grounds to believe he may be subjected to torture or cruel, inhuman or degrading treatment.",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "article": "Art. 97 (Refugiado)",
+     "instrument": "Ley N° 21.325, 21.325, 2021",
+     "quote": "An asylum seeker/asylum-political beneficiary may not be expelled to the country where his freedom is threatened due to race, religion, nationality, belonging to particular social groups or political opinions.",
+     "quote_original": "Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "citation": "No protection of this right in Chile. Art. 4 of the Refugee Protection Law (Ley 20.430), in force on 31 Dec 2023 (the Ley 21.655 amendment of Feb 2024 visibly touches Art. 3, not Art. 4), bars 'la expulsión o cualquier medida que tenga por efecto la devolución… al país donde su vida o libertad personal peligren'. It also bars return 'hacia las fronteras de un país' where the person risks torture or ill-treatment. Art. 97 of Ley 21.325 likewise bars expelling a political asylee 'hacia el país donde su libertad peligre'. These are direct non-refoulement rules, limited to asylum seekers, refugees and asylees. Neither law forbids expulsion to a third country likely to refoule the person onward; Art. 5 of Ley 20.430 even gives refugees 30 days to obtain admission to 'otro país' without requiring that country to protect them. This matches the MRD's Colombia coding, where a broad non-refoulement rule was coded 'No'."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "National law in Chile protects this right in Ley 21.325. Art. 130 says 'Los extranjeros… no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual'. Art. 132 requires expulsions to be 'impuestas por resolución fundada del Director Nacional del Servicio'. Art. 129 lists individual circumstances to weigh (family ties, children, contributions), and Art. 5 of Ley 20.430 limits expelling refugees and asylum seekers to national security or public order grounds 'conforme a los procedimientos legales vigentes'. Border reconducción under Art. 131 is an exception: it needs no new resolution, only written grounds. On practice, the 2026 UCSC study of 2022–2025 Supreme Court rulings (abstract only, and partly outside the 2019–2023 window) finds 'insuficiente fundamentación individualizada' in administrative decisions, with courts correcting them after the fact. That suggests the rule is generally followed but with a recurring gap; the evidence covers expelled migrants in general.",
+   "relied_on": [
+    "L2",
+    "L3",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "For the law: the full text of Ley 21.325 Art. 126 (the passage shown is Art. 35, not Art. 126). For practice from 2019–2023: the 2022 Valdivia article on expulsions (not opened), Supreme Court and appeals-court rulings annulling the 2021 mass-expulsion orders, INDH reports, and the UN Committee on Migrant Workers' 2021 concluding observations on Chile.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 130 (Prohibición de expulsiones colectivas)",
+     "instrument": "Ley N° 21.325, 21.325, 2021",
+     "quote": "Foreigners and their families may not be subject to collective expulsion; each case must be analyzed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "article": "Art. 5 (La Expulsión)",
+     "instrument": "Ley N° 20.430, 20.430, 2010",
+     "quote": "Expulsion of a refugee or asylum seeker may only be ordered exceptionally, for national security or public order, and only through the legal procedure; the refugee has a right to present exculpatory evidence and to appeal; a 30-day period is granted to seek admission elsewhere.",
+     "quote_original": "La expulsión de un solicitante de la condición de refugiado o refugiado que se halle en el territorio nacional, no podrá disponerse sino de manera excepcional, cuando razones de seguridad nacional o de orden público así lo justifiquen. Esta medida deberá adoptarse conforme a los procedimientos legales vigentes. En cualquier caso, el refugiado tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir a la medida por vía administrativa y judicial.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    }
+   ],
+   "citation": "National law in Chile protects this right in Ley 21.325. Art. 130 says 'Los extranjeros… no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual'. Art. 132 requires expulsions to be 'impuestas por resolución fundada del Director Nacional del Servicio'. Art. 129 lists individual circumstances to weigh (family ties, children, contributions), and Art. 5 of Ley 20.430 limits expelling refugees and asylum seekers to national security or public order grounds 'conforme a los procedimientos legales vigentes'. Border reconducción under Art. 131 is an exception: it needs no new resolution, only written grounds. On practice, the 2026 UCSC study of 2022–2025 Supreme Court rulings (abstract only, and partly outside the 2019–2023 window) finds 'insuficiente fundamentación individualizada' in administrative decisions, with courts correcting them after the fact. That suggests the rule is generally followed but with a recurring gap; the evidence covers expelled migrants in general."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "National law in Chile protects this right in Ley 21.325. Art. 141 lets the person 'reclamar… ante la Corte de Apelaciones' within ten days, says 'Su interposición suspenderá la ejecución de la orden de expulsión', and gives free legal defence through the Corporaciones de Asistencia Judicial. Art. 132 requires a 'resolución fundada'; the researcher quotes it as giving ten days to file descargos before the decision, but that clause is not in the visible text and is unverified. For refugees, Art. 5 of Ley 20.430 gives the right to 'presentar todo tipo de pruebas exculpatorias y recurrir'. A limit: border reconducción (Art. 131) can only be appealed from abroad, and the appeal does not suspend the measure. On practice, the UCSC study (abstract only) finds 'ausencia de defensa técnica previa' and an only 'fragmentaria' corrective role for the courts, so the right is honoured with significant gaps.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The full text of Ley 21.325 Art. 132, to verify the clause giving ten days for descargos (the passage shown is Art. 91), and Art. 147 on notification. For practice: the 2022 Valdivia article (not opened), Corte Suprema and Corte de Apelaciones rulings from 2021–2023 on expulsions carried out before reclamations could be filed, and INDH and UN treaty-body findings.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 132 (Forma de disponer la medida)",
+     "instrument": "Ley N° 21.325, 21.325, 2021",
+     "quote": "Expulsion measures are imposed by fundada resolution of the Director Nacional del Servicio. Prior to the measure, the affected person must be notified per art. 147 and be given 10 days to present his descargos against the causal of expulsion invoked.",
+     "quote_original": "Las medidas de expulsión de extranjeros serán impuestas por resolución fundada del Director Nacional del Servicio... previamente a la dictación de la medida deberá ser notificado en conformidad al artículo 147 y tendrá un plazo de diez días para presentar sus descargos respecto de la causal de expulsión invocada.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "article": "Art. 141 (Recurso judicial)",
+     "instrument": "Ley N° 21.325, 21.325, 2021",
+     "quote": "The person affected by an expulsion measure may, in his own name or through any person, claim before the Corte de Apelaciones of the reclamant's home within 10 days of notification; interposition suspends the expulsion; right to legal defense via the Corporaciones de Asistencia Judicial in equal conditions with nationals.",
+     "quote_original": "El afectado por una medida de expulsión podrá reclamar por sí o por cualquier persona en su nombre, ante la Corte de Apelaciones del domicilio del reclamante, dentro del plazo de diez días corridos, contado desde la notificación de la resolución respectiva... Su interposición suspenderá la ejecución de la orden de expulsión. Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "citation": "National law in Chile protects this right in Ley 21.325. Art. 141 lets the person 'reclamar… ante la Corte de Apelaciones' within ten days, says 'Su interposición suspenderá la ejecución de la orden de expulsión', and gives free legal defence through the Corporaciones de Asistencia Judicial. Art. 132 requires a 'resolución fundada'; the researcher quotes it as giving ten days to file descargos before the decision, but that clause is not in the visible text and is unverified. For refugees, Art. 5 of Ley 20.430 gives the right to 'presentar todo tipo de pruebas exculpatorias y recurrir'. A limit: border reconducción (Art. 131) can only be appealed from abroad, and the appeal does not suspend the measure. On practice, the UCSC study (abstract only) finds 'ausencia de defensa técnica previa' and an only 'fragmentaria' corrective role for the courts, so the right is honoured with significant gaps."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 46,
+  "out_tokens": 4911,
+  "tokens": {
+   "input": 1209,
+   "output": 4911,
+   "cache_read": 27677,
+   "cache_write": 30510
+  },
+  "cost_usd": 0.3475
+ },
+ "opened": [],
+ "searches": []
+}

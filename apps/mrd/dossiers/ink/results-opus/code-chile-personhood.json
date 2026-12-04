@@ -1,0 +1,253 @@
+{
+ "name": "code-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. Neither the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería, version in force 22 September 2023 to 19 February 2024) nor its Regulation (Decreto N° 296 de 2022) has a rule that forbids employers, recruiters, landlords or other private persons from taking or keeping a migrant's passport, identity card or residence document. The Act deals with identity documents only as something the migrant must obtain and show. Article 43 requires temporary and permanent residents to apply for a Chilean identity card (cédula de identidad) within thirty days, and Article 45 makes a valid card sufficient proof of regular residence. Article 14 gives foreigners the same labour rights as Chileans and requires employers to meet their labour obligations even where the worker is irregular. However, the Labour Code (Código del Trabajo, DFL N° 1 de 2002) does not deal with an employer holding a worker's documents. The Penal Code (Código Penal) is the closest the law comes. Article 470 No. 1 punishes anyone who, to another's detriment, appropriates or diverts a movable thing received in deposit or under any other title that obliges them to return it. The trafficking offence in Article 411 quáter punishes exploitation achieved through coercion or abuse of a position of vulnerability. Both are general property and trafficking offences and do not specifically protect migrant workers' documents. The MRD codes the equivalent general theft laws (the Australian example) as 'No'. The general constitutional guarantees in Article 19 of the Constitution and the treaty rule in Article 5(2) do not create a specific statutory right against confiscation. That includes Article 21 of the Migrant Workers Convention, which Chile ratified in 2005 and which binds through Article 5(2) but has not been given effect by statute on this point.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 45",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "For foreigners who obtained their residence permit in Chile, a valid identity card will be sufficient to prove their status as a regular resident.",
+     "quote_original": "la cédula de identidad vigente será suficiente para acreditar su condición de residente regular"
+    },
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 470 No. 1",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "To those who, to the detriment of another, appropriate or divert money, effects or any other movable thing received in deposit, commission or administration, or under another title that obliges them to hand it over or return it.",
+     "quote_original": "A los que en perjuicio de otro se apropiaren o distrajeren dinero, efectos o cualquiera otra cosa mueble que hubieren recibido en depósito, comisión o administración, o por otro título que produzca obligación de entregarla o devolverla."
+    }
+   ],
+   "international": "Chile ratified the Migrant Workers Convention (ICRMW) in 2005. Its Article 21 forbids anyone other than a duly authorised public official from confiscating identity documents. The Convention binds Chile through Constitution Article 5(2), and Ley 21.325 Article 11 requires the Act to be read consistently with it, but no statute implements Article 21.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is 'No', so implementation does not apply. For context, US State Department trafficking and human-rights reporting on Chile describes forced labour of foreign nationals in mining, agriculture, construction, domestic service and hospitality, where holding workers' documents is a common control tactic. I did not find a Chile-specific source documenting confiscation of passports.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2022 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I searched Ley 21.325 and Decreto 296 for 'retener', 'retención' and 'retenga' and found no provision on document retention. A reviewer could argue that Penal Code art. 470 No. 1 (misappropriation of things held under a duty to return them) gives indirect protection. I coded 'No' to follow the MRD's treatment of general theft laws in the Australia example."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Civil Registry Act (Ley N° 4.808, sobre Registro Civil), Articles 3, 25, 28 and 29. Article 3 requires the births register to record 'the births that occur in the territory of each commune'. It sets no condition about the nationality or migration status of the parents. Article 28 requires the newborn to be registered within sixty days of birth. Article 29 places the duty to request registration on the father, the nearest relative, the doctor or midwife who attended the birth, the head of the establishment where the birth took place, and the mother. Article 25 requires Civil Registry officers to report to the courts anyone who has failed to register a birth. Under Article 31, the birth record must state the nationality of the parents, which shows that foreign parents are expected to register their children. The rule therefore covers every child born in Chile, including children of irregular migrants, asylum seekers and people on transitory stay. Where the parents are 'transeúntes' (or in their government's service), Constitution Article 10 No. 1 affects whether the child acquires Chilean nationality. The child is still registered, with the note 'hijo de extranjero transeúnte'. Under Article 4 of the Migration and Aliens Act (Ley N° 21.325), the best interests of the child must guide all migration decisions. Chile's obligations under Article 7 of the Convention on the Rights of the Child (ratified 1990, binding under Constitution Article 5(2)) reinforce the duty to register.",
+   "sources": [
+    {
+     "instrument": "Ley N° 4.808, sobre Registro Civil (Civil Registry Act)",
+     "article": "Art. 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+     "quote": "The following shall be registered in the book of births: 1. The births that occur in the territory of each commune.",
+     "quote_original": "En el libro de los nacimientos se inscribirán: 1.o Los nacimientos que ocurran en el territorio de cada comuna;"
+    },
+    {
+     "instrument": "Ley N° 4.808, sobre Registro Civil (Civil Registry Act)",
+     "article": "Art. 28",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+     "quote": "Within sixty days from the date of birth, the newborn must be registered, at the oral or written request of one of the persons listed in the following article.",
+     "quote_original": "Dentro del término de sesenta días, contado desde la fecha en que hubiere ocurrido el nacimiento, deberá hacerse la inscripción del recién nacido"
+    },
+    {
+     "instrument": "Ley N° 4.808, sobre Registro Civil (Civil Registry Act)",
+     "article": "Art. 25",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+     "quote": "Civil Registry Officers shall monitor that registrations are made and shall report to the ordinary courts those who have omitted to register a birth.",
+     "quote_original": "denunciará ante la justicia ordinaria a los que hubieren omitido la inscripción de un nacimiento"
+    }
+   ],
+   "international": "Under the CRC (Art. 7), ICCPR (Art. 24(2)) and ICRMW (Art. 29), which bind through Constitution Art. 5(2), every child must be registered immediately after birth. Chile acceded to the 1961 Statelessness Convention in 2018, which bears on the nationality consequences of the 'transeúnte' note.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "The US State Department's 2022 Country Report on Chile found 'no reports that birth registration was denied on a discriminatory basis.' A 2023 Radio Bío Bío investigation showed that children of foreign parents, including parents on tourist entry, are registered at birth. The documented problem is the 'hijo de extranjero transeúnte' note, which denies Chilean nationality: 104 children were registered that way between 2018 and 2022, and the INDH took such cases to the Corte Suprema. The child is still registered in those cases. The sources cover children of migrants of all statuses. I found no documented pattern of refusal to register, but no systematic data on late or missed registration among irregular migrants in the north.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2022 Country Reports on Human Rights Practices: Chile (Birth Registration)",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    },
+    {
+     "title": "Radio Bío Bío (BBCL Investiga), 'Hijos de extranjeros nacidos en el país: la historia de Violeta y el camino para ser chilena'",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/02/26/hijos-de-extranjeros-nacidos-en-el-pais-la-historia-de-violeta-y-el-camino-para-ser-chilena.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "I read the Ley 4.808 version in force on 31-12-2023 (LeyChile idNorma 24928). The 'transeúnte' issue is about nationality, not registration, so I did not lower the protection answer for it. The 2026 Registro Civil Circular 14/2026 on transeúnte children postdates the cut-off and was ignored."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería, version in force 22 September 2023 to 19 February 2024), Articles 43, 45, 49 and 73, and in its Regulation (Decreto N° 296 de 2022), Article 45. Under Article 43, temporary and permanent residents must apply to the Civil Registry and Identification Service for an identity card. The card is issued with the names and validity period recorded in the residence permit, and it stays valid while a renewal certificate ('certificado de residencia en trámite') is current. Article 45 makes the valid card sufficient proof of regular residence. Residents may also ask for the permit to be stamped in their passport. Work status is fixed by statute and shown through these documents. Article 73 lets temporary residents do paid work and requires the National Migration Service (SERMIG) to issue work permits immediately, on request, to applicants for a permit that allows work. Article 78 lets permanent residents carry on any lawful activity. Article 49 entitles transitory-stay holders to a document proving entry on request. Under Article 44, public bodies and health and education providers must obtain a national identification number (RUN) for any foreigner who needs one, which reaches people without residence. Under Decreto 296 Article 45, every applicant for a permit, change or renewal must receive a certificate that the application is in process, which may authorise paid work. Coverage is limited. The identity card is only for temporary and permanent residents. Irregular migrants receive a RUN only when they use public services, not a residence or work document.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 43",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Temporary and permanent residents must apply for an identity card from the Civil Registry and Identification Service within thirty days of the entry into force of their residence permit.",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 45",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "A valid identity card will be sufficient to prove their status as a regular resident.",
+     "quote_original": "la cédula de identidad vigente será suficiente para acreditar su condición de residente regular"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 73",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Temporary residents may carry out paid activities. The Service shall grant, when requested and immediately, permits to carry out paid activities to foreigners who have begun processing a residence permit that entitles them to work.",
+     "quote_original": "Los residentes temporales podrán desarrollar actividades remuneradas."
+    },
+    {
+     "instrument": "Decreto N° 296 de 2022, Reglamento de la Ley N° 21.325 (Regulation of the Migration and Aliens Act)",
+     "article": "Art. 45",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+     "quote": "The Service shall grant the foreigner who applies for a residence permit, change or renewal a certificate of residence in process recording the start of the procedure.",
+     "quote_original": "el Servicio le otorgará un certificado de residencia en trámite que dará cuenta del inicio del proceso de tramitación respectivo"
+    }
+   ],
+   "international": "ICRMW (ratified 2005) Articles 32 and 37, read with Article 24 (recognition as a person before the law), bind through Constitution Art. 5(2). Ley 21.325 Art. 11 requires consistent interpretation.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The Comptroller-General's (Contraloría) audit of SERMIG's temporary and permanent residence procedures (Final Report 718-2022, May 2023, covering 2019 to May 2022) found delays of 180 to 990 calendar days. It also found 37,284 temporary and 158,883 permanent residence applications that by August 2022 had not yet been taken up for review, and 13,478 unanswered complaints. Contraloría received complaints from 3,578 migrants who had not received their permits and opened disciplinary proceedings. Documents are therefore issued to residents in the end, but with long and systematic delays that leave many people relying on 'en trámite' certificates. The evidence covers regular migrants and applicants. Irregular migrants are not entitled to these documents.",
+   "evidence_sources": [
+    {
+     "title": "Contraloría General de la República, Informe Final 718-2022, Auditoría al proceso de solicitud de residencias temporales y definitivas – Servicio Nacional de Migraciones",
+     "url": "https://www.contraloria.cl/pdfbuscador/auditoria/4e47a682f41c9b14b11d945c03a79c97/html",
+     "year": 2023
+    },
+    {
+     "title": "Radio Bío Bío, 'Contraloría instruye sumario en Migraciones por demora en tramitación de residencias para extranjeros'",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "Most of the audit period predates Ley 21.325 taking effect (12 Feb 2022), but the backlog continued into 2022-2023. There is no single document that combines identity, residence and work status. The cédula shows identity and the permit's validity, and work authorisation follows from the permit subcategory recorded in the Registro Nacional de Extranjeros (Decreto 296 Art. 45)."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Penal Code (Código Penal), Article 470 No. 5, read with Articles 242 and 193 No. 8. Article 470 No. 5 applies the penalties for fraud (Article 467) to 'those who commit defrauding by removing, concealing, destroying or rendering useless, in whole or in part, any proceeding, file, document or other paper of any kind'. The offence can be committed by anyone, including employers, recruiters and private individuals, and it covers documents of any kind. That includes a migrant's identity card (cédula de identidad), passport, residence permit or certificate that an application is in process ('certificado de residencia en trámite'). Article 242 separately punishes any official ('eclesiástico o empleado público') who removes or destroys documents entrusted to them because of their post. That reaches migration, police or Civil Registry staff who destroy migrants' files or documents. Under Article 193 No. 8, an official who conceals any official document to the detriment of the State or a private person commits falsification. The protection is general, not specific to migrants, but it applies to all persons regardless of nationality or status. One limit applies: Article 470 No. 5 is a fraud offence, so the destruction must amount to 'defraudación', meaning it causes another person patrimonial harm. Destroying a document with no economic harm may only fall under the general damage offences. The Migration and Aliens Act (Ley N° 21.325) itself makes no specific provision on destroying migrants' documents.",
+   "sources": [
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 470 No. 5",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "The custodial penalties of art. 467 shall also apply: 5. To those who commit defrauding by removing, concealing, destroying or rendering useless, in whole or in part, any proceeding, file, document or other paper of any kind.",
+     "quote_original": "5.° A los que cometieren defraudaciones sustrayendo, ocultando, destruyendo o inutilizando en todo o en parte algún proceso, expediente, documento u otro papel de cualquiera clase."
+    },
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 242",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "The cleric or public employee who removes or destroys documents or papers entrusted to them by reason of their post shall be punished.",
+     "quote_original": "El eclesiástico o empleado público que sustraiga o destruya documentos o papeles que le estuvieren confiados por razón de su cargo, será castigado"
+    },
+    {
+     "instrument": "Código Penal (Penal Code)",
+     "article": "Art. 193 No. 8",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+     "quote": "The public employee who, abusing their office, commits falsification by concealing, to the detriment of the State or of a private person, any official document.",
+     "quote_original": "8.° Ocultando en perjuicio del Estado o de un particular cualquier documento oficial."
+    }
+   ],
+   "international": "ICRMW (ratified 2005) Article 21 makes it unlawful for anyone other than a duly authorised public official to destroy or attempt to destroy migrants' identity, entry, residence or work documents. It binds through Constitution Art. 5(2). The Penal Code provisions are the domestic vehicle.",
+   "implementation": "Usually",
+   "evidence": "I found no documented pattern of officials or private parties destroying migrants' identity or residence documents in Chile in 2019-2023. The US State Department's 2022 human-rights report on Chile describes forced labour of foreign nationals but does not report destruction of documents, and searches of press and INDH material found no such reports. Prosecution data under Penal Code art. 470 No. 5 for cases involving migrants was not available. The rating follows the MRD's default for general criminal provisions that are in force and enforced. The evidence is thin and does not distinguish between groups of migrants.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2022 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "I coded 'Yes' on the basis of general Penal Code offences, in line with the MRD's Argentina, Colombia and Peru examples, which also rely on general document-destruction crimes. Art. 470 No. 5 requires 'defraudación', which is narrower than a plain ban on destruction. Art. 242 covers officials only. I read the Código Penal version dated 31-12-2023; art. 470 carries a fechaVersion of 2023-08-17, but No. 5 is long-standing text."
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 18,
+  "searches": 6,
+  "reads": 12,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 145,
+  "out_tokens": 15111,
+  "tokens": {
+   "input": 1235,
+   "output": 15111,
+   "cache_read": 767507,
+   "cache_write": 67074
+  },
+  "cost_usd": 0.9804
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "retener | retención | documentos de identidad | cédula de identidad | Artículo 43 | Artículo 44 | nacidos en Chile | inscripción"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 14.- | actividades remuneradas | autorización para trabajar | documentos personales | destruy | Artículo 40.- "
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 69.- | Artículo 72.- | Artículo 78.- | permiso de trabajo | desarrollar actividades remuneradas | certificado de residencia en trámite"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+   "find": "destruyendo o inutilizando | Art. 242 | Art. 193 | documento de identidad | pasaporte | retuviere"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+   "find": "ART. 470. | sustrayendo, ocultando | inutilizando en todo o en parte | Art. 411 quáter"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+   "find": "Art. 3 | Los nacimientos que ocurran | sesenta días | Art. 28 | Art. 29"
+  },
+  {
+   "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/02/26/hijos-de-extranjeros-nacidos-en-el-pais-la-historia-de-violeta-y-el-camino-para-ser-chilena.shtml",
+   "find": "inscritos | Registro Civil | 2014 | irregular | transeúnte"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+   "find": "retener | retención | retenga | cédula de identidad | estampado | certificado de residencia"
+  },
+  {
+   "url": "https://www.contraloria.cl/pdfbuscador/auditoria/4e47a682f41c9b14b11d945c03a79c97/html",
+   "find": "990 días | pendientes | denuncias | cédula"
+  },
+  {
+   "url": "https://www.state.gov/reports/2024-trafficking-in-persons-report/chile/",
+   "find": "passport | identity documents | confiscat | birth | documentation"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+   "find": "Birth Registration | registered | stateless | passports | documents"
+  },
+  {
+   "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+   "find": "Birth Registration | transient | stateless | passport"
+  }
+ ],
+ "searches": [
+  "Chile prohibición retener pasaporte documentos de identidad trabajador extranjero empleador ley",
+  "Ley 4.808 Registro Civil artículo 28 inscripción nacimientos plazo \"deberán inscribirse\"",
+  "Chile inscripción nacimiento hijos de migrantes irregulares Registro Civil \"hijo de extranjero transeúnte\" 2021 2022 informe",
+  "Servicio Nacional de Migraciones solicitudes de residencia pendientes demora 2023 Contraloría informe tiempos de tramitación",
+  "2023 Trafficking in Persons Report Chile migrants passports confiscated employers",
+  "migrantes denuncian destrucción de documentos de identidad pasaporte Chile carabineros PDI empleador INDH"
+ ]
+}

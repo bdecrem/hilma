@@ -1,0 +1,373 @@
+{
+ "name": "code-chile-due_process",
+ "output": {
+  "q35": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in: 1) The Constitution of Chile (1980), art. 19 n°2 (equality before the law, no arbitrary differences; equal treatment of men and women), art. 19 n°3 (equal protection of the law in the exercise of rights; due process: 'Toda sentencia de un órgano que ejerza jurisdicción debe fundarse en un proceso previo legalmente tramitado. Corresponderá al legislador establecer siempre las garantías de un procedimiento y una investigación racionales y justos'; imputados have an unwaivable right to state-provided defense; victims of crimes a right to gratis defense), and art. 5 (the State must respect and promote human rights). 2) Ley 21.325 (2021), art. 13 (Estado garantizará respecto de todo extranjero la igualdad en el ejercicio de los derechos; anti-discrimination), art. 11 (interpretation consistent with the Constitution and treaties), art. 19 (pro homine) and art. 21 (equal protection of rights; 'deberá asegurar un procedimiento e investigación racional y justo para el establecimiento de las sanciones'). 3) Código Procesal Penal (2000) — general procedure is not limited by nationality: victim/querellant rights and judicial proceedings are open to any person. 4) ICCPR art. 14 (directly applicable, Chile ratified 1972).",
+   "confidence": "high",
+   "evidence": "Practice (2019-2023): the interinstitutional Mesa de Acceso a la Justicia de Migrantes y Extranjeros (Ministerio Público, Defensoría Penal Pública, PDI, Carabineros, Instituto Nacional de Derechos Humanos, Ministerio de Relaciones Exteriores) institutionalized special procedures for migrant victims and defendants — interpreter acts, consular-assistance notifications — in the 2016 Boletín N°2 (2019-2023 the mesa continued and inspired the State's 2023 Política migratoria; DPP has a staff specialized in defending foreign/migrant defendants, per dpp.cl). Appeals courts and Corte Suprema apply the Constitution and the American Convention (art. 8) to expulsion and due-process cases. No statistical series found; most practice evidence predates 2019 but is in place in 2019-2023. Low coverage of Q35 Q&A: no cases of migrants being denied equal access in ordinary courts.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico N°2 — Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    },
+    {
+     "title": "Defensoría Penal Pública — Defensa de personas extranjeras y migrantes",
+     "url": "https://www.dpp.cl/pag/169/381/defensa_de_personas_extranjeras_y_migrantes",
+     "year": 2020
+    },
+    {
+     "title": "Academia Judicial — MD-15 Contexto social y estatuto de los migrantes (rev. March 2022)",
+     "url": "https://academiajudicial.cl/wp-content/uploads/2021/09/MD-15-Contexto-social-y-estatuto-de-los-Migrantes-actualizado-marzo-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICCPR art. 14 (directly applicable); American Convention arts 8, 2 (direct applicability). Chile ratified ICCPR 1972, ICESCR 1972.",
+   "notes": "Constitution/Ley 21.325 are not nationality-limited; the equal-protection right operates directly against administrative, civil and criminal courts. No 2022-2023 unpublished decisions relied upon; implementation judged from institutional practice.",
+   "question_id": 35,
+   "sources": [
+    {
+     "article": "art. 19 n°2, art. 19 n°3, art. 5",
+     "instrument": "Constitution of Chile, 1980",
+     "quote": "La igual protección de la ley en el ejercicio de sus derechos. Toda persona tiene derecho a defensa jurídica en la forma que la ley señale... Toda sentencia de un órgano que ejerza jurisdicción debe fundarse en un proceso previo legalmente tramitado. Corresponderá al legislador establecer siempre las garantías de un procedimiento y una investigación racionales y justos.",
+     "quote_original": "La igual protección de la ley en el ejercicio de sus derechos. Toda persona tiene derecho a defensa jurídica en la forma que la ley señale y ninguna autoridad o individuo podrá impedir, restringir o perturbar la debida intervención del letrado, si hubiere sido requerida.",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "article": "art. 13, art. 21",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos... El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley... debe asegurar un procedimiento e investigación racional y justo para el establecimiento de las sanciones...",
+     "quote_original": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  },
+  "q37": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in: 1) Ley 21.325 (2021), art. 21: 'El Estado asegurará a los extranjeros la igual protección de los derechos... y deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica a aquellos extranjeros que no puedan procurárselos por sí mismos'. Art. 141: 'Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales, de conformidad a las normas que las regulan.' Art. 142-141: expulsion-affected foreigners may pursue a judical remedy. 2) Constitution 19 n°3: 'La ley arbitrará los medios para otorgar asesoramiento y defensa jurídica a quienes no puedan procurárselos por sí mismos' and 'Toda persona imputada de delito tiene derecho irrenunciable a ser asistida por un abogado defensor proporcionado por el Estado si no nombrare uno en la oportunidad establecida por la ley.' 3) Código Procesal Penal art. 102 (public defense) and art. 106: tribunal designates un defensor penal público; Ley 19.718 (Defensoría Penal Pública). 4) Ley 21.325 arts. 131, 135, 134: constrained/foreign detainees have access to defense, consular and intérprete.",
+   "confidence": "medium",
+   "evidence": "Practice (2019-2023): public defense for migrant defendants is provided — DPP employs specialists in foreign/migrant defendants (dpp.cl public page) — and the Mesa de Justicia de Migrantes operates notification links between DPJ, fiscales, and consular services. However, in migration/status proceedings — the specific subject of this indicator — actual counsel provision is less documented; legal-aid corporations have only regional reach in Chile. Coverage: criminal and refugee proceedings documented, expulsion/status proceedings with thinner evidence; confidence accordingly medium.",
+   "evidence_sources": [
+    {
+     "title": "Defensoría Penal Pública — Defensa de personas extranjeras y migrantes",
+     "url": "https://www.dpp.cl/pag/169/381/defensa_de_personas_extranjeras_y_migrantes",
+     "year": 2020
+    },
+    {
+     "title": "Boletín Estadístico N°2 — Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "ICCPR art. 14.3(d) (assistance of counsel); American Convention art. 8.2·e/j (free defense for indigent) — Chile ratified ICCPR and ACHR.",
+   "notes": "Art 141 de Ley 21.325 expressly provides free defense in expulsion proceedings via Corporaciones de Asistencia Judicial; art. 21 of the law provides broader asesoramiento/defensa for foreigners who cannot procure it. Coverage for criminal proceedings is strong; for status/asylum/expulsion proceedings the evidence is thinner (regional Corporación de Asistencia Judicial capacity).",
+   "question_id": 37,
+   "sources": [
+    {
+     "article": "art. 21",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "El Estado asegurará a los extranjeros la igual protección de los derechos... y deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica a aquellos extranjeros que no puedan procurárselos por sí mismos.",
+     "quote_original": "deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica a aquellos extranjeros que no puedan procurárselos por sí mismos",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "art. 141",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales.",
+     "quote_original": "Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales, de conformidad a las normas que las regulan.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "art. 19 n°3",
+     "instrument": "Constitution of Chile, 1980",
+     "quote": "La ley arbitrará los medios para otorgar asesoramiento y defensa jurídica a quienes no puedan procurárselos por sí mismos.",
+     "quote_original": "La ley arbitrará los medios para otorgar asesoramiento y defensa jurídica a quienes no puedan procurárselos por sí mismos.",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    }
+   ]
+  },
+  "q39": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Código Procesal Penal (2000), art. 98: 'Si el imputado no supiere la lengua castellana o si fuere sordo o mudo, se procederá a tomarle declaración de conformidad al artículo 291, incisos tercero y cuarto'; and art. 291: 'Sin embargo, quienes no pudieren hablar o no lo supieren hacer en el idioma castellano, intervendrán por escrito o por medio de intérpretes. El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete que le comunicará el contenido de los actos del juicio.' The right applies to any imputado regardless of nationality; Constitution 19 n°3 and ICCPR art. 14.3(f) require it. No nationality limit.",
+   "confidence": "high",
+   "evidence": "Practice (2019-2023): Mesa interinstitucional created interpreter acts translated into English, French, German, Portuguese and Quechua for use by PDI/Carabineros (2016 boletín — the mesa continued and was used through 2023); documented interpreter shortage for non-Spanish speakers in 2015-2016 was a flagged challenge; recent evidence of regional shortages for Haitian/Venezuelan migrants is thin and pre-2023. Implementation: sometimes.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico N°2 — Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    },
+    {
+     "title": "Corte Suprema — Haitian accused without interpreter (2022)",
+     "url": "https://enestrado.com/estaba-imposibilitado-de-entender-imputaciones-al-no-hablar-espanol-corte-suprema-anula-formalizacion-contra-ciudadano-haitiano-porque-en-la-audiencia-no-habia-traductor/",
+     "year": 2022
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "ICCPR art. 14.3(f) (interpretation at government expense); American Convention art. 8.2(f).",
+   "notes": "Interpreter provision covers criminal proceedings; in expulsion/status-proceedings the right is broader at art. 134 Ley 21.325 (intérprete for foreign detainees) and art. 5 of the law. The 2022 Haitian case shows courts annul formalizations when the interpreter is missing — implying recognition and occasional inconsistency.",
+   "question_id": 39,
+   "sources": [
+    {
+     "article": "art. 98",
+     "instrument": "Código Procesal Penal, 2000",
+     "quote": "Si el imputado no supiere la lengua castellana o si fuere sordo o mudo, se procederá a tomarle declaración de conformidad al artículo 291, incisos tercero y cuarto.",
+     "quote_original": "Si el imputado no supiere la lengua castellana o si fuere sordo o mudo, se procederá a tomarle declaración de conformidad al artículo 291, incisos tercero y cuarto.",
+     "url": "https://www.pjud.cl/docs/download/628"
+    },
+    {
+     "article": "art. 291",
+     "instrument": "Código Procesal Penal, 2000",
+     "quote": "Quienes no pudieren hablar o no lo supieren hacer en el idioma castellano, intervendrán por escrito o por medio de intérpretes. El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete que le comunicará el contenido de los actos del juicio.",
+     "quote_original": "Sin embargo, quienes no pudieren hablar o no lo supieren hacer en el idioma castellano, intervendrán por escrito o por medio de intérpretes. El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete que le comunicará el contenido de los actos del juicio.",
+     "url": "https://www.pjud.cl/docs/download/628"
+    }
+   ]
+  },
+  "q41": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in: 1) Ley 21.325 (2021), Título VII (arts. 105-119): all infracciones carry administrative sanctions only — amonestación, multa, cédula prohibition. Art. 107 (permisos vencidos: multa), art. 119 (permisos vencidos >180 días: multa de 1 a 10 UTM), art. 109 (actividad remunerada sin autorización: multa), art. 110 (zona fronteriza), art. 112-113 (facilitate ilegal ingreso: multa 50-100 UTM; note these penalize transporters/facilitators, not the migrant), art. 126-131 (expulsión administrative measure). Art. 112: 'Las personas jurídicas que faciliten o promuevan el ingreso o egreso ilegal de un extranjero al país serán sancionadas con multa de cincuenta a cien unidades tributarias mensuales'. The law does not make the act of unauthorized entry itself a criminal offense; expulsion/abandonment is administrative, not criminal. 2) Chile's Código Penal contains no crime of unauthorized entry. 3) Ley 20.430 (2010): irregular entry is not penalized for refugee seekers.",
+   "confidence": "high",
+   "evidence": "Practice (2019-2023): infracciones are processed as administrative fines; expulsions are administrative, enforced by SERVIMig, and appealed — no criminal prosecutions of unauthorized entries. The main prosecutions are of facilitators (transport/smuggling). Implementation Usually: unauthorized entry stays administrative; irregular migrants are fined, not criminally charged, although expulsion practices are contested — courts apply administrative procedures respectfully (TC/Corte Suprema).",
+   "evidence_sources": [
+    {
+     "title": "Ley 21.325 — full text (CEPAL)",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Academia Judicial — MD-15 (rev. 2022)",
+     "url": "https://academiajudicial.cl/wp-content/uploads/2021/09/MD-15-Contexto-social-y-estatuto-de-los-Migrantes-actualizado-marzo-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICCPR art. 9 (liberty) and the prohibición of 'inadmisibilidad por entrada'; non-criminalization is consistent with the principle that irregular entry is not a crime.",
+   "notes": "This indicator asks about criminal sanctions for unauthorized entry; the law penalizes facilitators (arts. 112-113) but not the migrant's act of entering. Expulsion is administrative (Título VIII), not criminal. Note art. 32/33/132 bis — security-related circumstances — do not turn the migrant's unauthorized entry into a criminal offence per se.",
+   "question_id": 41,
+   "sources": [
+    {
+     "article": "art. 112",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "Las personas jurídicas que faciliten o promuevan el ingreso o egreso ilegal de un extranjero al país serán sancionadas con multa de cincuenta a cien unidades tributarias mensuales.",
+     "quote_original": "Las personas jurídicas que faciliten o promuevan el ingreso o egreso ilegal de un extranjero al país serán sancionadas con multa de cincuenta a cien unidades tributarias mensuales.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "art. 119",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "Los extranjeros que permanezcan en el país por más de ciento ochenta días corridos desde el vencimiento de su permiso de residencia o permanencia serán sancionados con multa de una a diez unidades tributarias mensuales.",
+     "quote_original": "Los extranjeros que permanezcan en el país por más de ciento ochenta días corridos desde el vencimiento de su permiso de residencia o permanencia serán sancionados con multa de una a diez unidades tributarias mensuales.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "art. 126",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "La expulsión es la medida impuesta por la autoridad competente consistente en decretar la salida forzada del país del extranjero que incurriere en alguna de las causales previstas en la ley para su procedencia.",
+     "quote_original": "La expulsión es la medida impuesta por la autoridad competente consistente en decretar la salida forzada del país del extranjero que incurriere en alguna de las causales previstas en la ley para su procedencia.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  },
+  "q43": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Código Procesal Penal (2000): art. 108 (ofendido/victima = of reason for the crime), art. 109 (victims may intervene; present querella; institute civil actions; appeal closures; act before the court), art. 111 (querellante can file querella; terrorism/high crimes), arts. 93-110: no nationality restriction; the Código Procesal Penal does not distinguish migrants. Plus art. 19 n°3 CC (victims have a right to gratuitous defense) and Ley 21.325 arts. 13, 21 (non-discrimination, judicial inclusion/equal access).",
+   "confidence": "high",
+   "evidence": "Practice (2019-2023): the Mesa interinstitucional (PDI, Carabineros, Ministerio Público, Defensoría Penal Pública, INDH, MRE) institutionalized victim-notification, acta of apercibimiento del art. 26 CPP, consular-assistance notifications, and translation of acta into English/French/German/Portuguese/Quechua — for use in 2015-2023. Corte Suprema and appeals courts hear migrant-victim complaints; evidence coverage mostly for vulnerable-migrant groups (victims of trafficking, victims of gender violence) and criminal cases.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico N°2 — Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+     "year": 2016
+    },
+    {
+     "title": "Academia Judicial — MD-15 (rev. 2022)",
+     "url": "https://academiajudicial.cl/wp-content/uploads/2021/09/MD-15-Contexto-social-y-estatuto-de-los-Migrantes-actualizado-marzo-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICCPR arts 14.1, 25; American Convention art. 8 (access to justice); plus CRC and Convention against Torture in favor of victim-survivors.",
+   "notes": "The right applies in criminal proceedings generally and without nationality distinction; administrative/civil courts see equal access through constitutional art. 19 n°2. Implementation judged Usually — documented institutional protections exist, with known gaps: interpretation capacity and access to tribunal services are uneven.",
+   "question_id": 43,
+   "sources": [
+    {
+     "article": "art. 109",
+     "instrument": "Código Procesal Penal, 2000",
+     "quote": "La víctima podrá intervenir en el procedimiento penal conforme a lo establecido en este Código, y tendrá, entre otros, los siguientes derechos: a) Solicitar medidas de protección frente a probables hostigamientos, amenazas o atentados en contra suya o de su familia; b) Presentar querella; c) Ejercer contra el imputado acciones tendientes a perseguir las responsabilidades civiles...",
+     "quote_original": "b) Presentar querella;\nc) Ejercer contra el imputado acciones tendientes a perseguir las responsabilidades civiles provenientes del hecho punible;\nd) Ser oída, si lo solicitare, por el fiscal antes de que éste pidiere o se resolviere la suspensión del procedimiento o su terminación anticipada;",
+     "url": "https://www.pjud.cl/docs/download/628"
+    },
+    {
+     "article": "art. 108",
+     "instrument": "Código Procesal Penal, 2000",
+     "quote": "Para los efectos de este Código, se considera víctima al ofendido por el delito.",
+     "quote_original": "Para los efectos de este Código, se considera víctima al ofendido por el delito.",
+     "url": "https://www.pjud.cl/docs/download/628"
+    }
+   ]
+  },
+  "q45": {
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in Ley 21.325 (2021): art. 131 — no reembarco/reconducción of persons who present indications of being victims of trafficking or kidnapping or other crimes threatening their life; also those flagrantly violating judiciary; art. 13 — special treatment for women victims of trafficking, gender or domestic violence, or objects of migration smuggling — SERMIG may issue a visa regulating stay; art. 135 — suspension of expulsion for persons under Gendarmería de Chile (legally in custody); art. 95-96 — asylum seekers avoid expulsion (asylum legislation 20.430 incl. for crime victims in need of refuge). Refugees/victims are not expelled without individual assessment.",
+   "confidence": "medium",
+   "evidence": "Practice (2019-2023): Ley 20.430 (2010) and Decreto 837 (2011) protect refugee applicants (incl. crime victims) with individual assessment; tribunals and SERMIG (2017-2023) issued special permits (visas para víctimas) — as seen in SERMIG's 2023 Política migratoria (Garantías para víctimas de trata de personas). Coverage: documented for trafficking victims, refugee applicants and women victims; ordinary crime victims without other status not systematically tracked.",
+   "evidence_sources": [
+    {
+     "title": "Respuesta del Estado chileno a la crisis migratoria y de refugiados venezolana (2018-2022)",
+     "url": "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1665-89062024000100022&lng=es&nrm=i.p&tlng=es",
+     "year": 2024
+    },
+    {
+     "title": "SENAME — Estudio Migrantes 2022 (Informe Final)",
+     "url": "https://www.sename.cl/web/wp-content/uploads/2023/12/Informe-final-Estudio-Migrantes-2022.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "Ley 20.430 (2010) + Decreto 837 (2011) (refugee/crime-victim protection); non-refoulement principle; Ley 20.430 art. 4 'violación a los derechos' — applies to irregular migrants; independent of 2021-2023 practice.",
+   "notes": "This is the strongest protection for victims of trafficking, kidnapping, and other life-threatening crimes; for other crime victims, the right to persist in the country is not systematic — individual tribunals and SERMIG assessments remain necessary. Implementation is Sometimes because coverage of special permits is documented but no systematic statistic exists.",
+   "question_id": 45,
+   "sources": [
+    {
+     "article": "art. 131",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida.",
+     "quote_original": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "art. 13",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar, u objeto de tráfico de migrantes, tendrán un trato especial por el Estado.",
+     "quote_original": "Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar, u objeto de tráfico de migrantes, tendrán un trato especial por el Estado. En virtud de lo anterior, el Servicio Nacional de Migraciones podrá entregar una visa que regule su permanencia, de acuerdo a antecedentes fundados requeridos a los organismos competentes.",
+     "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20"
+    },
+    {
+     "article": "art. 135",
+     "instrument": "Ley 21.325, 2021",
+     "quote": "No podrá ejecutarse la expulsión de extranjeros que se encuentren impedidos de salir de Chile por orden de tribunales de justicia chilenos, mientras esas órdenes se encuentren vigentes.",
+     "quote_original": "No podrá ejecutarse la expulsión de extranjeros que se encuentren impedidos de salir de Chile por orden de tribunales de justicia chilenos, mientras esas órdenes se encuentren vigentes.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 30,
+  "searches": 8,
+  "reads": 22,
+  "out_tokens": 15237,
+  "peak_context": 61787,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 259
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "art. 13 | art. 14 | art. 19 | art. 21"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Artículo 13|Artículo 14|Artículo 15|Artículo 17|Artículo 18|Artículo 19|Artículo 20|Artículo 21"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Artículo 13.-|Artículo 14.-|Artículo 15.-|Artículo 16.-|Artículo 17.-"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Artículo 105.-|Artículo 106.-|Artículo 107.-|Artículo 108.-|Artículo 126.-|Artículo 127.-|Artículo 128.-|Artículo 130.-|Artículo 132|Artículo 133.-|Artículo 135.-|Artículo 139.-"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 130 | Artículo 132 | Artículo 135 | Artículo 105 | Artículo 112 | Artículo 120 | Artículo 139 | Artículo 142 | Artículo 139"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 132 | Artículo 132 bis | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142 | Artículo 95"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "suspensión de la ejecución | Artículo 136 | Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "132 bis | 132 BIS | 132 Bis"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "132 bis"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+   "find": "intérprete"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idVersion=2020-03-04&idParte=8646815",
+   "find": "Artículo 98 | Artículo 102 | Artículo 103 | Artículo 104 | Artículo 105 | Artículo 106 | Artículo 108 | Artículo 109 | Artículo 110"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/628",
+   "find": "Artículo 98 | Artículo 102 | Artículo 103 | Artículo 104 | Artículo 106 | Artículo 108 | Artículo 109 | Artículo 110"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/628",
+   "find": "intérprete"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/628",
+   "find": "sordo | castellano | Arts. 93 | Art. 94 | Art. 96"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/628",
+   "find": "Art. 108 | Art. 109 | Art. 102 | Art. 103 | Art. 106"
+  },
+  {
+   "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+   "find": null
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Artículo 5 | N° 3 | N° 7 | igualdad ante la ley | No habrá juicio"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "N° 3°. La igual protección de la ley | N° 3°. El derecho"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "igual protección"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "Toda persona imputada de delito tiene derecho  | debido proceso | juicio previo"
+  },
+  {
+   "url": "https://academiajudicial.cl/wp-content/uploads/2021/09/MD-15-Contexto-social-y-estatuto-de-los-Migrantes-actualizado-marzo-2022.pdf",
+   "find": "justicia | intérpretes | defensoría | expulsión"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile art 13 14 15 17 19 21 igualdad trato",
+  "\"Artículo 126\" Ley 21.325 expulsión Chile",
+  "Ley 21.325 modificada 2022 2023 artículo 132 bis",
+  "Código Procesal Penal Chile \"intérprete\" artículo defensa pública víctimas",
+  "\"El acusado sordo o que no pudiere entender el idioma castellano\" Código Procesal Penal artículo",
+  "Ley 21.004 Chile defensoría penal pública territorio extranjeros extranjeros",
+  "Constitución Política Chile artículo 19 n°3 igualdad debido proceso artículo 5 tratados internacionales",
+  "Chile 2022 2023 migrantes acceso justicia defensoría intérpretes venezolanos Haitianos prácticas"
+ ]
+}

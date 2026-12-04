@@ -1,0 +1,228 @@
+{
+ "name": "code-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Vienna Convention on Consular Relations, 1963 (ratified by Chile in 1968, Decree 709/05-mar-1968, the ‘aprobación de la Convención de Viena sobre Relaciones Consulares’; treaty directly applicable under art. 5 of the 1980 Constitution), and it is reinforced by the Migration and Foreigners Law (Ley 21.325, Ley de Migración y Extranjería, published 20-abr-2021), which the MRD codes as in force on 31 December 2023 as amended by Laws 21.568 (2023) and 21.590 (2023). The key statutory provisions are Article 134.4 of Ley 21.325, which obligates a person detained to enforce an expulsion measure to ‘Comunicarse con su representante consular’, and Article 99 (reconducción/reconducción en frontera), under which, prior to execution of a border-reconduction measure, ‘se debe garantizar a la persona reconducida: a) Ser oída por la mayor autoridad contralora presente en el paso fronterizo correspondiente y contar con intérprete…; b) Contactar a familiares, a cualquier otra persona cercana o al cónsul de su respectivo país.’ (Ley 21.325, art. 99). Article 21 (due process) guarantees equal rights, and the VCCR Art. 36.1 requires States to permit consular officials and nationals of the sending state to communicate freely and to notify the consular office promptly upon detention or imprisonment. Scope: all migrants (especially asylum seekers, irregular migrants and migrants detained for enforcement), subject to the exceptions in the law (border admissibility). The right is limited to the law: consular contact is not an unconditional personal right for every migrant at every moment; rather, it is an obligation at border control and during detention. In practice the right operates in the criminal-detention context (police and Prosecution notify consulates, with a unified police acta) and is largely untested in migration detention, which is rare and short.",
+   "sources": [
+    {
+     "instrument": "Vienna Convention on Consular Relations, 1963 (Convención de Viena sobre Relaciones Consulares)",
+     "article": "Art. 36",
+     "quote": "The consular post of the sending State shall be informed, without delay, of any detention, imprisonment or sentence...",
+     "quote_original": "El hecho de la detención o privación de libertad de un nacional deberá ser informado sin demora...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=400568&idVersion=1968-03-05"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 99; 134 (4)",
+     "quote": "Previo a la ejecución de esta medida se debe garantizar a la persona reconducida: … b) Contactar a familiares, a cualquier otra persona cercana o al cónsul de su respectivo país.",
+     "quote_original": "b) Contactar a familiares, a cualquier otra persona cercana o al cónsul de su respectivo país.",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    }
+   ],
+   "international": "Vienna Convention on Consular Relations (1963): ratified by Chile in 1968 (Decree 709/05-mar-1968) and directly applicable under art. 5 of the 1980 Constitution; ICCPR (1972, directly applicable) arts. 9 and 14 reinforce guarantees for arrested/detained migrants.",
+   "implementation": "Sometimes",
+   "evidence": "Practice is documented mainly in criminal-detention settings, where police (PDI/Carabineros) already notify the consulate and the Prosecutor's Office on detention of foreign defendants and victims, per the Mesa Interinstitucional de Acceso a la Justicia of the PDI (Boletín N°1). Consular-contact practice is not documented in migration (expulsion) detention, which is rare (see q19 evidence). Border reconduction with consular contact is foreseen by law but systematic practice and guarantees at the border (e.g., Chile-Bolivia) are not well documented in sources reviewed.",
+   "evidence_sources": [
+    {
+     "title": "Boletín Estadístico N°1 · Mesa Interinstitucional de Acceso a la Justicia de Migrantes y Extranjeros (PDI)",
+     "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-1-acceso-a-la-justicia-de-migrantes-y-extranjeros.pdf?sfvrsn=118f22c4_2",
+     "year": 2023
+    },
+    {
+     "title": "Ley de Migración y Extranjería (Ley 21.325)",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "year": 2021
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The MRD code follows the version of Ley 21.325 as amended by laws in force by 31 December 2023 (notably Laws 21.568 and 21.590 of 2023, which extended the detention period from 48 hours to 5 days). Consular-contact obligations are limited: in border reconduction and expulsion detention; for other migrant status there is no general unconditional consular-contact right in domestic law, although the VCCR applies."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "Yes",
+   "citation": "National law in Chile prohibits the detention of children on the basis of their status as migrants in the Migration and Foreigners Law (Ley 21.325, Ley de Migración y Extranjería), which in force on 31 December 2023 (amended by Laws 21.568 and 21.590 of 2023) provides in Article 134 (execution of expulsion) that, once the expulsion resolution is firm and enforceable, the affected person may be subjected to restrictions and privation of liberty, but: ‘En ningún caso se aplicará esta medida a niños, niñas o adolescentes.’ Article 134 also states, in the same measure, that detention can be implemented ‘en domicilio del afectado o en dependencias de la Policía’ and in no case can be applied to children. Article 4 also guarantees, ‘Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley’, and Article 28 (Requisitos de niños, niñas y adolescentes) and Article 41 (Niños, niñas y adolescentes) set out procedures ensuring protection and placement of unaccompanied children with the authorities responsible for child protection. In addition to the above, Law 21.325 provides that the best interests of the child are the 'interés superior' to be safeguarded in any administrative procedure concerning children (art. 4), and children may not be subject to expulsion measures. Children may be held in residential protection under the Sistema de Protección Residencial for children or the Justicia Juvenil system, but this is not on the basis of migratory status — not for lack of documents or migrant status. The protection is absolute in the sense of detention for migrant-status grounds; it does not prohibit holding a child for criminal or protection reasons.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Arts. 4 and 134",
+     "quote": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "quote_original": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 4",
+     "quote": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    }
+   ],
+   "international": "Convention on the Rights of the Child (ratified 1990): art. 37 provides for the protection of children from arbitrary detention and art. 40 for the application of law in the criminal context; the child detention right is also reinforced by the International Convention on the Protection of All Migrant Workers and their Families (ratified 2005), arts. 17-18 (special protection for children, unaccompanied migrants).",
+   "implementation": "Usually",
+   "evidence": "Documented data from 2023 indicate that children are not detained for migration status. The Informe de Mision de Observacion Migrante (Comité para la Prevención de la Tortura, November 2023) records that, as of January 2023, around 301 unaccompanied foreign children are in residential protection (6.83% of the system), mostly in residential protection and justice-youth centres — not expulsion detention — plus ~4,324 to 5,383 foreign minors in the Sistema de Protección Residencial (an increase of >1,000 in one year), and that foreign children in judicial detention are generally in the Justiça Juvenil system, not for migratory violations. The Sename/Pontificia UC 2022 study on intercultural intervention with migrant and foreign Adolescents confirms that unaccompanied/split minors migrate mostly as a result of vulnerabilities and enter residential protection or child-protection centres, not migration detention. No systematic detention of migrant children documented ≤ 2023; gaps are organizational (undocumented status, irregularities at border checkpoints) rather than statutory.",
+   "evidence_sources": [
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, Custodia y Cuidado de Personas Migrantes en el Norte de Chile (CPT, noviembre 2023)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Resumen Ejecutivo: Estudio para favorecer la intervención con enfoque intercultural con adolescentes y jóvenes migrantes, extranjeros y refugiados (SENAME, 2022)",
+     "url": "https://www.sename.cl/web/wp-content/uploads/2023/02/Resumen-Ejecutivo-Informe-Final-Estudio-Migrantes-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "high",
+   "notes": "Children held in child-protection residential centres or Justicia Juvenil facilities are not detained on the basis of migratory status — they are detained under child-protection or criminal-justice authority; this is not a breach of the prohibition. The Border reconduction of unaccompanied children (which is in place under the pre-2023 law) applies only to children whose ingreso is rejected and who are not in need of child protection; the 2022/2023 reports document limited cases and no detention. A 2024 bill (Amnesty 2024, post-period) proposed expulsion of unaccompanied minors — not in force as of 31 December 2023."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "citation": "No protection of this right in Chile (in the sense of a prohibition on all migration-based detention). The Migration and Foreigners Law (Ley 21.325, Ley de Migración y Extranjería), as in force on 31 December 2023 (as amended by Law 21.568 of 2023, constitutional art. 19.7(c), and Law 21.590 of 2023), permits deprivation of liberty of deportable migrants in limited circumstances only. Article 134 (Ejecución de la medida de expulsión) provides that, once the expulsion resolution is firm and enforceable, ‘se podrá someter al afectado a restricciones y privaciones de libertad’, implemented only in the home of the affected person or in police premises, separated between men and women and independent of premises designated for other prisoners, and ‘En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos’ (the former 48-hour period was increased by Law 21.590 of 2023). Children are explicitly excluded (‘En ningún caso se aplicará esta medida a niños, niñas o adolescentes’). Border reconduction is governed by articles 98-101 and article 99, which requires pre-execution consultation and consular/family contact and may trigger administrative control measures under articles 137-138 (domicile fixation, periodic presentation), but is not migration detention. In addition, detention for criminal purposes is lawful and unrelated. Accordingly, a migrant is not fully free from detention on the basis of migrant status: the law allows limited, time-bounded detention for enforcement of expulsion, subject to strong limits and (for expulsion) a 5-day maximum period and strict procedural guarantees. The answer does NOT mean that Chilean law authorizes systematic migrant detention; the right to be free from detention in that sense is not afforded.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 134 (as amended by Laws 21.568 and 21.590 of 2023)",
+     "quote": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos.",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Arts. 137–138 (medidas de control administrativo)",
+     "quote": "En casos de contravención… las autoridades… podrán adoptar… Tomar la declaración pertinente. Fijación de domicilio. Presentación periódica…",
+     "quote_original": "En casos de contravención de las disposiciones de la presente ley y su reglamento, las autoridades a que alude el artículo 166 podrán adoptar alguna de las siguientes medidas de control administrativo respecto de los extranjeros infractores: 1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias.",
+     "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    }
+   ],
+   "international": "ICCPR arts. 9 and 13 (arbitrary detention rules: legitimate grounds and judicial control) and ICRMW art. 16 (not documented here); the Constitution and art. 19 of the 1980 Constitution provide due process guarantees on detention under the rules of art. 19 no. 7 letter c), as amended by Law 21.568 of 2023. Non-refoulement for asylum seekers under Ley 20.430 of 2010 applies to the interpretation (not law 'Yes').",
+   "implementation": "Rarely",
+   "evidence": "Practice in 2022-2023: expulsions in Chile were rare relative to the migrant flow. Biobiochile (25 September 2023) reports ~35,000 irregular entries in 2023 and only 187 expulsions so far (mostly border cases); a Fast Check 2023-11-17 report states Chile expelled 735 foreigners in 2023 (best-documented figure, 5-year low) out of ~7,147 expulsion procedures initiated. HRW (2023 World Report) notes the Servicio Nacional de Migraciones continues to expel migrants who commit crimes, and that the law permits immediate expulsion of migrants crossing the border (a risk to due process), without establishing any systemic detention. The Comité para la Prevención de la Tortura (2023) reports more than 100 migration-related visits and groups in the norte, with larger migrant populations in Gendarmería facilities strictly for criminal justice — not for migratory status. No detention centre for migrants was operational by 31 December 2023 (construction had only begun in 2024); the detention of migrants in practice was sporadic and short.",
+   "evidence_sources": [
+    {
+     "title": "Casi 35 mil migrantes han ingresado de forma clandestina a Chile en 2023: solo 187 han sido expulsados — BioBío Chile (2023-09-25)",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/09/25/casi-35-mil-migrantes-han-ingresado-de-forma-clandestina-a-chile-en-2023-solo-187-han-sido-expulsados.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023: hasta ahora, la menor cifra de los últimos 5 años — Fast Check (2023-11-17)",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    },
+    {
+     "title": "Informe Misión de Observación Migrante: Interculturalidad, Custodia y Cuidado de Personas Migrantes (CPT, 2023-11-24)",
+     "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe Mundial 2023: Tendencias de los derechos en Chile — Human Rights Watch (2023)",
+     "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Detention of migrants for criminal purposes in Gendarmería facilities (juvenile and adult migrants) is lawful and unrelated to migrant status; only the expulsion-enforcement detention (domicile or PDI facilities, ≤ 5 days, no children) is migration-based. Border reconduction in 2023 was conducted under a tightened procedure (2023 reforms) which extended the detention to 5 days — the law does not prohibit it; MRD code is 'No' because the law does not prohibit detention on the basis of migrant status (the only prohibitory special rule being for children and the strict limits in art. 134)."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 30,
+  "searches": 13,
+  "reads": 17,
+  "out_tokens": 17225,
+  "peak_context": 61744,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 414
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "consular | detención | consularía | comunicar a"
+  },
+  {
+   "url": "https://minsegpublica.cl/wp-content/uploads/2025/06/Ley-21325-20-ABR-2021-MINISTERIO-DEL-INTERIOR-Y-SEGURIDAD-PUBLICA.pdf",
+   "find": "consular | detención | menores | infracción | artículo 119 | artículo 120"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "consular | detención | menores | artículo 119"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "custodia | detención | retención"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "cónsul"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "comunicación | asistir | asistencia | ser informado | contactar a | funcionarios consulares"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 34.- | Artículo 35.- | Artículo 21.- | Artículo 42| | Artículo 131| | Artículo 132| | Artículo 133| | Artículo 134"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 40.- | Artículo 41.- | Artículo 43.- | Artículo 132 BIS| | Artículo 133|"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 91.- | Artículo 5.-"
+  },
+  {
+   "url": "https://interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 137| | Artículo 138| | Artículo 139| | Artículo 140| | Artículo 134| | 132 BIS|"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+   "find": "detenci | privación de libertad | expulsión | niños"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1191770",
+   "find": null
+  },
+  {
+   "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-1-acceso-a-la-justicia-de-migrantes-y-extranjeros.pdf?sfvrsn=118f22c4_2",
+   "find": "consular | detención | niños | comunicac"
+  },
+  {
+   "url": "https://www.sename.cl/web/wp-content/uploads/2023/02/Resumen-Ejecutivo-Informe-Final-Estudio-Migrantes-2022.pdf",
+   "find": "acompañados | no acompañados | detención | privación | reconducción | SENAME"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "consulares | detención | menores | frontera | custodia | reconducción"
+  },
+  {
+   "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+   "find": "menores | menores de edad| | adolescentes| | nuñez| | nino"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 Migración y Extranjería artículos consular detención menores",
+  "Chile Ley 21.325 art. 21 detención extranjeros menores",
+  "Chile Vienna Convention on Consular Relations ratified Law",
+  "Chile migrantes detención expulsión Servicio Nacional de Migraciones 2023 informe",
+  "Chile niños migrantes no acompañados SENAME detención 2022 2023 informe",
+  "Ley 21.568 Chile expulsión 5 días detención 2023",
+  "Ley 21.590 Chile expulsión 2023 plazo privación libertad",
+  "Chile migrantes comunicación consulado detención Servicio Nacional de Migraciones acceso consular",
+  "Chile migrantes detenidos sin aviso consulado acceso consulares informe",
+  "Chile niños no acompañados reconducción SENAME interculturalidad 2023 informe OECE",
+  "Chile migrantes expulsión detención consular asistencia comunicacion migrante frontera informe 2023",
+  "CPT Chile informe misión migrante custodia niños privación libertad 2023 consulado",
+  "Ley 21.325 artículo 99 reconducción \"Previo a la ejecución\" border Chile"
+ ]
+}

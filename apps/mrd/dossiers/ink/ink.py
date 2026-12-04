@@ -279,16 +279,32 @@ def validate_map(inp):
     return inp, None
 
 
-def code(slug, only, effort, redo):
-    c = country(slug)
-    m = have(f"code-{slug}-map", redo and not only)
-    if not m:
-        system = method(c) + "\n\n" + C.country_text(c, None) + """
+def map_job(c):
+    system = method(c) + "\n\n" + C.country_text(c, None) + """
 
 Your task now: build the law map for this country, the first pass before indicator coding. Identify every instrument that bears on migrants' rights across the MRD's 17 categories (vulnerable migrants; life; liberty and detention; legal personhood and documents; due process; victims of crime; expulsion, asylum and non-refoulement; nationality; family reunification; religion; opinion and expression; assembly and association; political participation; equal protection; labor; health and housing; education), verify where their consolidated texts live by reading them, list the human-rights treaties the country is party to and how treaties take effect domestically, and describe the legal framework and migration context in an overview. Prefer the official portal's consolidated version; record the exact URL you read.
 
 Tools: web_search, read (page/PDF; `find` for terms), submit (once, at the end, with the law map). Budget: at most 30 search/read calls."""
-        m = run_agent(f"code-{slug}-map", system, f"Build the law map for {c['name']} and submit it.", C.MAP_SCHEMA, validate_map, effort, 30)
+    return system, f"Build the law map for {c['name']} and submit it."
+
+
+def chunk_job(c, ch, lawmap):
+    qids = ch["questions"]
+    tools = f"""Tools and process
+- web_search: query in {c['lang']} and in English; name the instrument, number and article, or the portal; cite only what you then `read`.
+- read: a page or PDF; use `find` with ' | '-separated terms to pull the passages around the articles you need (consolidated codes are long); use it for court decisions, ombudsman and NGO reports too.
+- submit: your final answers, once, for every indicator above. For each legal source give the quote in English and `quote_original`: the same words copied exactly from the page.
+Work from the official consolidated texts first (the law map names them), then research practice. Reuse what you read: one read of the right act with several `find` terms answers several indicators. Budget: at most 30 search/read calls, usually far fewer are needed. Do not submit until you have read the provisions you cite."""
+    system = "\n\n".join([method(c), C.country_text(c, lawmap), indicators(c, qids), tools])
+    return system, f"Code the {len(qids)} indicators listed for {c['name']} (q{', q'.join(map(str, qids))}) and submit them."
+
+
+def code(slug, only, effort, redo):
+    c = country(slug)
+    m = have(f"code-{slug}-map", redo and not only)
+    if not m:
+        system, user = map_job(c)
+        m = run_agent(f"code-{slug}-map", system, user, C.MAP_SCHEMA, validate_map, effort, 30)
     lawmap = m["output"]
     if lawmap is None:
         say(f"{slug}: no law map; the chunks run without one")
@@ -298,15 +314,8 @@ Tools: web_search, read (page/PDF; `find` for terms), submit (once, at the end, 
         name = f"code-{slug}-{ch['key']}"
         if have(name, redo):
             continue
-        qids = ch["questions"]
-        tools = f"""Tools and process
-- web_search: query in {c['lang']} and in English; name the instrument, number and article, or the portal; cite only what you then `read`.
-- read: a page or PDF; use `find` with ' | '-separated terms to pull the passages around the articles you need (consolidated codes are long); use it for court decisions, ombudsman and NGO reports too.
-- submit: your final answers, once, for every indicator above. For each legal source give the quote in English and `quote_original`: the same words copied exactly from the page.
-Work from the official consolidated texts first (the law map names them), then research practice. Reuse what you read: one read of the right act with several `find` terms answers several indicators. Budget: at most 30 search/read calls, usually far fewer are needed. Do not submit until you have read the provisions you cite."""
-        system = "\n\n".join([method(c), C.country_text(c, lawmap), indicators(c, qids), tools])
-        user = f"Code the {len(qids)} indicators listed for {c['name']} (q{', q'.join(map(str, qids))}) and submit them."
-        run_agent(name, system, user, chunk_schema(qids), validate_chunk(qids), effort, 30)
+        system, user = chunk_job(c, ch, lawmap)
+        run_agent(name, system, user, chunk_schema(ch["questions"]), validate_chunk(ch["questions"]), effort, 30)
 
 
 # ---------- sources: the source check over a finished dossier ----------
@@ -355,9 +364,182 @@ def sources(slug, only, effort, redo):
         run_agent(name, system, job["user"].replace("answer with the JSON", "submit the result"), job["schema"], validate_sources(job), effort, budget=2 * n + 10, web=False, read_chars=6000, max_turns=3 * n + 30)
 
 
+# ---------- the two Opus runs beside it (cc/ink-opus.mjs drives them; the job texts and tools are these) ----------
+# scratch: Opus does what Inkmini did, with the same brief, the same search and the same reader.
+# packet:  Opus decides from what Inkmini found, no web: for each legal source the passage a script cut from the page
+#          around Inkmini's quote, for each practice source the text Inkmini was shown when it read that page.
+INK = os.path.join(HERE, "results")           # Inkmini's own run, the packets' source
+
+
+def _index(text):
+    """The text as grade.py compares it (folded, punctuation to spaces, single spaces), with each character's place in the original."""
+    out, pos, space = [], [], True
+    for i, ch in enumerate(text):
+        for f in C.fold(ch):
+            if f.isalnum() or f == "_":
+                out.append(f); pos.append(i); space = False
+            elif not space:
+                out.append(" "); pos.append(i); space = True
+    return "".join(out), pos
+
+
+def passage(quote, text, before=900, after=1600):
+    """The stretch of the page around the quoted words, or None when a script cannot find them."""
+    q = re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", C.fold((quote or "").replace("...", " ").replace("…", " ")))).strip()
+    if len(q) < 25:
+        return None
+    t, pos = _index(text)
+    at = t.find(q)
+    if at < 0:
+        at = t.find(q[:90])
+    if at < 0:
+        w = q.split()
+        hits = [t.find(" ".join(w[i:i + 5])) for i in range(0, max(1, len(w) - 4))]
+        found = [h for h in hits if h >= 0]
+        if len(found) < 0.8 * len(hits):
+            return None
+        at = min(found)
+    i = pos[at]
+    return text[max(0, i - before): i + len(quote) + after].strip()
+
+
+def _reads(slug, key):
+    """What Inkmini was shown for each page it read in that job: url -> the tool results, in order."""
+    f = os.path.join(INK, f"code-{slug}-{key}.transcript.json")
+    by_id, out = {}, {}
+    for m in json.load(open(f, encoding="utf-8")):
+        for tc in m.get("tool_calls") or []:
+            fx = tc.get("function") or {}
+            if fx.get("name") == "read":
+                try: by_id[tc.get("id")] = str(json.loads(fx.get("arguments") or "{}").get("url") or "").strip()
+                except Exception: pass
+        if m.get("role") == "tool" and m.get("tool_call_id") in by_id:
+            out.setdefault(by_id[m["tool_call_id"]], []).append(m.get("content") or "")
+    return out
+
+
+def packet(slug, ch):
+    """(text for the prompt, {qid: {"L": [sources], "found": [bool]}})."""
+    d = json.load(open(os.path.join(INK, f"code-{slug}-{ch['key']}.json"), encoding="utf-8"))
+    if d["output"] is None:
+        raise SystemExit(f"Inkmini has no result for {ch['key']}")
+    reads, lines, index = _reads(slug, ch["key"]), ["What the researcher found (the researcher's own answers are withheld)"], {}
+    for qid in ch["questions"]:
+        a = d["output"][f"q{qid}"]
+        lines.append(f"\n### q{qid}: the legal sources")
+        index[qid] = {"L": a.get("sources") or [], "found": []}
+        for n, sx in enumerate(a.get("sources") or [], 1):
+            psg = None
+            for u in [sx.get("url")] + [o["url"] for o in d["opened"]]:
+                if not u or not sx.get("quote_original"):
+                    continue
+                try:
+                    psg = passage(sx["quote_original"], C.cached_fetch(u)["text"])
+                except Exception:
+                    psg = None
+                if psg:
+                    break
+            index[qid]["found"].append(bool(psg))
+            lines.append(f"L{n}. {sx.get('instrument')}, {sx.get('article')} · {sx.get('url') or 'no URL'}\n  The researcher quotes: \"{sx.get('quote_original') or sx.get('quote')}\"")
+            lines.append("  The page around those words (cut by a script, so this is the page's own text):\n  <<<\n" + psg + "\n  >>>" if psg else
+                         "  A SCRIPT DID NOT FIND THESE WORDS ON ANY PAGE THE RESEARCHER READ. Treat this source as unverified.")
+        if not a.get("sources"):
+            lines.append("(none)")
+        lines.append(f"\n### q{qid}: practice\nThe researcher's summary (its own words, unchecked): {a.get('evidence')}")
+        for n, e in enumerate(a.get("evidence_sources") or [], 1):
+            shown = reads.get((e.get("url") or "").strip()) or []
+            lines.append(f"E{n}. {e.get('title')} ({e.get('year')}) · {e.get('url') or 'no URL'}")
+            lines.append("  What the researcher was shown of that page:\n  <<<\n" + "\n  [...]\n".join(x[:3500] for x in shown[:2]) + "\n  >>>" if shown else
+                         "  The researcher did not open this page in this job (known from search results or from memory only).")
+    return "\n".join(lines), index
+
+
+def packet_job(c, ch):
+    qids = ch["questions"]
+    text, _ = packet(c["slug"], ch)
+    task = """Your task
+You are the coder who decides. A researcher has already searched and read for this chunk; what it found is above. You have no web access: decide each indicator from the passages. The passages marked as the page's own text were cut from the page by a script and can be trusted as the text of the law; the researcher's summaries and its choice of what to look at cannot. Where the passages do not settle the answer (the decisive article is missing, the passage is about something else, a quote was not found, the practice sources show only law), still give your best answer, set `packet` to "thin" and say in `missing` exactly what you would have to read. Otherwise `packet` is "enough". Do not guess the researcher's answer; decide from the text.
+Call `submit` once with every indicator. `relied_on` lists the sources your answer rests on, e.g. ["L1", "L3", "E2"]."""
+    system = "\n\n".join([method(c), C.country_text(c, None), indicators(c, qids), text, task])
+    return system, f"Decide the {len(qids)} indicators listed for {c['name']} (q{', q'.join(map(str, qids))}) from the researcher's material and submit them."
+
+
+def packet_schema(qids):
+    impl = [o["answer"] for o in C.CODEBOOK["implementation_options"]]
+    return {"type": "object", "additionalProperties": False, "required": ["answers"], "properties": {"answers": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False, "required": ["question_id", "answer", "implementation", "reason", "relied_on", "packet", "missing", "confidence"],
+        "properties": {"question_id": {"type": "integer"},
+                       "answer": {"type": "string", "enum": sorted({o["answer"] for q in qids for o in Q[str(q)]["options"]}), "description": "exactly one of the indicator's options, copied verbatim"},
+                       "implementation": {"type": "string", "enum": impl},
+                       "reason": {"type": "string", "description": "two to four sentences: which words decide it"},
+                       "relied_on": {"type": "array", "items": {"type": "string"}},
+                       "packet": {"type": "string", "enum": ["enough", "thin"]},
+                       "missing": {"type": ["string", "null"], "description": "when thin: what you would have to read"},
+                       "confidence": {"type": "string", "enum": ["high", "medium", "low"]}}}}}}
+
+
+def validate_packet(slug, ch):
+    qids = ch["questions"]
+    def v(inp):
+        ok, err = C.validate_submit(inp, qids)
+        if err:
+            return None, err
+        impl = [o["answer"] for o in C.CODEBOOK["implementation_options"]]
+        probs = [f"{k}: implementation {a.get('implementation')!r} is not one of {impl}" for k, a in ok.items() if a.get("implementation") not in impl]
+        probs += [f"{k}: `packet` must be \"enough\" or \"thin\"" for k, a in ok.items() if a.get("packet") not in ("enough", "thin")]
+        if probs:
+            return None, "Not accepted:\n- " + "\n- ".join(probs)
+        _, index = packet(slug, ch)
+        for k, a in ok.items():               # so grade.py reads it like any other run: the sources it relied on, as Inkmini gave them
+            L = index[int(k[1:])]["L"]
+            nums = [int(m) for r in a.get("relied_on") or [] for m in re.findall(r"^L(\d+)$", str(r).strip())]
+            a["sources"] = [L[n - 1] for n in nums if 0 < n <= len(L)]
+            a["citation"] = a.get("reason") or ""
+        return ok, None
+    return v
+
+
+def job(slug, key, mode):
+    """One job for cc/ink-opus.mjs, as JSON: name, system, user, schema, web, budget."""
+    c = country(slug); c["slug"] = slug
+    if key == "map":
+        system, user = map_job(c)
+        return dict(name=f"code-{slug}-map", system=system, user=user, schema=C.MAP_SCHEMA, web=True, budget=30)
+    ch = next(x for x in C.CODEBOOK["chunks"] if x["key"] == key)
+    if mode == "packet":
+        system, user = packet_job(c, ch)
+        return dict(name=f"code-{slug}-{key}", system=system, user=user, schema=packet_schema(ch["questions"]), web=False, budget=0)
+    m = have(f"code-{slug}-map", False)
+    system, user = chunk_job(c, ch, m["output"] if m else None)
+    return dict(name=f"code-{slug}-{key}", system=system, user=user, schema=chunk_schema(ch["questions"]), web=True, budget=30)
+
+
+def accept(slug, key, mode, inp):
+    if key == "map":
+        return validate_map(inp)
+    ch = next(x for x in C.CODEBOOK["chunks"] if x["key"] == key)
+    return (validate_packet(slug, ch) if mode == "packet" else validate_chunk(ch["questions"]))(inp)
+
+
+def cli(a):
+    """job <slug> <key> | tool <search|read> <name> | accept <slug> <key>   (JSON on stdin for tool and accept, the answer on stdout)"""
+    if a.what == "job":
+        print(json.dumps(job(a.slug, a.key, a.mode), ensure_ascii=False))
+    elif a.what == "accept":
+        ok, err = accept(a.slug, a.key, a.mode, json.load(sys.stdin))
+        print(json.dumps({"ok": ok, "error": err}, ensure_ascii=False))
+    else:
+        inp = json.load(sys.stdin)
+        _out = sys.stdout; sys.stdout = sys.stderr           # compile.py prints its log lines; only the result goes to stdout
+        res = do_search(str(inp.get("query") or "").strip()) if a.slug == "search" else do_read(inp, a.key, 8000)
+        sys.stdout = _out
+        print(res)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["code", "sources"]); ap.add_argument("slug")
+    ap.add_argument("what", choices=["code", "sources", "job", "tool", "accept"]); ap.add_argument("slug"); ap.add_argument("key", nargs="?")
+    ap.add_argument("--mode", default="scratch", choices=["scratch", "packet"])
     ap.add_argument("--only"); ap.add_argument("--effort", default="medium"); ap.add_argument("--redo", action="store_true")
     ap.add_argument("--tag", help="a variant run: its results go to ink/results-<tag>")
     a = ap.parse_args()
@@ -366,7 +548,10 @@ def main():
         RESULTS = os.path.join(HERE, f"results-{a.tag}"); os.makedirs(RESULTS, exist_ok=True)
     only = set(a.only.split(",")) if a.only else None
     try:
-        (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)
+        if a.what in ("job", "tool", "accept"):
+            cli(a)
+        else:
+            (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)
     finally:
         try: C.browser.stop()
         except Exception: pass

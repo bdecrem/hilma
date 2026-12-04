@@ -1,0 +1,151 @@
+{
+ "name": "code-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "implementation": "Usually",
+   "reason": "Under the Migration and Aliens Law (Ley de Migración y Extranjería, Ley 21.325), Art. 89 makes revocation mandatory for residents who 'Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32' ('fall within any of the prohibitions in Article 32'). Art. 90 allows (but does not require) revocation for the Art. 33 grounds and for a suspended criminal case for the Art. 32 No. 5 crimes. Art. 128 limits expulsion of residents to Art. 32 Nos. 1, 5 and 8 and similar grounds. Loss of status is therefore tied to criminal convictions, not to minor offences. One caveat cuts the other way: Art. 90.4 also allows revocation for not paying 'multas por infracciones graves' ('fines for serious infractions'), which are administrative. The implementation rating rests only on a press report of one 2023 Supreme Court case (revocation after a rape conviction with a 5-year effective prison term). That fits revocation being reserved for serious crimes, but it is not systematic evidence.",
+   "relied_on": [
+    "L1",
+    "L3",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I have not seen the text of Ley 21.325 Arts. 32 and 33, which list the offences. The researcher's quote of Art. 32.5 was not found on any page they read. I would need to read both articles to confirm that only crimes ('crimen o simple delito'), not petty offences ('faltas'), are covered. I would also need to check the LeyChile version in force on 31-12-2023, since the source text is the April 2021 one and Ley 21.589 of 2023 may have amended it. For practice I would need SERMIG data or Supreme Court case law on how proportionate revocations and expulsions of residents are, for example cases annulled because of family ties.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 89, 90-93",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Revocación imperativa: se revocarán las residencias o permanencias de quienes queden comprendidos en alguna de las prohibiciones previstas en el artículo 32, con excepción de su numeral 2; Revocación facultativa: quiénes queden comprendidos en alguna de las causales del artículo 33.",
+     "quote_original": "Se revocarán las residencias o permanencias de quienes: 1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32, con excepción de su numeral 2.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "article": "Art. 128",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Causales de expulsión de residentes: ingresar no obstante art. 32.1/32.8 (with exceptions); incurrir durante residencia en art. 32.1/32.5/32.8.",
+     "quote_original": "Ingresar al país no obstante configurarse a su respecto una causal de prohibición de ingreso de las señaladas en los números 1 u 8 del artículo 32... Incurrir durante su residencia en el país en alguno de los actos u omisiones señalados en los números 1, 5 u 8 del artículo 32.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "citation": "Under the Migration and Aliens Law (Ley de Migración y Extranjería, Ley 21.325), Art. 89 makes revocation mandatory for residents who 'Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32' ('fall within any of the prohibitions in Article 32'). Art. 90 allows (but does not require) revocation for the Art. 33 grounds and for a suspended criminal case for the Art. 32 No. 5 crimes. Art. 128 limits expulsion of residents to Art. 32 Nos. 1, 5 and 8 and similar grounds. Loss of status is therefore tied to criminal convictions, not to minor offences. One caveat cuts the other way: Art. 90.4 also allows revocation for not paying 'multas por infracciones graves' ('fines for serious infractions'), which are administrative. The implementation rating rests only on a press report of one 2023 Supreme Court case (revocation after a rape conviction with a 5-year effective prison term). That fits revocation being reserved for serious crimes, but it is not systematic evidence."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "The Refugee Protection Law (Ley 20.430), Art. 4, bans expulsion 'o cualquier medida que tenga por efecto la devolución' ('or any measure that has the effect of return') of asylum seekers and refugees. It says this protection covers return to a country where 'existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes' ('there are substantial grounds for believing the person could be subjected to torture or to cruel, inhuman or degrading treatment or punishment'). Art. 3 adds the ban on rejection at the border. The coverage is asylum seekers and refugees. Ley 21.325 Art. 10 extends non-return to holders of complementary protection, but excludes anyone convicted of a crime ('crimen o simple delito'). The practice rating comes from the researcher's unverified summary of the 2023 report by the Jesuit Migrant Service (SJM): very low recognition rates, and no mechanism to identify protection needs in expulsion and immediate border return ('reconducción') procedures. That points to gaps, not to systematic compliance.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The SJM 2023 passages shown are only the table of contents. I would need to read its sections 3 ('Sistema de protección internacional') and 4 ('Medidas de expulsión') and its conclusions. I would also need UN CAT or Human Rights Committee observations, or INDH and UNHCR reports for 2019-2023, on immediate border returns and mass expulsions, including the 2021 flights.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 3-4",
+     "instrument": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010)",
+     "quote": "Principle of non-refoulement including the prohibition of border rejection, and that no expulsion or measure with the effect of return is allowed for an applicant for refugee status or refugee to the country where his life or personal liberty is endangered; protection also includes any return to the borders of a country where safety is at risk or where there are well-founded reasons to believe torture/cruel, inhuman or degrading treatment.",
+     "quote_original": "La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "article": "Art. 10",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "No protection-complementaria holder may be expelled or returned to the country where his right to life, physical integrity or personal liberty would be at risk.",
+     "quote_original": "Ningún extranjero titular de protección complementaria podrá ser expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "citation": "The Refugee Protection Law (Ley 20.430), Art. 4, bans expulsion 'o cualquier medida que tenga por efecto la devolución' ('or any measure that has the effect of return') of asylum seekers and refugees. It says this protection covers return to a country where 'existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes' ('there are substantial grounds for believing the person could be subjected to torture or to cruel, inhuman or degrading treatment or punishment'). Art. 3 adds the ban on rejection at the border. The coverage is asylum seekers and refugees. Ley 21.325 Art. 10 extends non-return to holders of complementary protection, but excludes anyone convicted of a crime ('crimen o simple delito'). The practice rating comes from the researcher's unverified summary of the 2023 report by the Jesuit Migrant Service (SJM): very low recognition rates, and no mechanism to identify protection needs in expulsion and immediate border return ('reconducción') procedures. That points to gaps, not to systematic compliance."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "Ley 20.430, Art. 4, bans expulsion or any return of an asylum seeker or refugee 'al país donde su vida o libertad personal peligren' ('to the country where their life or personal freedom is in danger'). This applies to persons meeting the Art. 2 refugee definition, which rests on persecution grounds. Art. 3 adds the ban on rejection at the border. Ley 21.325 Art. 97 names the grounds outright for political asylees: no expulsion to a country where their freedom 'peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas' ('is in danger because of race, religion, nationality, membership of particular social groups or political opinions'). Art. 10 gives complementary-protection holders the same protection. On practice, the researcher reports from the SJM 2023 report (unverified) low grant rates and no screening for protection needs in expulsion and immediate border returns. That supports 'Sometimes'.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I would need the actual SJM 2023 text on expulsions and immediate border returns, not just the table of contents. I would also need the Scielo 2023 article on obstacles to asylum (not opened), and UNHCR, INDH or UN treaty-body findings on rejection at the northern border, including denied pre-admissibility of asylum claims.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 1-4",
+     "instrument": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010)",
+     "quote": "'Se entenderá por refugiado la persona a quien se haya reconocido dicha calidad...' including persecution 'por motivos de raza o etnia, nacionalidad, religión o creencia, condición social, ideología u opinión política, orientación sexual o identidad de género' (art. 2) and that no return to the country where life or personal freedom is in danger is allowed (art. 4).",
+     "quote_original": "La protección de los solicitantes de la condición de refugiado y los refugiados se regirá por los principios de no devolución, incluida la prohibición de rechazo en frontera",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "article": "Art. 97",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "'Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas.'",
+     "quote_original": "Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas.",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "citation": "Ley 20.430, Art. 4, bans expulsion or any return of an asylum seeker or refugee 'al país donde su vida o libertad personal peligren' ('to the country where their life or personal freedom is in danger'). This applies to persons meeting the Art. 2 refugee definition, which rests on persecution grounds. Art. 3 adds the ban on rejection at the border. Ley 21.325 Art. 97 names the grounds outright for political asylees: no expulsion to a country where their freedom 'peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas' ('is in danger because of race, religion, nationality, membership of particular social groups or political opinions'). Art. 10 gives complementary-protection holders the same protection. On practice, the researcher reports from the SJM 2023 report (unverified) low grant rates and no screening for protection needs in expulsion and immediate border returns. That supports 'Sometimes'."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "Ley 20.430, Art. 4, bans return to where 'su vida o libertad personal peligren' ('their life or personal freedom is in danger') or 'la seguridad de la persona' ('the person's security') is at risk. It directs that 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos' ('a persistent situation of gross, flagrant or mass violations of human rights') be taken into account. Art. 2 No. 2 extends refugee status to people fleeing mass human-rights violations. Ley 21.325 Art. 10 bars expelling complementary-protection holders to where their 'derecho a la vida, integridad física o la libertad personal' ('right to life, physical integrity or personal freedom') is at risk. The protection covers asylum seekers, refugees and complementary-protection holders. The implementation rating rests on the researcher's unverified summary of SJM 2023, which describes weak identification of protection needs in expulsions.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I would need the SJM 2023 report sections on expulsions and complementary protection, and UNHCR, INDH or UN treaty-body (CAT, CMW, HRC) reports for 2019-2023 on expulsion flights and immediate border returns. I would also need the 31-12-2023 version of Ley 21.325 to confirm Art. 10 was unchanged.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 4 (and 3)",
+     "instrument": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010)",
+     "quote": "Prohibition of return including border rejection: no expulsion or any measure with the effect of return to the country where life or personal liberty is endangered; including return to borders of a country where safety is at risk or where there are well-founded reasons to believe torture/cruel, inhuman or degrading treatment; inclusive of persistente 'violación manifiesta, patente o masiva de los derechos humanos.'",
+     "quote_original": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "article": "Art. 3 and 10",
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "quote": "Art. 3 protects human rights of foreigners regardless of migratory status; Art. 10 protects complementaria holders from expulsion/return to the country where life/integrity/personal liberty would be at risk.",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "citation": "Ley 20.430, Art. 4, bans return to where 'su vida o libertad personal peligren' ('their life or personal freedom is in danger') or 'la seguridad de la persona' ('the person's security') is at risk. It directs that 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos' ('a persistent situation of gross, flagrant or mass violations of human rights') be taken into account. Art. 2 No. 2 extends refugee status to people fleeing mass human-rights violations. Ley 21.325 Art. 10 bars expelling complementary-protection holders to where their 'derecho a la vida, integridad física o la libertad personal' ('right to life, physical integrity or personal freedom') is at risk. The protection covers asylum seekers, refugees and complementary-protection holders. The implementation rating rests on the researcher's unverified summary of SJM 2023, which describes weak identification of protection needs in expulsions."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 42,
+  "out_tokens": 4561,
+  "tokens": {
+   "input": 1209,
+   "output": 4561,
+   "cache_read": 30264,
+   "cache_write": 34825
+  },
+  "cost_usd": 0.3755
+ },
+ "opened": [],
+ "searches": []
+}

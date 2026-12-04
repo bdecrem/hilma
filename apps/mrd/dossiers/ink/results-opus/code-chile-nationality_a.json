@@ -1,0 +1,300 @@
+{
+ "name": "code-chile-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "citation": "National law in Chile provides that certain convictions can lead to the loss of citizenship of naturalised migrants. Under the Political Constitution of the Republic (Constitución Política de la República, Decreto 100 de 2005), Article 11(3), Chilean nationality is lost \"by cancellation of the naturalisation letter\". Article 10 leaves the rules on granting, refusing and cancelling naturalisation letters to statute. Ley N° 21.325 de Migración y Extranjería (Migration and Aliens Act), Article 87, refers the procedure for obtaining and losing nationality to Decreto N° 5.142 de 1960 (Consolidated Rules on Naturalisation of Foreigners). Article 8 of that decree allows the letter to be cancelled on three grounds: it was granted in breach of the rules; \"events have occurred that make the holder unworthy of that grace\"; or the holder \"has been convicted of any of the offences in Law No. 12,927\" (the State Security Act). Cancellation requires the prior agreement of the Council of Ministers and a supreme decree signed by the President. So the only conviction that is expressly a ground for loss of citizenship is a criminal conviction for state-security offences. Ordinary crimes and administrative offences are not listed as grounds. However, the discretionary 'indignity' ground does not depend on any conviction and is not defined. Under Constitution Article 12, the person affected may appeal to the full Supreme Court within 30 days, and the appeal suspends the cancellation. Chilean-born nationals cannot lose nationality for convictions. Since the 2005 reform, the Constitution no longer lists conviction as a general ground for losing nationality.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 11(3)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "Chilean nationality is lost: ... 3. By cancellation of the naturalisation letter",
+     "quote_original": "3º.- Por cancelación de la carta de"
+    },
+    {
+     "instrument": "Constitución Política de la República (Decreto 100 de 2005) (Political Constitution of the Republic of Chile)",
+     "article": "Art. 12",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+     "quote": "Lodging the appeal [to the Supreme Court] suspends the effects of the act or resolution appealed against.",
+     "quote_original": "La interposición del recurso suspenderá los efectos del acto o resolución recurridos."
+    },
+    {
+     "instrument": "Decreto N° 5.142 de 1960, Ministerio del Interior, texto refundido de las disposiciones sobre nacionalización de extranjeros (Consolidated Rules on Naturalisation of Foreigners)",
+     "article": "Art. 8",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+     "quote": "or on events having occurred that make the holder of the naturalisation letter unworthy of that grace, or on having been convicted of any of the offences in Law No. 12,927 of 6 August 1958.",
+     "quote_original": "o en haber acaecido ocurrencias que hagan indigno al poseedor de la carta de nacionalización de tal gracia o por haber sido condenado por alguno de los delitos contemplados en la ley número 12,927, de 6 de Agosto de 1958."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 87",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The procedure for obtaining, losing and proving nationality shall be that regulated in Supreme Decree No. 5.142 of 1960.",
+     "quote_original": "El procedimiento para la obtención, pérdida y acreditación de la nacionalidad"
+    }
+   ],
+   "international": "Chile acceded to the 1961 Convention on the Reduction of Statelessness in 2018. It binds Chile through Constitution art. 5(2) and limits deprivation that would leave a person stateless (art. 8). ACHR art. 20(3) bars arbitrary deprivation of nationality.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "I found no documented case from 2019-2023 of a naturalisation letter being cancelled because of a criminal conviction. Cancellation requires the agreement of the Council of Ministers and a presidential decree, and the Supreme Court appeal under Constitution art. 12 suspends it. The Executive's July 2023 omnibus migration bill (Mensaje, Boletín published via DOE alert of 10 July 2023) shows that, in force, art. 8 of DS 5142 reaches only state-security convictions. The bill therefore proposed a new art. 86 bis to cancel naturalisation for any 'crimen' conviction. SERMIG's 2022-2026 management report also describes cancellation for crimes as a pending proposal, not current practice. Both sources suggest the government sees the current power as narrow and little used. I did not find official statistics on cancellations, so this rating is inferred from the absence of reported cases.",
+   "evidence_sources": [
+    {
+     "title": "Mensaje de S.E. el Presidente de la República que modifica la Ley N° 21.325 (proyecto misceláneo de migración), DOE alerta",
+     "url": "https://www.doe.cl/alerta/10072023/202307104004",
+     "year": 2023
+    },
+    {
+     "title": "Informe Final Gestión 2022-2026, Servicio Nacional de Migraciones",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "year": 2026
+    }
+   ],
+   "confidence": "low",
+   "notes": "I relied only on statutes and the Constitution, not on court decisions. I did not read Ley 12.927 (State Security Act). It is described here from general knowledge and from the 2023 bill's description. The open-ended 'indignidad' ground in DS 5142 art. 8 is a discretionary cancellation ground that needs no conviction, so a reviewer could argue for a lower score. I coded 50 because the only conviction-based ground is a criminal one. The 2023 bill would have widened cancellation to any 'crimen' conviction, but it was not enacted by 31-Dec-2023. The constitutional text on LeyChile has marginal annotations mixed into the article, so the quote is split at the annotation."
+  },
+  "q65": {
+   "question_id": 65,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República, Decreto 100 de 2005), Article 10(3), and in Decreto N° 5.142 de 1960 (Consolidated Rules on Naturalisation of Foreigners), Article 2. Article 10(3) makes Chilean any foreigner who obtains a naturalisation letter in accordance with the law. Ley N° 21.325 de Migración y Extranjería (Migration and Aliens Act), Article 84, provides that nationality is granted under DS 5.142. Under DS 5.142 Article 2, a naturalisation letter may be granted to foreigners who are 18 or older, \"have more than five years of residence in the territory of the Republic and hold a definitive residence permit\". Economic migrants reach definitive residence through the temporary-residence tier. Under Ley 21.325 Article 73, temporary residents may carry out paid activities. Under Article 79, definitive residence may be granted to holders of a temporary residence permit that admits it, after at least 24 months. A regulation may extend this to 48 months, for example where the applicant lacks means of subsistence or stable work. Article 81 lets dependants apply with the principal. Naturalisation is discretionary: it is granted by a presidential decree countersigned by the Interior Minister (DS 5.142 art. 1). Under Ley 21.325 Article 86 it is refused to anyone convicted of a 'crimen' in the last ten years, and may be refused for a 'simple delito' in the last five years. The text of DS 5.142 Article 2 still requires renouncing one's prior nationality. However, the 2005 constitutional reform allows dual nationality, and SERMIG's published requirements do not list a renunciation.",
+   "sources": [
+    {
+     "instrument": "Decreto N° 5.142 de 1960, Ministerio del Interior, texto refundido de las disposiciones sobre nacionalización de extranjeros (Consolidated Rules on Naturalisation of Foreigners)",
+     "article": "Art. 2",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+     "quote": "A naturalisation letter may be granted to foreigners who are 18 years old, have more than five years of residence in the territory of the Republic and hold a definitive residence permit.",
+     "quote_original": "Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República y que sean titulares del permiso de permanencia definitiva."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 79",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Definitive residence may be granted to holders of a temporary residence permit that admits the application and who have resided in the country in that capacity for at least twenty-four months.",
+     "quote_original": "Se podrá otorgar la residencia definitiva a los extranjeros titulares de un permiso de residencia temporal que admita su postulación y que hayan residido en el país en tal calidad por a lo menos veinticuatro meses."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 73",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Temporary residents may carry out paid activities.",
+     "quote_original": "Los residentes temporales podrán desarrollar actividades remuneradas."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 84",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Chilean nationality shall be granted in accordance with Supreme Decree No. 5.142 of 1960.",
+     "quote_original": "La nacionalidad chilena se otorgará conforme al decreto supremo Nº 5.142, de 1960"
+    }
+   ],
+   "international": null,
+   "implementation": "Sometimes",
+   "evidence": "SERMIG's 2022-2026 management report gives naturalisation applications and grants by year: 4,388 applications and 354 grants in 2019; 3,577 and 504 in 2020; 10,842 and 2,984 in 2021; 32,770 and 2,051 in 2022; 42,262 and 3,075 in 2023. The pathway is used, but a growing backlog leaves most applicants waiting. Appeals courts have repeatedly granted protección actions over excessive delay. For example, the Valparaíso Court of Appeals (reported by Diario Constitucional, March 2024) held that more than 15 months without any response to a naturalisation application filed in October 2022 was arbitrary discrimination. The SERMIG data are not broken down by the applicant's prior permit, so this evidence covers naturalisation applicants generally, not labour migrants specifically.",
+   "evidence_sources": [
+    {
+     "title": "Informe Final Gestión 2022-2026, Servicio Nacional de Migraciones (Tabla 8: Solicitudes y otorgamiento de nacionalidad)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "year": 2026
+    },
+    {
+     "title": "Demora excesiva del Servicio Nacional de Migraciones para tramitar la solicitud de nacionalización de una ciudadana venezolana, es discriminatoria (Diario Constitucional)",
+     "url": "https://www.diarioconstitucional.cl/2024/03/12/demora-excesiva-del-servicio-nacional-de-migraciones-para-tramitar-la-solicitud-de-nacionalizacion-de-una-ciudadana-venezolana-es-discriminatoria/",
+     "year": 2024
+    },
+    {
+     "title": "SERMIG – Chilean citizenship (requirements page)",
+     "url": "https://serviciomigraciones.cl/en/citizenship/",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The court ruling is known only from a press report, so it is used only as practice evidence. The renunciation requirement in the text of DS 5142 art. 2 conflicts with the post-2005 Constitution, which permits dual nationality, and SERMIG's requirements page does not list it. The 2023 omnibus bill proposed raising the residence requirement, but it was not in force on 31-Dec-2023. Which temporary-residence subcategories admit an application for definitive residence is set by the subcategory decree (Decreto 177), which I did not read."
+  },
+  "q67": {
+   "question_id": 67,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Refugee Protection Act (Ley N° 20.430, que establece disposiciones sobre protección de refugiados), Article 45, read with the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Articles 84 and 176, and Decreto N° 5.142 de 1960 (Consolidated Rules on Naturalisation of Foreigners), Article 2. Under Ley 20.430 Article 45, persons recognised as refugees and their families \"shall have the right to be granted a permanent residence permit\". Under Ley 21.325 Article 176, references in the refugee law to permanent residence mean the definitive residence regulated in Article 78. A recognised refugee therefore holds the definitive residence that DS 5.142 Article 2 requires, and may apply for a naturalisation letter after more than five years of residence on the same terms as other foreigners. DS 5.142 Article 2 also provides that refugees' children under 18 may naturalise as soon as at least one parent has obtained a naturalisation letter, \"without needing to meet any other legal requirement\". Under Ley 20.430 Article 13, refugees enjoy the rights of the 1951 Convention, which include facilitated naturalisation (art. 34). Other humanitarian migrants, such as people with complementary protection under Ley 21.325 Article 10 or humanitarian temporary residence under Article 70(8), must move to definitive residence under Article 79 before they can naturalise. Naturalisation is discretionary, and Ley 21.325 Article 86 bars applicants with recent convictions.",
+   "sources": [
+    {
+     "instrument": "Ley N° 20.430, que establece disposiciones sobre protección de refugiados (Refugee Protection Act)",
+     "article": "Art. 45",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+     "quote": "Persons recognised as refugees and their families shall have the right to be granted a permanent residence permit.",
+     "quote_original": "Las personas a quienes se les haya reconocido la condición de refugiado y sus familias, tendrán derecho a que se les otorgue un permiso de residencia permanente"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 176",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "[References to the 'permanent residence permit'] shall be understood to mean the definitive residence regulated in article 78 of this law.",
+     "quote_original": "se entenderá que corresponde a la residencia definitiva regulada en el artículo 78 de esta ley."
+    },
+    {
+     "instrument": "Decreto N° 5.142 de 1960, Ministerio del Interior, texto refundido de las disposiciones sobre nacionalización de extranjeros (Consolidated Rules on Naturalisation of Foreigners)",
+     "article": "Art. 2",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+     "quote": "Minors under 18 whose father or mother is a refugee recognised by Chile may naturalise as Chileans once at least one parent has obtained the naturalisation letter.",
+     "quote_original": "Los menores de 18 años, cuyo padre o madre tenga la calidad de refugiados reconocidos por Chile, podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización"
+    },
+    {
+     "instrument": "Ley N° 20.430, que establece disposiciones sobre protección de refugiados (Refugee Protection Act)",
+     "article": "Art. 13",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+     "quote": "in particular the rights recognised in the 1951 Convention relating to the Status of Refugees and its 1967 Protocol",
+     "quote_original": "en particular los derechos reconocidos en la Convención sobre el Estatuto de los Refugiados de 1951 y su Protocolo de 1967"
+    }
+   ],
+   "international": "Chile acceded to the 1951 Refugee Convention and 1967 Protocol in 1972, and Ley 20.430 art. 13 incorporates their rights by statute. Art. 34 of the Convention requires states to facilitate refugees' naturalisation, but Chilean law sets no shorter residence period for refugees themselves.",
+   "implementation": "Rarely; Sometimes",
+   "evidence": "The pathway runs through refugee recognition, and recognition is very rare. SJM's 2023 statistical yearbook, based on SERMIG data, records 8,271 refugee decisions between 2017 and 2023, of which only 649 (7.8%) were recognitions. There were 30 recognitions in 2019, 7 in 2020 and 19 in 2021. Recognised refugees who apply for naturalisation also face the general backlog. SERMIG's management report shows 42,262 applications and 3,075 grants in 2023. SERMIG publishes no naturalisation figures specific to refugees. I found no evidence on naturalisation of people with complementary protection or humanitarian visas.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana 2023 en Chile, Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Informe Final Gestión 2022-2026, Servicio Nacional de Migraciones",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "year": 2026
+    },
+    {
+     "title": "SERMIG – Chilean citizenship (requirements page, child of a naturalised refugee)",
+     "url": "https://serviciomigraciones.cl/en/citizenship/",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The answer rests on statutes, not court decisions. The rating reflects how hard it is to get refugee status, which is the gateway to the pathway, together with the naturalisation backlog. Recognised refugees face no specific legal bar. I did not verify whether the humanitarian temporary residence subcategory under Decreto 177 admits an application for definitive residence."
+  },
+  "q69": {
+   "question_id": 69,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Article 85 ('qualified naturalisation'), and in Decreto N° 5.142 de 1960 (Consolidated Rules on Naturalisation of Foreigners), Article 2. Under Article 85, definitive residents who prove \"two years of continuous residence in the national territory\" may apply for naturalisation if they are the spouse of a Chilean for at least two years with the marriage registered in Chile and the spouses living together under Civil Code Article 133. Relatives of Chileans by blood up to the second degree, children adopted by Chileans, and children of a former Chilean who lost that nationality before their birth may also apply on these terms. Family members of foreign residents enter as dependants of a temporary resident (Article 74). Under Article 81, they may apply for definitive residence once the principal qualifies. They may then naturalise under the general five-year rule in DS 5.142 Article 2, and minors from age 14 may do so with their guardians' authorisation. Children under 18 of recognised refugees may naturalise as soon as a parent has done so. Naturalisation is discretionary. Under Ley 21.325 Article 86 it is refused for a 'crimen' conviction in the last ten years, and may be refused for a 'simple delito' conviction in the last five years. Children born in Chile are Chilean by birth under Constitution Article 10(1), except children of foreigners serving their government and of 'transeúntes', who may opt for Chilean nationality.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 85",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Definitive residents who prove two years of continued residence in the national territory and who have any of the following ties with Chile may also apply for naturalisation: 1. Spouses of Chileans for at least two years...",
+     "quote_original": "También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional"
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 85(1)-(2)",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Relatives of Chileans by consanguinity up to the second degree inclusive and those adopted by Chileans.",
+     "quote_original": "Los parientes de chilenos por consanguineidad hasta el segundo grado inclusive y los adoptados por chilenos."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 81",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Dependants of a holder of a temporary residence permit may apply for definitive residence without being subject to the periods in article 79.",
+     "quote_original": "Los dependientes de un titular de un permiso de residencia temporal podrán postular a un permiso de residencia definitiva sin sujeción a los plazos establecidos en el artículo 79"
+    },
+    {
+     "instrument": "Decreto N° 5.142 de 1960, Ministerio del Interior, texto refundido de las disposiciones sobre nacionalización de extranjeros (Consolidated Rules on Naturalisation of Foreigners)",
+     "article": "Art. 2",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+     "quote": "Children of foreigners who are 14, have more than five years of residence ... and have obtained definitive residence may also apply for a naturalisation letter.",
+     "quote_original": "también podrán solicitar carta de nacionalización los hijos de extranjeros que hayan cumplido 14 años de edad"
+    }
+   ],
+   "international": null,
+   "implementation": "Sometimes",
+   "evidence": "SERMIG's requirements page describes a dedicated route for 'permanent residents with family ties to a Chilean', which shows the Article 85 route is administered. Family applicants share the general naturalisation backlog. SERMIG's management report records 32,770 applications and 2,051 grants in 2022, and 42,262 applications and 3,075 grants in 2023. Appeals courts have granted protección actions over unanswered applications pending for more than a year (Diario Constitucional, 2024). The data are not broken down by family versus ordinary naturalisation, so I found no source specific to family migrants.",
+   "evidence_sources": [
+    {
+     "title": "Informe Final Gestión 2022-2026, Servicio Nacional de Migraciones (Tabla 8)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "year": 2026
+    },
+    {
+     "title": "SERMIG – Chilean citizenship (permanent resident with family ties to a Chilean)",
+     "url": "https://serviciomigraciones.cl/en/citizenship/",
+     "year": 2025
+    },
+    {
+     "title": "Demora excesiva del Servicio Nacional de Migraciones para tramitar la solicitud de nacionalización de una ciudadana venezolana, es discriminatoria (Diario Constitucional)",
+     "url": "https://www.diarioconstitucional.cl/2024/03/12/demora-excesiva-del-servicio-nacional-de-migraciones-para-tramitar-la-solicitud-de-nacionalizacion-de-una-ciudadana-venezolana-es-discriminatoria/",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The 2023 omnibus bill proposed raising qualified naturalisation from two to three years, but it was not in force on 31-Dec-2023. The answer relies on statutes, not court decisions. The implementation evidence covers naturalisation applicants as a whole."
+  }
+ },
+ "meta": {
+  "turns": 17,
+  "calls": 15,
+  "searches": 4,
+  "reads": 11,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 133,
+  "out_tokens": 15828,
+  "tokens": {
+   "input": 1219,
+   "output": 15828,
+   "cache_read": 381117,
+   "cache_write": 65456
+  },
+  "cost_usd": 0.9161
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "nacionalización | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88 | cancelación"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+   "find": "Artículo 10 | Artículo 11 | Artículo 12 | cancelación de la carta"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 78 | Artículo 79 | Artículo 80 | Artículo 10.- | residente temporal | protección complementaria"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+   "find": "residencia | Artículo 13 | Artículo 32 | permanencia definitiva"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+   "find": "permanente | naturaliza | nacionaliza"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+   "find": "nacionalización | Nacionalizaciones | cartas"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2024/03/12/demora-excesiva-del-servicio-nacional-de-migraciones-para-tramitar-la-solicitud-de-nacionalizacion-de-una-ciudadana-venezolana-es-discriminatoria/",
+   "find": null
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "nacionaliz | Reconocimientos y rechazos | reconoce la condición"
+  },
+  {
+   "url": "https://www.doe.cl/alerta/10072023/202307104004",
+   "find": "5.142 | cancelación | nacionalización"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/citizenship/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "cartas de nacionalización otorgadas Chile 2022 2023 Servicio Nacional de Migraciones demora nacionalización",
+  "\"cancelación de la carta de nacionalización\" Corte Suprema decreto indigno",
+  "Chile \"cancela carta de nacionalización\" OR \"cancelación de carta de nacionalización\" decreto Consejo de Ministros caso",
+  "Chile reconocimiento condición de refugiado 2022 2023 tasa reconocimiento solicitudes Servicio Jesuita Migrantes informe refugio"
+ ]
+}

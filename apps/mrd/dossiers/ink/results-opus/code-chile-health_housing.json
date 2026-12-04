@@ -1,0 +1,177 @@
+{
+ "name": "code-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "citation": "National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Articles 3 and 15, and in the Ministry of Health Decree on access to public care for undocumented migrants without means (Decreto N° 67 de 2015, Ministerio de Salud, published 10 March 2016). Article 3 requires the State to protect and respect foreigners' human rights \"regardless of their migration status\". Article 15 provides that \"foreigners who are residents or in an irregular migration situation, whether as holders or dependants, shall have access to health in accordance with the requirements set by the health authority, on equal terms with nationals.\" It also makes all foreigners subject to the public-health measures of the Sanitary Code, as nationals are. Decreto 67 amended Decreto 110 of 2004 by adding \"Circumstance No. 4\". Under it, an immigrant without documents or a residence permit who signs a declaration of lack of means counts as indigent. That person can then join FONASA (the public health insurer) as a beneficiary with free care, through a provisional identification number (NIP). Article 19 No. 9 of the Constitution protects \"free and equal access\" to health actions for all persons. So the law covers residents (temporary and definitive), refugees and asylum seekers (Ley 20.430, Art. 13), and irregular migrants, all on equal terms with nationals. Equal access is subject to the general eligibility rules of the health authority, such as FONASA affiliation and income tiers. Article 15 does not expressly name holders of transitory stay (tourists), although emergency care is available to everyone. Chile is also bound by ICESCR Article 12 and ICRMW Articles 28 and 43, which apply through Constitution Article 5(2).",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act), version in force 22-Sep-2023 to 19-Feb-2024",
+     "article": "Art. 15",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Foreigners who are residents or in an irregular migration situation, whether as holders or dependants, shall have access to health in accordance with the requirements set by the health authority, on equal terms with nationals.",
+     "quote_original": "Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 3",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "The State shall protect and respect the human rights of foreigners in Chile, regardless of their migration status",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria"
+    },
+    {
+     "instrument": "Decreto N° 67 de 2015, Ministerio de Salud, que modifica el Decreto N° 110 de 2004 (Decree 67 of 2015 amending Decree 110 of 2004 on accreditation of persons lacking resources)",
+     "article": "Sole article (adds Circunstancia Nº 4 to art. 2 of Decreto 110)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+     "quote": "Circumstance No. 4: Being an immigrant person who lacks documents or residence permits, who signs a document declaring lack of resources.",
+     "quote_original": "Circunstancia Nº 4: Tratarse de una persona inmigrante que carece de documentos o permisos de residencia, que suscribe un documento declarando su carencia de recursos."
+    }
+   ],
+   "international": "Chile has ratified ICESCR (Art. 12), CERD (Art. 5(e)(iv)), CRC (Art. 24) and ICRMW (Arts. 28, 43, 45). These bind state organs through Constitution Art. 5(2). Ley 21.325 Art. 3 commits the State to the progressive realisation of foreigners' economic, social and cultural rights.",
+   "implementation": "Usually",
+   "evidence": "Practice largely follows the law, with gaps. The Servicio Jesuita a Migrantes (SJM), in its Anuario Estadístico de Movilidad Humana 2023, describes the FONASA provisional identification number (NIP) mechanism that lets irregular migrants register at primary-care centres (CESFAM). It also reports, from CASEN 2022 data, that migrant FONASA affiliation rose from 65.3% (2017) to 75.9% (2022), and that consultations by migrants grew steadily from 2017 to 2023. Its earlier study CASEN y Salud III, using 2020 data, still documents a gap. About 11% of migrants had no health coverage, against 4% of Chileans, and the figure reached 16% in the far north. Uninsured migrants reported more failure to obtain care because of barriers (13%) than uninsured Chileans (7%). The study also flags problems with proving residence and renewing the NIP for people who arrived irregularly from 2021. Taken together, residents and irregular migrants generally do get care, but irregular, recently arrived and northern-region migrants face documented administrative barriers. That fits 'Usually'.",
+   "evidence_sources": [
+    {
+     "title": "Servicio Jesuita a Migrantes, Anuario Estadístico de Movilidad Humana en Chile 2023 (cap. 4.2 Acceso a servicios básicos de salud)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Servicio Jesuita a Migrantes, CASEN y Salud III: acceso a salud de personas migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "The answer rests on statute (Ley 21.325 Art. 15) and regulation (Decreto 67/2016). No court decision is relied on. Art. 15 names residents and irregular migrants; holders of transitory stay (tourists) are not named, although emergency care under the general health legislation reaches everyone. 'Equal conditions' is subject to the eligibility requirements the health authority sets (FONASA tiers, NIP). The SJM Anuario's remark that 'the Constitutional Tribunal, judgment T-595 of 2002' recognised the right appears to be a citation error (T-595/2002 is a Colombian ruling), so it is not relied on."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right for migrants with residence permits, not for irregular migrants, in the Migration and Aliens Act (Ley N° 21.325, de Migración y Extranjería), Articles 16 and 18, and in the Ministry of Housing (MINVU) subsidy regulations. Article 18 provides that \"foreigners holding definitive residence shall enjoy the same rights as nationals in matters of home ownership, subject to the other legal requirements.\" Article 16 gives foreigners equal access to state-funded benefits only if they meet the requirements of the laws governing each benefit. The main home-ownership subsidy is the Solidarity Fund for Housing Choice (Decreto Supremo N° 49 de 2011, Fondo Solidario de Elección de Vivienda), Article 3(b). It requires a foreign applicant to show an identity card for foreigners recording permanent ('definitive') residence, together with a certificate of permanent residence. Temporary residents and irregular migrants are therefore excluded. The Rental Subsidy Programme (Decreto Supremo N° 52 de 2013, Programa de Subsidio de Arriendo de Vivienda), Article 16(b), is broader. Any foreign applicant with a valid foreigner identity card may apply, so temporary residents and refugees with a residence-based card can also apply. All programmes also require registration in the Registro Social de Hogares (the national social household register) and minimum savings. Migrants without a residence permit cannot get an identity card, so they have no access to any publicly supported housing programme. Access is therefore commensurate with citizens only for definitive residents (home ownership) and resident cardholders (rental subsidy).",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act), version in force 22-Sep-2023 to 19-Feb-2024",
+     "article": "Art. 18",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "Right of access to own housing. Foreigners holding definitive residence shall enjoy the same rights as nationals in matters of own housing, complying with the other legal requirements.",
+     "quote_original": "Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales."
+    },
+    {
+     "instrument": "Ley N° 21.325, de Migración y Extranjería (Migration and Aliens Act)",
+     "article": "Art. 16",
+     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+     "quote": "foreigners may access [social security benefits and state-funded benefits] on equal terms with nationals, provided they meet the requirements established by the laws regulating those matters",
+     "quote_original": "los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias"
+    },
+    {
+     "instrument": "Decreto Supremo N° 49 de 2011, Ministerio de Vivienda y Urbanismo, Reglamento del Programa Fondo Solidario de Elección de Vivienda (Solidarity Fund for Housing Choice Regulation), MINVU consolidated text",
+     "article": "Art. 3(b)",
+     "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+     "quote": "If the applicant is of foreign nationality, they must present an Identity Card for Foreigners recording their permanent residence",
+     "quote_original": "Si el postulante es de nacionalidad extranjera,\n      deberá presentar Cédula de Identidad para Extranjeros, en la que conste su permanencia\n      definitiva"
+    },
+    {
+     "instrument": "Decreto Supremo N° 52 de 2013, Ministerio de Vivienda y Urbanismo, Reglamento del Programa de Subsidio de Arriendo de Vivienda (Rental Housing Subsidy Regulation), MINVU consolidated text",
+     "article": "Art. 16(b)",
+     "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+     "quote": "If the applicant is of foreign nationality, they must present a valid Identity Card for Foreigners.",
+     "quote_original": "Si el postulante es de nacionalidad extranjera, deberá presentar la Cédula\n            de Identidad para Extranjeros vigente."
+    }
+   ],
+   "international": "Chile has ratified ICESCR (Art. 11) and ICRMW (Art. 43(1)(d), which grants equal access to social housing to documented migrant workers only). These bind state organs through Constitution Art. 5(2), but no domestic rule extends housing programmes to irregular migrants.",
+   "implementation": "Sometimes",
+   "evidence": "The evidence on residents' use of housing programmes shows a large gap between need and actual uptake. Techo-Chile's Catastro Nacional de Campamentos 2022-2023 found that 34.74% of families in informal settlements (39,567 families) were immigrants, against roughly 8-9% of the population. Immigrant families made up 45.3% of the growth in settlement families since 2020-2021, concentrated in the Metropolitan Region, Antofagasta and Tarapacá. Faro UDD's analysis of MINVU DS49 data (2014-2024) shows that foreigners' share of DS49 awards rose only from 1.1% to about 4.1%. That remains well below their population share, and the award rate relative to Chileans was about 0.42-0.49 in 2017-2024. The SJM Anuario 2023 documents severe overcrowding and housing deprivation among migrant households, especially in the north. Eligible residents do receive subsidies, but uptake is much lower than for nationals. Irregular migrants, who are not covered by the protection, are heavily represented in informal settlements.",
+   "evidence_sources": [
+    {
+     "title": "TECHO-Chile, Catastro Nacional de Campamentos 2022-2023, Resumen ejecutivo",
+     "url": "https://cl.techo.org/wp-content/uploads/sites/9/2023/03/CNC22-23_resumen_ejecutivo.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Faro UDD, Boletín Regional Nº59: Migración y vivienda en Chile: análisis del acceso al subsidio DS49",
+     "url": "https://faro.udd.cl/files/2026/01/br-59.pdf",
+     "year": 2026
+    },
+    {
+     "title": "Servicio Jesuita a Migrantes, Anuario Estadístico de Movilidad Humana en Chile 2023 (cap. 4.3 Vivienda)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "DS 49 and DS 52 were read in MINVU consolidated PDFs dated 2020 and 2017, not in a LeyChile version dated 31-12-2023. MINVU's current program pages state the same requirements (definitive residence for DS49; a valid foreigner ID card for DS52), but later terminology updates after Ley 21.325 ('residencia definitiva') were not verified. The Faro UDD data run to 2024 and were published in 2026, so part of that evidence falls outside 2019-2023. The 50-point option fits: home-ownership subsidies are limited to definitive residents and rental subsidies to resident cardholders; irregular migrants are excluded. No court decision is relied on."
+  }
+ },
+ "meta": {
+  "turns": 18,
+  "calls": 16,
+  "searches": 6,
+  "reads": 10,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 98,
+  "out_tokens": 9534,
+  "tokens": {
+   "input": 1217,
+   "output": 9534,
+   "cache_read": 365748,
+   "cache_write": 50574
+  },
+  "cost_usd": 0.6683
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+   "find": "Artículo 15.- | Artículo 18.- | Artículo 3.- | Artículo 16.-"
+  },
+  {
+   "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+   "find": "salud | vivienda"
+  },
+  {
+   "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+   "find": "nacionalidad extranjera | Artículo 16"
+  },
+  {
+   "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+   "find": "nacionalidad extranjera"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+   "find": "NIP | irregular | sin previsión | barreras"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+   "find": "Circunstancia | inmigrante | documentos"
+  },
+  {
+   "url": "https://cl.techo.org/wp-content/uploads/sites/9/2023/03/CNC22-23_resumen_ejecutivo.pdf",
+   "find": "migrante | inmigrante | 34,7"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "Acceso a servicios básicos de salud | subsidio | campamento | previsión de salud | irregular"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+   "find": "circular A15 | Ninguno | 4.3 Vivienda y condiciones | hacinamiento | Síntesis del capítulo"
+  },
+  {
+   "url": "https://faro.udd.cl/files/2026/01/br-59.pdf",
+   "find": null
+  }
+ ],
+ "searches": [
+  "DS 49 subsidio vivienda extranjeros residencia definitiva requisito cédula de identidad Fondo Solidario Elección de Vivienda artículo",
+  "DS 52 subsidio de arriendo extranjeros requisito cédula de identidad para extranjeros residencia requisito minvu",
+  "acceso a salud migrantes irregulares Chile 2022 2023 informe barreras FONASA número provisorio atención rechazo",
+  "catastro campamentos 2022-2023 Techo migrantes porcentaje extranjeros subsidio habitacional residencia definitiva exclusión",
+  "INDH informe anual 2022 OR 2023 migrantes acceso salud vivienda campamentos discriminación Chile",
+  "Minvu subsidios habitacionales otorgados a extranjeros 2022 2023 cifras migrantes beneficiarios DS49 DS52 arriendo"
+ ]
+}
