@@ -244,7 +244,7 @@ already the host for unattended services.
 | launchd job | `~/Library/LaunchAgents/com.golembot.strays.plist` |
 | Log | `~/Library/Logs/golembot/strays.log` |
 | Repo the agent works in | `~/hilma-bot` (its own clone, deps installed, `gh` supplies push credentials) |
-| Dev server | launchd `sh.hilma.strays-dev`: `next dev --turbopack -p 3777` from `~/hilma-bot`, KeepAlive, logs `~/Library/Logs/hilma/strays-dev.*.log`. Edits in the checkout show there in seconds, no build, no deploy. On the CASBS LAN `http://171.66.240.175:3777`, on Tailscale `http://100.95.51.98:3777` |
+| Dev server | launchd `sh.hilma.strays-dev`: `next dev --turbopack -p 3777` from `~/hilma-bot`, KeepAlive, logs `~/Library/Logs/hilma/strays-dev.*.log`. Edits in the checkout show there in seconds, no build, no deploy. **`pnpm build` in the checkout clobbers the dev server's `.next` and it answers 500 until restarted: after every build run `launchctl kickstart -k gui/501/sh.hilma.strays-dev` and curl the page once** (2026-12-04). On the CASBS LAN `http://171.66.240.175:3777`, on Tailscale `http://100.95.51.98:3777` |
 | Preview URL | `strays-mini.tunn3l.sh` → :3777 (launchd `sh.tunn3l.strays-mini`, same plist shape as the other `sh.tunn3l.*` tunnels here, log `~/Library/Logs/tunn3l/tunnel-strays-mini.out.log`). The tunn3l account allows 20 live tunnels and was full on 2026-12-04 (ten `olademo-*-k7`, the iMac's two, `cotton-quiver`), so the agent retries every 10 s until a slot frees; `~/.tunn3l/bin/tunn3l status` lists them. `bart-mini.tunn3l.sh` is BlueBubbles on :1234, not a preview |
 
 **The home iMac (`iMac.local`, user `bartdecrem`) keeps the original as a cold
