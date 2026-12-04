@@ -311,7 +311,16 @@ export function makeFrontDesk(cfg = config()) {
     await workspaces.ocCall(slug, 'POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision: 'reject', message: parsed.statusBad ? `Not run: ${why}` : `Not published, and the person was not asked: ${why}` })
   }
   let look = null
-  const workspaces = makeWorkspaces({ db, keys, log, beforeStop: (slug) => look?.save(slug), onStarted: (slug) => look?.drop(slug), onRemote: () => hosted.writeGrants(), comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
+  // What was asked of a project while its computer was off, said once when it starts: the way to
+  // see what turned a project on (a page that only looks must not).
+  const offAsks = new Map()
+  const started = (slug) => {
+    look?.drop(slug)
+    const asks = (offAsks.get(slug) ?? []).filter((a) => Date.now() - a.at < 60_000).map((a) => a.what)
+    offAsks.delete(slug)
+    log(`${slug}: its computer is on${asks.length ? `; asked while it was off: ${[...new Set(asks)].join(', ')}` : ''}`)
+  }
+  const workspaces = makeWorkspaces({ db, keys, log, beforeStop: (slug) => look?.save(slug), onStarted: started, onRemote: () => hosted.writeGrants(), comeBack: process.env.OLA_LAUNCHD === '1', idleStopMs: cfg.idleStopMs, runCeilingMs: cfg.runCeilingMs, webModeOf: (slug) => web.modeBySlug(slug), onGoWeb, onPublishAsk, onPrompt, onRunEnded: (slug, sessionID, how) => {
     madeBy?.ended(slug, sessionID, { interrupted: how !== 'succeeded' })
     // OLA-235: what went wrong in the turn, as labels (faults.mjs); never the request or the answer.
     const wsId = db.prepare('SELECT id FROM workspaces WHERE slug = ?').get(slug)?.id
@@ -622,6 +631,11 @@ export function makeFrontDesk(cfg = config()) {
     // Closed by the admin CLI (a rotation could not make it safe): refused, to its members only.
     if (ws.status !== 'active') return json(res, 423, CLOSED)
     const canRun = ws.role === 'owner' || ws.role === 'member'
+    if (workspaces.isOff(ws.slug) && !(req.method === 'GET' && req.headers['x-ola-look'] === '1')) {
+      const a = offAsks.get(ws.slug) ?? []
+      a.push({ at: Date.now(), what: `${req.method} ${p}` })
+      offAsks.set(ws.slug, a.slice(-12))
+    }
     const readOnly = { error: 'read_only', message: 'You can read this project, but not change it or ask Ola to work in it. Ask its owner if you need more.' }
 
     // A request that stays open (the event stream above all, also a download) is checked again
