@@ -123,6 +123,7 @@ function compile(code) {
   if (!mod || typeof mod !== 'object') return out;
   LAYERS.forEach(l => { if (typeof mod[l] === 'function') out[l] = mod[l]; });
   if (Array.isArray(mod.spots) || typeof mod.spots === 'function') out.spots = mod.spots;
+  if (typeof mod.looked === 'function') out.looked = mod.looked;
   if (Array.isArray(mod.hide)) out.hide = mod.hide.filter(n => typeof n === 'string' && (HIDEABLE.includes(n) || /^(person|desk|chair):[0-2]$/.test(n))).slice(0, 16);
   // seats: { 1: [centre x, desk width] } squeezes and moves an occupant's desk in a shared study
   if (mod.seats && typeof mod.seats === 'object') for (const k of ['0', '1', '2']) {
@@ -234,7 +235,12 @@ q.hooks.roomSpots.push(room => {
     if (!s || typeof s.name !== 'string' || typeof s.look !== 'string' || !Array.isArray(s.r) || s.r.length !== 4 || !s.r.every(ok)) continue;
     const x = Math.max(0, Math.min(W - 3, Math.round(s.r[0]))), y = Math.max(0, Math.min(H - 3, Math.round(s.r[1])));
     const w = Math.max(3, Math.min(W - x, Math.round(s.r[2]))), h = Math.max(3, Math.min(H - y, Math.round(s.r[3])));
-    out.push({ name: s.name.slice(0, 40), r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, x + w / 2)), y: 134 }, def: 'look', on: { look: s.look.slice(0, 220) } });
+    const line = s.look.slice(0, 220), name = s.name;
+    // room code may return looked(name, t): told when a visitor clicks one of its things, so a thing can open, light up or change
+    const look = m.looked && typeof q.say === 'function'
+      ? async () => { try { m.looked(name, frameT); } catch (e) { if (++m.errors >= 3) kill(room, m, e); } await q.say('you', line); }
+      : line;
+    out.push({ name: name.slice(0, 40), r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, x + w / 2)), y: 134 }, def: 'look', on: { look } });
   }
   return out;
 });

@@ -118,7 +118,8 @@ __CODE__
     if (mod === undefined || mod === null) mod = {};
     if (typeof mod !== 'object') throw new Error('the code must return an object: { back, mid, front, spots }');
     var LAYERS = ['back', 'mid', 'front'];
-    for (var k in mod) if (LAYERS.indexOf(k) < 0 && k !== 'spots' && k !== 'hide' && k !== 'seats') throw new Error('unknown key "' + k + '" in the returned object; use back, mid, front, spots, hide, seats');
+    for (var k in mod) if (LAYERS.indexOf(k) < 0 && k !== 'spots' && k !== 'hide' && k !== 'seats' && k !== 'looked') throw new Error('unknown key "' + k + '" in the returned object; use back, mid, front, spots, hide, seats, looked');
+    if (mod.looked !== undefined && typeof mod.looked !== 'function') throw new Error('looked must be a function (name, t)');
     if (mod.seats !== undefined) {
       if (!mod.seats || typeof mod.seats !== 'object' || Array.isArray(mod.seats)) throw new Error('seats must be an object like { 1: [centre x, desk width] }');
       for (var sk in mod.seats) {
@@ -144,6 +145,7 @@ __CODE__
       ops = 0;
       for (var li = 0; li < out.layers.length; li++) mod[out.layers[li]](api, t);
       out.spots = Math.max(out.spots, spotsOf(mod, t));
+      if (mod.looked && f % 11 === 5) { var ls = typeof mod.spots === 'function' ? mod.spots(t) : mod.spots; if (Array.isArray(ls) && ls.length) mod.looked(ls[f % ls.length].name, t); }
       if (ops > out.maxOps) out.maxOps = ops;
       if (ops > ${MAX_OPS}) throw new Error('one frame made ' + ops + ' drawing calls at t=' + t.toFixed(1) + '; the limit is ${MAX_OPS}. Draw with fewer, larger rects, or pre-compute.');
       if (bad) throw new Error(bad + ' (at t=' + t.toFixed(1) + ')');

@@ -81,14 +81,15 @@ The body of a JavaScript function. It runs once when the room loads and returns 
     front(api, t) {},   // drawn last, over the visitor
     spots: [ { name: 'pink rat', r: [x, y, w, h], look: 'A line the visitor says.' } ],   // or (t) => [...]
     hide: ['desk'],     // parts of the room the game should leave out (see "Moving and removing")
-    seats: { 1: [265, 34] }  // shared studies only: move and resize a desk (see "Moving and removing")
+    seats: { 1: [265, 34] }, // shared studies only: move and resize a desk (see "Moving and removing")
+    looked(name, t) {}       // optional: called with a spot's name when a visitor clicks it, just before they say its look line
   };
 
 Each layer function is called once per frame. t is the time in seconds: it only goes up, it does not start at zero, and it can jump by minutes when a tab was in the background. Code above the return runs once: put sprites, palettes and any state there. State lives in your closure for as long as the room is loaded, and every viewer runs their own copy, so viewers only agree on things you derive from Date.now() (a wall clock, a day-night cycle).
 
 Choosing a layer: things on the wall, on the windowsill, behind the desk go in back. Things on the desk top go in mid. For something on the floor, compare its base y with api.you.y: draw it in mid when it is higher on screen (smaller y) than the visitor's feet, in front otherwise, so the visitor walks behind and in front of it correctly. Rain, confetti, anything hanging in the foreground goes in front.
 
-spots make things part of the game: the name shows when the pointer is over r, and a click makes the visitor walk over and say look. Give every distinct thing you add a spot. A moving thing needs spots as a function of t that returns its current rectangle. Names are lower-case nouns ("lava lamp"). Look lines are first person, dry and short, in the game's voice: "It's thriving. Someone waters it." / "No secret passage. I checked." / "Coffee. Still hot."
+spots make things part of the game: the name shows when the pointer is over r, and a click makes the visitor walk over and say look. Give every distinct thing you add a spot. A moving thing needs spots as a function of t that returns its current rectangle. looked lets a thing respond to a click: a doll that opens, a lamp that switches on, a drawer that slides out. Keep the state in your closure (each viewer has their own) and have spots(t) return the look line that fits the new state. Names are lower-case nouns ("lava lamp"). Look lines are first person, dry and short, in the game's voice: "It's thriving. Someone waters it." / "No secret passage. I checked." / "Coffee. Still hot."
 
 # The drawing helpers (api)
 
