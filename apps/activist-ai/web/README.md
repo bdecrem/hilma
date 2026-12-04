@@ -95,8 +95,8 @@ project list, and view the chat, but when they try to chat, THEN it turns on the
 before a project's computer stops, the app server keeps what the page shows when it opens (the things
 and files, the newest page of the conversation, its Claude turns) in `look.json` in the project's state
 folder; it is dropped when the computer next starts. The page marks the reads it makes only to show the
-project with the header `x-ola-look: 1` (`LOOK` in `src/lib/api.ts`: `/api/project`, every opencode
-read, Claude's turns, the cards' small pictures); with the computer off those are answered from the file
+project with the header `x-ola-look: 1` (`LOOK` in `src/lib/api.ts`: `/api/project`, `/api/files`, every
+opencode read, Claude's turns, the cards' small pictures); with the computer off those are answered from the file
 and nothing starts. A request sent, a file opened, or `POST /api/project/wake` ("Turn on now") turns it
 on. The pill by the name says "Off" in gray, "Turning on", or "On" in orange, and the page that said
 "This project is off" is gone. A project with nothing kept (never stopped by the app server) starts when
