@@ -1,0 +1,316 @@
+{
+ "name": "code-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "citation": "National law in Argentina protects the residence status of convicted migrants only for major criminal offenses: it does not cancel or expel on minor convictions. The Migration Law (Ley 25.871 — Política Migratoria Argentina, Sanción 17 December 2003, in force 20 January 2004; in force 31 December 2023 as restored by Decreto 138/2021, derogating DNU 70/2017) provides: art 29(c) blocks entry/stay for any person convicted in Argentina or abroad of 'delito que merezca para la legislación argentina pena privativa de la libertad de tres (3) años o más' or of drug-trafficking/arms/persons crimes; art 62(b) cancels an already-granted residence, with deportation, only when 'El residente hubiese sido condenado judicialmente en la República por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante en la comisión de delitos', and even then, when a penalty has been served, a two-year waiting period must pass before the definitive cancellation resolution; after 30 days of administrative silence the residence stands. Art 62(c)/(e) add further grounds (abandonment of the country, documented drug/terrorist activity) — also criminal. Article 62 last paragraphs require the Ministerio del Interior to dispense cancellation for parents/children/spouses of Argentines. Art 63 converts cancellation into expulsion/conmination for these cases, subject to judicial review (Art 61 provides for administrative appeal and judicial review). Art 64 executes immediate expulsion of irregular migrants serving prison sentences (Ley 24.660 art 17). Crucially, art 65 states: 'Ningún extranjero o familiar suyo será privado de su autorización de residencia ni expulsado por el solo hecho de no cumplir una obligación emanada de un contrato de trabajo' — no minor or contractual breach can destroy residence. Post-sentence expulsion/extrañamiento is governed by Ley 24.660 arts 17-18 and art 64. Note that the 2025 amendments (Decreto 366/2025) are outside the coding window and are ignored. No administrator-level minor-offense cancellation rule exists.",
+   "confidence": "medium",
+   "evidence": "The CAREF Observatorio (2022) confirms that expulsions (ordered and effective) are largely on criminal/penal grounds per art 62(b)/(c), with administrative expulsions for failing to regularise; after DNU 70/2017 was derogated in March 2021 the restored regime re-imposed the five-year-threshold. Administratively, expulsions are being ordered and effected for penal reasons (2021-2023 DNM data); courts (including the national administration courts) exercise doctrinal review of expulsions, and a 2024 CSJN decision in L., C. (post-cutoff) held that refugee status conditions expulsion. Practice reports do not quantify careful application of the two-year post-sentence delay/family dispensing to the individual migrant for the whole 2019-2023 period, so the rating rests on structural law + limited documented practice.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas entre el cambio de gobierno y el cambio normativo (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Expulsión del extranjero por razones penales en el régimen argentino",
+     "url": "https://www.derecho.uba.ar/publicaciones/pensar-en-derecho/revistas/19/expulsion-del-extranjero-por-razones-penales-en-el-regimen-argentino.pdf",
+     "year": null
+    },
+    {
+     "title": "Expulsiones de personas migrantes en Argentina: ¿Qué dicen los datos?",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "CADH art 22(6) (expulsion only pursuant to law) and art 22(9) (no collective expulsion), plus art 22(7) (right to seek asylum) — Ley 23.054 (direct applicability). ICCPR art 13 (expulsion of aliens), directly applicable. CAT art 3 (Ley 23.338) and Refugee Convention/Protocol bars on return to torture risk/persecution. ICRMW ratified 2007 — no dedicated expulsion clause.",
+   "notes": "Coding window is 31 December 2023, so Decreto 366/2025 (lowering the art 62(b) threshold to any crime) and Decreto 138/2021 (restoring version in force pre-2024) are handled accordingly; the consolidated portal text reflects 2025 amendments and must not be cited as in force at 31/12/2023. Art 62(b) 5-year threshold + recidivism + 2-year post-sentence delay + 30-day silence rule is the operative legal position. Phrases quoted herein are from the 2003 original (restored 2021) text, not the 2025 consolidated text. Conviction-based expulsion applies to regular and irregular migrants alike (art 62(e) addresses irregular).",
+   "question_id": 47,
+   "sources": [
+    {
+     "article": "Art. 29(c)",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law)",
+     "quote": "It is an impediment for entry and stay of foreigners: being convicted or serving a sentence, in Argentina or abroad, or having antecedents for trafficking of arms, of persons, of narcotics, of money-laundering or investment in illicit activities, or a crime carrying for Argentine law a sentence of imprisonment of three (3) years or more.",
+     "quote_original": "haber sido condenado o estar cumpliendo condena, en la Argentina o en el exterior, o tener antecedentes por tráfico de armas, de personas, de estupefacientes o por lavado de dinero o inversiones en actividades ilícitas o delito que merezca para la legislación argentina pena privativa de la libertad de tres (3) años o más",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 62(b)",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law)",
+     "quote": "A resident shall be cancelled and persecuted when he has been convicted by court judgment in the Republic for a dolous crime carrying a sentence of imprisonment greater than five (5) years, or showing recurring conduct in committing crimes; in the first case, after the sentence is served, a two (2) year period must pass before the definitive cancellation resolution is issued.",
+     "quote_original": "b) El residente hubiese sido condenado judicialmente en la República por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante en la comisión de delitos",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 64",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law)",
+     "quote": "Expulsions, already executed/final, of irregular foreigners will be executed immediately when the foreigner is serving a prison sentence (accomplice 17 of law 24.660), when the foreigner is under process and has a final sentence of conditional execution, or when the foreigner is under process following an expulsion order.",
+     "quote_original": "Los actos administrativos de expulsión firmes y consentidos dictados respecto de extranjeros que se encuentren en situación irregular, se ejecutarán en forma inmediata",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    }
+   ]
+  },
+  "q49": {
+   "answer": "Yes",
+   "citation": "National law in Argentina bans refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment. (1) Convention against Torture (CAT) — Techo — implemented in Argentina by Ley 23.338 (1986) — art 3 provides that no State Party will proceed to the expulsion, return or extradition of a person to another State where there are grounds to believe that he/she would be in danger of being subjected to torture; (2) Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (20 December 2006, in force 1 December 2006) arts 1, 2 and 7 (in force 31 December 2023): the protection of refugees 'se realizará con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera, no discriminación, no sanción por ingreso ilegal, unidad de la familia... el principio de trato más favorable y de interpretación más favorable a la persona humana o principio pro homine', and these principles 'se aplicarán tanto al refugiado reconocido como al solicitante de dicho reconocimiento'; art 7 confirms that no refugee or pending asylum-seeker whose determination procedure is still open may be expelled, returned or extradited to another State where there are grounds to believe that his/her right to life, liberty and security of person would be endangered, including his/her right not to be subjected to torture or other cruel, inhuman or degrading treatment. (3) CADH art 22(8), incorporated by Ley 23.054 (1984) and directly applicable under Constitution art 75, inciso 22 — 'En ningún caso el extranjero puede ser expulsado o devuelto a otro país, sea o no de origen, donde su derecho a la vida o a la libertad personal está en riesgo de violación a causa de raza, nacionalidad, religión, condición social o de sus opiniones políticas.' Caveat: the explicit refugee/asylum-seeker non-refoulement of Ley 26.165 covers recognized refugees and pending asylum-seekers; CAT art 3 is general but does not enumerate the list of triggers and is silent on the actual relief in domestic courts; CADH art 22(8) covers aliens lawfully on the territory for persecution-based risk. Torture-based non-return for other migrants (e.g. irregular persons) relies on CAT art 3, CADH art 22(8), constitution-art. 75(22) and art 18 CN.",
+   "confidence": "medium",
+   "evidence": "CONARE and the courts apply the no-devolución principle: CONARE suspends expulsion procedures where the refugee status exists, statements on the CONARE FAQ page confirm the no-devolución principle for asylum-seekers, and practitioners described asylum-seekers as protected. However, CAREF (2022) documents 'devoluciones en caliente' at the frontier — irregular/persons with pending protection claims face arbitrary return — and frontier rejections documented 2022-2023 are a systematic gap, so despite the legal framework the actual protection of non-refugee migrants at the border is uneven. Court suspensions of expulsion proceedings take place (post-cutoff CSJN L., C. case); no dedicated public dataset on how many asylum-seeker-expulsion applications are granted shows systematic enforcement, so rating is set at 'Sometimes; Usually'.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas entre el cambio de gobierno y el cambio normativo (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Preguntas frecuentes Co.Na.Re",
+     "url": "https://www.argentina.gob.ar/migraciones/comision-nacional-para-los-refugiados/preguntas-frecuentes-conare",
+     "year": null
+    },
+    {
+     "title": "La protección internacional en riesgo",
+     "url": "https://luxbrumalis.com.ar/wp-content/uploads/2024/11/La-proteccion-internacional-en-riesgo.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "CAT art 3 (Ley 23.338) — non-refoulement on torture risk, direct applicability; CADH art 22(8) (Ley 23.054, direct); CADH art 5 (personal integrity); 1951 Convention (Ley 15.869) and 1967 Protocol (Ley 17.468) implemented by Ley 26.165.",
+   "notes": "The 2024 amendments to Ley 26.165 (Decreto 942/2024) are outside the coding window and are ignored; arts 2 and 7 of Ley 26.165 are unchanged in substance by those 2024 amendments (art 9 — exclusion grounds — was substituted). CAT art 3 is general but silent on procedures and remedy; Argentina applies it through domestic courts, and the precise real-world practice of suspending expulsion on CAT-art-3 grounds (as opposed to refugee/asylum-seeker grounds) is not publicly documented in 2019-2023.",
+   "question_id": 49,
+   "sources": [
+    {
+     "article": "Art. 3",
+     "instrument": "Convención contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes (Convention against Torture)",
+     "quote": "'No party will proceed to expel, return or extradite a person to another State when there are grounds to believe that he/she would be in danger of being subjected to torture.'",
+     "quote_original": "Ningún Estado Parte procederá a la expulsión, devolución o extradición de una persona a otro estado cuando haya razones fundadas para creer que estaría en peligro de ser sometida a tortura.",
+     "url": "https://www.mpf.gob.ar/Organigrama/AsistenciaJuridicaInt/PDF_E/LEY_23338_-_Convencion_contra_la_Tortura_y_Otros_Tratos_o_Penas_Crueles,_Inhumanos_o_Degradantes.pdf"
+    },
+    {
+     "article": "Arts. 2 and 7",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (General Law on Recognition and Protection of Refugees)",
+     "quote": "The protection of refugees shall be carried out in accordance with the principles of non-refoulement, including the prohibition on frontier rejection, non-discrimination, non-punishment for illegal entry, unity of the family... These principles will apply to recognised refugees as well as to the applicant for such recognition. No refugee (including an asylum seeker whose determination procedure is still pending a final resolution) may be expelled, returned or extradited to another State when there are grounds to believe that his/her right to life, liberty and security of person would be in danger, including his/her right not to be subjected to torture or other cruel, inhuman or degrading treatment.",
+     "quote_original": "La protección de los refugiados en la República Argentina se realizará con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera, no discriminación, no sanción por ingreso ilegal, unidad de la familia, confidencialidad, trato más favorable y de interpretación más favorable a la persona humana o principio pro homine.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "Art. 22, par. 8",
+     "instrument": "Convención Americana sobre Derechos Humanos (American Convention on Human Rights)",
+     "quote": "In no case may an alien be expelled or returned to another country, whether or not of origin, where his/her right to life or personal liberty is in risk of violation due to race, nationality, religion, social condition or his/her political opinions.",
+     "quote_original": "En ningún caso el extranjero puede ser expulsado o devuelto a otro país, sea o no de origen, donde su derecho a la vida o a la libertad personal está en riesgo de violación a causa de raza, nacionalidad, religión, condición social o de sus opiniones políticas.",
+     "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/022-ricart-circulacion-y-residencia-la-cadh-y-su-proyeccion-en-el-da.pdf"
+    }
+   ]
+  },
+  "q51": {
+   "answer": "Yes",
+   "citation": "National law in Argentina bans refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion. (1) Ley 26.165 (in force 31 December 2023) art 4 defines refugee (mode 1: fear of being persecuted because of race, religion, nationality, membership of a particular social group, or political opinion, being outside the country of nationality and unable or unwilling to avail herself of its protection; and mode 2: fleeing war, violence, massive HR violations); art 2 establishes the principle of non-refoulement ('no devolución'), including the prohibition on frontier rejection, and art 7 confirms that no refugee — including an asylum seeker whose procedure is still pending a final decision — may be expelled, returned or extradited to another State where there are grounds to believe that his/her right to life, liberty and security of person would be in danger (including torture); art 8 requires any expulsion to be exceptional, to be based on grave reasons of national security or public order, to be individualised and subject to administrative-judicial review, and the return — assuming the expulsion is upheld — may only be effected toward a State that guarantees the same protection (right to life, liberty, security and the same protection against expulsion/return/extradition). Art 2 also covers 'solicitante' (asylum seeker): 'tales principios se aplicarán tanto al refugiado reconocido como al solicitante de dicho reconocimiento'. Art 39 obliges any official with knowledge of an asylum aspiration to guarantee non-refoulement; art 50 provides a judicial appeal against CONARE decisions. (2) CADH art 22(8) (Ley 23.054, directly applicable): an alien cannot be expelled or returned to a country where his/her right to life or personal liberty could be violated due to race, nationality, religion, social condition or political opinions — directly codifying the five-grounded persecution-based risk — and art 22(9) bars collective expulsion. The five grounds are also codified by the 1951 Convention relating to the Status of Refugees (Ley 15.869, 1961) and the 1967 Protocol (Ley 17.468), which the Ley 26.165 regulates. Note the refugee-law protections are expressly for refugees and pending asylum-seekers; CADH art 22(8) covers aliens lawfully on the territory generally.",
+   "confidence": "medium",
+   "evidence": "The refugee regime is actively administered: CONARE suspends expulsion proceedings in cases where refugee status is at issue (CONARE informed the DNM in 2003, and in 2019-2023 the asylum system continued to classify cases under the non-refoulement principle; CONARE FAQ page confirms the no-devolución principle for asylum seekers). Courts (national administration courts; CSJN in the 2024 L., C. decision, outside the window) confirm that refugee status conditions expulsion. CAREF documents documented 'devoluciones en caliente' and frontier-rejection violations — including irregular/pending-protection persons — in 2019-2021, and the volume of frontier rejections in 2023 — which is a known gap.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas entre el cambio de gobierno y el cambio normativo (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Preguntas frecuentes Co.Na.Re",
+     "url": "https://www.argentina.gob.ar/migraciones/comision-nacional-para-los-refugiados/preguntas-frecuentes-conare",
+     "year": null
+    },
+    {
+     "title": "La protección internacional en riesgo",
+     "url": "https://luxbrumalis.com.ar/wp-content/uploads/2024/11/La-proteccion-internacional-en-riesgo.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 Convention relating to the Status of Refugees (Ley 15.869, formula a/Europe) and the 1967 Protocol (Ley 17.468) — implemented by Ley 26.165 and directly applicable. CADH art 22(8) & (9), art 22(7) (right to seek asylum), art 22(6); ICCPR art 13 (expulsion of aliens) — direct applicability.",
+   "notes": "Coding window 31 December 2023; Decreto 942/2024 (art 9 exclusion grounds substituted) and Decreto 819/2024 (CONARE composition) are ignored. Ley 26.165 arts 2 (non-refoulement principle incl. frontier rejection ban), 4 (definition), 7 (no refugee/pending asylum-seeker expulsion where risk), 8 (exceptional expulsion), 39 (no-devolución obligation on officials) are in force. CADH art 22(8) is directly applicable under Constitution art 75, inciso 22. E&B SS 2023: refugee decisions by CONARE generally recognize the no-refoulement principle.",
+   "question_id": 51,
+   "sources": [
+    {
+     "article": "Art. 2",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (General Law on Recognition and Protection of Refugees)",
+     "quote": "The protection of refugees in the Argentine Republic shall be carried out in accordance with the principles of non-refoulement (including the prohibition of frontier rejection), non-discrimination, non-punishment for illegal entry, family unity, confidentiality, the more favorable treatment and the interpretation most favorable to the human person or the principle of pro homine.",
+     "quote_original": "La protección de los refugiados en la República Argentina se realizará con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera, no discriminación, no sanción por ingreso ilegal, unidad de la familia, confidencialidad, trato más favorable y de interpretación más favorable a la persona humana o principio pro homine.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "Art. 7",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (General Law on Recognition and Protection of Refugees)",
+     "quote": "No refugee — including an asylum seeker whose determination procedure is pending a final decision — may be expelled, returned or extradited to another State when there are grounds to believe that his/her right to life, liberty and security of person would be in danger, including his/her right not to be subjected to torture or other cruel, inhuman or degrading treatment.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "Art. 22, par. 8",
+     "instrument": "Convención Americana sobre Derechos Humanos (American Convention on Human Rights)",
+     "quote": "In no case may an alien be expelled or returned to another country, whether or not of origin, where his/her right to life or personal liberty is in risk of violation due to race, nationality, religion, social condition or his/her political opinions.",
+     "quote_original": "En ningún caso el extranjero puede ser expulsado o devuelto a otro país, sea o no de origen, donde su derecho a la vida o a la libertad personal está en riesgo de violación a causa de raza, nacionalidad, religión, condición social o de sus opiniones políticas.",
+     "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/022-ricart-circulacion-y-residencia-la-cadh-y-su-proyeccion-en-el-da.pdf"
+    }
+   ]
+  },
+  "q53": {
+   "answer": "Yes",
+   "citation": "National law in Argentina bans refoulement on the basis of a risk of serious deprivations of fundamental human rights (including the right to life). (1) Ley 26.165 (in force 31 December 2023) — arts 2 and 7: the protection of refugees complies with the principles of non-refoulement incl. the prohibition on frontier rejection, non-discrimination, non-punishment for illegal entry, family unity, confidentiality, more favorable treatment, pro homine; these principles apply to recognized refugees and to asylum seekers with pending procedures; art 7 confirms that no refugee — including such a pending asylum seeker — may be expelled, returned or extradited to another State where there are grounds to believe that his/her right to life, liberty and security of person would be endangered, including the right not to be subjected to torture or inhuman treatment. (2) CADH art 22(8) — implemented via Ley 23.054, directly applicable under Constitution art 75(22) — 'En ningún caso el extranjero puede ser expulsado o devuelto a otro país, sea o no de origen, donde su derecho a la vida o a la libertad personal está en riesgo de violación a causa de raza, nacionalidad, religión, condición social o de sus opiniones políticas.' (3) CAT art 3 (Ley 23.338) — no extradition/expulsion/return where there are grounds to believe the person would be subjected to torture — plus art 22(9) CADH (no collective expulsion) and art 8 Ley 26.165 (expulsion exceptional, on grave reasons of national security or public order, individually reviewed, and only toward a State guaranteeing the same protection). (4) The 1951 Convention relating to the Status of Refugees (Ley 15.869) and the 1967 Protocol (Ley 17.468) — incorporated through Ley 26.165 — remain the external benchmark, and art 2 of Ley 26.165 confirms no rejection at frontier. Caveats: these protections explicitly bind refugees and pending asylum-seekers under Ley 26.165; for other aliens lawfully on the territory, the protection rests on CADH art 22(8) alone (no broad human-rights-based non-refoulement), plus CAT art 3 for torture risk. Courts may additionally apply Constitution arts 14, 18 and 75(22) and the principles of the ICCPR (direct applicability).",
+   "confidence": "medium",
+   "evidence": "The no-devolución principle is actively espoused and applied by CONARE (CONARE FAQ confirms the principle for asylum-seekers; CONARE informed DNM in 2003 that the refugee regime conditions migration procedure), supported by courts (post-cutoff CSJN L., C. — confirms the refugee status conditions the expulsion — excluded from implementation rating). Systematic evidence from 2019-2023: CONARE no-devolución suspensions; documented 'devoluciones en caliente' and frontier pushbacks by CAREF (2022) on the border — a known gap, and frontier-rejection volumes in 2019-2023 — for the asylum-seeker population at the frontier the protection is not fully effective. Evidence therefore is strong in the interior (CONARE, courts) and weaker at the frontier.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas entre el cambio de gobierno y el cambio normativo (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Preguntas frecuentes Co.Na.Re",
+     "url": "https://www.argentina.gob.ar/migraciones/comision-nacional-para-los-refugiados/preguntas-frecuentes-conare",
+     "year": null
+    },
+    {
+     "title": "Refugiado sin refugio — Diario Judicial",
+     "url": "https://www.diariojudicial.com/news-98728-refugiado-sin-refugio",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "CADH art 22(8) & (9) (Ley 23.054) — direct applicability; CAT art 3 (Ley 23.338); 1951 Convention (Ley 15.869) and 1967 Protocol (Ley 17.468) implemented by Ley 26.165; ICCPR arts 6, 7 (right to life, no torture), directly applicable.",
+   "notes": "The coding window ends 31 December 2023; the 2024 asylum law amendments (Decreto 942/2024) are ignored — art 9 exclusion grounds substituted, but art 7 (non-refoulement) and arts 2, 4, 8 unchanged. Frontier 'devoluciones en caliente' documented 2019-2023 are the main implementation gap.",
+   "question_id": 53,
+   "sources": [
+    {
+     "article": "Art. 7",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (General Law on Recognition and Protection of Refugees)",
+     "quote": "No refugee — including an asylum seeker whose determination procedure is still pending a final resolution — may be expelled, returned or extradited to another State when there are grounds to believe that his/her right to life, liberty and security of person would be in danger, including his/her right not to be subjected to torture or other cruel, inhuman or degrading treatment.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "Art. 22, par. 8",
+     "instrument": "Convención Americana sobre Derechos Humanos (American Convention on Human Rights)",
+     "quote": "In no case may an alien be expelled or returned to another country, whether or not of origin, where his/her right to life or personal liberty is in risk of violation due to race, nationality, religion, social condition or his/her political opinions.",
+     "quote_original": "En ningún caso el extranjero puede ser expulsado o devuelto a otro país, sea o no de origen, donde su derecho a la vida o a la libertad personal está en riesgo de violación a causa de raza, nacionalidad, religión, condición social o de sus opiniones políticas.",
+     "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/022-ricart-circulacion-y-residencia-la-cadh-y-su-proyeccion-en-el-da.pdf"
+    },
+    {
+     "article": "Art. 8",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (General Law on Recognition and Protection of Refugees)",
+     "quote": "Expulsion of a refugee can only be resolved exceptionally, when grave reasons of national security or public order justify it. The measure must be adopted in accordance with the applicable legal procedures, be reasonable and proportionate, ensuring an adequate balance between the rights affected and the interests of society. In any case, the refugee shall have the right to present all exculpatory evidence and to appeal the measure in administrative and judicial proceedings. If the expulsion is upheld, after allowing the refugee a reasonable period to arrange his/her lawful admission in a third country, the measure may be effected only toward a State that guarantees his/her right to life, liberty and security of person, just as his/her protection against the same expulsion, return or extradition in the same terms as in the preceding article.",
+     "quote_original": "La expulsión de un refugiado no puede resolverse sino de manera excepcional, cuando razones graves de seguridad nacional o de orden público lo justifiquen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 31,
+  "calls": 30,
+  "searches": 9,
+  "reads": 21,
+  "out_tokens": 30492,
+  "peak_context": 68478,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 587
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65 | ARTICULO 55 | ARTICULO 56 | ARTICULO 57 | ARTICULO 58 | ARTICULO 59 | ARTICULO 60"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/410000-414999/413297/norma.htm",
+   "find": "ARTICULO 29 | ARTICULO 62 | ARTICULO 63 | ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-138-2021-347595/texto",
+   "find": "ARTICULO 2 | ARTÍCULO 2 | artículo 62 | artículo 63 | artículo 61 | artículo 29"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 62 | ARTICULO 63 | ARTICULO 29 | ARTICULO 61 | ARTICULO 64"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": "Artículo 29 | Artículo 62 | Artículo 63 | Artículo 61 | Artículo 29 | Artículo 64 | Artículo 65"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 2 | ARTICULO 4 | ARTICULO 5 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 10"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-1999/texto",
+   "find": "ARTICULO 7 | ARTICULO 8 | ARTICULO 2 | ARTICULO 9"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=216049",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-1999/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 29 | ARTICULO 30 | ARTICULO 31"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 29 | d) Haber incurrido | ARTICULO 30"
+  },
+  {
+   "url": "https://www.hcdn.gob.ar/folio-cgi-bin/om_isapi.dll?clientID=220477601&hitsperheading=on&infobase=constra.nfo&jump=CADHumanos%2C+art.22&softpage=Document42",
+   "find": null
+  },
+  {
+   "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/022-ricart-circulacion-y-residencia-la-cadh-y-su-proyeccion-en-el-da.pdf",
+   "find": "párrafo 7 | párrafo 8 | artículo 22 | expulsión | extranjero"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "expulsión | condena | cancelación | artículo 62 | cifras | casos"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "cifras | ordenadas | efectivizadas | penales | administrativos | 2021"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "expulsiones ordenadas | efectivizadas | penal | porcentaje | estadísticas | Tabla"
+  },
+  {
+   "url": "https://www.derecho.uba.ar/publicaciones/pensar-en-derecho/revistas/19/expulsion-del-extranjero-por-razones-penales-en-el-regimen-argentino.pdf",
+   "find": "Corte Suprema | residencia | artículo 62 | cancelación | condena"
+  },
+  {
+   "url": "https://www.diariojudicial.com/news-98728-refugiado-sin-refugio",
+   "find": null
+  },
+  {
+   "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+   "find": "rechazos | devoluciones en caliente | expulsiones | CONARE | no devolución"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 texto original Infoleg 2023 artículo 62 condenado expulsión",
+  "Decreto 138/2021 Ley 25.871 modificaciones artículo 62 62",
+  "Decreto 942/2024 Ley 26.165 modificación artículo 9 texto",
+  "Convención Americana art 22 expulsión de extranjeros texto Argentina art 5 tortura",
+  "CADH artículo 22 expulsión legislación texto \"Artículo 22\" extranjeros",
+  "\"Artículo 22\" CADH \"Expulsión\" extranjero texto \"sólo\"",
+  "Argentina Corte Suprema expulsión extranjero basado en condena residencia 2021 2022",
+  "CONARE no devolución refugiados expulsión riesgo 2021 2022 2023 Argentina litigación",
+  "Argentina devoluciones en caliente Frontera 2022 2023 refugio rechazo fronteras CAREF informes"
+ ]
+}

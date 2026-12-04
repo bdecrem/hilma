@@ -1,0 +1,185 @@
+{
+ "name": "code-argentina-education",
+ "output": {
+  "q125": {
+   "answer": "Yes (including irregular migrants)",
+   "citation": "National law in Argentina protects this right for all migrant children, including irregular migrants. The 1994 Constitution (Constitución de la Nación Argentina, art. 75.22) gives constitutional and directly applicable status to the Convention on the Rights of the Child (CRC), whose arts. 28 guarantee the right to education, primary education compulsory and available free to all, with no discrimination. The Migration Law (Ley de Migraciones, Ley 25.871, 'Política Migratoria Argentina', art. 6, in force on 31 December 2023) states that 'El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación...' and art. 7 guarantees that 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.' The Integral Protection of the Rights of Children and Adolescents Law (Ley 26.061, art. 15) entitles children and adolescents to 'educación pública y gratuita... Tienen derecho al acceso y permanencia en un establecimiento educativo cercano a su residencia. En el caso de carecer de documentación que acredite su identidad, se los deberá inscribir provisoriamente... Por ninguna causa se podrá restringir el acceso a la educación.' The Education Law (Ley de Educación Nacional, Ley 26.206, art. 2) declares education 'un bien público y un derecho personal y social, garantizados por el Estado' and, under art. 4, the State 'garantiza la igualdad, gratuidad y equidad' and provides education 'para todos/as los/as habitantes de la Nación'; its art. 143 (art. 141 in the original 2006 text) obligates the State and provinces to guarantee, for migrants without DNI, access, permanence and graduation at 'todos los niveles del sistema educativo' on the basis of documents of origin, pursuant to art. 7 of Ley 25.871. No visa type, regular status or migratory situation is required.",
+   "confidence": "high",
+   "evidence": "Access to free education is broadly implemented for migrant children, but with documented gaps. CAREF/SENAF's report on the education of migrant children (Informe Nº 3, 2024, research 2023), based on ENDEC/INDEC data, finds roughly a 6% attendance gap for migrant children (ages 4-17) in public schools, and reports that DNI/CUIL requirements at enrollment, certifications and/or vacancies exclude children without identity documents; provincial practices and school attitudes vary widely (uneven regulation of enrollment/certification). An IOM INADI 2023 report (Discriminación, xenofobia y racismo: el impacto en el acceso a derechos de las infancias migrantes) documents similar discriminatory practice regarding school vacancies for migrant children. Enrollment as a matter of law is not restricted, but attendance, documentation and school placement fall short of full equality; no group is left entirely without access.",
+   "evidence_sources": [
+    {
+     "title": "El acceso a la educación de niños, niñas y adolescentes migrantes: avances y desafíos (CAREF, SENAF, 2024; research 2023)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Discriminación, xenofobia y racismo: el impacto en el acceso a derechos de las infancias migrantes (IOM/INADI, 2023)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2024-03/inadi_final-discriminacion-xenofobia-y-racismo.-el-impacto-en-el-acceso-a-derechos-de-las-infancias-migrantes_2023.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "The 1994 Constitution (art. 75.22) gives direct applicability to the CRC (1989) (arts. 28-29: free primary education, no discrimination) and the ICESCR (arts. 13-14: equal right to education) and ICCPR (1989). They operate directly before courts and administrative bodies.",
+   "notes": "The pre-2025 (in force on 31 December 2023) text of Ley 25.871 art. 7 ('primario, secundario, terciario o universitario', unlimited by migratory situation) is used; Decreto 366/2025 (Boletín Oficial 29/5/2025, after the cut-off date) narrowed it to 'inicial, primario o secundario' and is NOT applied. The 2025 editions of Educyt/education portals reflect post-2023 amendments. Education Law art. 143 refers to migrantes sin DNI at all levels; pre-2015 numbering calls it art. 141 (Ley 27.045 renumbered it). The primary meaning of 'free' is confirmed by Ley 26.206 art. 4 (gratuitidad). The implementation gap evidence covers migrant children broadly (both regular and irregular), but 2020-2023 provincial reports do not always separate migratory categories; the ~6% attendance gap partially reflects structural school-side factors beyond migration.",
+   "question_id": 125,
+   "sources": [
+    {
+     "article": "Art. 75.22",
+     "instrument": "Constitución de la Nación Argentina (1994 Constitution)",
+     "quote": "Constitutional and directly applicable status for human-rights treaties, including the CRC.",
+     "quote_original": "ARTICULO 75. — Corresponde al Congreso... sostener y autorizar la incorporación de los Tratados...",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf"
+    },
+    {
+     "article": "Arts. 6 and 7",
+     "instrument": "Ley 25.871 (2003) — Política Migratoria Argentina",
+     "quote": "Art. 6: equal access to services (social, public goods, health, education...); art. 7: 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo... primario, secundario, terciario o universitario.'",
+     "quote_original": "ARTICULO 7° — En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 15",
+     "instrument": "Ley 26.061 — Protección Integral de los Derechos de Niñas, Niños y Adolescentes (2005)",
+     "quote": "Children and adolescents have the right to public and free education... access and permanence in a school close to residence; if they lack identity documentation they must be provisionally enrolled; 'por ninguna causa se podrá restringir el acceso a la educación.'",
+     "quote_original": "Las niñas, niños y adolescentes tienen derecho a la educación pública y gratuita... Tienen derecho al acceso y permanencia en un establecimiento educativo cercano a su residencia.",
+     "url": "https://www.oas.org/dil/esp/Ley_de_Proteccion_Integral_de_los_Derechos_de_las_Ninas_Ninos_y_Adolescentes_Argentina.pdf"
+    },
+    {
+     "article": "Arts. 2, 4, 143",
+     "instrument": "Ley 26.206 — Ley de Educación Nacional (2006)",
+     "quote": "Art. 2: 'La educación y el conocimiento son un bien público y un derecho personal y social, garantizados por el Estado'; art. 4: gratuidad for 'todos/as los/as habitantes de la Nación'; art. 143 (art. 141 original): migrantes sin DNI guaranteed access/permanence/graduation at all levels via documents of origin, per Ley 25.871 art. 7.",
+     "quote_original": "ARTÍCULO 143.- El Estado Nacional, las Provincias y la Ciudad Autónoma de Buenos Aires deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (DNI), el acceso y las condiciones para la permanencia y el egreso de todos los niveles del sistema educativo, mediante la presentación de documentos emanados de su país de origen, conforme a lo establecido por el artículo 7º de la Ley N° 25.871.",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley-de-educ-nac-58ac89392ea4c.pdf"
+    }
+   ]
+  },
+  "q127": {
+   "answer": "Yes (including irregular migrants)",
+   "citation": "National law in Argentina protects this right for all migrants, including irregular migrants and regardless of residence or visa status, at primary, secondary, tertiary and university levels. The 1994 Constitution (Constitución de la Nación Argentina, art. 75.22) incorporated the ICESCR (and ICCPR) with direct applicability; ICESCR art. 13 guarantees equal access to higher education and vocational training to everyone, without discrimination. The Migration Law (Ley 25.871, art. 7, in force on 31 December 2023) states: 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.' The same art. 6 pledges equal access to education to migrants and their families. The Education Law (Ley 26.206) recognizes education as 'un bien público y un derecho personal y social, garantizados por el Estado' (art. 2) and guarantees it for 'todos/as los/as habitantes de la Nación' with 'gratuidad y equidad' (art. 4); it establishes the modality 'Educación Permanente de Jóvenes y Adultos' (art. 46) for literacy, completion of obligatory schooling and learning throughout life; and its art. 143 (art. 141 in the original 2006 text) obligates the State and provinces to guarantee, for migrants without DNI, access, permanence and graduation 'de todos los niveles del sistema educativo' using documents emanating from their country of origin, in accordance with art. 7 of Ley 25.871. Public universities are free of charge to all; no fee schedule for foreigners was in force as of 31 December 2023.",
+   "confidence": "medium",
+   "evidence": "Documented practice covers mainly regular migrant students who enter as permanent residents. LA NACION (28 December 2023) reports, citing Ministry of Education Statistics (2021-2022), that 117,820 foreign students were enrolled in Argentine universities in 2021, i.e. 4.3% of 2,730,754 students (4.0% of public, 5.5% of private); 99,693 completed/continued pre-grado/grado and 18,127 post-grado; the student body was 95.9% from the Americas and had doubled since 2015 (UBA 9.5% at grado, 16.5% at post-grado). In December 2023 the decano of UBA's Facultad de Ciencias Exactas and university rectorates rejected as 'inconstitucional' the proposed law ómnibus provision to charge fees to temporary residents; no such fee was enacted before 31 December 2023. No reported evidence supports exclusion from adult/higher education for irregular migrants; documented evidence also is largely absent for irregular adult migrants, so participation at these levels is inferred from the enrollment data and the law, not from documented access records.",
+   "evidence_sources": [
+    {
+     "title": "Aranceles para extranjeros: cuántos estudiantes de otro país cursan en universidades argentinas y por qué puede ser inviable (LA NACION, 28 December 2023)",
+     "url": "https://www.lanacion.com.ar/sociedad/aranceles-para-extranjeros-cuantos-estudiantes-de-otro-pais-cursan-en-universidades-argentinas-y-por-nid28122023/",
+     "year": 2023
+    },
+    {
+     "title": "La matrícula internacional al menos se duplicó desde 2015 / estudiantes extranjeros se duplicaron (LA NACION, 14 July 2023)",
+     "url": "https://www.lanacion.com.ar/sociedad/aca-hay-mas-derechos-los-estudiantes-extranjeros-se-duplicaron-de-donde-vienen-y-que-universidades-nid14072023/",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "The 1994 Constitution (art. 75.22) incorporates ICESCR and ICCPR directly; ICESCR art. 13 (higher education available equally to everyone) and art. 14 (education, with no discrimination) apply directly before courts and administrations.",
+   "notes": "Coverage is for migrants at tertiary/university and adult-education-adjacent levels. The 2025 Decreto 366/2025 narrowed art. 7 to initial/primary/secondary only; this is excluded from the MRD coding. The UNLA Observatorio de Educación Superior report 'Estudiantes migrantes en Argentina' (2025) notes that 78.4% of adult migrant students hold permanent residence (so most documented practice covers regular migrants). No 2022-2023 fee schedule for foreigners was enacted; the December 2023 fee proposal was lawfully rejected as unconstitutional (UBA decano). Documentation requirements for foreign degrees (validez nacional de títulos) can be a separate administrative barrier to graduation; practice evidence does not cover irregular adults specifically.",
+   "question_id": 127,
+   "sources": [
+    {
+     "article": "Art. 7",
+     "instrument": "Ley 25.871 (2003) — Política Migratoria Argentina",
+     "quote": "'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno... primario, secundario, terciario o universitario.'",
+     "quote_original": "ARTICULO 7° — En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 6",
+     "instrument": "Ley 25.871 (2003)",
+     "quote": "Equal access to education to migrants and their families (equal conditions of service and rights of nationals).",
+     "quote_original": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales...",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Arts. 2, 4, 46, 143",
+     "instrument": "Ley 26.206 — Ley de Educación Nacional (2006)",
+     "quote": "Arts. 2 and 4: free, equal education for all inhabitants; art. 46: Educación Permanente de Jóvenes y Adultos; art. 143 (art. 141 original): migrantes sin DNI guaranteed access/permanence/graduation at all levels.",
+     "quote_original": "ARTICULO 46. — La Educación Permanente de Jóvenes y Adultos es la modalidad educativa destinada a garantizar la alfabetización y el cumplimiento de la obligatoriedad escolar prevista por la presente ley, a quienes no la hayan completado en la edad establecida reglamentariamente, y a brindar posibilidades de educación a lo largo de toda la vida.",
+     "url": "https://hportal.mendoza.edu.ar/wp-content/uploads/2021/02/ley-26206.pdf"
+    },
+    {
+     "article": "Art. 75.22",
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "quote": "Constitutional and directly applicable status for ICESCR and ICCPR.",
+     "quote_original": "ARTICULO 75. — Corresponde al Congreso... sostener y autorizar la incorporación de los Tratados...",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 22,
+  "searches": 10,
+  "reads": 12,
+  "out_tokens": 14599,
+  "peak_context": 38208,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 440
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 7 | ARTICULO 6 | ARTICULO 8 | ARTICULO 9 | ARTICULO 141"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2004_ley25.871_arg.pdf",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://hportal.mendoza.edu.ar/wp-content/uploads/2021/02/ley-26206.pdf",
+   "find": "migrantes"
+  },
+  {
+   "url": "https://hportal.mendoza.edu.ar/wp-content/uploads/2021/02/ley-26206.pdf",
+   "find": "ARTICULO 46|ARTÍCULO 46|Educación Permanente"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/ley-de-educ-nac-58ac89392ea4c.pdf",
+   "find": "migrantes"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+   "find": "acceso | dificultades | regularización | DNI | conclusión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/educacion/cooperacion-educativa-y-acciones-prioritarias/educacion-migraciones-y-movilidad-humana",
+   "find": null
+  },
+  {
+   "url": "https://backend.educ.ar/refactor_resource/get-attachment/48479",
+   "find": "migrantes | educación | niveles | jóvenes y adultos"
+  },
+  {
+   "url": "https://www.lanacion.com.ar/sociedad/aranceles-para-extranjeros-cuantos-estudiantes-de-otro-pais-cursan-en-universidades-argentinas-y-por-nid28122023/",
+   "find": null
+  },
+  {
+   "url": "https://leyes-ar.com/ley_de_proteccion_integral_de_los_derechos_de_las_ninas_ninos_y_adolescentes/15.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/ley-de-educ-nac-58ac89392ea4c.pdf",
+   "find": "ARTICULO 4|ARTICULO 5|gratuidad"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/Ley_de_Proteccion_Integral_de_los_Derechos_de_las_Ninas_Ninos_y_Adolescentes_Argentina.pdf",
+   "find": "ARTICULO 15"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina educación extranjeros irregular artículo 7",
+  "Argentina Ley 26.206 educación adultos extranjeros migrantes",
+  "\"Artículo 7\" \"25.871\" \"En ningún caso la irregularidad migratoria\" establecimientos educativo programa educativo",
+  "Ley 26.206 artículo 141 migrantes DNI acceso educación",
+  "educación migrantes ilegales Argentina 2023 informe acceso",
+  "Argentina migrant children education 2020 2021 2022 UNHCR irregular migrants school access",
+  "educación adultos inmigrantes Argentina educación permanente acceso 2023",
+  "\"Guía con orientaciones para la inclusión educativa de las personas migrantes\" Argentina nivel superior",
+  "estudiantes extranjeros universitarios Argentina acceso 2021 2022 2023 brecha",
+  "Ley 26.061 artículo 15 derecho educación niños"
+ ]
+}

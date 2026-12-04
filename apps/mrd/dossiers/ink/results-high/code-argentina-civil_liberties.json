@@ -1,0 +1,366 @@
+{
+ "name": "code-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (1994), Art. 14 and Art. 20 of the first part. Article 14 guarantees to all inhabitants (\"Todos los habitantes de la Nación\") the right \"de profesar libremente su culto\" (to profess their cult freely); Article 20 provides that \"Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano\", including the right to \"ejercer libremente su culto\". Article 16 (\"todos sus habitantes son iguales ante la ley\") and Article 19 (private actions reserved to God, free from judicial authority) close the circle for everyone, including migrants. Article 75, para. 22 constitutionalizes the 1966 International Covenant on Civil and Political Rights (ICCPR), giving it full constitutional hierarchy; ICCPR Art. 18 guarantees freedom of thought, conscience and religion, including the right to manifest, in public or private, in worship, observance, teaching and practice, one's religion or beliefs. Law 25.871 (Ley 25.871, Política Migratoria Argentina, 2003), Art. 6 secures equal treatment of inmigrants and their families in all jurisdictions, and Art. 13 expressly counts religion as a prohibited ground of discrimination. Article 2 (the State supports the Catholic apostolic Roman cult) is a policy statement, not a limit on migrants' religious freedom. No separate migrant-religion statute exists; protection relies on the constitutional/treaty framework plus equal-treatment provisions.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "\"todos los habitantes\" ... \"de profesar libremente su culto\"",
+     "quote_original": "de asociarse con fines útiles;\nde profesar libremente su culto; de enseñar y aprender."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "foreigners enjoy in the territory of the Nation all civil rights of the citizen; they may freely exercise their cult",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano; pueden ejercer su industria, comercio y profesión; poseer bienes raíces, comprarlos y enajenarlos; navegar los ríos y costas; ejercer libremente su culto; testar y casarse conforme a las leyes."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "the 1966 ICCPR has constitutional hierarchy and is complementary to the rights recognized by the Constitution",
+     "quote_original": "tienen jerarquía constitucional, no derogan artículo alguno de la primera parte de esta Constitución y deben entenderse complementarios de los derechos y garantías por ella reconocidos"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Política migratoria argentina. Derechos y obligaciones de los extranjeros)",
+     "article": "Art. 6 and Art. 13",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "State in all jurisdictions ensures equal access for inmigrants, in the same protection, shelter and rights as national citizens",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales"
+    }
+   ],
+   "international": "International Covenant on Civil and Political Rights (ICCPR, 1966), Art. 18 — ratified 1986 (Ley 23.313), placed on constitutional footing by Constitution Art. 75.22 and directly applicable to migrants. Also the American Convention on Human Rights (Pacto de San José de Costa Rica, 1969; Ley 23.054), Art. 12, directly applicable via Art. 75.22.",
+   "implementation": "Usually",
+   "evidence": "Religious-freedom practice evidence is largely about the population as a whole, not migrants specifically. The State Department's Religious Freedom Report for Argentina (2023) and the 2022 report recorded no persecution of religious minorities or suppression of religious practice, and noted an INADI working group (2022-23) to prevent discrimination based on religion. The CERD's 2023 concluding observations (CELS summary) flag structural discrimination and racism against migrants generally, but do not document violations of freedom of religion specifically. No documented pattern of religious-freedom breaches against migrants; the general framework is honored with only indirect gaps. Medium confidence because migrant-specific evidence is scant.",
+   "evidence_sources": [
+    {
+     "title": "2023 Report on International Religious Freedom: Argentina (U.S. State Department)",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "Argentina 2022 International Religious Freedom Report (U.S. State Department)",
+     "url": "https://www.state.gov/wp-content/uploads/2023/05/441219-ARGENTINA-2022-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Naciones Unidas: preocupación por el racismo contra indígenas, afrodescendientes y migrantes en Argentina (CELS)",
+     "url": "https://www.cels.org.ar/web/2023/05/naciones-unidas-preocupacion-por-el-racismo-contra-indigenas-afrodescendientes-y-migrantes-en-argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "No dedicated migrant religious-freedom statute; the right rests on constitutional/treaty equality. State Article 2 (Catholic state support) is policy, not a bar. Religious-freedom evidence covers the general population; no separate migrant-specific incidents found.",
+   "question_id": 81
+  },
+  "q83": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (1994). Article 14 guarantees to \"Todos los habitantes de la Nación\" the right of ideas publication \"por la prensa sin censura previa\" (without prior censorship); Article 32 states the federal Congress may not adopt laws that restrict press freedom; Article 19 protects private action from judicial intervention. Art. 75, para. 22 gives the 1966 ICCPR constitutional status; ICCPR Art. 19 guarantees freedom to hold opinions without interference and to seek, receive and impart information. Article 16 (\"Todos sus habitantes son iguales ante la ley\") and Law 25.871 (Ley 25.871, 2003) Arts. 5 and 6 (equal treatment of inmigrants and families in all jurisdictions) expressly cover migrants. Article 9 of the same law guarantees migrants access to information about their rights; Art. 11 facilitates their participation in local public life. No separate expression statute exists; the framework is expressly equality-based.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14 and Art. 32",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "all inhabitants: ideas publication by press without prior censorship; federal congress may not restrict press freedom",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa; ... Art. 32.- El Congreso federal no dictará leyes que restrinjan la libertad de imprenta o establezcan sobre ella la jurisdicción federal."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "the 1966 ICCPR has constitutional hierarchy and is complementary to the rights recognized by the Constitution",
+     "quote_original": "tienen jerarquía constitucional, no derogan artículo alguno de la primera parte de esta Constitución y deben entenderse complementarios de los derechos y garantías por ella reconocidos"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 6",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "State in all jurisdictions ensures equal access for inmigrants and their families, in the same protection and rights as national citizens",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales"
+    }
+   ],
+   "international": "International Covenant on Civil and Political Rights (ICCPR, 1966), Art. 19 — ratified 1986 (Ley 23.313), at constitutional footing per Art. 75.22, directly applicable. Also American Convention on Human Rights (Ley 23.054), Art. 13.",
+   "implementation": "Usually",
+   "evidence": "Freedom of expression is generally respected: the US State Department's 2023 report confirms the Constitution provides for freedom of expression, with the government generally respecting it. Concerns existed: journalists in Rosario were threatened/attacked by organized crime (FOPEA: 72 incidents Jan-Aug; cross-border charges against La Nación); the Federal Intelligence Agency briefly brought charges against national newspapers (dismissed in April 2023); a December 2023 Security Ministry protocol criminalizes traffic-disturbing demonstrations (HRW 2024-25), though this hits assembly rather than expression. No documented restrictions specific to migrants. Medium confidence as migrant-specific evidence is absent.",
+   "evidence_sources": [
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. State Department)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "World Report 2024: Argentina (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2024/country-chapters/argentina",
+     "year": 2024
+    },
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. State Department)",
+     "url": "https://ar.usembassy.gov/wp-content/uploads/sites/111/2024/05/ARGENTINA-2023-HUMAN-RIGHTS-REPORT_ES.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Expression/freedom-of-opinion evidence is mostly about journalists and all citizens, not migrants specifically; no migrant-specific expression violations found. Note the Dec 2023 protocol (HRW), and the vacancy of the ombudsperson (since 2009) mentioned in the same State Department report, which weakens implementation monitoring.",
+   "question_id": 83
+  },
+  "q85": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (1994), Art. 14 (\"de publicar sus ideas por la prensa sin censura previa\" — ideas published by the press without prior censorship, a right for \"Todos los habitantes\"), Art. 32 (the federal Congress may not restrict press freedom) and Art. 19 (private actions beyond judicial control). Art. 75, para. 22 gives constitutional hierarchy to the 1966 ICCPR; ICCPR Art. 19 guarantees the right to hold opinions without interference and to seek, receive and impart information of all kinds. Art. 16 (all inhabitants equal before the law) and Law 25.871 (Ley 25.871, 2003) Arts. 5 and 6 guarantee inmigrants equal access to public services, education, justice and information. Art. 9 of Ley 25.871 grants migrants and families free information in understandable language about their rights and formalities; Art. 11 facilitates their participation in local public life. No dedicated migrant expression statute; the right is commensurate with citizens' by equality and the treaty framework.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14 and Art. 32",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "all inhabitants: free publication of ideas by press without prior censorship; no federal law restricting press freedom",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa; ... Art. 32.- El Congreso federal no dictará leyes que restrinjan la libertad de imprenta o establezcan sobre ella la jurisdicción federal."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "the 1966 ICCPR has constitutional hierarchy and is complementary to the rights recognized by the Constitution",
+     "quote_original": "tienen jerarquía constitucional, no derogan artículo alguno de la primera parte de esta Constitución y deben entenderse complementarios de los derechos y garantías por ella reconocidos"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 6 and Art. 9",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "State ensures equal access for inmigrants; migrants have a right to information about their rights, free and in an understandable language",
+     "quote_original": "La autoridad de aplicación adoptará todas las medidas que considere apropiadas para difundir la información mencionada y, en el caso de los trabajadores migrantes y sus familias, velará asimismo porque sea suministrada por empleadores, sindicatos u otros órganos o instituciones. La información requerida será brindada gratuitamente a los extranjeros que la soliciten y, en la medida de lo posible, en un idioma que puedan entender."
+    }
+   ],
+   "international": "International Covenant on Civil and Political Rights (ICCPR, 1966), Art. 19, and American Convention on Human Rights (Ley 23.054), Art. 13 — ratified and directly applicable per Art. 75.22.",
+   "implementation": "Usually",
+   "evidence": "Same practice base as opinion/expression above: State Department 2023 confirms expression is constitutionally provided for and generally respected; FOPEA/ADEPA report threats against journalists (72 incidents in the first 8 months; AFI/La Nación charges dismissed); and the decay of media freedom is reported (press freedom gap) — no migrant-specific evidence. Medium confidence.",
+   "evidence_sources": [
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. State Department)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "World Report 2024: Argentina (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2024/country-chapters/argentina",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Q83/Q85 are closely linked under the instrument; same protection answer and implementation basis. No migrant-specific expression restrictions recorded.",
+   "question_id": 85
+  },
+  "q87": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (1994), Art. 14 — \"Todos los habitantes de la Nación gozan ... de asociarse con fines útiles\" (all inhabitants may associate for useful purposes) — and Art. 14bis, which guarantees workers \"organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial\" (free and democratic union organization, recognized by simple registration in a special registry), plus convenios colectivos and strike. Article 16 (all inhabitants equal before the law) and Article 75, para. 22 (constitutional status of the 1966 ICCPR, Art. 22 — freedom of association, including trade unions) complete the framework for migrants; Article 14bis labor guarantees are extended by Law 25.871 (2003) Arts. 6 and 51–52 (equal treatment in work, trade union and collective-bargaining rights for permanent residents). Law 25.871 Art. 13 expressly bans discrimination (etnia, nacionalidad, opinión política o gremial, etc.) in the exercise of fundamental rights. No dedicated migrant-association statute; equal treatment is the operative protection.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14 and Art. 14bis",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "all inhabitants may associate for useful purposes; workers guaranteed free and democratic union organization",
+     "quote_original": "de asociarse con fines útiles; ... organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "the ICCPR is complementary to the rights and guarantees recognized by the Constitution",
+     "quote_original": "tienen jerarquía constitucional, no derogan artículo alguno de la primera parte de esta Constitución y deben entenderse complementarios de los derechos y garantías por ella reconocidos"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 6 and Art. 13",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "State ensures equal access for inmigrants; acts based on nation, opinion political or union are discriminatory",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes."
+    }
+   ],
+   "international": "International Covenant on Civil and Political Rights (ICCPR, 1966), Art. 22 (freedom of association) — ratified 1986 (Ley 23.313), at constitutional footing via Art. 75.22; and American Convention on Human Rights (Ley 23.054), Art. 16.",
+   "implementation": "Usually",
+   "evidence": "Freedom of association is generally respected. The 2023 State Department report: the government generally respected freedoms of peaceful assembly and association, with some exceptions (see q89). The CERD 2023 concluding observations (CELS) note migrants' limited participation in public affairs and restrictive provincial legislation, and the Dec 2023 Security Ministry protocol criminalizes traffic-disturbing demonstrations, overlapping with assembly rather than association. The ombudsperson office has been vacant since 2009. No documented migrant-specific restrictions on association. Medium confidence because migrant-specific evidence is nil.",
+   "evidence_sources": [
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. State Department)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "Naciones Unidas: preocupación por el racismo... (CELS)",
+     "url": "https://www.cels.org.ar/web/2023/05/naciones-unidas-preocupacion-por-el-racismo-contra-indigenas-afrodescendientes-y-migrantes-en-argentina/",
+     "year": 2023
+    },
+    {
+     "title": "World Report 2025: Argentina (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2025/country-chapters/argentina",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Union-organization right in Art. 14bis is in force; Ley 25.871 equal treatment (arts 6, 51-52) covers working migrants. No migrant union-specific incidents found.",
+   "question_id": 87
+  },
+  "q89": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (1994), Art. 14 (\"Todos los habitantes ... de asociarse con fines útiles\" — all inhabitants may associate for useful purposes, the basis for peaceful assembly) and Article 16 (all inhabitants equal before the law). Article 75, para. 22 gives the 1966 ICCPR constitutional status; ICCPR Art. 21 guarantees \"the right of peaceful assembly\", while Art. 22 covers freedom of association. The American Convention on Human Rights (Ley 23.054, 1984), Art. 15, is likewise constitutional and prohibits any interference with assembly. Law 25.871 (2003) reinforces this by Art. 11 (the Republic Facilitador facilitates consultation and participation of foreigners in decisions affecting public life and local community administration) and by Arts. 5 and 6 (equal treatment of inmigrants) and Art. 13 (discriminatory acts). No dedicated migrant-assembly statute; equal treatment plus the treaty framework is decisive.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+     "quote": "all inhabitants may associate for useful purposes",
+     "quote_original": "de asociarse con fines útiles;"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "the ICCPR has constitutional hierarchy and is complementary to the rights and guarantees recognized by the Constitution",
+     "quote_original": "tienen jerarquía constitucional, no derogan artículo alguno de la primera parte de esta Constitución y deben entenderse complementarios de los derechos y garantías por ella reconocidos"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 11",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "the Republic facilitating consultation and participation of foreigners in decisions affecting public life",
+     "quote_original": "La República Argentina facilitará, de conformidad con la legislación nacional y provincial en la materia, la consulta o participación de los extranjeros en las decisiones relativas a la vida pública y a la administración de las comunidades locales donde residan."
+    }
+   ],
+   "international": "International Covenant on Civil and Political Rights (ICCPR, 1966), Art. 21 — ratified 1986 (Ley 23.313), at constitutional footing via Art. 75.22, directly applicable. Also American Convention on Human Rights (Ley 23.054), Art. 15.",
+   "implementation": "Usually",
+   "evidence": "Peaceful assembly is generally respected but with real gaps: in June 2023 the Inter-American Commission on Human Rights expressed concern over Jujuy police force during nonviolent demonstrations; on July 12, 2023, human-rights organizations criticized Jujuy police for forcefully entering a meeting of university leaders, labor unions and students at the university (State Department 2023). In December 2023 the Security Ministry published a protocol that in practice criminalizes traffic-disturbing demonstrations (HRW 2025). No migrant-specific findings. Usually is the mid-point; the protocol is the clearest documented limitation. Medium confidence — evidence is general, not migrant-specific.",
+   "evidence_sources": [
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. State Department)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "World Report 2025: Argentina (Human Rights Watch)",
+     "url": "https://www.hrw.org/world-report/2025/country-chapters/argentina",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Assembly is asserted through the right of association (art 14) and ICCPR art 21, since Argentina's constitution lacks a standalone assembly right. Dec 2023 protocol (roadblocks) is the principal documented gap; no migrant-specific data.",
+   "question_id": 89
+  },
+  "q131": {
+   "answer": "Yes",
+   "citation": "National law in Argentina prohibits discrimination against migrants on the basis of their status as a migrant. Law 25.871 (Ley 25.871, Política Migratoria Argentina, 2003) Arts. 5 and 6 require the State, in all jurisdictions, to ensure equal treatment and equal access for inmigrants and their families, in the same conditions of protection, shelter and rights as national citizens, across all domains. Art. 13 of the same law expressly classifies as discriminatory any act or omission based on, among other grounds, etnia, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, that obstructs the full exercise of fundamental rights in equal conditions. Constitution Art. 16 (\"Todos sus habitantes son iguales ante la ley\") and Art. 75, para. 22 (constitutional status of the 1966 ICCPR and the 1965 ICERD, among others) complete the ban. The ICCPR Art. 26 guarantees equal and effective protection against discrimination; the American Convention on Human Rights (Ley 23.054) Art. 1.1 likewise. No dedicated migrant non-discrimination statute beyond Ley 25.871 Arts. 5, 6 and 13; no discrimination provision is limited to regular migrants — all inhabitants are treated equally.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 6",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "State in all jurisdictions ensures equal access for inmigrants and their families, in the same protection, shelter and rights as national citizens",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social."
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina",
+     "article": "Art. 13",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "quote": "acts or omissions based on race, ethnicity, religion, nationality, ideology, political/union opinion, sex, gender, economic position or physical characteristics, are discriminatory",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 16 and Art. 75, para. 22",
+     "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+     "quote": "all inhabitants are equal before the law; the 1965 ICERD and ICCPR have constitutional hierarchy",
+     "quote_original": "Todos sus habitantes son iguales ante la ley, y admisibles en los empleos sin otra condición que la idoneidad. La igualdad es la base del impuesto y de las cargas públicas."
+    }
+   ],
+   "international": "ICCPR (Ley 23.313, 1986), Art. 26 and ICERD (Convención Internacional sobre la Eliminación de todas las Formas de Discriminación Racial, Ley 17.722/1968; constitutional status via Art. 75.22) — directly applicable. American Convention on Human Rights (Ley 23.054), Art. 1.1.",
+   "implementation": "Sometimes",
+   "evidence": "Discrimination against migrants is documented and structural. The CERD (UN Committee on Elimination of Racial Discrimination) 2023 concluding observations (summary by CELS) flag persisting discrimination and racism against migrants, seen in high poverty and social-exclusion rates, repressive policing (especially against Senegalese and Haitian ambulant vendors) and limited public participation; the Committee urged Argentina to review, and change, norms and practices that make distinctions in access to rights between migrants and nationals. The 2023 INADI/OIM report on discrimination against migrant children documents restricted access to rights. The INADI working group (2022-23) targeted religion-based discrimination. The 2025 U.S. State Department report (2023 reporting period) confirms noneffective enforcement against xenophobia; INADI remains politicized. Structural enforcement gaps, persistent in many sectors: Sometimes is the right level. High confidence.",
+   "evidence_sources": [
+    {
+     "title": "Naciones Unidas: preocupación por el racismo contra indígenas, afrodescendientes y migrantes en Argentina (CELS)",
+     "url": "https://www.cels.org.ar/web/2023/05/naciones-unidas-preocupacion-por-el-racismo-contra-indigenas-afrodescendientes-y-migrantes-en-argentina/",
+     "year": 2023
+    },
+    {
+     "title": "Discriminación, xenofobia y racismo. El impacto en el acceso a derechos de las infancias migrantes (INADI/OIM Argentina)",
+     "url": "https://argentina.iom.int/es/resources/discriminacion-xenofobia-y-racismo-el-impacto-en-acceso-derechos-infancias-migrantes",
+     "year": 2023
+    },
+    {
+     "title": "IRIS / CERD Argentina (Amnesty International shadow report)",
+     "url": "https://www.amnesty.org/es/documents/amr13/6571/2023/es/",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "No general migrant-status discrimination statute beyond Ley 25.871 arts 5, 6 and 13; CERD 2023 calls for reviewing discriminatory norms/practices in access to rights. 2025 amendments (Decreto 366/2025) ignored — coding per the 31 December 2023 text.",
+   "question_id": 131
+  }
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 16,
+  "searches": 6,
+  "reads": 10,
+  "out_tokens": 16188,
+  "peak_context": 32339,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 221
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "Art. 19 | Art. 20 | Art. 75 | libertad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "reuni | asociaci | libertad de | prensa | 75.22 | Pacto de San José | derechos humanos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf",
+   "find": "Tratados"
+  },
+  {
+   "url": "https://www.psi.uba.ar/academica/carrerasdegrado/psicologia/sitios_catedras/obligatorias/723_etica2/material/normativas/const_nac_art_75_conveniosypactos.pdf",
+   "find": "inc. 22 | inciso 22 | derechos humanos y libertades fundamentales | declaración americana"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "Art. 6 | Art. 7 | Art. 9 | Art. 10 | Art. 11 | Art. 13 | Art. 14"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 10 | ARTICULO 11 | ARTICULO 13 | ARTICULO 14"
+  },
+  {
+   "url": "https://www.cels.org.ar/web/2023/05/naciones-unidas-preocupacion-por-el-racismo-contra-indigenas-afrodescendientes-y-migrantes-en-argentina/",
+   "find": null
+  },
+  {
+   "url": "https://www.hrw.org/world-report/2024/country-chapters/argentina",
+   "find": "assembly | association | immigrants | migrants' | demonstrations | protocol"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+   "find": "freedom of expression | assembly | association | migrants | foreigners | discrimination"
+  }
+ ],
+ "searches": [
+  "Argentina Constitución ley 25.871 derecho de reunión libertad de culto extranjeros",
+  "Argentina Constitución art 75 inciso 22 \"Convención Americana sobre Derechos Humanos\" texto",
+  "Ley 25.871 modificaciones hasta 2023 Argentina normas que modifican",
+  "Argentina extranjeros libertad de conciencia religión culto aplicación autoridades 2022 2023",
+  "Argentina migrants freedom expression association assembly 2023 Human Rights Watch",
+  "Argentina discriminación migrantes observatorio discriminación xenofobia informe 2023"
+ ]
+}

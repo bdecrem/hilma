@@ -1,0 +1,271 @@
+{
+ "name": "code-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. Ley 26.165 (General Law on Recognition and Protection of Refugees, Ley 26.165 de Reconocimiento y Protección al Refugiado, 2006) does not require an individual facing deportation or admission to be informed of the availability of asylum. The nearest provisions: art. 39 Ley 26.165 obligates any official who becomes aware of a foreigner's intention to access the refugee-recognition procedure to guarantee non-refoulement and immediately notify the Executive Secretariat, but it does not impose a duty to inform the person; art. 9 of Ley 25.871 (Ley de Migraciones 25.871, 2003) entitles migrants to gratuitous information about their rights and obligations and about the admission/permanence procedures in understandable language, but it does not specifically mention the availability of asylum; art. 8 Ley 26.165 gives a refugee the right to present exculpatory evidence and to appeal administratively and judicially, which is a review right, not an advice right. The 1951 Convention and its 1967 Protocol (Ley 15.869 and Ley 17.468) incorporate the non-refoulement principle but neither text requires a pre-expulsion informational warning. No pre-December-31, 2023 provision in Argentina therefore requires that a migrant be advised of the availability of asylum before being expelled or prevented entry.",
+   "confidence": "high",
+   "evidence": "No document read imposes the advice duty; the closest provision (art. 39 Ley 26.165) obliges officials to notify the Secretariat once the wish is expressed and to guarantee non-refoulement, without requiring the individual to be informed. Practice evidence is therefore unavailable; the protection is thin. Notably, the 2019-2023 CAREF report documents expulsions and border rejections, dominated by irregularity-linked cases where asylum advice was unlikely to be given at the border.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas. Entre el cambio de gobierno y el cambio normativo (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Ley 26.165 — Texto actualizado (Ley 26.165)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+     "year": 2006
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "1951 Convention and 1967 Protocol (Ley 15.869 and Ley 17.468) incorporate non-refoulement; CADH (art. 75.22 constitutionalization) supports the due-process and asylum-seeking context.",
+   "notes": "Covers migrants generally — the duty is absent even for asylum seekers as a specific advice rule; individualised asylum seekers receive procedure access (art. 39) but the migrant is not told of it beforehand.",
+   "question_id": 55,
+   "sources": [
+    {
+     "article": "39",
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165)",
+     "quote": "the authority... who knows of the aspiration of an alien to access the refugee-recognition procedure is responsible for guaranteeing the principle of non-refoulement and for immediately notifying such request to the Executive Secretariat",
+     "quote_original": "es responsable de garantizar el respeto al principio de no devolución contenido en el artículo 2º y 7º de la presente ley y de notificar dicha solicitud inmediatamente a la Secretaría Ejecutiva",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "9",
+     "instrument": "Ley de Migraciones (Ley 25.871)",
+     "quote": "Migrants and their families have the right for the State to provide information about: their rights and obligations, the admission, stay and exit requirements, and any other question that allows them to comply with administrative or other formalities.",
+     "quote_original": "Los migrantes y sus familiares tendrán derecho a que el Estado les proporcione información acerca de: a) Sus derechos y obligaciones con arreglo a la legislación vigente...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    }
+   ]
+  },
+  "q57": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right for asylum seekers and refugees in Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006), art. 7 and art. 8, together with art. 2 (non-refoulement) and the 1951 Convention and its 1967 Protocol (incorporated by Ley 15.869 and Ley 17.468). Article 7 provides that no refugee, 'including the asylum-seeker whose recognition procedure is still pending a final decision', may be expelled, returned or extradited to another State where there are founded reasons to believe his life, freedom or security would be threatened, including exposure to torture. Article 8 adds that expulsion can only be ordered exceptionally for serious national-security or public-order reasons, and only through a reasonable and proportionate procedure, and that 'in case of the expulsion being upheld... the measure shall only be made effective towards the territory of a State guaranteeing his right to life, freedom and security in the same terms as established in the preceding article'. That language is an explicit chain-refoulement prohibition: a person cannot be removed to a third country where he or she would be sent on to a country of persecution. The principle is extended to applicants by article 2 (the recognition procedure's principles apply to anyone under the jurisdiction of Argentine authorities) and by art. 3 (the principles apply from the moment the asylum seeker is within Argentine jurisdiction and extend until a solution is reached). Article 65-96 of Ley 25.871 (expulsion procedures) impose no derogation of these refugee protections and the 1951 Convention's non-refoulement under art. 33 applies to any refugee regardless of how he was admitted. The ban is thus explicit on paper for asylum seekers and refugees; it is not spelled out as a general rule for non-refugees, who rely instead on the constitutional dignity and non-refoulement principle and the general due-process guarantees.",
+   "confidence": "high",
+   "evidence": "CAREF's 2019-2021 expulsions report documents expulsions and administrative border rejections tied mainly to irregularity and a handful of penal causes, and reports no expulsions of recognized refugees; CONARE statistics (2018-2022) record consistent grants of provisional or permanent residence to asylum-seekers with no link to expulsion. ACNUR/OHCHR Argentina reports do not report mass chain-refoulement incidents. Coverage of non-refugees is thin.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Estadísticas 2018-2022 — CONARE",
+     "url": "https://www.argentina.gob.ar/sites/default/files/estadisticas_conare-2018-2022-23.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 Convention and 1967 Protocol (Ley 15.869, Ley 17.468) apply non-refoulement including non-rejection at frontier; art. 2 Ley 26.165 extends to asylum-seekers. CADH (art. 75.22) embeds the principle directly in domestic law.",
+   "notes": "The chain-refoulement ban is specific and explicit for refugees and asylum-seekers (arts. 2, 7, 8, 39 Ley 26.165); for non-refugee irregular migrants the explicit textual chain-refoulement rule is not present, and they rely on constitution/due-process principles. Distinguish from border rejection (deportations to the country of risk).",
+   "question_id": 57,
+   "sources": [
+    {
+     "article": "7",
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165)",
+     "quote": "No refugee — including any asylum-seeker whose recognition procedure is still pending a final determination — shall be expelled, returned or extradited to another State where there are reasonable grounds to believe that his right to life, liberty and security is threatened",
+     "quote_original": "ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "article": "8",
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165)",
+     "quote": "the expulsion of a refugee may only be decided exceptionally... and in case of the expulsion being upheld... the measure shall only be made effective towards the territory of a State guaranteeing his right to life, liberty and security in identical terms to those established in the preceding article",
+     "quote_original": "sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición en iguales términos que los establecidos en el artículo anterior",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    }
+   ]
+  },
+  "q59": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right. Ley 25.871 (Política Migratoria Argentina, Ley 25.871, 2003) arts. 61-68 require individualised expulsion decisions on individualised facts: art. 61 obliges the Dirección Nacional de Migraciones to summon the irregular foreigner, weighing his professional circumstances, family ties to Argentine nationals, the length of his stay and other personal/social conditions, before decretar expulsión; art. 62 (individualised grounds: simulation/fraud, moral debt, conviction for a dolosa offence, serious administrative misconduct, etc.) and art. 63 (expulsion implies permanent or long-term re-entry prohibition set individually) and art. 66 ('each case of expulsion shall be examined and decided individually'); art. 67 (expulsion does not by itself impair acquired rights); art. 64 provides for immediate execution only for narrowly-defined categories (expulsions of irregular immigrants already convicted or serving sentence under Ley 24.660 art. 17), which require an unappealable penal-law ground; art. 66 explicitly prohibits collective expulsion. Article 25 of the Ley 25.871 (venue rules: summoning period before expulsion) plus arts. 82 and 84 of the same law provide that administrative or judicial appeals suspend execution and that 30-day judicial appeal is available. Article 70-71 (judicial hold authority) and art. 64 immediate execution (narrowly-defined, narrow grounds) further confirm that a decision to expel is reached by a judge/authority in accordance with legal grounds. Therefore a migrant can only be expelled on individual facts decided through a law-authorised process. The pre-2025 consolidated text is used here: Decreto 366/2025 (May 2025) is not applicable given the 31 December 2023 cutoff.",
+   "confidence": "high",
+   "evidence": "CAREF's 2022 report (data 2019-2021) documents the prevalence of individualized expulsion orders: 2019-2020 expulsions were still ordered individually, and citing this period CAREF reports the appeal culture of around 2,000 of 4,000 orders challenged in 2018. No evidence of mass/collective expulsions was found in CAREF/CONARE reports; expulsions are documented and individually decided but appear increasingly in irregularity-linked categories in the 2019-2021 period.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Decretos y leyes — Ley 25.871",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "year": 2003
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 Convention/1967 Protocol (Ley 15.869, 17.468); CADH (art. 75.22) guaranteeing due process, individualised decisions and non-collective expulsions.",
+   "notes": "Individualised-expulsion rule is unambiguous in the statute; in practice the DNU 70/2017 period (Jan 2017-Mar 2021) shortened procedures and expanded the grounds, which narrowed the individual-review standards in that window. The right is also covered by Ley 26.165 arts. 7-8 for refugees and asylum-seekers (individual decision excepted to national-security).",
+   "question_id": 59,
+   "sources": [
+    {
+     "article": "66",
+     "instrument": "Ley de Migraciones (Ley 25.871)",
+     "quote": "Foreigners and their family members shall not be subject to collective expulsion; each case of expulsion shall be examined and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "article": "61",
+     "instrument": "Ley de Migraciones (Ley 25.871)",
+     "quote": "The Directorate Nacional de Migraciones shall summon the irregular foreigner, weighing his professional circumstances, family ties, length of stay and other conditions, before decretar su expulsión; upon expiry of the summoning period, it shall decree his expulsion with suspensive effect and intervene in the competent court to review the administrative decision.",
+     "quote_original": "la Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión... la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    }
+   ]
+  },
+  "q61": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right. Ley 25.871 (Política Migratoria Argentina, Ley 25.871, 2003) arts. 61, 70-71 and 74-84 provide: administrative remedies — reconsideración (art. 75, 10 days), jerárquico/apelación (arts. 77-78, 15 days) and judicial review available to the aggrieved person (art. 79, with the choice between administrative and judicial routes, but the judicial choice loses the administrative one — art. 80); art. 82 sets that interposition of administrative or judicial appeals suspends execution of the expulsion measure until it becomes final; art. 84 gives a 30-day window to appeal judicially after administrative exhaustion; arts. 70-71 govern judicial hold with notification, 48-hour deadline, 30-day maximum duration, and the possibility to release the foreigner by court. Article 64 allows immediate execution of firmes expulsions only in narrowly-defined cases (expulsions of irregular immigrants already serving a sentence under Ley 24.660 art. 17, or convicted and serving a conditional sentence, or charged but already under a firmed expulsion order), which are exceptional. Ley 26.165 arts. 7-8 further provide that asylum seekers and refugees may present any exculpatory evidence and appeal the expulsion administratively and judicially, and that the decision must be reasonable and proportionate. The pre-Dec 31-2023 consolidated text is used; Decreto 366/2025 (May 2025) amended the appeals procedure after the cutoff and is not applied here.",
+   "confidence": "high",
+   "evidence": "CAREF (2022) reports: DNU 70/2017 reduced appeal windows to 3 days and used ficta notifications (2017-2021), but the DNU was derogated by Decreto 138/2021 (March 2021) and the law-court procedure was restored; CAREF records roughly 2,000 of 4,000 expulsion orders in 2018 challenged judicially. Post-2021 CAREF and CONARE reports show steady expulsions and no systematic refusal of appeal windows. 2019-2021 data: 1.5-2.2K asylum applications per year, most receiving provisional residence pending decisions, with no evidence of notification-only implementation.",
+   "evidence_sources": [
+    {
+     "title": "Expulsiones ordenadas y efectivizadas (2019-2021)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Revisión de expulsiones mediante contencioso administrativo y judicial",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2022
+    }
+   ],
+   "implementation": "Usually",
+   "international": "CADH art. 8 (due process and judicial protection) and art. 22 (freedom of movement) under art. 75.22 constitutional status.",
+   "notes": "Pre-expulsion judicial review with suspensive effect is explicit; arts. 64/70 allow immediate execution in very narrow-defined cases which are exceptions. The 2017-2021 DNU-era short-circuiting is documented by CAREF; post-2021 restoration is assumed.",
+   "question_id": 61,
+   "sources": [
+    {
+     "article": "82",
+     "instrument": "Ley de Migraciones (Ley 25.871)",
+     "quote": "the interposition of administrative or judicial appeals in the cases contemplated by article 74 suspends the execution of the measure until it becomes final.",
+     "quote_original": "La interposición de recursos, administrativos o judiciales, en los casos previstos en el artículo 74, suspenderá la ejecución de la medida dictada hasta tanto la misma quede firme.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "article": "84",
+     "instrument": "Ley de Migraciones (Ley 25.871)",
+     "quote": "Once the administrative route is exhausted through the Recurso de Reconsideración, Jerárquico or Alzada, the judicial route is open. The period for the interposition of the respective appeal is thirty (30) working days from the person's fehaciency notification.",
+     "quote_original": "Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles a contar desde la notificación fehaciente al interesado.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 30,
+  "searches": 8,
+  "reads": 22,
+  "out_tokens": 23704,
+  "peak_context": 68345,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 491
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 61 | Artículo 62 | Artículo 63 | Artículo 64 | Artículo 65 | Artículo 66"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65"
+  },
+  {
+   "url": "https://inecip.org/wp-content/uploads/Ley-25.871-de-Migraciones-arts.-116-121.pdf",
+   "find": "ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "ARTÍCULO 1 | ARTÍCULO 2 | ARTÍCULO 3 | ARTÍCULO 4 | ARTÍCULO 5 | ARTÍCULO 6 | ARTÍCULO 7 | ARTÍCULO 8 | ARTÍCULO 9 | ARTÍCULO 10 | ARTÍCULO 11"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "sumarísimo | sumário | sumarísimo | 69 | EXCLUSIÓN | expulsión"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 66 | ARTICULO 67 | ARTICULO 68 | ARTICULO 69 | ARTICULO 70 | ARTICULO 71"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTÍCULO 76 | ARTÍCULO 77 | ARTÍCULO 78 | ARTICULO 76"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTÍCULO 79 | ARTÍCULO 80 | ARTÍCULO 81 | ARTÍCULO 82 | ARTÍCULO 83"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 2 | ARTICULO 3 | ARTICULO 4 | ARTICULO 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "expulsión | expulsa | devolución"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 34 | ARTICULO 35 | ARTICULO 36"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "asilo | asilado | refugiado"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 26 | ARTICULO 5 | ARTICULO 19 | ARTICULO 27"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-15869-205115/texto",
+   "find": "artículo 33 | artículo 34 | artículo 32"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "expulsión | rechazar | renunciación | suspensión | recurso"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "2019 | 2020 | 2021 | expulsados | orden de expulsión"
+  },
+  {
+   "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/estadisticas_conare-2018-2022-23.pdf",
+   "find": "2022 | 2021 | 2020 | solicitudes | resolución | reconocimiento"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+   "find": "expulsiones efectivizadas | órdenes de expulsión | rechazo"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 artículo 61 texto original \"intimará\" expulsión 2023",
+  "Ley 25.871 \"con efecto suspensivo\" artículo 61 boletín oficial 2003",
+  "decreto 70/2017 Ley 25.871 artículo 61 modificación expulsión sumario",
+  "Ley 26.165 Argentina refugiado \"advertencia\" \"asylum\" antes de la expulsión",
+  "Argentina expulsión migrante \"advertencia\" OR \"informar\" \"asilo\" frontera",
+  "Argentina asilo \"procedimiento\" \"información\" \"asilo\" autoridad \"frontera\" 26.165",
+  "Argentina expulsiones migrantes 2021 2022 Dirección Nacional de Migraciones informe CAREF",
+  "CONARE Argentina 2022 2023 solicitudes de refugio cifras ACNUR"
+ ]
+}

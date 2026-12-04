@@ -1,0 +1,189 @@
+{
+ "name": "code-argentina-health_housing",
+ "output": {
+  "q119": {
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley 25.871 — Política Migratoria Argentina, 17 December 2003, in force 20 January 2004), arts 6 and 8 (original texts, as in force on 31 December 2023), and in its implementing regulation (Decreto 616/2010 — Reglamentación de la Ley de Migraciones Nº 25.871, 616/2010, art 8). Article 6 (original text): “El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.” Article 8 (original text): “No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria.” Decreto 616/2010 art 8: the Ministry of Health must guarantee “a los extranjeros, aún en situación de irregularidad migratoria, el libre acceso a la asistencia sanitaria y social,” identity to be shown through documents issued by the authorities of the country of origin or the consulates in Argentina. Article 6 guarantees equal access for migrants and their families; art 8 expressly covers irregular migrants (cualquiera sea su situación migratoria). Refugee protection (Ley 26.165) and children's rights (Ley 26.061) build on this. Note: concentration on the original 2003 text — a Decreto 366/2025 substituted arts 6-8 with a narrower text applicable in 2025, but that is post-cut-off. Constitución art 75(22) and Ley 23.313 (1986) also incorporate the ICESCR (art 12) and UDHR (art 25) with constitutional status, expressly applicable.",
+   "confidence": "medium",
+   "evidence": "Law is in force and broadly honoured, but documented barriers persist in 2019-2023. Defensoría del Pueblo de la Nación (II_2024003), citing art 6 and art 8, records that “la condición de migrante irregular y la falta de documento nacional de identidad (DNI) ha sido un obstáculo para acceder a estos derechos.” CAREF's 2024 report (Niñas, niños y adolescentes migrantes en Argentina) finds the DNI requirement blocks access across municipal/provincial and private-clinic settings: “En la totalidad de estos casos, el no tener DNI obtura el pleno acceso al derecho a la salud.” Emergency care is granted in practice, but administrative/identity barriers and provincial charging practices (reported post-2023) indicate 'Usually'-plus-gaps rather than flawless application; the evidence covers adults, children, asylum seekers and irregular migrants.",
+   "evidence_sources": [
+    {
+     "title": "La condición migratoria y el DNI como llave de entrada al sistema público de salud (CAREF, 2024)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/02.-Ninas-ninos-y-adolescentes-migrantes-en-Argentina.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Defensoría del Pueblo de la Nación — servicios públicos para migrantes irregulares (INDH)",
+     "url": "https://www.dpn.gob.ar/documentos/II_2024003.pdf",
+     "year": 2024
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "ICESCR art 12(1) and UDHR art 25 (both directly applicable: art 75(22) of the Constitution, Ley 23.313/1986); Convención Americana sobre Derechos Humanos art 26 (Ley 23.054, constitutionalized). Ley 26.165 (2006) and Ley 26.061 (2005) reinforce access for refugees and children.",
+   "notes": "Post-31-Dec-2023: Decreto 366/2025 (29 May 2025) replaced arts 6-8 with a narrower text — do NOT apply it (post-cut-off). Original art 8 text is quoted above. The 2023-era text, not the 2025-amended portal version, is used.",
+   "question_id": 119,
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law)",
+     "article": "art 6, art 8 (original)",
+     "quote": "“El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias…” and “No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria.”",
+     "quote_original": "“El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "instrument": "Decreto 616/2010 — Reglamentación de la Ley de Migraciones Nº 25.871 (Regulation)",
+     "article": "art 8",
+     "quote": "The Ministry of Health must guarantee “a los extranjeros, aún en situación de irregularidad migratoria, el libre acceso a la asistencia sanitaria y social”; identity shown through documents issued by authorities of the country of origin or consulates in Argentina.",
+     "quote_original": "ARTICULO 8º.- El MINISTERIO DE SALUD dictará las normas y dispondrá las medidas necesarias para garantizar a los extranjeros, aún en situación de irregularidad migratoria, el libre acceso a la asistencia sanitaria y social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "instrument": "Constitución Nacional (1994)",
+     "article": "art 75, inc 22",
+     "quote": "Constitutional status to, among others, the ICESCR and the UDHR (directly applicable).",
+     "quote_original": "La Declaración Americana de los Derechos y Deberes del Hombre; la Declaración Universal de Derechos Humanos; la Convención Americana sobre Derechos Humanos; el Pacto Internacional de Derechos Económicos, Sociales y Culturales; el Pacto Internacional de Derechos Civiles y Políticos y su Protocolo Facultativo…; en las condiciones de su vigencia, tienen jerarquía constitucional.",
+     "url": "https://www.argentina.gob.ar/sites/default/files/constitucion.pdf"
+    }
+   ]
+  },
+  "q123": {
+   "answer": "No",
+   "citation": "No specific housing protection for migrants in Argentina. The Migration Law (Ley 25.871, 2003) provides only a broad equal-access charter (art 6, original text) covering all inmigrantes and their families on equal terms with nationals across “servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social,” without naming or guaranteeing access to publicly supported housing. Arts 53 and 55-60 deal with employment/work and the oneroso provision of housing to irregular migrants (a prohibition on landlords, not a right to housing) — art 55 (original): “No podrá proporcionarse alojamiento a titulo oneroso a los extranjeros que se encuentren residiendo irregularmente en el país.” Neither the Migration Law, nor the housing statutes (Ley 24.464/1995 Sistema Federal de la Vivienda; Ley 26.182/2006, which only reserves 5% of FONAVI units for disability-linked households; the Ley 27.551/2020 Programa Nacional de Alquiler Social, which covers violence-linked beneficiaries and older persons), nor any court decision guarantees migrants access to publicly supported housing commensurate with citizens. The Constitution (art 14 bis) states the principle of “el acceso a una vivienda digna,” and art 75(22) constitutionalizes UDHR art 25 and ICESCR art 11.(1), but no statute, decree, or judicial decision applies these to migrants, and no migrant-specific housing right exists. The Defensoría del Pueblo de la Nación (INDH_202112015) reports that “no hay a nivel nacional políticas públicas que garanticen con un trato preferencial el acceso a la vivienda adecuada al colectivo de migrantes…” and that the housing credits administered by the Ministerio de Desarrollo Territorial y Hábitat (and, in some provinces, analogous programs) require the applicant to be Argentine (nato or por opción) or a foreign national with permanent residence — in practice excluding both irregular migrants and temporary/transitory residents. Arts 14 bis and the general equal-access clause cannot be treated as a housing guarantee under the applicable coding standard.",
+   "confidence": "medium",
+   "evidence": "A housing system largely excludes migrants: the Defensoría del Pueblo de la Nación (2021) documents that Ministerio de Desarrollo Territorial y Hábitat housing-credit lines and analogous provincial programs require Argentine citizenship or permanent residence, leaving most migrants (irregular, temporary and precaria) without access to publicly supported housing; the 2022 Defensoría/CONICET report (Migrantes y vivienda) found similarly that irregular-migrant holders lack access to housing credits or formal rent guarantees and face eviction risks in Argentina. No court decision has been found imposing housing rights on the state for migrants. No protection of the housing right in Argentina.",
+   "evidence_sources": [
+    {
+     "title": "Defensoría del Pueblo de la Nación (INDH_202112015) — discrimination and lack of migrant housing policies",
+     "url": "https://www.dpn.gob.ar/documentos/INDH_202112015.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Defensoría del Pueblo de CABA — Dificultades de acceso a la vivienda para la población migrante (CONICET)",
+     "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/9496/1/2022%20INFORME%20MIGRANTES%20Y%20VIVIENDA.pdf",
+     "year": 2022
+    },
+    {
+     "title": "OIM — Acceso al hábitat de personas migrantes residentes en barrios populares del AMBA",
+     "url": "https://www.argentina.gob.ar/sites/default/files/acceso_al_habitat_de_personas_migrantes_residentes_en_barrios_populares_del_amba_02_may_2023.pdf",
+     "year": 2022
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "ICESCR art 11(1) and UDHR art 25(1) (directly applicable: art 75(22) Constitution) recognise the right to adequate housing but give no explicit migrant-specific right; ICRMW art 43 (ratified 2007) also recognises the right to adequate housing for migrant workers and their families, but no statutory implementing rule exists in Argentina.",
+   "notes": "Answer “No”: no provision protects publicly supported housing for migrants commensurate with citizens. Arts 6 and 55-60 cover general equal access (not housing) and landlord duties for irregular migrants. Implementation = Does Not Apply per the MRD rule that a lowest-option protection answer receives no implementation rating, so the evidence block documents the practical gap instead. ICRMW ratified 2007 is mentioned for completeness but Argentina has not given it an explicit national housing rule. Flagged: a reviewer may ask whether \"bienes públicos\" (art 6) covers publicly supported housing — argued against; housing programs are not public goods and no court has extended art 6 to housing.",
+   "question_id": 123,
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law)",
+     "article": "art 6, arts 53, 55-60 (original texts)",
+     "quote": "“El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección…” and art 55: “No podrá proporcionarse alojamiento a titulo oneroso a los extranjeros que se encuentren residiendo irregularmente en el país.”",
+     "quote_original": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "instrument": "Defensoría del Pueblo de la Nación — INDH_202112015",
+     "article": "n/a",
+     "quote": "Migrants excluded from housing credits: “se debe cumplir con el requisito de ser argentino, natural o por opción, o extranjero con residencia permanente en el país.”",
+     "quote_original": "para poder acceder a los créditos que brinda actualmente el Ministerio de Desarrollo Territorial y Hábitat, se debe cumplir con el requisito de ser argentino, natural o por opción, o extranjero con residencia permanente en el país",
+     "url": "https://www.dpn.gob.ar/documentos/INDH_202112015.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 30,
+  "searches": 14,
+  "reads": 16,
+  "out_tokens": 17419,
+  "peak_context": 60688,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 403
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 55 | ARTICULO 56 | ARTICULO 57 | ARTICULO 58 | ARTICULO 59 | ARTICULO 60"
+  },
+  {
+   "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/9496/1/2022%20INFORME%20MIGRANTES%20Y%20VIVIENDA.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/acceso_al_habitat_de_personas_migrantes_residentes_en_barrios_populares_del_amba_02_may_2023.pdf",
+   "find": "garantía | derecho | norma | ley | inmigrantes | migrantes"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/acceso_al_habitat_de_personas_migrantes_residentes_en_barrios_populares_del_amba_02_may_2023.pdf",
+   "find": "Marco normativo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/acceso_al_habitat_de_personas_migrantes_residentes_en_barrios_populares_del_amba_02_may_2023.pdf",
+   "find": "2.2 | barrios populares | Hábitat y Vivienda"
+  },
+  {
+   "url": "https://www.dpn.gob.ar/documentos/INDH_202112015.pdf",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 8"
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/extranjeros-en-hospitales-publicos-que-datos-existen-y-que-provincias-ya-cobran-la-atencion-medica/",
+   "find": null
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/08/02.-Ninas-ninos-y-adolescentes-migrantes-en-Argentina.pdf",
+   "find": "salud | acceso a la salud | gratuidad"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/08/02.-Ninas-ninos-y-adolescentes-migrantes-en-Argentina.pdf",
+   "find": "DNI | cédula | llave"
+  },
+  {
+   "url": "https://www.dpn.gob.ar/documentos/II_2024003.pdf",
+   "find": "salud | servicios públicos | migrantes"
+  },
+  {
+   "url": "https://www.dpn.gob.ar/documentos/INDH_202112015.pdf",
+   "find": "residencia permanente | Hábitat"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 artículo 8 \"emergencia\" texto original 2003",
+  "Ley 25.871 art 8 \"atención sanitaria\" 2023 texto vigente",
+  "\"Ley 25.871\" \"ARTICULO 8\" \"servicios\" \"permanentes\" salud original",
+  "Ley 25.871 vivienda inmigrantes \"vivienda\"",
+  "vivienda inmigrantes Argentina ley programa subsidio",
+  "\"Semillero de Propietarios\" población migrante Argentina",
+  "programa vivienda población migrante Argentina Ministerio de Interior",
+  "Certificado de Vivienda Familiar Argentina migrantes extranjeros Decreto 358/2017",
+  "vivienda \"migrantes\" Argentina defensoría derecho",
+  "\"barrios populares\" migrantes certificados vivienda familiar acceso exclusión",
+  "Argentina salud migrantes irregulares art 8 Ley 25.871 práctica UNHCR",
+  "Argentina atención sanitaria migrantes irregulares informe 2022 2023",
+  "CAREF informe salud migrantes Argentina 2022 acceso hospital",
+  "migrantes vivienda argentina informe defensoría barreras programa hábitat"
+ ]
+}

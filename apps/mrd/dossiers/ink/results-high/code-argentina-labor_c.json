@@ -1,0 +1,199 @@
+{
+ "name": "code-argentina-labor_c",
+ "output": {
+  "q109": {
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (art. 75, inc. 22), which gives constitutional status to the 1966 economic, social and cultural treaties, and in the Migration Law (Ley 25.871 / Política Migratoria Argentina), art. 5 and 6: 'El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.' Workers with valid permits work under the Labor Code (Ley 20.744) without nationality restrictions (Ley 26.165 art. 51 grants asylum seekers a provisional certificate enabling legal work; art. 52 grants recognized refugees a document to 'ejercer plenamente sus derechos civiles, económicos, sociales y culturales, como cualquier otro extranjero residente'). Contributory benefits (obra social, pension contributions, family allowances) are therefore commensurate with citizens: foreigners register with ANSES and are covered under the same rules; no waiting period is imposed for work-related benefits. However, non-contributory benefits are conditioned on residence: the Asignación Universal por Hijo requires that, when the child and the parents are foreigners, they 'deberán acreditar ... DOS (2) años de residencia legal en el país' (Ley 24.714, art. 14 ter), and the Asignación por Embarazo para Protección Social requires 3 years (art. 14 quinquies). Temporary residents may work only during their authorized stay (Ley 25.871 art. 52), so benefits tied to employment terminate when the permit lapses; unskilled-stayers are thus not fully equal for every benefit type on day one.",
+   "confidence": "medium",
+   "evidence": "Contributory coverage works for permitted workers: ANSES registers foreigners under the same rules; CONARE issues the provisional residence certificate (art. 51) allowing work and access to health/education, and the CONARE guide confirms refugee applicants can obtain their CUIT/CUIL from ANSES. Non-contributory benefits (AUH, pregnancy assignment) are explicitly conditioned on 2–3 years of legal residence for foreigners, and temporary workers are limited to their authorized stay, so gaps are real but legal, not episodic.",
+   "evidence_sources": [
+    {
+     "title": "Guía de información para refugiados y solicitantes en Argentina (CONARE)",
+     "url": "https://www.migraciones.gob.ar/pdf/conare/guia_espanol.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Ley simple: Asignación Universal por Hijo (AUH) — Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/seguridad-social/asignacion-universal-por-hijo",
+     "year": 2023
+    },
+    {
+     "title": "Asignaciones familiares: se modifica el requisito de residencia — Microjuris Argentina al Día",
+     "url": "https://aldiaargentina.microjuris.com/2024/06/03/legislacion-asignaciones-familiares-se-modifica-el-requisito-de-residencia-para-acceder-a-los-beneficios/",
+     "year": 2024
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICESCR (ratified 1986, Ley 23.313) and the ICRMW (ratified 2007) are directly applicable under Constitution art. 75.22; ICESCR arts. 2.2 and 9 guarantee equal access to social security for all people in Argentina, including migrant workers.",
+   "notes": "The quoted arts. 5-6 of Ley 25.871 are the pre-31-Dec-2023 text (Decreto 366/2025, published 2025, re-wrote art. 6; not applied here). The migration law does not explicitly list 'unemployment benefits' — that is administered by ANSES under Ley 24.013 and the Asignaciones-Familiares regime (Ley 24.714, amended 2023).",
+   "question_id": 109,
+   "sources": [
+    {
+     "article": "Art. 5-6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina. Derechos y obligaciones de los extranjeros (2003)",
+     "quote": "The State, in all its jurisdictions, will ensure equal access for immigrants and their families to the same conditions of protection, guarantees and rights enjoyed by nationals, in particular as regards social services, public goods, health, education, justice, work, employment and social security.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "Art. 52",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "Recognized refugees shall have the right to obtain an identity document enabling them to exercise fully their civil, economic, social and cultural rights, like any other foreign resident in our country.",
+     "quote_original": "Los refugiados reconocidos por la Comisión tendrán derecho a la obtención de un documento de identidad que les permita ejercer plenamente sus derechos civiles, económicos, sociales y culturales, como cualquier otro extranjero residente en nuestro país.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/texact.htm"
+    },
+    {
+     "article": "art. 14 ter (AUH)",
+     "instrument": "Ley 24.714 — Asignaciones Familiares",
+     "quote": "For access to the AUH, when the child and parents are foreigners, they must prove 'DOS (2) años de residencia legal en el país'.",
+     "quote_original": "Si son extranjeros o naturalizados deben tener 2 años de residencia en el país.",
+     "url": "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/seguridad-social/asignacion-universal-por-hijo"
+    },
+    {
+     "article": "Art. 51",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "The receiving authority will grant the applicant and his accompanying family a provisional document allowing them to remain legal and perform remunerated work and access to basic social, health and education services.",
+     "quote_original": "La autoridad receptora otorgará al solicitante y al grupo familiar que lo acompañe un documento provisorio que le permita permanecer legalmente en el territorio nacional y desempeñar tareas remuneradas y acceder a los servicios y beneficios básicos sociales, de salud y educación.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/texact.htm"
+    }
+   ]
+  },
+  "q111": {
+   "answer": "Yes, immediate equal access to all types of unemployment benefits",
+   "citation": "National law in Argentina provides this right under the Employment Law (Ley 24.013 / Ley de Empleo, 1991), art. 152, which provides for a transitional unemployment benefit ('Institúyese una prestación por desempleo con carácter transitorio...'), administered through ANSES and under the Labor Code (Ley 20.744) without nationality restrictions. Workers with valid work permits are covered under the same rules as citizens: ANSES requires '6 meses de trabajo con aportes en los últimos 3 años' (permanent workers) and last-year/90-day criteria for occasional and seasonal workers, and accepts foreigners' identity documents (e.g. the Licencia Nacional de Conducir) in place of the DNI. The Migration Law (Ley 25.871) arts. 51-52 make sure that work permits for permanent residents and temporary residents (during their authorized stay) allow the same labor protection as citizens. Refugees and asylum seekers are explicitly covered: Ley 26.165 art. 51 grants a provisional certificate allowing work and basic social/health services, and Resolución 723/2012 (M.T.S.) extends the Seguro de Capacitación y Empleo (Decreto 336/2006) to refugee workers over 18. There is no residence-period or visa-type threshold that distinguishes foreigners from citizens in the benefit eligibility structure — the condition is contribution history, which is the same for both.",
+   "confidence": "medium",
+   "evidence": "ANSES's public guidance applies identical contribution-history criteria to foreign workers and explicitly accepts the Licencia Nacional de Conducir (LNC) in place of a DNI; Resolución 723/2012 expressly extends the refugee-worker Seguro de Capacitación y Empleo; the CONARE guide confirms asylum seekers can obtain CUIT/CUIL and work. Gaps: benefit terminates with irregularity/lapsed permit; refugee cohort benefits are by extension of a refugee-specific mechanism, not a general migrant-worker statute.",
+   "evidence_sources": [
+    {
+     "title": "ANSES — Prestación por desempleo (trabajadores en relación de dependencia)",
+     "url": "https://www.anses.gob.ar/trabajo/desempleo/desempleo-para-trabajadores-en-relacion-de-dependencia",
+     "year": 2023
+    },
+    {
+     "title": "Resolución 723/2012 — Seguro de Capacitación y Empleo (refugees)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-201085/texto",
+     "year": 2012
+    },
+    {
+     "title": "Guía de información para refugiados y solicitantes en Argentina (CONARE)",
+     "url": "https://www.migraciones.gob.ar/pdf/conare/guia_espanol.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "The ICESCR (1986, directly applicable) and ICRMW (ratified 2007, directly applicable) frame migrant-worker protections; neither sets explicit unemployment-benefit provisions — the protection comes from national law.",
+   "notes": "No dedicated migrant-workers statute exists. Decreto 336/2006 (Seguro de Capacitación y Empleo) exists for workers in general; Resolución 723/2012 extends it to recognized refugee workers over 18. Unemployment benefit is 'prestación por desempleo' (Ley 24.013 art. 152, implemented via ANSES).",
+   "question_id": 111,
+   "sources": [
+    {
+     "article": "Art. 152",
+     "instrument": "Ley 24.013 — Ley de Empleo (1991)",
+     "quote": "A transitional unemployment benefit is established until the benefit provided in title IV takes effect.",
+     "quote_original": "ARTICULO 152. — Institúyese una prestación por desempleo con carácter transitorio hasta tanto comience a efectivizarse el beneficio establecido en el título IV de esta ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/texto"
+    },
+    {
+     "article": "Art. 51",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "quote": "The receiving authority will grant the applicant and his accompanying family a provisional document allowing them to remain legal and perform remunerated work and access to basic social, health and education services.",
+     "quote_original": "La autoridad receptora otorgará al solicitante y al grupo familiar que lo acompañe un documento provisorio que le permita permanecer legalmente en el territorio nacional y desempeñar tareas remuneradas y acceder a los servicios y beneficios básicos sociales, de salud y educación.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/texact.htm"
+    },
+    {
+     "article": "Art. 51-52",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "quote": "Permanent residents may develop any remunerated work 'gozando de la protección de las leyes que rigen la materia'; temporary residents may work only during their authorized stay.",
+     "quote_original": "Los extranjeros admitidos o autorizados como «residentes permanentes» podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 27,
+  "searches": 13,
+  "reads": 14,
+  "out_tokens": 15729,
+  "peak_context": 49369,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "high",
+  "seconds": 329
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 51 | ARTICULO 52 | ARTICULO 53 | ARTICULO 54 | ARTICULO 55 | ARTICULO 56 | ARTICULO 57 | ARTICULO 58 | ARTICULO 59 | ARTICULO 60"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-137724/actualizacion",
+   "find": "ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 34 | ARTICULO 35 | ARTICULO 36 | ARTICULO 37 | ARTICULO 38 | ARTICULO 39 | ARTICULO 40"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=122609",
+   "find": "ARTICULO 29 | ARTICULO 30 | ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 34 | ARTICULO 35 | ARTICULO 36 | ARTICULO 37 | ARTICULO 38 | ARTICULO 39 | ARTICULO 40"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/texact.htm",
+   "find": "ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 34 | ARTICULO 35 | ARTICULO 36 | ARTICULO 37 | ARTICULO 38 | ARTICULO 39 | ARTICULO 40"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/texact.htm",
+   "find": "ARTICULO 41 | ARTICULO 42 | ARTICULO 43 | ARTICULO 44 | ARTICULO 45 | ARTICULO 46 | ARTICULO 47 | ARTICULO 48 | ARTICULO 49 | ARTICULO 50 | ARTICULO 51 | ARTICULO 52"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 16 | ARTICULO 17"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/texto",
+   "find": "ARTICULO 1 | ARTICULO 2 | ARTICULO 3 | ARTICULO 4 | ARTICULO 5 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 10 | ARTICULO 11 | beneficiaries | extranjeros"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/texact.htm",
+   "find": "ARTICULO 152 | ARTICULO 153 | ARTICULO 154 | ARTICULO 155 | ARTICULO 156 | ARTICULO 157 | ARTICULO 158 | ARTICULO 159 | ARTICULO 160 | ARTICULO 161 | ARTICULO 162"
+  },
+  {
+   "url": "https://www.anses.gob.ar/trabajo/desempleo/desempleo-para-trabajadores-en-relacion-de-dependencia",
+   "find": "extranjero | extranjeros | refugiado | requisitos | elegibilidad"
+  },
+  {
+   "url": "https://aldiaargentina.microjuris.com/2024/06/03/legislacion-asignaciones-familiares-se-modifica-el-requisito-de-residencia-para-acceder-a-los-beneficios/",
+   "find": "residencia | 2 años | Decreto | Resolución | 2023 | 2024"
+  },
+  {
+   "url": "https://www.acnur.org/sites/default/files/2023-09/ARG%20Fact%20sheet%20Apr%202023%20-%20fund%20Aug.pdf",
+   "find": "work permit | employment | unemployment | social | health | labour"
+  },
+  {
+   "url": "https://www.migraciones.gob.ar/pdf/conare/guia_espanol.pdf",
+   "find": "CUIT/CUIL | trabajo | seguro | desempleo | salud | derecho"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/seguridad-social/asignacion-universal-por-hijo",
+   "find": "extranjero | residencia | 2 años | requisitos"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina extranjeros derecho al trabajo art 51 52",
+  "Argentina seguro de desempleo Ley 24.013 refugiados extranjeros",
+  "Ley 24.013 protección trabajadores desempleados extranjeros residentes",
+  "Argentina extranjeros seguro de desempleo ANSES residentes permanentes",
+  "Ley 26.165 art 31 Derechos del refugiado bienes servicios INFOLEG",
+  "Ley 20.744 art 165 obra social extranjeros seguridad social aportes",
+  "Ley 24.013 \"prestación transitoria por desempleo\" beneficiarios extranjeros",
+  "Decreto 336/2006 seguro de desempleo refugiados ANSES trabajadores refugiados mayores 18",
+  "Argentina Asignación Universal por Hijo extranjeros residentes temporal DNI",
+  "Argentina asignaciones familiares extranjeros residencia requisitos",
+  "UNHCR Argentina refugees 2021 2022 2023 social protection work permit CONARE",
+  "CONARE Argentina refugees work permit employment 2022 2023 Resolución otorgamiento",
+  "Argentina Constitución 1994 artículo 75.22 tratados con jerarquía constitucional"
+ ]
+}
