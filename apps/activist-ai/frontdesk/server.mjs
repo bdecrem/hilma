@@ -37,6 +37,7 @@ import { NAMES_CLAUDE, claudeConfig, makeClaude } from './claude.mjs'
 import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
 import { hostedConfig, makeHosted } from './hosted.mjs'
+import { makeSecond, secondConfig } from './second.mjs'
 import { jobsConfig, makeJobs } from './jobs.mjs'
 import { makeEvents, makeNow } from './now.mjs'
 import { compareConfig, makeCompare } from './compare.mjs'
@@ -128,6 +129,8 @@ export function config(env = process.env) {
     searchProviderFixed: env.OLA_FD_SEARCH_PROVIDER !== undefined,
     // Fallback to a hosted open model (hosted.mjs): the gateway's hosted grants file, the ceiling.
     hosted: hostedConfig(env),
+    // The second model on this machine (second.mjs): its name as people read it.
+    second: secondConfig(env),
     // Batch jobs (jobs.mjs): the gateway's job grants file, how often jobs are looked after.
     jobs: jobsConfig(env),
     compare: compareConfig(env),
@@ -408,6 +411,7 @@ export function makeFrontDesk(cfg = config()) {
   const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
+  const second = makeSecond({ db, sc: cfg.second, cc: cfg.claude, runner: hosted.runner, log })
   // OLA-603: projects the database shows in an extra place, checked against the machine once at start.
   try {
     const n = workspaces.reconcileRemote()
@@ -585,10 +589,11 @@ export function makeFrontDesk(cfg = config()) {
       // An open tab's event stream does not wake a workspace stopped for idleness; opening the
       // project (or any other request) does.
       if (p === '/oc/api/event' && workspaces.isAsleep(ws.slug)) return json(res, 503, { error: 'asleep', message: 'Your workspace is resting. Open the project to wake it.' }, { 'retry-after': '30' })
-      // While the hosted open model works on a request in a conversation, that conversation runs on
-      // it: a prompt the page sends there meanwhile would too, so it waits (hosted.mjs).
+      // While the hosted open model or the second model works on a request in a conversation, that
+      // conversation runs on it: a prompt the page sends there meanwhile would too, so it waits (hosted.mjs).
       const prompt = req.method === 'POST' ? /^\/oc\/api\/session\/([A-Za-z0-9_-]{1,80})\/prompt$/.exec(p) : null
-      if (prompt && hosted.busy(ws.slug, prompt[1])) return json(res, 409, { error: 'hosted_busy', message: 'The hosted open model is still working on a request in this conversation. Wait for it to finish, or stop it.' })
+      const busyWords = prompt ? hosted.busy(ws.slug, prompt[1]) : null
+      if (busyWords) return json(res, 409, { error: 'hosted_busy', message: busyWords })
       await workspaces.ensureRunning(ws.slug)
       // An answer to a permission request: a web search or download in it becomes a grant for the
       // gateway first (web.mjs), and "Always in this project" is kept for the project.
@@ -698,8 +703,17 @@ export function makeFrontDesk(cfg = config()) {
     if (p === '/api/claude' && req.method === 'GET') return json(res, 200, await claude.info(ws))
     // Both fallbacks at once (hosted.mjs, claude.mjs), and "When a request looks like a stretch".
     if (p === '/api/fallback' && req.method === 'GET') {
-      const [c, h] = await Promise.all([claude.info(ws), hosted.info(ws)])
-      return json(res, 200, { claude: c, hosted: h, ...hosted.stretchOf(ws), canChange: ws.role === 'owner' })
+      const [c, h, s2] = await Promise.all([claude.info(ws), hosted.info(ws), second.info()])
+      return json(res, 200, { claude: c, hosted: h, second: s2, ...hosted.stretchOf(ws), canChange: ws.role === 'owner' })
+    }
+    // The second model on this machine (second.mjs): any member who may send a request.
+    if (p === '/api/second/run' && req.method === 'POST') {
+      const body = await readJson(req, 64 * 1024)
+      if (!body) return json(res, 400, { error: 'bad_json' })
+      if (!canRun) return json(res, 403, readOnly)
+      const r = await second.start(ws, sess.personId, body)
+      refused(ws, 'second model run', r)
+      return json(res, r.status, r.body)
     }
     if ((p === '/api/fallback/settings' || p === '/api/hosted/settings' || p === '/api/hosted/run') && req.method === 'POST') {
       const body = await readJson(req, 64 * 1024)

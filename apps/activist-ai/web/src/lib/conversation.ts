@@ -47,13 +47,13 @@ export function stripEngines(text: string): string {
   return end < 0 ? text : text.slice(end + '</ola-engines>'.length).replace(/^\s+/, '')
 }
 
-const ENGINE_WORDS = { claude: 'Claude', hosted: 'The hosted model' } as const
+const ENGINE_WORDS = { claude: 'Claude', hosted: 'The hosted model', second: 'The second model' } as const
 /**
  * A step's verb with the engine that took it, for a step that wrote or changed a file in a turn
  * another engine ran: "Claude wrote", "The hosted model changed". Ola's own steps keep their verb.
  */
 export function stepVerb(step: Pick<Step, 'icon' | 'verb'>, engine?: Turn['engine']): string {
-  if ((step.icon !== 'write' && step.icon !== 'change') || (engine !== 'claude' && engine !== 'hosted')) return step.verb
+  if ((step.icon !== 'write' && step.icon !== 'change') || (engine !== 'claude' && engine !== 'hosted' && engine !== 'second')) return step.verb
   return `${ENGINE_WORDS[engine]} ${step.verb.charAt(0).toLowerCase()}${step.verb.slice(1)}`
 }
 
@@ -79,7 +79,7 @@ export function mergeResync(local: Turn[], fromServer: Turn[], now = Date.now(),
   const went = (t: Turn) => (t.sent ?? t.at)
   const known = (t: Turn) => fromServer.some((s) => s.request.trim() === t.request.trim() && Math.abs(s.at - went(t)) < 5 * 60_000)
   const lastServer = fromServer.length ? fromServer[fromServer.length - 1].at : 0
-  const lost = local.filter((t) => t.engine !== 'claude' && t.engine !== 'hosted' && t.request.trim() && went(t) >= lastServer && !known(t))
+  const lost = local.filter((t) => t.engine !== 'claude' && t.engine !== 'hosted' && t.engine !== 'second' && t.request.trim() && went(t) >= lastServer && !known(t))
   // A request sent a moment ago, or still waiting for a place (OLA-489: a notice and no `sent` yet),
   // may not have reached the computer yet: kept as it is, not failed.
   const waiting = (t: Turn) => t.status === 'sending' && t.sent === undefined && !!t.notice
@@ -265,8 +265,10 @@ export function applyEvent(state: ConversationState, ev: LooseEvent): boolean {
     }
     case 'session.step.started':
       if (turn.notice) turn.notice = null
-      // Each step names its model: a step by the hosted open model marks the reply as outside this machine.
+      // Each step names its model: a step by the hosted open model marks the reply as outside this machine,
+      // one by the second model on this machine marks it as that model's.
       if (d.model?.id === 'hosted') turn.engine = 'hosted'
+      if (d.model?.id === 'second') turn.engine = 'second'
       return true
     case 'session.step.failed':
       turn.error = runProblem(d.error)
@@ -341,6 +343,7 @@ export function turnsFromMessages(messages: any[], directory: string | null): Tu
     if (!turn) continue
     if (m.type === 'assistant') {
       if (m.model?.id === 'hosted') turn.engine = 'hosted'
+      if (m.model?.id === 'second') turn.engine = 'second'
       let text = ''
       for (const part of m.content ?? []) {
         if (part.type === 'text') text += part.text ?? ''
@@ -403,7 +406,8 @@ export function switchOf(turns: Turn[], to: 'hosted' | 'claude'): { switchedFrom
   const RANK = { ola: 0, hosted: 1, claude: 2 } as const
   const last = turns[turns.length - 1]
   if (!last) return null
-  const from = last.engine ?? 'ola'
+  // The second model on this machine is a local rung, like Ola's own.
+  const from = last.engine === 'second' ? 'ola' : (last.engine ?? 'ola')
   if (from === 'claude' || RANK[to] <= RANK[from]) return null
   const id = /^[A-Za-z0-9_-]{1,80}$/.test(last.id) && !/^(local|claude)-/.test(last.id) ? last.id : undefined
   return { switchedFrom: from, ...(id ? { fromMessage: id } : {}) }
@@ -518,7 +522,7 @@ export function turnFromClaudeRun(r: { run: string; at: number; request: string;
 export function contextOf(turns: Turn[], max = 24_000): string {
   const parts = turns
     .filter((t) => t.status !== 'sending' && t.status !== 'working')
-    .map((t) => `The person asked: ${t.request}\n${t.engine === 'claude' ? 'Claude' : t.engine === 'hosted' ? 'The hosted open model' : 'Ola'} answered: ${shown(t.answer) || (t.error ? `(it stopped: ${t.error.text})` : '(no answer)')}`)
+    .map((t) => `The person asked: ${t.request}\n${t.engine === 'claude' ? 'Claude' : t.engine === 'hosted' ? 'The hosted open model' : t.engine === 'second' ? 'A second open model on Ola’s computer' : 'Ola'} answered: ${shown(t.answer) || (t.error ? `(it stopped: ${t.error.text})` : '(no answer)')}`)
   let out = ''
   for (let i = parts.length - 1; i >= 0; i--) {
     if (out.length + parts[i].length + 2 > max) break

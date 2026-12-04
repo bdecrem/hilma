@@ -2649,6 +2649,35 @@ node ops/ola.mjs install                      # restarts the gateway and the fro
 node frontdesk/admin.mjs hosted <workspace>   # its state: off, provider, ceiling, this month, the stretch setting
 ```
 
+## The second model on this machine (2026-12-04)
+
+Bart, Dec 4: "use the ask instead button for this - make sure it just has all 3 options in a pulldown
+style ui - for all users". "This" is Qwen4-35B-A3B, a second model that runs on the Studio itself (9 of
+10 build requests against Inkling 2 Mini's 7 on Dec 3), and his sentence is his yes to put this Chinese
+lab's model in front of Ola's users in this one place.
+
+**The gateway:** the model name `second` (`gateway/specialists.mjs`), a chat model like `general` with
+its own server: `GATEWAY_MODELS ...,second=<upstream id>`, `GATEWAY_UPSTREAMS ...,second=<base URL>`,
+`UPSTREAM_API_KEY_SECOND`. Local: no grant, no money, every project caller. Without those settings it is
+not served and `/v1/models` does not list it. A project in one of the extra places (OLA-603) keeps it
+as itself. The usage token's `/v1/usage` says `second: true|false`.
+
+**The app server** (`frontdesk/second.mjs`): `POST /api/second/run { request, conversation }` for any
+member who may send a request. The hosted run's machinery (`hosted.mjs makeSwitchedRuns`, one such run
+at a time per project): the session switched to `ola/second`, the prompt, the watch, back to
+`ola/general`; the page's own prompts there wait meanwhile. Who made a file: engine `hosted`, model
+`second:<name>` (`ola-made-by` says "Qwen4, a second open model on Ola's computer"). Audited
+`second_used` with this week's tokens for `second` during the run (migration 22). `GET /api/fallback`
+gains `second: { available, name }`; the name is `OLA_FD_SECOND_NAME` (default `Qwen4`).
+
+**The workspace:** `opencode.jsonc` names `ola/second` (image 2.4.2-32).
+
+**The web app:** under every finished Ola reply, "Ask another model" opens a menu of three, always in
+this order: Qwen4 on Ola's computer, the hosted model (by its name), Claude. One that cannot be used
+is disabled with why ("off for this project", "not set up on this machine"). A reply made by the
+second model is marked with its name, "on Ola's computer", a solid rule. The stretch card and "Hand it
+over without asking" stay hosted and Claude only. Studio setup: `ops/studio/README.md`, "The second model".
+
 ## Web search and downloads (2026-11-17)
 
 Both first customers used web search, so it is a feature for every project, asked for once: the

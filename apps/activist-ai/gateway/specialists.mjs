@@ -1,6 +1,7 @@
 // The specialist names: models with one job each, reached by a fixed name like the everyday ones.
 //
 //   chat-shaped (POST /v1/chat/completions):  see (pictures in), ocr (text out of a picture), read, planner (OLA-582),
+//     second (a second everyday model on this machine, picked by a person for one request),
 //     (fast reading at volume, fixed-shape answers), translate, route (a label from a fixed list)
 //   POST /v1/embeddings                  embed       passages to numbers
 //   POST /v1/rerank                      rerank      reorder the best hits for a question
@@ -40,6 +41,10 @@ export const NAMES = {
   planner: { kind: 'chat', lane: 'batch', body: 1 * MIB, images: 0, pool: 1, perMinute: 0 },
   // The design model (design.mjs, OLA-168): pages and app screens, after the designer skill is loaded.
   design: { kind: 'chat', lane: 'interactive', body: 4 * MIB, images: 0, pool: 0, perMinute: 0 },
+  // A second chat model on this machine (Qwen4-35B-A3B on the Studio, its own llama-server): only for a
+  // request a person picks it for under a reply ("Ask another model", the app server's /api/second/run).
+  // Local, so no grant and no money: every project caller may use it, like `general`.
+  second: { kind: 'chat', lane: 'interactive', body: 4 * MIB, images: 0, pool: 0, perMinute: 0 },
 }
 export const MODEL_NAMES = Object.keys(NAMES)
 export const ROUTE_NAME = { '/v1/embeddings': 'embed', '/v1/rerank': 'rerank', '/v1/audio/transcriptions': 'transcribe', '/v1/images/generations': 'draw' }
@@ -59,6 +64,7 @@ export const NOT_SET = {
   transcribe: 'No model that turns recordings into text is set up on this machine yet.',
   design: 'No design model is set up on this machine.',
   planner: 'No planner model is set up on this machine.',
+  second: 'No second model is set up on this machine.',
   draw: 'No model that makes pictures is set up on this machine yet, so Ola cannot draw this. It can make diagrams and charts with code instead.',
 }
 

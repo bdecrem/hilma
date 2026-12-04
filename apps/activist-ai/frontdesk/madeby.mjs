@@ -137,7 +137,7 @@ export function engineNote(turns, engine) {
     }
   const others = turns.slice(from).filter((t) => t.engine !== engine && ENGINE_NAME[t.engine])
   if (!others.length) return ''
-  const lines = others.map((t) => `${t.engine === 'ola' && isDesignModel(t.model) ? `${designName(t.model)}, an outside open model that Ola uses for design work` : ENGINE_NAME[t.engine]}${t.request ? `, asked "${quote(t.request)}"` : ''}, ${filesWords(t.files)}${t.interrupted ? ' (it did not finish)' : ''}.`)
+  const lines = others.map((t) => `${t.engine === 'ola' && isDesignModel(t.model) ? `${designName(t.model)}, an outside open model that Ola uses for design work` : t.engine === 'hosted' && secondName(t.model) ? secondWords(t.model) : ENGINE_NAME[t.engine]}${t.request ? `, asked "${quote(t.request)}"` : ''}, ${filesWords(t.files)}${t.interrupted ? ' (it did not finish)' : ''}.`)
   return `${NOTE_OPEN}Before this request, other engines worked in this conversation (not you): ${lines.join(' ')} Never say you did their work; ola-made-by <file> shows who made a file.${NOTE_CLOSE}\n\n`
 }
 
@@ -150,11 +150,17 @@ export function engineNote(turns, engine) {
 // request, in the words Ola must use. Ola answers from that; nothing it remembers or guesses.
 export const ASKS_WHO = /\b(?:who|which (?:model|engine|agent|ai|one))\b[^?.!\n]{0,60}?\b(?:made|make|makes|built|build|created|create|wrote|write|written|designed|design|changed|change|edited|edit|did|drew|draw|updated|update|redid|redesigned)\b|\bdid (?:you|ola|claude|the [\w-]+ model|inkling[\w-]*) (?:make|build|create|write|design|change|edit|do|draw|update)\b|\b(?:made|built|created|designed|changed|edited|updated) (?:it|that|this|the [\w.-]+) last\b/i
 const PICKED = { 'deepseek-v4-pro': 'DeepSeek V4 Pro, an outside open model (not Ola’s own model)' }
+// The second model on this machine (second.mjs): its run is recorded as engine `hosted` (the record's
+// engines are fixed in every project's database) with the model `second:<its name>`.
+export const secondModel = (name) => `second:${String(name ?? '').trim() || 'the second model'}`
+const secondName = (m) => (typeof m === 'string' && m.startsWith('second:') ? m.slice('second:'.length) : null)
+const secondWords = (m) => `${secondName(m)}, a second open model on Ola’s computer (not Ola’s own model)`
 /** Who made one change, in the words Ola repeats (workspace/ola-db who_words, the same sentences). */
 export function whoWords(engine, model) {
   if (engine === 'ola' && isDesignModel(model)) return `${designName(model)}, an outside open model that Ola uses for design work (not Ola’s own model)`
   if (engine === 'ola' && model === 'unknown') return 'Ola, but which model made this change is not known (two conversations were working at the same time)'
   if (engine === 'hosted' && PICKED[model]) return PICKED[model]
+  if (engine === 'hosted' && secondName(model)) return secondWords(model)
   const name = { ola: 'Ola’s own open model', hosted: 'the hosted open model', claude: 'Claude' }[engine] ?? String(engine)
   return name + (model && engine !== 'ola' ? ` (model ${model})` : '')
 }
@@ -249,7 +255,7 @@ export function makeMadeBy({ exec, executing, served = null, log = () => {}, swe
         log(`${slug}: a ${engine} turn could not be noted (made-by begin exited ${r.code})`)
         return null
       }
-      const entry = { engine, request: String(request).slice(0, 2000), files: null, interrupted: false }
+      const entry = { engine, model, request: String(request).slice(0, 2000), files: null, interrupted: false }
       remember(slug, session, entry)
       if (!open.has(slug)) open.set(slug, new Map())
       open.get(slug).set(turn, { session, engine, at: Date.now(), seen: false, silent: 0, entry })

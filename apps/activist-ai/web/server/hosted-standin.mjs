@@ -10,6 +10,9 @@
 //   POST /api/fallback/settings   { stretch, stretchTo }, owner only
 //   POST /api/hosted/settings     { enabled, consent }, owner only
 //   POST /api/hosted/run          { request, conversation, once }
+//   POST /api/second/run          { request, conversation }: the second model on this machine (frontdesk/second.mjs),
+//                                 the same switch and watch on ola/second, no switch or grant (dev's gateway serves
+//                                 `second` from the everyday model's server)
 //   POST /__dev/role?to=member    (OLA_DEV_CONTROLS=1) the signed-in person becomes a member, or the owner again
 //   GET  /__dev/hosted            (OLA_DEV_CONTROLS=1) the grants file and the setting, for the checks
 import fs from 'node:fs'
@@ -48,11 +51,12 @@ export function makeHostedStandin({ oc, grantsFile, provider, usage, claudeInfo,
   }
   const granted = async () => Boolean((await usage())?.data?.find((d) => d.caller === 'ws-dev')?.hosted_month?.granted)
 
-  async function run(body) {
-    const once = !st.enabled && body.once === true
-    if (!st.enabled && !once) return { status: 403, body: { error: 'hosted_off', message: 'The hosted open model is off for this project. Its owner can turn it on in Settings.' } }
+  async function run(body, model = 'hosted') {
+    const local = model === 'second'
+    const once = !local && !st.enabled && body.once === true
+    if (!local && !st.enabled && !once) return { status: 403, body: { error: 'hosted_off', message: 'The hosted open model is off for this project. Its owner can turn it on in Settings.' } }
     if (once && role() !== 'owner') return { status: 403, body: { error: 'owner_only', message: 'Only the project’s owner can hand a request to the hosted open model while it is off.' } }
-    if (!provider) return { status: 503, body: { error: 'not_set_up' } }
+    if (!local && !provider) return { status: 503, body: { error: 'not_set_up' } }
     // As the front desk: a run whose session no longer executes is finished now, not a reason to refuse.
     if (st.running) {
       const a = await oc('GET', '/api/session/active')
@@ -63,7 +67,7 @@ export function makeHostedStandin({ oc, grantsFile, provider, usage, claudeInfo,
     st.running = session
     if (once) st.once = Date.now() + 10 * 60_000
     write()
-    for (let i = 0; i < 12 && !(await granted()); i++) await sleep(500)
+    for (let i = 0; !local && i < 12 && !(await granted()); i++) await sleep(500)
     // Once per run (the watcher, or the next run finding this one over): back to Ola's own model.
     let done = false
     const back = async () => {
@@ -76,7 +80,7 @@ export function makeHostedStandin({ oc, grantsFile, provider, usage, claudeInfo,
       write()
     }
     st.finish = back
-    const sw = await oc('POST', `/api/session/${session}/model`, { model: { id: 'hosted', providerID: 'ola' } })
+    const sw = await oc('POST', `/api/session/${session}/model`, { model: { id: model, providerID: 'ola' } })
     const p = sw.status < 300 ? await oc('POST', `/api/session/${session}/prompt`, { text: body.request }) : sw
     if (p.status >= 300) {
       await back()
@@ -103,17 +107,21 @@ export function makeHostedStandin({ oc, grantsFile, provider, usage, claudeInfo,
       }
       await back()
     })()
-    return { status: 200, body: { ok: true, run: `h${Date.now().toString(36)}`, provider } }
+    return { status: 200, body: local ? { ok: true, run: `h${Date.now().toString(36)}`, model: 'second', name: 'Qwen4' } : { ok: true, run: `h${Date.now().toString(36)}`, provider } }
   }
 
   const handle = async function handle(req, res, p, url) {
     if (p === '/api/fallback' && req.method === 'GET') {
-      return json(res, 200, { claude: { ...claudeInfo(), canChange: role() === 'owner' }, hosted: await info(), stretch: st.stretch, stretchTo: st.stretchTo, canChange: role() === 'owner' }), true
+      return json(res, 200, { claude: { ...claudeInfo(), canChange: role() === 'owner' }, hosted: await info(), second: { available: true, name: 'Qwen4' }, stretch: st.stretch, stretchTo: st.stretchTo, canChange: role() === 'owner' }), true
     }
     if (p === '/__dev/hosted' && req.method === 'GET' && process.env.OLA_DEV_CONTROLS === '1') return json(res, 200, { grants: JSON.parse(fs.readFileSync(grantsFile, 'utf8')), enabled: st.enabled, runs: st.runs, running: st.running }), true
-    if (!['/api/fallback/settings', '/api/hosted/settings', '/api/hosted/run'].includes(p) || req.method !== 'POST') return false
+    if (!['/api/fallback/settings', '/api/hosted/settings', '/api/hosted/run', '/api/second/run'].includes(p) || req.method !== 'POST') return false
     const body = await read(req)
     if (!body) return json(res, 400, { error: 'bad_json' }), true
+    if (p === '/api/second/run') {
+      const r = await run(body, 'second')
+      return json(res, r.status, r.body), true
+    }
     if (p === '/api/hosted/run') {
       const r = await run(body)
       return json(res, r.status, r.body), true

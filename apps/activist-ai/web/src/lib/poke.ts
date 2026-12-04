@@ -40,7 +40,7 @@ const GRID_HINT = 'Ola uses the grid the way a person does on a phone, in Safari
 export const hasGridStep = (dead: Dead[]) => dead.some((d) => d.what === 'grid')
 
 /** Whether a finished turn gets its page pressed: Ola's own model's, ended well, not one Ola sent itself. */
-export const pokeable = (turn: Turn) => turn.status === 'done' && !turn.nudge && turn.engine !== 'claude' && turn.engine !== 'hosted'
+export const pokeable = (turn: Turn) => turn.status === 'done' && !turn.nudge && turn.engine !== 'claude' && turn.engine !== 'hosted' && turn.engine !== 'second'
 
 /** The follow-up turn for what was dead on `page`. */
 export function pokePrompt(page: string, dead: Dead[], line = POKE_LINE): string {

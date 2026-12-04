@@ -1811,6 +1811,45 @@ test('specialists: each name has its own server and key; pictures only as data, 
   }
 })
 
+test('second: a second chat model on its own server and key, for every project caller; not served or listed when not set up', async () => {
+  const up = await fakeUpstream()
+  const two = await fakeUpstream()
+  const KEY2 = `second-${tok()}`
+  const USAGE = tok() + tok()
+  const g = await gateway({ ...baseEnv(up.url), GATEWAY_MODELS: `${MODELS},second=qwen4`, GATEWAY_UPSTREAMS: `second=${two.url}`, UPSTREAM_API_KEY_SECOND: KEY2, GATEWAY_USAGE_TOKEN: USAGE })
+  try {
+    const r = await call(g, T.a, chat({ tag: 'q', usage: [30, 7] }, 'second', { tools: [{ type: 'function', function: { name: 'bash', parameters: { type: 'object' } } }], temperature: 1, top_p: 0.95, top_k: 20 }))
+    assert.equal(r.status, 200)
+    assert.equal(r.json.model, 'second', 'the reply names the name, never the upstream id')
+    const s = two.st.seen.at(-1)
+    assert.equal(s.model, 'qwen4', 'its upstream id')
+    assert.equal(s.auth, `Bearer ${KEY2}`, 'its own key')
+    assert.deepEqual(s.tools, ['bash'], 'tools pass, as for general')
+    assert.ok(s.keys.includes('top_k'), 'the sampling opencode sends passes through')
+    assert.equal(up.st.seen.length, 0, 'nothing went to the everyday server')
+    assert.equal((await call(g, T.b, chat({}, 'second'))).status, 200, 'any project caller, no grant')
+    const line = await waitFor(() => g.logs().find((l) => l.model === 'second' && l.caller === 'a'))
+    assert.equal(line.tokens_in, 30)
+    const models = await call(g, T.a, null, { method: 'GET', path: '/v1/models' })
+    assert.ok(models.json.data.some((m) => m.id === 'second' && m.kind === 'chat'))
+    assert.equal((await call(g, USAGE, null, { method: 'GET', path: '/v1/usage' })).json.second, true)
+    assert.ok(!g.out.includes(KEY2) && !g.err.includes(KEY2))
+  } finally {
+    await g.stop()
+  }
+  const h = await gateway({ ...baseEnv(up.url), GATEWAY_USAGE_TOKEN: USAGE })
+  try {
+    const x = await call(h, T.a, chat({}, 'second'))
+    assert.equal(x.status, 503)
+    assert.equal(x.json.error.message, 'No second model is set up on this machine.')
+    const models = await call(h, T.a, null, { method: 'GET', path: '/v1/models' })
+    assert.ok(!models.json.data.some((m) => m.id === 'second'), 'not listed')
+    assert.equal((await call(h, USAGE, null, { method: 'GET', path: '/v1/usage' })).json.second, false)
+  } finally {
+    await h.stop()
+  }
+})
+
 test('specialists: embed, rerank, transcribe and draw are built here, rebuilt on the way back, and counted', async () => {
   const sp = await fakeSpecialists()
   const g = await gateway({ ...baseEnv(sp.url), GATEWAY_MODELS: 'general=up/general-1,embed=e/emb-1,rerank=r/rr-1,transcribe=w/asr-1,draw=z/img-1' })

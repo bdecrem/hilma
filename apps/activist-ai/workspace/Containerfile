@@ -106,6 +106,9 @@
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
 # its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
+# 2.4.2-32 (Bart, Dec 4: "use the ask instead button for this"): opencode.jsonc names `ola/second`, the second model on
+# Ola's computer (Qwen4 on the Studio), which the app server switches a conversation to for one request a person picks;
+# ola-db names a change it made as that model. Builds on 2.4.2-31.
 # 2.4.2-31 (OLA-582): the master plan of a build of 2 hours or more is asked once of Inkling 2 Small on this machine (the
 # gateway's planner, an hour or two); anything but a full plan, and Ola's own model writes it. PLAN.md says who wrote it.
 # 2.4.2-30 (OLA-581): ola-draw paints a picture on the Studio (FLUX.1 schnell, draw/server.py); a big build's facts and the

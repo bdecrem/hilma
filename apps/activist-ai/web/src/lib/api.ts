@@ -216,6 +216,10 @@ export const hosted = {
   /** One request with the hosted open model, in this conversation; its run is followed on opencode's own stream. */
   run: (body: { request: string; conversation: string; once?: boolean; why?: 'asked' | 'stuck'; switchedFrom?: 'ola'; fromMessage?: string }) => post<{ ok: true; run: string; provider: string }>('/api/hosted/run', body),
 }
+/** The second model on this machine (frontdesk/second.mjs): one request in this conversation, followed on opencode's stream. */
+export const second = {
+  run: (body: { request: string; conversation: string }) => post<{ ok: true; run: string; name: string }>('/api/second/run', body),
+}
 
 /** "This was wrong" (OLA-235, frontdesk/faults.mjs): the person's yes keeps that request and Ola's answer as a test case to write. */
 export const wrong = {

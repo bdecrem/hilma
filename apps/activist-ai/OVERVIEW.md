@@ -100,6 +100,9 @@ person ─ HTTPS ─► app.ola.cx (ngrok, TLS passed through) ─► ops/tls.mj
    long build) or is design work (the simple confidence check, `web/src/lib/steps.ts` precheck).
    The ladder is local inference, then a hosted open model, then Claude, each only when the
    cheaper one is not good enough. Local inference is stubbed on Together until the Studio.
+   **Ask another model** (Dec 4): under every finished reply, a menu runs the same request again on
+   the second model on Ola's computer (`second`, Qwen4 on the Studio, for every member), the hosted
+   model or Claude (README, "The second model on this machine").
 5. **Permissions.** "Lots of permissions" (on by default) lets Ola run commands, change files,
    search the web and download without asking; off, it asks before each step, and "yes, for the
    rest of this session" covers that kind of step for the session (a web step is one kind). It
@@ -210,6 +213,7 @@ never holds user data. The install list, and the check that says which of it is 
 - **2026-11-20** A request that fails for a person becomes a permanent test, written from the stored conversation of what they typed when there is one.
 - **2026-11-20** After a failure: learn from it, make the system better so the next round works, then fix the one case.
 - **2026-12-03** Four project computers on Ola's own model, and two extra places beyond them (OLA-603; Bart: "4 max on the inkmini. next two are offered to run remote OR wait"). When the four are in use, the next two people are offered the hosted model (Inkling 2 Small at Together, the default hosted model from now on) or to wait; the offer is made whatever the project's hosted switch says, a project that starts that way stays that way until it next closes, and the seventh person is told the machine is full. The extra project computers run on Ola's computer with a 4 GB ceiling: the files never leave it.
+- **2026-12-04** Qwen4 (a Chinese lab's model, on Ola's computer) is offered to every user in one place, the "Ask another model" menu under a reply. Bart: "use the ask instead button for this - make sure it just has all 3 options in a pulldown style ui - for all users". Any other use still needs his yes.
 
 ## Live now, and next
 

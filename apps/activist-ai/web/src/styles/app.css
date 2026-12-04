@@ -3191,6 +3191,115 @@ button.thing-action {
   line-height: 1.5;
 }
 
+/* The second model on this machine (Qwen4 on the Studio): marked like the hosted model, but its rule is
+   solid (it ran here) and its mark is Ola's ring, all ink, with a second ring in it. */
+.second-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: radial-gradient(circle, transparent 0 2px, var(--ink) 2.5px 3.5px, transparent 4px);
+}
+.said-second {
+  border-left: 2px solid var(--rule);
+  padding-left: var(--s4);
+}
+
+/* "Ask another model" under a reply: a quiet button that opens a small menu of the three, above it
+   (the last reply sits right over the composer, so below would be cut off). */
+.ask-menu {
+  position: relative;
+  display: inline-block;
+}
+.ask-menu-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 32px;
+  padding: var(--s1) var(--s3);
+  background: none;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: var(--fs-ui);
+  font-weight: 550;
+  cursor: pointer;
+}
+.ask-menu-button:hover,
+.ask-menu-button[aria-expanded='true'] {
+  color: var(--ink);
+  background: var(--sunk);
+}
+.ask-menu-chev {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+.ask-menu-button[aria-expanded='true'] .ask-menu-chev {
+  transform: translateY(2px) rotate(225deg);
+}
+.ask-menu-list {
+  position: absolute;
+  z-index: 4;
+  left: 0;
+  bottom: calc(100% + var(--s1));
+  width: max-content;
+  min-width: 100%;
+  max-width: min(360px, calc(100vw - 2 * var(--s5)));
+  margin: 0;
+  padding: var(--s1) 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--float);
+}
+.ask-menu-list[hidden] {
+  display: none;
+}
+.ask-menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  min-height: 40px;
+  padding: var(--s2) var(--s4);
+  background: none;
+  border: 0;
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-ui);
+  text-align: left;
+  cursor: pointer;
+}
+.ask-menu-item:hover:not([aria-disabled='true']),
+.ask-menu-item:focus-visible {
+  background: var(--sunk);
+  outline: none;
+}
+.ask-menu-item[aria-disabled='true'] {
+  color: var(--ink-3);
+  cursor: default;
+}
+.ask-menu-name {
+  font-weight: 550;
+}
+.ask-menu-where {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+.ask-menu-item[aria-disabled='true'] .ask-menu-where {
+  color: var(--ink-3);
+}
+.ask-menu-why {
+  color: var(--ink-3);
+  font-size: var(--fs-meta);
+}
+
 /* The menu is a popover over the conversation, attached to the top of the text box. */
 .composer-row {
   position: relative;

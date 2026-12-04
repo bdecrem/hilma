@@ -6,8 +6,8 @@ import { OpenCode } from '@opencode/client'
 import { createStore, produce, reconcile } from 'solid-js/store'
 import { applyClaudeEvent, applyEvent, contextOf, emptyConversation, mergeResync, NO_LONGER_NEEDED, questionOf, startClaudeTurn, startTurn, switchOf, turnFromClaudeRun, turnsFromMessages, type ConversationState } from './conversation.ts'
 import { describeApproval, handoffPrompt, handoffWords, precheck, STRETCH_CHECKS, stuckReason, type Stuck } from './steps.ts'
-import type { Autonomy, ClaudeInfo, Connection, Engine, Fallback, HostedInfo, Problem, Stretch, StretchReason, Suggestion, Turn } from './types.ts'
-import { claude, desk, DeskError, deskHeaders, fallback, hosted, workspace } from './api.ts'
+import type { AskTarget, Autonomy, ClaudeInfo, Connection, Engine, Fallback, HostedInfo, Problem, SecondInfo, Stretch, StretchReason, Suggestion, Turn } from './types.ts'
+import { claude, desk, DeskError, deskHeaders, fallback, hosted, second, workspace } from './api.ts'
 import { parseCommand } from './commands.ts'
 import { deadAnswer, deadQuestion, isDeadHandoff, isHostedPokeFix, isPokeFix, pokeAfter, pokeAgain, pokeHosted, type Dead } from './poke.ts'
 import { answerFromWords, composerState, type ComposerState } from './composer.ts'
@@ -34,6 +34,8 @@ export interface OlaState extends ConversationState {
   claude: ClaudeInfo | null
   /** Fallback to a hosted open model for this project (null until known). */
   hosted: HostedInfo | null
+  /** The second model on this machine (null until known, or from an older app server). */
+  second: SecondInfo | null
   /** "When a request looks like a stretch", and where a handover goes. */
   stretch: Stretch
   stretchTo: Fallback
@@ -90,7 +92,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       return 'go'
     }
   }
-  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, autonomy: rememberedAutonomy(), problem: null, older: 'loading', claude: null, hosted: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
+  const [state, setState] = createStore<OlaState>({ ...emptyConversation(), connection: 'connecting', lostSince: null, autonomy: rememberedAutonomy(), problem: null, older: 'loading', claude: null, hosted: null, second: null, stretch: 'suggest', stretchTo: 'hosted', owner: false, engine: 'ola', suggestion: null, declined: [], said: null, help: false, answering: false, held: null })
   let disposed = false
   let streamAbort: AbortController | null = null
 
@@ -652,15 +654,15 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   async function loadFallback() {
     try {
       const f = await fallback.info()
-      setState({ claude: f.claude, hosted: f.hosted, stretch: f.stretch, stretchTo: f.stretchTo, owner: f.canChange })
+      setState({ claude: f.claude, hosted: f.hosted, second: f.second ?? null, stretch: f.stretch, stretchTo: f.stretchTo, owner: f.canChange })
       if ((state.engine === 'claude' && !f.claude.enabled) || (state.engine === 'hosted' && !f.hosted.enabled)) setState('engine', 'ola')
     } catch {
-      setState({ claude: null, hosted: null })
+      setState({ claude: null, hosted: null, second: null })
     }
   }
   const isOn = (f: Fallback) => (f === 'claude' ? !!(state.claude?.enabled && state.claude.configured) : !!(state.hosted?.enabled && state.hosted.configured))
   const isSetUp = (f: Fallback) => (f === 'claude' ? !!state.claude?.configured : !!state.hosted?.configured)
-  function setEngine(engine: Engine) {
+  function setEngine(engine: 'ola' | Fallback) {
     setState('engine', engine !== 'ola' && isOn(engine) ? engine : 'ola')
   }
 
@@ -829,10 +831,31 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
     }
     void loadFallback() // this month's use changed
   }
-  /** "Ask Claude instead" / "Ask the hosted model instead" on a finished Ola reply: the same request again. */
-  function askInstead(turnId: string, target: Fallback) {
+  /** "Ask another model" on a finished Ola reply: the same request again, on the model picked. */
+  function askInstead(turnId: string, target: AskTarget) {
     const t = state.turns.find((x) => x.id === turnId)
-    if (t && isOn(target)) void runOn(target, t.request, { why: 'asked', handoff: null, once: false })
+    if (!t) return
+    if (target === 'second') {
+      if (state.second?.available) void sendSecond(t.request)
+    } else if (isOn(target)) void runOn(target, t.request, { why: 'asked', handoff: null, once: false })
+  }
+
+  /** One request with the second model on this machine, in this conversation (the app server switches the model for that run). */
+  async function sendSecond(request: string) {
+    setState('problem', null)
+    const at = Date.now()
+    setState(produce((s) => void (startTurn(s, request, at).engine = 'second')))
+    try {
+      const conversation = await ensureSession(request)
+      await second.run({ request, conversation })
+    } catch (e) {
+      setState(
+        produce((s) => {
+          const t = s.turns.find((x) => x.engine === 'second' && x.at === at)
+          if (t) Object.assign(t, { status: 'failed', ended: Date.now(), error: (e as any)?.problem ?? { text: `${state.second?.name ?? 'The second model'} could not start just now. Nothing was done.`, detail: String((e as any)?.message ?? e) } })
+        }),
+      )
+    }
   }
 
   // During a run, only what can be seen (stuckReason): the run ended in an error, hit its step or
@@ -857,7 +880,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       })
       return
     }
-    if (t.engine === 'claude' || t.engine === 'hosted') return
+    if (t.engine === 'claude' || t.engine === 'hosted' || t.engine === 'second') return
     const running = t.status === 'working' || t.status === 'sending'
     const why = stuckReason(t)
     if (running) {

@@ -167,7 +167,10 @@ export async function gatewayUsage(cc) {
     const picks = Array.isArray(j.hosted?.picks) ? j.hosted.picks.filter((x) => typeof x?.id === 'string' && /^[a-z0-9.-]{1,40}$/.test(x.id) && typeof x.name === 'string').map((x) => ({ id: x.id, name: x.name.slice(0, 40), words: typeof x.words === 'string' ? x.words.slice(0, 80) : x.name.slice(0, 40) })) : []
     const hosted = j.hosted && typeof j.hosted.provider === 'string' ? { provider: j.hosted.provider.slice(0, 40), model: typeof j.hosted.model === 'string' ? j.hosted.model.slice(0, 80) : null, picks } : null
     const hostedMonth = new Map(data.filter((d) => typeof d?.caller === 'string' && d.hosted_month).map((d) => [d.caller, d.hosted_month]))
-    return { modes, month, hosted, hostedMonth }
+    // The second model on this machine (second.mjs): whether the gateway serves it, and each caller's
+    // tokens this week by model name (numbers only).
+    const byModel = new Map(data.filter((d) => typeof d?.caller === 'string' && d.by_model && typeof d.by_model === 'object').map((d) => [d.caller, d.by_model]))
+    return { modes, month, hosted, hostedMonth, second: j.second === true, byModel }
   } catch {
     return null
   }

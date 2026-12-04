@@ -45,6 +45,13 @@ MODEL_ALIAS=inkling
 MODEL_PORT=8080
 MODEL_EFFORT=medium                         # thinking: half the time and tokens of the default (high) on the same page
 GATEWAY_NAMES="general see ocr read translate route"   # every name the local model answers
+# The second model (Bart, Dec 4: "use the ask instead button for this"): Qwen4-35B-A3B under its own
+# llama-server (job cx.ola.model2), served by the gateway as `second` for a request a person picks under a
+# reply. About 22 GB in memory, so it unloads after 5 idle minutes (--sleep-idle-seconds; 3 to 7 s to load
+# again). Its files and the ~/llama-qwen4 build are the ones big-model.sh tested on Dec 3.
+MODEL2_DIR=big/Qwen4-35B-A3B-GGUF                   # in ~/ola-models
+MODEL2_ALIAS=qwen4
+MODEL2_PORT=8091                                    # 8090 is big-model.sh's, for tests of other big models
 
 # ---------------------------------------------------------------- the step helper
 N_OK=0; N_DO=0; N_HUMAN=0; N_FAIL=0
@@ -167,6 +174,10 @@ AGENT=$HOME/Library/LaunchAgents/cx.ola.model.plist
 GWENV=$OLA/gateway.env
 MODEL_LOG=$HOME/Library/Logs/ola/model.log
 LOG_FILTER=$OLA/model-log.mjs   # a copy outside the staging clone: the model's job starts before any deploy
+KEYFILE2=$OLA/model2-key
+AGENT2=$HOME/Library/LaunchAgents/cx.ola.model2.plist
+MODEL2_LOG=$HOME/Library/Logs/ola/model2.log
+LLAMA2=$HOME/llama-qwen4/build/bin/llama-server
 mode_of() { stat -f %Lp "$1" 2>/dev/null; }
 
 t_home() { [ "$(mode_of "$HOME")" = 700 ] && [ "$(mode_of "$OLA")" = 700 ] && [ "$(mode_of "$HOME/Library/Logs/ola")" = 700 ] && [ "$(mode_of "$MODELS")" = 700 ]; }
@@ -240,6 +251,64 @@ d_model_job() {
   for _ in $(seq 1 30); do launchctl print "gui/$(id -u)/cx.ola.model" >/dev/null 2>&1 || break; sleep 1; done
   launchctl bootstrap "gui/$(id -u)" "$AGENT"
 }
+# The second model (cx.ola.model2): its files and server, its key, its job. Asked with /health only: that
+# never wakes it (llama-server README, "Sleeping on idle"), so a check does not load 22 GB.
+t_model2_files() { local d=$MODELS/$MODEL2_DIR; [ -x "$LLAMA2" ] && [ -f "$d/Qwen4-35B-A3B-Q4_K_M.gguf" ] && [ -f "$d/mmproj-Qwen4-35B-A3B-BF16.gguf" ] && [ -f "$d/mtp-Qwen4-35B-A3B-Q4_K_M.gguf" ]; }
+t_key2() { [ -s "$KEYFILE2" ] && [ "$(mode_of "$KEYFILE2")" = 600 ]; }
+d_key2() { (umask 077; openssl rand -hex 32 > "$KEYFILE2"); }
+model2_plist() {
+  local d=$MODELS/$MODEL2_DIR
+  cat <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>cx.ola.model2</string>
+  <key>ProgramArguments</key><array>
+    <string>$LLAMA2</string>
+    <string>-m</string><string>$d/Qwen4-35B-A3B-Q4_K_M.gguf</string>
+    <string>--mmproj</string><string>$d/mmproj-Qwen4-35B-A3B-BF16.gguf</string>
+    <string>-md</string><string>$d/mtp-Qwen4-35B-A3B-Q4_K_M.gguf</string>
+    <string>--spec-type</string><string>draft-mtp</string>
+    <string>--spec-draft-n-max</string><string>3</string>
+    <string>--alias</string><string>$MODEL2_ALIAS</string>
+    <string>--host</string><string>127.0.0.1</string>
+    <string>--port</string><string>$MODEL2_PORT</string>
+    <string>--api-key-file</string><string>$KEYFILE2</string>
+    <string>--jinja</string>
+    <string>-c</string><string>131072</string>
+    <string>-ngl</string><string>999</string>
+    <string>-np</string><string>1</string>
+    <string>--temp</string><string>1.0</string>
+    <string>--top-p</string><string>0.95</string>
+    <string>--top-k</string><string>20</string>
+    <string>--sleep-idle-seconds</string><string>300</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>HOME</key><string>$HOME</string>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>Umask</key><integer>63</integer>
+  <key>StandardOutPath</key><string>$MODEL2_LOG</string>
+  <key>StandardErrorPath</key><string>$MODEL2_LOG</string>
+</dict></plist>
+EOF
+}
+t_model2_job() { [ -f "$AGENT2" ] && [ "$(model2_plist)" = "$(cat "$AGENT2")" ] && launchctl print "gui/$(id -u)/cx.ola.model2"; }
+d_model2_job() {
+  mkdir -p "$(dirname "$AGENT2")"
+  model2_plist > "$AGENT2"
+  launchctl bootout "gui/$(id -u)/cx.ola.model2" 2>/dev/null
+  for _ in $(seq 1 30); do launchctl print "gui/$(id -u)/cx.ola.model2" >/dev/null 2>&1 || break; sleep 1; done
+  launchctl bootstrap "gui/$(id -u)" "$AGENT2"
+}
+t_model2_up() { curl -fsS -m 5 "http://127.0.0.1:$MODEL2_PORT/health" >/dev/null; }
+d_model2_up() { for _ in $(seq 1 60); do t_model2_up 2>/dev/null && return 0; sleep 5; done; return 1; }
+# The gateway serves `second` only on a machine that has the second model's files.
+second_on() { t_model2_files; }
+
 # The model answers, with the key, on loopback (loading 20 GB takes under a minute).
 t_model_up() { curl -fsS -m 5 -H "Authorization: Bearer $(cat "$KEYFILE")" "http://127.0.0.1:$MODEL_PORT/v1/models" | grep -q "\"$MODEL_ALIAS\""; }
 d_model_up() { for _ in $(seq 1 60); do t_model_up 2>/dev/null && return 0; sleep 5; done; return 1; }
@@ -253,14 +322,16 @@ t_envs() {
 }
 # draw: the picture server (OLA-581, draw/server.py, job cx.ola.draw from ops/ola.mjs install).
 # planner: Inkling 2 Small for a long big build's master plan (OLA-582, planner/server.mjs, job cx.ola.planner).
-DRAW_UPSTREAM="draw=http://127.0.0.1:4166/v1,planner=http://127.0.0.1:4167/v1"
-gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell,planner=big"; }
+# second: the second model (cx.ola.model2), when this machine has its files.
+gw_upstreams() { echo "draw=http://127.0.0.1:4166/v1,planner=http://127.0.0.1:4167/v1$(second_on && echo ",second=http://127.0.0.1:$MODEL2_PORT/v1")"; }
+gw_models() { local s="" n; for n in $GATEWAY_NAMES; do s="$s${s:+,}$n=$MODEL_ALIAS"; done; echo "$s,draw=flux-schnell,planner=big$(second_on && echo ",second=$MODEL2_ALIAS")"; }
 # The hosted model's settings are no longer among them (Dec 3, see t_gateway_hosted below).
 MINI_ONLY="GATEWAY_QUOTAS|GATEWAY_BACKUP_MODELS"
 t_gateway_local() {
   ! grep -qE "^($MINI_ONLY)=" "$GWENV" 2>/dev/null &&
-  [ -f "$GWENV" ] && grep -qx "UPSTREAM_BASE_URL=http://127.0.0.1:$MODEL_PORT/v1" "$GWENV" && grep -qx "GATEWAY_MODELS=$(gw_models)" "$GWENV" && grep -qx "GATEWAY_UPSTREAMS=$DRAW_UPSTREAM" "$GWENV" &&
-    [ "$(grep '^UPSTREAM_API_KEY=' "$GWENV" | cut -d= -f2-)" = "$(cat "$KEYFILE" 2>/dev/null)" ]
+  [ -f "$GWENV" ] && grep -qx "UPSTREAM_BASE_URL=http://127.0.0.1:$MODEL_PORT/v1" "$GWENV" && grep -qx "GATEWAY_MODELS=$(gw_models)" "$GWENV" && grep -qx "GATEWAY_UPSTREAMS=$(gw_upstreams)" "$GWENV" &&
+    [ "$(grep '^UPSTREAM_API_KEY=' "$GWENV" | cut -d= -f2-)" = "$(cat "$KEYFILE" 2>/dev/null)" ] &&
+    { ! second_on || [ "$(grep '^UPSTREAM_API_KEY_SECOND=' "$GWENV" | cut -d= -f2-)" = "$(cat "$KEYFILE2" 2>/dev/null)" ]; }
 }
 set_env() { # file name value: replaces the line, keeps the file 600, prints nothing
   local tmp; tmp=$(mktemp "$1.XXXX") && chmod 600 "$tmp" && grep -v "^$2=" "$1" > "$tmp"; printf '%s=%s\n' "$2" "$3" >> "$tmp" && mv "$tmp" "$1"
@@ -271,7 +342,8 @@ d_gateway_local() {
   set_env "$GWENV" UPSTREAM_BASE_URL "http://127.0.0.1:$MODEL_PORT/v1"
   set_env "$GWENV" UPSTREAM_API_KEY "$(cat "$KEYFILE")"
   set_env "$GWENV" GATEWAY_MODELS "$(gw_models)"
-  set_env "$GWENV" GATEWAY_UPSTREAMS "$DRAW_UPSTREAM"
+  set_env "$GWENV" GATEWAY_UPSTREAMS "$(gw_upstreams)"
+  if second_on; then set_env "$GWENV" UPSTREAM_API_KEY_SECOND "$(cat "$KEYFILE2")"; fi
   # Settings that are the mini's own and stop the gateway here (Nov 24): a weekly allowance for a caller
   # that stays on the mini, and a backup model the local server does not have. The originals are in
   # .before-studio. (The hosted fallback was among them until Dec 3; see d_gateway_hosted.)
@@ -356,6 +428,12 @@ run_ola() {
   step "launchd job cx.ola.model: mtplx serve on 127.0.0.1:$MODEL_PORT, through the filter" t_model_job d_model_job
   step "~/Library/Logs/ola/model.log mode 600, no answer text in it" t_model_log d_model_log
   step "the model answers as \"$MODEL_ALIAS\"" t_model_up d_model_up
+  human "the second model's files in ~/ola-models/$MODEL2_DIR and ~/llama-qwen4 built" t_model2_files "the Qwen4 GGUF, its mmproj and mtp files, and llama.cpp from Dec 3 or later built in ~/llama-qwen4 (ops/studio/big-model.sh, qwen4)"
+  if t_model2_files; then
+    step "the second model's key ~/.ola/model2-key (600)" t_key2 d_key2
+    step "launchd job cx.ola.model2: Qwen4 on 127.0.0.1:$MODEL2_PORT, unloaded after 5 idle minutes" t_model2_job d_model2_job
+    step "the second model's server answers /health" t_model2_up d_model2_up
+  fi
   human "the settings moved from the mini" t_envs "on the iMac: ops/studio/move-env.sh ola@<studio> (README step 6)"
   if t_envs; then step "the gateway uses the local model for: $GATEWAY_NAMES" t_gateway_local d_gateway_local; fi
   if t_envs; then step "the hosted model for a full machine: Inkling 2 Small at Together (gateway.env; restart the gateway after)" t_gateway_hosted d_gateway_hosted; fi

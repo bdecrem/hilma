@@ -191,7 +191,7 @@ export function FilesView(props: { onChanged: () => void; uploadRef?: (el: HTMLB
   )
 }
 
-const ENGINE_NAME: Record<Engine, string> = { ola: 'Ola', hosted: 'the hosted model', claude: 'Claude' }
+const ENGINE_NAME: Record<Engine, string> = { ola: 'Ola', hosted: 'the hosted model', claude: 'Claude', second: 'the second model' }
 /** "Last changed by Claude, 10:49 pm", "Made by Ola, Nov 18" (the record's newest line for the file). */
 export function madeByWords(m: MadeByEntry): string {
   return `${m.how === 'created' ? 'Made' : 'Last changed'} by ${ENGINE_NAME[m.engine]}, ${when(m.at)}`

@@ -1128,7 +1128,7 @@ async function handle(req, res, rec, signal) {
 
   if (rec.route === 'usage' && req.method === 'GET') {
     rec.status = 200
-    if (who === 'usage') return send(res, 200, { object: 'list', data: C.tokens.map((t) => ({ ...usageOf(t.name), claude_month: claude.monthOf(t.name), ...(hosted ? { hosted_month: hosted.monthOf(t.name) } : {}), web_week: web.weekOf(t.name), batch_job: batch.jobOf(t.name) })), inflight: queue.inflight, queued: queue.queued, claude_modes: claude.modes(), hosted: hosted ? { provider: hosted.provider, model: hosted.model, prices: C.hosted.prices, picks: hosted.pickList() } : null, claude_prices: C.claude.prices, web: { provider: C.web.provider } })
+    if (who === 'usage') return send(res, 200, { object: 'list', data: C.tokens.map((t) => ({ ...usageOf(t.name), claude_month: claude.monthOf(t.name), ...(hosted ? { hosted_month: hosted.monthOf(t.name) } : {}), web_week: web.weekOf(t.name), batch_job: batch.jobOf(t.name) })), inflight: queue.inflight, queued: queue.queued, claude_modes: claude.modes(), second: C.models.has('second'), hosted: hosted ? { provider: hosted.provider, model: hosted.model, prices: C.hosted.prices, picks: hosted.pickList() } : null, claude_prices: C.claude.prices, web: { provider: C.web.provider } })
     // A caller's own: its month on the hosted open model too, and the provider's name, so Ola on a
     // person's Mac can say whether it may hand a request over and to whom (no prices, no other caller).
     // A person's own device (p-<id>) is told the model id too (OLA-486: the Mac app escalates only to
@@ -1215,7 +1215,8 @@ async function handle(req, res, rec, signal) {
   // OLA-603: a project in one of the machine's two extra places runs on the hosted model for as long
   // as it is there (its person chose that over waiting for one of the four). Every chat name it asks
   // for is served by the hosted model; its other requests (search, the specialists) are as always.
-  const remote = hosted !== null && !isProbe && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
+  // `second` is a model on this machine that a person picked for one request: it stays itself.
+  const remote = hosted !== null && !isProbe && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && body.model !== 'second' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
   const isHosted = (body.model === 'hosted' || pick !== null || remote) && hosted !== null
   if (typeof body.model !== 'string' || !(C.models.has(body.model) || isHosted)) {
     // A specialist name that this machine has no server for: one plain sentence, nothing sent.

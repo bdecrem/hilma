@@ -25,6 +25,15 @@
           "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
           "limit": { "context": 262144, "output": 32000 }
         },
+        // The second model on Ola's computer (Qwen4 on the Studio): the app server switches a session to it
+        // for one request a person picks under a reply ("Ask another model"), and back after. Local:
+        // the gateway serves it to every project, when the machine has it.
+        "second": {
+          "modelID": "second",
+          "name": "second",
+          "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
+          "limit": { "context": 131072, "output": 16000 }
+        },
         // A picked choice (OLA-337): DeepSeek V4 Pro at the hosted provider, only for a request a
         // person picks it for (the Mac app's "Try again with" and the choice in its box). The
         // gateway serves it under the same grant as `hosted`, never as a default or a backup.

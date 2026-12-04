@@ -1251,6 +1251,9 @@ def who_words(engine, model):
     # A picked choice at the hosted provider (OLA-337): named as itself, an outside open model.
     if engine == "hosted" and model in PICKED_MODELS:
         return PICKED_MODELS[model]
+    # The second model on Ola's computer (the app server's second.mjs): engine hosted, model "second:<name>".
+    if engine == "hosted" and model and model.startswith("second:"):
+        return "%s, a second open model on Ola's computer (not Ola's own model)" % (model[len("second:"):] or "the second model")
     return ENGINES.get(engine, engine) + (" (model %s)" % model if model else "")
 PICKED_MODELS = {"deepseek-v4-pro": "DeepSeek V4 Pro, an outside open model (not Ola's own model)"}
 MADE_SKIP_DIRS = {"node_modules", "__pycache__", "lost+found"}

@@ -40,8 +40,9 @@ export const MODEL_DEFAULTS = {
   // (README, "The model check"): one real-size try costs 0.18 cents on Nemotron (general), 0.13 on
   // Muse Glimmer (the specialists), 0.26 on gpt-oss-120b (its backup, 1,700 tokens of reasoning),
   // 0.38 on Inkling-2-Small (design), 1.55 on GLM-5.3 (hosted): $0.40 a day at these intervals.
-  // At every 15 minutes the five would cost $2.40 a day.
-  MODELS_EVERY: 'general=15,fast=15,code=15,*=30,backup:general=60,design=120,hosted=360',
+  // At every 15 minutes the five would cost $2.40 a day. `second` (Qwen4 on the Studio) costs nothing but
+  // unloads after 5 idle minutes, so it is tried rarely: each try loads it again (3 to 7 s, 22 GB).
+  MODELS_EVERY: 'general=15,fast=15,code=15,*=30,backup:general=60,design=120,hosted=360,second=360',
   MODELS_RETRY_MIN: 15,
   MODELS_TIMEOUT_S: 90,
   MODELS_CONCURRENCY: 2,

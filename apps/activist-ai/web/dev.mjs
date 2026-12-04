@@ -168,7 +168,8 @@ child('gateway', process.execPath, [path.join(AI, 'gateway/server.mjs')], {
     UPSTREAM_BASE_URL: upstream,
     UPSTREAM_API_KEY: upstreamKey,
     GATEWAY_TOKENS: `ws-dev:${gwToken}`,
-    GATEWAY_MODELS: `general=${upstreamModel}`,
+    // `second`: the second model on this machine (Qwen4 on the Studio), here the everyday model's server again.
+    GATEWAY_MODELS: `general=${upstreamModel},second=${upstreamModel}`,
     GATEWAY_PORT: String(gwPort),
     GATEWAY_DB: path.join(run, 'gateway-usage.db'),
     GATEWAY_USAGE_TOKEN: usageToken,
@@ -200,6 +201,7 @@ fs.writeFileSync(
           models: {
             general: { modelID: 'general', name: 'general', capabilities: { tools: true, input: ['text'], output: ['text'] }, limit: { context: 131072, output: 16000 } },
             hosted: { modelID: 'hosted', name: 'hosted', capabilities: { tools: true, input: ['text'], output: ['text'] }, limit: { context: 262144, output: 32000 } },
+            second: { modelID: 'second', name: 'second', capabilities: { tools: true, input: ['text'], output: ['text'] }, limit: { context: 131072, output: 16000 } },
           },
         },
       },
@@ -370,7 +372,7 @@ const server = http.createServer(async (req, res) => {
     // Fallback to Claude, stood in for (server/claude-standin.mjs; the real one is the front desk's).
     if ((p === '/api/claude' || p.startsWith('/api/claude/')) && (await claudeStandin(req, res, p, url))) return
     // Both fallbacks and the hosted open model, stood in for (server/hosted-standin.mjs).
-    if ((p.startsWith('/api/fallback') || p.startsWith('/api/hosted/') || p === '/__dev/hosted') && (await hostedStandin(req, res, p, url))) return
+    if ((p.startsWith('/api/fallback') || p.startsWith('/api/hosted/') || p === '/api/second/run' || p === '/__dev/hosted') && (await hostedStandin(req, res, p, url))) return
     if ((p === '/api/compare' || p.startsWith('/api/compare/') || p.startsWith('/api/quality') || p === '/__dev/compare') && (await compareStandin(req, res, p, url))) return
     if (process.env.OLA_DEV_CONTROLS === '1' && p === '/__dev/role' && req.method === 'POST') {
       devRole = url.searchParams.get('to') === 'member' ? 'member' : 'owner'

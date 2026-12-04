@@ -4,7 +4,8 @@
 import { createEffect, createResource, createSignal, For, on, onCleanup, Show } from 'solid-js'
 import type { JSX } from 'solid-js'
 import type { Ola } from '../lib/ola.ts'
-import type { CompareInfo, CompareResultLine, Fallback, Problem, Step, Turn } from '../lib/types.ts'
+import type { AskTarget, CompareInfo, CompareResultLine, Problem, Step, Turn } from '../lib/types.ts'
+import { AskMenu, type AskOption } from './AskMenu.tsx'
 import { runSummary, stepVerb } from '../lib/conversation.ts'
 import { JOB_PROPOSED } from '../lib/steps.ts'
 import { projectPaths } from '../lib/blocks.ts'
@@ -181,8 +182,21 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     setWrongMarked((wrongMarked() ?? []).filter((x) => x !== t.id))
   }
 
-  // "Ask … instead" under a finished Ola reply: one for each fallback that is switched on.
-  const insteadOf = (): Fallback[] => (['hosted', 'claude'] as Fallback[]).filter((f) => (f === 'claude' ? s().claude?.enabled : s().hosted?.enabled))
+  // "Ask another model" under a finished Ola reply: all three, always, each with why it cannot be used here.
+  const NOT_HERE = 'not set up on this machine'
+  const OFF = 'off for this project'
+  const OFF_HINT = 'The project’s owner can turn it on in Settings.'
+  const hostedName = (id: string | null | undefined) => String(id ?? '').split('/').pop()!.replace(/[-_]+/g, ' ').trim()
+  const askOptions = (): AskOption[] => {
+    const sec = s().second
+    const h = s().hosted
+    const c = s().claude
+    return [
+      { target: 'second', label: sec?.name || 'Qwen4', where: 'on Ola’s computer', why: sec?.available ? null : NOT_HERE },
+      { target: 'hosted', label: hostedName(h?.model) || 'The hosted model', where: 'hosted', why: !h?.configured ? NOT_HERE : !h.enabled ? OFF : null, hint: OFF_HINT },
+      { target: 'claude', label: 'Claude', where: '', why: !c?.configured ? NOT_HERE : !c.enabled ? OFF : null, hint: OFF_HINT },
+    ]
+  }
 
   // What was typed goes through ola.submit: the answer to Ola's question when it waits for words,
   // else a request or a slash command (lib/commands.ts). The button beside the composer is
@@ -300,7 +314,8 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                   last={i() === s().turns.length - 1}
                   alsoMade={madeIn(t, i())}
                   onStop={here(t) ? () => props.ola.stop() : undefined}
-                  instead={working() || s().suggestion ? [] : insteadOf()}
+                  instead={working() || s().suggestion ? [] : askOptions()}
+                  secondName={s().second?.name || 'Qwen4'}
                   onAsk={(f) => props.ola.askInstead(t.id, f)}
                   canCompare={!!cmp()?.canCompare && !working()}
                   compared={cmp()?.results?.[t.id] ?? null}
@@ -485,11 +500,15 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
   )
 }
 
-function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: string[]; onStop?: () => void; instead: Fallback[]; onAsk: (f: Fallback) => void; canCompare: boolean; compared: CompareResultLine | null; onCompare: () => void; onOpenCompare: (id: string) => void; canMarkWrong: boolean; markedWrong: boolean; onMarkWrong: (why: string) => Promise<void>; onUnmarkWrong: () => Promise<void> }) {
+function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: string[]; onStop?: () => void; instead: AskOption[]; secondName: string; onAsk: (f: AskTarget) => void; canCompare: boolean; compared: CompareResultLine | null; onCompare: () => void; onOpenCompare: (id: string) => void; canMarkWrong: boolean; markedWrong: boolean; onMarkWrong: (why: string) => Promise<void>; onUnmarkWrong: () => Promise<void> }) {
   const t = () => props.turn
   const byClaude = () => t().engine === 'claude'
   const byHosted = () => t().engine === 'hosted'
-  const name = () => (byClaude() ? 'Claude' : byHosted() ? 'the hosted open model' : 'Ola')
+  // The second model on this machine (its name from the menu's first row): marked like the others, but on this machine.
+  const bySecond = () => t().engine === 'second'
+  const secondName = () => props.secondName
+  const byOther = () => byClaude() || byHosted() || bySecond()
+  const name = () => (byClaude() ? 'Claude' : byHosted() ? 'the hosted open model' : bySecond() ? secondName() : 'Ola')
   const running = () => t().status === 'working' || t().status === 'sending'
   // A run shows its steps while it works and folds into one line when it is done; the line opens
   // them again (OLA-604, Bart's pick of the workspace look: the answer, not the log, is what stays).
@@ -515,8 +534,8 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
       <div class="said-you" classList={{ reacted: !!reaction() }}>
         <p class="who">
           {t().nudge ? 'Ola' : 'You'} <span class="meta">{clock(t().at)}</span>
-          <Show when={byClaude() || byHosted()}>
-            <span class="engine-mark" classList={{ hosted: byHosted() }}>{byClaude() ? 'Claude' : 'Hosted open model'}</span>
+          <Show when={byOther()}>
+            <span class="engine-mark" classList={{ hosted: byHosted(), second: bySecond() }}>{byClaude() ? 'Claude' : byHosted() ? 'Hosted open model' : secondName()}</span>
           </Show>
         </p>
         <p class="request">{t().request}</p>
@@ -530,9 +549,9 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
         </Show>
       </div>
       <Show when={!only()}>
-      <div class="said-ola" classList={{ 'said-claude': byClaude(), 'said-hosted': byHosted() }}>
+      <div class="said-ola" classList={{ 'said-claude': byClaude(), 'said-hosted': byHosted(), 'said-second': bySecond() }}>
         <Show
-          when={byClaude() || byHosted()}
+          when={byOther()}
           fallback={
             <p class="who">
               <span class="ola-dot" aria-hidden="true" /> Ola
@@ -540,10 +559,10 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
           }
         >
           <p class="who">
-            <span class={byClaude() ? 'claude-dot' : 'hosted-dot'} aria-hidden="true" />
+            <span class={byClaude() ? 'claude-dot' : bySecond() ? 'second-dot' : 'hosted-dot'} aria-hidden="true" />
             <span>
-              {byClaude() ? 'Claude' : 'Hosted open model'}
-              <span class="outside">, outside this machine</span>
+              {byClaude() ? 'Claude' : byHosted() ? 'Hosted open model' : secondName()}
+              <span class="outside">{bySecond() ? ', on Ola’s computer' : ', outside this machine'}</span>
             </span>
           </p>
           <Show when={t().handoff}>
@@ -636,7 +655,7 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
         <Show when={props.compared && !byClaude()}>
           <CompareLine result={props.compared!} onOpen={() => props.onOpenCompare(props.compared!.id)} />
         </Show>
-        <Show when={props.canCompare && !props.compared && !byClaude() && !byHosted() && t().status === 'done' && /^[A-Za-z0-9_-]{1,80}$/.test(t().id)}>
+        <Show when={props.canCompare && !props.compared && !byOther() && t().status === 'done' && /^[A-Za-z0-9_-]{1,80}$/.test(t().id)}>
           <p class="ask-claude compare-ask">
             <button type="button" class="link-button on-paper" onClick={props.onCompare}>
               Compare with Claude
@@ -646,16 +665,10 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
         <Show when={props.canMarkWrong && !byClaude() && !running() && t().status !== 'sending' && /^[A-Za-z0-9_-]{1,80}$/.test(t().id) && !/^(local|claude)-/.test(t().id)}>
           <WrongMark marked={props.markedWrong} onMark={props.onMarkWrong} onUnmark={props.onUnmarkWrong} />
         </Show>
-        <Show when={props.instead.length && !byClaude() && !byHosted() && !running()}>
-          <p class="ask-claude">
-            <For each={props.instead}>
-              {(f) => (
-                <button type="button" class="link-button on-paper" onClick={() => props.onAsk(f)}>
-                  {f === 'claude' ? 'Ask Claude instead' : 'Ask the hosted model instead'}
-                </button>
-              )}
-            </For>
-          </p>
+        <Show when={props.instead.length && !byOther() && !running()}>
+          <div class="ask-claude">
+            <AskMenu options={props.instead} onAsk={props.onAsk} />
+          </div>
         </Show>
       </div>
       </Show>

@@ -129,6 +129,26 @@ A big build of 2 hours or more asks Inkling 2 Small for its master plan, once, t
   (`setup.sh ola` writes both; the file before is `~/.ola/backup/gateway.env.before-planner`).
 - **Check by hand:** `curl -s http://127.0.0.1:4167/health` (`busy` is the minutes of the plan in flight).
 
+## The second model (Dec 4)
+
+Qwen4-35B-A3B on this machine, a second model a person can pick under a reply ("Ask another model" in the
+web app; Bart, Dec 4: "use the ask instead button for this"). The gateway serves it as `second`.
+
+- **Job:** `cx.ola.model2`, written by `setup.sh ola` once `~/ola-models/big/Qwen4-35B-A3B-GGUF` (the Q4_K_M
+  GGUF, its mmproj and mtp files) and `~/llama-qwen4/build/bin/llama-server` (llama.cpp from Dec 3 or later)
+  are there: `127.0.0.1:8091`, alias `qwen4`, key `~/.ola/model2-key` (600), 131,072 context, one slot,
+  temperature 1.0, top_p 0.95, top_k 20, MTP draft head. Log: `~/Library/Logs/ola/model2.log`.
+- **Memory:** about 22 GB loaded, and the machine is already at 115 of 128 GB at peak, so
+  `--sleep-idle-seconds 300` unloads it after 5 idle minutes; the next request loads it again in 3 to 7 s.
+  `/health` does not wake it. The model check (`ops/models.mjs`) tries it every 6 hours only.
+- **Big models:** `big-model.sh start|use` unloads this job with Ola's own model, and `back` loads both again
+  (8090 stays big-model.sh's test port).
+- **Gateway** (`setup.sh ola` writes all three, then restart the gateway): `GATEWAY_MODELS` ends `,second=qwen4`,
+  `GATEWAY_UPSTREAMS` ends `,second=http://127.0.0.1:8091/v1`, and `UPSTREAM_API_KEY_SECOND` holds the key
+  file's value.
+- **App server:** nothing to set; `OLA_FD_SECOND_NAME` changes the name people read (default `Qwen4`).
+- **Check by hand:** `curl -s http://127.0.0.1:8091/health`; `curl -s http://127.0.0.1:8091/props` says `is_sleeping`.
+
 ## Where everything the mini runs goes (surveyed 2026-11-20)
 
 | On the mini today | On the Studio |

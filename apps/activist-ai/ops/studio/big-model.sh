@@ -10,7 +10,8 @@
 #   big-model.sh use <name>           for trying it in Ola: <name> served where Ola's model was
 #                                     (127.0.0.1:8080, Ola's key, id "inkling"), so Ola on this machine
 #                                     answers with it. Ola's settings are tuned for Inkling 2 Mini.
-#   big-model.sh back                 stop the big model, load Ola's own again (also after `start`)
+#   big-model.sh back                 stop the big model, load Ola's own again (also after `start`), and
+#                                     the second model's job (cx.ola.model2, Qwen4 on 8091) if it has one
 #   big-model.sh status
 # Run on the Studio as ola. Log: ~/Library/Logs/ola/bigmodel-<name>.log
 set -u
@@ -41,8 +42,14 @@ stop_big() {
   if kill -0 $pid 2>/dev/null; then kill $pid; for i in {1..40}; do kill -0 $pid 2>/dev/null || break; sleep 0.5; done; kill -9 $pid 2>/dev/null; say "the big model is stopped"; fi
   rm -f $PIDF
 }
-ola_down() { launchctl print $D/cx.ola.model >/dev/null 2>&1 && { launchctl bootout $D/cx.ola.model; say "Ola's own model is unloaded"; sleep 3; }; return 0; }
+ola_down() {
+  launchctl print $D/cx.ola.model >/dev/null 2>&1 && { launchctl bootout $D/cx.ola.model; say "Ola's own model is unloaded"; sleep 3; }
+  # The second model (setup.sh, cx.ola.model2) wakes on a request and takes 22 GB: off while a big model runs.
+  launchctl print $D/cx.ola.model2 >/dev/null 2>&1 && { launchctl bootout $D/cx.ola.model2; say "the second model's job is unloaded"; }
+  return 0
+}
 ola_up() {
+  [[ -f $HOME/Library/LaunchAgents/cx.ola.model2.plist ]] && ! launchctl print $D/cx.ola.model2 >/dev/null 2>&1 && launchctl bootstrap $D $HOME/Library/LaunchAgents/cx.ola.model2.plist && say "the second model's job is loaded again"
   launchctl print $D/cx.ola.model >/dev/null 2>&1 || launchctl bootstrap $D $HOME/Library/LaunchAgents/cx.ola.model.plist
   for i in {1..120}; do [[ $(curl -s -o /dev/null -m 2 -w '%{http_code}' -H "Authorization: Bearer $(cat $HOME/.ola/model-key)" http://127.0.0.1:8080/v1/models) == 200 ]] && { say "Ola's own model is answering again"; return 0; }; sleep 1; done
   say "Ola's own model did NOT come back: launchctl print $D/cx.ola.model"; return 1

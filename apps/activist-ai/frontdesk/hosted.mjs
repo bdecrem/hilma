@@ -28,6 +28,9 @@
 // while the run lives), taken back when it ends; every lease is dropped when the front desk starts. Each run is audited hosted_used (or hosted_once) with numbers only, the
 // gateway's own count before and after: tokens and cost, no content, no file names.
 //
+// The switch, prompt, watch and switch back are makeSwitchedRuns at the end of this file, shared with the
+// second model on this machine (second.mjs).
+//
 // A picked choice (OLA-337): the run's body may name `model`, one of the outside open models the
 // gateway serves at the hosted provider beside `hosted` (DeepSeek V4 Pro, `deepseek-v4-pro`). It is
 // the person's pick for that one request (the Mac app's "Try again with" and the choice in its box),
@@ -44,7 +47,6 @@ export const STRETCH_TO = ['hosted', 'claude']
 const ID = /^[A-Za-z0-9_-]{1,80}$/
 const MAX_REQUEST = 20_000
 const OLA_MODEL = { id: 'general', providerID: 'ola' }
-const HOSTED_MODEL = { id: 'hosted', providerID: 'ola' }
 
 export function hostedConfig(env = process.env) {
   const home = env.OLA_HOME || path.join(homedir(), '.ola')
@@ -115,11 +117,15 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
     status = { at: Date.now(), value: await gatewayUsage(cc) }
     return status.value
   }
-  const runs = new Map() // slug -> the run in that project (one at a time)
+  // The runs of one request on another model in a conversation, shared with the second model (second.mjs):
+  // one at a time in a project, whichever model it is on.
+  const runner = makeSwitchedRuns({ workspaces, runCeilingMs, log, madeBy })
+  const runs = runner.runs
+  const hostedRuns = () => [...runs.values()].filter((r) => r.kind === 'hosted')
   db.prepare("DELETE FROM fallback_once WHERE engine = 'hosted'").run() // no run outlives the front desk that started it
   writeHostedGrants(db, hc)
   const renew = setInterval(() => {
-    const live = [...runs.values()].filter((r) => !r.ended && r.leaseId !== null)
+    const live = hostedRuns().filter((r) => !r.ended && r.leaseId != null)
     for (const r of live) db.prepare('UPDATE fallback_once SET until = ? WHERE id = ?').run(leaseUntil(), r.leaseId)
     if (live.length) writeHostedGrants(db, hc)
   }, LEASE_MS / 3)
@@ -133,7 +139,7 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
     const g = await usage()
     const provider = g?.hosted?.provider ?? null
     const m = g?.hostedMonth.get(`ws-${ws.slug}`)
-    const run = runs.get(ws.slug)
+    const run = runs.get(ws.slug)?.kind === 'hosted' ? runs.get(ws.slug) : null
     return {
       picks: g?.hosted?.picks ?? [],
       enabled: r.enabled === 1,
@@ -196,6 +202,80 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
     if (!i.configured) return { status: 503, body: { error: 'not_set_up', message: i.unavailable } }
     const pick = model === 'hosted' ? null : i.picks.find((x) => x.id === model)
     if (model !== 'hosted' && !pick) return { status: 400, body: { error: 'unknown_model', message: 'That model is not one this machine offers.' } }
+    const caller = `ws-${ws.slug}`
+    const r2 = await runner.start(ws, personId, {
+      kind: 'hosted',
+      label: 'The hosted open model',
+      session,
+      request,
+      model,
+      engine: 'hosted',
+      extra: { once, leaseId: null, before: null },
+      // This run's grant, with the switch on or just this once: renewed while it lives, gone at its end.
+      async prepare(run) {
+        run.leaseId = Number(db.prepare("INSERT INTO fallback_once (workspace_id, engine, person_id, until) VALUES (?, 'hosted', ?, ?)").run(ws.id, personId, leaseUntil()).lastInsertRowid)
+        writeHostedGrants(db, hc)
+        // The gateway reloads the grants file within about 2 s: wait (up to 6 s) until it lists this
+        // project, or the run's first request would be refused as "off".
+        run.before = await usage(true)
+        for (let n = 0; n < 12 && !run.before?.hostedMonth.get(caller)?.granted; n++) {
+          await new Promise((res) => setTimeout(res, 500))
+          run.before = await usage(true)
+        }
+      },
+      async finish(run, started) {
+        if (run.leaseId !== null) db.prepare('DELETE FROM fallback_once WHERE id = ?').run(run.leaseId)
+        run.leaseId = null
+        writeHostedGrants(db, hc)
+        if (!started) return
+        const b = run.before?.hostedMonth.get(caller)
+        const a = (await usage(true))?.hostedMonth.get(caller)
+        const same = a && b && a.month === b.month
+        const diff = (k) => (same ? Math.max(0, (a[k] ?? 0) - (b[k] ?? 0)) : a && !b ? (a[k] ?? 0) : null)
+        audit(db, { actor: run.personId, action: run.once ? 'hosted_once' : 'hosted_used', workspace: run.wsId, tokensIn: diff('tokens_in'), tokensOut: diff('tokens_out'), costMicroUsd: diff('cost_micro_usd') })
+        log(`${run.slug}: a hosted model run ended`)
+      },
+    })
+    if (r2.busy) return { status: 409, body: { error: 'hosted_busy', message: r2.busy } }
+    if (r2.error) {
+      const message = r2.error.status === 404 ? 'That conversation is not in this project.' : 'The hosted open model could not start in your project just now. Nothing was changed.'
+      return { status: r2.error.status ?? 502, body: { error: 'hosted_failed', message } }
+    }
+    log(`${ws.slug}: a hosted model run started${pick ? ` on ${pick.name}` : ''}${once ? ' (just this once)' : ''}`)
+    return { status: 200, body: { ok: true, run: r2.run.id, provider: i.provider, model, ...(pick ? { name: pick.name } : {}) } }
+  }
+
+  return {
+    info,
+    stretchOf,
+    setSettings,
+    setStretch,
+    start,
+    runner,
+    /** The words for a page prompt refused while another model's run works in this conversation, or null. */
+    busy: (slug, session) => runner.busy(slug, session),
+    writeGrants: () => writeHostedGrants(db, hc),
+    close() {
+      clearInterval(renew)
+      runner.close()
+    },
+  }
+}
+
+/**
+ * One request on another model in the person's conversation, the part the hosted run and the second
+ * model's run (second.mjs) share: the same opencode in the same sealed VM, the same conversation. The
+ * app server, never the page, switches the session to `ola/<model>`, sends the request as the person's
+ * prompt, watches opencode until the session stops executing, then switches it back to `ola/general`.
+ * One such run at a time in a project, whichever model. `prepare(run)` runs before the switch (the hosted grant),
+ * `finish(run, started)` after the switch back (the grant taken back, the audit).
+ */
+export function makeSwitchedRuns({ workspaces, runCeilingMs, log, madeBy = null }) {
+  const runs = new Map() // slug -> the run in that project (one at a time)
+  const busyWords = (run) => `${run.label} is still working on a request in this conversation. Wait for it to finish, or stop it.`
+
+  /** Resolves { run } once the prompt is in, { busy: words } or { error } (nothing changed). */
+  async function start(ws, personId, { kind, label, session, request, model, engine, madeByModel = model, extra = {}, prepare = null, finish = null }) {
     // The page hears a run end on opencode's stream a moment before the watcher below does: a run
     // whose session no longer executes is finished now, so the next request is not refused for it.
     const old = runs.get(ws.slug)
@@ -203,40 +283,29 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
       const now = await workspaces.executing(ws.slug)
       if (now && !now.has(old.session)) await end(old, true)
     }
-    if (runs.has(ws.slug)) return { status: 409, body: { error: 'hosted_busy', message: 'The hosted open model is already working on a request in this project. Wait for it to finish, or stop it.' } }
-    const run = { id: `h${Date.now().toString(36)}${randomBytes(6).toString('hex')}`, slug: ws.slug, wsId: ws.id, session, personId, once, model, leaseId: null, before: null, ended: false, timer: null, turn: null }
+    if (runs.has(ws.slug)) return { busy: busyWords(runs.get(ws.slug)) }
+    const run = { id: `h${Date.now().toString(36)}${randomBytes(6).toString('hex')}`, slug: ws.slug, wsId: ws.id, session, personId, kind, label, model, engine, prepared: false, ended: false, timer: null, turn: null, finish, ...extra }
     runs.set(ws.slug, run) // before any await below: a second start finds it
     try {
       await workspaces.ensureRunning(ws.slug)
-      // This run's grant, with the switch on or just this once: renewed while it lives, gone at its end.
-      run.leaseId = Number(db.prepare("INSERT INTO fallback_once (workspace_id, engine, person_id, until) VALUES (?, 'hosted', ?, ?)").run(ws.id, personId, leaseUntil()).lastInsertRowid)
-      writeHostedGrants(db, hc)
-      // The gateway reloads the grants file within about 2 s: wait (up to 6 s) until it lists this
-      // project, or the run's first request would be refused as "off".
-      const caller = `ws-${ws.slug}`
-      run.before = await usage(true)
-      for (let n = 0; n < 12 && !run.before?.hostedMonth.get(caller)?.granted; n++) {
-        await new Promise((res) => setTimeout(res, 500))
-        run.before = await usage(true)
-      }
-      const sw = await workspaces.oc(ws.slug, 'POST', `/api/session/${session}/model`, { model: { ...HOSTED_MODEL, id: model } })
+      if (prepare) await prepare(run)
+      run.prepared = true
+      const sw = await workspaces.oc(ws.slug, 'POST', `/api/session/${session}/model`, { model: { id: model, providerID: 'ola' } })
       if (sw.status < 200 || sw.status > 299) throw Object.assign(new Error('switch'), { status: sw.status === 404 ? 404 : 502 })
-      // Which engine made a file (madeby.mjs, OLA-224): this run is the hosted model's turn in the
-      // VM, and opencode's history shows Ola's replies as its own, so what Ola and Claude did in this
+      // Which engine made a file (madeby.mjs, OLA-224): this run is another model's turn in the VM,
+      // and opencode's history shows Ola's replies as its own, so what Ola and Claude did in this
       // conversation since its last turn goes in front of the request as a marked note.
-      const note = madeBy ? madeBy.noteFor(ws.slug, session, 'hosted') : ''
-      run.turn = madeBy ? await madeBy.begin(ws.slug, { engine: 'hosted', session, request, model }) : null
+      const note = madeBy ? madeBy.noteFor(ws.slug, session, engine) : ''
+      run.turn = madeBy ? await madeBy.begin(ws.slug, { engine, session, request, model: madeByModel }) : null
       const p = await workspaces.oc(ws.slug, 'POST', `/api/session/${session}/prompt`, { text: note + request })
       if (p.status < 200 || p.status > 299) throw Object.assign(new Error('prompt'), { status: 502 })
       workspaces.notePrompt(ws.slug, ws.id, personId, session)
     } catch (e) {
       await end(run, false)
-      const message = e.status === 404 ? 'That conversation is not in this project.' : 'The hosted open model could not start in your project just now. Nothing was changed.'
-      return { status: e.status ?? 502, body: { error: 'hosted_failed', message } }
+      return { error: e }
     }
-    log(`${ws.slug}: a hosted model run started${pick ? ` on ${pick.name}` : ''}${once ? ' (just this once)' : ''}`)
     watchEnd(run)
-    return { status: 200, body: { ok: true, run: run.id, provider: i.provider, model, ...(pick ? { name: pick.name } : {}) } }
+    return { run }
   }
 
   // The run ends when opencode stops saying the session is executing, once it was seen executing or
@@ -275,12 +344,12 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
     if (run.ended) return
     run.ended = true
     clearTimeout(run.timer)
-    // What the run created, changed or deleted, recorded as the hosted model's (madeby.mjs).
+    // What the run created, changed or deleted, recorded as that model's (madeby.mjs).
     if (run.turn) await madeBy.end(run.slug, run.turn, { interrupted: !started })
     // Back to Ola's own model before anything else: the conversation's next request runs here.
     // opencode may refuse the switch while the session is still settling right after its run, so
     // it is read back and tried again (up to about 10 s); a failure is logged, never silent.
-    if (started || run.before) {
+    if (started || run.prepared) {
       let back = false
       for (let n = 0; n < 20 && !back; n++) {
         if (n) await new Promise((r) => setTimeout(r, 500))
@@ -288,33 +357,18 @@ export function makeHosted({ db, hc, cc, workspaces, runCeilingMs, log, madeBy =
         const s = await workspaces.oc(run.slug, 'GET', `/api/session/${run.session}`)
         back = (s.json?.data ?? s.json)?.model?.id === OLA_MODEL.id
       }
-      if (!back) log(`${run.slug}: a conversation could not be switched back to Ola's own model after a hosted run`)
+      if (!back) log(`${run.slug}: a conversation could not be switched back to Ola's own model after a ${run.model} run`)
     }
-    if (run.leaseId !== null) db.prepare('DELETE FROM fallback_once WHERE id = ?').run(run.leaseId)
-    run.leaseId = null
-    writeHostedGrants(db, hc)
     runs.delete(run.slug)
-    if (!started) return
-    const caller = `ws-${run.slug}`
-    const b = run.before?.hostedMonth.get(caller)
-    const a = (await usage(true))?.hostedMonth.get(caller)
-    const same = a && b && a.month === b.month
-    const diff = (k) => (same ? Math.max(0, (a[k] ?? 0) - (b[k] ?? 0)) : a && !b ? (a[k] ?? 0) : null)
-    audit(db, { actor: run.personId, action: run.once ? 'hosted_once' : 'hosted_used', workspace: run.wsId, tokensIn: diff('tokens_in'), tokensOut: diff('tokens_out'), costMicroUsd: diff('cost_micro_usd') })
-    log(`${run.slug}: a hosted model run ended`)
+    if (run.finish) await run.finish(run, started)
   }
 
   return {
-    info,
-    stretchOf,
-    setSettings,
-    setStretch,
+    runs,
     start,
-    /** True while a hosted run works in this conversation: the page's own prompts there wait. */
-    busy: (slug, session) => runs.get(slug)?.session === session,
-    writeGrants: () => writeHostedGrants(db, hc),
+    /** The words for the page's own prompt into a conversation where a run works (it waits), or null. */
+    busy: (slug, session) => (runs.get(slug)?.session === session ? busyWords(runs.get(slug)) : null),
     close() {
-      clearInterval(renew)
       for (const run of runs.values()) clearTimeout(run.timer)
     },
   }

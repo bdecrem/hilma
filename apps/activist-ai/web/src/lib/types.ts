@@ -259,7 +259,7 @@ export interface Turn {
   session?: string
 }
 
-export type Engine = 'ola' | 'claude' | 'hosted'
+export type Engine = 'ola' | 'claude' | 'hosted' | 'second'
 
 /** One file's last change in the project's record of who made what (GET /api/made-by, OLA-224). */
 export interface MadeByEntry {
@@ -271,6 +271,15 @@ export interface MadeByEntry {
 }
 /** The two ways out of this machine, each its own switch. */
 export type Fallback = 'hosted' | 'claude'
+/** What "Ask another model" under a reply may run the same request on: the second model on this machine, or a fallback. */
+export type AskTarget = 'second' | Fallback
+
+/** GET /api/fallback: the second model on this machine (Qwen4 on the Studio), local, for every member. */
+export interface SecondInfo {
+  available: boolean
+  /** Its name as people read it ("Qwen4"). */
+  name: string
+}
 export type ClaudeAuto = 'ask' | 'stuck' | 'always'
 /** "When a request looks like a stretch": suggest it and let me decide; hand it over without asking; never suggest. */
 export type Stretch = 'suggest' | 'handover' | 'never'
@@ -285,6 +294,8 @@ export interface HostedInfo {
   configured: boolean
   /** The provider's name as people read it ("Together AI"), or null. */
   provider: string | null
+  /** The provider's id of the hosted model ("thinkingmachines/Inkling-2-Small"), or null. */
+  model?: string | null
   unavailable: string | null
   month: { unit: 'usd'; used: number; cap: number; reported: boolean }
   running: { conversation: string } | null
@@ -294,6 +305,8 @@ export interface HostedInfo {
 export interface FallbackInfo {
   claude: ClaudeInfo
   hosted: HostedInfo
+  /** Absent from an app server older than the second model. */
+  second?: SecondInfo
   stretch: Stretch
   stretchTo: Fallback
   canChange: boolean
