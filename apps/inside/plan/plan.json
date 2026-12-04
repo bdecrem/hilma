@@ -66,6 +66,458 @@
    "type": "run",
    "cmd": "py src/pick_site.py",
    "hours": 0.1
+  },
+  {
+   "id": "requests",
+   "type": "build",
+   "ask": "Write src/requests.py. It has Inkmini write many different things people ask an assistant.\n- json.load(open(os.environ[\"INSIDE_PLAN\"] + \"/families.json\")) gives {\"families\": [...], \"tones\": [...]}.\n- --n N (default 4000): stop when $INSIDE_DATA/corpus/requests.jsonl has N lines. Each batch: pick a family and a\n  tone with random.Random(batch number), ask_json for a JSON array of 10 different requests of that family in\n  that tone, each 1 to 6 sentences, with concrete made-up details (names, numbers, pasted code or text where it fits).\n- Append one line per new request: {\"id\": \"r000123\", \"family\", \"tone\", \"text\"}. Skip texts already in the file.",
+   "try": [
+    "src/requests.py",
+    "--n",
+    "20"
+   ],
+   "expect": [
+    {
+     "path": "corpus/requests.jsonl",
+     "min": 20,
+     "fields": [
+      "id",
+      "family",
+      "tone",
+      "text"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requests_all",
+   "type": "run",
+   "cmd": "py src/requests.py --n 4000",
+   "hours": 2.5,
+   "expect": [
+    {
+     "path": "corpus/requests.jsonl",
+     "min": 3000
+    }
+   ]
+  },
+  {
+   "id": "answers",
+   "type": "build",
+   "ask": "Write src/answers.py. For every line of $INSIDE_DATA/corpus/requests.jsonl ({\"id\", \"text\", ...}) whose id is\nnot yet in $INSIDE_DATA/corpus/answers.jsonl: answer = ask(text, effort=\"low\", max_tokens=600); append\n{\"id\", \"text\", \"answer\"}. If ask raises, print it and go on to the next request. --limit N: at most N requests.",
+   "fixture": [
+    {
+     "path": "corpus/requests.jsonl",
+     "lines": 5
+    }
+   ],
+   "try": [
+    "src/answers.py"
+   ],
+   "expect": [
+    {
+     "path": "corpus/answers.jsonl",
+     "min": 4,
+     "fields": [
+      "id",
+      "text",
+      "answer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "answers_all",
+   "type": "run",
+   "cmd": "py src/answers.py",
+   "hours": 7,
+   "expect": [
+    {
+     "path": "corpus/answers.jsonl",
+     "min": 1500
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "type": "build",
+   "ask": "Write src/record.py. It reads Inkmini's state at visit SITE for every token of every exchange in\n$INSIDE_DATA/corpus/answers.jsonl ({\"id\", \"text\", \"answer\"}).\n- For an exchange: ids = m.conversation_ids(text, answer)[:1500]; a = m.read(ids, (SITE,))[SITE] ([tokens, 2304]).\n- Shards of --per-shard exchanges (default 50), in file order: $INSIDE_DATA/acts/shard_00000.npy holds the\n  exchanges' arrays stacked, as float16; $INSIDE_DATA/acts/shard_00000.json is a list, one entry per exchange:\n  {\"id\", \"start\": first row in the shard, \"n\": rows, \"tokens\": m.tokens(ids)}.\n- Skip a shard whose two files exist. Write the .npy first (to a .tmp name, then os.replace), then the .json.\n  Only full shards, except the last one. --limit N: at most N shards.",
+   "fixture": [
+    {
+     "path": "corpus/answers.jsonl",
+     "lines": 6
+    },
+    {
+     "path": "steer_summary.json"
+    }
+   ],
+   "try": [
+    "src/record.py",
+    "--per-shard",
+    "3"
+   ],
+   "expect": [
+    {
+     "path": "acts/shard_*.npy",
+     "min": 2
+    },
+    {
+     "path": "acts/shard_*.json",
+     "min": 2
+    }
+   ]
+  },
+  {
+   "id": "record_all",
+   "type": "run",
+   "cmd": "py src/record.py",
+   "hours": 3,
+   "expect": [
+    {
+     "path": "acts/shard_*.json",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "sae",
+   "type": "build",
+   "ask": "Write src/sae.py: train a sparse autoencoder on the rows of $INSIDE_DATA/acts/shard_*.npy (float16 [rows, 2304])\nwith mlx. It learns --features F directions (default 16384) such that every row is rebuilt from only --k of\nthem (default 32). Other arguments: --steps (default 30000), --batch (default 4096), --lr (default 2e-4).\n- Data: load the shards one at a time with np.load, convert to float32. Before training compute from the first\n  shard: mean (a vector) and scale (the mean row length after subtracting mean). Every row x becomes\n  (x - mean) / scale. A batch is random rows of the shard in memory; move to another random shard every 50 steps.\n- Parameters: W_dec [2304, F] random normal with every column scaled to length 1; W_enc = W_dec.T copied;\n  b_enc zeros [F]; b_dec zeros [2304].\n- Forward: pre = (x - b_dec) @ W_enc.T + b_enc; z keeps the k largest values of each row of pre (and those only\n  where positive), all others zero; out = z @ W_dec.T + b_dec; loss = mean((out - x) ** 2).\n  For top-k use mx.argpartition or mx.topk on -pre and build a mask; the mask needs no gradient (mx.stop_gradient).\n- Train with mlx.optimizers.Adam and mx.value_and_grad or nn.value_and_grad over a small nn.Module. After each\n  step rescale every column of W_dec to length 1. Call mx.eval on the loss and parameters every step.\n- Every 500 steps and at the end: save $INSIDE_DATA/sae/sae.npz (W_enc, b_enc, W_dec, b_dec, mean, scale, as\n  numpy float32) and $INSIDE_DATA/sae/metrics.json {\"step\", \"explained\", \"dead\", \"features\", \"k\"} where\n  explained = 1 - loss / mean(x ** 2) on the last batch, and dead = the share of features that were never in\n  the top k during the last 500 steps. Print the step, loss and explained every 100 steps.\n- On start, if sae.npz and metrics.json exist with the same features and k, load them and continue from \"step\".\n  When \"step\" has reached --steps, do nothing.",
+   "steps": 40,
+   "time": 1200,
+   "fixture": [
+    {
+     "path": "acts",
+     "files": 6
+    }
+   ],
+   "try": [
+    "src/sae.py",
+    "--features",
+    "1024",
+    "--k",
+    "16",
+    "--steps",
+    "400",
+    "--batch",
+    "512"
+   ],
+   "expect": [
+    {
+     "path": "sae/sae.npz"
+    },
+    {
+     "path": "sae/metrics.json",
+     "key": "explained",
+     "min": 0.3
+    }
+   ]
+  },
+  {
+   "id": "sae_all",
+   "type": "run",
+   "cmd": "py src/sae.py",
+   "hours": 4,
+   "expect": [
+    {
+     "path": "sae/metrics.json",
+     "key": "explained",
+     "min": 0.5
+    },
+    {
+     "path": "sae/metrics.json",
+     "key": "step",
+     "min": 30000
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "type": "build",
+   "ask": "Write src/top.py. It finds, for every feature of the autoencoder in $INSIDE_DATA/sae/sae.npz (W_enc [F, 2304],\nb_enc, b_dec, mean, scale), the tokens where it fires hardest. numpy only is fine (or mlx for the matrix product).\n- For each shard ($INSIDE_DATA/acts/shard_*.npy with its .json: a list of {\"id\", \"start\", \"n\", \"tokens\"}), in\n  chunks of 8192 rows: x = (rows - mean) / scale; pre = (x - b_dec) @ W_enc.T + b_enc; a feature FIRES on a row\n  when it is among that row's k largest values of pre (k from sae/metrics.json) and positive.\n- Keep per feature: how many rows it fired on (count), and its 20 largest firings as (value, shard number, row).\n  Do it with arrays, not Python loops over rows: after each chunk, per feature merge the chunk's best with the\n  kept best (np.argpartition along the rows axis on a [rows, F] array of fired values is fine).\n- Then write $INSIDE_DATA/features/examples.jsonl, one line per feature with count >= 5, most frequent first:\n  {\"feature\": int, \"count\": int, \"examples\": [{\"value\": float, \"id\": exchange id, \"text\": the 14 tokens before\n  the row's token, then the token wrapped as <<token>>, then the 5 tokens after, joined into one string}]}\n  (a row's token: find the exchange in the shard's .json whose start <= row < start + n; token index row - start).\n- This script redoes everything each run unless examples.jsonl is newer than sae.npz. --limit N: only N shards.",
+   "steps": 40,
+   "time": 1200,
+   "fixture": [
+    {
+     "path": "acts",
+     "files": 4
+    },
+    {
+     "path": "sae/sae.npz"
+    },
+    {
+     "path": "sae/metrics.json"
+    }
+   ],
+   "try": [
+    "src/top.py"
+   ],
+   "expect": [
+    {
+     "path": "features/examples.jsonl",
+     "min": 50,
+     "fields": [
+      "feature",
+      "count",
+      "examples"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "top_all",
+   "type": "run",
+   "cmd": "py src/top.py",
+   "hours": 2,
+   "expect": [
+    {
+     "path": "features/examples.jsonl",
+     "min": 1000
+    }
+   ]
+  },
+  {
+   "id": "label",
+   "type": "build",
+   "ask": "Write src/label.py. It has Inkmini name each feature from its examples.\n- For each line of $INSIDE_DATA/features/examples.jsonl ({\"feature\", \"count\", \"examples\": [{\"text\", ...}]}), in\n  file order, not yet in $INSIDE_DATA/features/labels.jsonl: show the first 12 example texts (each marks one\n  token as <<token>>) and ask_json: these are places where one unit inside a language model switches on, at the\n  marked token. What do the marked places have in common? Reply only JSON {\"name\": 2 to 5 plain words,\n  \"about\": one plain sentence, \"clear\": 1 to 5, where 5 means every example plainly fits and 1 means no pattern}.\n- Append {\"feature\", \"name\", \"about\", \"clear\", \"count\"}. If the request fails, skip the feature.\n  --limit N: at most N features this run.",
+   "fixture": [
+    {
+     "path": "features/examples.jsonl",
+     "lines": 5
+    }
+   ],
+   "try": [
+    "src/label.py"
+   ],
+   "expect": [
+    {
+     "path": "features/labels.jsonl",
+     "min": 4,
+     "fields": [
+      "feature",
+      "name",
+      "about",
+      "clear"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "label_all",
+   "type": "run",
+   "cmd": "py src/label.py --limit 6000",
+   "hours": 5,
+   "expect": [
+    {
+     "path": "features/labels.jsonl",
+     "min": 1500
+    }
+   ]
+  },
+  {
+   "id": "link",
+   "type": "build",
+   "ask": "Write src/link.py. numpy only. It finds which autoencoder features lie closest to each named idea.\n- SITE = json.load($INSIDE_DATA/steer_summary.json)[\"site\"]. For each key \"<idea>_v<SITE>\" of\n  $INSIDE_DATA/directions.npz (a unit vector d): cosine with every column of W_dec in $INSIDE_DATA/sae/sae.npz\n  (W_dec is [2304, F]; divide by the column lengths). Keep the 8 features with the largest cosine.\n- Names: $INSIDE_DATA/features/labels.jsonl lines {\"feature\", \"name\", \"about\", \"clear\"} (a feature may be missing).\n- Output $INSIDE_DATA/links.json: {\"<idea>\": [{\"feature\", \"cosine\", \"name\" (or null), \"about\" (or null)}, ...]}.",
+   "fixture": [
+    {
+     "path": "steer_summary.json"
+    },
+    {
+     "path": "directions.npz"
+    },
+    {
+     "path": "sae/sae.npz"
+    },
+    {
+     "path": "features/labels.jsonl"
+    }
+   ],
+   "try": [
+    "src/link.py"
+   ],
+   "expect": [
+    {
+     "path": "links.json"
+    }
+   ]
+  },
+  {
+   "id": "link_all",
+   "type": "run",
+   "cmd": "py src/link.py",
+   "hours": 0.2,
+   "expect": [
+    {
+     "path": "links.json"
+    }
+   ]
+  },
+  {
+   "id": "steer_features",
+   "type": "build",
+   "ask": "Write src/steer_features.py. It pushes Inkmini along single autoencoder features while it answers.\n- Which features: from $INSIDE_DATA/features/labels.jsonl take those with clear >= 4, sorted by clear (high\n  first) then count (high first); the first --top N of them (default 300); plus every feature in\n  $INSIDE_DATA/links.json.\n- SITE and the size of a push: SITE = steer_summary.json[\"site\"]; mean_norm =\n  json.load($INSIDE_DATA/directions.json)[\"visits\"][str(SITE)][\"mean_norm\"]. The vector for feature f:\n  column f of W_dec ($INSIDE_DATA/sae/sae.npz), divided by its length, times 2 * mean_norm.\n- Prompts: the first two of $INSIDE_PLAN/steer_prompts.json. For each feature and prompt:\n  ids = m.chat_ids([{\"role\": \"user\", \"content\": prompt}], think=False);\n  answer = m.generate(ids, max_tokens=60, add={SITE: vector})[\"answer\"].\n- Append {\"feature\", \"prompt\", \"answer\"} to $INSIDE_DATA/feature_steer.jsonl; skip pairs already there.\n  --limit N: at most N generations.",
+   "fixture": [
+    {
+     "path": "steer_summary.json"
+    },
+    {
+     "path": "directions.json"
+    },
+    {
+     "path": "sae/sae.npz"
+    },
+    {
+     "path": "features/labels.jsonl",
+     "lines": 40
+    },
+    {
+     "path": "links.json"
+    }
+   ],
+   "try": [
+    "src/steer_features.py",
+    "--top",
+    "2",
+    "--limit",
+    "4"
+   ],
+   "idle": false,
+   "expect": [
+    {
+     "path": "feature_steer.jsonl",
+     "min": 4,
+     "fields": [
+      "feature",
+      "prompt",
+      "answer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steer_features_all",
+   "type": "run",
+   "cmd": "py src/steer_features.py",
+   "hours": 3,
+   "expect": [
+    {
+     "path": "feature_steer.jsonl",
+     "min": 300
+    }
+   ]
+  },
+  {
+   "id": "export",
+   "type": "build",
+   "ask": "Write src/export.py. Pure Python. It gathers everything into one file for a web page:\n$INSIDE_DATA/page/data.js, containing exactly:  window.DATA = <one JSON object>;\nThe object:\n- \"site\": steer_summary.json[\"site\"]; \"numbers\": {\"tokens_read\": total \"n\" over all acts/shard_*.json,\n  \"features\": sae/metrics.json[\"features\"], \"explained\": its \"explained\", \"labelled\": lines in labels.jsonl}\n- \"prompts\": $INSIDE_PLAN/steer_prompts.json; \"plain\": {prompt: answer} from steer/_base.jsonl\n- \"ideas\": for each idea of $INSIDE_PLAN/ideas.json: {\"id\", \"name\", \"has\", \"accuracy\": directions.json\n  [\"ideas\"][id] ({\"6\": {\"accuracy\"}, ...}), \"works\", \"strength\" (from steer_summary.json[\"ideas\"][id]),\n  \"pushed\": the lines of steer/<id>.jsonl whose visit is the site, as [{\"strength\", \"prompt\", \"answer\"}],\n  \"features\": links.json[id], \"example\": the first \"has\": true text and the first \"has\": false text of\n  contrast/<id>.jsonl as {\"with\", \"without\"}}\n- \"features\": for each line of features/labels.jsonl with clear >= 3: {\"feature\", \"name\", \"about\", \"clear\",\n  \"count\", \"examples\": the first 8 example texts from features/examples.jsonl, \"pushed\": [{\"prompt\", \"answer\"}]\n  from feature_steer.jsonl (may be empty)}\nEvery input file is under $INSIDE_DATA unless said. A missing optional file gives an empty value, not a crash.",
+   "fixture": [
+    {
+     "path": "steer_summary.json"
+    },
+    {
+     "path": "directions.json"
+    },
+    {
+     "path": "links.json"
+    },
+    {
+     "path": "sae/metrics.json"
+    },
+    {
+     "path": "steer"
+    },
+    {
+     "path": "contrast"
+    },
+    {
+     "path": "acts"
+    },
+    {
+     "path": "feature_steer.jsonl"
+    },
+    {
+     "path": "features/labels.jsonl",
+     "lines": 60
+    },
+    {
+     "path": "features/examples.jsonl",
+     "lines": 400
+    }
+   ],
+   "try": [
+    "src/export.py"
+   ],
+   "expect": [
+    {
+     "path": "page/data.js"
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "type": "build",
+   "ask": "Write src/page.html: one self-contained web page (its own CSS and JavaScript, no libraries, no network) that\nshows window.DATA from <script src=\"data.js\"></script>. Then add to src/export.py: copy src/page.html to\n$INSIDE_DATA/page/index.html. To learn DATA's shape, run `py src/export.py` and read the start of\n$INSIDE_DATA/page/data.js.\nThe page, top to bottom:\n1. Title \"Inside Inkmini\", one line under it: \"What happens inside the model Ola runs on, found by the model\n   itself.\" Then one row of four big numbers from DATA.numbers with a small label under each.\n2. \"Ideas we named\": on the left a list of DATA.ideas names (a small dot: filled when \"works\"); click one and\n   the right side shows: its \"has\" sentence; four thin bars for accuracy at visits 6, 36, 42, 45; a slider with\n   stops Off, 1, 2, 4 and under it the answer to each of the three prompts at that stop (Off = DATA.plain; the\n   others from \"pushed\"); then \"Closest units\" as chips (name and cosine) from \"features\".\n3. \"Units the model found on its own\": a search box that filters DATA.features by name and about; a list of\n   50 at a time (name, about, count); click one to open its examples (the text between << and >> shown on the\n   accent colour) and its pushed answers beside the plain answers.\nLook: page colour #f7f3ea, text #1d1b19, one accent #e5481f, hairlines #d9d2c3. Headings in Georgia, body in\nsystem-ui, 17px, line height 1.5. Width at most 1040px, centred, generous space. No shadows, no rounded cards,\nno gradients, no emoji. Under 720px wide everything is one column. The first idea is open when the page loads.",
+   "steps": 40,
+   "time": 1200,
+   "fixture": [
+    {
+     "path": "steer_summary.json"
+    },
+    {
+     "path": "directions.json"
+    },
+    {
+     "path": "links.json"
+    },
+    {
+     "path": "sae/metrics.json"
+    },
+    {
+     "path": "steer"
+    },
+    {
+     "path": "contrast"
+    },
+    {
+     "path": "acts"
+    },
+    {
+     "path": "feature_steer.jsonl"
+    },
+    {
+     "path": "features/labels.jsonl",
+     "lines": 60
+    },
+    {
+     "path": "features/examples.jsonl",
+     "lines": 400
+    }
+   ],
+   "try": [
+    "src/export.py"
+   ],
+   "expect": [
+    {
+     "path": "page/data.js"
+    },
+    {
+     "path": "page/index.html"
+    }
+   ]
+  },
+  {
+   "id": "page_all",
+   "type": "run",
+   "cmd": "py src/export.py",
+   "hours": 0.2,
+   "expect": [
+    {
+     "path": "page/index.html"
+    },
+    {
+     "path": "page/data.js"
+    }
+   ]
   }
  ]
 }

@@ -70,7 +70,7 @@ function tools(run, lib, token, data) {
   const env = { INSIDE_DATA: data, INSIDE_REAL_DATA: DATA, INSIDE_PLAN: PLAN, INKMINI_DIR: MODEL_DIR, INSIDE_LLM_URL: `http://127.0.0.1:${lib.portOf(BUILDER)}/v1`, INSIDE_LLM_KEY: token, PYTHONDONTWRITEBYTECODE: '1', PYTHONUNBUFFERED: '1' }
   const exports = Object.entries(env).map(([k, v]) => `export ${k}=${q(v)}`).join('\n')
   writeFileSync(path.join(run.home, 'bin', 'py'), `#!/bin/sh\n${exports}\nexport PYTHONPATH=${q(LIB)}:"$PWD/src":${q(path.join(PLAN, 'checks'))}\nexec ${PYTHON} "$@"\n`, { mode: 0o755 })
-  writeFileSync(path.join(run.home, 'bin', 'check'), `#!/bin/sh\nexec py ${q(path.join(PLAN, 'checks'))}/"$1".py\n`, { mode: 0o755 })
+  writeFileSync(path.join(run.home, 'bin', 'check'), `#!/bin/sh\nC=${q(path.join(PLAN, 'checks'))}\nif [ -f "$C/$1.py" ]; then exec py "$C/$1.py"; else exec py "$C/_generic.py" "$1"; fi\n`, { mode: 0o755 })
 }
 // one command in a run's sandbox; killed on pause, stop or its time limit. Returns {code, out, why}
 function boxed(lib, run, cmdline, cwd, limitMs, logFile) {
@@ -103,7 +103,7 @@ YOUR JOB: ${step.id}
 ${step.ask.trim()}
 
 When you think it works, run:  check ${step.id}
-It prints PASS, or what is wrong. Stop as soon as it prints PASS. You may read the check: ${path.join(PLAN, 'checks', step.id + '.py')}
+It prints PASS, or what is wrong. Stop as soon as it prints PASS. You may read the check: ${existsSync(path.join(PLAN, 'checks', step.id + '.py')) ? path.join(PLAN, 'checks', step.id + '.py') : path.join(PLAN, 'checks', '_generic.py')}
 ${failed ? `\nAN EARLIER TRY AT THIS JOB FAILED ITS CHECK. This is a fresh start from before that try. What the check said:\n${failed.slice(-1800)}\n` : ''}`
   writeFileSync(path.join(dir, 'prompt.txt'), text)
   // lib.runOpencode starts opencode as the leader of its own process group; a pause finds it by its prompt and kills the group
