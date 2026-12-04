@@ -86,6 +86,9 @@ and "a non-default theme that is 'ola blue'".
   (every screen, the three looks, laptop and phone; sign-in is shown by answering `/api/me` with 401)
   and `node ../../../scripts/design/ola-shell-walk.mjs <dir>` (On, Turn off, Turn on, "…", the column
   on a phone, an old `#/projects` link).
+- On the live Ola, as a made-up person with one made-up project (both removed at the end):
+  `node web/shell-walk.mjs` (the invitation, On, Turn off from the page and the computer off on the
+  server, Turn on, sign out, sign in on the new page). 8 of 8 on Dec 4.
 
 ## Run it
 
