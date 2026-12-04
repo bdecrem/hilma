@@ -1,0 +1,244 @@
+{
+ "name": "sources-costa_rica-nationality_b",
+ "output": {
+  "checks": [
+   {
+    "question_id": 71,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Además, el solicitante de la naturalización deberá jurar que respetará el orden constitucional y, también, deberá manifestar, por escrito, que seguirá residiendo de manera regular y estable en el país. A la vez, deberá expresar, en igual forma, que renuncia a su nacionalidad, excepto si se tratara de nacionales de países con los que existan tratados de doble nacionalidad.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 16.- La calidad de costarricense no se pierde y es irrenunciable. (Así reformado por el artículo 1 de la ley N° 7514 de 6 de junio de 1995...)",
+      "note": "Art. 14 also confirmed present (5/7-year residence periods); quote relates to Art. 16 only."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "no",
+      "note": "Same TSE PDF as L1; no practice, no findings — duplicates the legal source."
+     }
+    ],
+    "evidence_fits": "no",
+    "evidence_gap": "All sources are law; no practice (TSE applications, renunciation formalities) is documented."
+   },
+   {
+    "question_id": 133,
+    "answer_covers": [
+     "irregular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "6) La facilitación necesaria de procesos de regularización de las personas que se encuentren en el territorio nacional, de conformidad con las políticas de desarrollo.",
+      "note": "Art. 93 also confirmed: 'La Dirección General podrá autorizar el ingreso al país y la permanencia en él de personas extranjeras, mediante categorías migratorias especiales, con el fin de regular situaciones migratorias que, por su naturaleza, requieran un tratamiento diferente'. Art. 73 (foreign spouses of Costa Ricans, one-year conditional stay) confirmed; Art. 6(1) confirmed ('se promoverá la regularización e integración de las comunidades inmigrantes')."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "passage": "The category authorizes holders to work in any paid activity... grant the status in two-year terms, renewable... open only to nationals of Nicaragua, Venezuela, Cuba and Colombia... filed a refugee claim between June 1, 2014 and May 7, 2026",
+      "note": "The URL is a Tico Times press article summarizing Resolución DG-0064-05-2026; the resolution text itself is not on the page (cited as 'as reported')."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports DGME expectation of ~10,000 grants, backlog, 2023-24 lapse/2025 rejection/2026 reopening, application window Sept 1 2026-2027 — matches Evidence paragraph."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports 98 applications on first day (Sept 1, 2026), incomplete for lack of criminal-record certificates or proof of rootedness — matches."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports only 5,300 agricultural workers had applied before deadline; MAG/Decreto 42406-MAG-MGP — matches."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "Evidence covers the two specific regularisation channels (special category, agricultural regime); the general statutory facilitation framework (Art. 7(6)) is unevidenced — but the answer's claim (conditional, narrow channels) is well supported."
+   },
+   {
+    "question_id": 137,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 13... 3) El hijo de padres extranjeros nacido en Costa Rica que se inscriba como costarricense, por voluntad de cualquiera de sus progenitores mientras sea menor de edad, o por la propia hasta cumplir veinticinco años; 4) El infante, de padres ignorados, encontrado en Costa Rica.",
+      "note": "Art. 7 also confirmed (treaties have supra-legal rank)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 10.- En el caso del inciso 3) del artículo 13 de la Constitución Política, cualquiera de los progenitores podrá comparecer personalmente o por medio de apoderado especialísimo ante el Registro Civil, durante la minoridad del hijo, a solicitar que se inscriba a éste como costarricense por nacimiento.",
+      "note": "The stateless-person criminal-record exemption is in art. 15 (reformed), not art. 10: 'Las personas extranjeras apátridas que cuenten con antecedentes penales previos a la declaratoria de dicha condición por parte del Ministerio de Relaciones Exteriores... se exceptúan de dicho impedimento'."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 2°—... 2. Apátrida: Toda persona que no sea considerada como nacional suyo por ningún Estado, conforme con su legislación.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports TSE granting Costa Rican nationality to stateless person Eloísa Castro Méndez (2018, first in Latin America) — matches Evidence paragraph; describes Chiriticos project."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "UNHCR report of Chiriticos campaign: late birth registration/nationality verification for Ngäbe-Buglé migrant families, 19,370+ contacted, 3,600 at statelessness risk — the '~1,200 lacking registration' figure in the Evidence paragraph is not in this article (it cites 3,600 at risk and 19,370 contacted)."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "Evidence covers stateless/indigenous migrant children and adults in practice; nothing documented for stateless adults from other groups, but the answer's scope (children of migrant parents born in Costa Rica + stateless adults via declaratory route) is roughly matched."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 17,
+  "searches": 0,
+  "reads": 17,
+  "out_tokens": 4877,
+  "peak_context": 36773,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 71
+ },
+ "opened": [
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 11 | artículo 11 | Artículo 10"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 16 | Articulo 16 | Artículo 13"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "apátrida | apatrida | estado de aptitud"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 7° | Artículo 7 | ARTÍCULO 14 | Artículo 14"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 6 | Artículo 7 | Artículo 73 | Artículo 93 | Artículo 94"
+  },
+  {
+   "url": "https://ticotimes.net/2026/08/10/costa-rica-special-temporary-immigration-category",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 93 | ARTÍCULO 94 | ARTÍCULO 73"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "regularización"
+  },
+  {
+   "url": "https://observador.cr/98-extranjeros-solicitaron-nueva-categoria-migratoria-tras-tener-refugio-pendiente-o-rechazado-en-primer-dia-de-recepcion-de-documentos/",
+   "find": null
+  },
+  {
+   "url": "https://observador.cr/reportan-solo-5-300-trabajadores-radicados-en-el-pais-con-tramite-de-regularizacion-plazo-se-acaba-el-martes/",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=81511&strTipM=TC",
+   "find": "Artículo 2 | apátrida | Artículo 1"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=81511&strTipM=TC",
+   "find": "Artículo 2° | Artículo 2.- | Persona apátrida"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=81511&strTipM=TC",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://elmundo.cr/costa-rica/tse-otorga-nacionalidad-costarricense-a-persona-apatrida/",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/noticias/historia/2018/1/5af2e9d731/una-campana-de-registro-saca-a-las-familias-indigenas-de-las-sombras.html",
+   "find": null
+  }
+ ],
+ "searches": []
+}

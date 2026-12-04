@@ -1,0 +1,481 @@
+{
+ "name": "sources-costa_rica-labor_a",
+ "output": {
+  "checks": [
+   {
+    "question_id": 95,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "No podrá hacerse discriminación respecto al salario, ventajas o condiciones de trabajo entre costarricenses y extranjeros, o respecto de algún grupo de trabajadores. En igualdad de condiciones deberá preferirse al trabajador costarricense.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia iguales, corresponde salario igual... No podrán establecerse diferencias por consideración a edad, sexo o nacionalidad.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, ... ascendencia nacional, origen social ... o cualquier otra forma análoga de discriminación.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "US State Dept report (as reproduced on ecoi.net), ~2018: minima wages enforced reasonably in San José, less effectively in rural areas with many migrants and in the informal sector; sanctions only via courts and slow; also notes discrimination against migrant workers and employer threats of deportation to withhold wages."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Aug 5, 2026 Semanario Universidad on Coffee Watch study (Dec 2025): Ngäbe-Buglé coffee pickers paid piece rates (cajuela/fanega) in cash, ~12h days, 6 days/week, minimum livable income only when whole family works; Labour Ministry DNI reported an April 2026 complaint in process; Icafé (not the ministry) disputed findings."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "June 17, 2020 Semanario Universidad: no agricultural employer sanctioned for hiring undocumented migrants; MTSS/DGME neither sanctioned; employer-fine regime repeatedly postponed by decree."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "July 31, 2026 Tico Times: about Ngäbe-Buglé coffee workers, OIJ report (19 child deaths), SITLAM not connected; not explicitly used in the q95 Evidence paragraph."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Permit-holding migrant workers outside agriculture (and non-migrant formal workers in other sectors) are not covered by any practice source; the evidence concentrates on irregular agricultural workers and the San José formal sector."
+   },
+   {
+    "question_id": 97,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los residentes temporales únicamente podrán realizar las actividades remuneradas o lucrativas, por cuenta propia o en relación de dependencia, que la Dirección General les autorice.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "La persona extranjera que solicite cambio de patrono, deberá aportar la siguiente documentación: a) Cargo de especies fiscales... b) Solicitud de la persona interesada, indicando los motivos de su petición... c) Deberá cumplir con los requisitos establecidos en el presente Reglamento para cada categoría o subcategoría.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "l) Contrato de trabajo de conformidad con el artículo 23 y 24 del Código de Trabajo. m) Declaración jurada suscrita por el empleador certificando la experiencia del trabajador... Artículo 112.- ... autorización de categoría especial para personas trabajadoras de ocupación específica solicitados para laborar por persona jurídica, por un periodo de un año prorrogable...",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Ninguna persona física o jurídica, pública o privada, podrá contratar a trabajadores extranjeros que estén en el país en condición ilegal o que, aun gozando de permanencia legal, no estén habilitados para ejercer dichas actividades.",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El Estado garantiza el derecho de libre elección de trabajo.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "June 17, 2020 Semanario Universidad: neither MTSS nor DGME sanctioned any agricultural employer for hiring undocumented migrants; employer-fine regime repeatedly postponed."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "July 31, 2026 Tico Times: seasonal Ngäbe-Buglé coffee workers enter irregularly; SITLAM (Labour Ministry traceability system) not actively connected to them."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No evidence covers permit-holding migrants' change-of-employer applications (the actual right at issue); sources are about irregular agricultural workers, not regular migrants."
+   },
+   {
+    "question_id": 99,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Asimismo, los dependientes de dichos residentes temporales podrán estudiar o laborar, previa autorización de la Dirección.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "3) Los ejecutivos, los representantes, los gerentes y el personal técnico de las empresas establecidas en el país, así como sus cónyuges e hijos. ... 8) Quien haya convivido con su cónyuge e hijos menores o con discapacidad, de las personas mencionadas en los incisos anteriores.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "k) En el caso de tratarse de los dependientes además de aportar los requisitos indicados en los incisos a) hasta la j), el cónyuge para demostrar su vínculo deberá presentar la certificación de matrimonio debidamente legalizada o apostillada...",
+      "note": null
+     }
+    ],
+    "evidence": [],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 103,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Art. 68: No podrá hacerse discriminación respecto al salario, ventajas o condiciones de trabajo entre costarricenses y extranjeros, o respecto de algún grupo de trabajadores.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los trabajadores extranjeros, y sus derecho habientes, gozarán de los beneficios que prevé este Código.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, ... ascendencia nacional, origen social ... o cualquier otra forma análoga de discriminación.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTICULO 13.- .-(Anulado por Resolución de la Sala Constitucional Nº 616-99 de las 10:00 horas del 29 de enero de 1999.)",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Queda prohibido a los extranjeros ejercer dirección o autoridad en los sindicatos.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Aug 5, 2026 Semanario Universidad on Coffee Watch study: coffee pickers work ~12h/day, 6 days/week vs 8h/48h legal max; living in substandard lodgings/baches."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "July 31, 2026 Tico Times (OIJ report): no evidence of follow-up visits to some workers' lodgings; irregular entry, SITLAM not connected."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "US State Dept report (ecoi.net, ~2018): sanctions only by courts, lengthy delays/appeals; labor inspectors cannot fine employers directly."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Permit-holding migrant workers are not covered by any practice source; the documented conditions concern irregular coffee-harvest workers and the formal/informal sector split."
+   },
+   {
+    "question_id": 135,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, orientación sexual, estado civil, opinión política, ascendencia nacional, origen social, ... o cualquier otra forma análoga de discriminación.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 380 ... Será sancionado con veinte a sesenta días multa, la persona, el gerente o director de una institución oficial o privada, administrador de un establecimiento industrial o comercial que aplique cualquier medida discriminatoria perjudicial, fundada en consideraciones raciales, de género, orientación sexual, edad, religión, estado civil, opinión pública, origen social, condición de salud o situación económica.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Sept 14, 2025 100% Noticias: UN Costa Rica + COES Comunicaciones 2025 study — 326,326 xenophobic posts June 2024–May 2025, mostly against Nicaraguan and Venezuelan migrants; attacks intensify when public figures endorse them."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "2024 ASIDEHU/InMemoria survey (Aug–Sep 2024) as reported by Nicaragua Investiga: 90% of surveyed Nicaraguan migrants experienced xenophobia, including discrimination at work."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "US State Dept report (ecoi.net, ~2018): Ombudsman's Office reports the country lacked an adequate legal framework to combat discrimination, facilitate affirmative action and establish sanctions; migrant-worker discrimination and deportation threats noted."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "CERD concluding observations CO/CRI/CO/18 (2007): racial discrimination viewed as minor offence punishable only by a fine; Committee asks State party to increase penalty."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice source covers indigenous migrants or other non-Nicaraguan/non-Venezuelan migrants; the evidence is concentrated on Nicaraguan refugees/asylum seekers and migrant workers in general."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 25,
+  "searches": 0,
+  "reads": 25,
+  "out_tokens": 13350,
+  "peak_context": 61233,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 195
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 19|ARTÍCULO 33|ARTÍCULO 56|ARTÍCULO 60|ARTÍCULO 68"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 60|ARTÍCULO 68"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "ARTÍCULO 13|ARTÍCULO 167|ARTÍCULO 200|ARTÍCULO 404"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "ARTICULO 404|prohibición de discriminación|discriminación laboral"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC",
+   "find": "380"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 80|ARTÍCULO 79|ARTÍCULO 175"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "ARTÍCULO 86|ARTÍCULO 112|ARTÍCULO 307"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "k)"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 8|dependientes además de aportar"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 86"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "certificación de matrimonio"
+  },
+  {
+   "url": "https://www.ecoi.net/de/dokument/2004195.html",
+   "find": "migrant|undocumented|discrimination|minimum wage"
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/amarga-cosecha-denuncian-explotacion-laboral-de-indigenas-ngabe-bugle-en-fincas-cafetaleras-de-coto-brus/",
+   "find": null
+  },
+  {
+   "url": "https://www.ecoi.net/de/dokument/2004195.html",
+   "find": "minimum wage|rural|informal"
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/costa-rica-no-sanciona-a-las-empresas-agricolas-que-contraten-trabajadores-indocumentados/",
+   "find": null
+  },
+  {
+   "url": "https://ticotimes.net/2026/07/31/costa-rica-indigenous-coffee-workers-conditions",
+   "find": null
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/amarga-cosecha-denuncian-explotacion-laboral-de-indigenas-ngabe-bugle-en-fincas-cafetaleras-de-coto-brus/",
+   "find": "MTSS|rechaz|disputan|pagan|piece|caja"
+  },
+  {
+   "url": "https://100noticias.tv/especiales/142042-xenofobia-migrantes-nicaraguenses-costa-rica/",
+   "find": null
+  },
+  {
+   "url": "https://nicaraguainvestiga.com/portada/154431-nicaraguenses-migrantes-en-costa-rica-han-sufrido-xenofobia-revela-informe/",
+   "find": null
+  },
+  {
+   "url": "https://www.ecoi.net/en/file/local/1349927/1504_1235384585_costa-rica-2.pdf",
+   "find": "discrimination|fine|penalty"
+  },
+  {
+   "url": "https://www.ecoi.net/de/dokument/2004195.html",
+   "find": "Ombudsman"
+  },
+  {
+   "url": "https://www.ecoi.net/de/dokument/2004195.html",
+   "find": "adequate|mechanisms|combatt"
+  },
+  {
+   "url": "https://www.ecoi.net/de/dokument/2004195.html",
+   "find": "racial|Racism|racist"
+  }
+ ],
+ "searches": []
+}

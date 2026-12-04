@@ -1,0 +1,266 @@
+{
+ "name": "code-chile-map",
+ "output": {
+  "instruments": [
+   {
+    "covers": "Constitutional migrant provisions; equality of foreigners; due process; asylum seekers; references to ratified treaties",
+    "kind": "constitution",
+    "name_en": "Constitution of the Republic of Chile (1980, as amended)",
+    "name_official": "Constitución Política de la República de Chile",
+    "number": "1980",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1000029",
+    "year": 1980
+   },
+   {
+    "covers": "Migrant rights, residence categories, family reunification, asylum seekers, expulsion, irregular migration, discrimination, judicial review; central instrument for most MRD categories",
+    "kind": "statute",
+    "name_en": "Migration and Foreigners Law (Law 21.325)",
+    "name_official": "Ley de Migración y Extranjería (Ley N° 21.325)",
+    "number": "21.325",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "year": 2021
+   },
+   {
+    "covers": "Discrimination based on nationality, migratory situation; equal protection; fair/arbitrary discrimination action",
+    "kind": "statute",
+    "name_en": "Measures against discrimination (Law 20.609)",
+    "name_official": "Ley que Establece Medidas contra la Discriminación (Ley N° 20.609)",
+    "number": "20.609",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+    "year": 2012
+   },
+   {
+    "covers": "Labor rights; foreign workers; employment contract rules; equal pay",
+    "kind": "statute",
+    "name_en": "Labor Code (Código del Trabajo)",
+    "name_official": "Código del Trabajo",
+    "number": "18.095",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=523",
+    "year": 1993
+   },
+   {
+    "covers": "Criminal law and due process; foreign offenders; asylum/non-refoulement context",
+    "kind": "statute",
+    "name_en": "Penal Code (Código Penal)",
+    "name_official": "Código Penal",
+    "number": "1885",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=665",
+    "year": 1874
+   },
+   {
+    "covers": "Criminal procedure; foreign suspects/defendants; due process",
+    "kind": "statute",
+    "name_en": "Criminal Procedural Code (Código Procesal Penal)",
+    "name_official": "Código Procesal Penal",
+    "number": "19.696",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=117510",
+    "year": 2000
+   },
+   {
+    "covers": "Health care; universal health and social security coverage",
+    "kind": "statute",
+    "name_en": "Universal Health Coverage Law (Ley de Garantías Explícitas en Salud)",
+    "name_official": "Ley de Garantías Explícitas en Salud",
+    "number": "19.966",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=17788",
+    "year": 2004
+   },
+   {
+    "covers": "Children; migrant children; family rights",
+    "kind": "statute",
+    "name_en": "Children's Code (Código de la Niñez y la Adolescencia)",
+    "name_official": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes",
+    "number": "21.430",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1159162",
+    "year": 2023
+   },
+   {
+    "covers": "Refugee/asylum rights (signatory to 1951/1967 under Decree 287, 19-jul-1972); institutional legal base",
+    "kind": "decree",
+    "name_en": "Promulgation decree for Refugee Convention (1951) and Protocol (1967)",
+    "name_official": "Decreto N° 287 (19-jul-1972, Ministerio de Relaciones Exteriores)",
+    "number": "287",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=400596",
+    "year": 1972
+   },
+   {
+    "covers": "Migrant workers; family members; ratified by Chile 2005 (Decreto 84, 12-abr-2005), with legal effect above statutes",
+    "kind": "treaty",
+    "name_en": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families",
+    "name_official": "Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios y de sus Familiares (1990)",
+    "number": "984",
+    "url": "https://www.dt.gob.cl/legislacion/1624/articles-85606_recurso_1.pdf",
+    "year": 1990
+   },
+   {
+    "covers": "Equal protection; due process; asylum; expulsion; family rights — directly applicable with force above statutes",
+    "kind": "treaty",
+    "name_en": "American Convention on Human Rights",
+    "name_official": "Convención Americana sobre Derechos Humanos (San José, 1969)",
+    "number": "873",
+    "url": "https://www.bcn.cl/leychile/navegar-app?idNorma=16022",
+    "year": 1991
+   },
+   {
+    "covers": "Civic and political rights; due process; rights of foreigners — ratified 1972, force above statutes",
+    "kind": "treaty",
+    "name_en": "International Covenant on Civil and Political Rights",
+    "name_official": "Pacto Internacional de Derechos Civiles y Políticos (1966)",
+    "number": "778",
+    "url": "https://www.bcn.cl/leychile/navegar-app?idNorma=15551",
+    "year": 1972
+   },
+   {
+    "covers": "Economic, social and cultural rights; work, health, education; ratified 1972, force above statutes",
+    "kind": "treaty",
+    "name_en": "International Covenant on Economic, Social and Cultural Rights",
+    "name_official": "Pacto Internacional de Derechos Económicos, Sociales y Culturales (1966)",
+    "number": "747",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=87919",
+    "year": 1972
+   }
+  ],
+  "overview": "Chile has a single, consolidated migration statute — Law 21.325 (Ley de Migración y Extranjería, 2021, in force through several amendments) — which replaced the 1995/1979-era migration regime and sets out a national migration policy, residence/temporary-permanency categories, family reunification, diplomatic protections, asylum (Título V), expulsion (Título VIII), fines and administrative detention, and the institutional regime (Servicio Nacional de Migraciones, Consejo de Política Migratoria). The Constitution (1980) guarantees equality before the law and makes foreigners with residence entitled to certain political rights (art. 13); art. 14 grants voting rights to foreigners with more than 5 years of residence; art. 5.2 and 6 make ratified international human-rights treaties directly applicable with force above ordinary law but below the Constitution. Practice and regional institutions: no distinct refugee-status statute; asylum is governed by Ley 21.325 Título V, which covers asylum seekers and refugees/asylum-seekers who are granted 'refugee' or 'asylum' permits, and by 1951 Convention + 1967 Protocol (ratified 1972, Decreto 287). Vulnerable migrants — children, pregnant women, persons with disabilities, victims of trafficking — are addressed separately by the Children's Code (Law 21.430, 2023), Ley 21.325 (arts. 3–22 on fundamental protections), and the anti-trafficking regime. Labor rights flow from the Labor Code (equality of treatment; some special protections for foreigners) and the 1990 Migrant Workers Convention (ratified 2005, Decreto 84; force above statutes). The system draws sharp distinctions between regular and irregular migrants; irregular migrants lack employment/residence rights and face fines and expulsion. Chile is experiencing significant legal migration (~1.7 million foreigners, largest after those from Peru and Venezuela), and Chile's 2021 law is the most permissive migrant-rights statute in the region, but 2020-2023 practice has been heavily punitive, with expulsions, administrative detention, and limited or contested implementation of asylum and family-reunification entitlements. National human-rights protection: Servicio Nacional de Migraciones, Ombudsman (Defensoría del Pueblo), Comisión de Derechos Humanos, IDH (Instituto Nacional de Derechos Humanos); no full-time refugee service; most protection runs through the judicial system. Legal language is Spanish; texts are consolidated on bcn.cl (LeyChile).",
+  "portals": [
+   {
+    "how": "bcn.cl/leychile: every norm (ley 21.325, constitution, decrees, treaties promulgated) with version history; open 'Versiones' to confirm the text in force on 31 Dec 2023",
+    "name": "LeyChile / Biblioteca del Congreso Nacional (BCN)",
+    "url": "https://www.bcn.cl/leychile"
+   },
+   {
+    "how": "Daily Official Gazette with publication dates; treaty promulgations (e.g., Decreto 84/2005, CMW)",
+    "name": "Diario Oficial",
+    "url": "https://www.diariooficial.interior.gob.cl"
+   },
+   {
+    "how": "Poder Judicial portal: Corte Suprema, appeals courts, amparo/protección rulings; searchable",
+    "name": "Poder Judicial",
+    "url": "https://www.pjud.cl"
+   },
+   {
+    "how": "Tribunal Constitucional jurisprudence and its database",
+    "name": "Tribunal Constitucional",
+    "url": "https://www.tribunalconstitucional.cl"
+   },
+   {
+    "how": "Servicio Nacional de Migraciones: policy, stats, asylum and permit regulations, application procedures",
+    "name": "Servicio Nacional de Migraciones (SERMIG)",
+    "url": "https://www.sermig.cl"
+   },
+   {
+    "how": "Institutional portal with updated visualizations of migration law; 'Marco Normativo' pages",
+    "name": "Secretaría General de Gobierno / Dirección de Relaciones con las Fuerzas Armadas",
+    "url": "https://www.interior.gob.cl"
+   },
+   {
+    "how": "Instituto Nacional de Derechos Humanos (INDH): monitoring, Cartillas informativas, reports on migration and rights",
+    "name": "Instituto Nacional de Derechos Humanos (INDH)",
+    "url": "https://www.indh.cl"
+   }
+  ],
+  "treaties": [
+   {
+    "domestic_effect": "directly applicable with force above ordinary law, below Constitution (arts. 5.1 and 6 of Constitución)",
+    "name": "American Convention on Human Rights (San José, 1969)",
+    "status": "ratified",
+    "year": 1991
+   },
+   {
+    "domestic_effect": "directly applicable with force above statutes; signed 1971, ratified 1972 (10 Feb 1972)",
+    "name": "International Covenant on Civil and Political Rights (1966)",
+    "status": "ratified",
+    "year": 1972
+   },
+   {
+    "domestic_effect": "Directly applicable with force above statutes; ratified 1972",
+    "name": "International Covenant on Economic, Social and Cultural Rights (1966)",
+    "status": "ratified",
+    "year": 1972
+   },
+   {
+    "domestic_effect": "Directly applicable with force above statutes; ratified 1972 (Decree 287, 19-Jul-1972)",
+    "name": "1951 Convention relating to the Status of Refugees + 1967 Protocol (on refugee status)",
+    "status": "ratified",
+    "year": 1972
+   },
+   {
+    "domestic_effect": "Directly applicable with force above statutes; ratified 2005 (Decree 84, 12-April-2005, published 08-June-2005)",
+    "name": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (1990)",
+    "status": "ratified",
+    "year": 2005
+   },
+   {
+    "domestic_effect": "Ratified via Decree 873; force above statutes",
+    "name": "Inter-American Convention on the Prevention, Punishment and Eradication of Violence against Women ('Belém do Pará', 1994)",
+    "status": "ratified",
+    "year": 1996
+   },
+   {
+    "domestic_effect": "Ratified; force above statutes",
+    "name": "Convention on the Rights of the Child (1989)",
+    "status": "ratified",
+    "year": 1990
+   },
+   {
+    "domestic_effect": "Ratified (1993); force above statutes",
+    "name": "Convention on the Elimination of All Forms of Discrimination against Women (1979)",
+    "status": "ratified",
+    "year": 1990
+   },
+   {
+    "domestic_effect": "Ratified 1989; force above statutes",
+    "name": "Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (1984)",
+    "status": "ratified",
+    "year": 1989
+   },
+   {
+    "domestic_effect": "Ratified 2008; treaty committees; force above statutes",
+    "name": "International Convention on the Rights of Persons with Disabilities (2006)",
+    "status": "ratified",
+    "year": 2008
+   },
+   {
+    "domestic_effect": "Ratified; force above statutes",
+    "name": "Protocol to Prevent, Suppress and Punish Trafficking in Persons (especially Women and Children) (2000)",
+    "status": "ratified",
+    "year": 2003
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 12,
+  "searches": 10,
+  "reads": 2,
+  "out_tokens": 5587,
+  "peak_context": 13987,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 92
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Articulo 94 | Articulo 95 | Articulo 96 | Articulo 97"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración y Extranjería Chile",
+  "Chile ratified International Convention on the Protection of the Rights of All Migrant Workers (CMW 1990)",
+  "Chile Constitución 1980 Artículo 14 extranjeros igualdad",
+  "Chile ratificación Convención sobre los Derechos de los Trabajadores Migrantes 1990 2005",
+  "Convención sobre los Derechos de los Trabajadores Migrantes Chile texto DO 2005",
+  "Chile Convención Americana de Derechos Humanos ratificación",
+  "Chile Ley 20.609 discriminación Ley 20.609",
+  "Chile ratificación Pacto Internacional de Derechos Civiles y Políticos 1966",
+  "Chile Pacto Internacional de Derechos Económicos Sociales y Culturales ratificación",
+  "Chile Convención de Ginebra 1951 Refugiados ratificación"
+ ]
+}

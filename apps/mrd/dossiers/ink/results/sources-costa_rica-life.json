@@ -1,0 +1,164 @@
+{
+ "name": "sources-costa_rica-life",
+ "output": {
+  "checks": [
+   {
+    "question_id": 9,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "d) Emplear la fuerza solo cuando sea estrictamente necesario y en la medida en que se requiera para el desempeño de sus funciones.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 64.- El rechazo es la acción mediante la cual la autoridad migratoria niega a una persona extranjera su ingreso al territorio nacional y ordena su traslado inmediato al país de origen o procedencia, o a un tercer país que la admita, cuando: ... 2) Sea sorprendida intentando evadir el control migratorio o ingresando por un lugar no habilitado para tal efecto.",
+      "note": null
+     }
+    ],
+    "evidence": [],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 11,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 21.- La vida humana es inviolable. ... ARTÍCULO 40.- Nadie será sometido a tratamientos crueles o degradantes ni a penas perpetuas, ni a la pena de confiscación.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "d) Emplear la fuerza solo cuando sea estrictamente necesario y en la medida en que se requiera para el desempeño de sus funciones.",
+      "note": null
+     }
+    ],
+    "evidence": [],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 13,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 70.- No punibilidad Las víctimas del delito de trata de personas no son punibles penal o administrativamente por la comisión de faltas o delitos, cuando estos se hayan cometido durante la ejecución del delito de trata de personas y a consecuencia de esta...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "f) Coordinar medidas de protección migratoria para las víctimas no nacionales.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 249.- Se impondrá pena de prisión de cuatro a ocho años, a quien conduzca o transporte a personas, para su ingreso al país o su egreso de él, por lugares habilitados o no habilitados por las autoridades migratorias competentes, evadiendo los controles migratorios...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Report (Tier 2, 2025) confirms 53 formally identified/supported trafficking victims in 2024 (nine foreign nationals), written referral procedures used by immigration/police units, many local officials unaware of procedures, certification difficult outside San José, NGOs assisting victims the government never certified. It does NOT expressly state 'no cases of victims being penalised for acts their traffickers compelled' (it only notes no reports of penalising labor recruiters), and gives no figures on smuggled migrants."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Smuggled migrants: no report coverage of smuggled migrants or their prosecution/deportation treatment; evidence covers identified trafficking victims only."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 10,
+  "searches": 0,
+  "reads": 10,
+  "out_tokens": 4028,
+  "peak_context": 22212,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 51
+ },
+ "opened": [
+  {
+   "url": "https://bufetedecostarica.com/ley-general-de-policia-de-costa-rica-7410/",
+   "find": "Artículo 10 | uso de fuerza"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 15 | Artículo 44 | Artículo 64 | Artículo 249 | Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 21 | Artículo 40"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "Artículo 70 | No punibilidad | Artículo 24"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 44 | ARTÍCULO 64 | ARTÍCULO 249"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "249 | transportar"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "Costa Rica | certification | ERI | foreign nationals | smuggled | penaliz"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "written procedures | penaliz | deportation | smuggled"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "penalize | penalised | noncriminal | non-punish | victim"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "migration | foreign victim | remain | document"
+  }
+ ],
+ "searches": []
+}

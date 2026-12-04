@@ -1,0 +1,218 @@
+{
+ "name": "sources-costa_rica-education",
+ "output": {
+  "checks": [
+   {
+    "question_id": 125,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 19.- Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen. /// ARTÍCULO 78.- La educación preescolar, general básica y diversificada son obligatorias y, en el sistema público, gratuitas y costeadas por la Nación.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 3°- ... Las disposiciones de este Código se aplicarán a toda persona menor de edad, sin distinción alguna, independientemente de la etnia, la cultura, ..., la nacionalidad o cualquier otra condición propia, de su padre, madre, representantes legales o personas encargadas. // Artículo 59°- ... El acceso a la enseñanza obligatoria y gratuita será un derecho fundamental. ... // Art. 60°- ... a) Igualdad de condiciones para el acceso y la permanencia en los centros educativos...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 5°—Toda persona menor de edad tiene derecho a recibir educación pública gratuita. En ningún caso, el ejercicio de ese derecho estará sujeta a discriminación por su situación socioeconómica, estatus migratorio irregular, condición de estudiante proveniente del extranjero... // Art. 12: ...el carné consular es un documento de identidad válido ... el procedimiento de matrícula es el mismo que para estudiantes costarricenses. // Art. 13: ...pruebas de conocimiento ... prueba especiales de ubicación...",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 31.- Las personas extranjeras gozarán de los derechos y las garantías individuales y sociales reconocidos para las personas costarricenses en la Constitución Política, salvo las limitaciones que esta establezca.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "UNICEF press release: >50,000 foreign students enrolled in public schools, >21,000 without identity document; DGME-MEP-PANI drive regularised 2,440 in 2021. Claims match."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "UNHCR help page (guidance): requirements for refugee/asylum-seeking children are the same as for nationals; placement tests where documents missing. Guidance, not monitoring."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Delfino (May 2025): Defensoría asked MEP to account for schooling of deported minors at CATEM Sur; 26 minors held in May 2025. Claims match."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Semanario Universidad (2018) reports MEP anti-xenophobia directive/measures and anti-discrimination measures, plus placement tests — anti-xenophobia claim is supported. The 'exclusion/dropout about twice as high among migrants' claim is NOT in this article."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 127,
+    "answer_covers": [
+     "regular_migrants",
+     "refugees_asylum_seekers"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 1.- Todo habitante de la República tiene derecho a la educación y el Estado la obligación de procurar ofrecerla en la forma más amplia y adecuada. /// ARTICULO 11.- El Estado organizará y patrocinará la educación de adultos para eliminar el analfabetismo y proporcionar oportunidades culturales a quienes desearen mejorar su condición intelectual, social y económica.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 78.- La educación preescolar, general básica y diversificada son obligatorias y, en el sistema público, gratuitas y costeadas por la Nación. ... El Estado facilitará ... la prosecución de estudios superiores a quienes carezcan de recursos pecuniarios. /// ARTÍCULO 19.- Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Art. 9°— ... El estudiante mayor de edad gestiona su propia matrícula... // Art. 10: ...g) En las instituciones de Educación de Adultos, institutos Profesionales de Educación Comunitaria (IPEC), Centros Integrados de Educación de Adultos (CINDEA), Colegios y Escuelas Nocturnas, y en las Secciones Técnicas Nocturnas. // Art. 11: e) ... IPEC), y CINDEA): edad mínima de quince años... // Art. 12: ...el carné consular es un documento de identidad válido... el procedimiento de matrícula es el mismo que para estudiantes costarricenses.",
+      "note": "Article numbering in the decree (Arts. 9-13) matches; Art. 10 has items a-g rather than '10(f)'; Art. 11 lists the 15-year-old age minimum for IPEC/CINDEA and night schools. Quote for consular card matches Art. 12."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "UNHCR help page: INA technical courses require an asylum-seeker card, a refugee DIMEX or other document proving regular migratory status (minors too). Reflects requirements, not monitored outcomes."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Decree: consular card valid as identity for migrant/refugee students with same enrolment procedure as Costa Ricans; adult students enrol themselves; adult-education institutions (IPEC, CINDEA, night schools/sections) accept age 15+."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice source documents who actually gets admitted to adult/vocational education; MEP/undocumented adult migrants' access and INA exclusion effects are asserted from documentary requirements only."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 13,
+  "searches": 0,
+  "reads": 13,
+  "out_tokens": 5416,
+  "peak_context": 24883,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 72
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 78"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 59 | Artículo 60"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 60"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31"
+  },
+  {
+   "url": "https://recursos.mep.go.cr/2023/matricula_preescolar2024/doc/reglamento2023.pdf",
+   "find": "Artículo 5 | Artículo 12 | Artículo 13 | regular migratory | irregular"
+  },
+  {
+   "url": "https://recursos.mep.go.cr/2023/matricula_preescolar2024/doc/reglamento2023.pdf",
+   "find": "Artículo 13 | Artículo 9 | Artículo 11 | pruebas de ubicación"
+  },
+  {
+   "url": "https://recursos.mep.go.cr/2023/matricula_preescolar2024/doc/reglamento2023.pdf",
+   "find": "Artículo 13 | pruebas de ubicación | evaluación"
+  },
+  {
+   "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/ley_2160-1957.pdf",
+   "find": "Artículo 1 | Artículo 11"
+  },
+  {
+   "url": "https://www.unicef.org/costarica/comunicados-prensa/2400-personas-estudiantes-extranjeras-obtuvieron-el-dimex",
+   "find": null
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/?p=2369",
+   "find": null
+  },
+  {
+   "url": "https://delfino.cr/2025/05/defensoria-solicita-reporte-al-mep-de-medidas-adoptadas-para-ninez-migrante-deportada-por-donald-trump",
+   "find": null
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/mep-impulsa-medidas-para-integrar-a-migrantes-y-pide-luchar-contra-xenofobia-en-las-aulas/",
+   "find": null
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/mep-impulsa-medidas-para-integrar-a-migrantes-y-pide-luchar-contra-xenofobia-en-las-aulas/",
+   "find": "exclusión | deserción | abandono | doble"
+  }
+ ],
+ "searches": []
+}

@@ -1,0 +1,159 @@
+{
+ "name": "code-argentina-labor_c",
+ "output": {
+  "q109": {
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "citation": "National law in Argentina protects this right in Ley 25.871 (Política Migratoria Argentina, 2003), art. 6, in the text in force on 31 December 2023: 'El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.' Ley 20.744 (Régimen de Contrato de Trabajo, 1974), art. 3, extends the labour regime to any contract executed in Argentina regardless of where it was concluded, and regulates social security co-payments for formal workers; contributory benefits (pensions under the Integrated Argentine Pension System, health care via obras sociales, family allowances and unemployment insurance under Ley 24.013) are financed by and accessible to resident foreign workers on the same terms as citizens, subject to the same contribution requirements (e.g., 6-month contributions for a 2-month unemployment benefit). Non-contributory programs are less generous and more restricted for migrants; certain benefits require legal status/residency. International social security agreements (MERCOSUR and bilateral: Chile, Italy, Spain, Portugal, etc.) also extend access to pensions and health care. Caveat: the art. 6 text in force on 31 Dec 2023 (confirmed in the Ministerio Público Fiscal 2025 review of the 366/2025 DNU) is the pre-2025 wording; InfoLEG's consolidated page now shows the 2025 revision.",
+   "confidence": "medium",
+   "evidence": "Contributory logic prevails over nationality for social security benefits, per the Springer chapter (2020): 'Obras Sociales' cover all formally employed and registered self-employed persons, and 'foreigners with legal residency and national documents have the same rights as national citizens to access this scheme.' Pension access depends on contributions under the renationalized SIPA; non-contributory programs (e.g., Universal Child Allowance) are more restricted for migrants. Overall coverage is low and informal: ~40% of the workforce informal; only ~10% of unemployed received unemployment insurance in 2016 (93,000 recipients vs ~926,000 urban unemployed). Legal foreign workers with valid permits are equal to citizens before contributory rules; coverage gaps and restrictive non-contributory regime are the known limits of implementation.",
+   "evidence_sources": [
+    {
+     "title": "Access to Social Protection by Immigrants, Emigrants and Resident Nationals in Argentina (Springer, 2020)",
+     "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+     "year": 2020
+    },
+    {
+     "title": "Ley 25.871 - Texto original/modificado (información de Ministerio Público Fiscal, 2025)",
+     "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+     "year": 2025
+    },
+    {
+     "title": "Argentina: Social security and insurance (EDA, Geneva)",
+     "url": "https://www.eda.admin.ch/en/country-dossier-argentina-social-security-and-insurance",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 UN Refugee Convention and the American Convention on Human Rights (both ratified, jerarquía constitucional via art. 75, inc. 22) guarantee social-security-type protection through equality of treatment; international social security agreements (MERCOSUR and bilateral with Chile, Italy, Spain, Portugal) aggregate contributions and extend pension/health-care access to migrant workers.",
+   "notes": "Answer is for migrant workers with a valid work permit. Contributory benefits require contributions (i.e., a period); the right is equal for the formal-employment segment but not immediately available and non-contributory programs are not equally accessible. The InfoLEG consolidated text now shows art. 6 as replaced by Decreto 366/2025 (2025) — the pre-2025 wording quoted here is the one in force on 31 Dec 2023, confirmed via the MPF review.",
+   "question_id": 109,
+   "sources": [
+    {
+     "article": "Art. 6",
+     "instrument": "Política Migratoria Argentina (Ley 25.871, Política Migratoria Argentina, 25.871, 2003)",
+     "quote": "The State in all its jurisdictions shall ensure equal access for inmigrants and their families to the same conditions of protection, shelter and rights as Argentine nationals, particularly with respect to social services, public goods, health, education, justice, work, employment and social security.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf"
+    },
+    {
+     "article": "Art. 3",
+     "instrument": "Régimen de Contrato de Trabajo (Ley 20.744, Régimen de Contrato de Trabajo, 20.744, 1974)",
+     "quote": "This law shall govern all matters relating to the validity, rights and obligations of the parties, whether the employment contract was concluded in the country or abroad, insofar as it is executed on its territory.",
+     "quote_original": "Esta ley regirá todo lo relativo a la validez, derechos y obligaciones de las partes, sea que el contrato de trabajo se haya celebrado en el país o fuera de él; en cuanto se ejecute en su territorio.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion"
+    }
+   ]
+  },
+  "q111": {
+   "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+   "citation": "National law in Argentina protects this right in Ley 24.013 (Ley de Empleo, 1991), art. 152, which establishes an unemployment benefit of a transitory nature ('Institúyese una prestación por desempleo con carácter transitorio hasta tanto comience a efectivizarse el beneficio establecido en el título IV de esta ley'), together with the 1991 regulations (Decreto 2726/91): claimants with at least 6 months of prior contributions receive a 2-month cash benefit (with family allowance and health coverage), and, with at least 36 months of contributions, a maximum of 12 months. Recipients must be formally employed and hold identification documents; continuous residency in Argentina is required. Foreigners with legal residency and national identification documents have the same access as resident nationals; access does not per se affect residence permits, family reunification or naturalization. A second non-contributory scheme — Training and Employment Insurance (Seguro de Capacitación y Empleo) — grants up to 24 months of benefit to unemployed workers who exhaust formal unemployment insurance, again with equal access for foreigners with legal residency and national documents. Benefits are capped and not immediate; they depend on the contribution period rather than on duration of stay or on any particular visa class, and formal coverage is low (excludes self-employed, household workers, public-sector employees and private-school teachers).",
+   "confidence": "medium",
+   "evidence": "The Springer chapter (2020) documents equal access for foreigners with legal residency and identification documents ('Foreigners with legal residency and national identification documents have equal access as resident nationals'), and documents the low coverage: at end-2016 the unemployment program had ~93,000 recipients against ~926,000 urban unemployed (INDEC 2017); another ~103,000 were covered by the non-contributory Training and Employment Insurance (CGN 2017). Low overall coverage reflects the small formal-sector share and incomplete implementation, not discrimination; the gap is shared by citizens and migrants alike.",
+   "evidence_sources": [
+    {
+     "title": "Access to Social Protection by Immigrants, Emigrants and Resident Nationals in Argentina (Springer, 2020)",
+     "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+     "year": 2020
+    },
+    {
+     "title": "Ley de Empleo (Ley 24.013, Texto consolidado, art. 152)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/norma.htm",
+     "year": 1991
+    },
+    {
+     "title": "Seguro por Desempleo (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/trabajo/seguropordesempleo",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "1951 UN Refugee Convention and American Convention on Human Rights (art. 75, inc. 22) guarantee equal treatment in social-security-type benefits; the MERCOSUR social security agreement does not transfer unemployment contributions across borders, so benefits remain contributory and domestic-resident.",
+   "notes": "The instrument option 'Equal access ... after a duration of stay' is closest: Argentina uses contribution periods (6/36 months) rather than a stay requirement, and benefits are capped; benefits are equally available to citizens and to migrant workers with valid residence/work permits. There is no dedicated unemployment benefit for irregular migrants, which is consistent with the question's focus on workers with a valid work permit.",
+   "question_id": 111,
+   "sources": [
+    {
+     "article": "Art. 152",
+     "instrument": "Ley de Empleo (Ley 24.013, Ley de Empleo, 24.013, 1991)",
+     "quote": "An unemployment benefit is established on a transitory basis until the benefit set out in Title IV of this law comes into effect. The requirements, periods, amounts and other conditions shall be established by the regulation to be issued and implemented within sixty (60) days of the enactment of this law.",
+     "quote_original": "ARTICULO 152.- Institúyese una prestación por desempleo con carácter transitorio hasta tanto comience a efectivizarse el beneficio establecido en el título IV de esta ley. Los requisitos, plazos, montos y demás condiciones serán establecidos por la reglamentación que se dictará e implementará dentro de los sesenta (60) días de sancionada la presente.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/norma.htm"
+    },
+    {
+     "article": "Art. 153",
+     "instrument": "Ley de Empleo (Ley 24.013, Ley de Empleo, 24.013, 1991)",
+     "quote": "Replaces art. 245 of Ley de Contrato de Trabajo: severance pay / indemnización por antigüedad or justified dismissal entitlement.",
+     "quote_original": "ARTICULO 153- Sustitúyese el artículo 245 de la Ley de Contrato de Trabajo (t.o. 1976) por el siguiente: \"Artículo 245- Indemnización por antigüedad o despido. En 1°...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/norma.htm"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 17,
+  "searches": 6,
+  "reads": 11,
+  "out_tokens": 8647,
+  "peak_context": 36381,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 129
+ },
+ "opened": [
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": null
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": "unemployment | Desempleo | foreign | inmigrantes | extranjeros"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/norma.htm",
+   "find": "ARTICULO 152 | desempleo | extranjeros"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": "many categories of workers"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": "Pensions | Health | Family | minimum | foreigners"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 10 | ARTICULO 13 | ARTICULO 16"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion",
+   "find": "ARTICULO 1\\.-|ARTICULO 2\\.-|ARTICULO 3\\.-|extranjeros"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion",
+   "find": "Art. 3°|Artículo 3°|sea que el contrato de trabajo se haya celebrado"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": "Asignación Universal|UCA|non-contributory|minimum resources|Guarantee"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-51237-8_2",
+   "find": "foreigners with|Pensions|SIPA"
+  }
+ ],
+ "searches": [
+  "Argentina social security foreign workers unemployment benefits Ley 20.744 foreigners",
+  "Argentina unemployment insurance foreign workers work permit benefits derecho desempleo extranjeros",
+  "Argentina Ley 24.013 seguro de desempleo 1991 requisitos extranjeros",
+  "Ley 20.744 Argentina art 1 extranjeros trabajo derechos",
+  "Ley 25.871 art. 6 2023 \"seguridad social\" \"acceso igualitario\" inmigrantes",
+  "Argentina seguro de desempleo extranjeros 2022 2023 cobertura ANSES"
+ ]
+}

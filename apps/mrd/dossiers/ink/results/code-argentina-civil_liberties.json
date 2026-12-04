@@ -1,0 +1,321 @@
+{
+ "name": "code-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) the 1994 Constitution of the Nation (Constitución de la Nación Argentina), Art. 14 ('Todos los habitantes de la Nación gozan de los siguientes derechos... de profesar libremente su culto; de enseñar y aprender'), applying to all inhabitants and not only citizens; Art. 16 ('Todos sus habitantes son iguales ante la ley'); Art. 20 ('Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano' and 'ejercer libremente su culto'); and Art. 25 (promotion of immigration); 2) the Ley de Migraciones 25.871 (2003), Art. 4 ('El derecho a la migración es esencial e inalienable de la persona') and Art. 13 (list of discriminatory grounds, including 'religión', which is 'discriminatorio' and therefore prohibited); and 3) treaties with constitutional hierarchy under Art. 75, inc. 22 (ICESCR Art. 15; UDHR Art. 18; ICCPR Arts. 18-20; ACHR Arts. 12 and 15), which are directly applicable in Argentina's legal order. The constitutional right is expressly claimed by 'todos los habitantes' (all inhabitants), and Art. 20 grants migrants commensurate civil and religious rights 'de los ciudadanos'. No carve-out is made for irregular, asylum-seeking or temporary migrants.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Todos los habitantes de la Nación gozan de los siguientes derechos conforme a las leyes que reglamenten su ejercicio; a saber: ... de profesar libremente su culto; de enseñar y aprender.",
+     "quote_original": "de profesar libremente su culto; de enseñar y aprender."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano; ... ejercer libremente su culto; testar y casarse conforme a las leyes.",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina, 2003)",
+     "article": "Arts. 4 and 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "El derecho a la migración es esencial e inalienable de la persona ... se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad ... que arbitrariamente impidan ... el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales",
+     "quote_original": "El derecho a la migración es esencial e inalienable de la persona"
+    }
+   ],
+   "international": "Yes. 1951 UN Convention Relating to the Status of Refugees and 1967 Protocol (incorporated by Ley 26.165) provide protection to refugees; ICCPR Art. 18, UDHR Art. 18 and ACHR Art. 12 are directly applicable via Constitución Art. 75, inc. 22 with constitutional hierarchy, and cover all inhabitants including migrants.",
+   "implementation": "Usually",
+   "evidence": "Freedom of religion is protected and in practice honoured across Argentina including for migrants; the US State Department reports the right to religious freedom is respected and that there is no systematic denial for foreigners (2021 Country Reports). Migrant-specific evidence is thin: Amnesty and UN human-rights reviews (2021-22 Amnesty report on Argentina; 2022 UPR) do not document state-imposed religious restrictions on migrants, and there is no reported pattern of refusal to permit migrants to worship. No groups were excluded from evidence.",
+   "evidence_sources": [
+    {
+     "title": "Argentina 2021 Human Rights Report",
+     "url": "https://www.state.gov/wp-content/uploads/2022/03/3136152_ARGENTINA-2021-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Amnesty International Report 2021/22",
+     "url": "https://www.amnesty.org/en/wp-content/uploads/2022/03/POL1048702022ENGLISH.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Implementation is not migrant-specific; no migrant-religion episodes found in the 2019-2023 sources. Law-level answer is high confidence."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) the 1994 Constitution, Art. 14 ('Todos los habitantes... de publicar sus ideas por la prensa sin censura previa' — guaranteeing freedom of opinion and expression without prior censorship) and Art. 16 ('Todos sus habitantes son iguales ante la ley'); Art. 19 ('Las acciones privadas de los hombres... están sólo reservadas a Dios, y exentas de la autoridad de los magistrados'); and Art. 20 (foreigners enjoy all civil rights of citizens); 2) Ley 25.871 Arts. 4, 5 and 13 (equality of treatment and non-discrimination on grounds including 'ideología, opinión política o gremial', including migrant status); and 3) treaties with constitutional hierarchy: Art. 75, inc. 22 ICCPR Art. 19 ('Everyone shall have the right to hold opinions without interference') and UDHR Arts. 18 and 19, directly applicable to all persons in Argentina.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de publicar sus ideas por la prensa sin censura previa",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 16",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Todos sus habitantes son iguales ante la ley",
+     "quote_original": "Todos sus habitantes son iguales ante la ley"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial... que arbitrariamente impidan ... el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales",
+     "quote_original": "ideología, opinión política o gremial"
+    }
+   ],
+   "international": "Yes. ICCPR Art. 19 and UDHR Art. 19 (right to freedom of expression including holding opinions), directly applicable via Constitución Art. 75, inc. 22.",
+   "implementation": "Usually",
+   "evidence": "Press is generally free in Argentina; the US State Department (2021 and 2022 reports) records a free, independent press, though FOPEA logged 14 alleged physical attacks on journalists in 2021 (vs 8 in 2020), and Freedom House 2022 notes the March 2021 storming of the Rio Negro newspaper offices. No attacks recorded against migrants specifically.",
+   "evidence_sources": [
+    {
+     "title": "Argentina 2022 Human Rights Report",
+     "url": "https://www.state.gov/wp-content/uploads/2023/02/415610_ARGENTINA-2022-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Freedom House — Argentina Freedom on the Net 2022",
+     "url": "https://freedomhouse.org/country/argentina/freedom-net/2022",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Evidence covers citizens; no migrant-specific expression restrictions documented. Implementation evidence low confidence as to migrant group."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) the 1994 Constitution, Art. 14 ('de publicar sus ideas por la prensa sin censura previa' — right to publish ideas by the press without prior censorship), Art. 16 (equality before the law for all inhabitants) and Art. 20 (foreigners enjoy all civil rights of citizens, including free expression and commerce); 2) Ley 25.871 Art. 13 (non-discrimination on grounds including 'ideología, opinión política o gremial') and Art. 14 (deliberation on cultural integration, including dissemination of information); and 3) treaties with constitutional hierarchy: Art. 75, inc. 22 ICCPR Art. 19 ('Everyone shall have the right to hold opinions without interference'; right to freedom of expression, 'including the freedom to seek, receive and impart information and ideas of all kinds'), UDHR Arts. 18-19, directly applicable.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de publicar sus ideas por la prensa sin censura previa",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "quote_original": "ideología, opinión política o gremial"
+    }
+   ],
+   "international": "Yes. ICCPR Art. 19, UDHR Art. 19 and ACHR Art. 13 (freedom of expression), directly applicable via Art. 75, inc. 22; migrants enjoy them commensurate with citizens.",
+   "implementation": "Usually",
+   "evidence": "Freedom of expression is respected in Argentina: US State Department reports (2021-2022) no censorship in force, with a free press and independent media; Freedom House 2022 rates Argentina 'free' in the net sub-score but logs reported physical attacks on journalists (14 in 2021 vs 8 in 2020 per FOPEA). Physical attacks are documented but rare and not migrant-specific. Argentina also used a 2021 lawsuit (Clarín headquarters attack) but journalists generally operate freely.",
+   "evidence_sources": [
+    {
+     "title": "Argentina 2021 Human Rights Report",
+     "url": "https://www.state.gov/wp-content/uploads/2022/03/3136152_ARGENTINA-2021-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Freedom House — Argentina Freedom on the Net 2022",
+     "url": "https://freedomhouse.org/country/argentina/freedom-net/2022",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Not migrant-specific; no attacks against migrant journalists recorded. Law-level answer high confidence."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) the 1994 Constitution, Art. 14 ('de asociarse con fines útiles' — the right of all inhabitants to associate for useful purposes, without discrimination), Art. 16 (equality of all inhabitants), Art. 14bis ('organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial') and Art. 20 (foreigners enjoy all civil rights of citizens, including association); and 2) Ley 25.871 Art. 16 (labor anti-discrimination: the state shall not adopt measures that eliminate employment of irregular migrants that would 'no menoscabar los derechos de los trabajadores inmigrantes frente a sus empleadores') and Art. 13 (non-discrimination); and 3) treaties with constitutional hierarchy (ICCPR Art. 22; UDHR Art. 20). Union membership and association rights are not restricted to citizens.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de asociarse con fines útiles",
+     "quote_original": "de asociarse con fines útiles"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14bis",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial",
+     "quote_original": "organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "La adopción por el Estado de todas las medidas necesarias y efectivas para eliminar la contratación laboral en el territorio nacional de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "quote_original": "no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo."
+    }
+   ],
+   "international": "Yes. ICCPR Art. 22 (freedom of association), UDHR Art. 20 and ACHR Art. 15, directly applicable via Art. 75, inc. 22; also ICESCR Art. 8 (labor rights).",
+   "implementation": "Usually",
+   "evidence": "Unions in Argentina are free and legally recognized; the 2022 UPR and 2021-2022 US State reports record a relatively free labor sector with documented strikes/protests, though not systematic anti-union persecution. No systematic denial of association for migrants documented; practice evidence is citizens-focused, not migrant-specific.",
+   "evidence_sources": [
+    {
+     "title": "UPR contribution on migrant rights in Argentina",
+     "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/UPR-Migrants-rights-in-Argentina-.docx.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Argentina 2022 Human Rights Report",
+     "url": "https://www.state.gov/wp-content/uploads/2023/02/415610_ARGENTINA-2022-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "No documented state persecution of migrant association; practice evidence not migrant-specific. ILO treaty data in CAO/complaints not consulted."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) the 1994 Constitution, Art. 14 (explicitly guarantees all inhabitants 'de peticionar a las autoridades' and 'de asociarse con fines útiles', the core liberties of peaceful association; Art. 16 guarantees equality); 2) Ley 25.871 Art. 11 ('La República Argentina facilitará... la consulta o participación de los extranjeros en las decisiones relativas a la vida pública y a la administración de las comunidades locales donde residan') and Art. 13 (non-discrimination); and 3) treaties directly applicable via Art. 75, inc. 22: ICCPR Art. 21 ('The right of peaceful assembly shall be recognized'), UDHR Art. 20 and ACHR Art. 15 ('Derecho de Reunión'). Constitution does not name 'assembly' expressly, but Art. 14's petition and association guarantees plus the treaties cover peaceful public assembly commensurate with citizens.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de peticionar a las autoridades",
+     "quote_original": "de peticionar a las autoridades"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de asociarse con fines útiles",
+     "quote_original": "de asociarse con fines útiles"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 11",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "La República Argentina facilitará ... la consulta o participación de los extranjeros en las decisiones relativas a la vida pública y a la administración de las comunidades locales donde residan.",
+     "quote_original": "la consulta o participación de los extranjeros en las decisiones relativas a la vida pública"
+    }
+   ],
+   "international": "Yes. ICCPR Art. 21 and ACHR Art. 15 directly applicable via Art. 75, inc. 22; UDHR Art. 20.",
+   "implementation": "Usually",
+   "evidence": "Public assembly is exercised in Argentina: COVID-19 protests and other demonstrations took place, police generally respected demonstrations, although US State reports note some police restrictions and numerous reported physical assaults on journalists during 2021 demonstrations. No systematic police denial of migrants organizing gatherings documented. Evidence is citizens-focused; no migrant-specific assembly records.",
+   "evidence_sources": [
+    {
+     "title": "Argentina 2022 Human Rights Report",
+     "url": "https://www.state.gov/wp-content/uploads/2023/02/415610_ARGENTINA-2022-HUMAN-RIGHTS-REPORT.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Freedom House — Argentina Freedom on the Net 2022",
+     "url": "https://freedomhouse.org/country/argentina/freedom-net/2022",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Constitutional text lacks an explicit 'assembly' clause; coverage rests on Art. 14 petition/association guarantees plus ICCPR Art. 21 and ACHR Art. 15. In press, protests generally lawful."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer": "Yes",
+   "citation": "National law in Argentina prohibits discrimination against migrants on the basis of migrant status in: 1) the 1994 Constitution, Art. 16 ('Todos sus habitantes son iguales ante la ley') and Art. 20 (foreigners enjoy all civil rights of citizens, with no exclusion for migrant status); 2) Ley 25.871 Art. 13 ('A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales') and Art. 5 (equal treatment for foreigners meeting admission/residence conditions) and Art. 6 (equal access for migrants to basic services and rights, in categories); and 3) Ley 26.165 Art. 2 and Art. 3 (non-discrimination of refugees), plus ICCPR Art. 26 (equality before the law) and UDHR Art. 2 with constitutional hierarchy under Art. 75, inc. 22. Discrimination based on migrant status is expressly prohibited by the statute: national origin is a listed discriminatory ground.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina, 2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "quote_original": "etnia, religión, nacionalidad, ideología, opinión política o gremial"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales... en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "quote_original": "El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    }
+   ],
+   "international": "Yes. ICCPR Art. 26 and UDHR Art. 2 are directly applicable (constitutional hierarchy); Ley 26.165 (refugee protection) and Ley 25.871 art. 13 prohibit discrimination including on nationality/status.",
+   "implementation": "Sometimes",
+   "evidence": "Discrimination against migrants is well-documented and persistent, particularly against Venezuelan migrants: an IERIC survey found 61% of Venezuelans in Argentina overqualified for their jobs and 41% suffered rejection or discrimination (March 2019); the IRC reported 70% faced food insecurity; CERD's 2023 review and the 2022 UPR flag xenophobia and unequal treatment of Venezuelan migrants. Enforcement is weak and arbitrary; no systematic state redress mechanism for migrant-status discrimination. US State Department reports note discrimination and language/certification barriers for Venezuelan workers.",
+   "evidence_sources": [
+    {
+     "title": "Refugees International — Argentina's welcome of Venezuelan migrants",
+     "url": "https://www.refugeesinternational.org/argentinas-welcome-of-venezuelan-migrants/",
+     "year": 2022
+    },
+    {
+     "title": "New Humanitarian — South America Venezuelan migrants",
+     "url": "https://www.thenewhumanitarian.org/analysis/2022/07/14/South-America-Venezuelan-migrants-COVID",
+     "year": 2022
+    },
+    {
+     "title": "CERD review 2023 (UNGENEVA)",
+     "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/04/examen-de-largentine-la-situation-des-peuples-autochtones-et-des",
+     "year": 2023
+    },
+    {
+     "title": "UPR 2022 — migrants' rights in Argentina",
+     "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/UPR-Migrants-rights-in-Argentina-.docx.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law is solid; implementation is weak and uneven, mainly documented for Venezuelans. Other migrant groups (e.g., Dominican, Bolivian, Haitian) show documented labour- and housing-exclusion patterns as well; the law-level answer is high confidence."
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 9,
+  "searches": 6,
+  "reads": 3,
+  "out_tokens": 10208,
+  "peak_context": 21588,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 134
+ },
+ "opened": [
+  {
+   "url": "https://www.congreso.gob.ar/constitucionSeccion1Cap4.php",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+   "find": "Artículo 14 | Artículo 15 | Artículo 20 | Artículo 21 | Artículo 22 | Artículo 23 | Artículo 24 | Artículo 43 | Artículo 75 | Artículo 25 | Artículo 38"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "Artículo 4 | Artículo 5 | Artículo 6 | Artículo 7 | Artículo 8 | Artículo 10 | Artículo 11 | Artículo 13 | Artículo 16 | Artículo 17"
+  }
+ ],
+ "searches": [
+  "Argentina Constitución art 14 libertad de conciencia religión derecho a la libertad de expresión",
+  "Constitución Nacional Argentina artículo 14 artículo 20 artículo 21 artículo 38 artículo 75 inc 23",
+  "\"Artículo 14\" \"Todos los habitantes de la Nación\" Constitución Argentina \"profesar libremente su culto\" \"asociarse\"",
+  "Argentina UPR 2022 xenophobia migrants freedom of expression Amnesty report 2021 2022",
+  "Argentina discrimination migrants Venezuelans survey 2022 xenophobia report",
+  "Argentina press freedom 2021 2022 journalists assault report PEN free"
+ ]
+}

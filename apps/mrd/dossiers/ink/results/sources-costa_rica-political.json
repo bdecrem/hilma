@@ -1,0 +1,172 @@
+{
+ "name": "sources-costa_rica-political",
+ "output": {
+  "checks": [
+   {
+    "question_id": 91,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen. No pueden intervenir en los asuntos políticos del país",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "La ciudadanía es el conjunto de derechos y deberes políticos que corresponden a los costarricenses mayores de dieciocho años.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El sufragio es función cívica primordial y obligatoria y se ejerce ante las Juntas Electorales en votación directa y secreta, por los ciudadanos inscritos en el Registro Civil.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El ciudadano costarricense por naturalización no podrá sufragar sino después de doce meses de haber obtenido la carta respectiva.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Academic essay in TSE journal proposing local municipal voting rights for foreigners; discusses the exclusion and proposes reform of Art. 19; not practice data"
+     }
+    ],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": "Regular migrants: no practice evidence at all; only an academic article proposing a reform"
+   },
+   {
+    "question_id": 93,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "No pueden intervenir en los asuntos políticos del país",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Para ser diputado se requiere: 1) Ser ciudadano en ejercicio; 2) Ser costarricense por nacimiento, o por naturalización con diez años de residencia en el país después de haber obtenido la nacionalidad; 3) Haber cumplido veintiún años de edad.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Para ser Presidente o Vicepresidente de la República se requiere: 1) Ser costarricense por nacimiento y ciudadano en ejercicio; 2) Ser del estado seglar; 3) Ser mayor de treinta años.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 15.- Para ser alcalde municipal, se requiere: a) Ser costarricense y ciudadano en ejercicio.",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 22.- Para aspirar a una regiduría se requiere: a) Ser ciudadano en ejercicio y costarricense. ... d) Estar inscrito como elector en el cantón que corresponda.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Same annotated Municipal Code PDF as L4/L5; restates the nationality/citizenship requirements; contains no practice evidence"
+     }
+    ],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": "Regular migrants: no practice evidence; E1 is the same law text as L4/L5"
+   }
+  ]
+ },
+ "meta": {
+  "turns": 7,
+  "calls": 8,
+  "searches": 0,
+  "reads": 8,
+  "out_tokens": 3298,
+  "peak_context": 18211,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 43
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 90 | Artículo 93 | Artículo 94"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 108 | Artículo 131"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 94 | naturalización may not vote | doce meses"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/codigomunicipal.pdf",
+   "find": "Artículo 15 | Artículo 22 | Artículo 56 | alcalde | regidor"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/codigomunicipal.pdf",
+   "find": "Artículo 15.- | ser alcalde | aspirar a un regidor | residente en el cantón"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/codigomunicipal.pdf",
+   "find": "Artículo 22.- | regidor | Consejo de Distrito | Artículo 56"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/codigomunicipal.pdf",
+   "find": "Artículo 22"
+  },
+  {
+   "url": "https://www.tse.go.cr/revista/art/33/bonilla_bravo.pdf",
+   "find": "extranjeros | voto | municipal"
+  }
+ ],
+ "searches": []
+}

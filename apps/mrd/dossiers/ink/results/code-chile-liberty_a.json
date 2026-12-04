@@ -1,0 +1,204 @@
+{
+ "name": "code-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in Ley de Migración y Extranjería (Ley N° 21.325, 20-abr-2021), art. 134, which guarantees any adult extranjero privado de libertad for the execution of a final expulsion order the right to \"Comunicarse con su representante consular\" (no. 4). Ley 21.325 also provides, in art. 5, information and access to complaint mechanisms in multiple languages, and in art. 4 that child migrants are entitled to their rights even in an irregular migratory situation. In addition, Chile is a party to the Vienna Convention on Consular Relations, 24-abr-1963, approved by Decree N° 709 (05-mar-1968), under whose art. 36 consular officers may communicate with nationals of their sending State, including those who are detained, in conformity with the receiving State's laws and regulations. There is no blanket right for every migrant to be brought to a consulate at any moment, but a consular communication right is secured in detention and is presumed to extend to nationals under the Convention's general principles.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 134, numeral 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Comunicarse con su representante consular.",
+     "quote_original": "Comunicarse con su representante consular."
+    }
+   ],
+   "international": "Chile is also party to the Vienna Convention on Consular Relations (24-abr-1963), approved by Decree N° 709 of 1968; Chile's Constitution (art. 5) makes ratified treaties directly applicable with force above ordinary law.",
+   "implementation": "Rarely",
+   "evidence": "Consular communication is guaranteed in law only within the narrow detention window for execution of a final expulsion order (Ley 21.325 art. 134). Detentions for expulsion are rare: Chile expelled only ~735-755 foreigners in 2023, fewer than in any of the preceding five years (SJM Anuario 2023; fast-check reporting), and most expulsions occur at borders/airports, not under detention. There is no published SERMIG/Ombudsman monitoring of consular contact in those rare episodes; practice must therefore be rated low. What is documented is that detention is rarely used, so the consular-communication right is rarely actually exercised.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection is narrow: consular communication is explicitly guaranteed only in detention for expulsion execution (art. 134, no. 4); a broader consular-communication right rests on the 1963 Vienna Convention (Decree 709/1968), which I relied on for the general principle rather than quoting. Derecho consular for every migrant remains implicit in the Convention text."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in Ley de Migración y Extranjería (Ley N° 21.325), arts. 4 and 134. Art. 4 provides that the State adopts all measures to ensure the full exercise and enjoyment of children's rights \"desde su ingreso al país y cualquiera sea la situación migratoria de sus padres o de los adultos que los tengan a su cuidado,\" and that \"Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.\" Art. 134, which authorises restrictions and privations of liberty only after a final and enforceable expulsion order, states expressly: \"En ningún caso se aplicará esta medida a niños, niñas o adolescentes.\" This is reinforced by the Constitution (art. 19, n. 6 related) and the Children's Code (Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes, 21.430, 2023), which require that unaccompanied or separated children in irregular situations be given into the custody of the competent authority and that the best interest of the child be the primary consideration. The expulsion measure can thus never include detention of children, whatever their migratory situation, with any detention for expulsion being capped at five days (as amended by Ley 21.590, 7-ago-2023) and never for children.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "quote_original": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley."
+    }
+   ],
+   "international": "Chile ratified the Convention on the Rights of the Child (1990) and the 1951 Convention relating to the Status of Refugees + 1967 Protocol (1972); both have force above statutes and the Refugee Convention specifically bars refoulement of refugees and their family members.",
+   "implementation": "Usually",
+   "evidence": "No documented instance of child migration detention was found in 2023; SJM Chile's Anuario Estadístico de Movilidad Humana 2023 and INDH/Comisión de Derechos Humanos reports confirm that expulsion procedures target adults, with unaccompanied children being placed in the custody of the competent authority (Tutelar) under the Children's Code rather than detained. In practice, expulsions of children in irregular status are rare because Chile refused to deport them and the numbers of expulsions overall (~735 in 2023) are low. Monitoring reports (SJM/INDH) confirm the general standard; a few cases of children with final expulsion orders or in irregular situation appear in news coverage of the migration process but this is not systematic.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe Nacional de Derechos Humanos (INDH), 2023",
+     "url": "https://www.indh.cl",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The prohibition is explicit in art. 134 plus art. 4 and the Children's Code (2023), so the protection is 'Yes'. Implementation is rated from general reports rather than a specific detention dataset; confidence medium."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "citation": "National law in Chile does not prohibit all detention of migrants on the basis of their status. It permits detention in a narrow, time-limited context. Art. 134 of Ley N° 21.325 authorises \"restricciones y privaciones de libertad\" once a final and enforceable expulsion order exists: the measure may be applied only at the affected person's home or in specially equipped Police premises (separate male/female, independent of prison facilities, with health/hygiene standards), establishes the prohibition for children, and provides for contact with family, lawyers, doctors, interpreter, and consular representative. The 2023 amendment (Ley 21.590, 7-ago-2023) sets the maximum privation of liberty at five days (\"cinco días corridos\") and replaced the earlier 48-hour term. Other administrative control measures for irregular migrants (art. 137: declaration, fixed domicile, periodic presentation) are not detention and are civilian-period rather than detention-based. Therefore Chile does not prohibit detention on migrant status, although it tightly limits it to final-expulsion execution and to adults, and it never applies to minors. Child migrants are explicitly exempted (art. 134, \"En ningún caso se aplicará esta medida a niños, niñas o adolescentes\"). Adult irregular migrants subjected to final expulsion orders can still be detained for up to five days.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325), as amended by Ley 21.590 (7-ago-2023)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 137",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Tomar la declaración pertinente. Fijación de domicilio. Presentación periódica en sus dependencias.",
+     "quote_original": "Tomar la declaración pertinente.\n     2. Fijación de domicilio.\n     3. Presentación periódica en sus dependencias."
+    }
+   ],
+   "international": "Chile has ratified the 1951 Refugee Convention and the American and Covenants in force with direct application; Ley 21.325 art. 134 reserves treatment of asylum-seekers and refugees and the suspension of expulsion in case of serious risk, but it does not prohibit the confined, time-limited detention for final expulsion execution of adults.",
+   "implementation": "Rarely",
+   "evidence": "In 2023 Chile executed only ~735 expulsions, the lowest in five years (Fast Check; SJM Anuario 2023); detention is used only for final-expulsion execution (typically airport/border arrangements, or release from prison) and is not systematic. Prisoners subject to final expulsion orders are executed in Prisons or at airports, not in migration facilities. SERMIG published data on expulsions but no systematic detention-monitoring report; Amnesty/HRW in 2023 noted the pause in 'colective' expulsions and criticized over-reliance on expulsion, but did not document a detention-and-expulsion pipeline. Implementation of the 5-day cap cannot be verified from published data.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023 — Fast Check",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    },
+    {
+     "title": "Informe Mundial 2023: Tendencias de los derechos en Chile — Human Rights Watch",
+     "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "As of 31 Dec 2023, the in-force text is the Ley 21.590 amendment (7-ago-2023), 5-day limit. The detention window is extremely rare in practice; rates below 'Usually'."
+  }
+ },
+ "meta": {
+  "turns": 22,
+  "calls": 24,
+  "searches": 9,
+  "reads": 15,
+  "out_tokens": 9828,
+  "peak_context": 37026,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 151
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 151 | Información en sede consular | Artículo 138 | Comunicación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 138"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "consula | Consular | consular"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "Artículo 137 | Artículo 138"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "consular"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "Artículo 151 | información en sede consular"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "retención | detener | detención | internar"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "expulsión | Expulsión"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "Artículo 126 | Artículo 127 | Artículo 132 | Artículo 129"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "comunicar | comunicar| derecho a la información"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "no estarán sujetos a las sanciones"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": "detenidos | detención | aprehend"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+   "find": "Artículo 135 | Artículo 136"
+  },
+  {
+   "url": "https://immichile.cl/se-publica-ley-que-amplia-el-plazo-de-privacion-de-libertad-para-la-materializacion-de-las-expulsiones-administrativas/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 consulesco comunicación consular artículo",
+  "Chile Ley 21.325 detención migrantes artículo",
+  "Chile Convención de Viena Consular 1963 ratificado decreto",
+  "Chile detención administrativa migrantes ley 21.325 reglamento artículo",
+  "Chile expulsiones detención extranjeros 2023 SERMIG centros retención",
+  "Chile Law 21.589 21.590 agosto 2023 migración",
+  "Chile ombudsman expulsiones detención extranjeros 2023 informe",
+  "Chile expulsión \"privado de libertad\" extranjero SERMIG 2023 centro dependencias policía",
+  "Anuario 2023 SJM Chile expulsiones cifras datos 2023"
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "name": "code-argentina-due_process",
+ "output": {
+  "q35": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects equal protection of the law for migrants before administrative, civil, and criminal courts. Constitución de la Nación Argentina, art. 16: “Todos sus habitantes son iguales ante la ley, y admisibles en los empleos sin otra condición que la idoneidad”; art. 20: “Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano”. Ley 25.871 (Política Migratoria Argentina, 2003), arts. 4-6: “El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos…” (art. 5) and art. 6: “El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales… en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social”. The asylum-seeker/refugee regime of Ley 26.165 (arts. 2, 7 and 57) guarantees the same principles by reference to the UDHR, Americano Convention and Geneva 1951/1967 Protocol. The protections extend to all migrants, including those in irregular status (art. 7 of Ley 25.871 covers irregular foreigners for education; the general arts. 4-6 apply regardless of category). There is no statutory distinction in access to courts.",
+   "confidence": "high",
+   "evidence": "Article 6 and the constitutional arts. 16/20 are binding texts. The MPD bulletin on expulsion (2023, 51 judgments) shows foreign litigants routinely before federal/administrative courts, and the Ministerio Público de la Defensa runs a Migrant Commission defending them in judicial expulsion proceedings; CSJN jurisprudence (2023) also adjudicates migrant cases.",
+   "evidence_sources": [
+    {
+     "title": "Boletín sobre expulsión de personas migrantes (MPD, 2023)",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Texto actualizado Ley 25.871",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "American Convention on Human Rights (1969) and ICCPR (1966), ratified and directly applicable per Constitución art. 75, inc. 22 — Art. 8 and art. 14 thereof.",
+   "notes": "The law is categorical; the MRD treats administrative access to justice through the arts. 4-6 (\"justicia\") as the operative guarantee.",
+   "question_id": 35,
+   "sources": [
+    {
+     "article": "Art. 16",
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "quote": "Todos sus habitantes son iguales ante la ley, y admisibles en los empleos sin otra condición que la idoneidad.",
+     "quote_original": "Todos sus habitantes son iguales ante la ley, y\nadmisibles en los empleos sin otra condición que la idoneidad.",
+     "url": "https://www.congreso.gob.ar/constitucionParte1Cap1.php"
+    },
+    {
+     "article": "Art. 20",
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano…",
+     "quote_original": "Los extranjeros\ngozan en el territorio de la Nación de todos los derechos civiles\ndel ciudadano",
+     "url": "https://www.congreso.gob.ar/constitucionParte1Cap1.php"
+    },
+    {
+     "article": "Arts. 4-6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (25.871, 2003)",
+     "quote": "El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato… arts. 4-6",
+     "quote_original": "El Estado\\nasegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    }
+   ]
+  },
+  "q37": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) Ley 25.871, art. 86 (as amended by Decreto 138/2021): “Los extranjeros que se encuentren en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino. Además tendrán derecho a la asistencia de intérprete/s si no comprenden o hablan el idioma oficial.” 2) Ley 26.165, art. 32: “se reconoce al solicitante de estatuto de refugiado el derecho a ser asistido gratuitamente por un traductor o intérprete calificado si no comprende o no habla el idioma nacional… y tendrá derecho a ser asistido por un defensor en todas las instancias del procedimiento.” 3) Constitución art. 120 and art. 8 indirectly (derecho de defensa). The guarantee covers migrants in proceedings related to their legal status (asylum determination, residency, expulsion), not criminal proceedings. At 31 Dec 2023 the text followed the Decreto 138/2021 version; Decreto 70/2017 had first substituted art. 86 in 2017.",
+   "confidence": "high",
+   "evidence": "The Ministerio Público de la Defensa maintains a Migrant Commission and public defense service for migrants in administrative and judicial expulsion proceedings (2023 bulletin: 51 judgments, 2018-2023, where public defense interacted). However, CSJN (2023, in cases validated on appeal) held that the migratory authority need not personally inform the foreigner of art. 86 before issuing expulsion — evidence of uneven implementation.",
+   "evidence_sources": [
+    {
+     "title": "Boletín sobre expulsión de personas migrantes (MPD, 2023)",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Servicio de protección de derechos de personas migrantes — MPD",
+     "url": "https://www.mpd.gov.ar/index.php/servicio-a-personas-migrantes",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "ICCPR (1966) Art. 14 (due process), ACHR (1969) Art. 8; Ley 26.165 Art. 32 (asylum seekers).",
+   "notes": "Implementation is uneven for expulsion proceedings; better asylum-seeker coverage via Ley 26.165.",
+   "question_id": 37,
+   "sources": [
+    {
+     "article": "Art. 86",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (25.871, 2003)",
+     "quote": "Los extranjeros que se encuentren en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino.",
+     "quote_original": "Los extranjeros que se encuentro en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "Art. 32",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (26.165, 2006)",
+     "quote": "se reconoce al solicitante de estatuto de refugiado el derecho a ser asistido gratuitamente por un traductor o intérprete calificado si no comprende o no habla el idioma nacional… y tendrá derecho a ser asistido por un defensor en todas las instancias del procedimiento.",
+     "quote_original": "se reconoce al solicitante de estatuto de refugiado el derecho a ser\\nasistido gratuitamente por un traductor o intérprete calificado si no comprende o no habla el idioma nacional; debe concedérsele el tiempo y los medios adecuados para preparar la defensa de sus intereses y tendrá derecho a ser asistido por un defensor en todas las instancias del procedimiento.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ]
+  },
+  "q39": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: Código Procesal Penal de la Nación, Ley 23.984 (1991, in force 2006 and onwards), art. 9, “INTERPRETE. El imputado tiene derecho a solicitar un intérprete para que lo asista en su defensa cuando no comprenda correctamente o no pueda expresarse en el idioma oficial. Si no hace uso de este derecho, el juez deberá designarle uno de oficio, según las reglas previstas para la defensa pública.” Art. 82 (declaración): “Cuando el imputado sea sordo, o mudo, o no comprenda el idioma nacional tendrá derecho a designar su propio traductor o intérprete, pero si no lo designa será dotado de uno… para que le transmita el contenido del acto o de la audiencia.” The guarantee extends to all criminal-proceeding participants regardless of nationality, in force at 31 Dec 2023.",
+   "confidence": "high",
+   "evidence": "Ministry of Justice and judicial practice: the MPF and Public Defender's Office do not publicly report systematic interpreter failures; interpreter assignment is a default practice, as shown in the published jurisprudence and in the Codice's default mechanism. No systematic registry of unmet interpreter demands was found for 2020-2023.",
+   "evidence_sources": [
+    {
+     "title": "Código Procesal Penal de la Nación (Ley 23.984)",
+     "url": "https://ppn.gov.ar/pdf/legislacion/C%C3%B3digo%20Procesal%20Penal%20de%20la%20Naci%C3%B3n.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ICCPR Art. 14; ACHR Art. 8 (due process for all persons); directly applicable via Constitución art. 75 inc. 22.",
+   "notes": "Applies to all criminal-proceeding participants, not just migrants — no carve-out.",
+   "question_id": 39,
+   "sources": [
+    {
+     "article": "Art. 9",
+     "instrument": "Código Procesal Penal de la Nación (Ley 23.984, 1991)",
+     "quote": "El imputado tiene derecho a solicitar un intérprete para que lo asista en su defensa cuando no comprenda correctamente o no pueda expresarse en el idioma oficial. Si no hace uso de este derecho, el juez deberá designarle uno de oficio.",
+     "quote_original": "ART. 9. INTERPRETE. El imputado tiene derecho a solicitar un intérprete para que\\nlo asista en su defensa cuando no comprenda correctamente o no pueda\\nexpresarse en el idioma oficial. Si no hace uso de este derecho, el juez deberá\\ndesignarle uno de oficio, según las reglas previstas para la defensa pública.",
+     "url": "https://ppn.gov.ar/pdf/legislacion/C%C3%B3digo%20Procesal%20Penal%20de%20la%20Naci%C3%B3n.pdf"
+    }
+   ]
+  },
+  "q41": {
+   "answer": "Yes",
+   "citation": "The law does not criminalize unauthorized entry. Ley 25.871 (2003) treats irregular entry/permanence as administrative: arts. 61-63 (arts. 62-65) provide for regularization or expulsion (administrative), and arts. 4-5 guarantee equal treatment. Ley 26.165, art. 40 (asylum seekers): “No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades y alegue causa justificada…” There is no offence of illegal entry in the Código Penal or Ley 25.871; irregular entry triggers expulsion/regularization, a civil/administrative sanction.",
+   "confidence": "high",
+   "evidence": "The Ministerio Público de la Defensa's bulletin on expulsions (2023, 51 judgments 2018-2023) documents that irregular migrants are prosecuted administratively, not criminally; expulsion procedures proceed against those who fail to regularize. Asylum-seeker instances are documented by UNHCR/ACNUR reports on Argentina (irregular entry is non-penal for them). No prosecution files for illegal entry were identified in reports.",
+   "evidence_sources": [
+    {
+     "title": "Boletín sobre expulsión de personas migrantes (MPD, 2023)",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Ley 26.165 art. 40",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "Ley 26.165 art. 40 mirrors ICCPR Art. 14 and the 1951 Convention Art. 31 — non-penalization of unauthorized entry for asylum seekers; directly applicable via Constitución art. 75 inc. 22.",
+   "notes": "Civil sanctions are limited to administrative expulsion (not penal); irregular-entry migrants face expulsion/regularization, not criminal prosecution.",
+   "question_id": 41,
+   "sources": [
+    {
+     "article": "Art. 40",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (26.165, 2006)",
+     "quote": "No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades y alegue causa justificada de su ingreso o permanencia ilegal.",
+     "quote_original": "ARTICULO 40. — No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades y alegue causa justificada de su ingreso o permanencia ilegal.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ]
+  },
+  "q43": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) Ley 27.372 (2017), arts. 2 and 5-11: victim definition; right to “acceso a la justicia”; right to free legal assistance to exercise rights and querellar; 2) Código Procesal Penal art. 109 and querellante (Código Procesal Penal, article 109, Código Penal/regularions): any victim may appear as querellante particular; 3) Constitution art. 18 and arts. 41-42 (victim rights; due process). Ley 27.372 art. 11: “La víctima tiene derecho a recibir gratuitamente el patrocinio jurídico que solicite para ejercer sus derechos, y en su caso para querellar, si por sus circunstancias personales se encontrare imposibilitada de solventarlo.” The right is gender-neutral and covers migrant victims — Ley 27.372 has no nationality requirement.",
+   "confidence": "high",
+   "evidence": "The Centro de Asistencia a las Víctimas de Delitos (CENAVID) is active; the 2018-2023 legal practice documents foreign victims appearing as querellantes and complainants, alongside the MPD's work on migrantes. Priority is not well-reported cross-borderly, so evidence is thinner for migrant victims.",
+   "evidence_sources": [
+    {
+     "title": "Ley 27.372 (2017) — Argentina.gob.ar",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/276819/norma.htm",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "ACHR Arts. 8-25 (due process), ICCPR art. 14; directly applicable via art. 75 inc. 22; Ley 27.372 based on international victim-protection standards.",
+   "notes": "The right is categorical and covers all migrant victims; evidence on implementation is partial (national register of victims is not public).",
+   "question_id": 43,
+   "sources": [
+    {
+     "article": "Art. 2 and 11",
+     "instrument": "Ley 27.372 — Ley de Derechos y Garantías de las Personas Víctimas de Delitos (27.372, 2017)",
+     "quote": "Se considera víctima: a) A la persona ofendida directamente por el delito… y La víctima tiene derecho a recibir gratuitamente el patrocinio jurídico que solicite para ejercer sus derechos, y en su caso para querellar…",
+     "quote_original": "ARTÍCULO 2°- Se considera víctima:\\na) A la persona ofendida directamente por el delito; b) Al cónyuge, conviviente, padres, hijos, hermanos, tutores o guardadores en los delitos cuyo resultado sea … ARTÍCULO 11.- La víctima tiene derecho a recibir gratuitamente el patrocinio jurídico que solicite para ejercer sus derechos, y en su caso para querellar, si por sus circunstancias personales se encontrare imposibilitada de solventarlo.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/276819/norma.htm"
+    }
+   ]
+  },
+  "q45": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) Ley 26.165, arts. 7-8 (refugees and asylum seekers protected from expulsion; art. 40 non-penalization for irregular entry); 2) Decreto 616/2010 (Reglamentación de la Ley 25.871, 2010), art. 23 (residencia temporaria): “Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes” (art. 23 inciso m)) are entitled to temporaria residency; art. 29 sustantive: residency “razones humanitarias” (arts. 22-23); 3) Ley 25.871 art. 10 (family reunification) — but there is no general crime-victim expulsion-relief category beyond trafficking/slave-exploitation victims and asylum. For ordinary crime victims (e.g., robbery), no express avenue exists.",
+   "confidence": "medium",
+   "evidence": "TIP reports (2022-2024) document ~1.186 victims rescued in 2022, 295 foreign victims; anti-trafficking statutes provide residency/status measures, but family-reunification data for crime victims and direct expulsion-reception rates are not publicly systematic.",
+   "evidence_sources": [
+    {
+     "title": "Decreto 616/2010 — Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "year": 2023
+    },
+    {
+     "title": "2022 Trafficking in Persons Report (Argentina)",
+     "url": "https://www.state.gov/reports/2022-trafficking-in-persons-report/argentina",
+     "year": 2022
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "ICCPR Art. 14; Geneva Convention 1951 Art. 31 (no criminalization for asylum-seeking entry); ACHR Art. 22 (non-refoulement — art. 7 of Ley 26.165).",
+   "notes": "Express avenue exists for trafficking/slave-exploited victims and asylum seekers; not for every crime victim.",
+   "question_id": 45,
+   "sources": [
+    {
+     "article": "Art. 23 inciso m)",
+     "instrument": "Decreto 616/2010 — Reglamentación Ley 25.871 (616/2010, 2010)",
+     "quote": "Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes.",
+     "quote_original": "Personas que hayan sido víctimas de la\\ntrata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico\\nilícito de migrantes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "article": "Art. 7",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (26.165, 2006)",
+     "quote": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo… podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas…",
+     "quote_original": "ARTICULO 7º — Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 29,
+  "searches": 20,
+  "reads": 9,
+  "out_tokens": 11530,
+  "peak_context": 43830,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 189
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 3 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 10 | ARTICULO 11 | ARTICULO 13 | ARTICULO 16 | ARTICULO 17 | ARTICULO 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | ARTICULO 18 | expulsión|no punibilidad|penal"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 32 | defensor"
+  },
+  {
+   "url": "https://ppn.gov.ar/pdf/legislacion/C%C3%B3digo%20Procesal%20Penal%20de%20la%20Naci%C3%B3n.pdf",
+   "find": "intérprete | traductor | imputado | idioma nacional"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 86 | asistencia jurídica"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/276819/norma.htm",
+   "find": "ARTÍCULO 2|ARTÍCULO 5|ARTÍCULO 11"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 57 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 65 | artículos que tratan con víctima | las víctimas de"
+  },
+  {
+   "url": "https://www.congreso.gob.ar/constitucionParte1Cap1.php",
+   "find": "20"
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+   "find": "expulsión | asistencia jurídica gratuita | estadísticas | cifras"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 25.871 Argentina texto actualizado artículo 17 regularización expulsión",
+  "Ley 26.165 Argentina refugiado refugio no devolución artículo expulsión 2023 texto",
+  "Argentina Código Procesal Penal 23.984 intérprete derecho interpretación no hablantes español artículo",
+  "\"Ley N° 23.984\" Código Procesal Penal \"intérprete\" artículo derecho de defensa",
+  "Ley 27.372 víctimas Argentina artículo defensa asistencia derecho acceso justicia",
+  "Argentina Ley 26.165 refugio \"asesoría legal\" gratuito defensor",
+  "Código Procesal Penal Argentina artículo \"intérprete\" derecho al intérprete cuando no conoce idioma",
+  "Decreto 616/2010 Argentina expulsión defensor legalizar defensa extranjero procedimiento",
+  "Ley 25.871 Argentina \"defensor\" OR \"abogado\" expulsión inmigrantes",
+  "Ley 25.871 artículo 86 defensa expulsión migrante",
+  "Ley 25.871 Argentina \"ingreso ilegal\" penal expulsión procedimiento",
+  "Ley 25.871 Argentina expulsión artículo 29 62 63 64 65 \"irregular\"",
+  "Ley 25.871 víctima expulsión tratamiento especial reunificación",
+  "Argentina Argentina trata personas víctima residencia \"victimarios\" Ley 26.364 visa",
+  "Argentina Ley 26.165 artículo 37 residencia víctimas víctimas de delitos",
+  "Argentina Constitución artículo 16 extranjeros \"gozan\" derechos",
+  "Constitución Argentina \"iguales ante la ley\" artículo",
+  "Argentina 2022 2023 expulsión migrantes informe Defensoría asistencia jurídica gratuita",
+  "Argentina trata de personas extranjeras víctima residencia no expulsión informe 2022",
+  "Argentina Decreto 616/2010 víctimas de trata residencia temporaria"
+ ]
+}

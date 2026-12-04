@@ -126,6 +126,20 @@ tool goes through `history.py --read`. Two runs can go side by side: the LOG row
 ./cost-run.sh cost/argentina-forward.txt & ./cost-run.sh cost/chile-forward.txt &     # then the *-back2000.txt lists
 ```
 
+## The Inkmini test (2026-12-03, OLA-601)
+
+Can Inkling 2 Mini on the Mac Studio do some of this work? `ink/` holds the test and `ink/REPORT.md` the
+result: Chile and Argentina coded from scratch and graded against the MRD's hand coding (the answer the
+same for 100 of 125 indicators, 94% of quotes found on a page it read, the implementation rating not
+usable), and the source check of Costa Rica against Sonnet's (the same verdict for 58 of 64 answers).
+Nothing is ingested or written to a table.
+
+```bash
+python3 ink/ink.py code chile [--only labor_a] [--effort high --tag high] [--redo]   # needs the tunnel to the Studio, see ink.py
+python3 ink/ink.py sources costa_rica
+python3 ink/grade.py [--tag high]        # REPORT.md and REPORT.csv
+```
+
 ## What the data taught us
 
 - **The MRD's answers and citations point at the wrong question ids from id 73 on.** Its `questions`

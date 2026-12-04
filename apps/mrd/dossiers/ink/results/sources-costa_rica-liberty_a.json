@@ -1,0 +1,274 @@
+{
+ "name": "sources-costa_rica-liberty_a",
+ "output": {
+  "checks": [
+   {
+    "question_id": 15,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "7) Toda persona extranjera que se encuentre sometida al control y los procedimientos migratorios deberá ser informada de las razones de su aprehensión, ofrecérsele posibilidad de comunicación, incluida la requerida para la asistencia consular, acceso a un abogado por cuenta propia; además, deberá contar con un intérprete, en caso de que sea necesario, así como el pleno acceso al expediente administrativo.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "b) Una vez resuelta la identificación de la persona extranjera, por parte del consulado de su país de origen, la detención administrativa no podrá exceder el plazo máximo de treinta días naturales y en dicho término deberá ejecutarse la deportación dictada.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "b. Se requiera trasladar a una persona extranjera a su respectiva representación consular, para su correspondiente identificación y documentación.",
+      "note": "Article 20 also confirmed in same act: 'La permanencia de las personas extranjeras en el Centro de Aprehensión, se deberá ajustar a lo dispuesto en el artículo 31, inciso 5) apartes a), b) y c) y el inciso 7), de la Ley.'"
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Profile does describe detention practice (Ombudsman visits, inadequate CATECI conditions, CATEM transition 2025) and the right to consular assistance under art. 31(7), but it does NOT give an explicit 'in law / in practice' rating for consular assistance; the law-based statement is accurate, the 'in practice' rating is not found."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Diario Constitucional reports the Corte IDH 2023 finding that Costa Rica did not violate a US national's right to information on consular assistance; he was in contact with consular authorities after arrest."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 17,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 20.—La Policía Profesional de Migración podrá aprehender temporalmente, hasta un máximo de veinticuatro horas, a las personas extranjeras, salvo personas menores de edad que serán puestas a disposición del Patronato Nacional de la Infancia, con el objeto de investigar su situación migratoria.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 14.—En casos de personas menores de edad no acompañadas o que se detecten en situación de riesgo, siempre habrá un acompañamiento de un miembro de la Policía Profesional de Migración, con la respectiva coordinación interinstitucional, hasta que sea entregada la persona menor de edad al Patronato Nacional de la Infancia.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "7) Garantizar el cumplimiento de los derechos de las niñas, los niños y los adolescentes migrantes, de conformidad con las convenciones internacionales en esta materia. Se tendrá especialmente en cuenta el interés superior de estas personas.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms: 200 deportees held 2025; Sala Constitucional partial habeas corpus, right to personal liberty violated, release ordered, compensation, 8 families still at CATEM (children included). The case number 2025-019485 is not mentioned in the article."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "GDR table lists accompanied and unaccompanied minors as 'Prohibited' in law; for unaccompanied minors it shows no practice figure / 'No'. Accurate for the law-only claim."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Confirms CATEM detained ~200 deportees in 2025 'amongst them were 80 children' (not 81; the 81 children figure comes from the AP article). Also: CATEM in detention use, unaccompanied-minors row not shown."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms 81 children (of ~200 deportees) detained at CATEM, lawsuit filed with UN Committee on the Rights of the Child; article is by AP."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 19,
+    "answer_covers": [
+     "irregular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "5) Las personas extranjeras únicamente podrán ser detenidas según lo dispuesto por la Constitución Política, las leyes y las disposiciones contempladas en la presente Ley. Para la aplicación de la legislación migratoria, este derecho podrá ser limitado bajo los siguientes supuestos y condiciones de carácter excepcional, siempre y cuando no exista otra medida menos gravosa: a) Aprehensión cautelar por un máximo de veinticuatro horas, para efectos de verificar su condición migratoria... b) Una vez resuelta la identificación de la persona extranjera, por parte del consulado de su país de origen, la detención administrativa no podrá exceder el plazo máximo de treinta días naturales... c) En caso de detención administrativa...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "12) Aprehender, por un plazo máximo de veinticuatro horas, a personas extranjeras para efectos de verificar su condición migratoria...; 13) Trasladar al centro de aprehensión de personas extranjeras sujetas a deportación, a toda persona migrante cuando en su contra se tramite o deba ejecutarse una deportación o una expulsión.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "partly",
+      "passage": "Artículo 20.—La Policía Profesional de Migración podrá aprehender temporalmente, hasta un máximo de veinticuatro horas, a las personas extranjeras, salvo personas menores de edad que serán puestas a disposición del Patronato Nacional de la Infancia, con el objeto de investigar su situación migratoria.",
+      "note": "Quote presented under 'Arts. 5, 20' is actually art. 20's wording; art. 5 is the glossary (defines 'Detención administrativa'). The quoted 24-hour apprehension text is present but sits under art. 20, not art. 5."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "GDR profile reports detention grounds (unauthorised entry/stay; effect removal), detention conditions, detention length, CATEM in use 2025 — practice and law. Supports the context claims."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 18,
+  "searches": 0,
+  "reads": 18,
+  "out_tokens": 9735,
+  "peak_context": 34173,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 123
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | Artículo 18 | Artículo 6"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 20 | Artículo 14 | Artículo 5 | Artículo 12"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "treinta días | aprehensión preventiva | restricción de la libertad"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "deberá ser informada de las razones"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "aprehender, por un máximo | Trasladar al centro | veinticuatro horas"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 20 | Artículo 14 | Artículo 12"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "menores | aprehend"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 20."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 14."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "detención administrativa | suspensión de libertad | aprehensión temporal"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica",
+   "find": "consular | consular assistance | detention | children"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2023/07/19/costa-rica-no-vulnero-el-derecho-a-la-informacion-sobre-la-asistencia-consular-de-un-ciudadano-estadounidense-condenado-por-diversos-delitos/",
+   "find": "asistencia consular | Corte IDH | información"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica",
+   "find": "in practice | consular assistance | practice"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica",
+   "find": "assistance | legal | lawyer | interpreter"
+  },
+  {
+   "url": "https://afsc.org/newsroom/costa-rica-constitutional-court-decision-sets-precedent-rights-migrants-region",
+   "find": "CATEM | children | 81 | sentencia | 2025-019485 | deport"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica/detention-centres/2799/centro-de-atencion-temporal-para-migrantes-catem",
+   "find": "CATEM | children | detained | 81"
+  },
+  {
+   "url": "https://www.clickorlando.com/news/world/2025/04/18/legal-group-sues-costa-rica-alleging-the-rights-of-81-children-deported-by-trump-were-violated/",
+   "find": "81 children | CATEM | deported | Costa Rica | lawsuit"
+  }
+ ],
+ "searches": []
+}

@@ -1,0 +1,54 @@
+{
+ "name": "code-argentina-political",
+ "output": null,
+ "meta": {
+  "turns": 16,
+  "calls": 14,
+  "searches": 8,
+  "reads": 6,
+  "out_tokens": 24781,
+  "peak_context": 40724,
+  "nudges": 7,
+  "rejected": 0,
+  "trims": 0,
+  "error": "RuntimeError: six turns without a tool call",
+  "effort": "medium",
+  "seconds": 228
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-19945-19442/texto",
+   "find": "candidato|candidatos|elector"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/pba-04-ley_11.700.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.juntaelectoral.gba.gov.ar/requisitos-candidato.php",
+   "find": null
+  },
+  {
+   "url": "https://www.electoralmisiones.gov.ar/requisitos-para-ser-candidato/",
+   "find": null
+  },
+  {
+   "url": "https://cnnespanol.cnn.com/2023/09/02/elecciones-argentina-participacion-inmigrantes-baja-orix-arg",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Argentina ley electoral extranjeros votar derecho sufragio residencia",
+  "Argentina Constitución art. 37 electores ciudadanos extranjeros",
+  "Argentina extranjeros cargo público elecciones nacional derecho ser candidato Código Nacional Electoral",
+  "Código Electoral Nacional Argentina art candidatos extranjeros requisitos ser candidato",
+  "exigibilidad candidato extranjero Argentina municipal provincia cargo elección",
+  "extranjeros votan elección provincial Buenos Aires registro especial electores estadísticas",
+  "extranjeros concejales concejal argentina elección municipal consejo",
+  "elecciones 2023 Buenos Aires extranjeros habilitados votar cantidad"
+ ]
+}

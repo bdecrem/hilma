@@ -1,0 +1,211 @@
+{
+ "name": "code-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "citation": "National law in Argentina ties temporary residence (including the 'trabajador migrante' subcategory) to the conditions that motivated its grant. Ley 25.871 art. 23(a) admits 'residentes temporarios' for temporary residence, including 'Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada…'; Decreto 616/2010 (Reglamento de Migraciones) arts. 22-23 implement those categories. Art. 62(d) of Ley 25.871 allows the Dirección Nacional de Migraciones to cancel any granted residency (permanente, temporaria o transitoria) 'cuando se hayan desnaturalizado las razones que motivaron su concesión'. So where temporary residence is employment-based, loss of employment undermines the grounds for the permit, and no statutory grace period or specified short window for finding a new job appears in the 2023 law (the art. 62(d) cancellation mechanism contains no time-limited grace period). Permanent residence and non-employment categories (rentista, pensionado, family) are not employment-linked. In practice, regularization of irregular migrants is a State function (Ley 25.871 art. 17) and renewal of temporary residence requires maintenance of the conditions.",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 25.871)",
+     "article": "Art. 23(a), 62(d), 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada, con autorización para permanecer en el país por un máximo de tres (3) años…",
+     "quote_original": "Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada"
+    },
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22-23",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar… c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más… y TRES (3) años continuos o más, en los demás casos.",
+     "quote_original": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    }
+   ],
+   "international": "Convention on the Protection of All Migrant Workers and Members of Their Families (approved by Ley 26.202, 2006), Art. 25 on non-discrimination; 1969 American Convention art. 26 (equality before the law) via art. 75 inc. 22.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "No specific authority practice mechanism protects status during unemployment: renewal of trabajador migrante residency requires maintenance of the conditions. IOM Argentina reports (OIM, 'Condiciones de vida y situación laboral de las personas migrantes en Argentina' 2022 and 2023) document widespread informal employment among migrant workers — a structural gap — and the 2022 SRT/MIR stats show foreign workers present in registered systems while the data show informality. Argentine migration policy balance (CONICET/UN) notes regularization as an active but resource-constrained State function. Evidence mostly covers regular-resident and employed migrants; informal/irregular workers are barely documented.",
+   "evidence_sources": [
+    {
+     "title": "Condiciones de vida y situación laboral de las personas migrantes en Argentina (OIM, 2022)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2023-12/condiciones-de-vida-y-situacion-laboral-de-las-personas-migrantes-en-argentina_oim_2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Informe anual migrantes internacionales - Estadísticas SRT (Argentina.gob.ar)",
+     "url": "https://www.srt.gob.ar/estadisticas/tem_situacion_migrantes.php",
+     "year": 2022
+    },
+    {
+     "title": "Balance de la política migratoria (CONICET/UN)",
+     "url": "https://ri.conicet.gov.ar/bitstream/handle/11336/291450/CONICET_Digital_Nro.9afa39b6-7592-4a44-b28a-d116dc644f06_B.pdf?sequence=2&isAllowed=y",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ported Brazilian-style option is closest in meaning, but Argentina has NO statutory grace period for job loss (unlike Colombia's 30-day window). The precise answer is 'tied status can be cancelled per art. 62(d) with no grace period', closest to 'loss of employment implies loss of immigration status unless a new job is found within a specified time period' — used because no option matches exactly. Regularization (art. 17) offers a route but is not a grace-period guarantee and is resource-limited."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "citation": "National law in Argentina provides temporary migrant workers with an avenue to permanent residence. Decreto 616/2010 (Reglamento de Migraciones), Art. 22(c): the applicant must show arraigo — having enjoyed temporary residence for 2 continuous years if national of MERCOSUR/associated states, and 3 continuous years otherwise — and fulfil other conditions determined by the Dirección Nacional de Migraciones according to the type of temporary residence (e.g., financial sufficiency for arraigo, per DNM practice and the official 'Radicaciones Residencia Permanente' page requiring proof of means of subsistence and ≥50% permanence). Decreto art. 22(a)-(b) also entitle family members of Argentinians/permanent residents. Ley 25.871 art. 17 obligates the State to regularize foreigners' situation. The route is not employer-dependent and is available to trabajador migrante subcategory holders after the arraigo period.",
+   "sources": [
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22(c)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de los países del MERCADO COMUN DEL SUR (MERCOSUR) o Estados Asociados; y TRES (3) años continuos o más, en los demás casos. Asimismo, deberá dar cumplimiento a las demás condiciones que determine la DIRECCION NACIONAL DE MIGRACIONES según el tipo de residencia temporaria de que se trate.",
+     "quote_original": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    },
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros.",
+     "quote_original": "El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros"
+    }
+   ],
+   "international": "Convention on Migrant Workers (Arts. 25 on non-discrimination and freedom of movement are not direct instruments here); American Convention art. 23 (right to nationality/residence without discrimination) via art. 75 inc. 22; Convention on the Rights of the Child art. 10 (family reunification) via art. 75 inc. 22.",
+   "implementation": "Usually",
+   "evidence": "Official DNM pages list permanent residence ('arraigo') as a service for residents, including workers; migration policy evaluations (CONICET/UN reports) treat regularized permanency as a functioning State function. Practice documented mostly for regular residents; effective implementation rates/numbers are scarce in 2022-23 sources, so confidence is medium.",
+   "evidence_sources": [
+    {
+     "title": "Radicaciones - Residencia Permanente (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente",
+     "year": 2023
+    },
+    {
+     "title": "Balance de la política migratoria (CONICET)",
+     "url": "https://ri.conicet.gov.ar/bitstream/handle/11336/291450/CONICET_Digital_Nro.9afa39b6-7592-4a44-b28a-d116dc644f06_B.pdf?sequence=2&isAllowed=y",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The right rests on continuous temporary residence; workers separated >6 months consecutively lose/are at risk of losing permanency eligibility. The 2023 law does not bar temporary-workers from the permanent avenue."
+  },
+  "q115": {
+   "question_id": 115,
+   "answer": "Yes",
+   "citation": "National law does not bar temporary migrant workers — regardless of the temporary subcategory they entered under — from the permanent residence avenue. Decreto 616/2010 art. 22(c): the arraigo requirement is simply having enjoyed temporary residence for 2 (MERCOSUR) or 3 (non-MERCOSUR) continuous years, plus the 'demás condiciones que determine la Dirección Nacional de Migraciones según el tipo de residencia temporaria' — conditions vary in the required documentation but no temporary subcategory is excluded from the conversion track. Ley 25.871 art. 22 defines residente permanente as a category, without limiting it by visa type; regularization is a general State obligation (art. 17). So the avenue is open to temporary workers across visa types (trabajador migrante, rentista, pensionado, etc.), subject to subcategory-specific conditions rather than visa-type exclusion.",
+   "sources": [
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22(c)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar… c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más … y TRES (3) años continuos o más, en los demás casos.",
+     "quote_original": "c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    }
+   ],
+   "international": "Same as q113: American Convention art. 23; Convention on Migrant Workers.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "No visa-type exclusion is documented in law or in official services; DNM guidance applies the arraigo rule to all temporary residence, but conditions 'per type of temporary residence' mean practical conversion success varies by subcategory, and few sources track conversion rates. Confidence medium.",
+   "evidence_sources": [
+    {
+     "title": "Radicaciones - Residencia Permanente (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente",
+     "year": 2023
+    },
+    {
+     "title": "Preguntas Frecuentes - Residencias (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/migraciones/preguntas-frecuentes-residencias",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Judgment call: the avenue is open to all temporary subcategories but the arraigo condition (≥50% permanence, absence ≤6 months) and subcategory-specific requirements mean there is no free-conversion guarantee. The MRD binary does not capture this nuance well; flagged here."
+  },
+  "q117": {
+   "question_id": 117,
+   "answer": "Yes, same as citizens",
+   "citation": "National law in Argentina protects migrant workers' right to redress under the Labour Regime (Ley 20.744, 1974; Régimen de Contrato de Trabajo). Art. 56 of Ley 25.871 (2003) expressly states that the application of the migration law 'no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria; asimismo, en ningún modo se afectarán los derechos adquiridos por los extranjeros, como consecuencia de los trabajos ya realizados, cualquiera sea su condición migratoria.' Thus any employer breach of the employment contract is redressable under the Labour Statute, regardless of migratory status. Ley 25.871 art. 16 also bars discriminatory employment and art. 12/13 legally support equal treatment. Ley 26.202 (Convention on Migrant Workers) under art. 75 inc. 22 ratified the Convention. Workers' rights protection is thus same as citizens.",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 25.871)",
+     "article": "Art. 56",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria…",
+     "quote_original": "La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero"
+    },
+    {
+     "instrument": "Régimen de Contrato de Trabajo (Ley 20.744, 20.744)",
+     "article": "Art. 1, 2",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion",
+     "quote": "La vigencia de esta ley quedará condicionada a que la aplicación de sus disposiciones resulte compatible con la naturaleza y modalidades de la actividad de que se trate…",
+     "quote_original": "La vigencia de esta ley quedará condicionada a que la aplicación de sus disposiciones resulte compatible"
+    }
+   ],
+   "international": "Convention on the Protection of All Migrant Workers and Members of Their Families (Ley 26.202) — equality of treatment; American Convention art. 26.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "OIM Argentina guides assert that all persons have the same rights; OIM 2022/2023 reports document widespread informal employment among migrants, a structural redress gap, and only migrants in registered systems are captured by SRT stats. Redress in practice is used by formal workers; informality and administrative barriers reduce access. Evidence is of migrant workers overall, not specifically redress cases.",
+   "evidence_sources": [
+    {
+     "title": "Condiciones de vida y situación laboral de las personas migrantes en Argentina (OIM, 2022)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2023-12/condiciones-de-vida-y-situacion-laboral-de-las-personas-migrantes-en-argentina_oim_2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Guía de derechos - Trabajadorxs migrantes (OIM, 2023)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2023-03/Gu%C3%ADa%20de%20Derechos%20Trabajadorxs%20Migrantes.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Redress right is formally same as citizens; implementation depends on formal employment status — informality gap. No specific employment-tribunal data for foreigners found 2019-2023."
+  }
+ },
+ "meta": {
+  "turns": 13,
+  "calls": 14,
+  "searches": 6,
+  "reads": 8,
+  "out_tokens": 8115,
+  "peak_context": 28325,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 117
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 6|ARTICULO 7|residencia temporaria|ARTICULO 21|ARTICULO 22"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "trabajador migrante|temporaria|subcategoría|ARTICULO 24"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTÍCULO 23|ARTÍCULO 24|ARTÍCULO 25|ARTÍCULO 26|trabajador migratorio|ARTÍCULO 17"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "perder|pérdida|pérdida de empleo|cese|renuncia|ARTICULO 57|ARTICULO 58|ARTICULO 59|ARTICULO 60|ARTICULO 61|ARTICULO 62|ARTICULO 63"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 62"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "c) El|cancelación de la residencia|impediment"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente",
+   "find": "residente temporaria|trabajador|condiciones"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion",
+   "find": "ARTICULO 1|ARTICULO 2|ARTICULO 11|extranjeros|ARTICULO 8"
+  }
+ ],
+ "searches": [
+  "Decreto 616/2010 residencia Argentina permanente artículo requisitos",
+  "Argentina Ley 25.871 art 17 regularización migrantes",
+  "Argentina residencia temporaria \"trabajador migrante\" cese empleo mantener residencia",
+  "Argentina residencia permanente trabajador migrante 3 años arraigo condiciones",
+  "Argentina migrantes trabajadores derechos laborales informe 2022 2023",
+  "Argentina regularización migrantes resultados 2022 2023 INFORMIGRA"
+ ]
+}

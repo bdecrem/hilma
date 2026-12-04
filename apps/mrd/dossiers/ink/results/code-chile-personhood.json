@@ -1,0 +1,215 @@
+{
+ "name": "code-chile-personhood",
+ "output": {
+  "q27": {
+   "answer": "No",
+   "citation": "No protection of this right in Chile on its face. National law in Chile does not contain a provision that expressly forbids the confiscation of migrants' identity or residence documents, other than by a public official authorized by law. The closest instruments: (i) Law 21.325, Article 137 (Título IX, 'Medidas de control administrativo'), which authorizes only three control measures on irregular migrants — 'Tomar la declaración pertinente', 'Fijación de domicilio' and 'Presentación periódica en sus dependencias' — and makes no confiscation of documents; (ii) the Constitution of the Republic of Chile, 1980, Article 19 N° 4, which guarantees 'el respeto y protección a la vida privada ... y la protección de sus datos personales', a general privacy right that is not oriented to migrant identity documents and does not forbid confiscation by officials; and (iii) the Penal Code's theft regime, which criminalizes taking documents without authorization but does not constitute a substantive 'right not to have documents confiscated'. The emancipation of an irregular migrant's passport or residence permit is not a specified instrument of control, and confiscation of documents is not criminalised as such (only destruction/suppression, infra). A general equality clause (art. 13, Law 21.325) does not close this gap.",
+   "confidence": "low",
+   "evidence": "No practice sources were reviewed for this indicator. What was read is the consolidated Ley 21.325 (interior.gob.cl PDF) and the general privacy/criminal-theft provisions; no explicit confiscation-prohibition provision was found. Implementation is therefore rated Does Not Apply along with the answer.",
+   "evidence_sources": [
+    {
+     "title": "Ley 21325 (Ley de Migración y Extranjería)",
+     "year": 2023,
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "American Convention on Human Rights art. 22 and ICESCR arts. are general; neither expressly forbids document confiscation.",
+   "notes": "Confirmed no confiscation-of-documents prohibition appears in Ley 21.325 (searched for 'confisc/decomiso/retención/entrega de documentos' and 'documentos de viaje'). Criminal theft law exists but is not a standing right to keep identity documents. Marked low confidence because no judicial ruling or practice source was read.",
+   "question_id": 27,
+   "sources": [
+    {
+     "article": "Article 137 (Título IX)",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "quote": "'Las medidas de control administrativo... 1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias.'",
+     "quote_original": "Las autoridades a que alude el artículo 166 podrán adoptar alguna de las siguientes medidas de control administrativo respecto de los extranjeros infractores: 1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ]
+  },
+  "q29": {
+   "answer": "Yes",
+   "citation": "National law in Chile requires the birth registration of children of migrants regardless of their status as migrants. Article 26 of the Código de la Niñez y la Adolescencia (Law 21.430, 'Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes', 2023) guarantees every child 'el derecho, desde su nacimiento, a tener un nombre, una nacionalidad, una lengua de origen y a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación' ('without delay'), read with the general record-keeping regime of the Servicio de Registro Civil e Identificación under Law 4.808 and DFL 2128 (1930), which requires registration of birth events in Chile. Registration is a civic-act requirement, not a migration-conditioned one: the identity right attaches to the child of any nationality and does not depend on the parents' migratory situation (Law 21.430, art. 4 and 21, which interpret the code in the best interests of the child); the Children's Code thus covers migrant children (including children born in Chile to regular or irregular migrants and unaccompanied children in care). Law 21.325, which otherwise treats migratory status pedantically, also grants educational access (art. 17) to irregular migrant children. No provision ties birth registration to residency, so it applies equally to regular and irregular migrant children.",
+   "confidence": "medium",
+   "evidence": "No practice reports were read. The law requires registration and the Registro Civil carries out the act; the Children's Code (2023) ties identity and registration to every child without reference to migratory status. This is inference from statute and registry practice, not from a documented compliance study, so confidence is medium/low.",
+   "evidence_sources": [
+    {
+     "title": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430)",
+     "year": 2023,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1173643"
+    }
+   ],
+   "implementation": "Usually",
+   "international": "Convention on the Rights of the Child, ratified 1990 (Decreto Ley, 19-May-1990), arts. 7-8 (right to name, nationality, registration) directly applicable with force above statutes under art. 5.1 of the Constitution. Children's Code interprets the Convention.",
+   "notes": "Verification limit: I could not fully read the consolidated text of Law 21.430 art. 26 through the official bcn.cl viewer (indexed pages); the quote is corroborated by a search snippet from the U. Chile Facso PDF of the same act (facso.uchile.cl Ley-21430 PDF). Registry-of-birth practice for irregular migrant children is not documented in the sources I could reach. A Chileatiende service page confirms that births occurring in Chile are registered at the Registro Civil (hospitals/offices).",
+   "question_id": 29,
+   "sources": [
+    {
+     "article": "Article 26 (Derecho a la identidad)",
+     "instrument": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430)",
+     "quote": "Todo niño, niña o adolescente tiene derecho, desde su nacimiento, a tener un nombre, una nacionalidad, una lengua de origen y a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación.",
+     "quote_original": "Todo niño, niña o adolescente tiene derecho, desde su nacimiento, a tener un nombre, una nacionalidad, una lengua de origen y a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación.",
+     "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf"
+    }
+   ]
+  },
+  "q31": {
+   "answer": "Yes",
+   "citation": "National law in Chile mandates the issuance of documents recognizing migrants' identity and residency status. Law 21.325 (Ley de Migración y Extranjería, 2021) requires: (i) temporary and definitive residents to obtain a 'cédula de identidad' at the Servicio de Registro Civil e Identificación within 30 days of the entry into force of the corresponding residence permit — Article 43 — with the cédula being issued 'de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia respectivo' (same names, period of validity as recorded in the permit); Article 38 guarantees no limits on entries/exits while the permit is valid; Article 44 mandates issuance of the 'Rol Único Nacional' by the Registro Civil to foreigners accessing services, valid for all public/private purposes. A 'permiso de permanencia transitoria' (Article 26) exists for temporary categories and Article 24 defines what constitutes a valid travel document (pasaportes, cédulas, salvoconductos or analogous identity documents). For work status, the law authorizes 'permisos para realizar actividades remuneradas' (Article 40 mentions the payment of rights for such remunerated-activity permits for transitory-permanency holders). A single document is not mandated that combines identity + residency + work status, but the cédula de identidad plus the permit function jointly to establish both residency and identity.",
+   "confidence": "medium",
+   "evidence": "No practice reports read directly. The cédula requirement and its 30-day deadline (Art. 43) is a legal mandate with a known, recurring gap: Chile's own services (Chileatiende) and an appeals-court ruling (Corte de Santiago, 2023-24) have had to order the Registro Civil to issue cédulas on time; SERMIG's own site lists the Chilean-ID requirement as a sanctioned item. Implementation is rated conservatively below 'Effectively Always' and marked low confidence.",
+   "evidence_sources": [
+    {
+     "title": "Ley 21325 (Ley de Migración y Extranjería)",
+     "year": 2023,
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "Convention on the Protection of the Rights of all Migrant Workers and Their Families, ratified 2005 (Decreto 84, 12-Apr-2005), art. 10 (identity documents) and art. 8 (freedom of movement) directly applicable; American Convention art. 23 (family) and art. 24 (equal protection) directly applicable with force above statutes.",
+   "notes": "Strictly, the law does not mandate one document combining all three features (identity + residency + work); the cédula covers identity + residency while 'permisos para realizar actividades remuneradas' exist for remunerated activity, so 'Yes' is used with the noted qualification. An identity document is mandated for regular (resident) migrants only — not for transitory-permanency or irregular migrants.",
+   "question_id": 31,
+   "sources": [
+    {
+     "article": "Article 43 (Cédula de identidad)",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días, contado desde la fecha de entrada en vigencia del respectivo permiso de residencia.",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días, contado desde la fecha de entrada en vigencia del respectivo permiso de residencia.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "article": "Article 44 (Solicitud de Rol Único Nacional)",
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "quote": "Todo órgano de la Administración del Estado ... deberá requerir al Servicio de Registro Civil e Identificación que le asigne a dicha persona un Rol Único Nacional",
+     "quote_original": "Todo órgano de la Administración del Estado, institución u organismo previsional o de salud privado, o establecimiento de educación público o privado, que requiera asignar un número identificatorio a un extranjero que solicite servicios propios del ejercicio de su función, deberá requerir al Servicio de Registro Civil e Identificación que le asigne a dicha persona un Rol Único Nacional",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ]
+  },
+  "q33": {
+   "answer": "Yes",
+   "citation": "National law in Chile makes it illegal to destroy a document that recognizes residency, work status, or identity. The cédula de identidad issued under Article 43 of Law 21.325 is a public identity document issued by the Servicio de Registro Civil e Identificación; the criminal regime against the destruction, suppression or concealment of such documents is set out in the Código Penal (Penal Code), Arts. 292 (destruction of a public document: 'El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses') and Art. 293 (destruction of a private document: 'El que destruya, suprima u oculte, total o parcialmente un documento privado que pueda servir de prueba, incurrirá en prisión de dieciséis (16) a ciento ocho (108) meses'). A cédula or residence-permit certificate functions both as a public document (issued by the state) and as private proof of the holder's status; destruction of either by anyone other than a legally authorized official is therefore criminally punishable. Chile criminalizes suppression/destruction rather than confiscation, which builds on the q27 finding.",
+   "confidence": "medium",
+   "evidence": "No practice reports were read. The criminal-code articles are clear on the prohibition of document destruction but the two-article structure distinguishes public vs. private documents; application to migrant cédula holders has not been documented in the sources I could reach, so the implementation rating is conservative. The law protects cédula holders (regular residents); irregular migrants who lack a cédula are less certainly protected, although the code's private-document provision covers any private certificate of status.",
+   "evidence_sources": [
+    {
+     "title": "Código Penal — Art. 292/293 (Destrucción de documentos público/privado)",
+     "year": 2023,
+     "url": "https://www.luquelaw.co/clkr/norms/codigo-penal/libro-segundo/titulo-vii-3/cap-ii-de-los-atentados-informaticos-y-otras-infraccion/art-293"
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "No direct treaty provision; derives principally from the domestic Penal Code.",
+   "notes": "Note on verification: the art. 292/293 quotes were verified against secondary law-document sites (luquelaw, conceptosjuridicos article pages); I could not fully read the consolidated bcn.cl penal code viewer in the time available. The public/private split matters: destrucción requires that the document be 'que pueda servir de prueba'. Confiscation is not the same as destruction.",
+   "question_id": 33,
+   "sources": [
+    {
+     "article": "Article 292 / Article 293 (Destrucción, supresión, ocultamiento)",
+     "instrument": "Código Penal (Ley N° 1874, 1874)",
+     "quote": "Art. 292 — El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses. Art. 293 — El que destruya, suprima u oculte, total o parcialmente un documento privado que pueda servir de prueba, incurrirá en prisión de dieciséis (16) a ciento ocho (108) meses.",
+     "quote_original": "El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses.",
+     "url": "https://www.luquelaw.co/clkr/norms/codigo-penal/libro-segundo/titulo-vii-3/cap-ii-de-los-atentados-informaticos-y-otras-infraccion/art-293"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 29,
+  "calls": 30,
+  "searches": 13,
+  "reads": 17,
+  "out_tokens": 11632,
+  "peak_context": 44050,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 230
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "confiscar | documentos de identificación | identificación"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "documentos | confisc | decomiso | confiscat"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "cédula | identificación | permiso de permanencia"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "entreguen | entrega de documentos | bajo apercibimiento | retención"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "pasaporte fraccionado | reten | confisc | decomis"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+   "find": "Destrucción, supresión y ocultamiento | Destrucción | inutilización u ocultamiento"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=10503743&idVersion=2024-06-14",
+   "find": "293|292|294"
+  },
+  {
+   "url": "https://perso.unifr.ch/derechopenal/assets/files/legislacion/l_20080616_11.pdf",
+   "find": "destruya|oculte"
+  },
+  {
+   "url": "https://www.conceptosjuridicos.com/co/articulos/codigo-penal-articulo-293/",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 13.- Igualdad | Artículo 14.- | Artículo 15.- | Artículo 16.- | Artículo 17.- | Artículo 18.- | Artículo 19.- | Artículo 20.- | Artículo 21.-"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "identidad"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "llevarse | entrega | acompañado"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "control administrativo | detenido | administrativo"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Medidas de control administrativo | Artículo 137 | Artículo 138 | Artículo 139 | Artículo 140 | Artículo 141"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "expulsión | abandono"
+  },
+  {
+   "url": "https://leyes-cl.com/sobre_garantias_y_proteccion_integral_de_los_derechos_de_la_ninez_y_adolescencia/26.htm",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1173643",
+   "find": "Artículo 26"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 Migración identidad documentos constrenimiento confiscación",
+  "Chile Ley de Registro Civil nacimiento extranjero inscripción 2023",
+  "Código Penal Chile artículo destrucción documentos suprimir multa",
+  "Chile Ley de Registro Civil nacimiento registro civil artículo inscripción nacimiento extranjero",
+  "Chile Código Penal \"destrucción\" \"privado\" artículo 293",
+  "Chile Código Penal \"Art. 292\" destrucción documento público",
+  "Chile Constitución extranjeros garantías artículo 13 derecho documento identidad",
+  "Chile derecho no confiscar documentos identidad extranjeros",
+  "Constitución Chile artículo 19 documentos identidad domicilio privacidad",
+  "Chile Código de la Niñez y la Adolescencia registro nacimiento inscribir artículo",
+  "Registro Civil Chile inscripción nacimiento obligación extranjero DFL 2128",
+  "Ley 21.430 artículo 26 garantías identidad inscripción Registro Civil",
+  "\"inscripción de nacimiento\" \"sin dilación\" Código de la Niñez y la Adolescencia artículo 26"
+ ]
+}

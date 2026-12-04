@@ -1,0 +1,152 @@
+{
+ "name": "code-argentina-life",
+ "output": {
+  "q9": {
+   "answer": "No",
+   "citation": "No protection of this right. National law in Argentina contains no provision prohibiting the use of force by its officers or agents as a means of preventing migrants from entering the state's territory. The anchor instrument, Ley 25.871 (Política Migratoria Argentina, 2003), regulates admission, entry and expulsion (original arts. 34-37): art. 34 limits entry to authorized border places and authorizes humanitarian/exceptional admissions; art. 35 provides border rejection in prescribed cases; art. 37 (original) makes an unlawfully entered foreigner 'pasible de expulsión' (subject to expulsion) when he enters by an unauthorized place or eludes any control: it references coercion only in the sense that those who enter irregularly are 'pasible de expulsión', with no prohibition of the use of force. Article 37's 2025 consolidated text adds the phrase 'cuando la persona es perseguida por la fuerza pública' (when the person is pursued by the public force) to define 'flagrante' irregular entry — i.e. force appears as a trigger for detection of irregular entry, not as a regulated/prohibited tool for preventing entry. Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006, in force on 31 Dec 2023) protects asylum seekers and refugees by prohibiting refoulement and border rejection (art. 3/its general provisions) and imposing no penalties for irregular entry (art. 40), but likewise prohibits no use of force. The refugee law restricts administrative/criminal penalties on irregular entry, not the conduct of officers. The national framework (Constitución arts. 25, 75; Ley 26.364) and Decreto 616/2010 do not prohibit force being used to keep people from entering. The Constitution protects the right to life generally (art. 19) and controls federal forces, but nothing in national law bans officers from using force to prevent migrants entering Argentina.",
+   "confidence": "high",
+   "evidence": "Protection answer is the lowest option (No), so implementation is Does Not Apply. For the record, no documented practice of border use-of-force incidents having been legally prohibited is required: the legal order does not prohibit it, so there is no protection to implement.",
+   "evidence_sources": [],
+   "implementation": "Does Not Apply",
+   "international": "1951 UN Convention relating to the Status of Refugees / 1967 Protocol (ratified; governed by Ley 26.165): prohibition of refoulement and border rejection of refugees (Arts. 2 and 3 of the Convention). They protect refugees from expulsion/rejection, not from force, and no comparable national prohibition of force exists for other migrants.",
+   "notes": "Note: the 31-Dec-2023 law text used is the original Ley 25.871 (arts. 20-37) as amended by Decrees 70/2017 and 138/2021 (art. 20 replaced) and the 2006 text of Ley 26.165 as in force before the 2024 reform. The consolidated InfoLEG/argentina.gob.ar text includes post-2023 amendments (Decreto 366/2025) and was not relied on. Cite no provision prohibiting force that does not exist.",
+   "question_id": 9,
+   "sources": [
+    {
+     "article": "Artículo 37 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión... No se prohíbe el uso de fuerza para impedir el ingreso.",
+     "quote_original": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión en los términos y condiciones de la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "Artículo 40 (2006)",
+     "instrument": "Ley 26.165 - Ley General de Reconocimiento y Protección al Refugiado (General Refugee Recognition and Protection Law, Ley 26.165)",
+     "quote": "No penal or administrative sanctions shall be imposed on a refugee applicant because of illegal entry to the country, provided he/she presents himself/herself promptly to the authorities.",
+     "quote_original": "No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades",
+     "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2006/4658.pdf"
+    }
+   ]
+  },
+  "q11": {
+   "answer": "No",
+   "citation": "No protection of this right. National law in Argentina contains no provision prohibiting the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory. Ley 25.871 (Política Migratoria Argentina, 2003) — arts. 34-37 (original), and Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006) — regulate entry, admission, border rejection and expulsion, and impose no penal/administrative sanctions on refugee applicants for irregular entry (art. 40), but none of these instruments prohibits even lethal force: border control is exercised by the Dirección Nacional de Migraciones and the Policía Migratoria Auxiliar (Prefectura Naval Argentina, Gendarmería Nacional, Policía Aeronáutica Nacional y Policía Federal — arts. 113-114), and the 2003 law does not condition the use of force or classify it. Neither the Constitution (art. 14/75) nor Ley 26.364 as incorporated by arts. 115-122 of Ley 25.871 addresses lethal force at the border. No Argentine statute or binding regulation in force on 31 December 2023 prohibits officers from using lethal force to prevent migrants from entering Argentina.",
+   "confidence": "high",
+   "evidence": "Protection answer is the lowest option (No), so implementation is Does Not Apply. No documented provision prohibiting lethal force exists; nothing to implement.",
+   "evidence_sources": [],
+   "implementation": "Does Not Apply",
+   "international": "1951 UN Convention relating to the Status of Refugees / 1967 Protocol (ratified; Ley 26.165): prohibition of refoulement and border rejection of refugees. The Convention does not itself prohibit lethal force, and no Argentine law does either.",
+   "notes": "Same as q9. The consolidated InfoLEG text of Ley 25.871 includes Decreto 366/2025 amendments (post-cutoff) and was not relied on.",
+   "question_id": 11,
+   "sources": [
+    {
+     "article": "Artículo 113-114 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "Policía Migratoria Auxiliar — Prefectura Naval Argentina, Gendarmería Nacional, Policía Aeronáutica Nacional y Policía Federal; no corporal-force rules are imposed.",
+     "quote_original": "La Policía Migratoria Auxiliar quedará integrada por la Prefectura Naval Argentina, la Gendarmería Nacional, la Policía Aeronáutica Nacional y la Policía Federal",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ]
+  },
+  "q13": {
+   "answer": "Yes, the national law provides exemption",
+   "citation": "National law in Argentina protects this right in Ley 26.364 (Ley de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas, 2008, in force on 31 December 2023), art. 5, and in Ley 25.871 (Política Migratoria Argentina, 2003), arts. 37 (original) and 116-117, plus Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006), art. 40. Trafficked persons are exempt from criminal prosecution: art. 5 of Ley 26.364 states that 'Las víctimas de la trata de personas no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata. Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara' (Victims of trafficking are not punishable for any crime resulting directly from being victims of trafficking, and migratory sanctions or impediments are not applicable when the infraction is the consequence of the act that harmed them). The 2008 statute also provides victim rights (art. 6) and no-punishment applies to smuggling-victim migrants indirectly: the illegal-traffic offences (arts. 116-117 of Ley 25.871, as amended by Ley 26.364 art. 15) criminalize those who 'realizare, promoviere o facilitare el tráfico ilegal de personas', i.e. facilitators — they do not criminalize the persons being smuggled; irregular entry itself is not a crime (art. 37 of Ley 25.871 — irregular entrants are 'pasible de expulsión', administrative, not penal), so a smuggled migrant is not prosecuted for entering irregularly. Refugee applicants are likewise immune from penal or administrative sanctions for irregular entry (Ley 26.165 art. 40). Trafficked/smuggled migrants who are prosecuted for unrelated offences (e.g. their own conduct) remain subject to ordinary law; only the direct consequences of trafficking (and migratory violations arising from it) are exempted.",
+   "confidence": "high",
+   "evidence": "Practice evidence: the national authorities run the Programa Nacional de Rescate (PNR, Ministerio de Justicia) which, 2019–2023, rescued and assisted over 5,000 trafficking victims (5,227 in the 2019–2023 period, and ~5,075 between 2020 and Oct 2023), with victim assistance and non-punishment treated as part of the trafficking response (Argentina.gob.ar; PNR/official statistics; also the 2023 US State Department TIP report notes the government declined in penal-enforcement efforts). There is no documented pattern of trafficked/smuggled migrants being criminally prosecuted because of the underlying trafficking/smuggling — they are instead assisted by national victim-protection bodies and kept out of prosecution, though the TIP report flags declining punitive resource. Group coverage: victims of trafficking and irregular entrants (incl. smuggled migrants); no specific data set distinguishes smuggled migrants from irregular entrants.",
+   "evidence_sources": [
+    {
+     "title": "El Programa Nacional de Rescate (PNR) del Ministerio de Justicia: 5,227 víctimas de trata asistidas entre 2019 y 2023",
+     "url": "https://www.argentina.gob.ar/noticias/el-programa-nacional-de-rescate-pnr-del-ministerio-de-justicia-asistio-mas-de-5000-victimas",
+     "year": 2023
+    },
+    {
+     "title": "Informe sobre Trata de Personas 2023 Argentina (US State Department)",
+     "url": "https://ar.usembassy.gov/wp-content/uploads/sites/111/2023/06/INFORME-TRATA-DE-PERSONAS-2023-ARGENTINA_-ES.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Estadísticas de asistencia a víctimas de trata - PNR noviembre 2023",
+     "url": "https://www.argentina.gob.ar/jefatura/consejo-federal-para-la-lucha-contra-la-trata-y-explotacion-de-personas/estadisticas-del",
+     "year": 2023
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 UN Convention relating to the Status of Refugees / 1967 Protocol (ratified; governed by Ley 26.165): no penalties for refugee applicants' irregular entry (art. 40 of Ley 26.165). Trafficking: Ley 26.364 implements the Palermo Protocol (Convention Against Transnational Organized Crime).",
+   "notes": "Ley 26.364 art. 5 covers only trafficking victims (exemption for the direct consequences of trafficking, incl. migratory violations). For smuggled migrants, protection is indirect: no criminal offense for irregular entry (Ley 25.871 art. 37) and facilitators are the ones criminally prosecuted (arts. 116-117); there is no separate non-punishment clause for smuggled migrants. The 2023 consolidated texts add post-2023 amendments and were not relied on.",
+   "question_id": 13,
+   "sources": [
+    {
+     "article": "Artículo 5",
+     "instrument": "Ley 26.364 - Prevención y sanción de la trata de personas y asistencia a sus víctimas (Prevention and Punishment of Trafficking in Persons and Assistance to its Victims Law, Ley 26.364)",
+     "quote": "Trafficking victims are not punishable for any crime that is the direct result of being victims of trafficking, nor are they subject to the sanctions or impediments of the migratory legislation when the violation is the consequence of the act that harmed them.",
+     "quote_original": "Las víctimas de la trata de personas no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata. Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto"
+    },
+    {
+     "article": "Artículo 37 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "An irregular entrant (entered by an unauthorized place or eluding any control) shall be subject to expulsion — an administrative sanction, not a criminal penalty.",
+     "quote_original": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión en los términos y condiciones de la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "Artículo 116",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "He who realizes, promotes or facilitates illegal traffic of persons from, in transit or with destination to the Argentine Republic shall be punished with imprisonment of one to six years.",
+     "quote_original": "Será reprimido con prisión o reclusión de uno (1) a seis (6) años el que realizare, promoviere o facilitare el tráfico ilegal de personas desde, en tránsito o con destino a la República Argentina.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "Artículo 40 (2006)",
+     "instrument": "Ley 26.165 - Ley General de Reconocimiento y Protección al Refugiado (General Refugee Recognition and Protection Law, Ley 26.165)",
+     "quote": "No penal or administrative sanctions shall be imposed on a refugee applicant for illegal entry to the country, provided he/she promptly presents himself/herself to the authorities.",
+     "quote_original": "No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades",
+     "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2006/4658.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 13,
+  "searches": 9,
+  "reads": 4,
+  "out_tokens": 7480,
+  "peak_context": 26450,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 110
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion",
+   "find": "fuerza | ingreso irregular | rechazo en frontera | reingreso | tratamiento de los extranjeros | expulsión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 20 | ARTICULO 34 | ARTICULO 37 | fuerza | rechazo en frontera | flagrancia"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 115 | ARTICULO 116 | ARTICULO 117 | ARTICULO 118 | ARTICULO 119 | ARTICULO 120 | ARTICULO 121 | ARTICULO 122 | transito | delincuentes | contrabando de migrantes"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto",
+   "find": "ARTICULO 1 | ARTICULO 2 | ARTICULO 3 | ARTICULO 4 | ARTICULO 5"
+  }
+ ],
+ "searches": [
+  "Argentina Ley 25.871 entrada irregular no ser criminalizados migrantes",
+  "Argentina \"fuerza\" migrantes entrada prohibido Ley 25.871",
+  "Ley 25.871 artículo 11 ingreso irregular no criminalización",
+  "Ley 26.364 traficantes Argentina artículo exención criminales víctimas ingreso irregular",
+  "Ley 26.165 artículo ingreso irregular asilado no punible Argentina texto",
+  "Argentina Ley 25.871 artículo 10 reunificación familiar texto 2021 138/2021",
+  "Argentina trata de personas no punibles víctimas implementación 2019 2023 datos Ministerio Justicia",
+  "Argentina migrantes fronteras fuerza uso fuerza pública repelar ingreso datos",
+  "Ley 26.165 artículo 40 \"No se impondrán sanciones\" solicitante refugiado"
+ ]
+}

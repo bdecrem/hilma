@@ -359,7 +359,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("what", choices=["code", "sources"]); ap.add_argument("slug")
     ap.add_argument("--only"); ap.add_argument("--effort", default="medium"); ap.add_argument("--redo", action="store_true")
+    ap.add_argument("--tag", help="a variant run: its results go to ink/results-<tag>")
     a = ap.parse_args()
+    if a.tag:
+        global RESULTS
+        RESULTS = os.path.join(HERE, f"results-{a.tag}"); os.makedirs(RESULTS, exist_ok=True)
     only = set(a.only.split(",")) if a.only else None
     try:
         (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)

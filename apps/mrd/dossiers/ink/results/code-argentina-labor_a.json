@@ -1,0 +1,349 @@
+{
+ "name": "code-argentina-labor_a",
+ "output": {
+  "q95": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in: 1) Ley 20.744 (Régimen de Contrato de Trabajo / Labor Regime, 1974), Art. 18, which 'prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad...' and Art. 89, which obligates the employer to 'dispensar a todos los trabajadores igual trato en identidad de situaciones'; and 2) Ley 25.871 (Política Migratoria Argentina, 2003), Art. 6 — 'El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... trabajo, empleo y seguridad social' (2003 text) — and Art. 16: 'La adopción por el Estado de todas las medidas ... para eliminar la contratación laboral ... de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.' Argentina also ratified the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (approved by Ley 26.202). Coverage: regular and, in the employment relationship, irregular migrant workers. Equal pay in work of equal value is not spelled out as a general principle in a single article, but the general ban on discrimination in employment applies to nationality and race.",
+   "confidence": "medium",
+   "evidence": "Documented practice of 2019-2023 shows the right is honoured in law but gaps persist: US State Dept (2023) notes equal pay for equal work is constitutionally mandated but women earned ~30% less; IOM Argentina (2023) reports the income/wage gap between migrant and non-migrant workers widened in 2023; CELS/CERD (2023) document persistent discrimination against migrants and migration-related inequality. The general anti-discrimination norm is clear, but no migrant-specific equal-pay enforcement mechanism was documented.",
+   "evidence_sources": [
+    {
+     "title": "2023 Country Reports on Human Rights Practices: Argentina (U.S. Department of State)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "IOM Argentina, Condiciones de vida y situación laboral de las personas migrantes (2024)",
+     "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2024-12/condiciones-de-vida-y-situacion-laboral-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CELS, Informe CERD 2023 (racismo estructural)",
+     "url": "https://www.cels.org.ar/web/wp-content/uploads/2023/05/20230324-Informe-sombra-CERD-Racismo-estructural.pdf",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (2003), approved by Ley 26.202; equal-treatment and non-discrimination provisions (arts. 7, 10) apply to migrant workers regardless of regular/irregular status. International Covenant on Economic, Social and Cultural Rights (1966), directly applicable (art. 75, inc. 22, Constitución), incl. Art. 7 on equal pay.",
+   "notes": "IRREGULAR migrants cannot perform paid work (Ley 25.871 art. 53), but Art. 16 preserves their rights against employers in the employment relationship. 2024-25 reforms (Decreto 366/2025) replaced Art. 6 etc. — not relied on for this 2023 cut-off. I relied on the reported IOM summary (gap widened in 2023) rather than the full report (HTTP 403); proof is medium confidence.",
+   "question_id": 95,
+   "sources": [
+    {
+     "article": "18",
+     "instrument": "Ley 20.744 — Régimen de Contrato de Trabajo (Individual Contract of Employment), 1974",
+     "quote": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad.",
+     "quote_original": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto"
+    },
+    {
+     "article": "89",
+     "instrument": "Ley 20.744 — Régimen de Contrato de Trabajo, 1974",
+     "quote": "El empleador debe dispensar a todos los trabajadores igual trato en identidad de situaciones.",
+     "quote_original": "El empleador debe dispensar a todos los trabajadores igual trato en identidad de situaciones.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto"
+    },
+    {
+     "article": "6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "16",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "La adopción por el Estado de todas las medidas necesarias y efectivas para eliminar la contratación laboral en el territorio nacional de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "quote_original": "La adopción por el Estado de todas las medidas necesarias y efectivas para eliminar la contratación laboral en el territorio nacional de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    }
+   ]
+  },
+  "q97": {
+   "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "citation": "National law in Argentina protects this right in: 1) Ley 25.871 (Política Migratoria Argentina, 2003), Art. 51 — 'Los extranjeros admitidos o autorizados como residentes permanentes podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia. Los extranjeros ... residentes temporarios podrán desarrollarlas sólo durante el período de su permanencia autorizada'; and Art. 52 — residentes transitorios cannot perform remunerated or lucrative work, except seasonal workers or expressly authorized; Art. 53 — irregular migrants cannot work; 2) Decreto 616/2010, art. 23 — the temporary 'trabajador migrante' subcategory: a pre-contract labor agreement with the employer and required duration/work conditions; and the Dirección Nacional de Migraciones' service page: 'Pre-contrato laboral suscripto por las partes' (required for residencia temporaria como trabajador migrante). Family-reunion temporary residents (art. 23 final paragraph of the decree) are authorized to work during their stay without a separate employer-linked pre-contract. Permanent residents are unrestricted; the temporary worker category is tied to a specific employer who signs the pre-contract. Changing employers requires a new pre-contract and, in practice, a renewal/new residence application.",
+   "confidence": "medium",
+   "evidence": "The right is honoured in law but the temporary worker category is employer-tied. OHCHR/Committee on Migrant Workers (2023) noted that in practice the formal-work-contract requirement made residency applications difficult. The Dirección Nacional de Migraciones service documentation requires a pre-contract with the employer for a 'residencia temporaria como trabajador migrante'. Amnesty/CELS (2019-2023) report that post-2017 residency rules and contract requirements hamper new arrivals. Permanent residents are free; most temporary workers are contract-tied.",
+   "evidence_sources": [
+    {
+     "title": "OHCHR, Committee on Migrant Workers, 36th session, meeting with civil society (2023)",
+     "url": "https://ohchr.org/en/news/2023/03/committee-protection-rights-all-migrant-workers-opens-thirty-sixth-session-and-meets",
+     "year": 2023
+    },
+    {
+     "title": "Dirección Nacional de Migraciones / Argentina.gob.ar, 'Obtener una residencia temporaria como trabajador migrante'",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-trabajador-migrante",
+     "year": 2023
+    },
+    {
+     "title": "CELS / Amnesty International, Argentina 42nd UPR submission (2023)",
+     "url": "https://www.amnesty.org/en/documents/amr13/5823/2022/en/",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (Ley 26.202): right to free movement and employment without discrimination. National law provides this for regular migrants; irregular migrants are barred from performing paid work (art. 53).",
+   "notes": "The cut-off text of art. 51 includes references to 2025 residency-category reform (Decreto 366/2025) — those are not relied on; I used the 2003 text read directly. Permanent residents have free choice of employment; the tied category applies to temporary workers; I chose the option that matches practice for the main temporary-worker category.",
+   "question_id": 97,
+   "sources": [
+    {
+     "article": "51",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "Los extranjeros admitidos o autorizados como 'residentes permanentes' podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia.",
+     "quote_original": "Los extranjeros admitidos o autorizados como \\\"residentes permanentes\\\" podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "52",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "Los extranjeros admitidos o autorizados como 'residentes transitorios' no podrán realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o en relación de dependencia, con excepción de los incluidos en la subcategoría de 'trabajadores migrantes estacionales', o salvo que fueran expresamente autorizados...",
+     "quote_original": "Los extranjeros admitidos o autorizados como \\\"residentes transitorios\\\" no podrán realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o en relación de dependencia, con excepción de los incluidos en la subcategoría de \\\"trabajadores migrantes estacionales\\\", o salvo que fueran expresamente autorizados por la Dirección Nacional de Migraciones...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "53",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "Los extranjeros que residan irregularmente en el país no podrán trabajar o realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o ajena, con o sin relación de dependencia.",
+     "quote_original": "Los extranjeros que residan irregularmente en el país no podrán trabajar o realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o ajena, con o sin relación de dependencia.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "23",
+     "instrument": "Decreto 616/2010 — Reglamento de la Ley 25.871, 2010",
+     "quote": "...la DIRECCION NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria.",
+     "quote_original": "...la DIRECCION NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria.",
+     "url": "http://www.legisalud.gov.ar/dels/decreto616_2010.pdf"
+    }
+   ]
+  },
+  "q99": {
+   "answer": "Yes, unrestricted right to work",
+   "citation": "National law in Argentina protects this right in: 1) Ley 25.871 (Política Migratoria Argentina, 2003), Art. 10 — 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes' — and Art. 51, which grants residentes temporarios (temporary residents) the right to carry out remunerated work 'sólo durante el período de su permanencia autorizada'; and 2) Decreto 616/2010, art. 23 (final paragraph) — the Dirección Nacional de Migraciones grants temporary residence to whoever demonstrates to be spouse, parent or unmarried minor child (or adult with disabilities) of a temporary-resident immigrant. Family-reunification spouses admitted as temporary residents thus have a right to work without a separate work permit; they do not need to apply for a separate employer-linked work permit. The right persists during the authorized residence period and must be renewed with the residence.",
+   "confidence": "medium",
+   "evidence": "The legal chain is clear: reunification is recognized in law and the temporary residence it yields carries work rights (art. 51). No direct practice evidence on spousal work rights was located (Amnesty/CELS/2019-2023 reports focus on regularity, health and residency-application delays); the implementation rating is an estimate. No reported government obstruction of spouse-work rights is documented.",
+   "evidence_sources": [
+    {
+     "title": "United Nations Committee on Migrant Workers, civil-society meeting (2023)",
+     "url": "https://ohchr.org/en/news/2023/03/committee-protection-rights-all-migrant-workers-opens-thirty-sixth-session-and-meets",
+     "year": 2023
+    },
+    {
+     "title": "CELS, Situación de los derechos humanos de las personas migrantes (Argentina)",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2019
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (Ley 26.202) recognizes the rights of family members of migrant workers; Ley 25.871 Art. 10 recognizes family reunification.",
+   "notes": "Not a full unrestricted right: the spouse's work right is conditioned on the temporary residence having been granted (during authorized stay); also the Art. 6 current consolidated text dropped the 'y sus familias' — I used the original 2003 text (in force through 2023).",
+   "question_id": 99,
+   "sources": [
+    {
+     "article": "10",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "51",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "Los extranjeros admitidos o autorizados como 'residentes permanentes' podrán desarrollar toda tarea o actividad remunerada o lucrativa... Los extranjeros admitidos o autorizados como 'residentes temporarios' podrán desarrollarlas sólo durante el período de su permanencia autorizada.",
+     "quote_original": "Los extranjeros admitidos o autorizados como \\\"residentes permanentes\\\" podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia. Los extranjeros admitidos o autorizados como \\\"residentes temporarios\\\" podrán desarrollarlas sólo durante el período de su permanencia autorizada.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "23",
+     "instrument": "Decreto 616/2010 — Reglamento de la Ley 25.871, 2010",
+     "quote": "...la DIRECCION NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria.",
+     "quote_original": "...la DIRECCION NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria.",
+     "url": "http://www.legisalud.gov.ar/dels/decreto616_2010.pdf"
+    }
+   ]
+  },
+  "q103": {
+   "answer": "Yes, migrants have a right to the same employment conditions and protections",
+   "citation": "National law in Argentina protects this right in: 1) Ley 20.744 (Régimen de Contrato de Trabajo, 1974), enacted for all workers regardless of nationality, incl. arts. 18 (ban on discrimination by race, nationality...), 89 (equal treatment), 118 and following (wages, holidays, overtime); 2) Ley 25.871 (Política Migratoria Argentina, 2003), Art. 6 — state will ensure 'el acceso igualitario ... de los inmigrantes ... a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... trabajo, empleo y seguridad social'; and Art. 16 — state action against irregular hiring 'no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo'; 3) Decreto 616/2010, art. 6 — DNM and its authorities 'velarán por el resguardo de los derechos humanos ... y el goce del derecho a migrar', guaranteeing access to work, employment and social security 'en igualdad de condiciones con los nacionales'. Applicable to regular migrants; Art. 16 of the 2003 law also protects irregular migrant workers in their employment relationship.",
+   "confidence": "medium",
+   "evidence": "Law is clear; practice shows the gap: IOM Argentina (2023) documents a widening income gap between migrant and non-migrant workers; the State Dept (2023) reports discrimination persisting; INADI (2022) was considered ineffective; and OHCHR/Committee on Migrant Workers (2023) noted formal-work-contract requirements hamper residency applications, and post-2017 residency-rules controversy. Documented pockets of exclusion, but no systematic failure.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    },
+    {
+     "title": "CELS, Situación de los derechos humanos de las personas migrantes",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2022
+    },
+    {
+     "title": "OHCHR / Committee on Migrant Workers (2023) civil-society meeting",
+     "url": "https://ohchr.org/en/news/2023/03/committee-protection-rights-all-migrant-workers-opens-thirty-sixth-session-and-meets",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (approved by Ley 26.202) recognizes the same working conditions, social protections and benefits for migrant workers and their families; es directly effective.",
+   "notes": "No specific provision on sick pay/holidays for foreign workers beyond Ley 20.744 and Art. 6/16; protective rules are categorical rather than enumerated.",
+   "question_id": 103,
+   "sources": [
+    {
+     "article": "6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales... trabajo, empleo y seguridad social.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "16",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "...no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "quote_original": "La adopción por el Estado de todas las medidas necesarias y efectivas para eliminar la contratación laboral en el territorio nacional de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "18",
+     "instrument": "Ley 20.744 — Régimen de Contrato de Trabajo, 1974",
+     "quote": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad...",
+     "quote_original": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto"
+    },
+    {
+     "article": "6",
+     "instrument": "Decreto 616/2010 — Reglamento de la Ley 25.871, 2010",
+     "quote": "El Ministerio del Interior... velará por el resguardo de los derechos humanos ... garantizar... trabajo, empleo y seguridad social, en igualdad de condiciones con los nacionales.",
+     "quote_original": "El MINISTERIO DEL INTERIOR, a través de la DIRECCION NACIONAL DE MIGRACIONES, sus autoridades delegadas y las fuerzas que componen la Policía Migratoria Auxiliar, en el ejercicio de las competencias asignadas, velarán por el resguardo de los derechos humanos y el goce del derecho a migrar... Asimismo, prestará colaboración con otras áreas... en aquellas acciones o programas tendientes a lograr la integración de los migrantes... garantizar su acceso a los servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social, en igualdad de condiciones con los nacionales.",
+     "url": "http://www.legisalud.gov.ar/dels/decreto616_2010.pdf"
+    }
+   ]
+  },
+  "q135": {
+   "answer": "Yes",
+   "citation": "National law in Argentina prohibits discrimination against migrants on the basis of race or ethnicity in: 1) Ley 23.592 (Actos Discriminatorios, 1988), Art. 1 — 'A los efectos del presente artículo se considerarán particularmente los actos u omisiones discriminatorios determinados por motivos tales como raza, religión, nacionalidad, ideología, opinión política o gremial, sexo, posición económica, condición social o caracteres físicos'; 2) Ley 25.871 (Política Migratoria Argentina, 2003), Art. 13 — 'A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan...'; and 3) Ley 20.744 (Régimen de Contrato de Trabajo, 1974), Art. 18 — ban on discrimination in employment by 'raza, nacionalidad'. These provisions protect both regular and, in the employment-relation context, irregular migrants; the general non-discrimination principles apply to inmigration generally.",
+   "confidence": "medium",
+   "evidence": "The ban is in force but is not applied evenly. The CERD (April 2023) warned of 'stigmatising discourse' against migrants, LGBTI+ and indigenous people, and CELS documented structural racism against migrants (2023). The 2022 State Dept report notes INADI was ineffective in providing meaningful solutions, and 2023 State data reports persistent discrimination and exclusion. Enforcement is weak; no comprehensive monitoring was reported.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on the Elimination of Racial Discrimination, 2023 (Argentina)",
+     "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/04/examen-de-largentine-la-situation-des-peuples-autochtones-et-des",
+     "year": 2023
+    },
+    {
+     "title": "CELS, Informe CERD 2023 (racismo estructural)",
+     "url": "https://www.cels.org.ar/web/wp-content/uploads/2023/05/20230324-Informe-sombra-CERD-Racismo-estructural.pdf",
+     "year": 2023
+    },
+    {
+     "title": "U.S. Department of State, 2022 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/argentina/",
+     "year": 2022
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "Convention on the Elimination of All Forms of Racial Discrimination (1965), directly applicable (art. 75, inc. 22, Constitución) — Argentina ratified and abides by its obligations; International Convention on the Protection of the Rights of All Migrant Workers (Ley 26.202) prohibits discrimination against migrant workers.",
+   "notes": "The 2023 text of Ley 25.871 Art. 6 states the right is for 'inmigrantes', without specific reference to race/ethnicity; race/ethnicity prohibition is provided by Ley 23.592 Art. 1.",
+   "question_id": 135,
+   "sources": [
+    {
+     "article": "1",
+     "instrument": "Ley 23.592 — Actos Discriminatorios, 1988",
+     "quote": "A los efectos del presente artículo se considerarán particularmente los actos u omisiones discriminatorios determinados por motivos tales como raza, religión, nacionalidad, ideología, opinión política o gremial, sexo, posición económica, condición social o caracteres físicos.",
+     "quote_original": "A los efectos del presente artículo se considerarán particularmente los actos u omisiones discriminatorios determinados por motivos tales como raza, religión, nacionalidad, ideología, opinión política o gremial, sexo, posición económica, condición social o caracteres físicos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/norma.htm"
+    },
+    {
+     "article": "13",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina, 2003",
+     "quote": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes.",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "18",
+     "instrument": "Ley 20.744 — Régimen de Contrato de Trabajo, 1974",
+     "quote": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad.",
+     "quote_original": "Por esta ley se prohíbe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 24,
+  "searches": 12,
+  "reads": 12,
+  "out_tokens": 17084,
+  "peak_context": 39846,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 280
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 10 | ARTICULO 13 | ARTICULO 16 | ARTICULO 4 | ARTICULO 17"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 10 | ARTICULO 16 | ARTICULO 13 | ARTICULO 5"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 51 | ARTICULO 52 | ARTICULO 53"
+  },
+  {
+   "url": "http://www.legisalud.gov.ar/dels/decreto616_2010.pdf",
+   "find": "reunificación | ARTICULO 22 | ARTICULO 23 | cónyuge | trabajo | ARTICULO 25 | ARTICULO 24"
+  },
+  {
+   "url": "http://www.legisalud.gov.ar/dels/decreto616_2010.pdf",
+   "find": "ARTICULO 23 | ARTICULO 24 | ARTICULO 25 | ARTICULO 26"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto",
+   "find": "ARTICULO 17 | discriminación | igualdad de remuneración | igual salario | ARTICULO 1"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+   "find": "discrimination | migrant | labor | trafficking"
+  },
+  {
+   "url": "https://ohchr.org/en/news/2023/03/committee-protection-rights-all-migrant-workers-opens-thirty-sixth-session-and-meets",
+   "find": "formal work contract | residency application | difficulties"
+  },
+  {
+   "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2024-12/condiciones-de-vida-y-situacion-laboral-2023.pdf",
+   "find": "brechas salariales | salarios | diferencia entre personas migrantes | discriminación"
+  },
+  {
+   "url": "https://www.amnesty.org/en/documents/amr13/5823/2022/en/",
+   "find": "discrimination | Labor | migrant | undocumented | irregular"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/norma.htm",
+   "find": "ARTICULO 1 | ARTICULO 2"
+  },
+  {
+   "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/04/examen-de-largentine-la-situation-des-peuples-autochtones-et-des",
+   "find": "migrantes | racismo | racismo | discrimination"
+  }
+ ],
+ "searches": [
+  "Argentina Ley 25.871 artículo 16 discriminación trabajo inmigrantes texto 2023",
+  "Argentina Ley 20.744 artículo 1 laboral extranjeros no discriminación",
+  "Decreto 616/2010 artículo 22 reunificación familiar cónyuge autorización trabajo Argentina",
+  "Argentina Ley 20.744 \"igual valor\" remuneración discriminación sexo salario raza nacionalidad",
+  "Argentina migrants labor discrimination equal pay irregular migrants 2021 2022 2023 report",
+  "Argentina migrant workers equal rights Ombudsman report irregular",
+  "Argentina \"residencia temporaria\" \"trabajador migrante\" Contrato trabajo vinculación empleador",
+  "Argentina 2023 human rights report migrant workers discrimination labor",
+  "Argentina UPR 2022 migrant workers rights implementation",
+  "CELS Argentina migrantes discriminación laborar 2023",
+  "Argentina migrant workers equal pay discrimination 2022 2023 NGO",
+  "Ley 23.592 Argentina discriminatorio artículo 1 racismo etnia nacionalidad"
+ ]
+}

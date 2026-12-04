@@ -1,0 +1,344 @@
+{
+ "name": "sources-costa_rica-liberty_b",
+ "output": {
+  "checks": [
+   {
+    "question_id": 21,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda persona tiene derecho al recurso de hábeas corpus para garantizar su libertad e integridad personales, y al recurso de amparo para mantener o restablecer el goce de los otros derechos consagrados en esta Constitución, así como de los de carácter fundamental establecidos en los instrumentos internacionales sobre derechos humanos, aplicables a la República.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Procede el hábeas corpus para garantizar la libertad e integridad personales, contra los actos u omisiones que provengan de una autoridad de cualquier orden, incluso judicial, contra las amenazas a esa libertad y las perturbaciones o restricciones que respecto de ella establezcan indebidamente las autoridades...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "5) Las personas extranjeras únicamente podrán ser detenidas según lo dispuesto por la Constitución Política... a) Aprehensión cautelar por un máximo de veinticuatro horas... b) Una vez resuelta la identificación... la detención administrativa no podrá exceder el plazo máximo de treinta días naturales... c) En caso de detención administrativa... un trato digno y respetuoso...",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 194: la persona extranjera... podrá interponer recurso de apelación ante el Tribunal Administrativo Migratorio... dentro de los tres días hábiles... Artículo 229: Cuando la persona a quien afecta el acto impugnado se encuentre detenida... la Dirección General deberá definir si se mantiene la aprehensión o se sustituye por otra medida menos gravosa.",
+      "note": "Art. 31(1) (acceso a la justicia) and Art. 211 also present as cited."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Voto 2025-019485: Sala found ~200 US deportees detained illegitimately at CATEM; ordered release within 15 days and damages; reviewed conditions of stay."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "MNPT 2025 report: CATEM de facto detention without judicial control, document retention, legal-advice/information gaps."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "La Nación 24 June 2025: Sala ordered release within 15 days, individual fundamented status, damages; four-vs-three majority."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "La Nación 7 Nov 2025: Sala warned director DGME of administrative procedure for incomplete compliance."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No practice source on remedies for non-detained migrants; petitions filed by civil society/Defensoría, not by detainees themselves."
+   },
+   {
+    "question_id": 23,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "este derecho podrá ser limitado bajo los siguientes supuestos y condiciones de carácter excepcional, siempre y cuando no exista otra medida menos gravosa: a) Aprehensión cautelar por un máximo de veinticuatro horas... Confirmada la infracción migratoria y al descartase otra medida menos gravosa, la Dirección General deberá dictar el procedimiento de deportación.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "La Dirección General, durante la tramitación del procedimiento administrativo, podrá acordar la aplicación de alguna de las siguientes medidas cautelares: 1) Presentación y firma periódica... 2) Orden de aprehensión... 3) Caución. 4) Decomiso temporal de documentos. 5) Detención domiciliaria.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Cuando la persona a quien afecta el acto impugnado se encuentre detenida, al momento de la interposición del recurso, la Dirección General deberá definir si se mantiene la aprehensión o se sustituye por otra medida menos gravosa.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Voto 2025-019485: documents group-based confinement of ~200 deportees without individualized decisions; last-resort/proportionality standard."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "MNPT 2025 report: CATEM privación de libertad de facto without individualized legal basis, without case-by-case assessment."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "News article about Sala resolution; reports role of civil society/Defensoría in documenting violations — reports what happened, not independent routine monitoring."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No independent monitoring of routine deportation detention other than the CATEM episode; DGME claims individual interviews unverified."
+   },
+   {
+    "question_id": 25,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Nadie será sometido a tratamientos crueles o degradantes ni a penas perpetuas, ni a la pena de confiscación. Toda declaración obtenida por medio de violencia será nula.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 381 bis.- Tortura. Será sancionado con pena de prisión de tres a quince años, quien use métodos de tortura... con ocasión de cualquier tipo de discriminación o por razones fundadas en la pertenencia a un grupo racial, étnico, nacionalidad, religioso... o condición migratoria... 5) El funcionario público que. actuando en ese carácter, ordene, instigue 0 induzca a su comisión, o que, pudiendo impedirlo, no lo haga.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "partly",
+      "passage": "Art. 31(7): En caso de aprehensión, tendrá derecho a que se le garantice un trato digno y adecuado, tomando en cuenta las especificidades en razón de género, edad, discapacidad y otros.",
+      "note": "Trato digno/trato adecuado quotes match Art. 31(5)(c) and 31(7). But the asylum-torture commitment is Art. 6 item 6 ('6) Garantizar que el territorio nacional será asilo para toda persona... peligro de ser sometida a tortura...'), not Art. 7(6) as cited."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "MNPT 2025 report: monitoring of CATEM Sur and airport holding areas; documents isolation cell, heat, document retention, differential treatment, de facto detention; DGME accepted recommendations; flags regressive context."
+     },
+     {
+      "n": 2,
+      "opened": false,
+      "shows": "unreadable",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "not_checked",
+      "note": "CAT follow-up PDF (CAT/C/CRI/FCO/3) blocked by a human-verification check; no content could be read."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "News article reporting MNPT 2025 findings (CATEM de facto detention, risks of torture environment)."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "CAT follow-up source could not be read; no practice source on non-detention torture situations; no documented pattern of torturstanding torture of migrants."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 26,
+  "searches": 0,
+  "reads": 26,
+  "out_tokens": 8115,
+  "peak_context": 49250,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 118
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 48 | habeas corpus"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 40 | trato cruel"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": "Artículo 15 | habeas corpus | Artículo 16 | Artículo 26"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": "Artículo 15."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": "Artículo 16."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": "Artículo 26."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "treinta días | digna y respetuosa | tratamientos dignos | apprehensión o detención"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "acceso a la justicia | garantías del debido proceso"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "tortura | ARTÍCULO 7."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "sometida al control | tratamiento digno y adecuado"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 194 | Artículo 211 | Artículo 229"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC",
+   "find": "381 bis | tortura"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": null
+  },
+  {
+   "url": "https://dhr.go.cr/mnpt/informes_mnpt/33_informe_anual_mnpt_2025.pdf",
+   "find": "CATEM | detención | acceso a la justicia"
+  },
+  {
+   "url": "https://dhr.go.cr/mnpt/informes_mnpt/33_informe_anual_mnpt_2025.pdf",
+   "find": "Habeas | habeas | jurídica | asesoría | acceso judicial"
+  },
+  {
+   "url": "https://dhr.go.cr/mnpt/informes_mnpt/33_informe_anual_mnpt_2025.pdf",
+   "find": "abogado | asesoría legal"
+  },
+  {
+   "url": "https://dhr.go.cr/mnpt/informes_mnpt/33_informe_anual_mnpt_2025.pdf",
+   "find": "asesoria | asistencia legal | derecho a la defensa"
+  },
+  {
+   "url": "https://www.nacion.com/el-pais/sala-constitucional-ordena-liberar-a-migrantes/TMHA6DLNGNCHLMXQDQLF7NLL5I/story/",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/el-pais/sala-constitucional-lanza-advertencia-a-director/IWYKJSGVOJCYJJZLOOPJUEIUBY/story/",
+   "find": null
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/resolucion-de-sala-iv-revela-importante-papel-que-jugo-la-denuncia-de-sociedad-civil-y-defensoria-ante-la-privacion-de-libertad-de-personas-migrantes/",
+   "find": null
+  },
+  {
+   "url": "https://digitallibrary.un.org/record/4079088/files/CAT_C_CRI_FCO_3-EN.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.delfino.cr/2026/05/informe-alerta-sobre-regresividad-en-materia-de-derechos-humanos-en-costa-rica-durante-2025",
+   "find": null
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "catorce días | quince días | indemnización | daños y perjuicios"
+  }
+ ],
+ "searches": []
+}

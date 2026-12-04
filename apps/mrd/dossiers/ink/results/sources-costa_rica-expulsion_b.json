@@ -1,0 +1,344 @@
+{
+ "name": "sources-costa_rica-expulsion_b",
+ "output": {
+  "checks": [
+   {
+    "question_id": 55,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "8) Toda persona extranjera tiene derecho a buscar y recibir asilo en el territorio nacional, en razón de los convenios internacionales suscritos y ratificados por el país.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 127.—La solicitud de protección como persona refugiada, dará inicio al proceso... La persona interesada puede ser referida por alguna otra autoridad, incluso inferirse cuando existan problemas de comunicación, barreras idiomáticas, culturales, personas en detención administrativa o judicial y casos de personas que desconozcan su posible condición de persona refugiada.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "No se demuestra; sin embargo, que tal información se transmitiera a las personas tuteladas desde el momento de su ingreso. ... El lapso en el cual esta obligación se incumplió implicó la lesión de los derechos ... Tome nota la autoridad recurrida de lo dispuesto en esta sentencia a los efectos de eventuales autorizaciones de ingreso de personas por razones de humanidad.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms departure/entry orders did not mention the right to seek asylum ('la orden no menciona su derecho a solicitar asilo')."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Same URL as L3; the judgment found the failure to inform of the possibility of seeking refuge at entry a violation (considerando X)."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms ~1 year to correct procedures (Jan 2026 D.JUR-616-12-2025-JM) and that 34 of 200 left CATEM-Sur after filing refugee claims."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms lack of access to information in deportees' own languages and detention in CATEM."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 57,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "9) Ningún extranjero solicitante de refugio o que se le haya otorgado dicha condición, podrá ser expulsado, deportado o rechazado a otro país, sea o no de origen, donde su derecho a la vida esté en riesgo.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 39.—Ninguna persona refugiada o solicitante de esta condición pendiente de resolución firme e inapelable, podrá ser expulsado o devuelto al territorio de un país donde su vida, seguridad o libertad peligre por causa de su raza, religión, nacionalidad, género, pertenencia a determinado grupo social o de sus opiniones políticas.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 31.- El territorio de Costa Rica será asilo para todo perseguido por razones políticas. Si por imperativo legal se decretare su expulsión, nunca podrá enviársele al país donde fuere perseguido.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "40+ organizations call for an end to chain deportations; notes ~110 voluntary-return departures, 34 asylum-filing departures and lack of timely asylum information."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 59,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 186.- La expulsión es la orden emanada del Ministerio de Gobernación y Policía, en resolución razonada, por medio de la cual la persona extranjera que goce de permanencia legal, bajo cualquier categoría migratoria, deberá abandonar el territorio nacional, en el plazo fijado para tal efecto, cuando se considere que sus actividades comprometen la paz, la seguridad pública, la tranquilidad o el orden público.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 122.- La expulsión de un refugiado que se halle legalmente en el territorio nacional, únicamente se efectuará por razones de seguridad nacional o de orden público, en virtud de una decisión tomada conforme a los procedimientos legales vigentes.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 40.—... se deberá realizar una audiencia oral confidencial a la persona refugiada, en la cual podrá presentar las pruebas exculpatorias, evaluado el caso se emitirá por parte de la Dirección General, la resolución correspondiente...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports the Sala ordered individualised decisions and liberation for the deportees, founding that they had been held without individualised resolution."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms improvised procedures, individual extension resolution only in January 2026."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice source covers expulsion of lawful residents (art. 186) or expulsion of refugees; only irregular/deported humanitarian-entry migrants."
+   },
+   {
+    "question_id": 61,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 216.- La persona extranjera cuya expulsión se haya ordenado, podrá interponer, en el acto de notificación o dentro de los tres días hábiles siguientes a la notificación, recurso de revocatoria ante la Dirección General o de apelación ante el Tribunal Administrativo Migratorio... La impugnación de la orden de expulsión suspenderá la ejecución de esta.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 222.- No cabrá recurso alguno contra el rechazo y las deportaciones ordenadas por autoridad competente, ni contra la denegatoria de visa dictada por parte de la Comisión de Visas Restringidas y Refugio.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 40.—... se deberá realizar una audiencia oral confidencial a la persona refugiada, en la cual podrá presentar las pruebas exculpatorias, evaluado el caso se emitirá por parte de la Dirección General, la resolución correspondiente, que de proceder será recurrible ante el órgano competente.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Reports the Sala used habeas corpus against the deportees held without individual decisions."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms improvised procedures and delays in correcting them."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Notes lack of legal representation/public defender in deportation/expulsion proceedings (March 2009 — predates the five-year window)."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice source covers the suspensive-appeal expulsion of lawful residents in force; evidence covers irregular/deported groups and a 2009 FIDH report."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 19,
+  "searches": 0,
+  "reads": 19,
+  "out_tokens": 8082,
+  "peak_context": 44472,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 109
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | Art. 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 123 | Art. 123 | Artículo 127 | Art. 127 | Artículo 134 | Art. 134"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 134 | Artículo 39 | Artículo 40"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 39"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 115 | Artículo 122 | Artículo 184"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 183 | Artículo 186"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 209 | Artículo 210 | Artículo 215 | Artículo 216 | Artículo 222"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 31"
+  },
+  {
+   "url": "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1316500",
+   "find": null
+  },
+  {
+   "url": "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1316500",
+   "find": "X.- | XII.- | presunta | asilo | informar"
+  },
+  {
+   "url": "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1316500",
+   "find": "Tome nota"
+  },
+  {
+   "url": "https://www.hrw.org/es/news/2025/03/18/costa-rica-debe-permitir-que-migrantes-deportados-soliciten-asilo",
+   "find": null
+  },
+  {
+   "url": "https://www.dhr.go.cr/informacion_relevante/comunicados/2026/marzo/014_Costa_Rica_tardo_corregir_atencion_integral_personas_migrantes_deportadas.pdf",
+   "find": null
+  },
+  {
+   "url": "https://cejil.org/en/press-releases/costa-rica-new-report-exposes-human-rights-violations-against-migrants-expelled-from-the-u-s-and-warns-this-cannot-happen-again/",
+   "find": null
+  },
+  {
+   "url": "https://www.refugeesinternational.org/advocacy-letters/human-rights-organizations-call-for-an-end-to-chain-deportations-from-the-united-states-to-costa-rica/",
+   "find": null
+  },
+  {
+   "url": "https://delfino.cr/2025/06/sala-constitucional-ordena-liberar-a-migrantes-deportados-desde-estados-unidos-y-acogidos-por-costa-rica",
+   "find": null
+  },
+  {
+   "url": "https://www.fidh.org/IMG/pdf/CostaRica517e.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.fidh.org/IMG/pdf/CostaRica517e.pdf",
+   "find": "Ausencia de la posibilidad de nombramiento de un abogado"
+  }
+ ],
+ "searches": []
+}

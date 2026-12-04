@@ -1,0 +1,238 @@
+{
+ "name": "sources-costa_rica-labor_c",
+ "output": {
+  "checks": [
+   {
+    "question_id": 109,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las coberturas del Seguro Social -y el ingreso al mismo- son obligatorias para todos los trabajadores manuales e intelectuales que perciban sueldo o salario.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El seguro social obligatorio comprende los riesgos de enfermedad, maternidad, invalidez, vejez y desempleo involuntario; además, comporta una participación en las cargas de maternidad, familia, viudedad y orfandad...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "...aseguramiento a la seguridad social por parte de las personas migrantes. Tal garantía obligará a que todo trámite migratorio deba contemplar, como uno de sus requisitos básicos, contar con los seguros que brinda la Caja Costarricense de Seguro Social (CCSS).",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Podrán ser beneficiarios de este Fondo los costarricenses, los extranjeros residentes legales, las personas adultas mayores, las personas con discapacidad y mujeres jefas de hogar. También podrán ser beneficiarias las personas menores de edad en el territorio nacional, independientemente de su situación migratoria.",
+      "note": "Reproduced on a law firm's site; page shows the law text as reproduced (2009 amendment noted, no Ley 10875 2026 amendment visible)."
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Este Régimen tiene por objeto proteger a todas aquellas personas que se señalan en el artículo 2 de la Ley 5662 'Desarrollo Social y Asignaciones Familiares', que se encuentran en necesidad de amparo económico inmediato y que no califican en alguno de los regímenes contributivos o no contributivos existentes...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": false,
+      "shows": "unreadable",
+      "groups": [],
+      "supports_claim": "not_checked",
+      "note": "Cloudflare bot-verification block; document not retrievable. Notably not usable for the CCSS-cost claims."
+     },
+     {
+      "n": 2,
+      "opened": false,
+      "shows": "unreadable",
+      "groups": [],
+      "supports_claim": "not_checked",
+      "note": "Cloudflare bot-verification block (dossier itself says PDF access blocked)."
+     },
+     {
+      "n": 3,
+      "opened": false,
+      "shows": "unreadable",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "not_checked",
+      "note": "Cloudflare bot-verification block; page not retrievable, so the CCSS-UNHCR asylum-seeker access claim cannot be confirmed."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "ILO 2018 evaluation: Nicaraguan migrants present higher poverty/informality/exclusion; labour migration in informal low-skill sectors."
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "La Teja (IDESPO-UNA study, Jan 2023): Nicaraguan private security guards — nine of ten uninsured, 60% wage below 250k colones."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice source covers permitted/regular migrant workers (only irregular/informal Nicaraguan workers and asylum seekers); E1/E2/E3 are cloud-blocked."
+   },
+   {
+    "question_id": 111,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Si el contrato de trabajo por tiempo indeterminado concluye por despido injustificado, o algunas de las causas previstas en el artículo 83 u otra ajena a la voluntad del trabajador, el patrono deberá pagarle un auxilio de cesantía...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El importe de los mismos no podrá ser objeto de compensación, venta o cesión, ni podrá ser embargado, salvo en la mitad por concepto de pensiones alimenticias...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Todo patrono, público o privado, aportará a un fondo de capitalización laboral un uno y medio por ciento (1.5%) calculado sobre el salario mensual del trabajador... durante el tiempo que se mantenga la relación laboral...",
+      "note": "Reproduced on a law firm's site (full statutory text)."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Al extinguirse la relación laboral, por cualquier causa, el trabajador lo demostrará a la entidad autorizada correspondiente para que esta (sic), en un plazo máximo de quince días, proceda a girarle la totalidad del dinero acumulado a su favor.",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "El seguro social obligatorio comprende los riesgos de enfermedad, maternidad, invalidez, vejez y desempleo involuntario...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "ILO 2018 evaluation: Nicaraguan migrants — higher poverty, informality, exclusion; informal low-skill sectors. No migrant-specific severance findings (as dossier concedes)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "La Teja (IDESPO-UNA, Jan 2023): Nicaraguan private security guards uninsured/poor — informality evidence for migrants in informal work."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Evidence is about informal/unregistered migrant workers, not about the permitted-work-permit workers the answer centres on; no migrant-specific severance/payout findings."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 4,
+  "calls": 11,
+  "searches": 0,
+  "reads": 11,
+  "out_tokens": 3908,
+  "peak_context": 18773,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 49
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=2340&strTipM=TC",
+   "find": "Artículo 2 | Artículo 3"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://bufetedecostarica.com/ley-de-desarrollo-social-y-asignaciones-familiares-en-costa-rica-5662/",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://formatos.inamu.go.cr/SIDOC/DOCS/ARTICULOS%20DE%20PERIODICOS%20OFICIALES/2009/mayo/La%20Gaceta/CCSS%20reforma%20reglamentaria%20regimen%20no%20contributivo.pdf",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://migracion.go.cr/wp-content/uploads/2025/06/Plan-Nacional-de-Integracion-2023-2027.pdf",
+   "find": "CCSS | seguridad social | costo"
+  },
+  {
+   "url": "https://migracion.go.cr/wp-content/uploads/2025/02/Politica-Migratoria-Integral-2024-2034.pdf",
+   "find": "CCSS | seguridad social | costo"
+  },
+  {
+   "url": "https://www.mideplan.go.cr/personas-solicitantes-de-refugio-y-refugiadas-que-viven-en-costa-rica-tendran-acceso-servicios-de",
+   "find": "CCSS | refugio"
+  },
+  {
+   "url": "https://webapps.ilo.org/ievaldiscovery/files/file/389890",
+   "find": "informal | Nicaraguan | seguridad"
+  },
+  {
+   "url": "https://www.lateja.cr/nacional/guachimanes-nicas-en-costa-rica-mal-pagados/SSG2ORSDONH67JXFYDNI5T7YFM/story/",
+   "find": "insured | asegurador | IDESPO"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "Artículo 28 | Artículo 29 | Artículo 30"
+  },
+  {
+   "url": "https://bufetedecostarica.com/ley-de-proteccion-al-trabajador-de-costa-rica/",
+   "find": "Artículo 3 | Artículo 6"
+  }
+ ],
+ "searches": []
+}

@@ -1,0 +1,241 @@
+{
+ "name": "code-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer": "Conditional",
+   "citation": "National law in Argentina protects this right in Ley 25.871 (Política Migratoria Argentina, 2003), Article 10, and its Regulation Decreto 616/2010 (art. 22). Article 10 provides: “El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes” (the State shall guarantee the right of family reunification of inmigrants with their parents, spouses, minor unmarried children, or adult children with different capacities). Pursuant to Decreto 616/2010 art. 22, a permanent resident may be granted to an alien who is a spouse, parent or child (a, for an Argentine national), or a spouse, parent, minor unmarried child under 18 not emancipated, or adult child with different capabilities (b), of a permanent resident; a temporary resident may likewise be granted to a spouse, parent, or such minor/disabled child of a temporary resident (art. 23, final portion), and a temporary entry permit may be granted for reunification with a parent, child or spouse. Disposición 4880/2015 (2015) gives registered unions convivenciales (same-sex and opposite-sex, under CCCN art. 509) analogous effects to marriage for these purposes, so same-sex couples are included. For refugees, Ley 26.165 art. 5 (family unity as an essential right) and art. 6 extend the refugee status by extension to the spouse or person with whom the refugee lives in affective, cohabiting relationship, ascendants, descendants and first-degree collaterals depending on the refugee financially; CONARE resolves family reunification applications (art. 25(c)). The right is therefore conditioned to immediate/dependent family members only: non-dependent relatives (e.g. siblings, adult unmarried children of the resident) are not covered beyond those categories.",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 2003)",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes."
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (Reglamentación de la Ley de Migraciones)",
+     "article": "Art. 22, a) and b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Ser cónyuge, progenitor o hijo de argentino nativo... Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente...",
+     "quote_original": "a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción;... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Arts. 5, 6 and 25(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "La unidad de la familia ... es un derecho esencial del refugiado y de los miembros de su familia... los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente.",
+     "quote_original": "La unidad de la familia, elemento natural y fundamental de la sociedad, es un derecho esencial del refugiado y de los miembros de su familia."
+    },
+    {
+     "instrument": "Disposición 4880/2015 de la Dirección Nacional de Migraciones",
+     "article": "Art. 1",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+     "quote": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial... inscripta en el registro que corresponda a la jurisdicción local.",
+     "quote_original": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22 de la Ley N° 25.871, 22 incisos a) y b) y 23, última parte del Decreto N° 616/10"
+    }
+   ],
+   "international": "1951 Refugee Convention + 1967 Protocol (Ley 26.165 governs protection and family unity); American Convention on Human Rights art. 17 (family); International Covenant on Economic, Social and Cultural Rights art. 10; CESCR arts. 44-45 of the Migrant Workers Convention (Ley 26.202, art. 44: family reunification of workers with spouses or equivalent relationships and dependent children).",
+   "implementation": "Usually",
+   "evidence": "The right is administered as an ordinary, public-service track: the Dirección Nacional de Migraciones publicly offers 'residencia temporaria/permanente por reunificación familiar' and temporary entry permits for father/child/spouse, and family reunification visas for refugees are managed by CONARE/UNHCR (Argentine UNHCR family-reunification guidance, 2019-2023). Court files of 2019-2023 show frequent use of judicial remedies when the DNM denies family reunification (e.g., the 2015-2020 CAF cases in which migration courts had to decide reunification-based reconsideration/expulsion denials, in the Corte Suprema-linked reporting on Ley 25.871). Practical challenges (residency-visa waiting lists and inability to treat adults with no dependence, e.g., siblings) are documented, but grants are the norm for the covered immediate/dependent family.",
+   "evidence_sources": [
+    {
+     "title": "Reunificación familiar - ACNUR Argentina",
+     "url": "https://help.unhcr.org/argentina/reunificacion-familiar/",
+     "year": 2023
+    },
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar - Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+     "year": 2023
+    },
+    {
+     "title": "CAF 36321/2015/2/RH1 M. R., L. c/ EN – M Interior y T - DNM",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5534/1/MRL%20(Causa%20N%C2%B0%2036321).pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Conditional because only immediate/dependent family (parents, spouse/partner—including same-sex—, minor unmarried children, adult disabled children; for refugees also first-degree collaterals who are dependent) qualify. Relief is subject to the 2023-cutoff text of the law; since 2025 (post-cut-off) the rules changed."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in Ley 25.871 (Política Migratoria Argentina), arts. 84-90 (recurso judicial directo), and, for refugees, Ley 26.165 (2006), arts. 50-51 (recurso jerárquico ante el Ministro del Interior) and the judicial-review mechanism (recurso judicial directo, 5 days). Ley 25.871 art. 84 provides: “Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles...” (once the administrative remedies of reconsideration, hierarchical appeal or alzada have been exhausted, judicial recourse is available within 30 business days). Judicial review of migration decisions is thus available to any migrant — settled as well as refugee — whose application for family reunification is refused. For refugees, Ley 26.165 art. 50 provides that the refugee, once the CONARE resolves, may interpose a written hierarchical appeal within ten days before the Secretary of the Commission and the Minister of Interior, and the UNHCR guidance confirms a right to judicial review of a negative ministerial decision (with a lawyer). Administrative appeals suspend execution of the measure. Laypersons and lawyers have used these remedies in practice to obtain family reunification grants and to force reconsideration.",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 2003)",
+     "article": "Art. 84",
+     "url": "https://oig.cepal.org/sites/default/files/2004_ley25.871_arg.pdf",
+     "quote": "Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles...",
+     "quote_original": "Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Art. 50",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "...quien podrá interponer por escrito recurso jerárquico dentro de los diez días subsiguientes a la fecha de notificación... El recurso deberá ser fundado e interpuesto ante la Secretaría Ejecutiva de la Comisión Nacional y elevado al Ministro del Interior...",
+     "quote_original": "...quien podrá interponer por escrito recurso jerárquico dentro de los diez días subsiguientes a la fecha de notificación. El recurso deberá ser fundado e interpuesto ante la Secretaría Ejecutiva de la Comisión Nacional y elevado al Ministro del Interior, previa intervención de la Secretaría de Derechos Humanos de la Nación."
+    }
+   ],
+   "international": "American Convention on Human Rights art. 25; 1951 Refugee Convention arts. 35-36 (judicial review); CESCR arts. 44-45 (family).",
+   "implementation": "Sometimes",
+   "evidence": "UNHCR family-reunification guidance (2019-2023) documents the appeal chain (CONARE → Minister of Interior → judicial review with lawyer). Supreme-court-side litigation on Ley 25.871 (e.g., reconsideration/reunification cases in federal courts, including CAF 36321 and 59609, and the Boletín de Jurisprudencia 2022 entry on reunification-based reconsideration) repeatedly shows the remedy actually used by migrants to challenge DNM refusals. Where remedies are used, they are generally granted or produce reconsideration. However, formal administrative exhaustion and delay mean the remedy is not a fast-track right, and there is no consolidated government statistic for how many of those appeals succeed — hence 'Sometimes'.",
+   "evidence_sources": [
+    {
+     "title": "Boletín de Jurisprudencia • Octubre 2022",
+     "url": "https://www.mpd.gov.ar/pdf/Boletin_de_Jurisprudencia_nro_1_Red_2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "CAF 36321/2015/2/RH1",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5534/1/MRL%20(Causa%20N%C2%B0%2036321).pdf",
+     "year": 2023
+    },
+    {
+     "title": "Reunificación familiar - ACNUR Argentina",
+     "url": "https://help.unhcr.org/argentina/reunificacion-familiar/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Judicial review exists for migrants generally and refugees; for refugees a hierarchical appeal to the Minister is also available. Rate is 'Sometimes' because implementation data is thin and appeals often intervene at the administrative stage."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer": "Yes",
+   "citation": "National law in Argentina recognizes same-sex marital relationships under the family reunification framework in Ley 26.618 (Ley de Matrimonio Igualitario, 2010) and Ley 26.994 (Código Civil y Comercial de la Nación), as well as Disposición 4880/2015 (Dirección Nacional de Migraciones). Ley 26.618 treats opposite- and same-sex couples identically: “Los integrantes de las familias cuyo origen sea un matrimonio constituido por DOS (2) personas del mismo sexo, así como un matrimonio constituido... por personas de distinto sexo, tendrán...” and Disposición 4880/2015 concedes, “con análogos efectos jurídicos al matrimonio... a los extranjeros que acrediten unión convivencial... inscripta en el registro que corresponda a la jurisdicción local”. CCCN art. 509 defines uniones convivenciales as relationships “sean del mismo o de diferente sexo.” Disposición 4880/2015 expressly applies its marriages-and-unions recognition to family reunification for inmigrants seeking admission (art. 10 of Ley 25.871; arts. 22 and 23 of Decreto 616/2010). Ley 26.165 (2006) art. 6 likewise extends family protection to a refugees’ spouse or person with whom the refugee lives in affective, cohabiting relationship. Same-sex couples thus obtain admission under the same categories as heterosexual couples.",
+   "sources": [
+    {
+     "instrument": "Ley de Matrimonio Igualitario (Ley 26.618, 2010)",
+     "article": "Art. 1",
+     "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2017/10957.pdf",
+     "quote": "Los integrantes de las familias cuyo origen sea un matrimonio constituido por DOS (2) personas del mismo sexo, así como un matrimonio constituido... por personas de distinto sexo, tendrán...",
+     "quote_original": "Los integrantes de las familias cuyo origen sea un matrimonio constituido por DOS (2) personas del mismo sexo, así como un matrimonio constituido por personas de distinto sexo, tendrán"
+    },
+    {
+     "instrument": "Disposición 4880/2015 de la Dirección Nacional de Migraciones",
+     "article": "Art. 1",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+     "quote": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial, con nacional argentino o con ciudadano extranjero radicado permanente o temporario en el país, inscripta en el registro que corresponda a la jurisdicción local.",
+     "quote_original": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22 de la Ley N° 25.871, 22 incisos a) y b) y 23, última parte del Decreto N° 616/10"
+    }
+   ],
+   "international": "CEDAW; American Convention on Human Rights arts. 17 and 11(2); CRC art. 3 (best interests); CCCN (Ley 26.994, arts. 509-515).",
+   "implementation": "Usually",
+   "evidence": "The 2015 DNM regulation was expressly adopted to cover same-sex couples; no documented pattern of systematic exclusion of same-sex couples appears in 2019-2023 practice sources. However, no systematic quantitative statistics on same-sex vs heterosexual reunification grants are published, so confidence is medium rather than high; some 2019-2023 court decisions were needed to correct administrative refusals for same-sex-linked family matters.",
+   "evidence_sources": [
+    {
+     "title": "Disposición 4880/2015 text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+     "year": 2015
+    },
+    {
+     "title": "Ley de Matrimonio Igualitario (Ley 26.618)",
+     "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2017/10957.pdf",
+     "year": 2010
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law and regulation explicitly cover same-sex marriages and convivencial unions for reunification. No published statistics were found on grants by sex/orientation; implementation rating reflects the absence of systematic discrimination findings, not wide-scale quantitative monitoring."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer": "Yes",
+   "citation": "National law in Argentina provides family reunification without resource conditions for settled migrants. Ley 25.871 art. 10 grants inmigrants the right of family reunification with parents, spouses, minor unmarried children and adult children with different capabilities, and Decreto 616/2010 art. 22 (a)-(b) and art. 23 permit a foreign spouse, parent or such child of an Argentine or of an inmigrant — without any requirement of income, insurance or resources — to obtain permanent residency or temporary residency and temporary entry for reunification. Disposición 4880/2015 gives registered convivenciales the same marriages-like effects. Disposición 616/2010 art. 10 requires the State to take measures to secure the reunification right. Ley 26.165 arts. 5-6 extend the family-unity protection for refugees without an income condition (the only extension condition is economic dependence for first-degree collaterals, a factor of eligibility of the family member rather than of the migrant requesting the reunification). No income, insurance, savings or asset requirement is stated anywhere in the 2023 text of the reunification framework for settled migrants. Note that the post-2023 text (post-2025) adds a requirement to prove cohabitation, but that is outside the 2023 cut-off.",
+   "sources": [
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (Reglamentación de la Ley de Migraciones)",
+     "article": "Art. 22, a) and b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "a) Ser cónyuge, progenitor o hijo de argentino nativo... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente...",
+     "quote_original": "a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; teniendo en cuenta principios de unidad, sostén y con el alcance del derecho de reunificación familiar establecido en la legislación pertinente y en el artículo 10 de la presente Reglamentación. b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Arts. 5 and 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente.",
+     "quote_original": "los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente."
+    }
+   ],
+   "international": "CESCR arts. 10, 11; ACHR art. 17; ICCPR arts. 23-24; 1951 Refugee Convention art. 4; migrant workers Convention art. 44 (family reunification).",
+   "implementation": "Usually",
+   "evidence": "The reunification standards contain no resource conditions for the covered family members (spouses, parents, children), so, in 2023 practice, the pathway is granted without income proof — the public service for temporaria/permanente por reunificación familiar requires only the family relationship (and for refugees, dependency for first-degree collaterals). UNHCR-documented CONARE reunification guidance likewise sets out no economic-solvency requirement, but it is a bureaucratic check-list (relationship proof), not an income proof, so conditional grants on dependency are not a resource condition for the covered immediate family.",
+   "evidence_sources": [
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar - Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+     "year": 2023
+    },
+    {
+     "title": "Reunificación familiar - ACNUR Argentina",
+     "url": "https://help.unhcr.org/argentina/reunificacion-familiar/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Answer Yes; but note that the 2025 reform (post-cut-off) tightened reunification by adding cohabitation-proof requirements. The 2023 text has no income/insurance requirement for the covered family members."
+  }
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 18,
+  "searches": 10,
+  "reads": 8,
+  "out_tokens": 10113,
+  "peak_context": 31215,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 177
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "reunificación | art. 10 | familiares"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=167004",
+   "find": "reunion | reunificación | ARTICULO 22 | familiares"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "reunificación | familiares"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 22 | reunificación | familiares"
+  },
+  {
+   "url": "https://help.unhcr.org/argentina/reunificacion-familiar/",
+   "find": "judicial | revisión | recurso | apelación"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+   "find": "unión convivencial | matrimonio | mismos efectos"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "reunificación | recurso judicial | apelación | ARTICULO 30 | ARTICULO 31"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTÍCULO 5 | ARTÍCULO 6 | ARTICULO 6 | ARTICULO 5 | ARTICULO 30"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 art 10 reunificación familiar inmigrantes Argentina",
+  "Decreto 616/2010 artículo 22 reunificación familiar texto",
+  "Argentina recurso judicial impugnacion denegación reunificación familiar refugiado",
+  "Argentina Ley 26.618 matrimonio igualitario reunificación familiar Disposición 4880/2015",
+  "Ley 25.871 recurso denegación decisión Dirección Nacional de Migraciones revisión judicial procedimiento",
+  "Argentina reunificación familiar unión convivencial homosexual discrimación Dirección Nacional de Migraciones",
+  "Argentina refugiado reunificación familiar norma beneficios Conare recurso revisión judicial CONARE",
+  "Ley 26.165 Argentina reunificación familiar estatuto refugiado familiares hijos cónyuge artículo",
+  "Argentina Dirección Nacional de Migraciones residencia reunificación familiar expedientes resolución estadística",
+  "Ley 25.871 artículo 84 recurso judicial texto"
+ ]
+}

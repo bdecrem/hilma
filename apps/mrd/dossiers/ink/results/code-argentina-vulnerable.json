@@ -1,0 +1,218 @@
+{
+ "name": "code-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in Ley 25.871 (Política Migratoria Argentina, 25.871, 2003), art. 10, and art. 7, and in Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 26.165, 2006), arts. 5-6, with the implementing provisions of Decreto 616/2010. Art. 10 reads: 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.' The protected category is child-specific: minor unmarried children of migrants (and adult children with disabilities), not a general right open to adult family members only. Art. 7 provides that 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno... primario, secundario, terciario o universitario', with schooling-oriented guidance to educational authorities — guaranteeing access for irregularly present minors (and other children) notwithstanding migratory irregularity. Art. 6 of Ley 26.165 extends 'la unidad de la familia... un derecho esencial del refugiado y de los miembros de su familia' (art. 5), applying the recognition effects by extension to 'ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente' (art. 6), so refugee children are covered, and unaccompanied minors are handled through special authorizations and child-welfare procedures (Dirección Nacional de Migraciones 2011 procedures for minors). Nothing in the instrument discriminates against children on the basis of migratory status; the family-reunification mechanism is explicitly child-framed.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Arts. 7 and 10 (pre-2025 version in force on 31 December 2023)",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (2006)",
+     "article": "Arts. 5 and 6",
+     "quote": "La unidad de la familia ... es un derecho esencial del refugiado y de los miembros de su familia.",
+     "quote_original": "La unidad de la familia, elemento natural y fundamental de la sociedad, es un derecho esencial del refugiado y de los miembros de su familia.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "instrument": "Decreto 616/2010 reglamentario — migraciones",
+     "article": "Art. 22 (residencia para cónyuges, padres/hijos; reunificación familiar)",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción...",
+     "quote_original": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "international": "Convention on the Rights of the Child (1989), ratified (jerarquía constitucional via Constitución art. 75, inc. 22); 1951 Refugee Convention + 1967 Protocol, governed domestically by Ley 26.165.",
+   "implementation": "Usually",
+   "evidence": "UNHCR documentation of Argentina's good practice on unaccompanied minors in refugee proceedings (special procedures under Ley 26.165 and the refugee unit-of-family principle); schooling access under Ley 25.871 art. 7 and the DNM's minor entry/exit authorization system (Disposición DNM 2656/2011 and later updates) show the provisions are operative. Gaps: reunification processing can be slow and undocumented for most child migrants beyond the refugee context; evidence is concentrated in the refugee/UNHCR space rather than general labour or irregular migrants.",
+   "evidence_sources": [
+    {
+     "title": "UNHCR Argentina — Protección especial de niños no acompañados (Buena práctica 11)",
+     "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/9217.pdf",
+     "year": 2014
+    },
+    {
+     "title": "Dirección Nacional de Migraciones — Procedimiento para el ingreso y egreso de niños, niñas y adolescentes",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/365000-369999/367590/norma.htm",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Used the original/pre-2025 text of arts. 7 and 10 of Ley 25.871 (the current consolidated text post-2025 would change art. 7). Art. 10's durable 2023 formulation was confirmed in the Infoleg/Argentina.gob.ar original. The minor-entry authorization procedures (Disposición DNM 2656/2011; Ley 25.871 arts. 34-35 context) apply to minors in general. Unaccompanied-minor practice is documented for refugees/asylum seekers; labour/irregular migrant children are less covered by the cited practice evidence.",
+   "question_id": 3
+  },
+  "q5": {
+   "answer": "No",
+   "citation": "No protection of migrant women's vulnerability in its own right in Argentina. National law does not provide a special category, visa or procedure for migrant women in comparison to other migrants. Theclosest migration-specific provisions are general: Ley 25.871, art. 13 (non-discrimination), which states that 'se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos'; Ley 25.871 arts. 115-122 penalising trafficking for illegal migration (smuggling), which is not a victim-protection procedure; and the refugee track of Ley 26.165 (arts. 5-7). Women are not singled out in any of these. Protection against gender-based violence in Argentina is guaranteed by Ley 26.485 (Ley de Protección Integral para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres, 26.485, 2009), which is an ordinary general statute applicable to all women in the country and is not migration-specific, so it does not count as a migrant-women-specific protection. Courts have applied gender-based analysis in the migration field (e.g. Corte Suprema de Justicia de la Nación revocation of expulsions premised on gender-linked convictions), but those are judicial decisions, not statutory protections, and do not establish a distinct women-migrant category or procedure.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Art. 13",
+     "quote": "Se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos...",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 25.871 — arts. 115-122",
+     "article": "Arts. 115-122 (delitos migratorios)",
+     "quote": "Será reprimido con prisión o reclusión... el que realizare, promoviere o facilitare el tráfico ilegal de personas...",
+     "quote_original": "Será reprimido con prisión o reclusión de uno (1) a seis (6) años el que realizare, promoviere o facilitare el tráfico ilegal de personas desde, en tránsito o con destino a la República Argentina.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 26.485 — Ley de Protección Integral a las Mujeres (2009)",
+     "article": "General application",
+     "quote": "Aplicable a toda mujer en los ámbitos en que desarrollen sus relaciones interpersonales.",
+     "quote_original": "LEY DE PROTECCION INTEGRAL PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES EN LOS AMBITOS EN QUE DESARROLLEN SUS RELACIONES INTERPERSONALES",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/actualizacion"
+    }
+   ],
+   "international": "Convention on the Elimination of All Forms of Discrimination Against Women (1979), ratified (jerarquía constitucional via Constitución art. 75, inc. 22) — but Argentina has not enacted women-specific migration-law provisions.",
+   "implementation": "Does Not Apply",
+   "evidence": "Not applicable — the protection answer is the lowest option (No). Note for reviewers: documented practice is that the CSJN revisits gender-linked expulsions (e.g. Barrera Carranza, Lechón A/to?; Jiménez Pereira), shows gender-based vulnerability is treated by courts, but this is not a statutory protection; Ley 26.485 covers migrant women insofar as they are women in Argentina, not as an inmigration/outmigration rule.",
+   "evidence_sources": [
+    {
+     "title": "SJ.CSJN — Ley 25.871 Edición 2024 (suplemento, decisión anulando expulsión por antecedentes penales vinculados a violencia de género)",
+     "url": "https://sj.csjn.gov.ar/homeSJ/suplementos/suplemento/79/documento",
+     "year": 2024
+    },
+    {
+     "title": "Ministerio Público de la Defensa — La Corte Suprema revocó la expulsión de una migrante madre de cuatro hijos",
+     "url": "https://mpd.gov.ar/index.php/noticias-feed/6335-la-corte-suprema-revoco-la-expulsion-de-una-migrante-madre-de-cuatro-hijos",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Flagging: trafficking-victim protection (Ley 26.364, incorporated by reference; Ley 25.871 arts. 115-122) protects victims of trafficking — disproportionately women — but treats those victims as victims of a crime, not as a women-migrant category. If reviewers consider this women-specific, they could recode to Yes; per the MRD instrument's requirement of a migration-context special procedure, I answer No.",
+   "question_id": 5
+  },
+  "q7": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in Ley 25.871 (Política Migratoria Argentina, 25.871, 2003), art. 10, and in the implementing regulation, Decreto 616/2010, art. 22, including the reunification-familiar track for 'hijos mayores con capacidades diferentes' — adult children with disabilities of migrants — and the equal-access guarantee in art. 6. Art. 10 reads: 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.' Art. 6 guarantees 'el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales... en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.' Decreto 616/2010 art. 22 requires the prospective permanent resident to evidence 'Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; teniendo en cuenta principios de unidad...' and applies the corresponding family-reunification mechanism to those persons. The disability-sensitive carve-out is explicit: a child with disabilities (an 'hijo mayor con capacidades diferentes') is rendered eligible for reunification irrespective of age. Beyond this, Ley 26.165 art. 6 (family unity for refugee claimants and their 'ascendientes, descendientes y colaterales') extends the refugee-recognition effects to disabled adult dependents, and Ley 26.061/disability-rights law ensures any disabled child in Argentina is protected as a child — but those are general (not migration-specific) obligations.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Art. 10",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Art. 6",
+     "quote": "El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos...",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Decreto 616/2010 reglamentario — migraciones",
+     "article": "Art. 22 (reunificación familiar; residencia permanente)",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción...",
+     "quote_original": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "international": "Convention on the Rights of Persons with Disabilities, ratified (jerarquía constitucional via Constitución art. 75, inc. 22).",
+   "implementation": "Sometimes",
+   "evidence": "No dedicated data on implementation of the disability-specific reunification right was found in the sources; evidence is thin and largely undocumented. General implementation of disability rights in Argentina (Ley 24.901/2012, accessibility norms) is documented at a national level. The corollary is an inference rather than a documented rate, so low confidence.",
+   "evidence_sources": [
+    {
+     "title": "Infoleg — Ley 25.871 (texto original, arts. 6, 10)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "year": 2003
+    }
+   ],
+   "confidence": "low",
+   "notes": "The 2023 version of art. 10 ('hijos mayores con capacidades diferentes') is the one in force before Decreto 366/2025 amended it. This is a narrow, condition-based protection — family-reunification eligibility, not a disability-specific visa/exemption. The implementation rating is inferred from absence of documented data, not from any practice review.",
+   "question_id": 7
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 26,
+  "searches": 13,
+  "reads": 13,
+  "out_tokens": 13321,
+  "peak_context": 36472,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 411
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/365000-369999/367590/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=167004",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/9287.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/9217.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 35"
+  },
+  {
+   "url": "https://cmiam.cancilleria.gob.ar/es/normativa-ingreso-y-egreso-de-menores",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 35"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 15 | ARTICULO 16 | ARTICULO 17 | ARTICULO 18"
+  },
+  {
+   "url": "https://cijur.mpba.gov.ar/novedad/5849",
+   "find": null
+  },
+  {
+   "url": "https://mpd.gov.ar/index.php/noticias-feed/6335-la-corte-suprema-revoco-la-expulsion-de-una-migrante-madre-de-cuatro-hijos",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 115 | ARTICULO 116 | ARTICULO 117 | ARTICULO 118"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina articulo 7 incapaces niños inmigrantes menores de edad texto",
+  "Ley 25.871 Argentina articulo 10 reunificación familiar discapacitados texto",
+  "Argentina menores extranjeros no acompañados migración ley 26.061 niñez extranjera",
+  "Argentina women migrants protection ley 26.485 violencia género migrantes mujeres Ley 25.871",
+  "\"menores no acompañados\" Argentina migración decreto ley 2023 protección",
+  "Decreto 616/2010 Argentina artículo 22 reunificación familiar texto",
+  "migraciones Argentina ley 25.871 \"menores no acompañados\" OR \"acompañado\" articulo",
+  "Ley 25.871 artículo 35 \"menor\" Argentina",
+  "Argentina \"Autorización Provisoria de Permanencia\" menores extranjeros 25.871 artículo",
+  "Ley 26.485 violencia mujeres extranjeras inmigrantes \"independiente de\" nacionalidad",
+  "Argentina migraciones \"mujeres\" Ley 25.871 texto especial vulnerabilidad",
+  "CSJN decisión expulsión migrante violencia de género Ley 25.871 suplemento",
+  "Corte Suprema Argentina \"violencia de género\" expulsión migrante 2023 caso"
+ ]
+}

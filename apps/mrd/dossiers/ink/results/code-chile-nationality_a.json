@@ -1,0 +1,254 @@
+{
+ "name": "code-chile-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "citation": "National law in Chile protects this right in the Constitution of the Republic of Chile (1980), arts. 10, 11 and 17, and in the Decreto Supremo Nº 5.142 (29-Oct-1960), which refunds the rules on naturalization of foreigners, and in Law 21.325 (Ley de Migración y Extranjería), arts. 84-87. The Constitution provides that Chilean nationality is lost only by (1) voluntary renunciation before a Chilean authority accompanied by naturalization elsewhere, (2) a presidential decree on wartime service against Chile, (3) cancellation of the carta de nacionalización, or (4) a law rescinding a granted special act of nationalization (art. 11). Art. 10 n.3 grants nationality only to foreigners who obtain the carta de nacionalización; art. 13 makes citizenship through the carta a full political status (18+, not convicted of an afflictive penalty). Decreto 5.142 art. 8 allows cancellation of the carta only when it was granted in violation of the rules, when later occurrences make the holder unworthy of the decree, or when he/she is convicted of any crime under Law 12.927 (1958) (subversive crimes). Art. 86 of Law 21.325 bars issuance of a carta to foreigners convicted in the last ten years for crimes or in the last five years for simple offenses where antecedents warrant. Crucially, art. 17 of the Constitution provides that 'La calidad de ciudadano se pierde: 1o. Por pérdida de la nacionalidad chilena; 2o. Por condena a pena aflictiva; 3o. Por condena por delitos que la ley califique como conducta terrorista y los relativos al tráfico de estupefacientes y que hubieren merecido, además, pena aflictiva.' Ordinary criminal or administrative convictions do not cancel the nationality itself; only major (afflictive/subversive/drug) convictions produce a loss of citizenship/civic status, or cancelation follows the narrow grounds above. Citation prepared from the constitutional text (art. 10-11, 17), the Decreto 5.142 (arts. 2, 8), and Law 21.325 arts. 84-87.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 11",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Chilean nationality is lost: 1. By voluntary renunciation... 2. By presidential decree... 3. By cancellation of the carta de nacionalización; 4. By law that rescinds nationality granted by gracia.",
+     "quote_original": "La nacionalidad chilena se pierde: 1o. Por renuncia voluntaria manifestada ante autoridad chilena competente... 2o. Por decreto supremo, en caso de prestación de servicios durante una guerra exterior a enemigos de Chile o de sus aliados; 3o. Por cancelación de la carta de nacionalización, 4o. Por ley que revoque la nacionalización concedida por gracia."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 17",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "The quality of citizen is lost: 1. By loss of Chilean nationality; 2. By conviction to an afflictive penalty; 3. By conviction for crimes that the law classifies as terrorist conduct or narcotics trafficking which also warranted an afflictive penalty.",
+     "quote_original": "La calidad de ciudadano se pierde: 1o.- Por pérdida de la nacionalidad chilena; 2o.- Por condena a pena aflictiva, y 3o.- Por condena por delitos que la ley califique como conducta terrorista y los relativos al tráfico de estupefacientes y que hubieren merecido, además, pena aflictiva."
+    },
+    {
+     "instrument": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior",
+     "article": "Art. 8",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "quote": "Cancellation of the carta must be justified on having been granted in violation of art. 3 of this law, or on occurrences making the holder unworthy of the privilege, or on having been convicted of any of the crimes under Law 12.927 (6 Aug 1958).",
+     "quote_original": "El que la cancele deberá también ser fundado en haber sido concedida con infracción a lo dispuesto en el artículo 3.o de esta ley, o en haber acaecido ocurrencias que hagan indigno al poseedor de la carta de nacionalización de tal gracia o por haber sido condenado por alguno de los delitos contemplados en la ley número 12,927, de 6 de Agosto de 1958."
+    },
+    {
+     "instrument": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021)",
+     "article": "Arts. 84-87",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Art. 86: 'Por decreto fundado... no se otorgará carta de nacionalización a aquellos extranjeros que se encuentren en alguna de las siguientes situaciones: 1. Los que hayan sido condenados en los últimos diez años por hechos que en Chile merezcan la calificación de crímenes. 2. Los que hayan sido condenados en los últimos cinco años por hechos que en Chile merezcan la calificación de simple delito, y cuando existan antecedentes que así lo aconsejen.'",
+     "quote_original": "Artículo 86.- Impedimentos. Por decreto fundado del Ministerio del Interior y Seguridad Pública no se otorgará carta de nacionalización a aquellos extranjeros que se encuentren en alguna de las siguientes situaciones: 1. Los que hayan sido condenados en los últimos diez años por hechos que en Chile merezcan la calificación de crímenes. 2. Los que hayan sido condenados en los últimos cinco años por hechos que en Chile merezcan la calificación de simple delito, y cuando existan antecedentes que así lo aconsejen."
+    }
+   ],
+   "international": "The 1951 Refugee Convention and the 1966 ICCPR do not confer citizenship; Chile ratified both (1972). The ICCPR art. 26 (1966) and ACHR art. 29 require treatment in a manner consistent with human dignity but do not remove the nationality/citizenship per se.",
+   "implementation": "Usually",
+   "evidence": "No documented practice of cancellation of cartas in 2019-2023 was found in SERMIG or judicial sources; cancellation requires a Consejo de Ministros agreement and presidential decree for one of the restricted grounds, while citizenship loss under art. 17 operates narrowly (afflictive/subversive/narcotics) and only affects political status, not nationality. The carta pathway and impediment regime are administered by the Ministry of Interior (Seremstat reporting ~32,030 requests for 2013-2022, ~13,762 approved, per infomigra 2023 citing SERMIG). The mechanism is rare and the protection of nationality is broadly honoured in practice; confidence medium, as no systematic monitoring reports were located.",
+   "evidence_sources": [
+    {
+     "title": "infomigra - 'Qué tan probable es que una solicitud de Carta de Nacionalización sea aprobada en Chile' (2023), citing SERMIG Reporte 2021-2022",
+     "url": "https://www.infomigra.org/que-tan-probable-es-que-una-solicitud-de-carta-de-nacionalizacion-sea-aprobada-en-chile/",
+     "year": 2023
+    },
+    {
+     "title": "SERMIG - Nacionalidad chilena (sitio oficial) y Trámites Extranjería (Carta de Nacionalización)",
+     "url": "https://serviciomigraciones.cl/en/citizenship/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Chile distinguishes Nacionalidad (nationality) from Ciudadanía (political status). Under the constitutional analysis, ordinary convictions do NOT cancel nationality; only the Law 12.927 subversive crimes, irregular acquisition/unworthiness, or the art. 17 loss of political citizenship (afflictive penalties, terrorism/drug offenses) produce loss-type effects. I chose 'Only major convictions' to capture that hierarchy, but a strict reading of Arts. 10-11 (no ordinary-conviction cancellation) supports 'Convictions do not affect citizenship status'. Art. 86 lists 10/5-year impediments for obtaining a carta (not loss after grant). No documented administrative or judicial cancellation cases were found; therefore the implementation rating is cautious."
+  },
+  "q65": {
+   "question_id": 65,
+   "answer": "Yes",
+   "citation": "National law in Chile provides a pathway to citizenship for economic (regular) migrants in the 1960 Refund-Decree (Decreto Supremo Nº 5.142, of 1960, Ministry of Interior), art. 2, and in Law 21.325 (Ley de Migración y Extranjería, 2021), arts. 84-85, as well as Constitution art. 10 n.3 which provides that foreigners who obtain a carta de nacionalización are Chilean nationals. Regular migrants may obtain the carta de nacionalización if they (i) have reached 18 years of age, (ii) have more than five years of residence in the Republic, and (iii) hold a vigente permiso de permanencia definitiva; they must renounce their original nationality before an Chilean authority. Chilean law also provides a shortened path — nacionalización calificada (art. 85 of Law 21.325) — for permanent residents with two years of continuous residence who have a family link to Chile: (1) spouses of Chilean nationals who have been married for at least two years and whose marriage is registered in Chile (satisfying art. 133 of the Civil Code in the same period), (2) relatives of Chileans by consanguinity up to the second degree, adoptive children, and (3) children whose Chilean parent lost nationality before the child was born. Minors (14-17) may apply with parental authorization. Nacionalización also operates for foreigners with refugee-parent status (see q67). There is no separate closed pathway for economic migrants versus any other regular migrant group; 5-year rule applies to all adults with permanent residence. This is a general right by national law, not a condition of status or situation.",
+   "sources": [
+    {
+     "instrument": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior",
+     "article": "Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "quote": "A carta de nacionalización may be granted to foreigners who have reached 18 years of age, who have had more than five years of residence in the Republic and who are holders of the vigente permiso de permanencia definitiva.",
+     "quote_original": "Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República y que sean titulares del permiso de permanencia definitiva."
+    },
+    {
+     "instrument": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021)",
+     "article": "Arts. 84-85",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Art. 85: 'También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional, y que tengan alguno de los siguientes vínculos con la República de Chile: 1. Cónyuge de chileno... 2. Parientes de chilenos... 3. El hijo cuyo padre o madre...'.",
+     "quote_original": "Artículo 85.- Nacionalización calificada. También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional, y que tengan alguno de los siguientes vínculos con la República de Chile: 1. Los que tengan la calidad de cónyuge de chileno, a lo menos durante dos años y cuyo matrimonio se encuentre inscrito en Chile, siempre que en el mismo periodo se cumpla lo dispuesto en el artículo 133 del Código Civil. 2. Los parientes de chilenos por consanguineidad hasta el segundo grado inclusive y los adoptados por chilenos. 3. El hijo cuyo padre o madre, habiendo sido chileno, haya perdido la nacionalidad chilena con anterioridad al nacimiento de aquél."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 10",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Chilean nationals include 'extranjeros que obtuvieren carta de nacionalización en conformidad a la ley'.",
+     "quote_original": "Son chilenos: ... 3o. Los extranjeros que obtuvieren carta de nacionalización en conformidad a la ley, ..."
+    }
+   ],
+   "international": "The Migrant Workers Convention (CMW, ratified 2005 by Decreto 84) does not confer nationality, but it requires non-discrimination in the enjoyment of rights and applies to family members; ICCPR and ACHR apply but do not create a citizenship right.",
+   "implementation": "Sometimes",
+   "evidence": "The carta is administered via SERMIG (Carta de Nacionalización tramite) and the Ministry of Interior. SERMIG's 2021-2022 statistics show 32,030 carta requests (2013-2022) and 13,762 approved overall; in the 2021-2022 window only ~3,330 of 14,882 were approved, i.e. about one third. Venezuelans, Colombians, Peruvians, Ecuadoreans and Cubans lead approvals; men and mid-career adults fare best; average turnaround ~1 year. Filling the pathway is real but selective; a roughly one-in-three approval rate is reported (infomigra 2023; La Tercera 2023). Family-linked calificada pathway is documented but not separately quantified. Implementation 'Sometimes' (not 'Usually') because approval rates approximate one third and the path requires permanent residence first.",
+   "evidence_sources": [
+    {
+     "title": "infomigra - 'Qué tan probable es que una solicitud de Carta de Nacionalización sea aprobada en Chile?' (2023), citing SERMIG and Extranjería Chile",
+     "url": "https://www.infomigra.org/que-tan-probable-es-que-una-solicitud-de-carta-de-nacionalizacion-sea-aprobada-en-chile/",
+     "year": 2023
+    },
+    {
+     "title": "La Tercera - 'Solicitudes de nacionalización llegan en 2022 a su mayor nivel desde al menos una década y venezolanos lideran' (2023)",
+     "url": "https://www.latercera.com/pulso/noticia/solicitudes-de-nacionalizacion-llegan-en-2022-a-su-mayor-nivel-desde-al-menos-una-decada-y-venezolanos-lideran/NUKZK7JGYZBMBIRKEAXQFLKEEE/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "No control groups/selection outside approval rates; calificada-specific approvals are not separately published. General pathway is not conditioned on 'economic' status — applies to all regular migrants with permanent residence; economic migrants are simply the main eligible group."
+  },
+  "q67": {
+   "question_id": 67,
+   "answer": "Yes",
+   "citation": "National law in Chile provides a pathway to citizenship for humanitarian migrants (refugees/asylum seekers). The 1960 Decreto 5.142 art. 2 provides the general pathway (18+, 5+ years legal residence, vigente permiso de permanencia definitiva; renunciation of original nationality). Art. 2 also adds a specific refugees-children clause: 'Los menores de 18 años, cuyo padre o madre tenga la calidad de refugiados reconocidos por Chile, podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal.' Law 21.325 (Título V, and art. 70) formalizes asylum: territorial/diplomatic asylum and the permiso de asilo invites that holders are exempted from expulsion. Refugee family members obtain the permiso de residencia temporal (art. 94 and associated reglamento). Consequently, adult refugees who hold permanent residence may follow the general carta de nacionalización; refugee children are entitled to nationality as soon as one parent naturalizes, under the specific provision, without any other requirement. The 2021 law does not grant citizenship to asylum seekers or refugee holders as such — it does not bypass the permanent-residency rule — but it expressly privileges refugee children's access at the moment a parent naturalizes. Article 10 of the Constitution n.3 (in force since 1980, amended) and art. 10 of Decreto 5.142 (minors with authorization), plus art. 86 impediments, are the controlling rules.",
+   "sources": [
+    {
+     "instrument": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior",
+     "article": "Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "quote": "Minor refugee children can be nationalized from the moment at least one parent obtains the carta de nacionalización, without having to comply with any other legal requirement.",
+     "quote_original": "Los menores de 18 años, cuyo padre o madre tenga la calidad de refugiados reconocidos por Chile, podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal."
+    },
+    {
+     "instrument": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021)",
+     "article": "Arts. 70 and 94-97",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Título V DE LOS SOLICITANTES DE ASILO POLÍTICO; art. 97: 'Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre...'",
+     "quote_original": "Artículo 97.- Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas."
+    },
+    {
+     "instrument": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior",
+     "article": "Art. 2 (general rule)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "quote": "Adult migrants (18+) with 5+ years of residence and a vigente permiso de permanencia definitiva may request the carta de nacionalización, after renouncing original nationality.",
+     "quote_original": "Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República y que sean titulares del permiso de permanencia definitiva."
+    }
+   ],
+   "international": "1951 Refugee Convention + 1967 Protocol (ratified 1972, Decree 287, 19 July 1972) provide asylum/refugee protection and non-refoulement but do not confer nationality. The CMW (2005) and ICCPR (1972) do not confer citizenship.",
+   "implementation": "Rarely",
+   "evidence": "No systematic SERMIG statistics separate refugee applicants from other foreigners in carta data (SERMIG reports aggregate Carta de Nacionalización data only; overall approval ~1/3 in 2021-2022). Senators and lawyers in 2022-2023 noted that refugee children of foreign parents could not naturalize although parents were refugees, prompting reform proposals; the Ministry of Foreign Affairs' facilitation for refugee children is not publicly documented in the available sources. Refugees with the asylum-linked permiso de residencia temporal (not permanent residence, in most cases) do not meet the carta requirement, so adult refugees rarely reach the carta. Confidence low.",
+   "evidence_sources": [
+    {
+     "title": "infomigra - 'Qué tan probable es que una solicitud de Carta de Nacionalización sea aprobada en Chile' (2023), citing SERMIG",
+     "url": "https://www.infomigra.org/que-tan-probable-es-que-una-solicitud-de-carta-de-nacionalizacion-sea-aprobada-en-chile/",
+     "year": 2023
+    },
+    {
+     "title": "Senado República de Chile - 'Posibilitarían que hijos de refugiados obtengan nacionalidad chilena' (2022)",
+     "url": "https://www.senado.cl/comunicaciones/noticias/posibilitarian-que-hijos-de-refugiados-obtengan-nacionalidad-chilena",
+     "year": 2022
+    }
+   ],
+   "confidence": "low",
+   "notes": "Adult refugees may use the same 5-year-permanent-residency pathway; the restrictive fact is that Chile gives refugee holders a temporal (not permanent) residence permit via Título V + Decreto 177, so they rarely meet the permanent-residence requirement. Refugee children benefit from the 2021 law, but only upon parent naturalization. No statistics separate refugee charts from other carta applicants; evidence weak."
+  },
+  "q69": {
+   "question_id": 69,
+   "answer": "Yes",
+   "citation": "National law in Chile provides a pathway to citizenship for family migrants (spouses, relatives and family members of Chilean nationals or permanent residents) in three layers. (1) Generally: a family member migrant with 5+ years of residence, 18+, and vigente permiso de permanencia definitiva may apply for the carta de nacionalización (Decreto 5.142, art. 2, general rule). (2) Calificada: under Law 21.325 art. 85, permanent residents with 2+ years of continuous residence who have qualifying family ties to Chile may request the carta — (a) a spouse of a Chilean national (registered marriage, 2+ years, satisfying art. 133 of the Código Civil), (b) relatives of Chileans up to second degree of consanguinity, adoptive children of Chileans, and (c) children whose Chilean parent lost nationality before the child's birth. (3) Minors (14-17) may apply with the authorization of persons in charge of their personal care (decree art. 2, minors provision), and (4) children of refugee parents obtain nationality as soon as one parent naturalizes. Constitution art. 10 n.3 provides nationality to foreigners who obtain the carta de nacionalización en conformidad a la ley. The Law 21.325 art. 86 impediments (10 years for crimes, 5 years for simple offenses, as appropriate) are the operative bars. Family migrants are precisely the eligible group in the qualified path; there is no separate, distinct category of 'family migrant' but the qualification is the canonical family-reunification criterion.",
+   "sources": [
+    {
+     "instrument": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021)",
+     "article": "Art. 85",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Art. 85: 'También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional, y que tengan alguno de los siguientes vínculos con la República de Chile: 1. Los que tengan la calidad de cónyuge de chileno... 2. Los parientes de chilenos por consanguineidad hasta el segundo grado inclusive y los adoptados por chilenos. 3. El hijo cuyo padre o madre...'",
+     "quote_original": "Artículo 85.- Nacionalización calificada. También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional, y que tengan alguno de los siguientes vínculos con la República de Chile: 1. Los que tengan la calidad de cónyuge de chileno, a lo menos durante dos años y cuyo matrimonio se encuentre inscrito en Chile, siempre que en el mismo periodo se cumpla lo dispuesto en el artículo 133 del Código Civil. 2. Los parientes de chilenos por consanguineidad hasta el segundo grado inclusive y los adoptados por chilenos. 3. El hijo cuyo padre o madre, habiendo sido chileno, haya perdido la nacionalidad chilena con anterioridad al nacimiento de aquél."
+    },
+    {
+     "instrument": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior",
+     "article": "Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "quote": "A carta may be granted to adults whose holders have more than five years of residence in the Republic and a vigente permiso de permanencia definitiva; minors (14-17) may apply with parental authorization.",
+     "quote_original": "Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República y que sean titulares del permiso de permanencia definitiva. ... Con todo, también podrán solicitar carta de nacionalización los hijos de extranjeros que hayan cumplido 14 años de edad, tengan más de cinco años de residencia en el territorio de la República, cuenten para ello con la autorización de quienes estén a cargo de su cuidado personal y hayan obtenido permiso de permanencia definitiva."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 10",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Chilean nationals include 'extranjeros que obtuvieren carta de nacionalización en conformidad a la ley'.",
+     "quote_original": "3o. Los extranjeros que obtuvieren carta de nacionalización en conformidad a la ley"
+    }
+   ],
+   "international": "CMW (undated) does not independently confer nationality. ICCPR art. 26 and refugee conventions do not grant citizenship; they require non-discrimination and due process.",
+   "implementation": "Sometimes",
+   "evidence": "SERMIG processes carta requests; overall trend of applications rising since 2022 (1.966 cartas granted in 2022 per La Tercera, 2023). The qualified/family pathway is documented in Ley 21.325 art. 85 but aggregate approval statistics are NOT disaggregated by family-migrant status; overall approval 1/3 (2021-2022). Family-linked requests should qualify but the channel is not separately tracked. No ombudsman/INDH reports specifically quantified family-migrant nationalization. Confidence medium.",
+   "evidence_sources": [
+    {
+     "title": "La Tercera - 'Solicitudes de nacionalización llegan en 2022 a su mayor nivel...' (2023)",
+     "url": "https://www.latercera.com/pulso/noticia/solicitudes-de-nacionalizacion-llegan-en-2022-a-su-mayor-nivel-desde-al-menos-una-decada-y-venezolanos-lideran/NUKZK7JGYZBMBIRKEAXQFLKEEE/",
+     "year": 2023
+    },
+    {
+     "title": "infomigra - 'Qué tan probable es que una solicitud de Carta de Nacionalización sea aprobada en Chile' (2023)",
+     "url": "https://www.infomigra.org/que-tan-probable-es-que-una-solicitud-de-carta-de-nacionalizacion-sea-aprobada-en-chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Pathway existence is clear; exercised practice is not separately documented. The qualified path (2-year tie, spouse/relative) is for the family migrant group specifically; 5-year path applies to all regular migrants including family migrants."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 17,
+  "searches": 8,
+  "reads": 9,
+  "out_tokens": 14616,
+  "peak_context": 30503,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 209
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "nacionalidad | nacionalización | artículos 84 y 85"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 84 | Artículo 85 | Artículo 86"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "pérdida de la nacionalidad | privación | cancelación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 1 | Artículo 3 | Artículo 2 | Artículo 4 | Artículo 5"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+   "find": "Artículo 10 | Artículo 11 | pérdida | cancelación"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 96 | Artículo 97 | Artículo 95 | Artículo 98 | refugiado"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Título V | Artículo 92 | Artículo 93 | Artículo 94"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 69 | Artículo 70 | Art. 70"
+  },
+  {
+   "url": "https://www.infomigra.org/que-tan-probable-es-que-una-solicitud-de-carta-de-nacionalizacion-sea-aprobada-en-chile/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Chile Ley de Nacionalidad naturalización artículo ciudadanía extranjeros",
+  "Chile nationality law naturalization foreigners 2023 civil nationality law",
+  "Ley 21.325 artículo 84 85 nacionalización calificada residentes definitivos",
+  "Chile Constitución artículo 10 nacionalidad pérdida decreto supremo 5142 nacionalización",
+  "Chile refugiado permiso de residencia temporal título 21.325 art 70 asilo política",
+  "SERMIG cartas de nacionalización 2022 2023 extranjeros chilenos estadísticas",
+  "Chile \"carta de nacionalización\" refugiados menores 2013 2023",
+  "SERMIG cartas de nacionalización otorgadas totales 2021 2022 2023"
+ ]
+}

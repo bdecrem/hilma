@@ -1,0 +1,240 @@
+{
+ "name": "sources-costa_rica-health_housing",
+ "output": {
+  "checks": [
+   {
+    "question_id": 119,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "7) La tramitación de toda gestión migratoria deberá garantizar el aseguramiento a la seguridad social por parte de las personas migrantes. Tal garantía obligará a que todo trámite migratorio deba contemplar, como uno de sus requisitos básicos, contar con los seguros que brinda la Caja Costarricense de Seguro Social (CCSS).",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las personas extranjeras gozarán de los derechos y las garantías individuales y sociales reconocidos para las personas costarricenses en la Constitución Política, salvo las limitaciones que esta establezca.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 41°- Derecho a la atención médica. Las personas menores de edad gozarán de atención médica directa y gratuita por parte del Estado. ... sin discriminación de raza, género, condición social ni nacionalidad. No podrá aducirse ausencia de sus representantes legales, carencia de documentos de identidad... Artículo 42°- Derecho a la seguridad social... Cuando no las cobijen otros regímenes, disfrutarán de este derecho por cuenta del Estado.",
+      "note": "Quote merges arts. 41 (free medical care, no discrimination by nationality, no identity-document requirement) and 42 (state-funded social security when not covered); both present and consistent. The dossier's art. 3/41/42 framing is accurate."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 50°- Servicios para embarazadas. Los centros públicos de salud darán a la niña o la adolescente embarazadas los servicios de información materno-infantil, el control médico durante el embarazo para ella y el nasciturus, la atención médica del parto...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "UNHCR help portal (2025): refugees/asylum seekers/stateless can insure via provisional card/DIMEX; uninsured get emergency care but billed afterwards; children insured by state regardless of nationality; pregnancy care extended. Note: it cites art. 42 for pregnancy (the article is actually 50). Asylum-seeker/refugee coverage, plus general categories — fits."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "partly",
+      "note": "Delfino (Jan 2024) confirms 5th-year ACNUR–CCSS collective insurance renewal, ~5,000 people/year, 2024 budget ~$1.9M, covers refugio-solicitantes/apátridas; says medical care only, not IVM/pensions. The dossier's 'about 13,000 people since 2020' is NOT stated in this article."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Voorend & Venegas, Revista de Ciencias Sociales (UCR), vol III no. 145, 2014 (not 2019 as cited): interviews with CCSS officials; health access stratified, unidentified Nicaraguan migrants limited to emergency/urgency care. About Nicaraguans/irregular migrants — fits."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 123,
+    "answer_covers": [
+     "regular_migrants",
+     "refugees_asylum_seekers"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 6°—Nacionalidad: Además de los nacionales, podrán ser beneficiarios del FOSUVI los extranjeros cuyo status migratorio y circunstancias familiares y laborales demuestren perspectivas razonables de residir en forma legal y permanente en el país, contando con sus respectivas fuentes de ingresos.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 5°—Elegibilidad. Para ser elegible al Bono o a los demás subsidios se deberán reunir los siguientes requisitos: a) Constituir una familia... b) No tener vivienda propia... c) Tener un ingreso familiar mensual no superior a cuatro veces el salario mínimo.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las Entidades Autorizadas no deberán rechazar ni devolver solicitudes de personas refugiadas o en condición provisional de refugio con base en: la ausencia de un campo específico de registro... o la condición migratoria visible en el documento de identidad. El derecho fundamental reconocido por la Sala IV impide denegar el trámite por estas causales.",
+      "note": "Circular BANHVI-DF-CI-0002-2026 (Jan 2026), institutional issuance — quotes match in substance."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Same 2026 circular (banhvi.fi.cr): refuses rejection of refugee/provisional-card applications; requires DGME 'arraigo' certificate; confirms improper rejections continued due to registration-system limits."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "BANHVI 2025 comunicado (25BonoOrdinario.pdf): bono requires 'Ser costarricense o contar con residencia legalizada en el país' — documents the 'legalised residence' requirement cited in the dossier."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "La Teja (Mar 2023): Sala Constitucional upheld amparo by Venezuelan refugee rejected by BANHVI for refugee status; court ordered the rejection email rescinded. Matches dossier."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "La Nación (Jul 2020, NoComaCuento): Banhvi vocera — 6% (~23,100) of 385,000 bonos to Nicaraguan residents; irregular/illegal residents cannot get the bono. Matches dossier's 'about 6%' figure."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 16,
+  "searches": 0,
+  "reads": 16,
+  "out_tokens": 4411,
+  "peak_context": 31623,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 65
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 7 | social security | seguro social | CCSS"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31 | derechos de los extranjeros"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 41 | Artículo 42 | Artículo 50 | Artículo 3° | Artículo 3"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 42° | Artículo 50° | Seguro de salud | prenatal | adolescente"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Art. 42 | 42°- Derecho | Derecho a la salud"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 50°"
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/salud",
+   "find": null
+  },
+  {
+   "url": "https://delfino.cr/2024/01/acnur-y-ccss-renuevan-convenio-para-dar-seguro-a-personas-en-condiciones-migratorias-vulnerables",
+   "find": null
+  },
+  {
+   "url": "https://revistacienciassociales.ucr.ac.cr/images/revistas/RCS145/KoenVoorendKarlaVenegas.pdf",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=40634&strTipM=TC",
+   "find": "Artículo 5 | Artículo 6 | nacionalidad | FOSUVI"
+  },
+  {
+   "url": "https://banhvi.fi.cr/perfiles/cfosuvi/2026/BANHVI-DF-CI-0002-2026 Lineamientos para tramite solicitudes de personas refugiadas o con carne provisional de refugio.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.banhvi.fi.cr/sala_prensa/comunicados/2025/25BonoOrdinario.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.lateja.cr/nacional/pueden-negarle-el-bono-de-la-vivienda-a-alguien/EVJTBFQBKBC7PFQ5PB643SQPSA/story/",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/no-coma-cuento/nocomacuento-montaje-fotografico-miente-sobre/AEQ5GHRXKFEGRP6AQXDSPLDQVU/story/",
+   "find": null
+  }
+ ],
+ "searches": []
+}

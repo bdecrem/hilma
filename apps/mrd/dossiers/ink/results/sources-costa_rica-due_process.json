@@ -1,0 +1,491 @@
+{
+ "name": "sources-costa_rica-due_process",
+ "output": {
+  "checks": [
+   {
+    "question_id": 35,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen... están sometidos a la jurisdicción de los tribunales de justicia y de las autoridades de la República, sin que puedan ocurrir a la vía diplomática, salvo lo que dispongan los convenios internacionales.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "1) Toda persona extranjera tendrá derecho de acceso a la justicia, al respeto de las garantías del debido proceso, al derecho de defensa y al derecho de petición y respuesta.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Habeas corpus for ~200 third-country deportees held at CATEM-Sur; release/individual migration decision ordered (partially with merit). Note: court also said humanitarian admission did not violate rights - case is mixed."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Defensoría 2026 comunicado on deportee care; cites 2025 deportees and 'improvised procedures'."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "News account of the same habeas corpus; secondary source."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "CONAMAJ/OIT study on constitutional jurisprudence for migrant workers; reports case law (amparo, habeas corpus) but not the 2010 access-to-justice policy or a barrier claim for irregular status."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No practice evidence for law-abiding/regular migrants' equal access to courts; only deportee/worker and judicial-enforcement cases."
+   },
+   {
+    "question_id": 37,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "...acceso a un abogado por cuenta propia; además, deberá contar con un intérprete, en caso de que sea necesario...",
+      "note": "Only tail of paragraph 7 visible in the excerpt; the quote matches 'at one's own expense'."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "el imputado tendrá derecho a la asistencia y defensa técnica letrada. Para tales efectos, podrá elegir a un defensor de su confianza, pero, de no hacerlo, se le asignará un defensor público.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "d) Recibir información clara y comprensible sobre sus derechos, su situación legal y migratoria ... así como acceso a servicios de asistencia y representación legal gratuita.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "UNHCR help page lists free legal aid from partner NGOs (Servicio Jesuita) and the UCR refugee/migration clinic and the Defensoría - not a state service."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Petitioners in the 2025 CATEM habeas corpus argued deportees had no access to independent legal advice (dissenters said this was not shown); same voto."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 39,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Cuando el imputado no comprenda correctamente el idioma oficial, tendrá derecho a que se le designe un traductor o intérprete, sin perjuicio de que, por su cuenta, nombre uno de su confianza.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Deberá proveérseles traductor o intérprete, según corresponda, a las personas que ignoren el español ... Los documentos y las grabaciones en un idioma distinto del español deberán ser traducidos cuando sea necesario.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "...deberá contar con un intérprete, en caso de que sea necesario...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "IOM provided interpreters (Russian, Mandarin, Arabic, English) for deportee group at CATEM - extra-continental migrants, administrative context, not criminal proceedings."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "2026 TIP report: victim-witness assistance; victims frequently testified via videoconference; OAPVD legal/psychosocial assistance. Note: about crime victims/proceedings, not criminal-trial interpretation per se."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Practice evidence on interpretation in criminal proceedings specifically is thin - main evidence is interpretation for deportees in administrative custody; TIP covers victim-witness assistance, which is related but not the same as free interpretation."
+   },
+   {
+    "question_id": 41,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 183.- Entiéndese por deportación, el acto ordenado por la Dirección General para poner, fuera del territorio nacional, a la persona extranjera ... 1) Cuando haya ingresado clandestinamente al país o sin cumplir las normas que reglamenten su ingreso o permanencia.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 249.- Se impondrá pena de prisión de cuatro a ocho años, a quien conduzca o transporte a personas, para su ingreso al país o su egreso de él ... evadiendo los controles migratorios establecidos ...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda estancia irregular en territorio costarricense hará que las personas extranjeras deban cancelar una multa migratoria equivalente a cien dólares ... por cada mes de estancia irregular ... o, en su defecto, se les prohibirá el ingreso por un plazo equivalente al triple del tiempo de su permanencia irregular.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 70.- No punibilidad. Las víctimas del delito de trata de personas no son punibles penal o administrativamente por la comisión de faltas o delitos, cuando estos se hayan cometido durante la ejecución del delito de trata de personas y a consecuencia de esta, sin perjuicio de las acciones legales que el agraviado pueda ejercer contra el autor...",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 39.- A nadie se hará sufrir pena sino por delito, cuasidelito o falta, sancionados por ley anterior y en virtud de sentencia firme...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Constitutional court found 2025 holding of US deportees at CATEM-Sur a de facto deprivation of liberty; administrative holding, not criminal prosecution."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Consolidated text with Sinalevi notes: decree 41033 (2018) postponement of art. 33(3) fine confirmed; decree 42319 not confirmed in excerpt."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No evidence of actual prosecutions for unauthorized entry (the dossier says none found); practice sources show administrative holding/sanctions, not criminal exposure."
+   },
+   {
+    "question_id": 43,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 70.- Víctimas. Serán consideradas víctimas: a) La persona directamente ofendida por el delito. b) El cónyuge ... Artículo 71 - Derechos y deberes de la víctima. Aunque no se haya constituido como querellante, la víctima tendrá los siguientes derechos dentro del proceso: ...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTICULO 75.- Querellante en delitos de acción pública. En los delitos de acción pública, la víctima y su representante o guardador, en caso de minoridad o incapacidad, podrán provocar la persecución penal, adherirse a la ya iniciada por el Ministerio Público o continuar con su ejercicio...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "1) Toda persona extranjera tendrá derecho de acceso a la justicia, al respeto de las garantías del debido proceso, al derecho de defensa y al derecho de petición y respuesta.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "a) Principio de igualdad y no discriminación: ... las disposiciones contenidas en esta ley deberán aplicarse ... sin discriminación alguna por motivos de etnia, condición de discapacidad, sexo, género, edad, idioma, religión, orientación sexual, opiniones políticas o de cualquier otra índole, origen, nacionalidad, posición económica o cualquier otra condición social o migratoria.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "22 of 53 identified 2025 victims were foreign nationals; OAPVD gave legal/psychosocial assistance to take part in investigations; single interviews; videoconference testimony."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "CONAMAJ study reporting constitutional jurisprudence on migrant workers' equality/access; does not substantiate the 'irregular status is the main barrier' claim."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Practice evidence covers foreign trafficking victims; not ordinary migrant crime victims of other serious crimes."
+   },
+   {
+    "question_id": 45,
+    "answer_covers": [
+     "irregular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 94.- Serán categorías especiales, entre otras, las siguientes: ... 5) ... denunciantes o testigos en procesos judiciales o administrativos. 10) Víctima de trata de personas o hijos o hijas sobrevivientes de víctimas de femicidio ... 12) Los demás que la Dirección General ... estime conveniente por razones humanitarias...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 107. La Dirección General de Migración y Extranjería podrá otorgar permanencia temporal a víctimas de trata de personas, previa acreditación y recomendación del Equipo de Respuesta Inmediata, en cumplimiento de los tratados y los convenios internacionales.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "i) Protección migratoria incluyendo el derecho de permanecer en el país, de conformidad con la legislación migratoria vigente, y a recibir la documentación que acredite tal circunstancia, de conformidad con la Ley N.° 8764...",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 70.- No punibilidad. Las víctimas del delito de trata de personas no son punibles penal o administrativamente por la comisión de faltas o delitos, cuando estos se hayan cometido durante la ejecución del delito de trata de personas y a consecuencia de esta...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "2026 TIP report: law allows foreign victims temporary residency and work permits; 22 of 53 identified 2025 victims were foreign; no permits reported for 2025; FONATT often failed to disburse."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "2025 TIP report confirms law grants temporary residency and work permits; reports 46 permits in 2023 and no report for 2024; the '75 permits (issued or renewed) in 2022' figure was NOT found in this page."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Tico Times (Sept 2026): 83 victims recorded in 2025; 611 over 2010-2025, 281 foreign over the period; no permit figures or per-year foreign split for 2024/2025."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Evidence covers trafficking victims only; no data on use of complainant/witness or femicide-survivor categories."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 17,
+  "searches": 0,
+  "reads": 17,
+  "out_tokens": 10047,
+  "peak_context": 56162,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 154
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 33 | Artículo 39"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | Artículo 183 | Artículo 249 | Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 183 | Artículo 249 | multa migratoria"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | artículo 94 | artículo 107 | Artículo 65"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "7) | Artículo 185"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "Artículo 37 | Artículo 2 | Artículo 70"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "protección migratoria | eximir | 3 meses | reflexión"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC",
+   "find": "Artículo 13 | Artículo 14 | Artículo 130 | Artículo 131"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 72 | ARTICULO 75"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "CATEM | deporte | intérprete | IOM | Interpretación"
+  },
+  {
+   "url": "https://www.dhr.go.cr/informacion_relevante/comunicados/2026/marzo/014_Costa_Rica_tardo_corregir_atencion_integral_personas_migrantes_deportadas.pdf",
+   "find": "migrantes | deportados | atención | integral"
+  },
+  {
+   "url": "https://delfino.cr/2025/06/sala-constitucional-ordena-liberar-a-migrantes-deportados-desde-estados-unidos-y-acogidos-por-costa-rica",
+   "find": "CATEM | Sala Constitucional | liberar | migrantes"
+  },
+  {
+   "url": "https://conamaj.poder-judicial.go.cr/images/pdf/044.pdf",
+   "find": "migrante | migrantes | acceso a justicia | irregular"
+  },
+  {
+   "url": "https://www.state.gov/reports/2026-trafficking-in-persons-report/costa-rica",
+   "find": "victims | foreign | 2025 | 75 | permits | videoconference | OAPVD"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "temporary residence | permits | 75 | 46 | foreign victims"
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/asistencialegal",
+   "find": "asistencia legal | ONG | clínica | Servicio Jesuita | ACNUR"
+  },
+  {
+   "url": "https://ticotimes.net/2026/09/25/costa-rica-human-trafficking-victims-2025",
+   "find": "victims | 2025 | foreign | cantidad | %"
+  }
+ ],
+ "searches": []
+}

@@ -1,0 +1,152 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in national elections",
+   "citation": "National law in Chile protects this right for lawfully present migrants. Constitución Política de la República de Chile (1980), art. 14 (first paragraph): 'Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley.' Under art. 13, the relevant requirements are reaching the age of 18 and not having been convicted of an aflictiva sentence; the right reaches all elections (presidential, parliamentary, regional, municipal and plebiscites), not only local ones, and evidence confirms foreigners sit on the general electoral roll and vote in national elections. The (2021) Migration and Foreigners Law (Ley 21.325), art. 174, sets how the 5-year avecindamiento is counted: 'Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal.' Foreigners are thus not barred from national elections; they receive the same franchise as citizens (subject to the avecindamiento condition, general age/conviction rules), though they are not subject to the obligation to vote (they are not penalized for not voting). Notably, art. 14's second paragraph bars foreigners from standing for office (see q93). The protection is thus state-wide, applies only to foreigners with 5+ years of avecindamiento counted from the temporary residence permit, and excludes irregular migrants who cannot hold that permit and those who have been convicted of an aflictiva sentence.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980, con modificaciones)",
+     "article": "Art. 14",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Foreigners with five or more years of residence in Chile, who satisfy the requirements of the first paragraph of article 13, may exercise the right to vote, in the cases and forms determined by law.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley Nº 21.325)",
+     "article": "Art. 174",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "quote": "For the purposes of exercising the right to vote under article 14 of the Constitution, avecindamiento shall be counted from the time the foreigner obtains a temporary residence permit.",
+     "quote_original": "Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal."
+    }
+   ],
+   "international": "The American Convention on Human Rights (1969, ratified 1991) does not expressly grant foreigners a general right to vote; Chile's rule for lawful migrants is autonomous, rooted in the Constitution. International Covenant on Civil and Political Rights (1966) art. 25, reservations of which Chile holds, does not confer special suffrage rights on foreigners.",
+   "implementation": "Usually",
+   "evidence": "Foreigners are inscribed automatically in the electoral roll (Servicio Electoral Servel) and vote; DecideChile reports foreigners were 2.8% of the roll in 2021 and 3.4% in 2023, 66,710 voted in 2021 and 315,537 in 2022 (plebiscito constitucional de salida). Practice evidence is limited to recent national-election rolls and plebiscites; no separate data for local/regional elections is documented, and there are contested errors: CIPER notes some foreigners with lawful residence did not appear on the roll (e.g., one poster asked where a 14-year-resident vote was blocked), and voter registration/completeness remains contested. Confidence medium-high; coverages are regular migrants (5+ years with a temporary residence permit).",
+   "evidence_sources": [
+    {
+     "title": "Voto extranjero en Chile: evolución, participación y cifras clave - DecideChile",
+     "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+     "year": 2025
+    },
+    {
+     "title": "Sufragio, extranjeros y sanciones - CIPER Chile",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    },
+    {
+     "title": "Voto de extranjeros en Chile: guía completa (derecho-chile.cl)",
+     "url": "https://derecho-chile.cl/voto-de-extranjeros-en-chile/",
+     "year": 2025
+    }
+   ],
+   "confidence": "high",
+   "notes": "Note the art. 14 rule was amended after 31 Dec 2023 (raised to 10 years, counted only from a definitive-residence permit, with 90-day absence threshold); the Dec 2023 text is used. Also, foreigners are exempt from the mandatory-voting fine; this is a contested policy, not a denial of the right. No data on local/regional elections specifically; the same 5-year right appears to apply to all elections."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right for all migrants in Chile. The Constitution, art. 14 (second paragraph): 'Los nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización.' Only foreigners who have obtained Chilean nationality under paragraph 3 of art. 10 (naturalized) may stand for popular office, and only after five years in possession of their naturalization cards. Under art. 13, the right to stand is a privilege of national citizenship ('Los chilenos ... podrán optar a cargos de elección popular'); it is not extended to foreigners or to migrants with residence. Migration and Foreigners Law (Ley 21.325) contains no rule granting foreigners the right to stand for local, regional or national office; art. 14 constitutionally bars foreigners' active candidacy (unlike their sufragio). After the higher cutoff: the rule in force on 31 December 2023 treats migrants (foreigners) as ineligible for any publicly elected office; only naturalized migrants (under the same 5-year rule after naturalization) may stand. Pending registration in the electoral roll does not change this. In practice, no migrant runner for office has been documented as barred by anything other than this constitutional rule.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980, con modificaciones)",
+     "article": "Art. 14 (second paragraph)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Naturalized under paragraph 3 of article 10 shall have the option to stand for popular office only after five years of having the naturalization cards in their possession.",
+     "quote_original": "Los nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley Nº 21.325)",
+     "article": "arts. 3-22",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "No article grants foreigners the right to stand for office; the law does not create any migrant franchise-to-candidacy right.",
+     "quote_original": "Art. 174: 'el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal' (sufragio only, not candidacy)."
+    }
+   ],
+   "international": "American Convention on Human Rights (1969, ratified 1991) does not confer a right for aliens to stand for office; Chile's constitutional rule (only naturalized citizens) is consistent with general practice and the Convention.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection is constitutionally absent for foreigners (only naturalized migrants with 5+ years of residence in nationhood may stand), so there is no documented practice of the authorities conferring or implementing an election-candidacy right for migrants; the question's implementation is not applied because the legal protection answer is the lowest option (0). Confirmation: the 2025 constitutional amendment (outside the cutoff) confirmed the candidacy ban for foreigners; the same restriction existed in 2023. Confidence high for the legal reading; the implementation rate is 'Does Not Apply' as the MRD instructs.",
+   "evidence_sources": [
+    {
+     "title": "Sufragio, extranjeros y sanciones - CIPER Chile",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    },
+    {
+     "title": "Cómo votar - Ley Fácil / Biblioteca del Congreso Nacional",
+     "url": "https://www.bcn.cl/portal/leyfacil/recurso/como-votar",
+     "year": 2024
+    }
+   ],
+   "confidence": "high",
+   "notes": "The MRD phrase 'local or regional' does not fit: candidacy is governed by the Constitution, and there is no provision anywhere extending migrant candidacy even to local/regional elections. Naturalized migrants (art. 10 no. 3) are eligible only after 5 years of possession of their naturalization cards. Distinguish this from the sufragio right (q91)."
+  }
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 21,
+  "searches": 12,
+  "reads": 9,
+  "out_tokens": 6475,
+  "peak_context": 28288,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 139
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1000029",
+   "find": null
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+   "find": null
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/174.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 174 | avecindamiento"
+  },
+  {
+   "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=como-votar",
+   "find": "extranjero"
+  },
+  {
+   "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=como-votar",
+   "find": null
+  },
+  {
+   "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+   "find": null
+  },
+  {
+   "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Constitución Chile extranjeros derecho a voto art. 14",
+  "Chile ley 21.325 extranjeros participación política",
+  "Constitución Chile artículo 14 2023 \"cinco años\" sufragio elecciones",
+  "Constitución 14 extranjeros sufragio reforma 2023 \"cinco años\" ley de 2023",
+  "Chile extranjeros sufragio elecciones ley \"nominación\" OR \"sufragio\" municipal artículo 2023",
+  "ley electoral chilena extranjeros \"derecho de sufragio\" artículos \"municipales\" OR \"regionales\" Servel",
+  "Ley 21.325 artículo 174 avecindamiento sufragio",
+  "artículo 174 ley 21.325 modificado 2023",
+  "Chile extranjeros sufragio municipal gobernador elecciones 2021 \"electores\" servel ley",
+  "Chile extranjeros derecho sufragio elecciones municipales gobernadores regionales",
+  "\"No podrán emitir sufragio en las elecciones de senadores\"",
+  "padrón electoral extranjeros Chile elecciones presidenciales 2021 voto"
+ ]
+}

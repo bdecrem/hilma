@@ -1,0 +1,373 @@
+{
+ "name": "sources-costa_rica-expulsion_a",
+ "output": {
+  "checks": [
+   {
+    "question_id": 47,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 129.- La Dirección General cancelará la autorización de permanencia y residencia de las personas extranjeras, cuando: ... 4) En los supuestos contemplados en el artículo 70 de la presente Ley. ... 9) Las personas cuyos antecedentes o actuaciones constituyan una amenaza en materia de seguridad y orden públicos.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 70.- No se autorizará la permanencia legal, a la persona extranjera que haya cumplido condena por delito doloso en los últimos diez años, en Costa Rica o en el extranjero, siempre y cuando el ilícito sea reconocido como tal en nuestra legislación, sin perjuicio de la autorización de permanencia provisional establecida en el artículo 72 de la presente Ley.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "17) Cancelar, mediante resolución razonada, la permanencia legal de personas extranjeras en el país, cumpliendo las normas del debido proceso. Asimismo, dictar tal declaratoria cuando se constate la vinculación de personas extranjeras a la comisión de hechos delictivos de naturaleza dolosa.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 186.- La expulsión es la orden emanada del Ministerio de Gobernación y Policía, en resolución razonada, por medio de la cual la persona extranjera que goce de permanencia legal, bajo cualquier categoría migratoria, deberá abandonar el territorio nacional, en el plazo fijado para tal efecto, cuando se considere que sus actividades comprometen la paz, la seguridad pública, la tranquilidad o el orden público.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "El Observador (21 Aug 2021): Nicaraguan expelled after 25-yr entry ban following conviction for attempted femicide/home invasion; reports 17 expulsions in 2021 for homicide, drug trafficking, sexual offenses; 'Expulsión depende de delitos — No aplica la expulsión a todo extranjero que cumpla una condena'; DGME: expulsion case-by-case, entry bans 10–25 years."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "CR Hoy (2 Jul 2026): DGME expelled 4 Nicaraguans after convictions for sexual abuse of a minor (25 yr bar) and drug trafficking (10 yr bar); also deported 24 irregular Nicaraguans (5 yr bar); DGME reports 861 deportations so far in 2026."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 49,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "6) Garantizar que el territorio nacional será asilo para toda persona con fundados temores de ser perseguida, enfrente un peligro de ser sometida a tortura o no pueda regresar a otro país, sea o no de origen, donde su vida esté en riesgo, de conformidad con los instrumentos internacionales y regionales debidamente ratificados.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las normas relativas a los derechos fundamentales de las personas extranjeras se interpretarán conforme a los convenios en materia de derechos humanos y a los tratados y acuerdos internacionales ratificados que se encuentren vigentes... 9) Ningún extranjero solicitante de refugio o que se le haya otorgado dicha condición, podrá ser expulsado, deportado o rechazado a otro país, sea o no de origen, donde su derecho a la vida esté en riesgo.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "La determinación y ejecución del rechazo se realizará con plena observancia del artículo 31 de la Constitución Política.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 17.—Ninguna persona que invoque la condición de apátrida y asilado podrá ser rechazada en frontera y estará de la misma forma protegida por el principio de No Devolución garantizado a las personas refugiadas de conformidad con los tratados internacionales suscritos por el país en la materia y en la Ley General de Migración y Extranjería.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Tico Times (Apr 2026): NPM (Defensoría) warns US deportation deal (25 deportees/week) could violate non-refoulement; cites hidden deprivation of liberty, documents retained, weak legal assistance/no individualised review in the 2025 operation of ~200 deportees; notes RV 2025-019485 found fundamental rights violated."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "JURIST/HRW (May 2025): ~200 third-country nationals expelled to Costa Rica in Feb 2025 without due process; asylum requests ignored; HRW urges US to hear asylum claims and Costa Rica to refuse future transfers."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "CEJIL (May 2025): report documents arbitrary/illegal detention (60+ days), no individualized assessments, non-refoulement violated via IOM Assisted Voluntary Return — some returns home without risk assessment."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 51,
+    "answer_covers": [
+     "refugees_asylum_seekers"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 31.- El territorio de Costa Rica será asilo para todo perseguido por razones políticas. Si por imperativo legal se decretare su expulsión, nunca podrá enviársele al país donde fuere perseguido.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 115.- No podrán ser deportadas al territorio del país de origen, las personas refugiadas y las personas solicitantes de refugio que debido a fundados temores de ser perseguidas por motivos de raza, religión, nacionalidad, género, pertenencia a determinado grupo u opiniones políticas, se encuentren fuera del país de su nacionalidad y no puedan o, por causa de dichos temores, no quieran acogerse a la protección de tal país.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "9) Ningún extranjero solicitante de refugio o que se le haya otorgado dicha condición, podrá ser expulsado, deportado o rechazado a otro país, sea o no de origen, donde su derecho a la vida esté en riesgo. / ARTÍCULO 116.- La interposición de una solicitud para el reconocimiento de la condición de refugiado o asilado, tendrá efecto suspensivo sobre la ejecución de la extradición...",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 14... la persona solicitante gozará de protección contra una devolución y de las mismas garantías que una persona refugiada reconocida, hasta tanto no se haya resuelto su solicitud. (Así reformado por el artículo 1° del decreto ejecutivo N° 44501 del 28 de mayo del 2024) / Artículo 134.—Las autoridades... es responsable de garantizar el respeto al principio de no devolución contenido en los artículos 115 y 116 de Ley y este Reglamento...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Tico Times (Apr 2026): ~200 US deportees (Feb 2025); no individualised review/legal safeguards; warns deal could undermine non-refoulement; RV 2025-019485 found rights violated."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Delfino (Mar 2025): HRW urges Costa Rica to guarantee asylum to deportees; at least five deportees said they asked for protection and were ignored; no explicit right to asylum in entry special order."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Delfino (Nov 2024): CIDH granted precautionary measures to Nicaraguan Reinaldo Picado Miranda whom Costa Rica sought to extradite; non-refoulement invoked; refugio claim pending before the Tribunal Administrativo Migratorio."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 53,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "9) Ningún extranjero solicitante de refugio o que se le haya otorgado dicha condición, podrá ser expulsado, deportado o rechazado a otro país, sea o no de origen, donde su derecho a la vida esté en riesgo.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "6) Garantizar que el territorio nacional será asilo para toda persona... no pueda regresar a otro país, sea o no de origen, donde su vida esté en riesgo, de conformidad con los instrumentos internacionales y regionales debidamente ratificados.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "12) Los demás que la Dirección General de Migración y Extranjería estime conveniente por razones humanitarias, de conformidad con los instrumentos internacionales de derechos humanos, así como los determinados en el Reglamento de la presente Ley.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "RAZÓN HUMANITARIA: Circunstancia en la que se encuentra una persona extranjera con alto grado de vulnerabilidad en detrimento de su condición de persona humana.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Tico Times (Apr 2026): NPM warns the deportation deal could expose Costa Rica to rights violations; no individualised review and weak safeguards for 2025 deportees; RV 2025-019485 found rights violations."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "CEJIL (May 2025): arbitrary detention, no individualized protection assessments; some returns home via IOM Assisted Voluntary Return without non-refoulement assessment; CEJIL urges guarantee of non-refoulement."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 18,
+  "searches": 0,
+  "reads": 18,
+  "out_tokens": 6749,
+  "peak_context": 45715,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 94
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 70 | delito doloso | Artículo 13 | Artículo 129"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "17)"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 6.- | ARTÍCULO 31.- | ARTÍCULO 65.- | ARTÍCULO 94.-"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Guiar | punto 6) | garantiz"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "No se expulsará | no podrá ser expulsado | 9)"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "asil | expulsar\\.?a\\.?n"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "94|razones humanitarias |ARTÍCULO 115|ARTÍCULO 116|ARTÍCULO 186|ARTÍCULO 187"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 17|Artículo 14|Artículo 134"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Razón humanitaria | RAZÓN HUMANITARIA"
+  },
+  {
+   "url": "https://observador.cr/costa-rica-expulsa-extranjero-tras-cumplir-pena-por-intento-de-femicidio/",
+   "find": null
+  },
+  {
+   "url": "https://crhoy.com/nacionales/migracion-expulsa-a-cuatro-extranjeros-por-delitos-sexuales-y-narcotrafico",
+   "find": null
+  },
+  {
+   "url": "https://ticotimes.net/2026/04/02/costa-rica-oversight-body-warns-u-s-deportation-deal-could-trigger-rights-violations",
+   "find": null
+  },
+  {
+   "url": "https://www.jurist.org/news/2025/05/rights-group-urges-us-to-reconsider-asylum-claims-of-200-migrants-expelled-to-costa-rica/",
+   "find": null
+  },
+  {
+   "url": "https://cejil.org/en/press-releases/costa-rica-new-report-exposes-human-rights-violations-against-migrants-expelled-from-the-u-s-and-warns-this-cannot-happen-again/",
+   "find": null
+  },
+  {
+   "url": "https://delfino.cr/2025/03/human-rights-watch-exige-a-costa-rica-garantizar-el-derecho-al-asilo-a-migrantes-deportados-por-ee-uu",
+   "find": null
+  },
+  {
+   "url": "https://delfino.cr/2024/11/cidh-emite-medidas-cautelares-a-favor-de-nicaraguense-que-costa-rica-pretende-extraditar",
+   "find": null
+  }
+ ],
+ "searches": []
+}

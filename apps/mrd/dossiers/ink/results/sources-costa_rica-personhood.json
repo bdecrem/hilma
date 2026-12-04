@@ -1,0 +1,392 @@
+{
+ "name": "sources-costa_rica-personhood",
+ "output": {
+  "checks": [
+   {
+    "question_id": 27,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "En el momento de ejercer el control migratorio, la Policía Profesional de Migración y Extranjería podrá retener el pasaporte o documento de viaje de la persona extranjera con el fin de verificar su condición migratoria",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 211.- La Dirección General, durante la tramitación del procedimiento administrativo, podrá acordar la aplicación de alguna de las siguientes medidas cautelares: ... 4) Decomiso temporal de documentos",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las personas extranjeras que se encuentren en territorio nacional tendrán la obligación de portar, conservar y presentar, a solicitud de la autoridad competente, la documentación que acredite su identidad... así como la que acredite su situación migratoria en Costa Rica",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 369.-Será reprimido con las penas señaladas en los artículos anteriores, en los casos respectivos, el que suprimiere, ocultare o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "son actividades conexas de la trata de personas: ... la supresión, la ocultación y la destrucción de documentos...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "note": "Official MTSS/Poder Judicial guide for foreign workers; states no employer, intermediary or contractor may take or retain migration documents. Not practice.",
+      "supports_claim": "yes"
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "note": "Tico Times 2025: reports the exploitation surge and rural farm labor exploitation. Does NOT contain the claimed 'employers holding a worker's documents' warning sign (article has no mention of documents).",
+      "supports_claim": "partly"
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "note": "Reports CONATT figures: 83 victims in 2025, 611 since 2010, 281 foreigners. Supports rising numbers; no document-confiscation data.",
+      "supports_claim": "yes"
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No source documents actual document confiscation by employers or prosecutions for it, so the practice is inferred"
+   },
+   {
+    "question_id": 29,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 48.- Todo nacimiento que ocurra en el territorio costarricense debe inscribirse en el Departamento Civil",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Tanto el padre como la madre del recién nacido están en la obligación de declarar el nacimiento de su hijo... Dentro del término de un mes de nacida una persona, debe presentarse la declaración ante cualquier registrador del Registro Civil",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 3°... sin distinción alguna, independientemente de la etnia, la cultura, el género, el idioma, la religión, la ideología, la nacionalidad o cualquier otra condición propia... Artículo 23°-... derecho a un nombre, una nacionalidad y un documento de identidad costeado por el Estado y expedido por el Registro Civil",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "note": "TSE hospital-birth procedure: declarant must identify with valid identity document; Ley 8764 art. 33.2 cited as legal basis. Does not expressly say a foreign passport is acceptable, nor that registration is free.",
+      "supports_claim": "partly"
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "note": "TSE home-birth procedure: 'En caso de la madre sea extranjera, debe aportar prueba de su ingreso y permanencia en Costa Rica al momento del nacimiento'. Confirms the stated limit.",
+      "supports_claim": "yes"
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "note": "El Mundo CR 2017: Chiriticos binational (TSE Costa Rica + TE Panamá, with UNHCR), >19,600 civil procedures (19,603) by 2017, targeting Ngäbe-Buglé migrant families and statelessness risk.",
+      "supports_claim": "yes"
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "Hospital-birth source does not confirm foreign-passport acceptance or free registration; home-birth foreign-mother documentation requirement can still block irregular mothers"
+   },
+   {
+    "question_id": 31,
+    "answer_covers": [
+     "regular_migrants",
+     "refugees_asylum_seekers"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 138.- Corresponderá exclusivamente a la Dirección General la expedición de los documentos migratorios siguientes: ... 5) Documentos de identidad y de viaje para personas extranjeras. 6) Documentos individuales o colectivos de identificación de trabajadores extranjeros",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 174... por la emisión del documento que acredite la permanencia legal según se establece en el artículo 253 de la Ley... Artículo 175... por la emisión del documento que acredite la permanencia legal, de conformidad con el artículo 253 de la Ley",
+      "note": "Art. 175 covers spouses/common-law partners (vínculo matrimonial), not all temporary residents"
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 54.- ... la Unidad de Refugio extenderá al solicitante un documento provisional... válido hasta por el plazo de dos años... la posibilidad de realizar labores remunerada por cuenta propia o en relación de dependencia... Artículo 55... El documento provisional hará constar el nombre y apellidos... Este documento tiene como alcance jurídico regularizar temporalmente la situación... y de identificarlo ante las entidades estatales y privadas, le protege contra una devolución o expulsión",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "note": "Semanario Universidad 2026: 20,363 DIMEX pending, Oct 2025 applications still validated, Resolution DJUR-0045-02-2026, simplification until Feb 2027.",
+      "supports_claim": "yes"
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "note": "Teletica 2026: almost 20,000 DIMEX backlog; temporal simplification plan to Feb 2027; does NOT report card-material shortage (that is Observador's point).",
+      "supports_claim": "partly"
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "note": "Observador 2023: director admits backlog, ~28,000 requests/month vs earlier 4,000, shortage of material/plastic for DIMEX, delivery min ~6 weeks.",
+      "supports_claim": "yes"
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No source covers the ~178,000 pending asylum claims specifically that the dossier attributes to the backlog"
+   },
+   {
+    "question_id": 33,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 369.-Será reprimido con las penas señaladas en los artículos anteriores, en los casos respectivos, el que suprimiere, ocultare o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 366.-Será reprimido con prisión de uno a seis años, el que hiciere en todo o en parte un documento falso, público o auténtico... Si el hecho fuere cometido por un funcionario público en el ejercicio de sus funciones, la pena será de dos a ocho años",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 228.- Daños. Será reprimido con prisión de quince días a un año, o con diez a cien días multa, al que destruyere, inutilizare, hiciere desaparecer o dañare de cualquier modo, una cosa, total o parcialmente ajena",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "las actividades conexas... la supresión, la ocultación y la destrucción de documentos...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "note": "Tico Times 2026: CONATT 2025 figures (83 victims, 16-year high; 281 foreigners of 611 since 2010), CCSS protocol. No document-destruction prosecutions.",
+      "supports_claim": "partly"
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "all_migrants"
+      ],
+      "note": "Tico Times 2025: surge in minors and migrant exploitation, rural farm labor. No document-destruction pattern.",
+      "supports_claim": "partly"
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No source documents actual destruction of migrants' documents or art. 369 prosecutions; level inferred from general trafficking figures"
+   }
+  ]
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 21,
+  "searches": 0,
+  "reads": 21,
+  "out_tokens": 9154,
+  "peak_context": 39603,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 125
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 18 | Artículo 211 | Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC",
+   "find": "Artículo 369 | Artículo 366 | Artículo 228"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "Artículo 6"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 211 | supresión temporal de documentos | retención temporal"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 138 | Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 138"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "tendrán que portar | documento que acredite su condición migratoria | identidad"
+  },
+  {
+   "url": "https://escuelajudicialpj.poder-judicial.go.cr/Archivos/bibliotecaVirtual/otrasPublicaciones/brochures/Migraciones-Laborales.pdf",
+   "find": "pasaporte | no pueden retener | documento"
+  },
+  {
+   "url": "https://ticotimes.net/2025/11/14/costa-rica-faces-surge-in-minor-and-migrant-exploitation",
+   "find": "documento | pasaporte | explotación | traficantes"
+  },
+  {
+   "url": "https://ticotimes.net/2026/09/25/costa-rica-human-trafficking-victims-2025",
+   "find": "víctimas | 2025 | 83"
+  },
+  {
+   "url": "https://ticotimes.net/2025/11/14/costa-rica-faces-surge-in-minor-and-migrant-exploitation",
+   "find": "documents | warning signs | holding"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyorganicaTSE.pdf",
+   "find": "Artículo 48 | Artículo 49 | Artículo 50"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 23"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Inscripcion-de-nacimiento-ocurrido-en-un-hospital.pdf",
+   "find": "pasaporte | identidad | requisitos"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Inscripcion-de-nacimiento-ocurrido-en-el-hogar-Menor-de-10-anos.pdf",
+   "find": "extranjera | entrada | estancia | pasaporte"
+  },
+  {
+   "url": "https://elmundo.cr/costa-rica/indigenas-ngabe-bugle-tendran-acceso-servicios-registro-civil-costa-rica-panama/",
+   "find": "Chiriticos | 19.600 | Ngäbe"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 174 | Artículo 175"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 54 | Artículo 55"
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/migracion-tiene-atraso-de-20-363-dimex-sin-entregar-por-sobrecarga-operativa-y-falta-de-personal/",
+   "find": "20.363 | atraso | DJUR-0045"
+  },
+  {
+   "url": "https://www.teletica.com/nacional/migracion-acumula-atraso-de-casi-20-mil-dimex-o-cedulas-sin-entregar_402862",
+   "find": "DIMEX | atraso | materiales"
+  },
+  {
+   "url": "https://observador.cr/estamos-muy-atrasados-acepta-directora-de-migracion-por-entrega-de-dimex/",
+   "find": "atrasados | DIMEX"
+  }
+ ],
+ "searches": []
+}

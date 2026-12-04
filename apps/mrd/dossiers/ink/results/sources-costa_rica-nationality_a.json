@@ -1,0 +1,440 @@
+{
+ "name": "sources-costa_rica-nationality_a",
+ "output": {
+  "checks": [
+   {
+    "question_id": 63,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 16.- La calidad de costarricense no se pierde y es irrenunciable.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 18.- Es nula, de pleno derecho, la naturalización que fraudulentamente haya obtenido un extranjero con violación de los requisitos que dispone esta ley. En consecuencia, en cualquier momento en que se compruebe que al solicitar u obtener la carta, el individuo naturalizado suministró algún dato falso o fue condenado antes por un delito de los que señalan los incisos 2), 3) y 4) del artículo 15...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 3°.- DEROGADO / Artículo 3º.- La calidad de costarricense se pierde: 1) Por adopción de otra nacionalidad; y 2) Cuando el costarricense por naturalización, se ausenta voluntariamente del territorio durante más de seis años consecutivos... / Nota: Derogado tácitamente el artículo 3 por el artículo 1 de la Ley n.° 7514... / 4- A la persona que haya sido condenada con sentencia firme por delito doloso, en los últimos diez años, con pena privativa de libertad superior a tres años...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Confirms bill 23.800 (arts 15 and 18) was flagged as unconstitutional under art. 16 and sent back to first debate; does NOT say the bill enacted (enactment as Ley 10508 is supported by the annotated text, E2)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Official annotated text confirms art. 3/4/5 tacitly repealed by Ley 7514; Ley 10508 (2024) added inciso 4 to art. 15 and reformed art. 18."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Confirms the bill is on hold awaiting the extradition constitutional reform; does NOT confirm it enacted as Law 10508 (that is in E2's notes)."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No practice source reports an actual case of a naturalised person losing nationality over a post-grant conviction; the evidence shows the 2023-24 political push and its blocking, not individual cases."
+   },
+   {
+    "question_id": 65,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 14.- Son costarricenses por naturalización: 1)... 3) Los centroamericanos, los españoles y los iberoamericanos que no lo sean por nacimiento y los demás extranjeros que hayan residido oficialmente en el país durante siete años como mínimo y que cumplan con los demás requisitos que fije la ley. / ARTÍCULO 15.- Quien solicite la naturalización deberá: acreditar su buena conducta, demostrar que tiene oficio o medio de vivir conocido, que sabe hablar, escribir y leer el idioma español, someterse a un examen comprensivo de la historia del país y sus valores...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 11.- Podrá naturalizarse en la República, todo extranjero que reúna los siguientes requisitos y que así los acredite ante el Registro Civil: 1) Ser mayor de edad e indicar su correspondiente nacionalidad. 2) Ser de buena conducta y haber estado domiciliado en Costa Rica durante los plazos establecidos en el artículo 14 de la Constitución Política... 3) Tener profesión u oficio, así como rentas, bienes u otros ingresos conocidos...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "d.- Número de documento de identidad. Este documento debe ser el expedido por la Dirección General de Migración y Extranjería en virtud de la concesión de alguna categoría migratoria... / b.- Haber residido oficialmente en Costa Rica durante los plazos establecidos en el artículo 14 de la Constitución Política... / Artículo 11.- Prueba para demostrar la residencia oficial en Costa Rica...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms 2,018 (2014) to 5,541 (2024) letters, 6,277 in 2023, ~5,300/yr avg since 2016, ~8,000 pending, >1yr and up to 18 months resolution times, and Bolaños on many applicants wanting to escape permit renewals. Does NOT mention the 285-day target (that is in E3)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms 94,533 naturalised voters in the 2026 roll, 140 nationalities."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Official TSE procedure sheet: plazo de resolución 285 días hábiles; gratuito; residencia route for five (Central American/Spanish/Ibero-American by birth) or seven years."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 67,
+    "answer_covers": [
+     "refugees_asylum_seekers"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Quedan exentas de dicho impedimento las siguientes personas: a. Las personas extranjeras reconocidas como refugiadas, que cuenten con antecedentes penales previos al otorgamiento de la categoría de refugio, a quienes a pesar de ello la Comisión de Visas Restringidas y Refugio o el Tribunal Administrativo Migratorio, teniendo conocimiento de la existencia de tal condena, les otorgó la citada protección internacional...",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 74.- Requisitos.- Quien solicite la naturalización por haber sido declarado en condición de apátrida o refugiado apátrida deberá demostrar lo siguiente: a.- Tener estatus declarado y vigente como persona apátrida o refugiado apátrida. b.- Haber residido oficialmente en Costa Rica durante dos años. c.- Ser de buena conducta.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 14.- Son costarricenses por naturalización: ... 2) Los nacionales de otros países de Centroamérica, los españoles y los iberoamericanos por nacimiento que hayan residido oficialmente en el país durante cinco años... 3) ... los demás extranjeros que hayan residido oficialmente en el país durante siete años como mínimo y que cumplan con los demás requisitos que fije la ley.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "partly",
+      "note": "Confirms ~15,327-16,000 Nicaraguan refugees recognised by end-2024, 190,037 pending; the 'fewer than 4% since 2018' figure is NOT in the article (it implies ~7.5% of 205,364 requests)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "no",
+      "note": "Reports the CEJIL analysis on Costa Rica's differential track (2-year residency counting from stateless-status application) but does NOT say the document exemptions apply only to stateless persons; the document-exemption text it quotes is about MEXICO's refugee track."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Official TSE sheet: naturalisation for stateless persons/stateless refugees; 2 years official residence counted from the date of application for that status; Gratuito."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No practice source covers ordinary (non-stateless) refugees reaching the residence route; the 4% claim and the document-exemption scoping are unsupported."
+   },
+   {
+    "question_id": 69,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "5) Las personas extranjeras que al casarse con costarricenses pierdan su nacionalidad o que luego de haber estado casadas dos años con costarricenses, y de residir por ese mismo período en el país, manifiesten su deseo de adquirir la nacionalidad costarricense. / ARTÍCULO 17.- La adquisición de la nacionalidad trasciende a los hijos menores de edad, conforme a la reglamentación establecida en la ley.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "b.- Haber estado casado dos años con costarricense. El matrimonio debe estar debidamente inscrito en el Registro Civil de Costa Rica. c.- Haber residido dos años en Costa Rica luego de constituido el vínculo matrimonial. / j.- Naturalización por trascendencia de alguno de los progenitores: trámite para que un menor de edad adquiera la nacionalidad costarricense con fundamento en la naturalización de alguno de sus progenitores.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 11 b.- Las solicitudes de naturalización de las personas mayores de veinticinco años, nacidas en el País e hijas de padres extranjeros, se tramitarán en forma especial y el Registrador General hará las inscripciones sin más trámite...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "Confirms Sala IV condemned TSE for 'inacción y tardanza' on a marriage-based application pending since 2020 (fraudulent marriage case); the 1,200 sham marriages figure appears only in the linked article ('LEA MÁS'), not in the text."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Confirms family/partner motives as a driver (hijos costarricenses, parejas ticas) and 5,541 letters in 2024."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Official TSE sheet for marriage route: gratuito (but timbre fiscal 200 colones for non-Central Americans); 285 días hábiles."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 34,
+  "calls": 38,
+  "searches": 0,
+  "reads": 38,
+  "out_tokens": 14851,
+  "peak_context": 64376,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 223
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 14 | Artículo 15 | Artículo 16 | Artículo 17"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 16 | Artículo 17 | nacionalidad costarricense no se pierde"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 3 | Artículo 11 | Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 11 | Artículo 15 | Artículo 18 | Artículo 11."
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 15"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "refugiado | apátrida | inciso 4 | excepción"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 18 | tres años | Artículo 15"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "pérdida | nulo | anulada"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "declarada nula | de pleno derecho | Artículo 18"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 11 a | veinticinco años | nacido en el país"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 11 b | 11 b."
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Podrá naturalizarse"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "2) Ser de buena conducta"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "Artículo 8 | Artículo 9 | Artículo 11"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "Dirección General de Migración y Extranjería"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "Artículo 4 | Artículo 24 | apátrida"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "transcendencia"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "parent | hijos | menor"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "j.- | j-"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "Artículo 24 | Artículo 23 | Artículo 36 | Artículo 73"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "Artículo 36 | Artículo 74 | Artículo 73"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/reglamentorelativotramitesnaturalizacion.pdf",
+   "find": "ARTÍCULO 74 | Artículo 74"
+  },
+  {
+   "url": "https://observador.cr/proyecto-que-busca-quitar-nacionalidad-costarricense-a-naturalizados-es-inconstitucional-en-su-estado-actual/",
+   "find": null
+  },
+  {
+   "url": "https://observador.cr/proyecto-para-quitar-nacionalidad-a-naturalizados-esta-en-pausa-a-la-espera-de-reforma-sobre-extradicion/",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/el-pais/naturalizarse-para-huir-del-papeleo-el-costo/V6EDWLKJDBEZ5M43LKAH2HCNKI/story/",
+   "find": null
+  },
+  {
+   "url": "https://observador.cr/94-000-costarricenses-naturalizados-podran-votar-en-2026-un-10-mas-desde-las-elecciones-pasadas/",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/el-pais/naturalizarse-para-huir-del-papeleo-el-costo/V6EDWLKJDBEZ5M43LKAH2HCNKI/story/",
+   "find": "285 | días | TSE | resoluciones | 18"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-por-residencia-ley-1155.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/el-pais/naturalizarse-para-huir-del-papeleo-el-costo/V6EDWLKJDBEZ5M43LKAH2HCNKI/story/",
+   "find": "285"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-por-residencia-ley-1155.pdf",
+   "find": "285 | días | plazo"
+  },
+  {
+   "url": "https://www.laprensani.com/2025/07/11/nacionales/3500103-mas-de-190-mil-nicaraguenses-han-pedido-refugio-en-costa-rica-solo-16-mil-lo-han-obtenido",
+   "find": null
+  },
+  {
+   "url": "https://www.laprensani.com/2023/12/15/nacionales/3252614-guia-para-las-personas-nicaraguenses-privadas-de-su-nacionalidad",
+   "find": null
+  },
+  {
+   "url": "https://www.laprensani.com/2023/12/15/nacionales/3252614-guia-para-las-personas-nicaraguenses-privadas-de-su-nacionalidad",
+   "find": "apostilla | apátridas | naturalización"
+  },
+  {
+   "url": "https://tse.go.cr/pdf/requisitosytramites/Naturalizacion-apatrida-refugiado.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.nacion.com/sucesos/judiciales/sala-iv-condena-al-tse-por-atraso-en-responder/OMHHTJNTUFHLVBYVYY6CHY7FPY/story/",
+   "find": null
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-por-matrimonio.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.laprensani.com/2023/12/15/nacionales/3252614-guia-para-las-personas-nicaraguenses-privadas-de-su-nacionalidad",
+   "find": "documento | passport | pasaporte"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-por-matrimonio.pdf",
+   "find": "Gratuito | gratis | Plazo de Resolución"
+  }
+ ],
+ "searches": []
+}

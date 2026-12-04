@@ -1,0 +1,140 @@
+{
+ "name": "code-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "citation": "National law in Chile protects this right in: 1) the Constitution of Chile, art. 19 N°2 (equality before the law, art. 19 absolute equality) and art. 19 N°18, 19 N°22 (protection of health, work), and 2) Migration and Foreigners Law (Ley de Migración y Extranjería, Law 21.325, 2021), art. 16 (Acceso a la seguridad social y beneficios de cargo fiscal): 'Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias'. For contributory protections (pensions, health via GES, unemployment insurance) there is no nationality or permit-class bar; access is equal. For non-contributory, fiscal-funded cash-transfer benefits, art. 16 imposes a 24-month residence condition: granted to 'Residentes... que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses' (reducible by humanitarian/sanitary-alert reasons). Art. 14 of the same law guarantees 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.' Art. 15 also extends equal-conditions health access to resident and irregularly present foreigners. Ratified treaties (CEDAW; ICESC 1966; Migrant Workers Convention 1990) apply directly. In practice, contributory systems (AFP, FONASA/ISAPRE, GES, Seguro de Cesantía) admit migrant workers on equal terms once they register and contribute, but irregular migrants are largely invisible in formal social-security coverage and fiscal-funded non-contributory benefits are delayed pending 24-month residence.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 14, art. 15, art. 16 (as in force on 31 Dec 2023)",
+     "quote": "Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias",
+     "quote_original": "Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 16 (segundo inciso)",
+     "quote": "Respecto de aquellas prestaciones y beneficios de seguridad social no contributivos financiados en su totalidad con recursos fiscales... se entenderá que sólo tendrán derecho a ellas aquellos Residentes... que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses",
+     "quote_original": "Respecto de aquellas prestaciones y beneficios de seguridad social no contributivos financiados en su totalidad con recursos fiscales, que impliquen transferencias monetarias directas, respecto de los cuales no se establezcan, en forma directa o indirecta, requisitos de acceso que involucren una cierta permanencia mínima en el país, se entenderá que sólo tendrán derecho a ellas aquellos Residentes, ya sea en su calidad de titular o dependientes, que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 N°2",
+     "quote": "Los ciudadanos son iguales ante la ley",
+     "quote_original": "",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1000029"
+    }
+   ],
+   "international": "ICESC (1966) art. 9/12 and Migrant Workers Convention (1990) art. 27 (equal treatment, social-security entitlements) are directly applicable in Chile with force above statutes (ratified 1972 and 2005).",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The contributory system is genuinely integrated for regular workers: AFC (Seguro de Cesantía) instructs that foreign workers under a Code of Labor contract have 'exactly the same rights' as nationals, and pension authorities report migrants ~9.9% of contributors (March 2023); SP states migrants are integrados 'in forma igualitaria'. Gaps: irregular migrants are largely excluded from formal contributions; fiscal-funded non-contributory transfers require 24 months' residence and are not equal immediately; administrative/registration burdens and RUT/NIC requirements cause friction. Evidence covers regular and working migrants; irregular-migrant coverage is indirect.",
+   "evidence_sources": [
+    {
+     "title": "AFC Chile — Soy extranjero: ¿Tengo derecho al Seguro de Cesantía?",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+     "year": 2023
+    },
+    {
+     "title": "Asociación de AFP de Chile — Trabajadores migrantes: cómo cotizar en el sistema previsional chileno",
+     "url": "https://www.aafp.cl/noticias/trabajadores-migrantes-como-cotizar-en-el-sistema-previsional-chileno/",
+     "year": 2023
+    },
+    {
+     "title": "Superintendencia de Pensiones — Ciudadanos extranjeros",
+     "url": "https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9896.html",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Cited art. 16 and art. 14 of Law 21.325 (as in force by late 2023). The 24-month condition in art. 16 covers non-contributory, fiscal-funded, direct cash transfers; contributory benefits (pensions, health, unemployment) have no such residence bar. The constitutional equality clause was summarised (art. 19 N°2) without a separate read-through at this stage; Law 21.325 art. 13/14 is the operative equal-rights instrument and was read. Distinguish workers with valid work permit (equal access, after requirements) from irregular migrants (no equal access to formal contributory system; only health/legal rights per arts. 15/16 third para.)."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer": "Yes, immediate equal access to all types of unemployment benefits",
+   "citation": "National law in Chile protects this right in: 1) Migration and Foreigners Law (Ley de Migración y Extranjería, Law 21.325, 2021), art. 14: 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos', plus art. 16 (equal access to social-security and fiscal-benefit-financing schemes, subject to requirements); 2) Ley N° 19.728 (2001, amended by Ley N° 20.328) establishing the compulsory Seguro de Cesantía (unemployment/unemployment insurance insurance fund) — an instrument applicable to workers under the Código del Trabajo, with no nationality or permit-class condition; 3) Ley N° 21.325 arts. 3 (equal protection) and 13 (equal access to rights); 4) AFC Chile's own published guidance: foreign workers under a Code of Labor contract have 'exactly the same rights al Seguro de Cesantía que cualquier trabajador nacional'. Chilean law provides no other unemployment-insurance scheme. For a migrant worker with a valid work permit employed under a Code of Labor contract, access to Seguro de Cesantía is immediate and equal: the worker and employer contribute, the balance accumulates, and the worker becomes eligible on loss of employment, only subject to the general eligibility/contribution requirements which do not differentiate by nationality. There is no state fiscal unemployment-benefit scheme (beyond Seguro de Cesantía and the Fondo de Cesantía Solidario, which are employer-funded) available to migrants beyond that; the 24-month residence condition in art. 16 applies to non-contributory fiscal-funded direct cash transfers, which are not unemployment benefits in this sense.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325)",
+     "article": "Art. 14",
+     "quote": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "instrument": "AFC Chile (Seguro de Cesantía — trabajadores extranjeros)",
+     "article": "¿Tengo derecho al Seguro de Cesantía?",
+     "quote": "Si usted cuenta con un contrato regido por el Código del Trabajo, tiene exactamente los mismos derechos al Seguro que cualquier trabajador nacional.",
+     "quote_original": "Si usted cuenta con un contrato regido por el Código del Trabajo, tiene exactamente los mismos derechos al Seguro que cualquier trabajador nacional.",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/"
+    },
+    {
+     "instrument": "Ley N° 19.728 de 2001 (Seguro de Desempleo)",
+     "article": "Art. 1",
+     "quote": "Establécese un seguro obligatorio de cesantía... en favor de los trabajadores dependientes regidos por el Código del Trabajo...",
+     "quote_original": "Establécese un seguro obligatorio de cesantía, en adelante “el Seguro”, en favor de los trabajadores dependientes regidos por el Código del...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    }
+   ],
+   "international": "Migrant Workers Convention (1990), art. 54, and ICESC (1966) arts. 7–8 (social security) apply by ratification and are directly applicable in Chile.",
+   "implementation": "Usually",
+   "evidence": "AFC operates an equal-access Seguro de Cesantía for foreign workers: published guidance states that foreigners on a Code of Labor contract have the same rights as nationals, and that the NIC/RUT registration step is the only practical hurdle. Administrative friction exists (workers must register and regularize contributions with RUT), and irregular migrants fall outside the coverage entirely. No systematic evidence of deliberate denial; the main documented gap is registration/documentation, not legal exclusion.",
+   "evidence_sources": [
+    {
+     "title": "AFC Chile — Soy extranjero: ¿Tengo derecho al Seguro de Cesantía?",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+     "year": 2023
+    },
+    {
+     "title": "AFC Chile — ¿Es extranjero?",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Chile provides only one (contributory) unemployment insurance — Seguro de Cesantía (Ley 19.728/2001 as amended) — and no other state-financed unemployment benefit; the Fondo de Cesantía Solidario is employer-funded and not fiscal. The q111 answer rests largely on the AFC publication and Law 21.325 art. 14; I did not read Ley 19.728 in full line-by-line, nor independent court rulings on denials. If a narrow reading is preferred, the practical condition is registration of employment; legal access is immediate."
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 10,
+  "searches": 6,
+  "reads": 4,
+  "out_tokens": 6315,
+  "peak_context": 25290,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 102
+ },
+ "opened": [
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Chile seguro de cesantía extranjeros derecho no temporal beneficiarios artículo",
+  "Chile ley de seguro de cesantía 19.728 extranjeros con permiso",
+  "Ley 21.325 artículo derecho a seguridad social extranjeros salud",
+  "Chile Ley 21.325 igualdad extranjeros todos los beneficios sociales salud",
+  "Chile seguro de cesantía extranjeros derecho 2023 incumplimiento Servicio Nacional de Migraciones",
+  "Chile extranjeros acceso prestaciones previsionales igualdad afiliación AFP 2022 2023 informes"
+ ]
+}

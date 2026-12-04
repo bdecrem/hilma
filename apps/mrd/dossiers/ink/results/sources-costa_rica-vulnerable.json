@@ -1,0 +1,399 @@
+{
+ "name": "sources-costa_rica-vulnerable",
+ "output": {
+  "checks": [
+   {
+    "question_id": 3,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "7) Garantizar el cumplimiento de los derechos de las niñas, los niños y los adolescentes migrantes, de conformidad con las convenciones internacionales en esta materia. Se tendrá especialmente en cuenta el interés superior de estas personas.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "En ningún supuesto podrán rechazarse personas menores de edad no acompañadas ni a las personas de las que no exista certeza de su mayoría de edad. Las autoridades migratorias encargadas de realizar el control del ingreso al país deberán informar, de manera inmediata al PANI... El PANI, en el acto, deberá asumir la representación temporal y el traslado a un albergue de estas personas...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 17.—Derecho al resguardo del interés propio de las personas menores de edad de nacionalidad extranjera. Para los efectos de ingreso y permanencia de las personas extranjeras menores de edad, la aplicación de la legislación migratoria vigente será valorada por las autoridades administrativas competentes, en resguardo del interés propio de este grupo...",
+      "note": "Art. 3 also confirmed: applies to every minor regardless of nationality/parents' nationality."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 140.- Se le otorgará la categoría especial, condición restringida, a la persona menor de edad que se encuentre bajo la representación legal del Patronato Nacional de la Infancia (PANI)... Ello, por un periodo de hasta por dos años prorrogables por el tiempo que se mantenga bajo dicha representación estatal.",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 47.—Bajo ninguna circunstancia procederá la aprehensión de personas menores de edad, sean estos acompañados, no acompañados o separados. En caso de identificarse un caso en estas circunstancias, se dará inmediata notificación al PANI...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "Hábeas corpus holding: liberty violated, order release plus damages; 4-3 (dissent: Castillo Víquez, Salazar Alvarado, Garro Vargas); 81-80 minors among the ~200 deportees; PANI absent at airport."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "HRW: 200 deportees incl. 80 children, conditions not suitable for children, no education/structured activities, asylum access denied."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Defensoría request to PANI for report on deported minors (health, education, unaccompanied minors, disabilities)."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "irregular_migrants",
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "AFSC (Mar. 2026): deported migrants incl. 80 children; liberty violated; compliance with judgment still incomplete; ~110 voluntary returns, 34 asylum applications, 57 left voluntarily."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "All four practice sources concern the Feb-2025 CATEM deportee episode (detained irregular migrants incl. children); no source covers ordinary migrant children's routine PANI-custody regulation, fee exemptions or border-UNACCOMPANIED-minor care."
+   },
+   {
+    "question_id": 5,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "5) ... c) En caso de detención administrativa, la persona extranjera tendrá derecho a permanecer durante el período de aprehensión en un lugar que cuente con las condiciones necesarias para garantizar un trato digno y respetuoso, así como las especificidades de género, generacional o discapacidad. 7) Toda persona extranjera que se encuentre sometida al control y los procedimientos migratorios deberá ser informada de las razones de su aprehensión... En caso de aprehensión, tendrá derecho a que se le garantice un trato digno y adecuado, tomando en cuenta las especificidades en razón de género, edad, discapacidad y otros.",
+      "note": "Both quoted provisions verified (31(5)(c) and 31(7))."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "10) Víctima de trata de personas o hijos o hijas sobrevivientes de víctimas de femicidio. (Así reformado el inciso anterior por el artículo 19 de la Ley de reparación integral para personas sobrevivientes de femicidio, N° 10263 del 6 de mayo de 2022)",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 10.—Enfoque diferenciado. En la aplicación de este Reglamento, las autoridades nacionales promoverán y aplicarán un enfoque diferenciado en el tratamiento de los casos partiendo y tomando en cuenta las consideraciones y necesidades individuales de los apátridas, personas menores de edad no acompañados, víctimas de trata, mujeres y hombres víctimas de violencia basada en género, solicitantes de la condición de persona refugiada.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 11.—Enfoque de Género. Las Autoridades Migratorias en especial las y los funcionarios destacados en el Subproceso de Refugio están obligadas a aplicar en sus gestiones el Enfoque de Género...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "yes",
+      "note": "CEDAW findings (2023, via Scoop news summary): concern over long refugee status determination/asylum procedures faced by refugee and asylum-seeking women and girls; asked Costa Rica to reduce delays and increase resources for the Refugee Unit and the Restricted Visas and Refugee Commission. Nota: it is a news summary of the committee's findings, not the committee's official document."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers"
+      ],
+      "supports_claim": "partly",
+      "note": "UNHCR page lists gender-based-violence services for displaced women (CENDEROS, SJO/Upala/Los Chiles) and 177,764 pending asylum applicants; but the 'reduced capacity and only for qualifying cases due to budget cuts' passage refers to the CCSS health-service convenio, not to the gender-violence services. Latin American (177,764) is the asylum backlog figure."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Both practice sources cover only refugee/asylum-seeking women; no practice source covers migrant women not in the asylum system (e.g. ordinary residence/trafficking/femicide categories)."
+   },
+   {
+    "question_id": 7,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "...las personas menores de edad, refugiadas, asiladas, apátridas, las personas mayores de edad con discapacidad, los trabajadores transfronterizos, las personas indígenas transfronterizas, así como turistas [exentas de los pagos US$25 y US$5]. (Así reformado el párrafo anterior por el artículo 1° de la ley N° 10493 del 5 de junio del 2024)",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "c) En caso de detención administrativa, la persona extranjera tendrá derecho a permanecer durante el período de aprehensión en un lugar que cuente con las condiciones necesarias para garantizar un trato digno y respetuoso, así como las especificidades de género, generacional o discapacidad.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "DEPENDIENTE: Cónyuge, hijos (as) menores o mayores con discapacidad, hijos o hijas mayores solteros, hasta los 25 años, padres y hermanos menores o mayores con discapacidad, que dependan económicamente del titular de un estatus migratorio. | Artículo 6.- ... discapacidad física que le impida firmar por sí misma, deberá estampar su huella ... la frase NO FIRMA, aportando la firma de dos funcionarios como testigos...",
+      "note": "Art. 43 also confirmed (fee exemptions incl. adults with disability)."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Artículo 47: Este procedimiento de coordinación especial se aplicará igualmente cuando se identifiquen personas adultas mayores o con problemas de discapacidad | Artículo 64: Este criterio será inclusivo a parientes con discapacidad que no entren en los anteriores supuestos y exista una relación de dependencia demostrada.",
+      "note": "Art. 87 not quoted; arts 47 and 64 verified."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [],
+      "supports_claim": "yes",
+      "note": "CRHoy news article on CRPD Committee's 2024 concluding observations: ~70 concerns about disability rights generally, not specific to migrants."
+     },
+     {
+      "n": 2,
+      "opened": false,
+      "shows": "unreadable",
+      "groups": [],
+      "supports_claim": "not_checked",
+      "note": "Defensoría docx loads as binary garbage; unreadable."
+     }
+    ],
+    "evidence_fits": "no",
+    "evidence_gap": "No practice source covers migrants (including refugees and asylum seekers) with disabilities; both E1 (general disability-rights article) and E2 (unreadable) address disability rights generally, not migration."
+   }
+  ]
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 39,
+  "searches": 0,
+  "reads": 39,
+  "out_tokens": 13051,
+  "peak_context": 81544,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 202
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 6 | Artículo 65"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 17"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 140 | Artículo 33 | Artículo 43 | Artículo 2"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 47 | Artículo 10 | Artículo 11 | Artículo 62 | Artículo 64 | Artículo 87"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 65"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 94"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "lugar con las condiciones"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "digna"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "tratamiento"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "aprehendo | aprehendidos | aprehensión"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Articulo 140 | Artículo 140"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "DEPENDIENTE"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Dependiente"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "dependencia económica"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "DEPENDENTE"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Definiciones | definiciones"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "dependiente"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "cónyuge"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 43"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 47"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 62|Artículo 64|Artículo 87"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.hrw.org/news/2025/03/18/costa-rica-allow-deported-migrants-seek-asylum",
+   "find": null
+  },
+  {
+   "url": "https://www.hrw.org/news/2025/03/18/costa-rica-allow-deported-migrants-seek-asylum",
+   "find": "children | play area | unsuitable | asylum"
+  },
+  {
+   "url": "https://www.dhr.go.cr/informacion_relevante/comunicados/2025/febrero/020_Defensoria_pide_PANI_reporte_ninos_deportadas.pdf",
+   "find": null
+  },
+  {
+   "url": "https://afsc.org/newsroom/human-rights-organizations-call-end-chain-deportations-united-states-costa-rica",
+   "find": null
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "liberad | liberación | 4-3 | cuatro votos | votos conformes"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "Fallo | dispositivo | resuelve | RESUELVE"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "SE RESUELVE"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "VOTO | Disiden | Participe"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "acoge | Acoger | ampar | ordena la libertad | se ordena la libertad"
+  },
+  {
+   "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf",
+   "find": "Voto conformó | mayoría | Voto de la mayoría | POR TANTO:"
+  },
+  {
+   "url": "https://www.scoop.co.nz/stories/WO2303/S00004/un-cedaw-publishes-findings-on-bahrain-costa-rica-georgia-hungary-mauritania-norway-slovenia-tunisia.htm",
+   "find": null
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/serviciosacnur",
+   "find": null
+  },
+  {
+   "url": "https://crhoy.com/nacionales/onu-halla-70-aspectos-negativos-de-costa-rica-en-derechos-de-personas-con-discapacidad/",
+   "find": null
+  },
+  {
+   "url": "https://dhr.go.cr/mecanismo_nacional_discapacidad/boletines_discapacidad/boletines_discap_accesibles/39-Boletin_Diciembre_accesible_2025.docx",
+   "find": null
+  }
+ ],
+ "searches": []
+}

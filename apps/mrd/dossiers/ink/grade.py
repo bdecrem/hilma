@@ -95,7 +95,7 @@ def grade_code(slug):
             base = collections.Counter(ex).most_common(1)[0][0] if ex else None
             hs, ms = score.get(h["answer"]), score.get(a["answer"])
             src = a.get("sources") or []
-            n_url = n_open = n_quote = n_quote_yes = n_quote_part = 0
+            n_url = n_open = n_quote = n_quote_yes = n_quote_part = n_else = 0
             for s in src:
                 if not s.get("url"):
                     continue
@@ -108,6 +108,13 @@ def grade_code(slug):
                         v = quote_on_page(s["quote_original"], C.cached_fetch(s["url"])["text"])
                     except Exception:
                         v = "no"
+                    if v != "yes":          # it often cites the law's main address after reading a section's own page or a PDF copy
+                        for o in d["opened"]:
+                            try:
+                                if quote_on_page(s["quote_original"], C.cached_fetch(o["url"])["text"]) == "yes":
+                                    v = "yes"; n_else += 1; break
+                            except Exception:
+                                pass
                     n_quote_yes += v == "yes"; n_quote_part += v == "partly"
             h_ids = law_ids((h.get("citation") or "") + " " + " ".join(f"{x.get('instrument')} {x.get('article')}" for x in h.get("sources") or []))
             m_ids = law_ids(a.get("citation", "") + " " + " ".join(f"{x.get('instrument')} {x.get('article')}" for x in src))
@@ -115,7 +122,7 @@ def grade_code(slug):
                              human=h["answer"], inkmini=a["answer"], same=h["answer"] == a["answer"], human_score=hs, inkmini_score=ms,
                              baseline_same=(base == h["answer"]) if base else None,
                              human_impl=h["implementation"], inkmini_impl=a["implementation"], impl_same=A.impl_same(h["implementation"], a["implementation"]),
-                             confidence=a.get("confidence"), sources=len(src), with_url=n_url, opened=n_open, quotes=n_quote, quote_found=n_quote_yes, quote_partly=n_quote_part,
+                             confidence=a.get("confidence"), sources=len(src), with_url=n_url, opened=n_open, quotes=n_quote, quote_found=n_quote_yes, quote_partly=n_quote_part, quote_on_other_page=n_else,
                              human_laws=len(h_ids), shares_a_law=bool(h_ids & m_ids) if h_ids else None))
     n = len(rows)
     p(f"\n## {c['name']}: coded from scratch, against the MRD's hand coding (2023)\n")
@@ -137,7 +144,7 @@ def grade_code(slug):
             p(f"  - when Inkmini said confidence {conf}: {pct(sum(r['same'] for r in rs), len(rs))} right")
     S = lambda k: sum(r[k] for r in rows)
     p(f"- Its citations, checked by script: {S('sources')} legal sources; with a URL {pct(S('with_url'), S('sources'))}; the page was opened in that session {pct(S('opened'), S('with_url'))}; "
-      f"the quoted original words are on the page: fully {pct(S('quote_found'), S('quotes'))}, partly {S('quote_partly')}, not {S('quotes') - S('quote_found') - S('quote_partly')}.")
+      f"the quoted original words are on a page it read: fully {pct(S('quote_found'), S('quotes'))} ({S('quote_on_other_page')} of them on another page of that session than the one cited), partly {S('quote_partly')}, not found {S('quotes') - S('quote_found') - S('quote_partly')}.")
     none = sum(1 for r in rows if r["sources"] == 0)
     p(f"  - indicators with no legal source at all: {none}; indicators where every quote was found: {pct(sum(1 for r in rows if r['quotes'] and r['quote_found'] == r['quotes']), n)}.")
     hl = [r for r in rows if r["shares_a_law"] is not None]

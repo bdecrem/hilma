@@ -1,0 +1,245 @@
+{
+ "name": "code-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects migrants' right to appeal the legality, conditions, and length of detention. Constitución Nacional (1994), art. 18 (due process, equality of all persons in the territory), and Ley de Hábeas Corpus (Ley 23.098, 1984): 'Corresponderá el procedimiento de hábeas corpus cuando se denuncie un acto u omisión de autoridad pública que implique: 1° Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente. 2° Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad' (arts. 3-4), with an appeal to the appellate court within 24 hours (art. 19) and suspension of execution of the detention pending final ruling. Ley 25.871 (2003, Política Migratoria Argentina) arts. 70-72 require a reasoned, individualized judicial order for any retention ('mediante resolución fundada'), with a maximum duration ('no podrá exceder el estrictamente indispensable'; Decreto 616/2010 sets 15 days for final expulsion orders, extendable by 30 days with reporting every ten days), and art. 71 entitles a person who is not to be expelled in a prudential time to freedom on bail (libertad provisoria bajo caución real o juratoria), which the authorities must communicate immediately to the federal judge; art. 70-72 and the judicial review regime (arts. 74-84) cover the expulsion-related decisions ('Se conmine a un extranjero a hacer abandono del país o se decrete su expulsión'), with suspensive effect on appeal (art. 82). Hábeas corpus is available to any person detained, foreign or national. Limits: the judicial appeal regime expressly covers migration-related decisions (entry, permanence, expulsion, fines); retention/conditions and detention length are enforced through habeas corpus, and retention is only against final expulsion orders or exceptional safety grounds.",
+   "sources": [
+    {
+     "instrument": "Constitución Nacional Argentina, Constitución de la Nación Argentina (1994)",
+     "article": "Art. 18",
+     "quote": "Ningún habitante de la Nación puede ser penado sin juicio previo fundado en ley anterior al hecho del proceso",
+     "quote_original": "Ningún habitante de la Nación puede ser penado sin juicio previo fundado en ley anterior al hecho del proceso",
+     "url": "https://www.congreso.gob.ar/constitucionSeccion1Cap4.php"
+    },
+    {
+     "instrument": "Ley N° 23.098 - Ley de Hábeas Corpus (1984)",
+     "article": "Arts. 3-4, 19",
+     "quote": "Corresponderá el procedimiento de hábeas corpus cuando se denuncie un acto u omisión de autoridad pública que implique: 1° Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente. 2° Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad",
+     "quote_original": "Corresponderá el procedimiento de hábeas corpus cuando se denuncie un acto u omisión de autoridad pública que implique: 1° Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente. 2° Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto"
+    },
+    {
+     "instrument": "Ley 25.871 (2003) - Política Migratoria Argentina",
+     "article": "Arts. 70-72, 71, 82",
+     "quote": "la Dirección Nacional de Migraciones solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada... el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero... La Dirección Nacional de Migraciones podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "quote_original": "la Dirección Nacional de Migraciones solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada... el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (2010)",
+     "article": "Arts. 71-72",
+     "quote": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "quote_original": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    }
+   ],
+   "international": "American Convention on Human Rights (1969), art. 7 (personal liberty) is directly applicable via Constitution art. 75 inc. 22; International Covenant on Civil and Political Rights (1966), art. 9 (also directly applicable).",
+   "implementation": "Sometimes",
+   "evidence": "Habeas corpus practice is documented for migrants: the 2022 Inter-American Court of Human Rights case Habbal v. Argentina found Argentina violated personal-liberty guarantees because the family was detained pre-cautionarily and expelled without individualized process; CSJN jurisprudence upholds habeas review of migration detentions; unreported data on migration detentions from the Dirección Nacional de Migraciones allows no systematic monitoring (Procuración Penitenciaria de la Nación has repeatedly requested public information since 2016 and Inter-American Commission cases show retention without individualized decision). The 2021 DGDH Cuadernillo and CAREF reports document irregular or prolonged retention and limited access to appeals for irregular migrants. Practice is far from uniform; documented habeas corpus usage is mostly anecdotal, not systematic.",
+   "evidence_sources": [
+    {
+     "title": "Corte Interamericana de Derechos Humanos, Caso Habbal y otros vs. Argentina (2022)",
+     "url": "https://www.mpf.gob.ar/dgdh/files/2022/10/Caso-Habbal-y-otros-Vs.-Argentina.-Serie-C-No.-463.-2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Procuración Penitenciaria de la Nación, Familias migrantes y detención (2018/2023)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CAREF, Informe Expulsiones ordenadas y efectivizadas 2019-2021 (2022)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Length appeal rests on habeas corpus; there is no separate 'length' remedy beyond the statutory retention cap. Monitor Decreto 366/2025 for retention-regime changes."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Argentina requires an individualized, reasoned detention decision for migrants, both for judicial retention and for freedom-on-bail. Ley 25.871 (2003) arts. 70-72 (titulos 'DE LAS MEDIDAS CAUTELARES'): the Dirección Nacional de Migraciones' request must be granted 'a pedido de la autoridad judicial competente ... mediante resolución fundada'; retention's duration 'no podrá exceder el estrictamente indispensable'; the 2010 regulation (Decreto 616/2010, art. 72) requires the holding of retained foreigners in 'ámbitos adecuados, separados de los detenidos por causas penales'; art. 71 (Ley 25.871) grants the arrested foreigner freedom on bail (libertad provisoria bajo caución real o juratoria) when expulsion cannot be done in a prudential time or on justification, with immediate notice to the federal judge — a decision that must be individualized and case-specific for each person. The habeas corpus procedure (Ley 23.098) independently requires an individualized judicial determination of any detention, with oral hearing (Arts. 11-19), that does not apply only to certain classes of foreigner. Hábeas corpus and the retention regime are both available to any foreigner in territorial detention. Limits: retention is only permitted by reasoned judicial order (or de facto expulsion instruction); the system lacks public individual-level centralized data on migration detentions.",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (2003) - Política Migratoria Argentina",
+     "article": "Arts. 70-72",
+     "quote": "el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla... El tiempo de retención no podrá exceder el estrictamente indispensable... la autoridad de aplicación, podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "quote_original": "la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla... El tiempo de retención no podrá exceder el estrictamente indispensable... la autoridad de aplicación, podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (2010)",
+     "article": "Art. 72",
+     "quote": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "quote_original": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "instrument": "Ley N° 23.098 - Ley de Hábeas Corpus (1984)",
+     "article": "Arts. 11-19",
+     "quote": "cuando se tratare de la privación de la libertad de una persona, formulada la denuncia el juez ordenará inmediatamente que la autoridad requerida... presente ante él al detenido",
+     "quote_original": "cuando se tratare de la privación de la libertad de una persona, formulada la denuncia el juez ordenará inmediatamente que la autoridad requerida",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto"
+    }
+   ],
+   "international": "American Convention art. 7 (personal liberty) directly applicable via art. 75 inc. 22; ICCPR art. 9 (directly applicable).",
+   "implementation": "Sometimes",
+   "evidence": "The judge-authorized reasoned retention order is regularly applied in final expulsion cases (per PPN and CAREF), but documented practice is fragmented: the ICC in Habbal found that the family was ordered detained 'por su condición de migrantes irregulares' without individualized process, and no public database of migration detentions exists (PPN has demanded it since 2016). Habeas corpus filings for migrants are anecdotal in the CSJN jurisprudence, mostly individual. No systematic national reporting by ministries is documented before 2023.",
+   "evidence_sources": [
+    {
+     "title": "Corte Interamericana de Derechos Humanos, Caso Habbal y otros vs. Argentina (2022)",
+     "url": "https://www.mpf.gob.ar/dgdh/files/2022/10/Caso-Habbal-y-otros-Vs.-Argentina.-Serie-C-No.-463.-2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Procuración Penitenciaria de la Nación — Familias migrantes y detención (2018/2023)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CAREF, Informe Expulsiones ordenadas y efectivizadas 2019-2021 (2022)",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "2023 law version: arts. 70-72 in force (untouched by the post-2023 Decrees 366/2025/70/2017). Retention data is missing; Habbal is a single case, not a pattern."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects everyone, including migrants, from torture and cruel, inhuman or degrading treatment or punishment. Constitución Nacional (1994) art. 75 inc. 22 gives constitutional rank superior to the law to the American Convention on Human Rights and other human-rights treaties, including ACHR art. 5, which reads: 'Toda persona tiene derecho a que se respete su integridad física, psíquica y moral. Nadie puede ser sometido a tortura o a tratos o penas crueles, inhumanos o degradantes... Tortura o trato cruel, inhumano o degradante no puede ser impuesto por agentes del Estado ni por ninguna otra autoridad, ni con su autorización o consentimiento.' Intellectual-torture offence: Código Penal, arts. 144 bis (privación ilegal, vejaciones, apremios ilegales — punished with 1-5 years, increased to 2-6 years) and 144 ter (torture, 8-25 years; death or aggravated injuries produce life imprisonment or 10-25 years; 'Por tortura se entenderá no solamente los tormentos físicos, sino también la imposición de sufrimientos psíquicos, cuando éstos tengan gravedad suficiente'). Argentina ratified the UN Convention against Torture via Ley 23.521 (1987), directly applicable via art. 75 inc. 22. Habeas corpus (Ley 23.098, arts. 3.2, 11-12) gives independent protection against cruel or degrading conditions. Migrants are not excluded; the CP provisions apply to any person deprived of liberty, irrespective of origin. Limits: the torture regime is silent on specific migrant-only provisions; other guarantees rely on general equality provisions (Constitución art. 7, arts. 4-6 Ley 25.871, and ACHR art. 1/17).",
+   "sources": [
+    {
+     "instrument": "American Convention on Human Rights (1969)",
+     "article": "Art. 5",
+     "quote": "Nadie puede ser sometido a tortura o a tratos o penas crueles, inhumanos o degradantes... Tortura o trato cruel, inhumano o degradante no puede ser impuesto por agentes del Estado ni por ninguna otra autoridad, ni con su autorización o consentimiento",
+     "quote_original": "Nadie puede ser sometido a tortura o a tratos o penas crueles, inhumanos o degradantes",
+     "url": "https://www.oas.org/dil/esp/tratado_americano_derechos_humanos.pdf"
+    },
+    {
+     "instrument": "Código Penal de la Nación Argentina",
+     "article": "Arts. 144 bis, 144 ter",
+     "quote": "Será reprimido con reclusión o prisión de ocho a veinticinco años e inhabilitación absoluta y perpetua — tortura; 144 bis: vejaciones, apremios ilegales",
+     "quote_original": "Por tortura se entenderá no solamente los tormentos físicos, sino también la imposición de sufrimientos psíquicos, cuando éstos tengan gravedad suficiente",
+     "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-143-144-144bis-144ter-144quater-144quinquies"
+    },
+    {
+     "instrument": "Constitución Nacional Argentina, Constitución de la Nación Argentina (1994)",
+     "article": "Art. 75 inc. 22",
+     "quote": "Los tratados y concordatos con las naciones extranjeras que versen sobre derechos humanos tienen jerarquía constitucional",
+     "quote_original": "Los tratados y concordatos con las naciones extranjeras que versen sobre derechos humanos tienen jerarquía constitucional",
+     "url": "https://www.congreso.gob.ar/constitucionSeccion1Cap4.php"
+    }
+   ],
+   "international": "American Convention on Human Rights (1969, art. 5) and UN Convention Against Torture (1984, Ley 23.521), both ratified and directly applicable via Constitution art. 75 inc. 22 (constitutional hierarchy, superior to laws). ICCPR (1966), art. 7, also directly applicable.",
+   "implementation": "Sometimes",
+   "evidence": "Torture persists systemically in Argentina: PPN's 2023 Register of Torture Cases reported 898 victimized people describing 3,564 torture/mistreatment incidents in 45 Buenos Aires and 19 federal penal units, plus 372 people and 1,237 incidents in arrest/transfer/detention institutions (commissioner's offices) across Argentina; Amnesty's 2023 Annual Report notes the same persistence and the absence of charges in documented cases; the US State Dept 2023 Country Report confirms credible reports of torture and cruel, inhuman or degrading treatment; ICC Habbal v. Argentina and the ICC 2022 judgment confirm that detention contexts consolidate this risk for migrants. No migrant-specific torture data is published; evidence covers detained persons generally.",
+   "evidence_sources": [
+    {
+     "title": "Procuración Penitenciaria de la Nación, Informe Anual 2023 — Registro Nacional de Casos de Tortura y/o Malos Tratos (2024)",
+     "url": "https://ppn.gov.ar/index.php/institucional/noticias/3683-se-publico-el-informe-anual-2023-del-registro-nacional-de-casos-de-tortura-y-o-malos-tratos",
+     "year": 2023
+    },
+    {
+     "title": "Amnesty International, Argentina 2023 Annual Report (2024)",
+     "url": "https://amnistia.org.ar/wp-content/uploads/delightful-downloads/2024/04/AMNISTIA_INFORME-ANUAL_2023-3-3.pdf",
+     "year": 2023
+    },
+    {
+     "title": "U.S. State Department, Argentina 2023 Human Rights Report (2024)",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Evidence on migrants in detention is indirect; no migrant-specific torture statistics are published. Torture register counts detainees generally, not foreigners."
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 26,
+  "searches": 13,
+  "reads": 13,
+  "out_tokens": 13863,
+  "peak_context": 43079,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 245
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "detención | arresto | habeas | prisión | juez | apelación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "retención | detención | libertad anticipada | apelación | recurso"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "retención | detención | recurso judicial | apelación | juez"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 74"
+  },
+  {
+   "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-143-144-144bis-144ter-144quater-144quinquies",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "Artículo 3|Artículo 4|sujeción|confinamiento|detención"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "Artículo 1|Artículo 2|Artículo 3|Artículo 4|Artículo 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "Artículo 3|Artículo 4|Artículo 5 —|Artículo 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "HABEAS CORPUS"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "Art. 3º|Art. 4º|Art. 5º"
+  },
+  {
+   "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+   "find": "retención | 15 días | expulsión | recursos | alojamiento | retención"
+  },
+  {
+   "url": "https://www.corteidh.or.cr/docs/casos/habbal_ar/9_ofecidh.pdf",
+   "find": "detención|retención|expulsión|habeas|libertad|migrante"
+  },
+  {
+   "url": "https://ppn.gov.ar/index.php/institucional/noticias/3683-se-publico-el-informe-anual-2023-del-registro-nacional-de-casos-de-tortura-y-o-malos-tratos",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Argentina Ley 25.871 detención inmigrantes apelación artículo",
+  "Argentina habeas corpus inmigrantes detención migración Decreto 616/2010",
+  "Ley 25.871 Argentina detención \"habeas corpus\" o apelación artículo 62 o 69",
+  "Ley 25.871 \"ARTÍCULO 74\" retención expulsión texto original 2003",
+  "Argentina tortura Código Penal artículo 144 (penal) ley 24.434? tortura Ley 23.521",
+  "Argentina ley de habeas corpus 23.098 contenido",
+  "Argentina Decreto 616/2010 retención extranjeros detención alojamiento artículo residencia",
+  "Argentina habeas corpus inmigrantes detención migrantes jurisprudencia 2021 2022 2023",
+  "Argentina migración detención retención alojamiento detenidos expulsión informes 2022 2023",
+  "Argentina caso Habbal CIDH expulsión retención detención habeas corpus 2022",
+  "Argentina migrantes detenidos alojamiento Centro de Alojamiento Buenos Aires retención derechos 2023 informe",
+  "Argentina tortura inmigrantes detención migrantes informe 2023 derechos humanos",
+  "Constitución Argentina art. 18 \"nadie puede ser penado sin juicio previo\" garantías"
+ ]
+}

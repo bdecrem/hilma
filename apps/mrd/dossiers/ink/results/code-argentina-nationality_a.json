@@ -1,0 +1,281 @@
+{
+ "name": "code-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer": "Convictions do not affect citizenship status",
+   "citation": "National law in Argentina no longer permits a conviction to cause the loss of citizenship status of naturalized migrants. The 1984 Ley 23.059 (Restitution of the Statutes on Citizenship and Naturalization) repealed the 1978 Ley 21.795 (Ley de Nacionalidad y Ciudadanía), which in its arts. 7-8 allowed nationality to be lost or cancelled (including by recidivism for felonies over three years' imprisonment), and in art. 3 expressly declares all loss/cancellation of nationality and citizenship under that prior law invalid and without any legal effect, in art. 4 restoring affected persons to nationality and citizenship in full right. What remains of a criminal-effect nexus is confined to political rights: Ley 346 (Ley de Ciudadanía, 1869), as amended (arts. 7-9, incl. Ley 26.774/2012), provides that the political rights of naturalized persons cannot be exercised in the Republic if they have 'a sentence imposing an ignominious penalty or a death sentence' and that only the Congress may rehabilitate; and Ley 21.795's criminal-recidivism cancellation survives nowhere. The criminal conviction therefore does not affect citizenship status itself; it can only restrict the exercise of political rights. There is no provision in force in 2023 under which a criminal or administrative conviction may deprive a naturalized migrant of Argentine citizenship.",
+   "international": "1951 UN Convention Relating to the Status of Refugees and 1967 Protocol (ratified; directly applicable via Constitución art. 75 inc. 22): art. 34 requires states to facilitate naturalization of refugees, reflecting a right to be bound to the host state rather than to be dispossessed of it; no article provides that convictions cause loss of citizenship.",
+   "implementation": "Effectively Always",
+   "evidence": "Argentina's operative framework provides no mechanism by which a conviction can cancel citizenship status: Ley 23.059 (1984), in art. 3, declares all prior cancellations invalid and has no effects, and art. 4 restores citizenship in full right. Ley 346 survives only as a political-rights restriction (art. 8: naturalized persons with a 'pena infamante or death sentence' may not exercise political rights in the Republic; only Congress can rehabilitate). Documented judicial practice (2020 and recent CAFC provincial decisions) confirms naturalization outcomes, and no litigated case in 2019-2023 shows a conviction used to deprive a person of citizenship. Because the law expressly abolishes cancellation for conviction, authorities give the protection effectively wholly; every source relied on confirms the mechanism is simply absent.",
+   "evidence_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada argentina, RENAPER (October 2023)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Ley 23.059 (1984), article 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25463/norma.htm",
+     "year": 1984
+    },
+    {
+     "title": "Ley 346 (2017 compendium), articles 7-9",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+     "year": 2017
+    },
+    {
+     "title": "CA Cámara Nacional Electoral, Ley 346",
+     "url": "https://www.electoral.gov.ar/legislacion/pdf/346.pdf",
+     "year": 2017
+    }
+   ],
+   "confidence": "high",
+   "notes": "Brazil/Chile/Colombia comparators treat 'only major convictions can cancel citizenship'; Argentina is different — the mechanism is abolished entirely by 1984 law. Note the Ley 346 text in force on 31 Dec 2023 was replaced by DNU 366/2025 (BO 29/5/2025) after the cut-off; the 2023-version of art. 2 is quoted and the 2023-version art. 2(2) is the 1869 services list (including marriage to an Argentine woman), per the 2017 official compendium.",
+   "sources": [
+    {
+     "instrument": "Ley 23.059 — Restitución de la vigencia de las leyes Nros. 346, 16.801 y 20.835, derogándose otras normas modificatorias (Restitution of the Laws 346, 16,801 and 20,835)",
+     "article": "Art. 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25463/norma.htm",
+     "quote": "All prior loss/cancellation of nationality of Argentine nationalized persons under the 'ley de facto' 21.795 and 21.610 is declared invalid, with no legal effect; affected persons recover nationality and citizenship in full right from the moment the law enters into force.",
+     "quote_original": "Se declaran inválidas y sin ningún efecto jurídico las pérdidas o cancelaciones de la nacionalidad argentina, así como también las pérdidas o cancelaciones de la ciudadanía argentina dispuestas en cumplimiento de los artículos 7°, 8°, 11, 12, 13 y concordantes de la ley de facto 21.795 y las producidas durante la vigencia de la ley de facto 21.610."
+    },
+    {
+     "instrument": "Ley 346 — Ley de Ciudadanía (Ley de Ciudadanía, 1869), as amended (2023 version)",
+     "article": "Arts. 7-9",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+     "quote": "Political rights of naturalized persons cannot be exercised in the Republic by those with a sentence imposing an ignominious or death penalty; only Congress can rehabilitate.",
+     "quote_original": "No podrán ejercerse en la República los derechos políticos por los naturalizados en pais estranjero; por los que hayan aceptado empleos u honores de Gobiernos estranjeros, sin permiso del Congreso; por los quebrados fraudulentos, ni por los que tengan sobre sí sentencia condenatoria que imponga pena infamante o de muerte."
+    }
+   ]
+  },
+  "q65": {
+   "question_id": 65,
+   "answer": "Yes",
+   "citation": "National law in Argentina gives economic migrants a pathway to citizenship in Ley 346 (Ley de Ciudadanía, 1869), art. 2(1), as amended by Decreto 70/2017 (BO 30/01/2017): any foreigner over 18 who has resided in Argentina, as a permanent or temporary resident in the terms of current migration legislation, continuously for the two years preceding the request may declare before federal judges their wish and obtain the carta de ciudadanía (naturalization). Decreto 3213/1984 (Reglamentación de la Ley 23.059), art. 3, makes concrete this path: at the time of request, the foreigner must be 18+, must reside in the Republic for two continuous years and declare before federal judges his/her wish; a naturalization may be granted provided the applicant is not denial-barred (no honest occupation or livelihood; sentenced for a dolus offense over 3 years' imprisonment, unless the sentence was served and 5 years elapsed or an amnesty intervened; no being pending procesamiento in or abroad for an offense under Argentine criminal law). Note denial cannot be based on political, ideological, union, religious or racial motives or on physical traits. Naturalization applies to all persons who meet these conditions — not only to any specific permit class — so ordinary economic migrants (e.g., temporary work, residence-seekers) have a pathway after 2 years of legal residence.",
+   "international": "1951 UN Convention Relating to the Status of Refugees and 1967 Protocol (ratified; directly applicable via Constitución art. 75 inc. 22), art. 34 (States will give sympathetic consideration to refugees who have made an application for the grant of citizenship and render to them every help in acquiring it); ICCPR (adopted via Constitución art. 75 inc. 22) arts. 22, 25 for the 2-year-residency period.",
+   "implementation": "Usually",
+   "evidence": "The pathway is implemented through federal courts and administrative registration. RENAPER (Oct 2023, 2013-2023) records 46,026 first-DNI applications by naturalized persons; ~4,500 per year on average 2013-2019, 2020-2021 reduced by COVID-19, a rebound >5,000 in 2022 and ~3,600 by Aug 2023. Eligibility is scrutinized by the courts: e.g., the Federal Court of Córdoba rejected a naturalization (March 2020) on a spouse/family-mismatch ground, confirming courts do apply the rules rather than granting on a nominal basis. Economic migrants without a 2-year continuous residence cannot be naturalized (denials are applied), meaning the pathway is real but not unconditional — usually available in law and exercised in practice.",
+   "evidence_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada (RENAPER, October 2023)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CA Cámara Federal de Paraná, N., M. (March 2020) — CAFC on naturalization denial",
+     "url": "https://repositorio.mpd.gov.ar/documentos/NM%20(Causa%20N%C2%BA%20765).pdf",
+     "year": 2020
+    },
+    {
+     "title": "Ley 23.059 (1984) — Ley 346 as restored",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25463/norma.htm",
+     "year": 1984
+    }
+   ],
+   "confidence": "high",
+   "notes": "The Ley 346 art. 2 text in force in 2023 is the Compendio 2017 version (Decreto 70/2017 amendment); a later version (DNU 366/2025, BO 29/5/2025) replaced art. 2 and is excluded. The 2-year continuous residency is required UNLESS the applicant has a spouse or child (Argentine native) — the later-in-text denial grounds are not a blanket bar.",
+   "sources": [
+    {
+     "instrument": "Ley 346 — Ley de Ciudadanía (Ley de Ciudadanía, 1869), art. 2(1) as amended by Decreto 70/2017",
+     "article": "Art. 2(1)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+     "quote": "A naturalized citizen is any foreigner over 18 who has resided continuously in Argentina, as permanent or temporary resident under current migration law, for the two years preceding the request and who declares before federal judges his/her wish to be naturalized.",
+     "quote_original": "1° Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios, en forma continua durante los DOS (2) años anteriores a la solicitud y manifestasen ante los jueces federales su voluntad de serlo."
+    },
+    {
+     "instrument": "Decreto 3213/84 — Reglamento de la Ley 23.059 (Reglament of Law 23.059, 1984), art. 3",
+     "article": "Arts. 3(a)-(c), 3(f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/norma.htm",
+     "quote": "At the time of naturalization request the foreigner must be 18, reside in the Republic for two continuous years, and declare before federal judges his/her wish. Any residency time is allowed where the foreigner has a spouse or son of an Argentine native; naturalization is denied where the applicant lacks honest occupation/livelihood, is convicted of a dolus offense for >3 years (unless sentence served plus 5 years or amnesty), or is pending process for an offense under Argentine criminal law.",
+     "quote_original": "f) tener cónyuge o hijo argentino nativo. | c) haber sido condenado por delito doloso, ya fuere en el país o en el extranjero, a pena privativa de libertad mayor de tres (3) años, salvo que la misma hubiere sido cumplida y hubieren transcurrido cinco (5) años desde el vencimiento del término de la pena fijada en la condena o hubiere mediado amnistía."
+    }
+   ]
+  },
+  "q67": {
+   "question_id": 67,
+   "answer": "Yes",
+   "citation": "National law in Argentina gives humanitarian migrants (refugees and asylum seekers under Ley 26.165, Ley General de Reconocimiento y Protección al Refugiado, 2006) a pathway to citizenship through the ordinary naturalization route of Ley 346 and Decreto 3213/84. Because refugees are granted legal residency (the Ley 26.165 status and the DNM permits), they may, once they have resided in Argentina continuously for the two years before the request and meet the other elements (18+, good conduct, honest means of livelihood and language/constitution conditions), apply for naturalization. Ley 26.165 itself facilitates the naturalization process for refugees: ACNUR records that the Ley 'facilita la naturalización de los refugiados' (it streamlining the process and, in its consent discourse, removing the preference-for-foreign-nationality-as-condition). Once a beneficiary acquires the nationality, the refugee status lapses under art. 11(c) of Ley 26.165. A denial cannot be based on political, ideological or religious grounds; only objective honest-means/conviction/process grounds apply.",
+   "international": "1951 UN Convention relating to the Status of Refugees and 1967 Protocol (ratified; directly applicable via Constitución art. 75 inc. 22 and Ley 26.165 art. 1), art. 34: 'Every endeavour shall be made to facilitate the naturalization of refugees' and to render every help in acquiring citizenship.",
+   "implementation": "Usually",
+   "evidence": "The ordinary naturalization procedure (Ley 346 + Decreto 3213/1984) is applied to refugee beneficiaries (who carry legal residence); ACNUR's report on Argentina records the facilitation of naturalization for refugees under Ley 26.165 and civil society material confirms naturalization is available to refugees (status terminates at acquisition of nationality under art. 11(c)). Implementation is not unlimited — beneficiaries who remain recent arrivals (under 2 continuous years) cannot naturalize and will need to wait — but where the 2-year condition is met, ordinary judicial naturalization is available. No official data isolates naturalizations granted to refugees specifically, so implementation cannot be characterized beyond the general 2013-2023 naturalization volumes (~4,500 per year; 46,026 first DNI applications total).",
+   "evidence_sources": [
+    {
+     "title": "ACNUR, 'LA LEY BRINDA FACILIDADES PARA LA NATURALIZACIÓN DE LOS REFUGIADOS' (Practical guides, 2006)",
+     "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/9275.pdf",
+     "year": 2006
+    },
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada (RENAPER, October 2023)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+     "year": 2023
+    },
+    {
+     "title": "ACNUR, 'NATURALIZACIÓN - Las personas refugiadas y la obtención de la nacionalidad' (2014/2013)",
+     "url": "https://www.acnur.org/fileadmin/Documentos/RefugiadosAmericas/Argentina/11242.pdf",
+     "year": 2013
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ley 26.165's naturalization-facilitation provision is recorded by ACNUR but is not quoted verbatim here; the operative text in force in 2023 is the 2006 version (the 2024-01 amendment that changed art. 18 is excluded). ACNUR materials are second-hand; RENAPER gives only totals, not a refugee-specific sub-set. For refugee naturalization reports see also the Cámara Federal de Córdoba 2020 decision discussed in the law map (CAFC correcting 2-year residency when family/young), and ACNUR/MPF-2012 resolution DGN studies.",
+   "sources": [
+    {
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (Ley General sobre el reconocimiento y protección al refugiado, 2006)",
+     "article": "Arts. 1-4, 11(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Refugees and asylum seekers under this law benefit from the no-refoulement, no-penalty and family-unity principles, and then may exercise the ordinary naturalization route; art. 11(c) terminates the refugee status once the person acquires nationality (citing ACNUR's facilitation account).",
+     "quote_original": "ARTICULO 1º — La protección de los refugiados se regirá por las disposiciones del derecho internacional de los derechos humanos aplicable en la República Argentina, la Convención de 1951 sobre el Estatuto de los Refugiados y su Protocolo de 1967, así como por cualquier otro instrumento internacional sobre refugiados que se ratifique en lo sucesivo y por lo que dispone la presente ley."
+    },
+    {
+     "instrument": "Decreto 3213/84, art. 3(f) — Reglamentación de la Ley 23.059",
+     "article": "Art. 3(f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/norma.htm",
+     "quote": "Any residency is allowed where the applicant has a spouse or son of an Argentine native (family pathway). Refugee beneficiaries with legal residence of 2 continuous years also apply under art. 3(a).",
+     "quote_original": "f) tener cónyuge o hijo argentino nativo."
+    }
+   ]
+  },
+  "q69": {
+   "question_id": 69,
+   "answer": "Yes",
+   "citation": "National law in Argentina gives family migrants a pathway to citizenship. Under Decreto 3213/1984 (Reglamentación de la Ley 23.059), art. 3, naturalization is available 'at any time of residency' to anyone who 'has a spouse or son of an Argentine native,' irrespective of the two continuous-year residency requirement. This is the family pathway; in addition, ordinary naturalization (Ley 346 art. 2(1) as amended by Decreto 70/2017) is available after 2 years of legal residence for anyone. The RENAPER (Oct 2023) report confirms that, to seek naturalization, the person must be 18+ and, 'unless he/she has a spouse or son (or daughter) of an Argentine native,' must have at least 2 years of continuous residence — the family-exemption is expressly recognized. Ley 346 art. 2(2) (1869 list, with services) additionally grants naturalization irrespective of the length of residence to those who have 'devoted themselves to the honours, careers, or services' — including 'having married an Argentine woman.' So family ties both provide the exemption from the 2-year bar and the independent services-category under the original list.",
+   "international": "1951 UN Convention relating to the Status of Refugees and the 1967 Protocol, including art. 26 on admission to benefits, and the 1989 UN Convention on the Rights of the Child (adopted via Constitución art. 75 inc. 22) for dependent children reunified with Argentine parents.",
+   "implementation": "Usually",
+   "evidence": "The family-exemption path has been used and recognized: RENAPER (Oct 2023) explicitly distinguishes applicants with vs. without a spouse/child of an Argentine native, and reports 46,026 total naturalizations 2013-2023. Court decisions apply the family-exemption to spouses/children (verified 2020 CAFC decision in the law map and the RENAPER report's articulation of the requirement). Practice confirms it is routinely/usually honored though no separate administrative series isolates family-migrant naturalizations, so the sub-set is not directly evidenced.",
+   "evidence_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada (RENAPER, October 2023)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CA Cámara Federal de Paraná, N., M. (March 2020)",
+     "url": "https://repositorio.mpd.gov.ar/documentos/NM%20(Causa%20N%C2%BA%20765).pdf",
+     "year": 2020
+    },
+    {
+     "title": "Ley 346 (2017 compendium) art. 2(2) services list",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+     "year": 2017
+    }
+   ],
+   "confidence": "high",
+   "notes": "The family-exemption from 2-year residence is at the level of the Decreto reglamentario, not of Ley 346; the 2023-cutoff Ley 346 (Compendio 2017) retains original 1869 services list with the 'marriage to an Argentine woman' naturalization category under art. 2(2). ACNUR material on family-reunification-with-refugees is separate from citizenship — family migrants (economic/family-recruited) have a distinct ordinary pathway.",
+   "sources": [
+    {
+     "instrument": "Decreto 3213/84 — Reglamentación de la Ley 23.059, art. 3",
+     "article": "Art. 3(f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/norma.htm",
+     "quote": "At any time of residency, naturalization is granted to any foreigner who has a spouse or son of an Argentine native; denial may only be on honest-means/conviction grounds.",
+     "quote_original": "f) tener cónyuge o hijo argentino nativo."
+    },
+    {
+     "instrument": "Ley 346, art. 2(2), as amended (2017 compendium) — Ley de Ciudadanía",
+     "article": "Art. 2(2)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+     "quote": "Naturalization irrespective of the length of residence is granted to persons who have 'married an Argentine woman' and to others who have 'promoted education in any of its branches.'",
+     "quote_original": "2° Los estranjeros que acrediten dichos jueces haber prestado, cualquiera que sea el tiempo de su residencia, algunos de los servicios siguientes: | ... 7° Haberse casado con mujer argentina en cualquiera de las Provincias."
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 29,
+  "calls": 30,
+  "searches": 13,
+  "reads": 17,
+  "out_tokens": 17163,
+  "peak_context": 46240,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 367
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/codigo-civil-246442/actualizacion",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48855/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/Ley_346_TA.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+   "find": null
+  },
+  {
+   "url": "https://luxbrumalis.com.ar/dnm-asume-la-tramitacion-de-la-ciudadania-por-naturalizacion-segun-el-dnu-366-2023/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/ahora-el-tramite-de-ciudadania-argentina-se-podra-hacer-de-forma-digital-en-migraciones",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+   "find": "años | Carta de Ciudadanía | total"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/caracterizacion_sociodemografica_de_la_poblacion_nacionalizada_argentina_a_partir_de_los_registros_administrativos_del_renaper_2013-2023_0.pdf",
+   "find": "cónyuge o hijo | 2 años | decreto | en marzo | DNM"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25463/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/9275.pdf",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "nacionalidad | naturalización | carta"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 2[0-6] | adquisición | naturalización | carta de ciudadanía"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "cartas | cartas | ciudadanía | nacionalidad | carta"
+  }
+ ],
+ "searches": [
+  "Argentina Código Civil arts. 75-78 nacionalidad pérdida naturalización",
+  "Argentina Ley 346 ciudadania naturalización pérdida de nacionalidad",
+  "Código Civil Argentina artículo 75 76 77 78 pérdida nacionalidad naturalizada",
+  "\"Ley 346\" 2023 naturalización \"inversión relevante\" OR \"dos (2) años\" texto actualizado",
+  "Argentina cancelación nacionalidad naturalizado gracia reincidente sentencia 2019 2020 2021 2022 2023",
+  "Argentina naturalización carta de ciudadanía migrantes DNM 2022 2023",
+  "DNU 366/2023 ciudadanía naturalización DNM migraciones boletin oficial octubre 2023",
+  "Decreto 3213/1984 naturalización cónyuge hijo argentino nativo residencia 2 años",
+  "Ley 23.059 Argentina cancelación ciudadanía pérdida nacionalidad naturalizado",
+  "Argentina refugiados naturalización ciudadanía carta de ciudadanía refugiados",
+  "ACNUR Argentina naturalización refugiados Ley 26.165 facilidades carta ciudadanía",
+  "Ley 26.165 Argentina artículo refugiado naturalización \"carta de ciudadanía\"",
+  "\"Ley 26.165\" refugiado \"carta de ciudadanía\" OR \"adquisición de la nacionalidad\" artículo"
+ ]
+}

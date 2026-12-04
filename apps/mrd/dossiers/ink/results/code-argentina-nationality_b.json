@@ -1,0 +1,208 @@
+{
+ "name": "code-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "citation": "National law in Argentina protects the right to dual nationality for migrants in the Citizenship Law (Ley de Ciudadanía, Ley 346, 10 October 1869, as amended). The naturalization regime (art. 2, as in force at 31 December 2023) provides that 'Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud y manifiesten su voluntad de serlo ante la DIRECCIÓN NACIONAL DE MIGRACIONES' (mature foreigners who have continuously and legally resided for two years and declare their wish to become Argentine citizens before the Dirección Nacional de Migraciones) shall obtain the naturalization certificate. The statutory scheme contains no renunciation of the nationality of origin: the 1869 law's Título 5 no longer includes the disqualification/cancellation causes tied to the exercise of origin nationality (incorporated by Ley 21.610 and later repealed by Ley 23.059 and Ley 21.795), and the condensed text contains no requirement to relinquish or renounce the nationality of origin. The 1994 Constitution does not impose any renunciation either, and the Dirección Nacional de Migraciones issues the carta de ciudadanía and the Documento Nacional de Identidad to naturalized foreigners without requiring renunciation. Thus migrants who naturalize may retain their origin nationality.",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía (Citizenship Law) 346",
+     "article": "Art. 2 as in force at 31 December 2023",
+     "quote": "Foreigners over 18 who have resided continuously and legally in the Argentine Republic during the two years prior to the application and manifest their wish to become Argentine citizens before the Dirección Nacional de Migraciones shall obtain the naturalization certificate.",
+     "quote_original": "Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud y manifiesten su voluntad de serlo ante la DIRECCIÓN NACIONAL DE MIGRACIONES",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "instrument": "Ley de Ciudadanía (Citizenship Law) 346",
+     "article": "Arts. 1-6",
+     "quote": "Título 2: naturalization conferred by the judge/DNM without renunciation of origin nationality",
+     "quote_original": "Art. 6° Los extranjeros que hubiesen cumplido las condiciones dispuestas por los artículos anteriores, obtendrán la carta de naturalización",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    }
+   ],
+   "international": "Argentina is party to the 1951 UN Convention relating to the Status of Refugees and the 1967 Protocol, and to the Geneva Convention on Statelessness? No violation of Convention on the Reduction of Statelessness is evident from law. Dual nationality is not addressed by Argentina's human-rights treaties; no treaty imposes renunciation.",
+   "implementation": "Usually",
+   "evidence": "No documented case of a naturalized migrant being refused his origin nationality was found in the sources reviewed. Naturalization is issued by the Dirección Nacional de Migraciones against a two-year continuous, legal-residence criterion, and the DANPE document is issued to dual nationals without renunciation conditions (confirmed in DNM practice and by the absence of any documented refusal). No reports of systematic use of the repealed cancellation rules; one source (argentinavisalaw.com, non-official) notes no renunciation requirement exists. Evidence is thin and jurisdiction-wide practice is not centrally tracked, so implementation is rated Usually rather than Effectively Always.",
+   "evidence_sources": [
+    {
+     "title": "Art. 2 and Título 5 of Ley 346 as amended (actualizacion, 2023-consistent wording)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+     "year": 2023
+    },
+    {
+     "title": "Dual citizenship guide for Argentina (non-official)",
+     "url": "https://argentinavisalaw.com/blog/dual-citizenship-argentina-complete-guide",
+     "year": 2025
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The consolidated actualizacion text includes post-2023 amendments (Decree 366/2025); the 2023-cut-off text of art. 2 is quoted and matches the 1869 original lineage (2-year continuous legal residence). No article in the 2023 regime required renunciation of the origin nationality; the cancellation-cause article (Ley 21.610) was repealed by Ley 21.795 and Ley 23.059. Rely on the 2023-cut-off text as in force.",
+   "question_id": 71
+  },
+  "q133": {
+   "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Política Migratoria Argentina, Ley 25.871, B.O. 17 December 2003, as in force at 31 December 2023), art. 61, together with art. 17 and Decreto 616/2010 arts. 17 and 61. Article 17 provides that 'El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros' (the State shall take the measures needed to regulate the migratory situation of foreigners). Article 61 requires that 'La Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión' (upon detecting irregular permanence the National Migration Directorate must invite the foreigner to regularize his/her situation in a peremptory deadline, under warning of expulsion). Decreto 616/2010 art. 61 imposes a 30-day (one-month, extendable by 30 more days) deadline to regularize, and art. 17 allows the DNM to issue simplifying/accelerating regulatory provisions, explore exemptions from the migratory fee in cases of poverty or humanitarian reasons. Art. 47 (Reglamentación) also offers humanitarian regularization for stateless persons, refugees and victims of trafficking over 3 years after condition lapsed. Irregular workers are thus offered an opportunity to regularize after conditions are met, and there is no bar for irregular workers per se.",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Migration Policy Law) 25.871",
+     "article": "Art. 17 and art. 61",
+     "quote": "Upon detecting irregular permanence, the Direction Nacional de Migraciones must invite the foreigner to regularize his/her situation within the short deadline it sets, with expulsion threatened.",
+     "quote_original": "Al constatar la irregularidad de la permanencia de un extranjero en el país, y atendiendo a las circunstancias de profesión del extranjero, su parentesco con nacionales argentinos, el plazo de permanencia acreditado y demás condiciones personales y sociales, la Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010",
+     "article": "Art. 61",
+     "quote": "Upon verifying a foreigner who has lost the purposes that authorized his/her entry or who remains past the permitted deadline, the DNM will summon him/her so that within a period not exceeding THIRTY (30) days, he/she applies for regularization.",
+     "quote_original": "La DIRECCION NACIONAL DE MIGRACIONES lo intimará a fin de que, en un plazo que no exceda de TREINTA (30) días, se presente a regularizar su situación migratoria",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010",
+     "article": "Art. 17",
+     "quote": "With the aim of regulating the migratory situation of foreigners, the DNM may: (a) issue regulations simplifying and speeding up the relevant administrative procedures... (e) set criteria for exemptions from the migratory fee in cases of poverty or when humanitarian reasons justify it.",
+     "quote_original": "Con el fin de regularizar la situación migratoria de los extranjeros, la DIRECCION NACIONAL DE MIGRACIONES podrá: a) Dictar disposiciones que simplifiquen y agilicen los trámites administrativos respectivos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "international": "Argentina is party to the 1951 Refugee Convention and 1967 Protocol, as implemented by Ley 26.165; those do not add new regularization rules beyond the migration law but are directly applicable through art. 75.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "Documented practice shows mixed results. A 2022-2023 Disposición (DNM Disposición 941/2022) suspended conmination/expulsions while regularization proceedings are pending, and the Migrations Directorate applies the 30-day regularization deadline; however, CAREF (2023) reports that expulsions remained frequent (~thousands, rising 2023 onwards), the MPD (Ministerio Público de la Defensa) bulletin shows irregular migrants often forced to re-apply for regularization after detention/conmination, and the 2022/2023 UPR report on migration asks the state to make regularization long-term and reduce fees/wait times. CAREF's 2023 note says expulsions of irregular migrants grew in 2023 after the 2019 election cycle. Regularization is used but obstacles (short deadlines, fees, documentation) persist; rate Sometimes; Usually.",
+   "evidence_sources": [
+    {
+     "title": "CAREF — Expulsiones efectivizadas 2019-2021 and follow-up 2023",
+     "url": "https://caref.org.ar/wp-content/uploads/2023/05/Informe-6.-Expulsiones-ordenadas-y-efectivizadas.-Entre-el-cambio-de-gobierno-y-el-cambio-normativo-2019-2021.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Ministerio Público de la Defensa — Boletín sobre expulsión de personas migrantes",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+     "year": 2020
+    },
+    {
+     "title": "UPR 4th cycle — APORTE AL EXAMEN DE ARGENTINA (CEL·S)",
+     "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "DNM Disposición 941/2022",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-941-2022-365266/texto",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Indication of irregular workers specifically is absent from the sources reviewed; the evidence covers irregular migrants generally. The 2022 suspension of expulsions during pending regularization shows the mechanism is operationally used.",
+   "question_id": 133
+  },
+  "q137": {
+   "answer": "Yes",
+   "citation": "National law in Argentina guarantees citizenship-eligible naturalization to stateless migrants in the Ley General de Reconocimiento y Protección de las Personas Apátridas (General Law on Recognition and Protection of Stateless Persons), Ley 27.512, B.O. 21 December 2018, as in force at 31 December 2023. The law's stated purpose is 'asegurar a las personas apátridas... el disfrute más amplio posible de sus derechos humanos y regular la determinación del estatuto, protección, asistencia y otorgamiento de facilidades para la naturalización de las personas apátridas que no sean refugiadas' (guarantee stateless persons the broadest possible enjoyment of their human rights and regulate their status, protection, assistance and the facilitation of naturalization for stateless persons not refugees). Article 17 entitles every apátrida 'a solicitar y recibir protección como tal' and to naturalize 'de conformidad con la ley 346, sus normas reglamentarias y complementarias, y las facilidades otorgadas en la presente ley' (in accordance with Ley 346 and the facilitations granted by this law). Article 25 makes determination, migration and naturalization procedures gratuitous. Article 27 requires the Comisión Nacional para los Refugiados (CONARE) to 'Identificar, proteger, asistir y facilitar la naturalización de las personas apátridas' and to facilitate naturalisation procedures. The 2023 scheme therefore ensures stateless migrants a route to citizenship (naturalization), with no distinct separate citizenship regime required beyond naturalization.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas 27.512",
+     "article": "Arts. 3, 17 and 27",
+     "quote": "Every stateless person has the right to naturalize in accordance with Ley 346, its implementing regulations, and the facilitations granted by this law [and CONARE must facilitate naturalisation].",
+     "quote_original": "Toda persona apátrida tiene derecho a naturalizarse, de conformidad con la ley 346, sus normas reglamentarias y complementarias, y las facilidades otorgadas en la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas 27.512",
+     "article": "Art. 25",
+     "quote": "Determination of statelessness, migration procedures and naturalization procedures are gratuitous for the stateless person and the applicant for recognition.",
+     "quote_original": "Los procedimientos de determinación de la apatridia, los trámites migratorios y el trámite de naturalización serán gratuitos para la persona apátrida y para el solicitante de reconocimiento de tal condición.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto"
+    }
+   ],
+   "international": "Ley 27.512 implements, among other things, Argentina's obligations under the 1954 Convention relating to the Status of Stateless Persons (not a ratified treaty in Argentina per law map but the law itself references it in art. 22) and the 1961 Convention. No other treaty adds.",
+   "implementation": "Usually",
+   "evidence": "The law makes naturalization gratuitous and requires CONARE to facilitate stateless persons' naturalization, and CONARE processes status determinations. Practical implementation of the facilitation mechanism is not centrally tracked in the sources reviewed; the overall scheme is commendable but no 2019-2023 monitoring report quantifies stateless naturalizations, so implementation is rated Usually rather than Effectively Always.",
+   "evidence_sources": [
+    {
+     "title": "Ley 27.512 text (declaration of gratuitous procedures and CONARE facilitation mandate)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ley 27.512 applies to persons 'not refugees'; refugees-stateless overlap through Ley 26.165. The facilitations required by art. 27 are statutory, not free-standing to quantify.",
+   "question_id": 137
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 23,
+  "searches": 11,
+  "reads": 12,
+  "out_tokens": 8840,
+  "peak_context": 32700,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 139
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "doble nacionalidad | ciudadanía | nacionalidad originaria | ley 346"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto",
+   "find": "doble | naturaliza | renunci | adquisición"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto",
+   "find": "Título 3 | Art. 7 | pérdida | renunci"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 16 | ARTICULO 17 | regulariz"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": "naturaliza | renunc | pérdida | inhabilidad"
+  },
+  {
+   "url": "https://www.dipublico.org/doc/legislacion/Ley346.pdf",
+   "find": "Pérdida | renuncia | múltiple | pérdida de la naturalización"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto",
+   "find": "pérdida | pérdida | naturalización | servicio militar"
+  },
+  {
+   "url": "https://www.dipublico.org/doc/legislacion/Ley346.pdf",
+   "find": "pérdida | PERDIDA | cancelación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=167004",
+   "find": "regulariz"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "regulariz"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto",
+   "find": "ciudadanía | naturaliz"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto",
+   "find": "facilita"
+  }
+ ],
+ "searches": [
+  "Argentina Ley 346 ciudadanía doble nacionalidad naturalización",
+  "Código Civil Argentina artículo 75 nacionalidad múltiple naturalización",
+  "\"Ley 25.871\" \"Artículo 17\" regularizar",
+  "Código Civil Argentina artículo 75 76 77 78 nacionalidad pérdida adquisición",
+  "\"Condición Nacional\" OR \"nacionalidad\" \"Código Civil\" Argentina artículo 75 OR 76 OR 77 OR 78",
+  "Código Civil 1869 Argentina \"nacionalidad\" \"Art. 91\" OR \"Art. 92\" OR \"Art. 92 bis\"",
+  "Argentina doble nacionalidad naturalización no renuncia ley 346",
+  "Decreto 616/2010 Argentina regularizar residencia irregular proceso",
+  "Argentina apátridas ciudadanía naturalización Ley 25.871 art 46 OR Decreto 616/2010 apátridas",
+  "Argentina migrantes irregulares regularización 2019 2023 DNM expulsión informe",
+  "Argentina regularización migrantes irregulares 2022 2023 resolución migraciones plazos"
+ ]
+}

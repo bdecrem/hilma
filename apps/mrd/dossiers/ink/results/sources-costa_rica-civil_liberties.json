@@ -1,0 +1,435 @@
+{
+ "name": "sources-costa_rica-civil_liberties",
+ "output": {
+  "checks": [
+   {
+    "question_id": 81,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "ARTÍCULO 75.- La Religión Católica, Apostólica, Romana, es la del Estado, el cual contribuye a su mantenimiento, sin impedir el libre ejercicio en la República de otros cultos que no se opongan a la moral universal ni a las buenas costumbres.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Nadie puede ser inquietado ni perseguido por la manifestación de sus opiniones ni por acto alguno que no infrinja la ley.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las personas extranjeras gozarán de los derechos y las garantías individuales y sociales reconocidos para las personas costarricenses en la Constitución Política, salvo las limitaciones que esta establezca.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "News report on Sala IV ruling 2023-030411 (not the judgment itself); about foreigners/professional-association membership, not religion."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "No source reports religious practice or interference with migrants' religious freedom; E1 covers only general equality rulings for foreigners."
+   },
+   {
+    "question_id": 83,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Nadie puede ser inquietado ni perseguido por la manifestación de sus opiniones ni por acto alguno que no infrinja la ley. Las acciones privadas que no dañen la moral o el orden públicos, o que no perjudiquen a tercero, están fuera de la acción de la ley.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses... No pueden intervenir en los asuntos políticos del país...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las normas relativas a los derechos fundamentales de las personas extranjeras se interpretarán conforme a los convenios en materia de derechos humanos y a los tratados y acuerdos internacionales ratificados que se encuentren vigentes...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "UN-study-based report on hate-speech incidents vs migrants; NGO and presidential rhetoric, not state sanctions on opinions."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "EFE report of president's deportation warning re conduct disturbances."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   },
+   {
+    "question_id": 85,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Todos pueden comunicar sus pensamientos de palabra o por escrito, y publicarlos sin previa censura; pero serán responsables de los abusos que cometan en el ejercicio de este derecho, en los casos y del modo que la ley establezca.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "No pueden intervenir en los asuntos políticos del país, y están sometidos a la jurisdicción de los tribunales de justicia y de las autoridades de la República...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las personas extranjeras gozarán de los derechos y las garantías individuales y sociales reconocidos para las personas costarricenses en la Constitución Política, salvo las limitaciones que esta establezca.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "TSE legal-analysis article: Sala grounds art. 19 bar in national sovereignty; flags overbreadth beyond electoral participation (municipal affairs)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "EFE/elDiario.es: president warns migrants who 'misbehave' will be deported."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Practice evidence concerns deportation warnings and rhetoric, not actually exercised or suppressed political expression; doctrine is law-only."
+   },
+   {
+    "question_id": 87,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Tanto los patronos como los trabajadores podrán sindicalizarse libremente, con el fin exclusivo de obtener y conservar beneficios económicos, sociales o profesionales. Queda prohibido a los extranjeros ejercer dirección o autoridad en los sindicatos.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los habitantes de la República, tienen derecho de asociarse para fines lícitos. Nadie podrá ser obligado a formar parte de asociación alguna.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Sus integrantes deberán ser costarricenses o personas extranjeras casadas con costarricenses y por lo menos con cinco años de residencia permanente en el país... Para los efectos de este inciso, las personas centroamericanas de origen se equipararán a las personas costarricenses.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, orientación sexual, estado civil, opinión política, ascendencia nacional, origen social... afiliación sindical... cualquier otra forma análoga de discriminación.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "SINALEVI consolidated Labour Code: confirms the leadership bar (incl. Ley 10235 amendment) is in force; not practice evidence."
+     }
+    ],
+    "evidence_fits": "no",
+    "evidence_gap": "No practice source; E1 is the consolidated law text only."
+   },
+   {
+    "question_id": 89,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Todos tienen derecho de reunirse pacíficamente y sin armas, ya sea para negocios privados, o para discutir asuntos políticos y examinar la conducta pública de los funcionarios. Reuniones en recintos privados no necesitan autorización previa.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "No pueden intervenir en los asuntos políticos del país...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Las personas extranjeras gozarán de los derechos y las garantías individuales y sociales reconocidos para las personas costarricenses en la Constitución Política, salvo las limitaciones que esta establezca.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "EFE: 27 migrants detained at Paso Canoas over disturbances; Chaves ordered 'mano firme' and deportation."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "TSE legal-analysis article: Sala grounds art. 19 bar on national sovereignty; flags overbreadth."
+     }
+    ],
+    "evidence_fits": "partly",
+    "evidence_gap": "Practice concerns deportation warnings/detention, not actual restrictions on assembly; doctrine is law-only."
+   },
+   {
+    "question_id": 131,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "3) Recomendar, a la Dirección de Migración y Extranjería, ... el desarrollo de acciones que eviten la discriminación y cualquier forma de violencia contra la población extranjera que habita en Costa Rica.",
+      "note": "Quote is from the Migration Council functions provision (Consejo Nacional de Migración); Art. 31 itself and Art. 7(2) also verified."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, orientación sexual, estado civil, opinión política, ascendencia nacional, origen social... cualquier otra forma análoga de discriminación.",
+      "note": null
+     },
+     {
+      "n": 5,
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "passage": "Sentencia 2023-030411... por ser contraria a los artículos 19 y 33 de la Constitución Política, en la medida que establece una diferenciación injustificada entre nacionales y extranjeros",
+      "note": "delfino.cr is a news article about the ruling, not the judgment itself."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "News report on Sala IV ruling striking down professional-board nationality requirement (arts. 19/33)."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "UN-study-based VOA report: hate speech vs migrants up ~50%; Fundación Arias: presidential rhetoric fuels xenophobia, no policies to curb it."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "refugees_asylum_seekers",
+       "irregular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "CERD 1999 concluding observations: no explicit anti-discrimination norms for immigrants; racial-discrimination penalties ineffective; xenophobia vs Nicaraguans; refugees/clandestine immigrants in precarious condition."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 13,
+  "searches": 0,
+  "reads": 13,
+  "out_tokens": 10831,
+  "peak_context": 40463,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 141
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 75 | Artículo 19 | Artículo 28 | Artículo 33 | Artículo 60 | Artículo 25 | Artículo 26"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | Artículo 7 | Artículo 3 | migración"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "Artículo 345 | Artículo 404"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 75|Artículo 75|ARTICULO 75|ARTÍCULO 29|Articulo 29"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31|Artículo 31|prevenir discriminación|prevenir cualquier forma de violencia|Consejos de Migración|ARTICULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "discriminación|Consejo|violencia"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "centroamericana|Central Americana|equat"
+  },
+  {
+   "url": "https://delfino.cr/2023/11/sala-iv-declara-inconstitucional-impedimento-a-extranjeros-de-participar-en-junta-de-gobierno-del-colegio-de-medicos",
+   "find": "inconstitucional|extranjeros|Colegio de Médicos"
+  },
+  {
+   "url": "https://www.vozdeamerica.com/a/aumento-de-discursos-de-odio-contra-migrantes-en-costa-rica-preocupa-a-nicaraguenses/7162445.html",
+   "find": "odio|migrantes|Costa Rica|nicaragü"
+  },
+  {
+   "url": "https://www.eldiario.es/desalambre/costa-rica-declarara-emergencia-migracion-deportara-porten-mal_1_10547819.html",
+   "find": "emergencia|deportar|porten mal"
+  },
+  {
+   "url": "https://tse.go.cr/revista/art/41/blanco_gamboa.pdf",
+   "find": "sovereignty|soberanía|art. 19|impedimento|extranjeros"
+  },
+  {
+   "url": "https://hrlibrary.umn.edu/country/costarica1999.html",
+   "find": "Costa Rica|discrimination|immigrant|racial"
+  },
+  {
+   "url": "https://www.eldiario.es/desalambre/costa-rica-declarara-emergencia-migracion-deportara-porten-mal_1_10547819.html",
+   "find": "mano firme|27|Paso Canoas|disturb"
+  }
+ ],
+ "searches": []
+}

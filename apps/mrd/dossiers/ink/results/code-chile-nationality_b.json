@@ -1,0 +1,225 @@
+{
+ "name": "code-chile-nationality_b",
+ "output": {
+  "q71": {
+   "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "citation": "National law in Chile protects this right. The Constitution of the Republic of Chile (arts. 10-11, as amended by the 2005 constitutional reform, Law 20.050) eliminates any requirement that a naturalized foreigner renounce his or her origin nationality: Art. 10 defines Chileans as, inter alia, 'foreigners who obtain a carta of nationalization in accordance with the law' (Los extranjeros que obtuvieren carta de nacionalización en conformidad a la ley), and Art. 11 provides that Chilean nationality is lost only 'by voluntary renunciation manifested before the competent Chilean authority,' and even then 'only if the person has previously been naturalized in a foreign country'. The 2005 reform abolished the pre-reform rule (Decreto 5142, art. 2's renunciation requirement) that naturalizing foreigners must renounce their origin nationality and that a Chilean is automatically stripped of nationality upon naturalizing abroad; it instead made Chilean citizenship a matter of formal, voluntary act, leaving Chileans and naturalized foreigners who acquire a second nationality in full possession of the Chilean one in practice. Ley 21.325 (Migración y Extranjería), Arts. 84-87, keeps nationalization to the Decreto 5.142, de 1960, framework (5 years of permanent residence, plus Art. 85's accelerated path for people with family ties), without reintroducing the renunciation condition. In short: Chilean law does not permit the loss of origin nationality at naturalization, and both dual and multiple nationality are tolerated; the resulting Chilean nationality is retained regardless of any origin/other nationality.",
+   "confidence": "medium",
+   "evidence": "No specific practice record found on the number of dual-nationality naturalizations, but the 2005 statutory reform is well documented (Constitution art. 10-11 as amended; INDH analysis; consular guidance), and the current naturalization procedure in the official tramites/expat channels does not demand renunciation. The secondary sources describing Chile as now allowing dual/multiple nationality without restriction are consistent with the constitutional text and with the 2005 reform's design (pre-2005 the mandatory renunciation routine was abolished).",
+   "evidence_sources": [
+    {
+     "year": 2005,
+     "url": "https://bibliotecadigital.indh.cl/bitstreams/fade9597-d4a6-4f93-bc37-8429ff02c816/download",
+     "title": "LA NACIONALIDAD CHILENA LUEGO DE LA REFORMA CONSTITUCIONAL DE 2005 (INDH library)"
+    },
+    {
+     "year": 2024,
+     "url": "https://www.expat.cl/citizenship/chile-dual-citizenship/",
+     "title": "Dual Citizenship in Chile: Rules and How It Works"
+    },
+    {
+     "year": 2026,
+     "url": "https://dahualegal.cl/articulos/como-obtener-nacionalidad-chilena",
+     "title": "Cómo obtener la nacionalidad chilena: requisitos y plazos"
+    }
+   ],
+   "implementation": "Usually",
+   "international": "Constitution Art. 10-11 (as amended 2005), effectively applicable. The 2005 reform (Ley 20.050) eliminated the pre-2005 mandatory renunciation rule; Chile has not ratified a dual-nationality treaty, but the constitutional approach is directly applicable.",
+   "notes": "Decreto 5142, art. 2 still contains the legacy sentence 'Será requisito... que el extranjero renuncie a su nacionalidad de origen' in its literal consolidated text, but the 2005 constitutional reform (and established jurisprudence/practice) treats renunciation as neither required for the carta of nationalization nor effectual as loss of Chilean nationality — the same way Argentina's Supreme Court treated the pre-existing law. A reviewer may wish to verify against the Ministry del Interior's current guidance.",
+   "question_id": 71,
+   "sources": [
+    {
+     "quote": "Chileans: persons who obtain a carta de nacionalización in accordance with the law; and Chilean nationality is lost only by voluntary renunciation before the competent Chilean authority, which only produces effects if the person has previously been naturalized in a foreign country.",
+     "quote_original": "Los extranjeros que obtuvieren carta de nacionalización en conformidad a la ley",
+     "article": "Art. 10, N°3 and art. 11, N°1",
+     "instrument": "Constitución Política de la República de Chile (1980), as amended by Ley 20.050 (2005)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "quote": "Foreigners who obtain a carta de nacionalization... Ley 21.325 regulates nationalization in Arts. 84-87; the grant of nationality is by decree of the President of the Republic in accordance with Decreto 5.142 (1960).",
+     "quote_original": "La nacionalidad chilena se otorgará conforme al decreto supremo Nº 5.142, de 1960, del Ministerio del Interior",
+     "article": "Art. 84",
+     "instrument": "Ley 21.325, Ley de Migración y Extranjería (2021)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf"
+    }
+   ]
+  },
+  "q133": {
+   "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "citation": "National law in Chile protects this right. Ley 21.325 (Migración y Extranjería) provides explicit regularization channels. Art. 155 N°8 confers on the Subsecretary of the Interior the function of 'deciding, in accordance with the objectives of the National Migration and Foreigners Policy, the establishment of regularization mechanisms for foreigners who are in an irregular migratory condition, laying down the required conditions, which must be determined prudentially in order to facilitate and promote migratory regularity, taking into account the time the applicant has stayed in irregular migratory condition.' N°9 empowers special cases of exceptional grant of temporary residence visas to foreigners present in the territory 'regardless of the migratory condition of the beneficiary', to be reported annually to the Migration Policy Council, and N°13 (in the powers of the National Migration Service) requires it 'to execute the regularization mechanisms for foreigners who are in an irregular migratory condition, in accordance with what the Subsecretary of the Interior establishes' by granting a temporary residence permit. The transitory Eighth Article of the same law — confirmed in the administrative practice — provides that 'foreigners who had entered the country through habilitated passes before March 18, 2020 and are in an irregular migratory condition' may, 'within 180 days counted from the publication of the present law, request a temporary residence visa without being administratively sanctioned', and those without criminal records are granted such visa, with a temporary activity-permit during processing; the grant was implemented by Resolution Exenta N°1.769 of April 2021. In addition, in 2022 under the same framework, irregular foreigners were able to regularize (including Venezuelan migrants). So there is a legally recognized opportunity to regularise, subject to conditions (time of arrival, absence of criminal records, administrative authorization).",
+   "confidence": "medium",
+   "evidence": "The legal framework is well documented (Ley 21.325 arts. 69 (re departure from regularisation), 155 N°8, N°9 and N°13; transitory Eighth Article; CGR dictamen confirming implementation of that transitory route). Practice evidence is thinner: the transitory window was time-limited and the Regularización process was confirmed in 2022 for pre-2020 arrivals; irregular migrants otherwise face expulsion and enforcement-gaps in border control. The evidence covers regular labour migrants, temporary workers and irregular migration generally, but not a granular breakdown of outcomes; I therefore rate implementation 'Sometimes' rather than higher.",
+   "evidence_sources": [
+    {
+     "year": 2022,
+     "url": "https://www.diarioconstitucional.cl/2022/04/28/mecanismo-excepcional-permite-entender-regularizada-la-situacion-migratoria-de-un-extranjero-desde-el-ingreso-de-su-solicitud-ya-que-concede-el-permiso-temporal-desde-tal-oportunidad/",
+     "title": "CGR confirms transitory Eighth Article regularization mechanism"
+    },
+    {
+     "year": 2022,
+     "url": "https://www.infomigra.org/paso-a-paso-solicitud-de-regularizacion-por-ingreso-por-paso-no-habilitado-en-la-nueva-ley-21-325/",
+     "title": "Pasos para la solicitud de regularización por ingreso por paso no habilitado"
+    },
+    {
+     "year": 2022,
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/02/12/43177/01/2086865.pdf",
+     "title": "Diario Oficial 12/02/2022 (regulation of irregular migrants)"
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "No treaty directly applies; the right is domestic. Chile's ratified Conventions (1954, 1961) do not themselves commit to a regularization mechanism.",
+   "notes": "The transitory Eighth Article route was time-limited (180 days from 2021 publication), so the 2023 legal position is mostly through general mechanisms (Art. 155 N°8-13). The literal 'mecanismo de regularización' (Regularización by Decree) was broadly available in 2022-2023 for migrants applying to obtain temporary residence visas, but outcomes vary by group; domestic NGOs report bottlenecks and denial of regularization at the border/prosecution stage.",
+   "question_id": 133,
+   "sources": [
+    {
+     "quote": "The Subsecretary of the Interior shall establish regularization mechanisms for foreigners in an irregular migratory condition, laying down the required conditions, to be determined prudentially in order to facilitate and promote migratory regularity, taking into account the time of irregular stay.",
+     "quote_original": "Disponer, en concordancia con los objetivos de la Política Nacional de Migración y Extranjería, el establecimiento de mecanismos de regularización de extranjeros que se encuentren en condición migratoria irregular, fijando los requisitos correspondientes, los cuales deberán ser determinados prudencialmente con el objeto de facilitar y promover la regularidad migratoria, pudiendo considerar el tiempo de permanencia en condición migratoria irregular que tuviere el interesado.",
+     "article": "Art. 155, N°8",
+     "instrument": "Ley 21.325, Ley de Migración y Extranjería (2021)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "quote": "Foreigners who had entered the country through habilitated passes before March 18, 2020 and are in an irregular migratory condition may, within 180 days from the publication of the law, request a temporary residence visa without being administratively sanctioned; those without criminal records are granted the visa, with a temporary activity permit during processing.",
+     "quote_original": "los extranjeros que hubieren ingresado al país por pasos habilitados con anterioridad al 18 de marzo de 2020 y se encuentren en situación migratoria irregular podrán, dentro del plazo de ciento ochenta días contados a partir de la publicación de la presente ley, solicitar un visado de residencia temporal sin ser sancionados administrativamente.",
+     "article": "Octavo Transitorio",
+     "instrument": "Ley 21.325, Ley de Migración y Extranjería (2021)",
+     "url": "https://www.diarioconstitucional.cl/2022/04/28/mecanismo-excepcional-permite-entender-regularizada-la-situacion-migratoria-de-un-extranjero-desde-el-ingreso-de-su-solicitud-ya-que-concede-el-permiso-temporal-desde-tal-oportunidad/"
+    }
+   ]
+  },
+  "q137": {
+   "answer": "No",
+   "citation": "No specific protection of citizenship for stateless migrants in Chile. The only relevant provisions address the condition of being stateless (apatridia): Ley 21.325 (Migración y Extranjería) defines 'apátrida' as 'any person who is not considered a national of any State, according to its law' (Art. 1 N°2), and empowers the Subsecretary of the Interior, after technical report by the Consejo para la Determinación de la Apatridia, to determine the stateless status of foreigners who request it (Art. 155 N°10). Stateless status is a recognized condition used for access to certain administrative benefits, but no provision of national law grants Chilean citizenship — or any other nationality — to stateless migrants or their children. Citizenship is granted only through the general naturalization regime (Constitution art. 10 N°3; Ley 21.325 arts. 84-87; Decreto 5.142/1960 art. 2: at least 5 years of permanent residence plus a permanent residence permit — plus the accelerated Art. 85 path for permanent residents with family ties — and, for the children of Chilean refugees, a special track in Art. 2 of Decreto 5.142). Stateless persons, like other migrants, may apply for naturalization only if they meet these general requirements; the law contains no special guarantee that they will be granted citizenship. Chile has ratified the 1954 Convention on the Status of Stateless Persons (Decree 111/2018) and the 1961 Convention relating to the Reduction of Statelessness (Decree 112/2018); these oblige Chile to reduce and protect against statelessness and to grant stateless persons equality of treatment before the law and access to fundamental rights, but neither convention is self-executing as a citizenship grant, and no national instrument extends them to a citizenship guarantee.",
+   "confidence": "high",
+   "evidence": "Statelessness is recognized and determined administratively (Ley 21.325 arts. 1 N°2, 155 N°10) but no citizenship guarantee exists; naturalization is general and not stateless-specific. Practice (UNHCR/UNICEF documents, 2020-2023) documents recognition-based administrative treatment, not citizenship issuance to stateless migrants.",
+   "evidence_sources": [
+    {
+     "year": 2021,
+     "url": "https://chile.un.org/sites/default/files/2021-12/6_Derecho%20a%20la%20nacionalidad_ACNUR%20UNICEF%20reV%20(2).pdf",
+     "title": "UNHCR/UNICEF, Derechos a la nacionalidad y prevención y resolución de la apatridia en Chile"
+    },
+    {
+     "year": 2023,
+     "url": "https://derecho-chile.cl/apatridas-en-chile-significado-y-proteccion/",
+     "title": "Apátridas en Chile: significado, causas y protección legal"
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "1954 Convention on the Status of Stateless Persons (1954) and 1961 Convention relating to the Reduction of Statelessness (1961), ratified by Chile in 2018 via Decreto N°111 and Decreto N°112, 23-Apr-2018; force above ordinary law; they do not oblige Chile to confer nationality on stateless migrants.",
+   "notes": "The 1954 Convention (Art. 13) confirms the right of stateless persons to exercise the same rights as nationals, but naturalization is a 'may', not a guarantee. Chile has not ratified a permanent stateless migrant accommodation regime; naturalization remains the general track.",
+   "question_id": 137,
+   "sources": [
+    {
+     "quote": "Stateless person: any person not considered a national by any State under its legislation.",
+     "quote_original": "Apátrida: Toda persona que no sea considerada como nacional suyo por ningún Estado, conforme a su legislación.",
+     "article": "Art. 1, N°2",
+     "instrument": "Ley 21.325, Ley de Migración y Extranjería (2021)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "quote": "The Subsecretary of the Interior determines the stateless condition of foreigners who request it, after the technical report of the Statelessness Determination Council.",
+     "quote_original": "Determinar la condición de apátrida de los extranjeros que lo solicitaren, previo informe técnico del Consejo para la determinación de la Apatridia",
+     "article": "Art. 155, N°10",
+     "instrument": "Ley 21.325, Ley de Migración y Extranjería (2021)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 29,
+  "calls": 30,
+  "searches": 14,
+  "reads": 16,
+  "out_tokens": 12630,
+  "peak_context": 42287,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 236
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "doble nacionalidad | nacionalidad | naturalización | regularización | apátrida"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/85.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "nacionalidad | renuncia | carta"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=2016-01-08",
+   "find": "renuncie"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2019/04/25/comision-de-deportes-aprobo-en-general-proyecto-que-reduce-plazo-a-deportistas-para-adquirir-nacionalidad/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1000029",
+   "find": "Artículo 10 | nacionalidad | doble nacionalidad"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+   "find": "nacionalidad"
+  },
+  {
+   "url": "https://bibliotecadigital.indh.cl/bitstreams/fade9597-d4a6-4f93-bc37-8429ff02c816/download",
+   "find": "renuncia | doble nacionalidad | carta de nacionalización"
+  },
+  {
+   "url": "https://www.expat.cl/citizenship/chile-dual-citizenship/",
+   "find": "renuncia | doble nacionalidad | carta de nacionalización | decreto 5142"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "155 | regularización | regularizada | transitoria"
+  },
+  {
+   "url": "https://www.infomigra.org/paso-a-paso-solicitud-de-regularizacion-por-ingreso-por-paso-no-habilitado-en-la-nueva-ley-21-325/",
+   "find": "transitorio | regularización | condición | 155"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "anterioridad al 18 de marzo de 2020"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2022/04/28/mecanismo-excepcional-permite-entender-regularizada-la-situacion-migratoria-de-un-extranjero-desde-el-ingreso-de-su-solicitud-ya-que-concede-el-permiso-temporal-desde-tal-oportunidad/",
+   "find": "octavo transitorio | regularizada | regulariza"
+  },
+  {
+   "url": "https://chile.un.org/sites/default/files/2021-12/6_Derecho%20a%20la%20nacionalidad_ACNUR%20UNICEF%20reV%20(2).pdf",
+   "find": "apátrida | carta de nacionalización | statelessness | estado | derecho"
+  },
+  {
+   "url": "https://derecho-chile.cl/apatridas-en-chile-significado-y-proteccion/",
+   "find": "apatridia | nacionalización | derecho"
+  }
+ ],
+ "searches": [
+  "Chile nacionalidad dual ley 21.325 doble nacionalidad naturalización",
+  "Ley de Migración y Extranjería 21.325 regularización situación migratoria irregular",
+  "Ley 21.325 Chile artículo 85 nacionalidad naturalización doble",
+  "Ley 21.325 Chile artículo regularización extranjeros 155",
+  "Chile decreto supremo 5142 1960 nacionalización doble nacionalidad renuncia",
+  "Chile doble nacionalidad aprobación nueva ley 2022 nacionalidad originaria renuncia",
+  "\"Ley 20.888\" doble nacionalidad Chile",
+  "Constitución chilena artículo 10 nacionalidad doble nacionalidad renuncia",
+  "\"Ley 20.050\" Chile nacionalización",
+  "\"Ley 20.050\" 2005 Chile texto \"nacionalidad\"",
+  "Chile regularización migratoria irregulares Ley 21.325 mecanismo 2022 Artículo",
+  "Chile 2022 ley regularización irregular extranjeros \"situación migratoria irregular\" permiso residencia temporal",
+  "Chile apátrida nacionalización carta afiliación apatridia Ley 21.325",
+  "Chile apatridia consejo determinación carta nacionalización apátridas extranjeros"
+ ]
+}

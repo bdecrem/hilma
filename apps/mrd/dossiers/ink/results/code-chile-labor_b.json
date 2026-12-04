@@ -1,0 +1,244 @@
+{
+ "name": "code-chile-labor_b",
+ "output": {
+  "q101": {
+   "answer": "Loss of employment does not affect immigration status",
+   "citation": "National law in Chile protects this right for migrants in regular status whose residence permits are employment-based. Employment-based temporary residence permits are governed by Ley de Migración y Extranjería (Law No. 21.325, 2021), arts. 68-74, and by Decreto Supremo No. 177 (May 10, 2022), which defines the subcategorías migratorias de residencia temporal. Under Decreto 177, art. 19, 'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones.' Loss of the job is therefore not a cause for revocation of the permit; the foreigner may change employer and keep the permit, subject to ordinary retention requirements. Note the nuance: at renewal, art. 21 of Decreto 177 requires the worker to 'tener una relación laboral vigente' and to have worked at least 60% of the granted period, and revocation remains possible for failure to meet retention requirements (Decreto 177, art. 3; Ley 21.325, art. 90, numeral 2). There is no fixed grace period within which a new job must be secured: the status is protected because the permit is not tied to the named employer. Other subcategorías (e.g., family, student, permanent) do not depend on employment at all. Regular migrants' permits are the ones at issue; irregular migrants fall outside this protection.",
+   "confidence": "high",
+   "evidence": "No published monitoring reports specifically document post-layoff permit retention or revocation in Chile. The law is unambiguous on the point: job loss is expressly not a revocation cause (Decreto 177 art. 19), but renewal is conditioned on a current labor relationship and 60% employment in the prior period (art. 21). Practice is therefore 'Sometimes; Usually': no systematic breach is documented, but compliance with the renewal conditions is not externally monitored in the sources I reviewed. Confidence is medium-low for the implementation rating.",
+   "evidence_sources": [
+    {
+     "title": "Decreto Supremo 177 (14-May-2022), arts. 3, 19, 21",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+     "year": 2022
+    },
+    {
+     "title": "Ley 21.325 (2021), art. 90, numeral 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "year": 2021
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "CMW (International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, 1990), ratified by Chile 2005 (Decree No. 84, 12-Apr-2005) and directly applicable under Constitution arts. 5.1 and 6; arts. 25-29 cover working conditions and protections for migrant workers generally.",
+   "notes": "Option 100 rather than 50: no fixed window to find a new job exists; retention is not conditioned on any time period, only on current relationship at renewal. Irregular migrants are outside this protection.",
+   "question_id": 101,
+   "sources": [
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (Establishing the Subcategorías Migratorias de Residencia Temporal)",
+     "article": "art. 19",
+     "quote": "'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones'",
+     "quote_original": "el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública",
+     "article": "art. 21",
+     "quote": "renewal must be awarded to workers who 'tener una relación laboral vigente al momento de la postulación' and whose employment covered at least 60% of the period granted",
+     "quote_original": "En caso de trabajadores bajo vínculo de subordinación o dependencia, deberán tener una relación laboral vigente al momento de la postulación y acreditar que, durante al menos el 60% del periodo por el cual se le otorgó la residencia, se encontraba desarrollando actividades lícitas remuneradas bajo el régimen de contratación del Código del Trabajo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "arts. 90 (revocation facultative) and 14 (labor rights)",
+     "quote": "permits may be revoked on failure to comply with requirements for obtaining or keeping them; foreigners enjoy the same labor rights as Chileans",
+     "quote_original": "2. No cumplan con los requisitos que habilitan para obtener o conservar los permisos de residencia o permanencia establecidos en esta ley, su reglamento y los decretos respectivos que fijen las subcategorías migratorias.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ]
+  },
+  "q113": {
+   "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "citation": "National law in Chile protects this right for temporary migrant workers: Decreto Supremo No. 177 (2022), art. 10, provides that holders of almost all residencia temporal subcategorías 'estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo' (i.e., trabajadores de temporada, Gendarmería, orden de Tribunales de Justicia, and tratamiento médico). The work subcategoría (letter b) - 'Permiso para extranjeros que desarrollan actividades lícitas remuneradas' - is expressly within the habilitated group. Ley 21.325, arts. 75 and 79, provide the gateway: holders of a residencia temporal whose subcategoría admits postulación may apply for residencia definitiva, after a minimum of 24 months in Chile in temporal residence (extendable by regulation to 48 months; reducible to 12-24 months by regulation for family, official missions, rents/pensions, investments, social contribution, or other special cases). Residencia definitiva (art. 78) is an indefinite right that authorizes any lawful activity. Dependientes may also postula without regard to plazos (art. 81), subject to the titular's own compliance. Contrast: temporary workers are NOT entitled to permanent status under every subcategoría - trabajadores de temporada, Gendarmería, orden de tribunales, and tratamiento médico permits do NOT admit it.",
+   "confidence": "high",
+   "evidence": "SERMIG administrative statistics show strong issuance of residencia definitiva: e.g., 66,768 'RD otorgados' for Venezuelan applicants in 2022 (per the SERMIG 2022 annual statistics reporte). The transition pathway is thus in active use rather than a paper right. No independent report on 2023 revocation rates was reviewed here; implementation is therefore 'Sometimes; Usually', with the caveat that backlog and revocation practices are not externally audited.",
+   "evidence_sources": [
+    {
+     "title": "SERMIG - Estadísticas SERMIG (Reporte 2)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/12/231228-Reporte-2-Estadisticas-SERMIG.pdf",
+     "year": 2023
+    },
+    {
+     "title": "SELA - Chile activa trámite de residencias temporales",
+     "url": "https://www.sela.org/chile-51/",
+     "year": 2022
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "CMW (1990), ratified by Chile 2005; 1951 Convention/1967 Protocol (ratified 1972) do not require granting permanent residence; treaty base is general equality with nationals under CMW arts. 64-67.",
+   "notes": "Definitive residence is conditional: only subcategorías that expressly admit it, after 24 months (regulable). This is the core difference from q115.",
+   "question_id": 113,
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 75 and 79",
+     "quote": "holders of an eligible residencia temporal may apply for definitiva, after at least 24 months in Chile in such capacity",
+     "quote_original": "Los poseedores de residencia temporal podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10",
+     "quote": "holders of these permits 'estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k)'",
+     "quote_original": "Los titulares de estos permisos estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10, letter b",
+     "quote": "the work subcategoría is 'Permiso para extranjeros que desarrollan actividades lícitas remuneradas'",
+     "quote_original": "b) Permiso para extranjeros que desarrollan actividades lícitas remuneradas.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ]
+  },
+  "q115": {
+   "answer": "No",
+   "citation": "National law in Chile does NOT protect this right unconditionally. Ley No. 21.325, art. 75, provides that holders of residencia temporal may apply for residencia definitiva 'sólo si la subcategoría migratoria de la cual son titulares lo admite'. Decreto Supremo No. 177 (2022), art. 10, confirms that only some subcategorías are eligible: holders of the work, family, study, refugee, investment, rentistas, religious, and similar permits are habilitated, while holders of four categories - trabajadores de temporada (letter d), Gendarmería (letter f), orden de Tribunales de Justicia (letter g), and tratamiento médico (letter k) - are expressly excluded. Decreto 177, art. 9, also ties subcategoría changes to compliance with the conditions of the target subcategoría. Therefore the opportunity to become lawfully settled is available to some temporary migrant workers and not to others (e.g., seasonal workers, tribunal- or treatment-linked migrants); it is conditional on visa type/subcategoría. There is no unconditional pathway for all temporary migrant workers.",
+   "confidence": "high",
+   "evidence": "The legal framework is unambiguous, so no independent implementation evidence beyond the framework exists. Since the right itself is not unconditionally available, the question of implementation of that unconditionality is moot; official SERMIG statistics show definitively-granted residence issued broadly for eligible subcategorías, but no study documents unconditional eligibility across all visa types (which the law does not provide).",
+   "evidence_sources": [
+    {
+     "title": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+     "year": 2022
+    },
+    {
+     "title": "SELA - Chile activa trámite de residencias temporales",
+     "url": "https://www.sela.org/chile-51/",
+     "year": 2022
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "CMW (1990) ratified 2005; arts. 87-93 address social rights protection, do not require unconditional residence conversion.",
+   "notes": "Answer is the lowest option; implementation is does-not-apply per MRD convention.",
+   "question_id": 115,
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 75",
+     "quote": "holders of residencia temporal may apply for definitiva only if the subcategoría of the permit so admits",
+     "quote_original": "Los poseedores de residencia temporal podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 10",
+     "quote": "holders of these permits are habilitated for definitiva postulation, except those holding letter d), f), g), and k) permits",
+     "quote_original": "Los titulares de estos permisos estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ]
+  },
+  "q117": {
+   "answer": "Yes, same as citizens",
+   "citation": "National law in Chile protects this right for migrant workers generally, regular or irregular. Ley No. 21.325, art. 14 ('Derechos laborales'): 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos. Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado.' The Decreto Supremo No. 177 (2022), art. 19, confirms that the employment contract for the work subcategoría must comply with the Código del Trabajo ('La forma y contenido del contrato de trabajo deberá ajustarse a lo dispuesto en el Código del Trabajo, especialmente a lo establecido en su artículo 10'). The Labor Code (Código del Trabajo) of Chile applies to all workers regardless of nationality, and Decreto 177 expressly applies that code to foreign employment contracts. Thus migrant workers enjoy, on the same basis as Chilean workers, redress through the labor courts and administrative inspection (Dirección del Trabajo) for employer breach of contract, including dismissal disputes, unpaid wages, and other contract breaches. The right is not restricted by migratory status; only sanctions against non-compliance with migration formalities are additional.",
+   "confidence": "high",
+   "evidence": "The Dirección del Trabajo publishes annual monitoring of migrant workers: in 2022, migrant complaints (denuncias) reached 12.9% of total complaints to the Dirección del Trabajo (7,264 migrant complaints, a third filed by Venezuelans, 2,395 (33.0%)), followed by 939 Haitian (12.9%), 783 Peruvian (10.8%) and 764 Colombian (10.5%); the same office records ministry-of-fe actions on contractual breaches. Enforcement is ordinary-judicial-administrative rather than special: complaints are lodged, inspections and conciliatory hearings follow, and awards flow through the labor system. No documented pattern of systematic non-enforcement against migrants was found in the sources reviewed. Confidence is medium: complaint counts show the mechanism is active but not the resolution rate.",
+   "evidence_sources": [
+    {
+     "title": "Dirección del Trabajo de Chile - Informe anual trabajadores extranjeros 2022",
+     "url": "https://www.dt.gob.cl/portal/1629/articles-123791_archivo_01.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Sindical.cl - Denuncias de trabajadores y trabajadoras migrantes en 2022",
+     "url": "https://sindical.cl/denuncias-trabajadores-migrantes-2022/",
+     "year": 2023
+    }
+   ],
+   "implementation": "Sometimes; Usually",
+   "international": "CMW (1990), ratified 2005 (Decree No. 84), directly applicable under Constitution arts. 5.1 and 6; art. 7 (working conditions) and art. 27 (protection against dismissal) cover migrant workers' access to redress; American Convention art. 26 (equal protection) read in combination.",
+   "notes": "Redress runs through the ordinary labor system (Código del Trabajo + Dirección del Trabajo); migrants are treated identically. Irregular migrants are protected too, by explicit art. 14 language.",
+   "question_id": 117,
+   "sources": [
+    {
+     "instrument": "Ley No. 21.325 de Migración y Extranjería",
+     "article": "art. 14",
+     "quote": "foreigners enjoy the same labor rights as Chileans; employers must fulfill legal labor obligations without regard to the irregular migratory condition of the foreign worker",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "instrument": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022)",
+     "article": "art. 19",
+     "quote": "employment contract for work-subcategoría holders must comply with the Código del Trabajo",
+     "quote_original": "La forma y contenido del contrato de trabajo deberá ajustarse a lo dispuesto en el Código del Trabajo, especialmente a lo establecido en su artículo 10",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 22,
+  "calls": 22,
+  "searches": 11,
+  "reads": 11,
+  "out_tokens": 20889,
+  "peak_context": 56336,
+  "nudges": 0,
+  "rejected": 2,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 266
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "régimen general | derechos | trabajo"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "residencia temporal | extinción | cancelación | pérdida"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 65 | Artículo 68 | Artículo 69 | Artículo 70 | Artículo 74 | Artículo 78 | Artículo 79 | Artículo 80 | Artículo 88 | Artículo 90 | Artículo 14.-"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 70 | subcategorías | trabajadores | trabajadores de temporada"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 78 | Artículo 79 | Artículo 80 | Artículo 81 | Artículo 82 | Artículo 83 | Artículo 84 | Artículo 88 | Artículo 89 | Artículo 90 | Artículo 91"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=523",
+   "find": "extranjeros | extranjero | igualdad"
+  },
+  {
+   "url": "https://tools.investchile.gob.cl/hubfs/Decreto-177_14-MAY-2022.pdf?hsLang=en-gb",
+   "find": "Artículo 3 | actividades remuneradas | definiciones | prorroga | definitiva"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333807",
+   "find": "activités lícitas remuneradas | 15 | 16"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333807",
+   "find": "Artículo 17 | Artículo 18 | Artículo 19 | Artículo 20 | Artículo 21 | Artículo 22"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333806",
+   "find": "Artículo 10 | Artículo 11"
+  },
+  {
+   "url": "https://www.sela.org/chile-51/",
+   "find": "residencia definitiva"
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 migración expulsión empleador contrato trabajo extranjeros regulación estatus",
+  "Chile Ley de Migración categorías residencia temporal permanencia pérdida empleo",
+  "Ley 21325 \"pérdida\" empleo residencia temporal permiso extinción artículo",
+  "Ley 21325 artículo residencia definitiva \"cinco años\" temporal",
+  "Decreto supremo subcategorías residencia temporal Chile 21.325 requisitos trabajo",
+  "Decreto 177 subcategorías residencia temporal \"trabajo\" \"capitales\" requisito prórroga definitiva",
+  "\"Decreto 177\" 2022 subcategorías residencia temporal trabajo carga familiar \"definitiva\"",
+  "Decreto 177 \"actividades lícitas remuneradas\" subcategorías requisitos permiso",
+  "\"Artículo 10\" \"Decreto 177\" \"estarán habilitados para postular a la residencia definitiva\" letras",
+  "Chile 2022 2023 Inspección del Trabajo extranjeros trabajadoras derechos laborales denuncias",
+  "SERMIG 2022 2023 permisos residencia definitiva otorgados estadísticas percentil"
+ ]
+}

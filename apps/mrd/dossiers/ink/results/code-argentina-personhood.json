@@ -1,0 +1,247 @@
+{
+ "name": "code-argentina-personhood",
+ "output": {
+  "q27": {
+   "answer": "Yes",
+   "citation": "National law in Argentina provides protection of this right in the identification-law regime. (1) Ley 24.569 (1995) amended Ley 17.671 by adding a prohibition relevant to retention: art. 3 incorporating art. 37(c) of Ley 17.671 — punishing a person who 'se comprobare intención dolosa en la retención indebida de documentos nacionales extraviados' (deliberate retention of lost national identity documents). (2) Resolución Conjunta 2/2014 and 1/2014 ( Dirección Nacional de Migraciones & Dirección Nacional del RENAPER) authorise official retention of identity/travel documents ONLY when the document is registered as lost/stolen/invalid in the Digital Register of Denounced or Lost Documents; in such cases the official must hand the holder a copy of the act and remit the document to the RENAPER (arts. 5-6), i.e. retention is restricted to duly authorised officials. (3) Ley 26.413, art. 23 — civil-registry certificates 'no podrá retenerse por autoridad judicial o administrativa ni por entidades o personas privadas' (cannot be retained by judicial or administrative authorities or by private entities or persons), with the single exception that the acta de nacimiento may be retained by the RENAPER to prove identification. (4) Ley 20.974 (Identificación Personal), arts. 33-35 — criminal repression for fabrication or improper possession of national identity documents. These do not create a single standalone 'right not to have identity documents confiscated', and they operate mainly on identity documents; employment-specific confiscation is not expressly banned. No express provision granting migrant workers a standalone right is cited.",
+   "confidence": "low",
+   "evidence": "No systematic study applying the prohibition to migrant workers was found. Practice sources (trafficking/labour press and ILO materials) confirm documented employer document retention among vulnerable migrant workers and trafficking cases, but no institutional monitoring of document confiscation by employers, so the implementation rate is uncertain.",
+   "evidence_sources": [
+    {
+     "title": "TN / search-result report on DNI retention (2026)",
+     "url": "https://tn.com.ar/sociedad/2026/09/25/control-policial-boliche-o-barrio-privado-cuando-pueden-pedirte-el-dni-y-cuando-no-pueden-retenerlo/",
+     "year": 2026
+    },
+    {
+     "title": "ILO Global Report on Forced Labour context: document retention as coercive control",
+     "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_norm/@declaration/documents/publication/wcms_107704.pdf",
+     "year": 2021
+    }
+   ],
+   "implementation": "Sometimes",
+   "international": "American Convention on Human Rights and ICCPR (both ratified, constitutionally incorporated) include personal-liberty protection but do not specifically codify document non-retention as such.",
+   "notes": "Protection is indirect and uneven: there is no standalone statutory provision giving migrant workers the right not to have identity documents confiscated by anyone other than duly authorised officials; legal cover comes from the identification-law framework and civil-registry rules; employment-sector confiscation is regulated only indirectly. Official-retention exception exists for registered lost/stolen/invalid documents only.",
+   "question_id": 27,
+   "sources": [
+    {
+     "article": "Art. 3 (incorporating art. 37 c) of Ley 17.671)",
+     "instrument": "Ley 24.569 — Identidad, Registro y Clasificación del Potencial Humano Nacional (1995)",
+     "quote": "if deliberate intent is proven in the improper retention of lost national identity documents",
+     "quote_original": "Si se comprobare intención dolosa en la retención indebida de documentos nacionales extraviados",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/29219/norma.htm"
+    },
+    {
+     "article": "Arts. 3-6",
+     "instrument": "Resolución Conjunta 2/2014 (DNM) y 1/2014 (RENAPER) — Documentos de identidad y de viajes; Registro Digital de Documentos Denunciados o Extraviados",
+     "quote": "When the authority verifies the presentation of a document registered in the Register, it must hand the holder a copy of the act and remit the document to the RENAPER to verify its invalidity.",
+     "quote_original": "En caso de que la autoridad interviniente verifique la presentación de un documento que esté incluido en la base de datos del Registro Digital, éste habrá de ser retenido, con conocimiento de la autoridad judicial de turno, y remitido al REGISTRO NACIONAL DE LAS PERSONAS para que constate su invalidez y proceda, de corresponder, a su destrucción.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-235177/texto"
+    },
+    {
+     "article": "Art. 23",
+     "instrument": "Ley 26.413 — Registro del Estado Civil y Capacidad de las Personas (2008)",
+     "quote": "This documentation may not be retained by judicial or administrative authority or by private entities or persons, which may only take notes or certifications of its contents. The only exception is that the birth acta may be retained by the RENAPER to prove the individual identification of the person.",
+     "quote_original": "Esta documentación no podrá retenerse por autoridad judicial o administrativa ni por entidades o personas privadas debiendo limitarse a tomar constancias o certificar, por cualquier medio fehaciente, el contenido de los mismos, a los efectos a que hubiere lugar. La única excepción a esta disposición, será la referida al acto de identificación, en que el acta de nacimiento podrá ser retenida por el Registro Nacional de las Personas para acreditar la matrícula individual de la persona identificada.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm"
+    }
+   ]
+  },
+  "q29": {
+   "answer": "Yes",
+   "citation": "National law in Argentina requires birth registration of children regardless of the parents' migratory status. (1) Ley 26.413 (Registro del Estado Civil y Capacidad de las Personas), art. 1: 'Todos los actos o hechos que den origen, alteren o modifiquen el estado civil y la capacidad de las personas, deberán inscribirse en los correspondientes registros de las provincias, de la Nación y de la Ciudad Autónoma de Buenos Aires.' — applies to all persons, including children born to foreign parents, with no migrant-status or nationality distinction. (2) Ley 17.671 (Identificación, Registro y Clasificación) art. 9/10 series and the RENAPER identification rules require that children be registered from birth (inscription in the register); the municipal CABA regulation (PE-DIS-MGOBGC-DGRC-18-18-ANX-1.18, art. 1) requires birth registration within a specific deadline, including where the parent is a foreigner (CABA practice: registration of foreign-born children with DNI/passport/cédula). (3) Ley 26.061 (Protección Integral de los Derechos de los Niños, Niñas y Adolescentes) is generally cited for immediate registration of newborns; I did not re-read its text in full. The legal rule imposes registration of every newborn child (including children of migrant parents), with no exclusion of children born to irregular migrants. No express gender- or status-differentiation.",
+   "confidence": "medium",
+   "evidence": "Registration is required by national law and registries do process births of foreign parents (municipal websites and regulation require registration; CABA accepts foreigners without residence using passport/cédula). However, no independent monitoring report confirming registration for irregular-migrant children by year was found; the IADB study on subregistración in Argentina (documenting historical under-registration) is a general-population figure, not a migrant-specific one.",
+   "evidence_sources": [
+    {
+     "title": "El Subregistro de Nacimientos en Argentina — IADB",
+     "url": "https://publications.iadb.org/publications/spanish/document/El-subregistro-de-nacimientos-en-Argentina-Las-consecuencias.pdf",
+     "year": null
+    },
+    {
+     "title": "Inscripción del nacimiento — Registro Civil (CABA)",
+     "url": "https://buenosaires.gob.ar/tramites/inscripcion-del-nacimiento",
+     "year": null
+    },
+    {
+     "title": "Child Born in Argentina (registry & DNI) — Municipality of Buenos Aires",
+     "url": "https://www.municipalidad-argentina.com.ar/derechos-nino.html",
+     "year": null
+    }
+   ],
+   "implementation": "Usually",
+   "international": "Convention on the Rights of the Child (1989, ratified; constitutionally incorporated) obliges States to register births; ICCPR arts. 24, 27 — all constitutionally applicable.",
+   "notes": "Applicable to all newborns including irregular migrant children. Implementation could not be verified for irregular-migrant children specifically; the legal duty does not differentiate.",
+   "question_id": 29,
+   "sources": [
+    {
+     "article": "Art. 1",
+     "instrument": "Ley 26.413 — Registro del Estado Civil y Capacidad de las Personas (2008)",
+     "quote": "All acts or facts that originate, alter or modify the civil status and capacity of persons shall be registered in the corresponding registers of the provinces, of the Nation and of the Autonomous City of Buenos Aires.",
+     "quote_original": "Todos los actos o hechos que den origen, alteren o modifiquen el estado civil y la capacidad de las personas, deberán inscribirse en los correspondientes registros de las provincias, de la Nación y de la Ciudad Autónoma de Buenos Aires.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm"
+    }
+   ]
+  },
+  "q31": {
+   "answer": "Yes",
+   "citation": "National law in Argentina mandates documents recognizing identity and residency status of foreigners in Ley 25.871 (Política Migratoria Argentina, 2003), arts. 30-33. Art. 30: 'Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria.' Art. 31: asylum seekers and refugees (with temporary-residency authorization) may obtain the DNI once recognized as refugees/asilados 'por la autoridad competente'. Art. 32: for temporary-resident foreigners, the DNI is issued for the same term as the granted migratory sub-category, renewable as authorized. Art. 33: on the document there shall be clear and visible record of (a) the holder's nationality; (b) permanent or temporary character of the residence; (c) the act and number of the resolution granting the benefit; (d) term and expiration date. The DNI is the national identity + residency-status document for foreigners. No express work-status field is mandated on the DNI; work authorization derives from the granted migratory status/residency (temporary worker visa) rather than a separate work-status document. Irregular (unauthorized) migrants are excluded from the DNI requirement. Nationality is required for passport issuance via the migratory authorization (Ley 25.871 art. 38ff.) but is not required by promptly recognising residency + identity.",
+   "confidence": "medium",
+   "evidence": "DNI issuance for foreigners with permanent/temporary residency (and once recognized for refugees) is documented through the DNM and municipal services websites; DNI is the central identity document cited by the municipal registry. No institutional report confirming the issuance of work-status recognition as a separate document could be found; work authorization is tied to residence categories.",
+   "evidence_sources": [
+    {
+     "title": "Tramitar el DNI con la opción de nacionalidad argentina — Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/servicio/tramitar-el-dni-con-la-opcion-de-nacionalidad-argentina",
+     "year": null
+    },
+    {
+     "title": "DNI — documento identificatorio (CABA)",
+     "url": "https://registrocivil-ar.org/registro-de-un-nuevo-nacimiento/",
+     "year": null
+    }
+   ],
+   "implementation": "Usually",
+   "international": "1951 Refugee Convention (incorporated via Ley 26.165); human-rights treaties (all constitutionally incorporated) promote identity documentation.",
+   "notes": "Mandate applies to regular (permanent/temporary) migrants; refugees/asilados after recognition. No express documented mandate for a separate 'work-status' document; work authorization follows the residency category. Irregular migrants cannot obtain the DNI.",
+   "question_id": 31,
+   "sources": [
+    {
+     "article": "Arts. 30-33",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Política Migratoria Argentina)",
+     "quote": "Foreigners with permanent or temporary residency may obtain the Documento Nacional de Identidad; the DNI of temporary-resident foreigners is issued for the same term as the migratory sub-category granted; the document expresses nationality, permanent/temporary character, act and resolution number, term and expiration date.",
+     "quote_original": "Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    }
+   ]
+  },
+  "q33": {
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. Ley 25.871 (arts. 30-33) mandates issuance of the DNI to foreigners in regular/refugee status but does not prohibit destruction. Ley 26.413 (art. 23) forbids retention of civil-registry certificates but says nothing about destruction. Resolution Conjunta 2/2014 & 1/2014 authorized RENAPER destruction of documents verified as invalid (a lawful exception, not a prohibition). Ley 17.671/Ley 20.974 criminalize fabrication or improper possession of identity documents but not destruction by third parties. The migration law does set an anti-fraud regime for documents (Ley 25.871 arts. 116-122), but no provision makes it illegal, for anyone, to destroy documents that recognize migrants' residency status, work status or identity.",
+   "confidence": "medium",
+   "evidence": "No legal provision was found imposing an operative prohibition on destruction of residency/work/identity documents; the RENAPER itself lawfully destroys verified invalid documents (Resolución Conjunta 2/2014 & 1/2014), showing no single non-destruction rule. No institutional findings were identified.",
+   "evidence_sources": [
+    {
+     "title": "Resolución Conjunta 2/2014 & 1/2014 — DNI document control",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-235177/texto",
+     "year": 2014
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "No treaty specifically prohibits destruction of identity documents as a matter of migrant protection.",
+   "notes": "Nearest cover: Ley 17.671 (art. 33) penalises fabrication/improper holding of identity documents; Ley 26.413 art. 23 bars retention of birth certificates; neither prohibits destruction. RENAPER's lawful destruction of invalid documents is the exception.",
+   "question_id": 33,
+   "sources": [
+    {
+     "article": "Arts. 30-33",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Política Migratoria Argentina)",
+     "quote": "Foreigners with permanent or temporary residency may obtain the Documento Nacional de Identidad; the DNI of temporary-resident foreigners is issued for the same term as the migratory sub-category granted; the document expresses nationality, permanent/temporary character, act and resolution number, term and expiration date.",
+     "quote_original": "Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "article": "Arts. 3-6",
+     "instrument": "Resolución Conjunta 2/2014 y 1/2014 — DNI digitales y documentos",
+     "quote": "The official must hand the holder a copy of the act and remit the document to the RENAPER to verify its invalidity and proceed, as appropriate, with its destruction.",
+     "quote_original": "En caso de que la autoridad interviniente verifique la presentación de un documento que esté incluido en la base de datos del Registro Digital, éste habrá de ser retenido, con conocimiento de la autoridad judicial de turno, y remitido al REGISTRO NACIONAL DE LAS PERSONAS para que constate su invalidez y proceda, de corresponder, a su destrucción.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-235177/texto"
+    },
+    {
+     "article": "Art. 23",
+     "instrument": "Ley 26.413 — Registro del Estado Civil y Capacidad de las Personas (2008)",
+     "quote": "This documentation may not be retained by judicial or administrative authority or by private entities or persons.",
+     "quote_original": "Esta documentación no podrá retenerse por autoridad judicial o administrativa ni por entidades o personas privadas debiendo limitarse a tomar constancias o certificar, por cualquier medio fehaciente, el contenido de los mismos, a los efectos a que hubiere lugar.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 30,
+  "searches": 16,
+  "reads": 14,
+  "out_tokens": 12465,
+  "peak_context": 39264,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 296
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 30 | ARTICULO 31 | ARTICULO 32 | ARTICULO 33 | ARTICULO 34"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+   "find": "ARTICULO 1 | nacimiento | inscripción"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20974-93921/actualizacion",
+   "find": "inviolabilidad | retención | retener | no podrán"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/95000-99999/97863/norma.htm",
+   "find": "inviolabilidad | retener | retención | articul"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-93921/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.rpba.gov.ar/files/Normas/Leyes/Ley-17671-Nacional.pdf",
+   "find": "inviolabilidad | retener | retención | documento"
+  },
+  {
+   "url": "https://www.rpba.gov.ar/files/Normas/Leyes/Ley-17671-Nacional.pdf",
+   "find": "Artículo 11 | Artículo 10 | inviolab"
+  },
+  {
+   "url": "https://alferdez.com.ar/ley-que-prohibe-la-retencion-de-documentos/",
+   "find": "retención | documentos | ley"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/29219/norma.htm",
+   "find": "retención | retener"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-235177/texto",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 115 | ARTICULO 116 | ARTICULO 117 | ARTICULO 118"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/norma.htm",
+   "find": "documento | instrumentos | retención"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/norma.htm",
+   "find": "ARTICULO 5 | ARTICULO 6"
+  },
+  {
+   "url": "https://www.rpba.gob.ar/files/Normas/Leyes/CCCN1123-1707.pdf",
+   "find": "1179"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina tarjeta migratoria documento inmigrante identidad",
+  "Argentina derecho inscripción nacimiento hijos extranjeros DNI registro civil",
+  "Argentina ley prohíbe retención documentos trabajadores empleadores confiscación DNI",
+  "Argentina nacimiento hijos extranjeros registro inscripción obligatorio Ley 17.801",
+  "Ley 17.671 inviolabilidad documentación personal Argentina artículo",
+  "Argentina Ley 17.801 registro civil nacimiento",
+  "Ley 20.974 texto original IDENTIFICACIÓN PERSONAL artículo enunciado",
+  "Argentina ley prohíbe retención documentos trabajador empleador Código Civil Comercial",
+  "argentina migrantes retención pasaporte documento trabajo delito artículo 115",
+  "\"retención\" \"documento nacional de identidad\" ley argentina",
+  "Ley 26.364 Argentina trata personas documentos requisitos artículo 6",
+  "Ley 25.871 retención pasaporte tarjeta migratoria extranjeros artículo",
+  "\"Codigo Civil y Comercial\" Argentina retención documento identidad trabajador empresario prohibición",
+  "Argentina \"retención de los documentos\" extranjero trabajador negro",
+  "DNI \"inviolable\" argentina ley 17671",
+  "Argentina \"retención\" \"documentos\" trabajador empleo Código Civil artículo 1179"
+ ]
+}

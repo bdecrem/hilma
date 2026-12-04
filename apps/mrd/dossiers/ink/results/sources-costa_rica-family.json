@@ -1,0 +1,334 @@
+{
+ "name": "sources-costa_rica-family",
+ "output": {
+  "checks": [
+   {
+    "question_id": 73,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "1) La persona extranjera, su cónyuge y sus familiares de primer grado por consanguinidad que hayan gozado de una residencia temporal durante tres años consecutivos.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "8) Quien haya convivido con su cónyuge e hijos menores o con discapacidad, de las personas mencionadas en los incisos anteriores.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "b) Categoría especial por vínculo con residente permanente: Entiéndase el cónyuge o unión de hecho (condición dictada por un juez), los padres, las madres, los hijos e hijas menores de edad y mayores de edad hasta veinticinco años, estos últimos en condición de dependencia económica. c) Categoría especial por vínculo con residente temporal: padres o madres dependientes económicamente, e hijos(as) mayores de edad hasta veinticinco años, en ambos casos, dependientes económicamente.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "La Dirección General ... otorgará la categoría especial, condición restringida, a la persona con vínculo con ciudadano costarricense, con persona extranjera residente permanente o temporal ... por un periodo de un año prorrogable. La renovación de estos dependientes ... quedará sujeta a la renovación del documento de permanencia del titular, el otorgamiento de estas categorías especiales no generarán derechos de permanencia definitiva...",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Semanario Universidad (6 Dec. 2024): DGME delayed 4-5 months to decide two minors' residence-temporal/dependant applications; Sala Constitucional amparo (1 Nov. 2024) ordered resolution within 2 months; DGME then rejected both applications on documentary grounds (certified birth certificates, one from Hong Kong). Matches the Evidence paragraph."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "Practice evidence covers only dependant/temporary-residence application delays and documentary rejections; no practice evidence for the non-dependent family-link routes (spouse/first-degree relatives of permanent residents, art. 137(a)/(b) parents/children, artist/worker-category categories under art. 94)."
+   },
+   {
+    "question_id": 75,
+    "answer_covers": [
+     "all_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Establécese la jurisdicción contencioso-administrativa como atribución del Poder Judicial, con el objeto de garantizar la legalidad de la función administrativa del Estado, de sus instituciones y de toda otra entidad de derecho público. La desviación de poder será motivo de impugnación de los actos administrativos. La ley protegerá, al menos, los derechos subjetivos y los intereses legítimos de los administrados.",
+      "note": null
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Toda persona tiene derecho al recurso de hábeas corpus para garantizar su libertad e integridad personales, y al recurso de amparo para mantener o restablecer el goce de los otros derechos consagrados en esta Constitución, así como de los de carácter fundamental establecidos en los instrumentos internacionales sobre derechos humanos, aplicables a la República.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Art. 25: Lo resuelto por el Tribunal agotará la vía administrativa. Art. 29: El Tribunal Administrativo Migratorio será el órgano competente para conocer y resolver los recursos de apelación ... contra las resoluciones finales dictadas por la Dirección General de Migración y Extranjería, en materia migratoria ... Art. 225: ... dentro del término de tres días hábiles contados a partir de la notificación respectiva, ante la Dirección General.",
+      "note": null
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "tanto los nacionales como los extranjeros que se encuentran en nuestro territorio, tienen el derecho a gozar de la protección especial, por parte del Estado Costarricense, de la familia como célula básica (artículo 19 de la Constitución Política) y de contar con todos los instrumentos reaccionales para impugnar cualquier actuación formal o material de los poderes públicos tendiente a enervar ese derecho fundamental",
+      "note": "Resolution N° 01024-2009, Exp. 08-007521-0007-CO, Sala Constitucional — the text itself. The dossier's English render \"reactive instruments\" corresponds to \"instrumentos reaccionales\"."
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "all_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "The resolution is the Sala's own ruling (amparo, family-reunification/unificación familiar principle, applied against the DGME) — a case, so practice-like. The dossier's specific factual claim that it annulled a spouse-visa refusal is consistent with the file metadata (Exp. 08-007521-0007-CO, Tema: Unificación familiar, Dirección General de Migración y Extranjería) but the visa-refusal fact is not fully verified in the excerpt; the quoted principle itself is confirmed."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "Same Semanario article: Sala Constitucional (1 Nov. 2024) ordered DGME to decide two children's dependant/residencia-temporal applications; DGME then rejected both on documentary grounds. Matches the Evidence paragraph."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No practice evidence of contentious-administrative proceedings (the slow route the dossier notes as available but slow)."
+   },
+   {
+    "question_id": 77,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "passage": "regulará el reconocimiento de los derechos migratorios por parte de la Dirección General de Migración y Extranjería derivados de las uniones conformadas por parejas del mismo sexo, ya sea mediante un vínculo matrimonial o de hecho debidamente reconocido en alguna legislación extranjera.",
+      "note": "The URL is an El Mundo CR news article quoting Decree 41329-MGP (18 Jan. 2019) — not the decree text itself; secondary account."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "b) Categoría especial por vínculo con residente permanente: Entiéndase el cónyuge o unión de hecho (condición dictada por un juez)...",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "De solicitarse el ingreso o la permanencia de una persona extranjera, en razón de matrimonio con una persona costarricense, deberá demostrarse, obligatoria y fehacientemente, el conocimiento recíproco entre ambos contrayentes; para la renovación ... deberá acreditarse, en los mismos términos, la convivencia conyugal... después de tres años consecutivos, tal acreditación, otorgará acceso permanente a la condición de residente por parte del cónyuge extranjero.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "yes",
+      "note": "El Mundo (18 Jun. 2019): first binational same-sex marriage (Colombian spouse of Costa Rican Margarita Salas) recognised; DGME issued DIMEX under Decree 41329; CCSS registration issue (essential requirement for the cédula) acknowledged as an error. Matches the Evidence paragraph."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "El Mundo (18 Jan. 2019): reports both decretos (41.329 same-sex couples and 41.337 trans persons) were published in the Gaceta — no case or practice reported. Supports only the existence of the decree."
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "shows": "law_only",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "CostaRicaLaw.com (2019 guide): describes the decree (same-sex couples may apply jointly; marriage certificate or court-recognized de facto union; temporary/permanent/special categories). A law-firm's guide, not practice."
+     }
+    ],
+    "evidence_fits": "yes",
+    "evidence_gap": "No practice evidence post-2020 marriage equality (evidence is 2019); E2 and E3 are law descriptions, not practice."
+   },
+   {
+    "question_id": 79,
+    "answer_covers": [
+     "regular_migrants"
+    ],
+    "legal": [
+     {
+      "n": 1,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "partly",
+      "passage": "las categorías contempladas en los artículos 78 (residentes permanentes), 79 (residentes temporales) y 94 ... incisos 1), 2), 3), 4), 7), 8), 9), 11), 12), de la Ley ... y las otras categorías especiales de conformidad con el artículo 137 ... en los incisos a), b), c), d), e) excepto dependientes de voluntarios y profesionales, f), y g) deberán contar con el aseguramiento ... en el momento en que se les otorgue la categoría migratoria y en forma ininterrumpida hasta el momento de renovar su cédula de extranjería",
+      "note": "Quote omits the exception for dependants of volunteers and professionals in art. 137(e); otherwise accurate."
+     },
+     {
+      "n": 2,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "DEPENDIENTE: Cónyuge, hijos(as) menores o mayores con discapacidad, hijos o hijas mayores solteros, hasta los 25 años, padres y hermanos menores o mayores con discapacidad, que dependan económicamente del titular de un estatus migratorio.",
+      "note": null
+     },
+     {
+      "n": 3,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "k) ... la solicitud de los hijos menores deberá realizarla sus padres ... l) Demostrar con documento emitido por autoridad competente que disfruta de pensión en forma vitalicia cuyo monto no podrá ser inferior a mil dólares mensuales (US$1000,00)",
+      "note": "Art. 100(k) covers children menores/dependientes; 100(l) is the US$1000/month life pension. Quote blends the two — minor-children wording in the dossier's quote is consistent with the 100 framing (cónyuge, hijos menores de veinticinco años e hijos mayores con discapacidad)."
+     },
+     {
+      "n": 4,
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "passage": "Para efectos de renovación de su condición migratoria y cuando corresponda, los residentes permanentes deberán acreditar su aseguramiento a los seguros de la CCSS, como mínimo desde el momento en que se les otorgó dicha residencia y en forma ininterrumpida hasta el momento de renovar su cédula de extranjería.",
+      "note": null
+     }
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "opened": true,
+      "shows": "practice",
+      "groups": [
+       "regular_migrants"
+      ],
+      "supports_claim": "partly",
+      "note": "El Mundo (2019): reports the CCSS registration as an 'essential requirement' (requisito esencial) for obtaining the cédula and the same-sex couple's registration problem being acknowledged as an error — supports the insurance requirement being applied, though it documents an error rather than routine compliance."
+     }
+    ],
+    "evidence_fits": "not_applicable",
+    "evidence_gap": null
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 18,
+  "searches": 0,
+  "reads": 18,
+  "out_tokens": 11092,
+  "peak_context": 42592,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 150
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 78 | Artículo 79 | Artículo 73 | Artículo 25 | Artículo 29 | Artículo 225 | Artículo 94"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 31 | Artículo 2 | Artículo 100 | Artículo 137 | Artículo 138 | Artículo 72 | Artículo 203"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "residencia permanente | ARTÍCULO 78 | ARTÍCULO 79"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Categoría especial | art. 137 | ARTÍCULO 137 | Artículo 100 | Artículo 31 | Artículo 138"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "DEPENDIENTE | dependiente:"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "aseguramiento | CCSS"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 137 | Artículo 138 | Artículo 203"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "pensionado | US$1000 | mil dólares | Artículo 72"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 138 | Artículo 203 | dependencia económica"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 203 | Artículo 100"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 79 | ARTÍCULO 79 | convivencia conyugal"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 225"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 49 | Artículo 48 | Artículo 41"
+  },
+  {
+   "url": "https://www.sitios.scjn.gob.mx/derecho-familiar/sites/default/files/jurisprudencias/2021-04/Resolucio%E2%95%A0%C3%BCn%20N%E2%94%AC%E2%95%91%2001024-2009.pdf",
+   "find": "reactive | instrumentos | familia"
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/migracion-nego-estatus-de-residentes-a-ninos-que-le-ganaron-recurso-de-amparo/",
+   "find": null
+  },
+  {
+   "url": "https://elmundo.cr/costa-rica/margarita-salas-e-iliana-espitia-primer-matrimonio-binacional-del-mismo-sexo-reconocido-en-costa-rica/",
+   "find": null
+  },
+  {
+   "url": "https://elmundo.cr/costa-rica/ya-en-la-gaceta-publicados-decretos-sobre-personas-trans-y-parejas-del-mismo-sexo/",
+   "find": null
+  },
+  {
+   "url": "https://costaricalaw.com/costa-rica-legal-topics/immigration-and-residency/residency-for-same-sex-couples-in-costa-rica/",
+   "find": null
+  }
+ ],
+ "searches": []
+}

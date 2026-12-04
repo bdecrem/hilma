@@ -1,0 +1,225 @@
+{
+ "name": "code-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Vienna Convention on Consular Relations, 1963, approved and in force in Argentina by Ley N° 17.081 (Ley de Relaciones Consulares, 17.081, 1966; Art. 1°: 'Apruébase la Convención de Viena de 1963, sobre Relaciones Consulares', suscripta por la República Argentina el 24 de abril de 1963). The Convention's Article 36(1)(a) obliges the host State's authorities to let consular officials communicate freely with and visit the nationals of the sending State, who in turn are free to communicate with the consular officials: 'los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía y visitarlos. Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos.' Article 36(1)(b) further requires the host authorities to inform the consular office without delay when a nationals of the sending State is arrested or detained. Ley 25.871 (2003) does not itself codify consular access, but Decreto 616/2010 (Regulation of the Migrations Law) expressly preserves consular assistance in immigration procedures, requiring that in the event of refusal of regularization 'se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena sobre Relaciones Consulares adoptada por la ORGANIZACION DE LAS NACIONES UNIDAS (ONU) el 24 de abril de 1963 y aprobada por Ley Nº 17.081' (Decreto 616/2010, art. 61 in its original drafting, BO 25/2/2011). There is no age threshold: the right covers migrants of any age who are nationals of the consular sending State.",
+   "confidence": "high",
+   "evidence": "Documented practice is thin and prison-centered. The Ministerio Público Fiscal's Procuraduría de Violencia Institucional (PROCUVIN), in 'Población extranjera privada de libertad en cárceles del Servicio Penitenciario Federal' (2025, extending its 2023 report), reports that only 4 of 10 (6 of 10) interviewed foreign prisoners in federal prisons communicated with their Consulate under the Convention's Art. 36 - described as 'deficiente' - citing 2023 data too. A 2023 Procuvin 2023 report gives the same 'deficitario' conclusion. These data cover incarcerated migrants only, not border enforcement; the right is also addressed, albeit briefly, in the Ministerio Público de la Defensa's 2017 report 'Derechos de los extranjeros en el sistema penal argentino' (art. 36 of the Vienna Convention) and the 2019 'Familias migrantes y detención' report by the Procuración Penitenciaria de la Nación, which notes that consular assistance is one of the safeguards foreign incarcerated migrants receive inconsistently. Coverage is narrow and uneven, so the rating is set at the low-middle end; confidence medium overall.",
+   "evidence_sources": [
+    {
+     "title": "Población extranjera privada de libertad en cárceles del Servicio Penitenciario Federal (PROCUVIN - Ministerio Público Fiscal, 2025, extending 2023 report)",
+     "url": "https://www.mpf.gob.ar/procuvin/files/2025/11/Poblacion-extranjera-privada-de-libertad-en-carceles-del-Servicio-Penitenciario-Federal.pdf",
+     "year": 2025
+    },
+    {
+     "title": "Familias migrantes y detención. Procuración Penitenciaria de la Nación, with CAREF (2019/2020)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2020
+    }
+   ],
+   "implementation": "Rarely",
+   "international": "Vienna Convention on Consular Relations, 1963 (ratified/approved by Ley N° 17.081, Dec. 23, 1966; in force Mar. 19, 1967). Article 36 of the Convention is incorporated by law; it is not a human-rights treaty under art. 75 inc. 22 but is directly applicable in Argentine law as a congressionally ratified treaty approved under Ley 17.081.",
+   "notes": "Note: the Ministerio Público Fiscal's 2025 report describes the Convention as approved by 'Ley N°19.865'; the operative approval law in force is Ley N° 17.081 (InfoLEG, Ley N° 17.081-202024). The Vienna Convention is not a human-rights treaty under art. 75 inc. 22, so it is relied on as a parliament-approved treaty (Ley 17.081); its Article 36 rights are not duplicated in Ley 25.871 itself.",
+   "question_id": 15,
+   "sources": [
+    {
+     "article": "Art. 1°",
+     "instrument": "Ley N° 17.081 (Ley de Relaciones Consulares, 1966)",
+     "quote": "['Apruébase la Convención de Viena de 1963, sobre Relaciones Consulares']",
+     "quote_original": "Apruébase la \"Convención de Viena de 1963, sobre Relaciones Consulares\"",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm"
+    },
+    {
+     "article": "Art. 36 (§§ 1, 1(b))",
+     "instrument": "Vienna Convention on Consular Relations, 1963",
+     "quote": "Consular officials may freely communicate with and visit the nationals of the sending State, and the nationals of the sending State must have the same freedom of communication with consular officials: 'los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía y visitarlos. Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos'; when a national of the sending State is arrested or put in prisión preventiva, host authorities must inform the consular office without delay.",
+     "quote_original": "los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía y visitarlos. Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm"
+    },
+    {
+     "article": "Art. 61 (art. 61 in Decreto 616/2010)",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "In the event of refusal of regularization of stay, 'se deberá resguardar el derecho de la persona a la información sobre la asistencia consular' per the 1963 Vienna Convention as approved by Ley N° 17.081.",
+     "quote_original": "se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena sobre Relaciones Consulares adoptada por la ORGANIZACION DE LAS NACIONES UNIDAS (ONU) el 24 de abril de 1963 y aprobada por Ley N° 17.081",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ]
+  },
+  "q17": {
+   "answer": "No",
+   "citation": "No protection of this right on the basis of migratory status in Argentine law as at 31 December 2023. Ley 25.871 (Política Migratoria Argentina, 2003), as amended by earlier decrees (70/2017, 138/2021), and Decreto 616/2010, do not prohibit detention of children (minors under 18) on the basis of migration status. Detention/retention of foreign persons is authorized for deportation purposes and for exceptional security requests (art. 70: 'Firme y consentida la expulsión ... solicitarán a la autoridad judicial competente que ordene su retención'; arts. 71-72 of the original law and arts. 70-73 of Decreto 616/2010, retention up to 15 days extendable by 30 days), and no age exemption is set out in either. The child-protection framework (Ley 26.061 - Protección Integral de los Derechos de Niñas, Niños y Adolescentes, 2005; arts. 19-20; plus the UN Convention on the Rights of the Child, directly applicable by art. 75 inc. 22 of the Constitution) requires the best interests of the child and limits deprivation of liberty, but does not expressly bar migration-status detention of a child. Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006) protects refugees and asylum-seekers including minors (art. 53: special attention to women and unaccompanied minors, and incorporates the UNHCR guidance for minors) and prohibits expulsion of refugees (arts. 6-8 and Convention-based non-refoulement), but Art. 53 does not itself prohibit the detention of child migrants or asylum seekers either. Corte Suprema jurisprudence (e.g., 'G., A. c/ EN - DNM s/ recurso directo DNM', 2022) and PPN/CAREF (2023) report that minors in migration proceedings are often handled without a clear, enforceable placement procedure; there is no general, statutory prohibition of migrant-status detention for children. The right to non-refoulement/asylum proper is limited by those framework guarantees, not by a distinct detention prohibition.",
+   "confidence": "medium",
+   "evidence": "No dedicated source documents the detention of child migrants in practice, because the 2023 statutory scheme does not target children separately. The 2023 CAREF - SENAF report 'Niñez migrante, refugiada y solicitante de asilo en Argentina' (Sept. 2023) documents that minors' migration regularizations are frequently suspended because of parents' expulsion orders (arts. 20 inc. b and 69 of Decreto 616/2010), and notes the lack of public information and procedures; the PPN - CAREF report 'Familias migrantes y detención' (pp. 18-21) and the 2022 CSJN ruling 'G., A. c/ EN - DNM' focus on expulsion, not detention, and confirm that there is no express child-detention prohibition. Because no source provides a child-specific data point, the implementation is rated as Does Not Apply (protection answer is the lowest option); the legal answer is honest but the absence of a child-specific source is flagged.",
+   "evidence_sources": [
+    {
+     "title": "Niñez migrante, refugiada y solicitante de asilo en Argentina. Políticas y derechos (2004-2023), CAREF & SENAF (Sept. 2023)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/06/Ninez-migrante-refugiada-y-solicitante-de-asilo-en-Argentina.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Familias migrantes y detención. Una mirada sobre el impacto del proceso penal, Procuración Penitenciaria de la Nación (with CAREF)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2020
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "Convention on the Rights of the Child, 1989 (ratified, directly applicable by art. 75 inc. 22 of the Constitution): respect of the best interests of the child and protection from all forms of deprivation of liberty; Ley 26.061 (2005) implementing it domestically. The 1951 UN Convention Relating to the Status of Refugees + 1967 Protocol (Ley 26.165): non-refoulement and family unity (art. 40, incl. no separation of families), but no express child-detention prohibition.",
+   "notes": "Answer reflects the statutory silence on minors as they are affected by migration-status detention: children can be retained/detained only insofar as the general expulsion-retention machinery covers them, and no express rule excludes minors. CSJN jurisprudence on the best interests of the child is used to argue against child expulsions, not a general detention prohibition. The MRD caution applies: the best-interests doctrine does not equal a protection.",
+   "question_id": 17,
+   "sources": [
+    {
+     "article": "Art. 70-72 (original text)",
+     "instrument": "Ley 25.871 (2003, as amended before 31 Dec. 2023)",
+     "quote": "Detention of an expelled foreigner is authorized only to effectuate expulsion: 'Firme y consentida la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla.' No provision excludes children.",
+     "quote_original": "Firme y consentida la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 70-72",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "Retention can be requested by the migration authority only to effectuate expulsion; retention may last up to 15 days, extendable by a maximum of 30 days. No provision excludes children.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "article": "Art. 53",
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006)",
+     "quote": "Special attention to women and unaccompanied minors who are victims of violence; no detention prohibition for asylum seekers.",
+     "quote_original": "La Comisión procurará cuando se tratare de mujeres o menores en especial si no están acompañados, que hubieren sido víctimas de violencia, la atención psicológica especializada",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ]
+  },
+  "q19": {
+   "answer": "No",
+   "citation": "No protection of this right for all migrants in Argentina. National law permits deportation-related detention of migrants and does not set a general exclusion of migrants' detention on the basis of migratory status. The general rule is set out in Ley 25.871 (Política Migratoria Argentina, 2003; as amended before 31 December 2023): only upon a firm and unappealable expulsion order may the Dirección Nacional de Migraciones or the Ministerio del Interior request the judicial authority to order the foreigner's 'retención' (art. 70), and by judicial resolution 'al solo y único efecto de cumplir aquélla'. This is consistent with the original text of Ley 25.871 (arts. 70-72) and the Decreto 616/2010 (arts. 70-73), which authorize retention for up to 15 days (extendable by 30) solely to effectuate expulsion. Ley 26.165 (2006, art. 6: no punishment for irregular entry; art. 12: no rejection at the border for asylum seekers) does not prohibit detention, it just bars penalties and expulsion for asylum reasons. Corte Suprema jurisprudence (e.g., 'Pereyra', 2022) has flagged arbitrary detentions but has not prohibited deportation retention, which remains an authorized measure in the 2023 text. Children are not separately excluded either.",
+   "confidence": "high",
+   "evidence": "Argentina has no public database of migration-related detention. The Procuración Penitenciaria de la Nación public report ('Familias migrantes y detención', pp. 18-22) states that no public information is available on DNM retention and has asked for information transparency since 2016 (Recomendación Nº847/PPN/16), underscoring undocumented practice. The Ministerio Público de la Defensa's 2019 bulletin 'Garantías procesales en procesos de expulsión de migrantes' shows that migrant detention is an existing (if sporadic and poorly documented) tool, while the CSJN has held that certain expulsion orders must be read against best-interests and proportionality standards. A handful of retention cases arise for expulsion; no documented systematic detention of migrants on migratory grounds is reported, and the law remains permissive - hence the answer 'No' with Does Not Apply implementation (lowest protection option).",
+   "evidence_sources": [
+    {
+     "title": "Familias migrantes y detención. Una mirada sobre el impacto del proceso penal, Procuración Penitenciaria de la Nación (with CAREF)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2020
+    },
+    {
+     "title": "Garantías procesales en procesos de expulsión de migrantes, Ministerio Público de la Defensa",
+     "url": "https://www.mpd.gov.ar/pdf/Garant%C3%ADas%20procesales%20en%20procesos%20de%20expulsi%C3%B3n%20de%20migrantes.pdf",
+     "year": 2019
+    }
+   ],
+   "implementation": "Does Not Apply",
+   "international": "Convention on the Rights of the Child, 1989 and American Convention on Human Rights (1969, directly applicable by art. 75 inc. 22): legality/procedural guarantees imply (but do not expressly codify) that migrant detention must be narrow and judicial; in practice, detention for expulsion is authorized without an absolute exclusion.",
+   "notes": "If the migration-status detention option is read as 'no general prohibition of any detention for migration status', the answer is No: retention (art. 70-72) is explicitly authorized. If read as 'no detention for migrant status beyond expulsion purposes', the same reading would again produce No for adults (the 2010 decree and the law authorize it).",
+   "question_id": 19,
+   "sources": [
+    {
+     "article": "Art. 70-72 (original text)",
+     "instrument": "Ley 25.871 (2003, in force Dec. 31, 2023)",
+     "quote": "Only with a firm, consented expulsion order may the Migration Directorate request the judicial authority to order retention 'al solo y único efecto de cumplir aquélla'.",
+     "quote_original": "Firme y consentida la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Art. 70",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "Only with a firm and consented expulsion order may the Migration Directorate request the judicial order of retention 'al solo efecto de cumplir con aquélla'.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "article": "Arts. 58-59",
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006)",
+     "quote": "Asylum-seekers' reception documents permit legal stay, work and basic services; no detention of asylum seekers by statute; only for expulsion of refugees under art. 7.",
+     "quote_original": "La autoridad receptora otorgará al solicitante y al grupo familiar que lo acompañe un documento provisorio que le permita permanecer legalmente en el territorio nacional y desempeñar tareas remuneradas y acceder a los servicios y beneficios básicos sociales, de salud y educación.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 25,
+  "searches": 11,
+  "reads": 14,
+  "out_tokens": 10759,
+  "peak_context": 42500,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 209
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "consular | detención | retención | derechos"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "detención | detención | retención | consular | Derecho"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "retención | detención | privación de libertad | consular"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "retención | consular | detención"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 6 | ARTICULO 1 | ARTICULO 1"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm",
+   "find": "ARTICULO"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm",
+   "find": "Artículo 36 | Artículo 5 "
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "menor | menor de edad | niños | guarda | tutela | detención | retención"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/06/Ninez-migrante-refugiada-y-solicitante-de-asilo-en-Argentina.pdf",
+   "find": "detención | detenidas | detener | detenidos | niños"
+  },
+  {
+   "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-06/LEY_26061_proteccion_de_ni_os.pdf",
+   "find": "detención | privación de libertad | retención"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "menor | niños | menores"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "detención | retención | detenido"
+  },
+  {
+   "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+   "find": "detención | detenidos | retención | menores"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/procuvin/files/2025/11/Poblacion-extranjera-privada-de-libertad-en-carceles-del-Servicio-Penitenciario-Federal.pdf",
+   "find": "asistencia consular | consular"
+  }
+ ],
+ "searches": [
+  "Argentina Ley 25.871 detención migrantes artículo 21 derechos consular",
+  "Ley 25.871 Argentina artículo 62 retención extranjeros egreso cad. Consular artículo 61?",
+  "Argentina Vienna Convention on Consular Relations 1963 ratified",
+  "Argentina ratificación Convención de Viena sobre relaciones consulares 1963 Ley",
+  "Argentina detención menores migrantes deportación Código Civil Ley 26.165 menores",
+  "Argentina Ley 26.061 migrantes niños retención expulsión menores deportación",
+  "Ley 26.061 Argentina \"privación de libertad\" detención artículo 34",
+  "Argentina menores extranjeros detenidos expulsión migración Corte Suprema",
+  "CSJN menores extranjeros \"detención\" migratoria asilo niños",
+  "CAREF Argentina niños migrantes detención migratoria asilo 2023",
+  "Argentina asistencia consular migrantes detenidos prisiones práctica 2023"
+ ]
+}
