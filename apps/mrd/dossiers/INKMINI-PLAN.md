@@ -186,6 +186,23 @@ Long runs: `( nohup python3 ink/ink.py ... > ink/logs/run-<name>.log 2>&1 & )` a
   connectors (Vercel, Drive, Gmail...), and a two-turn job cost $3.20 in place of $0.07 (Dec 3). The
   Nov 20 runs look clean (about 58,000 tokens read per turn), so their costs stand.
 
+## Starting it on the MacBook Neo from the M4 iMac ("go")
+
+Bart, Dec 4: "tomorrow, i can just tell you 'go' and then you kick off this project on the Neo". Set up
+and tried that day (a headless Claude Code on the Neo answered "ready").
+
+- The Neo: `ssh bart@100.109.209.96`, repo `~/Documents/code/hilma`, Claude Code on its own Claude
+  account. Over plain ssh Claude Code says "Login expired" (it cannot reach the saved login), so it
+  is started as a job in the Neo's desktop session:
+  `ssh bart@100.109.209.96 'launchctl bootstrap gui/$(id -u) ~/mrd-go/cx.mrd.go.plist'`
+- That runs `~/mrd-go/go.sh`: `git pull`, then one headless session told to carry out this file from
+  the top. Its words: `~/mrd-go/STATUS.md` (two or three sentences per experiment), `run.log`
+  (start and end), `run.jsonl` (everything).
+- To stop it: `launchctl bootout gui/$(id -u)/cx.mrd.go` on the Neo. Bootout also before a second start.
+- On "go": first pause the other Inkmini project on the Studio (`cd ~/big-test/hilma && node
+  apps/inside/run.mjs pause`), and `resume` it when the MRD runs are over.
+- The Neo has to be awake, signed in at its desktop, and on the network.
+
 ## Rules
 
 - **MRD's pipeline is still paused** (Bart, Nov 18): nothing ingests, publishes or writes to a table.
