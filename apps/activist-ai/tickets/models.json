@@ -114,7 +114,7 @@
     "id": "big",
     "provider": "studio",
     "context": 131072,
-    "build": "Qwen4-35B-A3B, MTPLX Bare Speed, 4-bit (35 GB on disk, about 33 GB in memory)",
+    "build": "Qwen4-35B-A3B, llama.cpp Q4_K_M with its draft head (38 GB on disk, about 22 GB in memory)",
     "in": 0,
     "cached": 0,
     "out": 0
