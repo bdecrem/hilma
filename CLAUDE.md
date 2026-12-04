@@ -118,6 +118,15 @@ At the start of a non-trivial feature or debugging request — and again after I
 
 Worth flagging: interacting state / ordering (state machines like the F2 quiz/star/topic flows), changes that span many files or web + iOS + backend at once, design decisions with real tradeoffs (schema/auth/routing shape), non-obvious debugging, and correctness-critical or algorithmic logic. Not worth it (High or lower is fine): mechanical edits, renames, dep bumps, following an established pattern, clear single-file changes, lookups. The post-scoping checkpoint matters most — difficulty often only surfaces once I've read the code.
 
+## Ola: say "app server", never "front desk"
+
+Bart, 2026-12-03: "front desk" is not a legible name. The service in `apps/activist-ai/frontdesk/`
+(the server behind the app.ola.cx web app: sign-in, the platform database, files, the way to the
+opencode agent in each project's computer) is called the **app server** in everything said or
+written from now on: replies to Bart, commit messages, tickets, new docs and comments. The folder
+`frontdesk/`, the launchd job `cx.ola.frontdesk` and other identifiers keep their names (not
+renamed); older docs that still say "front desk" mean the app server.
+
 ## What is this
 
 Hilma is a clean Next.js project — the new home for new things. Replaces the bloated vibeceo8/web codebase. Cherry-pick from vibeceo8 as needed, don't migrate.
