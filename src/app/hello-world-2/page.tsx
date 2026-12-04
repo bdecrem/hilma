@@ -1,4 +1,5 @@
 import BartWasHere from './BartWasHere';
+import Blast from './Blast';
 
 const BUILT_ON = '4 December 2026';
 
@@ -44,6 +45,7 @@ export default function HelloWorld2Page() {
     >
       <style dangerouslySetInnerHTML={{ __html: css }} />
       <BartWasHere />
+      <Blast />
       <p
         style={{
           margin: '0 0 1.25rem',
@@ -115,6 +117,10 @@ export default function HelloWorld2Page() {
         }}
       >
         built from a phone
+        <span data-hw2-hint hidden>
+          {' '}
+          &middot; tap anywhere
+        </span>
       </footer>
     </main>
   );
