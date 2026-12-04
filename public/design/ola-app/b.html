@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ee">
+<meta name="robots" content="noindex">
+<title>Ola · mockup B · Desk</title>
+<style>
+@font-face{font-family:'Instrument Sans';src:url(fonts/InstrumentSans.woff2) format('woff2');font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(fonts/SourceSerif4.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(fonts/SourceSerif4-Italic.woff2) format('woff2');font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url(fonts/JetBrainsMono.woff2) format('woff2');font-weight:100 800;font-display:swap}
+:root{
+  --desk:#f6f3ee;--paper:#fffdf9;--line:#e6e0d6;--line-2:#d6cfc2;--sunk:#efebe3;
+  --ink:#1b1a17;--ink-2:#55514a;--ink-3:#77726a;
+  --green:#1f5a45;--green-wash:#e6efe9;--amber:#b4580f;--amber-wash:#fbeee0;
+  --ui:'Instrument Sans',ui-sans-serif,system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font:400 15px/1.5 var(--ui);color:var(--ink);background:var(--desk);-webkit-font-smoothing:antialiased}
+button,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+
+.shell{display:grid;grid-template-columns:64px minmax(0,1fr) 400px;height:100dvh}
+
+/* slim rail: projects as letters */
+.rail{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 0;border-right:1px solid var(--line)}
+.logo{font:600 22px/1 var(--serif);margin-bottom:10px}
+.logo i{color:var(--amber);font-style:normal}
+.pj{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font:600 14px var(--ui);color:var(--ink-2);background:var(--sunk);position:relative}
+.pj.on{background:var(--ink);color:var(--paper)}
+.pj .b{position:absolute;top:-3px;right:-3px;width:10px;height:10px;border-radius:50%;background:var(--amber);border:2px solid var(--desk)}
+.pj.add{background:none;border:1px dashed var(--line-2);color:var(--ink-3)}
+.rail .sp{flex:1}
+
+/* the desk: what Ola made */
+.desk{overflow:auto;padding:0 40px 60px}
+.dhead{position:sticky;top:0;z-index:2;background:linear-gradient(var(--desk) 75%,transparent);padding:18px 0 22px;display:flex;align-items:center;gap:14px}
+.dhead h1{font:600 22px/1.2 var(--serif);letter-spacing:-.01em}
+.dhead .who{font-size:14px;color:var(--ink-3)}
+.dhead .sp{flex:1}
+.seg{display:flex;background:var(--sunk);border-radius:10px;padding:3px}
+.seg button{font-size:14px;font-weight:500;color:var(--ink-2);padding:5px 12px;border-radius:8px}
+.seg button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.btn{font-size:14px;font-weight:550;padding:7px 14px;border-radius:9px;border:1px solid var(--line-2);background:var(--paper)}
+.btn.pri{background:var(--green);color:#fff;border-color:var(--green)}
+
+.sheet{max-width:780px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:4px;box-shadow:0 1px 0 var(--line),0 24px 48px -28px rgba(60,40,10,.25);padding:56px 64px 64px;position:relative}
+.kicker{font:600 12.5px var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+.sheet h2{font:600 40px/1.08 var(--serif);letter-spacing:-.02em;margin-bottom:14px;max-width:16ch}
+.dek{font:400 19px/1.5 var(--serif);color:var(--ink-2);max-width:56ch;margin-bottom:34px}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:34px}
+.fig{padding:16px 0 18px}
+.fig+.fig{padding-left:20px;border-left:1px solid var(--line)}
+.fig b{display:block;font:600 40px/1 var(--serif);letter-spacing:-.02em;margin-bottom:6px;font-variant-numeric:lining-nums}
+.fig span{font-size:14px;color:var(--ink-2)}
+.chart{margin-bottom:30px}
+.hb .r{display:grid;grid-template-columns:120px 1fr 44px;align-items:center;gap:12px;padding:5px 0;font-size:14px;color:var(--ink-2)}.hb .tr{height:18px;background:var(--green-wash);border-radius:3px;overflow:hidden}.hb .tr i{display:block;height:100%;background:var(--green);border-radius:3px}.hb b{font:600 14px var(--ui);font-variant-numeric:tabular-nums;color:var(--ink)}
+.chart .cap{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink-3);margin-top:8px}
+.sheet h3{font:600 21px/1.3 var(--serif);margin:0 0 8px}
+.sheet p{font:400 17px/1.62 var(--serif);color:#2b2925;margin-bottom:14px;max-width:62ch}
+.mark{background:linear-gradient(transparent 58%,#f6dfa8 58%);padding:0 1px}
+.ed{position:absolute;right:-14px;top:330px;transform:translateX(100%);width:0}
+.chg{position:absolute;left:-30px;top:0;width:3px;height:100%;background:var(--amber);border-radius:2px}
+
+.shelf{max-width:780px;margin:34px auto 0}
+.shelf h4{font:600 13px var(--ui);color:var(--ink-3);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px}
+.tile .pv{height:74px;border-radius:6px;background:var(--sunk);margin-bottom:10px;overflow:hidden;display:grid;place-items:center}
+.tile b{font-weight:600;display:block}
+.tile span{color:var(--ink-3);font-size:13px}
+
+/* conversation column */
+.talk{border-left:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;min-width:0}
+.thead{display:flex;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.thead b{font-weight:600}
+.thead .sp{flex:1}
+.thead select{font:inherit;font-size:14px;border:0;background:none;color:var(--ink-3)}
+.feed{flex:1;overflow:auto;padding:18px}
+.m{margin-bottom:18px;font-size:15px}
+.m .h{font-size:13px;color:var(--ink-3);margin-bottom:4px}
+.m.me .t{background:var(--sunk);border-radius:14px 14px 4px 14px;padding:9px 13px;margin-left:28px}
+.m.ola .t{padding-left:12px;border-left:2px solid var(--line-2)}
+.m.ola .t p{margin-bottom:6px}
+.did{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px 12px}
+.did span{font-size:12.5px;color:var(--ink-2);background:var(--sunk);border-radius:999px;padding:3px 9px}
+.did span.new{background:var(--green-wash);color:var(--green);font-weight:550}
+.ask{margin:10px 0 0 12px;border:1px solid #ecc9a4;background:var(--amber-wash);border-radius:12px;padding:12px}
+.ask .q{font-weight:550;margin-bottom:10px}
+.ask .opts{display:flex;gap:8px;flex-wrap:wrap}
+.ask .opts button{font-size:14px;padding:6px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--line-2)}
+.ask .opts button:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
+.prog{margin:10px 0 0 12px}
+.bar{height:3px;background:var(--sunk);border-radius:2px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;width:57%;background:var(--green);border-radius:2px;animation:grow 6s ease-in-out infinite alternate}
+@keyframes grow{from{width:40%}to{width:72%}}
+.prog small{font-size:13px;color:var(--ink-3)}
+
+.comp{padding:12px 14px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.inbox{border:1px solid var(--line-2);border-radius:14px;padding:4px 4px 4px 12px;display:flex;align-items:flex-end;gap:6px;background:var(--paper)}
+.inbox:focus-within{border-color:var(--ink-3)}
+.inbox textarea{flex:1;border:0;outline:0;resize:none;background:none;padding:8px 0;min-height:38px;font-size:15px}
+.ib{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:var(--ink-3)}
+.ib.go{background:var(--green);color:#fff}
+.hint{font-size:12.5px;color:var(--ink-3);margin:8px 2px 0;display:flex;gap:10px}
+
+/* phone */
+.grab,.mhead{display:none}
+@media (max-width:1100px){.shell{grid-template-columns:60px minmax(0,1fr) 340px}.sheet{padding:44px 44px 52px}}
+@media (max-width:860px){
+  .shell{display:block;height:auto}
+  .rail{display:none}
+  .desk{padding:0 0 calc(180px + env(safe-area-inset-bottom));overflow:visible}
+  .dhead{display:none}
+  .mhead{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:4;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(246,243,238,.88);backdrop-filter:blur(14px)}
+  .mhead b{font:600 17px var(--serif)}
+  .mhead .sp{flex:1}
+  .mhead .btn{padding:6px 11px}
+  .sheet{border-radius:0;border-left:0;border-right:0;padding:28px 20px 36px;box-shadow:none}
+  .sheet h2{font-size:30px}
+  .dek{font-size:17px;margin-bottom:24px}
+  .figs{grid-template-columns:1fr 1fr 1fr}
+  .fig b{font-size:28px}.fig span{font-size:12.5px;display:block;line-height:1.3}
+  .fig+.fig{padding-left:10px}
+  .sheet p{font-size:16.5px}
+  .chg{left:-12px}
+  .shelf{padding:0 16px}
+  .tiles{grid-template-columns:1fr 1fr}.hb .r{grid-template-columns:96px 1fr 38px;gap:8px}
+  .talk{position:fixed;left:0;right:0;bottom:0;height:auto;max-height:86dvh;border:0;border-radius:20px 20px 0 0;box-shadow:0 -10px 40px -10px rgba(60,40,10,.25);z-index:5;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+  .grab{display:block;width:40px;height:5px;border-radius:3px;background:var(--line-2);margin:8px auto 0}
+  .thead{border:0;padding:8px 16px 4px}
+  .talk:not(.open) .feed{max-height:200px;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 40%);mask:linear-gradient(transparent,#000 40%);display:flex;flex-direction:column;justify-content:flex-end;padding-top:0}
+  .talk.open .feed{max-height:60dvh}
+  .comp{border:0;padding-top:6px}
+  .hint{display:none}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <nav class="rail">
+    <div class="logo">O<i>,</i></div>
+    <button class="pj on" title="Tenant survey">TS</button>
+    <button class="pj" title="Spring eviction report">ER<span class="b"></span></button>
+    <button class="pj" title="Council testimony">CT</button>
+    <button class="pj" title="Volunteer roster">VR</button>
+    <button class="pj add" title="New project">+</button>
+    <span class="sp"></span>
+    <button class="pj" style="border-radius:50%">B</button>
+  </nav>
+
+  <section class="desk">
+    <header class="mhead">
+      <b>Tenant survey</b><span class="sp"></span><button class="btn">Files</button><button class="btn pri">Share</button>
+    </header>
+    <header class="dhead">
+      <h1>Tenant survey</h1><span class="who">Bart, Maya · on our Mac in Oakland</span>
+      <span class="sp"></span>
+      <div class="seg"><button class="on">Handout</button><button>Chart</button><button>Data</button><button>Files</button></div>
+      <button class="btn pri">Share</button>
+    </header>
+
+    <article class="sheet">
+      <div class="kicker">Handout · Thursday’s meeting · draft 2</div>
+      <h2>Neighbors trust city hall more than Washington, but few show up</h2>
+      <p class="dek">What 412 tenants across six neighborhoods told us this fall about who they trust, and how often they take part.</p>
+
+      <div class="figs">
+        <div class="fig"><b>32%</b><span>trust local government (4 or 5 of 5)</span></div>
+        <div class="fig"><b>21%</b><span>trust the national government</span></div>
+        <div class="fig"><b>18%</b><span>went to a public meeting this year</span></div>
+      </div>
+
+      <figure class="chart">
+        <div class="hb"><div class="r"><span>Fruitvale</span><div class="tr"><i style="width:94%"></i></div><b>47%</b></div><div class="r"><span>West Oakland</span><div class="tr"><i style="width:82%"></i></div><b>41%</b></div><div class="r"><span>Chinatown</span><div class="tr"><i style="width:72%"></i></div><b>36%</b></div><div class="r"><span>Temescal</span><div class="tr"><i style="width:60%"></i></div><b>30%</b></div><div class="r"><span>Eastlake</span><div class="tr"><i style="width:52%"></i></div><b>26%</b></div><div class="r"><span>Rockridge</span><div class="tr"><i style="width:38%"></i></div><b>19%</b></div></div>
+        <figcaption class="cap"><span>Share who trust local government, by neighborhood</span><span>n = 412</span></figcaption>
+      </figure>
+
+      <div style="position:relative">
+        <span class="chg" title="Changed just now"></span>
+        <h3>The gap is widest where turnout is lowest</h3>
+        <p>In Fruitvale almost half trust city hall; in Rockridge fewer than one in five do. <span class="mark">Rockridge also had the lowest meeting attendance, 9%.</span> That points the outreach at the east side first.</p>
+      </div>
+      <h3>What we ask the council for</h3>
+      <p>Hold the March hearing in the evening, in Fruitvale, with interpretation in Spanish and Cantonese.</p>
+    </article>
+
+    <div class="shelf">
+      <h4>Also in this project</h4>
+      <div class="tiles">
+        <div class="tile"><div class="pv"><svg width="80" height="44" viewBox="0 0 80 44"><g fill="#1b1a17"><rect x="6" y="24" width="8" height="20"/><rect x="22" y="12" width="8" height="32"/><rect x="38" y="4" width="8" height="40"/><rect x="54" y="18" width="8" height="26"/></g></svg></div><b>Trust, local vs national</b><span>Chart · 1:19 pm</span></div>
+        <div class="tile"><div class="pv" style="font:600 12px var(--mono);color:var(--ink-3)">412 rows</div><b>survey.xlsx</b><span>Your upload · Mon</span></div>
+        <div class="tile"><div class="pv" style="font:italic 500 14px var(--serif);color:var(--ink-2);padding:8px;text-align:center">“Evictions rose 18%…”</div><b>Spring eviction report</b><span>Page · published</span></div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="talk" id="talk">
+    <div class="grab" onclick="document.getElementById('talk').classList.toggle('open')"></div>
+    <div class="thead"><b>Ola</b><span class="sp"></span><select><option>Handout for Thursday</option><option>Chart of the survey</option><option>New conversation</option></select></div>
+    <div class="feed">
+      <div class="m me"><div class="h">You · 1:22 pm</div><div class="t">Split it by neighborhood and make a one-page handout for Thursday.</div></div>
+      <div class="m ola"><div class="h">Ola · 1:23 pm</div>
+        <div class="t"><p>Done: a one-page handout with the split by neighborhood. Fruitvale trusts city hall most (47%), Rockridge least (19%).</p></div>
+        <div class="did"><span class="new">Handout</span><span>Chart by neighborhood</span><span>412 rows checked</span></div>
+      </div>
+      <div class="m ola"><div class="h">Ola · in the background</div>
+        <div class="prog"><small>Making the Spanish version · 4 of 7</small><div class="bar"><i></i></div></div>
+      </div>
+      <div class="m me"><div class="h">You · 1:25 pm</div><div class="t">Add that Rockridge also has the lowest turnout.</div></div>
+      <div class="m ola"><div class="h">Ola · now</div>
+        <div class="t"><p>Added, highlighted on the page. One question before I write the ask to the council:</p></div>
+        <div class="ask"><div class="q">Should the handout name a date for the hearing?</div><div class="opts"><button>Yes, March 12</button><button>No date</button><button>Something else…</button></div></div>
+      </div>
+    </div>
+    <div class="comp">
+      <div class="inbox">
+        <button class="ib" aria-label="Attach"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg></button>
+        <textarea rows="1" placeholder="Ask for a change to the handout…"></textarea>
+        <button class="ib go" aria-label="Send"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+      </div>
+      <div class="hint"><span>Select text on the page to ask about just that part</span></div>
+    </div>
+  </aside>
+</div>
+</body>
+</html>
