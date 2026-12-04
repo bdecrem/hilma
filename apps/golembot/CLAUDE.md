@@ -48,6 +48,18 @@ still runs at home.
    off on this account). `patches/model-fallback.mjs` catches that and replays
    the turn on Opus — see "Triage gate + model fallback" below.
 
+## What Strays knows about our setup (2026-12-04)
+
+Bart: "i want to make strays much smarter: know about hilma and our general setup". The persona's
+system prompt (`bots/strays/golem.yaml`) now carries: pull at the start of every job; the preview
+address (it still named bart-mini.tunn3l.sh, which is the iMessage server); a block "OUR SETUP" (the
+repo's CLAUDE.md and per-folder notes as the map, Vercel and the domains, Supabase, what runs on the
+mini and which jobs are its own, the Studio and why it cannot put Ola live, the other machines, the
+apps it cannot install, tunn3l, what its checkout lacks); and how to talk to Bart. Model is Fable 5.2.
+When the setup changes (a machine, a domain, a new service on the mini), change that block and run
+`setup-mini.sh strays`. It has no login to the Studio and no private notes: both are Bart's call,
+because anyone in the Discord server can ask it things.
+
 ## Reliability (2026-09-13) — why the same model was worse here than in Claude Code
 
 Onething (2026-09-12/13) shipped from Strays with six behaviour bugs that an
@@ -245,7 +257,7 @@ already the host for unattended services.
 | Log | `~/Library/Logs/golembot/strays.log` |
 | Repo the agent works in | `~/hilma-bot` (its own clone, deps installed, `gh` supplies push credentials) |
 | Dev server | launchd `sh.hilma.strays-dev`: `next dev --turbopack -p 3777` from `~/hilma-bot`, KeepAlive, logs `~/Library/Logs/hilma/strays-dev.*.log`. Edits in the checkout show there in seconds, no build, no deploy. **`pnpm build` in the checkout clobbers the dev server's `.next` and it answers 500 until restarted: after every build run `launchctl kickstart -k gui/501/sh.hilma.strays-dev` and curl the page once** (2026-12-04). On the CASBS LAN `http://171.66.240.175:3777`, on Tailscale `http://100.95.51.98:3777` |
-| Preview URL | `strays-mini.tunn3l.sh` → :3777 (launchd `sh.tunn3l.strays-mini`, same plist shape as the other `sh.tunn3l.*` tunnels here, log `~/Library/Logs/tunn3l/tunnel-strays-mini.out.log`). The tunn3l account allows 20 live tunnels and was full on 2026-12-04 (ten `olademo-*-k7`, the iMac's two, `cotton-quiver`), so the agent retries every 10 s until a slot frees; `~/.tunn3l/bin/tunn3l status` lists them. `bart-mini.tunn3l.sh` is BlueBubbles on :1234, not a preview |
+| Preview URL | `strays-mini.tunn3l.sh` → :3777 (launchd `sh.tunn3l.strays-mini`, same plist shape as the other `sh.tunn3l.*` tunnels here, log `~/Library/Logs/tunn3l/tunnel-strays-mini.out.log`). The tunn3l account allowed 20 live tunnels and was full on 2026-12-04; the relay's limit is 60 since that afternoon (`MAX_TUNNELS_PER_TOKEN` in tunn3l `relay/server.js`), and the tunnel is up; `~/.tunn3l/bin/tunn3l status` lists them. `bart-mini.tunn3l.sh` is BlueBubbles on :1234, not a preview |
 
 **The home iMac (`iMac.local`, user `bartdecrem`) keeps the original as a cold
 backup.** Its code stays at `~/Documents/coding2025/bang/` (gateways
