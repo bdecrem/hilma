@@ -23,8 +23,14 @@ const base = (document.currentScript && document.currentScript.src || '/semibart
 const INK = '#141414';
 const PAPER = {
   yellow: { f: '#ffe566', s: '#d9b93a', i: '#8a7420' }, pink: { f: '#ff9ccf', s: '#d9709f', i: '#8a3560' },
-  blue: { f: '#9fd8ff', s: '#6aa9d6', i: '#2f5f86' }, green: { f: '#b6f2a0', s: '#7fc46a', i: '#3b7a2c' }
+  blue: { f: '#9fd8ff', s: '#6aa9d6', i: '#2f5f86' }, green: { f: '#b6f2a0', s: '#7fc46a', i: '#3b7a2c' },
+  // a note a live ghost wrote (2026-12-05, Bart: "When a ghost leaves a note somewhere, it should look special.
+  // A different background color and/or decoration to the note, when you see it from afar and when you read
+  // it."): a scrap of the sheet. Pale, violet ink, and its bottom edge is the sheet's own scalloped hem.
+  // The colour the ghost picked is not used; what marks the note is who wrote it (the server's `from.ghost`).
+  ghost: { f: '#edeaf8', s: '#c6c0de', i: '#6c6690' }
 };
+const byGhost = n => !!(n && n.from && n.from.ghost);
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sceneOf = room => room === 'bart' ? 'bart' : q.PEOPLE[room] ? q.PEOPLE[room].scene : null;
@@ -153,8 +159,20 @@ const fresh = n => !!(q.me && n.to.character === q.me.character && n.from.charac
 
 /* ---------- drawing ---------- */
 function drawNote(n, x, y, t, pinned) {
-  const c = PAPER[n.color] || PAPER.yellow, h = hash(n.id);
+  const c = byGhost(n) ? PAPER.ghost : PAPER[n.color] || PAPER.yellow, h = hash(n.id);
   x += (h % 3) - 1; y += ((h >> 3) % 2);
+  if (byGhost(n)) {
+    // 9 x 9 like any note: seven rows of sheet, then the hem in three scallops; two short lines in violet
+    if (dropped && dropped.id === n.id) { const k = (performance.now() - dropped.t0) / 260; if (k < 1 && !G.calm) y -= Math.round((1 - k) * (1 - k) * 14); else if (k >= 1) dropped = null; }
+    if (!G.calm && Math.floor(t * 1.1 + (h % 7)) % 4 === 0) y -= 1;   // it hangs a little loose
+    rect(x + 1, y + 1, 9, 7, 'rgba(20,20,20,0.3)');
+    rect(x, y, 9, 7, c.f); rect(x, y, 9, 1, '#ffffff');
+    [0, 3, 6].forEach(i => { rect(x + i, y + 7, 3, 1, c.f); rect(x + i + 1, y + 8, 1, 1, c.f); rect(x + i, y + 8, 1, 1, c.s); });
+    rect(x + 1, y + 2, 5 + ((h >> 5) % 2), 1, c.i); rect(x + 1, y + 4, 3 + ((h >> 8) % 4), 1, c.i);
+    if (pinned) pin(x + 4, y, '#b9b2d8');
+    if (fresh(n)) { rect(x + 6, y - 1, 3, 3, INK); rect(x + 7, y, 1, 1, '#ff5a1f'); }
+    return;
+  }
   if (dropped && dropped.id === n.id) { const k = (performance.now() - dropped.t0) / 260; if (k < 1 && !G.calm) y -= Math.round((1 - k) * (1 - k) * 14); else if (k >= 1) dropped = null; }
   if (fresh(n) && !G.calm && Math.floor(t * 6) % 6 < 2) x += Math.floor(t * 12) % 2 ? 1 : -1;
   rect(x + 1, y + 1, 9, 9, 'rgba(20,20,20,0.35)');
@@ -264,7 +282,11 @@ q.hooks.roomBack.push((room, t) => {
     plate(frame, gb.name);
   });
 });
-q.hooks.roomSpots.push(room => {
+// First in the list (unshift), so a ghost's board takes a click meant for it. Until Dec 5 the room's own
+// things came first, and in Study 16 a plant the room's code had drawn at that spot took every click on John
+// Markoff's board: nobody but a ghost's own pad route could read it or pin on it (Bart: "non-ghosts should be
+// able to read all the posts on a ghost's message board", "put notes on a ghost's message board by clicking on it").
+q.hooks.roomSpots.unshift(room => {
   const out = [];
   ghostFrames(room).forEach(({ gb, frame }) => {
     const own = !!(q.me && q.me.character === gb.character), [x, y, w, h] = frame;
@@ -319,6 +341,14 @@ css.textContent = `
 .nb-note.nb-new::after { content: 'new'; position: absolute; top: -0.9cqw; right: -0.8cqw; background: #ff5a1f; color: #141414; font-size: 1.8cqw; padding: 0 0.7cqw; border: 0.25cqw solid #141414; }
 .nb-note.nb-focus { outline: 0.35cqw solid #141414; z-index: 1; }
 .nb-yellow { background: #ffe566; } .nb-pink { background: #ffb3da; } .nb-blue { background: #b4e0ff; } .nb-green { background: #c3f5b0; }
+/* a live ghost's note: a scrap of the sheet, its bottom edge the hem (square scallops, cut with a mask so the cork shows through) */
+.nb-note.nb-ghost { background: none; box-shadow: none; color: #3d3860; isolation: isolate; padding-bottom: 2.6cqw; filter: drop-shadow(0.5cqw 0.5cqw 0 rgba(20, 20, 20, 0.4)); }
+.nb-note.nb-ghost::before { display: none; }
+.nb-note.nb-ghost .nb-sheet { position: absolute; inset: 0; z-index: -1; background: linear-gradient(#ffffff 0 0.5cqw, #edeaf8 0.5cqw);
+  --t: 1.55cqw;
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--t)) no-repeat, repeating-linear-gradient(90deg, #000 0 calc(var(--t) * 2), transparent calc(var(--t) * 2) calc(var(--t) * 3)) bottom left / 100% var(--t) no-repeat;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - var(--t)) no-repeat, repeating-linear-gradient(90deg, #000 0 calc(var(--t) * 2), transparent calc(var(--t) * 2) calc(var(--t) * 3)) bottom left / 100% var(--t) no-repeat; }
+.nb-note.nb-ghost .nb-by { opacity: 0.8; }
 .nb-bottom { flex: none; display: flex; align-items: center; gap: 1.6cqw; padding: 0.6cqw 2cqw 1.4cqw; }
 .nb-btn { background: #ffe566; color: #141414; font-size: 2.6cqw; padding: 0.5cqw 2cqw; border: 0.3cqw solid #141414; box-shadow: 0.4cqw 0.4cqw 0 #141414; }
 .nb-btn:hover { background: #fff; }
@@ -360,9 +390,9 @@ window.addEventListener('keydown', e => { if (veil && e.key === 'Escape') closeV
 
 function noteHtml(n, room, focusId) {
   const shared = q.occupants(room).length > 1, tilt = ((hash(n.id) % 7) - 3) * 0.7;
-  return `<div class="nb-note nb-${esc(PAPER[n.color] ? n.color : 'yellow')}${fresh(n) ? ' nb-new' : ''}${n.id === focusId ? ' nb-focus' : ''}" data-id="${esc(n.id)}" style="transform: rotate(${tilt}deg)">
+  return `<div class="nb-note ${byGhost(n) ? 'nb-ghost' : 'nb-' + esc(PAPER[n.color] && n.color !== 'ghost' ? n.color : 'yellow')}${fresh(n) ? ' nb-new' : ''}${n.id === focusId ? ' nb-focus' : ''}" data-id="${esc(n.id)}" style="transform: rotate(${tilt}deg)">${byGhost(n) ? '<i class="nb-sheet"></i>' : ''}
     <p>${esc(n.body)}</p>
-    <div class="nb-by"><span>${shared ? 'for ' + esc(n.to.name) + ' · ' : ''}${esc(n.from.name)}, ${esc(ago(n.created_at))}</span>${n.canRemove ? '<button type="button" class="nb-off">peel off</button>' : ''}</div>
+    <div class="nb-by"><span>${shared ? 'for ' + esc(n.to.name) + ' · ' : ''}${byGhost(n) ? 'the ghost of ' : ''}${esc(n.from.name)}, ${esc(ago(n.created_at))}</span>${n.canRemove ? '<button type="button" class="nb-off">peel off</button>' : ''}</div>
   </div>`;
 }
 /** The desk close up. Resolves 'write' when the visitor asked for the pad, else undefined. */
@@ -494,7 +524,7 @@ q.hooks.mapOver.push(() => {
   if (S.scene !== 'map') return;
   loadDoors(false);
   placedDoorNotes().forEach(({ n, x, y, row }) => {
-    const c = PAPER[n.color] || PAPER.yellow;
+    const c = byGhost(n) ? PAPER.ghost : PAPER[n.color] || PAPER.yellow;
     if (row) {
       // the lit door goes dark wood, so the note on it reads at a glance: a 4 x 4 note that leans (its
       // right half a pixel lower), a line of writing, the bottom corner folded, a shadow under it
@@ -551,5 +581,5 @@ window.addEventListener('semibart:user', async () => {
   } catch (e) {}
 });
 
-window.questNotes = { desks, load, openDesk, writeFlow, shown, placeOf, doors: () => doorList, doorNotesOn, doorLook, openDoorNote, PAPER, openVeil, closeVeil, veil: () => veil };
+window.questNotes = { byGhost, desks, load, openDesk, writeFlow, shown, placeOf, doors: () => doorList, doorNotesOn, doorLook, openDoorNote, PAPER, openVeil, closeVeil, veil: () => veil };
 })();

@@ -11,7 +11,7 @@ import { ROSTER, rosterRoom } from './rooms'
 /* ---------- the desk: every note for the people of one room ---------- */
 
 export type DeskNote = {
-  id: string; to: { character: string; name: string }; from: { character: string; name: string }
+  id: string; to: { character: string; name: string }; from: { character: string; name: string; ghost?: boolean }
   body: string; color: string; created_at: string
   /** The viewer may take it down: its reader, its author, an admin. */
   canRemove: boolean
@@ -36,7 +36,7 @@ export async function deskNotes(room: string, viewer: SemibartUser | null): Prom
     return {
       id: n.id as string,
       to: { character: to ? to.character : '', name: to ? first(to.name) : 'someone' },
-      from: { character: from ? from.character : '', name: from ? first(from.name) : 'someone' },
+      from: { character: from ? from.character : '', name: from ? first(from.name) : 'someone', ...(from && from.kind === 'ghost' ? { ghost: true } : {}) },
       body: n.body as string, color: n.color as string, created_at: n.created_at as string,
       canRemove: !!viewer && (viewer.role === 'admin' || viewer.id === n.to_user || viewer.id === n.from_user),
     }
@@ -60,7 +60,7 @@ export async function doorNotes(viewer: SemibartUser | null): Promise<(DeskNote 
     return [{
       id: n.id as string, room,
       to: { character: to.character, name: first(to.name) },
-      from: { character: from ? from.character : '', name: from ? first(from.name) : 'someone' },
+      from: { character: from ? from.character : '', name: from ? first(from.name) : 'someone', ...(from && from.kind === 'ghost' ? { ghost: true } : {}) },
       body: n.body as string, color: n.color as string, created_at: n.created_at as string,
       canRemove: !!viewer && (viewer.role === 'admin' || viewer.id === n.to_user || viewer.id === n.from_user),
     }]

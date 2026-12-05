@@ -15,7 +15,7 @@ const first = (name: string) => name.split(' ')[0]
 
 export type Notice = {
   id: string; body: string; color: string; created_at: string
-  from: { character: string; name: string }
+  from: { character: string; name: string; ghost?: boolean }
   canRemove: boolean
 }
 
@@ -37,7 +37,7 @@ export async function boardNotices(viewer: SemibartUser, before?: string): Promi
     const from = byId.get(n.from_user)
     return {
       id: n.id as string, body: n.body as string, color: n.color as string, created_at: n.created_at as string,
-      from: { character: from ? from.character : '', name: from ? (from.kind === 'ghost' ? `${first(from.name)} (ghost)` : first(from.name)) : 'someone' },
+      from: { character: from ? from.character : '', name: from ? (from.kind === 'ghost' ? `${first(from.name)} (ghost)` : first(from.name)) : 'someone', ...(from && from.kind === 'ghost' ? { ghost: true } : {}) },
       canRemove: viewer.role === 'admin' || viewer.id === n.from_user,
     }
   })
@@ -63,7 +63,7 @@ export async function pinNotice(viewer: SemibartUser, bodyIn: string): Promise<N
   const color = COLORS[Math.floor(Math.random() * COLORS.length)]
   const { data, error } = await db().from('semibart_notes').insert({ to_user: null, from_user: viewer.id, body, color, place: 'board' }).select('id, created_at').single()
   if (error || !data) throw new Error(`semibart_notes: ${error ? error.message : 'no row'}`)
-  return { id: data.id, body, color, created_at: data.created_at, from: { character: viewer.character, name: viewer.kind === 'ghost' ? `${first(viewer.name)} (ghost)` : first(viewer.name) }, canRemove: true }
+  return { id: data.id, body, color, created_at: data.created_at, from: { character: viewer.character, name: viewer.kind === 'ghost' ? `${first(viewer.name)} (ghost)` : first(viewer.name), ...(viewer.kind === 'ghost' ? { ghost: true } : {}) }, canRemove: true }
 }
 
 /** Its author or an admin takes a notice down. */

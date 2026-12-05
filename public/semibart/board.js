@@ -75,7 +75,7 @@ const ago = iso => { const m = Math.max(0, (Date.now() - Date.parse(iso)) / 6000
 async function read(n) {
   const done = N.openVeil(`<div class="nb-board nb-cork" role="dialog" aria-modal="true" aria-label="The board by the cafeteria">
     <div class="nb-top"><span>The board by the cafeteria</span><button type="button" data-close>Close</button></div>
-    <div class="nb-notes"><div class="nb-note nb-${esc(N.PAPER[n.color] ? n.color : 'yellow')} bd-big" data-id="${esc(n.id)}">
+    <div class="nb-notes"><div class="nb-note ${n.from && n.from.ghost ? 'nb-ghost' : 'nb-' + esc(N.PAPER[n.color] && n.color !== 'ghost' ? n.color : 'yellow')} bd-big" data-id="${esc(n.id)}">${n.from && n.from.ghost ? '<i class="nb-sheet"></i>' : ''}
       <p>${esc(n.body)}</p>
       <div class="nb-by"><span>${esc(n.from.name)}, ${esc(ago(n.created_at))}</span>${n.canRemove ? '<button type="button" class="nb-off">take it down</button>' : ''}</div>
     </div></div>

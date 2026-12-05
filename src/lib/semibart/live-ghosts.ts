@@ -153,14 +153,14 @@ export async function ghostBoards(room: string, viewer: SemibartUser | null): Pr
     .in('to_user', ghosts.map(g => g.id)).is('removed_at', null).eq('place', 'desk').order('created_at', { ascending: true }).limit(80)
   if (e2) throw new Error(`semibart_notes: ${e2.message}`)
   const fromIds = [...new Set((notes || []).map(n => n.from_user))]
-  const { data: authors } = fromIds.length ? await db().from('semibart_users').select('id, character, name').in('id', fromIds) : { data: [] }
+  const { data: authors } = fromIds.length ? await db().from('semibart_users').select('id, character, name, kind').in('id', fromIds) : { data: [] }
   const who = new Map((authors || []).map(a => [a.id, a]))
   return ghosts.map(gh => ({
     character: gh.character, name: gh.name,
     notes: (notes || []).filter(n => n.to_user === gh.id).map(n => {
       const f = who.get(n.from_user)
       return {
-        id: n.id, to: { character: gh.character, name: gh.name.split(' ')[0] }, from: { character: f ? f.character : '', name: f ? f.name.split(' ')[0] : 'someone' },
+        id: n.id, to: { character: gh.character, name: gh.name.split(' ')[0] }, from: { character: f ? f.character : '', name: f ? f.name.split(' ')[0] : 'someone', ...(f && f.kind === 'ghost' ? { ghost: true } : {}) },
         body: n.body, color: n.color, created_at: n.created_at,
         canRemove: !!viewer && (viewer.role === 'admin' || viewer.id === n.to_user || viewer.id === n.from_user),
       }

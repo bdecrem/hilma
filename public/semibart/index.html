@@ -1868,7 +1868,7 @@ function wrapNote(s, cols) {
   return out;
 }
 function drawDoorNote({ n, x, y, w, h, lines, rows, lean }) {
-  const P = (window.questNotes && window.questNotes.PAPER) || {}, c = P[n.color] || P.yellow || { f: '#ffe566', s: '#d9b93a', i: '#8a7420' };
+  const P = (window.questNotes && window.questNotes.PAPER) || {}, c = (n.from && n.from.ghost && P.ghost) || P[n.color] || P.yellow || { f: '#ffe566', s: '#d9b93a', i: '#8a7420' };   // a live ghost's note is a scrap of the sheet (notes.js)
   // the paper leans by a pixel step every NOTE_STEP across; the words stay level, a pixel down, so no letter breaks
   const seg = px => Math.floor(px / NOTE_STEP), last = seg(w - 1);
   const dy = px => lean > 0 ? seg(px) : last - seg(px);
