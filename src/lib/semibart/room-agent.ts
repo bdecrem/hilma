@@ -33,7 +33,7 @@ const PLANS = {
 const EXTRAS: Record<string, string> = {
   daniel: 'Also on the desk: a small marble bust of Socrates, x 155-168, y 78-94.',
   kahwee: 'Also on the desk: a pencil cup, x 156-161, y 80-94.',
-  ian: 'Also here (hide name: extras): a world map with pins on the wall to the right of the bookshelf, x 200-263, y 8-45.',
+  ian: 'Also here (hide name: extras): a framed map of Puerto Rico on the wall to the right of the bookshelf, x 200-263, y 8-45.',
   jacqueline: 'Also here (hide name: extras): an easel with a chart on it, standing between the bookshelf and the second desk, x 189-220, y 44-127; and a small plant on her desk.',
 }
 

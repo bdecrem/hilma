@@ -226,7 +226,7 @@ const W = 320, H = 144, OY = 18, FH = 180;
 const HOOKS = { roomBack: [], roomMid: [], roomFront: [], roomSpots: [], keyBlock: [], roomHide: [], roomPersonAt: [], roomSeats: [], seminarWall: [], seminarBack: [], seminarMid: [], seminarFront: [], seminarSpots: [], seminarEnter: [], mapOver: [], mapSpots: [], sayYou: [], abort: [] };
 // parts of a room a rider draws its own way: 'occupant', 'desk', 'chair', 'mates', 'extras'
 // which part of a room a hotspot belongs to, so hiding the part hides its hotspot too
-const PART_OF = { 'name plate': 'desk', Socrates: 'desk', monitor: 'desk', monitors: 'desk', 'coffee mug': 'desk', clipboard: 'desk', phone: 'desk', 'the Almanac': 'desk', 'reading chair': 'chair', lamp: 'chair', easel: 'extras', 'world map': 'extras', plant: 'extras', window: 'window' };
+const PART_OF = { 'name plate': 'desk', Socrates: 'desk', monitor: 'desk', monitors: 'desk', 'coffee mug': 'desk', clipboard: 'desk', phone: 'desk', 'the Almanac': 'desk', 'reading chair': 'chair', lamp: 'chair', easel: 'extras', 'map of Puerto Rico': 'extras', plant: 'extras', window: 'window' };
 function hiddenIn(room) { const out = new Set(); HOOKS.roomHide.forEach(f => { try { (f(room) || []).forEach(n => out.add(n)); } catch (e) { console.error('[hook]', e); } }); return out; }
 // where a rider has put a person instead (top-left of their head and shoulders), or null
 function personAt(room, slug) { if (povHidden(room, slug)) return null; for (const f of HOOKS.roomPersonAt) { try { const p = f(room, slug); if (p) return p; } catch (e) { console.error('[hook]', e); } } return null; }
@@ -846,13 +846,24 @@ function sharedScene(k, t, hide) {
 // Ian's map hangs to the right of the bookshelf; Jacqueline's easel stands between the bookshelf and the second desk
 const SHARED_EXTRAS = { ian: [64, -6], jacqueline: [68, 0] };
 // what a desk scene puts on the walls and floor: Ian's map, Jacqueline's easel
+const PR_MAP = ['....sssssssssssssssssssssssssssssssss.......', '..ssgggggggggggggggggggggggggggrrggggssss...', '.sgggggggggggggggggggggggggggggrwggggggggss.', '.sggggggggggggggggggggggggggggggggggfffffggs', 'sgggggggggggggggggggggggggggggggggggfffffggs', 'sgggggggggggggggggggggggggggggggggggfffffggs', 'sggggggggggkggmggggkmggmgggkggggmgggfffffggs', 'sgogggggmgmmmmmggmggmmmmmgmggmmmmmmggggggggs', '.sgggmmmmmgggggmmmmmgggggmmmmmgggggmmggggggs', '.sggggggggggggggggggggggggggggggggggggggggs.', '.syyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyys..', '.syyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyss...', '..syyyyyyyyyyyyyyyypyyyyyyyyyyyyyyyysss.....', '..syyyyssyyyyyyyyyyyyyyyyyyyyyysssss........', '...ssss..ssssssssssssssssssssss.............'];
+const PR_PAL = { s: '#ffe9a8', g: '#58b368', y: '#9bcf5a', m: '#2f7d4f', k: '#c9a24a', f: '#1f6b45', r: '#ff3d2e', w: '#fff7e6', p: '#ff7ab8', o: '#ff9a3d' };
 function deskExtras(k, show) {
   if (!show('extras')) return;
   if (k === 'ian') {
-    // a world map on the wall, pins in it
-    rect(g, 136, 14, 64, 38, '#5c2e18'); rect(g, 138, 16, 60, 34, '#a9cfe0');
-    [[142, 20, 12, 8], [146, 28, 7, 10], [160, 19, 10, 6], [161, 26, 9, 11], [172, 18, 18, 10], [184, 34, 8, 6]].forEach(c => rect(g, c[0], c[1], c[2], c[3], '#d9c99a'));
-    [[148, 23], [150, 33], [165, 30], [178, 22], [187, 36], [163, 21]].forEach(([x, y]) => { rect(g, x, y, 2, 2, '#d6402e'); rect(g, x, y - 2, 1, 2, INK); }); }
+    // A map of Puerto Rico (Bart, Dec 5, 2026: "turn the world map into a pretty colorful map of Puerto Rico").
+    // The old world map's frame, x 136-199, y 14-51: walnut, a thin gold line, the Caribbean in three blues,
+    // the island 44 x 15 with a sand rim, the Cordillera down its middle, El Yunque dark in the east, San Juan
+    // in red, Ponce in pink, Mayaguez in orange; Vieques and Culebra off the east end; a compass; the name.
+    rect(g, 136, 14, 64, 38, '#3d1f0d'); rect(g, 137, 15, 62, 36, '#8a5630'); rect(g, 137, 15, 62, 1, '#b57a48'); rect(g, 139, 17, 58, 32, '#e8c15a');
+    rect(g, 140, 18, 56, 30, '#1fa3b8');
+    rect(g, 140, 18, 56, 2, '#1789a6'); rect(g, 140, 47, 56, 1, '#1789a6');
+    rect(g, 142, 21, 48, 19, '#4fc8cf'); rect(g, 143, 20, 44, 21, '#4fc8cf'); rect(g, 144, 22, 42, 17, '#8be0d8');
+    [[141, 23], [152, 43], [176, 42], [191, 22], [165, 19], [192, 38]].forEach(([x, y]) => rect(g, x, y, 3, 1, '#bff0ea'));
+    sprite(g, PR_MAP, PR_PAL, 143, 23);
+    rect(g, 188, 33, 6, 2, '#58b368'); rect(g, 189, 32, 3, 1, '#ffe9a8'); rect(g, 187, 34, 1, 1, '#ffe9a8'); rect(g, 194, 33, 1, 1, '#ffe9a8'); rect(g, 191, 28, 2, 1, '#58b368');
+    rect(g, 192, 19, 1, 5, '#fff7e6'); rect(g, 190, 21, 5, 1, '#fff7e6'); rect(g, 192, 19, 1, 2, '#ff3d2e');
+    word(g, 168, 41, 'PUERTO RICO', '#fff7e6'); }
   if (k === 'jacqueline') {
     // an easel with the pitch on it
     rect(g, 128, 74, 2, 54, '#5c3a20'); rect(g, 143, 74, 2, 54, '#5c3a20'); rect(g, 135, 44, 2, 70, '#5c3a20');
@@ -2244,11 +2255,12 @@ Object.keys(PEOPLE).forEach(k => {
   const LINKS = {
     frances: { name: 'the Almanac', r: [151, 85, 26, 12], walk: { x: 136, y: 134 }, href: 'https://almanac.tunn3l.sh/almanac/', look: 'The Adaptation Almanac. Thousands of studies on how people adapt to a changing climate. She is on the good part.', open: 'The Almanac. Opening in a new tab.' },
     daniel: { name: 'Socrates', r: [154, 76, 16, 20], walk: { x: 136, y: 134 }, href: 'https://ola.cx/socratic', look: 'A little marble Socrates. He only asks questions. Daniel built him a tutor.', open: 'Socratic. Opening in a new tab.' },
-    jacqueline: { name: 'easel', r: [120, 44, 34, 84], walk: { x: 104, y: 134 }, href: 'https://claude.ai/artifact/GDghc49kAqy7JaTdwwYSbo#slide-3dd33bdac6c2', look: 'An easel with a pitch on it. The chart only goes up.', open: 'The pitch. Opening in a new tab.' },
-    ian: { name: 'world map', r: [136, 14, 64, 38], walk: { x: 168, y: 134 }, href: 'https://ola.cx/mrd/story', look: "A world map with pins in it. Every pin is a country's rules for migrants.", open: 'The migrant rights story. Opening in a new tab.' }
+    jacqueline: { name: 'easel', r: [120, 44, 34, 84], walk: { x: 104, y: 134 }, href: 'https://claude.ai/artifact/GDghc49kAqy7JaTdwwYSbo#slide-3dd33bdac6c2', look: 'An easel with a pitch on it. The chart only goes up.', open: 'The pitch. Opening in a new tab.' }
   };
   if (k === 'ian' && pl) { const bx = pl.c[0] + deskW(pl, 0) / 2 - 19;   // the law books on Ian's desk (Bart, Nov 30)
     sp.unshift({ name: 'law books', part: 'desk:ian', r: [bx - 1, 85, 16, 12], walk: standAt(0), def: 'open', href: 'https://ola.cx/mrd', on: { look: "A stack of law books. Migrants' rights in 46 countries, law by law.", open: 'The Migrant Rights Database. Opening in a new tab.' } }); }
+  // the map of Puerto Rico in Study 29 is a thing to look at, not a link (the world map there was one until Dec 5)
+  if (k === 'ian') { const [dx, dy] = (pl && SHARED_EXTRAS[k]) || [0, 0]; sp.unshift({ name: 'map of Puerto Rico', r: [136 + dx, 14 + dy, 64, 38], walk: { x: 168 + dx, y: 134 }, def: 'look', on: { look: 'Puerto Rico. The whole island, and the sea it comes in.' } }); }
   if (LINKS[k]) { const L = LINKS[k], [dx, dy] = (pl && SHARED_EXTRAS[k]) || [0, 0]; sp.unshift({ name: L.name, r: [L.r[0] + dx, L.r[1] + dy, L.r[2], L.r[3]], walk: { x: Math.max(40, L.walk.x + dx), y: L.walk.y }, def: 'open', href: L.href, on: { look: L.look, open: L.open } }); }
   (p.mates || []).forEach((m, i) => sp.unshift({ name: FELLOWS[m].name, who: m, at0: [mateX(k, i), 66], r: [mateX(k, i) - 3, 56, 34, 42], walk: pl ? standAt(i + 1) : { x: mateX(k, i) + 14, y: 134 }, def: 'talk', on: { look: FELLOWS[m].look, talk: [[m, unshh(FELLOWS[m].whisper)]] } }));
   if (pl) [k].concat(p.mates).forEach((slug, i) => sp.push({ name: 'name plate', part: 'desk:' + slug, r: plateOf(slug, pl.c[i]), walk: standAt(i), def: 'look', on: { look: `${(FELLOWS[slug] || PEOPLE[slug]).name}. In brass, so it's official.` } }));

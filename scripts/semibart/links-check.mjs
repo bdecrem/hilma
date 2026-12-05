@@ -8,7 +8,7 @@ await p.evaluate(() => { const S = window.quest.S; setInterval(() => { if (S.lin
 const idle = () => p.waitForFunction(() => !window.quest.S.busy && !window.quest.S.line, null, { timeout: 60000 });
 const act = (name, verb) => p.evaluate(([n, v]) => new Promise(res => { const q = window.quest, hh = q.hot().find(x => x.name === n); q.run(() => q.doAction(v || hh.def, hh)); const iv = setInterval(() => { if (!q.S.busy) { clearInterval(iv); res(); } }, 50); }), [name, verb]);
 await idle();
-for (const [study, obj, who] of [['Study 1', 'Socrates', 'Daniel'], ['Study 10', 'the Almanac', 'Frances'], ['Study 29', 'world map', 'Ian'], ['Study 28', 'easel', 'Jacqueline']]) {
+for (const [study, obj, who] of [['Study 1', 'Socrates', 'Daniel'], ['Study 10', 'the Almanac', 'Frances'], ['Study 28', 'easel', 'Jacqueline']]) {
   await act(study); await idle();
   const box = await p.evaluate(n => { const h = window.quest.hot().find(x => x.name === n), c = document.getElementById('cv').getBoundingClientRect(); return { x: c.left + (h.r[0] + h.r[2] / 2) / 320 * c.width, y: c.top + (h.r[1] + h.r[3] / 2 + 18) / 180 * c.height }; }, obj);
   const hov = await (async () => { await p.mouse.move(box.x, box.y); return p.evaluate(() => window.quest.S.hover && window.quest.S.hover.name); })();
