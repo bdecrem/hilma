@@ -50,7 +50,7 @@ for a room come from `placeOf` in index.html and `placeName` in rooms.ts; keep t
 - `001_semibart_users.sql`: `semibart_users` (+ the seed of all 49, Bart admin).
 - `002_semibart_notes.sql`: `semibart_notes` (sticky notes, soft-deleted with `removed_at`).
 - `003_semibart_login_attempts.sql`: `semibart_try_login(user)`, the atomic attempt counter.
-- `031_semibart_ghost_invites.sql`: `invite_hash`, `invite_expires`: a live ghost's single-use invite link.
+- `031_semibart_ghost_invites.sql`: `invite_hash`, `invite_expires`: a live ghost's invite link (good 14 days unopened, then 24 hours from its first opening).
   A ghost with no passcode signs in only by that link (`POST /api/semibart/invite`), then sets one with no current passcode.
 - `030_semibart_live_ghosts.sql`: `kind` ('person' | 'ghost'), `ghost_id`, `activated_by` on `semibart_users`.
   A live ghost is a row of kind 'ghost' (character = login, e.g. `bruceghost`; study = its old study);

@@ -253,7 +253,7 @@ const liveWho = st => !st ? '' : st.mine ? (st.signedIn ? (st.again ? 'brought b
 function showLink(li, link, name) {
   const old = li.nextElementSibling; if (old && old.classList.contains('gc-linkrow')) old.remove();
   const row = document.createElement('li'); row.className = 'gc-linkrow';
-  row.innerHTML = `<div><input readonly aria-label="The link for ${cesc(name)}" value="${cesc(link)}"><button type="button">Copy</button></div><p>Send it to whoever should be ${cesc(name)}. It works once.</p>`;
+  row.innerHTML = `<div><input readonly aria-label="The link for ${cesc(name)}" value="${cesc(link)}"><button type="button">Copy</button></div><p>Send it to whoever should be ${cesc(name)}. It keeps working for a day after it is first opened.</p>`;
   li.after(row);
   const inp = row.querySelector('input'), b = row.querySelector('button');
   inp.addEventListener('focus', () => inp.select());

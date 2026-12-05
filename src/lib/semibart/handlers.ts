@@ -41,16 +41,17 @@ export const login: Handler = guarded(async req => {
 })
 
 /** POST /api/semibart/invite { token }: a live ghost's invite link (live-ghosts.ts). Signs the visitor
- *  in as that ghost once; the token dies. The game then asks for a passcode. */
+ *  in as that ghost; the link keeps working for 24 hours after its first opening. The game asks for a
+ *  passcode while the ghost has none. */
 export const invite: Handler = guarded(async req => {
   const { token } = await readBody(req)
   const r = await redeemInvite(String(token || ''))
-  if (!r) return json({ error: 'That link has been used, or it is too old. Ask whoever sent it for a new one.' }, 410)
+  if (!r) return json({ error: 'That link is too old. Ask whoever sent it for a new one.' }, 410)
   const s = await signInById(r.id)
   if (!s) return json({ error: 'That ghost is gone.' }, 410)
   if (r.first) soon(() => ghostFirstSignIn(s.user))
   else soon(() => forBart(s.user, 'signed in by link (a live ghost)').then(() => undefined))
-  return json({ user: { ...meOut(s.user, true), notify: await settingsOf(s.user.id) } }, 200, { 'set-cookie': setCookie(req, s.token) })
+  return json({ user: { ...meOut(s.user, r.fresh), notify: await settingsOf(s.user.id) } }, 200, { 'set-cookie': setCookie(req, s.token) })
 })
 
 /** POST /api/semibart/logout */

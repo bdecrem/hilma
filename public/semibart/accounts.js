@@ -246,12 +246,12 @@
   /* ---------- go ---------- */
   paintCard();
   // An invite link for a live ghost (https://casbs.quest/?ghost=<token>, live-ghosts.ts): sign in as the
-  // ghost at once, start in its old study beside its board, and ask once for a passcode.
+  // ghost at once, start in its old study beside its board, and ask for a passcode while it has none.
   const inviteToken = new URLSearchParams(location.search).get('ghost');
   if (inviteToken) {
     history.replaceState(null, '', location.pathname + location.hash);
     call('/invite', { method: 'POST', body: JSON.stringify({ token: inviteToken }) })
-      .then(r => { setUser(r.user); inGhostStudy(r.user); setTimeout(openPasscode, 900); })
+      .then(r => { setUser(r.user); inGhostStudy(r.user); if (r.user.passcodeIsDefault) setTimeout(openPasscode, 900); })
       .catch(x => call('/me').then(r => { setUser(r.user); const e = document.createElement('p'); e.className = 'sb-err'; e.textContent = x.message; box.appendChild(e); }).catch(() => setUser(null)));
   } else call('/me').then(r => { atYourDoor(r.user); setUser(r.user); if (r.user) startBtn.focus({ preventScroll: true }); })
     .catch(() => { setUser(null); });

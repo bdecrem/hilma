@@ -16,7 +16,7 @@ This is a note for whoever works on the game. Nothing in the game shows it or li
 ## What it covers, and what it does not
 
 Since Dec 4, 2026 a fellow can press "Bring to life" beside a past fellow on a study's "Ghosts in the
-Study" card and get a one-time link, so a real person can sign in as that ghost. Bart, the same day:
+Study" card and get an invite link, so a real person can sign in as that ghost. Bart, the same day:
 "MOST casbs ghosts are probably deceased ... i think we should not let those ghosts be revived -
 insensitive".
 

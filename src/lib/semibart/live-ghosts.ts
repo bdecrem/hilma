@@ -13,7 +13,7 @@ import ghostRoster from './ghost-roster.json'
 // way in their old study with a little message board presence."
 // - activateGhost: "Bring to life" on a row of the Ghosts in the Study card (ghosts.js), or the door-frame
 //   Claude's tool (social-agent.ts), which finds the id by name. Makes the account row with no passcode and
-//   a single-use invite link (schema 031); Claude never writes the row.
+//   an invite link (schema 031; good 24 hours from its first opening); Claude never writes the row.
 // - Opening the link (redeemInvite, POST /api/semibart/invite) signs the visitor in as the ghost; the game
 //   asks once for a passcode and shows the sign-in name (first name + "ghost"). From that first sign-in it has a
 //   board in the room of its old study (ghostBoards, read with the desk), where anyone, itself included,
@@ -73,7 +73,7 @@ async function newInvite(id: string): Promise<string> {
 }
 
 /** Bring a ghost (its id in ghost-roster.json) to life for `by`: make its account, with no passcode and
- *  a single-use invite link. Already brought to life and still without a passcode: the one who did it gets
+ *  an invite link. Already brought to life and still without a passcode: the one who did it gets
  *  a fresh link (the old one dies); anyone else gets only the state. A passcode set: never a link again.
  *  (Until 2026-12-04 the cut was the first sign-in, so a ghost who opened the link and closed the tab
  *  before setting a passcode had no way back in: the link was spent and no new one could be made.) */
@@ -105,16 +105,22 @@ export async function activateGhost(by: SemibartUser, ghostId: string): Promise<
   return { ok: true, already: false, login, name: g.name, study: g.study, room, link, signedIn: false, by: by.character }
 }
 
-/** Opening an invite link: the ghost's row, once (the token dies), or null for a dead or unknown link. */
-export async function redeemInvite(token: string): Promise<{ id: string; first: boolean } | null> {
+/** Opening an invite link: the ghost's row, or null for a dead or unknown link. A link is good for 14 days
+ *  until it is first opened, and from then for 24 hours, as often as it is opened. Bart, Dec 4, after
+ *  John Markoff's link was spent by a look at it before John got there: "this sounds too brittle ... it
+ *  should just work for 24 hours after first opened or some such". The first opening is what pulls the end
+ *  in to 24 hours; later ones find it already nearer and leave it. `fresh`: no passcode set yet. */
+const OPEN_HOURS = 24
+export async function redeemInvite(token: string): Promise<{ id: string; first: boolean; fresh: boolean } | null> {
   if (!/^[A-Za-z0-9_-]{20,64}$/.test(token || '')) return null
-  const { data, error } = await db().from('semibart_users').select('id, ghost_id, invite_expires, last_seen_at').eq('invite_hash', sha(token)).eq('kind', 'ghost').maybeSingle()
+  const { data, error } = await db().from('semibart_users').select('id, ghost_id, invite_expires, last_seen_at, passcode_hash').eq('invite_hash', sha(token)).eq('kind', 'ghost').maybeSingle()
   if (error) throw new Error(`semibart_users: ${error.message}`)
   if (!data || !data.invite_expires || Date.parse(data.invite_expires) < Date.now()) return null
   if (!mayInvite(data.ghost_id || '')) return null   // a link made before the list existed, for someone who gets none
-  const { data: used, error: e2 } = await db().from('semibart_users').update({ invite_hash: null, invite_expires: null, last_seen_at: new Date().toISOString() }).eq('id', data.id).eq('invite_hash', sha(token)).select('id')
+  const end = Math.min(Date.parse(data.invite_expires), Date.now() + OPEN_HOURS * 36e5)
+  const { data: used, error: e2 } = await db().from('semibart_users').update({ invite_expires: new Date(end).toISOString(), last_seen_at: new Date().toISOString() }).eq('id', data.id).eq('invite_hash', sha(token)).select('id')
   if (e2) throw new Error(`semibart_users: ${e2.message}`)
-  return used && used.length ? { id: data.id, first: !data.last_seen_at } : null
+  return used && used.length ? { id: data.id, first: !data.last_seen_at, fresh: !data.passcode_hash } : null
 }
 
 /** The live state of a study's ghosts for its card: who brought whom back, and whether they have signed in. */

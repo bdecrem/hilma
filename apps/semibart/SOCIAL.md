@@ -537,9 +537,9 @@ have a full office that they can decorate and so on."
   someone to revive"). The Ghosts in the Study card opens in every numbered study for anyone signed in;
   each row has a small yellow sheet-ghost control, "Bring to life" (ghosts.js `liveCell`). Pressing it
   (`POST /api/semibart/ghosts { study, revive: id }` -> `activateGhost`) makes the row (first name +
-  `ghost`; taken, + last initial) with no passcode and a single-use token (sha256 in `invite_hash`, 14 days
+  `ghost`; taken, + last initial) with no passcode and a token (sha256 in `invite_hash`, 14 days
   in `invite_expires`, schema 031) and shows https://casbs.quest/?ghost=<token> under the row with Copy and
-  "Send it to whoever should be <Name>. It works once." The card's GET carries `live: { id: { login, by,
+  "Send it to whoever should be <Name>. It keeps working for a day after it is first opened." The card's GET carries `live: { id: { login, by,
   byName, signedIn, mine, again } }`: the row says who brought them back, and for that person, until the ghost
   has set a passcode, the control is "Copy the link again" (a fresh token; the old one dies). After that,
   only the state. (Until Dec 4 the cut was the first sign-in: a ghost who opened the link and closed the tab
@@ -551,8 +551,11 @@ have a full office that they can decorate and so on."
   fix one person are in `GHOST-INVITES.md`; the list is `src/lib/semibart/ghost-vital.json`, the gate
   `mayInvite` in `ghost-picks.ts`. It is only about links: everyone can still be picked as a ghost.
 - **The link.** accounts.js sees `?ghost=`, posts it to `POST /api/semibart/invite` (`redeemInvite`: the
-  token dies, the ghost is signed in), puts the visitor in its old study beside the board and opens the
-  passcode pane once, with the sign-in name and no current passcode (a ghost without a passcode can only
+  ghost is signed in, and the link keeps working for 24 hours from that first opening, as often as it is
+  opened; Bart, Dec 4, after John Markoff's link was spent by a look at it before John got there: "this
+  sounds too brittle ... it should just work for 24 hours after first opened or some such"), puts the
+  visitor in its old study beside the board and, while the ghost has no passcode, opens the
+  passcode pane, with the sign-in name and no current passcode (a ghost without a passcode can only
   come in by its link; `passcodeMatches` refuses it otherwise). That first sign-in instantiates it.
 - **Signed in**, the ghost walks the campus as the grey sheet (`drawGhostMe` in index.html; on the map a
   5 x 8 sheet), knocks at its old study like a visitor, leaves notes on any desk and any ghost's board, has

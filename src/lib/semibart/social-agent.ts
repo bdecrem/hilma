@@ -284,7 +284,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       const r = await activateGhost(user, hits[0].id)
       if (!r.ok) return `Not done: ${r.say}`
       out.ghost = { login: r.login, name: r.name, study: r.study, room: r.room, already: r.already, link: r.link }
-      if (r.link) return `${r.already ? 'Brought back earlier by this person and not signed in yet; a fresh link (the old one no longer works)' : 'Brought back'}: ${r.name}. Link: ${r.link} . Whoever opens it signs in as ${r.login} and sets a passcode; the link works once, for 14 days. Their board appears in ${placeName(r.study)} from that first sign-in.`
+      if (r.link) return `${r.already ? 'Brought back earlier by this person and not signed in yet; a fresh link (the old one no longer works)' : 'Brought back'}: ${r.name}. Link: ${r.link} . Whoever opens it signs in as ${r.login} and sets a passcode; the link is good for 14 days, and keeps working for a day after it is first opened. Their board appears in ${placeName(r.study)} from that first sign-in.`
       return r.signedIn ? `Not done: ${r.name} is already back and has signed in as ${r.login}. No link.` : `Not done: someone else (${r.by}) already brought ${r.name} back; the link is theirs to send.`
     }
     if (name === 'announce') {

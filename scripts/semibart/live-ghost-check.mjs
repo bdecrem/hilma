@@ -4,7 +4,7 @@
 // (shot: ghost-picker-<host>.png); open the link it gives in a fresh browser, which signs in as the ghost,
 // and set a passcode in the pane it opens; sign in again with that passcode on the normal sign-in; post on
 // the ghost's own board; as the second check account leave it a note; read the board in the study and shoot
-// it; see the link dead after one use, a room change as the ghost refused and the door-frame Claude say so.
+// it; see the link still open within a day of its first opening, a room change as the ghost refused and the door-frame Claude say so.
 // Then delete the ghost account and its notes. A ghost a check account brought back is quiet: no wire line,
 // no email to Bart.
 // Usage: set -a; . ./.env.local; set +a; node scripts/semibart/live-ghost-check.mjs <out-dir> [base]
@@ -67,8 +67,8 @@ try {
   ok(where.me === login && where.scene === 'room' && where.room === ROOM && where.hint.includes(login), `the link signed in as ${where.me}, in ${where.room}'s study, the pane shows the sign-in name`);
   await pg.fill('#sbNew', PASS); await pg.fill('#sbNew2', PASS); await pg.click('.sb-pane .sb-btn'); await pg.waitForTimeout(1000);
   ok(!(await pg.locator('.sb-pane').count()), 'a passcode set in the pane');
-  const dead = await api('/invite', null, { token });
-  ok(dead.status === 410, `the link is dead after one use (${dead.status})`);
+  const again = await api('/invite', null, { token });
+  ok(again.status === 200 && again.body.user && again.body.user.character === login && again.body.user.passcodeIsDefault === false, `the link still opens within a day of its first opening, and asks for no new passcode (${again.status})`);
   const li = await api('/login', null, { name: login, passcode: PASS });
   ok(li.status === 200 && li.body.user && li.body.user.kind === 'ghost' && li.cookie, `signed in again as ${login} with that passcode`);
   const tG = li.cookie;
