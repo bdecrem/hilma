@@ -1,5 +1,5 @@
-import BartWasHere from './BartWasHere';
 import Blast from './Blast';
+import Trial from './Trial';
 
 const BUILT_ON = '4 December 2026';
 
@@ -22,6 +22,8 @@ const css = `
 @media (prefers-reduced-motion: reduce) { .hw2 > * { animation: none } }
 .hw2-link { color: #1a1714; text-decoration: none; border-bottom: 2px solid #b8552c; padding-bottom: 2px; transition: color .15s }
 .hw2-link:hover { color: #b8552c }
+.hw2-tally { display: block; min-height: 1.2em; margin-top: 0.4rem; font-size: 0.7rem; letter-spacing: 0.02em; text-transform: none; font-variant-numeric: tabular-nums; }
+.hw2-tally b { font-weight: 600; color: #5a524a; }
 `;
 
 export default function HelloWorld2Page() {
@@ -44,7 +46,6 @@ export default function HelloWorld2Page() {
       }}
     >
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      <BartWasHere />
       <Blast />
       <p
         style={{
@@ -121,6 +122,7 @@ export default function HelloWorld2Page() {
           {' '}
           &middot; tap anywhere
         </span>
+        <Trial />
       </footer>
     </main>
   );

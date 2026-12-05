@@ -70,3 +70,38 @@ export const COLORS: Record<string, string> = { k: INK, r: RUST, s: SKIN };
 export const SPRITE_W = 9;
 export const SPRITE_H = 12;
 export const TEXT = 'bart was here';
+
+// The dog of the trial (Trial.tsx flips the coin, BartWasHere.tsx runs the scene): it
+// steals the sign, which then reads STOLEN. 14 wide × 9 tall, facing right, drawn
+// mirrored when it runs off to the left. b coat, k ink (ear, nose), e eye, t tail.
+// Two frames of a gallop: stretched out, then gathered.
+export const STOLEN = 'luke was here';
+export const COAT = '#7a4a2a';
+export const EYE = '#fff6ea';
+export const DOG_FRAMES = [
+  [
+    '..........k...',
+    't........bbb..',
+    '.t.......bebbk',
+    '..bbbbbbbbbbb.',
+    '..bbbbbbbbb...',
+    '..bbbbbbbbb...',
+    '.bb......bb...',
+    'b..b....b..b..',
+    '..............',
+  ],
+  [
+    '.t........k...',
+    '.t.......bbb..',
+    '..t......bebbk',
+    '..bbbbbbbbbbb.',
+    '..bbbbbbbbb...',
+    '..bbbbbbbbb...',
+    '...b.b.b.b....',
+    '....bb.bb.....',
+    '..............',
+  ],
+];
+export const DOG_COLORS: Record<string, string> = { b: COAT, t: COAT, k: INK, e: EYE };
+export const DOG_W = 14;
+export const DOG_H = 9;

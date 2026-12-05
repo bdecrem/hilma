@@ -318,6 +318,7 @@ export default function Blast() {
       if (!armed() || e.button !== 0) return;
       if ((e.target as Element | null)?.closest?.('a, button')) return;
       blast(e.clientX, e.clientY);
+      window.dispatchEvent(new Event('hw2:blast')); // Trial.tsx counts these as taps
     };
     const onMove = (e: PointerEvent) => {
       if (!armed()) return;
