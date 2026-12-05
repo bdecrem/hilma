@@ -538,6 +538,11 @@ have a full office that they can decorate and so on."
   signs in, the control is "Copy the link again" (a fresh token; the old one dies). After that, only the
   state. The door-frame Claude's `activate_ghost` tool ("bring back Elinor Ostrom") runs the same code and
   answers with the link. A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
+- **Who can be brought back** (the same evening; Bart: "MOST casbs ghosts are probably deceased ... i think we
+  should not let those ghosts be revived - insensitive"). 1,643 of the 3,140 can be sent a link; a past
+  fellow recorded or presumed dead cannot, and has no control on the card. The rules, the numbers and how to
+  fix one person are in `GHOST-INVITES.md`; the list is `src/lib/semibart/ghost-vital.json`, the gate
+  `mayInvite` in `ghost-picks.ts`. It is only about links: everyone can still be picked as a ghost.
 - **The link.** accounts.js sees `?ghost=`, posts it to `POST /api/semibart/invite` (`redeemInvite`: the
   token dies, the ghost is signed in), puts the visitor in its old study beside the board and opens the
   passcode pane once, with the sign-in name and no current passcode (a ghost without a passcode can only
@@ -556,8 +561,8 @@ have a full office that they can decorate and so on."
 - **The AI ghosts are untouched**: picks, conversations, the gong and the books work as before.
 - **Quiet:** a ghost brought back by `check`, `check2`, `check3` or `demobart` (`activated_by`) is quiet like
   them: no wire line, no email to Bart, and it is left out of Who's where.
-- **Check:** `node scripts/semibart/live-ghost-check.mjs <dir> [base]` presses Bring to life on Bruce
-  Quarrington's row (Study 1, Daniel's room; shot `ghost-picker-<host>.png`), opens the link in a fresh
+- **Check:** `node scripts/semibart/live-ghost-check.mjs <dir> [base]` presses Bring to life on Franklin
+  Zimring's row (Study 1, Daniel's room; shot `ghost-picker-<host>.png`), opens the link in a fresh
   browser, sets a passcode in the pane, signs in again with it, sees the link dead, posts on his board, leaves him a note from the second
   check account, reads and shoots the board, sees a room change refused, then deletes the account and its
   notes. Base `https://casbs.quest` runs it with `check2` and `check3`.

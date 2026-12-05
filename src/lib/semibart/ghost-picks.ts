@@ -14,6 +14,7 @@ import { db } from './db'
 import { allUsers, type SemibartUser } from './auth'
 import { completedText } from '../anthropic-response'
 import ROSTER_JSON from './ghost-roster.json'
+import VITAL_JSON from './ghost-vital.json'
 
 export const MAX_PICKS = 5
 /** A "real talk": this many exchanges with one ghost. */
@@ -24,6 +25,12 @@ export type RosterGhost = { id: string; name: string; year: string; inst: string
 type RawRow = [string, string, string, string, string, number]
 const ROSTER = ROSTER_JSON as unknown as Record<string, RawRow[]>
 const toGhost = (study: string, r: RawRow): RosterGhost => ({ id: r[0], name: r[1], year: r[2], inst: r[3], field: r[4], dead: !!r[5], study })
+// Who may be sent an invite link as a live ghost (2026-12-04). Bart: "MOST casbs ghosts are probably deceased
+// ... i think we should not let those ghosts be revived - insensitive". The list is made by
+// scripts/semibart/ghost-vital.mjs from the rules in apps/semibart/GHOST-INVITES.md; anyone not on it gets no
+// link. It is only about links: everyone can still be picked as a ghost.
+const VITAL = new Set((VITAL_JSON as { link: string[] }).link)
+export const mayInvite = (ghostId: string) => VITAL.has(ghostId)
 let _byId: Map<string, RosterGhost> | null = null
 function byId(): Map<string, RosterGhost> {
   if (_byId) return _byId
@@ -249,7 +256,7 @@ export async function studyGhosts(viewer: SemibartUser, study: string) {
   return {
     body: {
       study, canPick, max: MAX_PICKS, realTalk: REAL_TALK,
-      list: list.map(g => ({ id: g.id, name: g.name, year: g.year, field: g.field })),
+      list: list.map(g => ({ id: g.id, name: g.name, year: g.year, field: g.field, ...(mayInvite(g.id) ? { inv: 1 } : {}) })),
       mine, owners, ready, exchanges: n,
       talked: mine.filter(id => (n[id] || 0) >= REAL_TALK).length,
     },

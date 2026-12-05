@@ -1,7 +1,7 @@
 import { db } from './db'
 import { createHash, randomBytes } from 'node:crypto'
 import { isQuietCharacter, type SemibartUser } from './auth'
-import { rosterGhost, type RosterGhost } from './ghost-picks'
+import { mayInvite, rosterGhost, type RosterGhost } from './ghost-picks'
 import { ROSTER, placeName } from './rooms'
 import { announce, type DeskNote } from './social'
 import { forBart } from './notify'
@@ -18,6 +18,9 @@ import ghostRoster from './ghost-roster.json'
 //   asks once for a passcode and shows the sign-in name (first name + "ghost"). From that first sign-in it has a
 //   board in the room of its old study (ghostBoards, read with the desk), where anyone, itself included,
 //   pins notes. It has no desk and no room: mayDecorate and canPickIn refuse it.
+// - Not everyone can be brought to life (mayInvite, ghost-picks.ts; the rules are in apps/semibart/GHOST-INVITES.md):
+//   a past fellow recorded or presumed dead gets no link. activateGhost refuses, an old link for one no longer
+//   opens, and the card shows no control and no "brought back" line for one who never signed in.
 // The AI ghosts (ghosts.ts, the picks, the gong, the books) are untouched: this is a second way to be present.
 // No Next imports.
 
@@ -76,6 +79,8 @@ export async function activateGhost(by: SemibartUser, ghostId: string): Promise<
   if (by.kind === 'ghost') return { ok: false, say: 'Ghosts do not bring back ghosts.' }
   const g = rosterGhost(ghostId)
   if (!g) return { ok: false, say: "Nobody by that name ever had a study here, as far as the Center's list goes." }
+  // says nothing about why: for many of them we simply do not know
+  if (!mayInvite(g.id)) return { ok: false, say: `No invite link can be made for ${g.name}. Their ghost can still be picked on the card of their old study.` }
   const room = roomOfStudy(g.study)
   const { data: had, error } = await db().from('semibart_users').select('id, login, activated_by, last_seen_at').eq('ghost_id', g.id).maybeSingle()
   if (error) throw new Error(`semibart_users: ${error.message}`)
@@ -101,9 +106,10 @@ export async function activateGhost(by: SemibartUser, ghostId: string): Promise<
 /** Opening an invite link: the ghost's row, once (the token dies), or null for a dead or unknown link. */
 export async function redeemInvite(token: string): Promise<{ id: string; first: boolean } | null> {
   if (!/^[A-Za-z0-9_-]{20,64}$/.test(token || '')) return null
-  const { data, error } = await db().from('semibart_users').select('id, invite_expires, last_seen_at').eq('invite_hash', sha(token)).eq('kind', 'ghost').maybeSingle()
+  const { data, error } = await db().from('semibart_users').select('id, ghost_id, invite_expires, last_seen_at').eq('invite_hash', sha(token)).eq('kind', 'ghost').maybeSingle()
   if (error) throw new Error(`semibart_users: ${error.message}`)
   if (!data || !data.invite_expires || Date.parse(data.invite_expires) < Date.now()) return null
+  if (!mayInvite(data.ghost_id || '')) return null   // a link made before the list existed, for someone who gets none
   const { data: used, error: e2 } = await db().from('semibart_users').update({ invite_hash: null, invite_expires: null, last_seen_at: new Date().toISOString() }).eq('id', data.id).eq('invite_hash', sha(token)).select('id')
   if (e2) throw new Error(`semibart_users: ${e2.message}`)
   return used && used.length ? { id: data.id, first: !data.last_seen_at } : null
@@ -117,7 +123,7 @@ export async function liveStates(study: string, viewer: SemibartUser): Promise<R
   const byChars = [...new Set(data.map(d => d.activated_by).filter(Boolean))]
   const { data: who } = await db().from('semibart_users').select('character, name').in('character', byChars)
   const names = new Map((who || []).map(w => [w.character, w.name.split(' ')[0]]))
-  return Object.fromEntries(data.filter(d => d.ghost_id).map(d => [d.ghost_id, { login: d.login, by: d.activated_by || '', byName: names.get(d.activated_by) || d.activated_by || '', signedIn: !!d.last_seen_at, mine: d.activated_by === viewer.character }]))
+  return Object.fromEntries(data.filter(d => d.ghost_id && (d.last_seen_at || mayInvite(d.ghost_id))).map(d => [d.ghost_id, { login: d.login, by: d.activated_by || '', byName: names.get(d.activated_by) || d.activated_by || '', signedIn: !!d.last_seen_at, mine: d.activated_by === viewer.character }]))
 }
 
 /** A live ghost's first sign-in: one line on the wire, and Bart hears of it. */

@@ -245,7 +245,7 @@ const GH_ICON = '<svg viewBox="0 0 8 9" shape-rendering="crispEdges" aria-hidden
 function liveCell(g, live) {
   const st = live && live[g.id];
   if (!q.me || q.me.kind === 'ghost') return st ? `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>` : '<span></span>';
-  if (!st) return `<button type="button" class="gc-live" data-live="${cesc(g.id)}" aria-label="Bring to life">${GH_ICON}</button>`;
+  if (!st) return g.inv ? `<button type="button" class="gc-live" data-live="${cesc(g.id)}" aria-label="Bring to life">${GH_ICON}</button>` : '<span></span>';   // no link for this one (GHOST-INVITES.md)
   if (st.mine && !st.signedIn) return `<button type="button" class="gc-live gc-again" data-live="${cesc(g.id)}" aria-label="Copy the link again">${GH_ICON}</button>`;
   return `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>`;
 }

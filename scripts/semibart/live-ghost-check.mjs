@@ -1,5 +1,6 @@
 // Live ghosts, once, for real (2026-12-04; SOCIAL.md "Live ghosts"). As the first check account, open the
-// Ghosts in the Study card in Daniel's study (Study 1) and press "Bring to life" on Bruce Quarrington's row
+// Ghosts in the Study card in Daniel's study (Study 1) and press "Bring to life" on Franklin Zimring's row (a fellow the list allows a link for; a row
+// the list does not allow, Bruce Quarrington's, has no control and the server refuses it)
 // (shot: ghost-picker-<host>.png); open the link it gives in a fresh browser, which signs in as the ghost,
 // and set a passcode in the pane it opens; sign in again with that passcode on the normal sign-in; post on
 // the ghost's own board; as the second check account leave it a note; read the board in the study and shoot
@@ -13,7 +14,7 @@ import { cast, isLocal, sessionToken } from './check-session.mjs';
 const [OUT, BASE = 'http://localhost:3277'] = process.argv.slice(2);
 if (!OUT) { console.log('usage: live-ghost-check.mjs <out-dir> [base]'); process.exit(2); }
 const { SUPABASE_URL: SU, SUPABASE_SERVICE_KEY: SK } = process.env;
-const GHOST_ID = 'quarrington-bruce-1957', GHOST = 'Bruce Quarrington', ROOM = 'daniel', PASS = String(1000 + Math.floor(Math.random() * 9000));
+const GHOST_ID = 'zimring-franklin-1979', GHOST = 'Franklin E. Zimring', NO_LINK_ID = 'quarrington-bruce-1957', ROOM = 'daniel', PASS = String(1000 + Math.floor(Math.random() * 9000));
 const HOST = new URL(BASE).hostname, PAGE = BASE + (isLocal(BASE) ? '/semibart' : '/');
 const rest = async (path, opts = {}) => { const r = await fetch(`${SU}/rest/v1/${path}`, { ...opts, headers: { apikey: SK, authorization: `Bearer ${SK}`, 'content-type': 'application/json', prefer: 'return=representation', ...(opts.headers || {}) } }); const t = await r.text(); if (!r.ok) throw new Error(`${path}: ${r.status} ${t}`); return t ? JSON.parse(t) : null; };
 const api = async (path, cookie, body, method) => {
@@ -42,6 +43,9 @@ try {
   const btn = pa.locator(`[data-row="${GHOST_ID}"] .gc-live[data-live]`);
   await btn.waitFor({ timeout: 10000 });
   ok(await btn.getAttribute('aria-label') === 'Bring to life', 'the row has a "Bring to life" control');
+  ok(await pa.locator(`[data-row="${NO_LINK_ID}"] .gc-live`).count() === 0, 'a row the list gives no link (GHOST-INVITES.md) has no control');
+  const refused = await api('/ghosts', tA, { study: '1', revive: NO_LINK_ID });
+  ok(refused.status === 409 && /No invite link/.test(refused.body.error || ''), `the server refuses it too: ${refused.status} "${refused.body.error}"`);
   await btn.click();
   const linkInput = pa.locator(`[data-row="${GHOST_ID}"] + .gc-linkrow input`);
   await linkInput.waitFor({ timeout: 10000 });
@@ -81,7 +85,7 @@ try {
   await page.goto(PAGE, { waitUntil: 'networkidle' }); await page.waitForFunction(() => window.quest && window.quest.me);
   await page.click('#startBtn'); await page.waitForTimeout(800);
   await inRoom(page, ROOM); await page.waitForTimeout(2500);
-  const spot = await page.evaluate(() => window.quest.hot().map(h => h.name).find(n => /board/.test(n) && /Quarrington/.test(n)));
+  const spot = await page.evaluate(() => window.quest.hot().map(h => h.name).find(n => /board/.test(n) && /Zimring/.test(n)));
   ok(!!spot, `the board has a name in the room ("${spot}")`);
   await page.screenshot({ path: `${OUT}/live-ghost-board-${HOST}.png` });
   await browser.close();
