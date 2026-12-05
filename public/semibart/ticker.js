@@ -77,7 +77,8 @@ gongEl.addEventListener('click', e => { e.stopPropagation(); if (window.questGon
 function paintGong() {
   const u = q.me, inRoom = S.scene === 'room' && S.room === 'seminar';
   const show = !!(gongLive && u && gongLive.ringer !== u.character && !inRoom);
-  if (show) { const t = `Gong. ${gongLive.name} is convening their ghosts.`; if (gongEl.lastChild.textContent !== t) gongEl.lastChild.textContent = t; }
+  // a revived ghost's gong is a band (band.js)
+  if (show) { const t = gongLive.band ? `Gong. The ghost of ${gongLive.band.full} is starting a band.` : `Gong. ${gongLive.name} is convening their ghosts.`; if (gongEl.lastChild.textContent !== t) gongEl.lastChild.textContent = t; }
   if (gongEl.hidden === show) gongEl.hidden = !show;
   bar.classList.toggle('gong', show);
 }
@@ -177,8 +178,9 @@ function add(item, isNew) {
 async function poll() {
   if (document.hidden) return;
   try {
-    // the check accounts' games ask for their own gong (src/lib/semibart/gong.ts); nobody else's ever sees it
-    const r = await fetch(API + '?after=' + lastId + (q.me && /^check\d*$/.test(q.me.character) ? '&ch=check' : ''));
+    // the check accounts' games ask for their own gong (src/lib/semibart/gong.ts), and so does a ghost one of them
+    // brought back (quiet); nobody else's ever sees it
+    const r = await fetch(API + '?after=' + lastId + (q.me && (/^check\d*$/.test(q.me.character) || q.me.quiet) ? '&ch=check' : ''));
     if (!r.ok) return;
     const body = await r.json(), evs = body.events || [];
     const g = body.gong || null;

@@ -13,6 +13,8 @@
    - Click a ghost and the line is to that ghost: its name is on the line, a gold mark is over its
      head, and it is the one who answers, whatever you say. Click a person or the gong: the room again.
    - No log: nothing here keeps what was said, and the server forgets a line in thirty seconds.
+   - A revived ghost's bang starts a band instead (2026-12-05): band.js asks what it plays and what kind of
+     music, then draws and plays the band; here only the few lines marked "band".
    Server: src/lib/semibart/gong.ts, GET/POST /api/semibart/gong. Loaded by notes.js. */
 (() => {
 'use strict';
@@ -113,6 +115,7 @@ q.hooks.seminarWall.push(t => {
 });
 // who came, apart from you, in the order they arrived: a seat each
 function seated() {
+  if (st.gong && st.gong.band) return [];   // band: nobody sits at the table
   return st.people.filter(p => p.character !== me()).slice(0, SEAT_X.length).map((p, i) => ({ k: p.character, name: p.name, x: SEAT_X[i] }));
 }
 q.hooks.seminarBack.push(t => {
@@ -224,6 +227,7 @@ function begin(gong, rang) {
   for (const k of q.seminar.cast()) S.sem.gone.add(k);
   if (window.questMusic && window.questMusic.playing()) window.questMusic.stop();
   st.ghosts = [];
+  if (gong.band && window.questBand) { poll(); window.questBand.start(gong, rang); return; }   // band: no back row, no line to type on
   for (let i = 0; i < (gong.ghosts || 0); i++) st.ghosts.push({ from: -24 - i * 6, t0: now() + (rang ? 1.6 : 0) + i * 0.7, x: -24, a: 0 });
   poll();
   openLine();
@@ -232,6 +236,7 @@ function end() {
   if (!st.in) return;
   st.in = false; st.gong = null; st.live = null; S.sem.gong = null; st.people = []; st.recent = []; st.to = null;
   closeLine();
+  if (window.questBand) window.questBand.stop();   // band: the theme comes back with the lights
   const t = now(); st.ghosts.forEach((gh, i) => { gh.from = gh.x; gh.t0 = t + i * 0.3; gh.leaving = true; });
   floats.forEach(f => f.el.remove()); floats = [];
   if (window.questMusic && !window.questMusic.playing() && S.started) window.questMusic.play();
@@ -265,6 +270,7 @@ setInterval(() => {
     // left the room: the server is told, and the ringer leaving ends the gong
     fetch(API, { method: 'POST', credentials: 'same-origin', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'leave' }) }).catch(() => {});
     st.in = false; st.gong = null; S.sem.gong = null; st.ghosts = []; st.people = []; st.recent = []; st.to = null; closeLine();
+    if (window.questBand) window.questBand.stop();
     if (window.questTicker && window.questTicker.poll) setTimeout(window.questTicker.poll, 500);
     return;
   }
@@ -274,11 +280,14 @@ window.addEventListener('pagehide', () => { if (st.in) fetch(API, { method: 'POS
 
 /* ---------- the bang ---------- */
 async function bang() {
-  if (st.in) { aim(null); return; }
+  if (st.in) { if (st.gong && st.gong.band) await q.say('you', 'The band has it from here.'); else aim(null); return; }
   if (!q.me) { await q.say('you', 'I should sign in before I start anything.'); return; }
   await q.walkTo([{ x: 280, y: 134 }]); S.face = 1;
+  // band: a revived ghost starts a band; band.js asks what it plays and what kind of music
+  const band = q.me.kind === 'ghost' && window.questBand ? await window.questBand.ask() : null;
+  if (q.me.kind === 'ghost' && window.questBand && !band) return;
   let d = null;
-  try { const r = await fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action: 'ring' }) }); d = await r.json().catch(() => ({})); }
+  try { const r = await fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.assign({ action: 'ring' }, band || {})) }); d = await r.json().catch(() => ({})); }
   catch (e) { d = {}; }
   if (!d || !d.gong) { await q.say('you', (d && d.say) || 'The mallet slips. Nothing.'); return; }
   st.hitT = now(); gongSound();
@@ -291,6 +300,9 @@ async function bang() {
 window.addEventListener('semibart:gong', e => {
   const gong = e.detail || null;
   st.live = gong; if (!st.in) S.sem.gong = gong;
+  // band: one that starts while this game stands in the seminar room plays here too (the feed has no players)
+  if (gong && gong.band && !st.in && S.started && S.scene === 'room' && S.room === 'seminar')
+    fetch(API, { credentials: 'same-origin', cache: 'no-store' }).then(r => r.json()).then(d => { if (d && d.gong && !st.in && S.scene === 'room' && S.room === 'seminar') { begin(d.gong, false); st.people = d.people || []; } }).catch(() => {});
 });
 q.hooks.seminarEnter.push(() => {
   if (!q.me) return null;

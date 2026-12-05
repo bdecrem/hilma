@@ -1,4 +1,4 @@
-import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, pub, resetPasscode, sessionRow, signInById, type SemibartUser } from './auth'
+import { allUsers, changePasscode, isFailure, isQuietCharacter, logIn, passcodeIsDefault, pub, resetPasscode, sessionRow, signInById, type SemibartUser } from './auth'
 import { ghostFirstSignIn, redeemInvite } from './live-ghosts'
 import { leaveNote, notesFor, removeNote } from './notes'
 import { clearCookie, setCookie } from './session'
@@ -21,7 +21,8 @@ const guarded = (h: Handler): Handler => async req => {
     return json({ error: 'Something went wrong on our side.' }, 500)
   }
 }
-const meOut = (u: Pick<SemibartUser, 'character' | 'name' | 'study' | 'role' | 'kind'> & { style?: string | null; ghost_style?: string | null }, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, kind: u.kind, passcodeIsDefault: isDefault, ...(u.kind === 'ghost' ? { style: u.style || u.ghost_style || '' } : {}) })
+// quiet: a ghost a check account brought back; its game asks for the check channel's gong (gong.ts)
+const meOut = (u: Pick<SemibartUser, 'character' | 'name' | 'study' | 'role' | 'kind'> & { style?: string | null; ghost_style?: string | null; quiet?: boolean; activated_by?: string | null }, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, kind: u.kind, passcodeIsDefault: isDefault, ...(u.kind === 'ghost' ? { style: u.style || u.ghost_style || '', ...(u.quiet || isQuietCharacter(u.activated_by) ? { quiet: true } : {}) } : {}) })
 
 /** GET /api/semibart/me -> { user } or { user: null } */
 export const me: Handler = guarded(async req => {

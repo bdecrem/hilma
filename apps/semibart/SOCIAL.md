@@ -571,6 +571,18 @@ have a full office that they can decorate and so on."
   on boards, desks, doors, the cafeteria board and the card you read (`from.ghost` from the server;
   `PAPER.ghost`, `.nb-ghost` in notes.js). And a ghost's board is first in the room's list of things, so a
   click on it is never taken by something the room's own code drew at that spot (it was, in Study 16).
+- **A ghost's band** (Dec 5; Bart: "when a revived ghosts bangs the gong, the room is emptied and they are
+  starting a band, they can pick what instrument to play and choose between Jazz, Blues, Rocky, Heavy Metal
+  music, then the band just plays - all ghosts. Party in the seminar room"). A revived ghost's bang asks what
+  it plays (Guitar, Bass, Drums, Keys, Sax) and what kind of music; the server makes the band (`band` on the
+  gong, schema 035, `gong.ts`): the ringer in front under the ceiling lamp, up to four other revived ghosts
+  that have signed in on the table, grey made-up ghosts for the rest. The lights go down, a beam on each
+  player steps through the genre's colors, spots jump on the wall, notes rise; the music is made in the game
+  (`band.js`, one arrangement per genre, the ringer's instrument in front), counted from the server's start
+  time so every game in the room plays together, and the theme is off until it ends. The wire says "Gong. The
+  ghost of <Name> is starting a band."; no line to type on. It ends as a gong ends. A ghost a check account
+  brought back rings on the check channel. Check `band-check.mjs` (`--look` draws a made-up band, `--sound`
+  measures the four genres offline).
 - **Who can be brought back** (the same evening; Bart: "MOST casbs ghosts are probably deceased ... i think we
   should not let those ghosts be revived - insensitive"). 1,643 of the 3,140 can be sent a link; a past
   fellow recorded or presumed dead cannot, and has no control on the card. The rules, the numbers and how to

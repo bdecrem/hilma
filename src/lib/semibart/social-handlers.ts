@@ -280,7 +280,8 @@ export const seminar: Handler = guarded(async req => {
 
 /** The gong in the seminar room (gong.ts). Signed in only, never cached.
  *  GET ?after=ID -> { gong, people, lines }: the room for a game standing in it (marks the asker there).
- *  POST { action: 'ring' } -> { gong } or { say }; { action: 'say', text, recent: [{ who, text }] } -> { id };
+ *  POST { action: 'ring', instrument?, genre? } -> { gong } or { say } (a revived ghost's ring needs both: a band);
+ *  { action: 'say', text, recent: [{ who, text }] } -> { id };
  *  { action: 'leave' } -> { ok }. Whether a ghost answers a line is worked out after answering (`later`). */
 export async function gong(req: Request, later: (work: () => Promise<void>) => void): Promise<Response> {
   return guarded(async req => {
@@ -290,8 +291,8 @@ export async function gong(req: Request, later: (work: () => Promise<void>) => v
     if (req.method !== 'POST') return json({ error: 'Method not allowed.' }, 405)
     const b = await readBody(req)
     if (b.action === 'ring') {
-      const r = await ringGong(user); const { status, ...body } = r
-      if (status === 200 && r.gong) soon(async () => { await forBart(user, 'rang the gong') })
+      const r = await ringGong(user, { instrument: String(b.instrument || ''), genre: String(b.genre || '') }); const { status, ...body } = r
+      if (status === 200 && r.gong) soon(async () => { await forBart(user, r.gong!.band ? 'started a band' : 'rang the gong') })
       return json(body, status)
     }
     if (b.action === 'leave') { await leaveGong(user); return json({ ok: true }) }

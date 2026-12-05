@@ -15,8 +15,15 @@
 // minutes. One gong at a time per channel; one ring per person in ten minutes. Check accounts ring
 // on their own channel ('check'), which only check accounts' games ask for, so a check never reaches
 // a real player. Table: apps/semibart/schema/027_semibart_gong.sql. No Next imports.
+// A revived ghost's gong starts a band instead (2026-12-05, schema 035; Bart: "when a revived ghosts bangs the
+// gong, the room is emptied and they are starting a band, they can pick what instrument to play and choose
+// between Jazz, Blues, Rocky, Heavy Metal music, then the band just plays - all ghosts. Party in the seminar
+// room and a message is sent to everyone in the game at that time."): no back row and no line to type on;
+// `band` holds the genre and five players, the ringer first, then every other revived ghost that has signed
+// in (up to four; a quiet one only in a quiet ringer's band), then ghosts the game makes up. A ghost brought
+// back by a check account rings on the check channel, like the check accounts themselves.
 
-import type { SemibartUser } from './auth'
+import { isQuietCharacter, type SemibartUser } from './auth'
 import { db } from './db'
 import { announce, countTurn } from './social'
 import { ghostNote, picksOf, rosterGhost } from './ghost-picks'
@@ -24,7 +31,17 @@ import { ghostSays, whoIs } from './ghosts'
 import { completedText } from '../anthropic-response'
 
 export const isCheck = (character: string | null | undefined) => !!character && /^check\d*$/.test(character)
-export const channelOf = (character: string | null | undefined) => (isCheck(character) ? 'check' : 'room')
+export const channelOf = (u: Pick<SemibartUser, 'character' | 'kind' | 'quiet'>) => (isCheck(u.character) || (u.kind === 'ghost' && u.quiet) ? 'check' : 'room')
+
+export const INSTRUMENTS = ['guitar', 'bass', 'drums', 'keys', 'sax'] as const
+export const GENRES = ['jazz', 'blues', 'rock', 'metal'] as const
+export type Instrument = (typeof INSTRUMENTS)[number]
+export type Genre = (typeof GENRES)[number]
+/** One of the five: a revived ghost (character, name, style) or, with none, a ghost the game made up. */
+export type Player = { instrument: Instrument; character?: string; name?: string; style?: string }
+export type Band = { genre: Genre; full: string; players: Player[] }
+// who stands where behind the ringer, left to right on the table: the four instruments the ringer did not pick
+const BACKLINE: Instrument[] = ['keys', 'bass', 'drums', 'guitar', 'sax']
 
 const LINE_TTL_MS = 30_000
 const RINGER_GONE_MS = 90_000          // the ringer's game has stopped asking: they have left
@@ -34,9 +51,12 @@ const COOLDOWN_MS = 10 * 60_000
 const HERE_MS = 15_000                 // seen this recently = in the room
 const MAX_LINE = 200
 
-export type Gong = { id: number; channel: string; ringer: string; name: string; ghosts: string[]; started_at: string }
-export type GongOut = { id: number; ringer: string; name: string; ghosts: number; at: string }
-const out = (g: Gong): GongOut => ({ id: g.id, ringer: g.ringer, name: g.name, ghosts: g.ghosts.length, at: g.started_at })
+export type Gong = { id: number; channel: string; ringer: string; name: string; ghosts: string[]; started_at: string; band: Band | null }
+export type GongOut = { id: number; ringer: string; name: string; ghosts: number; at: string; band?: { genre: Genre; full: string; players?: Player[] } }
+// the events feed (public, cached) carries a band's genre and name; a game in the room gets the players too
+const out = (g: Gong, players = false): GongOut => ({ id: g.id, ringer: g.ringer, name: g.name, ghosts: g.ghosts.length, at: g.started_at,
+  ...(g.band ? { band: { genre: g.band.genre, full: g.band.full, ...(players ? { players: g.band.players } : {}) } } : {}) })
+const COLS = 'id, channel, ringer, name, ghosts, started_at, band'
 const first = (name: string) => name.split(' ')[0]
 
 async function endGong(id: number, reason: string): Promise<void> {
@@ -52,7 +72,7 @@ async function endGong(id: number, reason: string): Promise<void> {
 /** The live gong of a channel, or null. Ends it first if its time is up, its ringer has gone or
  *  the room has been empty for three minutes. */
 export async function liveGong(channel: string): Promise<Gong | null> {
-  const { data, error } = await db().from('semibart_gongs').select('id, channel, ringer, name, ghosts, started_at').eq('channel', channel).is('ended_at', null).maybeSingle()
+  const { data, error } = await db().from('semibart_gongs').select(COLS).eq('channel', channel).is('ended_at', null).maybeSingle()
   if (error) throw new Error(`semibart_gongs: ${error.message}`)
   if (!data) return null
   const g = data as Gong, now = Date.now()
@@ -72,29 +92,52 @@ export async function gongForFeed(channel: string): Promise<GongOut | null> {
   return g ? out(g) : null
 }
 
-/** Bang the gong. */
-export async function ring(user: SemibartUser): Promise<{ status: number; say?: string; gong?: GongOut; names?: string[] }> {
-  const channel = channelOf(user.character)
+/** The band a revived ghost starts: the ringer on what it picked, the other revived ghosts that have signed
+ *  in on the rest (most recently seen first), and made-up ghosts for whatever is left. */
+async function bandFor(user: SemibartUser, instrument: Instrument, genre: Genre): Promise<Band> {
+  const { data, error } = await db().from('semibart_users').select('character, name, ghost_style, activated_by')
+    .eq('kind', 'ghost').not('last_seen_at', 'is', null).neq('character', user.character).order('last_seen_at', { ascending: false }).limit(40)
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  const others = (data || []).filter(g => user.quiet || !isQuietCharacter(g.activated_by as string | null)).slice(0, 4)
+  const players: Player[] = [{ instrument, character: user.character, name: user.name, style: user.style || '' }]
+  BACKLINE.filter(i => i !== instrument).forEach((ins, i) => {
+    const o = others[i]
+    players.push(o ? { instrument: ins, character: o.character as string, name: o.name as string, style: (o.ghost_style as string | null) || '' } : { instrument: ins })
+  })
+  return { genre, full: user.name, players }
+}
+
+/** Bang the gong. A revived ghost says what it plays and what kind of music (`band`). */
+export async function ring(user: SemibartUser, pick: { instrument?: string; genre?: string } = {}): Promise<{ status: number; say?: string; gong?: GongOut; names?: string[] }> {
+  const channel = channelOf(user)
+  let band: Band | null = null
+  if (user.kind === 'ghost') {
+    const instrument = INSTRUMENTS.find(i => i === pick.instrument), genre = GENRES.find(g => g === pick.genre)
+    if (!instrument || !genre) return { status: 400, say: 'A band needs an instrument and a kind of music.' }
+    band = await bandFor(user, instrument, genre)
+  }
   const live = await liveGong(channel)
-  if (live) return live.ringer === user.character ? { status: 200, gong: out(live), names: await ghostNames(live) } : { status: 409, say: 'It is still ringing. Somebody beat me to it.' }
+  if (live) return live.ringer === user.character ? { status: 200, gong: out(live, true), names: await ghostNames(live) } : { status: 409, say: 'It is still ringing. Somebody beat me to it.' }
   const since = new Date(Date.now() - COOLDOWN_MS).toISOString()
   const { count, error } = await db().from('semibart_gongs').select('id', { count: 'exact', head: true }).eq('ringer', user.character).gte('started_at', since)
   if (error) throw new Error(`semibart_gongs: ${error.message}`)
   if ((count || 0) > 0) return { status: 429, say: 'Once in ten minutes. The gong has a union.' }
   // the ringer's five, the ones whose notes are ready (a ringer who has picked nobody convenes the people)
-  const picks = isCheck(user.character) ? await picksOf(user.character) : await picksOf(user.character, user.study)
   const ghosts: string[] = []
-  for (const id of picks) if (ghosts.length < 5 && (await ghostNote(id))) ghosts.push(id)
-  const { data, error: e2 } = await db().from('semibart_gongs').insert({ channel, ringer: user.character, name: first(user.name), ghosts }).select('id, channel, ringer, name, ghosts, started_at').single()
+  if (!band) {
+    const picks = isCheck(user.character) ? await picksOf(user.character) : await picksOf(user.character, user.study)
+    for (const id of picks) if (ghosts.length < 5 && (await ghostNote(id))) ghosts.push(id)
+  }
+  const { data, error: e2 } = await db().from('semibart_gongs').insert({ channel, ringer: user.character, name: first(user.name), ghosts, band }).select(COLS).single()
   if (e2) {
     if (/duplicate|unique/i.test(e2.message)) return { status: 409, say: 'It is still ringing. Somebody beat me to it.' }
     throw new Error(`semibart_gongs: ${e2.message}`)
   }
   const g = data as Gong
   await here(g, user)
-  if (channel === 'room') await announce({ kind: 'system', actor: user.character, room: 'seminar', text: `${first(user.name)} rang the gong in the seminar room.` })
+  if (channel === 'room') await announce({ kind: 'system', actor: user.character, room: 'seminar', text: band ? `The ghost of ${user.name} started a band in the seminar room.` : `${first(user.name)} rang the gong in the seminar room.` })
     .catch(e => console.error('[semibart/gong] announce', e))
-  return { status: 200, gong: out(g), names: await ghostNames(g) }
+  return { status: 200, gong: out(g, true), names: await ghostNames(g) }
 }
 
 async function here(g: Gong, user: SemibartUser): Promise<void> {
@@ -116,7 +159,7 @@ export async function ghostNames(g: Gong): Promise<string[]> {
 /** The room, for a game standing in it: who is there, and the lines after `after`. Marks the asker
  *  as there. Lines older than LINE_TTL_MS are deleted on the way. */
 export async function room(user: SemibartUser, after: number): Promise<RoomOut> {
-  const g = await liveGong(channelOf(user.character))
+  const g = await liveGong(channelOf(user))
   if (!g) return { gong: null, people: [], lines: [] }
   await here(g, user)
   const old = new Date(Date.now() - LINE_TTL_MS).toISOString()
@@ -129,12 +172,12 @@ export async function room(user: SemibartUser, after: number): Promise<RoomOut> 
   ])
   if (ppl.error) throw new Error(`semibart_gong_people: ${ppl.error.message}`)
   if (lines.error) throw new Error(`semibart_gong_lines: ${lines.error.message}`)
-  return { gong: out(g), people: (ppl.data || []) as RoomOut['people'], lines: (lines.data || []) as RoomOut['lines'], names: await ghostNames(g) }
+  return { gong: out(g, true), people: (ppl.data || []) as RoomOut['people'], lines: (lines.data || []) as RoomOut['lines'], names: await ghostNames(g) }
 }
 
 /** Leaving the room. The ringer leaving ends the gong. */
 export async function leave(user: SemibartUser): Promise<void> {
-  const g = await liveGong(channelOf(user.character))
+  const g = await liveGong(channelOf(user))
   if (!g) return
   if (g.ringer === user.character) { await endGong(g.id, 'left'); return }
   const { error } = await db().from('semibart_gong_people').delete().eq('gong_id', g.id).eq('character', user.character)
@@ -148,8 +191,9 @@ export type Recent = { who: string; text: string }
 export async function say(user: SemibartUser, text: string, recent: Recent[], to: number | null = null): Promise<{ status: number; error?: string; id?: number; later?: () => Promise<void> }> {
   text = text.replace(/\s+/g, ' ').trim().slice(0, MAX_LINE)
   if (!text) return { status: 400, error: 'Say something.' }
-  const g = await liveGong(channelOf(user.character))
+  const g = await liveGong(channelOf(user))
   if (!g) return { status: 404, error: 'The gong has stopped.' }
+  if (g.band) return { status: 409, error: 'The band is playing.' }   // no line to type on during a band
   await here(g, user)
   const { data, error } = await db().from('semibart_gong_lines').insert({ gong_id: g.id, who: user.character, kind: 'person', text }).select('id').single()
   if (error) throw new Error(`semibart_gong_lines: ${error.message}`)
