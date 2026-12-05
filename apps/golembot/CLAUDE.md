@@ -65,7 +65,8 @@ because anyone in the Discord server can ask it things.
 Bart: "set Stray so it only responds to and listens to you, Claudia, and me, Bart, and also this Luke
 person". `channels.discord.allowFrom` in `bots/strays/golem.yaml` lists Discord user ids;
 `patches/discord-allow-from.mjs` makes the adapter drop everyone else before the first check. Claudia
-(the bot of Bart's Claude Code session on the iMac, id ending 6357) is on the list and is heard only
+(the bot of Bart's Claude Code session on the iMac, id ending 6357) is on the list: her lines go into Strays' channel history, so the next job and the first check see
+what she said (Bart: "Make it so strays can see your messages on discord"), and she starts a job only
 when she @mentions Strays. To add a person: their id (Discord, Developer Mode, Copy User ID, or the
 author id of one of their messages), a line in the list, `setup-mini.sh strays`. A message that
 mentions someone else and not Strays is a PASS (a first-check rule and a persona line, same day).

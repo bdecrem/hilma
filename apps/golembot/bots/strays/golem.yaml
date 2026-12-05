@@ -49,7 +49,7 @@ channels:
     botName: Strays
     # Who Strays hears (patches/discord-allow-from.mjs), by Discord user id.
     # Bart, 2026-12-04: only him, Claudia and Luke. Everyone else is dropped
-    # before the first check. Claudia is a bot: she is heard only when she
+    # before the first check. Claudia is a bot: her lines are seen, and she starts a job only when she
     # @mentions Strays.
     allowFrom:
       - "143014170252541952"    # bartdecrem
