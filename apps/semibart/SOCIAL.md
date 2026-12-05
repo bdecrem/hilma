@@ -482,3 +482,28 @@ like starting a group chat." And: "We won't need a chat log. That's a little cre
   line (one to Parsons), a ghost answers, `check` walks out of the door and it ends; then it confirms
   no line or person row is left and nothing went on the wire, shoots `gong-message.png` and
   `gong-room-A.png` / `-B.png`, and takes `check`'s picks out again.
+
+## Notifications by email (2026-12-04, `src/lib/semibart/notify.ts`)
+
+Bart: "It's gonna live in people's profile, and they can toggle it on and add their email address. And
+the default behavior will be that it sends you an email ... when somebody leaves a message for you on
+your board in your room. And then for me, Bart, it will have an additional notification each time
+somebody does something in the app, and even each time somebody uses the app and signs in."
+
+- **Where:** the menu under your picture has Notifications: a line for the address and an On/Off
+  switch. Off until there is an address; saving a new address turns it on. The address is private:
+  only your own `/me` carries it (`notify: { email, on }`); `POST /api/semibart/notify { email, on }`
+  saves it, an empty address turns it off.
+- **Everyone:** one email per note someone else leaves for you (`noteForYou`), subject `A note from
+  <Name> on your desk`, the note's words, the link to casbs.quest. Never for your own note.
+- **Bart** (`bart`, set for him in schema 029): one email (`forBart`) for every sign-in, note, room
+  change or undo, new lines, new look, book change, line to a ghost, ghost picks, gong rung, line said
+  at the gong, flame war, broom, book written by the ghosts, passcode set, and ghost activated or
+  signed in (live ghosts). Subject `Quest: <First> <what>`, a line or two of detail. No digest, no rate
+  limit. His own actions, `check`, `check2`, `check3` and `demobart` never send one, of either kind.
+- **How:** SendGrid by fetch, `SENDGRID_API_KEY`, from `CASBS Quest <quest@kochitolabs.com>`, plain text.
+  A route hands the email to `soon()`, which runs it after the answer through next/server's `after()`;
+  the route registers that by importing `src/app/api/semibart/later.ts` (a new route that can cause an
+  email must import it, or notify.ts logs that nothing was sent). A failed send is logged, never thrown.
+- Proof (Dec 4): the two kinds sent once to Bart by calling the functions directly, 202 and 202.
+

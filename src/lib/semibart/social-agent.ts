@@ -14,6 +14,7 @@ import rosterFile from './roster.json'
 const SHIPPED_LOOKS = (rosterFile as unknown as { looks?: Record<string, Record<string, unknown>> }).looks || {}
 import { getBook, reviseBook, saveBook, undoBook } from './books'
 import { allRealTalks, reviseGhostBook } from './ghost-book'
+import { forBart, soon } from './notify'
 
 const MODEL = 'claude-opus-5-5'
 const MAX_STEPS = 5
@@ -217,6 +218,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       if (!admin && who !== user.character) return 'Not done: a fellow changes only their own lines.'
       const next = await setPersona(who, input, user.character, input.reset === true)
       out.personas = { ...(out.personas || {}), [who]: next }
+      soon(async () => { await forBart(user, who === user.character ? 'changed their lines' : `changed ${who}'s lines`, str(input.headline)) })
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${info.names[info.occupants.indexOf(who)]} has new things to say.` })
       return `Saved. ${who}'s lines now: ${JSON.stringify(next)}`
     }
@@ -228,6 +230,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       if (reset === true) await setPersona(who, { avatar: null }, user.character)
       const next = await setPersona(who, { avatar: parts }, user.character)
       out.personas = { ...(out.personas || {}), [who]: next }
+      soon(async () => { await forBart(user, who === user.character ? 'changed their look' : `changed ${who}'s look`, str(input.headline)) })
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${info.names[info.occupants.indexOf(who)]} has a new look.` })
       return `Saved. ${who} now looks like: ${JSON.stringify({ ...(SHIPPED_LOOKS[who] || {}), ...(next.avatar || {}) })}${who === 'bart' ? ' (Bart at his desk is a hand-drawn figure and keeps its colors; the new look shows when he walks.)' : ''}`
     }
@@ -250,6 +253,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       if (!next) return 'Nothing changed: the rewrite did not come out whole. Ask them to try again, maybe more simply.'
       const version = await saveBook(who, next, str(input.request).slice(0, 600), user.id)
       out.book = { character: who, version }
+      soon(async () => { await forBart(user, who === user.character ? 'changed their book' : `changed ${who}'s book`, str(input.request).slice(0, 300)) })
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${first} rewrote their book.` })
       return `Saved. The book is now "${next.title}" (${next.form}). Page 1 reads: ${JSON.stringify((next.pages[0].text || '').slice(0, 160))}`
     }

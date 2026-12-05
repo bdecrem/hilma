@@ -35,6 +35,7 @@ for a room come from `placeOf` in index.html and `placeName` in rooms.ts; keep t
   - `POST /api/semibart/login { name, passcode }` (first name, nickname, full name or slug)
   - `POST /api/semibart/logout`
   - `POST /api/semibart/passcode { current, next }` (signed in; next = four digits)
+  - `POST /api/semibart/notify { email, on }` (signed in): your notifications; `/me` carries `notify: { email, on }`
   - `GET /api/semibart/notes?for=a,b` · `POST { to, body }` · `DELETE ?id=` (signed in).
     **The rule: a note on a desk is readable by any signed-in fellow** (Bart's call, 2026-11-12).
     The game reads desks through `/api/semibart/desk` (social.ts, same rule); this GET agrees.
@@ -49,6 +50,8 @@ for a room come from `placeOf` in index.html and `placeName` in rooms.ts; keep t
 - `001_semibart_users.sql`: `semibart_users` (+ the seed of all 49, Bart admin).
 - `002_semibart_notes.sql`: `semibart_notes` (sticky notes, soft-deleted with `removed_at`).
 - `003_semibart_login_attempts.sql`: `semibart_try_login(user)`, the atomic attempt counter.
+- `029_semibart_notify.sql`: `email`, `notify` on `semibart_users` (email notifications, SOCIAL.md).
+  Not in `FULL` on purpose: only `notify.ts` reads the address, and only the owner's `/me` returns it.
 - Row-level security on, no policies; only server code with the service key touches them.
 - Apply: `supabase db query --linked -f apps/semibart/schema/<file>` (if the CLI's login has
   expired, prefix `SUPABASE_ACCESS_TOKEN` from the ops vault).

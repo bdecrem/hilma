@@ -2,6 +2,7 @@
 // ghosts answers a line is worked out after the answer has gone out (next/server's after).
 import { after } from 'next/server'
 import { gong } from '@/lib/semibart/social-handlers'
+import '@/app/api/semibart/later'
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60

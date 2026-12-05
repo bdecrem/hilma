@@ -1,0 +1,87 @@
+import { db } from './db'
+
+// CASBS Quest email notifications (schema apps/semibart/schema/029). Two kinds:
+// - noteForYou: everyone who has turned it on gets one email when someone else leaves them a note.
+// - forBart: Bart (the account `bart`) gets one for every sign-in and everything anyone does.
+//   Bart: "So I wanna get lots of notifications. I'm curious to see how active the app is." No digest,
+//   no rate limit. His own actions, the check accounts and demobart never send one.
+// Sending never blocks or fails the action: routes hand the work to `soon`, which runs it after the
+// answer has gone out (next/server's after, registered by src/app/api/semibart/later.ts), and a failed
+// send is logged, never thrown. SendGrid by fetch; plain text. No Next imports here.
+
+export type Actor = { character: string; name: string }
+const FROM = { email: 'quest@kochitolabs.com', name: 'CASBS Quest' }
+const LINK = 'https://casbs.quest'
+const quiet = (character: string) => /^check\d*$/.test(character) || character === 'demobart'
+const first = (name: string) => name.split(' ')[0]
+export const validEmail = (s: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s) && s.length <= 200
+
+type Later = (work: () => Promise<void>) => void
+let schedule: Later | null = null
+/** The route layer registers how to run work after the answer (next/server's after). */
+export function registerLater(fn: Later) { schedule = fn }
+/** Run a notification after the answer has gone out. */
+export function soon(work: () => Promise<void>) {
+  if (!schedule) { console.error('[semibart/notify] no after() registered for this route; nothing sent'); return }
+  schedule(() => work().catch(e => console.error('[semibart/notify]', e)))
+}
+
+/** The owner's own settings, for their /me. */
+export async function settingsOf(userId: string): Promise<{ email: string | null; on: boolean }> {
+  const { data, error } = await db().from('semibart_users').select('email, notify').eq('id', userId).maybeSingle()
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  return { email: data?.email ?? null, on: !!data?.notify && !!data?.email }
+}
+
+/** Save an address and the switch. Saving an address turns it on; no address, it is off. */
+export async function saveSettings(userId: string, emailIn: string, on: boolean | undefined): Promise<{ email: string | null; on: boolean } | { error: string; status: number }> {
+  const email = (emailIn || '').trim()
+  if (email && !validEmail(email)) return { error: "That doesn't look like an email address.", status: 400 }
+  const next = { email: email || null, notify: email ? on !== false : false }
+  const { error } = await db().from('semibart_users').update(next).eq('id', userId)
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  return { email: next.email, on: next.notify }
+}
+
+async function addressOf(character: string): Promise<string | null> {
+  const { data, error } = await db().from('semibart_users').select('email, notify').eq('character', character).maybeSingle()
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  return data && data.notify && data.email ? data.email : null
+}
+
+async function send(to: string, subject: string, text: string): Promise<number> {
+  const key = process.env.SENDGRID_API_KEY
+  if (!key) { console.error('[semibart/notify] SENDGRID_API_KEY is not set; nothing sent'); return 0 }
+  const r = await fetch('https://api.sendgrid.com/v3/mail/send', {
+    method: 'POST',
+    headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ personalizations: [{ to: [{ email: to }] }], from: FROM, subject, content: [{ type: 'text/plain', value: text }] }),
+  })
+  if (r.status !== 202) console.error(`[semibart/notify] SendGrid ${r.status}: ${(await r.text()).slice(0, 200)}`)
+  else console.log(`[semibart/notify] sent "${subject}" (202)`)
+  return r.status
+}
+
+/** One email to whoever a note is for, if they have it on. Never for your own note. `where` is
+ *  'desk' for a fellow, 'board' for a ghost's message board. */
+export async function noteForYou(from: Actor, toCharacter: string, body: string, where: 'desk' | 'board' = 'desk'): Promise<number> {
+  if (from.character === toCharacter || quiet(from.character)) return 0
+  const to = await addressOf(toCharacter)
+  if (!to) return 0
+  return send(to, `A note from ${first(from.name)} on your ${where}`, `${body}\n\n${from.name}\n\n${LINK}`)
+}
+
+/** One email to Bart: who did what, and a line or two of detail. */
+export async function forBart(actor: Actor, what: string, detail = ''): Promise<number> {
+  if (actor.character === 'bart' || quiet(actor.character)) return 0
+  const to = await addressOf('bart')
+  if (!to) return 0
+  return send(to, `Quest: ${first(actor.name)} ${what}`.slice(0, 140), `${detail ? detail.trim() + '\n\n' : ''}${actor.name} (${actor.character}), ${new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })}\n\n${LINK}`)
+}
+
+/** Both emails a note causes: one to whoever it is for (if they have it on), one to Bart. */
+export async function noteLeft(from: Actor, toCharacter: string, body: string): Promise<void> {
+  if (toCharacter === from.character) return
+  const { data } = await db().from('semibart_users').select('name').eq('character', toCharacter).maybeSingle()
+  await Promise.all([noteForYou(from, toCharacter, body), forBart(from, `left a note for ${data?.name ? first(data.name) : toCharacter}`, body)])
+}

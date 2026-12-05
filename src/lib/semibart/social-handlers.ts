@@ -11,7 +11,8 @@ import { getBook, ghostWritten } from './books'
 import { allRealTalks, startIfDue } from './ghost-book'
 import { MAX_COMMENT, runFlamewar } from './flamewar'
 import { getWreck, sweepWreck } from './seminar'
-import { runGhostChat } from './ghosts'
+import { runGhostChat, whoIs } from './ghosts'
+import { forBart, noteLeft, soon } from './notify'
 import { canPickIn, rosterGhost, setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
 import { gongForFeed, leave as leaveGong, ring as ringGong, room as gongRoom, say as gongSay, type Recent } from './gong'
 
@@ -46,6 +47,7 @@ export const desk: Handler = guarded(async req => {
     const { to, body } = await readBody(req)
     const r = await leaveNote(user, String(to || ''), String(body || ''))
     if (isFailure(r)) return json({ error: r.error }, r.status)
+    soon(() => noteLeft(user, r.to, r.body || ''))
     if (r.to !== user.character) {
       const toName = (await deskNotes(roomOf(r.to) || r.to, user)).find(n => n.id === r.id)?.to.name || r.to
       await announce({ kind: 'note', actor: user.character, room: roomOf(r.to) || r.to, text: r.to === 'bart' ? `${first(user.name)} pinned a note to Bart's board.` : (roomOf(r.to) || r.to) === 'kevin' ? `${first(user.name)} pinned a note for ${toName} to the board in Study 27.` : `${first(user.name)} pinned a note to ${toName}'s board.`, quietMinutes: 10 })
@@ -102,10 +104,11 @@ export async function ghost(req: Request, later: (work: () => Promise<void>) => 
     const opener = typeof b.opener === 'string' ? b.opener.trim().slice(0, 240) : undefined
     const r = await runGhostChat(user, id, text, opener || undefined)
     const { status, ...body } = r
+    if (status === 200) soon(async () => { await forBart(user, `talked with the ghost of ${(await whoIs(id))?.name || id}`, `${first(user.name)}: ${text}\n${r.reply}`) })
     const g = rosterGhost(id)
     if (r.real && g && r.of && r.talked === r.of && canPickIn(user, g.study)) {
       const work = await startIfDue(user, g.study)
-      if (work) later(work)
+      if (work) later(async () => { await work(); await forBart(user, 'got their book', `Written by their five ghosts, study ${g.study}.`) })
     }
     return json(body, status)
   })(req)
@@ -127,6 +130,8 @@ export async function ghosts(req: Request, later: (work: () => Promise<void>) =>
       const r = await setPicks(user, study, Array.isArray(b.picks) ? b.picks.map(String) : [])
       if (r.error) return json({ error: r.error }, 403)
       toWrite = r.toWrite
+      const names = r.picks.map(p => rosterGhost(p)?.name || p)
+      soon(async () => { await forBart(user, `picked ghosts in study ${study}`, names.join(', ') || 'Nobody, for now.') })
     }
     if (!studyList(study).length) return json({ error: 'No such study.' }, 404)
     const s = await studyGhosts(user, study)
@@ -134,7 +139,7 @@ export async function ghosts(req: Request, later: (work: () => Promise<void>) =>
     if (ids.length) later(() => writeNotes(ids))
     // an owner's view also starts a book that is due, or picks up one whose writing stopped
     const book = s.body.canPick ? await startIfDue(user, study) : null
-    if (book) later(book)
+    if (book) later(async () => { await book(); await forBart(user, 'got their book', `Written by their five ghosts, study ${study}.`) })
     return json({ ...s.body, writing: ids })
   })(req)
 }
@@ -186,6 +191,7 @@ export const flamewar: Handler = guarded(async req => {
     cast: Array.isArray(b.cast) ? b.cast.map(String).slice(0, 8) : [],
     topic: String(b.topic || ''),
   })
+  if (r.ok) soon(async () => { await forBart(user, 'started a flame war at the seminar', String(b.comment || '').slice(0, 300)) })
   return r.ok ? json(r) : json({ ok: false, say: r.say }, r.status)
 })
 
@@ -198,6 +204,7 @@ export const seminar: Handler = guarded(async req => {
   if (!user) return json({ error: 'Sign in first.' }, 401)
   const swept = await sweepWreck(user.character)
   if (swept && !/^check\d*$/.test(user.character)) await announce({ kind: 'system', actor: user.character, room: 'seminar', text: `${first(user.name)} swept up the seminar room. Mostly.`, quietMinutes: 30 }).catch(e => console.error('[semibart/social] announce', e))
+  if (swept) soon(async () => { await forBart(user, 'swept up the seminar room') })
   return json({ swept })
 })
 
@@ -212,7 +219,11 @@ export async function gong(req: Request, later: (work: () => Promise<void>) => v
     if (req.method === 'GET') return json(await gongRoom(user, Math.max(0, Math.floor(Number(new URL(req.url).searchParams.get('after')) || 0))))
     if (req.method !== 'POST') return json({ error: 'Method not allowed.' }, 405)
     const b = await readBody(req)
-    if (b.action === 'ring') { const r = await ringGong(user); const { status, ...body } = r; return json(body, status) }
+    if (b.action === 'ring') {
+      const r = await ringGong(user); const { status, ...body } = r
+      if (status === 200 && r.gong) soon(async () => { await forBart(user, 'rang the gong', r.names?.length ? `Convening ${r.names.join(', ')}.` : '') })
+      return json(body, status)
+    }
     if (b.action === 'leave') { await leaveGong(user); return json({ ok: true }) }
     if (b.action === 'say') {
       const recent: Recent[] = (Array.isArray(b.recent) ? b.recent : []).slice(-8)
@@ -221,6 +232,7 @@ export async function gong(req: Request, later: (work: () => Promise<void>) => v
       const to = typeof b.to === 'number' && Number.isInteger(b.to) && b.to >= 0 && b.to < 5 ? b.to : null
       const r = await gongSay(user, typeof b.text === 'string' ? b.text : '', recent, to)
       if (r.later) later(r.later)
+      if (!r.error) soon(async () => { await forBart(user, 'said something at the gong', String(b.text || '').slice(0, 300)) })
       return r.error ? json({ error: r.error }, r.status) : json({ id: r.id })
     }
     return json({ error: 'Unknown action.' }, 400)

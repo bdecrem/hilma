@@ -1,6 +1,7 @@
 import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, resetPasscode, sessionRow, type SemibartUser } from './auth'
 import { leaveNote, notesFor, removeNote } from './notes'
 import { clearCookie, setCookie } from './session'
+import { forBart, noteLeft, saveSettings, settingsOf, soon } from './notify'
 
 // Plain Request -> Response handlers for CASBS Quest accounts and notes. hilma mounts them under
 // /api/semibart/* (src/app/api/semibart/<name>/route.ts, one line each); the game's own project
@@ -24,7 +25,8 @@ const meOut = (u: SemibartUser, isDefault: boolean) => ({ character: u.character
 /** GET /api/semibart/me -> { user } or { user: null } */
 export const me: Handler = guarded(async req => {
   const row = await sessionRow(req)
-  return json({ user: row ? meOut(row, passcodeIsDefault(row)) : null })
+  // the address is private: only its owner's own /me carries it
+  return json({ user: row ? { ...meOut(row, passcodeIsDefault(row)), notify: await settingsOf(row.id) } : null })
 })
 
 /** POST /api/semibart/login { name, passcode } */
@@ -33,7 +35,8 @@ export const login: Handler = guarded(async req => {
   const r = await logIn(String(name || ''), String(passcode || ''))
   if (isFailure(r)) return fail(r)
   const row = await sessionRow(new Request(req.url, { headers: { cookie: `semibart_session=${r.token}` } }))
-  return json({ user: meOut(r.user, row ? passcodeIsDefault(row) : true) }, 200, { 'set-cookie': setCookie(req, r.token) })
+  soon(() => forBart(r.user, 'signed in').then(() => undefined))
+  return json({ user: { ...meOut(r.user, row ? passcodeIsDefault(row) : true), notify: await settingsOf(r.user.id) } }, 200, { 'set-cookie': setCookie(req, r.token) })
 })
 
 /** POST /api/semibart/logout */
@@ -46,7 +49,8 @@ export const passcode: Handler = guarded(async req => {
   const { current, next } = await readBody(req)
   const r = await changePasscode(row, String(current || ''), String(next || ''))
   if (isFailure(r)) return fail(r)
-  return json({ ok: true, user: meOut(row, false) }, 200, { 'set-cookie': setCookie(req, r.token) })
+  soon(() => forBart(row, 'set a new passcode').then(() => undefined))
+  return json({ ok: true, user: { ...meOut(row, false), notify: await settingsOf(row.id) } }, 200, { 'set-cookie': setCookie(req, r.token) })
 })
 
 /** GET ?for=a,b | POST { to, body } | DELETE ?id= (signed in) */
@@ -61,13 +65,25 @@ export const notes: Handler = guarded(async req => {
   if (req.method === 'POST') {
     const { to, body } = await readBody(req)
     const r = await leaveNote(row, String(to || ''), String(body || ''))
-    return isFailure(r) ? fail(r) : json({ note: r })
+    if (isFailure(r)) return fail(r)
+    soon(() => noteLeft(row, r.to, r.body || ''))
+    return json({ note: r })
   }
   if (req.method === 'DELETE') {
     const r = await removeNote(row, url.searchParams.get('id') || '')
     return isFailure(r) ? fail(r) : json(r)
   }
   return json({ error: 'Method not allowed.' }, 405)
+})
+
+/** POST /api/semibart/notify { email, on } (signed in) -> { notify: { email, on } }. Saving an
+ *  address turns it on; an empty address turns it off. */
+export const notify: Handler = guarded(async req => {
+  const row = await sessionRow(req)
+  if (!row) return json({ error: 'Sign in first.' }, 401)
+  const b = await readBody(req) as Record<string, unknown>
+  const r = await saveSettings(row.id, String(b.email || ''), typeof b.on === 'boolean' ? b.on : undefined)
+  return isFailure(r) ? fail(r) : json({ notify: r })
 })
 
 /** GET /api/semibart/admin/users (admin): everyone, with sign-in state */

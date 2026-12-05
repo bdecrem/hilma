@@ -43,6 +43,9 @@
   .sb-help + .sb-row { margin-top: 1.2cqw; }
   .sb-pane label { display: block; margin: 0.8cqw 0 0.3cqw; font-size: 2.2cqw; color: var(--choice); }
   .sb-pane input { width: 100%; letter-spacing: 0.3em; }
+  .sb-pane input[type=email] { letter-spacing: 0.02em; }
+  .sb-switch { display: inline-block; min-width: 9cqw; padding: 0.5cqw 1.4cqw; font-size: 2.4cqw; color: #8a826f; border: 0.3cqw solid #4a4436; background: #000; }
+  .sb-switch[aria-pressed=true] { color: #000; background: var(--hot); border-color: var(--hot); }
   .sb-row { display: flex; gap: 1.6cqw; align-items: center; margin-top: 1.6cqw; }
   .sb-table { width: 100%; border-collapse: collapse; font-size: 2.1cqw; }
   .sb-table td { padding: 0.25cqw 0.6cqw; border-bottom: 0.15cqw solid #2c2820; }
@@ -123,6 +126,7 @@
     if (document.documentElement.requestFullscreen) item(document.fullscreenElement ? 'Leave full screen' : 'Full screen', () => Q.fullscreen());   // an iPhone has none
     item('Help', openHelp);
     item(u.passcodeIsDefault ? 'Set your own passcode' : 'Change passcode', openPasscode);
+    item(u.notify && u.notify.on ? 'Notifications: on' : 'Notifications', openNotify);
     if (u.role === 'admin') item('Everyone (admin)', openAdmin);
     item('Sign out', signOut);
   }
@@ -183,6 +187,40 @@
           const r = await call('/passcode', { method: 'POST', body: JSON.stringify({ current: f.sbCur.value, next: f.sbNew.value }) });
           closePane(); Q.me = r.user; window.dispatchEvent(new CustomEvent('semibart:user', { detail: r.user }));
           if (Q.S.started) Q.say('you', 'New passcode. Better not write it on a sticky note.');
+        } catch (x) { err.textContent = x.message; }
+      });
+    });
+  }
+  // An email when someone leaves you a note (for an admin, also one for everything anyone does).
+  // Off until there is an address; saving an address turns it on. src/lib/semibart/notify.ts.
+  function openNotify() {
+    const u = Q.me; if (!u) return;
+    const n = u.notify || { email: null, on: false };
+    openPane(`<h2>Notifications</h2>
+      <p class="sb-hint">An email when someone leaves a note on your desk.${u.role === 'admin' ? ' And one for every sign-in and everything anyone does.' : ''} Nobody else sees the address.</p>
+      <form>
+        <label for="sbMail">Email</label>
+        <input id="sbMail" type="email" autocomplete="email" spellcheck="false" autocapitalize="off" value="${esc(n.email || '')}">
+        <div class="sb-row"><button class="sb-switch" type="button" aria-pressed="${n.on ? 'true' : 'false'}" aria-label="Notifications on or off">${n.on ? 'On' : 'Off'}</button></div>
+        <p class="sb-err" role="alert"></p>
+        <div class="sb-row"><button class="sb-btn" type="submit">Save</button><button class="sb-quiet" type="button" data-close>Cancel</button></div>
+      </form>`, el => {
+      const f = el.querySelector('form'), err = el.querySelector('.sb-err'), sw = el.querySelector('.sb-switch');
+      let on = !!n.on, touched = false;
+      const paint = () => { sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = on ? 'On' : 'Off'; };
+      sw.addEventListener('click', () => { on = !on; touched = true; paint(); });
+      el.querySelector('[data-close]').addEventListener('click', closePane);
+      setTimeout(() => f.sbMail.focus(), 30);
+      f.addEventListener('submit', async e => {
+        e.preventDefault(); err.textContent = '';
+        const email = f.sbMail.value.trim();
+        if (!email && on && touched) { err.textContent = 'An address first.'; return; }
+        // a new address turns it on, unless the switch was just put to off
+        const body = { email, on: email && email !== (n.email || '') && !touched ? true : on };
+        try {
+          const r = await call('/notify', { method: 'POST', body: JSON.stringify(body) });
+          closePane(); Q.me = Object.assign({}, u, { notify: r.notify }); window.dispatchEvent(new CustomEvent('semibart:user', { detail: Q.me }));
+          if (Q.S.started) Q.say('you', r.notify.on ? 'Notes will find me now. Even at lunch.' : 'No emails. Peace and quiet.');
         } catch (x) { err.textContent = x.message; }
       });
     });

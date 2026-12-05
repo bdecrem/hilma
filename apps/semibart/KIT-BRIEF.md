@@ -33,6 +33,9 @@ held upright the picture is shown close up; pinch to see the whole room, press a
 - **The gong** (added December 3). Bang the gong in the seminar room and everyone who has the game open
   gets one line on the wire with a button that takes them straight there. The ringer's five ghosts sit in
   the back row and there is one shared conversation; a question always gets an answer from one ghost.
+- **Notifications** (added December 4). In the menu under your picture you can add an email address and
+  turn on an email for every note someone leaves on your desk. Bart gets an email for every sign-in and
+  everything anyone does in the game, because he wants to see how active it is.
 - A chiptune theme plays in the background. A demo page (ola.cx/semibart/demo.html) opens with a short
   3D title sequence, "THIS. CHANGES. EVERYTHING.", before the game.
 

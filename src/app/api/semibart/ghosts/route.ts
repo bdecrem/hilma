@@ -3,6 +3,7 @@
 // and so is a fellow's book when it is due or its writing stopped (ghost-book.ts).
 import { after } from 'next/server'
 import { ghosts } from '@/lib/semibart/social-handlers'
+import '@/app/api/semibart/later'
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 800
