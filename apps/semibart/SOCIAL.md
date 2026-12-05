@@ -55,10 +55,22 @@ room of each kind with mocked notes and prints the note and pad hotspots.
 **Notes on a door** (2026-12-04, Bart: "a sticky note on the outside of my door"). A note has a
 `place` (schema `028_semibart_door_notes.sql`): `desk` (the board inside, everything above) or `door`.
 A door note is left out of the desk and the board; `GET /api/semibart/desk?doors=1` (signed in) gives
-every live one with its room (`doorNotes` in social.ts), and notes.js draws each on the campus map as
-a 3 x 3 square of paper on the wall just right of that study's door (`doorSpot`; two at most per door),
-seen from the walk before you go in. Clicking it walks you to the door and reads it close up, as a
-desk note reads; its reader, its author and an admin can peel it off. Nothing in the game writes one
+every live one with its room (`doorNotes` in social.ts). On the campus map a row study's door with a
+note goes dark wood with a bright 4 x 4 note stuck on it, leaning, its corner folded (Bart: "on the
+door and make it a clearly contrasting cute note"; one per door); a wing's door gets a 3 x 3 square on
+the wall beside it (`doorSpot`).
+
+**A door with a note is a two-click study** (Bart, Dec 4: "since my door has stuff on it now, like
+Lana's, it needs to be a two-tap/click study: first click or tap shows you the door, and then you tap
+or click again to enter"). Any study with at least one door note, from the data alone: the first click
+on its door, or on the note, walks you up to the door close up (index.html, "a door with notes on it":
+`NOTE_DOOR`, `toNoteDoor`, `noteDoorSpots`, `drawNoteDoor`), with the study number on a brass plate,
+who is in it on a card, and up to three notes painted on the door as real sticky notes in the game's
+pixel letters (words wrapped at 13 letters when they fit, lines of writing when not; a pixel-stepped
+lean, tape, shadow, folded corner, the name in blue pen with a heart). A note there reads close up, as
+a desk note reads; its reader, its author and an admin can peel it off. The door enters as the map
+door did (`h.enter`: your own study is `enterMine`); the walk on the left goes back to the map by the
+door. A study with no door note still opens in one click; Lana's door (49) keeps its own scene. Nothing in the game writes one
 yet: they are put in the data (`semibart_notes` with `place = 'door'`, author = the fellow it is from),
 and that writes no wire line and sends nothing. The first is Bryn's on Bart's door, "Keep on
 reticulating!".

@@ -1786,6 +1786,119 @@ function drawLanaDoor(t) {
   drawYou(S.x, S.y, S.face, fr, S.line && S.line.who === 'you' && (calm || Math.floor(t * 8) % 2 === 0));
   g.restore();
 }
+/* ---------- a door with notes on it (2026-12-04) ----------
+   Bart: "since my door has stuff on it now, like Lana's, it needs to be a two-tap/click study: first click
+   or tap shows you the door, and then you tap or click again to enter". Any study with a note on the
+   outside of its door (notes.js, place 'door') opens like Lana's: the first click walks you up to the door,
+   close up, the notes on it big enough to read; the door itself goes in, the walk goes back. Lana's own
+   door keeps its stickers and its scene. Room coordinates, as Lana's door. */
+const NOTE_DOOR = 'notedoor';
+const NOTE_GLYPH = Object.assign({}, GLYPH, { '!': ['010', '010', '010', '000', '010'], '.': ['000', '000', '000', '000', '010'], ',': ['000', '000', '000', '010', '100'],
+  "'": ['010', '010', '000', '000', '000'], '-': ['000', '000', '111', '000', '000'], ':': ['000', '010', '000', '010', '000'], '&': ['010', '101', '010', '101', '011'] });
+const plainCaps = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[‘’]/g, "'").replace(/[–—]/g, '-').toUpperCase();
+function ntext(m, x, y, s, col) { for (const ch of s) { const d = NOTE_GLYPH[ch]; if (d) d.forEach((rw, j) => { for (let i = 0; i < 3; i++) if (rw[i] === '1') rect(m, x + i, y + j, 1, 1, col); }); x += 4; } }
+const ntextC = (m, cx, y, s, col) => ntext(m, Math.round(cx - (s.length * 4 - 1) / 2), y, s, col);
+const doorNotesOf = h => h && h.study && h.n !== '49' && window.questNotes ? window.questNotes.doorNotesOn(h) : [];
+const noteDoorBgs = {};
+function noteDoorBg(h) {
+  if (noteDoorBgs[h.n]) return noteDoorBgs[h.n];
+  const c = document.createElement('canvas'); c.width = W; c.height = FH;
+  const m = c.getContext('2d'), r = rng(parseInt(h.n, 10) || 7);
+  rect(m, 0, 0, W, OY, '#4a2614'); for (let x = 6; x < W; x += 18) rect(m, x, 0, 4, OY - 2, '#2e170c'); rect(m, 0, OY - 2, W, 2, '#2e170c');
+  m.save(); m.translate(0, OY);
+  rect(m, 0, 0, W, 104, DOOR_WALL);
+  for (let x = 4; x < W; x += 12) { rect(m, x, 0, 2, 104, '#74401f'); rect(m, x + 2, 0, 1, 104, '#a8653c'); }
+  rect(m, 0, 104, W, 3, '#6a5a48');
+  rect(m, 0, 107, W, 44, '#cdc4b2'); for (let y = 107; y < 151; y++) for (let k = 0; k < 4; k++) rect(m, Math.floor(r() * W), y, 1, 1, '#bdb3a0');
+  for (let x = 40; x < W; x += 80) rect(m, x, 107, 1, 44, '#a99f8b'); rect(m, 0, 128, W, 1, '#a99f8b');
+  dither(m, 0, 151, W, 2, '#6f9a4a', '#cdc4b2'); rect(m, 0, 153, W, FH - OY - 153, '#6f9a4a');
+  for (let k = 0; k < 40; k++) rect(m, Math.floor(r() * W), 153 + Math.floor(r() * 8), 1, 2, '#5f8a3e');
+  rect(m, 124, 4, 72, 100, '#3d2112'); rect(m, 127, 7, 66, 97, DOOR_WOOD);
+  rect(m, 132, 12, 56, 38, '#a5653a'); rect(m, 132, 56, 56, 42, '#a5653a'); rect(m, 132, 12, 56, 1, '#c98a55'); rect(m, 132, 56, 56, 1, '#c98a55');
+  disc(m, 189, 60, 1, '#ffd93b');
+  rect(m, 132, 105, 56, 15, '#3b3d4a'); rect(m, 133, 106, 54, 13, '#5a4a3a'); for (let y = 108; y < 118; y += 3) rect(m, 136, y, 48, 1, '#4a3c2e');
+  rect(m, 113, 12, 6, 2, '#2e170c'); rect(m, 112, 14, 8, 10, '#2e170c'); rect(m, 113, 15, 6, 8, '#ffd96a'); rect(m, 113, 15, 2, 8, '#fff3c4');
+  // the number on a brass plate, and under it a card with who is in there, as the map names the door
+  const pw = h.n.length * 4 + 7;
+  rect(m, 199, 11, pw, 10, '#8a6a2a'); rect(m, 200, 12, pw - 2, 8, '#d4b46a'); ntextC(m, 199 + pw / 2, 14, h.n, DOOR_INK);
+  const names = (h.who || []).map(plainCaps);
+  if (names.length) {
+    const cw = Math.max(...names.map(s => s.length)) * 4 + 7, ch = names.length * 7 + 4;
+    rect(m, 200, 25, cw, ch, 'rgba(0,0,0,0.3)'); rect(m, 199, 24, cw, ch, '#8a6a2a'); rect(m, 200, 25, cw - 2, ch - 2, '#efe6cf');
+    names.forEach((s, i) => ntextC(m, 199 + cw / 2, 27 + i * 7, s, DOOR_INK));
+  }
+  m.restore();
+  return (noteDoorBgs[h.n] = c);
+}
+// Up to three notes down the middle of the door (its face is x 127-193, y 7-104), each as wide as the
+// panels and as tall as its words: wrapped at 13 letters, or lines of writing when they will not fit.
+// A note leans: every 20 px across, it steps a pixel (the words stay level), so it tilts without a blurred
+// letter. A strip of tape, a shadow, the corner folded up, the name in blue pen with a heart.
+const NOTE_COLS = 13, NOTE_W = 58, NOTE_STEP = 20;
+function noteDoorLayout(notes) {
+  const shown = notes.slice(0, 3), maxRows = [0, 9, 5, 2][shown.length];
+  const all = shown.map((n, i) => { const lines = wrapNote(n.body, NOTE_COLS), fits = !!lines && lines.length <= maxRows, rows = fits ? lines.length : Math.min(3, maxRows);
+    const id = String(n.id || i), lean = id.charCodeAt(id.length - 1) % 2 ? 1 : -1;
+    return { n, lines: fits ? lines : null, rows, lean, w: NOTE_W, h: 8 + rows * 6 + 14 }; });
+  const total = all.reduce((a, o) => a + o.h + 8, -8);
+  let y = 7 + Math.max(5, Math.floor((93 - total) / 2) - (shown.length === 1 ? 12 : 0));
+  return all.map((o, i) => { const at = Object.assign(o, { x: 131 + (i % 2 ? 2 : -1), y }); y += o.h + 8; return at; });
+}
+function wrapNote(s, cols) {
+  const out = []; let line = '';
+  for (const w of plainCaps(s).split(/\s+/).filter(Boolean)) {
+    if (w.length > cols) return null;
+    if (!line) line = w; else if (line.length + 1 + w.length <= cols) line += ' ' + w; else { out.push(line); line = w; }
+  }
+  if (line) out.push(line);
+  return out;
+}
+function drawDoorNote({ n, x, y, w, h, lines, rows, lean }) {
+  const P = (window.questNotes && window.questNotes.PAPER) || {}, c = P[n.color] || P.yellow || { f: '#ffe566', s: '#d9b93a', i: '#8a7420' };
+  // the paper leans by a pixel step every NOTE_STEP across; the words stay level, a pixel down, so no letter breaks
+  const seg = px => Math.floor(px / NOTE_STEP), last = seg(w - 1);
+  const dy = px => lean > 0 ? seg(px) : last - seg(px);
+  const col = (px, y0, hh, colr) => rect(g, x + px, y + y0 + dy(Math.min(w - 1, Math.max(0, px))), 1, hh, colr);
+  for (let i = 0; i < w; i++) if (i < w - 3) col(i + 2, 2, h, 'rgba(20,10,4,0.45)');   // the shadow, two down and right
+  for (let i = 0; i < w; i++) { col(i, 0, h, c.f); col(i, 0, 2, c.s); }                // the paper, its sticky edge
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) {                             // the corner folded up
+    if (i + j < 4) col(w - 1 - i, h - 1 - j, 1, '#7a4424');
+    else col(w - 1 - i, h - 1 - j, 1, c.s);
+  }
+  for (let i = 20; i < 38; i++) col(i, -2, 5, 'rgba(255,250,235,0.72)');               // a strip of tape
+  const mid = Math.round(last / 2), put = (s, x0, y0, colr) => ntext(g, x + x0, y + y0 + mid, s, colr);
+  if (lines) lines.forEach((l, i) => put(l, 4, 6 + i * 6, DOOR_INK));
+  else for (let r = 0; r < rows; r++) for (let i = 4; i < (r === rows - 1 ? 30 : 50); i++) col(i, 8 + r * 6, 1, c.i);
+  const sig = plainCaps(n.from.name).split(' ')[0], sx = 4 + 4 * Math.floor((w - 10 - sig.length * 4 - 4) / 4), sy = h - 11;
+  put(sig, sx, sy, '#2b3fff');
+  ['.X.X.', 'XXXXX', '.XXX.', '..X..'].forEach((rw, j) => { for (let i = 0; i < 5; i++) if (rw[i] === 'X') rect(g, x + sx - 8 + i, y + sy + mid + j, 1, 1, '#d6402e'); });   // a heart before the name
+}
+const noteDoorSeen = {};
+async function toNoteDoor(h) {
+  S.door = h;
+  await fadeTo(true);
+  S.scene = 'room'; S.room = NOTE_DOOR; S.x = 40; S.y = 134; S.face = 1; S.path = []; setSeated(false);
+  await fadeTo(false);
+  await walkTo([{ x: 108, y: 134 }]);
+  if (!noteDoorSeen[h.n]) { noteDoorSeen[h.n] = true; const many = doorNotesOf(h).length > 1, my = mineStudy(h);
+    await say('you', my ? (many ? 'Notes on my door. People write now.' : 'A note on my door. People write now.') : (many ? 'Notes on the door. Not for me. I read them anyway.' : 'A note on the door. Not for me. I read it anyway.')); }
+}
+function noteDoorSpots() {
+  const h = S.door, Q = window.questNotes;
+  return noteDoorLayout(doorNotesOf(h)).map(({ n, x, y, w, h: nh }) => ({ name: `note from ${n.from.name}`, r: [x, y - 2, w, nh + 6], walk: { x: 160, y: 132 }, def: 'read',
+    on: { look: Q.doorLook(n, h), read: () => Q.openDoorNote(n, h) } })).concat([
+    { name: h.name, r: [124, 4, 72, 100], walk: { x: 160, y: 132 }, def: 'open', on: { look: () => h.on.look(), open: () => h.enter() } },
+    { name: 'the walk', r: [0, 104, 34, 58], walk: { x: 40, y: 134 }, def: 'open', on: { look: 'The walk back to campus.', open: exitRoom } }
+  ]);
+}
+function drawNoteDoor(t) {
+  g.drawImage(noteDoorBg(S.door), 0, 0);
+  g.save(); g.translate(0, OY);
+  noteDoorLayout(doorNotesOf(S.door)).forEach(drawDoorNote);
+  const fr = S.path.length > 0 ? 1 + Math.floor(t * 7) % 2 : 0;
+  drawYou(S.x, S.y, S.face, fr, S.line && S.line.who === 'you' && (calm || Math.floor(t * 8) % 2 === 0));
+  g.restore();
+}
 const PERSON_AT = {}; Object.keys(PEOPLE).forEach(k => { PERSON_AT[String(PEOPLE[k].n)] = k; });
 function studySpot(n, r, walk) {
   const who = WHO[n] || [], office = /^00/.test(n) || n === '060', word = office ? 'Office' : 'Study';
@@ -1907,8 +2020,9 @@ MAP.forEach(h => {
   const on = h.on;
   h.on = Object.assign({}, on, {
     look: () => mineStudy(h) ? say('you', `${PlaceOf(h.n)}. ${(h.who || []).length > 1 ? 'Ours.' : 'Mine.'}`) : perform(on.look),
-    open: () => mineStudy(h) && !on.closeup ? enterMine() : perform(on.open)
+    open: () => doorNotesOf(h).length ? toNoteDoor(h) : h.enter()
   });
+  h.enter = () => mineStudy(h) && !on.closeup ? enterMine() : perform(on.open);
 });
 const ELI_AT = (() => { const c = L.w3037.cells.find(c => c.n === '34'); return [L.w3037.outer, c.dy - 10]; })();
 const FORREST_AT = (() => { const c = L.topW.cells.find(c => c.n === '44'); return [c.dx, L.topW.y - 4]; })();
@@ -1977,6 +2091,7 @@ const SEMINAR_FIXED = ([
 function seminarSpots() { const pr = presenter(); return [{ k: pr.k, name: pr.name, r: [pr.x - 2, 34, 32, 94], walk: { x: 250, y: 134 }, def: 'talk', on: { look: `${pr.name}, presenting. Still on slide two.`, talk: [[pr.k, 'Please. Questions at the end.']] } }].concat(seats().map(a => ({ k: a.k, name: a.name, r: [a.x, 60, 28, 36], walk: { x: a.x + 14, y: 134 }, def: 'talk', on: { look: a.look, talk: () => talkSeat(a) } }))).concat(...HOOKS.seminarSpots.map(f => { try { return f() || []; } catch (e) { console.error('[hook]', e); return []; } })).concat(SEMINAR_FIXED).filter(h => !h.k || (h.k !== me() && !S.sem.gone.has(h.k))); }
 function hotspots() {
   if (S.scene === 'room' && S.room === LANA_DOOR) return LANA_DOOR_SPOTS;
+  if (S.scene === 'room' && S.room === NOTE_DOOR) return noteDoorSpots();
   const base = S.scene === 'map' ? MAP : S.room === 'seminar' ? seminarSpots() : S.room === 'empty' ? ROOM_EMPTY : PEOPLE[S.room] ? PEOPLE[S.room].spots : ROOM;
   if (S.scene === 'map' && HOOKS.mapSpots.length) return [].concat(...HOOKS.mapSpots.map(f => { try { return f() || []; } catch (e) { console.error('[hook]', e); return []; } }), base);
   if (S.scene !== 'room' || S.room === 'seminar' || S.room === 'empty') return base;
@@ -2372,6 +2487,7 @@ function drawRoom(t) {
   const B = S.bart;
   if (S.room === 'seminar') { drawSeminar(t); return; }
   if (S.room === LANA_DOOR) { drawLanaDoor(t); return; }
+  if (S.room === NOTE_DOOR) { drawNoteDoor(t); return; }
   if (PEOPLE[S.room]) {
     const k = S.room, p = PEOPLE[k], o = LOOKS[k];
     g.drawImage(p.plan ? roomFullShared[p.plan] : roomFullEmpty, 0, 0);
