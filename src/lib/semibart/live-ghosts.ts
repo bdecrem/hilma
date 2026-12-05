@@ -140,13 +140,13 @@ export async function ghostFirstSignIn(user: SemibartUser): Promise<void> {
   await forBartNamed(user, 'signed in for the first time (a live ghost)', `${placeName(user.study)}.`)
 }
 
-export type GhostBoard = { character: string; name: string; notes: DeskNote[] }
+export type GhostBoard = { character: string; name: string; style: string; notes: DeskNote[] }
 
 /** The boards of the live ghosts of one room: every ghost of that study that has signed in, with its notes. */
 export async function ghostBoards(room: string, viewer: SemibartUser | null): Promise<GhostBoard[]> {
   const r = ROSTER[room]
   if (!r || !Object.prototype.hasOwnProperty.call(ROSTER, room)) return []
-  const { data: ghosts, error } = await db().from('semibart_users').select('id, character, name').eq('kind', 'ghost').eq('study', r.study).not('last_seen_at', 'is', null).order('created_at')
+  const { data: ghosts, error } = await db().from('semibart_users').select('id, character, name, ghost_style').eq('kind', 'ghost').eq('study', r.study).not('last_seen_at', 'is', null).order('created_at')
   if (error) throw new Error(`semibart_users: ${error.message}`)
   if (!ghosts || !ghosts.length) return []
   const { data: notes, error: e2 } = await db().from('semibart_notes').select('id, to_user, from_user, body, color, created_at')
@@ -156,7 +156,7 @@ export async function ghostBoards(room: string, viewer: SemibartUser | null): Pr
   const { data: authors } = fromIds.length ? await db().from('semibart_users').select('id, character, name, kind').in('id', fromIds) : { data: [] }
   const who = new Map((authors || []).map(a => [a.id, a]))
   return ghosts.map(gh => ({
-    character: gh.character, name: gh.name,
+    character: gh.character, name: gh.name, style: gh.ghost_style || '',
     notes: (notes || []).filter(n => n.to_user === gh.id).map(n => {
       const f = who.get(n.from_user)
       return {
@@ -173,4 +173,13 @@ export async function liveGhosts(): Promise<{ character: string; name: string; s
   const { data, error } = await db().from('semibart_users').select('character, name, study, activated_by').eq('kind', 'ghost').not('last_seen_at', 'is', null).order('name')
   if (error) throw new Error(`semibart_users: ${error.message}`)
   return (data || []).filter(g => !isQuietCharacter(g.activated_by)).map(g => ({ character: g.character, name: g.name, study: g.study, room: roomOfStudy(g.study) || '' }))
+}
+
+/** What a live ghost wears: four digits, hat, sticker, tattoo, mark (schema 034). Only the ghost itself sets it. */
+export async function setGhostStyle(user: SemibartUser, style: string): Promise<{ style: string } | { error: string; status: number }> {
+  if (user.kind !== 'ghost') return { error: 'Only a ghost wears these.', status: 403 }
+  if (!/^[0-3]{4}$/.test(style || '')) return { error: 'Not a thing in the box.', status: 400 }
+  const { error } = await db().from('semibart_users').update({ ghost_style: style }).eq('id', user.id)
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  return { style }
 }

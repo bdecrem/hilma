@@ -15,17 +15,19 @@ export type SemibartUser = {
   kind: 'person' | 'ghost'
   /** Never on the wire and never an email to Bart: the check accounts, demobart, and a ghost one of them activated. */
   quiet: boolean
+  /** A live ghost's four digits: hat, sticker, tattoo, mark (schema 034). '' for none set. */
+  style?: string
 }
 export type Failure = { error: string; status: number }
 
-type Row = Omit<SemibartUser, 'quiet'> & {
+type Row = Omit<SemibartUser, 'quiet' | 'style'> & {
   login: string; aliases: string[]; passcode_hash: string | null; session_version: number
   failed_attempts: number; locked_until: string | null; last_seen_at: string | null
-  ghost_id: string | null; activated_by: string | null
+  ghost_id: string | null; activated_by: string | null; ghost_style: string | null
 }
-const FULL = 'id, character, name, study, role, login, aliases, passcode_hash, session_version, failed_attempts, locked_until, last_seen_at, kind, ghost_id, activated_by'
+const FULL = 'id, character, name, study, role, login, aliases, passcode_hash, session_version, failed_attempts, locked_until, last_seen_at, kind, ghost_id, activated_by, ghost_style'
 export const isQuietCharacter = (c: string | null | undefined) => !!c && (/^check\d*$/.test(c) || c === 'demobart')
-export const pub = (r: Row): SemibartUser => ({ id: r.id, character: r.character, name: r.name, study: r.study, role: r.role, kind: r.kind === 'ghost' ? 'ghost' : 'person', quiet: isQuietCharacter(r.character) || isQuietCharacter(r.activated_by) })
+export const pub = (r: Row): SemibartUser => ({ id: r.id, character: r.character, name: r.name, study: r.study, role: r.role, kind: r.kind === 'ghost' ? 'ghost' : 'person', quiet: isQuietCharacter(r.character) || isQuietCharacter(r.activated_by), ...(r.kind === 'ghost' ? { style: r.ghost_style || '' } : {}) })
 
 async function rowById(id: string): Promise<Row | null> {
   const { data, error } = await db().from('semibart_users').select(FULL).eq('id', id).maybeSingle()

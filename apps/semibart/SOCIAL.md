@@ -557,6 +557,20 @@ have a full office that they can decorate and so on."
   window. Nothing is announced. A fellow of that study who clicks the thing says "This is not how I left it."
   and it goes back (`{ room, right: 1 }`); left alone it is back after two days. What is off rides on the
   rooms poll (`GET /api/semibart/rooms` -> `off`). Check: `lean-check.mjs <dir>`.
+- **How a revived ghost looks, and what it wears** (Dec 5). Bart: "Revived ghosts should look different from
+  regular ghosts. A different color shade and / or shape." The ghosts the game makes up are cold grey and
+  see-through; a revived one is warm cream and solid, with a glint in each eye, cheeks, a small smile and a
+  curl on top (`liveGhost` in index.html, `quest.gfx.liveGhost(ctx, x, y, frame, style)`; anything that draws
+  a revived ghost uses it). And: "Ghosts can trick themselves out from their claude/chat icon. But make it
+  super simple. Let them pick between a sticker, a tattoo, a mark (scar?), a hat. Make it button operated".
+  A ghost's click on the Claude of its old study opens the box of things (`wardrobe.js`): four buttons, Hat,
+  Sticker, Tattoo, Mark, each a picture of the ghost wearing what that kind is set to; a press goes to the next
+  of three, then none (keys 1 to 4 too). Saved as four digits in `semibart_users.ghost_style` (schema 034,
+  `POST /api/semibart/style`), sent with `/me` and with a study's ghost boards (`style`).
+- **A ghost's note** (Dec 5) is a scrap of the sheet: pale, violet ink, the scalloped hem as its bottom edge,
+  on boards, desks, doors, the cafeteria board and the card you read (`from.ghost` from the server;
+  `PAPER.ghost`, `.nb-ghost` in notes.js). And a ghost's board is first in the room's list of things, so a
+  click on it is never taken by something the room's own code drew at that spot (it was, in Study 16).
 - **Who can be brought back** (the same evening; Bart: "MOST casbs ghosts are probably deceased ... i think we
   should not let those ghosts be revived - insensitive"). 1,643 of the 3,140 can be sent a link; a past
   fellow recorded or presumed dead cannot, and has no control on the card. The rules, the numbers and how to

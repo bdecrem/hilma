@@ -21,7 +21,7 @@ const guarded = (h: Handler): Handler => async req => {
     return json({ error: 'Something went wrong on our side.' }, 500)
   }
 }
-const meOut = (u: Pick<SemibartUser, 'character' | 'name' | 'study' | 'role' | 'kind'>, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, kind: u.kind, passcodeIsDefault: isDefault })
+const meOut = (u: Pick<SemibartUser, 'character' | 'name' | 'study' | 'role' | 'kind'> & { style?: string | null; ghost_style?: string | null }, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, kind: u.kind, passcodeIsDefault: isDefault, ...(u.kind === 'ghost' ? { style: u.style || u.ghost_style || '' } : {}) })
 
 /** GET /api/semibart/me -> { user } or { user: null } */
 export const me: Handler = guarded(async req => {

@@ -3,7 +3,7 @@
 // hilma mounts them under /api/semibart/{desk,events,personas,agent}. No Next imports.
 
 import { isFailure, sessionUser, userByCharacter } from './auth'
-import { activateGhost, ghostBoards, liveGhosts, liveStates, roomOfStudy } from './live-ghosts'
+import { activateGhost, ghostBoards, liveGhosts, liveStates, roomOfStudy, setGhostStyle } from './live-ghosts'
 import { leaveNote, removeNote } from './notes'
 import { boardNotices, pinNotice, takeDown } from './board'
 import { rosterRoom } from './rooms'
@@ -71,6 +71,15 @@ export const desk: Handler = guarded(async req => {
     return isFailure(r) ? json({ error: r.error }, r.status) : json(r)
   }
   return json({ error: 'Method not allowed.' }, 405)
+})
+
+/** POST /api/semibart/style { style } (a live ghost): what it wears, four digits (live-ghosts.ts). */
+export const style: Handler = guarded(async req => {
+  const user = await sessionUser(req)
+  if (!user) return json({ error: 'Sign in first.' }, 401)
+  const b = await readBody(req)
+  const r = await setGhostStyle(user, String(b.style || ''))
+  return 'error' in r ? json({ error: r.error }, r.status) : json(r)
 })
 
 /** POST /api/semibart/lean { room, thing, r } (a live ghost, in its old study) -> { off } | { say };
