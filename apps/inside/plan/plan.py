@@ -114,6 +114,24 @@ Write src/pick_site.py. Pure Python, no model. From $INSIDE_DATA/judged.jsonl (l
 """)
 run("site", "py src/pick_site.py", hours=0.1)
 
+# Added Dec 4 by the lead: directions.py split single rows at random, so one half of a matched pair trained the
+# cut the other half was tested on, and ideas that push well scored at a coin toss (annoyed 38%). This scores
+# by whole pairs. The page shows these numbers.
+build("reading", """
+Write src/reading.py. Pure numpy, no model. It measures how well each idea can be read from the model's state.
+- Input: $INSIDE_DATA/contrast_acts/<id>.npz with keys "v6", "v36", "v42", "v45" (arrays [n, 2304]) and "has"
+  (n booleans). Rows come in pairs: row 2i has the idea, row 2i+1 is the same passage without it. Skip a file
+  where "has" is not True, False, True, False, ...
+- For each idea and each visit: a = the rows with the idea, b = the rows without (float64), P = number of pairs.
+  5 folds over PAIRS: idx = np.random.default_rng(0).permutation(P); fold k tests idx[k::5] and trains on the rest.
+  In a fold: w = mean over train pairs of (a - b). cut = ((a[train] @ w).mean() + (b[train] @ w).mean()) / 2.
+  "accuracy" = share, over all folds, of test rows on the right side (a @ w > cut, b @ w <= cut).
+  "paired" = share, over all folds, of test pairs where (a - b) @ w > 0.
+- Output: $INSIDE_DATA/reading.json = {"<id>": {"6": {"accuracy": 0.8, "paired": 0.98}, "36": {...}, "42": {...},
+  "45": {...}}}. Print one line per idea. --limit N does only the first N files.
+""", fixture=[{"path": "contrast_acts", "files": 3}], **{"try": ["src/reading.py"], "expect": [{"path": "reading.json"}]})
+run("reading_all", "py src/reading.py", hours=0.1, expect=[{"path": "reading.json"}])
+
 
 # ------------------------------------------------------------------ part 2: the map of ideas nobody named
 # These steps use the generic check: "try" is run on a small sample of the real data ("fixture"), then every
@@ -233,8 +251,8 @@ The object:
 - "site": steer_summary.json["site"]; "numbers": {"tokens_read": total "n" over all acts/shard_*.json,
   "features": sae/metrics.json["features"], "explained": its "explained", "labelled": lines in labels.jsonl}
 - "prompts": $INSIDE_PLAN/steer_prompts.json; "plain": {prompt: answer} from steer/_base.jsonl
-- "ideas": for each idea of $INSIDE_PLAN/ideas.json: {"id", "name", "has", "accuracy": directions.json
-  ["ideas"][id] ({"6": {"accuracy"}, ...}), "works", "strength" (from steer_summary.json["ideas"][id]),
+- "ideas": for each idea of $INSIDE_PLAN/ideas.json: {"id", "name", "has", "accuracy": reading.json[id]
+  ({"6": {"accuracy", "paired"}, ...}), "works", "strength" (from steer_summary.json["ideas"][id]),
   "pushed": the lines of steer/<id>.jsonl whose visit is the site, as [{"strength", "prompt", "answer"}],
   "features": links.json[id], "example": the first "has": true text and the first "has": false text of
   contrast/<id>.jsonl as {"with", "without"}}
@@ -242,7 +260,7 @@ The object:
   "count", "examples": the first 8 example texts from features/examples.jsonl, "pushed": [{"prompt", "answer"}]
   from feature_steer.jsonl (may be empty)}
 Every input file is under $INSIDE_DATA unless said. A missing optional file gives an empty value, not a crash.
-""", fixture=[{"path": p} for p in ("steer_summary.json", "directions.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}], **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}]})
+""", fixture=[{"path": p} for p in ("steer_summary.json", "directions.json", "reading.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}], **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}]})
 
 build("page", """
 Write src/page.html: one self-contained web page (its own CSS and JavaScript, no libraries, no network) that
@@ -262,7 +280,7 @@ The page, top to bottom:
 Look: page colour #f7f3ea, text #1d1b19, one accent #e5481f, hairlines #d9d2c3. Headings in Georgia, body in
 system-ui, 17px, line height 1.5. Width at most 1040px, centred, generous space. No shadows, no rounded cards,
 no gradients, no emoji. Under 720px wide everything is one column. The first idea is open when the page loads.
-""", steps=40, time=1200, fixture=[{"path": p} for p in ("steer_summary.json", "directions.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}], **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}, {"path": "page/index.html"}]})
+""", steps=40, time=1200, fixture=[{"path": p} for p in ("steer_summary.json", "directions.json", "reading.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}], **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}, {"path": "page/index.html"}]})
 run("page_all", "py src/export.py", hours=0.2, expect=[{"path": "page/index.html"}, {"path": "page/data.js"}])
 
 pathlib.Path(__file__).with_name("plan.json").write_text(json.dumps({"steps": S}, indent=1))

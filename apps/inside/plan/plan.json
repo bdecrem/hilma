@@ -68,6 +68,36 @@
    "hours": 0.1
   },
   {
+   "id": "reading",
+   "type": "build",
+   "ask": "Write src/reading.py. Pure numpy, no model. It measures how well each idea can be read from the model's state.\n- Input: $INSIDE_DATA/contrast_acts/<id>.npz with keys \"v6\", \"v36\", \"v42\", \"v45\" (arrays [n, 2304]) and \"has\"\n  (n booleans). Rows come in pairs: row 2i has the idea, row 2i+1 is the same passage without it. Skip a file\n  where \"has\" is not True, False, True, False, ...\n- For each idea and each visit: a = the rows with the idea, b = the rows without (float64), P = number of pairs.\n  5 folds over PAIRS: idx = np.random.default_rng(0).permutation(P); fold k tests idx[k::5] and trains on the rest.\n  In a fold: w = mean over train pairs of (a - b). cut = ((a[train] @ w).mean() + (b[train] @ w).mean()) / 2.\n  \"accuracy\" = share, over all folds, of test rows on the right side (a @ w > cut, b @ w <= cut).\n  \"paired\" = share, over all folds, of test pairs where (a - b) @ w > 0.\n- Output: $INSIDE_DATA/reading.json = {\"<id>\": {\"6\": {\"accuracy\": 0.8, \"paired\": 0.98}, \"36\": {...}, \"42\": {...},\n  \"45\": {...}}}. Print one line per idea. --limit N does only the first N files.",
+   "fixture": [
+    {
+     "path": "contrast_acts",
+     "files": 3
+    }
+   ],
+   "try": [
+    "src/reading.py"
+   ],
+   "expect": [
+    {
+     "path": "reading.json"
+    }
+   ]
+  },
+  {
+   "id": "reading_all",
+   "type": "run",
+   "cmd": "py src/reading.py",
+   "hours": 0.1,
+   "expect": [
+    {
+     "path": "reading.json"
+    }
+   ]
+  },
+  {
    "id": "requests",
    "type": "build",
    "ask": "Write src/requests.py. It has Inkmini write many different things people ask an assistant.\n- json.load(open(os.environ[\"INSIDE_PLAN\"] + \"/families.json\")) gives {\"families\": [...], \"tones\": [...]}.\n- --n N (default 4000): stop when $INSIDE_DATA/corpus/requests.jsonl has N lines. Each batch: pick a family and a\n  tone with random.Random(batch number), ask_json for a JSON array of 10 different requests of that family in\n  that tone, each 1 to 6 sentences, with concrete made-up details (names, numbers, pasted code or text where it fits).\n- Append one line per new request: {\"id\": \"r000123\", \"family\", \"tone\", \"text\"}. Skip texts already in the file.",
@@ -409,13 +439,16 @@
   {
    "id": "export",
    "type": "build",
-   "ask": "Write src/export.py. Pure Python. It gathers everything into one file for a web page:\n$INSIDE_DATA/page/data.js, containing exactly:  window.DATA = <one JSON object>;\nThe object:\n- \"site\": steer_summary.json[\"site\"]; \"numbers\": {\"tokens_read\": total \"n\" over all acts/shard_*.json,\n  \"features\": sae/metrics.json[\"features\"], \"explained\": its \"explained\", \"labelled\": lines in labels.jsonl}\n- \"prompts\": $INSIDE_PLAN/steer_prompts.json; \"plain\": {prompt: answer} from steer/_base.jsonl\n- \"ideas\": for each idea of $INSIDE_PLAN/ideas.json: {\"id\", \"name\", \"has\", \"accuracy\": directions.json\n  [\"ideas\"][id] ({\"6\": {\"accuracy\"}, ...}), \"works\", \"strength\" (from steer_summary.json[\"ideas\"][id]),\n  \"pushed\": the lines of steer/<id>.jsonl whose visit is the site, as [{\"strength\", \"prompt\", \"answer\"}],\n  \"features\": links.json[id], \"example\": the first \"has\": true text and the first \"has\": false text of\n  contrast/<id>.jsonl as {\"with\", \"without\"}}\n- \"features\": for each line of features/labels.jsonl with clear >= 3: {\"feature\", \"name\", \"about\", \"clear\",\n  \"count\", \"examples\": the first 8 example texts from features/examples.jsonl, \"pushed\": [{\"prompt\", \"answer\"}]\n  from feature_steer.jsonl (may be empty)}\nEvery input file is under $INSIDE_DATA unless said. A missing optional file gives an empty value, not a crash.",
+   "ask": "Write src/export.py. Pure Python. It gathers everything into one file for a web page:\n$INSIDE_DATA/page/data.js, containing exactly:  window.DATA = <one JSON object>;\nThe object:\n- \"site\": steer_summary.json[\"site\"]; \"numbers\": {\"tokens_read\": total \"n\" over all acts/shard_*.json,\n  \"features\": sae/metrics.json[\"features\"], \"explained\": its \"explained\", \"labelled\": lines in labels.jsonl}\n- \"prompts\": $INSIDE_PLAN/steer_prompts.json; \"plain\": {prompt: answer} from steer/_base.jsonl\n- \"ideas\": for each idea of $INSIDE_PLAN/ideas.json: {\"id\", \"name\", \"has\", \"accuracy\": reading.json[id]\n  ({\"6\": {\"accuracy\", \"paired\"}, ...}), \"works\", \"strength\" (from steer_summary.json[\"ideas\"][id]),\n  \"pushed\": the lines of steer/<id>.jsonl whose visit is the site, as [{\"strength\", \"prompt\", \"answer\"}],\n  \"features\": links.json[id], \"example\": the first \"has\": true text and the first \"has\": false text of\n  contrast/<id>.jsonl as {\"with\", \"without\"}}\n- \"features\": for each line of features/labels.jsonl with clear >= 3: {\"feature\", \"name\", \"about\", \"clear\",\n  \"count\", \"examples\": the first 8 example texts from features/examples.jsonl, \"pushed\": [{\"prompt\", \"answer\"}]\n  from feature_steer.jsonl (may be empty)}\nEvery input file is under $INSIDE_DATA unless said. A missing optional file gives an empty value, not a crash.",
    "fixture": [
     {
      "path": "steer_summary.json"
     },
     {
      "path": "directions.json"
+    },
+    {
+     "path": "reading.json"
     },
     {
      "path": "links.json"
@@ -465,6 +498,9 @@
     },
     {
      "path": "directions.json"
+    },
+    {
+     "path": "reading.json"
     },
     {
      "path": "links.json"
