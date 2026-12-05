@@ -67,7 +67,7 @@ on its door, or on the note, walks you up to the door close up (index.html, "a d
 `NOTE_DOOR`, `toNoteDoor`, `noteDoorSpots`, `drawNoteDoor`), with the study number on a brass plate,
 who is in it on a card, and up to three notes painted on the door as real sticky notes in the game's
 pixel letters (words wrapped at 13 letters when they fit, lines of writing when not; a pixel-stepped
-lean, tape, shadow, folded corner, the name in blue pen with a heart). A note there reads close up, as
+lean, tape, shadow, folded corner, the name in blue pen with a thumbs up). A note there reads close up, as
 a desk note reads; its reader, its author and an admin can peel it off. The door enters as the map
 door did (`h.enter`: your own study is `enterMine`); the walk on the left goes back to the map by the
 door. A study with no door note still opens in one click; Lana's door (49) keeps its own scene. Nothing in the game writes one

@@ -1846,7 +1846,7 @@ function noteDoorBg(h) {
 // Up to three notes down the middle of the door (its face is x 127-193, y 7-104), each as wide as the
 // panels and as tall as its words: wrapped at 13 letters, or lines of writing when they will not fit.
 // A note leans: every 20 px across, it steps a pixel (the words stay level), so it tilts without a blurred
-// letter. A strip of tape, a shadow, the corner folded up, the name in blue pen with a heart.
+// letter. A strip of tape, a shadow, the corner folded up, the name in blue pen with a thumbs up.
 const NOTE_COLS = 13, NOTE_W = 58, NOTE_STEP = 20;
 function noteDoorLayout(notes) {
   const shown = notes.slice(0, 3), maxRows = [0, 9, 5, 2][shown.length];
@@ -1884,7 +1884,8 @@ function drawDoorNote({ n, x, y, w, h, lines, rows, lean }) {
   else for (let r = 0; r < rows; r++) for (let i = 4; i < (r === rows - 1 ? 30 : 50); i++) col(i, 8 + r * 6, 1, c.i);
   const sig = plainCaps(n.from.name).split(' ')[0], sx = 4 + 4 * Math.floor((w - 10 - sig.length * 4 - 4) / 4), sy = h - 11;
   put(sig, sx, sy, '#2b3fff');
-  ['.X.X.', 'XXXXX', '.XXX.', '..X..'].forEach((rw, j) => { for (let i = 0; i < 5; i++) if (rw[i] === 'X') rect(g, x + sx - 8 + i, y + sy + mid + j, 1, 1, '#d6402e'); });   // a heart before the name
+  // a thumbs up before the name (Bart, Dec 4: "use the thumb up emoji not the heart on my door"): the hand in pen blue, the cuff red
+  ['..X...', '..X...', 'CXXXXX', 'CXXXXX', 'CXXXXX', 'C.XXXX'].forEach((rw, j) => { for (let i = 0; i < 6; i++) if (rw[i] !== '.') rect(g, x + sx - 9 + i, y + sy + mid - 1 + j, 1, 1, rw[i] === 'C' ? '#d6402e' : '#2b3fff'); });
 }
 const noteDoorSeen = {};
 async function toNoteDoor(h) {
