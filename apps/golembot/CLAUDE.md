@@ -71,6 +71,17 @@ when she @mentions Strays. To add a person: their id (Discord, Developer Mode, C
 author id of one of their messages), a line in the list, `setup-mini.sh strays`. A message that
 mentions someone else and not Strays is a PASS (a first-check rule and a persona line, same day).
 
+## `pnpm build` in this checkout stops at the MRD pages (2026-12-04)
+
+The checkout has no `MRD_SUPABASE_URL` / `MRD_SUPABASE_SERVICE_KEY` (MRD has its own Supabase
+project, and its keys are not given to Strays), so `pnpm build` here always ends with "Error occurred
+prerendering page /mrd/dossiers/..." after about half the static pages. That is this machine, not the
+change: Vercel has the keys and builds. What the build proves here is everything before that point:
+the font check, the compile, lint and types, "Collecting page data". If it stops anywhere else, or on
+a page that is not under `/mrd`, the change broke it. Do not go looking for the MRD keys in another
+checkout. After the push, load the page on its real address once: that shows the Vercel build went
+through.
+
 ## Reliability (2026-09-13) — why the same model was worse here than in Claude Code
 
 Onething (2026-09-12/13) shipped from Strays with six behaviour bugs that an

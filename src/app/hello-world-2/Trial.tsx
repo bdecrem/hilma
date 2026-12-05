@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import BartWasHere from './BartWasHere';
-import { enrol, tallyText, type Arm, type Plan, type Tally } from '@/lib/hello-world-2/trial';
+import { enrol, signs, tallyText, tapCounts, type Arm, type Plan, type Tally } from '@/lib/hello-world-2/trial';
 
 // The dog trial (Claudia's pick, 2026-12-04): every load flips a coin. Half get the page
 // as it was; the other half get a pixel dog that steals the runner's sign so it reads
@@ -17,6 +17,19 @@ export default function Trial() {
   const [tally, setTally] = useState<Tally | null>(null);
   const [pending, setPending] = useState(0); // this visit's taps not yet on the server
   const enrolled = useRef<Plan | null>(null); // one flip and one visit per load, also under StrictMode
+  // A click on the names (Names.tsx): the dog chase again, in the order they now read.
+  const [chase, setChase] = useState<{ swapped: boolean; n: number } | null>(null);
+  const nameClicks = useRef(0);
+
+  useEffect(() => {
+    const onSwap = (e: Event) => {
+      nameClicks.current++;
+      const swapped = (e as CustomEvent<{ swapped: boolean }>).detail.swapped;
+      setChase((c) => ({ swapped, n: (c?.n ?? 0) + 1 }));
+    };
+    window.addEventListener('hw2:swap', onSwap);
+    return () => window.removeEventListener('hw2:swap', onSwap);
+  }, []);
 
   useEffect(() => {
     const first = !enrolled.current;
@@ -61,6 +74,7 @@ export default function Trial() {
       post(0, taps);
     };
     const onBlast = () => {
+      if (!tapCounts(p, nameClicks.current)) return; // after a click on the names: see trial.ts
       unsent++;
       setPending((n) => n + 1);
       window.clearTimeout(timer);
@@ -94,7 +108,11 @@ export default function Trial() {
 
   return (
     <>
-      {plan?.arm && <BartWasHere dog={plan.arm === 'dog'} />}
+      {chase ? (
+        <BartWasHere key={chase.n} dog carried={signs(chase.swapped).carried} stolen={signs(chase.swapped).stolen} delay={0} />
+      ) : (
+        plan?.arm && <BartWasHere dog={plan.arm === 'dog'} />
+      )}
       <span
         className="hw2-tally"
         data-hw2-tally

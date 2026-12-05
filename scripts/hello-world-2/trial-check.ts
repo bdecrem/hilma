@@ -1,7 +1,8 @@
 // npx tsx scripts/hello-world-2/trial-check.ts
 // The dog trial's rules, offline: who gets which page, who is counted, what the API accepts.
 import assert from 'node:assert/strict';
-import { CHECK, LIVE, MAX_TAPS_PER_POST, enrol, parseEvent, tallyText } from '../../src/lib/hello-world-2/trial';
+import { CHECK, LIVE, MAX_TAPS_PER_POST, enrol, parseEvent, signs, tallyText, tapCounts } from '../../src/lib/hello-world-2/trial';
+import { STOLEN, TEXT } from '../../src/app/hello-world-2/sprite';
 
 const go = (search: string, byte = 0, reducedMotion = false) => enrol({ search, reducedMotion, byte });
 
@@ -44,6 +45,24 @@ assert.equal(parseEvent({ exp: 'other', arm: 'dog', visits: 1 }), null);
 assert.equal(parseEvent({ exp: LIVE, arm: null, visits: 1 }), null); // a reduced-motion visit cannot post
 assert.equal(parseEvent(null), null);
 assert.equal(parseEvent('dog'), null);
+
+// The names and the sign: as loaded it is the scene the page always had; swapped, Luke
+// is on the sign and the dog steals it for Bart. Both names are as long as each other,
+// which the letter-by-letter flip counts on.
+assert.deepEqual(signs(false), { names: ['Bart', 'Luke'], carried: TEXT, stolen: STOLEN });
+assert.deepEqual(signs(true), { names: ['Luke', 'Bart'], carried: 'luke was here', stolen: 'bart was here' });
+assert.equal(signs(true).carried.indexOf(' '), signs(true).stolen.indexOf(' '));
+
+// A tap counts until the names are clicked, in both groups; a visit that was never
+// counted (forced, reduced motion) stays uncounted.
+assert.equal(tapCounts(go('', 0), 0), true);
+assert.equal(tapCounts(go('', 200), 0), true);
+assert.equal(tapCounts(go('', 0), 1), false);
+assert.equal(tapCounts(go('', 200), 1), false); // the no-dog visit that called the dog
+assert.equal(tapCounts(go('', 200), 2), false); // swapping back does not reopen it
+assert.equal(tapCounts(go('?dog=1', 0), 0), false);
+assert.equal(tapCounts(go('', 0, true), 0), false);
+assert.equal(tapCounts(go('?trial=check&dog=0', 0), 0), true);
 
 // The line.
 assert.deepEqual(tallyText({ dog: { visits: 1, taps: 1 }, plain: { visits: 0, taps: 0 } }), {

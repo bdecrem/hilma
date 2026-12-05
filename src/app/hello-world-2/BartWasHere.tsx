@@ -12,6 +12,9 @@ import { COLORS, DOG_COLORS, DOG_FRAMES, DOG_H, DOG_W, DUST, FRAMES, INK, RUST, 
 //   2. mid-screen the dog lunges and bites the sign's tail: everything stops, the first
 //      word flips letter by letter to "luke", the runner jumps with a "!";
 //   3. the dog turns and drags "luke was here" back off the left, the runner after it.
+//
+// A click on the names (Names.tsx) plays the dog's version again at once, `delay` 0, with
+// the sign in the order the names now read: `carried` in, `stolen` out.
 const SCALE = 4;
 const DURATION = 3.5; // seconds for the whole crossing, whatever the screen width
 const START_DELAY = 1.3; // after the page's rise-in has finished
@@ -22,7 +25,17 @@ const FLIP = 0.1; // seconds per letter of the first word
 const PAUSE = 0.8; // the bite: four letters flip, then a beat to read it
 const CHASE_LAG = 0.25; // the runner needs a moment before he gives chase
 
-export default function BartWasHere({ dog = false }: { dog?: boolean }) {
+export default function BartWasHere({
+  dog = false,
+  carried = TEXT,
+  stolen = STOLEN,
+  delay = START_DELAY,
+}: {
+  dog?: boolean;
+  carried?: string;
+  stolen?: string;
+  delay?: number;
+}) {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -53,7 +66,8 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
 
     sctx.font = 'bold 9px system-ui, sans-serif';
     sctx.textBaseline = 'alphabetic';
-    const textW = Math.ceil(sctx.measureText(TEXT).width);
+    const textW = Math.ceil(sctx.measureText(carried).width);
+    const word = carried.indexOf(' '); // the letters the dog changes: the name
     const gap = 4; // between the text and the runner
     const totalW = textW + gap + SPRITE_W;
     const distance = w + totalW; // from fully off the left to fully off the right
@@ -81,12 +95,12 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
       }
     };
     // The sign: each letter bobbing a little behind whoever carries it. `flipped` is how
-    // many leading letters already read STOLEN; `hop` is the one in the air right now.
+    // many leading letters already read `stolen`; `hop` is the one in the air right now.
     const sign = (x: number, t: number, flipped = 0, hop = -1) => {
       sctx.fillStyle = INK;
       let lx = x;
-      for (let i = 0; i < TEXT.length; i++) {
-        const ch = i < flipped ? STOLEN[i] : TEXT[i];
+      for (let i = 0; i < carried.length; i++) {
+        const ch = i < flipped ? stolen[i] : carried[i];
         const dy = i === hop ? -3 : Math.round(Math.sin(t * 9 + i * 0.7) * 1);
         sctx.fillText(ch, lx, baseline - 1 + dy);
         lx += sctx.measureText(ch).width;
@@ -128,8 +142,8 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
       if (t < t2) {
         // 2. The bite.
         const p = t - t1;
-        const flipped = Math.min(4, Math.floor(p / FLIP) + 1);
-        const hop = p < 4 * FLIP ? Math.floor(p / FLIP) : -1;
+        const flipped = Math.min(word, Math.floor(p / FLIP) + 1);
+        const hop = p < word * FLIP ? Math.floor(p / FLIP) : -1;
         const jump = p > 0.12 && p < 0.4 ? Math.round(Math.sin(((p - 0.12) / 0.28) * Math.PI) * 4) : 0;
         runner(sx, FRAMES[1], jump);
         if (p > 0.12) {
@@ -145,7 +159,7 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
       const run = (s: number) => (s <= 0 ? 0 : s < 0.2 ? (back * s * s) / 0.4 : back * (s - 0.1)); // a short wind-up
       const dx = run(q);
       sprite(DOG_FRAMES[stride], DOG_COLORS, Math.floor(dogX - dx), dogY, true);
-      sign(Math.floor(meetX - dx), t, 4);
+      sign(Math.floor(meetX - dx), t, word);
       const chase = run(q - CHASE_LAG);
       const bob = chase > 0 ? Math.round(Math.abs(Math.sin(t * Math.PI * 4.5)) * 2) : 0;
       const rx = Math.floor(sx - chase);
@@ -158,7 +172,7 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
     let t0 = 0;
     const draw = (now: number) => {
       if (!t0) t0 = now;
-      const t = (now - t0) / 1000 - START_DELAY;
+      const t = (now - t0) / 1000 - delay;
       if (t < 0) {
         raf = requestAnimationFrame(draw);
         return;
@@ -180,7 +194,7 @@ export default function BartWasHere({ dog = false }: { dog?: boolean }) {
       cancelAnimationFrame(raf);
       screen.remove();
     };
-  }, [dog]);
+  }, [dog, carried, stolen, delay]);
 
   return null;
 }

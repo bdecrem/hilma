@@ -1,12 +1,15 @@
 import Blast from './Blast';
+import Names from './Names';
 import Trial from './Trial';
 
 const BUILT_ON = '4 December 2026';
 
 // Layout math (portrait phone, 390 wide): one centred column, max 36ch.
 // Stack top to bottom: eyebrow (0.8rem) · 1.25rem gap · heading · 1.5rem gap ·
-// serif line · 2rem gap · 1px rule 3rem wide · 2rem gap · meta + link.
-// Everything is centred with flex; the footer sits 1.25rem above the safe area.
+// serif line · 2rem gap · 1px rule 3rem wide · 2rem gap · the paragraph.
+// Everything is centred with flex; the footer sits 1.25rem above the safe area and holds
+// all the small print: when and how it was built, who built it, the tap hint, the tally
+// (on a phone two lines of 0.75rem and the tally: about 3.6rem, so the column keeps 6rem).
 const css = `
 .hw2 { font-family: var(--font-inter-tight), system-ui, sans-serif; }
 .hw2-serif { font-family: var(--font-instrument-serif), Georgia, serif; }
@@ -22,6 +25,16 @@ const css = `
 @media (prefers-reduced-motion: reduce) { .hw2 > * { animation: none } }
 .hw2-link { color: #1a1714; text-decoration: none; border-bottom: 2px solid #b8552c; padding-bottom: 2px; transition: color .15s }
 .hw2-link:hover { color: #b8552c }
+.hw2 footer .hw2-link { color: #5a524a; border-bottom-width: 1px; padding-bottom: 1px }
+.hw2 footer .hw2-link:hover { color: #b8552c }
+.hw2-names { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation }
+.hw2-names:focus-visible { outline: 2px solid #b8552c; outline-offset: 6px; border-radius: 4px }
+.hw2-names span { display: inline-block }
+@keyframes hw2-from-right { from { opacity: 0; transform: translateX(1.1em) } to { opacity: 1; transform: none } }
+@keyframes hw2-from-left { from { opacity: 0; transform: translateX(-1.1em) } to { opacity: 1; transform: none } }
+.hw2-names .hw2-from-right { animation: hw2-from-right .32s cubic-bezier(.2,.7,.2,1) both }
+.hw2-names .hw2-from-left { animation: hw2-from-left .32s cubic-bezier(.2,.7,.2,1) both }
+@media (prefers-reduced-motion: reduce) { .hw2-names span { animation: none !important } }
 .hw2-tally { display: block; min-height: 1.2em; margin-top: 0.4rem; font-size: 0.7rem; letter-spacing: 0.02em; text-transform: none; font-variant-numeric: tabular-nums; }
 .hw2-tally b { font-weight: 600; color: #5a524a; }
 `;
@@ -41,7 +54,7 @@ export default function HelloWorld2Page() {
           'radial-gradient(120% 80% at 50% 0%, #fff1dc 0%, #fff6ea 55%, #fdf0e3 100%)',
         color: '#1a1714',
         padding:
-          'calc(env(safe-area-inset-top) + 2rem) calc(env(safe-area-inset-right) + 1.5rem) calc(env(safe-area-inset-bottom) + 4rem) calc(env(safe-area-inset-left) + 1.5rem)',
+          'calc(env(safe-area-inset-top) + 2rem) calc(env(safe-area-inset-right) + 1.5rem) calc(env(safe-area-inset-bottom) + 6rem) calc(env(safe-area-inset-left) + 1.5rem)',
         textAlign: 'center',
       }}
     >
@@ -83,12 +96,12 @@ export default function HelloWorld2Page() {
           color: '#b8552c',
         }}
       >
-        for Bart &amp; Luke
+        for <Names />
       </p>
       <span aria-hidden style={{ display: 'block', width: '3rem', height: 1, background: '#d9c6b2', marginBottom: '2rem' }} />
       <p
         style={{
-          margin: '0 0 1.5rem',
+          margin: 0,
           maxWidth: '30ch',
           fontSize: 'clamp(1rem, 2.6vw, 1.2rem)',
           lineHeight: 1.5,
@@ -98,18 +111,14 @@ export default function HelloWorld2Page() {
         The oldest program there is, as a web page. Asked for in Discord, built on a Mac mini,
         shipped in minutes.
       </p>
-      <p style={{ margin: 0, fontSize: '0.9rem', color: '#8a8078' }}>
-        Built {BUILT_ON} &middot;{' '}
-        <a className="hw2-link" href="/hello-strays">
-          Who built this?
-        </a>
-      </p>
       <footer
         style={{
           position: 'absolute',
           left: 0,
           right: 0,
           bottom: 'calc(env(safe-area-inset-bottom) + 1.25rem)',
+          padding: '0 1.25rem',
+          lineHeight: 1.7,
           textAlign: 'center',
           fontSize: '0.75rem',
           letterSpacing: '0.1em',
@@ -117,7 +126,11 @@ export default function HelloWorld2Page() {
           color: '#a89e94',
         }}
       >
-        built from a phone
+        built {BUILT_ON} from a phone
+        <br />
+        <a className="hw2-link" href="/hello-strays">
+          Who built this?
+        </a>
         <span data-hw2-hint hidden>
           {' '}
           &middot; tap anywhere
