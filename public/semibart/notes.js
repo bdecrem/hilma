@@ -1,7 +1,7 @@
 /* CASBS Quest sticky notes (2026-11-12). Rides on the game through window.quest.
    - Every desk has a pad of sticky notes and a pen. Click it in someone's study to leave them a
      note (140 characters); it is pinned to the message board on their wall, where anyone who
-     walks in can read it. In a shared study you choose who it is for, and the room has one board.
+     walks in can read it. In a shared study you choose who it is for, and the room has one board. A live ghost of the study is one of the choices; its note goes on its own board.
      A room whose code takes the board down ('board') gets the old way: notes on the desk.
    - The pad and pen are the one thing on a desk that does something, so they are drawn to say
      so: an ink outline, a pen in the game's orange, and a small twinkle every few seconds.
@@ -398,12 +398,16 @@ const THANKS = ['A note! I will read it the second you leave.', "Ooh. Don't tell
 const BOARD_THANKS = THANKS.filter(l => !/desk/.test(l)).concat(['Straight onto the board. Thank you.', 'Pinned. It outranks everything else up there.']);
 async function writeFlow(room, forWhom, gb) {
   if (!q.me) { await q.say('you', 'Sticky notes and a pen. I should sign in before I sign anything.'); return; }
-  const people = gb ? [gb.character] : q.occupants(room);   // gb: a live ghost's board, the one person it is for
+  // gb: opened from a live ghost's own board, the one person it is for. From the room's desk or board, the
+  // live ghosts of the study stand in the list beside the people who have it (Bart, Dec 4: "That should work
+  // the same way it works for people who split offices: you can choose who the message is for").
+  const gbs = ghostsIn(room), ghostOf = c => (gb && gb.character === c ? gb : gbs.find(g => g.character === c)) || null;
+  const people = gb ? [gb.character] : q.occupants(room).concat(gbs.map(g => g.character).filter(c => !q.occupants(room).includes(c)));
   let to = people.length === 1 ? people[0] : forWhom && people.includes(forWhom) ? forWhom : null;
-  const title = () => to ? (to === q.me.character ? (gb ? 'A note on my board' : 'A note to self') : `A note for ${gb ? 'the ghost of ' : ''}${nameOf(to)}`) : 'A note for…';
+  const title = () => to ? (to === q.me.character ? (ghostOf(to) ? 'A note on my board' : 'A note to self') : `A note for ${ghostOf(to) ? 'the ghost of ' : ''}${nameOf(to)}`) : 'A note for…';
   const done = openVeil(`<form class="nb-pad" role="dialog" aria-modal="true" aria-label="Write a sticky note">
     <h2></h2>
-    ${people.length > 1 ? `<div class="nb-for">${people.map(c => `<button type="button" data-to="${esc(c)}" aria-pressed="false">${esc(c === q.me.character ? 'me' : nameOf(c))}</button>`).join('')}</div>` : ''}
+    ${people.length > 1 ? `<div class="nb-for">${people.map(c => `<button type="button" data-to="${esc(c)}" aria-pressed="false">${esc(c === q.me.character ? 'me' : nameOf(c) + (ghostOf(c) ? ' (ghost)' : ''))}</button>`).join('')}</div>` : ''}
     <textarea maxlength="200" aria-label="Your note" placeholder="Write something. Everyone who visits can read it."></textarea>
     <p class="nb-err" role="alert"></p>
     <div class="nb-row"><button class="nb-btn" type="submit">Stick it on</button><button class="nb-quiet" type="button" data-close>Never mind</button><span class="nb-count">140</span></div>
@@ -426,7 +430,7 @@ async function writeFlow(room, forWhom, gb) {
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.note) throw new Error(d.error || 'That did not stick. Try again.');
       d.note.to.name = nameOf(to);
-      if (gb) gb.notes.push(d.note);
+      if (ghostOf(to)) ghostOf(to).notes.push(d.note);
       else (desks[room] || (desks[room] = { notes: [], at: 0 })).notes.push(d.note);
       closeVeil(d.note);
     } catch (x) { go.disabled = false; err.textContent = x.message; }
@@ -436,7 +440,7 @@ async function writeFlow(room, forWhom, gb) {
   if (!note) return;
   dropped = { id: note.id, t0: performance.now() }; q.SFX.pick && q.SFX.pick();
   await q.wait(0.35);
-  if (gb) await q.say('you', to === q.me.character ? 'Pinned to my own board. Somebody had to.' : 'Pinned. It will be read eventually.');
+  if (ghostOf(to)) await q.say('you', to === q.me.character ? 'Pinned to my own board. Somebody had to.' : 'Pinned. It will be read eventually.');
   else if (to === q.me.character) await q.say('you', 'A note to self. Future me will be thrilled.');
   else { const lines = spotOf(room) !== 'desk' ? BOARD_THANKS : THANKS; await q.say(to, lines[hash(note.id) % lines.length]); }
 }

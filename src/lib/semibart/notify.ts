@@ -5,6 +5,11 @@ import { db } from './db'
 // - forBart: Bart (the account `bart`) gets one for every sign-in and everything anyone does.
 //   Bart: "So I wanna get lots of notifications. I'm curious to see how active the app is." No digest,
 //   no rate limit. His own actions, the check accounts and demobart never send one.
+//   It says that something happened, never who did it, who it was for or what was written. Bart, Dec 4:
+//   'right now i get messages that say stuff like "Amy left a note for Brian" - that's creepy. Don't email
+//   me that level of detail (just "someone left a note for someone!" or some such)'.
+// - forBartNamed: the one kind with names, a live ghost brought back or signing in for the first time.
+//   The card and the wire show the same to everyone, and it is the kind Bart may have to undo.
 // Sending never blocks or fails the action: routes hand the work to `soon`, which runs it after the
 // answer has gone out (next/server's after, registered by src/app/api/semibart/later.ts), and a failed
 // send is logged, never thrown. SendGrid by fetch; plain text. No Next imports here.
@@ -76,20 +81,31 @@ export async function noteForYou(from: Actor, toCharacter: string, body: string,
   return send(to, `A note from ${first(from.name)} on your ${where}`, `${body}\n\n${from.name}\n\n${LINK}`)
 }
 
-/** One email to Bart: who did what, and a line or two of detail. */
-export async function forBart(actor: Actor, what: string, detail = ''): Promise<number> {
+const now = () => new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })
+/** One email to Bart that something happened: "Quest: someone left a note for someone". No names, and
+ *  nothing anyone wrote. `actor` only decides whether to send at all. */
+export async function forBart(actor: Actor, what: string): Promise<number> {
   if (actor.character === 'bart' || actor.quiet || quiet(actor.character)) return 0
   const to = await addressOf('bart')
   if (!to) return 0
-  return send(to, `Quest: ${first(actor.name)} ${what}`.slice(0, 140), `${detail ? detail.trim() + '\n\n' : ''}${actor.name} (${actor.character}), ${new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })}\n\n${LINK}`)
+  return send(to, `Quest: someone ${what}`.slice(0, 140), `${now()}\n\n${LINK}`)
+}
+
+/** One email to Bart with who did what and a line of detail: only for a live ghost brought back or
+ *  signing in for the first time. */
+export async function forBartNamed(actor: Actor, what: string, detail = ''): Promise<number> {
+  if (actor.character === 'bart' || actor.quiet || quiet(actor.character)) return 0
+  const to = await addressOf('bart')
+  if (!to) return 0
+  return send(to, `Quest: ${first(actor.name)} ${what}`.slice(0, 140), `${detail ? detail.trim() + '\n\n' : ''}${actor.name} (${actor.character}), ${now()}\n\n${LINK}`)
 }
 
 /** Both emails a note causes: one to whoever it is for (if they have it on), one to Bart. */
 export async function noteLeft(from: Actor, toCharacter: string, body: string): Promise<void> {
   const { data } = await db().from('semibart_users').select('name, kind').eq('character', toCharacter).maybeSingle()
-  const ghost = data?.kind === 'ghost', to = data?.name ? (ghost ? `the ghost of ${data.name}` : first(data.name)) : toCharacter
+  const ghost = data?.kind === 'ghost'
   // a note to self: nothing, except a live ghost posting on its own board, which Bart hears about
-  if (toCharacter === from.character) { if (ghost) await forBart(from, 'posted on their own board', body); return }
-  await Promise.all([noteForYou(from, toCharacter, body, ghost ? 'board' : 'desk'), forBart(from, `left a note for ${to}`, body)])
+  if (toCharacter === from.character) { if (ghost) await forBart(from, 'posted on their own board'); return }
+  await Promise.all([noteForYou(from, toCharacter, body, ghost ? 'board' : 'desk'), forBart(from, ghost ? "left a note on a ghost's board" : 'left a note for someone')])
 }
 

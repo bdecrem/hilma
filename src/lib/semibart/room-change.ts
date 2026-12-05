@@ -5,7 +5,7 @@
 
 import type { SemibartUser } from './auth'
 import { decorateRoom, MAX_PROMPT } from './room-agent'
-import { changesSince, claimRoom, getRoom, mayDecorate, placeName, releaseRoom, roomLog, rosterRoom, saveRoom, undoRoom } from './rooms'
+import { changesSince, claimRoom, getRoom, mayDecorate, releaseRoom, roomLog, rosterRoom, saveRoom, undoRoom } from './rooms'
 import { forBart, soon } from './notify'
 
 /** Changes one room takes in 24 hours: enough for an afternoon of fiddling, not for a loop. */
@@ -42,7 +42,7 @@ export async function changeRoom(user: SemibartUser | null, room: string, prompt
     if (!result.ok) return { ok: false, status: 200, say: result.say }
     const version = await saveRoom({ room, from: before.version, code: result.code, prompt: ask, say: result.say, author: user!.id, kind: 'decorate' })
     if (version === null) return { ok: false, status: 409, say: 'The room changed while I was working. Ask again.' }
-    soon(async () => { await forBart(user!, `changed ${placeName(info.study)}`, `${ask}\n\n${result.say}`) })
+    soon(async () => { await forBart(user!, 'changed a study') })
     return { ok: true, say: result.say, room, version, code: result.code, ms: result.ms, attempts: result.attempts }
   } finally {
     await releaseRoom(room)
@@ -57,7 +57,7 @@ export async function undoChange(user: SemibartUser | null, room: string): Promi
   try {
     const state = await undoRoom(room, user!.id)
     if (!state) return { ok: false, status: 200, say: 'Nothing to undo.' }
-    soon(async () => { await forBart(user!, `undid a change in ${placeName(rosterRoom(room)!.study)}`) })
+    soon(async () => { await forBart(user!, 'undid a change in a study') })
     return { ok: true, say: 'Undone.', ...state }
   } finally {
     await releaseRoom(room)

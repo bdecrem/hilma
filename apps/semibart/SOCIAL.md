@@ -511,7 +511,13 @@ somebody does something in the app, and even each time somebody uses the app and
 - **Bart** (`bart`, set for him in schema 029): one email (`forBart`) for every sign-in, note, room
   change or undo, new lines, new look, book change, line to a ghost, ghost picks, gong rung, line said
   at the gong, flame war, broom, book written by the ghosts, passcode set, and ghost activated or
-  signed in (live ghosts). Subject `Quest: <First> <what>`, a line or two of detail. No digest, no rate
+  signed in (live ghosts). **No names and nothing anyone wrote** (Bart, Dec 4: 'i get messages that say
+  stuff like "Amy left a note for Brian" - that's creepy. Don't email me that level of detail (just
+  "someone left a note for someone!" or some such)'): the subject is `Quest: someone <what>` ("someone
+  left a note for someone", "someone talked with a ghost", "someone changed a study", "someone signed
+  in"), the body the time and the link. The one kind that still names who and gives a line of detail
+  (`forBartNamed`) is a live ghost brought back or signing in for the first time: the card and the wire
+  show the same to everyone, and it is the kind he may have to undo. No digest, no rate
   limit. His own actions, `check`, `check2`, `check3` and `demobart` never send one, of either kind.
 - **How:** SendGrid by fetch, `SENDGRID_API_KEY`, from `CASBS Quest <quest@kochitolabs.com>`, plain text.
   A route hands the email to `soon()`, which runs it after the answer through next/server's `after()`;
@@ -556,6 +562,10 @@ have a full office that they can decorate and so on."
   record and the bookshelf; a second ghost of one study under the first), with a brass plate carrying its
   last name. The desk GET returns `ghosts: [{ character, name, notes }]` beside `notes`. Click it to read;
   "Leave a note" (anyone) or "Post on my board" (the ghost itself) opens the pad.
+  The room's own pad (the sticky notes on the desk, "Leave a note" on the room's board) lists the
+  study's live ghosts beside the people who have it, "John Markoff (ghost)", the way a shared study
+  lists its room-mates (Bart, Dec 4: "That should work the same way it works for people who split
+  offices: you can choose who the message is for"); a note for a ghost goes on the ghost's board.
 - **No room.** `mayDecorate` and `canPickIn` refuse a ghost account; the spark in its old study answers
   "Ghosts do not decorate. The study belongs to the living now." without a model call.
 - **The AI ghosts are untouched**: picks, conversations, the gong and the books work as before.

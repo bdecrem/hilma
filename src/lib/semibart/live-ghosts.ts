@@ -4,7 +4,7 @@ import { isQuietCharacter, type SemibartUser } from './auth'
 import { mayInvite, rosterGhost, type RosterGhost } from './ghost-picks'
 import { ROSTER, placeName } from './rooms'
 import { announce, type DeskNote } from './social'
-import { forBart } from './notify'
+import { forBartNamed } from './notify'
 import ghostRoster from './ghost-roster.json'
 
 // Ghosts as live accounts (2026-12-04, schema 030). Bart: "A user can use their chat feature, so by
@@ -99,7 +99,7 @@ export async function activateGhost(by: SemibartUser, ghostId: string): Promise<
     throw new Error(`semibart_users: ${e2 ? e2.message : 'no row'}`)
   }
   const link = await newInvite(row.id)
-  await forBart(by, `brought back the ghost of ${g.name}`, `Sign-in name: ${login}. ${placeName(g.study)}, ${g.year}.`)
+  await forBartNamed(by, `brought back the ghost of ${g.name}`, `Sign-in name: ${login}. ${placeName(g.study)}, ${g.year}.`)
   return { ok: true, already: false, login, name: g.name, study: g.study, room, link, signedIn: false, by: by.character }
 }
 
@@ -129,7 +129,7 @@ export async function liveStates(study: string, viewer: SemibartUser): Promise<R
 /** A live ghost's first sign-in: one line on the wire, and Bart hears of it. */
 export async function ghostFirstSignIn(user: SemibartUser): Promise<void> {
   if (!user.quiet) await announce({ kind: 'system', actor: user.character, room: roomOfStudy(user.study) || '', text: `The ghost of ${user.name} is back in ${placeName(user.study)}.` })
-  await forBart(user, 'signed in for the first time (a live ghost)', `${placeName(user.study)}.`)
+  await forBartNamed(user, 'signed in for the first time (a live ghost)', `${placeName(user.study)}.`)
 }
 
 export type GhostBoard = { character: string; name: string; notes: DeskNote[] }
