@@ -640,7 +640,20 @@ const FACE = {
 const TINY = [['.HHH.', 'HSSS.', '.SSS.', 'OOOOO', '.OOO.', '.OOO.', '.P.P.', '.P.P.', '.K.K.'], ['.HHH.', 'HSSS.', '.SSS.', 'OOOOO', '.OOO.', '.OOO.', '..PP.', '.P.P.', 'K..K.']];
 const TPAL = { H: '#3b2416', S: '#e8b08f', O: '#e8743b', P: '#2a2f55', K: '#141414' };
 
+// A live ghost (an account of kind 'ghost', 2026-12-04) walks as the grey sheet the game draws its
+// ghosts with (ghosts.js): 16 x 20, floating, the hem flapping. On the map, a 5 x 8 sheet.
+const isGhostMe = () => !!(window.quest && window.quest.me && window.quest.me.kind === 'ghost');
+const GH_PAL = { w: 'rgba(214,218,226,0.88)', s: 'rgba(160,166,180,0.88)', k: 'rgba(30,30,38,0.9)' };
+const GH_TOP = ['.....wwwwww.....', '...wwwwwwwwww...', '..wwwwwwwwwwww..', '.wwwwwwwwwwwwws.', '.wwwwwwwwwwwwws.', 'wwwkkwwwwkkwwwss', 'wwwkkwwwwkkwwwss', 'wwwkkwwwwkkwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwkkwwwwwss', 'wwwwwwwkkwwwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwwwwwwwwss', 'wwwwwwwwwwwwwwss'];
+const GH_HEM = [['wwwwwwwwwwwwwwss', 'www.wwww.wwww.ss', '.w...ww...ww...s'], ['wwwwwwwwwwwwwwss', 'w.wwww.wwww.wwss', '...ww...ww...ws.']];
+const GH_TINY = [['.www.', 'wwwww', 'wkwkw', 'wwwww', 'wwwws', 'wwwws', 'wwwws', 'w.w.s'], ['.www.', 'wwwww', 'wkwkw', 'wwwww', 'wwwws', 'wwwws', 'wwwws', '.w.w.']];
+function drawGhostMe(x, y, frame) {
+  oval(g, x, y, 8, 2, 'rgba(20,20,20,0.16)');
+  const bob = calm ? 0 : Math.round(Math.sin(performance.now() / 1000 * 1.6) * 2);
+  sprite(g, GH_TOP.concat(GH_HEM[frame % 2]), GH_PAL, x - 8, y - 46 + bob);
+}
 function drawYou(x, y, f, frame, talk) {
+  if (isGhostMe()) { drawGhostMe(x, y, frame); return; }
   const R = (dx, dy, w, h, c) => rect(g, f > 0 ? x + dx : x - dx - w, y + dy, w, h, c);
   const L0 = myLook(), SK = L0 ? L0.skin : '#e8b08f', SKd = L0 ? L0.skinD : '#c98d6c', HR = L0 ? L0.hair : '#3b2416', SW = L0 ? L0.shirt : '#e8743b', SWd = L0 ? L0.shirtD : '#c55a26', PN = '#2a2f55', PNd = '#1d2140';
   const a = frame === 1 ? -5 : frame === 2 ? 4 : 0, b = -a;
@@ -2014,7 +2027,7 @@ async function standUp() {
   if (st) { S.x = Math.max(40, Math.min(300, st[0] + 14)); S.y = 134; S.face = -1; }
 }
 // your own study's door: no knock, and it's yours
-const mineStudy = h => { const u = window.quest && window.quest.me; return !!(u && h.study && u.study === h.n); };
+const mineStudy = h => { const u = window.quest && window.quest.me; return !!(u && u.kind !== 'ghost' && h.study && u.study === h.n); };   // a live ghost knocks like anyone
 MAP.forEach(h => {
   if (!h.study) return;
   const on = h.on;
@@ -2405,7 +2418,8 @@ function drawMap(t) {
   if (!calm) mapUnder(t, dt);
   const moving = S.path.length > 0, fr = moving ? Math.floor(t * (S.fast ? 14 : 8)) % 2 : 0;
   oval(g, S.x, S.y + 1, 3, 1, C.shadow);
-  { const L0 = myLook(); sprite(g, TINY[fr], L0 ? { H: L0.hair, S: L0.skin, O: L0.shirt, P: '#2a2f55', K: '#141414' } : TPAL, S.x - 2, S.y - 8); }
+  if (isGhostMe()) sprite(g, GH_TINY[fr], GH_PAL, S.x - 2, S.y - 9);
+  else { const L0 = myLook(); sprite(g, TINY[fr], L0 ? { H: L0.hair, S: L0.skin, O: L0.shirt, P: '#2a2f55', K: '#141414' } : TPAL, S.x - 2, S.y - 8); }
   TURKEYS.forEach(([x, y], i) => {
     const k = (t - S.turkeyT - i * 0.09) / 0.32;
     const hop = k > 0 && k < 2 && !calm ? Math.round(Math.abs(Math.sin(k * Math.PI)) * (k < 1 ? 5 : 3)) : 0;

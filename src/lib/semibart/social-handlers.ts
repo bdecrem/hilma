@@ -2,7 +2,8 @@
 // notes on a desk, the announcements ticker, personas, and the chat with a room's Claude.
 // hilma mounts them under /api/semibart/{desk,events,personas,agent}. No Next imports.
 
-import { isFailure, sessionUser } from './auth'
+import { isFailure, sessionUser, userByCharacter } from './auth'
+import { ghostBoards, liveGhosts, roomOfStudy } from './live-ghosts'
 import { leaveNote, removeNote } from './notes'
 import { rosterRoom } from './rooms'
 import { runRoomChat, type ChatTurn } from './social-agent'
@@ -39,16 +40,24 @@ export const desk: Handler = guarded(async req => {
   if (req.method === 'GET') {
     // ?doors=1: every note stuck on the outside of a study's door, for the campus map
     if (url.searchParams.get('doors')) return json({ notes: await doorNotes(user) })
+    // ?ghosts=1: every live ghost that has signed in, for Who's where (live-ghosts.ts)
+    if (url.searchParams.get('ghosts')) return json({ ghosts: await liveGhosts() })
     const room = (url.searchParams.get('room') || '').toLowerCase()
     if (!rosterRoom(room)) return json({ error: 'No such room.' }, 404)
-    return json({ room, notes: await deskNotes(room, user) })
+    const [notes, ghosts] = await Promise.all([deskNotes(room, user), ghostBoards(room, user)])
+    return json({ room, notes, ghosts })
   }
   if (req.method === 'POST') {
     const { to, body } = await readBody(req)
     const r = await leaveNote(user, String(to || ''), String(body || ''))
     if (isFailure(r)) return json({ error: r.error }, r.status)
     soon(() => noteLeft(user, r.to, r.body || ''))
-    if (r.to !== user.character) {
+    const toUser = r.to !== user.character && !user.quiet ? await userByCharacter(r.to) : null
+    if (toUser && toUser.kind === 'ghost') {
+      const room = roomOfStudy(toUser.study) || ''
+      await announce({ kind: 'note', actor: user.character, room, text: `${first(user.name)} pinned a note to the board of the ghost of ${toUser.name}.`, quietMinutes: 10 })
+        .catch(e => console.error('[semibart/social] announce', e))
+    } else if (toUser) {
       const toName = (await deskNotes(roomOf(r.to) || r.to, user)).find(n => n.id === r.id)?.to.name || r.to
       await announce({ kind: 'note', actor: user.character, room: roomOf(r.to) || r.to, text: r.to === 'bart' ? `${first(user.name)} pinned a note to Bart's board.` : (roomOf(r.to) || r.to) === 'kevin' ? `${first(user.name)} pinned a note for ${toName} to the board in Study 27.` : `${first(user.name)} pinned a note to ${toName}'s board.`, quietMinutes: 10 })
         .catch(e => console.error('[semibart/social] announce', e))

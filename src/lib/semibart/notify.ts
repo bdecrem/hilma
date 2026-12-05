@@ -9,7 +9,7 @@ import { db } from './db'
 // answer has gone out (next/server's after, registered by src/app/api/semibart/later.ts), and a failed
 // send is logged, never thrown. SendGrid by fetch; plain text. No Next imports here.
 
-export type Actor = { character: string; name: string }
+export type Actor = { character: string; name: string; quiet?: boolean }
 const FROM = { email: 'quest@kochitolabs.com', name: 'CASBS Quest' }
 const LINK = 'https://casbs.quest'
 const quiet = (character: string) => /^check\d*$/.test(character) || character === 'demobart'
@@ -65,7 +65,7 @@ async function send(to: string, subject: string, text: string): Promise<number> 
 /** One email to whoever a note is for, if they have it on. Never for your own note. `where` is
  *  'desk' for a fellow, 'board' for a ghost's message board. */
 export async function noteForYou(from: Actor, toCharacter: string, body: string, where: 'desk' | 'board' = 'desk'): Promise<number> {
-  if (from.character === toCharacter || quiet(from.character)) return 0
+  if (from.character === toCharacter || from.quiet || quiet(from.character)) return 0
   const to = await addressOf(toCharacter)
   if (!to) return 0
   return send(to, `A note from ${first(from.name)} on your ${where}`, `${body}\n\n${from.name}\n\n${LINK}`)
@@ -73,7 +73,7 @@ export async function noteForYou(from: Actor, toCharacter: string, body: string,
 
 /** One email to Bart: who did what, and a line or two of detail. */
 export async function forBart(actor: Actor, what: string, detail = ''): Promise<number> {
-  if (actor.character === 'bart' || quiet(actor.character)) return 0
+  if (actor.character === 'bart' || actor.quiet || quiet(actor.character)) return 0
   const to = await addressOf('bart')
   if (!to) return 0
   return send(to, `Quest: ${first(actor.name)} ${what}`.slice(0, 140), `${detail ? detail.trim() + '\n\n' : ''}${actor.name} (${actor.character}), ${new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })}\n\n${LINK}`)
@@ -81,7 +81,9 @@ export async function forBart(actor: Actor, what: string, detail = ''): Promise<
 
 /** Both emails a note causes: one to whoever it is for (if they have it on), one to Bart. */
 export async function noteLeft(from: Actor, toCharacter: string, body: string): Promise<void> {
-  if (toCharacter === from.character) return
-  const { data } = await db().from('semibart_users').select('name').eq('character', toCharacter).maybeSingle()
-  await Promise.all([noteForYou(from, toCharacter, body), forBart(from, `left a note for ${data?.name ? first(data.name) : toCharacter}`, body)])
+  const { data } = await db().from('semibart_users').select('name, kind').eq('character', toCharacter).maybeSingle()
+  const ghost = data?.kind === 'ghost', to = data?.name ? (ghost ? `the ghost of ${data.name}` : first(data.name)) : toCharacter
+  // a note to self: nothing, except a live ghost posting on its own board, which Bart hears about
+  if (toCharacter === from.character) { if (ghost) await forBart(from, 'posted on their own board', body); return }
+  await Promise.all([noteForYou(from, toCharacter, body, ghost ? 'board' : 'desk'), forBart(from, `left a note for ${to}`, body)])
 }

@@ -28,7 +28,8 @@ const PAPER = {
 const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sceneOf = room => room === 'bart' ? 'bart' : q.PEOPLE[room] ? q.PEOPLE[room].scene : null;
-const nameOf = c => c === 'bart' ? 'Bart' : q.PEOPLE[c] ? q.PEOPLE[c].name : q.FELLOWS[c] ? q.FELLOWS[c].name : c;
+const GNAMES = {};   // live ghosts (2026-12-04): character -> full name, from the boards loaded
+const nameOf = c => GNAMES[c] ? GNAMES[c] : c === 'bart' ? 'Bart' : q.PEOPLE[c] ? q.PEOPLE[c].name : q.FELLOWS[c] ? q.FELLOWS[c].name : c;
 const mine = room => !!(q.me && q.occupants(room).includes(q.me.character));
 function ago(iso) {
   const m = Math.max(0, (Date.now() - Date.parse(iso)) / 60000);
@@ -112,7 +113,7 @@ async function load(room, force) {
   d.loading = true;
   try {
     const r = await fetch(API + '?room=' + encodeURIComponent(room), { credentials: 'same-origin' });
-    if (r.ok) { d.notes = (await r.json()).notes || []; d.at = Date.now(); }
+    if (r.ok) { const b = await r.json(); d.notes = b.notes || []; d.ghosts = b.ghosts || []; d.ghosts.forEach(gb => { GNAMES[gb.character] = gb.name; }); d.at = Date.now(); }
   } catch (e) {}
   d.loading = false;
   return d;
@@ -232,6 +233,71 @@ q.hooks.roomSpots.push(room => {
   return out;
 });
 
+/* ---------- live ghosts' boards (2026-12-04, src/lib/semibart/live-ghosts.ts) ----------
+   Bart: "they will have a little presence in their original study in that there will be a message
+   board, just like there is for all users, and they'll be able to write notes there." A live ghost
+   that has signed in has a small board in the room of its old study, with a brass plate under it that
+   carries its last name. Anyone pins notes on it from the board itself (there is no desk and no pad);
+   the ghost pins on its own. 30 x 32 holds two by two (slotsIn); a second ghost of one study hangs
+   under the first. Where, per kind of room: between the window (x 44-122) and the room's own board
+   (from x 157), clear of both; Bart's has the Ola poster there, so his hangs between the framed record
+   and the bookshelf (x 232-262). */
+const GHOST_AT = { bart: [232, 12], kevin: [125, 40] };
+const ghostsIn = room => (desks[room] && desks[room].ghosts) || [];
+function ghostFrames(room) {
+  const [x, y] = GHOST_AT[room] || [125, 12];
+  return ghostsIn(room).slice(0, 2).map((gb, i) => ({ gb, frame: [x, y + i * 44, 30, 32] }));
+}
+function plate([x, y, w, h], name) {
+  // the plate may be wider than the board, up to nine letters (35 px: x 123-157 under a board at 125)
+  const last = (name.split(' ').pop() || '').normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase().slice(0, 9);
+  const py = y + h + 3, tw = last.length * 4 - 1, px = x + Math.floor((w - tw) / 2);
+  rect(px - 2, py - 1, tw + 4, 7, '#3d1f0d'); rect(px - 1, py, tw + 2, 5, '#d9a93a');
+  for (let k = 0; k < last.length; k++) { const d = G.LET[last[k]]; if (d) d.forEach((rw, j) => { for (let i = 0; i < 3; i++) if (rw[i] === '1') rect(px + k * 4 + i, py + j, 1, 1, '#3d1f0d'); }); }
+}
+q.hooks.roomBack.push((room, t) => {
+  ghostFrames(room).forEach(({ gb, frame }) => {
+    const slots = slotsIn(frame), keep = gb.notes.length <= slots.length ? gb.notes : gb.notes.slice(gb.notes.length - (slots.length - 1));
+    drawBoard(frame, !gb.notes.length);
+    keep.forEach((n, i) => drawNote(n, slots[i][0], slots[i][1], t, true));
+    if (gb.notes.length > keep.length) stack(slots[slots.length - 1]);
+    plate(frame, gb.name);
+  });
+});
+q.hooks.roomSpots.push(room => {
+  const out = [];
+  ghostFrames(room).forEach(({ gb, frame }) => {
+    const own = !!(q.me && q.me.character === gb.character), [x, y, w, h] = frame;
+    out.push({ name: own ? 'my board' : `${gb.name}'s board`, r: [x, y, w, h + 10], walk: { x: Math.max(60, x + w / 2), y: 134 }, def: 'read', on: {
+      look: own ? 'My board. A ghost needs an address too.' : `A small board. The plate says ${(gb.name.split(' ').pop() || '').toUpperCase()}. ${gb.name} had this study once. Still takes mail.`,
+      read: () => openGhostBoard(room, gb) } });
+  });
+  return out;
+});
+async function openGhostBoard(room, gb) {
+  await load(room, true);
+  gb = ghostsIn(room).find(x => x.character === gb.character) || gb;
+  const own = !!(q.me && q.me.character === gb.character), title = own ? 'My board' : `The ghost of ${gb.name}`;
+  const all = gb.notes.slice().reverse();
+  const done = openVeil(`<div class="nb-board nb-cork" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+    <div class="nb-top"><span>${esc(title)}</span><button type="button" data-close>Close</button></div>
+    <div class="nb-notes">${all.length ? all.map(n => noteHtml(n, room, null)).join('') : '<p class="nb-empty">Nothing yet.<br>Ghosts get very little mail.</p>'}</div>
+    <div class="nb-bottom"><button type="button" class="nb-btn" data-write>${own ? 'Post on my board' : 'Leave a note'}</button><span class="nb-hint">${all.length ? all.length + (all.length === 1 ? ' note' : ' notes') + '. Anyone who walks in can read them.' : ''}</span></div>
+  </div>`);
+  const el = veil;
+  el.querySelector('[data-close]').addEventListener('click', () => closeVeil());
+  el.querySelector('[data-write]').addEventListener('click', () => closeVeil('write'));
+  el.querySelectorAll('.nb-off').forEach(b => b.addEventListener('click', async () => {
+    const card = b.closest('.nb-note'), id = card.dataset.id; b.disabled = true;
+    try {
+      const r = await fetch(API + '?id=' + encodeURIComponent(id), { method: 'DELETE', credentials: 'same-origin' });
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'That did not come off.');
+      gb.notes = gb.notes.filter(n => n.id !== id); card.remove(); q.SFX.pick && q.SFX.pick();
+    } catch (x) { b.disabled = false; b.textContent = x.message; }
+  }));
+  if ((await done) === 'write') await writeFlow(room, gb.character, gb);
+}
+
 /* ---------- the desk, close up (DOM over the stage) ---------- */
 const css = document.createElement('style');
 css.textContent = `
@@ -330,11 +396,11 @@ async function openDesk(room, focusId) {
 
 const THANKS = ['A note! I will read it the second you leave.', "Ooh. Don't tell me what it says.", 'Stuck on straight and everything. Thank you.', 'I love mail I do not have to answer.', 'It goes with the desk. Thank you.', 'Finally, something on this desk I did not put there.'];
 const BOARD_THANKS = THANKS.filter(l => !/desk/.test(l)).concat(['Straight onto the board. Thank you.', 'Pinned. It outranks everything else up there.']);
-async function writeFlow(room, forWhom) {
+async function writeFlow(room, forWhom, gb) {
   if (!q.me) { await q.say('you', 'Sticky notes and a pen. I should sign in before I sign anything.'); return; }
-  const people = q.occupants(room);
+  const people = gb ? [gb.character] : q.occupants(room);   // gb: a live ghost's board, the one person it is for
   let to = people.length === 1 ? people[0] : forWhom && people.includes(forWhom) ? forWhom : null;
-  const title = () => to ? (to === q.me.character ? 'A note to self' : `A note for ${nameOf(to)}`) : 'A note for…';
+  const title = () => to ? (to === q.me.character ? (gb ? 'A note on my board' : 'A note to self') : `A note for ${gb ? 'the ghost of ' : ''}${nameOf(to)}`) : 'A note for…';
   const done = openVeil(`<form class="nb-pad" role="dialog" aria-modal="true" aria-label="Write a sticky note">
     <h2></h2>
     ${people.length > 1 ? `<div class="nb-for">${people.map(c => `<button type="button" data-to="${esc(c)}" aria-pressed="false">${esc(c === q.me.character ? 'me' : nameOf(c))}</button>`).join('')}</div>` : ''}
@@ -360,7 +426,8 @@ async function writeFlow(room, forWhom) {
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.note) throw new Error(d.error || 'That did not stick. Try again.');
       d.note.to.name = nameOf(to);
-      (desks[room] || (desks[room] = { notes: [], at: 0 })).notes.push(d.note);
+      if (gb) gb.notes.push(d.note);
+      else (desks[room] || (desks[room] = { notes: [], at: 0 })).notes.push(d.note);
       closeVeil(d.note);
     } catch (x) { go.disabled = false; err.textContent = x.message; }
   });
@@ -369,7 +436,8 @@ async function writeFlow(room, forWhom) {
   if (!note) return;
   dropped = { id: note.id, t0: performance.now() }; q.SFX.pick && q.SFX.pick();
   await q.wait(0.35);
-  if (to === q.me.character) await q.say('you', 'A note to self. Future me will be thrilled.');
+  if (gb) await q.say('you', to === q.me.character ? 'Pinned to my own board. Somebody had to.' : 'Pinned. It will be read eventually.');
+  else if (to === q.me.character) await q.say('you', 'A note to self. Future me will be thrilled.');
   else { const lines = spotOf(room) !== 'desk' ? BOARD_THANKS : THANKS; await q.say(to, lines[hash(note.id) % lines.length]); }
 }
 
@@ -463,6 +531,21 @@ async function openDoorNote(n, h) {
   });
   await done;
 }
+
+/* ---------- live ghosts in Who's where ---------- */
+let ghostsListed = false;
+window.addEventListener('semibart:user', async () => {
+  if (!q.me || ghostsListed || !q.DIRECTORY) return; ghostsListed = true;
+  try {
+    const r = await fetch(API + '?ghosts=1', { credentials: 'same-origin' }); if (!r.ok) return;
+    ((await r.json()).ghosts || []).forEach(gh => {
+      GNAMES[gh.character] = gh.name;
+      const h = q.MAP.find(m => m.study && String(m.n) === gh.study); if (!h) return;
+      q.DIRECTORY.push({ name: `${gh.name} (ghost)`, last: gh.name.split(' ').pop(), where: h.where || h.name, h });
+    });
+    q.DIRECTORY.sort((a, b) => a.last.localeCompare(b.last) || a.name.localeCompare(b.name));
+  } catch (e) {}
+});
 
 window.questNotes = { desks, load, openDesk, writeFlow, shown, placeOf, doors: () => doorList, doorNotesOn, doorLook, openDoorNote, PAPER };
 })();

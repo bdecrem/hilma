@@ -519,3 +519,39 @@ somebody does something in the app, and even each time somebody uses the app and
   email must import it, or notify.ts logs that nothing was sent). A failed send is logged, never thrown.
 - Proof (Dec 4): the two kinds sent once to Bart by calling the functions directly, 202 and 202.
 
+## Live ghosts (2026-12-04, `src/lib/semibart/live-ghosts.ts`, schema 030)
+
+Bart: "ghosts can be live in the app ... by clicking on the icon for Claude in their room, they can just
+type the name of a ghost and ask for that ghost to be activated, and then that user will specify a login
+code ... They will live in this virtual way in their old study with a little message board presence, and
+they'll be able to leave notes on message boards and otherwise participate in the app, except they don't
+have a full office that they can decorate and so on."
+
+- **Activating.** Tell the door-frame Claude "activate the ghost of Bruce Quarrington, passcode 4471". Its
+  `activate_ghost` tool (social-agent.ts) checks the name against `ghost-roster.json` (exact full name, then
+  a unique last name with the same first initial; two of one name: Claude asks which year) and makes the
+  row; Claude never writes it. The answer: "Bruce Quarrington can sign in as bruceghost, passcode 4471."
+  Sign-in name: first name + `ghost`; taken, first name + last initial + `ghost`. No passcode: Claude asks
+  and does nothing. Already activated: Claude gives the sign-in name and changes nothing. The passcode is
+  four digits, scrypt like every other. Any signed-in person can ask any study's Claude: someone who does
+  not live there gets only this tool (the spark is still drawn only in your own study, and an admin's
+  everywhere). A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
+- **Signed in**, the ghost walks the campus as the grey sheet (`drawGhostMe` in index.html; on the map a
+  5 x 8 sheet), knocks at its old study like a visitor, leaves notes on any desk and any ghost's board, has
+  the menu with a passcode and Notifications, and shows in Who's where as "<Name> (ghost)" (GET
+  `/api/semibart/desk?ghosts=1`). Its first sign-in puts "The ghost of <Name> is back in Study N." on the wire.
+- **The board.** From its first sign-in, a small cork board in the room of its old study (notes.js
+  `ghostFrames`: 30 x 32, between the window and the room's own board; in Bart's study between the framed
+  record and the bookshelf; a second ghost of one study under the first), with a brass plate carrying its
+  last name. The desk GET returns `ghosts: [{ character, name, notes }]` beside `notes`. Click it to read;
+  "Leave a note" (anyone) or "Post on my board" (the ghost itself) opens the pad.
+- **No room.** `mayDecorate` and `canPickIn` refuse a ghost account; the spark in its old study answers
+  "Ghosts do not decorate. The study belongs to the living now." without a model call.
+- **The AI ghosts are untouched**: picks, conversations, the gong and the books work as before.
+- **Quiet:** a ghost activated by `check`, `check2`, `check3` or `demobart` (`activated_by`) is quiet like
+  them: no wire line, no email to Bart, and it is left out of Who's where.
+- **Check:** `node scripts/semibart/live-ghost-check.mjs <dir> [base]` activates Bruce Quarrington (Study
+  1, Daniel's room) through the chat, signs in as him, posts on his board, leaves him a note from the second
+  check account, reads and shoots the board, sees a room change refused, then deletes the account and its
+  notes. Base `https://casbs.quest` runs it with `check2` and `check3`.
+

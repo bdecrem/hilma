@@ -19,7 +19,9 @@ const stage = document.getElementById('stage');
 const hasRoom = room => room === 'bart' || !!q.PEOPLE[room];
 // Yours alone: the spark is drawn, and answers, only in the study you live in. An admin has one
 // in every study (Bart, 2026-11-12, both rules).
-const canUse = room => !!(q.me && hasRoom(room) && (q.me.role === 'admin' || q.occupants(room).includes(q.me.character)));
+// A live ghost sees the spark in its old study; it answers that ghosts do not decorate (social-agent.ts).
+const studyOfRoom = room => room === 'bart' ? '16' : q.PEOPLE[room] ? String(q.PEOPLE[room].n) : null;
+const canUse = room => !!(q.me && hasRoom(room) && (q.me.role === 'admin' || q.occupants(room).includes(q.me.character) || (q.me.kind === 'ghost' && studyOfRoom(room) === q.me.study)));
 const nameOf = c => c === 'bart' ? 'Bart' : q.PEOPLE[c] ? q.PEOPLE[c].name : q.FELLOWS[c] ? q.FELLOWS[c].name : c;
 
 /* ---------- the spark: 13 x 11, on top of the door frame (the door is x 4-35, from y 30) ---------- */
@@ -42,7 +44,7 @@ q.hooks.roomBack.push((room, t) => {
   if (busy && !calm) { const k = Math.floor(t * 5) % 3; G.rect(g, AT[0] + 15 + k * 3, AT[1] + 2 - k, 1, 1, '#ffd93b'); }
 });
 q.hooks.roomSpots.push(room => canUse(room) ? [{ name: 'Claude', r: [AT[0] - 2, AT[1] - 3, 17, 16], walk: { x: 46, y: 132 }, def: 'talk', on: {
-  look: q.occupants(room).includes(q.me.character) ? 'Claude. Small, clay-colored, sitting on my door frame. It changes the room if I ask.' : `Claude, on the door frame of ${q.occupants(room).length > 1 ? 'this study' : nameOf(room) + "'s study"}. I have the keys to this one.`,
+  look: q.me.kind === 'ghost' ? 'Claude, on the door frame of my old study. It does not take requests from the dead.' : q.occupants(room).includes(q.me.character) ? 'Claude. Small, clay-colored, sitting on my door frame. It changes the room if I ask.' : `Claude, on the door frame of ${q.occupants(room).length > 1 ? 'this study' : nameOf(room) + "'s study"}. I have the keys to this one.`,
   talk: () => openChat(room)
 } }] : []);
 

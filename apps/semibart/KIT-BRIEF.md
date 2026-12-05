@@ -36,6 +36,10 @@ held upright the picture is shown close up; pinch to see the whole room, press a
 - **Notifications** (added December 4). In the menu under your picture you can add an email address and
   turn on an email for every note someone leaves on your desk. Bart gets an email for every sign-in and
   everything anyone does in the game, because he wants to see how active it is.
+- **Live ghosts** (added December 4). Ask the Claude on your door frame to activate the ghost of someone
+  who had a study before, with a four-digit passcode; it answers with a sign-in name like "elinorghost".
+  Whoever signs in with it walks the campus as a grey sheet, leaves notes, and has a small message board in
+  its old study; it cannot decorate.
 - A chiptune theme plays in the background. A demo page (ola.cx/semibart/demo.html) opens with a short
   3D title sequence, "THIS. CHANGES. EVERYTHING.", before the game.
 

@@ -50,6 +50,10 @@ for a room come from `placeOf` in index.html and `placeName` in rooms.ts; keep t
 - `001_semibart_users.sql`: `semibart_users` (+ the seed of all 49, Bart admin).
 - `002_semibart_notes.sql`: `semibart_notes` (sticky notes, soft-deleted with `removed_at`).
 - `003_semibart_login_attempts.sql`: `semibart_try_login(user)`, the atomic attempt counter.
+- `030_semibart_live_ghosts.sql`: `kind` ('person' | 'ghost'), `ghost_id`, `activated_by` on `semibart_users`.
+  A live ghost is a row of kind 'ghost' (character = login, e.g. `bruceghost`; study = its old study);
+  `SemibartUser` carries `kind` and `quiet` (check accounts, demobart, and a ghost one of them activated).
+  SOCIAL.md, "Live ghosts".
 - `029_semibart_notify.sql`: `email`, `notify` on `semibart_users` (email notifications, SOCIAL.md).
   Not in `FULL` on purpose: only `notify.ts` reads the address, and only the owner's `/me` returns it.
 - Row-level security on, no policies; only server code with the service key touches them.

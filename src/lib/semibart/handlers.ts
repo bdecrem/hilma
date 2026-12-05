@@ -1,4 +1,5 @@
-import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, resetPasscode, sessionRow, type SemibartUser } from './auth'
+import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, pub, resetPasscode, sessionRow, type SemibartUser } from './auth'
+import { ghostFirstSignIn } from './live-ghosts'
 import { leaveNote, notesFor, removeNote } from './notes'
 import { clearCookie, setCookie } from './session'
 import { forBart, noteLeft, saveSettings, settingsOf, soon } from './notify'
@@ -20,7 +21,7 @@ const guarded = (h: Handler): Handler => async req => {
     return json({ error: 'Something went wrong on our side.' }, 500)
   }
 }
-const meOut = (u: SemibartUser, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, passcodeIsDefault: isDefault })
+const meOut = (u: Pick<SemibartUser, 'character' | 'name' | 'study' | 'role' | 'kind'>, isDefault: boolean) => ({ character: u.character, name: u.name, study: u.study, role: u.role, kind: u.kind, passcodeIsDefault: isDefault })
 
 /** GET /api/semibart/me -> { user } or { user: null } */
 export const me: Handler = guarded(async req => {
@@ -35,7 +36,9 @@ export const login: Handler = guarded(async req => {
   const r = await logIn(String(name || ''), String(passcode || ''))
   if (isFailure(r)) return fail(r)
   const row = await sessionRow(new Request(req.url, { headers: { cookie: `semibart_session=${r.token}` } }))
-  soon(() => forBart(r.user, 'signed in').then(() => undefined))
+  // a live ghost's first sign-in puts it in the game (on the wire, a board in its old study)
+  if (r.user.kind === 'ghost' && r.first) soon(() => ghostFirstSignIn(r.user))
+  else soon(() => forBart(r.user, r.user.kind === 'ghost' ? 'signed in (a live ghost)' : 'signed in').then(() => undefined))
   return json({ user: { ...meOut(r.user, row ? passcodeIsDefault(row) : true), notify: await settingsOf(r.user.id) } }, 200, { 'set-cookie': setCookie(req, r.token) })
 })
 
@@ -49,7 +52,7 @@ export const passcode: Handler = guarded(async req => {
   const { current, next } = await readBody(req)
   const r = await changePasscode(row, String(current || ''), String(next || ''))
   if (isFailure(r)) return fail(r)
-  soon(() => forBart(row, 'set a new passcode').then(() => undefined))
+  soon(() => forBart(pub(row), 'set a new passcode').then(() => undefined))
   return json({ ok: true, user: { ...meOut(row, false), notify: await settingsOf(row.id) } }, 200, { 'set-cookie': setCookie(req, r.token) })
 })
 
@@ -60,17 +63,17 @@ export const notes: Handler = guarded(async req => {
   const url = new URL(req.url)
   if (req.method === 'GET') {
     const who = (url.searchParams.get('for') || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean).slice(0, 6)
-    return json({ notes: await notesFor(row, who) })
+    return json({ notes: await notesFor(pub(row), who) })
   }
   if (req.method === 'POST') {
     const { to, body } = await readBody(req)
-    const r = await leaveNote(row, String(to || ''), String(body || ''))
+    const r = await leaveNote(pub(row), String(to || ''), String(body || ''))
     if (isFailure(r)) return fail(r)
-    soon(() => noteLeft(row, r.to, r.body || ''))
+    soon(() => noteLeft(pub(row), r.to, r.body || ''))
     return json({ note: r })
   }
   if (req.method === 'DELETE') {
-    const r = await removeNote(row, url.searchParams.get('id') || '')
+    const r = await removeNote(pub(row), url.searchParams.get('id') || '')
     return isFailure(r) ? fail(r) : json(r)
   }
   return json({ error: 'Method not allowed.' }, 405)

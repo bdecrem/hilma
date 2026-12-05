@@ -9,15 +9,23 @@ import { cookieFrom, makeToken, readToken } from './session'
 //
 // The one function every route needs: sessionUser(req) -> the signed-in user, or null.
 
-export type SemibartUser = { id: string; character: string; name: string; study: string; role: 'user' | 'admin' }
+export type SemibartUser = {
+  id: string; character: string; name: string; study: string; role: 'user' | 'admin'
+  /** 'ghost': a live ghost account (live-ghosts.ts): no desk, no room of its own, a board in its old study. */
+  kind: 'person' | 'ghost'
+  /** Never on the wire and never an email to Bart: the check accounts, demobart, and a ghost one of them activated. */
+  quiet: boolean
+}
 export type Failure = { error: string; status: number }
 
-type Row = SemibartUser & {
+type Row = Omit<SemibartUser, 'quiet'> & {
   login: string; aliases: string[]; passcode_hash: string | null; session_version: number
   failed_attempts: number; locked_until: string | null; last_seen_at: string | null
+  ghost_id: string | null; activated_by: string | null
 }
-const FULL = 'id, character, name, study, role, login, aliases, passcode_hash, session_version, failed_attempts, locked_until, last_seen_at'
-const pub = (r: Row): SemibartUser => ({ id: r.id, character: r.character, name: r.name, study: r.study, role: r.role })
+const FULL = 'id, character, name, study, role, login, aliases, passcode_hash, session_version, failed_attempts, locked_until, last_seen_at, kind, ghost_id, activated_by'
+export const isQuietCharacter = (c: string | null | undefined) => !!c && (/^check\d*$/.test(c) || c === 'demobart')
+export const pub = (r: Row): SemibartUser => ({ id: r.id, character: r.character, name: r.name, study: r.study, role: r.role, kind: r.kind === 'ghost' ? 'ghost' : 'person', quiet: isQuietCharacter(r.character) || isQuietCharacter(r.activated_by) })
 
 async function rowById(id: string): Promise<Row | null> {
   const { data, error } = await db().from('semibart_users').select(FULL).eq('id', id).maybeSingle()
@@ -93,7 +101,7 @@ export async function findByName(typed: string): Promise<Row | null> {
     || null
 }
 
-export async function logIn(name: string, passcode: string): Promise<{ user: SemibartUser; token: string } | Failure> {
+export async function logIn(name: string, passcode: string): Promise<{ user: SemibartUser; token: string; first: boolean } | Failure> {
   const row = await findByName(name || '')
   if (!row) return { error: "No fellow by that name. Try your first name.", status: 401 }
   // count this attempt and check the lock in one statement (schema 003), before looking at the passcode
@@ -104,7 +112,7 @@ export async function logIn(name: string, passcode: string): Promise<{ user: Sem
     return { error: row.passcode_hash ? "That passcode doesn't match." : /^\d+$/.test(row.study) ? "That passcode doesn't match. Your first passcode is your study number." : "That passcode doesn't match. Your first passcode is 000.", status: 401 }
   }
   await db().from('semibart_users').update({ failed_attempts: 0, locked_until: null, last_seen_at: new Date().toISOString() }).eq('id', row.id)
-  return { user: pub(row), token: makeToken(row.id, row.session_version) }
+  return { user: pub(row), token: makeToken(row.id, row.session_version), first: !row.last_seen_at }
 }
 
 /** A new four-digit passcode; ends every other session. Returns a fresh token for this one. */

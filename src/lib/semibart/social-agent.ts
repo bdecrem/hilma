@@ -15,6 +15,7 @@ const SHIPPED_LOOKS = (rosterFile as unknown as { looks?: Record<string, Record<
 import { getBook, reviseBook, saveBook, undoBook } from './books'
 import { allRealTalks, reviseGhostBook } from './ghost-book'
 import { forBart, soon } from './notify'
+import { activateGhost } from './live-ghosts'
 
 const MODEL = 'claude-opus-5-5'
 const MAX_STEPS = 5
@@ -30,6 +31,8 @@ export type ChatResult = {
     book?: { character: string; version: number }
     /** Characters whose lines changed, with what is stored now. */
     personas?: Record<string, Persona>
+    /** Set when a ghost was activated (or already was): its sign-in name. */
+    ghost?: { login: string; name: string; study: string; room: string; already: boolean }
     error?: string
   }
 }
@@ -51,6 +54,8 @@ A request about what the fellow is doing usually needs both: draw it (change_roo
 4. undo_room steps the room's drawing back one change.
 
 5. The fellow's book: change_book and undo_book. A fellow's book is written by their five ghosts (the people who had their study before, picked from the card on the door): once they have had a real conversation with each of the five, the five write it together, one the preface, three a chapter each with notes in each other's margins, one every drawing. Some fellows still have an older book, a funny one written ahead of time and finished with loose leaves (no leaf falls any more). The request tells you each book's title, who wrote it and whether it is finished. Once it is finished, its owner can ask you to change it: a page rewritten, more about something, a drawing redone. Pass their request on whole; another model rewrites the book, keeping each ghost's part in that ghost's voice, and you say what changed in a line. Before it is finished it is not theirs to change yet: say so, kindly, and how many of their five ghosts they have really talked with. An admin may change anyone's book in the study they are standing in, finished or not.
+
+6. Live ghosts: activate_ghost. Anyone signed in may ask you to activate a ghost: one of the people who had a study at the Center before (the list on every study's door). They give the name and a passcode of four digits, for example "activate the ghost of Elinor Ostrom, passcode 4471". If the passcode is missing, ask for it in one short line and call nothing yet. On success, answer with the sign-in name and the passcode and nothing else of note: "Elinor Ostrom can sign in as elinorghost, passcode 4471." If the ghost was already activated, say so and give its sign-in name; its passcode stays as it is and you do not repeat or invent one. If there is more than one by that name, ask which year. The live ghost then lives as a message board in its old study; it is not the ghost a fellow talks with in their study, which stays as it is.
 
 # The ticker
 
@@ -154,13 +159,29 @@ const ANNOUNCE: Anthropic.Beta.BetaTool = {
   strict: true,
 }
 
+const ACTIVATE: Anthropic.Beta.BetaTool = {
+  name: 'activate_ghost',
+  description: 'Make a live account for the ghost of someone who had a study at the Center before, with the passcode the asker gives. Returns the sign-in name, or why not.',
+  input_schema: {
+    type: 'object', additionalProperties: false, required: ['name'],
+    properties: {
+      name: { type: 'string', description: 'The ghost\'s name as the asker gave it, e.g. "Elinor Ostrom".' },
+      passcode: { type: 'string', description: 'The four digits the asker gave for the ghost to sign in with.' },
+      year: { type: 'string', description: 'Their fellowship year, only when the asker named one to tell two people of one name apart.' },
+    },
+  },
+}
+
 const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
 /** One message from a fellow to their room's Claude, with the conversation so far. */
 export async function runRoomChat(user: SemibartUser, room: string, turns: ChatTurn[]): Promise<ChatResult> {
   const info = rosterRoom(room)
   if (!info) return { status: 404, body: { reply: 'There is no such room.', error: 'No such room.' } }
-  if (!mayDecorate(user, room)) return { status: 403, body: { reply: 'I only take requests from whoever lives here.', error: 'Not your room.' } }
+  // A live ghost has no room and decorates nothing (live-ghosts.ts).
+  if (user.kind === 'ghost') return { status: 200, body: { reply: 'Ghosts do not decorate. The study belongs to the living now.' } }
+  // Anyone else may ask any study's Claude for one thing: to activate a ghost. Only that tool, then.
+  const visitor = !mayDecorate(user, room)
   if (!turns.length || turns[turns.length - 1].role !== 'user') return { status: 400, body: { reply: 'Say what you would like.', error: 'Nothing asked.' } }
   const apiKey = process.env.ANTHROPIC_API_KEY
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set')
@@ -178,7 +199,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
   const booksNow = await Promise.all(info.occupants.map(async c => { const b = await getBook(c); const done = !!b && ((found[c] || 0) >= BOOK_PAGES || !!b.ghosts); const t = `${talks[c] || 0} of their five ghosts really talked with`; return b ? `${c}: "${b.title}" (${b.ghosts ? `written by their ghosts: ${b.ghosts.map(g => `${g.name}, ${g.role === 'chapter' ? `chapter ${g.chapter}` : g.role}`).join('; ')}` : b.form}), ${done ? 'finished' : `not finished; ${t}`}` : `${c}: no book yet; ${t}` }))
   const context = [
     `${placeName(info.study)}. It belongs to: ${info.occupants.map((c, i) => `${info.names[i]} (${c})`).join(', ')}.`,
-    `Asking: ${first} (${user.character}), ${admin ? 'an admin' : 'a fellow'}${lives ? ', who lives here' : ', who does not live here'}.`,
+    `Asking: ${first} (${user.character}), ${admin ? 'an admin' : 'a fellow'}${lives ? ', who lives here' : ', who does not live here'}.${visitor ? ' The only thing you may do for them here is activate_ghost; for anything else, say in one line that you only take requests from whoever lives here.' : ''}`,
     `Lines and look changed so far (anything missing is as the game shipped it): ${JSON.stringify(Object.fromEntries(personasNow))}`,
     `How each person looks now: ${JSON.stringify(Object.fromEntries(personasNow.map(([c, p]) => [c, { ...(SHIPPED_LOOKS[c] || {}), ...(p.avatar || {}) }])))}`,
     `Books: ${booksNow.join('; ')}.`,
@@ -257,6 +278,12 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       await tell({ kind: 'persona', actor: user.character, room, text: str(input.headline).slice(0, 110) || `${first} rewrote their book.` })
       return `Saved. The book is now "${next.title}" (${next.form}). Page 1 reads: ${JSON.stringify((next.pages[0].text || '').slice(0, 160))}`
     }
+    if (name === 'activate_ghost') {
+      const r = await activateGhost(user, str(input.name), str(input.passcode), str(input.year) || undefined)
+      if (!r.ok) return `Not activated: ${r.say}${r.choices ? ` Choices: ${r.choices.join('; ')}.` : ''}`
+      out.ghost = { login: r.login, name: r.name, study: r.study, room: r.room, already: r.already }
+      return r.already ? `Already activated earlier: ${r.name} signs in as ${r.login}. The passcode stays as it was; do not give one.` : `Activated: ${r.name} can sign in as ${r.login}, passcode ${r.passcode}. A board in ${placeName(r.study)} appears from the first sign-in.`
+    }
     if (name === 'announce') {
       if (!admin) return 'Not done: only an admin announces.'
       const text = str(input.text).slice(0, 140)
@@ -277,7 +304,7 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       fallbacks: 'default',
       output_config: { effort: 'low' },
       system: [{ type: 'text', text: SYSTEM, cache_control: { type: 'ephemeral' } }],
-      tools: admin ? [...TOOLS, ...BOOK_TOOLS, ANNOUNCE] : [...TOOLS, ...BOOK_TOOLS],
+      tools: visitor ? [ACTIVATE] : admin ? [...TOOLS, ...BOOK_TOOLS, ANNOUNCE, ACTIVATE] : [...TOOLS, ...BOOK_TOOLS, ACTIVATE],
       messages,
     })
     console.log(`[semibart/agent] ${room} step ${step}: stop=${res.stop_reason} in=${res.usage.input_tokens} cached=${res.usage.cache_read_input_tokens ?? 0} out=${res.usage.output_tokens}`)

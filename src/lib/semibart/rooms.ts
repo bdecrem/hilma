@@ -31,7 +31,7 @@ export function rosterRoom(room: string): RosterRoom | null {
 /** A room is its occupants' to decorate; an admin may decorate any. */
 export function mayDecorate(user: SemibartUser | null, room: string): boolean {
   const r = rosterRoom(room)
-  if (!user || !r) return false
+  if (!user || !r || user.kind === 'ghost') return false   // a live ghost has no room of its own and decorates nothing
   return user.role === 'admin' || r.occupants.includes(user.character)
 }
 
