@@ -3,7 +3,7 @@
 // hilma mounts them under /api/semibart/{desk,events,personas,agent}. No Next imports.
 
 import { isFailure, sessionUser, userByCharacter } from './auth'
-import { ghostBoards, liveGhosts, roomOfStudy } from './live-ghosts'
+import { activateGhost, ghostBoards, liveGhosts, liveStates, roomOfStudy } from './live-ghosts'
 import { leaveNote, removeNote } from './notes'
 import { rosterRoom } from './rooms'
 import { runRoomChat, type ChatTurn } from './social-agent'
@@ -132,10 +132,20 @@ export async function ghosts(req: Request, later: (work: () => Promise<void>) =>
     const user = await sessionUser(req)
     if (!user) return json({ error: 'Sign in first.' }, 401)
     const url = new URL(req.url)
-    let study = url.searchParams.get('study') || '', toWrite: string[] = []
+    let study = url.searchParams.get('study') || '', toWrite: string[] = [], revived: unknown = null
     if (req.method === 'POST') {
       const b = await readBody(req)
       study = String(b.study || '')
+      // { study, revive: id }: "Bring to life" on a row of the card (live-ghosts.ts), for anyone signed in
+      if (typeof b.revive === 'string') {
+        const g = rosterGhost(b.revive)
+        if (!g || g.study !== study) return json({ error: 'Not a ghost of this study.' }, 404)
+        const r = await activateGhost(user, g.id)
+        if (!r.ok) return json({ error: r.say }, 409)
+        revived = r
+        const s = await studyGhosts(user, study)
+        return json({ ...s.body, live: await liveStates(study, user), revived })
+      }
       const r = await setPicks(user, study, Array.isArray(b.picks) ? b.picks.map(String) : [])
       if (r.error) return json({ error: r.error }, 403)
       toWrite = r.toWrite
@@ -149,7 +159,7 @@ export async function ghosts(req: Request, later: (work: () => Promise<void>) =>
     // an owner's view also starts a book that is due, or picks up one whose writing stopped
     const book = s.body.canPick ? await startIfDue(user, study) : null
     if (book) later(async () => { await book(); await forBart(user, 'got their book', `Written by their five ghosts, study ${study}.`) })
-    return json({ ...s.body, writing: ids })
+    return json({ ...s.body, writing: ids, live: await liveStates(study, user) })
   })(req)
 }
 

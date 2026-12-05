@@ -15,7 +15,7 @@ const SHIPPED_LOOKS = (rosterFile as unknown as { looks?: Record<string, Record<
 import { getBook, reviseBook, saveBook, undoBook } from './books'
 import { allRealTalks, reviseGhostBook } from './ghost-book'
 import { forBart, soon } from './notify'
-import { activateGhost } from './live-ghosts'
+import { activateGhost, findGhosts } from './live-ghosts'
 
 const MODEL = 'claude-opus-5-5'
 const MAX_STEPS = 5
@@ -32,7 +32,7 @@ export type ChatResult = {
     /** Characters whose lines changed, with what is stored now. */
     personas?: Record<string, Persona>
     /** Set when a ghost was activated (or already was): its sign-in name. */
-    ghost?: { login: string; name: string; study: string; room: string; already: boolean }
+    ghost?: { login: string; name: string; study: string; room: string; already: boolean; link?: string }
     error?: string
   }
 }
@@ -55,7 +55,7 @@ A request about what the fellow is doing usually needs both: draw it (change_roo
 
 5. The fellow's book: change_book and undo_book. A fellow's book is written by their five ghosts (the people who had their study before, picked from the card on the door): once they have had a real conversation with each of the five, the five write it together, one the preface, three a chapter each with notes in each other's margins, one every drawing. Some fellows still have an older book, a funny one written ahead of time and finished with loose leaves (no leaf falls any more). The request tells you each book's title, who wrote it and whether it is finished. Once it is finished, its owner can ask you to change it: a page rewritten, more about something, a drawing redone. Pass their request on whole; another model rewrites the book, keeping each ghost's part in that ghost's voice, and you say what changed in a line. Before it is finished it is not theirs to change yet: say so, kindly, and how many of their five ghosts they have really talked with. An admin may change anyone's book in the study they are standing in, finished or not.
 
-6. Live ghosts: activate_ghost. Anyone signed in may ask you to activate a ghost: one of the people who had a study at the Center before (the list on every study's door). They give the name and a passcode of four digits, for example "activate the ghost of Elinor Ostrom, passcode 4471". If the passcode is missing, ask for it in one short line and call nothing yet. On success, answer with the sign-in name and the passcode and nothing else of note: "Elinor Ostrom can sign in as elinorghost, passcode 4471." If the ghost was already activated, say so and give its sign-in name; its passcode stays as it is and you do not repeat or invent one. If there is more than one by that name, ask which year. The live ghost then lives as a message board in its old study; it is not the ghost a fellow talks with in their study, which stays as it is.
+6. Live ghosts: activate_ghost. Anyone signed in may ask you to bring a ghost back to life: one of the people who had a study at the Center before (the list on every study's door, where each row also has a Bring to life control). "Bring back Elinor Ostrom" is enough; nobody types a passcode. The tool returns a link: answer with it whole, plus one short line that whoever opens it becomes the ghost and sets their own passcode. If the ghost was already brought back by someone else, or has already signed in, say so; there is no link then. If there is more than one by that name, ask which year. The live ghost then lives as a message board in its old study; it is not the ghost a fellow talks with in their study, which stays as it is.
 
 # The ticker
 
@@ -161,12 +161,11 @@ const ANNOUNCE: Anthropic.Beta.BetaTool = {
 
 const ACTIVATE: Anthropic.Beta.BetaTool = {
   name: 'activate_ghost',
-  description: 'Make a live account for the ghost of someone who had a study at the Center before, with the passcode the asker gives. Returns the sign-in name, or why not.',
+  description: 'Bring back to life the ghost of someone who had a study at the Center before: makes its account and returns an invite link to send that person, or why not.',
   input_schema: {
     type: 'object', additionalProperties: false, required: ['name'],
     properties: {
       name: { type: 'string', description: 'The ghost\'s name as the asker gave it, e.g. "Elinor Ostrom".' },
-      passcode: { type: 'string', description: 'The four digits the asker gave for the ghost to sign in with.' },
       year: { type: 'string', description: 'Their fellowship year, only when the asker named one to tell two people of one name apart.' },
     },
   },
@@ -279,10 +278,14 @@ export async function runRoomChat(user: SemibartUser, room: string, turns: ChatT
       return `Saved. The book is now "${next.title}" (${next.form}). Page 1 reads: ${JSON.stringify((next.pages[0].text || '').slice(0, 160))}`
     }
     if (name === 'activate_ghost') {
-      const r = await activateGhost(user, str(input.name), str(input.passcode), str(input.year) || undefined)
-      if (!r.ok) return `Not activated: ${r.say}${r.choices ? ` Choices: ${r.choices.join('; ')}.` : ''}`
-      out.ghost = { login: r.login, name: r.name, study: r.study, room: r.room, already: r.already }
-      return r.already ? `Already activated earlier: ${r.name} signs in as ${r.login}. The passcode stays as it was; do not give one.` : `Activated: ${r.name} can sign in as ${r.login}, passcode ${r.passcode}. A board in ${placeName(r.study)} appears from the first sign-in.`
+      const hits = findGhosts(str(input.name), str(input.year) || undefined)
+      if (!hits.length) return "Not done: nobody by that name ever had a study here, as far as the Center's list goes."
+      if (hits.length > 1) return `Not done: more than one by that name. Ask which: ${hits.slice(0, 6).map(g => `${g.name}, ${g.year}, Study ${g.study}`).join('; ')}.`
+      const r = await activateGhost(user, hits[0].id)
+      if (!r.ok) return `Not done: ${r.say}`
+      out.ghost = { login: r.login, name: r.name, study: r.study, room: r.room, already: r.already, link: r.link }
+      if (r.link) return `${r.already ? 'Brought back earlier by this person and not signed in yet; a fresh link (the old one no longer works)' : 'Brought back'}: ${r.name}. Link: ${r.link} . Whoever opens it signs in as ${r.login} and sets a passcode; the link works once, for 14 days. Their board appears in ${placeName(r.study)} from that first sign-in.`
+      return r.signedIn ? `Not done: ${r.name} is already back and has signed in as ${r.login}. No link.` : `Not done: someone else (${r.by}) already brought ${r.name} back; the link is theirs to send.`
     }
     if (name === 'announce') {
       if (!admin) return 'Not done: only an admin announces.'

@@ -527,15 +527,21 @@ code ... They will live in this virtual way in their old study with a little mes
 they'll be able to leave notes on message boards and otherwise participate in the app, except they don't
 have a full office that they can decorate and so on."
 
-- **Activating.** Tell the door-frame Claude "activate the ghost of Bruce Quarrington, passcode 4471". Its
-  `activate_ghost` tool (social-agent.ts) checks the name against `ghost-roster.json` (exact full name, then
-  a unique last name with the same first initial; two of one name: Claude asks which year) and makes the
-  row; Claude never writes it. The answer: "Bruce Quarrington can sign in as bruceghost, passcode 4471."
-  Sign-in name: first name + `ghost`; taken, first name + last initial + `ghost`. No passcode: Claude asks
-  and does nothing. Already activated: Claude gives the sign-in name and changes nothing. The passcode is
-  four digits, scrypt like every other. Any signed-in person can ask any study's Claude: someone who does
-  not live there gets only this tool (the spark is still drawn only in your own study, and an admin's
-  everywhere). A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
+- **Bringing one back** (the invite-link way, decided the same evening; Bart: "we need a ui for picking
+  someone to revive"). The Ghosts in the Study card opens in every numbered study for anyone signed in;
+  each row has a small yellow sheet-ghost control, "Bring to life" (ghosts.js `liveCell`). Pressing it
+  (`POST /api/semibart/ghosts { study, revive: id }` -> `activateGhost`) makes the row (first name +
+  `ghost`; taken, + last initial) with no passcode and a single-use token (sha256 in `invite_hash`, 14 days
+  in `invite_expires`, schema 031) and shows https://casbs.quest/?ghost=<token> under the row with Copy and
+  "Send it to whoever should be <Name>. It works once." The card's GET carries `live: { id: { login, by,
+  byName, signedIn, mine } }`: the row says who brought them back, and for that person, until the ghost
+  signs in, the control is "Copy the link again" (a fresh token; the old one dies). After that, only the
+  state. The door-frame Claude's `activate_ghost` tool ("bring back Elinor Ostrom") runs the same code and
+  answers with the link. A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
+- **The link.** accounts.js sees `?ghost=`, posts it to `POST /api/semibart/invite` (`redeemInvite`: the
+  token dies, the ghost is signed in), puts the visitor in its old study beside the board and opens the
+  passcode pane once, with the sign-in name and no current passcode (a ghost without a passcode can only
+  come in by its link; `passcodeMatches` refuses it otherwise). That first sign-in instantiates it.
 - **Signed in**, the ghost walks the campus as the grey sheet (`drawGhostMe` in index.html; on the map a
   5 x 8 sheet), knocks at its old study like a visitor, leaves notes on any desk and any ghost's board, has
   the menu with a passcode and Notifications, and shows in Who's where as "<Name> (ghost)" (GET
@@ -548,10 +554,11 @@ have a full office that they can decorate and so on."
 - **No room.** `mayDecorate` and `canPickIn` refuse a ghost account; the spark in its old study answers
   "Ghosts do not decorate. The study belongs to the living now." without a model call.
 - **The AI ghosts are untouched**: picks, conversations, the gong and the books work as before.
-- **Quiet:** a ghost activated by `check`, `check2`, `check3` or `demobart` (`activated_by`) is quiet like
+- **Quiet:** a ghost brought back by `check`, `check2`, `check3` or `demobart` (`activated_by`) is quiet like
   them: no wire line, no email to Bart, and it is left out of Who's where.
-- **Check:** `node scripts/semibart/live-ghost-check.mjs <dir> [base]` activates Bruce Quarrington (Study
-  1, Daniel's room) through the chat, signs in as him, posts on his board, leaves him a note from the second
+- **Check:** `node scripts/semibart/live-ghost-check.mjs <dir> [base]` presses Bring to life on Bruce
+  Quarrington's row (Study 1, Daniel's room; shot `ghost-picker-<host>.png`), opens the link in a fresh
+  browser, sets a passcode in the pane, signs in again with it, sees the link dead, posts on his board, leaves him a note from the second
   check account, reads and shoots the board, sees a room change refused, then deletes the account and its
   notes. Base `https://casbs.quest` runs it with `check2` and `check3`.
 

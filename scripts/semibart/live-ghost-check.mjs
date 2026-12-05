@@ -1,8 +1,11 @@
-// Live ghosts, once, for real (2026-12-04; SOCIAL.md "Live ghosts"). As the first check account, ask a
-// study's Claude to activate a ghost through the chat; sign in as that ghost on the normal sign-in; post on
-// its own board; as the second check account leave it a note; read the board in the study and shoot it;
-// see a room change as the ghost refused and the door-frame Claude answer it in one line. Then delete the
-// ghost account and its notes. A ghost activated by a check account is quiet: no wire line, no email.
+// Live ghosts, once, for real (2026-12-04; SOCIAL.md "Live ghosts"). As the first check account, open the
+// Ghosts in the Study card in Daniel's study (Study 1) and press "Bring to life" on Bruce Quarrington's row
+// (shot: ghost-picker-<host>.png); open the link it gives in a fresh browser, which signs in as the ghost,
+// and set a passcode in the pane it opens; sign in again with that passcode on the normal sign-in; post on
+// the ghost's own board; as the second check account leave it a note; read the board in the study and shoot
+// it; see the link dead after one use, a room change as the ghost refused and the door-frame Claude say so.
+// Then delete the ghost account and its notes. A ghost a check account brought back is quiet: no wire line,
+// no email to Bart.
 // Usage: set -a; . ./.env.local; set +a; node scripts/semibart/live-ghost-check.mjs <out-dir> [base]
 //        base: http://localhost:3277 (default; check + check2) or https://casbs.quest (check2 + check3).
 import { chromium } from 'playwright';
@@ -10,7 +13,8 @@ import { cast, isLocal, sessionToken } from './check-session.mjs';
 const [OUT, BASE = 'http://localhost:3277'] = process.argv.slice(2);
 if (!OUT) { console.log('usage: live-ghost-check.mjs <out-dir> [base]'); process.exit(2); }
 const { SUPABASE_URL: SU, SUPABASE_SERVICE_KEY: SK } = process.env;
-const GHOST = 'Bruce Quarrington', ROOM = 'daniel', PASS = String(1000 + Math.floor(Math.random() * 9000));
+const GHOST_ID = 'quarrington-bruce-1957', GHOST = 'Bruce Quarrington', ROOM = 'daniel', PASS = String(1000 + Math.floor(Math.random() * 9000));
+const HOST = new URL(BASE).hostname, PAGE = BASE + (isLocal(BASE) ? '/semibart' : '/');
 const rest = async (path, opts = {}) => { const r = await fetch(`${SU}/rest/v1/${path}`, { ...opts, headers: { apikey: SK, authorization: `Bearer ${SK}`, 'content-type': 'application/json', prefer: 'return=representation', ...(opts.headers || {}) } }); const t = await r.text(); if (!r.ok) throw new Error(`${path}: ${r.status} ${t}`); return t ? JSON.parse(t) : null; };
 const api = async (path, cookie, body, method) => {
   const r = await fetch(BASE + '/api/semibart' + path, { method: method || (body ? 'POST' : 'GET'), headers: { 'content-type': 'application/json', origin: BASE, ...(cookie ? { cookie: `semibart_session=${cookie}` } : {}) }, body: body ? JSON.stringify(body) : undefined });
@@ -19,47 +23,67 @@ const api = async (path, cookie, body, method) => {
 };
 const ok = (cond, what) => { console.log(`${cond ? 'PASS' : 'FAIL'} ${what}`); if (!cond) failed = true; };
 let failed = false, ghostId = null;
+const inRoom = (page, k, x = 60) => page.evaluate(([k, x]) => { const S = window.quest.S; S.scene = 'room'; S.room = k; S.x = x; S.y = 136; S.face = 1; S.path = []; }, [k, x]);
+async function signedInPage(browser, token) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  if (token) await ctx.addCookies([{ name: 'semibart_session', value: token, domain: HOST, path: '/' }]);
+  return ctx.newPage();
+}
 const [a, b] = cast(BASE);
 try {
   const tA = await sessionToken(a, BASE), tB = await sessionToken(b, BASE);
-  // 1. activate through the chat
-  const act = await api('/agent', tA, { room: ROOM, messages: [{ role: 'user', text: `Activate the ghost of ${GHOST}, passcode ${PASS}.` }] });
-  console.log(`  ${a} -> Claude: "${act.body.reply}"`);
-  const gh = act.body.ghost;
-  ok(act.status === 200 && gh && !gh.already && gh.login && act.body.reply.includes(gh.login) && act.body.reply.includes(PASS), `activated through the chat, Claude gives the sign-in name and the passcode (${gh && gh.login})`);
-  if (!gh) throw new Error('no ghost came back');
-  const [row] = await rest(`semibart_users?select=id,kind,study,activated_by,last_seen_at&character=eq.${gh.login}`);
+  const browser = await chromium.launch();
+  // 1. the picker: the card in Daniel's study, "Bring to life" on one row
+  const pa = await signedInPage(browser, tA);
+  await pa.goto(PAGE, { waitUntil: 'networkidle' }); await pa.waitForFunction(() => window.quest && window.quest.me);
+  await pa.click('#startBtn'); await pa.waitForTimeout(800);
+  await inRoom(pa, ROOM); await pa.waitForTimeout(1500);
+  await pa.evaluate(() => window.questGhosts.openCard());
+  const btn = pa.locator(`[data-row="${GHOST_ID}"] .gc-live[data-live]`);
+  await btn.waitFor({ timeout: 10000 });
+  ok(await btn.getAttribute('aria-label') === 'Bring to life', 'the row has a "Bring to life" control');
+  await btn.click();
+  const linkInput = pa.locator(`[data-row="${GHOST_ID}"] + .gc-linkrow input`);
+  await linkInput.waitFor({ timeout: 10000 });
+  await pa.locator(`[data-row="${GHOST_ID}"]`).scrollIntoViewIfNeeded();
+  await pa.screenshot({ path: `${OUT}/ghost-picker-${HOST}.png` });
+  const link = await linkInput.inputValue();
+  console.log(`  row: "${(await pa.locator(`[data-row="${GHOST_ID}"]`).innerText()).replace(/\s+/g, ' ')}"`);
+  const token = (/[?&]ghost=([A-Za-z0-9_-]+)/.exec(link) || [])[1];
+  ok(/^https:\/\/casbs\.quest\/\?ghost=/.test(link) && token && token.length >= 30, 'a link https://casbs.quest/?ghost=<long token> on the row');
+  const [row] = await rest(`semibart_users?select=id,login,kind,activated_by,last_seen_at,passcode_hash,invite_hash&ghost_id=eq.${GHOST_ID}`);
   ghostId = row && row.id;
-  ok(row && row.kind === 'ghost' && row.activated_by === a && !row.last_seen_at, 'the account row: kind ghost, activated by the check account, not signed in yet');
-  // asking again changes nothing
-  const again = await api('/agent', tA, { room: ROOM, messages: [{ role: 'user', text: `Activate the ghost of ${GHOST}, passcode 9999.` }] });
-  console.log(`  again: "${again.body.reply}"`);
-  ok(again.body.ghost && again.body.ghost.already && !again.body.reply.includes('9999'), 'asked again: already activated, the passcode not changed');
-  // 2. sign in as the ghost
-  const li = await api('/login', null, { name: gh.login, passcode: PASS });
-  ok(li.status === 200 && li.body.user && li.body.user.kind === 'ghost' && li.cookie, `signed in as ${gh.login} on the normal sign-in`);
+  ok(row && row.kind === 'ghost' && row.activated_by === a && !row.last_seen_at && !row.passcode_hash && row.invite_hash && row.invite_hash !== token, `the account row: ${row && row.login}, no passcode, the token kept only hashed`);
+  const login = row.login;
+  // 2. open the link in a fresh browser: signed in as the ghost, in the study, the passcode pane open
+  const pg = await signedInPage(browser, null);
+  await pg.goto(PAGE + '?ghost=' + token, { waitUntil: 'networkidle' });
+  await pg.waitForSelector('#sbNew', { timeout: 15000 });
+  const where = await pg.evaluate(() => ({ me: window.quest.me && window.quest.me.character, scene: window.quest.S.scene, room: window.quest.S.room, hint: (document.querySelector('.sb-pane .sb-hint') || {}).textContent || '' }));
+  ok(where.me === login && where.scene === 'room' && where.room === ROOM && where.hint.includes(login), `the link signed in as ${where.me}, in ${where.room}'s study, the pane shows the sign-in name`);
+  await pg.fill('#sbNew', PASS); await pg.fill('#sbNew2', PASS); await pg.click('.sb-pane .sb-btn'); await pg.waitForTimeout(1000);
+  ok(!(await pg.locator('.sb-pane').count()), 'a passcode set in the pane');
+  const dead = await api('/invite', null, { token });
+  ok(dead.status === 410, `the link is dead after one use (${dead.status})`);
+  const li = await api('/login', null, { name: login, passcode: PASS });
+  ok(li.status === 200 && li.body.user && li.body.user.kind === 'ghost' && li.cookie, `signed in again as ${login} with that passcode`);
   const tG = li.cookie;
   // 3. the ghost posts on its own board; 4. the second account leaves it a note
-  const own = await api('/desk', tG, { to: gh.login, body: 'Back in Study 1. The chair is new.' });
+  const own = await api('/desk', tG, { to: login, body: 'Back in Study 1. The chair is new.' });
   ok(own.status === 200, 'the ghost posted on its own board');
-  const other = await api('/desk', tB, { to: gh.login, body: 'Welcome back. Lunch is at noon.' });
+  const other = await api('/desk', tB, { to: login, body: 'Welcome back. Lunch is at noon.' });
   ok(other.status === 200, `${b} left the ghost a note`);
   // 5. the board in the study
   const desk = await api(`/desk?room=${ROOM}`, tB);
-  const board = (desk.body.ghosts || []).find(x => x.character === gh.login);
+  const board = (desk.body.ghosts || []).find(x => x.character === login);
   ok(board && board.notes.length === 2, `the board is in ${ROOM}'s study with both notes (${board ? board.notes.length : 0})`);
-  const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
-  await ctx.addCookies([{ name: 'semibart_session', value: tB, domain: new URL(BASE).hostname, path: '/' }]);
-  const page = await ctx.newPage();
-  await page.goto(BASE + (isLocal(BASE) ? '/semibart' : '/'), { waitUntil: 'networkidle' });
-  await page.waitForFunction(() => window.quest && window.quest.me);
+  const page = await signedInPage(browser, tB);
+  await page.goto(PAGE, { waitUntil: 'networkidle' }); await page.waitForFunction(() => window.quest && window.quest.me);
   await page.click('#startBtn'); await page.waitForTimeout(800);
-  await page.evaluate(k => { const S = window.quest.S; S.scene = 'room'; S.room = k; S.x = 60; S.y = 136; S.face = 1; S.path = []; }, ROOM);
-  await page.waitForTimeout(2500);
+  await inRoom(page, ROOM); await page.waitForTimeout(2500);
   const spot = await page.evaluate(() => window.quest.hot().map(h => h.name).find(n => /board/.test(n) && /Quarrington/.test(n)));
   ok(!!spot, `the board has a name in the room ("${spot}")`);
-  await page.screenshot({ path: `${OUT}/live-ghost-board-${new URL(BASE).hostname}.png` });
+  await page.screenshot({ path: `${OUT}/live-ghost-board-${HOST}.png` });
   await browser.close();
   // 6. a room change as the ghost is refused; the door-frame Claude says ghosts do not decorate
   const dec = await api(`/rooms/${ROOM}`, tG, { prompt: 'Add a plant.' });

@@ -1,5 +1,6 @@
 import { db } from './db'
-import { hashPasscode, isQuietCharacter, type SemibartUser } from './auth'
+import { createHash, randomBytes } from 'node:crypto'
+import { isQuietCharacter, type SemibartUser } from './auth'
 import { rosterGhost, type RosterGhost } from './ghost-picks'
 import { ROSTER, placeName } from './rooms'
 import { announce, type DeskNote } from './social'
@@ -10,9 +11,11 @@ import ghostRoster from './ghost-roster.json'
 // clicking on the icon for Claude in their room, they can just type the name of a ghost and ask for that
 // ghost to be activated, and then that user will specify a login code ... They will live in this virtual
 // way in their old study with a little message board presence."
-// - activateGhost: the door-frame Claude's tool (social-agent.ts). Checks the name against the ghost list
-//   (ghost-roster.json, the same list the picks come from) and makes the account row; Claude never writes it.
-// - A live ghost signs in like anyone (first name + "ghost", its passcode). From its first sign-in it has a
+// - activateGhost: "Bring to life" on a row of the Ghosts in the Study card (ghosts.js), or the door-frame
+//   Claude's tool (social-agent.ts), which finds the id by name. Makes the account row with no passcode and
+//   a single-use invite link (schema 031); Claude never writes the row.
+// - Opening the link (redeemInvite, POST /api/semibart/invite) signs the visitor in as the ghost; the game
+//   asks once for a passcode and shows the sign-in name (first name + "ghost"). From that first sign-in it has a
 //   board in the room of its old study (ghostBoards, read with the desk), where anyone, itself included,
 //   pins notes. It has no desk and no room: mayDecorate and canPickIn refuse it.
 // The AI ghosts (ghosts.ts, the picks, the gong, the books) are untouched: this is a second way to be present.
@@ -53,34 +56,68 @@ async function loginFor(g: RosterGhost): Promise<string> {
 }
 
 export type Activation =
-  | { ok: true; already: boolean; login: string; name: string; study: string; room: string; passcode?: string }
+  | { ok: true; already: boolean; login: string; name: string; study: string; room: string; link?: string; signedIn: boolean; by: string }
   | { ok: false; say: string; choices?: string[] }
 
-/** Activate the ghost of `typed` with a four-digit passcode, for `by`. An activated ghost keeps its
- *  passcode: asking again gives its sign-in name and changes nothing. */
-export async function activateGhost(by: SemibartUser, typed: string, passcode: string, year?: string): Promise<Activation> {
-  if (by.kind === 'ghost') return { ok: false, say: 'Ghosts do not activate ghosts.' }
-  const hits = findGhosts(typed, year)
-  if (!hits.length) return { ok: false, say: `Nobody by that name ever had a study here, as far as the Center's list goes.` }
-  if (hits.length > 1) return { ok: false, say: 'More than one by that name. Ask which year.', choices: hits.slice(0, 6).map(g => `${g.name}, ${g.year}, Study ${g.study}`) }
-  const g = hits[0], room = roomOfStudy(g.study)
-  const { data: had, error } = await db().from('semibart_users').select('login').eq('ghost_id', g.id).maybeSingle()
+const SITE = 'https://casbs.quest'
+const INVITE_DAYS = 14
+const sha = (t: string) => createHash('sha256').update(t).digest('hex')
+async function newInvite(id: string): Promise<string> {
+  const token = randomBytes(24).toString('base64url')
+  const { error } = await db().from('semibart_users').update({ invite_hash: sha(token), invite_expires: new Date(Date.now() + INVITE_DAYS * 864e5).toISOString() }).eq('id', id)
   if (error) throw new Error(`semibart_users: ${error.message}`)
-  if (had) return { ok: true, already: true, login: had.login, name: g.name, study: g.study, room: room || '' }
-  if (!room) return { ok: false, say: `${placeName(g.study)} is empty in the game. There is no wall to hang their board on.` }
-  const code = (passcode || '').trim()
-  if (!/^\d{4}$/.test(code)) return { ok: false, say: code ? 'The passcode is four digits.' : 'Ask for the passcode: four digits.' }
-  const login = await loginFor(g)
-  const { error: e2 } = await db().from('semibart_users').insert({
-    character: login, login, aliases: [], name: g.name, study: g.study, role: 'user', kind: 'ghost', ghost_id: g.id,
-    activated_by: by.character, passcode_hash: hashPasscode(code), passcode_set_at: new Date().toISOString(),
-  })
-  if (e2) {
-    if (/duplicate|unique/i.test(e2.message)) return activateGhost(by, typed, passcode, year)   // someone activated it a moment ago
-    throw new Error(`semibart_users: ${e2.message}`)
+  return `${SITE}/?ghost=${token}`
+}
+
+/** Bring a ghost (its id in ghost-roster.json) to life for `by`: make its account, with no passcode and
+ *  a single-use invite link. Already brought to life and not yet signed in: the one who did it gets a
+ *  fresh link (the old one dies); anyone else gets only the state. Signed in once: never a link again. */
+export async function activateGhost(by: SemibartUser, ghostId: string): Promise<Activation> {
+  if (by.kind === 'ghost') return { ok: false, say: 'Ghosts do not bring back ghosts.' }
+  const g = rosterGhost(ghostId)
+  if (!g) return { ok: false, say: "Nobody by that name ever had a study here, as far as the Center's list goes." }
+  const room = roomOfStudy(g.study)
+  const { data: had, error } = await db().from('semibart_users').select('id, login, activated_by, last_seen_at').eq('ghost_id', g.id).maybeSingle()
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  if (had) {
+    const signedIn = !!had.last_seen_at, mine = had.activated_by === by.character
+    const link = !signedIn && mine ? await newInvite(had.id) : undefined
+    return { ok: true, already: true, login: had.login, name: g.name, study: g.study, room: room || '', link, signedIn, by: had.activated_by || '' }
   }
-  await forBart(by, `activated the ghost of ${g.name}`, `Sign-in name: ${login}. ${placeName(g.study)}, ${g.year}.`)
-  return { ok: true, already: false, login, name: g.name, study: g.study, room, passcode: code }
+  if (!room) return { ok: false, say: `${placeName(g.study)} is empty in the game. There is no wall to hang their board on.` }
+  const login = await loginFor(g)
+  const { data: row, error: e2 } = await db().from('semibart_users').insert({
+    character: login, login, aliases: [], name: g.name, study: g.study, role: 'user', kind: 'ghost', ghost_id: g.id, activated_by: by.character,
+  }).select('id').single()
+  if (e2 || !row) {
+    if (e2 && /duplicate|unique/i.test(e2.message)) return activateGhost(by, ghostId)   // brought back a moment ago by someone else
+    throw new Error(`semibart_users: ${e2 ? e2.message : 'no row'}`)
+  }
+  const link = await newInvite(row.id)
+  await forBart(by, `brought back the ghost of ${g.name}`, `Sign-in name: ${login}. ${placeName(g.study)}, ${g.year}.`)
+  return { ok: true, already: false, login, name: g.name, study: g.study, room, link, signedIn: false, by: by.character }
+}
+
+/** Opening an invite link: the ghost's row, once (the token dies), or null for a dead or unknown link. */
+export async function redeemInvite(token: string): Promise<{ id: string; first: boolean } | null> {
+  if (!/^[A-Za-z0-9_-]{20,64}$/.test(token || '')) return null
+  const { data, error } = await db().from('semibart_users').select('id, invite_expires, last_seen_at').eq('invite_hash', sha(token)).eq('kind', 'ghost').maybeSingle()
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  if (!data || !data.invite_expires || Date.parse(data.invite_expires) < Date.now()) return null
+  const { data: used, error: e2 } = await db().from('semibart_users').update({ invite_hash: null, invite_expires: null, last_seen_at: new Date().toISOString() }).eq('id', data.id).eq('invite_hash', sha(token)).select('id')
+  if (e2) throw new Error(`semibart_users: ${e2.message}`)
+  return used && used.length ? { id: data.id, first: !data.last_seen_at } : null
+}
+
+/** The live state of a study's ghosts for its card: who brought whom back, and whether they have signed in. */
+export async function liveStates(study: string, viewer: SemibartUser): Promise<Record<string, { login: string; by: string; byName: string; signedIn: boolean; mine: boolean }>> {
+  const { data, error } = await db().from('semibart_users').select('ghost_id, login, activated_by, last_seen_at').eq('kind', 'ghost').eq('study', study)
+  if (error) throw new Error(`semibart_users: ${error.message}`)
+  if (!data || !data.length) return {}
+  const byChars = [...new Set(data.map(d => d.activated_by).filter(Boolean))]
+  const { data: who } = await db().from('semibart_users').select('character, name').in('character', byChars)
+  const names = new Map((who || []).map(w => [w.character, w.name.split(' ')[0]]))
+  return Object.fromEntries(data.filter(d => d.ghost_id).map(d => [d.ghost_id, { login: d.login, by: d.activated_by || '', byName: names.get(d.activated_by) || d.activated_by || '', signedIn: !!d.last_seen_at, mine: d.activated_by === viewer.character }]))
 }
 
 /** A live ghost's first sign-in: one line on the wire, and Bart hears of it. */

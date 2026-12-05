@@ -81,6 +81,8 @@ const firstPasscode = (study: string) => /^\d+$/.test(study) ? study : '000'
 function passcodeMatches(row: Row, code: string): boolean {
   code = code.trim()
   if (!code) return false
+  // a live ghost has no first passcode: it comes in by its invite link and sets one there
+  if (row.kind === 'ghost' && !row.passcode_hash) return false
   // until it's changed, the passcode is the study number ("016" and "16" both work for 016);
   // a room with a name instead of a number (reception, the library office, the kitchen) starts at 000
   return row.passcode_hash ? matchesHash(code, row.passcode_hash) : noZeros(code) === noZeros(firstPasscode(row.study))
@@ -109,15 +111,23 @@ export async function logIn(name: string, passcode: string): Promise<{ user: Sem
   if (error) throw new Error(`semibart_try_login: ${error.message}`)
   if (attempt === null || attempt === undefined) return { error: 'Too many tries. Wait a few minutes, then try again.', status: 429 }
   if (!passcodeMatches(row, passcode || '')) {
-    return { error: row.passcode_hash ? "That passcode doesn't match." : /^\d+$/.test(row.study) ? "That passcode doesn't match. Your first passcode is your study number." : "That passcode doesn't match. Your first passcode is 000.", status: 401 }
+    return { error: row.passcode_hash ? "That passcode doesn't match." : row.kind === 'ghost' ? 'This ghost has no passcode yet. It comes in by its link.' : /^\d+$/.test(row.study) ? "That passcode doesn't match. Your first passcode is your study number." : "That passcode doesn't match. Your first passcode is 000.", status: 401 }
   }
   await db().from('semibart_users').update({ failed_attempts: 0, locked_until: null, last_seen_at: new Date().toISOString() }).eq('id', row.id)
   return { user: pub(row), token: makeToken(row.id, row.session_version), first: !row.last_seen_at }
 }
 
+/** A session token for a row by id (an invite link's first sign-in), and the user. */
+export async function signInById(id: string): Promise<{ user: SemibartUser; token: string } | null> {
+  const row = await rowById(id)
+  return row ? { user: pub(row), token: makeToken(row.id, row.session_version) } : null
+}
+
 /** A new four-digit passcode; ends every other session. Returns a fresh token for this one. */
 export async function changePasscode(row: Row, current: string, next: string): Promise<{ token: string } | Failure> {
-  if (!passcodeMatches(row, current || '')) return { error: "Your current passcode doesn't match.", status: 401 }
+  // a live ghost that came in by its link sets its first passcode without a current one
+  const firstForGhost = row.kind === 'ghost' && !row.passcode_hash
+  if (!firstForGhost && !passcodeMatches(row, current || '')) return { error: "Your current passcode doesn't match.", status: 401 }
   if (!/^\d{4}$/.test(next || '')) return { error: 'The new passcode is four digits.', status: 400 }
   const version = row.session_version + 1
   const { error } = await db().from('semibart_users')

@@ -234,7 +234,7 @@ export async function studyGhosts(viewer: SemibartUser, study: string) {
   const byWho = list.length ? await picksIn(study) : {}
   const users = await allUsers()
   const canPick = canPickIn(viewer, study)
-  const owners = users.filter(u => u.study === study && u.character !== viewer.character)
+  const owners = users.filter(u => u.study === study && u.kind !== 'ghost' && u.character !== viewer.character)
     .map(u => ({ character: u.character, name: u.name.split(' ')[0], picks: byWho[u.character] || [] }))
   const mine = byWho[viewer.character] || []
   const all = [...new Set([...mine, ...owners.flatMap(o => o.picks)])]

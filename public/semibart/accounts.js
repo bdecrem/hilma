@@ -165,10 +165,12 @@
 
   function openPasscode() {
     const u = Q.me; if (!u) return;
+    // a live ghost that came in by its link has no passcode yet: no current one, and its sign-in name shown
+    const fresh = u.kind === 'ghost' && u.passcodeIsDefault;
     openPane(`<h2>Your passcode</h2>
       <form>
-        <label for="sbCur">${u.passcodeIsDefault ? (/^\d+$/.test(u.study) ? 'Current passcode (your study number)' : 'Current passcode (000)') : 'Current passcode'}</label>
-        <input id="sbCur" type="password" inputmode="numeric" autocomplete="current-password">
+        ${fresh ? `<p class="sb-hint">You are the ghost of ${esc(u.name)} now. Next time, sign in as <b style="color: var(--hot); font-weight: 400">${esc(u.character)}</b> with four digits of your choosing.</p><input id="sbCur" type="hidden" value="">` : `<label for="sbCur">${u.passcodeIsDefault ? (/^\d+$/.test(u.study) ? 'Current passcode (your study number)' : 'Current passcode (000)') : 'Current passcode'}</label>
+        <input id="sbCur" type="password" inputmode="numeric" autocomplete="current-password">`}
         <label for="sbNew">New passcode, four digits</label>
         <input id="sbNew" type="password" inputmode="numeric" autocomplete="new-password" maxlength="4" pattern="[0-9]{4}">
         <label for="sbNew2">Again</label>
@@ -178,7 +180,7 @@
       </form>`, el => {
       const f = el.querySelector('form'), err = el.querySelector('.sb-err');
       el.querySelector('.sb-quiet').addEventListener('click', closePane);
-      setTimeout(() => f.sbCur.focus(), 30);
+      setTimeout(() => (fresh ? f.sbNew : f.sbCur).focus(), 30);
       f.addEventListener('submit', async e => {
         e.preventDefault();
         if (!/^\d{4}$/.test(f.sbNew.value)) { err.textContent = 'Four digits, please.'; return; }
@@ -241,7 +243,22 @@
 
   /* ---------- go ---------- */
   paintCard();
-  call('/me').then(r => { atYourDoor(r.user); setUser(r.user); if (r.user) startBtn.focus({ preventScroll: true }); })
+  // An invite link for a live ghost (https://casbs.quest/?ghost=<token>, live-ghosts.ts): sign in as the
+  // ghost at once, start in its old study beside its board, and ask once for a passcode.
+  const inviteToken = new URLSearchParams(location.search).get('ghost');
+  if (inviteToken) {
+    history.replaceState(null, '', location.pathname + location.hash);
+    call('/invite', { method: 'POST', body: JSON.stringify({ token: inviteToken }) })
+      .then(r => { setUser(r.user); inGhostStudy(r.user); setTimeout(openPasscode, 900); })
+      .catch(x => call('/me').then(r => { setUser(r.user); const e = document.createElement('p'); e.className = 'sb-err'; e.textContent = x.message; box.appendChild(e); }).catch(() => setUser(null)));
+  } else call('/me').then(r => { atYourDoor(r.user); setUser(r.user); if (r.user) startBtn.focus({ preventScroll: true }); })
     .catch(() => { setUser(null); });
+  function inGhostStudy(u) {
+    const room = u.study === '16' ? 'bart' : Object.keys(Q.PEOPLE).find(k => String(Q.PEOPLE[k].n) === u.study);
+    atYourDoor(u);
+    if (!Q.S.started) startBtn.click();
+    if (!room) return;
+    setTimeout(() => { const S = Q.S; S.scene = 'room'; S.room = room; S.x = 150; S.y = 134; S.face = -1; S.path = []; }, 400);
+  }
   window.semibartAccounts = { call, openHelp, openPasscode, signOut, toggleMenu, closeMenu, menuOpen: () => !menu.hidden };
 })();

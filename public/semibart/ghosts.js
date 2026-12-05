@@ -215,7 +215,7 @@ ccss.textContent = `
 .gc-top button { margin-left: auto; color: #efe6cf; font-size: 2.2cqw; border: 0.25cqw solid #efe6cf; padding: 0.1cqw 1.1cqw; }
 .gc-top button:hover { background: #efe6cf; color: #3a2f26; }
 .gc-list { flex: 1; min-height: 0; overflow-y: auto; margin: 0; padding: 1cqw 2cqw; list-style: none; }
-.gc-list li { display: grid; grid-template-columns: 3cqw 8.4cqw 1fr auto; align-items: baseline; gap: 1cqw; font-size: 2.45cqw; line-height: 1.12; padding: 0.15cqw 0; border-bottom: 0.15cqw solid #d8ccb0; }
+.gc-list li { display: grid; grid-template-columns: 3cqw 8.4cqw 1fr auto 3.4cqw; align-items: baseline; gap: 1cqw; font-size: 2.45cqw; line-height: 1.12; padding: 0.15cqw 0; border-bottom: 0.15cqw solid #d8ccb0; }
 .gc-list li.gc-on { background: #ffe566; }
 .gc-tick { width: 2.2cqw; height: 2.2cqw; border: 0.25cqw solid #1c1712; padding: 0; align-self: center; position: relative; background: #fff7e6; }
 .gc-tick[aria-pressed="true"]::after { content: ''; position: absolute; inset: 0.3cqw; background: #1c1712; }
@@ -224,12 +224,41 @@ ccss.textContent = `
 .gc-year { color: #6b604f; }
 .gc-field { color: #6b604f; font-size: 2.05cqw; text-align: right; }
 .gc-who { font-size: 1.9cqw; color: #8a3560; margin-left: 0.6cqw; }
+.gc-live { width: 2.8cqw; height: 2.8cqw; padding: 0.3cqw; align-self: center; justify-self: end; background: var(--hot); color: #1c1712; border: 0.25cqw solid #1c1712; display: grid; place-items: center; }
+.gc-live:hover, .gc-live:focus-visible { background: #fff; outline: none; }
+.gc-live svg { width: 100%; height: 100%; display: block; }
+.gc-live.gc-back { background: transparent; border-color: transparent; color: #8c8270; cursor: default; }
+.gc-live.gc-again { background: #efe6cf; }
+.gc-list li.gc-linkrow { display: block; background: #fff7e6; padding: 0.6cqw 1cqw 0.8cqw; border-bottom: 0.25cqw solid #1c1712; }
+.gc-linkrow div { display: flex; gap: 1cqw; align-items: center; }
+.gc-linkrow input { flex: 1; min-width: 0; font: inherit; font-size: max(16px, 1.9cqw); padding: 0.3cqw 0.8cqw; background: #1c1712; color: #efe6cf; border: 0; outline: none; }
+.gc-linkrow button { font-size: 2.1cqw; padding: 0.2cqw 1.2cqw; background: var(--hot); color: #1c1712; border: 0.25cqw solid #1c1712; }
+.gc-linkrow p { margin: 0.5cqw 0 0; font-size: 2.05cqw; color: #3a2f26; }
 .gc-foot { flex: none; padding: 0.6cqw 2cqw 1cqw; font-size: 2.2cqw; color: #3a2f26; border-top: 0.25cqw solid #1c1712; min-height: 2.4cqw; }
 `;
 document.head.appendChild(ccss);
 let card = null;
 function closeCard() { if (!card) return; card.remove(); card = null; const cv = document.getElementById('cv'); cv.focus && cv.focus(); }
 const cesc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Bring to life (2026-12-04, live-ghosts.ts): a small sheet ghost on each row of the card
+const GH_ICON = '<svg viewBox="0 0 8 9" shape-rendering="crispEdges" aria-hidden="true"><path d="M2 0h4v1h1v1h1v7H7V8H6v1H5V8H3v1H2V8H1v1H0V2h1V1h1z" fill="currentColor"/><path d="M2 3h1v2H2zM5 3h1v2H5z" fill="#1c1712"/></svg>';
+function liveCell(g, live) {
+  const st = live && live[g.id];
+  if (!q.me || q.me.kind === 'ghost') return st ? `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>` : '<span></span>';
+  if (!st) return `<button type="button" class="gc-live" data-live="${cesc(g.id)}" aria-label="Bring to life">${GH_ICON}</button>`;
+  if (st.mine && !st.signedIn) return `<button type="button" class="gc-live gc-again" data-live="${cesc(g.id)}" aria-label="Copy the link again">${GH_ICON}</button>`;
+  return `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>`;
+}
+const liveWho = st => !st ? '' : st.mine ? (st.signedIn ? 'back, brought by you' : 'brought back by you. Not here yet.') : `back, brought by ${st.byName}`;
+function showLink(li, link, name) {
+  const old = li.nextElementSibling; if (old && old.classList.contains('gc-linkrow')) old.remove();
+  const row = document.createElement('li'); row.className = 'gc-linkrow';
+  row.innerHTML = `<div><input readonly aria-label="The link for ${cesc(name)}" value="${cesc(link)}"><button type="button">Copy</button></div><p>Send it to whoever should be ${cesc(name)}. It works once.</p>`;
+  li.after(row);
+  const inp = row.querySelector('input'), b = row.querySelector('button');
+  inp.addEventListener('focus', () => inp.select());
+  b.addEventListener('click', async () => { inp.select(); try { await navigator.clipboard.writeText(link); b.textContent = 'Copied'; } catch (e) { document.execCommand && document.execCommand('copy'); b.textContent = 'Copied'; } });
+}
 async function openCard(room) {
   const study = studyOf(room); if (!study) return;
   const d = await loadStudy(study, true); if (!d || !d.list || !d.list.length) return;
@@ -244,7 +273,8 @@ async function openCard(room) {
       const on = mine.has(g.id), by = others[g.id] || [];
       const tick = d.canPick ? `<button type="button" class="gc-tick" aria-pressed="${on}" aria-label="Pick ${cesc(g.name)}" data-id="${cesc(g.id)}"></button>`
         : `<span class="gc-tick gc-ro" aria-hidden="true" ${by.length ? 'data-on' : ''}></span>`;
-      return `<li class="${on || (!d.canPick && by.length) ? 'gc-on' : ''}">${tick}<span class="gc-year">${cesc(g.year)}</span><span>${cesc(g.name)}${by.length && (d.canPick || shared) ? `<span class="gc-who">${cesc(by.join(', '))}</span>` : ''}</span><span class="gc-field">${cesc(g.field)}</span></li>`;
+      const st = d.live && d.live[g.id];
+      return `<li class="${on || (!d.canPick && by.length) ? 'gc-on' : ''}" data-row="${cesc(g.id)}">${tick}<span class="gc-year">${cesc(g.year)}</span><span>${cesc(g.name)}${by.length && (d.canPick || shared) ? `<span class="gc-who">${cesc(by.join(', '))}</span>` : ''}${st ? `<span class="gc-who gc-alive">${cesc(liveWho(st))}</span>` : ''}</span><span class="gc-field">${cesc(g.field)}</span>${liveCell(g, d.live)}</li>`;
     }).join('')}</ul>
     <p class="gc-foot"></p>
   </div>`;
@@ -259,7 +289,26 @@ async function openCard(room) {
   const sync = () => card && card.querySelectorAll('.gc-tick[data-id]').forEach(b => { const on = mine.has(b.dataset.id); b.setAttribute('aria-pressed', on); b.disabled = !on && mine.size >= d.max; b.closest('li').classList.toggle('gc-on', on); });
   say(); sync();
   // the whole row is the tick: a finger does not hit a small square
-  card.querySelectorAll('.gc-list li').forEach(li => li.addEventListener('click', e => { const b = li.querySelector('.gc-tick[data-id]'); if (b && !b.disabled && !e.target.closest('.gc-tick')) b.click(); }));
+  card.querySelectorAll('.gc-list li').forEach(li => li.addEventListener('click', e => { const b = li.querySelector('.gc-tick[data-id]'); if (b && !b.disabled && !e.target.closest('.gc-tick, .gc-live')) b.click(); }));
+  const revive = async b => {
+    b.disabled = true;
+    const id = b.dataset.live, li = b.closest('li'), name = (d.list.find(x => x.id === id) || {}).name || 'them';
+    try {
+      const r = await fetch('/api/semibart/ghosts', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ study, revive: id }) });
+      const got = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(got.error || 'That did not work.');
+      studies[study] = { d: got, at: Date.now(), loading: false }; d.live = got.live;
+      const st = got.live && got.live[id];
+      let who = li.querySelector('.gc-alive'); if (!who) { who = document.createElement('span'); who.className = 'gc-who gc-alive'; li.children[2].appendChild(who); }
+      who.textContent = liveWho(st);
+      b.outerHTML = liveCell({ id }, got.live);
+      const nb = li.querySelector('.gc-live[data-live]'); if (nb) nb.addEventListener('click', e => { e.stopPropagation(); revive(nb); });
+      if (got.revived && got.revived.link) showLink(li, got.revived.link, name);
+      else foot.textContent = st && st.signedIn ? `${name} is already back.` : `Someone else brought ${name} back.`;
+      q.SFX && q.SFX.pick && q.SFX.pick();
+    } catch (x) { b.disabled = false; foot.textContent = x.message; }
+  };
+  card.querySelectorAll('.gc-live[data-live]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); revive(b); }));
   card.querySelectorAll('.gc-tick[data-id]').forEach(b => b.addEventListener('click', async () => {
     const id = b.dataset.id; mine.has(id) ? mine.delete(id) : mine.add(id); sync(); say();
     try {

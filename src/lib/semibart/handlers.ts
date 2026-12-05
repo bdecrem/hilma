@@ -1,5 +1,5 @@
-import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, pub, resetPasscode, sessionRow, type SemibartUser } from './auth'
-import { ghostFirstSignIn } from './live-ghosts'
+import { allUsers, changePasscode, isFailure, logIn, passcodeIsDefault, pub, resetPasscode, sessionRow, signInById, type SemibartUser } from './auth'
+import { ghostFirstSignIn, redeemInvite } from './live-ghosts'
 import { leaveNote, notesFor, removeNote } from './notes'
 import { clearCookie, setCookie } from './session'
 import { forBart, noteLeft, saveSettings, settingsOf, soon } from './notify'
@@ -36,10 +36,21 @@ export const login: Handler = guarded(async req => {
   const r = await logIn(String(name || ''), String(passcode || ''))
   if (isFailure(r)) return fail(r)
   const row = await sessionRow(new Request(req.url, { headers: { cookie: `semibart_session=${r.token}` } }))
-  // a live ghost's first sign-in puts it in the game (on the wire, a board in its old study)
-  if (r.user.kind === 'ghost' && r.first) soon(() => ghostFirstSignIn(r.user))
-  else soon(() => forBart(r.user, r.user.kind === 'ghost' ? 'signed in (a live ghost)' : 'signed in').then(() => undefined))
+  soon(() => forBart(r.user, r.user.kind === 'ghost' ? 'signed in (a live ghost)' : 'signed in').then(() => undefined))
   return json({ user: { ...meOut(r.user, row ? passcodeIsDefault(row) : true), notify: await settingsOf(r.user.id) } }, 200, { 'set-cookie': setCookie(req, r.token) })
+})
+
+/** POST /api/semibart/invite { token }: a live ghost's invite link (live-ghosts.ts). Signs the visitor
+ *  in as that ghost once; the token dies. The game then asks for a passcode. */
+export const invite: Handler = guarded(async req => {
+  const { token } = await readBody(req)
+  const r = await redeemInvite(String(token || ''))
+  if (!r) return json({ error: 'That link has been used, or it is too old. Ask whoever sent it for a new one.' }, 410)
+  const s = await signInById(r.id)
+  if (!s) return json({ error: 'That ghost is gone.' }, 410)
+  if (r.first) soon(() => ghostFirstSignIn(s.user))
+  else soon(() => forBart(s.user, 'signed in by link (a live ghost)').then(() => undefined))
+  return json({ user: { ...meOut(s.user, true), notify: await settingsOf(s.user.id) } }, 200, { 'set-cookie': setCookie(req, s.token) })
 })
 
 /** POST /api/semibart/logout */
