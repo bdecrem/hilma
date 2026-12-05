@@ -28,7 +28,7 @@ export async function deskNotes(room: string, viewer: SemibartUser | null): Prom
   if (!ids.length) return []
   const { data, error } = await db().from('semibart_notes')
     .select('id, to_user, from_user, body, color, created_at')
-    .in('to_user', ids).is('removed_at', null)
+    .in('to_user', ids).is('removed_at', null).eq('place', 'desk')
     .order('created_at', { ascending: true }).limit(80)
   if (error) throw new Error(`semibart_notes: ${error.message}`)
   return (data || []).map(n => {
@@ -40,6 +40,30 @@ export async function deskNotes(room: string, viewer: SemibartUser | null): Prom
       body: n.body as string, color: n.color as string, created_at: n.created_at as string,
       canRemove: !!viewer && (viewer.role === 'admin' || viewer.id === n.to_user || viewer.id === n.from_user),
     }
+  })
+}
+
+/* ---------- notes on the outside of a door (schema 028) ----------
+   Every live note stuck on a study's door, for the campus map: the game draws each on the door of
+   `room` as you see it from the walk. Same shape as a desk note, plus the room. */
+export async function doorNotes(viewer: SemibartUser | null): Promise<(DeskNote & { room: string })[]> {
+  const users = await allUsers()
+  const byId = new Map(users.map(u => [u.id, u]))
+  const { data, error } = await db().from('semibart_notes')
+    .select('id, to_user, from_user, body, color, created_at')
+    .eq('place', 'door').is('removed_at', null)
+    .order('created_at', { ascending: true }).limit(80)
+  if (error) throw new Error(`semibart_notes: ${error.message}`)
+  return (data || []).flatMap(n => {
+    const to = byId.get(n.to_user), from = byId.get(n.from_user), room = to ? roomOf(to.character) : null
+    if (!to || !room) return []
+    return [{
+      id: n.id as string, room,
+      to: { character: to.character, name: first(to.name) },
+      from: { character: from ? from.character : '', name: from ? first(from.name) : 'someone' },
+      body: n.body as string, color: n.color as string, created_at: n.created_at as string,
+      canRemove: !!viewer && (viewer.role === 'admin' || viewer.id === n.to_user || viewer.id === n.from_user),
+    }]
   })
 }
 

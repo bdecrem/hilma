@@ -19,7 +19,7 @@ export async function notesFor(viewer: SemibartUser, characters: string[]): Prom
   if (!ids.length) return []
   const { data, error } = await db().from('semibart_notes')
     .select('id, to_user, from_user, body, color, created_at')
-    .in('to_user', ids).is('removed_at', null)
+    .in('to_user', ids).is('removed_at', null).eq('place', 'desk')
     .order('created_at', { ascending: false }).limit(60)
   if (error) throw new Error(`semibart_notes: ${error.message}`)
   return (data || []).map(n => {

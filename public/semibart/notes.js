@@ -390,5 +390,65 @@ window.addEventListener('semibart:event', e => { const ev = e.detail; if (ev && 
 // (BOARD above). Clicking the board itself opens the same close-up as clicking a note.
 { const pin = q.ROOM.find(h => h.name === 'pinboard'); if (pin) { pin.def = 'read'; pin.on.look = 'The pinboard. People leave notes. They stay up.'; pin.on.read = () => openDesk('bart', null); } }
 
-window.questNotes = { desks, load, openDesk, writeFlow, shown, placeOf };
+/* ---------- notes on the outside of a door (2026-12-04, schema 028) ----------
+   Bart: "a sticky note on the outside of my door". A note with place 'door' is stuck on the study's
+   door as you see it from the walk, on the campus map: a square of paper on the wall beside the door.
+   Clicking it walks you to the door and reads it close up, as a desk note reads. Nobody writes one
+   from the game yet; they are put there in the data (social.ts doorNotes, GET /api/semibart/desk?doors=1). */
+let doorList = [], doorAt = 0, doorLoading = false;
+async function loadDoors(force) {
+  if (!q.me || doorLoading || (!force && Date.now() - doorAt < 30000)) return;
+  doorLoading = true;
+  try { const r = await fetch(API + '?doors=1', { credentials: 'same-origin' }); if (r.ok) { doorList = (await r.json()).notes || []; doorAt = Date.now(); } } catch (e) {}
+  doorLoading = false;
+}
+window.addEventListener('semibart:user', () => loadDoors(true));
+// The door of a study on the map: a row's door hangs under its roof at walk.x (6 wide), and the note
+// goes on the wall just right of it; a wing's door is on the side that faces its walk. Returns the
+// note's top-left, or null.
+function doorSpot(room) {
+  const n = room === 'bart' ? '16' : q.PEOPLE[room] ? String(q.PEOPLE[room].n) : null;
+  const h = n && q.MAP.find(m => m.study && String(m.n) === n); if (!h) return null;
+  const [x, y, w, hh] = h.r;
+  if (h.walk.y >= y + hh) return { h, at: [h.walk.x + 3, y + hh - 6] };
+  return { h, at: [h.walk.x < x ? x : x + w - 4, h.walk.y - 1] };
+}
+function placedDoorNotes() {
+  const seen = {};
+  return doorList.map(n => { const d = doorSpot(n.room); if (!d) return null; const k = seen[n.room] = (seen[n.room] || 0) + 1; if (k > 2) return null; return { n, h: d.h, x: d.at[0] + (k - 1) * 3, y: d.at[1] + (k - 1) * 2 }; }).filter(Boolean);
+}
+q.hooks.mapOver.push(() => {
+  if (S.scene !== 'map') return;
+  loadDoors(false);
+  placedDoorNotes().forEach(({ n, x, y }) => {
+    // 3 x 3 on the wall beside the door (a lit door is yellow too): the paper, its shaded top, a line of writing
+    const c = PAPER[n.color] || PAPER.yellow;
+    rect(x + 1, y + 1, 3, 3, 'rgba(20,20,20,0.45)');
+    rect(x, y, 3, 3, c.f); rect(x, y, 3, 1, c.s); rect(x, y + 2, 2, 1, c.i);
+  });
+});
+q.hooks.mapSpots.push(() => placedDoorNotes().map(({ n, h, x, y }) => ({ name: `note from ${n.from.name}`, r: [x - 2, y - 2, 7, 7], walk: { x: h.walk.x + 8, y: h.walk.y }, def: 'read',
+  on: { look: `A ${n.color} sticky note on the door of ${h.where || 'the study'}, from ${n.from.name}. Stuck there ${ago(n.created_at)}.`, read: () => openDoorNote(n, h) } })));
+async function openDoorNote(n, h) {
+  const title = `The door of ${h.where || 'the study'}`;
+  const done = openVeil(`<div class="nb-board" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+    <div class="nb-top"><span>${esc(title)}</span><button type="button" data-close>Close</button></div>
+    <div class="nb-notes">${noteHtml(n, n.room, null)}</div>
+    <div class="nb-bottom"><span class="nb-hint">On the outside of the door. Anyone walking by can read it.</span></div>
+  </div>`);
+  const el = veil;
+  el.querySelector('[data-close]').addEventListener('click', () => closeVeil());
+  const off = el.querySelector('.nb-off');
+  if (off) off.addEventListener('click', async () => {
+    off.disabled = true;
+    try {
+      const r = await fetch(API + '?id=' + encodeURIComponent(n.id), { method: 'DELETE', credentials: 'same-origin' });
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'That did not come off.');
+      doorList = doorList.filter(x => x.id !== n.id); q.SFX.pick && q.SFX.pick(); closeVeil();
+    } catch (x) { off.disabled = false; off.textContent = x.message; }
+  });
+  await done;
+}
+
+window.questNotes = { desks, load, openDesk, writeFlow, shown, placeOf, doors: () => doorList };
 })();

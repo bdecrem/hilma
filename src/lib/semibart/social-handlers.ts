@@ -6,7 +6,7 @@ import { isFailure, sessionUser } from './auth'
 import { leaveNote, removeNote } from './notes'
 import { rosterRoom } from './rooms'
 import { runRoomChat, type ChatTurn } from './social-agent'
-import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, eventsAfter, roomOf } from './social'
+import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, doorNotes, eventsAfter, roomOf } from './social'
 import { getBook, ghostWritten } from './books'
 import { allRealTalks, startIfDue } from './ghost-book'
 import { MAX_COMMENT, runFlamewar } from './flamewar'
@@ -30,12 +30,14 @@ async function readBody(req: Request): Promise<Record<string, unknown>> {
 const first = (name: string) => name.split(' ')[0]
 
 /** Signed in only. GET ?room=mary -> { notes }: everything stuck to the desk, for anyone in the
- *  game who walks in. POST { to, body } -> { note }. DELETE ?id= (its reader, its author, an admin). */
+ *  game who walks in. GET ?doors=1 -> { notes } with a room each: the notes on the outside of doors. POST { to, body } -> { note }. DELETE ?id= (its reader, its author, an admin). */
 export const desk: Handler = guarded(async req => {
   const url = new URL(req.url)
   const user = await sessionUser(req)
   if (!user) return json({ error: 'Sign in first.' }, 401)
   if (req.method === 'GET') {
+    // ?doors=1: every note stuck on the outside of a study's door, for the campus map
+    if (url.searchParams.get('doors')) return json({ notes: await doorNotes(user) })
     const room = (url.searchParams.get('room') || '').toLowerCase()
     if (!rosterRoom(room)) return json({ error: 'No such room.' }, 404)
     return json({ room, notes: await deskNotes(room, user) })
