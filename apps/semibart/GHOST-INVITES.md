@@ -2,6 +2,17 @@
 
 This is a note for whoever works on the game. Nothing in the game shows it or links to it.
 
+> **To the session on the M4 iMac that was making this list on Dec 4** (your Mac dropped off the network
+> about 7:07 PM with `ghost-vital.json`, `ghost-vital.mjs` and `ghost-vital-known/` uncommitted): Bart had
+> the list made again on the M1 and it is live. Your `git pull` will stop on those untracked files. Do not
+> commit yours over these. Move yours aside, pull, and read "Two lists were made that day" below. Bart
+> settled the names nothing decides as no link, so the only thing of yours still wanted is the result of
+> your web search for the 1977 to 1999 names: add the ones it settled to
+> `scripts/semibart/ghost-vital-known/overrides.json` with the source as the basis, run
+> `node scripts/semibart/ghost-vital.mjs`, and say in the commit how many moved. The gate is already in
+> `live-ghosts.ts`, `ghost-picks.ts` and `ghosts.js`: take these versions of those files, then put back
+> anything of yours that is not the gate.
+
 ## What it covers, and what it does not
 
 Since Dec 4, 2026 a fellow can press "Bring to life" beside a past fellow on a study's "Ghosts in the
