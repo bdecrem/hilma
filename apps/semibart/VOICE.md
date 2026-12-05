@@ -49,9 +49,9 @@ the thing changes, not the rule.
   could send a message to anyone in the game at that time telling them it's gong time and if they click
   a button it takes them straight there. So it's like starting a group chat." It lives in the wire
   strip and uses the one accent; it is not a box in a new corner. Nothing else appears by itself.
-- **Nothing asks twice.** No confirmations, no tutorials, no tips. The title card has three lines
-  (the three things worth doing: decorate, leave notes, talk to your ghosts; the controls left it on
-  2026-11-13) and that is all the game ever explains, unless asked: the menu under your
+- **Nothing asks twice.** No confirmations, no tutorials, no tips. The title card has four lines
+  (the things worth doing: decorate, leave notes, talk to your ghosts, and since 2026-12-04 read the board
+  by the cafeteria; the controls left it on 2026-11-13) and that is all the game ever explains, unless asked: the menu under your
   picture has one Help pane, four short things to do, and it never opens by itself (Bart,
   2026-11-13).
 - **The game rewards looking around,** quietly: a grey spine on the shelf, a second line at a door.

@@ -199,26 +199,28 @@
     const u = Q.me; if (!u) return;
     const n = u.notify || { email: null, on: false };
     openPane(`<h2>Notifications</h2>
-      <p class="sb-hint">An email when someone leaves a note on your desk.${u.role === 'admin' ? ' And one for every sign-in and everything anyone does.' : ''} Nobody else sees the address.</p>
+      <p class="sb-hint">An email when someone leaves a note on your desk.${u.role === 'admin' ? ' And one for every sign-in and everything anyone does.' : ''} And, if you like, news of what is new in the game. Nobody else sees the address.</p>
       <form>
         <label for="sbMail">Email</label>
         <input id="sbMail" type="email" autocomplete="email" spellcheck="false" autocapitalize="off" value="${esc(n.email || '')}">
-        <div class="sb-row"><button class="sb-switch" type="button" aria-pressed="${n.on ? 'true' : 'false'}" aria-label="Notifications on or off">${n.on ? 'On' : 'Off'}</button></div>
+        <div class="sb-row"><button class="sb-switch" data-sw="on" type="button" aria-pressed="${n.on ? 'true' : 'false'}" aria-label="Notes on my desk, on or off">${n.on ? 'On' : 'Off'}</button><span class="sb-hint">Notes on my desk</span></div>
+        <div class="sb-row"><button class="sb-switch" data-sw="news" type="button" aria-pressed="${n.news ? 'true' : 'false'}" aria-label="News about new features, on or off">${n.news ? 'On' : 'Off'}</button><span class="sb-hint">News about new features, now and then</span></div>
         <p class="sb-err" role="alert"></p>
         <div class="sb-row"><button class="sb-btn" type="submit">Save</button><button class="sb-quiet" type="button" data-close>Cancel</button></div>
       </form>`, el => {
-      const f = el.querySelector('form'), err = el.querySelector('.sb-err'), sw = el.querySelector('.sb-switch');
-      let on = !!n.on, touched = false;
-      const paint = () => { sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = on ? 'On' : 'Off'; };
+      const f = el.querySelector('form'), err = el.querySelector('.sb-err'), sw = el.querySelector('[data-sw="on"]'), sw2 = el.querySelector('[data-sw="news"]');
+      let on = !!n.on, touched = false, news = !!n.news;
+      const paint = () => { sw.setAttribute('aria-pressed', on ? 'true' : 'false'); sw.textContent = on ? 'On' : 'Off'; sw2.setAttribute('aria-pressed', news ? 'true' : 'false'); sw2.textContent = news ? 'On' : 'Off'; };
       sw.addEventListener('click', () => { on = !on; touched = true; paint(); });
+      sw2.addEventListener('click', () => { news = !news; paint(); });
       el.querySelector('[data-close]').addEventListener('click', closePane);
       setTimeout(() => f.sbMail.focus(), 30);
       f.addEventListener('submit', async e => {
         e.preventDefault(); err.textContent = '';
         const email = f.sbMail.value.trim();
-        if (!email && on && touched) { err.textContent = 'An address first.'; return; }
+        if (!email && ((on && touched) || news)) { err.textContent = 'An address first.'; return; }
         // a new address turns it on, unless the switch was just put to off
-        const body = { email, on: email && email !== (n.email || '') && !touched ? true : on };
+        const body = { email, on: email && email !== (n.email || '') && !touched ? true : on, news };
         try {
           const r = await call('/notify', { method: 'POST', body: JSON.stringify(body) });
           closePane(); Q.me = Object.assign({}, u, { notify: r.notify }); window.dispatchEvent(new CustomEvent('semibart:user', { detail: Q.me }));

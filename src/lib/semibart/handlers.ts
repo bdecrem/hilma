@@ -90,13 +90,13 @@ export const notes: Handler = guarded(async req => {
   return json({ error: 'Method not allowed.' }, 405)
 })
 
-/** POST /api/semibart/notify { email, on } (signed in) -> { notify: { email, on } }. Saving an
- *  address turns it on; an empty address turns it off. */
+/** POST /api/semibart/notify { email, on, news? } (signed in) -> { notify: { email, on, news } }. Saving an
+ *  address turns notes on; an empty address turns both off. news: the occasional email about what is new. */
 export const notify: Handler = guarded(async req => {
   const row = await sessionRow(req)
   if (!row) return json({ error: 'Sign in first.' }, 401)
   const b = await readBody(req) as Record<string, unknown>
-  const r = await saveSettings(row.id, String(b.email || ''), typeof b.on === 'boolean' ? b.on : undefined)
+  const r = await saveSettings(row.id, String(b.email || ''), typeof b.on === 'boolean' ? b.on : undefined, typeof b.news === 'boolean' ? b.news : undefined)
   return isFailure(r) ? fail(r) : json({ notify: r })
 })
 

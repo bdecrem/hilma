@@ -27,20 +27,25 @@ export function soon(work: () => Promise<void>) {
 }
 
 /** The owner's own settings, for their /me. */
-export async function settingsOf(userId: string): Promise<{ email: string | null; on: boolean }> {
-  const { data, error } = await db().from('semibart_users').select('email, notify').eq('id', userId).maybeSingle()
+export type Settings = { email: string | null; on: boolean; news: boolean }
+export async function settingsOf(userId: string): Promise<Settings> {
+  const { data, error } = await db().from('semibart_users').select('email, notify, news_mail').eq('id', userId).maybeSingle()
   if (error) throw new Error(`semibart_users: ${error.message}`)
-  return { email: data?.email ?? null, on: !!data?.notify && !!data?.email }
+  return { email: data?.email ?? null, on: !!data?.notify && !!data?.email, news: !!data?.news_mail && !!data?.email }
 }
 
-/** Save an address and the switch. Saving an address turns it on; no address, it is off. */
-export async function saveSettings(userId: string, emailIn: string, on: boolean | undefined): Promise<{ email: string | null; on: boolean } | { error: string; status: number }> {
+/** Save an address and the switches. Saving an address turns notes on unless `on` says otherwise; no
+ *  address, both are off. `news` (now and then an email about what is new in the game, sent by Bart with
+ *  scripts/semibart/send-update.mjs; the card on the board ticks it) is left as it is when not given. */
+export async function saveSettings(userId: string, emailIn: string, on: boolean | undefined, news?: boolean): Promise<Settings | { error: string; status: number }> {
   const email = (emailIn || '').trim()
   if (email && !validEmail(email)) return { error: "That doesn't look like an email address.", status: 400 }
-  const next = { email: email || null, notify: email ? on !== false : false }
+  const next: { email: string | null; notify: boolean; news_mail?: boolean } = { email: email || null, notify: email ? on !== false : false }
+  if (!email) next.news_mail = false
+  else if (typeof news === 'boolean') next.news_mail = news
   const { error } = await db().from('semibart_users').update(next).eq('id', userId)
   if (error) throw new Error(`semibart_users: ${error.message}`)
-  return { email: next.email, on: next.notify }
+  return settingsOf(userId)
 }
 
 async function addressOf(character: string): Promise<string | null> {
@@ -87,3 +92,4 @@ export async function noteLeft(from: Actor, toCharacter: string, body: string): 
   if (toCharacter === from.character) { if (ghost) await forBart(from, 'posted on their own board', body); return }
   await Promise.all([noteForYou(from, toCharacter, body, ghost ? 'board' : 'desk'), forBart(from, `left a note for ${to}`, body)])
 }
+

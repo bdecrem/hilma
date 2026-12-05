@@ -25,6 +25,9 @@ held upright the picture is shown close up; pinch to see the whole room, press a
   it draws it. The change is live for everyone within seconds. In a shared study each person has a desk
   and room-mates can overrule each other: decoration wars.
 - **Leave sticky notes** on other people's desks.
+- **The board by the cafeteria** (since Dec 4): a cork board outside the dining room where anyone signed in
+  pins a notice for everyone. A card on it, "New things get built here. Tell me by email.", signs you up
+  for Bart's occasional email about new features, which he sends from his desk, not from the game.
 - **The CASBS Wire**: a strip of news about what people are doing in the game.
 - **Ghosts in the study.** Each fellow picks five people who had their study in earlier years. A ghost
   talks in the real, serious voice of that scholar, from what is known of them; ghosts do not do comedy.

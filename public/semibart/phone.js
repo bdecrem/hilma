@@ -61,6 +61,7 @@ html.tall .card .tag { font-size: 5cqw; margin-top: 2cqw; }
 html.tall .card hr { margin: 4cqw 0 3.6cqw; border-top-width: 0.5cqw; }
 html.tall .card dl { grid-template-columns: 1fr; gap: 0; font-size: 4.2cqw; line-height: 1.15; text-align: center; }
 html.tall .card dt { text-align: center; margin-top: 2cqw; }
+html.tall .card dd { white-space: normal; }
 html.tall .card dt:first-child { margin-top: 0; }
 html.tall #startBtn { margin-top: 4.4cqw; font-size: 6.4cqw; padding: 2cqw 12cqw; box-shadow: 0.9cqw 0.9cqw 0 #8a7a1e; }
 html.tall .sb-form { grid-template-columns: 1fr 1fr; gap: 2cqw; margin-bottom: 1.6cqw; }
@@ -100,6 +101,8 @@ html.tall .nb-note { width: 40cqw; min-height: 38cqw; padding: 4.6cqw 2.8cqw 2cq
 html.tall .nb-note::before { height: 2.8cqw; }
 html.tall .nb-note .nb-by { font-size: 3.4cqw; margin-top: 1.8cqw; }
 html.tall .nb-note .nb-off { font-size: 3.4cqw; }
+html.tall .nb-note.bd-big { width: 84cqw; min-height: 0; font-size: 5.2cqw; line-height: 1.12; }
+html.tall .nb-note.bd-big .nb-by { font-size: 3.8cqw; }
 html.tall .nb-note.nb-new::after { font-size: 3.2cqw; top: -1.6cqw; right: -1cqw; }
 html.tall .nb-bottom { gap: 3cqw; padding: 2cqw 4cqw 3.4cqw; flex-wrap: wrap; }
 html.tall .nb-btn { font-size: 4.8cqw; padding: 1.4cqw 4cqw; border-width: 0.5cqw; box-shadow: 0.8cqw 0.8cqw 0 #141414; }

@@ -5,6 +5,7 @@
 import { isFailure, sessionUser, userByCharacter } from './auth'
 import { activateGhost, ghostBoards, liveGhosts, liveStates, roomOfStudy } from './live-ghosts'
 import { leaveNote, removeNote } from './notes'
+import { boardNotices, pinNotice, takeDown } from './board'
 import { rosterRoom } from './rooms'
 import { runRoomChat, type ChatTurn } from './social-agent'
 import { allPages, allPersonas, announce, BOOK_PAGES, deskNotes, doorNotes, eventsAfter, roomOf } from './social'
@@ -66,6 +67,33 @@ export const desk: Handler = guarded(async req => {
   }
   if (req.method === 'DELETE') {
     const r = await removeNote(user, url.searchParams.get('id') || '')
+    return isFailure(r) ? json({ error: r.error }, r.status) : json(r)
+  }
+  return json({ error: 'Method not allowed.' }, 405)
+})
+
+/** The announcement board by the dining room (board.ts). Signed in only.
+ *  GET ?before=<created_at> -> { notices, more, newest }: newest first, a page at a time.
+ *  POST { body } -> { notice }: anyone pins one; a real account's puts a line on the wire and tells Bart.
+ *  DELETE ?id= -> { ok } (its author or an admin). */
+export const board: Handler = guarded(async req => {
+  const url = new URL(req.url)
+  const user = await sessionUser(req)
+  if (!user) return json({ error: 'Sign in first.' }, 401)
+  if (req.method === 'GET') return json(await boardNotices(user, url.searchParams.get('before') || undefined))
+  if (req.method === 'POST') {
+    const { body } = await readBody(req)
+    const r = await pinNotice(user, String(body || ''))
+    if (isFailure(r)) return json({ error: r.error }, r.status)
+    if (!user.quiet) {
+      await announce({ kind: 'note', actor: user.character, room: 'board', text: `${first(user.name)} pinned something by the cafeteria.`, quietMinutes: 10 })
+        .catch(e => console.error('[semibart/social] announce', e))
+      soon(async () => { await forBart(user, 'pinned something on the board', r.body) })
+    }
+    return json({ notice: r })
+  }
+  if (req.method === 'DELETE') {
+    const r = await takeDown(user, url.searchParams.get('id') || '')
     return isFailure(r) ? json({ error: r.error }, r.status) : json(r)
   }
   return json({ error: 'Method not allowed.' }, 405)

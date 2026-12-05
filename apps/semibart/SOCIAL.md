@@ -562,3 +562,48 @@ have a full office that they can decorate and so on."
   check account, reads and shoots the board, sees a room change refused, then deletes the account and its
   notes. Base `https://casbs.quest` runs it with `check2` and `check3`.
 
+
+## The announcement board (2026-12-04, `public/semibart/board.js`, `src/lib/semibart/board.ts`, schema 032)
+
+Bart: "Add an announcement board to Casper's Quest ... Put it in front of the cafeteria, because that's
+where our real announcement board lives ... let anybody be able to post to it and write on it." And of the
+checkbox, the same day: "not simply what's pinned here, but it's to be emailed periodic updates on new
+features."
+
+- **On the map** it stands in the court outside the dining room's door (world x 214, y 311; board.js
+  draws it in `mapOver`): two posts, a little roof, cork, three papers. Its hover name is "Announcement
+  board". When the newest notice is newer than the last one you saw there (`localStorage`
+  `semibart:board-seen:<you>`), the left paper is the yellow accent; nothing else announces it.
+- **Close up** (index.html, "the announcement board": `BOARD_ROOM`, `toBoard`, `boardLayout`,
+  `drawBoardRoom`): the dining room's wall and the court, a free-standing cork board under a roof. The
+  notices are the door's sticky notes (`drawDoorNote`: tape, lean, folded corner, the name in blue pen),
+  their words in the door's letters, 13 to a line, at most five lines (a longer one ends in "..."),
+  with how long ago in grey pencil where the name leaves room. Newest first, six to a page, two rows of
+  three. The right column: the printed card with the pixel checkbox, a blank sheet with a pin and a pen
+  ("Pin a notice"), and paper tabs "OLDER" / "NEWEST" for paging. A notice clicked reads large in the
+  notes' close-up; its author or an admin can take it down there. The walk on the left goes back.
+- **Pinning:** anyone signed in (fellows, live ghosts, Bart), 280 characters, the notes' pad. A notice is a
+  `semibart_notes` row with `place = 'board'` and no `to_user`; 30 notes of any kind a day per person.
+  A real account's notice puts "<Name> pinned something by the cafeteria." on the wire and sends Bart his
+  `forBart` email; a check account's (and demobart's, and their ghosts') notices are seen only by
+  check accounts, cause no wire line and no email. No email goes to anyone else for a notice.
+- `GET /api/semibart/board[?before=<created_at>]` -> `{ notices, more, newest }`; `POST { body }`;
+  `DELETE ?id=`. Signed in only.
+- **The checkbox: news by email.** The card reads "New things get built here. Tell me by email." Ticking
+  it with no address on the account asks for one on the game's typing line (`@` prompt, the yellow
+  accent); the address is the one Notifications holds. Unticking turns it off and keeps the address. The
+  same switch is the second one under Notifications in the menu, "News about new features, now and
+  then". Stored as `news_mail` on `semibart_users` (`news` in `/me`'s `notify` and in
+  `POST /api/semibart/notify`). Bart's is ticked.
+- **Sending news** is done from the desk: `node scripts/semibart/send-update.mjs --subject "..." --file
+  update.txt [--dry] [--again]` sends one plain-text email from `CASBS Quest <quest@kochitolabs.com>` to
+  everyone ticked (never the check accounts or demobart), ending with how to stop, prints each first name
+  with SendGrid's status, and records the send in `semibart_updates`; a subject already sent is refused
+  without `--again`. `--dry` lists who and prints the email.
+- **The first notice** is Bart's, put in the data with the schema: "This board is open. Pin what the
+  others should know." No wire line, no email.
+- **Check:** `node scripts/semibart/board-check.mjs <dir> [base]` walks up to the board from the map, pins
+  a notice through the pad, reads it large, ticks the card with no address (typing one on the line),
+  unticks it, sees the notice as the second check account (who cannot take it down), sees no wire line,
+  and has the author take it down; it deletes what it pinned and puts the first account's address back.
+  It sends nothing.
