@@ -73,8 +73,10 @@ async function newInvite(id: string): Promise<string> {
 }
 
 /** Bring a ghost (its id in ghost-roster.json) to life for `by`: make its account, with no passcode and
- *  a single-use invite link. Already brought to life and not yet signed in: the one who did it gets a
- *  fresh link (the old one dies); anyone else gets only the state. Signed in once: never a link again. */
+ *  a single-use invite link. Already brought to life and still without a passcode: the one who did it gets
+ *  a fresh link (the old one dies); anyone else gets only the state. A passcode set: never a link again.
+ *  (Until 2026-12-04 the cut was the first sign-in, so a ghost who opened the link and closed the tab
+ *  before setting a passcode had no way back in: the link was spent and no new one could be made.) */
 export async function activateGhost(by: SemibartUser, ghostId: string): Promise<Activation> {
   if (by.kind === 'ghost') return { ok: false, say: 'Ghosts do not bring back ghosts.' }
   const g = rosterGhost(ghostId)
@@ -82,11 +84,11 @@ export async function activateGhost(by: SemibartUser, ghostId: string): Promise<
   // says nothing about why: for many of them we simply do not know
   if (!mayInvite(g.id)) return { ok: false, say: `No invite link can be made for ${g.name}. Their ghost can still be picked on the card of their old study.` }
   const room = roomOfStudy(g.study)
-  const { data: had, error } = await db().from('semibart_users').select('id, login, activated_by, last_seen_at').eq('ghost_id', g.id).maybeSingle()
+  const { data: had, error } = await db().from('semibart_users').select('id, login, activated_by, last_seen_at, passcode_hash').eq('ghost_id', g.id).maybeSingle()
   if (error) throw new Error(`semibart_users: ${error.message}`)
   if (had) {
     const signedIn = !!had.last_seen_at, mine = had.activated_by === by.character
-    const link = !signedIn && mine ? await newInvite(had.id) : undefined
+    const link = !had.passcode_hash && mine ? await newInvite(had.id) : undefined
     return { ok: true, already: true, login: had.login, name: g.name, study: g.study, room: room || '', link, signedIn, by: had.activated_by || '' }
   }
   if (!room) return { ok: false, say: `${placeName(g.study)} is empty in the game. There is no wall to hang their board on.` }
@@ -116,14 +118,14 @@ export async function redeemInvite(token: string): Promise<{ id: string; first: 
 }
 
 /** The live state of a study's ghosts for its card: who brought whom back, and whether they have signed in. */
-export async function liveStates(study: string, viewer: SemibartUser): Promise<Record<string, { login: string; by: string; byName: string; signedIn: boolean; mine: boolean }>> {
-  const { data, error } = await db().from('semibart_users').select('ghost_id, login, activated_by, last_seen_at').eq('kind', 'ghost').eq('study', study)
+export async function liveStates(study: string, viewer: SemibartUser): Promise<Record<string, { login: string; by: string; byName: string; signedIn: boolean; mine: boolean; again: boolean }>> {
+  const { data, error } = await db().from('semibart_users').select('ghost_id, login, activated_by, last_seen_at, passcode_hash').eq('kind', 'ghost').eq('study', study)
   if (error) throw new Error(`semibart_users: ${error.message}`)
   if (!data || !data.length) return {}
   const byChars = [...new Set(data.map(d => d.activated_by).filter(Boolean))]
   const { data: who } = await db().from('semibart_users').select('character, name').in('character', byChars)
   const names = new Map((who || []).map(w => [w.character, w.name.split(' ')[0]]))
-  return Object.fromEntries(data.filter(d => d.ghost_id && (d.last_seen_at || mayInvite(d.ghost_id))).map(d => [d.ghost_id, { login: d.login, by: d.activated_by || '', byName: names.get(d.activated_by) || d.activated_by || '', signedIn: !!d.last_seen_at, mine: d.activated_by === viewer.character }]))
+  return Object.fromEntries(data.filter(d => d.ghost_id && (d.last_seen_at || mayInvite(d.ghost_id))).map(d => [d.ghost_id, { login: d.login, by: d.activated_by || '', byName: names.get(d.activated_by) || d.activated_by || '', signedIn: !!d.last_seen_at, mine: d.activated_by === viewer.character, again: d.activated_by === viewer.character && !d.passcode_hash }]))
 }
 
 /** A live ghost's first sign-in: one line on the wire, and Bart hears of it. */

@@ -540,9 +540,10 @@ have a full office that they can decorate and so on."
   `ghost`; taken, + last initial) with no passcode and a single-use token (sha256 in `invite_hash`, 14 days
   in `invite_expires`, schema 031) and shows https://casbs.quest/?ghost=<token> under the row with Copy and
   "Send it to whoever should be <Name>. It works once." The card's GET carries `live: { id: { login, by,
-  byName, signedIn, mine } }`: the row says who brought them back, and for that person, until the ghost
-  signs in, the control is "Copy the link again" (a fresh token; the old one dies). After that, only the
-  state. The door-frame Claude's `activate_ghost` tool ("bring back Elinor Ostrom") runs the same code and
+  byName, signedIn, mine, again } }`: the row says who brought them back, and for that person, until the ghost
+  has set a passcode, the control is "Copy the link again" (a fresh token; the old one dies). After that,
+  only the state. (Until Dec 4 the cut was the first sign-in: a ghost who opened the link and closed the tab
+  before setting a passcode was locked out, the link spent and no new one to be had.) The door-frame Claude's `activate_ghost` tool ("bring back Elinor Ostrom") runs the same code and
   answers with the link. A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
 - **Who can be brought back** (the same evening; Bart: "MOST casbs ghosts are probably deceased ... i think we
   should not let those ghosts be revived - insensitive"). 1,643 of the 3,140 can be sent a link; a past

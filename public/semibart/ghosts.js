@@ -246,10 +246,10 @@ function liveCell(g, live) {
   const st = live && live[g.id];
   if (!q.me || q.me.kind === 'ghost') return st ? `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>` : '<span></span>';
   if (!st) return g.inv ? `<button type="button" class="gc-live" data-live="${cesc(g.id)}" aria-label="Bring to life">${GH_ICON}</button>` : '<span></span>';   // no link for this one (GHOST-INVITES.md)
-  if (st.mine && !st.signedIn) return `<button type="button" class="gc-live gc-again" data-live="${cesc(g.id)}" aria-label="Copy the link again">${GH_ICON}</button>`;
+  if (st.again) return `<button type="button" class="gc-live gc-again" data-live="${cesc(g.id)}" aria-label="Copy the link again">${GH_ICON}</button>`;
   return `<span class="gc-live gc-back" aria-label="Back to life">${GH_ICON}</span>`;
 }
-const liveWho = st => !st ? '' : st.mine ? (st.signedIn ? 'back, brought by you' : 'brought back by you. Not here yet.') : `back, brought by ${st.byName}`;
+const liveWho = st => !st ? '' : st.mine ? (st.signedIn ? (st.again ? 'brought back by you. No passcode yet.' : 'back, brought by you') : 'brought back by you. Not here yet.') : `back, brought by ${st.byName}`;
 function showLink(li, link, name) {
   const old = li.nextElementSibling; if (old && old.classList.contains('gc-linkrow')) old.remove();
   const row = document.createElement('li'); row.className = 'gc-linkrow';
