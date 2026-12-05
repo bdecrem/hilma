@@ -52,6 +52,17 @@ room of each kind with mocked notes and prints the note and pad hotspots.
 - The older `/api/semibart/notes` hides a note's text from everyone but its reader and author.
   The game does not use it: Bart's call was that a note on a desk is in plain view.
 
+**Notes on a door** (2026-12-04, Bart: "a sticky note on the outside of my door"). A note has a
+`place` (schema `028_semibart_door_notes.sql`): `desk` (the board inside, everything above) or `door`.
+A door note is left out of the desk and the board; `GET /api/semibart/desk?doors=1` (signed in) gives
+every live one with its room (`doorNotes` in social.ts), and notes.js draws each on the campus map as
+a 3 x 3 square of paper on the wall just right of that study's door (`doorSpot`; two at most per door),
+seen from the walk before you go in. Clicking it walks you to the door and reads it close up, as a
+desk note reads; its reader, its author and an admin can peel it off. Nothing in the game writes one
+yet: they are put in the data (`semibart_notes` with `place = 'door'`, author = the fellow it is from),
+and that writes no wire line and sends nothing. The first is Bryn's on Bart's door, "Keep on
+reticulating!".
+
 ## Claude on the door frame (`public/semibart/claude.js`, `src/lib/semibart/social-agent.ts`)
 
 A small clay spark sits on the door frame of your own study, and only there (the character
