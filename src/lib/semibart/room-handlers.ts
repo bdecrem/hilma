@@ -2,6 +2,7 @@
 // under /api/semibart/rooms (src/app/api/semibart/rooms/**); the game's own project can mount
 // the same functions. No Next imports.
 
+import { offNow } from './lean'
 import { sessionUser } from './auth'
 import { changeRoom, undoChange, type RoomChange } from './room-change'
 import { getRoom, roomIndex, rosterRoom } from './rooms'
@@ -16,10 +17,11 @@ const guarded = (h: () => Promise<Response>) => async (): Promise<Response> => {
   }
 }
 
-/** GET /api/semibart/rooms -> { rooms: { daniel: 3, ... } }. The game polls this; the CDN holds
+/** GET /api/semibart/rooms -> { rooms: { daniel: 3, ... }, off: { room: { thing, r, dir } } } (off: what a
+ *  live ghost has leaned on, lean.ts). The game polls this; the CDN holds
  *  it for two seconds so forty open tabs are one database read. */
 export const roomsIndex = (): Promise<Response> => guarded(async () =>
-  json({ rooms: await roomIndex() }, 200, 'public, max-age=0, s-maxage=2, stale-while-revalidate=4'))()
+  json({ rooms: await roomIndex(), off: await offNow().catch(e => { console.error('[semibart/lean]', e); return {} }) }, 200, 'public, max-age=0, s-maxage=2, stale-while-revalidate=4'))()
 
 /** GET /api/semibart/rooms/:room[?v=N] -> { room, version, code }. With the version the game
  *  asked for in the URL, the answer never changes, so it is cached for good. */

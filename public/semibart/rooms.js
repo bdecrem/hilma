@@ -157,6 +157,8 @@ async function refresh() {
     const d = await r.json();
     if (!d || typeof d.rooms !== 'object') return;
     index = d.rooms;
+    // what a live ghost has leaned on, study by study (lean.js)
+    window.dispatchEvent(new CustomEvent('quest:off', { detail: d.off || {} }));
     // The room you are standing in first, then the rest, so nothing pops in at a door.
     const here = S.scene === 'room' ? S.room : null;
     const keys = Object.keys(index).sort((a, b) => (b === here) - (a === here));
@@ -240,7 +242,7 @@ q.hooks.roomSpots.push(room => {
     const look = m.looked && typeof q.say === 'function'
       ? async () => { try { m.looked(name, frameT); } catch (e) { if (++m.errors >= 3) kill(room, m, e); } await q.say('you', line); }
       : line;
-    out.push({ name: name.slice(0, 40), r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, ok(s.walk) ? Math.round(s.walk) : x + w / 2)), y: 134 }, def: 'look', on: { look } });
+    out.push({ name: name.slice(0, 40), rider: true, r: [x, y, w, h], walk: { x: Math.max(40, Math.min(300, ok(s.walk) ? Math.round(s.walk) : x + w / 2)), y: 134 }, def: 'look', on: { look } });
   }
   return out;
 });

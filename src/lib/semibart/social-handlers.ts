@@ -16,6 +16,7 @@ import { getWreck, sweepWreck } from './seminar'
 import { runGhostChat } from './ghosts'
 import { forBart, noteLeft, soon } from './notify'
 import { canPickIn, rosterGhost, setPicks, studyGhosts, studyList, writeNotes } from './ghost-picks'
+import { leanOn, putBack } from './lean'
 import { gongForFeed, leave as leaveGong, ring as ringGong, room as gongRoom, say as gongSay, type Recent } from './gong'
 
 const json = (body: unknown, status = 200, cache = 'no-store') =>
@@ -70,6 +71,20 @@ export const desk: Handler = guarded(async req => {
     return isFailure(r) ? json({ error: r.error }, r.status) : json(r)
   }
   return json({ error: 'Method not allowed.' }, 405)
+})
+
+/** POST /api/semibart/lean { room, thing, r } (a live ghost, in its old study) -> { off } | { say };
+ *  { room, right: 1 } (a fellow of that study) -> { ok }. lean.ts; nothing goes on the wire. */
+export const lean: Handler = guarded(async req => {
+  const user = await sessionUser(req)
+  if (!user) return json({ say: 'Sign in first.' }, 401)
+  const b = await readBody(req)
+  const room = String(b.room || '')
+  if (b.right) { const r = await putBack(user, room); return 'ok' in r ? json(r) : json({ say: r.say }, r.status) }
+  const r = await leanOn(user, room, String(b.thing || ''), b.r)
+  if (!('off' in r)) return json({ say: r.say }, r.status)
+  if (!user.quiet) soon(async () => { await forBart(user, 'leaned on something in a study') })
+  return json(r)
 })
 
 /** The announcement board by the dining room (board.ts). Signed in only.

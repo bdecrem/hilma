@@ -545,6 +545,18 @@ have a full office that they can decorate and so on."
   only the state. (Until Dec 4 the cut was the first sign-in: a ghost who opened the link and closed the tab
   before setting a passcode was locked out, the link spent and no new one to be had.) The door-frame Claude's `activate_ghost` tool ("bring back Elinor Ostrom") runs the same code and
   answers with the link. A ghost of a study with no room in the game (3, 17-20, 23, 26) is refused.
+- **A ghost leans** (Dec 5, `public/semibart/lean.js`, `src/lib/semibart/lean.ts`, schema 033). Bart: "A ghost can
+  cause trouble in their study: they can click on items and that moves them slightly out of place ... We don't
+  want to fat finger this too easily ... we don't want MASSIVE MESSES just 'something's a little off'." A live
+  ghost in its old study clicks a thing, hears its usual line, and one control appears where choices do,
+  "Lean on it" (gone at the next click). Pressing it (`POST /api/semibart/lean { room, thing, r }`) makes the
+  thing give by a pixel or two for everyone: a thing on the wall tilts, a thing lower down leans. The room's
+  own drawing is not touched; lean.js copies the thing's rectangle off the picture in three bands, each a pixel
+  further over. Limits: one lean a day per ghost (California's day), one thing off per study (a new lean
+  replaces the old), only things that stand nearly clear of other things, never a person, the door or the
+  window. Nothing is announced. A fellow of that study who clicks the thing says "This is not how I left it."
+  and it goes back (`{ room, right: 1 }`); left alone it is back after two days. What is off rides on the
+  rooms poll (`GET /api/semibart/rooms` -> `off`). Check: `lean-check.mjs <dir>`.
 - **Who can be brought back** (the same evening; Bart: "MOST casbs ghosts are probably deceased ... i think we
   should not let those ghosts be revived - insensitive"). 1,643 of the 3,140 can be sent a link; a past
   fellow recorded or presumed dead cannot, and has no control on the card. The rules, the numbers and how to

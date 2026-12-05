@@ -128,7 +128,7 @@ paintTag();
 /* ---------- what scrolls ---------- */
 // Nothing shows over a dialog, a slide or a box that owns the bottom of the screen.
 function blocked() {
-  if (!S.started || S.choices || S.zoomT >= 0) return true;
+  if (!S.started || S.choices || S.zoomT >= 0 || (window.questLean && window.questLean.offered())) return true;   // lean.js: its one control sits where choices do
   for (const id of ['deck', 'screen', 'who', 'deco']) { const el = $(id); if (el && !el.hidden) return true; }
   return !!stage.querySelector('.nb-veil, .sb-veil, .cl-panel, .bk-veil');
 }
