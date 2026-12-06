@@ -36,6 +36,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync, cpS
 import { createServer } from 'node:http'
 import { createRequire } from 'node:module'
 import net from 'node:net'
+import { createServer as createHttpServer, request as httpRequest } from 'node:http'
 import path from 'node:path'
 import { homedir } from 'node:os'
 import { MODELS, upstreamOf, opencodeConfig, runOpencode, sandboxed, profile, runFolders, gatewayToken, repo } from '../../tickets/lib.mjs'
@@ -170,31 +171,40 @@ const portBusy = (port) => new Promise((ok) => { const s = net.connect(port, '12
 // (Qwen4's entry names the wrong port, see LAB_MODELS) and the port from the file (Inkmini's, 4471, is held
 // by the apps/inside run's gateway). The key is read from its file into the gateway's environment only.
 async function startGateway(short) {
+  // Since Dec 6: a pass-through in this process, not Ola's gateway. The gateway always asks the model server
+  // for a whole reply, so opencode saw no response headers until the reply was complete and gave up after
+  // 300 s ("Timed out waiting for response headers"): every Qwen4 reply longer than five minutes was lost,
+  // and each retry queued behind the abandoned one. The pass-through streams the model server's reply as it
+  // is written; the key stays in this process, outside the sandbox.
   const m = LAB_MODELS[short]
-  mkdirSync(GWDIR, { recursive: true, mode: 0o700 })
-  const pidf = path.join(GWDIR, `${short}.pid`)
-  if (existsSync(pidf)) { const old = Number(readFileSync(pidf, 'utf8')); try { if (execFileSync('ps', ['-o', 'args=', '-p', String(old)]).toString().includes('gateway/server.mjs')) process.kill(old) } catch {} rmSync(pidf, { force: true }); await new Promise((r) => setTimeout(r, 500)) }
-  if (await portBusy(m.port)) throw new Error(`port ${m.port} (the lab's gateway for ${short}) is taken by something else`)
+  if (await portBusy(m.port)) throw new Error(`port ${m.port} (the lab's pass-through for ${short}) is taken by something else`)
   const keyPath = path.join(homedir(), m.keyFile)
   if ((statSync(keyPath).mode & 0o777) !== 0o600) throw new Error(`${keyPath} must be mode 600`)
-  const env = { ...process.env, UPSTREAM_BASE_URL: m.base, UPSTREAM_API_KEY: readFileSync(keyPath, 'utf8').trim(),
-    GATEWAY_TOKENS: `tickets:${R.token}`, GATEWAY_HOST: '127.0.0.1', GATEWAY_PORT: String(m.port), GATEWAY_MODELS: `code=${m.upstream}`,
-    GATEWAY_DB: path.join(GWDIR, `${short}.db`), GATEWAY_REPORT_CACHED: '1', GATEWAY_WEEKLY_TOKENS: '1000000000000',
-    GATEWAY_MAX_INFLIGHT: '6', GATEWAY_MAX_INFLIGHT_PER_CALLER: '6', GATEWAY_MAX_QUEUED_PER_CALLER: '24',
-    GATEWAY_TOTAL_TIMEOUT_MS: '2400000', GATEWAY_FIRST_BYTE_TIMEOUT_MS: '1800000', GATEWAY_READ_TIMEOUT_MS: '600000' }
-  const logFd = openSync(path.join(GWDIR, `${short}.log`), 'a')
-  const child = spawn(process.execPath, [path.join(repo, 'apps/activist-ai/gateway/server.mjs')], { env, stdio: ['ignore', logFd, logFd], detached: true })
-  child.unref()
-  writeFileSync(pidf, String(child.pid))
-  for (let i = 0; i < 50; i++) { await new Promise((r) => setTimeout(r, 200)); if (await portBusy(m.port)) return child.pid; if (!alive(child.pid)) break }
-  throw new Error(`the gateway for ${short} did not start (see ${path.join(GWDIR, `${short}.log`)})`)
+  const key = readFileSync(keyPath, 'utf8').trim(), up = new URL(m.base)
+  const srv = createHttpServer((req, res) => {
+    if (!String(req.headers.authorization || '').includes(R.token)) { res.writeHead(401).end(); return }
+    const chunks = []
+    req.on('data', (c) => chunks.push(c))
+    req.on('end', () => {
+      let body = Buffer.concat(chunks)
+      if (req.method === 'POST') { try { const j = JSON.parse(body.toString()); j.model = m.upstream; if (j.stream) j.stream_options = { ...(j.stream_options || {}), include_usage: true }; body = Buffer.from(JSON.stringify(j)) } catch {} }
+      const u = httpRequest({ host: up.hostname, port: up.port, path: up.pathname.replace(/\/+$/, '') + req.url.replace(/^\/v1/, ''), method: req.method,
+        headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, 'content-length': body.length } }, (r) => {
+        res.writeHead(r.statusCode, { 'content-type': r.headers['content-type'] || 'application/json', 'cache-control': 'no-store' }); r.pipe(res)
+      })
+      u.on('error', () => { if (!res.headersSent) res.writeHead(502); res.end() })
+      res.on('close', () => u.destroy())   // the caller went away: stop the model's reply too
+      u.end(body)
+    })
+  })
+  srv.requestTimeout = 0; srv.headersTimeout = 0; srv.timeout = 0; srv.keepAliveTimeout = 0
+  await new Promise((ok, no) => { srv.once('error', no); srv.listen(m.port, '127.0.0.1', ok) })
+  shims[short] = srv
+  return process.pid
 }
+const shims = {}
 function stopGateways() {
-  for (const short of R?.gateways || []) {
-    const pidf = path.join(GWDIR, `${short}.pid`)
-    try { process.kill(Number(readFileSync(pidf, 'utf8'))) } catch {}
-    rmSync(pidf, { force: true })
-  }
+  for (const short of R?.gateways || []) { try { shims[short]?.close(); shims[short]?.closeAllConnections?.() } catch {} delete shims[short] }
   if (R) R.gateways = []
 }
 
