@@ -187,7 +187,7 @@ async function startGateway(short) {
     req.on('data', (c) => chunks.push(c))
     req.on('end', () => {
       let body = Buffer.concat(chunks)
-      if (req.method === 'POST') { try { const j = JSON.parse(body.toString()); j.model = m.upstream; if (j.stream) j.stream_options = { ...(j.stream_options || {}), include_usage: true }; body = Buffer.from(JSON.stringify(j)) } catch {} }
+      if (req.method === 'POST') { try { const j = JSON.parse(body.toString()); j.model = m.upstream; if (S?.effort?.[short]) j.reasoning_effort = S.effort[short]; if (j.stream) j.stream_options = { ...(j.stream_options || {}), include_usage: true }; body = Buffer.from(JSON.stringify(j)) } catch {} }
       const u = httpRequest({ host: up.hostname, port: up.port, path: up.pathname.replace(/\/+$/, '') + req.url.replace(/^\/v1/, ''), method: req.method,
         headers: { 'content-type': 'application/json', authorization: `Bearer ${key}`, 'content-length': body.length } }, (r) => {
         res.writeHead(r.statusCode, { 'content-type': r.headers['content-type'] || 'application/json', 'cache-control': 'no-store' }); r.pipe(res)
@@ -622,7 +622,7 @@ async function drive() {
 
 function finish() {
   S.phase = 'done'; clockOff()
-  const row = { at: new Date().toISOString(), task: S.task, recipe: S.recipe, budget: S.budgetMs / MIN, hidden: { pass: S.best.hidden.pass, total: S.best.hidden.total }, own: { pass: S.best.pass, total: S.best.total },
+  const row = { at: new Date().toISOString(), task: S.task, recipe: S.recipe, effort: S.effort || {}, budget: S.budgetMs / MIN, hidden: { pass: S.best.hidden.pass, total: S.best.hidden.total }, own: { pass: S.best.pass, total: S.best.total },
     minutes: +(S.spentMs / MIN).toFixed(1), rounds: S.round, stages: S.n, tokens: S.tokens, trail: S.trail, plan: !!(S.planText || S.planJobs), advice: S.advised || 0, dir: R.dir }
   appendFileSync(path.join(S.root, 'results.jsonl'), JSON.stringify(row) + '\n')
   journal({ what: 'end', minute: minute(), verdict: `final: hidden ${row.hidden.pass}/${row.hidden.total}, own ${row.own.pass}/${row.own.total}`, commit: S.best.commit })
@@ -698,7 +698,9 @@ async function run() {
   Object.assign(R, { dir, work: f.work, home: f.home, task })
   let planText = null, planJobs = null
   if (args['plan-file']) { const pf = path.resolve(String(args['plan-file'])); const text = readFileSync(pf, 'utf8'); planJobs = recipe.kind === 'duo' ? jobsFromPlanFile(text, pf) : null; planText = planJobs ? null : text }
-  S = { task: task.id, recipe: args.recipe, kind: recipe.kind, roles: recipe.roles, models: recipe.models, root, budgetMs: Number(args.budget || task.budgetMinutes) * MIN, spentMs: 0,
+  // LAB_EFFORT="qwen4=low,inkmini=high": the thinking level asked of a model in this run (unset: the server's default)
+  const effort = Object.fromEntries(String(process.env.LAB_EFFORT || '').split(',').filter(Boolean).map((x) => x.split('=')))
+  S = { task: task.id, recipe: args.recipe, effort, kind: recipe.kind, roles: recipe.roles, models: recipe.models, root, budgetMs: Number(args.budget || task.budgetMinutes) * MIN, spentMs: 0,
     caps: CAPS, planText, planJobs, pauseAfter: args['pause-after'] ? Number(args['pause-after']) : null, advice: null, advised: 0,
     phase: 'given', n: 0, round: 0, job: 0, jobs: [], checks: [], tokens: {}, trail: [], stages: [], best: null, needReview: false, startedAt: new Date().toISOString() }
   if (task.files) cpSync(task.files, R.work, { recursive: true })
@@ -745,7 +747,7 @@ function report() {
   const rows = readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l))
   const pct = (p, t) => t ? `${Math.round((100 * p) / t)}%` : '-'
   const table = [['task', 'recipe', 'hidden', '', 'own', 'min', 'budget', 'rounds', 'tokens written', 'hidden after each round (minute:pass)', 'run folder']]
-  for (const r of rows) table.push([r.task, r.recipe + (r.plan ? ' +plan' : '') + (r.advice ? ` +advice x${r.advice}` : ''), `${r.hidden.pass}/${r.hidden.total}`, pct(r.hidden.pass, r.hidden.total), `${r.own.pass}/${r.own.total}`, String(r.minutes), String(r.budget), String(r.rounds),
+  for (const r of rows) table.push([r.task, r.recipe + Object.entries(r.effort || {}).map(([k, v]) => ` ${k}=${v}`).join('') + (r.plan ? ' +plan' : '') + (r.advice ? ` +advice x${r.advice}` : ''), `${r.hidden.pass}/${r.hidden.total}`, pct(r.hidden.pass, r.hidden.total), `${r.own.pass}/${r.own.total}`, String(r.minutes), String(r.budget), String(r.rounds),
     Object.entries(r.tokens || {}).map(([m, t]) => `${m} ${Math.round(t / 1000)}k`).join(', ') || '-', (r.trail || []).map((t) => `${t.minute}:${t.pass}`).join(' '), path.relative(root, r.dir)])
   const w = table[0].map((_, i) => Math.max(...table.map((row) => String(row[i]).length)))
   for (const row of table) console.log(row.map((c, i) => String(c).padEnd(w[i])).join('  ').trimEnd())
