@@ -1,0 +1,24 @@
+PLAN. Read it once, then build in this order.
+
+Files: index.html, style.css, engine.js, app.js, loaded with plain <script src> tags at the end of body. No type="module" and no fetch: the page is opened from file://, and both fail there.
+
+1. index.html: the six data-action buttons, the import file input (leave it visible and plain), the data-formula-bar input, then a grid container. app.js fills the grid with headers A-Z, row numbers 1-100 and 2,600 cell elements, data-cell="A1" to "Z100". A cell element holds only its shown text, nothing else.
+2. engine.js, no DOM: tokenizer, parser to a tree, evaluator, number formatting, and two reference rewriters (one for paste/fill, one for row insert/delete). Precedence, loosest first: comparisons, &, + -, * /, ^, unary minus. Errors are values that pass up through every operator and function, ranges included. IF evaluates only the branch it picks.
+3. Check engine.js in node against the request's own examples: 0.1+0.2, 1/3, 10/4, 1000*1000, each ROUND case, each error code with its example, $ refs, lower case. Test only engine.js this way. Do not build a fake DOM or fake page to test the UI: last time that passed while the real page failed.
+4. app.js data = one object: cell name -> raw text as typed. After every change, recompute ALL formula cells from scratch with a fresh memo. A cell reached again while it is still being computed is in a loop: #CIRC!. Skip the dependency graph; this handles any typing order, cut links and fixed loops. Then set each cell's textContent, refresh the formula bar, save to localStorage.
+5. Then: keys, selection and editing; copy/paste/fill; insert/delete row; undo/redo; sort; CSV.
+
+Easy to get wrong:
+- One keydown listener on document. Ctrl or Cmd means e.ctrlKey || e.metaKey. Compare e.key.toLowerCase(), because with Shift it is "Z". Call preventDefault on every shortcut you handle (Ctrl+D would bookmark the page). Grid keys and shortcuts are off while an input has focus.
+- A printable key (e.key one character long, no Ctrl/Cmd; Shift is fine) on the active cell opens the editor holding that character. The first character must not be lost. The editor is ONE input laid over the cell, never inside it.
+- In the editor and the formula bar: Enter commits and moves down, Tab commits and moves right (preventDefault), Escape puts the old value back. F2 or double-click: the editor holds the raw value, caret at the end. When an edit starts, remember its cell and commit to THAT cell, because clicking elsewhere blurs the input after the active cell has already moved. Blur commits too, except after Escape.
+- Enter or Tab with no edit open just moves. After a commit, blur the input. Blur buttons after their click so a later Enter key does not press them again.
+- Selection = active cell plus a far corner. Shift+click and Shift+arrows move only the far corner; a plain click or arrow collapses it. Exactly one element has data-active at any time.
+- A reference is optional $, letters, optional $, digits. Columns past Z or rows outside 1-100 (AA1, A101) give #REF!, not #NAME?. Letters with no digits and no ( after them (hello) give #NAME?. Leftover tokens or a missing ) give #ERROR!.
+- Shown numbers: toFixed(10), then strip trailing zeros and a trailing dot (no exponent form); -0 shows 0. Comparisons show TRUE/FALSE; text compares ignoring case. Text in + - * / ^ is #VALUE!; an empty cell is 0. AVERAGE with no numbers is #DIV/0!.
+- ROUND: round the absolute value, then put the sign back (Math.round(-2.5) is -2 in JS). Negative digits round to tens, hundreds.
+- Paste and fill shift only the parts without $. Insert/delete row moves every row number at or below that row, $ or not. Ranges grow or shrink (A1:A4 -> A1:A5); a range loses only the deleted row unless it was its only row. A single reference to a deleted row, or one pushed past row 100, becomes the text #REF! in the formula, and the parser reads #REF! as that error. Never change text inside "quotes".
+- Clipboard: keep copied cells in a variable. Do not rely on navigator.clipboard.
+- Undo: before each action (edit commit, clear, paste, fill, row op, sort, import), push a copy of the whole data object. Undo and redo swap copies; a new action empties redo. Save after undo and redo too.
+- Sort by the shown values of the block's first column: numbers ascending, then text ignoring case, then empty. Move only the block's cells.
+- Export: a Blob plus a link with download="sheet.csv". Use shown values from A1 to the last used row and column. Quote a field holding a comma, a " or a line break, with " doubled. Import: a real CSV reader (quoted commas, "", line breaks inside quotes, \r\n). Clear the sheet first, make it one undo step, and reset the input's value after.
