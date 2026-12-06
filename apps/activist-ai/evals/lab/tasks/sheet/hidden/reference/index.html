@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheet</title>
+<style>
+  body { margin: 0; font: 13px -apple-system, system-ui, sans-serif; color: #222; }
+  #top { display: flex; gap: 6px; padding: 6px; border-bottom: 1px solid #ccc; align-items: center; flex-wrap: wrap; }
+  #name { width: 44px; font-weight: 600; text-align: center; }
+  #bar { flex: 1; min-width: 220px; font: 13px ui-monospace, Menlo, monospace; padding: 3px 5px; }
+  #wrap { overflow: auto; height: calc(100vh - 48px); outline: none; }
+  table { border-collapse: collapse; table-layout: fixed; }
+  th { background: #f3f3f3; border: 1px solid #ccc; font-weight: 500; color: #555; position: sticky; }
+  thead th { top: 0; z-index: 2; height: 20px; }
+  tbody th { left: 0; z-index: 1; width: 36px; }
+  thead th:first-child { left: 0; z-index: 3; }
+  td { border: 1px solid #ddd; width: 80px; min-width: 80px; max-width: 80px; height: 20px; padding: 0 3px; white-space: pre; overflow: hidden; text-overflow: ellipsis; cursor: cell; }
+  td.num { text-align: right; }
+  td.err { color: #c00; }
+  td.sel { background: #e8f0fe; }
+  td[data-active] { outline: 2px solid #1a73e8; outline-offset: -2px; }
+  td input { width: 100%; box-sizing: border-box; border: 0; outline: none; font: inherit; padding: 0; margin: 0; background: #fff; }
+  #file { display: none; }
+</style>
+</head>
+<body>
+<div id="top">
+  <input id="name" readonly aria-label="Active cell">
+  <input id="bar" data-formula-bar aria-label="Formula bar" autocomplete="off" spellcheck="false">
+  <button data-action="undo">Undo</button>
+  <button data-action="redo">Redo</button>
+  <button data-action="insert-row">Insert row</button>
+  <button data-action="delete-row">Delete row</button>
+  <button data-action="sort">Sort</button>
+  <button data-action="export">Export CSV</button>
+  <button id="importBtn">Import CSV</button>
+  <input id="file" type="file" accept=".csv,text/csv" data-action="import">
+</div>
+<div id="wrap" tabindex="0"><table id="grid"></table></div>
+<script>
+'use strict'
+const ROWS = 100, COLS = 26, STORE = 'reference-sheet-v1'
+const colName = (c) => String.fromCharCode(65 + c)
+const refName = (r, c) => colName(c) + (r + 1)
+const colIndex = (letters) => { let n = 0; for (const ch of letters.toUpperCase()) n = n * 26 + (ch.charCodeAt(0) - 64); return n - 1 }
+const inGrid = (r, c) => r >= 0 && r < ROWS && c >= 0 && c < COLS
+function parseRef(ref) { const m = /^([A-Z]+)(\d+)$/.exec(ref); return { r: Number(m[2]) - 1, c: colIndex(m[1]) } }
+
+// ---------- values ----------
+class Err { constructor(code) { this.code = code } }
+const E = (code) => new Err(code)
+const isErr = (v) => v instanceof Err
+const NUM_RE = /^\s*[-+]?(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?\s*$/
+function fmt(n) {
+  if (!isFinite(n)) return '#NUM!'
+  const s = String(parseFloat(n.toFixed(10)))
+  return s === '-0' ? '0' : s
+}
+function display(v) {
+  if (v === null || v === undefined) return ''
+  if (isErr(v)) return v.code
+  if (typeof v === 'number') return fmt(v)
+  if (typeof v === 'boolean') return v ? 'TRUE' : 'FALSE'
+  return String(v)
+}
+function toNum(v) {
+  if (isErr(v)) return v
+  if (v === null || v === undefined) return 0
+  if (typeof v === 'number') return v
+  if (typeof v === 'boolean') return v ? 1 : 0
+  if (NUM_RE.test(v)) return Number(v)
+  return E('#VALUE!')
+}
+function toText(v) {
+  if (isErr(v)) return v
+  if (v === null || v === undefined) return ''
+  if (typeof v === 'number') return fmt(v)
+  if (typeof v === 'boolean') return v ? 'TRUE' : 'FALSE'
+  return v
+}
+
+// ---------- tokenizer ----------
+const PARSE = new Error('parse')
+function tokenize(src) {
+  const toks = []
+  let i = 0, m
+  while (i < src.length) {
+    const ch = src[i], rest = src.slice(i)
+    if (/\s/.test(ch)) { i++; continue }
+    if ((m = /^(\d+\.?\d*|\.\d+)([eE][-+]?\d+)?/.exec(rest))) { toks.push({ t: 'num', v: parseFloat(m[0]), s: i, e: i + m[0].length }); i += m[0].length; continue }
+    if (ch === '"') {
+      let j = i + 1, str = ''
+      for (;;) {
+        if (j >= src.length) throw PARSE
+        if (src[j] === '"') { if (src[j + 1] === '"') { str += '"'; j += 2; continue } break }
+        str += src[j++]
+      }
+      toks.push({ t: 'str', v: str, s: i, e: j + 1 }); i = j + 1; continue
+    }
+    if ((m = /^#REF!/i.exec(rest))) { toks.push({ t: 'errlit', v: '#REF!', s: i, e: i + 5 }); i += 5; continue }
+    if ((m = /^(\$?)([A-Za-z]+)(\$?)(\d+)(?![A-Za-z0-9_(])/.exec(rest))) {
+      toks.push({ t: 'ref', absC: !!m[1], c: colIndex(m[2]), absR: !!m[3], r: Number(m[4]) - 1, s: i, e: i + m[0].length }); i += m[0].length; continue
+    }
+    if ((m = /^[A-Za-z_][A-Za-z0-9_.]*/.exec(rest))) { toks.push({ t: 'name', v: m[0].toUpperCase(), s: i, e: i + m[0].length }); i += m[0].length; continue }
+    if ((m = /^(<>|<=|>=|[-+*/^&=<>(),:])/.exec(rest))) { toks.push({ t: 'op', v: m[0], s: i, e: i + m[0].length }); i += m[0].length; continue }
+    throw PARSE
+  }
+  return toks
+}
+
+// ---------- parser ----------
+function parse(src) {
+  const toks = tokenize(src)
+  let p = 0
+  const peek = () => toks[p]
+  const isOp = (v) => toks[p] && toks[p].t === 'op' && toks[p].v === v
+  const want = (v) => { if (!isOp(v)) throw PARSE; p++ }
+  function expr() { return cmp() }
+  function cmp() {
+    let a = cat()
+    while (peek() && peek().t === 'op' && ['=', '<>', '<', '>', '<=', '>='].includes(peek().v)) { const op = toks[p++].v; a = { k: 'cmp', op, a, b: cat() } }
+    return a
+  }
+  function cat() { let a = add(); while (isOp('&')) { p++; a = { k: 'cat', a, b: add() } } return a }
+  function add() { let a = mul(); while (isOp('+') || isOp('-')) { const op = toks[p++].v; a = { k: 'bin', op, a, b: mul() } } return a }
+  function mul() { let a = unary(); while (isOp('*') || isOp('/')) { const op = toks[p++].v; a = { k: 'bin', op, a, b: unary() } } return a }
+  function unary() {
+    if (isOp('-')) { p++; return { k: 'neg', a: unary() } }
+    if (isOp('+')) { p++; return unary() }
+    return pow()
+  }
+  function pow() { const a = primary(); if (isOp('^')) { p++; return { k: 'bin', op: '^', a, b: unary() } } return a }
+  function refNode(t) { return inGrid(t.r, t.c) ? { k: 'ref', ref: refName(t.r, t.c) } : { k: 'err', code: '#REF!' } }
+  function primary() {
+    const t = toks[p++]
+    if (!t) throw PARSE
+    if (t.t === 'num') return { k: 'lit', v: t.v }
+    if (t.t === 'str') return { k: 'lit', v: t.v }
+    if (t.t === 'errlit') {
+      if (isOp(':')) { p++; const u = toks[p++]; if (!u || (u.t !== 'ref' && u.t !== 'errlit')) throw PARSE }
+      return { k: 'err', code: '#REF!' }
+    }
+    if (t.t === 'ref') {
+      if (isOp(':')) {
+        p++
+        const u = toks[p++]
+        if (!u) throw PARSE
+        if (u.t === 'errlit') return { k: 'err', code: '#REF!' }
+        if (u.t !== 'ref') throw PARSE
+        if (!inGrid(t.r, t.c) || !inGrid(u.r, u.c)) return { k: 'err', code: '#REF!' }
+        return { k: 'range', r0: Math.min(t.r, u.r), r1: Math.max(t.r, u.r), c0: Math.min(t.c, u.c), c1: Math.max(t.c, u.c) }
+      }
+      return refNode(t)
+    }
+    if (t.t === 'name') {
+      if (isOp('(')) {
+        p++
+        const args = []
+        if (!isOp(')')) { args.push(expr()); while (isOp(',')) { p++; args.push(expr()) } }
+        want(')')
+        return { k: 'call', f: t.v, args }
+      }
+      if (t.v === 'TRUE') return { k: 'lit', v: true }
+      if (t.v === 'FALSE') return { k: 'lit', v: false }
+      return { k: 'err', code: '#NAME?' }
+    }
+    if (t.t === 'op' && t.v === '(') { const a = expr(); want(')'); return a }
+    throw PARSE
+  }
+  const ast = expr()
+  if (p !== toks.length) throw PARSE
+  return ast
+}
+
+// ---------- the sheet ----------
+let raw = new Map()          // "A1" -> what was typed
+let computed = new Map()     // "A1" -> value
+const astCache = new Map()
+let stack = new Set()
+
+function content(ref) {
+  const s = raw.get(ref)
+  if (s === undefined || s === '') return { kind: 'empty' }
+  if (s[0] === '=') {
+    let ast = astCache.get(s)
+    if (ast === undefined) { try { ast = parse(s.slice(1)) } catch { ast = null } astCache.set(s, ast) }
+    return { kind: 'formula', ast }
+  }
+  if (NUM_RE.test(s)) return { kind: 'value', v: Number(s) }
+  return { kind: 'value', v: s }
+}
+
+function evalCell(ref) {
+  if (computed.has(ref)) return computed.get(ref)
+  if (stack.has(ref)) return E('#CIRC!')
+  const ct = content(ref)
+  let v
+  if (ct.kind === 'empty') v = null
+  else if (ct.kind === 'value') v = ct.v
+  else if (!ct.ast) v = E('#ERROR!')
+  else {
+    stack.add(ref)
+    try { v = evalNode(ct.ast); if (v === null) v = 0 } catch (e) { v = E(e instanceof RangeError ? '#CIRC!' : '#ERROR!') }
+    stack.delete(ref)
+  }
+  computed.set(ref, v)
+  return v
+}
+const getRef = (ref) => evalCell(ref)
+
+function rangeValues(n) {
+  const out = []
+  for (let r = n.r0; r <= n.r1; r++) for (let c = n.c0; c <= n.c1; c++) out.push(getRef(refName(r, c)))
+  return out
+}
+function scalar(n) { if (n.k === 'range') return E('#VALUE!'); return evalNode(n) }
+
+// The numbers among the arguments: cells (in ranges or references) skip text and empties; a typed value must be a number.
+function numbers(args) {
+  const out = []
+  for (const a of args) {
+    if (a.k === 'range' || a.k === 'ref') {
+      const vals = a.k === 'range' ? rangeValues(a) : [getRef(a.ref)]
+      for (const v of vals) { if (isErr(v)) return v; if (typeof v === 'number') out.push(v) }
+    } else {
+      const v = evalNode(a)
+      if (isErr(v)) return v
+      if (v === null) continue
+      const n = toNum(v)
+      if (isErr(n)) return n
+      out.push(n)
+    }
+  }
+  return out
+}
+function texts(args) {
+  let s = ''
+  for (const a of args) {
+    const vals = a.k === 'range' ? rangeValues(a) : [evalNode(a)]
+    for (const v of vals) { const t = toText(v); if (isErr(t)) return t; s += t }
+  }
+  return s
+}
+function round(x, d) {
+  d = Math.trunc(d)
+  const sign = x < 0 ? -1 : 1, ax = Math.abs(x)
+  if (d >= 0) { const f = Math.pow(10, d); return sign * Math.round(Number((ax * f).toPrecision(15))) / f }
+  const f = Math.pow(10, -d); return sign * Math.round(Number((ax / f).toPrecision(15))) * f
+}
+function truthy(v) {
+  if (isErr(v)) return v
+  if (v === null) return false
+  if (typeof v === 'boolean') return v
+  if (typeof v === 'number') return v !== 0
+  if (/^true$/i.test(v)) return true
+  if (/^false$/i.test(v)) return false
+  return E('#VALUE!')
+}
+const FUN = {
+  SUM(a) { const n = numbers(a); return isErr(n) ? n : n.reduce((x, y) => x + y, 0) },
+  AVERAGE(a) { const n = numbers(a); if (isErr(n)) return n; return n.length ? n.reduce((x, y) => x + y, 0) / n.length : E('#DIV/0!') },
+  MIN(a) { const n = numbers(a); if (isErr(n)) return n; return n.length ? Math.min(...n) : 0 },
+  MAX(a) { const n = numbers(a); if (isErr(n)) return n; return n.length ? Math.max(...n) : 0 },
+  COUNT(a) {
+    let k = 0
+    for (const x of a) {
+      const vals = x.k === 'range' ? rangeValues(x) : [x.k === 'ref' ? getRef(x.ref) : evalNode(x)]
+      for (const v of vals) if (typeof v === 'number') k++
+    }
+    return k
+  },
+  IF(a) {
+    if (a.length < 2 || a.length > 3) return E('#ERROR!')
+    const t = truthy(scalar(a[0]))
+    if (isErr(t)) return t
+    if (t) return scalar(a[1])
+    return a.length === 3 ? scalar(a[2]) : false
+  },
+  ROUND(a) {
+    if (a.length < 1 || a.length > 2) return E('#ERROR!')
+    const x = toNum(scalar(a[0])); if (isErr(x)) return x
+    const d = a.length > 1 ? toNum(scalar(a[1])) : 0; if (isErr(d)) return d
+    return round(x, d)
+  },
+  LEN(a) { const t = toText(scalar(a[0])); return isErr(t) ? t : t.length },
+  UPPER(a) { const t = toText(scalar(a[0])); return isErr(t) ? t : t.toUpperCase() },
+  LOWER(a) { const t = toText(scalar(a[0])); return isErr(t) ? t : t.toLowerCase() },
+  LEFT(a) {
+    const t = toText(scalar(a[0])); if (isErr(t)) return t
+    const n = a.length > 1 ? toNum(scalar(a[1])) : 1; if (isErr(n)) return n
+    return t.slice(0, Math.max(0, Math.trunc(n)))
+  },
+  RIGHT(a) {
+    const t = toText(scalar(a[0])); if (isErr(t)) return t
+    const n = a.length > 1 ? toNum(scalar(a[1])) : 1; if (isErr(n)) return n
+    const k = Math.max(0, Math.trunc(n)); return k ? t.slice(-k) : ''
+  },
+  CONCAT(a) { return texts(a) },
+}
+function compare(a, b, op) {
+  if (isErr(a)) return a
+  if (isErr(b)) return b
+  if (a === null) a = typeof b === 'string' ? '' : 0
+  if (b === null) b = typeof a === 'string' ? '' : 0
+  const rank = (v) => (typeof v === 'number' ? 0 : typeof v === 'string' ? 1 : 2)
+  let d
+  if (rank(a) !== rank(b)) d = rank(a) - rank(b)
+  else if (typeof a === 'string') { const x = a.toLowerCase(), y = b.toLowerCase(); d = x < y ? -1 : x > y ? 1 : 0 }
+  else d = Number(a) - Number(b)
+  return { '=': d === 0, '<>': d !== 0, '<': d < 0, '>': d > 0, '<=': d <= 0, '>=': d >= 0 }[op]
+}
+function evalNode(n) {
+  switch (n.k) {
+    case 'lit': return n.v
+    case 'err': return E(n.code)
+    case 'ref': return getRef(n.ref)
+    case 'range': return E('#VALUE!')
+    case 'neg': { const v = toNum(scalar(n.a)); return isErr(v) ? v : -v }
+    case 'cat': { const a = toText(scalar(n.a)); if (isErr(a)) return a; const b = toText(scalar(n.b)); if (isErr(b)) return b; return a + b }
+    case 'cmp': { const a = scalar(n.a); if (isErr(a)) return a; return compare(a, scalar(n.b), n.op) }
+    case 'bin': {
+      const a = toNum(scalar(n.a)); if (isErr(a)) return a
+      const b = toNum(scalar(n.b)); if (isErr(b)) return b
+      if (n.op === '+') return a + b
+      if (n.op === '-') return a - b
+      if (n.op === '*') return a * b
+      if (n.op === '/') return b === 0 ? E('#DIV/0!') : a / b
+      const v = Math.pow(a, b); return isFinite(v) ? v : E('#NUM!')
+    }
+    case 'call': { const f = FUN[n.f]; return f ? f(n.args) : E('#NAME?') }
+  }
+  return E('#ERROR!')
+}
+
+// RECALC: everything, from scratch, each time (2,600 cells at most). `changed` is unused here.
+function recalc(changed) {
+  computed = new Map()
+  stack = new Set()
+  for (const ref of raw.keys()) evalCell(ref)
+}
+
+// ---------- formula rewriting (paste, fill, insert, delete) ----------
+// Rewrites each reference of a formula; fn(ref token, role) returns {r, c} or null for #REF!.
+// role is 'one', 'top' or 'bottom' (the two ends of a range, top being the smaller row).
+function rewrite(text, fn) {
+  if (text[0] !== '=') return text
+  let toks
+  try { toks = tokenize(text.slice(1)) } catch { return text }
+  const src = text.slice(1)
+  let out = '', at = 0
+  const refText = (t, r, c) => (t.absC ? '$' : '') + colName(c) + (t.absR ? '$' : '') + (r + 1)
+  for (let i = 0; i < toks.length; i++) {
+    const t = toks[i]
+    if (t.t !== 'ref') continue
+    const u = toks[i + 1] && toks[i + 1].t === 'op' && toks[i + 1].v === ':' && toks[i + 2] && toks[i + 2].t === 'ref' ? toks[i + 2] : null
+    if (u) {
+      const tTop = t.r <= u.r
+      const a = fn(t, tTop ? 'top' : 'bottom'), b = fn(u, tTop ? 'bottom' : 'top')
+      out += src.slice(at, t.s) + (a && b && inGrid(a.r, a.c) && inGrid(b.r, b.c) ? refText(t, a.r, a.c) + ':' + refText(u, b.r, b.c) : '#REF!')
+      at = u.e; i += 2
+    } else {
+      const a = fn(t, 'one')
+      out += src.slice(at, t.s) + (a && inGrid(a.r, a.c) ? refText(t, a.r, a.c) : '#REF!')
+      at = t.e
+    }
+  }
+  return '=' + out + src.slice(at)
+}
+const shift = (text, dr, dc) => rewrite(text, (t) => (inGrid(t.r, t.c) ? { r: t.absR ? t.r : t.r + dr, c: t.absC ? t.c : t.c + dc } : null))
+
+// ---------- undo ----------
+const undoStack = [], redoStack = []
+function change(fn, changed) {
+  undoStack.push(new Map(raw)); if (undoStack.length > 500) undoStack.shift()
+  redoStack.length = 0
+  fn()
+  refresh(changed)
+}
+function undo() { if (!undoStack.length) return; redoStack.push(new Map(raw)); raw = undoStack.pop(); refresh() }
+function redo() { if (!redoStack.length) return; undoStack.push(new Map(raw)); raw = redoStack.pop(); refresh() }
+function refresh(changed) { recalc(changed); render(); save() }
+function save() { try { localStorage.setItem(STORE, JSON.stringify([...raw])) } catch {} }
+function load() { try { const s = localStorage.getItem(STORE); if (s) raw = new Map(JSON.parse(s)) } catch {} }
+function setRaw(ref, text) { if (text === '' || text === undefined || text === null) raw.delete(ref); else raw.set(ref, text) }
+
+// ---------- the page ----------
+const grid = document.getElementById('grid'), wrap = document.getElementById('wrap')
+const bar = document.getElementById('bar'), nameBox = document.getElementById('name'), fileInput = document.getElementById('file')
+const tds = []
+const shown = []
+;(function build() {
+  const head = document.createElement('thead'), hr = document.createElement('tr')
+  hr.appendChild(document.createElement('th'))
+  for (let c = 0; c < COLS; c++) { const th = document.createElement('th'); th.textContent = colName(c); hr.appendChild(th) }
+  head.appendChild(hr); grid.appendChild(head)
+  const body = document.createElement('tbody')
+  for (let r = 0; r < ROWS; r++) {
+    const tr = document.createElement('tr'), th = document.createElement('th')
+    th.textContent = r + 1; tr.appendChild(th)
+    tds.push([]); shown.push([])
+    for (let c = 0; c < COLS; c++) {
+      const td = document.createElement('td')
+      td.dataset.cell = refName(r, c); td.dataset.r = r; td.dataset.c = c
+      tr.appendChild(td); tds[r].push(td); shown[r].push(null)
+    }
+    body.appendChild(tr)
+  }
+  grid.appendChild(body)
+})()
+
+let act = { r: 0, c: 0 }, ext = { r: 0, c: 0 }, editing = null, clip = null
+const block = () => ({ r0: Math.min(act.r, ext.r), r1: Math.max(act.r, ext.r), c0: Math.min(act.c, ext.c), c1: Math.max(act.c, ext.c) })
+
+function render() {
+  for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+    const ref = refName(r, c)
+    const v = computed.has(ref) ? computed.get(ref) : null
+    const s = display(v)
+    const cls = isErr(v) ? 'err' : typeof v === 'number' ? 'num' : ''
+    const key = s + '\u0000' + cls
+    if (shown[r][c] === key) continue
+    shown[r][c] = key
+    const td = tds[r][c]
+    if (editing && editing.td === td) continue
+    td.textContent = s
+    td.classList.toggle('err', cls === 'err'); td.classList.toggle('num', cls === 'num')
+  }
+  showBar()
+}
+function showBar() {
+  nameBox.value = refName(act.r, act.c)
+  if (document.activeElement !== bar && !editing) bar.value = raw.get(refName(act.r, act.c)) || ''
+}
+let lastSel = []
+function updateSel(scroll) {
+  for (const td of lastSel) { td.classList.remove('sel'); td.removeAttribute('data-active') }
+  lastSel = []
+  const b = block()
+  if (b.r0 !== b.r1 || b.c0 !== b.c1) for (let r = b.r0; r <= b.r1; r++) for (let c = b.c0; c <= b.c1; c++) { tds[r][c].classList.add('sel'); lastSel.push(tds[r][c]) }
+  const td = tds[act.r][act.c]
+  td.setAttribute('data-active', ''); lastSel.push(td)
+  if (scroll) (ext.r === act.r && ext.c === act.c ? td : tds[ext.r][ext.c]).scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  showBar()
+}
+function select(r, c, extend) {
+  r = Math.max(0, Math.min(ROWS - 1, r)); c = Math.max(0, Math.min(COLS - 1, c))
+  if (extend) ext = { r, c }; else { act = { r, c }; ext = { r, c } }
+  updateSel(true)
+}
+
+function startEdit(initial) {
+  if (editing) return
+  const td = tds[act.r][act.c], ref = refName(act.r, act.c)
+  const input = document.createElement('input')
+  input.autocomplete = 'off'; input.spellcheck = false
+  input.value = initial === null ? (raw.get(ref) || '') : initial
+  td.textContent = ''; td.appendChild(input)
+  editing = { td, ref, input }
+  input.focus()
+  input.setSelectionRange(input.value.length, input.value.length)
+  bar.value = input.value
+  input.addEventListener('input', () => { bar.value = input.value })
+}
+function endEdit() {
+  const { td, ref } = editing
+  editing = null
+  td.textContent = display(computed.get(ref) ?? null)
+  const r = Number(td.dataset.r), c = Number(td.dataset.c); shown[r][c] = null
+  wrap.focus({ preventScroll: true })
+}
+function commitEdit(dr, dc) {
+  if (!editing) return
+  const { ref, input } = editing
+  const text = input.value
+  endEdit()
+  if (text !== (raw.get(ref) || '')) change(() => setRaw(ref, text), [ref]); else render()
+  if (dr || dc) select(act.r + dr, act.c + dc)
+  else showBar()
+}
+function cancelEdit() { if (!editing) return; endEdit(); render() }
+
+function copy() {
+  const b = block(), data = []
+  for (let r = b.r0; r <= b.r1; r++) { const row = []; for (let c = b.c0; c <= b.c1; c++) row.push(raw.get(refName(r, c)) || ''); data.push(row) }
+  clip = { r0: b.r0, c0: b.c0, data }
+}
+function paste() {
+  if (!clip) return
+  change(() => {
+    clip.data.forEach((row, i) => row.forEach((text, j) => {
+      const r = act.r + i, c = act.c + j
+      if (!inGrid(r, c)) return
+      setRaw(refName(r, c), shift(text, r - (clip.r0 + i), c - (clip.c0 + j)))
+    }))
+  })
+  ext = { r: Math.min(ROWS - 1, act.r + clip.data.length - 1), c: Math.min(COLS - 1, act.c + clip.data[0].length - 1) }
+  updateSel(false)
+}
+function fillDown() {
+  const b = block()
+  if (b.r0 === b.r1) return
+  change(() => {
+    for (let c = b.c0; c <= b.c1; c++) {
+      const top = raw.get(refName(b.r0, c)) || ''
+      for (let r = b.r0 + 1; r <= b.r1; r++) setRaw(refName(r, c), shift(top, r - b.r0, 0))
+    }
+  })
+}
+function clearBlock() {
+  const b = block(), refs = []
+  for (let r = b.r0; r <= b.r1; r++) for (let c = b.c0; c <= b.c1; c++) if (raw.has(refName(r, c))) refs.push(refName(r, c))
+  if (refs.length) change(() => refs.forEach((ref) => raw.delete(ref)), refs)
+}
+function moveRows(at, del) {
+  change(() => {
+    const next = new Map()
+    const adjust = (text) => rewrite(text, (t, role) => {
+      if (!inGrid(t.r, t.c)) return null
+      if (!del) return { r: t.r >= at ? t.r + 1 : t.r, c: t.c }
+      if (role === 'one') return t.r === at ? null : { r: t.r > at ? t.r - 1 : t.r, c: t.c }
+      if (role === 'top') return { r: t.r > at ? t.r - 1 : t.r, c: t.c }
+      return { r: t.r >= at ? t.r - 1 : t.r, c: t.c }
+    })
+    for (const [ref, text] of raw) {
+      const { r, c } = parseRef(ref)
+      if (del && r === at) continue
+      const nr = del ? (r > at ? r - 1 : r) : (r >= at ? r + 1 : r)
+      if (nr >= ROWS) continue
+      next.set(refName(nr, c), text[0] === '=' ? adjustSingleRowRanges(text, at, del, adjust) : text)
+    }
+    raw = next
+  })
+}
+// A range whose two ends are both in the deleted row becomes #REF!; other formulas go through adjust.
+function adjustSingleRowRanges(text, at, del, adjust) {
+  if (!del) return adjust(text)
+  let toks
+  try { toks = tokenize(text.slice(1)) } catch { return text }
+  const src = text.slice(1)
+  let out = '', pos = 0
+  for (let i = 0; i < toks.length; i++) {
+    const t = toks[i], u = toks[i + 2]
+    if (t.t === 'ref' && toks[i + 1] && toks[i + 1].v === ':' && u && u.t === 'ref' && t.r === at && u.r === at) { out += src.slice(pos, t.s) + '#REF!'; pos = u.e; i += 2 }
+  }
+  return adjust('=' + out + src.slice(pos))
+}
+function sortBlock() {
+  const b = block()
+  if (b.r0 === b.r1) return
+  change(() => {
+    const rows = []
+    for (let r = b.r0; r <= b.r1; r++) {
+      const cells = []
+      for (let c = b.c0; c <= b.c1; c++) cells.push(raw.get(refName(r, c)))
+      rows.push({ cells, key: computed.get(refName(r, b.c0)) ?? null })
+    }
+    const rank = (v) => (typeof v === 'number' ? 0 : v === null || v === '' ? 3 : isErr(v) ? 2 : 1)
+    rows.sort((x, y) => {
+      const a = x.key, b2 = y.key, ra = rank(a), rb = rank(b2)
+      if (ra !== rb) return ra - rb
+      if (ra === 0) return a - b2
+      if (ra === 1) { const p = display(a).toLowerCase(), q = display(b2).toLowerCase(); return p < q ? -1 : p > q ? 1 : 0 }
+      return 0
+    })
+    rows.forEach((row, i) => row.cells.forEach((text, j) => setRaw(refName(b.r0 + i, b.c0 + j), text)))
+  })
+}
+function csvField(s) { return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s }
+function exportCsv() {
+  let maxR = -1, maxC = -1
+  for (const ref of raw.keys()) { const { r, c } = parseRef(ref); maxR = Math.max(maxR, r); maxC = Math.max(maxC, c) }
+  const lines = []
+  for (let r = 0; r <= maxR; r++) {
+    const f = []
+    for (let c = 0; c <= maxC; c++) f.push(csvField(display(computed.get(refName(r, c)) ?? null)))
+    lines.push(f.join(','))
+  }
+  const url = URL.createObjectURL(new Blob([lines.join('\n') + (lines.length ? '\n' : '')], { type: 'text/csv' }))
+  const a = document.createElement('a')
+  a.href = url; a.download = 'sheet.csv'
+  document.body.appendChild(a); a.click(); a.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 5000)
+}
+function parseCsv(text) {
+  text = text.replace(/^﻿/, '')
+  const rows = []
+  let row = [], field = '', q = false, i = 0
+  while (i < text.length) {
+    const ch = text[i]
+    if (q) {
+      if (ch === '"') { if (text[i + 1] === '"') { field += '"'; i += 2; continue } q = false; i++; continue }
+      field += ch; i++; continue
+    }
+    if (ch === '"' && field === '') { q = true; i++; continue }
+    if (ch === ',') { row.push(field); field = ''; i++; continue }
+    if (ch === '\r' || ch === '\n') { row.push(field); rows.push(row); row = []; field = ''; i += ch === '\r' && text[i + 1] === '\n' ? 2 : 1; continue }
+    field += ch; i++
+  }
+  if (field !== '' || row.length) { row.push(field); rows.push(row) }
+  return rows
+}
+async function importCsv(file) {
+  const rows = parseCsv(await file.text())
+  change(() => {
+    raw = new Map()
+    rows.forEach((row, r) => row.forEach((text, c) => { if (r < ROWS && c < COLS && text !== '') raw.set(refName(r, c), text) }))
+  })
+}
+
+// ---------- events ----------
+grid.addEventListener('mousedown', (e) => {
+  const td = e.target.closest('td')
+  if (!td) return
+  if (editing && editing.td === td) return
+  e.preventDefault()
+  if (editing) commitEdit(0, 0)
+  select(Number(td.dataset.r), Number(td.dataset.c), e.shiftKey)
+  wrap.focus({ preventScroll: true })
+})
+grid.addEventListener('dblclick', (e) => {
+  const td = e.target.closest('td')
+  if (!td || (editing && editing.td === td)) return
+  select(Number(td.dataset.r), Number(td.dataset.c), false)
+  startEdit(null)
+})
+bar.addEventListener('focus', () => { if (editing) commitEdit(0, 0); bar.value = raw.get(refName(act.r, act.c)) || '' })
+document.querySelectorAll('button[data-action]').forEach((b) => b.addEventListener('click', () => {
+  if (editing) commitEdit(0, 0)
+  const a = b.dataset.action
+  if (a === 'undo') undo()
+  else if (a === 'redo') redo()
+  else if (a === 'insert-row') moveRows(act.r, false)
+  else if (a === 'delete-row') moveRows(act.r, true)
+  else if (a === 'sort') sortBlock()
+  else if (a === 'export') exportCsv()
+  wrap.focus({ preventScroll: true })
+}))
+document.getElementById('importBtn').addEventListener('click', () => fileInput.click())
+fileInput.addEventListener('change', async () => { const f = fileInput.files[0]; if (f) await importCsv(f); fileInput.value = ''; wrap.focus({ preventScroll: true }) })
+
+document.addEventListener('keydown', (e) => {
+  const mod = e.ctrlKey || e.metaKey
+  if (e.target === bar) {
+    if (e.key === 'Enter') { e.preventDefault(); const ref = refName(act.r, act.c), text = bar.value; if (text !== (raw.get(ref) || '')) change(() => setRaw(ref, text), [ref]); wrap.focus({ preventScroll: true }); showBar() }
+    else if (e.key === 'Escape') { e.preventDefault(); wrap.focus({ preventScroll: true }); showBar() }
+    return
+  }
+  if (e.target === fileInput || (e.target.tagName === 'BUTTON' && (e.key === 'Enter' || e.key === ' '))) return
+  if (editing) {
+    if (e.key === 'Enter') { e.preventDefault(); commitEdit(e.shiftKey ? -1 : 1, 0) }
+    else if (e.key === 'Tab') { e.preventDefault(); commitEdit(0, e.shiftKey ? -1 : 1) }
+    else if (e.key === 'Escape') { e.preventDefault(); cancelEdit() }
+    return
+  }
+  if (mod) {
+    const k = e.key.toLowerCase()
+    if (k === 'c') { e.preventDefault(); copy() }
+    else if (k === 'v') { e.preventDefault(); paste() }
+    else if (k === 'z') { e.preventDefault(); if (e.shiftKey) redo(); else undo() }
+    else if (k === 'y') { e.preventDefault(); redo() }
+    else if (k === 'd') { e.preventDefault(); fillDown() }
+    return
+  }
+  const moves = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }
+  if (moves[e.key]) {
+    e.preventDefault()
+    const [dr, dc] = moves[e.key]
+    if (e.shiftKey) select(ext.r + dr, ext.c + dc, true); else select(act.r + dr, act.c + dc, false)
+    return
+  }
+  if (e.key === 'Enter') { e.preventDefault(); select(act.r + (e.shiftKey ? -1 : 1), act.c); return }
+  if (e.key === 'Tab') { e.preventDefault(); select(act.r, act.c + (e.shiftKey ? -1 : 1)); return }
+  if (e.key === 'F2') { e.preventDefault(); startEdit(null); return }
+  if (e.key === 'Delete' || e.key === 'Backspace') { e.preventDefault(); clearBlock(); return }
+  if (e.key.length === 1 && !e.altKey) { e.preventDefault(); startEdit(e.key) }
+})
+
+load()
+recalc()
+render()
+updateSel(false)
+wrap.focus({ preventScroll: true })
+</script>
+</body>
+</html>
