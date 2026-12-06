@@ -312,5 +312,21 @@ no gradients, no emoji. Under 720px wide everything is one column. The first ide
 """, steps=40, time=1200, fixture=[{"path": p} for p in ("steer_summary.json", "directions.json", "reading.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}], **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}, {"path": "page/index.html"}]})
 run("page_all", "py src/export.py", hours=0.2, expect=[{"path": "page/index.html"}, {"path": "page/data.js"}])
 
+# Added Dec 6 by the lead after looking at the finished page: it said "0 labels" (export.py counted a file
+# that does not exist) and the list of units opened on the most frequent ones, which are the least clear.
+_PAGE_FILES = [{"path": p} for p in ("steer_summary.json", "directions.json", "reading.json", "links.json", "sae/metrics.json", "steer", "contrast", "acts", "feature_steer.jsonl")] + [{"path": "features/labels.jsonl", "lines": 60}, {"path": "features/examples.jsonl", "lines": 400}]
+build("polish", """
+Change src/export.py in three small ways. Change nothing else in it, and do not touch src/page.html.
+1. "numbers"."labelled" must be the number of lines in $INSIDE_DATA/features/labels.jsonl. Today it counts
+   $INSIDE_DATA/labels.jsonl, which does not exist, so the page says 0.
+2. Remove the early exit that prints "skip: page/data.js already exists": every run writes page/data.js again
+   (still whole: write data.js.tmp, then os.replace).
+3. "features": leave out any whose name is "unclear" (any letter case), and order the rest: clear high first;
+   then those with a non-empty "pushed" first; then count high first.
+Then run `py src/export.py` and print the "numbers" object and the first five feature names from the new
+$INSIDE_DATA/page/data.js.
+""", idle=False, fixture=_PAGE_FILES, **{"try": ["src/export.py"], "expect": [{"path": "page/data.js"}, {"path": "page/index.html"}]})
+run("page_again", "py src/export.py", hours=0.2, expect=[{"path": "page/index.html"}, {"path": "page/data.js"}])
+
 pathlib.Path(__file__).with_name("plan.json").write_text(json.dumps({"steps": S}, indent=1))
 print(len(S), "steps")
