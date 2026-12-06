@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside Inkmini</title>
+<style>
+  :root { --bg:#f7f3ea; --ink:#1d1b19; --accent:#e5481f; --hair:#d9d2c3; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui, sans-serif; font-size:17px; line-height:1.5; }
+  main { max-width:1040px; margin:0 auto; padding:48px 24px 80px; }
+  h1,h2,h3 { font-family:Georgia, serif; font-weight:normal; }
+  h1 { font-size:44px; margin:0 0 6px; letter-spacing:-0.5px; }
+  .sub { color:#4a4641; margin:0 0 28px; font-size:19px; }
+  h2 { font-size:26px; border-bottom:1px solid var(--hair); padding-bottom:8px; margin:56px 0 20px; }
+  h3 { font-size:18px; margin:0 0 10px; }
+  .numbers { display:flex; gap:24px; flex-wrap:wrap; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); padding:22px 0; margin-bottom:8px; }
+  .num { flex:1 1 180px; }
+  .num .v { font-family:Georgia, serif; font-size:38px; }
+  .num .l { color:#4a4641; font-size:13px; text-transform:uppercase; letter-spacing:0.08em; margin-top:2px; }
+  .cols { display:flex; gap:28px; align-items:flex-start; }
+  .ideas-list { flex:0 0 260px; border-right:1px solid var(--hair); padding-right:16px; max-height:560px; overflow:auto; }
+  .idea-item { padding:8px 10px; cursor:pointer; display:flex; align-items:baseline; gap:8px; border-bottom:1px solid var(--hair); }
+  .idea-item:hover { background:#efe9db; }
+  .idea-item.active { background:#e9e2d2; }
+  .dot { width:9px; height:9px; border-radius:50%; border:1.5px solid var(--ink); flex:0 0 auto; align-self:center; }
+  .dot.on { background:var(--accent); border-color:var(--accent); }
+  .detail { flex:1; min-width:0; }
+  .bar-row { display:flex; align-items:center; gap:10px; margin:5px 0; }
+  .bar-row .lab { flex:0 0 90px; font-size:13px; color:#4a4641; }
+  .bar-track { flex:1; height:8px; background:#e7e0d1; }
+  .bar-fill { height:100%; background:var(--accent); }
+  .bar-row .val { flex:0 0 48px; text-align:right; font-size:13px; }
+  input[type=range] { width:100%; accent-color:var(--accent); margin:14px 0 4px; }
+  .stops { display:flex; justify-content:space-between; font-size:13px; color:#4a4641; margin-bottom:12px; }
+  .stops span.active { color:var(--accent); font-weight:bold; }
+  .prompt-block { border-top:1px solid var(--hair); padding:12px 0; }
+  .prompt-q { font-size:13px; text-transform:uppercase; letter-spacing:0.07em; color:#4a4641; margin:0 0 4px; }
+  .prompt-a { white-space:pre-wrap; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { border:1px solid var(--ink); padding:4px 10px; font-size:14px; }
+  .chip .co { color:#4a4641; margin-left:6px; }
+  .search { width:100%; font-size:17px; padding:10px 12px; background:#fffdf7; border:1px solid var(--hair); color:var(--ink); }
+  .feat-item { border-bottom:1px solid var(--hair); padding:12px 4px; cursor:pointer; }
+  .feat-item:hover { background:#efe9db; }
+  .feat-name { font-weight:600; }
+  .feat-about { color:#4a4641; font-size:15px; }
+  .feat-count { color:#4a4641; font-size:13px; }
+  .feat-detail { border:1px solid var(--hair); padding:16px; margin:14px 0; background:#fffdf7; }
+  .ex { font-family:Georgia, serif; white-space:pre-wrap; background:#efe9db; padding:10px 12px; margin:8px 0; }
+  .ex mark { background:var(--accent); color:#fff; padding:0 2px; }
+  .answers { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:720px) {
+    .cols { flex-direction:column; }
+    .ideas-list { flex:none; width:100%; border-right:none; border-bottom:1px solid var(--hair); max-height:220px; }
+    .answers { grid-template-columns:1fr; }
+    .numbers { gap:16px; }
+    .num { flex:1 1 45%; }
+  }
+  button.more { background:none; border:1px solid var(--ink); color:var(--ink); padding:8px 18px; font-size:15px; cursor:pointer; }
+  button.more:hover { background:var(--ink); color:var(--bg); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Inside Inkmini</h1>
+  <p class="sub">What happens inside the model Ola runs on, found by the model itself.</p>
+  <div class="numbers" id="numbers"></div>
+
+  <h2>Ideas we named</h2>
+  <div class="cols">
+    <div class="ideas-list" id="ideasList"></div>
+    <div class="detail" id="ideaDetail"></div>
+  </div>
+
+  <h2>Units the model found on its own</h2>
+  <input class="search" id="search" type="search" placeholder="Search by name or about...">
+  <div id="featList"></div>
+  <button class="more" id="moreBtn">Show 50 more</button>
+</main>
+<script src="data.js"></script>
+<script>
+const DATA = window.DATA || { numbers:{}, ideas:[], features:[], prompts:[], plain:{} };
+const fmt = n => (n == null ? "—" : Number(n).toLocaleString());
+const fmtPct = n => (n == null ? "—" : Math.round(n * 100) + "%");
+
+const nums = DATA.numbers || {};
+const numDefs = [
+  ["tokens_read", "tokens read", fmt],
+  ["features", "features", n => fmt(n)],
+  ["explained", "of variance explained", fmtPct],
+  ["labelled", "labels", fmt],
+];
+document.getElementById("numbers").innerHTML = numDefs.map(([k, l, f]) =>
+  `<div class="num"><div class="v">${f(nums[k])}</div><div class="l">${l}</div></div>`).join("");
+
+// Ideas
+const ideas = DATA.ideas || [];
+const prompts = DATA.prompts || [];
+const plain = DATA.plain || {};
+const STOP_VALUES = [0, 1, 2, 4];
+const ideasList = document.getElementById("ideasList");
+const ideaDetail = document.getElementById("ideaDetail");
+let activeIdea = null, activeStop = 0;
+
+ideas.forEach((idea, i) => {
+  const div = document.createElement("div");
+  div.className = "idea-item";
+  div.innerHTML = `<span class="dot ${idea.works ? 'on' : ''}"></span><span>${escapeHtml(idea.name || idea.id)}</span>`;
+  div.addEventListener("click", () => { activeIdea = i; activeStop = 0; renderIdeas(); });
+  ideasList.appendChild(div);
+});
+
+function escapeHtml(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function ideaRender() {
+  if (!ideas.length) { ideaDetail.innerHTML = "<p>No ideas yet.</p>"; return; }
+  const idea = ideas[activeIdea == null ? 0 : activeIdea];
+  const acc = idea.accuracy || {};
+  const visits = [6, 36, 42, 45];
+  const bars = visits.map(v => {
+    const entry = acc[String(v)] || acc[v];
+    const a = entry && typeof entry === "object" ? entry.accuracy : null;
+    const pct = a == null ? 0 : Math.max(0, Math.min(1, a)) * 100;
+    return `<div class="bar-row"><span class="lab">visit ${v}</span><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div><span class="val">${a == null ? "—" : a.toFixed(2)}</span></div>`;
+  }).join("");
+  const pushed = idea.pushed || [];
+  const stop = STOP_VALUES[activeStop];
+  let answersHtml;
+  if (stop === 0) {
+    answersHtml = prompts.map(q => `<div class="prompt-block"><p class="prompt-q">${escapeHtml(q)}</p><div class="prompt-a">${escapeHtml(plain[q] || "—")}</div></div>`).join("");
+  } else {
+    answersHtml = prompts.map(q => {
+      const row = pushed.find(r => Number(r.strength) === stop && r.prompt === q);
+      return `<div class="prompt-block"><p class="prompt-q">${escapeHtml(q)}</p><div class="prompt-a">${escapeHtml(row ? row.answer : "—")}</div></div>`;
+    }).join("");
+  }
+  const chips = (idea.features || []).map(f => `<span class="chip">${escapeHtml(f.name)}<span class="co">${f.cosine == null ? "" : Number(f.cosine).toFixed(3)}</span></span>`).join("");
+  ideaDetail.innerHTML = `
+    <h3>${escapeHtml(idea.name || idea.id)}</h3>
+    <p>${escapeHtml(idea.has || "")}</p>
+    ${bars}
+    <input type="range" id="stopRange" min="0" max="3" step="1" value="${activeStop}">
+    <div class="stops">${STOP_VALUES.map((v, i) => `<span class="${i === activeStop ? 'active' : ''}">${v === 0 ? 'Off' : v}</span>`).join("")}</div>
+    ${answersHtml}
+    <h3>Closest units</h3>
+    <div class="chips">${chips || "<p>No units linked.</p>"}</div>`;
+  document.getElementById("stopRange").addEventListener("input", e => { activeStop = Number(e.target.value); ideaRender(); });
+}
+function renderIdeas() {
+  [...ideasList.children].forEach((el, i) => el.classList.toggle("active", i === (activeIdea == null ? 0 : activeIdea)));
+  if (activeIdea == null) activeIdea = 0;
+  ideaRender();
+}
+renderIdeas();
+
+// Features
+const feats = DATA.features || [];
+let searchTerm = "", shown = 50, openFeat = null;
+const featList = document.getElementById("featList");
+const moreBtn = document.getElementById("moreBtn");
+document.getElementById("search").addEventListener("input", e => { searchTerm = e.target.value.toLowerCase(); shown = 50; openFeat = null; renderFeats(); });
+moreBtn.addEventListener("click", () => { shown += 50; renderFeats(); });
+
+function filtered() {
+  return feats.filter(f => !searchTerm || (f.name || "").toLowerCase().includes(searchTerm) || (f.about || "").toLowerCase().includes(searchTerm));
+}
+function markText(text) {
+  const s = String(text == null ? "" : text);
+  return escapeHtml(s).replace(/&lt;&lt;(.*?)&gt;&gt;/g, "<mark>$1</mark>");
+}
+function renderFeats() {
+  const list = filtered();
+  const slice = list.slice(0, shown);
+  featList.innerHTML = slice.map((f, i) => {
+    const open = openFeat === f.feature;
+    return `<div class="feat-item" data-i="${i}">
+      <div class="feat-name">${escapeHtml(f.name)} <span class="feat-count">· ${f.count == null ? "—" : Number(f.count).toLocaleString()}</span></div>
+      <div class="feat-about">${escapeHtml(f.about || "")}</div>
+      ${open ? `<div class="feat-detail">${featDetailHtml(f)}</div>` : ""}
+    </div>`;
+  }).join("") || "<p>No units match.</p>";
+  moreBtn.classList.toggle("hidden", list.length <= shown);
+  [...featList.querySelectorAll(".feat-item")].forEach(el => {
+    el.addEventListener("click", e => {
+      if (e.target.closest(".feat-detail")) return;
+      const f = slice[Number(el.getAttribute("data-i"))];
+      openFeat = openFeat === f.feature ? null : f.feature;
+      renderFeats();
+    });
+  });
+}
+function featDetailHtml(f) {
+  const examples = (f.examples || []).slice(0, 8).map(t => `<div class="ex">${markText(t)}</div>`).join("");
+  const pushed = f.pushed || [];
+  const rows = prompts.map(q => {
+    const row = pushed.find(r => r.prompt === q);
+    return `<div class="prompt-block"><p class="prompt-q">${escapeHtml(q)}</p><div class="answers"><div class="prompt-a"><strong>plain</strong><br>${escapeHtml(plain[q] || "—")}</div><div class="prompt-a"><strong>pushed</strong><br>${escapeHtml(row ? row.answer : "—")}</div></div></div>`;
+  }).join("");
+  return `<h3>${escapeHtml(f.name)}</h3>${examples || "<p>No examples.</p>"}${rows}`;
+}
+renderFeats();
+</script>
+</body>
+</html>
