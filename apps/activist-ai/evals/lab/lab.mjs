@@ -633,6 +633,15 @@ function finish() {
 // A pause after round N: summary.md for whoever coordinates (no hidden score), then the run stops until `resume`.
 function pause() {
   clockOff()
+  writeSummary()
+  S.paused = true; save()
+  journal({ what: 'paused', minute: minute(), verdict: `after round ${S.round}` })
+  log(`paused after round ${S.round}: ${path.join(R.dir, 'summary.md')}`)
+}
+
+// summary.md: what the coordinator may see of a run (the request, the own check, the files, each stage; never the hidden score).
+function writeSummary() {
+  const job = S.kind === 'duo' && S.jobs?.[S.job]
   const files = git('ls-files').split('\n').filter(Boolean).map((f) => `| ${f} | ${statSync(path.join(R.work, f)).size} |`)
   const rounds = S.stages.map((s) => `- ${s.round && !s.what.startsWith('round') ? `round ${s.round}: ` : ''}${s.what} (${s.model}, ${s.minutes} min, ${s.steps} steps, ${s.end}): ${s.verdict}${s.own ? `, own check ${s.own}` : ''}${s.diff ? `; ${s.diff}` : ''}${s.changed?.length ? `; edits to ${s.changed.join(', ')} were put back` : ''}${s.said ? `\n  said: ${s.said.replace(/\s+/g, ' ').slice(0, 300)}` : ''}`)
   writeFileSync(path.join(R.dir, 'summary.md'), `# ${S.task}, ${S.recipe}: paused after round ${S.round}
@@ -658,10 +667,31 @@ ${files.join('\n')}
 ## What each stage did
 
 ${rounds.join('\n')}
-`)
-  S.paused = true; save()
-  journal({ what: 'paused', minute: minute(), verdict: `after round ${S.round}` })
-  log(`paused after round ${S.round}: ${path.join(R.dir, 'summary.md')}`)
+${job ? `
+## The job in hand: ${S.job + 1} of ${S.jobs.length}, "${job.name}", ${job.tries} of ${JOB_TRIES} tries used
+
+${job.build}
+
+Its test: ${job.test}
+${job.failed ? `
+The last try failed:
+
+\`\`\`
+${job.failed}
+\`\`\`
+` : ''}
+Jobs after it: ${S.jobs.slice(S.job + 1).map((j) => j.name).join(', ') || 'none'}
+` : ''}`)
+}
+
+// `summary --run <folder>`: write summary.md for a run that is stopped or finished, without running anything.
+function summary() {
+  if (!args.run) die('--run <folder> required')
+  const dir = realpathSync(path.resolve(String(args.run)))
+  S = JSON.parse(readFileSync(path.join(dir, 'state.json'), 'utf8'))
+  R = { dir, work: path.join(dir, 'work'), home: path.join(dir, 'home'), task: loadTask(S.task) }
+  writeSummary()
+  console.log(path.join(dir, 'summary.md'))
 }
 
 async function startRun(dir, fresh) {
@@ -757,4 +787,5 @@ if (cmd === 'run') await run()
 else if (cmd === 'resume') await resume()
 else if (cmd === 'batch') await batch()
 else if (cmd === 'report') report()
-else console.log('usage: node lab.mjs run --task <id> --recipe <recipe> [--budget <min>] [--plan-file f] [--pause-after <round>]\n       node lab.mjs resume --run <folder> [--advice-file f]\n       node lab.mjs batch "<task>:<recipe>" ...\n       node lab.mjs report\n  recipes: solo:M  loop:M  duo:P,B  review:B,R   (M, P, B, R: qwen4 or inkmini)')
+else if (cmd === 'summary') summary()
+else console.log('usage: node lab.mjs run --task <id> --recipe <recipe> [--budget <min>] [--plan-file f] [--pause-after <round>]\n       node lab.mjs resume --run <folder> [--advice-file f]\n       node lab.mjs summary --run <folder>\n       node lab.mjs batch "<task>:<recipe>" ...\n       node lab.mjs report\n  recipes: solo:M  loop:M  duo:P,B  review:B,R   (M, P, B, R: qwen4 or inkmini)')
