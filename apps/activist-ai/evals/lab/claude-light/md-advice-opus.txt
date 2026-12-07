@@ -1,0 +1,8 @@
+Both list tries ended at 6 of 37 in Lists + List items. That is the count from before any list code, so the list code never ran: "- foo" still renders as <p>- foo</p>.
+First step: render "- foo\n- bar\n" with node -e and check for <ul>\n<li>foo</li>\n<li>bar</li>\n</ul>\n. Then try "1. a\n2. b\n" and "- a\n  - b\n".
+In parseBlocks, put the list-item check in the main loop after the thematic-break check and before the paragraph fallback.
+Also make the paragraph-collecting loop and its setext check stop when the next line starts a list item. Otherwise the paragraph swallows "- bar".
+Write one helper, e.g. listItemStart(line), that returns null or {ordered, bullet or delimiter, start, W}. Use it in both places.
+Give renderBlocks a 'list' case. If an item's first child is not a paragraph, or the item is empty ("-" alone), it still gets <li> and </li>.
+Blank lines between two items keep the same list going. Leave loose lists (<p> inside <li>) and tabs to the later jobs.
+Both earlier tries timed out. Make the edit early, run node test.mjs --section Lists --section "List items", and stop once it shows 13 or more.
