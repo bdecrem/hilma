@@ -333,9 +333,8 @@ export function EmptyProject(props: { canRun: boolean; onAsk: () => void; onAddF
         </h2>
         <Show
           when={props.canRun}
-          fallback={<p class="empty-text">When the people in this project ask Ola for something, what it makes shows up here.</p>}
+          fallback={null}
         >
-          <p class="empty-text">Ask Ola for something and what it makes shows up here: a web page, a table, a short report. You can also add files for Ola to work with.</p>
           <div class="empty-actions">
             <button type="button" class="primary-button" onClick={props.onAsk}>
               Ask Ola

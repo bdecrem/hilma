@@ -185,13 +185,28 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   // places open in a panel beside it; on a phone they are pages of their own. A viewer, who cannot
   // ask, keeps the page of things.
   const docked = () => !isNarrow() && canRun()
-  const panelOpen = () => docked()
+  // The panel beside the conversation (Artifacts, Data, Activity) starts closed (Bart, Dec 7: "make
+  // that collapsible ... the default state should probably be: collapsed"). The button at the top
+  // right opens and closes it, and the choice is kept in this browser. Opening a thing or one of its
+  // places (a link in an answer, a tab) opens it too.
+  const [panelShown, setPanelShown] = createSignal(localStorage.getItem('ola.panel') === 'open')
+  createEffect(() => localStorage.setItem('ola.panel', panelShown() ? 'open' : 'closed'))
+  createEffect(() => route() !== 'home' && docked() && setPanelShown(true))
+  const panelOpen = () => docked() && panelShown()
+  const togglePanel = () => {
+    if (panelShown()) {
+      setPanelShown(false)
+      if (route() !== 'home') location.hash = '#/'
+      setPanelWide(false)
+    } else setPanelShown(true)
+  }
   const [panelWide, setPanelWide] = createSignal(false)
   const navHref = (r: Route) => (r === 'table' ? '#/data' : r === 'view' ? '#/made' : `#/${r}`)
   /** Closes the panel; focus goes back to the place in the row that opened it. */
   const closePanel = () => {
     const from = route()
     location.hash = '#/'
+    setPanelShown(false)
     setPanelWide(false)
     setTimeout(() => document.querySelector<HTMLElement>(`.rail a[href="${navHref(from)}"], .side-tabs a[href="${navHref(from)}"], .project-links a[href="${navHref(from)}"]`)?.focus(), 0)
   }
@@ -513,7 +528,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             )}
           </For>
           <Show when={!madeThings().length}>
-            <p class="made-none">Nothing yet. Charts, pages, documents and tables Ola makes in this project show up here.</p>
+            <p class="made-none">Nothing yet.</p>
           </Show>
         </div>
       </Show>
@@ -631,6 +646,14 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             </span>
           </Show>
         </nav>
+        <Show when={docked()}>
+          <button type="button" class="ghost-button quiet icon-button panel-toggle" aria-label={panelOpen() ? 'Close the side panel' : 'Open Artifacts, Data and Activity'} aria-expanded={panelOpen()} onClick={togglePanel}>
+            <Icon name="panel" size={20} />
+            <Show when={!panelOpen() && madeThings().length}>
+              <span class="tab-count">{madeThings().length}</span>
+            </Show>
+          </button>
+        </Show>
         <div class="topbar-right">
           <a class="ghost-button quiet icon-button on-room-wide" href="/#/account" aria-label="Your account" title="Your account">
             <Icon name="gear" size={18} />
@@ -766,7 +789,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
           <label for="askbar-input" class="sr-only">
             Your request
           </label>
-          <input id="askbar-input" ref={barInput} type="text" autocomplete="off" placeholder={isNarrow() ? 'Ask for something…' : 'Make something new, or change one of these…'} value={draft()} onInput={(e) => setDraft(e.currentTarget.value)} />
+          <input id="askbar-input" ref={barInput} type="text" autocomplete="off" placeholder={isNarrow() ? 'Ask for something…' : 'Ask Ola…'} value={draft()} onInput={(e) => setDraft(e.currentTarget.value)} />
           <button type="button" class="link-button on-paper askbar-files" onClick={addFiles}>
             <Icon name="plus" size={16} /> Add files
           </button>

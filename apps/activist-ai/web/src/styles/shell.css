@@ -191,67 +191,13 @@
   padding: 0 var(--s3);
 }
 
-/* ---- "On", by the project's name */
-.power {
-  position: relative;
+/* ---- The orange dot by the project's name while its computer is on */
+.head-dot {
   flex: none;
-  align-self: center;
-}
-.power-pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  padding: 0 10px 0 9px;
-  border: 1px solid var(--hairline);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink-2);
-  font: inherit;
-  font-size: 15px;
-  font-weight: 550;
-  cursor: pointer;
-}
-.power-pill:hover,
-.power-pill[aria-expanded='true'] {
-  border-color: var(--hairline-strong);
-  color: var(--ink);
-}
-.power-pill .on-dot {
-  width: 8px;
-  height: 8px;
-  margin-right: 7px;
-  vertical-align: 0;
-}
-.power-pop {
-  position: absolute;
-  top: calc(100% + 8px);
-  left: 0;
-  z-index: 45;
-  display: grid;
-  gap: var(--s2);
-  justify-items: start;
-  width: min(320px, calc(100vw - 2 * var(--s4)));
-  padding: var(--s4);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  box-shadow: var(--float);
-  white-space: normal;
-}
-.power-title {
-  font-weight: 600;
-  color: var(--ink);
-}
-.power-words {
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--ink-2);
+  margin: 0 0 0 var(--s2);
 }
 .crumbs {
   align-items: center;
-}
-.crumbs .power {
-  margin-left: var(--s2);
 }
 .crumb-projects,
 .to-projects {
@@ -271,13 +217,6 @@
 @media (min-width: 1100px) {
   .app.docked .crumb-projects {
     display: none;
-  }
-}
-@media (max-width: 760px) {
-  /* The pop opens under the pill, which sits toward the right of a phone's header. */
-  .power-pop {
-    left: auto;
-    right: -48px;
   }
 }
 
@@ -506,20 +445,7 @@
 :root[data-theme='blue'] .door-art {
   background: transparent;
 }
-/* The pop under "On" lies over the conversation, which otherwise covers a phone's header. */
-.project-head:has(.power-pop),
-.phone-head:has(.power-pop),
-.topbar:has(.power-pop) {
-  z-index: 60;
-}
-.topbar:has(.power-pop) {
-  position: relative;
-}
 
-/* The project's computer is off: the same pill, gray and still. */
-.power-pill.off .power-word {
-  color: var(--ink-3);
-}
 .on-dot.off {
   background: var(--ink-3);
   opacity: 0.55;

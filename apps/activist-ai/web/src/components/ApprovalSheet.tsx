@@ -114,7 +114,6 @@ export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
                       Not now
                     </button>
                   </div>
-                  <p class="meta web-note">“Always” lets Ola search and download in this project without asking again. You can turn it off in Settings.</p>
                 </>
               )}
             </Show>

@@ -29,12 +29,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
   const [now, setNow] = createSignal(Date.now())
-  // On a phone the line under the Lots of permissions switch is shown before the first request
-  // and right after the switch is flipped; once a conversation is under way it gives its room to
-  // the conversation (2026-11-18: with it, the conversation had about a quarter of the screen).
-  const [switchTouched, setSwitchTouched] = createSignal(false)
-  // The next request puts it away again.
-  createEffect(on(() => [props.ola.state.turns.at(-1)?.request, props.ola.state.turns.length, props.ola.state.suggestion?.id], () => setSwitchTouched(false), { defer: true }))
   const tick = setInterval(() => working() && setNow(Date.now()), 1000)
   onCleanup(() => clearInterval(tick))
 
@@ -346,7 +340,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
         <Show when={s().help}>
           <section class="command-help" aria-label="Commands">
             <p class="command-help-title">Commands</p>
-            <p class="command-help-lede">Type one at the start of a message. Only the request after it is sent.</p>
             <dl>
               <For each={COMMANDS}>
                 {(c) => (
@@ -386,7 +379,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 ? 'Claude works in your project too, but your request and the parts of your files it reads go to Anthropic.'
                 : s().engine === 'hosted'
                   ? `The hosted open model works in your project too, but your request, this conversation and the parts of your files it reads go to ${s().hosted?.provider ?? 'an outside company'}.`
-                  : 'Ola works on this machine. Nothing you ask leaves it.'}
+                  : ''}
             </span>
           </fieldset>
         </Show>
@@ -439,7 +432,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
               aria-controls={menuOpen() && matches().length ? 'command-list' : undefined}
               aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)]}` : undefined}
               value={props.draft}
-              placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Work is under way. You can write your next request.' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Make something new, or change one of your things…'}
+              placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Your next request…' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Ask Ola…'}
               onInput={(e) => props.setDraft(e.currentTarget.value)}
               onKeyDown={onKey}
             />
@@ -471,7 +464,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
               {/* One switch, not two look-alike buttons (OLA-127: tapping the chosen one seemed to do nothing),
                   under its one name everywhere, "Lots of permissions" (OLA-139; one per runtime, OLA-142). */}
               <label class="lots-toggle" for="lots-switch">
-                <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => (setSwitchTouched(true), props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask'))} />
+                <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask')} />
                 {/* Drawn like Settings' switches: the knob moves across, the pill turns blue, Off becomes On. */}
                 <span class="switch" aria-hidden="true" aria-checked={s().autonomy === 'go'}>
                   <span class="switch-knob" />
@@ -479,19 +472,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 </span>
                 <span class="lots-toggle-label">Lots of permissions</span>
               </label>
-              <span class="autonomy-hint" classList={{ quiet: (s().turns.length > 0 || !!s().suggestion) && !switchTouched() }}>
-                {s().engine === 'claude' && s().claude?.enabled
-                  ? s().autonomy === 'ask'
-                    ? 'Claude asks before it runs code or writes a file.'
-                    : 'Claude works inside this project without asking. It cannot reach the internet from here.'
-                  : s().engine === 'hosted' && s().hosted?.enabled
-                    ? s().autonomy === 'ask'
-                      ? 'The hosted open model asks before it runs code or writes a file.'
-                      : 'The hosted open model works inside this project without asking. It cannot reach the internet from here.'
-                    : s().autonomy === 'ask'
-                    ? 'Ola asks before it runs code or writes a file.'
-                    : 'Ola works inside this project without asking, web searches and downloads included.'}
-              </span>
             </div>
           </div>
         </div>
