@@ -116,10 +116,27 @@ export default function AboutPage() {
             For the past year, Bart has been exploring agentic uses of AI across creativity, science,
             and community, building proofs of concept ranging from an AI research agent running on a
             knowledge graph of 200,000+ papers, to a command-line music studio. During his fellowship
-            year, Bart will explore human flourishing after AGI: if superintelligence arrives over
+            year, Bart is exploring human flourishing after AGI: if superintelligence arrives over
             the next few years, how can it be a supercharged “bicycle for the mind” rather
-            than a path to cognitive surrender? He will host conversations with leading thinkers and
-            ship app prototypes exploring these issues.
+            than a path to cognitive surrender? He hosts conversations with leading thinkers and
+            ships app prototypes exploring these issues.
+          </p>
+          <p>
+            Part of the answer is hands-on: Bart helps people and groups doing important work put AI
+            to use, free of charge, thinking through the mission and the technology together. A
+            three-day workshop with BreakFree Education brought AI into their curriculum and internal
+            processes, and they have been building their own tools ever since. With Frances Moore at
+            UC Davis he built the Adaptation Almanac, a research assistant over 1,682 studies of
+            climate adaptation; with Ian Kysel at Cornell, a{' '}
+            <a href="https://ola.cx/mrd" target="_blank" rel="noopener">
+              law library
+            </a>{' '}
+            of 2,652 migrant rights laws from 51 countries. And he is building{' '}
+            <a href="https://ola.cx" target="_blank" rel="noopener">
+              Ola
+            </a>
+            , an AI agent for activists and academics that runs on one small machine, so sensitive
+            work never leaves the room.
           </p>
           <p>
             Bart earned his JD at Stanford Law School. He is a practitioner fellow at{' '}

@@ -2494,4 +2494,82 @@ textarea.form-field {
     transform: none;
   }
 }
+
+/* Dec 6 2026 draft: three landscape snapshots in the sentence (play / tinker / work) */
+.inline-shot {
+  width: 146px;
+  height: 126px;
+  margin: 0;
+}
+.inline-shot img {
+  width: 132px;
+  height: 99px;
+  object-fit: cover;
+  border: 7px solid #fffdf8;
+  border-bottom-width: 20px;
+  border-radius: 1px;
+  top: 10px;
+  transition: transform .5s,box-shadow .4s;
+}
+.shot-quest img { transform: rotate(-4deg); }
+.shot-ola img { transform: rotate(3deg); }
+.shot-work img { transform: rotate(-2deg); }
+@media (hover: hover) {
+  .inline-shot:hover img,.inline-shot:focus-visible img {
+    transform: rotate(-1deg) scale(1.8);
+    box-shadow: 3px 12px 16px #4a301c2e;
+    z-index: 5;
+  }
+}
+.inline-shot .object-index { bottom: -6px; }
+@media (max-width:700px) {
+  .three-letter .letter-line { font-size: clamp(24px,7.4vw,60px); }
+  .inline-shot { width: 62px; height: 56px; }
+  .inline-shot img { width: 54px; height: 40px; border-width: 4px; border-bottom-width: 10px; top: 4px; }
+}
+@media (max-width:700px) and (max-height:700px) {
+  .inline-shot { width: 60px; height: 52px; }
+  .inline-shot img { width: 52px; height: 39px; border-bottom-width: 9px; }
+}
+
+/* the work picture is a near-square card */
+/* same polaroid as the other two (132x99 photo area); his whole card sits inside it on the Almanac blue */
+.inline-shot.shot-work { width: 118px; height: 132px; }
+.shot-work img { width: 112px; height: 127px; padding: 3px; object-fit: contain; background: #1f3fd1; top: 0; }
+.inline-shot:not(a) { cursor: zoom-in; }
+.inline-shot.is-open img, .inline-shot.is-measuring img { transform: rotate(0deg); box-shadow: 1px 4px 7px #4a301c3d; }
+/* caption written on the polaroid's white bottom, which grows to hold it.
+   JS sets --cl/--ct/--cw from the photo's real edges; sizes stay constant whatever the scale. */
+.object-caption {
+  position: absolute;
+  box-sizing: border-box;
+  left: var(--cl,0px);
+  top: var(--ct,0px);
+  width: var(--cw,100%);
+  padding: calc(12px / var(--ok,3)) var(--cp,7px) calc(18px / var(--ok,3));
+  background: #fffdf8;
+  border-radius: 0 0 1px 1px;
+  box-shadow: 1px 4px 7px #4a301c3d;
+  clip-path: inset(0 -30px -30px -30px);
+  font-size: calc(15px / var(--ok,3));
+  line-height: 1.42;
+  color: #3b2a1f;
+  text-align: left;
+  white-space: normal;
+  letter-spacing: 0;
+  font-weight: 400;
+  z-index: 6;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+.inline-object.is-open .object-caption { opacity: 1; transition-delay: .22s; }
+/* landed: real size, no scale, so the picture is drawn sharp */
+.inline-object.is-sharp { transition: none; transform: translate(var(--ox,0px),var(--oy,0px)) scale(1); }
+.inline-object.is-sharp img { transition: none; max-width: none; max-height: none; }
+.inline-object.is-sharp .object-caption { transition: none; }
+@media (max-width:700px) {
+  .inline-shot.shot-work { width: 56px; height: 62px; }
+  .shot-work img { width: 52px; height: 59px; padding: 2px; top: 0; }
+}
 `
