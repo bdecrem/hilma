@@ -250,7 +250,7 @@ export function makeFrontDesk(cfg = config()) {
   // the same one-time grant for exactly that search as the person's "Allow once", then "once".
   const onGoWeb = async (slug, workspaceId, sessionID, requestID, personId) => {
     const ask = (m, pathname, b) => workspaces.ocCall(slug, m, pathname, b)
-    const decision = await web.onReply({ slug, id: workspaceId }, personId, sessionID, requestID, 'once', ask)
+    const decision = await web.onReply({ slug, id: workspaceId }, personId, sessionID, requestID, 'once', ask, { auto: true })
     await ask('POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision })
   }
   // Which engine made a file (madeby.mjs, OLA-224): each Ola prompt is noted as Ola's turn in the

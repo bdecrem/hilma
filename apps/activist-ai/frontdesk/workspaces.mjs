@@ -656,6 +656,19 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
           onGoWeb(slug, workspaceId, d.sessionID, d.id, runBy.get(`${slug}:${d.sessionID}`) ?? null).catch((e) => log(`${slug}: a web search under Lots of permissions was not answered (${e?.message ?? e})`))
           return
         }
+        // The conversation's switch is not in memory (the app server restarted since it was set, or it
+        // was set elsewhere): read it from the conversation itself, where the proxy wrote it (Bart, Dec 7:
+        // "permissions are already set to Lots Of Permissions. I have gotten 5+ prompts to Allow").
+        if (web && !autonomyOf.has(`${slug}:${d.sessionID}`)) {
+          opencodeCall({ socketPath: ws.paths(slug).opencode, agent: agentFor(slug), authorization: authorization(slug) }, 'GET', `/api/session/${d.sessionID}`)
+            .then((r) => {
+              const a = (r.json?.data ?? r.json)?.metadata?.autonomy
+              if (a === 'go' || a === 'ask') autonomyOf.set(`${slug}:${d.sessionID}`, a)
+              if (a === 'go') return onGoWeb(slug, workspaceId, d.sessionID, d.id, runBy.get(`${slug}:${d.sessionID}`) ?? null)
+            })
+            .catch((e) => log(`${slug}: the conversation's permission switch could not be read (${e?.message ?? e})`))
+          return
+        }
         // A publish is never answered yes for the person (OLA-230): each one is its own yes. One that
         // would not publish is answered no, with the reason for Ola (server.mjs onPublishAsk, OLA-267).
         if (publishAskOf(d.action, d.resources)) {
