@@ -177,7 +177,7 @@ struct MarkdownView: View {
       }
     case .quote(let s):
       Text(MarkdownParser.inline(s, size: size)).font(OlaFont.serif(size, .italic)).lineSpacing(Metrics.readingLeading).foregroundStyle(Ola.ink2)
-        .padding(.leading, Space.m).overlay(alignment: .leading) { Rectangle().fill(Ola.vermilion).frame(width: 2) }
+        .padding(.leading, Space.m)
     case .code(let lang, let code):
       CodeBlock(lang: lang, code: code)
     case .table(let header, let right, let rows):

@@ -366,7 +366,6 @@ struct ApprovalPanel: View {
     .padding(Space.l)
     .frame(maxWidth: .infinity, alignment: .leading)
     .background(Ola.field)
-    .overlay(alignment: .top) { Rectangle().fill(Ola.vermilion).frame(height: 2) }
     .clipShape(RoundedRectangle(cornerRadius: 8))
     .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Ola.ruleStrong, lineWidth: 1))
     .shadow(color: .black.opacity(0.14), radius: 18, y: 6)
@@ -461,7 +460,6 @@ struct QuestionPanel: View {
     .padding(Space.l)
     .frame(maxWidth: .infinity, alignment: .leading)
     .background(Ola.field)
-    .overlay(alignment: .top) { Rectangle().fill(Ola.vermilion).frame(height: 2) }
     .clipShape(RoundedRectangle(cornerRadius: 8))
     .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Ola.ruleStrong, lineWidth: 1))
     .shadow(color: .black.opacity(0.14), radius: 18, y: 6)

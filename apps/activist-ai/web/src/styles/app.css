@@ -488,8 +488,6 @@ code {
   margin: var(--s5) 0;
 }
 .dash-stat {
-  border-top: 3px solid var(--ink);
-  padding-top: var(--s2);
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
@@ -908,7 +906,6 @@ code {
 }
 .banner-lost {
   background: var(--lamp-wash);
-  border-top: 2px solid var(--vermilion);
 }
 .drawer-body {
   flex: 1;
@@ -1175,7 +1172,6 @@ code {
 .problem {
   margin-top: var(--s4);
   border: 1px solid var(--hairline);
-  border-top: 2px solid var(--vermilion);
   border-radius: var(--radius);
   background: var(--surface);
   padding: var(--s3) var(--s4);
@@ -1327,10 +1323,6 @@ code {
   box-shadow: var(--float);
   width: min(600px, calc(100% - 2 * var(--s4)));
   max-height: calc(100dvh - 2 * var(--s5));
-}
-/* A sheet that asks (approval, publish) carries the "needs you" edge; the others do not. */
-.sheet:has(.approval-items, .web-title, .publish-choice, .publish-files, .build-rounds, .build-writing) {
-  border-top: 2px solid var(--vermilion);
 }
 .sheet[open] {
   animation: sheet-in var(--t-sheet) ease-out;
@@ -2280,7 +2272,6 @@ button.thing-action {
   justify-content: space-between;
   padding: var(--s3) var(--s4);
   border: 1px solid var(--hairline);
-  border-top: 2px solid var(--vermilion);
   border-radius: var(--radius-card);
   background: var(--surface);
   color: var(--ink);

@@ -108,12 +108,7 @@
 }
 .compare-side {
   min-width: 0;
-  border-top: 3px solid var(--rule);
-  padding-top: var(--s3);
   overflow-wrap: anywhere;
-}
-.compare-side.win {
-  border-top-color: var(--leaf);
 }
 .compare-side .answer {
   margin-top: var(--s3);
