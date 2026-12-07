@@ -8,7 +8,9 @@
 //   node lab.mjs report                                          one row per finished run
 //   (any of them: --root <dir> keeps runs and results.jsonl there instead of ~/ola-lab, e.g. ~/ola-lab/smoke;
 //    --round <min> sets the cap of one round and one job try (default 12 and 8), --stage <min> the cap of the
-//    check-writing, planning and review stages (default 8); give the same values to every recipe you compare)
+//    check-writing, planning and review stages (default 8); give the same values to every recipe you compare;
+//    --plan-rules adds to the planner's prompt the rules Opus's plan was written under: a test asks for a
+//    number of passing examples, a job's test needs no later job, each job names its file and function)
 //
 // Recipes (M, P, B, R are qwen4 or inkmini):
 //   solo:M      one opencode session with the ask (and the task's check), until the model stops or the budget ends
@@ -433,7 +435,13 @@ ${R.task.check ? `The finished work is judged by \`${R.task.check}\` (read it to
 Cut this work into small jobs for a builder model, and write one test per job. Do not write the program itself.
 Measured on this machine: a job the builder finishes in 8 or fewer steps is kept 92% of the time, at 13 to 20 steps only 26%. So size each job by what it touches: one function, one small part. The builder cannot see a browser.
 Each job's test is a file checks/jobs/<NN>-<name>.test.mjs (node:test and node:assert) that fails now and passes once that job and the jobs before it are done.
-Write plan.json: {"jobs": [{"name": "...", "build": "what to build, in two or three sentences", "test": "checks/jobs/01-....test.mjs"}]}, in build order.
+${S.planRules ? `Rules that made plans work on this machine:
+- Each "build" is a few sentences and names the file and the function to write or change.
+- An all-or-nothing test on a hard part throws good work away. Where the request comes with examples or a check that counts cases, a job's test runs the examples of its own part and asks for a number of them to pass (a number that job alone can reach), not outputs you write by hand; a later job may raise the number.
+- A job's test must need only that job and the jobs before it, never a part that a later job builds.
+- One part of the request is one job; do not split a part into jobs that cannot pass alone.
+- If the folder holds a large data file, say in "build" not to open it whole.
+` : ''}Write plan.json: {"jobs": [{"name": "...", "build": "what to build, in two or three sentences", "test": "checks/jobs/01-....test.mjs"}]}, in build order.
 Stop when plan.json and the tests are written.`,
   job: (job, k, n, failed) => withFront(`${R.task.ask}
 
@@ -623,7 +631,7 @@ async function drive() {
 function finish() {
   S.phase = 'done'; clockOff()
   const row = { at: new Date().toISOString(), task: S.task, recipe: S.recipe, effort: S.effort || {}, budget: S.budgetMs / MIN, hidden: { pass: S.best.hidden.pass, total: S.best.hidden.total }, own: { pass: S.best.pass, total: S.best.total },
-    minutes: +(S.spentMs / MIN).toFixed(1), rounds: S.round, stages: S.n, tokens: S.tokens, trail: S.trail, plan: !!(S.planText || S.planJobs), advice: S.advised || 0, dir: R.dir }
+    minutes: +(S.spentMs / MIN).toFixed(1), rounds: S.round, stages: S.n, tokens: S.tokens, trail: S.trail, plan: !!(S.planText || S.planJobs), rules: !!S.planRules, advice: S.advised || 0, dir: R.dir }
   appendFileSync(path.join(S.root, 'results.jsonl'), JSON.stringify(row) + '\n')
   journal({ what: 'end', minute: minute(), verdict: `final: hidden ${row.hidden.pass}/${row.hidden.total}, own ${row.own.pass}/${row.own.total}`, commit: S.best.commit })
   save()
@@ -731,7 +739,7 @@ async function run() {
   // LAB_EFFORT="qwen4=low,inkmini=high": the thinking level asked of a model in this run (unset: the server's default)
   const effort = Object.fromEntries(String(process.env.LAB_EFFORT || '').split(',').filter(Boolean).map((x) => x.split('=')))
   S = { task: task.id, recipe: args.recipe, effort, kind: recipe.kind, roles: recipe.roles, models: recipe.models, root, budgetMs: Number(args.budget || task.budgetMinutes) * MIN, spentMs: 0,
-    caps: CAPS, planText, planJobs, pauseAfter: args['pause-after'] ? Number(args['pause-after']) : null, advice: null, advised: 0,
+    caps: CAPS, planText, planJobs, planRules: !!args['plan-rules'], pauseAfter: args['pause-after'] ? Number(args['pause-after']) : null, advice: null, advised: 0,
     phase: 'given', n: 0, round: 0, job: 0, jobs: [], checks: [], tokens: {}, trail: [], stages: [], best: null, needReview: false, startedAt: new Date().toISOString() }
   if (task.files) cpSync(task.files, R.work, { recursive: true })
   writeFileSync(path.join(R.work, '.gitignore'), 'opencode.jsonc\n.opencode/\n')
@@ -777,7 +785,7 @@ function report() {
   const rows = readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l))
   const pct = (p, t) => t ? `${Math.round((100 * p) / t)}%` : '-'
   const table = [['task', 'recipe', 'hidden', '', 'own', 'min', 'budget', 'rounds', 'tokens written', 'hidden after each round (minute:pass)', 'run folder']]
-  for (const r of rows) table.push([r.task, r.recipe + Object.entries(r.effort || {}).map(([k, v]) => ` ${k}=${v}`).join('') + (r.plan ? ' +plan' : '') + (r.advice ? ` +advice x${r.advice}` : ''), `${r.hidden.pass}/${r.hidden.total}`, pct(r.hidden.pass, r.hidden.total), `${r.own.pass}/${r.own.total}`, String(r.minutes), String(r.budget), String(r.rounds),
+  for (const r of rows) table.push([r.task, r.recipe + Object.entries(r.effort || {}).map(([k, v]) => ` ${k}=${v}`).join('') + (r.plan ? ' +plan' : '') + (r.rules ? ' +rules' : '') + (r.advice ? ` +advice x${r.advice}` : ''), `${r.hidden.pass}/${r.hidden.total}`, pct(r.hidden.pass, r.hidden.total), `${r.own.pass}/${r.own.total}`, String(r.minutes), String(r.budget), String(r.rounds),
     Object.entries(r.tokens || {}).map(([m, t]) => `${m} ${Math.round(t / 1000)}k`).join(', ') || '-', (r.trail || []).map((t) => `${t.minute}:${t.pass}`).join(' '), path.relative(root, r.dir)])
   const w = table[0].map((_, i) => Math.max(...table.map((row) => String(row[i]).length)))
   for (const row of table) console.log(row.map((c, i) => String(c).padEnd(w[i])).join('  ').trimEnd())
