@@ -1,0 +1,142 @@
+{
+ "name": "forward-chile-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655 (amends Ley 20.430 and Ley 21.325)",
+     "article": "Art. 2 (amends art. 131 inc. 2 of Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Widened immediate reconducción at the border: 'intentando ingresar' became 'intentando ingresar o habiendo ingresado', a 10 km border zone was added, and 'seis meses' became 'un año'. It does not touch arts. 13–14 of Ley 21.325 or the equal-pay indicator.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Ley 21.325 art. 14 reads 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos' and art. 13 reads 'El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos'. Art. 14 was read in the original version (P9, in force 12-FEB-2022 to 06-AUG-2023). Art. 13 reads the same in the 2024-02-20 and 2025-04-01 versions (P3, P4); the 2025-04-01 version was in force on 1 Jan 2026. The amending acts listed in the version table (Ley 21.590, 21.589, 21.610, 21.655) concern other matters as far as shown, and Ley 21.655 only touches art. 131. So 'Yes' holds on both dates. The implementation rating is carried over from the starting answer because no practice evidence for either period was read.",
+   "packet": "thin",
+   "missing": "Need: the 2025-04-01 version of art. 14 of Ley 21.325; the content of Ley 21.590, 21.589 and 21.610; the version history of Código del Trabajo art. 1 (and arts. 2 and 62 bis on non-discrimination) and of Constitution art. 16, 2023–2025; and practice sources such as Dirección del Trabajo enforcement data, INDH reports and CMW/UPR observations on wage gaps for migrant workers in 2022–2025.",
+   "confidence": "medium"
+  },
+  "q97": {
+   "question_id": 97,
+   "answer_2026": "Migrant workers have completely free choice of employment",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "article": "Art. 2 (art. 131 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Changed only the reconducción rules in art. 131. Arts. 70 and 73 of Ley 21.325 and Decreto 177 art. 19 are not touched.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Ley 21.325 art. 73 reads 'Los residentes temporales podrán desarrollar actividades remuneradas' (P9, original version). Decreto 177 art. 19 reads 'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones' (P13, version of 2022-05-14). No amending act shown touches these provisions, so the answer is unchanged. The implementation rating is carried over because no practice evidence was read.",
+   "packet": "thin",
+   "missing": "Need: arts. 70 and 73 of Ley 21.325 in the 2025-04-01 version; Decreto 177's version history 2023–2025, to see whether any amending decree changed art. 19; and practice sources on employer changes by temporary residents, e.g. SERMIG processing reports and INDH or CMW observations.",
+   "confidence": "medium"
+  },
+  "q99": {
+   "question_id": 99,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "article": "Art. 2 (art. 131 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Changed only the reconducción rules. It does not touch art. 74 of Ley 21.325 (dependants of temporary residents).",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Ley 21.325 art. 74 reads 'El permiso de residencia temporal podrá otorgarse en calidad de titular o dependiente', and the spouse or cohabitant ('cónyuge o conviviente') may apply as a dependant (P9, original version). No amending act shown changes art. 74, so the starting 'No' carries to 2026. Concern about the starting answer: the shown excerpt is cut off before the article's later paragraphs, and art. 73 says 'Los residentes temporales podrán desarrollar actividades remuneradas' without excluding dependants. The 2023 'No' may therefore be questionable. That is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "Need: the full text of art. 74 of Ley 21.325 in both the 2022 and 2025-04-01 versions (the rest of the article, including any rule on dependants' paid work), Decreto 177 arts. 12–16 (family reunification) and their version history, and any SERMIG practice on dependants working.",
+   "confidence": "low"
+  },
+  "q103": {
+   "question_id": 103,
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "article": "Art. 2 (art. 131 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Changed only the reconducción rules. It does not touch art. 14 (labour rights) or the labour code.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Ley 21.325 art. 14 reads 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos ... Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado' (P9). No amending act shown touches it. In 2023–2025 the Código del Trabajo's general reforms (for example the 40-hour week) applied to all workers equally and did not differentiate by nationality; the text of those reforms was not shown. Answer unchanged. The implementation rating is carried over because no practice evidence was read.",
+   "packet": "thin",
+   "missing": "Need: art. 14 of Ley 21.325 in the 2025-04-01 version; the version history of Código del Trabajo arts. 1–3 and 5 (and arts. 19–20 on the 85% Chilean-worker quota) for 2023–2025; and practice evidence such as Dirección del Trabajo enforcement data, INDH and CMW concluding observations on migrant labour conditions.",
+   "confidence": "medium"
+  },
+  "q135": {
+   "question_id": 135,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "article": "Art. 2 (art. 131 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Changed only the reconducción rules. Arts. 1, 3, 7 and 13 of Ley 21.325 on non-discrimination are not touched.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Ley 21.325 art. 13 commits the State to 'la debida protección contra la discriminación ... cualquiera que sea su etnia, nacionalidad o idioma' and gives remedies to foreigners 'afectados por una acción u omisión que importe una discriminación arbitraria'. That text is identical in the 2024-02-20 and 2025-04-01 versions (P3, P4), and the 2025-04-01 version was in force on 1 Jan 2026. No event shown alters the protection. The implementation rating is carried over because no practice evidence for either period was read.",
+   "packet": "thin",
+   "missing": "Need: the text of arts. 1(7), 3 and 7 of Ley 21.325 in the 2025-04-01 version; Constitution art. 19 No. 2 and Ley 20.609 (Ley Zamudio) history 2023–2025; and practice sources on racial discrimination against migrants, e.g. INDH annual reports, CERD/CMW concluding observations, the UPR 2023/24 and Ley Zamudio case data.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 44,
+  "out_tokens": 4982,
+  "tokens": {
+   "input": 1226,
+   "output": 4982,
+   "cache_read": 56891,
+   "cache_write": 61864
+  },
+  "cost_usd": 0.6054
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,228 @@
+{
+ "name": "forward-chile-labor_c",
+ "output": {
+  "q109": {
+   "answer_2023": "Equal access to all types of social security protections after some period of time",
+   "answer_2026": "Equal access to all types of social security protections after some period of time",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented change in practice in the window. The only evidence found is SUSESO's administrative guidance stating that once migrants enter the country, 'en el ámbito que ocupa el quehacer de esta institución, esto es, la seguridad social, tienen derecho a un trato igualitario en relación con las personas nacionales', plus the 2025 BCN technical advisory on foreigners' access to benefits, which is law-only. There is no documented pattern of denials; both periods are rated Usually with low confidence because no source documents actual 2023 or 2026 benefit payments to migrant workers. The MRD's starting rating of 'Effectively Always' carries no evidence in the dossier and is not relied on.",
+   "notes": "Ley 21.655 (20-FEB-2024, in force 20-Feb-2024) modified Ley 21.325 only as regards reconducción and asylum (arts. 100, 131 etc.), not arts. 13-16. Ley 21.816 of 02-JUN-2026 (latest 'Última modificación') post-dates 1 Jan 2026 and does not matter for either date. Ley 21.628/21.735/21.816 are not in force by 1 Jan 2026 in the way they touch art. 16 (Ley 21.816 takes effect 02-JUN-2026). Practice evidence is thin/law-only.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both",
+     "shows": "law_only",
+     "title": "Personas extranjeras ante la SUSESO - I Parte (SUSESO)",
+     "url": "https://www.suseso.gob.cl/612/w3-article-497938.html",
+     "year": 2018
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 16 para. 2",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley de Migración y Extranjería (Ley 21325)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 109,
+   "sources_opened": [
+    {
+     "title": "Ley 21325 - texto (versióne vigente y versiones) - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21325 - Art. 16 (Acceso a la seguridad social y beneficios de cargo fiscal)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221299"
+    },
+    {
+     "title": "SUSESO - Personas extranjeras ante la SUSESO",
+     "url": "https://www.suseso.gob.cl/612/w3-article-497938.html"
+    }
+   ],
+   "sourcing_note": "Art. 16 para. 2 confirmed unchanged via LeyChile version history of Ley 21.325 (Última modificación: 02-JUN-2026 Ley 21816). Texts of Ley 21.655 and Ley 21.816 were not read; both post-date Jan 1 2026 / do not touch art. 16 per their subject-matter, flagged as a caveat. Implementation rated from thin evidence.",
+   "starting_answer_concern": "The starting implementation rating of 'Effectively Always' has no evidence in the dossier; the protection answer is right but implementation should be rated Usually with low confidence. Also the cited para 2 (non-contributive fiscal benefits, 24-month residency) coexists with contributory benefits that carry no minimum permanence requirement — the MRD's 'Equal access... after some period of time' best captures that mix."
+  },
+  "q111": {
+   "answer_2023": "Yes, immediate equal access to all types of unemployment benefits",
+   "answer_2026": "Yes, immediate equal access to all types of unemployment benefits",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Articulado de acceso (requisitos mínimos de cotizaciones), arts. 27 ss.",
+     "date": "2023-12-01",
+     "instrument": "Ley 21.628, de 31-10-2023, que modifica la Ley N° 19.728",
+     "kind": "amended",
+     "passage": null,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "what_changed": "Reduced the minimum contributions required for access to the Cuenta Individual de Cesantía (e.g. 12→10 for contrato indefinido / casa particular, 6→5 for plazo fijo), effective 01-DIC-2023. Article 1 (the general establishment of the seguro) unchanged; access remains equal-treatment for all foreign workers with a valid permit. Passage not read (only version history and secondary reports)."
+    },
+    {
+     "article": "Articulado de acceso al Fondo de Cesantía Solidario",
+     "date": "2024-05-01",
+     "instrument": "Ley 21.666 (publicada 20-ABR-2024, vigencia 1-MAY-2024)",
+     "kind": "amended",
+     "passage": null,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "what_changed": "Further flexibilisation of access requirements, increasing the duration/value of the benefits; Article 1 unchanged. Passage not read; version history shows 'Última modificación: 20-ABR-2024 - Ley 21666' (version in force 01-DIC-2023→hasta 19-ABR-2024, then Ley 21666)."
+    },
+    {
+     "article": "Seguro de Lagunas (cobertura de brechas de cotizaciones)",
+     "date": "2025-05-01",
+     "instrument": "Ley 21.735, de 26-03-2025, que crea un nuevo Sistema Mixto de Pensiones y mejora el Seguro de Cesantía",
+     "kind": "amended",
+     "passage": null,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "what_changed": "Ampliación del Seguro de Lagunas Previsionales del Seguro de Cesantía, en vigencia en mayo de 2025 (el resto de la ley no rige hasta 01-04-2027). Applies to workers generally; Article 1 unchanged. Passage not read."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented shift in practice. Documented sources are administrative/law-only (Ley 19.728 text, SP/BCN version history, SUSESO guidance on migrant workers' access to social security, BCN advisory on benefits for foreigners). Seguro de Cesantía is administered by the AFP/SC system; no case-level evidence of denials by nationality found. Rating Usually with low confidence for both dates; the starting rating ('Effectively Always') carries no evidence and is not relied on.",
+   "notes": "Ley 19.728 Art. 1 (obligatory seguro for dependientes regidos por el Código del Trabajo) unchanged throughout the window; minimum-benefit rules were eased by Laws 21.628 and 21.666 (2023/2024) and the 2025 Lagunas extension. Arts. 13-14 of Ley 21.325 (equal rights/obligations of foreigners) unchanged. Ley 21.816 of 02-JUN-2026 (latest) post-dates 1 Jan 2026 and is irrelevant for both dates. Practice evidence thin.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants",
+      "regular_migrants"
+     ],
+     "period": "both",
+     "shows": "law_only",
+     "title": "Ley 19.728 - texto (LeyChile, BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "year": 2001
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both",
+     "shows": "law_only",
+     "title": "Personas extranjeras ante la SUSESO - I Parte",
+     "url": "https://www.suseso.gob.cl/612/w3-article-497938.html",
+     "year": 2018
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 13-14",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley de Migración y Extranjería (Ley 21325)",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 1",
+     "enacted": "2001-04-30",
+     "history_read": "version_history",
+     "instrument": "Ley N° 19.728 que establece un Seguro de Cesantía",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 111,
+   "sources_opened": [
+    {
+     "title": "Ley 19.728 - texto y versiones - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    },
+    {
+     "title": "Ley 21325 - texto (versión vigente) - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "SUSESO - Personas extranjeras ante la SUSESO",
+     "url": "https://www.suseso.gob.cl/612/w3-article-497938.html"
+    }
+   ],
+   "sourcing_note": "Ley 19.728 history read via LeyChile version history (Última modificación: 26-MAR-2025 Ley 21735; earlier: LEY 21666 20-ABR-2024; LEY 21666 01-DIC-2023). The specific provisions modified by Laws 21.628/21.666/21.735 were not read in full; only Article 1 (unchanged) and the version history were confirmed. Ley 21.655 (2024) modified arts. 100/131 of Ley 21.325, not arts. 13-14. Implementation ratings are thinly evidenced.",
+   "starting_answer_concern": "Starting answer ('Yes, immediate equal access to all types of unemployment benefits'; implementation 'Effectively Always') is plausible but implementation has no evidence in the dossier; protection answer is fine as the starting answer but the MRD's benefit-requirement framework (minimum monthly contributions) makes 'immediate' a slight overstatement — answer held equally for both dates since the answer options do not distinguish."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 26,
+  "searches": 15,
+  "reads": 11,
+  "out_tokens": 10705,
+  "peak_context": 34649,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 303
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 13 | Artículo 14 | Artículo 15 | Artículo 16"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 16"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221299",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221299",
+   "find": "Artículo 16"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/16.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221324",
+   "find": "Artículo 16"
+  },
+  {
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio/10221/37545/1/BCN_Beneficios_Sociales_Extranjeros_ag2025_def.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+   "find": "Versión"
+  },
+  {
+   "url": "https://www.suseso.gob.cl/612/w3-article-497938.html",
+   "find": "extranjeras"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 16 versiones histórico",
+  "Ley 21.655 Chile 2024 migración reconducción cambios",
+  "Ley 21325 artículo 16 \"seguridad social\" inciso texto",
+  "\"Artículo 16\" \"Acceso a la seguridad social\" extranjeros 21325",
+  "\"Artículo 16\" \"seguridad social\" extranjeros \"24 meses\" 1325",
+  "\"Acceso a la seguridad social y beneficios de cargo fiscal\" \"inciso segundo\" extranjeros",
+  "Ley 21.655 modifica Ley 21.325 artículos específicos que modificó",
+  "Ley 19.728 Seguro de Cesantía modificaciones 2023 2024 2025",
+  "Ley 21.816 Chile migración 2026 artículos",
+  "Ley 21.628 Seguro Cesantía 01 diciembre 2023 requisitos",
+  "Ley 21.735 Seguro de Cesantía vigencia entrada en vigor",
+  "Ley 21.735 Seguro de Lagunas cesantía vigencia mayo 2025 artículo",
+  "extranjeros seguridad social acceso Chile práctica bonos 2023 2024",
+  "Ley 21666 2023 modificación segura Cesantía artículo",
+  "Ley 21666 2024 seguro cesantía qué modifica"
+ ]
+}

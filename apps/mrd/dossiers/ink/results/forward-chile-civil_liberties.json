@@ -1,0 +1,455 @@
+{
+ "name": "forward-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented change in the state's practice towards freedom of thought/conscience/religion of migrants in the period. 2023 and 2026 rest on the same legal framework (Art. 19 N°6 and Law 21.325 Art. 13 unchanged). INDH Annual 2025 (migration chapter) and Ipsos Claves 2025/2026 confirm discrimination persists (~73-78% migrants report discrimination), but no source documents a specific clash over religion or conscience for migrants. Practical evidence quoted is law-side mostly; ratings carried over from the MRD's 1 Jan 2023 rating.",
+   "notes": "The 2023 MRD citation names Art. 19 N°12 (opinion/expression) for this right; the correct number for conscience/religion is Art. 19 N°6. No instrument amended either provision in the window.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "INDH, Situación de los Derechos Humanos en Chile 2025 (Informe Anual), capítulo migración",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 19 N°12 (as cited)",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 81,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Ley Chile (versiones, Art. 13)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Artículo 19 - Constitución Política (c80)",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    },
+    {
+     "title": "INDH - Migración informe anual 2025",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "sourcing_note": "Text of Art. 13 read as currently in force; the 2024-02-20 version (Ley 21.655) was also read and differs only in unrelated reconducción/expulsión provisions. No constitutional or statutory wording for conscience/religion changed (2023 plebiscite rejected, no amendment). Practice is thin for this right.",
+   "starting_answer_concern": "The citation names Art. 19 N°12, which is the opinion/expression right (freedom to emit opinion and inform); freedom of conscience and religion is Art. 19 N°6. The starting answer's Yes stands in substance but the citation cites the wrong number.",
+   "events": []
+  },
+  "q83": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No change in legal protection; practice evidence for migrant opinion/expression is thin and law-based. The MRD's 1 Jan 2023 rating (Usually) is carried to 1 Jan 2026. No ruling or instrument in the window bears on this right. Discrimination persists in the economy/services but there is no documented program or judicial stance against a migrant's holding an opinion.",
+   "notes": "Article 13 unchanged; Ley 21.655 did not amend it.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "INDH, Informe Anual 2025 (migración, acceso a derechos)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 19 N°12",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 83,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (Ley Chile), Art. 13",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Artículo 19 (c80), N°12",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    },
+    {
+     "title": "INDH informe anual 2025",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "sourcing_note": "Art. 19 N°12 text verified; no amendment in window. Article 13 verified unchanged.",
+   "starting_answer_concern": null,
+   "events": []
+  },
+  "q85": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented change. Ministry of Interior complaints over migrant media expression are not recorded in the sources consulted. Rating carried over from 1 Jan 2023.",
+   "notes": "Same provisions and same practice basis as q83 and q81.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "INDH, Informe Anual 2025 (migración, acceso a derechos)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 19 N°12",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 85,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (Ley Chile), Art. 13",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Artículo 19 (c80), N°12",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    },
+    {
+     "title": "INDH informe anual 2025",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "sourcing_note": "Art. 19 N°12 text verified; Art. 13 verified unchanged.",
+   "starting_answer_concern": null,
+   "events": []
+  },
+  "q87": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "low",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No practice shift. The MRD starting answer is 'No' but its own citation grants association rights to migrants (Art. 19 N°15, Ley 20.500 Art. 1, Ley 21.325 Art. 13) and cites no union exclusion actually provided in law; Art. 14 (labor rights) expressly covers irregular migrants. So the overall 'No' rests on the noted irregular-migrant union exclusion, not on the cited provisions as read. Nothing changed in the window (Ley 20.500 not amended materially; no enacted association-law reform in the window).",
+   "notes": "Starting answer inconsistent with its citation. Art. 19 N°15 (free association), Ley 20.500 Art. 1 and Ley 21.325 Art. 13 all grant association to all persons; no textual union restriction for migrants was found. Implementation Does Not Apply because the starting answer is No.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ley 20.500, Art. 1 (asociaciones libres)",
+     "url": "https://www.minciencia.gob.cl/uploads/filer_public/a5/f1/a5f1e75d-d908-4ef2-a9fe-6bafe22ad54d/ley_20500.pdf",
+     "year": 2021
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 19 N°15",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 1",
+     "enacted": "2008-07-05",
+     "history_read": "current_text_only",
+     "instrument": "Ley 20.500",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 87,
+   "sources_opened": [
+    {
+     "title": "Ley 20.500, MinCiencia (Art. 1)",
+     "url": "https://www.minciencia.gob.cl/uploads/filer_public/a5/f1/a5f1e75d-d908-4ef2-a9fe-6bafe22ad54d/ley_20500.pdf"
+    },
+    {
+     "title": "Ley 21.325 (Ley Chile), Art. 13",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Artículo 19 (c80), N°15",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    }
+   ],
+   "sourcing_note": "Constitutional and Ley 20.500 texts read as in force; Ley 21.325 read via LeyChile (version history). No amendment found in the window.",
+   "starting_answer_concern": "The starting answer 'No' conflicts with its own cited provisions: Art. 19 N°15, Ley 20.500 Art. 1 and Art. 13 each protect free association; Art. 14 of Ley 21.325 expressly grants labor rights to irregular migrants too. There is no union-membership exclusion for migrants anywhere in the law cited. The 'No' cannot be sustained on its own citation; flagging this rather than over-ruling the MRD coding.",
+   "events": []
+  },
+  "q89": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "implementation_then_now": "No documented change. Article 19 N°13 (peaceful assembly) unchanged, Ley 21.325 Art. 13 unchanged. No ruling or instrument in the window bears on assembly of migrants. Rating carried over from the MRD's starting rating (Usually; Sometimes note, recorded as Sometimes; Usually).",
+   "notes": "Starting notes record the MRD's rating as 'Usually; Sometimes'; only 'Sometimes; Usually' is a valid verbatim option, so the rating is carried as 'Sometimes; Usually'.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "INDH, Informe Anual 2025 (migración)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 19",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 89,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (Ley Chile), Art. 13",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Artículo 19 (c80), N°13",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    },
+    {
+     "title": "INDH informe anual 2025",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "sourcing_note": "Art. 19 N°13 (peaceful assembly) confirmed in text; Art. 13 unchanged.",
+   "starting_answer_concern": null,
+   "events": []
+  },
+  "q131": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "high",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Protection is unchanged. Practice evidence: INDH 2025 migration chapter (irregular migrants rising, RSH exclusion, labor-persecution barriers); Ipsos Claves May 2025 and July 2026 (73% of migrants report discrimination, down from 78% in 2025) — evidence persists in both dates, no reported shift in the implementation level. Systemic discrimination acknowledged; migrants keep being excluded from some services.",
+   "notes": "Ley 21.655 (20 Feb 2024) amended Ley 21.325; its provisions touch reconducción/expulsión, not Art. 13 or Art. 3 (rights and discrimination) — verified by reading the act. Constitutional Art. 19 N°2 (equality before the law) unchanged.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "INDH, Informe Anual 2025 (migración)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Claves Ipsos, Estudio 2025/2026 (migrantes y discriminación)",
+     "url": "https://www.poderyliderazgo.cl/claves-ipsos-73-de-migrantes-declara-sufrir-discriminacion-en-chile/",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 3, 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 19 N°2",
+     "enacted": "1970-10-09",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 131,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (Ley Chile), Art. 13 and versiones",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.655 (Ley Chile), MODIFICA LA LEY Nº 20.430 ... Y LA LEY Nº 21.325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Artículo 19 (c80), N°2",
+     "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/"
+    },
+    {
+     "title": "INDH informe anual 2025",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    },
+    {
+     "title": "Claves Ipsos (Poder y Liderazgo)",
+     "url": "https://www.poderyliderazgo.cl/claves-ipsos-73-de-migrantes-declara-sufrir-discriminacion-en-chile/"
+    }
+   ],
+   "sourcing_note": "Art. 13 verified as last modified by Ley 21.655 (20 Feb 2024) but only in non-cited provisions; Art. 3, Art. 19 N°2 unchanged throughout. Ley 21.655 record read in full.",
+   "starting_answer_concern": null,
+   "events": [
+    {
+     "article": "(unspecified provisions of Ley 21.325; reconducción/expulsión, not Arts. 3, 13)",
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "kind": "amended",
+     "what_changed": "Ley 21.655 (promulgada 05-FEB-2024, publicada 20-FEB-2024) modified Ley 20.430 (refugees) and Ley 21.325 (reconducción/expulsión). The modified articles are the reconducción/expulsión rules; Art. 3 (objetivos) and Art. 13 (igualdad y no discriminación) are untouched, so the discrimination-protection answer is unaffected.",
+     "passage": "Artículo 1º.- Introdúcense las siguientes modificaciones en la ley Nº 20.430, que establece disposiciones sobre protección de refugiados",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 19,
+  "calls": 21,
+  "searches": 10,
+  "reads": 11,
+  "out_tokens": 12786,
+  "peak_context": 37019,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 362
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/",
+   "find": null
+  },
+  {
+   "url": "https://c80.cl/constitucion/capitulo-iii/articulo-19/",
+   "find": "12º | 13º | 14º | 15º | 16º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Articulo 13 | Igualdad de derechos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Artículo 13 | Igualdad de derechos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Ley 21.325 | reconducción"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "reconducción"
+  },
+  {
+   "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+   "find": null
+  },
+  {
+   "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-06/N40%20-%20Claves%20Ipsos%20Mayo%202025.pdf",
+   "find": "migrantes | discriminación"
+  },
+  {
+   "url": "https://www.poderyliderazgo.cl/claves-ipsos-73-de-migrantes-declara-sufrir-discriminacion-en-chile/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 13 versiones 2024 2025",
+  "Ley 21.655 Chile modificación Ley 21.325 artículo 13",
+  "Ley 21.325 artículo 13 modificada 2025",
+  "Convención Colectiva? Constitución Chile artículo 19 n°12 libertad de conciencia",
+  "\"Ley 21325\" \"31-MAR-2025\" OR \"2025\" versión",
+  "Ley Chile 1158549 versiones 2024 2025",
+  "Ley 21.325 modificada 2025 expulsión migrantes",
+  "Chile migrantes libertad religiosa religión culto discriminación 2024 2025",
+  "ombudsman Chile migrantes discriminación 2024 2025 informe",
+  "Ley 20.500 artículo 1 asociaciones 2023 2024 modificada"
+ ]
+}

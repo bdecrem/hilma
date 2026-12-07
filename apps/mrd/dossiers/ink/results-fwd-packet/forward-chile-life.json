@@ -1,0 +1,73 @@
+{
+ "name": "forward-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer relies on Ley 21.325, Art. 21 (\"Debido proceso\"). The researcher read Art. 21 in the original version (12-FEB-2022, P5) and in the version in force from 20-FEB-2024 to 31-MAR-2025 (P3). Both texts are the same: \"El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley... deberá asegurar un procedimiento e investigación racional y justo\". Neither says anything about force used at entry. The amending acts listed on LeyChile in the window are 21.590, 21.589, 21.610 and 21.655 (P1, P2), and nothing shown says any of them adds a ban on force at the border. The answer is \"No\" on both dates, so implementation is Does Not Apply.",
+   "packet": "thin",
+   "missing": "Ley 21.325, Art. 21 in the version in force from 01-ABR-2025 (the amending act behind that version is not named on the page shown). Chile's general police and military use-of-force laws in the window: Ley 21.560 (2023), the 2023 constitutional reform and decrees deploying the armed forces at the border, and any 2025 law on rules for the use of force. Ley 21.655's changes to reconducción, checked for any wording on coercion.",
+   "confidence": "medium"
+  },
+  "q11": {
+   "question_id": 11,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The only provision cited, Ley 21.325 Art. 21, is a general due-process and equal-protection clause. Its text is the same in the 2022-02-12 version (P5) and the 2024-02-20 version (P3), and it says nothing about lethal force. None of the material shows a new instrument in the window that bans lethal force against migrants at entry. The answer stays \"No\" on both dates, with implementation Does Not Apply.",
+   "packet": "thin",
+   "missing": "Ley 21.325 in the version in force from 01-ABR-2025. Any general law or regulation on the use of force (including firearms) passed between 2023 and 2025, for example a law on rules for the use of force, the border-deployment decrees and Ley 21.560. Their texts would need to be read to see whether they limit lethal force in a way that reaches border-entry situations.",
+   "confidence": "medium"
+  },
+  "q13": {
+   "question_id": 13,
+   "answer_2026": "Yes, the national law provides exemption",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-09-04",
+     "instrument": "Ley 21.694 (modifica los cuerpos legales que indica para mejorar la persecución penal en materia de reincidencia y delitos de mayor connotación social)",
+     "article": "Art. primero No. 5 (Código Penal, Art. 411 sexies)",
+     "kind": "repealed",
+     "what_changed": "Removed Código Penal Art. 411 sexies (\"Elimínase el artículo 411 sexies\"). That article let a court reduce the sentence of an accused who gave effective cooperation in trafficking or smuggling cases. It is a sentencing rule for defendants, not a protection for victims, so it does not touch the exemption of trafficked or smuggled migrants.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The starting answer (Yes, Usually) rests on Ley 20.507, Código Penal Arts. 411 bis–octies, Código Procesal Penal Art. 78 bis and Ley 21.325 Arts. 7 and 13. Ley 20.507 has a single version (P6). Art. 78 bis still requires the Ministerio Público to protect \"las personas objeto del tráfico ilícito de migrantes y víctimas de trata\". Ley 21.325's protective articles are the same in the 2022 and 2024 versions. The only amendment shown in the window is Ley 21.694's deletion of Art. 411 sexies, a cooperation-discount rule for defendants that does not affect victims. Practice evidence is the 2024 and 2025 US TIP reports (P8, P9), which rate Chile Tier 1. They cover trafficking victims in 2023–2024, not smuggled migrants, and report no penalisation of victims, though they note uneven services and limited screening of migrants. That supports keeping \"Usually\" on both dates. The starting answer may be generous: none of the text shown contains an express non-punishment clause, but that is a doubt about the first coding, not a change in the law.",
+   "packet": "thin",
+   "missing": "Version histories of Código Penal Arts. 411 bis–octies and Código Procesal Penal Art. 78 bis on LeyChile (only Ley 20.507's original text was shown). The text of Ley 21.325 Arts. 7, 9 and 13 (the passage around Art. 7 was not found on P3), including the 01-ABR-2025 version. Decreto 42/2005. Practice evidence on smuggled migrants, and evidence on whether trafficking victims were prosecuted or expelled around 2022–2023.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 33,
+  "out_tokens": 3551,
+  "tokens": {
+   "input": 1220,
+   "output": 3551,
+   "cache_read": 36236,
+   "cache_write": 39405
+  },
+  "cost_usd": 0.3878
+ },
+ "opened": [],
+ "searches": []
+}

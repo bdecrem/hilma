@@ -1,0 +1,359 @@
+{
+ "name": "forward-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "high",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, de 5 de febrero de 2024 (D.O. 20-FEB-2024)",
+     "article": "Art. 131 (ley 21.325)",
+     "kind": "amended",
+     "passage": "Artículo 2º.- Modifícase el inciso segundo del artículo 131 de la ley Nº 21.325, de Migración y Extranjería",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Changes reconducción of irregular entries (article 131 of Ley 21.325). Does not touch arts. 4, 7, 28, 41, 70 of Ley 21.325 or Decreto 177 (article 10 §5 - child/adolescent humanitarian subclass), which are the provisions the indicator covers."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Implementation is rated Usually both dates, keeping the starting answer. Practice evidence is thin: the report from SJM Chile (informe monitoreo del estado de la movilidad humana, 2024) recorded more than 10,000 humanitarian visas granted to children and adolescents in 2022; I could not open that PDF (tool failure), so the figure is second-hand. Article 41 requires child status to be taken into account: unaccompanied children or doubtful identity/age are referred to child-protection authorities and parents' irregular status does not bar the child's permit — this is law, not a documented practice finding. No ruling or audit report reaching child migrants was read. Implementation rating is therefore retained from the starting answer with low confidence.",
+   "notes": "Child status: Law 21.325 article 4 (Interés superior del niño, niña y adolescente) + article 41 (children: referral to protection authorities; irregular status of parents does not bar the child's permit) + art. 70 no. 8 (razones humanitarias) + Decreto 177 (14-MAY-2022) art. 10 §5 (Situación de niños, niñas y adolescentes). Ley 21.325 articles 4, 42, 70, 41 unchanged in the window: amendments in window were to art. 100 (Ley 21.610, 22-SEP-2023, aeronautical; not read) and art. 131 (Ley 21.655, 20-FEB-2024, reconducción; read). No new instrument or ruling in the window touches child migration. No change.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana y la protección (SJM Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 4 (Interés superior del niño, niña y adolescente)",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 7 (autorizaciones y permisos)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 41 (children referred to protection authorities)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 70 N°8 (razones humanitarias)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177 (14-MAY-2022)",
+     "article": "Art. 10 §5 (Situación de niños, niñas y adolescentes)",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile, current version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.325, art. 41-42 (LeyChile)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Ley 21.325, arts. 28/70 (LeyChile)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221345"
+    },
+    {
+     "title": "Decreto 177 (LeyChile), art. 10",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1176043&idParte=10333733"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Corte Suprema amparo news (art. 7 quote)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/103016"
+    }
+   ],
+   "sourcing_note": "The Jan 2023 version of each article was not read directly; it is reconstructed from the fact that Ley 21.610 (Sep 2023, art. 100) and Ley 21.655 (Feb 2024, art. 131) are the only amendments to Ley 21.325 in the window (verified for Ley 21.655 via read; Ley 21.610 only via web search, not read). Article 28 and article 22 were not read in full in this session. The SJM 2024 report PDF could not be opened (tool failure); the 10,000-visas figure comes from a search snippet. Implication: statutory answer is solid; implementation is not well evidenced.",
+   "starting_answer_concern": "The starting citation says 'article 7 states the best interest of the child' — that is incorrect. Article 7 (verified via a Corte Suprema amparo quote) is the promotion of migration authorizations/permits; the best-interest provision is article 4 (verified). Also, article 70's number 8 lists migration 'razones humanitarias' generally; the visa for unaccompanied/child migrants is a Decreto 177 (14-MAY-2022) article 10 §5 classification — the starting citation slightly blurs this. The statutory answer (Yes) is nonetheless correct."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "high",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (D.O. 20-FEB-2024)",
+     "article": "Art. 131 (ley 21.325)",
+     "kind": "amended",
+     "passage": "Artículo 2º.- Modifícase el inciso segundo del artículo 131 de la ley Nº 21.325, de Migración y Extranjería",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Recondensation article 131; does not touch art. 13, 22 N°2 or 70 or Decreto 177 art. 10 §2 (violencia intrafamiliar o género) and §4 (embarazadas)."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Implementation is Usually for both dates, keeping the starting answer. Practice evidence is thin and second-hand only: SJM Chile reports classify gender-violence/domestic-violence and pregnant-woman subclasses among the humanitarian-visa categories; a 2022-2023 batch of women-victim visas was reported but I could not open the report to verify volumes of gender-victim visas. No judicial decision was read. The gender-protection text actually in force is in article 13 and is a norm, not a documented practice; article 22 N°2 (cited by the starting answer) was not read. Implementation rating retained at Usually with low confidence.",
+   "notes": "Women (gender-specific) protections: Law 21.325 article 13 (equality; 'El Estado promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria… Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar… tendrán un trato especial por el Estado'; SerMig may grant a special residence-visa) + article 70 N°8 (razones humanitarias) + Decreto 177 art. 10 §2 (víctimas de violencia intrafamiliar o de género) and §4 (mujeres embarazadas). Articles unchanged in the window (Ley 21.610 — art. 100; Ley 21.655 — art. 131; not read/applied to these articles). Article 22 N°2 cited in the starting answer is not verified in this session. No change.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "Informe monitoreo del estado de la movilidad humana (SJM Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 13 (igualdad + trato especial de la mujer)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 70 N°8 (razones humanitarias)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177",
+     "article": "Art. 10 §2 y §4 (género/violencia intrafamiliar y embarazo)",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, art. 13 (LeyChile, 20-FEB-2024 version)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 ( LeyChile ), art. 70",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221345"
+    },
+    {
+     "title": "Decreto 177 (LeyChile), art. 10",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1176043&idParte=10333733"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "sourcing_note": "Article 22 N°2 (cited in the starting answer) was not read in this session. Article 13 was read in a 2024 intermediate version; its language was unchanged in the window (no amendment touches it). SJM 2024 report could not be opened (tool failure). Statutory answer solid; implementation low-confidence.",
+   "starting_answer_concern": "The starting citation's 'article 22 number 2' is not verifiable in this session, and the starting answer leaves the gender-protection language where it is in article 13 (which it does); the answer is correct but the citation is incomplete. Implementation lower confidence than the starting answer implies (no practice evidence read)."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "high",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (D.O. 20-FEB-2024)",
+     "article": "Art. 131 (ley 21.325)",
+     "kind": "amended",
+     "passage": "Artículo 2º.- Modifícase el inciso segundo del artículo 131 de la ley Nº 21.325, de Migración y Extranjería",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Article 131 (reconducción). Does not touch art. 42 of Ley 21.325 or Ley 20.422."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Implementation is Usually at both dates, keeping the starting answer. No specific practice evidence on disabled migrants was found or read; the only relevant data comes from Ley 20.422 (protection of disabled persons) as law and no case-law application to disabled migrants was read. Article 42 itself is a law provision: government must create the conditions for disabled migrants to apply for visas, and allows guardians/representatives to apply for the disabled person. Implementation lacks documented practice evidence; Usually is retained provisionally, low confidence.",
+   "notes": "Disability protections: Ley 21.325 art. 42 (El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422… soliciten sus permisos de residencia; if the disability prevents personal application, may be required through cuidador, guardador or representante legal, or mandatario; abandonment case → state priority help) + Ley 20.422 (Ley 20.422 — igualdad de oportunidades e inclusión social de personas con discapacidad). Unchanged in the window. Article 1 n.13 (disability in the definition of arbitrary discrimination) is in the starting citation but not verified — article 1 definition 7 (not 13) covers 'la enfermedad o discapacidad' in arbitrary discrimination. No new disability-related instrument in the window. No change.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 42 (discapacidad)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20.422",
+     "article": "(whole instrument)",
+     "enacted": "2010-02-10",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile), art. 42",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "sourcing_note": "Article 42 was read (verbatim) in a 2024 version; unchanged in the window (Ley 21.610 (Sep 2023, art. 100) and Ley 21.655 (Feb 2024, art. 131) do not touch it; Ley 21.610 not read). The specific citation in the starting answer ('article 1 number 13') is not verified (article 1 definition 7 covers disability). Practice evidence is absent — no disability-migrant report was found in this session.",
+   "starting_answer_concern": "The starting citation says 'article 1 number 13' for disability protection — not verified; the disability-related content of article 1 is definition 7 (arbitrary discrimination includes 'la enfermedad o discapacidad'). The right is in article 42 (verified) plus Ley 20.422. Implementation rating 'Usually' is retained but unsupported by any read practice source — not the same as a verified practice record."
+  }
+ },
+ "meta": {
+  "turns": 40,
+  "calls": 40,
+  "searches": 18,
+  "reads": 22,
+  "out_tokens": 16953,
+  "peak_context": 50141,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 427
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "interés superior"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "humanitaria"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 70 | Artículo 42 | Artículo 22"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221296",
+   "find": "Artículo 7 | Artículo 4"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221345",
+   "find": "Artículo 22"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+   "find": "Artículo 10"
+  },
+  {
+   "url": "https://camaraabierta.cl/monitoreo/reglamentos-cgr/152",
+   "find": null
+  },
+  {
+   "url": "https://www.refworld.org/es/leg/legis/pleg/2024/es/147802",
+   "find": "Artículo 70 | Ley 21.325 | artículo 32 | reconducción"
+  },
+  {
+   "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=118218",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "ley Nº 21.325"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "subcategorías"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Artículo 42"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "Artículo 70"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "humanitaria"
+  },
+  {
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/103016",
+   "find": "artículo 7"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+   "find": "§"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+   "find": "visado humanitario | niños | embarazo"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración Extranjería versiones afectaciones LeyChile",
+  "Chile Decreto 177 2022 visas humanitarias menores niñez",
+  "Ley 21.325 versiones modificaciones Ley 21.610 22-sep-2023",
+  "\"Artículo 70\" \"Ley 21.325\" residencia temporal humanitaria",
+  "bcn.cl leychile 21325 artículo 70 residencia temporal subcategorías",
+  "leychile 1158549 idParte artículo 70",
+  "Ley 21.655 Chile modifica Ley 21.325 2024",
+  "Ley 21.325 artículo 42 discapacidad condiciones visas texto",
+  "Decreto 177 2022 artículo 10 visas niños niñas adolescentes mujeres víctimas violencia género",
+  "Decreto 177 migración modificado 2023 2024 2025 subcategorías humanitarias",
+  "Chile nuevo decreto subcategorías residencia temporal vulnerabilidad 2025 CMR",
+  "Ley 21.325 modificaciones marzo abril 2025",
+  "Chile Ley reunificación familiar 2025 requisitos Ley 21.325",
+  "site:bcn.cl leychile 21325 Versiones",
+  "Ley 21325 versión \"1-ABR-2025\" OR \"01-ABR-2025\"",
+  "Ley 21.816 Chile 2025",
+  "\"Ley 21.325\" 2025 modificación \"abril\"",
+  "\"Artículo 7\" \"Ley 21.325\" Chile"
+ ]
+}

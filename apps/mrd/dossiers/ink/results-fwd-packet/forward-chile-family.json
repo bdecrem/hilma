@@ -1,0 +1,106 @@
+{
+ "name": "forward-chile-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430 and Ley 21.325)",
+     "article": "Art. 1 N°2 (adds final inciso to Art. 3 of Ley 20.430)",
+     "kind": "amended",
+     "what_changed": "Adds to Art. 3 of Ley 20.430: \"Se entenderá por refugiado la persona a quien se haya reconocido dicha calidad por la autoridad administrativa competente.\" The text shown does not touch Art. 9 (reunificación familiar) of Ley 20.430 or Art. 19 of Ley 21.325, so it does not change the indicator.",
+     "relied_on": [
+      "E1",
+      "P15"
+     ]
+    },
+    {
+     "date": "2025-10-20",
+     "instrument": "Tribunal Constitucional, admisión a trámite de requerimiento de inaplicabilidad (Arts. 9 y 32 Ley 20.430; Art. 70 N°1 Ley 21.325)",
+     "article": "Arts. 9, 32 Ley 20.430; Art. 70 N°1 Ley 21.325",
+     "kind": "practice",
+     "what_changed": "Press report of an admission, with suspension, of an inaplicabilidad challenge brought by a Cuban child seeking reunification with her refugee mother. This is not a final ruling and creates no general rule. It shows that reunification for refugees is contested in individual cases. The law is unchanged.",
+     "relied_on": [
+      "E2",
+      "P17"
+     ]
+    }
+   ],
+   "reason": "Art. 19 of Ley 21.325 reads the same in the BCN versions in force on 1 Jan 2023 (P3), 22 Sep 2023 (P4), 20 Feb 2024 (P2) and 1 Jan 2026 (P5, version 01-ABR-2025 to 01-JUN-2026): \"Los residentes podrán solicitar la reunificación familiar con su cónyuge ... padres, hijos menores de edad, hijos con discapacidad, hijos solteros menores de 24 años que se encuentren estudiando...\". Ley 21.655 changed only Art. 3 of Ley 20.430 (the definition of refugee), not Art. 9 on reunification. The answer stays Yes on both dates. For implementation, the only practice item is one TC admission concerning a refugee. It is not enough to show a shift, so the starting rating is kept.",
+   "packet": "enough",
+   "missing": "Practice evidence for both periods on reunification of settled (non-refugee) residents: SERMIG grant and refusal data, INDH reports, the CMW/UPR observations. Also the consolidated text of Art. 9 of Ley 20.430 on BCN (seen only in a press quotation).",
+   "confidence": "medium"
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2026": "Conditional",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-10-20",
+     "instrument": "Tribunal Constitucional, admisión a trámite de requerimiento de inaplicabilidad",
+     "article": "Arts. 9, 32 Ley 20.430; Art. 70 N°1 Ley 21.325",
+     "kind": "practice",
+     "what_changed": "Press report showing a refugee family using constitutional litigation (inaplicabilidad, admitted with suspension) to challenge norms blocking reunification. This is practice evidence of access to judicial avenues, not a change in the law.",
+     "relied_on": [
+      "E1",
+      "P17"
+     ]
+    }
+   ],
+   "reason": "No amendment in the window to the cited provisions was shown. Art. 139 of Ley 21.325 (current text, P14) gives Ley 19.880 administrative remedies against any act under the law \"sin perjuicio de los demás recursos y acciones judiciales que procedan\". The only dedicated judicial appeal (Art. 141) covers expulsion, so judicial review of a refusal to reunify depends on general actions such as the recurso de protección (Constitution Art. 20). That supports the starting answer, Conditional, which is kept for both dates. No practice evidence documents a shift in implementation.",
+   "packet": "thin",
+   "missing": "Text of Constitution Art. 20 and its version history 2023–2026. The actual text of Ley 21.325 Art. 169 (seen only in the table of contents; the starting citation looks misplaced, since that article concerns authorities abroad). Arts. 139–142 of Ley 21.325 in the 2023-01-01 and 2026-01-01 versions, and the content of Ley 21.730 (2025). Court rulings (protección/amparo) on refused reunification applications in 2022–2025.",
+   "confidence": "low"
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 19 of Ley 21.325 covers the \"cónyuge o ... aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio\". Its text is identical in the 1 Jan 2023 (P3) and 1 Jan 2026 (P5) versions. The marriage framework that makes same-sex spouses \"cónyuges\" predates the window, and no amendment in the window was shown. The answer stays Yes. No practice evidence on same-sex couples was found for either period, so the starting implementation rating is kept.",
+   "packet": "enough",
+   "missing": "Practice evidence: SERMIG handling of same-sex spouse and partner reunification applications in 2022–2025. The text of the marriage statute (Ley 21.400) was not read but predates the window.",
+   "confidence": "medium"
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 19 of Ley 21.325, identical in the 2023 (P3) and 2026 (P5) versions, grants residents the right to request reunification and sets no income, insurance or other resource condition. No amendment in the window adds one. The answer stays Yes for both dates. No practice evidence on resource requirements applied by SERMIG in either period was found, so the starting rating is kept with low confidence.",
+   "packet": "thin",
+   "missing": "Decreto 296/2022 (reglamento of Ley 21.325) and its versions 2023–2026, and the SERMIG requirements for the dependant/family-reunification residence permit, to check whether resource or solvency proof was added. Also the content of Ley 21.730 (2025) amendments to Ley 21.325.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 36,
+  "out_tokens": 4163,
+  "tokens": {
+   "input": 1223,
+   "output": 4163,
+   "cache_read": 54063,
+   "cache_write": 57912
+  },
+  "cost_usd": 0.5509
+ },
+ "opened": [],
+ "searches": []
+}

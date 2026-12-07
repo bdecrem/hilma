@@ -1,0 +1,63 @@
+{
+ "name": "forward-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer_2026": "No right to vote in any election",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2026-01-01",
+     "instrument": "Ley N° 21.773, Modifica la Carta Fundamental en materia de derecho de sufragio de personas extranjeras (promulgated 1 Oct 2025, published 7 Oct 2025)",
+     "article": "Constitución Política, Art. 14 inciso primero (replaced); Art. 15 inciso segundo; new transitory provision 54",
+     "kind": "amended",
+     "what_changed": "Art. 14 used to give the vote to foreigners resident ('avecindados') in Chile for more than five years. The new text, in force 'desde el año 2026', requires 'más de diez años ininterrumpidos', counts residence only 'a partir del momento en que obtengan un permiso de residencia definitiva', and allows no exits of more than 90 days in any 12-month period. This narrows the voting right further. The right still depends on long permanent residence, not on lawful presence, so the coded answer does not change.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P4",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "I kept the starting answer for 2023 (a 'No', because the vote depended on 5 years' residence, not on lawful presence). Ley 21.773 replaced Art. 14 inciso primero. The new text says 'Los extranjeros avecindados en Chile por más de diez años ininterrumpidos… sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva'. The transitory provision says the change takes effect 'desde el año 2026', and the fines law it requires (Ley 21.779, P4) was published on 23 Oct 2025. The reform tightens the conditions, so lawful presence still creates no voting right and the answer stays No. Concern about the starting answer: Chile in fact lets long-term resident foreigners vote in all elections, including national ones, under Arts. 13-14 and Ley 20.568 Art. 3 (P1: the register includes 'extranjeros mayores de 17 años, que cumplan con los requisitos… de los artículos 13 y 14'). A coder could reasonably read that as a conditional national right. Whatever the right answer, the 2026 amendment narrows that right; it does not change the coded option.",
+   "packet": "enough",
+   "missing": "The pre-2026 wording of Art. 14 ('más de cinco años') is reconstructed from the amending act. No consolidated version of the Constitution in force on 1 Jan 2023 was read. Whether 'desde el año 2026' means exactly 1 January 2026 does not affect the answer.",
+   "confidence": "medium"
+  },
+  "q93": {
+   "question_id": 93,
+   "answer_2026": "No right to run for public office in any election",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer (no right to stand for election) cites no provision. The only instrument in the window the researcher read, Ley 21.773 (P3), changes only who may vote (Art. 14 inciso primero), the wording of Art. 15 inciso segundo and a transitory provision. It does not touch eligibility for office, so nothing shown gives lawfully present foreigners a right to run between 2023 and 2026. Answer and implementation (Does Not Apply) are unchanged.",
+   "packet": "thin",
+   "missing": "The constitutional and statutory eligibility rules for candidates were not read, and neither was their version history for 2023-2026. These are Constitución Arts. 13, 25, 48, 50 and 124; Ley 18.695 (Municipalidades) Art. 73; Ley 19.175 on regional governors and councillors; and DFL 2/2017 (Ley 18.700) on candidacies. They are needed to confirm that no amendment in the window opened candidacy to foreigners.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 24,
+  "out_tokens": 2286,
+  "tokens": {
+   "input": 1217,
+   "output": 2286,
+   "cache_read": 23348,
+   "cache_write": 25634
+  },
+  "cost_usd": 0.2551
+ },
+ "opened": [],
+ "searches": []
+}

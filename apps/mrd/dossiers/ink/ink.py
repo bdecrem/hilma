@@ -22,7 +22,7 @@ through an ssh tunnel); searches go through the Studio's own Brave key (~/mrd-se
 are read on this machine with compile.py's reader and cache. The MRD's own site and our library are
 blocked in search and read: they hold the answers.
 """
-import argparse, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
+import functools, hashlib, argparse, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.dirname(HERE)
@@ -589,8 +589,7 @@ def hist_packet(slug, step, key):
                 for u in [e.get("url")] + list(reads):
                     if not u:
                         continue
-                    try: psg = passage(e["passage"], C.cached_fetch(u)["text"], 700, 1500)
-                    except Exception: psg = None
+                    psg = passage(e["passage"], _page_text(u), 700, 1500)
                     if psg:
                         break
                 L.append(f"  It quotes: \"{e['passage']}\"")
@@ -666,6 +665,21 @@ def hist_packet_job(slug, step, key):
 INK = os.path.join(HERE, "results")           # Inkmini's own run, the packets' source
 
 
+_PAGES = {}
+
+
+def _page_text(url):
+    """A page's text for the packet builder, from the reader's cache only; "" when the page is not there. No network: a page the
+    researcher named but never got would be fetched here, and one that hangs held Chile's due_process packet for 3.5 minutes, past
+    the runner's patience, so Opus never got that chunk (Dec 7)."""
+    if url not in _PAGES:
+        f = os.path.join(C.CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
+        try: _PAGES[url] = json.load(open(f, encoding="utf-8"))["text"]
+        except Exception: _PAGES[url] = ""
+    return _PAGES[url]
+
+
+@functools.lru_cache(maxsize=64)
 def _index(text):
     """The text as grade.py compares it (folded, punctuation to spaces, single spaces), with each character's place in the original."""
     out, pos, space = [], [], True

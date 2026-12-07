@@ -1,0 +1,49 @@
+{
+ "name": "forward-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer_2026": "Yes (including irregular migrants)",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Article 17 of Ley 21.325 reads the same in the LeyChile print versions dated 2023-01-01 (P8) and 2026-06-02 (P6). It says: \"El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres...\" (\"The State shall guarantee access to preschool, primary and secondary education to foreign minors established in Chile, on the same conditions as nationals. This right may not be denied or limited because of their irregular migration status or that of either parent.\") Because the text is the same on a date before and a date after 1 Jan 2026, and no amending act touching Article 17 was seen, the answer on both dates is 'Yes (including irregular migrants)'. The latest amendment to Ley 21.325 (Ley 21.816, 2 June 2026, P7) concerns fare evasion on public transport, not education. For implementation, the only practice source is the MINEDUC portal (P13, 2026). It describes the IPE (Provisional School Identifier), which lets children without a Chilean RUN or with irregular status enrol and receive school benefits. That shows the mechanism in current use, but it is administrative information rather than an independent assessment. No source from around 2023 and no ombudsman, UN or NGO finding was opened, so nothing documents a shift and the starting rating is kept.",
+   "packet": "thin",
+   "missing": "Practice evidence for each period on school enrolment of irregular migrant children, for example Defensoría de la Niñez or INDH reports, CRC/CMW concluding observations, UNICEF or Servicio Jesuita a Migrantes reports for 2022-2023 and 2025. Also the full LeyChile version list for Ley 21.325, to confirm that no intermediate version changed Article 17 between 2023 and 2026.",
+   "confidence": "medium"
+  },
+  "q127": {
+   "question_id": 127,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Article 17(4) of Ley 21.325 reads the same in the 2023-01-01 and 2026-06-02 prints (P8, P6). It says: \"Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales. Asimismo, podrán optar a la gratuidad universitaria, conforme a lo dispuesto en la letra a) del artículo 103 de la ley Nº 21.091\" (\"Foreigners may access higher education institutions on equal terms with nationals. They may also apply for free university tuition under letter a) of Article 103 of Ley 21.091\"). The current text of Article 103(a) of Ley 21.091 (P10) limits free tuition to \"chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile\" (\"Chilean nationals, foreigners with permanent residence, or foreigners with residence who completed secondary school in Chile\"). Article 1 of Ley 21.091 states higher education is a right for all, without arbitrary discrimination. On both dates, equal free access therefore depends on residence status, and the starting answer ('certain statuses') holds. The amendments to Ley 21.091 seen after the window (Ley 21.827, 12 Aug 2026; Ley 21.850, 17 Oct 2026, P11–P12) do not touch Article 1 or 103. Ley 21.850 changes only transitional Article 34 and suspends new entries to free tuition in 2028-2029. The MINEDUC portal (P13, 2026) shows foreign applicants using the FUAS to apply for free tuition and the scholarship for foreigners (Beca Juan Gómez Millas). It also says the school identifier (IPE) 'does not continue into higher education', which is consistent with status-dependent access. Starting-answer concern: Article 17(4) gives every foreigner equal access to higher-education institutions as such, so the 'permanent residents' framing really describes the free-tuition rule. The answer is kept either way.",
+   "packet": "thin",
+   "missing": "The version of Ley 21.091 in force on 1 Jan 2023 (21-NOV-2019 version) and the text of Ley 21.707 (in force 2 Nov 2024, inside the window). These are needed to confirm Ley 21.707 did not amend Article 103(a); the researcher did not open it. Also needed: rules on public adult basic education and SENCE vocational training for migrants by status, and practice evidence for 2023 and 2025, such as MINEDUC or SERMIG data on foreign students' access to free tuition, INDH reports, or reports by migrant organisations.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 31,
+  "out_tokens": 3606,
+  "tokens": {
+   "input": 1217,
+   "output": 3606,
+   "cache_read": 42508,
+   "cache_write": 45752
+  },
+  "cost_usd": 0.4392
+ },
+ "opened": [],
+ "searches": []
+}

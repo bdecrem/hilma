@@ -115,7 +115,20 @@ Graded against Opus alone (Nov 20), which is the expensive way's answer, not the
   answer for both.
 - The two answers where Opus on the passages differs from Opus alone (q79, q109) are judgment calls
   on the 2025 decree; on q79 Opus alone wrote itself that a coder could keep "Yes". No law was missed.
-- Chile: running (Dec 7, afternoon).
+
+| Chile, 64 questions | same 2026 answer | Opus's 1 change (q11) | changes Opus has not | same implementation rating | Opus's 100 dated events found, per question | cost | time |
+|---|---|---|---|---|---|---|---|
+| Keep every 2023 answer | 63 | 0 | 0 | | | $0 | |
+| Inkmini alone | 63 | 0 of 1 | 0 | 51 | 25 | $0 | 108 min |
+| **Opus deciding from Inkmini's passages** | 63 | 0 of 1 | 0 | 57 | 29 | **$8.16** | 108 min + 12 min |
+| Opus alone | | | | | | $32.48 | 2.1 h |
+
+- Both countries: the same answer as Opus alone for 124 of 127, for $17.07 against $62.65 (27%).
+- The weakness: Inkmini finds the new laws (16 of Opus's 20 in Chile appear in its transcripts) but
+  each job only knows its own searches, so a law is attached to far fewer questions than Opus attaches
+  it to (Ley 21.589: 3 questions against 14). Chile's one changed answer rests on a decree no job
+  opened. Opus without web cannot repair that.
+- Next: one list per country of every act in the window, given to every job as leads (one run, Chile).
 
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 

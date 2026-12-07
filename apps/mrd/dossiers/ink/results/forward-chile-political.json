@@ -1,0 +1,159 @@
+{
+ "name": "forward-chile-political",
+ "output": {
+  "q91": {
+   "answer_2023": "No right to vote in any election",
+   "answer_2026": "No right to vote in any election",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "confidence": "high",
+   "events": [
+    {
+     "article": "Artículo 14 (inciso primero) de la Constitución Política",
+     "date": "2026-01-01",
+     "instrument": "Ley N° 21.773, MODIFICA LA CARTA FUNDAMENTAL EN MATERIA DE DERECHO DE SUFRAGIO DE PERSONAS EXTRANJERAS (promulgada 01-OCT-2025; publicada 07-OCT-2025)",
+     "kind": "amended",
+     "passage": "Reemplázase el inciso primero del artículo 14 por el siguiente: \"Artículo 14.- Los extranjeros avecindados en Chile por más de diez años ininterrumpidos, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley. Para estos efectos, los extranjeros sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva. Con todo, durante el período de avecindamiento, no deberán registrar salidas del país por más de noventa días en cualquier período de doce meses.\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272&idParte=10564746&idVersion=2025-10-07",
+     "what_changed": "Art. 14, Constitución Política: previously required 5 years of avecindamiento; from 2026 it requires >10 uninterrupted years, only from obtaining a permanent residence permit, and caps time abroad at 90 days per 12-month period. Narrows who may vote. Also introduced Art. 15 modifications and transitory 54 (in force from 2026; multas for citizens via separate law, Ley 21.779)."
+    }
+   ],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Implementation cannot be rated (Does Not Apply), because the MRD protection answer for regular migrants is 'No right to vote in any election': the electorate-related rights exist only for long-term foreign residents (with the 5-year with new 10-year / permanent-residence conditions), not for migrants as a class. No new practice evidence in the window; the electorate rules were narrowed in 2026, making the eligible group smaller, but no new sanction enforcement practice is documented for foreigners in this window.",
+   "notes": "The constitutional right (Art. 14) existed in both years but was narrowed in 2026. The MRD answer was kept as 'No right to vote in any election' (as entered by the starting coder); the starting citation itself describes foreigners' voting right (5 years at the time), so the consistency is noted. Ley N° 21.779 (published 23-OCT-2025) modified Ley 18.700 (DFL 2, art. 66 unchanged) by replacing art. 48 and adding arts. 139 bis/ter (fines for non-voting, citizens only). Ley 20.568 was not amended (única versión 31-ENE-2012).",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Arts. 13, 14 (inciso primero)",
+     "enacted": "1980",
+     "history_read": "amending_acts",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 66",
+     "enacted": "2017-06-09",
+     "history_read": "current_text_only",
+     "instrument": "Decreto con Fuerza de Ley N° 2 (DFL N° 2), Ley 18.700",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 3",
+     "enacted": "2012-01-31",
+     "history_read": "current_text_only",
+     "instrument": "Ley N° 20.568",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 91,
+   "sources_opened": [
+    {
+     "title": "Ley 21.773",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272&idParte=10564746&idVersion=2025-10-07"
+    },
+    {
+     "title": "Ley 20.568",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420"
+    },
+    {
+     "title": "Ley 21.779",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217836"
+    },
+    {
+     "title": "DFL 2 (Ley 18.700)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229"
+    }
+   ],
+   "sourcing_note": "Original Art. 14 (pre-2026) text ('más de cinco años') reconstructed from the amending act and sources; the in-force text after 2026 is read in full from the LeyChile page. The 2026 entry-into-force date (1 January 2026, 'desde el año 2026') is taken from the transitory clause.",
+   "starting_answer_concern": "The starting answer 'No right to vote in any election' is inconsistent with its own citation, which describes a legal right for foreigners holding permanent residence and 5+ years of residency (now 10+ years) — the MRD coder treated this as no general protection for regular migrants. Keeping it as-is; the narrowing in 2026 does not change the answer."
+  },
+  "q93": {
+   "answer_2023": "No right to run for public office in any election",
+   "answer_2026": "No right to run for public office in any election",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "high",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Implementation cannot be rated (Does Not Apply), as no candidacy right exists for foreigners in either year. Candidacy for public office in Chile is reserved for citizens (Art. 13, 14 of the Constitution); the 2026 constitutional amendment (Ley 21.773) revised only sufragio (Art. 14) and the electores provision of Art. 15 — neither concerns candidacy. Ley 21.779 (published 23-OCT-2025) added fines for citizens who do not vote; it does not grant or restrict candidacy.",
+   "notes": "No change in the candidacy regime in the window. The constitutional revision in Ley 21.773 (in force 2026) was read in full; it touches Art. 14 (sufragio) and Art. 15, not candidacy. No ruling or new instrument bears on candidacy for foreigners.",
+   "past_versions": "not_available",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Art. 14 (sufragio de extranjeros)",
+     "enacted": "1980",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "amended"
+    }
+   ],
+   "question_id": 93,
+   "sources_opened": [
+    {
+     "title": "Ley 21.773",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272&idParte=10564746&idVersion=2025-10-07"
+    },
+    {
+     "title": "DFL 2 (Ley 18.700)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229"
+    }
+   ],
+   "sourcing_note": "No candidacy-specific provision is cited in the starting answer; the only instrument bearing on the indicator in the window (Ley 21.773) was read and does not touch candidacy.",
+   "starting_answer_concern": null
+  }
+ },
+ "meta": {
+  "turns": 13,
+  "calls": 13,
+  "searches": 6,
+  "reads": 7,
+  "out_tokens": 10186,
+  "peak_context": 24305,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 157
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420",
+   "find": "artículo 3 | extranjeros | cinco años"
+  },
+  {
+   "url": "https://www.emol.com/noticias/Nacional/2025/09/10/1177501/reforma-por-voto-extranjeros.html",
+   "find": "reforma | restringe | votación | extranjeros"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272&idParte=10564746&idVersion=2025-10-07",
+   "find": "artículo 14 | Artículo 15 | avecindado | residencia definitiva"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217836",
+   "find": "artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229",
+   "find": "Artículo 66"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229",
+   "find": "electores para los efectos de esta ley"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217836",
+   "find": "Artículo 66 | electores | multa"
+  }
+ ],
+ "searches": [
+  "Chile Ley 20.568 artículo 3 votación extranjeros",
+  "Chile DFL N°2 artículo 66 elección extranjeros",
+  "reforma constitucional artículo 14 Constitución extranjeros sufragio 2025 2026 Chile aprobada",
+  "Chile ley de multa sufragio 2025 reforma votación extranjeros DFL 2 artículo 66",
+  "Ley 18.700 multa sufragio ley Chile 2025 número ley",
+  "Constitución Chile Artículo 14 \"avecindados\" sufragio texto original"
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "name": "forward-chile-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2023": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "answer_2026": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "Decreto 5.142 (13-10-1960), Art. 3",
+     "article": "Art. 3",
+     "enacted": "1960-10-13",
+     "history_read": "current_text_only",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 10",
+     "enacted": "1980",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Chile–Spain agreement on dual nationality (1958)",
+     "article": "Art. 1",
+     "enacted": "1958",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Arts. 84-87 (Nacionalización)",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Implementation was recorded as 'Does Not Apply' (protection rated No). No practice evidence on this question was read. Article 3 of Decree 5.142 (the renunciation requirement) was eliminated by Ley 21.325 art. 175 N° 11 (D.O. 20-04-2021; force 12-FEB-2022, before 1 Jan 2023), so the renunciation-based citation is stale for both dates. No event in the 2023-2026 window changed dual-nationality law; no implementation shift is recorded.",
+   "practice_sources": [],
+   "sourcing_note": "Decree 5.142 art. 3 documented as 'Artículo 3.o Elimin[ado Ley 21325 Art. 175 N° 11 D.O. 20.04.2021]'; 2023/2026 Ley 21.325 texts show no markers on Arts. 84-87 and no new dual-nationality instrument in the window. The 1958 agreement text was not opened and could not be confirmed.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto 5142 29-OCT-1960",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "title": "Ley Chile - Ley 21325 (current text)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('No', citing Decree 5.142 art. 3 requiring renunciation) relies on a provision eliminated by Ley 21.325 art. 175 N° 11 (force 12-FEB-2022) - before 1 January 2023. Under the consolidated text no renunciation requirement remains; dual nationality may be permitted (2005 constitutional reform; Spain agreement exception). I did not open Constitutional art. 10 or the 1958 agreement, so I cannot independently confirm the correct answer; keeping the starting 'No'.",
+   "confidence": "low",
+   "notes": "Answer kept per starting answer; citation stale."
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2023": "No, there is no opportunity for irregular migrant workers to regularize",
+   "answer_2026": "No, there is no opportunity for irregular migrant workers to regularize",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 69",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 155 N° 8",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto Ley 1.094",
+     "article": "Arts. 81, 91",
+     "enacted": "1975",
+     "history_read": "current_text_only",
+     "status": "repealed"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 131",
+     "kind": "amended",
+     "what_changed": "Modified reconducción/refugio provisions of Ley 21.325. Does not touch arts. 69, 155 N° 8 or 173.",
+     "passage": "Ley 21655Art. 2º a), b), c) y d)D.O. 20.02.2024",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "date": "2025-02-05",
+     "instrument": "Ley 21.730 (D.O. 05.02.2025, force 01-ABR-2025)",
+     "article": "Art. 156",
+     "kind": "amended",
+     "what_changed": "Created the Ministry of Security Pública; art. 156 amended. Does not touch regularization authority.",
+     "passage": "Ley 21730Art. sexto N° 2D.O. 05.02.2025",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "implementation_then_now": "Not implemented as of Jan 1, 2023 (Decree-Law 1.094 arts. 81, 91 already repealed in Feb 2022 by Ley 21.325 art. 175 N° 1). Not implemented as of Jan 1, 2026 either: Ley 21.655 (20-FEB-2024) and Ley 21.730 (05-FEB-2025) did not touch art. 155 N° 8/9. Informal regularization programs executed by SERMIG are not documented here; implementation remains 'Does Not Apply' for both dates.",
+   "practice_sources": [],
+   "sourcing_note": "Version history read from the LeyChile comparison table: Texto Original (12-FEB-2022) -> Ley 21.590 (07-AGO-2023) -> Ley 21.589 (18-AGO-2023) -> Ley 21.610 (22-SEP-2023) -> Ley 21.655 (20-FEB-2024) -> Ley 21.730 (05-FEB-2025) -> Ley 21.816 (02-JUN-2026, after window). No modification markers on art. 69, 155 or 173. I could not read art. 69's body text - its status is 'could_not_establish'.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21325 (current text and comparison markers)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Historia de la Ley 21.325",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/"
+    }
+   ],
+   "starting_answer_concern": "Citation L2 is stale: Decree-Law 1.094 arts. 81, 91 (regularización authority) was repealed by art. 175 N° 1 of Ley 21.325 in Feb 2022 - BEFORE 1 January 2023 - so the 'as of January 1, 2020' parenthetical is misplaced; 2023 authority is art. 155 N° 8/9 of Ley 21.325. The starting answer keeps 'No, no opportunity', but art. 155 N° 8 gives the Subsecretaría the authority to establish regularization mechanisms, which supports a qualified 'Yes' - flagged, not changed.",
+   "confidence": "medium",
+   "notes": "Starting answer kept; change nil."
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "read_the_version_in_force",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 173 (Prevención de la apatridia)",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 131",
+     "kind": "amended",
+     "what_changed": "Reconducción/refugio changes only; art. 173 unchanged (no marker).",
+     "passage": "Ley 21655Art. 2º a), b), c) y d)D.O. 20.02.2024",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "date": "2025-02-05",
+     "instrument": "Ley 21.730",
+     "article": "Art. 156",
+     "kind": "amended",
+     "what_changed": "Ministry of Security reform; art. 173 unchanged (no marker).",
+     "passage": "Ley 21730Art. sexto N° 2D.O. 05.02.2025",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "implementation_then_now": "The MRD's own starting rating ('Usually; Effectively Never', a non-neighbour pair) is not a valid option, so it was normalized to 'Sometimes' for both dates. No practice evidence was read for either date. Art. 173 covers only persons born in Chile who in the numeral-1 exceptions of Constitution art. 10 would otherwise be stateless (plus the expósito presumption) - not stateless migrants, whose recognition runs through art. 155 N° 10 (Consejo para la determinación de la Apatridia). No documented shift between 2023 and 2026; implementation held flat at 'Sometimes' with low confidence.",
+   "practice_sources": [],
+   "sourcing_note": "Version history read via LeyChile: Texto Original (12-FEB-2022) -> Ley 21.590 (07-AGO-2023) -> Ley 21.589 (18-AGO-2023) -> Ley 21.610 (22-SEP-2023) -> Ley 21.655 (20-FEB-2024) -> Ley 21.730 (05-FEB-2025) -> Ley 21.816 (02-JUN-2026, after window). Article 173 carries no marker: identical in 2023 and 2026. Confirmed 2026 text: 'Cualquier persona nacida en el territorio nacional que se encontrare en alguna de las excepciones del numeral 1 del artículo 10 de la Constitución Política que de otro modo fuese apátrida, será considerada como chilena por nacimiento. Salvo prueba en contrario, se presumirá que un niño o niña expósito que se halle en el territorio nacional ha nacido en el país, de padres que poseen la nacionalidad chilena.'",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21325 (current text and markers)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('Yes' citing art. 173) reads as if art. 173 grants citizenship to stateless migrants; in fact it covers only persons born in the national territory in the numeral-1 exceptions of Constitution art. 10 (plus the expósito presumption) - Chilean-born persons, NOT stateless migrants. The score is unchanged but the citation is misleading.",
+   "confidence": "low",
+   "notes": "Implementation rating normalized (invalid pair from the MRD); no practice sources read."
+  }
+ },
+ "meta": {
+  "turns": 39,
+  "calls": 39,
+  "searches": 10,
+  "reads": 29,
+  "out_tokens": 19386,
+  "peak_context": 62003,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 454
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 173 | Artículo 155 | Artículo 69"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=2324486&idVersion=27813450",
+   "find": null
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 173 | Artículo 69 | Artículo 155"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 173 | Artículo 155 | Artículo 69"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 173 | Artículo 155 | Artículo 69"
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-21325-303570/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "apatridia"
+  },
+  {
+   "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=112781",
+   "find": "Artículo 173 | apatridia"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/173.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "apatridia"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Ley 21655 | Ley 21610 | Ley 21730 | Ley 21816"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1210815",
+   "find": "21.325 | 155 | 173"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Ley 21730"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 69"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 69.-|Art. 69|Artículo 84|Artículo 173|Artículo 155"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 69.-|Artículo 69|69.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "residencia temporal"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "inactividad | apátrida"
+  },
+  {
+   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=25059&tipodoc=docto_comision",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "doble nacionalidad | dual | nacionalidad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Nacionalización"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 3 | Artículo 1 | nacionalidad de origen"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "carta de nacionalización"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "nacionalización"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 68"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 versiones antecedentes afectaciones texto vigente",
+  "Chile dual nationality naturalization Decree 5142 Convention Spain 2024",
+  "Ley 21325 versiones Ley 21610 2023 modificación artículo 173",
+  "\"Ley 21.325\" \"Ley 21.655\" versión 2024 modifica artículos",
+  "Ley 21325 versiones 2024 2025 modificaciones artículos",
+  "Ley 21.655 artículo 173 Ley 21325",
+  "\"Artículo 173\" migración extranjería apatridia",
+  "Ley 21.730 D.O. 05-02-2025 modifica Ley 21.325",
+  "\"Ley 21.655\" \"artículo\" 2024 migración modifica",
+  "Decreto 5142 1960 artículo 3 nacionalización renuncia nacionalidad"
+ ]
+}

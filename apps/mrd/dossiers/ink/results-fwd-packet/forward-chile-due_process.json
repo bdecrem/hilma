@@ -1,0 +1,116 @@
+{
+ "name": "forward-chile-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Ley 21.325 art. 3 is in force in the consolidated text shown (P1): \"El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria\". LeyChile's version table (P1) lists the laws that amended Ley 21.325 in the window: Ley 21.590 (07-08-2023), 21.589 (18-08-2023), 21.610 (22-09-2023), 21.655 (20-02-2024) and the version starting 01-04-2025, which coincides with Ley 21.730. None of the pages shown contains wording that touches arts. 3 or 13 or equality before the courts. Ley 21.655's text (P3) deals with refugee screening and reconducción (art. 131), and Ley 21.730 (P2) deals with the ministries' remits. So the answer stays Yes on both dates. No practice evidence for either period was found, so the starting rating of 'Usually' is carried forward unchanged.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 art. 13 (not found on P1), the 2023 consolidated text or a 'Comparar' view of arts. 3 and 13, the amending texts of Leyes 21.589, 21.590 and 21.610, and constitutional arts. 1 and 19 Nos. 2 and 3. Practice sources from 2021-2025 on migrants' equal treatment before courts and administrative bodies (INDH, Defensoría Penal Pública, UN treaty bodies).",
+   "confidence": "medium"
+  },
+  "q37": {
+   "question_id": 37,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Ley 21.325 art. 21: a state mandate to provide counsel to migrants who cannot pay. The version table on P1 shows no amending law whose text, as shown, reaches art. 21. Ley 21.655 (P3) amends only art. 131 of Ley 21.325 (reconducción) and Ley 20.430, and Ley 21.730 (P2) concerns the ministries' remits. So the answer stays Yes on 1 January 2023 and on 1 January 2026. No practice source on free counsel in migration-status proceedings was read for either period, so 'Sometimes' is carried forward and is low on evidence.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 art. 21 (not found on P1) and its comparison across versions. The amending texts of Leyes 21.589, 21.590 and 21.610. Practice evidence for 2021-2025 on free legal aid in expulsion and residence proceedings (Corporación de Asistencia Judicial, Defensoría Penal Pública, SJM, INDH, Supreme Court amparo rulings on expulsions).",
+   "confidence": "low"
+  },
+  "q39": {
+   "question_id": 39,
+   "answer_2026": "No",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer says no law explicitly provides the right; in practice the Defensoría Penal Pública pays for interpretation from its own budget. None of the pages shown records any new instrument or amendment in the window, so the answer is No on both dates. The starting implementation rating of 'Usually' is kept. The DPP page (P5/P6) timed out and could not be read, so no practice text supports a change. Concern about the starting answer (not a change in the law): the Código Procesal Penal appears to provide interpreters for defendants who do not speak Spanish (e.g. art. 291), which a re-coding should check.",
+   "packet": "thin",
+   "missing": "The Código Procesal Penal provisions on interpreters (e.g. arts. 291 and 93) with their version history. The DPP page on foreign defendants' rights. Practice reports for 2021-2025 on interpretation in criminal proceedings (DPP, Poder Judicial, INDH).",
+   "confidence": "low"
+  },
+  "q41": {
+   "question_id": 41,
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (modifica la Ley 20.430 y la Ley 21.325)",
+     "article": "Art. 2 (amends art. 131 inciso segundo, Ley 21.325); Art. 1 No. 3 (amends art. 6, Ley 20.430)",
+     "kind": "amended",
+     "what_changed": "Published and in force 20-02-2024 (LeyChile shows Ley 21.325 changing version on that date). Art. 2 widens reconducción, an administrative measure, to people entering with forged documents, requires prior registration and raises 'seis meses' to 'un año'. Art. 1 No. 3 renames art. 6 of Ley 20.430, replacing the heading 'No Sanción por Ingreso Clandestino y Residencia Irregular.' with 'Refugio y Residencia Irregular.', and deletes its second paragraph. Neither creates a criminal offence of irregular entry, so the indicator is touched but not changed for migrants generally.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1"
+     ]
+    },
+    {
+     "date": "2025-07-23",
+     "instrument": "Cociña-Cholaky et al., 'Reconducción de personas extranjeras en Chile' (Latin American Legal Studies, SciELO)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "Practice evidence on irregular entrants generally, covering 2022 to January 2024. More than 10,000 reconducciones were carried out ('se reembarcaron 10.419') and Bolivia refused 23,763 returns (13,399 in 2022 and 9,361 in 2023). Administrative sanctions for irregular entry were applied routinely in both periods.",
+     "relied_on": [
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The starting 'Yes' rests on Ley 21.325, which does not criminalise unauthorised entry and treats it as an administrative infraction punishable by expulsion (arts. 112, 155). The version table on P1 lists no amendment in the window that adds a criminal offence; the only laws are Leyes 21.590, 21.589, 21.610, 21.655 and 21.730. Ley 21.655 (P3) widens reconducción, which is an administrative return, and removes the 'No Sanción por Ingreso Clandestino' heading and the second paragraph of art. 6 of Ley 20.430 for asylum seekers. We could not see the deleted text, but this does not criminalise entry by migrants generally. The answer is therefore Yes on both dates. The implementation rating of 'Rarely' reflects routine administrative sanctions (reconducción and expulsion), and the SciELO study (P8) documents these in both 2022 and 2023; the 2024 widening continues the same pattern rather than shifting the level.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 arts. 112 and 155 (not found on P1) and their version comparison. The pre-2024 text of Ley 20.430 art. 6, to know what its deleted second paragraph said. Practice data for 2024-2025 (SERMIG management report P9, which could not be read).",
+   "confidence": "medium"
+  },
+  "q43": {
+   "question_id": 43,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Ley 21.325 arts. 13 and 21 and on Código Procesal Penal art. 109, which gives victims' rights, including the right to file a complaint, to any victim without distinction by nationality. Nothing shown amends these provisions in the window. The Ley 21.325 version table (P1) lists only laws whose visible texts concern other matters (P2, P3), and no amendment to the Código Procesal Penal was found. So the answer is Yes on both dates. No 2021-2025 practice source was read, so the starting rating of 'Usually; Effectively Always' is carried forward.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 arts. 13 and 21 and of Código Procesal Penal art. 109, with the Code's version history for 2023-2026. Practice evidence on migrant victims' access to criminal proceedings (Fiscalía, INDH, SJM, UN treaty bodies).",
+   "confidence": "low"
+  },
+  "q45": {
+   "question_id": 45,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Ley 21.325 arts. 13, 70, 71 and 77 and on Decreto 177 art. 10, which create temporary residence subcategories, including for victims of trafficking, smuggling and domestic or gender violence. LeyChile shows Decreto 177 with a single version: 'Versión: Única - 14-MAY-2022' (P4). So the decree did not change in the window. No amending law shown touches Ley 21.325 arts. 70, 71 or 77 (P1, P3). The answer is Yes on both dates. The MRD's split rating ('Effectively Always; Rarely') is not one of the allowed options, so it is coded here as the nearest midpoint, 'Sometimes; Usually', on both dates. The SJM yearbooks could not be read (P7), so no practice shift is established.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 arts. 13, 70, 71 and 77 and of Decreto 177 art. 10 (not shown). SERMIG or SJM figures for 2021-2025 on residence permits granted to victims of trafficking, smuggling and violence (SJM Anuario 2023 and 2024, and the SERMIG Informe de Gestión 2022-2026).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 73,
+  "out_tokens": 8215,
+  "tokens": {
+   "input": 1229,
+   "output": 8215,
+   "cache_read": 42036,
+   "cache_write": 46893
+  },
+  "cost_usd": 0.5475
+ },
+ "opened": [],
+ "searches": []
+}

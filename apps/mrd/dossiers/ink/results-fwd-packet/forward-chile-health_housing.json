@@ -1,0 +1,49 @@
+{
+ "name": "forward-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2026": "Yes, for all visa types (including irregular migrants)",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Article 15 of Ley 21.325 reads the same in the version in force on 1 January 2023 (P4, idVersion=2023-01-01) and in the current version of 2 June 2026 (P1). The wording is: \"Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales\" (resident foreigners or those with irregular status, as holders or dependants, have access to health care on the health authority's terms, equal to nationals). The article is unchanged from 2023 to 2026, so the answer stays 'Yes, for all visa types' on both dates. On practice, the INDH Annual Report 2025 (P9; shows practice; covers migrants generally, including those with irregular status, in 2023–2025) finds institutional barriers to health care. Foreigners without a RUN (national ID number) are excluded from the Registro Social de Hogares (the social-assistance register), but it says Fonasa (the public health insurer) has set up other ways for them to get access. That is gaps within a working system, not a documented shift from the 2023 level, so the starting rating is kept for 2026.",
+   "packet": "enough",
+   "missing": "The 2025-12-31 version of Article 15 did not load (P5), so the text on 1 January 2026 is inferred from identical 2023 and June 2026 texts. Practice evidence for early 2023 is not in the packet: the CASEN/SJM health report was named but not read. An updated Fonasa circular on migrants without a RUN would also strengthen the implementation rating.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Article 18 of Ley 21.325 reads the same in the versions of 20 February 2024 (P3) and 1 June 2025 (P6). The wording is: \"Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales\" (holders of permanent residence have the same rights to own housing as nationals, subject to the other legal requirements). So the protection covers only permanent residents, which gives the 'certain statuses' option on both dates; no amending act touching Article 18 appears in the material. INDH 2025 (P9; shows practice; covers migrants generally in 2020–2025) reports that housing purchase subsidies require permanent residence and rental subsidies require temporary residence. It also reports that foreigners do receive subsidies (researcher's summary: 6.7% of beneficiaries in 2020–2024). The MRD's split rating ('Effectively Always' for permanent residents, 'Effectively Never' for others) cannot be entered on this scale. For the people the protection covers, it is recorded as 'Usually; Effectively Always', and no shift in practice between the periods is documented.",
+   "packet": "thin",
+   "missing": "Article 18 in the version in force on 1 January 2023: P4's excerpt shows only Articles 14–16. Article 18 in the version in force on 1 January 2026, or the current text: P5 (2025-12-31) failed and P1 shows only Article 15. Also missing: the LeyChile list of amending acts for Ley 21.325 between June 2025 and January 2026, and the full INDH 2025 housing chapter (P7 failed) for beneficiary data by migration status.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 27,
+  "out_tokens": 2624,
+  "tokens": {
+   "input": 1217,
+   "output": 2624,
+   "cache_read": 24846,
+   "cache_write": 27470
+  },
+  "cost_usd": 0.2768
+ },
+ "opened": [],
+ "searches": []
+}
