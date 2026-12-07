@@ -3,6 +3,7 @@
 
     python3 ink/grade_hist.py forward  [--tag fwd-packet] [--slugs argentina,chile]
     python3 ink/grade_hist.py back2000 [--tag back-packet]
+    python3 ink/grade_hist.py forward --tag leads --who "Inkmini with the acts list" --slugs chile
 
 The run is ink/results[-<tag>]/<step>-<slug>-<chunk>.json (Inkmini's own run has no tag; Opus deciding from Inkmini's packets
 has one). The key is the last `ok` Opus 5.5 high run of each chunk in cost/results/. Opus's answers are not the truth, they are
@@ -23,7 +24,8 @@ TAG = opt("--tag", "")
 SLUGS = opt("--slugs", "argentina,chile").split(",")
 RESULTS = os.path.join(HERE, "results" + (f"-{TAG}" if TAG else ""))
 CHUNKS = [c["key"] for c in json.load(open(os.path.join(D, "codebook.json"), encoding="utf-8"))["chunks"]]
-WHO = "Opus on Inkmini's packets" if TAG else "Inkmini"
+WHO = opt("--who") or ("Opus on Inkmini's packets" if TAG else "Inkmini")     # --who names a variant run, e.g. "Inkmini with the acts list"
+OPUS_RUN = TAG.endswith("packet")
 DATES = ["2000-01-01", "2005-01-01", "2010-01-01", "2015-01-01"]
 lines = []
 
@@ -140,7 +142,7 @@ for slug in SLUGS:
     p(f"- Same implementation rating: {pct(n['impl_same'], n['cells'])}. Same value on the instrument's change scale: {pct(n['scale_same'], len(both))}.")
     p(f"- Dated events (amendments, repeals, rulings) Opus recorded: {ev_key}; {WHO} recorded an event with the same law number or month for **{pct(ev_found, ev_key)}**. {WHO} recorded {ev_run} events, {ev_extra} with no counterpart in Opus's.")
     p(f"- Time: {round(secs / 60)} min" + (f", ${cost:.2f} at API prices" if cost else ", $0") + f". Opus alone on all {len(CHUNKS)} chunks: ${kcost:.2f}, {round(kmin)} min.")
-    if not TAG:
+    if not OPUS_RUN:
         p(f"- Searches {sum(m.get('searches') or 0 for _, m in meta)}, pages read {sum(m.get('reads') or 0 for _, m in meta)}, submits sent back {sum(m.get('rejected') or 0 for _, m in meta)}.")
     else:
         thin = [q for q in both if run[q][0].get("packet") == "thin"]

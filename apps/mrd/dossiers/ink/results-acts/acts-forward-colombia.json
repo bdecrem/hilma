@@ -1,0 +1,515 @@
+{
+ "name": "acts-forward-colombia",
+ "output": {
+  "acts": [
+   {
+    "instrument": "Ley 2332 de 2023, por medio de la cual se establecen los requisitos y el procedimiento necesarios para la adquisición, pérdida y recuperación de la nacionalidad colombiana y se dictan otras disposiciones",
+    "kind": "law",
+    "date": "2023-09-25",
+    "in_force": null,
+    "amends": "Repeals and replaces Ley 43 de 1993 (nationality). Cap. VIII art. 34 covers dual nationality. Also covers naturalisation of foreigners' minor children.",
+    "what_changes": "A new nationality statute covering naturalisation (ordinary procedure, carta de naturaleza, residence periods), loss and recovery of nationality, and dual nationality (art. 34). Cancillería applies it to applications paid from 24 Sep 2023. Check it for convictions as a bar or a ground for loss, for the treatment of family and humanitarian migrants, and for stateless persons.",
+    "groups": [
+     "nationality_a",
+     "nationality_b",
+     "family",
+     "personhood",
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores), por la cual se reglamentan los artículos 65, 66 y 67 de la Ley 2136 de 2021 (procedimiento para el reconocimiento de personas apátridas y facilidades para su naturalización) y se modifica y adiciona la Resolución 5477 de 2022",
+    "kind": "resolution or administrative act",
+    "date": "2023-12-28",
+    "in_force": "2023-12-28",
+    "amends": "Regulates arts. 65-67 of Ley 2136 de 2021. Amends Resolución 5477 de 2022 (visas): art. 22 is modified, art. 80 is repealed by its art. 75, and art. 90 (Visa R por tiempo acumulado, the residence periods required for each M visa including M Refugiado, M Trabajador and M Cónyuge) is modified by its art. 76. Published in Diario Oficial 52.622.",
+    "what_changes": "Sets up the procedure for determining statelessness and easier naturalisation for stateless persons. It also changes how much accumulated time on a migrant (M) visa is needed for a resident (R) visa, which bears on settlement and family routes.",
+    "groups": [
+     "nationality_b",
+     "nationality_a",
+     "labor_b",
+     "family",
+     "personhood",
+     "vulnerable"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 10452 de 2023 (Ministerio de Relaciones Exteriores), visa fees/tariffs",
+    "kind": "resolution or administrative act",
+    "date": "2023-12-28",
+    "in_force": null,
+    "amends": "Sets visa fees; the amended Resolución 5477 de 2022 refers to its art. 3 par. 2 lit. g). Exact date not confirmed (2023).",
+    "what_changes": "Sets visa fees, which bears on whether family and other visas carry resource conditions or costs. Date is approximate: the act is cited in the consolidated Res. 5477 but was not opened.",
+    "groups": [
+     "family",
+     "nationality_b",
+     "labor_b"
+    ],
+    "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 9316 de 2024 (Ministerio de Relaciones Exteriores), por la cual se modifican parcialmente los artículos 106, 118 y se amplía el plazo para realizar el traspaso de visas de Residente Permanente de que trata el artículo 123 de la Resolución 5477 de 2022",
+    "kind": "resolution or administrative act",
+    "date": "2024-09-27",
+    "in_force": null,
+    "amends": "Resolución 5477 de 2022, arts. 106, 118 and 123 (transitional transfer of old permanent-resident visas)",
+    "what_changes": "Changes visa rules in arts. 106 and 118, which deal with general visa obligations and termination or cancellation, and extends the deadline for holders of former permanent-resident visas to move them to the new format. Relevant to keeping or losing status and to document recognition.",
+    "groups": [
+     "labor_b",
+     "personhood",
+     "family"
+    ],
+    "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_9316_2024.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), por la cual se adiciona la Resolución 5477 de 2022 y se crea una categoría de visa de visitante 'V - Visitante Especial'",
+    "kind": "resolution or administrative act",
+    "date": "2024-12-05",
+    "in_force": "2025-03-04",
+    "amends": "Adds a Visa V – Visitante Especial category to Resolución 5477 de 2022 (art. 22). Issued 4 Dec 2024 and published in Diario Oficial 52.961 on 5 Dec 2024. Cancillería says the visa became available from 4 Mar 2025, with a 2-year window.",
+    "what_changes": "A regularisation route for Venezuelans who entered before 4 Dec 2024, extending to spouses and other beneficiaries. It excludes people deprived of liberty, people under a deportation or expulsion order, people with criminal or police records, and dual nationals. Any concurrent special permit is cancelled automatically, and a differential approach applies for gender, age and disability.",
+    "groups": [
+     "nationality_b",
+     "family",
+     "expulsion_a",
+     "vulnerable",
+     "personhood",
+     "labor_b"
+    ],
+    "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1209 de 2024, por el cual se sustituye el artículo 2.2.1.11.2.5 y se adiciona la Subsección 1 en la Sección 2 del Capítulo 11 del Título 1 de la Parte 2 del Libro 2 del Decreto 1067 de 2015 para crear y regular el Permiso Especial de Permanencia para representantes legales o custodios de niñas, niños y adolescentes (PEP-TUTOR)",
+    "kind": "decree or regulation",
+    "date": "2024-09-26",
+    "in_force": "2024-09-26",
+    "amends": "Decreto 1067 de 2015: replaces art. 2.2.1.11.2.5 and adds the PEP-Tutor subsection. Its provisions became enforceable 3 months after publication.",
+    "what_changes": "Creates a residence permit for Venezuelan parents, legal representatives or custodians of children who hold a PPT, and sets that permanence permits must now be created by decree. Bears on children's protection, family unity and regularisation.",
+    "groups": [
+     "nationality_b",
+     "family",
+     "vulnerable",
+     "personhood"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 2451 de 2025 (Unidad Administrativa Especial Migración Colombia), por la cual se implementa el Permiso Especial de Permanencia para Representantes Legales y/o Custodios (PEP-TUTOR) adoptado por medio del Decreto 1209 de 2024",
+    "kind": "resolution or administrative act",
+    "date": "2025-08-29",
+    "in_force": null,
+    "amends": "Implements Decreto 1209 de 2024 (Decreto 1067 de 2015 PEP-Tutor subsection). Published in Diario Oficial 53.227 on 29 Aug 2025. Migración says issuance started 1 Sep 2025.",
+    "what_changes": "Sets the requirements and procedure for the PEP-Tutor, including that the applicant must have no current expulsion, deportation or financial sanction and must not hold a PPT or visa. It also covers delivery of the document and use of the sanctions procedure.",
+    "groups": [
+     "nationality_b",
+     "family",
+     "vulnerable",
+     "personhood",
+     "expulsion_a"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=190826",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 89 de 2025, por el cual se sustituye el Título 3 de la Parte 2 del Libro 2, y se modifica parcialmente el artículo 2.2.1.11.4.9 del Decreto Único Reglamentario 1067 de 2015, por el cual se reglamentan los asuntos relativos a la condición de refugiado",
+    "kind": "decree or regulation",
+    "date": "2025-01-25",
+    "in_force": null,
+    "amends": "Decreto 1067 de 2015: replaces Libro 2 Parte 2 Título 3 (refugee procedure, originally Decreto 2840 de 2013) in full and modifies art. 2.2.1.11.4.9 (salvoconductos). Published in Diario Oficial 53.010. Entry into force follows its art. 3; the old text was in force until 30 Jun 2025.",
+    "what_changes": "A new refugee determination procedure covering the right to apply, non-refoulement, the CONARE commission, salvoconductos while a claim is pending, confidentiality and appeals. Also changes the safe-conduct rules that apply to irregular migrants.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "due_process",
+     "personhood",
+     "nationality_b",
+     "vulnerable",
+     "liberty_a"
+    ],
+    "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 657 de 2023, por el cual se reglamenta el artículo 9 de la Ley 2135 de 2021 y se adiciona el Capítulo 5 al Título 2 de la Parte 2 del Libro 2 del Decreto 1067 de 2015",
+    "kind": "decree or regulation",
+    "date": "2023-04-28",
+    "in_force": "2023-04-29",
+    "amends": "Decreto 1067 de 2015: adds Libro 2 Parte 2 Título 2 Cap. 5. Regulates Ley 2135 de 2021 art. 9.",
+    "what_changes": "A consular and foreign-affairs regulation under Ley 2135 de 2021. Its subject was not confirmed; check it for consular assistance and protection functions.",
+    "groups": [
+     "liberty_a"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=209043",
+    "opened": false
+   },
+   {
+    "instrument": "Decretos 1361 de 2023, 1405, 1406 and 1407 de 2024, 498 de 2025 and 1439 de 2025 (consular circumscriptions and concurrencias in Decreto 1067 de 2015)",
+    "kind": "decree or regulation",
+    "date": "2023-08-17",
+    "in_force": null,
+    "amends": "Decreto 1067 de 2015 arts. 2.2.1.2.1.14 and 2.2.1.2.1.23 (Dominican Republic, Haiti; Dec. 1361/2023), 2.2.1.2.1.17 (Mexico), 2.2.4.11 (Türkiye) and 2.2.1.2.1.2 (Brazil) (Decs. 1405-1407, 22 Nov 2024), 2.2.1.2.1.1 (Venezuela; Dec. 498, 8 May 2025) and 2.2.1.1.1 (Dec. 1439, 30 Dec 2025)",
+    "what_changes": "Reorganise Colombian consulates abroad, including those in Venezuela. Probably marginal for immigrants to Colombia; listed for completeness on consular matters.",
+    "groups": [
+     "liberty_a"
+    ],
+    "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 4278 de 2022 (Migración Colombia), Permiso por Protección Temporal – PPT para los nacionales venezolanos (published in the Diario Oficial in January 2023)",
+    "kind": "resolution or administrative act",
+    "date": "2023-01-03",
+    "in_force": null,
+    "amends": "Resolución 971 de 2021 (ETPV implementation); cites its art. 17",
+    "what_changes": "Changes PPT rules under the Temporary Protection Statute for Venezuelans. Publication in Diario Oficial 52.266 on 3 Jan 2023 is taken from the search snippet; check the issue date and content.",
+    "groups": [
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202022/Resoluci%C3%B3n%204278%20de%202022%20(Permiso%20por%20Protecci%C3%B3n%20Temporal%20%E2%80%93%20PPT%20para%20los%20nacionales%20venezolanos).pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 515 de 2023 (Migración Colombia), Estatuto Temporal de Protección para Migrantes Venezolanos",
+    "kind": "resolution or administrative act",
+    "date": "2023-03-01",
+    "in_force": null,
+    "amends": "Resolución 971 de 2021 (ETPV)",
+    "what_changes": "Changes how the ETPV and PPT are implemented. The date is approximate (2023) and the content needs checking.",
+    "groups": [
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=139147&dt=S",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 1054 de 2023 (Migración Colombia), certificación como documento de identificación temporal mientras se decide la solicitud de PPT",
+    "kind": "resolution or administrative act",
+    "date": "2023-06-01",
+    "in_force": null,
+    "amends": "Resolución 971 de 2021 / Decreto 216 de 2021 framework",
+    "what_changes": "A certificate serves as a temporary identity document, valid until 31 Dec 2023, while a PPT application is pending. It allows the holder to enter, stay, move about and leave Colombia, and gives access to services. The date is approximate (2023).",
+    "groups": [
+     "personhood",
+     "nationality_b",
+     "health_housing",
+     "labor_a"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=141397",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 2189 de 2024 (Migración Colombia), ampliación de la certificación PPT",
+    "kind": "resolution or administrative act",
+    "date": "2024-06-01",
+    "in_force": null,
+    "amends": "Resolución 971 de 2021 / Resolución 1054 de 2023 (temporary PPT certification)",
+    "what_changes": "Extends the validity of the temporary certificate for pending PPT applicants. The date is approximate (2024).",
+    "groups": [
+     "personhood",
+     "nationality_b"
+    ],
+    "url": "https://portal.migracioncolombia.gov.co/fileadmin/user_upload/normatividad/Resoluciones/resolucion-2189-de-2024-ampliacion_certificacion_ppt.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 2466 de 2025, por medio de la cual se modifica parcialmente normas laborales y se adopta una reforma laboral para el trabajo decente y digno en Colombia",
+    "kind": "law",
+    "date": "2025-06-25",
+    "in_force": null,
+    "amends": "Código Sustantivo del Trabajo and related labour laws (many articles). Art. 37 deals with migrant workers. Published in Diario Oficial 53.160.",
+    "what_changes": "Art. 37: a worker's migration status is not a bar to claiming labour and social-security guarantees. The reform also changes contract types, working hours, pay and anti-discrimination rules that apply to migrant workers.",
+    "groups": [
+     "labor_a",
+     "labor_b",
+     "labor_c",
+     "civil_liberties",
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 2294 de 2023, por el cual se expide el Plan Nacional de Desarrollo 2022-2026 'Colombia Potencia Mundial de la Vida'",
+    "kind": "law",
+    "date": "2023-05-19",
+    "in_force": null,
+    "amends": "Many laws. Art. 154: co-financing of health care for migrants. Art. 372 repeals art. 52 of Ley 2136 de 2021 (Colombia Nos Une), which was challenged in case D-15512.",
+    "what_changes": "Art. 154: the Nation co-finances health care for migrants who are not affiliated. Other articles of the plan may touch on migrant integration.",
+    "groups": [
+     "health_housing",
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2294_2023.html",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 2381 de 2024, por medio de la cual se establece el Sistema de Protección Social Integral para la Vejez, Invalidez y Muerte de origen común (reforma pensional)",
+    "kind": "law",
+    "date": "2024-07-16",
+    "in_force": "2025-07-01",
+    "amends": "Ley 100 de 1993, pension system",
+    "what_changes": "A new pension system with pillars and contribution rules, including any rules on foreign workers. Its entry into force on 1 Jul 2025 was suspended by Corte Constitucional Auto 841 de 2025; check its later status.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2381_2024.html",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Auto 841 de 2025 (suspends entry into force of Ley 2381 de 2024)",
+    "kind": "court ruling",
+    "date": "2025-06-17",
+    "in_force": null,
+    "amends": "Ley 2381 de 2024",
+    "what_changes": "Suspends the pension reform pending a procedural defect in Congress, apart from a few articles.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a841-25.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 2292 de 2023, por medio de la cual se adoptan acciones afirmativas para mujeres cabeza de familia en materias de política criminal y penitenciaria, se modifica y adiciona el Código Penal, la Ley 750 de 2002 y el Código de Procedimiento Penal",
+    "kind": "law",
+    "date": "2023-03-08",
+    "in_force": null,
+    "amends": "Código Penal (Ley 599 de 2000), Ley 750 de 2002, Código de Procedimiento Penal (Ley 906 de 2004)",
+    "what_changes": "Lets women heads of household serve a public-utility service instead of prison. Check whether it applies to foreign women.",
+    "groups": [
+     "vulnerable",
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2292_2023.html",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 1823 de 2024 (Ministerio de Salud y Protección Social), Formulario Único de Afiliación y Registro de Novedades al SGSSS",
+    "kind": "resolution or administrative act",
+    "date": "2024-10-01",
+    "in_force": null,
+    "amends": "Health-affiliation rules (Decreto 780 de 2016 framework). Refers to Resolución 572 de 2022, which made the PPT a valid identity document for affiliation.",
+    "what_changes": "A new single affiliation form that accepts migrant documents (PT/PPT, salvoconducto, CE). It also sets rules for cases where the document does not match the person's age. The date is approximate (2024).",
+    "groups": [
+     "health_housing",
+     "labor_c",
+     "personhood"
+    ],
+    "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1823-de-2024.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 1271 de 2023 (Ministerio de Salud y Protección Social), afiliación de migrantes venezolanos titulares de PEP que no realizaron el tránsito al PPT",
+    "kind": "resolution or administrative act",
+    "date": "2023-07-01",
+    "in_force": null,
+    "amends": "Health-affiliation rules for migrants (Res. 572 de 2022; Decreto 780 de 2016)",
+    "what_changes": "Covers health-system affiliation for Venezuelans whose PEP was not converted to a PPT. The date is approximate (2023).",
+    "groups": [
+     "health_housing",
+     "labor_c"
+    ],
+    "url": "https://jadelrio.com/storage/Boletines/Colombia/Flash%2040/2.Resolucio%CC%81n%201271%20de%202023.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Circular 038 de 2023 (Ministerio de Educación Nacional), atención educativa a la población migrante que garantice su acceso y permanencia (socialización de la Sentencia T-356 de 2023)",
+    "kind": "resolution or administrative act",
+    "date": "2023-11-21",
+    "in_force": null,
+    "amends": "Guidance for education authorities on enrolling migrant students (preschool, basic, secondary and higher education)",
+    "what_changes": "Instructs schools and authorities to enrol and keep migrant children whatever their documentation, following Corte Constitucional T-356 de 2023.",
+    "groups": [
+     "education",
+     "vulnerable",
+     "personhood"
+    ],
+    "url": "https://www.mineducacion.gov.co/portal/micrositios-preescolar-basica-y-media/Matriculas/422283:Informacion-para-Migrantes",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia SU-543 de 2023 (migrantes venezolanos, PPT/ETPV y solicitud de refugio)",
+    "kind": "court ruling",
+    "date": "2023-12-05",
+    "in_force": null,
+    "amends": "Interprets Decreto 216 de 2021 and Res. 971 de 2021 (ETPV) and the refugee procedure (Decreto 1067 de 2015)",
+    "what_changes": "Unification ruling on Venezuelans with pending refugee claims: they should not have to give up the claim to obtain a PPT, which bears on ETPV registration. It also addresses the elderly. The date is approximate (December 2023).",
+    "groups": [
+     "expulsion_b",
+     "expulsion_a",
+     "nationality_b",
+     "vulnerable",
+     "due_process"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia T-356 de 2023 (acceso a educación de población migrante)",
+    "kind": "court ruling",
+    "date": "2023-09-01",
+    "in_force": null,
+    "amends": "Education access rules for migrant children",
+    "what_changes": "Orders measures to guarantee migrant children's access to school and their continued attendance. The Ministry of Education passed it on to schools through Circular 038/2023. The date is approximate.",
+    "groups": [
+     "education",
+     "vulnerable"
+    ],
+    "url": "https://www.mineducacion.gov.co/1780/articles-422283_recurso_02.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional tutela rulings on migrants 2024-2025: T-056-24 (PPT cancellation and family unity), T-143-24 (extra requirements for the ETPV), T-166-24 (late access to the RUMV/PPT and family unity), T-060-25, T-357-25 and T-511-25 (due process in Migración Colombia sanctions), T-187-25 and T-488-25 (RUMV registration and refugee claims)",
+    "kind": "court ruling",
+    "date": "2024-02-01",
+    "in_force": null,
+    "amends": "Interpret Decreto 1067 de 2015 (sanctions, expulsion), Decreto 216 de 2021 and Res. 971 de 2021, and the refugee procedure",
+    "what_changes": "These rulings take effect only between the parties, but they set standards for due process in expulsion and sanction proceedings, family unity, and access to regularisation and refuge. Dates range from 2024 to 2025.",
+    "groups": [
+     "expulsion_b",
+     "expulsion_a",
+     "due_process",
+     "family",
+     "nationality_b",
+     "vulnerable",
+     "personhood"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+    "opened": false
+   }
+  ],
+  "searched": "Opened: the Gestor Normativo record of Decreto 1067 de 2015 (amendment list) and the MinTIC/Avance Jurídico consolidated Decreto 1067 (amendment notes, 2023-2026). The secretariasenado pages for Ley 985 de 2005 (only amendment is Ley 2608 de 2026, outside the window), Ley 2136 de 2021 (no amendment notes found in the window) and Ley 2294 de 2023 (partial). The Gestor record of Decreto 1209 de 2024. The alcaldiabogota record of Res. 10434 de 2023. The consolidated Res. 5477 de 2022 on normograma.com/keralty (notes for Res. 10434/2023, 10452/2023, 12509/2024). The Ámbito Jurídico item on the challenge to art. 372 of Ley 2294. Searches: Ley 2332/2023; amendments to Decreto 1067; amendments to Res. 5477; the PEP Tutor implementing resolution; PPT/Res. 971 resolutions 2023-2025; Migración sanctions and expulsion; Ley 2466 art. 37; migrant articles of Ley 2294; amendments to Ley 985; Ley 2381 and its suspension; Registraduría foreign-voter registration 2023 (only local resolutions found, no general act); C- rulings on Ley 2136 (none found); amendments to Código Penal art. 188 (none found in the window); Ley 2292; MinSalud migrant affiliation; SU rulings on migrants; MinEducación migrant measures; amendments to the anti-discrimination law Ley 1482 (none found in the window); 2025 regularisation measures.",
+  "gaps": "Cancillería normograma and resolution pages were blocked by Cloudflare. SUIN returned empty pages. Without pdftotext, PDFs could not be read. So many items are listed with opened=false, and some dates are approximate (Res. 515/2023, 1054/2023, 2189/2024, 1271/2023, 1823/2024, 10452/2023, T-356/2023 and SU-543/2023); check them.\n\nNot checked:\n- Amendment histories of the Código Penal and Código de Procedimiento Penal (Ley 906), Código de Infancia y Adolescencia (Ley 1098), Código Sustantivo del Trabajo and Ley 100 beyond the 2024-2025 reforms.\n- Police and military use-of-force rules (e.g. any 2023-2025 decree or resolution on police use of force or protests).\n- Registraduría resolutions on birth registration of children of Venezuelans (after Ley 1997 de 2019) and any regulation of Ley 2332.\n- General Registraduría or CNE acts on foreign residents voting in the October 2023 local elections (Ley 1070 de 2006).\n- Migración Colombia resolutions on detention and the sanctions procedure (Res. 2357/2020 framework), and any 2023-2025 amendments to Res. 971/2021 beyond those listed.\n- Decreto 216 de 2021 amendment history.\n- Corte Constitucional C- rulings 2023-2025 on migration, nationality or labour provisions (none identified), and Consejo de Estado annulments.\n- Same-sex partnership acts (none identified).\n- Housing programmes open to migrants.\n- Any trafficking and smuggling strategy decree 2023-2025.\n\nOutside the window, for researchers dating changes: Ley 2608 de 2026 (trafficking, amends Ley 985), and Decretos 270 and 484 de 2026 (amend Decreto 1067)."
+ },
+ "meta": {
+  "turns": 46,
+  "calls": 44,
+  "searches": 26,
+  "reads": 18,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 476,
+  "out_tokens": 22390,
+  "tokens": {
+   "input": 1241,
+   "output": 22390,
+   "cache_read": 831591,
+   "cache_write": 85832
+  },
+  "cost_usd": 1.2972
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://cancilleria.gov.co/index.php/resoluciones-generales-expedidas",
+   "find": null
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/resolucion_uaemc_0971_2021.htm",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30052890",
+   "find": "Modificad | Adicionad | 2023 | 2024 | 2025"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": null
+  },
+  {
+   "url": "https://www.migracioncolombia.gov.co/transparencia/normatividad",
+   "find": null
+  },
+  {
+   "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0985_2005.html",
+   "find": "de 2023 | de 2024 | de 2025"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2294_2023.html",
+   "find": "migrante | extranjer | Migración Colombia"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+   "find": "Ley 2294 | de 2023 | de 2024 | de 2025 | Sentencia C"
+  },
+  {
+   "url": "https://www.ambitojuridico.com/noticias/general/demandan-derogatoria-de-un-articulo-relacionado-con-politica-migratoria",
+   "find": null
+  },
+  {
+   "url": "https://www.minsalud.gov.co/proteccionsocial/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx",
+   "find": "2023 | 2024 | 2025"
+  },
+  {
+   "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1823-de-2024.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+   "find": "Fecha de | Diario Oficial | vigencia"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Modificada por | Adicionada por | de 2023 | de 2025"
+  }
+ ],
+ "searches": [
+  "Ley 2332 de 2023 nacionalidad Colombia",
+  "Decreto 1067 de 2015 modificado por decreto 2024 2025 migración extranjeros",
+  "Resolución Cancillería 2024 modifica Resolución 5477 de 2022 visas",
+  "Decreto 657 de 2023 adiciona Decreto 1067 de 2015",
+  "Migración Colombia resolución 2025 PEP Tutor reglamenta Decreto 1209 de 2024",
+  "Migración Colombia resolución 2023 Permiso por Protección Temporal modifica Resolución 971 de 2021",
+  "Cancillería resolución 2025 visas modifica Resolución 5477 de 2022 nueva resolución visas",
+  "alcaldiabogota sisjur Resolución 5477 de 2022 Ministerio de Relaciones Exteriores visas modificada",
+  "Migración Colombia resolución 2024 Permiso por Protección Temporal PPT nuevo plazo menores de edad hijos",
+  "\"Migración Colombia\" resolución 2025 extranjeros procedimiento sancionatorio expulsión deportación nueva resolución",
+  "Ley 2466 de 2025 reforma laboral artículo trabajadores migrantes",
+  "Ley 2294 de 2023 Plan Nacional de Desarrollo artículo migrantes población migrante regularización",
+  "ley 2024 2025 Colombia trata de personas modifica Ley 985 de 2005",
+  "Ley 2381 de 2024 reforma pensional extranjeros vigencia Corte Constitucional 2025 entrada en vigor",
+  "Registraduría resolución 2023 inscripción cédulas extranjeros residentes votar elecciones territoriales venezolanos",
+  "Corte Constitucional sentencia C- 2024 Ley 2136 de 2021 política integral migratoria exequible",
+  "\"tráfico de migrantes\" artículo 188 Código Penal modificado por la Ley 2023 OR 2024 OR 2025",
+  "Ley 2292 de 2023 servicio de utilidad pública mujeres cabeza de familia modifica Código Penal",
+  "Ministerio de Salud resolución 2023 2024 afiliación migrantes venezolanos PPT Sistema General de Seguridad Social en Salud",
+  "reglamenta Ley 2332 de 2023 nacionalidad resolución Cancillería 2024 naturalización carta de naturaleza requisitos",
+  "Resolución 1823 de 2024 Ministerio de Salud migrantes documento identificación afiliación",
+  "Corte Constitucional sentencia SU 2023 OR 2024 OR 2025 migrantes venezolanos unificación refugio expulsión",
+  "2025 Colombia nueva medida regularización venezolanos resolución Migración Colombia o Cancillería PPT visa especial octubre noviembre 2025",
+  "Ministerio de Educación 2023 2024 2025 decreto o resolución estudiantes migrantes matrícula validación acceso educación",
+  "ley 2023 2024 2025 Colombia discriminación racial xenofobia modifica Ley 1482 de 2011 actos de discriminación",
+  "\"Resolución 12509\" 2024 Diario Oficial diciembre visa visitante especial venezolanos fecha"
+ ]
+}

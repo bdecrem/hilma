@@ -542,6 +542,9 @@ def hist_job(slug, step, key):
         "give your final answer as JSON (the schema is enforced), one entry per indicator, options copied verbatim",
         f"call `submit` once with the final answer, one entry per indicator, options copied verbatim. Budget: at most {budget} search/read calls for the whole chunk, so plan them: the same act's version history, read once with several `find` terms, covers several indicators")
     assert "`web_search`" in system and "call `submit` once" in system, "history.py's tools line changed"
+    if LEADS:
+        b = system.find("\n\nThe starting answers"); assert b > 0
+        system = system[:b] + acts_text(slug, step, key) + system[b:]
     user = j["user"].replace("Answer with the JSON.", "Submit the result.")
     val = validate_hist(j["schema"], j["qids"], _fields(step))
     return system, user, j["schema"], (validate_back_dates(val) if step == "back2000" else val), budget
@@ -650,12 +653,86 @@ def hist_packet_job(slug, step, key):
     a, b = j["system"].find("\nTools: WebSearch"), j["system"].find("\n\nThe starting answers")
     assert 0 < a < b, "history.py's tools line changed"
     text, _ = hist_packet(slug, step, key)
-    system = j["system"][:a] + "\n" + DECIDER + j["system"][b:] + "\n\n" + text
+    leads = acts_text(slug, step, key).replace("read an act's text before you rely on it, and record it", "rely on an act only where its text is among the pages shown to you (name in `missing` an act that looks relevant and is not), and record it")
+    system = j["system"][:a] + "\n" + DECIDER + leads + j["system"][b:] + "\n\n" + text
     schema = hist_packet_schema(step, j["schema"])
     fields = (lambda x: [("answer_2026", x.get("answer_2026"))]) if step == "forward" else _fields(step)
     val = validate_hist(schema, j["qids"], fields)
     user = j["user"].replace("Answer with the JSON.", "Decide from the researcher's material and submit the result.")
     return system, user, schema, (validate_back_dates(val) if step == "back2000" else val)
+
+
+# ---------- the acts list: one job for the whole country, shared by every chunk as leads (Dec 7) ----------
+# Chile, forward: each chunk job knows only its own searches, so a new law one job found was unknown to the other 17 (Ley 21.589
+# on 3 questions against Opus's 14) and the decree behind the one changed answer was opened by none. The list is made once
+# (cc/ink-opus.mjs <slug> --mode scratch --step forward --tag acts --only acts) and given to every chunk job with --leads acts.
+WINDOW = {"forward": ("1 January 2023", "1 January 2026"), "back2000": ("1 January 2000", "1 January 2020")}
+ACTS_BUDGET = 45
+LEADS = None                                  # --leads <tag>: the acts list in ink/results-<tag>/ goes into every history job
+CHUNK_KEYS = [c["key"] for c in C.CODEBOOK["chunks"]]
+ACTS_SCHEMA = {"type": "object", "required": ["acts", "searched", "gaps"], "properties": {
+    "acts": {"type": "array", "items": {"type": "object", "required": ["instrument", "kind", "date", "amends", "what_changes", "groups", "url", "opened"], "properties": {
+        "instrument": {"type": "string", "description": "type, number and official title, e.g. 'Ley 21.655, modifica la ley N° 20.430 ...'"},
+        "kind": {"type": "string", "enum": ["constitutional reform", "law", "decree with force of law", "decree or regulation", "resolution or administrative act", "court ruling", "other"]},
+        "date": {"type": "string", "description": "publication date, YYYY-MM-DD"},
+        "in_force": {"type": ["string", "null"], "description": "entry into force where it differs, YYYY-MM-DD"},
+        "amends": {"type": "string", "description": "the acts and articles it amends, replaces, regulates or repeals"},
+        "what_changes": {"type": "string", "description": "one or two sentences: what it changes for migrants or for rules that apply to them"},
+        "groups": {"type": "array", "items": {"type": "string"}, "description": "keys of the indicator groups it could bear on"},
+        "url": {"type": "string"}, "opened": {"type": "boolean", "description": "true when you read the act's text or its official record"}}}},
+    "searched": {"type": "string", "description": "which version histories and lists you opened, and the searches that found nothing"},
+    "gaps": {"type": "string", "description": "what you could not check"}}}
+
+
+def acts_job(slug, step):
+    c, (d0, d1) = H.MRD_COUNTRIES[slug], WINDOW[step]          # history.py's own entry: its portals name the key instruments, as its jobs do
+    groups = "\n".join(f"- {ch['key']} ({ch['label']}): " + " ".join(Q[str(q)]["text"] for q in ch["questions"]) for ch in C.CODEBOOK["chunks"])
+    system = f"""You are preparing the shared research aid for a team updating the Migrant Rights Database (MRD) for {c['name']}. Eighteen researchers will each work on one group of indicators and establish what changed in the law between {d0} and {d1}. Each works alone and sees only their own searches. Your list is the one thing they share: every act published or entering into force between those dates that could bear on any indicator. An act that is not on your list will probably be missed by all of them. You do not code any indicator.
+
+What belongs on the list
+- Laws, constitutional reforms, decrees with force of law, regulations, ministerial resolutions and administrative acts, and court rulings of general effect, published or entering into force from {d0} to {d1}, that amend, replace, regulate, suspend or repeal a rule on any of the indicator groups below.
+- Not only migration law. Include general acts that change rules applying to migrants: criminal law and procedure, detention, the use of force by police or armed forces (also at the border), expulsion, labour, social security, health, education, housing, nationality, voting, trafficking and smuggling, discrimination, courts and legal aid.
+- Be generous. A researcher can discard a lead in a minute; they cannot find an act nobody told them about.
+
+The indicator groups (use these keys in `groups`)
+{groups}
+
+Where to look
+{c['name']}. Legal language: {c['lang']}. {c['portals']}
+{('Background: ' + c['history']) if step == 'back2000' and c.get('history') else ''}
+
+How
+- Start with the version history of each key instrument on the official portal: it lists every amending act with its date. Then search by topic for acts in the window that amend other laws, and for the official lists of laws published each year.
+- Open the act's text or its official record to confirm its number, its dates and what it amends before you list it; where you could not, list it anyway with `opened` false.
+- Tools: `web_search` and `read` (pass `find` on long pages). Budget: at most {ACTS_BUDGET} search/read calls, so plan them. Then call `submit` once."""
+    return system, f"Make the list of acts for {c['name']}, {d0} to {d1}, and submit it."
+
+
+def validate_acts(inp):
+    probs = []
+    v = _check(ACTS_SCHEMA, inp if isinstance(inp, dict) else None, "list", probs)
+    if not probs and not v["acts"]:
+        probs.append("`acts` is empty")
+    if probs:
+        return None, "Not accepted:\n- " + "\n- ".join(probs[:25]) + "\nCall submit again."
+    for a in v["acts"]:
+        a["groups"] = [g for g in a.get("groups") or [] if g in CHUNK_KEYS]
+    return v, None
+
+
+def acts_text(slug, step, key):
+    """The acts list as a section of a history job's system prompt, or "" when no list is asked for."""
+    if not LEADS:
+        return ""
+    d = json.load(open(os.path.join(HERE, f"results-{LEADS}", f"acts-{step}-{slug}.json"), encoding="utf-8"))["output"]
+    acts = sorted(d["acts"], key=lambda a: (key not in a["groups"], a.get("date") or ""))
+    L = [f"\n\nActs between {WINDOW[step][0]} and {WINDOW[step][1]}, listed once for the whole country (leads, not findings: descriptions are unchecked and the list may be incomplete). "
+         "For each of your indicators, check whether any of these acts changes the provision, the answer or its application; read an act's text before you rely on it, and record it as an event on every indicator it touches. "
+         "Acts marked * were thought relevant to this group; the others may be too."]
+    for a in acts:
+        L.append(f"- {'* ' if key in a['groups'] else ''}{a['instrument']} · {a['kind']} · published {a['date']}" + (f", in force {a['in_force']}" if a.get("in_force") else "")
+                 + f" · amends: {a['amends']} · {a['what_changes']} · {a['url']}")
+    return "\n".join(L)
 
 
 # ---------- the two Opus runs beside it (cc/ink-opus.mjs drives them; the job texts and tools are these) ----------
@@ -810,6 +887,9 @@ def validate_packet(slug, ch):
 
 def job(slug, key, mode, step="code"):
     """One job for cc/ink-opus.mjs, as JSON: name, system, user, schema, web, budget."""
+    if key == "acts":                            # the country's list of acts in the window, with search and the reader
+        system, user = acts_job(slug, step)
+        return dict(name=f"acts-{step}-{slug}", system=system, user=user, schema=ACTS_SCHEMA, web=True, budget=ACTS_BUDGET)
     if step in HIST_BUDGET:                      # Opus deciding a forward / back2000 chunk from Inkmini's packet
         system, user, schema, _ = hist_packet_job(slug, step, key)
         return dict(name=f"{step}-{slug}-{key}", system=system, user=user, schema=schema, web=False, budget=0)
@@ -827,6 +907,8 @@ def job(slug, key, mode, step="code"):
 
 
 def accept(slug, key, mode, inp, step="code"):
+    if key == "acts":
+        return validate_acts(inp)
     if step in HIST_BUDGET:
         return hist_packet_job(slug, step, key)[3](inp)
     if key == "map":
@@ -852,12 +934,18 @@ def cli(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["code", "sources", "forward", "back2000", "verify", "job", "tool", "accept"]); ap.add_argument("slug"); ap.add_argument("key", nargs="?")
+    ap.add_argument("what", choices=["code", "sources", "forward", "back2000", "verify", "acts", "job", "tool", "accept"]); ap.add_argument("slug"); ap.add_argument("key", nargs="?")
     ap.add_argument("--mode", default="scratch", choices=["scratch", "packet"])
     ap.add_argument("--step", default="code", choices=["code", "forward", "back2000"], help="job/accept: which job the packet is for")
     ap.add_argument("--only"); ap.add_argument("--effort", default="medium"); ap.add_argument("--redo", action="store_true")
     ap.add_argument("--tag", help="a variant run: its results go to ink/results-<tag>")
+    ap.add_argument("--leads", help="give every history job the acts list in ink/results-<leads>/ (made with key `acts`)")
+    ap.add_argument("--from", dest="src", help="packets are built from Inkmini's run in ink/results-<from> (default ink/results)")
     a = ap.parse_args()
+    global LEADS, INK
+    LEADS = a.leads
+    if a.src:
+        INK = os.path.join(HERE, f"results-{a.src}")
     if a.tag:
         global RESULTS
         RESULTS = os.path.join(HERE, f"results-{a.tag}"); os.makedirs(RESULTS, exist_ok=True)
@@ -870,6 +958,11 @@ def main():
                 history(a.slug, a.what, only, a.effort, a.redo)
             elif a.what == "verify":
                 verify(a.slug, only, a.effort, a.redo)
+            elif a.what == "acts":               # Inkmini makes the country's acts list itself: ink.py acts chile --step forward --tag acts-ink
+                name = f"acts-{a.step}-{a.slug}"
+                if not have(name, a.redo):
+                    system, user = acts_job(a.slug, a.step)
+                    run_agent(name, system, user, ACTS_SCHEMA, validate_acts, a.effort, ACTS_BUDGET, max_turns=ACTS_BUDGET + 40)
             else:
                 (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)
     finally:

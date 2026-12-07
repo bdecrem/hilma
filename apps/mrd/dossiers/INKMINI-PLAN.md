@@ -128,7 +128,10 @@ Graded against Opus alone (Nov 20), which is the expensive way's answer, not the
   each job only knows its own searches, so a law is attached to far fewer questions than Opus attaches
   it to (Ley 21.589: 3 questions against 14). Chile's one changed answer rests on a decree no job
   opened. Opus without web cannot repair that.
-- Next: one list per country of every act in the window, given to every job as leads (one run, Chile).
+- The list of acts (Dec 7): Opus with search lists every act in the window once per country, $1.45
+  and 5 minutes for Chile: 41 acts, with 15 of the 17 laws Opus alone used and the decree behind the
+  missed answer. Every Inkmini job gets it as leads (`ink.py forward chile --tag leads --leads acts`).
+  Chile is rerun this way tonight (`ink/run-night.sh`), then Colombia with its own list (25 acts, $1.30).
 
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 
