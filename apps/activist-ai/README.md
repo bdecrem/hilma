@@ -152,8 +152,9 @@ waiting. That token can read usage and nothing else, so the web app never needs 
 | Waiting, one caller | `GATEWAY_MAX_QUEUED_PER_CALLER` | 8 | 429 `rate_limit_error`, `Retry-After: 5` |
 | Longest wait for a slot | `GATEWAY_MAX_QUEUE_WAIT_MS` | 120 s | 503 `overloaded_error`, `Retry-After: 10` |
 | Connect (TCP and TLS) | `GATEWAY_CONNECT_TIMEOUT_MS` | 5 s | retried; 504 after three |
-| First byte (response headers) | `GATEWAY_FIRST_BYTE_TIMEOUT_MS` | 300 s | 504, not retried |
-| Total, from getting a slot, all tries | `GATEWAY_TOTAL_TIMEOUT_MS` | 600 s | 504 |
+| First byte (response headers) | `GATEWAY_FIRST_BYTE_TIMEOUT_MS` | 30 min (5 until Dec 7) | 504, not retried. The upstream is asked for a whole reply, so this is when the reply is done; a long file from Inkmini takes more than 5 minutes |
+| Total, from getting a slot, all tries | `GATEWAY_TOTAL_TIMEOUT_MS` | 40 min (10 until Dec 7) | 504 |
+| A streaming caller waiting for a slow reply | `GATEWAY_STREAM_HOLD_MS`, `GATEWAY_STREAM_KEEPALIVE_MS` | 20 s, 15 s | after the hold, its 200 and the stream's headers at once, then a comment line (`: the model is still writing`) every 15 s, then the reply. A failure after that is an error event in the stream (`data: {"error":…}`). Before Dec 7 opencode gave up after 300 s without headers and every reply over five minutes was lost. Log `held: 1` |
 | Reply size from the model server | `GATEWAY_MAX_REPLY_BYTES` | 16 MiB | 502 |
 | A reply cut off at the reply limit with nothing usable (no words, or a tool call cut mid-way) | the caller's `max_tokens` (opencode.jsonc: 16,000 for `general`) | — | one more try with a note (think briefly, write a long file in parts) and, for Ola's own model on our machine, thinking low; cut again: 502 "too long", which the web app counts as a budget problem. Log `length_cuts` (OLA-470, `gateway/replylimit.mjs`) |
 

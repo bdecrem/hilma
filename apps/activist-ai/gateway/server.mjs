@@ -76,8 +76,15 @@ const SETTINGS = {
   GATEWAY_MAX_QUEUED_PER_CALLER: [8, 0, 1024],
   GATEWAY_MAX_QUEUE_WAIT_MS: [120_000, 10, 3_600_000],
   GATEWAY_CONNECT_TIMEOUT_MS: [5_000, 10, 120_000],
-  GATEWAY_FIRST_BYTE_TIMEOUT_MS: [300_000, 10, 3_600_000],
-  GATEWAY_TOTAL_TIMEOUT_MS: [600_000, 10, 3_600_000],
+  // 30 and 40 minutes since Dec 7 (were 5 and 10): the upstream is asked for a whole reply, so its first
+  // byte comes when the reply is done, and a long file written by Inkmini takes more than 5 minutes. Every
+  // factory and lab run already set these values; Ola's own gateway was the one left on the short ones.
+  GATEWAY_FIRST_BYTE_TIMEOUT_MS: [1_800_000, 10, 3_600_000],
+  GATEWAY_TOTAL_TIMEOUT_MS: [2_400_000, 10, 3_600_000],
+  // A streaming caller whose reply is not back in this time gets its 200 and the stream's headers at once,
+  // then a comment line every GATEWAY_STREAM_KEEPALIVE_MS until the reply is whole (holdStream below).
+  GATEWAY_STREAM_HOLD_MS: [20_000, 10, 240_000],
+  GATEWAY_STREAM_KEEPALIVE_MS: [15_000, 10, 120_000],
   GATEWAY_READ_TIMEOUT_MS: [30_000, 1_000, 600_000],
   GATEWAY_WEEKLY_TOKENS: [20_000_000, 1, 1e12],
   // A person's own caller (p-<id>, from GATEWAY_PEOPLE_TOKENS_FILE): their week's tokens, all their
@@ -306,6 +313,8 @@ function loadConfig(env) {
     firstByteMs: num.GATEWAY_FIRST_BYTE_TIMEOUT_MS,
     totalMs: num.GATEWAY_TOTAL_TIMEOUT_MS,
     readMs: num.GATEWAY_READ_TIMEOUT_MS,
+    holdMs: num.GATEWAY_STREAM_HOLD_MS,
+    keepaliveMs: num.GATEWAY_STREAM_KEEPALIVE_MS,
   }
 }
 
@@ -1017,6 +1026,8 @@ function closeAfter(req, res) {
 }
 
 function send(res, status, body, headers = {}) {
+  // A held stream (holdStream) has already said 200: a failure ends it with an error event instead.
+  if (res.olaHeld && !res.writableEnded && !res.destroyed) return res.end(redact(`data: ${JSON.stringify({ error: body?.error ?? { message: 'the gateway could not answer', type: 'server_error' } })}\n\n`))
   if (res.headersSent || res.destroyed) return
   if (res.req && !res.req.complete) closeAfter(res.req, res)
   res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...headers })
@@ -1030,7 +1041,7 @@ function stream(res, json, wantUsage) {
   const m = choice.message
   const base = { id: json.id || `chatcmpl-${randomUUID()}`, object: 'chat.completion.chunk', created: json.created || Math.floor(Date.now() / 1000), model: json.model }
   const chunk = (delta, finish = null) => res.write(redact(`data: ${JSON.stringify({ ...base, choices: [{ index: 0, delta, finish_reason: finish }] })}\n\n`))
-  res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
+  if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
   chunk({ role: 'assistant', content: '' })
   if (m.content) chunk({ content: m.content })
   ;(m.tool_calls || []).forEach((call, index) =>
@@ -1039,6 +1050,29 @@ function stream(res, json, wantUsage) {
   chunk({}, choice.finish_reason || ((m.tool_calls || []).length ? 'tool_calls' : 'stop'))
   if (wantUsage && json.usage) res.write(redact(`data: ${JSON.stringify({ ...base, choices: [], usage: json.usage })}\n\n`))
   res.end('data: [DONE]\n\n')
+}
+
+// Dec 7: the upstream is asked for a whole reply, so a streaming caller used to get nothing, not even
+// headers, until the reply was done. opencode gives up after 300 s without response headers ("Timed out
+// waiting for response headers") and retries behind the abandoned request, so every reply that took the
+// model over five minutes to write was lost (measured in the setup lab, FACTORY-HANDBOOK 12e). Now a reply
+// not back within C.holdMs opens the stream (200, headers) and sends an SSE comment line every
+// C.keepaliveMs, which clients skip; the reply follows when it is whole. A failure after that is an error
+// event in the stream (send() above), since the status is already said. Quick replies and quick failures
+// are answered exactly as before, with their own status.
+function holdStream(res) {
+  const beat = () => !res.writableEnded && !res.destroyed && res.write(': the model is still writing\n\n')
+  let every = null
+  const opener = setTimeout(() => {
+    if (res.headersSent || res.destroyed) return
+    res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
+    res.olaHeld = true
+    beat()
+    every = setInterval(beat, C.keepaliveMs)
+  }, C.holdMs)
+  const stop = () => (clearTimeout(opener), clearInterval(every))
+  res.once('close', stop)
+  return stop
 }
 
 // The bytes held in all readBody buffers at once. One caller's maxBody is capped, but 256
@@ -1324,9 +1358,11 @@ async function handle(req, res, rec, signal) {
 
   const tally = { in: 0, out: 0, tries: 0 }
   let out
+  let unhold = null
   try {
     const wantStream = body.stream === true
     const wantUsage = body.stream_options?.include_usage === true
+    if (wantStream) unhold = holdStream(res)
     const offered = new Set((Array.isArray(body.tools) ? body.tools : []).map((t) => t?.function?.name).filter((n) => typeof n === 'string'))
     const upstreamBody = { model: pick ? hosted.picks.get(pick).model : isHosted ? hosted.model : (probeBackup ?? C.models.get(served)), stream: false }
     if (probeBackup) rec.backup = probeBackup
@@ -1376,6 +1412,8 @@ async function handle(req, res, rec, signal) {
       rec.backup = backup
       out = await complete(upstreamBody, offered, signal, Date.now() + C.totalMs, tally, lane ? jobOver : overQuota, targets.get(body.model) ?? null)
     }
+    unhold?.()
+    if (res.olaHeld) rec.held = 1
     rec.status = out.status
     if (out.argsRetried) rec.args_retried = 1
     if (out.argsMissed) rec.args_missed = 1
@@ -1389,6 +1427,7 @@ async function handle(req, res, rec, signal) {
       if (out.status !== 499) send(res, out.status, { error: { message: out.error, type: out.type || 'upstream_error', ...(isProbe && out.said ? { provider_said: out.said } : {}) } }, out.headers)
     }
   } finally {
+    unhold?.()
     release()
     batchHold?.()
     rec.tries = tally.tries

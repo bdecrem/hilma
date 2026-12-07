@@ -247,6 +247,36 @@ test('streaming callers get a well-formed stream; text beside tool calls is drop
   await g.stop()
 })
 
+test('a slow reply opens the stream early and keeps it alive; a failure after that is an error event (Dec 7)', async () => {
+  const up = await fakeUpstream()
+  const g = await gateway({ ...baseEnv(up.url), GATEWAY_STREAM_HOLD_MS: '200', GATEWAY_STREAM_KEEPALIVE_MS: '100' })
+  const body = (cmd) => JSON.stringify(chat(cmd, 'general', { stream: true, stream_options: { include_usage: true } }))
+  // headers arrive at the hold time, long before the reply (opencode gives up after 300 s without them)
+  const t0 = Date.now()
+  const res = await fetch(g.url + '/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${T.a}`, 'Content-Type': 'application/json' }, body: body({ delay: 1200, reply: 'late but whole' }) })
+  const headersAt = Date.now() - t0
+  assert.equal(res.status, 200)
+  assert.match(res.headers.get('content-type'), /text\/event-stream/)
+  assert.ok(headersAt >= 150 && headersAt < 900, `headers after ${headersAt} ms`)
+  const text = await res.text()
+  assert.ok((text.match(/^: the model is still writing$/gm) || []).length >= 3, 'keep-alive comment lines while the model writes')
+  assert.ok(text.includes('"content":"late but whole"') && text.includes('"usage"') && text.trimEnd().endsWith('data: [DONE]'))
+  // a quick reply and a quick failure are answered as before, with their own status
+  const quick = await call(g, T.a, chat({ reply: 'fast' }, 'general', { stream: true }))
+  assert.equal(quick.status, 200)
+  assert.ok(!quick.text.includes('still writing'))
+  const quickFail = await call(g, T.a, chat({ status: 400 }, 'general', { stream: true })) // a 400 is not retried
+  assert.ok(quickFail.status >= 400 && quickFail.json?.error?.message, `quick failure ${quickFail.status}`)
+  // a failure after the stream is open: an error event, and the stream ends
+  const late = await call(g, T.a, chat({ delay: 600, status: 400 }, 'general', { stream: true }))
+  assert.equal(late.status, 200)
+  assert.match(late.text, /^data: \{"error":\{"message":"the model server rejected the request"/m)
+  assert.ok(!late.text.includes('[DONE]') && !late.text.includes('"choices"'))
+  const held = await waitFor(() => { const l = g.logs(); return l.length >= 4 ? l : null })
+  assert.deepEqual(held.map((l) => [l.status === 200, l.held ?? 0]), [[true, 1], [true, 0], [false, 0], [false, 1]])
+  await g.stop()
+})
+
 // ---------------------------------------------------------------- body cap
 
 test('an oversize body is refused before it is read whole', async () => {
