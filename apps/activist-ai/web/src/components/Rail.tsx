@@ -1,7 +1,7 @@
 // The projects, and you (Dec 4). One column that is pinned on a laptop and slides in everywhere
 // else; it took over everything the "Your projects" page did, so that page is gone: which projects
 // have their computer on (an orange dot that breathes), "…" on a row for Turn off, Rename and
-// Delete, and "+" for a new project (admins). The same column sits beside every signed-in page.
+// Delete, and "+" for a new project (admins; made at once, named by its first request). The same column sits beside every signed-in page.
 // Also here: the "On" pill a project page shows by its name, which turns that project off.
 import { createEffect, createSignal, For, onCleanup, Show } from 'solid-js'
 import { desk, DeskError, projectsApi } from '../lib/api.ts'
@@ -17,6 +17,8 @@ export type RailProps = {
   onSignOut: () => void
   /** A project was renamed or deleted here. */
   onChanged: (what: 'renamed' | 'deleted', slug: string) => void
+  /** The open project may have just been named by its first request: read the names again, in place. */
+  onNamed?: () => void
   /** Turns a project off; throws a DeskError when Ola's computer could not. */
   onTurnOff: (slug: string) => Promise<void>
 }
@@ -36,7 +38,22 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
   const [newName, setNewName] = createSignal('')
   const [sure, setSure] = createSignal(false)
   const [busy, setBusy] = createSignal<'rename' | 'delete' | 'off' | null>(null)
+  // "+" makes a project at once, with no name asked (Bart, Dec 7): it opens on its conversation and the
+  // first request names it (the app server; UNNAMED in lib/api.ts). "Rename" on its row works as always.
   const [adding, setAdding] = createSignal(false)
+  const [addProblem, setAddProblem] = createSignal<Problem | null>(null)
+  const makeProject = async () => {
+    if (adding()) return
+    setAdding(true)
+    setAddProblem(null)
+    try {
+      const r = await desk.newProject()
+      location.assign(`/?w=${encodeURIComponent(r.slug)}#/`)
+    } catch (err) {
+      setAddProblem(problemOf(err, 'The project could not be made. Nothing was added.'))
+      setAdding(false)
+    }
+  }
   let nav: HTMLElement | undefined
   let opener: Element | null = null
 
@@ -120,13 +137,18 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
         <div class="rail-head">
           <p class="rail-section">Projects</p>
           <Show when={props.me.person.admin}>
-            <button type="button" class="rail-add" aria-label="New project" title="New project" aria-expanded={adding()} onClick={() => setAdding(!adding())}>
+            <button type="button" class="rail-add" aria-label="New project" title="New project" disabled={adding()} onClick={makeProject}>
               <Icon name="plus" size={16} />
             </button>
           </Show>
         </div>
-        <Show when={adding()}>
-          <NewProject />
+        <Show when={adding() || addProblem()}>
+          <div class="rail-new">
+            <Show when={adding()}>
+              <p class="rail-words" role="status">Making a new project. This takes up to a minute.</p>
+            </Show>
+            <Show when={addProblem()}>{(p) => <p class="rail-words rail-problem" role="alert">{p().text}</p>}</Show>
+          </div>
         </Show>
         <ul class="rail-list">
           <For each={props.me.workspaces}>
@@ -234,41 +256,6 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
         <div class="rail-scrim" onClick={closeRail} />
       </Show>
     </>
-  )
-}
-
-/** "+" by Projects (admins only; the app server answers anyone else 404): a name, then it opens. */
-function NewProject() {
-  const [name, setName] = createSignal('')
-  const [busy, setBusy] = createSignal(false)
-  const [problem, setProblem] = createSignal<Problem | null>(null)
-  const make = async (e: Event) => {
-    e.preventDefault()
-    if (!name().trim() || busy()) return
-    setBusy(true)
-    setProblem(null)
-    try {
-      const r = await desk.newProject(name().trim())
-      location.assign(`/?w=${encodeURIComponent(r.slug)}#/`)
-    } catch (err) {
-      setProblem(problemOf(err, 'The project could not be made. Nothing was added.'))
-      setBusy(false)
-    }
-  }
-  return (
-    <form class="rail-new" onSubmit={make} aria-label="New project">
-      <label class="sr-only" for="new-project-name">
-        The project's name
-      </label>
-      <input id="new-project-name" ref={(el) => queueMicrotask(() => el.focus())} type="text" maxlength={80} autocomplete="off" placeholder="The project's name" value={name()} disabled={busy()} onInput={(e) => setName(e.currentTarget.value)} />
-      <button type="submit" class="primary-button small" disabled={busy() || !name().trim()}>
-        {busy() ? 'Making it…' : 'Make the project'}
-      </button>
-      <p class="rail-words" role={busy() ? 'status' : undefined}>
-        {busy() ? 'Making the project. This takes up to a minute.' : 'It starts empty, with its own files and its own sealed computer. You are its owner.'}
-      </p>
-      <Show when={problem()}>{(p) => <p class="rail-words rail-problem" role="alert">{p().text}</p>}</Show>
-    </form>
   )
 }
 

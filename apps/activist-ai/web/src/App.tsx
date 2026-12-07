@@ -3,7 +3,7 @@
 // Routes are hash routes (#/ and #/files) so the front desk serves one page for every path.
 import type { Me, Problem, ProjectPayload, RemoteModel, Role, SourceThing } from './lib/types.ts'
 import { createEffect, createResource, createSignal, For, on as onChange, onCleanup, onMount, Show } from 'solid-js'
-import { desk, DeskError, site, workspace } from './lib/api.ts'
+import { desk, DeskError, site, UNNAMED, workspace } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
 import { count, people } from './lib/format.ts'
 import { Icon, Wordmark } from './components/Icon.tsx'
@@ -235,9 +235,22 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
     if (r === 'settings') void ola.loadClaude()
     return r
   })
+  // The project's name: the list's copy first, which is read again when the first request names a
+  // project made with "+" (the app server does the naming; a few looks after each request until it has one).
+  const projectName = () => props.me.workspaces.find((w) => w.slug === workspace())?.name ?? project()?.project.name
+  createEffect(
+    onChange(
+      () => ola.state.turns.length,
+      (n, before) => {
+        if (before === undefined || n <= before || projectName() !== UNNAMED) return
+        const looks = [1500, 5000, 12000].map((ms) => setTimeout(() => projectName() === UNNAMED && props.rail.onNamed?.(), ms))
+        onCleanup(() => looks.forEach(clearTimeout))
+      },
+    ),
+  )
   createEffect(() => {
     const p = project()?.project
-    document.title = p ? `${route() !== 'home' ? `${ROUTE_TITLE[route()]} · ` : ''}${p.name} · Ola` : 'Ola'
+    document.title = p ? `${route() !== 'home' ? `${ROUTE_TITLE[route()]} · ` : ''}${projectName() ?? p.name} · Ola` : 'Ola'
   })
 
   onMount(() => {
@@ -602,7 +615,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
               /
             </span>
             <span class="crumb-here" aria-current="page">
-              {p()?.name ?? 'Your project'}
+              {projectName() ?? 'Your project'}
             </span>
             <Show when={!isNarrow()}>
               <Power />
@@ -654,7 +667,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
                   <button type="button" class="to-projects" aria-label="Your projects" onClick={openRail}>
                     <span class="menu-lines" aria-hidden="true" />
                   </button>
-                  <p class="project-title">{p()?.name ?? 'Your project'}</p>
+                  <p class="project-title">{projectName() ?? 'Your project'}</p>
                   <Power />
                   <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
                     <Icon name="gear" size={20} />
@@ -670,7 +683,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
               <span class="menu-lines" aria-hidden="true" /> <span class="to-projects-word">Your projects</span>
             </button>
             <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
-              {p()?.name ?? 'Your project'}
+              {projectName() ?? 'Your project'}
             </h1>
             <Show when={isNarrow()}>
               <Power />
@@ -787,7 +800,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
         <div class="sheet-inner">
           <div class="menu-head">
             <h2 id="menu-title" class="sheet-title" tabindex="-1">
-              {p()?.name ?? 'Your project'}
+              {projectName() ?? 'Your project'}
             </h2>
             <button type="button" class="ghost-button quiet small sheet-close" onClick={() => setMenu(false)}>
               <Icon name="close" size={16} /> Close

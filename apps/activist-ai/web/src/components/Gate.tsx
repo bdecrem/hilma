@@ -123,6 +123,7 @@ export function Gate() {
     on: () => on.latest,
     onSignOut: signOut,
     onTurnOff: turnOff,
+    onNamed: () => void refetch(),
     onChanged: (what, slug) => {
       if (slug !== workspace()) return void refetch()
       // The open project: its new name is read again; deleted, another one opens.

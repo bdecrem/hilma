@@ -59,7 +59,7 @@ import { tooLargeMessage, validName } from '../web/server/files.mjs'
 import { closeAfter, lingering, readUpTo } from '../web/server/linger.mjs'
 import { derivedThings, isSourceFile, isThingFile, markSiteCopies, otherCount, otherFiles } from '../web/server/project.mjs'
 import { skillsHash } from '../skills/version.mjs'
-import { createWorkspace, deleteProject, makeVm, renameProject, slugFor, validProjectName, listProjects } from './projects.mjs'
+import { createWorkspace, deleteProject, makeVm, nameByFirstRequest, renameProject, slugFor, validProjectName, listProjects, UNNAMED } from './projects.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 
@@ -260,6 +260,13 @@ export function makeFrontDesk(cfg = config()) {
   let faults = null
   let examples = null
   const onPrompt = async (slug, sessionID, text) => {
+    // A project made with "+" has no name yet: its first request names it (projects.mjs nameByFirstRequest).
+    try {
+      const named = nameByFirstRequest(db, { slug, text })
+      if (named) log(`${slug}: named by its first request`)
+    } catch (e) {
+      log(`${slug}: the project could not be named by its first request (${e?.message ?? e})`)
+    }
     // A request that names Claude gets the fact of whether Claude can take it here (claude.mjs claudeNote, OLA-232).
     const wsRow = NAMES_CLAUDE.test(text ?? '') ? db.prepare('SELECT id, slug FROM workspaces WHERE slug = ?').get(slug) : null
     const claudeFact = wsRow && claude ? await claude.noteFor({ ...wsRow, role: null }, text) : ''
@@ -1666,14 +1673,16 @@ export function makeFrontDesk(cfg = config()) {
       // newest project is in (a team named after them when they have none), with them as owner.
       if (p === '/api/projects' && req.method === 'POST') {
         if (!sess.isAdmin) return json(res, 404, NOT_FOUND)
-        const body = await readJson(req)
-        if (!body || !validProjectName(body.name)) return json(res, 400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
+        // No name is the usual case since Dec 7: "+" makes the project at once and its first request names it.
+        const body = (await readJson(req)) ?? {}
+        if (body.name == null || body.name === '') body.name = UNNAMED
+        if (!validProjectName(body.name)) return json(res, 400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
         if (creating.has(sess.personId)) return json(res, 429, { error: 'busy', message: 'Your last new project is still being made. Wait for it.' }, { 'retry-after': '5' })
         const own = db.prepare("SELECT t.slug, t.name FROM memberships m JOIN teams t ON t.id = m.team_id LEFT JOIN workspaces w ON w.team_id = t.id WHERE m.person_id = ? AND m.role = 'owner' ORDER BY w.created_at DESC LIMIT 1").get(sess.personId)
         const team = own ?? { slug: slugFor(sess.handle, 'team').slice(0, 32), name: sess.name }
         creating.add(sess.personId)
         try {
-          const made = await createWorkspace(db, { slug: slugFor(body.name, randomUUID().slice(0, 6)), name: body.name, team, ownerId: sess.personId, actor: { actor: sess.personId }, vm: (slug, limits) => makeVm(slug, limits, { stdio: 'ignore' }) })
+          const made = await createWorkspace(db, { slug: slugFor(body.name === UNNAMED ? 'project' : body.name, randomUUID().slice(0, 6)), name: body.name, team, ownerId: sess.personId, actor: { actor: sess.personId }, vm: (slug, limits) => makeVm(slug, limits, { stdio: 'ignore' }) })
           return json(res, 200, { slug: made.slug, name: body.name.trim() })
         } catch (e) {
           return json(res, 500, { error: 'not_made', message: 'The project could not be made. Nothing was added.', detail: String(e.message ?? e).slice(0, 300) })
