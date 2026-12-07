@@ -439,10 +439,10 @@
 .door .gate-problem {
   max-width: none;
   border: 1px solid var(--hairline);
-  border-left: 2px solid var(--vermilion);
   background: var(--surface);
   color: var(--ink);
   font-size: 15px;
+  border-radius: var(--radius);
 }
 /* The study at night, as a picture: its own blue whatever the page's look. */
 .door-art {

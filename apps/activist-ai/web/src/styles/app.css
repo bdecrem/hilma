@@ -1038,9 +1038,7 @@ code {
 .step.current {
   background: var(--sunk);
 }
-.step[data-status='failed'] {
-  box-shadow: inset 3px 0 0 var(--vermilion);
-}
+
 .step-icon {
   color: var(--ink-3);
   padding-top: 2px;
@@ -1135,9 +1133,8 @@ code {
 .job-waits {
   margin-top: var(--s3);
   padding: var(--s2) var(--s3);
-  border-left: 2px solid var(--lamp);
   background: var(--lamp-wash);
-  border-radius: 0 var(--radius) var(--radius) 0;
+  border-radius: var(--radius);
   font-size: var(--fs-ui);
 }
 /* A table in Ola's reply: scrolls sideways inside itself on a phone, never the page. */
@@ -1471,8 +1468,6 @@ button.thing-action {
 }
 .publish-warning {
   margin-top: var(--s3);
-  padding-left: var(--s3);
-  border-left: 2px solid var(--vermilion);
   font-size: var(--fs-ui);
   line-height: 1.5;
 }
@@ -1894,8 +1889,7 @@ button.thing-action {
   gap: var(--s3);
   align-items: baseline;
   padding: var(--s3) var(--s4);
-  border-left: 2px solid var(--vermilion);
-  border-radius: 0 var(--radius) var(--radius) 0;
+  border-radius: var(--radius);
   background: var(--room-deep);
   color: var(--on-room);
   max-width: 48ch;
@@ -2261,8 +2255,8 @@ button.thing-action {
 .gate.daylight .gate-problem {
   background: var(--surface);
   border: 1px solid var(--hairline);
-  border-left: 2px solid var(--vermilion);
   color: var(--ink);
+  border-radius: var(--radius);
 }
 .gate.daylight .gate-foot {
   border-top-color: var(--hairline);
@@ -2441,8 +2435,6 @@ button.thing-action {
   color: var(--ink-2);
 }
 .said-claude {
-  border-left: 2px dashed var(--rule);
-  padding-left: var(--s4);
 }
 .handoff {
   margin-top: var(--s2);
@@ -2554,8 +2546,6 @@ button.thing-action {
   font-size: 19px;
   line-height: 1.4;
   overflow-wrap: anywhere;
-  border-left: 2px solid var(--accent);
-  padding-left: var(--s3);
 }
 .web-leaves {
   margin-top: var(--s4);
@@ -2963,8 +2953,6 @@ button.thing-action {
   background: radial-gradient(circle, var(--ink) 0 2px, transparent 2.5px);
 }
 .said-hosted {
-  border-left: 2px dashed var(--rule);
-  padding-left: var(--s4);
 }
 .ask-claude {
   display: flex;
@@ -3202,8 +3190,6 @@ button.thing-action {
   background: radial-gradient(circle, transparent 0 2px, var(--ink) 2.5px 3.5px, transparent 4px);
 }
 .said-second {
-  border-left: 2px solid var(--rule);
-  padding-left: var(--s4);
 }
 
 /* "Ask another model" under a reply: a quiet button that opens a small menu of the three, above it
@@ -3352,21 +3338,21 @@ button.thing-action {
 .command-none,
 .command-note {
   padding: var(--s2) var(--s3);
-  border-left: 2px solid var(--vermilion);
   background: var(--surface);
   color: var(--ink);
   font-weight: 500;
+  border-radius: var(--radius);
 }
 .command-none {
   padding: var(--s3) var(--s4);
 }
-/* A refusal is said plainly, not shouted: ink on the lamp's wash, the vermilion mark at its edge. */
+/* A refusal is said plainly, not shouted: ink on the lamp's wash, no colored edge. */
 .command-note {
   padding: var(--s2) var(--s3);
-  border-left: 3px solid var(--vermilion);
   background: var(--lamp-wash);
   color: var(--ink);
   font-weight: 500;
+  border-radius: var(--radius);
 }
 .command-help {
   margin-top: var(--s5);
@@ -3419,10 +3405,7 @@ button.thing-action {
   padding: var(--s4) var(--s5);
   background: var(--surface);
 }
-.job-card[data-state='trial'],
-.job-card[data-state='running'] {
-  box-shadow: inset 3px 0 0 var(--lamp);
-}
+
 .job-card-head {
   display: flex;
   justify-content: space-between;
@@ -3478,9 +3461,8 @@ button.thing-action {
 .job-note {
   margin-top: var(--s3);
   padding: var(--s2) var(--s3);
-  border-left: 2px solid var(--lamp);
   background: var(--lamp-wash);
-  border-radius: 0 var(--radius) var(--radius) 0;
+  border-radius: var(--radius);
   max-width: 720px;
   font-size: var(--fs-ui);
 }
@@ -3775,8 +3757,6 @@ button.thing-action {
   line-height: 1.5;
   color: var(--on-room);
   max-width: 44ch;
-  padding-left: var(--s3);
-  border-left: 3px solid var(--lamp);
 }
 .device-actions {
   display: flex;
@@ -3831,8 +3811,6 @@ button.thing-action {
 }
 .devices-problem {
   margin: var(--s2) 0;
-  padding-left: var(--s3);
-  border-left: 3px solid var(--vermilion);
   font-size: var(--fs-ui);
 }
 .your-devices.on-room {
