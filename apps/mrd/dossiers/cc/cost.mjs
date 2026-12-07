@@ -144,7 +144,7 @@ async function runSession(job, meta, reader) {
     model: job.model, effort: job.effort, systemPrompt: job.system,
     tools: job.web ? ['WebSearch'] : [], mcpServers: { reader: readerServer(meta, reader) },
     allowedTools: job.web ? ['WebSearch', 'mcp__reader__read'] : ['mcp__reader__read'],
-    permissionMode: 'dontAsk', settingSources: [], persistSession: false,
+    permissionMode: 'dontAsk', settingSources: [], strictMcpConfig: true, settings: { disableClaudeAiConnectors: true }, persistSession: false,
     outputFormat: { type: 'json_schema', schema: job.schema }, maxTurns: job.max_turns, cwd: tmpdir(), env: childEnv(),
   } })
   try {
