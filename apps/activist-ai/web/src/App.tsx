@@ -506,7 +506,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   // a phone's), or the "Made by Ola" panel on a laptop.
   const MadeContent = () => (
     <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p><Show when={!docked() && !drawer()}>{FullOffer()}</Show></Show>}>
-      <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={<EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
+      <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={docked() ? <p class="made-none">Nothing yet.</p> : <EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
         <div class="made" classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
           {/* What Ola made, by kind: pages, charts and images, tables, documents. */}
           <For each={groupThings(madeThings())}>

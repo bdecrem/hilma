@@ -15,7 +15,8 @@ const args = process.argv.slice(2)
 const arg = (name, dflt) => (args.includes(name) ? args[args.indexOf(name) + 1] : dflt)
 const ORIGIN = 'https://app.ola.cx'
 const SSH = process.env.OLA_WALK_SSH || 'ola@100.100.60.59'
-const WHO = 'kitnewproject'
+// A fresh made-up person each run: a suspended one cannot be invited again.
+const WHO = `kitnp${Date.now().toString(36).slice(-6).replace(/[0-9]/g, (d) => 'abcdefghij'[d])}`
 const ASK = 'Please write a haiku about a made-up tenants meeting'
 const NAME = 'Write a haiku about a made-up tenants'
 const SHOTS = arg('--shots', path.join(homedir(), 'Desktop/Ola/new-project-walk', new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')))
@@ -82,6 +83,9 @@ try {
   const inRail = await page.locator('.rail-row', { hasText: NAME }).count()
   console.log(`after the first request the top says "${NAME}"; rows in the column with that name: ${inRail}`)
   await page.screenshot({ path: path.join(SHOTS, '3-named.png') })
+  await page.locator('.panel-toggle').click().catch(() => {})
+  await page.waitForTimeout(800)
+  await page.screenshot({ path: path.join(SHOTS, '4-panel-open.png') })
   if (!inRail) throw new Error('the column does not show the new name')
   if (!args.includes('--keep')) {
     const csrf = (await (await page.request.get(`${ORIGIN}/api/me`)).json()).csrf
