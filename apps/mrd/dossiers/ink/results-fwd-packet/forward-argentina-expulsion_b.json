@@ -1,0 +1,134 @@
+{
+ "name": "forward-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto Reglamentario N° 646/2025 (Reglamentación de la Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Anexo I",
+     "article": "art. 7, inc. 3; art. 41",
+     "kind": "new_instrument",
+     "what_changed": "This is the first regulation of Ley 26.165 (published in the Boletín Oficial on 11/09/2025). Under art. 7.3, if a foreign national asks for refugee status before an imminent expulsion, the Dirección Nacional de Migraciones (DNM) must consult the Comisión Nacional para los Refugiados (CONARE), and the expulsion is suspended if CONARE finds protection needs. Art. 41 requires information to be given only to people who have already applied. Neither provision requires anyone to be told that asylum is available before expulsion or refusal of entry, so the indicator's answer does not change.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The starting answer (No, 1 January 2023) cites no provision. The only new instrument in the window is Decreto 646/2025. Its art. 7.3 applies only 'Cuando... una persona extranjera solicite el reconocimiento de la condición de refugiado', so the person has to ask first. Its art. 41 duty to inform is owed to 'los solicitantes', meaning people who have already applied. Neither provision requires authorities to tell a person facing expulsion or refusal at the border that asylum may be available. The law gave no such right in 2023 or in 2026, so 'Does Not Apply' stands.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2026": "Yes",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto N° 942/2024 (DNU), Modificación de la Ley Nº 26.165",
+     "article": "art. 1 (replacing art. 9 of Ley 26.165)",
+     "kind": "amended",
+     "what_changed": "This decree replaced art. 9 of Ley 26.165 (exclusions from refugee status). The consolidated text still shows art. 8, the chain-refoulement clause, worded as before. It touches the indicator only indirectly, by widening who is excluded from refugee status.",
+     "relied_on": [
+      "E2",
+      "P8",
+      "P13"
+     ]
+    },
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto Reglamentario N° 646/2025, Anexo I",
+     "article": "arts. 7 and 8",
+     "kind": "new_instrument",
+     "what_changed": "This regulation sets out how non-refoulement applies. Under art. 7.2, a person holding refugee status from a first country of asylum is 'reconducida al primer país de asilo'. Under art. 8, after a final expulsion decision, the DNM or CONARE may ask 'un país seguro dispuesto a recibirlo' to admit the person. This implements art. 8 of the Law; it neither narrows nor widens the ban on expelling a refugee to a state that would not protect them from onward return.",
+     "relied_on": [
+      "E3",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "Art. 8 of Ley 26.165, as it stands in the consolidated text, still says the expulsion of a refugee 'sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición'. That is the wording the starting answer quotes. The 2024 decrees amended other articles (art. 9 is shown), and Decreto 646/2025 only regulates art. 8. The protection covers refugees and asylum seekers only, as in 2023, so there is no change. I have a concern about the starting answer itself: it says 'Yes' but its citation says there is no protection for all migrants, and it gives 'Does Not Apply' for implementation, which does not fit a 'Yes'. I kept both as the first coder gave them. No practice evidence on the expulsion of refugees was found for either period.",
+   "packet": "thin",
+   "missing": "The InfoLEG version history ('normas que modifican') for Ley 26.165, art. 8, and the full text of Decreto 819/2024 and Decreto 942/2024. These would confirm that no amendment note follows art. 8, since the P13 excerpt is cut off mid-article. Practice evidence on refugee expulsions (CONARE, UNHCR) for 2022–2025.",
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU N° 366/2025, amending Ley de Migraciones N° 25.871",
+     "article": "arts. 15, 16, 18, 21 et seq. (replacing arts. 61, 62, 69, 74 of Ley 25.871); art. 34 (repealing arts. 81, 84, 110)",
+     "kind": "amended",
+     "what_changed": "The decree was in force from its publication on 29/5/2025. Art. 61 still requires a summons to regularise, after which the DNM 'decretará su expulsión con efecto suspensivo' and acts as a party before the judge who reviews it. Art. 62 widens the grounds for cancelling residence and expelling. Before, the ground was a conviction for an intentional crime carrying more than five years; now it is any intentional crime carrying deprivation of liberty, including convictions abroad, plus failing to disclose a criminal record. Art. 69 now allows 'residencia precaria' while criminal proceedings are pending. Expulsion still rests on statutory grounds tied to the individual and on a reasoned DNM decision that is open to review, so the protection remains but with different content.",
+     "relied_on": [
+      "E1",
+      "P4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "In both 2023 and 2026, expulsion under Ley 25.871 required a DNM decision on grounds the law lists and that relate to the person's own conduct or situation (arts. 61, 62), followed by review (art. 74), so the answer stays 'Yes'. DNU 366/2025 broadened the art. 62 grounds: 'hubiese sido condenado... por delito doloso que merezca pena privativa de libertad, cualquiera fuese la modalidad de cumplimiento', where the earlier text required a sentence 'mayor de cinco (5) años'. It also rewrote arts. 69 and 74. The protection therefore still exists but is not the same. The practice sources are CAREF (expulsions carried out rising since 2023; 920 in 2025) and Chequeado (organisations say the decree 'vulnera el debido proceso'). They show expulsions rising and criticism of the law, but no documented pattern of expulsions without an individual legal decision. I keep 'Usually' for 2026, with low practice confidence.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU N° 366/2025, amending Ley de Migraciones N° 25.871",
+     "article": "arts. 21–25 (replacing arts. 74–80 of Ley 25.871); art. 34 (repealing arts. 81 and 84); also arts. 86 and 89",
+     "kind": "amended",
+     "what_changed": "The decree was in force from its publication on 29/5/2025. Before it, the law allowed reconsideration, hierarchical appeal and an alzada appeal decided by the Minister (arts. 79–81), or a judicial appeal within 30 working days (art. 84). After it, administrative review of acts of the Director Nacional is excluded ('No procederá la revisión en sede administrativa de los actos dictados por el Director Nacional de Migraciones'), those acts exhaust the administrative route, the judicial appeal must be filed within 15 working days (art. 76) before the federal administrative chambers, in writing and with a lawyer (art. 77), and arts. 81 and 84 are repealed. Review of expulsion orders still exists under art. 74(c).",
+     "relied_on": [
+      "E1",
+      "P4",
+      "P5",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "In 2023, art. 74 of Ley 25.871 provided review 'en sede administrativa y judicial' when 'se decrete su expulsión', with the remedies of arts. 75–84 (P6, original text). In 2026, art. 74(c) still provides that review. DNU 366/2025, however, removed administrative review of the Director's acts, halved the judicial deadline to 15 days, required legal representation, and repealed arts. 81 and 84. Migrants can still state their reasons and have the case reviewed before expulsion, so the answer stays 'Yes', but the content is not the same. Chequeado and CAREF report faster expulsions and NGO claims that the decree 'vulnera el debido proceso'. That is mostly a critique of the law, not documented case-level denial of review, so I keep the implementation rating with low practice confidence.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 57,
+  "out_tokens": 6093,
+  "tokens": {
+   "input": 1224,
+   "output": 6093,
+   "cache_read": 56948,
+   "cache_write": 59676
+  },
+  "cost_usd": 0.6102
+ },
+ "opened": [],
+ "searches": []
+}

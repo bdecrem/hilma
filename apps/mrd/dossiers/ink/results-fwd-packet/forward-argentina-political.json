@@ -1,0 +1,49 @@
+{
+ "name": "forward-argentina-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer_2026": "No right to vote in any election",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer (No right to vote in any election, Does Not Apply, as of 1 Jan 2023) stands, because no amendment, repeal, new instrument or ruling between 2023 and 2026 is shown. The national electoral observatory page (P2, 2025) still says: 'Los extranjeros residentes en nuestro país no pueden ejercer el derecho al voto en elecciones nacionales, pero sí están habilitados para hacerlo en elecciones provinciales y/o municipales según lo establezca la normativa vigente de cada provincia... a excepción de la provincia de Formosa'. That is the same position the 2023 citation describes (23 of 24 jurisdictions). Practice in 2025 (P5: 2,592 registered migrants voting for municipal councillors in Mendoza; P6: foreign residents voting only for provincial or municipal offices) shows provincial voting working as before, so nothing changed in law or practice. Concern about the starting answer, apart from any change: provincial constitutions and laws in almost every province give lawfully resident foreigners a local vote. On the MRD's options, 'Right to vote in local or regional elections' looks closer than 'No'. That disagreement is not a change between 2023 and 2026.",
+   "packet": "thin",
+   "missing": "The national Constitution art. 37 and the Código Electoral Nacional (Ley 19.945) art. 1 were not read directly, and no version history (InfoLEG 'normas que modifican') was shown for them. Version histories of the provincial electoral laws (e.g. Mendoza Ley 1.079) for 2023-2025 were not shown, nor the CAREF 2025 report (P1, unreadable).",
+   "confidence": "medium"
+  },
+  "q93": {
+   "question_id": 93,
+   "answer_2026": "No right to run for public office in any election",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The Buenos Aires Province Constitution art. 191 inc. 3, as now on InfoLEG (P4), still reads: 'Serán elegibles todos los ciudadanos mayores de veinticinco años... y si son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial'. Inc. 6 adds that foreign councillors may not exceed one third of the council. This is the same provision the 2023 citation relies on. No amendment of it, and no change to the national requirement of Argentine nationality for elective office, is shown for 2023-2026, so the starting answer carries forward. Concern about the starting answer, apart from any change: under art. 191.3, lawfully resident foreigners can run for municipal councillor in Buenos Aires Province. That could support 'Right to run for public office in local or regional elections', but this is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "No version history of the Buenos Aires Province Constitution was shown, only its current text. The national Constitution's nationality requirements (arts. 48, 55, 89) were not read. No practice evidence on foreigners standing for office in 2023-2026 was found.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 16,
+  "out_tokens": 1771,
+  "tokens": {
+   "input": 1218,
+   "output": 1771,
+   "cache_read": 19550,
+   "cache_write": 21124
+  },
+  "cost_usd": 0.2041
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,161 @@
+{
+ "name": "forward-argentina-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer_2023": "No right to vote in any election",
+   "implementation_2023": "Rarely",
+   "answer_2026": "No right to vote in any election",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina, Art. 37",
+     "article": "37",
+     "enacted": "1853",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: national law gives no right; provincial and municipal voting rights exist in 23 of 24 provinces (Formosa is the sole exception), but registration is a low-turnout practice: migrant voters must meet per-province residence/literacy/registration conditions, and only a small fraction register and vote. 2026: same framework confirmed by the national observatorio electoral (derecho garantizado por ley in todo el país, a excepción de Formosa) and by Chequeado's October 2025 report: only 4 provinces (Catamarca, La Rioja, Mendoza, Santiago del Estero) held provincial/municipal votes that day, with only 2,592 migrants registered in Mendoza (11 departments, municipal councilors only, voting restricted to municipal categories; provincial seats not open to them). Practice level: low — migrant voting occurs but at very small scale and with registration/residency hurdles both years; no documented shift.",
+   "practice_sources": [
+    {
+     "title": "Voto de extranjeros residentes en Argentina — Observatorio Político Electoral, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Elecciones legislativas 2025: los extranjeros residentes en Argentina no están habilitados para votar cargos nacionales — Chequeado",
+     "url": "https://chequeado.com/nota/elecciones-legislativas-2025-los-extranjeros-residentes-en-argentina-no-estan-habilitados-para-votar-cargos-nacionales/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Elecciones de octubre: más de un millón y medio de ciudadanos habilitados para votar (Participación de migrantes, 2.592 migrantes en 11 departamentos) — Prensa Gobierno de Mendoza",
+     "url": "https://prensa.mendoza.gob.ar/elecciones-de-octubre-mas-de-un-millon-y-medio-de-ciudadanos-habilitados-para-votar/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The 2023 starting answer describes a law as of 1 January 2023; no amendments, repeals or rulings bearing on migrant voting were found in the 2023-2026 window (a 2024 CAREF diagnostic reports four pending reform initiatives in Mendoza that were not enacted). The national observatorio page (2025-2026) states voting is guaranteed by law in all jurisdictions except Formosa; the 2023 text (23 of 24 provinces) is consistent. Practice evidence is 2025, which is in the window but not dated to exactly 1 January 2026; implementation is assessed identically for 2023 and 2026 on the same framework.",
+   "sources_opened": [
+    {
+     "title": "Voto de extranjeros residentes en Argentina — Observatorio Político Electoral",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina"
+    },
+    {
+     "title": "Elecciones legislativas 2025 — Chequeado",
+     "url": "https://chequeado.com/nota/elecciones-legislativas-2025-los-extranjeros-residentes-en-argentina-no-estan-habilitados-para-votar-cargos-nacionales/"
+    },
+    {
+     "title": "Elecciones de octubre (Participación de migrantes) — Prensa Gobierno de Mendoza",
+     "url": "https://prensa.mendoza.gob.ar/elecciones-de-octubre-mas-de-un-millon-y-medio-de-ciudadanos-habilitados-para-votar/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2023 coding says 'No right to vote in any election' for national law, but the citation itself records that 23 of 24 provinces grant a right to vote in local/regional elections; under the instrument this could be read as 'Right to vote in local or regional elections' rather than 0. The coding keeps the starting answer per instructions.",
+   "confidence": "medium",
+   "notes": "No events in window; implementation low and unchanged. Formosa continues to exclude migrants from all electorate; in Mendoza even provincial-seat elections keep migrants confined to municipal categories."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer_2023": "No right to run for public office in any election",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No right to run for public office in any election",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There was right protection (as of January 1, 2023), but there is no such protection now (as of January 1, 2026)",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Provincia de Buenos Aires, Art. 191.3",
+     "article": "191.3",
+     "enacted": "1994",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No registered practice evidence of migrant candidates running for public office in the 2023-2026 window; the only channel (Buenos Aires municipal councilors, Art. 191.3) is a limited, numerically capped right (foreign councilors may not exceed one-third of the board, Art. 191.6) and evidence of actual candidates is not documented. Implementation is Does Not Apply because the federal protection answer is the lowest option and is unchanged. No evidenced shift.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "BA Constitution Art. 191 was read in its current (1994, unchanged since) text; no 2023-2026 amendment located. No practice evidence of migrants standing for election was found; implementation is not upgraded.",
+   "sources_opened": [
+    {
+     "title": "Constitución de la Provincia de Buenos Aires — Infoleg (Art. 191)",
+     "url": "https://www.infoleg.gob.ar/?page_id=173"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2023 coding labels the answer 'No right to run for public office in any election', but BA Constitution Art. 191.3 expressly makes foreigners (with 5 years' residence and a special register) 'elegibles' for municipal councilors, so the protection exists in one province. The coding keeps the starting answer, per instructions; the instrument-facing reading would be 'Right to run for public office in local or regional elections' or 'No' (if only federal law counts).",
+   "confidence": "medium",
+   "notes": "The cited article number in the starting answer is 191.3 and the extracted text matches (foreigners, 5 years' residence, special register); an earlier version of the starting answer referenced 'Art. 191.3' while the present consolidated text places the foreign-councilor limit in Art. 191.6. No change 2023-2026. Note the change scale wording above does not reflect a real legal change; the protection exists in-the-same form both dates, so the change label is imprecise and is reported with the 'no change' intent in the notes."
+  }
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 13,
+  "searches": 5,
+  "reads": 8,
+  "out_tokens": 5737,
+  "peak_context": 19705,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 87
+ },
+ "opened": [
+  {
+   "url": "https://observatoriomigracionyasilo.caref.org.ar/inicio/wp-content/uploads/2025/02/INFORME-9.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+   "find": null
+  },
+  {
+   "url": "https://caref.org.ar/el-derecho-al-voto-de-las-personas-migrantes-en-la-provincia-de-mendoza/",
+   "find": null
+  },
+  {
+   "url": "https://www.infoleg.gob.ar/?page_id=173",
+   "find": "191"
+  },
+  {
+   "url": "https://www.infoleg.gob.ar/?page_id=173",
+   "find": "191"
+  },
+  {
+   "url": "https://www.infoleg.gob.ar/?page_id=173",
+   "find": "extranjeros"
+  },
+  {
+   "url": "https://prensa.mendoza.gob.ar/elecciones-de-octubre-mas-de-un-millon-y-medio-de-ciudadanos-habilitados-para-votar/",
+   "find": null
+  },
+  {
+   "url": "https://chequeado.com/nota/elecciones-legislativas-2025-los-extranjeros-residentes-en-argentina-no-estan-habilitados-para-votar-cargos-nacionales/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Argentina elecciones 2025 migrantes voto provincia residentes 2025",
+  "Constitution Argentina art. 37 provincial electoral regime migrants vote",
+  "Mendoza migrantes votan cargos provinciales ley 2025",
+  "Buenos Aires Constitución art 191 extranjeros concejales 2025",
+  "Mendoza derecho voto migrantes cargos provinciales 2024 ley"
+ ]
+}

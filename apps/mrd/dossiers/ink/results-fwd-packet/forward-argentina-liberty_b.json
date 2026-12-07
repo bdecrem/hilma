@@ -1,0 +1,98 @@
+{
+ "name": "forward-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 19 (substituting Ley 25.871, art. 70); also art. 25 (substituting art. 78)",
+     "article": "Ley 25.871, Art. 70 (and Art. 78)",
+     "kind": "amended",
+     "what_changed": "Art. 70 was replaced. Under the new text, retención (detention pending removal) still needs a court order, requested 'mediante resolución fundada' (by reasoned decision), with 'como único objetivo cumplir con la expulsión' (its sole purpose being to carry out the expulsion). The DNM may now ask for retention before the expulsion is final on public-security, national-defence or public-health grounds. The family-tie safeguard now reads 'podrá suspender' (may suspend), with checking within 48 business hours. New Art. 78 lets the court in the expulsion appeal order the retention. The amendment touches the cited provision, but judicial control of detention remains and the constitutional habeas corpus remedy is untouched, so the answer is unchanged. The consolidated text shows other articles of the decree in force from publication; Art. 70's own note is cut off.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The 'Yes' rests mainly on Constitution Art. 43 (habeas corpus covers physical liberty and the 'agravamiento ilegítimo de la forma o condiciones de detención', i.e. unlawful worsening of the form or conditions of detention) and on Ley 23.098. Nothing shown amends either one. The only cited provision that changed is Ley 25.871 Art. 70, replaced by DNU 366/2025 from 29 May 2025. The new text keeps migrant detention ('retención') under judicial order 'mediante resolución fundada', limited to carrying out the expulsion, so detention remains open to judicial challenge. The answer is 'Yes' on both dates. Implementation stays 'Usually': no practice source on habeas corpus or detention review for migrants was found for either period. The Chequeado piece (P4) covers expulsion numbers for convicted people and NGO criticism of the decree, not detention review, so the rating is carried over.",
+   "packet": "thin",
+   "missing": "Constitution Art. 43 and Ley 23.098 Art. 3 (InfoLEG consolidated text and amendment list). The 2023 text of Ley 25.871 Art. 70 as restored by Decreto 138/2021, including any limit on how long retention may last, compared with the full 2025 text (the shown text is cut off). The vigencia note for Art. 70 in the consolidated text. Practice evidence on habeas corpus and judicial review of migrant retention in 2021–2025 (CELS, CAREF, Defensoría General de la Nación, PPN).",
+   "confidence": "low"
+  },
+  "q23": {
+   "question_id": 23,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 19 (substituting Ley 25.871, art. 70)",
+     "article": "Ley 25.871, Art. 70",
+     "kind": "amended",
+     "what_changed": "Art. 70 was replaced. Retention still needs a court order, requested by the DNM 'mediante resolución fundada' (by reasoned decision) for the sole purpose of carrying out the expulsion. As an exception, it may be sought before the expulsion is final on public-security, national-defence or public-health grounds. Each detention still needs a case-specific judicial decision, so the individualised-determination answer stays the same. Art. 66 is not amended.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The consolidated Ley 25.871 (P3) shows Art. 66 with no amendment note: 'Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente' (foreigners and their families may not be subject to collective expulsion; each expulsion case shall be examined and decided individually). The 2025 Art. 70 still requires a reasoned judicial order for each retention ('solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada'), so detention remains an individual decision on both dates. The answer is 'Yes' in 2023 and 2026. The starting rating of 'Effectively Always' is kept. The only practice item (P4, Chequeado) shows faster expulsions of convicted foreigners and NGO claims that the decree 'vulnera el debido proceso' (violates due process). That is criticism of the law, not documented detention without individual assessment, so it does not support a recorded shift.",
+   "packet": "thin",
+   "missing": "The 2023 text of Art. 70 (as restored by Decreto 138/2021) and the full 2025 text. Practice evidence on how retention orders were issued after DNU 366/2025 (court decisions, CELS/CAREF/PPN reports on retentions, any rulings on the decree's validity).",
+   "confidence": "low"
+  },
+  "q25": {
+   "question_id": 25,
+   "answer_2026": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1 (substituting Ley 25.871, art. 6)",
+     "article": "Ley 25.871, Art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 now provides equal access to protection and rights 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria' (according to each migration category's rights and obligations), in force from publication. It is not a cited provision and does not touch the torture/CIDT prohibition. Art. 5, the one cited, shows no amendment note.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The answer rests on the UN Convention against Torture, given constitutional rank by Constitution Art. 75 inc. 22, and on Ley 25.871 Art. 5. Nothing shown changes either one between 2023 and 2026; P3 shows Art. 5 with no amendment note. DNU 366/2025 rewrote Art. 6, which is not cited and does not bear on torture. The starting answer therefore stands on both dates. I think the starting answer is wrong, though that is not a change in the law. The Convention with constitutional rank also bans cruel, inhuman or degrading treatment (CAT Art. 16), and so do the American Convention Art. 5 and Constitution Art. 18, which suggests 'Yes'. Also, the starting citation's paraphrase of Art. 5 ('equality between nationals and migrants') is closer to Art. 6. No practice source on torture or ill-treatment of migrants was found for either period, so 'Usually' is carried over.",
+   "packet": "thin",
+   "missing": "Constitution Arts. 18 and 75 inc. 22 and Ley 23.338 approving the CAT (to confirm they are unchanged). Practice evidence on ill-treatment of migrants in detention or police custody for 2021–2025 (Procuración Penitenciaria de la Nación, Comité Nacional para la Prevención de la Tortura, UN Committee against Torture concluding observations, CELS).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 41,
+  "out_tokens": 4900,
+  "tokens": {
+   "input": 1221,
+   "output": 4900,
+   "cache_read": 30646,
+   "cache_write": 35199
+  },
+  "cost_usd": 0.3786
+ },
+ "opened": [],
+ "searches": []
+}

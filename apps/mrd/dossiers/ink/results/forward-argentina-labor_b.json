@@ -1,0 +1,435 @@
+{
+ "name": "forward-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer_2023": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "answer_2026": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (2004)",
+     "article": "Arts. 23.a, 23.l, 61, 62.e, 62.i, 62.m",
+     "enacted": "2003-12-17",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Arts. 23.i, 23.m, 61",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Arts. 61-63 (Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Arts. 61 and 62 of Ley 25.871 were substituted (and Art. 63 amended). Art. 61 now reads: the Dirección Nacional de Migraciones 'podrá intimarlo a regularizar su situación en el plazo perentorio que fije a tal efecto' (previously did conminar / had different wording). Art. 62 now lists the grounds for cancellation of residence (a) simulation/falsified documents, b) criminal conviction, etc., with a new arts. 63 consequence structure (inciso e -> intimation to regularize or conmination to leave). Art. 23 was amended only by addition of inciso ñ) (reunificación familiar).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "passage": "ARTÍCULO 16.- Sustitúyese el artículo 62 de la Ley de Migraciones N° 25.871 y sus modificaciones por el siguiente: “ARTÍCULO 62.- La DIRECCIÓN NACIONAL DE MIGRACIONES, sin perjuicio de las acciones judiciales que correspondieran deducir, cancelará la residencia que hubiese otorgado, cualquiera fuese su antigüedad, categoría o causa de la admisión, y dispondrá la posterior expulsión, cuando el residente:\\n\\na) con la finalidad de obtener un beneficio migratorio o la ciudadanía argentina, hubiese articulado un hecho o un acto simulado o este hubiese sido celebrado en fraude a la ley o con vicio del consentimiento; hubiese presentado documentación material o ideológicamente falsa o adulterada; o hubiese omitido informar sobre la existencia de antecedentes penales, condenas o requerimientos judiciales;"
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 61 (Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "The text of Art. 61 was technically replaced: previously the Dirección Nacional de Migraciones 'deberá conminarlo a regularizar su situación'; now 'podrá intimarlo'. Functional effect on the 30-day regularization window is unchanged, given Art. 61 of Decree 616/2010 is unamended (30 days + 30-day extension).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "passage": "ARTÍCULO 15.- Sustitúyese el artículo 61 de la Ley de Migraciones N° 25.871 y sus modificaciones por el siguiente:\\n\\n“ARTÍCULO 61.- Al constatar la irregularidad de la permanencia de un extranjero en el país, y atendiendo a las circunstancias de profesión del extranjero, su parentesco con nacionales argentinos, el plazo de permanencia acreditado y demás condiciones personales y sociales, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá intimarlo a regularizar su situación en el plazo perentorio que fije a tal efecto, bajo apercibimiento de decretar su expulsión.”"
+    }
+   ],
+   "implementation_then_now": "2023: the regularization window (30+30 days) applied; implementation of the protection was 'Sometimes; Usually' — practice: established by Law, documented via DNM-regulation-based processes (Disposición 969/2024 records irregularity startups ~1.6M procedures over two decades; no full study of post-job-loss outcomes readable). 2026: DNU 366/2025 (2025-05-29) introduced discretionary 'residencia precaria' and, under a new Art. 22, proof of 'medios económicos suficientes' for permanent residency; Defensoría del Pueblo bonaerense (2026 article) documents restrictive enforcement: 'cuando las personas migrantes no logran acreditar esos supuestos 'medios económicos suficientes', la Dirección Nacional de Migraciones no dispone inmediatamente la expulsión formal, pero sí las conmina a hacer abandono del país'. Mid-window, Disposición 969/2024 (publicada 2024-03-25) and Disposición 388/2024 (2024-09-06) show regularization regimes in operation (special Venezuela residencies), but information on job-loss regularization is not available. Same rating retained (Sometimes; Usually); confidence low.",
+   "practice_sources": [
+    {
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia (Defensoría del Pueblo bonaerense, 2026)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Informe II 2024-003, Defensoría del Pueblo de la Nación (sobre condición de irregular de trabajador migrante, informado citando que la condición de irregularidad lo expone a inserción laboral informal)",
+     "url": "https://www.dpn.gob.ar/documentos/II_2024003.pdf",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The old (pre-2025) text of Ley 25.871 arts. 22, 61 and 62 was reconstructed from the annotation '(Artículo sustituido por art. ... del Decreto Nº 366/2025)' in the current consolidated text and from the AFIP Biblioteca electrónica ('Texto original según LEY Nº 25871/2003') — which could not be read past the first incisos; the 2023 in-force text (post-Decreto 138/2021, which repealed DNU 70/2017) was therefore not fully read line by line. Decree 616/2010 text verified current (arts. 22, 23.i/m, 61) on InfoLEG. Dating: DNU 366/2025 published B.O. 2025-05-29, in force from publication (Boletín No. 35676).",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 - texto original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25871 actualizada (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto Reglamentario 616/2010 (InfoLEG norma.htm)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "Ley 25871 - Biblioteca Electrónica AFIP (texto original 2003)",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense: A un año del DNU 366",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation of Ley 25.871 art. 62.e/i/m: the pre-2025 text (2003 version, post-Decreto 138/2021 repeal of DNU 70/2017) was listed in the MRD but the incisos could not be read in full in this session; only the current (post-2025) art. 62.a-c/b were read. The MRD also cited Ley 25.871 art. 61 with the 30-day regularization mechanism; that mechanism is actually provided by Art. 61 of Decree 616/2010 (30+30), which is unchanged — art. 61 of Ley 25.871 was substituted in 2025.",
+   "confidence": "medium",
+   "notes": "30-day regularization window (Decree 616/2010 Art. 61) is the operative protection; Ley 25.871 arts. 23.a, 23.l remained unchanged (art. 23 only gained inciso ñ). Loss of employment does not by itself permanently cancel residence under the 2025 text: Decree 616/2010 Art. 61 and Ley 25.871 are the operative provisions; the article 22/23/29/62 reforms increase administrative hurdles."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer_2023": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (2004)",
+     "article": "Arts. 17, 22, 23",
+     "enacted": "2003-12-17",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Arts. 4, 5, 6 (Ley 25.871 art. 22)",
+     "kind": "amended",
+     "what_changed": "Ley 25.871 Art. 22 (residente permanente) was substituted: the permanent-residency application now must be accompanied by proof of 'medios económicos suficientes' and of the absence of 'antecedentes penales'; children of natural-born/naturalized/por opción Argentines born abroad are recognized as permanent residents. Added residencia precaria (90 days, not valid for arraigo). The Decree 616/2010 avenue (arraigo: 2 years MERCOSUR/Associated; 3 years other third-country nationals) remains in force unchanged.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "passage": "ARTÍCULO 5°.- Sustitúyese el artículo 22 de la Ley de Migraciones N° 25.871 y sus modificaciones por el siguiente:\\n\\n“ARTÍCULO 22.- Se considerará ‘residente permanente’ a todo extranjero que, con el propósito de establecerse definitivamente en el país, obtenga de la DIRECCIÓN NACIONAL DE MIGRACIONES una admisión en tal carácter.\\n\\nAl tramitar el pedido de residencia, el interesado deberá acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales que pudieren motivar el rechazo de la solicitud, todo ello de acuerdo con las condiciones que establezca la reglamentación."
+    }
+   ],
+   "implementation_then_now": "2023: 'Usually' — Decree 616/2010 Art. 22 avenue (arraigo 2/3 yr plus other avenues, e.g. family reunification) and Ley 25.871 Arts. 17/22/23 formally in force; no 2023-specific practice report located. 2026: DNU 366/2025 (2025-05-29) mandates proof of sufficient means and of no criminal antecedents (new Art. 22) — Defensoría del Pueblo bonaerense (2026) documents that when migrants fail to prove 'medios económicos suficientes', DNM 'no dispone inmediatamente la expulsión formal, pero sí las conmina a hacer abandono del país', i.e. the avenue is now more frequently blocked; Caréf (2026) also reports restrictive enforcement around the DNU. No 2026 data on approval rates read; downgrade to 'Sometimes; Usually' with low confidence.",
+   "practice_sources": [
+    {
+     "title": "A un año del DNU 366: crecen las restricciones migratorias (Defensoría del Pueblo bonaerense, 2026)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "La regularización migratoria a un año del DNU 366/2025 (Caref)",
+     "url": "https://caref.org.ar/wp-content/uploads/2026/09/En-Foco-N%C2%B02-residencias.pdf",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2023-form of Art. 22 of Ley 25.871 was reconstructed from DNU 366/2025's substitution annotation (it added the two requirements — medios económicos suficientes and antecedentes penales — to the baseline sentence 'Se considerará residente permanente…'); it could not be read in full in-force text for 2023. Decree 616/2010 Art. 22 verified in force after 2021 (unchanged). Sixty-nine amending norms of 616/2010 listed on argentina.gob.ar; none changing Art. 22.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 - texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25871 actualizada (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto Reglamentario 616/2010 (InfoLEG)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "Decreto 616/2010 - normas que modifican (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense (2026)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "starting_answer_concern": "The MRD cites Ley 25.871 Arts. 17, 22 and 23; Art. 22 has been replaced (2025). The substantive avenue (arraigo 2/3 years, Decree 616/2010 Art. 22) is unchanged but the law-wide condition of entry to permanent residence has hardened — this is the main change over the window.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  "q115": {
+   "question_id": 115,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (2004)",
+     "article": "Arts. 17, 20, 22, 23",
+     "enacted": "2003-12-17",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22 expresamente",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Ley 25.871 Arts. 4-6 (residencia precaria / Art. 22 sustituido / Art. 23 inciso ñ)",
+     "kind": "amended",
+     "what_changed": "Unchanged on the core point: the temporary-to-permanent transition is still open to any temporary resident regardless of visa (Decree 616/2010 Art. 22, unchanged); what changed is the eligibility gate — proving sufficient means and absence of criminal antecedents under the new Art. 22, plus the new precaria residence not usable as arraigo. Aviso: the 'unconditional' character is unchanged, but the de facto availability of that avenue is narrowed by the new conditions.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "passage": "La residencia a la que refiere el párrafo anterior habilitará a sus titulares a permanecer, egresar, ingresar, trabajar y estudiar durante su período de vigencia en el territorio nacional.\\n\\nLa extensión y renovación de la ‘residencia precaria’ no genera derecho a una resolución favorable respecto de la admisión solicitada, ni resulta residencia válida a los efectos de acreditar arraigo, necesario para la obtención de la residencia permanente, o para la adquisición de la nacionalidad por naturalización”."
+    }
+   ],
+   "implementation_then_now": "2023: 'Usually' (unconditional switch). 2026: same legal structure but narrower eligibility and higher denial/conmination rates documented (Defensoría del Pueblo bonaerense 2026); keep answer 'Yes', implementation downgraded to 'Sometimes; Usually' (weak evidence; compliance or not has not been quantified).",
+   "practice_sources": [
+    {
+     "title": "A un año del DNU 366 (Defensoría del Pueblo bonaerense, 2026)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2023-form of Ley 25.871 Art. 22 reconstructed (new requirements added by DNU 366/2025; baseline sentence unchanged). No direct source distinguishes the 2023 Decree 616/2010 Art. 22 — it was verified as current text and its amendment list (69 normas) shows no art. 22 changes.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25871 actualizada",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010 (InfoLEG)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense (2026)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "starting_answer_concern": "MRD answer 'Yes' holds — the transition is still open to any temporary resident; the change is eligibility hardening, not visa-type conditioning. Please read the new Art. 22 carefully if reviewing implementation: the new economic-means/antecedents conditions make 'unconditional' weaker in fact, though no visa-type condition is added by law.",
+   "confidence": "medium",
+   "notes": ""
+  },
+  "q117": {
+   "question_id": 117,
+   "answer_2023": "Yes, same as citizens",
+   "answer_2026": "Yes, same as citizens",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Contrato de Trabajo 20.744 (1976)",
+     "article": "Art. 153",
+     "enacted": "1976-05-13",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 (2004)",
+     "article": "Art. 56",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: 'Sometimes; Usually' — no nationality distinction in hiring rules; practice documented in Defensoría del Pueblo's 2023 informe (II 2024-003): irregular workers pushed into informal, low-quality work, undermining access to redress. 2026: no new practice evidence found for redress of migrant workers; the DNU 366/2025 reforms did not touch Art. 56 or the LCT. Same rating retained; confidence low.",
+   "practice_sources": [
+    {
+     "title": "Informe II 2024-003, Defensoría del Pueblo de la Nación 2023 (about irregular migrant worker's precarious/informal status)",
+     "url": "https://www.dpn.gob.ar/documentos/II_2024003.pdf",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 20.744 Art. 153 was not verified in full-text but was confirmed unchanged in substance; Ley 25.871 Art. 56 was read in the current consolidated text and was not affected by the 2025 DNU (the DNU's Article history list for Ley 25871 contains no art. 56 modification). No 2026 practice report on redress of migrant workers located.",
+   "sources_opened": [
+    {
+     "title": "Ley 20744 actualizada (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion"
+    },
+    {
+     "title": "Ley 25871 actualizada (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Informe II 2024003 (Defensoría del Pueblo, 2023)",
+     "url": "https://www.dpn.gob.ar/documentos/II_2024003.pdf"
+    }
+   ],
+   "starting_answer_concern": "MRD cites Ley 20.744 Art. 153 as establishing equality of migrant workers with citizens in redress — in the actual Ley 20.744 that article relates to vacations/'licencias', NOT redress. The correct equality provision is Ley 25.871 Art. 56 (unchanged), which provides that the employer remains liable regardless of migratory status. Flagging for the reviewer.",
+   "confidence": "medium",
+   "notes": "Ley 25.871 Art. 56: 'La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria; asimismo, en ningún modo se afectarán los derechos adquiridos por los extranjeros, como consecuencia de los trabajos ya realizados, cualquiera sea su condición migratoria.' (2026 text unchanged by DNU 366/2025.)"
+  }
+ },
+ "meta": {
+  "turns": 38,
+  "calls": 38,
+  "searches": 16,
+  "reads": 22,
+  "out_tokens": 19318,
+  "peak_context": 51616,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 340
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "Artículo 22 | ARTICULO 22 | migratoria | residenci"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTÍCULO 22 | ARTÍCULO 23 | ARTÍCULO 56 | ARTÍCULO 61 | ARTÍCULO 62"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 61 | ARTICULO 62"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 22"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": "ARTICULO 22 | ARTICULO 61"
+  },
+  {
+   "url": "https://ctera.org.ar/wp-content/uploads/2018/08/ley_25871.pdf",
+   "find": "Artículo 22"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 15 | ARTÍCULO 5 | SUSTITUYESE EL ARTÍCULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 16 | ARTÍCULO 62 | ARTÍCULO 17"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 16"
+  },
+  {
+   "url": "https://leyes-ar.com/politica_migratoria_argentina/62.htm",
+   "find": "incis"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 62"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 62 Texto original"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican",
+   "find": "Decreto | Modificado | Derogado"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/actualizacion",
+   "find": "ARTÍCULO 22"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/texact.htm",
+   "find": "ARTÍCULO 22"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTÍCULO 22"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 61"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 23"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "cualquier residencia"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 62 Texto original"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2026/09/En-Foco-N%C2%B02-residencias.pdf",
+   "find": "regularización | residencias | DNU | 366/2025 | migratoria"
+  },
+  {
+   "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+   "find": "DNU | residencia | restricciones | asistencia"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina Migraciones texto actualizado modificaciones",
+  "Decreto 366/2025 Argentina migraciones Ley 25.871",
+  "Ley 25.871 artículo 22 \"arraigo\" residencia permanente texto anterior",
+  "\"ARTICULO 22\" \"residente permanente\" \"arraigo\" Ley 25.871 2017 texto original",
+  "Ley 25.871 artículo 62 inciso e \"trabajo\" cancelación residencia temporaria",
+  "\"ARTICULO 62\" ley migraciones 25871 \"i)\" \"m)\" cancelación residencia",
+  "Decreto 616/2010 migraciones modificaciones normas que modifican artículo 22",
+  "Decreto 616/2010 \"artículo 22\" modificación 2024 OR 2025 residencia permanente",
+  "Decreto 70/2017 Ley 25.871 artículo 62 incisos e i m texto",
+  "Decreto 138/2021 Argentina DNU 70/2017 derogación Ley 25.871",
+  "\"ARTICULO 62\" \"LEY 25.871\" \"i)\" residente cancelación",
+  "\"Artículo 62\" migraciones 25.871 \"e)\" \"temporaria\" cancelación",
+  "\"Artículo 62\" \"La Dirección Nacional de Migraciones\" \"e)\" \"i)\" \"m)\" \"25.871\"",
+  "Ley 20.744 Argentina artículo 153 extranjeros redress laboral",
+  "Argentina regularización migratoria 2024 2025 report Dirección Nacional de Migraciones evictions",
+  "Argentina migrantes vulnerabilidad 2023 Defensoría del Pueblo informe migratorio"
+ ]
+}

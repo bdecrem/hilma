@@ -1,0 +1,353 @@
+{
+ "name": "forward-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2023": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "answer_2026": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "implementation_then_now": "No documented shift in practice. Dual nationality is not a tracked administrative statistic; no authority systematically refuses naturalization or treats retention of the original nationality as inadmissible. Padilla, Miguel (CSJN, 10 April 2007, Fallos 330:1436) remains the controlling ruling and has not been overruled in the window. The 2025 DNU 366/2025 modernized Ley 346 (2-year continuous legal residence plus citizenship-by-investment) and repealed arts 3-5 and 11, but added no provision requiring loss of the original nationality; dual nationality remains admissible. Rating remains 'Effectively Always' as coded by the MRD, but it is an inference from the absence of documented breaches rather than from any practice data.",
+   "provisions": [
+    {
+     "instrument": "Ley 346 de Ciudadanía y Naturalización",
+     "article": "art. 1, 2, 6 (naturalization; arts 3,4,5,11 repealed 2025)",
+     "enacted": "1947-??",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Padilla, Miguel (Corte Suprema de Justicia de la Nación, 10 April 2007)",
+     "article": "whole decision (Fallos 330:1436)",
+     "enacted": "2007-04-10",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial núm. 35676)",
+     "article": "L. 346 arts. 2, 6, 6 bis, 6 ter, 6 quater; art. 43 repealing arts. 3, 4, 5, 11",
+     "kind": "amended",
+     "what_changed": "Substituted arts 2 and 6 of Ley 346 (naturalization on 2-year continuous legal residence plus citizenship-by-investment) and created the Agency for Citizenship-by-Investment; art. 43 repealed arts 3, 4, 5 and 11 (child-citizenship provisions). No provision requiring renunciation of the original nationality is added; the Padilla, Miguel rule is untouched.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "passage": "ARTÍCULO 37.- Sustitúyese el artículo 2° de la Ley de Ciudadanía N° 346 ... 1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud ... ARTÍCULO 43.- Deróganse los artículos 3°, 4°, 5° y 11 de la Ley de Ciudadanía N° 346"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Padilla, Miguel (CSJN, dual nationality case), Fallos 330:1436",
+     "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/020-lavopa-nacionalidad-la-cadh-y-su-proyeccion-en-el-da.pdf",
+     "year": 2007,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "No consolidated-text version of Ley 346 for 1 Jan 2023 was directly re-read; the 2023 text (2-year legal residence, no renunciation requirement) was reconstructed from the enactment history and from the 2025 DNU's restatement of art. 2. Padilla, Miguel (2007) was read in secondary sources only, not in full. No practice data on dual-nationality retention was found; the rating is inherited from the MRD's starting answer.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 (Boletín Oficial, 29/05/2025)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Padilla, Miguel reference in LA CDH y su proyección (CSJN 2007, Fallos 330:1436)",
+     "url": "https://www.derecho.uba.ar/publicaciones/libros/pdf/la-cadh-y-su-proyeccion-en-el-derecho-argentino/020-lavopa-nacionalidad-la-cadh-y-su-proyeccion-en-el-da.pdf"
+    },
+    {
+     "title": "Ley 346, Texto Original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 actual version reference (hcdn.gob.ar)",
+     "url": "https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/Ley_346_TA.pdf"
+    }
+   ],
+   "starting_answer_concern": "The answer itself ('Yes') is sound and unchanged, resting on Padilla, Miguel (a binding ruling reaching all migrants), but the implementation rating 'Effectively Always' is not evidenced by any practice data found; it is an assumption of no recorded breach, not something documented. Keeping it because no anti-practice event exists in the window.",
+   "confidence": "medium",
+   "notes": "No change to either the answer or the rating. DNU 366/2025 modernized Ley 346 but added no dual-nationality provision; Padilla, Miguel remains the controlling ruling."
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2023": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "answer_2026": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "In 2023 the regularization route in Ley 25.871 (arts. 17 and 61) operated under an affirmative, 'deberán'-type obligation: the National Directorate of Migrations was obliged to summon the irregular foreigner to regularize (30 days, extendable by 30). In 2026 that obligation was weakened by DNU 366/2025 to a permissive 'podrá intimarlo' (art. 61), the special Venezuelan regularization regime (Disp. DNM 388/2024, Sept 2024) lapsed in early 2025 after a 30-day extension (Disp. DNM 1177/2024, Dec 2024), and expulsion orders kept rising (311 expulsions in 2024, +42% over 2023; orders continued to climb through 2025-2026). Protection persists on paper; the likelihood and speed of actually regularizing — as opposed to receiving an order — has clearly decreased.",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (Migraciones), art. 17",
+     "article": "art. 17",
+     "enacted": "2003-12-17",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 (Migraciones), art. 61",
+     "article": "art. 61",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial núm. 35676)",
+     "article": "Ley 25.871 art. 61",
+     "kind": "amended",
+     "what_changed": "Substituted the mandatory regularization order with a discretionary one ('podrá intimarlo a regularizar'). The rest of art. 61 (expulsion with suspensive effect, referral to the competent court for review) is unchanged.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "passage": "ARTÍCULO 15.- Sustitúyese el artículo 61 ... la DIRECCIÓN NACIONAL DE MIGRACIONES podrá intimarlo a regularizar su situación en el plazo perentorio que fije a tal efecto"
+    },
+    {
+     "date": "2024-09-06",
+     "instrument": "Disposición DI-2024-388-APN-DNM#JGM (Dirección Nacional de Migraciones)",
+     "article": "régimen especial de regularización",
+     "kind": "new_instrument",
+     "what_changed": "New regularization opportunity: the 'Régimen Especial de Regularización Migratoria para Nativos de la República Bolivariana de Venezuela' (Sept 2024), 90 days, then extended 30 days by Disposición DI-2024-1177-APN-DNM#JGM (Dec 2024), lapsed in early 2025. Targeted; lapsed before 2026.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313426/20240906",
+     "passage": "Artículo 1.- Apruébase el “Régimen Especial de Regularización Migratoria para Nativos de la República Bolivariana de Venezuela”"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CAREF, Expulsiones de personas migrantes en Argentina: ¿Qué dicen los datos? (2026)",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Argentina.gob.ar, Migraciones aumentó los controles migratorios y de seguridad fronteriza (2024)",
+     "url": "https://www.argentina.gob.ar/noticias/migraciones-aumento-los-controles-migratorios-y-de-seguridad-fronteriza",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 61's 2023 text ('deberán intimarlo') is reconstructed from the MRD's quote and the 2025 DNU's restatement, not from a consolidated 2023 text. The 2024-25 Venezuelan regularization (Disp. 388/2024, 1177/2024) is new-instrument evidence; its lapsed status is read from the original acts. No consolidated 1 Jan 2023 text of art. 61 was re-read.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 (Boletín Oficial, 29/05/2025)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Ley 25.871 actual text, arts. 17 and 61 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Disposición 388/2024 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313426/20240906"
+    },
+    {
+     "title": "Disposición 1177/2024 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/318554/20241220"
+    },
+    {
+     "title": "CAREF, expulsiones en Argentina (2026)",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/"
+    }
+   ],
+   "starting_answer_concern": "The starting 'Usually' for implementation is defensible for 2023, but the 2026 level is clearly lower: the mandatory-regularization route was downgraded to permissive in May 2025 and expulsions rose, so 'Usually' would overstate practice in 2026. Also note DNU 366/2025 added a discretionary 90-day 'residencia precaria' (art. 20) for pending-residency applicants, a partial counter-pressure.",
+   "confidence": "medium",
+   "notes": "The protection persists (arts. 17 and 61 remain), but implementation declined sharply in 2026."
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "implementation_then_now": "Ley 27.512 (2019) was not substantively amended in the window. The only in-window instruments (Resolución 1016/2023, creating the Plan Nacional de Reasentamiento and vías complementarias for refugees/stateless persons, and DNU 366/2025, which amended Ley 346) do not displace the stateless-naturalization right. DNU 366/2025's Ley 346 changes (2-year continuous legal residence + investment; repeal of child-citizenship arts. 3-5) do not eliminate the special facilities for stateless persons in Ley 27.512 (preferential treatment, prioritized treatment, cost exemption, priority for stateless children's naturalization). Practice: CONARE 2025 statistics and ACNUR statistics show a stable but small volume of stateless recognition; no data on stateless naturalizations specifically. No documented change in implementation.",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina, art. 20",
+     "article": "art. 20",
+     "enacted": "1853",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 27.512 (Apátridas), arts. 17, 59",
+     "article": "arts. 17, 59",
+     "enacted": "2019-08-28",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 346 (Ciudadanía), arts. 2, 6 (naturalization basis)",
+     "article": "arts. 2, 6",
+     "enacted": "1947-??",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-11-27",
+     "instrument": "Resolución 1016/2023 (Comisión Nacional para los Refugiados)",
+     "article": "Plan Nacional de Reasentamiento",
+     "kind": "new_instrument",
+     "what_changed": "Created a national resettlement and complementary-admission plan for refugees and stateless persons; complements, does not amend, arts. 17 and 59 of Ley 27.512.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-1016-2023-393722/texto",
+     "passage": "ARTÍCULO 1°- Créase el PLAN NACIONAL DE REASENTAMIENTO Y VÍAS COMPLEMENTARIAS DE ADMISIÓN A LA REPÚBLICA ARGENTINA PARA PERSONAS REFUGIADAS, APÁTRIDAS..."
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "ACNUR, Hoja informativa estadística Argentina (2025)",
+     "url": "https://www.acnur.org/sites/default/files/2026-05/hoja-informativa-estadistica-argentina-dic-2025.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Argentina.gob.ar, Estadísticas CoNaRe 2025/2026",
+     "url": "https://www.argentina.gob.ar/migraciones/comision-nacional-para-los-refugiados/estadisticas-conare",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 27.512 arts. 17 and 59 were read in the current consolidated text; no 2023 version was re-read (no amendment was recorded for that period). Practice evidence is mostly refugees/asylum seekers, not specifically stateless; no data on actual stateless naturalizations was found, so the implementation rating is unchanged by inference, not by new practice.",
+   "sources_opened": [
+    {
+     "title": "Ley 27.512 (argentina.gob.ar, texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-327259/texto"
+    },
+    {
+     "title": "Resolución 1016/2023 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-1016-2023-393722/texto"
+    },
+    {
+     "title": "Ley 346/actual version, DNU 366/2025 art. 43 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "CAREF, expulsiones (2026)",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/"
+    }
+   ],
+   "starting_answer_concern": "The 2023 verification of Ley 27.512's arts. 17 and 59 was not re-done against a 2023 consolidated text; everything rests on the no-amendment record. Also, the starting implementation rating mixes the refugee ('Usually') and stateless/children ('Sometimes') dimensions and no actual stateless-naturalization data was found; confidence is medium/low on the timing.",
+   "confidence": "medium",
+   "notes": "No change. Ley 27.512 and art. 20 of the Constitution unchanged; DNU 366/2025's Ley 346 changes do not touch the stateless right."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 29,
+  "searches": 13,
+  "reads": 16,
+  "out_tokens": 12310,
+  "peak_context": 39968,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 337
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ciudadanía | 346 | apátrida | artículo 17 | artículo 61"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "346 | nacionalidad de origen | doble | apátrida | artículo 17"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "nacionalidad de origen | doble nacionalidad | separación | renuncia | artículo 3° | artículo 4°"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "TÍTULO III | ARTÍCULO 37 | ARTÍCULO 38 | ARTÍCULO 39 | ARTÍCULO 40 | ARTÍCULO 41"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 42 | ARTÍCULO 43 | ARTÍCULO 44 | ARTÍCULO 45 | doble | renunci"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/ley_346_ley_de_ciudadania.pdf",
+   "find": "Artículo 3 | Artículo 4 | Artículo 5 | Artículo 11"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/326802/norma.htm",
+   "find": "ARTICULO 17 | ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTÍCULO 17 | ARTÍCULO 61"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 15 | artículo 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-327259/norma-actualizada",
+   "find": "ARTÍCULO 17 | ARTÍCULO 59"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/actualizacion",
+   "find": "ARTÍCULO 17 | ARTÍCULO 59"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-327259/texto",
+   "find": "ARTÍCULO 17 | ARTÍCULO 59"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-327259/texto",
+   "find": "Artículo 60 | unaccompanied | acompañados"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/estadisticas_conare-2026_.pdf",
+   "find": "apátrida"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/318554/20241220",
+   "find": "Disposición | Regularización | Venezuela"
+  },
+  {
+   "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+   "find": "expulsión"
+  }
+ ],
+ "searches": [
+  "DNU 366/2025 Argentina Ley 25.871 modificaciones migraciones",
+  "Ley 27.512 personas apátridas Argentina artículo 17 naturalización",
+  "Ley 346 \"artículo 3\" \"artículo 4\" \"artículo 5\" ciudadanía naturalización Argentina",
+  "Ley 346 testo actualizado 2024 artículo 3 artículo 4 artículo 5 artículo 11 naturalización",
+  "Ley 25.871 \"artículo 17\" \"artículo 61\" migraciones texto",
+  "Ley 27.512 apátridas normas que modifican 2023 2024 2025",
+  "Padilla Miguel Corte Suprema doble nacionalidad argentina 2023 2024 2025",
+  "Argentina apátridas naturalización estadísticas CONARE 2023 2024 2025",
+  "Argentina irregulares regularización 2023 DNM expulsiones statistiques 2024",
+  "Disposición DNM 2024 regularización venezolanos régimen especial Ley 25.871",
+  "Disposición 2025 regularización Venezuela DNM 388/2024 finaliza prórroga",
+  "Resolución 1016/2023 Comisión Nacional para los Refugiados Plan Nacional apátridas",
+  "\"Padilla\" Miguel CSJN 2007 doble nacionalidad \"adquirir\" OR \"naturalización\""
+ ]
+}

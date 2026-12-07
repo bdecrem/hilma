@@ -1,0 +1,91 @@
+{
+ "name": "forward-argentina-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (DNU-2025-366-APN-PTE), art. 3, replacing art. 8 of Ley 25.871",
+     "article": "Ley 25.871, art. 8",
+     "kind": "amended",
+     "what_changed": "Before: 'No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria' (original text, P8). After (in force from publication, B.O. 29/5/2025): access is guaranteed to all only 'En casos de emergencia'; 'Los extranjeros residentes permanentes podrán acceder al sistema de salud público en igualdad de condiciones que los ciudadanos argentinos'; otherwise, in national-state facilities, routine care 'solo se brindará ... contra la presentación de un seguro de salud o la previa cancelación del servicio'. This narrows equal access from all migrants to permanent residents.",
+     "relied_on": [
+      "E2",
+      "P7",
+      "P8",
+      "P3",
+      "P2"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871",
+     "article": "Ley 25.871, art. 6",
+     "kind": "amended",
+     "what_changed": "Before: equal access 'a los inmigrantes y sus familias' to the same protection as nationals, including health. After: the same equal access but 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which ties health access to migration category.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P8",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "On 1 Jan 2023 the original art. 8 of Ley 25.871 (P8; no amendment to arts. 6 or 8 appears before DNU 366/2025 in the amendments list, P5) said health access could not be denied 'en ningún caso ... cualquiera sea su situación migratoria'. That supports the starting answer 'Yes, for all visa types'. DNU 366/2025, in force from 29/5/2025 (P7 footnote: 'Vigencia: a partir del día de su publicación'), keeps only emergency care for everyone. It gives equal access to the public health system to 'residentes permanentes' only and requires insurance or payment for others in national facilities. On 1 Jan 2026 the answer is therefore limited to certain statuses. The Cámara Nacional Electoral annulment reported for 30 June 2026 (P6, a law-firm note) falls outside the window and is about citizenship, so I did not use it. Implementation: I kept 'Usually' for 2023 because nothing shows a shift before 2023. For 2026 I rated 'Usually' for the narrower protection that remains. CAREF's summary (P16) documents restrictions in several provinces and in CABA during 2024–2025 and barriers for migrants without a permanent-resident DNI. Those barriers largely follow the new law, but they also suggest gaps.",
+   "packet": "enough",
+   "missing": "For practice, only CAREF's summary pages (P15, P16) could be read; the full Informe N°10 and the DNU 366/2025 report were not. The packet has no practice source of its own for 2022–2023, and nothing shows whether emergency care for irregular migrants is actually given after the DNU.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871",
+     "article": "Ley 25.871, art. 6",
+     "kind": "amended",
+     "what_changed": "Before: the State 'asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos...' (P8). After (in force from B.O. 29/5/2025): the same equal access, but 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. This makes equal access to social services and public goods, which is the cited basis for housing, depend on migration category.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P8",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on Constitution art. 14 bis, Ley 25.871 art. 6 and Ley 24.464; it was already limited to certain statuses because local programmes require citizenship or permanent residence. Ley 24.464 shows no amendment in the window: its amendments list (P9/P10) has no 2023–2026 entries, and the consolidated text (P4) shows changes only up to Ley 27.467 of 2018. Art. 14 bis is unchanged. Art. 6 was narrowed by DNU 366/2025 to apply 'de acuerdo con ... cada categoría migratoria'. The option stays 'certain statuses', but the statutory basis now itself makes access category-dependent, so the protection in 2026 is not the same as in 2023. I kept implementation at 'Rarely' for both dates because there is no readable practice evidence of a shift. The FACIAM report (P17) is a Cáritas Española report, not about Argentina, and the IOM reports (P11–P13) could not be opened.",
+   "packet": "thin",
+   "missing": "Practice evidence on migrants' access to public housing in Argentina for 2022–2025: the IOM report 'Acceso al hábitat de personas migrantes residentes en barrios populares del AMBA' (2023) and the IOM/R4V 2024 report on living conditions and access to rights, neither of which could be opened. Also any provincial or national housing programme rules (e.g. Procrear, FONAVI adjudication rules) that set nationality or residence requirements in the window.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 35,
+  "out_tokens": 3618,
+  "tokens": {
+   "input": 1218,
+   "output": 3618,
+   "cache_read": 38294,
+   "cache_write": 41911
+  },
+  "cost_usd": 0.4149
+ },
+ "opened": [],
+ "searches": []
+}

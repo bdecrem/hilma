@@ -1,0 +1,205 @@
+{
+ "name": "forward-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 art. 6 (also arts. 7, 8)",
+     "kind": "amended",
+     "what_changed": "Art. 6 was replaced, in force on publication (B.O. 29/5/2025). Equal access is now granted 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria' and is aimed at social services, health, education, justice and work. Arts. 5, 13 and 14(c) are untouched, and nothing in the amendment concerns religion or belief, so this indicator is not affected.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The protection does not change. Constitution art. 20 still provides that foreigners 'gozan ... de todos los derechos civiles del ciudadano; pueden ... ejercer libremente su culto'. That text is quoted as in force in the recitals of DNU 366/2025 (P1). The consolidated Ley 25.871 (P2/P3) keeps art. 13, which treats acts motivated by 'religión' as discriminatory, and art. 14(c), on 'expresiones ... religiosas de los inmigrantes', unchanged. DNU 366/2025 rewrote only art. 6 (plus arts. 7, 8 and 20), and none of those concerns belief. No practice source shows a pattern of interference with migrants' religion in either period, so I keep the starting rating. Pages opened: P1, P2, P3, P4.",
+   "packet": "thin",
+   "missing": "The constitution's own text of arts. 14, 20 and 75(22) and its amendment history (InfoLEG Ley 24.430), to confirm that no amendment was made in 2023–2025. Also practice evidence specific to migrants' religious freedom for both periods.",
+   "confidence": "medium"
+  },
+  "q83": {
+   "question_id": 83,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6's equality clause was qualified by 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', in force 29/5/2025. Arts. 5, 13 (which covers 'ideología, opinión política o gremial') and 14(c) are unchanged. Freedom of opinion is not affected.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on constitution arts. 14 and 20 ('todos los derechos civiles del ciudadano') and on the treaties given constitutional rank by art. 75(22). Nothing in the material shows any of them amended. The consolidated Ley 25.871 still contains art. 13, which treats acts determined by 'ideología, opinión política' as discriminatory. DNU 366/2025 changed only art. 6 and service-access provisions. Amnesty 2025 (P4) records shrinking civic space for the general population, but nothing on interference with migrants' holding of opinions, so I keep the rating. Pages opened: P1, P2, P4.",
+   "packet": "thin",
+   "missing": "The constitution's text of art. 14 and its amendment history. Also practice evidence on migrants specifically for 2022–2023 and 2025.",
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 was replaced with a category-dependent equality clause, in force 29/5/2025. Arts. 5, 13 and 14(c) and the constitutional guarantee of expression are untouched, so expression rights are not affected.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2025",
+     "instrument": "Practice: Amnesty International, Argentina 2025",
+     "article": "n/a",
+     "kind": "practice",
+     "what_changed": "Amnesty reports that 'nine UN mandate holders warned of the deterioration of freedoms and civic space in Argentina since December 2023', and that more than 60 media professionals faced harassment by senior officials. This is a shift in practice affecting the general population, migrants included. It is not migrant-specific.",
+     "relied_on": [
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The law is unchanged on both dates. Constitution art. 14 (publishing ideas without prior censorship for every 'habitante'), art. 20 and art. 75(22) are not shown to have been amended. DNU 366/2025 touched only art. 6 of Ley 25.871 and service-access provisions. On implementation, Amnesty 2025 (P4) documents a deterioration of freedom of expression and civic space since December 2023, which is after the 1 January 2023 baseline. I therefore lower the rating from Effectively Always to Usually. This evidence covers the general population and journalists, not migrants specifically, so confidence is low. Pages opened: P1, P2, P4.",
+   "packet": "thin",
+   "missing": "The constitution's text of art. 14 and its amendment history. Also practice evidence specific to migrants' expression (for example, CELS or UN reports on threats to expel foreigners for protest or speech) for 2022–2023 and 2025.",
+   "confidence": "low"
+  },
+  "q87": {
+   "question_id": 87,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 (cited alongside art. 5) was replaced, adding 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', in force 29/5/2025. The constitutional right to associate (arts. 14, 14 bis, 20) is untouched, and art. 13 still covers 'opinión política o gremial'.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The protection does not change. The right to associate, including joining unions, rests on constitution arts. 14, 14 bis and 20 and on the art. 75(22) treaties, and the material shows no amendment to any of them. The 2025 change to art. 6 of Ley 25.871 concerns access to services by migration category, not association. Amnesty 2025 (P4) mentions risks to association from DNU 941/2025, but that is a legal measure, not documented practice against migrants, so the Usually rating stands. Pages opened: P2, P4.",
+   "packet": "thin",
+   "missing": "The constitution's texts of arts. 14 and 14 bis and their amendment history. Also practice evidence on migrants' union membership for both periods.",
+   "confidence": "medium"
+  },
+  "q89": {
+   "question_id": 89,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 was replaced with a category-dependent equality clause, in force 29/5/2025. Art. 14(c), which the starting answer cites as '17.C', is unchanged. Assembly is not affected.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2025",
+     "instrument": "Practice: Amnesty International, Argentina 2025 (Resolution 943/2023 protest protocol)",
+     "article": "n/a",
+     "kind": "practice",
+     "what_changed": "Amnesty reports: 'Restrictions on and repression of peaceful protests, including through the unlawful use of force, continued to increase after the entry into force of Resolution 943/2023'. At least 1,341 people were allegedly injured by state agents between December 2024 and November 2025. This is general-population practice, not migrant-specific.",
+     "relied_on": [
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The law is unchanged. The constitutional basis (arts. 14 and 20, and the art. 75(22) treaties) is not shown to have been amended, and DNU 366/2025 does not touch assembly. Amnesty 2025 (P4) documents increasing repression of peaceful protest after the December 2023 protest protocol, which is a shift after the 2023 baseline. I lower the rating from Usually to Sometimes; Usually. The evidence covers protesters generally, not migrants as such, so confidence is low. The starting citation has its own problems: it cites the art. 14 association wording for assembly and calls art. 14(c) '17.C'. These are noted but not treated as a change. Pages opened: P2, P4.",
+   "packet": "thin",
+   "missing": "The constitution's text and amendment history. Also migrant-specific practice on assembly for both periods, such as reports of detention or expulsion threats against foreigners at protests (CELS, UN special procedures, the Procuración Penitenciaria).",
+   "confidence": "low"
+  },
+  "q131": {
+   "question_id": 131,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871)",
+     "article": "Ley 25.871 arts. 6, 7, 8",
+     "kind": "amended",
+     "what_changed": "Before the change, art. 7 said 'En ningún caso la irregularidad migratoria ... impedirá su admisión como alumno' at all levels including university, and art. 8 said health and social assistance access could not be restricted 'en ningún caso ... cualquiera sea su situación migratoria'. From 29/5/2025, art. 6 equality applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. Art. 7 now protects only inicial/primario/secundario admission 'aun cuando su condición migratoria fuera irregular'. Art. 8 guarantees access regardless of status only 'en casos de emergencia', with equal public-health access limited to permanent residents. Art. 13 is unchanged.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P3"
+     ]
+    },
+    {
+     "date": "2024-08-06",
+     "instrument": "Decreto N° 696/2024",
+     "article": "Ley 24.515 (INADI)",
+     "kind": "repealed",
+     "what_changed": "Dissolved the Instituto Nacional contra la Discriminación, la Xenofobia y el Racismo and repealed Ley 24.515, moving its resources to the Ministry of Justice. This removes the specialised enforcement body, which bears on implementation, not on the Ley 25.871 prohibition.",
+     "relied_on": [
+      "E2",
+      "P7",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Art. 13 of Ley 25.871 still defines as discriminatory acts based on 'nacionalidad' and other grounds that 'arbitrariamente impidan, obstruyan, restrinjan' the exercise of rights, so the answer stays Yes. However, the cited arts. 6–8 changed on 29/5/2025. Previously they barred status-based restriction of education and health 'en ningún caso'. They now permit differentiation 'de acuerdo con ... cada categoría migratoria' and limit the status-blind guarantees to school levels and emergencies, so the protection is narrower and not the same. On implementation, INADI's dissolution (Decreto 696/2024, P7) and the Fundación DHI 2025 report (P6), which describes criminalisation and charging for essential services 'en violación abierta de la normativa vigente', support lowering the rating from Usually to Sometimes; Usually. P6 is a summary page only. Separately, I note that art. 13 does not name migration status as a ground. Pages opened: P1, P2, P3, P5, P6, P7.",
+   "packet": "thin",
+   "missing": "The full text of the Fundación DHI report, and practice evidence on status-based discrimination from 2022–2023 (the INADI and Defensoría reports) and from 2025 (CELS, UN treaty bodies). Also the original text of Decreto 696/2024 for its entry-into-force clause.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 61,
+  "out_tokens": 7095,
+  "tokens": {
+   "input": 1230,
+   "output": 7095,
+   "cache_read": 47522,
+   "cache_write": 50946
+  },
+  "cost_usd": 0.5525
+ },
+ "opened": [],
+ "searches": []
+}

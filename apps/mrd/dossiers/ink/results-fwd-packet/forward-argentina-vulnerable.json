@@ -1,0 +1,112 @@
+{
+ "name": "forward-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), art. 8, amending Ley 25.871",
+     "article": "Ley 25.871 art. 29 (impedimentos)",
+     "kind": "amended",
+     "what_changed": "Art. 29, one of the provisions the starting answer cites, was replaced in full, in force from publication on 29/5/2025. The 2023 text (P4) ended with a clause letting the DNM 'admitir, excepcionalmente, por razones humanitarias o de reunificación familiar' foreigners covered by the impediments. The new text adds wider criminal-record grounds; the excerpts shown are cut before its final paragraph, so I could not confirm whether the family-unity exemption, which protects parents of minors, survives.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025, art. 6, amending Ley 25.871",
+     "article": "Ley 25.871 art. 23 inc. ñ)",
+     "kind": "amended",
+     "what_changed": "Adds a statutory temporary-residence subcategory: 'Reunificación familiar: ... hijo soltero menor a DIECIOCHO (18) años no emancipado ... de un residente permanente o temporario'. The DNM must take into account the scope of art. 10. This creates residence in the statute itself for the minor children of residents. Art. 10 (family reunification with 'hijos solteros menores') is shown unamended.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The child-specific core is unchanged in the texts shown. Art. 10 of Ley 25.871 still guarantees family reunification with 'hijos solteros menores', and art. 3 still includes international human-rights commitments. Ley 26.061 and the Convention on the Rights of the Child (approved by Ley 23.849, with constitutional rank under art. 75(22)) are unchanged; Decreto 1086/2024 changed only the regulation of Ley 26.061, on education and freedom of expression, not migration. So the answer is 'Yes' on both dates. But DNU 366/2025 replaced cited art. 29 (more criminal-record impediments, with the family-unity exemption not visible) and added art. 23 ñ (statutory residence for resident migrants' minor children), so the protections are not the same. For implementation I kept the starting 'Rarely'. The practice sources shown are only a UNICEF/CAREF landing page (a 2023–24 project with no findings visible) and a Fundación DHI summary describing general regression since 2024. Neither documents practice towards migrant children, so I cannot show a shift.",
+   "packet": "thin",
+   "missing": "The full text of the new art. 29 as replaced by DNU 366/2025, especially its last paragraph on exceptions for humanitarian or family-reunification reasons, and the amended art. 62 exemption clause. The 2023 consolidated version of art. 29 as amended by Decreto 138/2021. Practice evidence specific to migrant children for 2022–2025, e.g. the CAREF/UNICEF report PDF (it could not be read), Defensoría/PPN findings, and the CRC/CMW concluding observations.",
+   "confidence": "low"
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-10-23",
+     "instrument": "Ley 27.736 (Ley Olimpia), art. 2, amending Ley 26.485",
+     "article": "Ley 26.485 art. 3 inc. d)",
+     "kind": "amended",
+     "what_changed": "Inc. d) went from respect for women's 'dignidad, reputación e identidad' to 'Que se respete su dignidad, reputación e identidad, incluso en los espacios digitales' (B.O. 23/10/2023). This extends a general guarantee for all women to digital spaces. It does not touch women's vulnerability in migration, and the protection the starting answer relies on is otherwise intact.",
+     "relied_on": [
+      "E1",
+      "P10",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on general provisions: art. 75(22)–(23) of the Constitution and CEDAW, art. 13 of Ley 25.871, and art. 3 of Ley 26.485. The only amendment shown in the window is Ley 27.736, which adds 'incluso en los espacios digitales' to art. 3(d). That broadens a general women's guarantee but leaves its migration-relevant content unchanged. P3 shows art. 13 of Ley 25.871 is not among the articles DNU 366/2025 replaced, and the researcher reports it unamended. So the answer is 'Yes' on both dates. No practice source shown is specific to migrant women; the Fundación DHI page describes general regression only. I therefore keep 'Rarely; Sometimes'.",
+   "packet": "thin",
+   "missing": "The current and 2023 text of art. 13 of Ley 25.871 (not shown in any excerpt). Practice evidence on migrant women 2022–2025, e.g. CEDAW concluding observations, reports from the Defensoría del Pueblo or the Ministerio de Mujeres (dissolved in 2023–24), and CAREF/CELS reports.",
+   "confidence": "low"
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025, art. 6, amending Ley 25.871",
+     "article": "Ley 25.871 art. 23 inc. ñ)",
+     "kind": "amended",
+     "what_changed": "Adds a temporary-residence subcategory for family reunification, covering an 'hijo soltero menor ... o mayor con capacidades diferentes, de un residente permanente o temporario'. Art. 10 already guaranteed reunification with 'hijos mayores con capacidades diferentes' before 2023 (unamended in P3). The new inciso therefore restates an existing entitlement as a residence category rather than creating a new disability protection. Art. 23(h) was not replaced.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The starting coder answered 'No' for 2023 even though art. 23(h) (residence extended to companions of disabled persons in medical treatment) and art. 10 (reunification with 'hijos mayores con capacidades diferentes') were already in force. The only disability-relevant change in the window is DNU 366/2025's art. 23 ñ. It repeats art. 10's existing disability criterion as a residence subcategory, so by the starting coder's standard the law does not provide more for disabled migrants than in 2023. The answer stays 'No' on both dates, and implementation is 'Does Not Apply'. There is one concern about the starting answer, which is not a change in the law. Under the MRD's Colombia example (beneficiary visa for disabled persons regardless of age), art. 10 and now art. 23 ñ could support 'Yes' on both dates.",
+   "packet": "thin",
+   "missing": "The 2023 consolidated text of art. 23(h) and of Decreto 616/2010 arts. 22–23, to see whether a residence category for disabled adult children already existed in the regulation before art. 23 ñ. The current text of art. 75(23) of the Constitution.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 49,
+  "out_tokens": 5127,
+  "tokens": {
+   "input": 1221,
+   "output": 5127,
+   "cache_read": 51121,
+   "cache_write": 56066
+  },
+  "cost_usd": 0.5574
+ },
+ "opened": [],
+ "searches": []
+}

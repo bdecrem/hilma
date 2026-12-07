@@ -1,0 +1,146 @@
+{
+ "name": "forward-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer_2026": "Convictions do not affect citizenship status",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, Título III (arts. 37-43)",
+     "article": "Arts. 37-43 (Ley 346 arts. 2, 2 bis, 6, 6 bis-quáter; arts. 3, 4, 5, 11 repealed)",
+     "kind": "amended",
+     "what_changed": "DNU 366/2025 rewrote the requirements and procedure for naturalisation under Ley 346. It took effect on publication. None of the amended or added articles provides for loss of citizenship after a conviction, so it does not touch this indicator.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on Ley 346 having no provision that strips citizenship after a conviction. The only amendment in the window, Título III of DNU 366/2025 (arts. 37-43, shown in full in P1), deals with acquiring citizenship and repeals arts. 3, 4, 5 and 11. It adds no ground for loss. The 'condenado judicialmente' wording it quotes from Ley 25.871 art. 62 is about cancelling a foreigner's residence, not citizenship. So the answer is the same on both dates. Implementation is kept from the starting rating because there is no practice evidence either way.",
+   "packet": "thin",
+   "missing": "The full consolidated text of Ley 346 arts. 7-10 and Ley 23.059 (P2 shows only arts. 2-6 and 12-14), to confirm there is no ground for loss or suspension linked to convictions. Also any practice source (DNM, RENAPER, court decisions) on whether naturalised citizens with convictions have been denaturalised in 2021-2025. None was opened.",
+   "confidence": "medium"
+  },
+  "q65": {
+   "question_id": 65,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 37 (replacing Ley 346 art. 2), art. 38 (adding art. 2 bis), art. 39 (replacing art. 6), art. 43 (repealing arts. 3, 4, 5, 11)",
+     "kind": "amended",
+     "what_changed": "Before: two continuous years of residence, with the application made to the federal judges. After: 'residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud', with continuity meaning 'sin haber realizado ninguna salida al exterior'. Applications now go to the DNM instead of the courts, and a new route opens for those who made 'una inversión relevante en el país' 'cualquiera sea el tiempo de su residencia'. In force on publication (P2: 'Vigencia: a partir del día de su publicación'). The pathway remains, on stricter conditions.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2025-07-31",
+     "instrument": "Decreto 524/2025",
+     "article": "Arts. 1-3",
+     "kind": "new_instrument",
+     "what_changed": "Sets the procedure for citizenship by investment. Applications go to the Agencia de Programas de Ciudadanía por Inversión, which consults security and financial-intelligence bodies and recommends approval or rejection to the DNM. This adds a route for investors and does not remove the residence route.",
+     "relied_on": [
+      "P7",
+      "P5"
+     ]
+    },
+    {
+     "date": "2025-08-28",
+     "instrument": "Juzgado Federal n°1 de Paraná, CNE 9345/2025 'Mondragón Herrera' (press report only)",
+     "article": "Título III of DNU 366/2025",
+     "kind": "practice",
+     "what_changed": "According to a press report, the court declared Título III invalid 'con efectos restringidos al caso particular sometido a decisión'. The order binds only the parties, so it counts as practice evidence of litigation and disruption, not a general rule. The ruling itself was not read.",
+     "relied_on": [
+      "E2",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Both dates give 'Yes'. In 2023, Constitution art. 20 and Ley 346 art. 2 inc. 1 gave a two-year residence route. On 1 January 2026, art. 2 as replaced by DNU 366/2025 art. 37 still gives one: 'en forma continua y legal durante los DOS (2) años ... sin haber realizado ninguna salida al exterior'. It also adds an investment route (art. 2 inc. 2, Decreto 524/2025). Because the residence must now be legal, any trip abroad breaks continuity and the DNM decides instead of the courts, the protection exists on both dates but is not the same. For implementation in 2026, press reports (P8, P10) say the DNM opened the digital procedure only more than four months after the decree and published its instructions about ten months later. Federal courts split over the DNU (Paraná, August 2025). This shows disruption around the reference date, so I lowered the rating from 'Usually; Effectively Always'. That rests on press reports about naturalisation applicants in general, so I hold it with limited confidence.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q67": {
+   "question_id": 67,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 37 (replacing Ley 346 art. 2), art. 39 (replacing art. 6), art. 43",
+     "kind": "amended",
+     "what_changed": "The general two-year route, which humanitarian migrants use (there is no separate humanitarian track), now requires residence 'en forma continua y legal' with no exits abroad, and the DNM decides. Before, two continuous years were enough. Time spent on precarious residence, which asylum seekers hold, may no longer count.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "Humanitarian migrants have no specific track. Both before and after the DNU they use the general naturalisation route in Constitution art. 20 and Ley 346 art. 2, so the answer is 'Yes' on both dates. DNU 366/2025 art. 37 made the route stricter: residence must be 'continua y legal', with 'ninguna salida al exterior'. A press report on the Esquel case (P9, decided after the window) says the DNM refuses to count time on residencia precaria. That bears directly on asylum seekers, so the protection is not the same. The 2026 implementation rating comes from evidence on naturalisation applicants in general (P8, P10). Nothing specific to refugees or asylum seekers was found, so confidence is low.",
+   "packet": "thin",
+   "missing": "Ley 26.165 and Ley 25.871 art. 23 inc. k, to confirm which residence category recognised refugees and humanitarian residents receive and whether it counts as 'legal' residence under the new art. 2. Also DNM guidance or practice on counting precarious residence for asylum seekers, and any UNHCR, CAREF or CELS report on refugees naturalising in 2021-2025.",
+   "confidence": "low"
+  },
+  "q69": {
+   "question_id": 69,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 37 (replacing Ley 346 art. 2 in full), art. 43 (repealing arts. 3, 4, 5, 11)",
+     "kind": "amended",
+     "what_changed": "Art. 2 was replaced in full. The new text has only inc. 1 (two years 'continua y legal', no exits) and inc. 2 (relevant investment). The earlier list of qualities allowing naturalisation 'cualquiera sea el tiempo de su residencia', including the spouse case the starting answer cites as art. 2(2)(7), no longer appears. Family migrants keep the general two-year route, and art. 12 is unchanged.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "On 1 January 2023 family migrants had the general two-year route plus, per the starting citation, a shortened route for spouses of Argentines under art. 2 inc. 2(7). On 1 January 2026 the replaced art. 2 (DNU 366/2025 art. 37, consolidated in P2) has only the two-year route ('continua y legal ... sin haber realizado ninguna salida al exterior') and the investment route. The family-specific shortcut is gone, but a pathway remains, so the answer is 'Yes' on both dates and the protection is not the same. Art. 12 is unchanged in P2. The implementation rating is lowered on the same disruption evidence as q65 (P8, P10), which covers naturalisation applicants in general and nothing specific to family migrants.",
+   "packet": "thin",
+   "missing": "The pre-2025 text of Ley 346 art. 2 inc. 2, including the spouse ground (InfoLEG 'texto original' or a pre-May-2025 consolidated version), read directly to confirm what was removed. Also practice evidence on family migrants naturalising in 2021-2025.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 61,
+  "out_tokens": 6377,
+  "tokens": {
+   "input": 1224,
+   "output": 6377,
+   "cache_read": 44078,
+   "cache_write": 50279
+  },
+  "cost_usd": 0.5348
+ },
+ "opened": [],
+ "searches": []
+}

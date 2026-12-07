@@ -1,0 +1,108 @@
+{
+ "name": "forward-argentina-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer_2026": "Access to some, but not all types of social security protections (e.g., no equal access under this program; or access depending on visa type)",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1 (substitutes art. 6 of Ley 25.871)",
+     "article": "Ley 25.871, art. 6",
+     "kind": "amended",
+     "what_changed": "Before: the State 'asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a ... seguridad social'. After: equal access of 'los inmigrantes' (families dropped) applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which makes equal access to social security depend on the migration category. In force on publication, 29 May 2025 (DNU art. 47; InfoLEG note 'Vigencia: a partir del día de su publicación').",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 3 (substitutes art. 8 of Ley 25.871)",
+     "article": "Ley 25.871, art. 8",
+     "kind": "amended",
+     "what_changed": "The new art. 8 gives equal access to the public health system only to permanent residents ('Los extranjeros residentes permanentes podrán acceder al sistema de salud público en igualdad de condiciones que los ciudadanos argentinos'). Outside emergencies, national establishments give ordinary care only on presentation of health insurance or prior payment. This is a social-protection benefit that now depends on residence category. In force 29 May 2025.",
+     "relied_on": [
+      "P1"
+     ]
+    }
+   ],
+   "reason": "On 1 January 2023 the original art. 6 of Ley 25.871 guaranteed migrants and their families equal access 'en las mismas condiciones ... que los nacionales' to social security, without qualification. The starting answer (75) put the limits in programme-specific residence periods. DNU 366/2025, in force 29 May 2025, rewrote art. 6 so that equal access applies only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', and rewrote art. 8 so that equal public-health access is limited to permanent residents. By 1 January 2026, then, access for workers with a valid work permit depends on visa type, which is the 50 option. Ley 24.241 art. 19, the contributory pension rule (30 years of contributions, no nationality condition), is unchanged in the consolidated text (P6), so the protection is narrowed, not removed. Implementation is kept at Sometimes for both dates. The only practice source (García 2024) shows barriers for migrants in 2020-21 non-contributory programmes and the IFE. Nothing documents practice in 2025-26.",
+   "packet": "thin",
+   "missing": "Whether the Comisión Bicameral or Congress rejected or upheld DNU 366/2025 by 1 January 2026. The 2023-2026 residence rules of the non-contributory programmes (pensiones no contributivas, AUH, PUAM) and any ANSES implementing rules after the DNU. Practice evidence from 2025-26 (CELS, PROMI/Defensoría, UN treaty bodies, UPR) on migrant workers' access to social security.",
+   "confidence": "low"
+  },
+  "q111": {
+   "question_id": 111,
+   "answer_2026": "Equal access to all types of unemployment benefits after a duration of stay",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2023-06-01",
+     "instrument": "Decreto N° 90/2023, art. 1",
+     "article": "Ley 24.013, art. 112, first paragraph",
+     "kind": "amended",
+     "what_changed": "The first paragraph of art. 112 was replaced, extending the unemployment-benefit title to workers under the LCT and to domestic workers under Ley 26.844 (B.O. 24/2/2023, 'Vigencia: a partir del primer día del cuarto mes posterior a su publicación', i.e. 1 June 2023). The rule has no nationality or migration-category condition, so it does not change the migrant-specific answer.",
+     "relied_on": [
+      "E1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2024-07-09",
+     "instrument": "Ley N° 27.742 (Ley de Bases), art. 99",
+     "article": "Ley 24.013, arts. 8-17",
+     "kind": "repealed",
+     "what_changed": "Arts. 8-17 of Ley 24.013 were repealed (B.O. 8/7/2024, in force the next day). Title IV (arts. 111 ff., sistema integral de prestaciones por desempleo) remains in the consolidated text. This does not touch the indicator.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1",
+     "article": "Ley 25.871, art. 6",
+     "kind": "amended",
+     "what_changed": "The cited equality clause now guarantees migrants' equal access to 'trabajo, empleo y seguridad social' only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. The unemployment-benefit regime itself (Ley 24.013 arts. 112-113) still sets no category condition. In force 29 May 2025.",
+     "relied_on": [
+      "P1",
+      "P3",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Ley 24.013 art. 112 covers workers 'cuyo contrato de trabajo se rija por la Ley de Contrato de Trabajo' and domestic workers. Art. 113 requires 'situación legal de desempleo' and at least six months of contributions in the three years before termination. Neither rule distinguishes by nationality or migration category, before or after Decreto 90/2023, so the starting answer (75) holds on both dates. DNU 366/2025 narrowed the cited art. 6 of Ley 25.871 by qualifying equal access 'de acuerdo con ... cada categoría migratoria', so the protection differs in text, but no unemployment-specific category rule is shown. The answer therefore stays at 75. No practice evidence specific to migrants' unemployment benefits was read for either period, so the starting implementation (Rarely; Sometimes) is carried over at low confidence.",
+   "packet": "thin",
+   "missing": "Practice evidence on migrant workers' access to the prestación por desempleo (ANSES data, CELS/Defensoría reports, ILO) for 2022-23 and 2025-26. Any ANSES or Ministry of Labour rule after DNU 366/2025 that conditions the benefit on residence category. Congress's treatment of DNU 366/2025. The status of Ley 26.202 (art. 54 of the Migrant Workers Convention).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 51,
+  "out_tokens": 5142,
+  "tokens": {
+   "input": 1218,
+   "output": 5142,
+   "cache_read": 30506,
+   "cache_write": 35488
+  },
+  "cost_usd": 0.3894
+ },
+ "opened": [],
+ "searches": []
+}

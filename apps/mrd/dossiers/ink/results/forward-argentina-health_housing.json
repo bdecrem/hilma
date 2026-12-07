@@ -1,0 +1,332 @@
+{
+ "name": "forward-argentina-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2023": "Yes, for all visa types (including irregular migrants)",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "implementation_then_now": "Implementation 2023: usually - access to public health for migrants was supported by Art. 8 (equal access, any status) and regional data showing migrants used national hospitals (DNU 366/2025 preamble cites 2024 consultas). Implementation 2026: restricted - DNU 366/2025 (BO 29/5/2025) narrowed Art. 8 to emergencies for all foreigners, access to public health on equal terms only for permanent residents, and required insurance or payment for routine care in national establishments. CAREF (Sept. 2026) documents denegations of scheduled procedures in misiones/jujuy/mendoza/córdoba for migrants without permanent-residency DNI; complaints were also documented from early 2026. Emergencies still operate, so the right is not lost entirely.",
+   "notes": "Starting answer held as of 1 Jan 2023; it no longer holds on 1 Jan 2026 following DNU 366/2025. Constitución Art. 14bis/75(22) and the ICESCR Art. 12 are unchanged-mention only; Art. 8 of Ley 25.871 materially narrowed in 2025. Implementation ratings 2023/2026 are direct judgments from reported practice; 2026 practice evidence is partial (CAREF's observatory, Aug-Sep 2026) and provincial/partial - no independent citywide dataset read. Confidence medium.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "CAREF Informe N°10 - Migrantes y acceso a la salud en Misiones, Jujuy, Mendoza y Córdoba (2026)",
+     "url": "https://caref.org.ar/migrantes-y-acceso-a-la-salud-en-misiones-jujuy-mendoza-y-cordoba/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "CAREF - El DNU 366/2025: Casos, impactos y argumentos para analizar la inconstitucionalidad de la norma (2026)",
+     "url": "https://caref.org.ar/el-dnu-366-2025-casos-impactos-y-argumentos-para-analizar-la-inconstitucionalidad-de-la-norma/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "DNU 366/2025 preamble (MINISTERIO DE SALUD 2024 consultas)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 6",
+     "enacted": "2003",
+     "history_read": "current_text_only",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 8",
+     "enacted": "2003",
+     "history_read": "current_text_only",
+     "status": "amended"
+    },
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 75 inc. 22 / Art. 14bis",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Pacto Internacional de Derechos Económicos, Sociales y Culturales",
+     "article": "Art. 12",
+     "enacted": "1966",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sourcing_note": "Ley 25.871's Arts. 6, 7 and 8 in force on 1 Jan 2023 are reconstructed from the 2004 texto original plus the substitution footnote in the consolidated text (no intermediate amendments to Arts. 6/8 appear in the 'normas que modifican' list). DNU 366/2025 entered into force on its Bol. Oficial publication date (29/05/2025).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 - Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Decreto DNU 366/2025 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "CAREF Informe N°10 2026 (noticia)",
+     "url": "https://caref.org.ar/migrantes-y-acceso-a-la-salud-en-misiones-jujuy-mendoza-y-cordoba/"
+    },
+    {
+     "title": "CAREF - DNU 366/2025 casos e impactos (noticia)",
+     "url": "https://caref.org.ar/el-dnu-366-2025-casos-impactos-y-argumentos-para-analizar-la-inconstitucionalidad-de-la-norma/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer correctly reflects the law in force on 1 Jan 2023 (Art. 8 provided non-derogable access for all foreigners). It is no longer accurate on 1 Jan 2026; that is a change, not a starting error. Implementation 'Usually' in 2023 is an assumption based on the equality text plus the 2024 national-hospital consultation data cited in the DNU preamble; no 2023-specific practice dataset was read.",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (DNU-2025-366-APN-PTE)",
+     "article": "Art. 6",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "Art. 6 replaced: from equal access for 'los inmigrantes y sus familias' for all categories, the new text limits access 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria' (equal access tied to migration category)."
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (DNU-2025-366-APN-PTE)",
+     "article": "Art. 8",
+     "kind": "amended",
+     "passage": "ARTÍCULO 8°.- En casos de emergencia, no podrá negársele ni restringírsele el acceso a la asistencia social o a la atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria. Los extranjeros residentes permanentes podrán acceder al sistema de salud público en igualdad de condiciones que los ciudadanos argentinos.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "Art. 8 replaced: before, no foreigner's access to health, social assistance or health care could be denied or restricted in any case, regardless of status; now only emergency access is guaranteed to all, equal access only to permanent residents, and routine national-establishment treatment requires insurance or payment."
+    }
+   ]
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2023": "Rarely",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_then_now": "Implementation 2023: rarely - the federal housing system (Ley 24.464) does not exclude by nationality/status, but local jurisdictions exclude migrants without impunity; I found no independent 2023 dataset and relied on reports of exclusions (e.g., FACIAM Feb 2024 on migrants in precarious housing; IOM report on access to habitat in AMBA barrios populares). Implementation 2026: rarely - the DNU 366/2025 did not touch housing; there is no documented change to housing programming for migrants in the window; local exclusions documented in CAREF 2026/2024 reports suggest continued barriers.",
+   "notes": "No housing-specific instrument was amended in the window. Confidence low-medium on implementation (document-level practice evidence thin; no housing-program survey found in the window). Constitución Art. 14bis and Ley 25.871 Art. 6 unchanged in their equal-treatment language; Art. 6's equal access is now tied (post-2025) to 'categoría migratoria', slightly weakening the housing equal-treatment basis - noted in notes.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "FACIAM - Más allá de la vivienda: Migración y sinhogarismo (2024)",
+     "url": "https://www.nadiesinfuturo.org/de-interes/article/mas-alla-de-la-vivienda-migracion-y-sinhogarismo-faciam",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "IOM - Informe diagnóstico condiciones de vida y acceso a derechos (2024)",
+     "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2024-08/Informe%20simplificado%20sobre%20condiciones%20de%20vida%20y%20acceso%20a%20derechos%20de%20personas%20migrantes%20y%20refugiadas%20en%20Argentina%20_%202024VF.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 14bis",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 6",
+     "enacted": "2003",
+     "history_read": "current_text_only",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 24.464",
+     "article": "Art. 1, arts. 6-18 (Sistema Federal de la Vivienda)",
+     "enacted": "1995-04-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sourcing_note": "Ley 24.464 has no amendments in the window (the 'normas que modifican' list's most recent entries predate 2023). Law 25.871 Art. 6 was amended May 2025 (DNU 366/2025); earlier equal-treatment formulation read from the texto original/consolidated history.",
+   "sources_opened": [
+    {
+     "title": "Ley 24.464 - Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/normas-modifican"
+    },
+    {
+     "title": "Ley 24.464 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 - Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Ley 25.871 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "FACIAM - Más allá de la vivienda: Migración y sinhogarismo",
+     "url": "https://www.nadiesinfuturo.org/de-interes/article/mas-alla-de-la-vivienda-migracion-y-sinhogarismo-faciam"
+    }
+   ],
+   "starting_answer_concern": "Starting answer holds as of 1 Jan 2023; no change documented to housing in the window. The starting implementation rate 'Rarely' rests on local-exclusion claims not independently read (PDFs inaccessible); treating with low-medium confidence. Also, the housing link is partly through Art. 6, whose equal-access language was narrowed in May 2025 by DNU 366/2025.",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (DNU-2025-366-APN-PTE)",
+     "article": "Art. 6",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "Law 25.871 Art. 6 now ties equal access (including to social services and public goods, from which housing follows) to each migration category, replacing the broader equal-treatment language that was in force on 1 Jan 2023. The housing system (Ley 24.464) itself was not amended."
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 32,
+  "searches": 12,
+  "reads": 20,
+  "out_tokens": 12207,
+  "peak_context": 38726,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 302
+ },
+ "opened": [
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 2° | ARTÍCULO 3° | artículo 6 | artículo 8 | salud"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 6°.- El Estado"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 3°.- Sustit"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16331/actualizacion",
+   "find": "artículo 6 | artículo 8 | 25.871"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": "2024 | 2023 | 2025"
+  },
+  {
+   "url": "https://www.esderecho.com.ar/ciudadania-argentina-migraciones-fallo-cne/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 6° | ARTICULO 7° | ARTICULO 8°"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 6° | ARTICULO 8°"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/normas-modifican",
+   "find": "2023 | 2024 | 2025 | 2026"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/normas-modifican?page=1",
+   "find": "2010 | 2018"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/acceso_al_habitat_de_personas_migrantes_residentes_en_barrios_populares_del_amba_02_may_2023.pdf",
+   "find": null
+  },
+  {
+   "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/Acceso%20al%20habitat%20de%20personas%20migrantes%20residentes%20en%20barrios%20populares%20del%20AMBA_1.pdf",
+   "find": "housing | vivienda | exclusión | exigieron"
+  },
+  {
+   "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2024-08/Informe%20simplificado%20sobre%20condiciones%20de%20vida%20y%20acceso%20a%20derechos%20de%20personas%20migrantes%20y%20refugiadas%20en%20Argentina%20_%202024VF.pdf",
+   "find": "vivienda | acceso"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2026/09/INFORME-10-Observatorio-Migrantes-y-acceso-a-la-salud-2026.pdf",
+   "find": "2026 | acceso salud | residencia"
+  },
+  {
+   "url": "https://caref.org.ar/el-dnu-366-2025-casos-impactos-y-argumentos-para-analizar-la-inconstitucionalidad-de-la-norma/",
+   "find": null
+  },
+  {
+   "url": "https://caref.org.ar/migrantes-y-acceso-a-la-salud-en-misiones-jujuy-mendoza-y-cordoba/",
+   "find": null
+  },
+  {
+   "url": "https://www.nadiesinfuturo.org/de-interes/article/mas-alla-de-la-vivienda-migracion-y-sinhogarismo-faciam",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina modificada DNU 366/2025",
+  "Ley 24.464 Argentina vivienda texto actualizado",
+  "Ley 25.871 texto actualizado argentina.gob.ar normas que modifican",
+  "DNU 366/2025 migraciones derogado Senado situación jurística",
+  "DNU 366/2025 2025 senado anular rechazo migraciones",
+  "Argentina 2024 2025 migrantes acceso salud público INSABI juicio",
+  "Argentina 2023 migrantes acceso salud regular tratamiento efectores privados informe",
+  "Argentina migrantes acceso vivienda públicos programas 2024 2025",
+  "migrantes vivienda social Argentina localidad exclusión 2023 2024",
+  "DNU 366/2025 acceso salud emergencias migrantes consecuencias práctica 2025 2026",
+  "2025 migrantes salud argentina emergencia atención hospital denegada CAREF informe",
+  "\"exclusión\" OR \"excluidos\" migrantes vivienda programas sociales Argentina informe 2024"
+ ]
+}

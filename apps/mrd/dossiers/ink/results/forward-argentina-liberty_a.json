@@ -1,0 +1,334 @@
+{
+ "name": "forward-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "Implementation is per the MRD's human coding as of 1 January 2023 (the MRD's own rating 'Usually; Rarely' is not one of the assessment levels and was recast as 'Sometimes'). No law amendment touching consular access in this window: Ley 17.081 (Vienna Convention, 1963) was not amended, and Decreto 616/2010 (whose Article 61 reproduces the consular-assistance sentence) shows no amending norm in its normas-modifican list for 2023-2026; Decreto 366/2025 (BO 29/5/2025) amended only Ley 25.871 (and Ley 346), not 616/2010. No independent practice source on consular communication in detention for 2023-2026 was found in this session, so the rating cannot be re-tested; it is a placeholder rather than a verified rating.",
+   "notes": "Decreto 616/2010's Article 61 is not a consular-access provision per se; it states that when an expulsion is ordered, the person's right to information on consular assistance is resguardo en accordance with the Vienna Convention (Art. 61 tail, confirmed in the Decreto's original text). No normative change in the window.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Art. 61",
+     "enacted": "2010-05-06",
+     "history_read": "current_text_only",
+     "instrument": "Decreto 616/2010",
+     "status": "unchanged"
+    },
+    {
+     "article": "reproduce de la Convención de Viena sobre Relaciones Consulares (Arts. 36-37)",
+     "enacted": "1981",
+     "history_read": "not_found",
+     "instrument": "Ley 17.081",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 15,
+   "sourcing_note": "The 2023/2026 text of Decreto 616/2010 Art. 61 was read in the texto original and in its version history (no amending norm 2023-2026). Ley 17.081 was not re-read; it is cited from the MRD starting citation (Vienna Convention adoption, 1981).",
+   "sources_opened": [
+    {
+     "title": "Decreto Reglamentario 616/2010 - original text (norma 167004)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    },
+    {
+     "title": "Decreto Reglamentario 616/2010 - normas modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican"
+    },
+    {
+     "title": "Decreto DNU 366/2025 - original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    }
+   ],
+   "starting_answer_concern": "The MRD implementation rating 'Usually; Rarely' (two non-neighbouring levels) has no practice evidence in this session; the starting citation identifies the provisions correctly, but no source documents how consular officials actually communicate with detained migrants in Argentina, so the rating is recast as 'Sometimes' rather than verified."
+  },
+  "q17": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "The answer is No in both dates, so the MRD 'Does Not Apply' implementation rating is retained for both dates. I found no dated instrument in 2023-2026 prohibiting detention of children on the basis of migratory status: Decreto 366/2025 (BO 29/5/2025) amended Ley 25.871 (art. 70 etc.) using adult-oriented retention provisions and did not add a child-protection exclusion; the Child Convention (arts. 9, 37, 40), the Migrant Workers Convention (arts. 17, 18) and constitutional Art. 75(22) were not amended. Dedicated practice evidence about detention of child migrants in Argentina for this period was not found in this session (a general guide for foreigners privately deprived of liberty exists but could not be read); the rating is inference from the 'No' answer plus the absence of an exclusion, not from documented child-migrant detention.",
+   "notes": "Decreto 366/2025, in its motivs, confirms that 'en ningún caso irá en contra del principio de reunificación familiar, por lo que quedarán a salvo los derechos de los menores que puedan verse afectados por posibles cancelaciones de residencia e impedimentos de ingreso al país' — but this is not a legal prohibition on detaining children, so the protection answer stays No.",
+   "past_versions": "not_available",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Arts. 9, 37, 40",
+     "enacted": "1990",
+     "history_read": "not_found",
+     "instrument": "Convención sobre los Derechos del Niño",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 17, 18",
+     "enacted": "2003",
+     "history_read": "not_found",
+     "instrument": "Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 75 inc. 22",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Nacional",
+     "status": "unchanged"
+    },
+    {
+     "article": "Adopción de la Convención",
+     "enacted": "2003",
+     "history_read": "not_found",
+     "instrument": "Ley 26.202",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 17,
+   "sourcing_note": "The constitutional-rank treaties were not re-read in full; Argentina ratified the Child Convention (via constitutional incorporation) and the Migrant Workers Convention (Ley 26.202), which predate the window and were not amended by any 2023-2026 act I could find. The decisive evidence is the absence of any child-specific detention ban in Ley 25.871, Decreto 70/2017 (repealed in 2021) and Decreto 366/2025.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 - original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 - actualizado (comparativo de texto con DNU 366/2025)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 366/2025 - BO",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    }
+   ],
+   "starting_answer_concern": "The MRD coding 'No' is consistent with the starting citation (no explicit child-migrant detention prohibition), but the citation does cover asylum-seekers' general review only indirectly — nothing in this session shows Argentina prohibiting detention of children on migrant status. Thin practice evidence is the main gap."
+  },
+  "q19": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 70 (retención); Art. 71",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025",
+     "kind": "amended",
+     "passage": "Excepcionalmente, cuando mediaren razones de seguridad pública, defensa nacional o salud pública, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá solicitar a la autoridad judicial competente la retención, aun cuando el acto de expulsión no se encuentre firme ni consentido.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+     "what_changed": "DNU 366/2025 substituted Ley 25.871 art. 70 (and art. 71) with new texts: retention may be requested even before the expulsion order is final where security/national-defence/public-health reasons exist, and at the appeal stage (art. 78). The detention regime was broadened (retention additional to, and distinct from, the old 15-day/30-day limits), but it was never a legal prohibition on migrant detention — the indicator's protection question remains No."
+    }
+   ],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Implementation is 'Does Not Apply' for both dates because the protection answer is No (detention was never prohibited). Documented practice is nonetheless siege-changed: expulsions held a low 2023 pace (≈1.21/day) and rose in 2024 (≈1.69/day; 620 expulsions) with ~157 in the first 3 months of 2025 (~1.74/day; Chequeado) and 4,787 expulsion orders in 2025 with 920 effective expulsions (CAREF, October 2026), vs an actualizado Ley 25.871 where the only detention-like measure was the expulsion-related retention. Before 2023, detention was described as last-resort and short; detention powers were expanded by DNU 366/2025 in May 2025. These figures are about expulsions, not detention, and no per-detention statistic is available; the MRD rating remains Does Not Apply on both dates.",
+   "notes": "Under Ley 25.871 art. 70 as in force Jan 1, 2023 (original 2004 text, restored by Decreto 138/2021, BO 5/3/2021): retention requires a firm and consented expulsion order; 'al solo efecto de cumplir con aquélla'. Art. 71 (free provisional under surety) unchanged. DNU 70/2017 (repealed 2021) had already expanded retention; Decreto 366/2025 (2025-05-29) expanded it again and narrowed procedural due-process (art. 78: no separate retention file; art. 79: no administrative appeal). No right protection changed.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Cheqéado — Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen (2025)",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "CAREF — Expulsiones de personas migrantes en Argentina: ¿Qué dicen los datos? (1 octubre, 2026)",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 70, 71, 72",
+     "enacted": "2004-01-21",
+     "history_read": "amending_acts",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Arts. 70-71",
+     "enacted": "2010-05-06",
+     "history_read": "current_text_only",
+     "instrument": "Decreto 616/2010",
+     "status": "unchanged"
+    },
+    {
+     "article": "Decreto 70/2017 art. 21",
+     "enacted": "2017-01-30",
+     "history_read": "current_text_only",
+     "instrument": "Decreto DNU 70/2017 (abrogado por Decreto 138/2021)",
+     "status": "repealed"
+    },
+    {
+     "article": "Decreto 138/2021 art. 1",
+     "enacted": "2021-03-05",
+     "history_read": "current_text_only",
+     "instrument": "Decreto 138/2021",
+     "status": "unchanged"
+    },
+    {
+     "article": "Decreto 366/2025 art. 19",
+     "enacted": "2025-05-28",
+     "history_read": "amending_acts",
+     "instrument": "Decreto 366/2025",
+     "status": "amended"
+    }
+   ],
+   "question_id": 19,
+   "sourcing_note": "Ley 25.871 art. 70's 2023 text was reconstructed from the 2004 original (read) as restored by Decreto 138/2021 (BO 5/3/2021, art. 1 abrogated DNU 70/2017 and art. 2 restored art. 70); the current text was read in act. Ley 25.871 art. 71 and 72: read in their current version (no amendment in window for art. 72, DNU 366/2025 added note for art. 71 replaced, art. 72 unchanged). Decreto 616/2010 arts. 70-71 were read in the original text (no 2023-2026 amendment). The 2026 expulsion/detention figures are practice (expulsions, not detention); no detention-level statistic found.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - texto original (2004)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 - actualizado (2026)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 138/2021 - BO",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305?busqueda=1"
+    },
+    {
+     "title": "Decreto 366/2025 - texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Decreto 616/2010 - texto original (norma 167004)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    },
+    {
+     "title": "Chequeado - Expulsiones",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    },
+    {
+     "title": "CAREF - Expulsiones",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/"
+    }
+   ],
+   "starting_answer_concern": "The starting citation for q19 gives the detention figures 'about 24-48 hours' as practice — in fact, DNU 366/2025 expanded retention to a 30-day cap and beyond expulsion-firmness; the MRD rating 'Does Not Apply' for both dates is retained, but the documented practice is less benign than the starting citation suggests."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 34,
+  "searches": 15,
+  "reads": 19,
+  "out_tokens": 19081,
+  "peak_context": 54423,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 269
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 70 | Artículo 71 | Artículo 72 | Artículo 61 | retención | expulsión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "RETENCION | artículo 70 | artículo 71 | artículo 72 | artículo 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 70"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 71 | ARTICULO 72 | ARTICULO 73"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305?busqueda=1",
+   "find": "Artículo 2º | Articulo 70 | retención"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto-original",
+   "find": "ARTICULO 70 | ARTICULO 71"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 72"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "Artículo 71 restituido | Artículo 72 restituido | Artículo 70 sustituido | 71 sustituido | 72 sustituido"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican",
+   "find": "2023 | 2024 | 2025 | 2026 | modificar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "menores | protección | menor | retención | criança | niños"
+  },
+  {
+   "url": "https://cnpt.gob.ar/2022/wp-content/uploads/2024/07/Guia-de-derechos-para-personas-extranjeras-privadas-de-libertad.pdf",
+   "find": "consular | asistencia consular | representante consular"
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Bolet%C3%ADn%20sobre%20expulsi%C3%B3n%20de%20personas%20migrantes.pdf",
+   "find": "consular | retención | detención"
+  },
+  {
+   "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+   "find": "retención | expulsión | datos"
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+   "find": "expulsiones | retención"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "menor | niños | menores no acompañados"
+  },
+  {
+   "url": "https://afrofeminas.com/2025/11/30/argentina-endurece-su-politica-migratoria/",
+   "find": "detención | menores | niños"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/actualizacion",
+   "find": "ARTICULO 70 | ARTICULO 71"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "asistencia consular"
+  }
+ ],
+ "searches": [
+  "Argentina Decreto 366/2025 Ley de Migraciones 25.871 modificado detenión",
+  "Argentina Ley 25.871 artículos 70 71 72 detención migrantes 2023",
+  "artículo 70 Ley 25.871 Decreto 138/2021 retención texto 2023",
+  "\"Decreto 138/2021\" \"Artículo 70\" restituido retención text",
+  "Ley 25871 \"Artículo 70\" texto original retención 2004 expulsión",
+  "Decreto 616/2010 artículo 61 derecho de información consular asistencia consular",
+  "Decreto 616/2010 modificaciones 2023 2024 2025 artículo 61",
+  "DNU 366/2025 modifica Decreto 616/2010",
+  "Argentina detención migrantes consular 2023 2024 2025 obligación consultaí consular",
+  "Argentina migrantes detención práctica 2024 2025 expulsión derechos",
+  "Resolución 144/2024 Migraciones requisito visación consular eximase",
+  "Argentina 2025 detención migrantes decreto 366/2025 retención retroceso constitucional",
+  "Argentina menores migrantes detención 2023 2024 2025",
+  "Argentina retención migrantes 2024 2025 estadísticas expediente",
+  "Argentina menores no acompañados detención migración 2025"
+ ]
+}

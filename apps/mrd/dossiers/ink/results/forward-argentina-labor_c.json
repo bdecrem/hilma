@@ -1,0 +1,279 @@
+{
+ "name": "forward-argentina-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer_2023": "Equal access to all types of social security protections after some period of time",
+   "answer_2026": "Equal access to all types of social security protections after some period of time",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "Implementation was 'Sometimes' at 1 Jan 2023 (MRD starting rating). By 2026 the environment tightened: the 2025 migration/law changes (DNU 366/2025, in force 29 May 2025) drop the express protection of 'y sus familias' and frame equal access 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', and 2024-2025 practice shows non-contributory pensions requiring long residency (up to 40 years) and access barriers for migrants, plus program cuts. Non-contributory benefits still require some period of legal residence, so equal access is only after a duration of stay.",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14 bis",
+     "enacted": "1994-12-21",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 (Migraciones)",
+     "article": "Art. 6",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 24.241 (Jubilaciones y Pensiones)",
+     "article": "Art. 19",
+     "enacted": "1993-09-23",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Arts. 6° de la Ley 25.871",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 6° de la Ley de Migraciones N° 25.871 y sus modificaciones por el siguiente: “ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social”.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 of Ley 25.871 was substituted: the equal-access right now covers only 'los inmigrantes' (families removed) and states equal access 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', while still naming 'servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social'. In force on publication (B.O. 29-05-2025)."
+    }
+   ],
+   "implementation_2023_note_placeholder": "",
+   "practice_sources": [
+    {
+     "title": "Social Protection Within a 'Human Rights-Based' Experience. Being a Foreigner at Accessing the Emergency Family Income During the Covid-19 Pandemic in Argentina (García, 2024)",
+     "url": "https://iberoamericana.se/en/articles/10.16993/iberoamericana.554",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 6 of Ley 25.871 was read in both the consolidated (vigente) and original (2003) forms; its only in-window amendment is DNU 366/2025. Ley 24.241 Art. 19 was read in the consolidated text and shows no in-window amendment. Practice evidence is limited to the 2024 Garcia article (about barriers to non-contributory programs in 2020-2021) and to the law itself; migrant-specific 2026 practice is not well documented in the sources read.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 (texto vigente) — Infoleg / AFIP",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17"
+    },
+    {
+     "title": "Decreto DNU 366/2025 — texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 24.241 — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/actualizacion"
+    },
+    {
+     "title": "Garcia 2024 — Barriers to social protection in Argentina",
+     "url": "https://iberoamericana.se/en/articles/10.16993/iberoamericana.554"
+    }
+   ],
+   "starting_answer_concern": "The citation overstates a clean 'equal access': Ley 25.871 art. 6 guarantees equal access to social security 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', and non-contributory pensions require some period of residence (Law 24.241 art. 19); the starting answer 'Equal access after some period of time' is consistent with that, but it omits the loss of 'y sus familias' in 2025 and the restrictive residency conditions of non-contributory benefits.",
+   "confidence": "medium",
+   "notes": "Citation (house style): National law in Argentina protects this right in: Constitución (1994) Art. 14 bis; Ley N° 25.871 de Migraciones (2003/04) art. 6 (replaced by DNU N° 366/2025, B.O. 29-05-2025): 'El Estado ... asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... en particular en lo referido a ... seguridad social'; Ley N° 24.241 art. 19: 'Acrediten treinta (30) años de servicios con aportes computables en uno o más regímenes comprendidos en el sistema de reciprocidad.' Scope: workers with a valid work permit and regular residents; no source read extends equal access to all social security programs for irregular migrants; longer-term pensions require residency/service years."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer_2023": "Equal access to all types of unemployment benefits after a duration of stay",
+   "answer_2026": "Equal access to all types of unemployment benefits after a duration of stay",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Rarely; Sometimes",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "Unchanged: Ley 24.013 arts. 111 ff. grant the integral unemployment-benefits protection to employees (no nationality condition); the only in-window changes (Decreto 90/2023, B.O. 24-02-2023, effective 1 June 2023, replacing art. 112's paragraph; Ley 27.742 (Bases), B.O. 8-07-2024, derogating arts. 8-17 of Ley 24.013) leave the unemployment-benefits articles intact. Documented migrant-specific unemployment-benefit practice in the window is not available; 2025 figures show ~300k requests for the unemployment insurance benefit, but this is not migrant-specific. Implementation rating kept as 'Rarely; Sometimes' for both dates, with low confidence.",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 14 bis",
+     "enacted": "1994-12-21",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 (Migraciones)",
+     "article": "Art. 6",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 24.013 (Ley Nacional de Empleo)",
+     "article": "Arts. 111 et seq.",
+     "enacted": "1991-12-05",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios y de sus Familiares (Ley 26.202)",
+     "article": "Art. 54",
+     "enacted": "2006-04-21",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-06-01",
+     "instrument": "Decreto N° 90/2023",
+     "article": "Art. 112 de la Ley 24.013",
+     "kind": "amended",
+     "passage": "No se encontró texto de artículo 112 en la página leída; se verificó que el párrafo fue sustituido por art. 1° del Decreto N° 90/2023 (B.O. 24/2/2023; vigencia: a partir del primer día del cuarto mes posterior).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion",
+     "what_changed": "Replaced the first paragraph of Art. 112 of Ley 24.013 (coverage of the unemployment-benefits title). In force 2023-06-01. Does not change the right for migrant workers; the 2023 provision already covered employees regardless of nationality."
+    },
+    {
+     "date": "2024-07-08",
+     "instrument": "Ley N° 27.742 (Ley de Bases)",
+     "article": "Art. 99 de la Ley 27.742",
+     "kind": "amended",
+     "passage": "ARTICULO 9° — (Artículo derogado por art. 99 de la Ley N° 27.742 B.O. 8/7/2024. Vigencia: a partir del día siguiente al de su publicación en el Boletín Oficial de la República Argentina.)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion",
+     "what_changed": "Ley 27.742 (B.O. 8-07-2024) derogated Arts. 8-17 of Ley 24.013 (and replaced other articles) but left the unemployment-benefits provisions (Title IV, Arts. 111 ff.) in place; they were not repealed or replaced in the window."
+    }
+   ],
+   "implementation_2026_note": "",
+   "practice_sources": [
+    {
+     "title": "Ley 24.013 (Ley Nacional de Empleo) — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "García 2024 — Barriers to social protection in Argentina",
+     "url": "https://iberoamericana.se/en/articles/10.16993/iberoamericana.554",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 24.013 was read in the consolidated text; Art. 111 was unchanged and Art. 112 was replaced by Decreto 90/2023 (in force 1 June 2023). Ley 25.871 Art. 6 was replaced by DNU 366/2025 (29 May 2025); the rest of Ley 24.013 was touched only in arts. 8-17. No migrant-specific unemployment-benefit practice was read. Status of Convention 26.202 Art. 54 could not be verified (not read).",
+   "sources_opened": [
+    {
+     "title": "Ley 24.013 — texto actualizado (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025 — texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 (texto vigente) — Infoleg",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Ley 24.241 — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/actualizacion"
+    },
+    {
+     "title": "Garcia 2024 — Barriers to social protection in Argentina",
+     "url": "https://iberoamericana.se/en/articles/10.16993/iberoamericana.554"
+    }
+   ],
+   "starting_answer_concern": "The starting citation reads too broadly: Ley 24.013 arts. 111 ff. grant the unemployment-benefits protection to employees under the Labour Contract Act, without saying anything about nationality — but they apply only after a duration of work (the benefits are tied to covered employment and seniority/contribution requirements), not to a migrant with a valid work permit in general; the Convention 26.202 Art. 54 citation was not verified. Implementation rating 'Rarely; Sometimes' reflects lack of documented migrant-specific practice rather than systematic failure.",
+   "confidence": "low",
+   "notes": "Citation (house style): National law in Argentina protects this right in: Constitución (1994) art. 14 bis; Ley N° 25.871 art. 6 (replaced by DNU N° 366/2025); Ley N° 24.013 (Empleo) arts. 111-113 (unchanged); Ley N° 26.202 (IMRF) art. 54 (not verified). No provision ties unemployment benefits to citizenship; the benefit is tied to covered employment and contribution history (duration of stay / months of contributions), not to nationality. Scope: migrant workers with a valid work permit."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 28,
+  "searches": 16,
+  "reads": 12,
+  "out_tokens": 15466,
+  "peak_context": 40347,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 266
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 6° | Artículo 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "Entrada en vigencia | vigencia | Art. 42 | Art. 41 | Disposición transitoria"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": "ARTICULO 6°"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 6"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6°"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025871_2003_12_17",
+   "find": "Artículo 6°"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion",
+   "find": "ARTICULO 111 | seguro de desempleo | prestaciones por desempleo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/actualizacion",
+   "find": "ARTICULO 111."
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/actualizacion",
+   "find": "ARTÍCULO 19"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/10.1177/01979183251314846",
+   "find": "Argentina | social security | pensions"
+  },
+  {
+   "url": "https://upr-info.org/sites/default/files/country-document/2023-03/JS5_UPR42_ARG_E_Main.pdf",
+   "find": "social security"
+  },
+  {
+   "url": "https://iberoamericana.se/en/articles/10.16993/iberoamericana.554",
+   "find": "Argentina | social security | pensions"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina modificaciones 2024 2025 DNU 366/2025",
+  "Argentina Ley 24.241 Jubilaciones y Pensiones modificaciones 2023 2024 2025",
+  "Ley 25.871 artículo 6 redacción anterior antes de DNU 366/2025 \"acceso igualitario\"",
+  "\"Artículo 6\" \"Ley de Migraciones\" \"inmigrantes\" \"sus familias\" \"aun cuando su condición migratoria\"",
+  "Ley 24.013 Argentina Empleo desempleo artículo 111",
+  "Argentina \"seguro de desempleo\" migrantes extranjeros 2024 2025",
+  "\"Ley 24.013\" modificaciones 2023 OR 2024 OR 2025",
+  "Ley 24.241 artículo 19 modificaciones 2023 2024 2025 Argentina",
+  "Ley 27.742 articulo 50 deroga 24.013 seguro de desempleo",
+  "Ley 27.742 artículo modificaciones \"prestaciones por desempleo\" Ley 24.013",
+  "Ley 27.742 texto ley bases \"24.013\" art. 50 sustituye deroga",
+  "\"Artículo 19\" \"Ley 24.241\" 30 años",
+  "Ley 27.742 Jubilaciones Pensiones Ley 24.241 modifica",
+  "Argentina migrants social security access 2024 2025 report UNHCR IOM irregulares trabajadores",
+  "UPR Argentina 2024 migrants access social security annex II",
+  "Argentina migrants access to social security UNHCR 2024 report barriers pensions"
+ ]
+}

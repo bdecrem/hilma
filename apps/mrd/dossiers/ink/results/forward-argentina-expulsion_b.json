@@ -1,0 +1,455 @@
+{
+ "name": "forward-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No protection is granted for this right in Argentina at either date: no statute or regulation requires a person facing expulsion or prevented entry to be advised of the possible availability of asylum. The starting answer (No) holds. In 2025, the executive regulation of the Refugee Law (Decreto 646/2025) created a route for a person to request refugee status just before execution of an expulsion order (Art. 7, Cap. III: the DNM must refer the case to CONARE, which suspends execution of the expulsion if it finds protection needs), but it still requires the person to make the request and imposes no duty to advise — so the protection remains absent. Implementation is not rated because the answer is No.",
+   "provisions": [
+    {
+     "instrument": "Ley N° 26.165",
+     "article": "(silent) — no cited provision",
+     "enacted": "2006-11-08",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto Reglamentario 646/2025",
+     "article": "art. 7 (Cap. III, De la prohibición de devolución y la expulsión)",
+     "enacted": "2025-09-10",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto Reglamentario N° 646/2025 (PODER EJECUTIVO NACIONAL)",
+     "article": "art. 7 (Anexo I, Cap. III)",
+     "kind": "new_instrument",
+     "passage": "Cuando, previo a la ejecución inminente de un acto administrativo de expulsión del territorio nacional dictado conforme a la Ley de Migraciones N° 25.871 y sus modificaciones, una persona extranjera solicite el reconocimiento de la condición de refugiado ... la DIRECCIÓN NACIONAL DE MIGRACIONES deberá remitir el caso en consulta a la COMISIÓN NACIONAL PARA LOS REFUGIADOS (CONARE)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto",
+     "what_changed": "Regulates Ley 26.165 for the first time (in force 12/09/2025). It establishes that a person facing expulsion may request refugee status and the DNM must consult CONARE, which suspends execution of the expulsion if it finds protection needs. It does not require authorities to advise anyone of the availability of asylum — the person must know and make the request themselves. No 2023-2026 change to the (absent) protection."
+    }
+   ],
+   "practice_sources": [],
+   "implementation_2023_note": "",
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "The law was left unchanged; the new 2025 regulation was read as adopted, not in any prior version.",
+   "sources_opened": [
+    {
+     "title": "Decreto Reglamentario 646/2025 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto"
+    },
+    {
+     "title": "Ley 25.871, texto actualizado (annotations)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    }
+   ],
+   "starting_answer_concern": "None — the starting answer (No) is consistent with what the law says at both dates.",
+   "confidence": "high",
+   "notes": "Starting answer No; no protection at either date. The new 2025 regulation (Decreto 646/2025, arts. 3 and 7) provides a suspension route after a pending expulsion order, but not an advisory right."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Only refugees (and pending asylum seekers) are protected by chain-refoulement-type reasoning — Ley 26.165, art. 7 (no refugee may be expelled/returned/extradited to a state where life, liberty, security are endangered) and art. 8 (exceptional expulsion, with reasonable time to seek legal admission in a third state) — at both 1 Jan 2023 and 1 Jan 2026. The art. 8 text was not amended in the window; the two 2024 decrees (819/2024 replacing art. 18; 942/2024 replacing arts. 9, 11, 12, 50) leave art. 8 untouched. The new Regulation (Decreto 646/2025, in force 12/09/2025) suspends expulsion pending CONARE consideration of a refugee request, but again it regulates refugee status only and establishes no anti-chain-refoulement rule for other migrants. Implementation is not rated (starting rating, Does Not Apply) because the protection is not general.",
+   "provisions": [
+    {
+     "instrument": "Ley 26.165 (LEY GENERAL DE RECONOCIMIENTO Y PROTECCION AL REFUGIADO)",
+     "article": "art. 8",
+     "enacted": "2006-11-08",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-09-12",
+     "instrument": "Decreto N° 819/2024 (PODER EJECUTIVO NACIONAL)",
+     "article": "art. 18 (replaced)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 18 de la Ley Nº 26.165 ... 'COMISIÓN NACIONAL PARA LOS REFUGIADOS (CONARE)'",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912",
+     "what_changed": "Replaced article 18 of Ley 26.165 (composition of CONARE, adding a Security Service representative). Article 8 untouched; does not bear on the anti-chain-refoulement content of the protection."
+    },
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto N° 942/2024 (DNU)",
+     "article": "arts. 9, 11, 12, 50",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 9° de la Ley Nº 26.165 por el siguiente: 'No será reconocida la condición de refugiado ...'",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+     "what_changed": "Replaced articles 9, 11, 12 and 50 of Ley 26.165 (exceptions, cesación, CONARE and judicial appeal procedure). Article 8 untouched."
+    },
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto Reglamentario N° 646/2025",
+     "article": "art. 7 (Anexo I, Cap. III)",
+     "kind": "new_instrument",
+     "passage": "Interposición de una solicitud previa a la ejecución de una medida de expulsión del territorio nacional",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto",
+     "what_changed": "New regulation of Ley 26.165 (in force 12/09/2025): a person who requests refugee status before an imminent expulsion triggers CONARE consultation and suspension of execution if protection needs are found. Refugee-only; no new all-migrants chain-refoulement ban."
+    }
+   ],
+   "practice_sources": [],
+   "implementation_2023_note": "",
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Article 8 text was read as it stands today; the two 2024 decrees were read in full and were found not to touch art. 8.",
+   "sources_opened": [
+    {
+     "title": "Ley 26.165, texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "title": "Decreto 819/2024 (texto original)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912"
+    },
+    {
+     "title": "Decreto 942/2024 (texto original)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022"
+    },
+    {
+     "title": "Decreto Reglamentario 646/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes) overstates it: the legal protection reaches only refugees/asylum-seekers, not migrants generally, so no protection exists for ordinary migrants. This is the starting answer's own caveat ('No protection of this right for all migrants. However ...'). Kept as given.",
+   "confidence": "high",
+   "notes": "Article 8 not amended in the window; new regulation and 2024 decrees do not change the protection."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "2023: the law (Ley 25.871, arts. 61-62, 69, 74, 89) already required individualized administrative expulsion decisions with legal/judicial review; practice showed ~43-50 expulsions a month (1.21/day in 2023; 1.69/day in 2024, Chequeado), so the protection was normally — but not always — observed; the MRD's starting rating Usually holds. 2026: the same articles exist but were substantially rewritten by DNU 366/2025 (29/05/2025). Article 61 now says the DNM may expel with 'efecto suspensivo' after a shortened irregularity process; article 62 now allows cancellation/expulsion for a single any crime punishable by deprivation of liberty (any modality) (art. 62 b) — previously a crime >5 years — and includes crimes the victim was not convicted of yet ('antecedentes penales'); the appeal regime was shortened to 15 days and administrative appeals were largely eliminated (art. 79), while retention was added and re-entry bans lengthened. CIDH (2025) publicly recorded concern that the reform 'elimina ciertos recursos de apelación' and 'reduce a la mitad los plazos'. Practice data: 920 expulsions efectivizadas in 2025 (19.2% of 4.787 orders) and 10.000 frontier rejections in H1-2026 (CAREF). So implementation dropped from Usually (2023) to Sometimes (2026), on the evidence of legal change plus rising numbers and institutional criticism.",
+   "provisions": [
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 61",
+     "enacted": "2003-12-17",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 62",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 69",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 74",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 89",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025 (DNU), PODER EJECUTIVO NACIONAL",
+     "article": "arts. 61, 62, 69, 74, 75, 76, 78, 79, 80, 86, 89, 114; arts. 81, 84, 110 derogated; art. 123 bis inserted",
+     "kind": "amended",
+     "passage": "ARTÍCULO 15.- Sustitúyese el artículo 61 de la Ley de Migraciones N° 25.871 ... \"Vencido el plazo sin que regularice su situación, la DIRECCIÓN NACIONAL DE MIGRACIONES decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión.\"",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Rewrites the expulsion process: restrictions on residence (art. 62) now cover any doloso crime with deprivation of liberty (not only >5 years), expulsion may be decreed with suspension pending court review, administrative appeals are disallowed in certain cases, re-entry bans are lengthened, and a retention-preventive duty is added."
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Expulsiones de personas migrantes en Argentina: ¿Qué dicen los datos? (CAREF)",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen (Chequeado)",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "implementation_2023_note": "",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Documented substitution of all five cited articles by DNU 366/2025 (read against the annotated consolidated text and the DNU text). Author's notes of annotations in URLs above. 2023 text reconstructed by comparing pre-366/2025 versions (all five articles existed on 1 Jan 2023 with the substance quoted in the starting citation).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871, texto actualizado (annotations)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "CAREF - Expulsiones",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/"
+    },
+    {
+     "title": "Chequeado - Reforma migratoria",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "None material — the starting answer Yes holds under both law versions (the individualized-decision + judicial-review framework survives, though it was made narrower and faster).",
+   "confidence": "high",
+   "notes": "Protection Yes at both dates; implementation dropped Usually → Sometimes."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "2023: arts. 69, 74-89 allowed submissions against expulsion decisions and administrative + judicial review (e.g. 'No procederá la revisión en sede administrativa de los actos dictados por el Director Nacional de Migraciones'). MRD starting rating Sometimes; Usually — I keep it: real review exists but practice data show rising numbers (1.21/day 2023, Chequeado) and illiberal trends. 2026: article 74 remains (judicial review of expulsion decisions) but the remedy architecture was narrowed by DNU 366/2025 — administrative appeals effectively eliminated (art. 79: 'No procederá el recurso de alzada'); art. 81 (competent ministerial authority for alzada) and art. 84 (admissibility of judicial appeal, 30 days) were derogated; appeal windows were shortened to 15 days; retention during review was introduced. Post-reform data (920 expulsions efectivizadas in 2025, 19.2% of 4.787 orders) plus CIDH's 2025 public statement on the eliminated appeals support lowering implementation to Sometimes.",
+   "provisions": [
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 69",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 74",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "arts. 75-84",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 86",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley N° 25.871",
+     "article": "art. 89",
+     "enacted": "2003-12-17",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025 (DNU), PODER EJECUTIVO NACIONAL",
+     "article": "arts. 69, 74, 75, 76, 78, 79, 80, 86, 89; arts. 81, 84, 110 derogated",
+     "kind": "amended",
+     "passage": "ARTÍCULO 34.- Deróganse los artículos 81, 84 y 110 de la Ley de Migraciones N° 25.871 y sus modificaciones.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Narrows the remedy regime: arts. 81 and 84 (in particular the 30-day judicial-appeal window and the competent ministerial authority) are derogated; arts. 74-80 are rewritten (15-day appeal, judicial-only review for DNM acts); art. 89 (control de legalidad) rewritten; art. 86 (legal aid) rewritten.Judicial review remains under art. 76-77."
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CAREF — Expulsiones de personas migrantes en Argentina: ¿Qué dicen los datos?",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "implementation_2023_note": "",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Annotation-backed article-by-article history read from the consolidated text; 2023 texts not separately reproduced, but the desctiption of arts. 74-89 as amended in 2025 is verifiable in the actualizacion page notes.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871, texto actualizado (annotations)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871, texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "CAREF — Expulsiones",
+     "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/"
+    },
+    {
+     "title": "Chequeado — Reforma migratoria",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "Coder's note ('Usually; Sometimes') is inconsistent with the stated rating ('Sometimes; Usually') — the starting rating of Sometimes; Usually is kept.",
+   "confidence": "high",
+   "notes": "Protection Yes at both dates; judicial review still exists, but administrative appeals were eliminated and windows shortened — implementation dropped Sometimes; Usually → Sometimes."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 30,
+  "searches": 9,
+  "reads": 21,
+  "out_tokens": 18820,
+  "peak_context": 63069,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 384
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?id=92016&modo=2",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=413297",
+   "find": null
+  },
+  {
+   "url": "https://www.refworld.org/sites/default/files/2025-06/15143.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "Artículo 1 | Sustitúyese | artículo 61 | expulsión | artículo 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "TÍTULO II"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "Artículo 81 | Artículo 84 | Artículo 69 | Artículo 74"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 89 | ARTICULO 85 | ARTICULO 86"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 62"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "Artículo sustituido por art. 16"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 81 | ARTICULO 84"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+   "find": "Sustitúye | Sustitúyese | artículo 8 | ARTÍCULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "refug"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto",
+   "find": "expul | rechazo | frontera"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-646-2025-417374/texto",
+   "find": "artículo 41 | RECHAZO"
+  },
+  {
+   "url": "https://caref.org.ar/expulsiones-de-personas-migrantes-en-argentina-que-dicen-los-datos/",
+   "find": null
+  },
+  {
+   "url": "https://www.oas.org/es/cidh/prensa/comunicados/2025/217.asp",
+   "find": null
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 8"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 textos actualizados normas que modifican infoleg",
+  "DNU 366/2025 Ley 25.871 migraciones",
+  "Ley 25.871 artículo 81 artículo 84 derogados texto",
+  "Ley 25.871 artículo 81 texto 2023 \"Artículo 81\" recurso",
+  "\"Artículo 84\" \"Ley 25.871\" texto",
+  "Ley 26.165 art 8 historia modificaciones 2023 2024 2025 instituciones",
+  "Argentina expulsiones procedimientos recursos migrantes 2024 2025 Comisión Nacional refugiados Amnesty",
+  "Argentina expulsiones 2024 2025 migrantes informes derechos humanos La Posta documentación",
+  "Ley 26.165 artículo 8 texto expulsión no devolución refugiado"
+ ]
+}

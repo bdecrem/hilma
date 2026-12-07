@@ -1,0 +1,165 @@
+{
+ "name": "forward-argentina-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (art. 1), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 was replaced. It still guarantees immigrants 'acceso igualitario ... a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales' and still lists 'justicia'. The new text adds that this applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which ties equal access to justice to a person's migration category. InfoLEG gives the date in force as publication day, B.O. 29/5/2025.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The constitution (arts. 18 and 75.22) and Ley 25.871 arts. 3.g and 12 are unchanged; the consolidated text in P2 shows no amendment note on them. Art. 6 was replaced by DNU 366/2025, in force from 29 May 2025. It keeps the guarantee of equal access to 'justicia' on the same terms as nationals, but now 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. So the answer is Yes on both dates, but the protection is qualified differently. The practice pages (CAREF on expulsions, Fundación DHI on general regression) say nothing about how migrants are treated in the courts, so they do not show a shift in practice and the starting rating is kept.",
+   "packet": "thin",
+   "missing": "The original pre-2025 Spanish text of art. 6 (InfoLEG texto original or 'redacción anterior'); the constitution (arts. 18, 75.22) read directly; whether Congress rejected DNU 366/2025 or a court suspended it before 1 January 2026; practice evidence on migrants' treatment before administrative, civil and criminal courts in 2021–2025 (MPD, PPN, UN treaty bodies).",
+   "confidence": "low"
+  },
+  "q37": {
+   "question_id": 37,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (art. 28), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 86",
+     "kind": "amended",
+     "what_changed": "Before: foreigners without financial means had free legal assistance in proceedings that 'may lead to' denial of entry, return or expulsion (per the MRD citation). After: free legal assistance only for foreigners who 'acrediten carecer de medios económicos', and only in proceedings 'que dispongan su retorno a su país de origen u ordenen su expulsión'. Denial of entry is no longer mentioned. This narrows the right but does not remove it.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (art. 10), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 35",
+     "kind": "amended",
+     "what_changed": "Decisions refusing entry at the border can now be challenged 'exclusivamente desde el exterior, mediante petición efectuada ante las delegaciones diplomáticas'. This shows that border-refusal proceedings now sit outside the in-country counsel guarantee.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Art. 86 was replaced by DNU 366/2025, in force from publication on 29 May 2025. It still grants 'asistencia jurídica gratuita' in administrative and judicial proceedings that order return or expulsion. However, the person must now prove a lack of means ('acrediten carecer de medios económicos'), and denial of entry is no longer covered. So the right exists on both dates but in narrower form in 2026. The pre-2025 text is reconstructed only from the MRD's English citation. No practice source on public-defender assistance was actually read, so the starting implementation rating is kept.",
+   "packet": "thin",
+   "missing": "The original Spanish text of art. 86 before 2025 (InfoLEG texto original); Decreto 616/2010 art. 86 as currently in force (P3 returned 'page not found' and P4 did not show art. 86); Ley 27.149 art. 35.e; the MPD's reports on migration proceedings for 2022–2025 (mpd.gov.ar PERSONASMOVILIDAD2024.pdf), which the researcher named but did not read.",
+   "confidence": "low"
+  },
+  "q39": {
+   "question_id": 39,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (art. 28), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 86",
+     "kind": "amended",
+     "what_changed": "Art. 86 was replaced, but its interpreter sentence survives unchanged: 'Además, tendrán derecho a la asistencia de un intérprete si no comprenden o hablan el idioma oficial'. That sentence concerns migration proceedings. The interpreter right in criminal proceedings (Código Procesal Penal art. 268) is not touched by the DNU.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive criminal-procedure rule, art. 268 of the Código Procesal Penal de la Nación ('el juez nombrará un intérprete...'), is not among the provisions DNU 366/2025 replaced. The interpreter clause in Ley 25.871 art. 86 was kept word for word when the article was replaced. The answer is therefore Yes on both dates and the protection is unchanged. No practice evidence covering the window was read, so implementation stays at the starting level.",
+   "packet": "thin",
+   "missing": "Art. 268 of the Código Procesal Penal de la Nación and its version history; the matching interpreter provision of the Código Procesal Penal Federal (Ley 27.063), which was being brought into force in more jurisdictions in 2024–2025; practice evidence on interpretation for foreign defendants (MPD, CCPR concluding observations).",
+   "confidence": "medium"
+  },
+  "q41": {
+   "question_id": 41,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (arts. 9–11), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, arts. 34, 35, 37",
+     "kind": "amended",
+     "what_changed": "Arts. 34, 35 and 37 were replaced. Under new art. 37, a foreigner who enters through an unauthorized place or avoids migration control 'será pasible de expulsión'; if caught in the act ('flagrancia'), the person is refused entry at the border under art. 35. These remain administrative measures. No criminal sanction for unauthorized entry was created or removed.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The starting answer for 2023 is 'No' and is kept as given. The DNU 366/2025 amendments to arts. 34–37, in force from 29 May 2025, only changed the administrative consequences of irregular entry (expulsion and border refusal under 'flagrancia'). They added no criminal offence and no exemption, so nothing changed on this indicator and the answer is 'No' on both dates. Concern about the starting answer: its own citation says 'Immigration offenses can not be criminalized' and that irregular entry gives rise only to administrative sanctions, which looks more like a 'Yes'. That is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "Ley 25.871 arts. 34–37 as they stood before May 2025 (InfoLEG texto original); the Código Penal, to confirm there is no offence of unauthorized entry; the MRD's basis for coding 'No'.",
+   "confidence": "medium"
+  },
+  "q43": {
+   "question_id": 43,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The rule that decides this indicator is Ley 27.372, which grants rights to 'víctimas' with no distinction by nationality or migration status. It sits alongside art. 20 of the constitution (foreigners enjoy the civil rights of citizens) and art. 5 of Ley 25.871, whose text in P2 carries no amendment note. Art. 6 of Ley 25.871 was qualified by DNU 366/2025 ('de acuerdo con ... cada categoría migratoria'), but that does not change a victim's standing as complainant under Ley 27.372. The answer is Yes on both dates. No practice evidence on migrant victims was read, so the starting rating is kept.",
+   "packet": "thin",
+   "missing": "The text and version history of Ley 27.372 (InfoLEG), which the researcher did not actually open; the victim and complainant provisions of the Código Procesal Penal Federal; practice evidence on migrant victims' access to criminal proceedings (MPD, DOVIC, UN reports).",
+   "confidence": "low"
+  },
+  "q45": {
+   "question_id": 45,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (art. 6), amending Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 23.ñ",
+     "kind": "amended",
+     "what_changed": "DNU 366/2025 added a new inciso ñ (residence for family reunification) to art. 23. Inciso m (humanitarian reasons), which is the avenue for trafficking and smuggling victims, carries no amendment note and is unchanged. The event does not touch the indicator.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "Art. 23.m of Ley 25.871 in the consolidated text still reads 'Razones Humanitarias: Extranjeros que invoquen razones humanitarias que justifiquen a juicio de la Dirección Nacional de Migraciones un tratamiento especial', with no amendment note. The 2025 DNU only added inciso ñ. The avenue to status that the starting answer relies on therefore exists on both dates. The CAREF and DHI pages do not address victims of crime, so no shift in practice is documented and the starting rating is kept.",
+   "packet": "thin",
+   "missing": "Decreto 616/2010 art. 23.m, which lists trafficking and smuggling victims (P3 failed and P4 did not reach art. 23); Ley 26.364 art. 6 (as amended by Ley 26.842); practice data on humanitarian residence granted to crime victims in 2021–2025 (DNM, PROTEX, UNHCR/IOM).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 52,
+  "out_tokens": 6189,
+  "tokens": {
+   "input": 1230,
+   "output": 6189,
+   "cache_read": 45075,
+   "cache_write": 47751
+  },
+  "cost_usd": 0.5114
+ },
+ "opened": [],
+ "searches": []
+}

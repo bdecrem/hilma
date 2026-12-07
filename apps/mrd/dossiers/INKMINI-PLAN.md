@@ -100,6 +100,23 @@ What Opus found: forward, the protection answer changed for 2 questions in Argen
 Argentina and 1 in Chile. These Opus answers were a cost test and are not on the website. They are
 the free answer key for the experiments below.
 
+### Job 2 with Inkmini, forward 2023 to 2026 (Dec 7; `ink/REPORT-forward.md`, `ink/REPORT-forward-fwd-packet.md`)
+
+Graded against Opus alone (Nov 20), which is the expensive way's answer, not the truth. One run each.
+
+| Argentina, 63 questions | same 2026 answer | Opus's 2 changes | changes Opus has not | same implementation rating | Opus's 108 dated events found | cost | time |
+|---|---|---|---|---|---|---|---|
+| Keep every 2023 answer | 61 | 0 | 0 | | | $0 | |
+| Inkmini alone | 61 | 2 of 2 | 2 | 38 | 91 | $0 | 88 min |
+| **Opus deciding from Inkmini's passages** | 61 | 1 of 2 | 1 | 48 | 94 | **$8.91** | 88 min + 8 min |
+| Opus alone | | | | | | $30.17 | 1.8 h |
+
+- Inkmini's two invented changes (q7, q47) are misreadings; Opus on its passages has Opus alone's
+  answer for both.
+- The two answers where Opus on the passages differs from Opus alone (q79, q109) are judgment calls
+  on the 2025 decree; on q79 Opus alone wrote itself that a coder could keep "Yes". No law was missed.
+- Chile: running (Dec 7, afternoon).
+
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 
 About $19,000: 25 new countries coded and checked, the six test countries corrected, 46 forward
