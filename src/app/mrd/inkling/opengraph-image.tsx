@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og'
 import { ogFont } from '@/lib/og-fonts'
 
 export const runtime = 'nodejs'
-export const alt = 'How to finish the MRD for less'
+export const alt = 'MRD Next Steps'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -23,7 +23,7 @@ export default async function Image() {
       <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', background: PAPER, color: INK, fontFamily: 'Inter Tight', padding: '64px 72px' }}>
         <div style={{ display: 'flex', fontSize: 26, fontWeight: 600, color: MUTE }}>Migrant Rights Database</div>
         <div style={{ display: 'flex', flexDirection: 'column', marginTop: 20, fontSize: 64, fontWeight: 900, lineHeight: 1.02, letterSpacing: -2 }}>
-          <span>How to finish</span><span>the MRD for less</span>
+          <span>MRD Next Steps</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', marginTop: 48, gap: 22 }}>
           {BARS.map(r => (

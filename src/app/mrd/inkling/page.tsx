@@ -3,7 +3,7 @@ import { load } from './data'
 
 export const dynamic = 'force-static'
 
-const TITLE = 'How to finish the MRD for less'
+const TITLE = 'MRD Next Steps'
 const DESC = 'Three tests of a free model on our own computer doing the legal research, and a proposal for finishing all 77 countries.'
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export default function Page() {
   return (
     <main>
       <a className="back" href="/mrd/dossiers">← MRD dossiers</a>
-      <h1>How to finish the MRD for less</h1>
+      <h1>MRD Next Steps</h1>
       <p className="date">December 8, 2026</p>
 
       <p className="answer">

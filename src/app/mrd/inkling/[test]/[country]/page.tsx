@@ -33,7 +33,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <main className="wide">
-      <a className="back" href="/mrd/inkling">← How to finish the MRD for less</a>
+      <a className="back" href="/mrd/inkling">← MRD Next Steps</a>
       <h1>{name}: {COUNTRY[country]}</h1>
       <p className="answer">
         {qs.length} questions. Inkling 2 Mini did the research; Claude Opus gave each answer from it, for ${d.cost.toFixed(2)}.{' '}
