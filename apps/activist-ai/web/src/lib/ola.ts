@@ -1057,7 +1057,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   /** The conversations running on Ola's computer right now (opencode's GET /api/session/active), or null when it did not answer. */
   async function runningNow(): Promise<Set<string> | null> {
     try {
-      const res = await fetch(`${baseUrl.replace(/\/$/, '')}/api/session/active`, { headers: deskHeaders(), credentials: 'same-origin' })
+      const res = await fetch(`${baseUrl.replace(/\/$/, '')}/api/session/active`, { headers: { ...deskHeaders(), ...LOOK }, credentials: 'same-origin' })
       if (!res.ok) return null
       const data = ((await res.json()) as any)?.data
       return new Set(data && typeof data === 'object' && !Array.isArray(data) ? Object.keys(data).filter((id) => data[id]?.type === 'running') : [])

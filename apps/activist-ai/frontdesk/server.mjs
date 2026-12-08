@@ -671,6 +671,9 @@ export function makeFrontDesk(cfg = config()) {
       if (need === 'run' && !canRun) return json(res, 403, readOnly)
       // An open tab's event stream does not wake a workspace stopped for idleness; opening the
       // project (or any other request) does.
+      // "What is running?" never turns a computer on: nothing runs in one that is off (Bart, Dec 7:
+      // a project he turned off came back on by itself; the page asks this every few seconds).
+      if (req.method === 'GET' && p === '/oc/api/session/active' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
       const kept = look.of(req, ws.slug)
       if (kept) {
         if (p === '/oc/api/event') return json(res, 503, { error: 'asleep', message: 'Your workspace is resting. Open the project to wake it.' }, { 'retry-after': '30' })
