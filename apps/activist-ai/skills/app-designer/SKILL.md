@@ -3,7 +3,7 @@ name: app-designer
 description: Only when the person asks by name for Ola's app-designer skill. Not for an ordinary request to make or fix an app screen, which you build yourself (AGENTS.md).
 license: Proprietary
 metadata:
-  ola/version: "3"
+  ola/version: "4"
   ola/specialists: "see (ola-see), optional"
   ola/evals: "u6-phone-screens u7-app-unfinished"
   ola/owner: "ola"
@@ -61,5 +61,9 @@ app on the platform: standard sizes, standard navigation, and the screens every 
 - One accent color for actions and selection; the rest is the platform's grays.
 - No gradients, glows, emoji icons, or decorative illustrations. Icons are simple line drawings in
   `app.css`'s set or drawn the same way.
+- Every word, badge and movement helps the person understand where they are or what to do next.
+  Nothing about how the app was made, no status badge for the normal state ("Active", "Synced"), no
+  marketing verbs or greetings where a title belongs, no sentence that repeats its button, no label
+  that is a name from the data, nothing that moves without a change to show.
 - Every list has an empty state, every action that deletes asks first, and Settings has an About row
   with the version.

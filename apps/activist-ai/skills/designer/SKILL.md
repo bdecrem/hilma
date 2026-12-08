@@ -3,7 +3,7 @@ name: designer
 description: Only when the person asks by name for Ola's designer skill, Ola's house style, or two or more design concepts compared side by side as pictures. Not for an ordinary request to make or fix a web page, which you design yourself (AGENTS.md).
 license: Proprietary
 metadata:
-  ola/version: "10"
+  ola/version: "11"
   ola/specialists: "see (ola-see), optional"
   ola/evals: "s7-design-report-page s8-design-dashboard u1-tenants-event u2-results-page u3-dashboard u4-report-site u5-signup-flow u8-three-concepts u9-block-party u10-youth-strike u11-garden-fundraiser"
   ola/owner: "ola"
@@ -127,3 +127,7 @@ you decided in `design/notes.md` in a few lines.
   `--wait 3000`, for anything that moves). Fix what is missing or wrong; the hand-off names each item and what you saw.
 - Polish by looking and removing, never by adding decoration. In Bold too: every color, shape and
   gradient belongs to the system or the subject; nothing is there only to fill space.
+- Every word, badge and movement helps the person understand what this is, where they are, or what
+  to do next. Nothing about how the page was made, no status badge for the normal state, no
+  marketing verbs or slogans, no sentence that repeats its button, nothing that moves without a
+  change to show (`references/slop-and-plain.md`).
