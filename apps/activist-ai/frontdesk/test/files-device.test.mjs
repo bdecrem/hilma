@@ -139,7 +139,7 @@ test('"This was wrong": the owner reads and takes back their own mark', async ()
 
 test('what a device still cannot reach', async () => {
   assert.equal((await asMac('nell', 'tenants-ab12/api/activity', { method: 'GET' })).status, 404)
-  assert.equal((await asMac('nell', 'tenants-ab12/api/disk', { method: 'GET' })).status, 404)
+  assert.equal((await asMac('nell', 'tenants-ab12/api/jobs', { method: 'GET' })).status, 404)
   assert.equal((await asMac('nell', 'tenants-ab12/api/files', { method: 'PUT', body: 'x' })).status, 404)
   assert.equal((await asMac('nell', 'tenants-ab12/api/uploads/not-an-id', { method: 'GET' })).status, 404)
 })

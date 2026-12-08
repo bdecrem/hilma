@@ -443,9 +443,23 @@ struct ConversationScreen: View {
 
 struct PhoneFiles: View {
   var store: OlaStore
+  /// A cloud project's sheet has two views, as the website's: its files, and what Ola made.
+  enum Tab: String { case files, made }
+  @State private var tab: Tab
   @State private var preview: URL?
   @State private var page: String?
   @State private var folder = ""
+  /// The page whose publish sheet is open.
+  @State private var publishing: String?
+  @Environment(\.openURL) private var openURL
+
+  init(store: OlaStore, tab: Tab = .files) {
+    self.store = store
+    _tab = State(initialValue: tab)
+  }
+
+  var cloud: Bool { store.config?.account == true }
+  var showsMade: Bool { cloud && tab == .made }
   @State private var importing = false
   @State private var choosingPhotos = false
   /// The file whose Delete waits for the person's yes.
@@ -454,34 +468,31 @@ struct PhoneFiles: View {
   var body: some View {
     NavigationStack {
       List {
-        if FilesActivity.shown(store) {
-          FilesActivity(store: store).listRowBackground(Ola.paper)
+        if cloud, folder.isEmpty {
+          Picker("", selection: $tab) {
+            Text("Files").tag(Tab.files)
+            Text(MadeWords.tab).tag(Tab.made)
+          }
+          .pickerStyle(.segmented).labelsHidden()
+          .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
         }
-        ForEach(store.files[folder] ?? []) { f in
-          Button {
-            if f.isDirectory { folder = f.path; Task { await store.loadFiles(f.path) } }
-            else if f.name.hasSuffix(".html") { PhoneOpen.page(f.path, store: store) { page = $0 } }
-            else { open(f) }
-          } label: {
-            Label(f.name, systemImage: f.isDirectory ? "folder" : "doc").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
-          }
-          .listRowBackground(Ola.paper)
-          .swipeActions {
-            if store.mayChangeFiles, !f.isDirectory { Button("Delete") { deleting = f }.tint(Ola.vermilion) }
-          }
+        if showsMade {
+          PhoneMadeRows(store: store, open: openThing, publish: { publishing = $0 })
+        } else {
+          files
         }
       }
       .scrollContentBackground(.hidden)
       .background(Ola.paper)
-      .navigationTitle(folder.isEmpty ? "Files" : folder)
+      .navigationTitle(showsMade ? MadeWords.tab : folder.isEmpty ? "Files" : folder)
       .navigationBarTitleDisplayMode(.inline)
       .toolbar {
-        if !folder.isEmpty {
+        if !folder.isEmpty, !showsMade {
           ToolbarItem(placement: .topBarLeading) {
             Button("Up") { folder = (folder.dropLast() as Substring).split(separator: "/").dropLast().joined(separator: "/").appending(folder.split(separator: "/").count > 1 ? "/" : "") }
           }
         }
-        if store.mayChangeFiles {
+        if store.mayChangeFiles, !showsMade {
           ToolbarItem(placement: .topBarTrailing) {
             Menu {
               Button("Files", systemImage: "folder") { importing = true }
@@ -503,13 +514,42 @@ struct PhoneFiles: View {
       .phoneAddFiles(store, files: $importing, photos: $choosingPhotos) {}
       .replaceFileAlert(store)
       .task { await store.loadFiles(folder) }
-      .refreshable { await store.loadFiles(folder) }
+      // What Ola made is read when it is shown (a look: it never turns the computer on).
+      .task(id: showsMade) { if showsMade { await store.loadMade() } }
+      .refreshable { if showsMade { await store.loadMade() } else { await store.loadFiles(folder) } }
       .quickLookPreview($preview)
       .sheet(item: Binding(get: { page.map { PagePath(path: $0) } }, set: { page = $0?.path })) { p in
         NavigationStack { PageView(store: store, path: p.path).ignoresSafeArea(edges: .bottom).navigationTitle((p.path as NSString).lastPathComponent).navigationBarTitleDisplayMode(.inline) }
       }
+      .sheet(item: Binding(get: { publishing.map { PagePath(path: $0) } }, set: { publishing = $0?.path })) { p in
+        PublishSheet(store: store, page: p.path) { publishing = nil }
+      }
     }
     .tint(Ola.blue)
+  }
+
+  @ViewBuilder var files: some View {
+    if FilesActivity.shown(store) {
+      FilesActivity(store: store).listRowBackground(Ola.paper)
+    }
+    ForEach(store.files[folder] ?? []) { f in
+      Button {
+        if f.isDirectory { folder = f.path; Task { await store.loadFiles(f.path) } }
+        else if f.name.hasSuffix(".html") { PhoneOpen.page(f.path, store: store) { page = $0 } }
+        else { open(f) }
+      } label: {
+        Label(f.name, systemImage: f.isDirectory ? "folder" : "doc").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+      }
+      .listRowBackground(Ola.paper)
+      .swipeActions {
+        if store.mayChangeFiles, !f.isDirectory { Button("Delete") { deleting = f }.tint(Ola.vermilion) }
+      }
+    }
+  }
+
+  /// A thing Ola made opens as a file does here: a page as a page, anything else in Quick Look.
+  func openThing(_ path: String) {
+    if path.lowercased().hasSuffix(".html") || path.lowercased().hasSuffix(".htm") { PhoneOpen.page(path, store: store) { page = $0 } } else { open(FileEntry(path: path, isDirectory: false)) }
   }
 
   func open(_ f: FileEntry) {
@@ -519,6 +559,71 @@ struct PhoneFiles: View {
       try? FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
       try? data.write(to: url)
       preview = url
+    }
+  }
+}
+
+/// What Ola made, by kind, then what it downloaded and the links elsewhere (the website's Artifacts).
+/// A tap opens it; the owner's Publish is a swipe on a page, and in its menu.
+struct PhoneMadeRows: View {
+  var store: OlaStore
+  var open: (String) -> Void
+  var publish: (String) -> Void
+  @Environment(\.openURL) private var openURL
+
+  var mayPublish: Bool { store.site?.offersPublish == true }
+
+  var body: some View {
+    if let m = store.made {
+      ForEach(m.groups) { g in
+        Section { ForEach(g.things) { t in row(t) } } header: { Text("\(g.title)  \(g.things.count)") }
+      }
+      if m.things.isEmpty { Text(MadeWords.nothing).foregroundStyle(Ola.ink3).listRowBackground(Ola.paper) }
+      if !m.sources.isEmpty {
+        Section { ForEach(m.sources) { t in row(t) } } header: { Text("\(MadeWords.sources)  \(m.sources.count)") } footer: { Text(MadeWords.sourcesLede) }
+      }
+      if !m.links.isEmpty {
+        Section {
+          ForEach(m.links) { l in
+            Button { openURL(l.url) } label: {
+              VStack(alignment: .leading, spacing: 2) {
+                Text(l.label).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+                Text(MadeWords.shortAddress(l.url)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
+                if let n = l.note { Text(n).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3) }
+              }
+            }
+            .listRowBackground(Ola.paper)
+          }
+        } header: { Text("\(MadeWords.elsewhere)  \(m.links.count)") } footer: { Text(MadeWords.elsewhereLede) }
+      }
+    } else if let p = store.madeProblem {
+      Text(p).foregroundStyle(Ola.vermilionText).listRowBackground(Ola.paper)
+    } else {
+      ProgressView().frame(maxWidth: .infinity).listRowBackground(Color.clear)
+    }
+  }
+
+  func row(_ t: MadeThing) -> some View {
+    let address = store.site?.address(of: t.file, copies: t.copies)
+    return Button { if let f = t.file { open(f) } } label: {
+      Label {
+        VStack(alignment: .leading, spacing: 2) {
+          Text(t.title).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+          Text(madeLine(t, site: store.site)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(2)
+        }
+      } icon: { Image(systemName: MadeIcons.of(t.kind)) }
+    }
+    .listRowBackground(Ola.paper)
+    .swipeActions {
+      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? MadeWords.publish : MadeWords.published) { publish(f) }.tint(Ola.blue) }
+    }
+    .contextMenu {
+      if let f = t.file { Button(MadeWords.open, systemImage: "doc") { open(f) } }
+      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? MadeWords.publish : MadeWords.published, systemImage: "globe") { publish(f) } }
+      if let address {
+        Button(PublishWords.copy, systemImage: "doc.on.doc") { Pasteboard.copy(address) }
+        Button("Open \(MadeWords.short(address))", systemImage: "safari") { if let u = URL(string: address) { openURL(u) } }
+      }
     }
   }
 }
@@ -535,7 +640,6 @@ enum PhoneOpen {
   }
 }
 
-struct PagePath: Identifiable { var path: String; var id: String { path } }
 
 enum UIScheme {
   static func room(_ scheme: ColorScheme) -> Color {

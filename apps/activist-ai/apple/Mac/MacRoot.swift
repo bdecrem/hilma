@@ -548,48 +548,73 @@ struct DeskMark: View {
 
 struct FilesPanel: View {
   var store: OlaStore
+  /// A cloud project's panel has two views, as the website's: its files, and what Ola made.
+  enum Tab: String { case files, made }
+  @State private var tab: Tab
   @State private var preview: URL?
   @State private var loading: String?
   @State private var problem: String?
   /// The file whose Delete waits for the person's yes.
   @State private var deleting: FileEntry?
+  /// The page whose publish sheet is open.
+  @State private var publishing: String?
   @Environment(\.openWindow) private var openWindow
   @Environment(\.addFiles) private var addFiles
 
+  init(store: OlaStore, tab: Tab = .files) {
+    self.store = store
+    _tab = State(initialValue: tab)
+  }
+
   var folder: String { store.projectFolder.replacingOccurrences(of: "/Users/admin", with: "~") }
+  var cloud: Bool { store.config?.account == true }
+  var showsMade: Bool { cloud && tab == .made }
 
   var body: some View {
     VStack(alignment: .leading, spacing: 0) {
       HStack(alignment: .center, spacing: Space.s) {
-        VStack(alignment: .leading, spacing: 1) {
-          Text("Files").font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
-          Text(folder).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle).help(folder)
+        if cloud {
+          Picker("", selection: $tab) {
+            Text("Files").tag(Tab.files)
+            Text(MadeWords.tab).tag(Tab.made)
+          }
+          .pickerStyle(.segmented).labelsHidden().fixedSize()
+        } else {
+          VStack(alignment: .leading, spacing: 1) {
+            Text("Files").font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
+            Text(folder).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle).help(folder)
+          }
         }
         Spacer()
-        if let addFiles, store.mayChangeFiles {
+        if let addFiles, store.mayChangeFiles, !showsMade {
           Button("Add files", action: addFiles.files).buttonStyle(LinkButton(weight: .semibold)).disabled(store.uploading != nil)
         }
-        Button { Task { await reload() } } label: {
+        Button { Task { if showsMade { await store.loadMade() } else { await reload() } } } label: {
           Image(systemName: "arrow.clockwise").font(.system(size: Metrics.ui - 1, weight: .medium)).frame(width: 24, height: 22).contentShape(Rectangle())
             .hoverFill(Ola.paperHover)
         }
-        .buttonStyle(.plain).foregroundStyle(Ola.ink2).help("Reload the files")
+        .buttonStyle(.plain).foregroundStyle(Ola.ink2).help(showsMade ? "Reload what Ola made" : "Reload the files")
       }
       .padding(.leading, Space.l).padding(.trailing, Space.s).padding(.vertical, Space.s + 2)
       Rectangle().fill(Ola.rule).frame(height: 1)
-      if FilesActivity.shown(store) {
+      if FilesActivity.shown(store), !showsMade {
         FilesActivity(store: store).padding(.horizontal, Space.l).padding(.vertical, Space.s)
         Rectangle().fill(Ola.rule).frame(height: 1)
       }
       ScrollView {
-        VStack(alignment: .leading, spacing: 0) {
-          FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading,
-                     delete: store.mayChangeFiles ? { deleting = $0 } : nil)
-          if store.files[""]?.isEmpty == true {
-            Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
+        if showsMade {
+          MadeRows(store: store, open: { open(FileEntry(path: $0, isDirectory: false)) }, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, publish: { publishing = $0 }, loading: loading)
+            .padding(.horizontal, Space.s).padding(.vertical, 6)
+        } else {
+          VStack(alignment: .leading, spacing: 0) {
+            FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading,
+                       delete: store.mayChangeFiles ? { deleting = $0 } : nil)
+            if store.files[""]?.isEmpty == true {
+              Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
+            }
           }
+          .padding(.horizontal, Space.s).padding(.vertical, 6)
         }
-        .padding(.horizontal, Space.s).padding(.vertical, 6)
       }
       if let problem {
         Label(problem, systemImage: "exclamationmark.circle").font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText).padding(Space.m)
@@ -606,8 +631,13 @@ struct FilesPanel: View {
       Text(CloudFiles.deleteNotice)
     }
     .quickLookPreview($preview)
+    .sheet(item: Binding(get: { publishing.map { PagePath(path: $0) } }, set: { publishing = $0?.path })) { p in
+      PublishSheet(store: store, page: p.path) { publishing = nil }
+    }
     .task { if store.files[""] == nil { await reload() } }
-    .onChange(of: store.running.count) { _, _ in Task { await reload() } }
+    // What Ola made is read when it is shown (a look: it never turns the computer on).
+    .task(id: showsMade) { if showsMade { await store.loadMade() } }
+    .onChange(of: store.running.count) { _, _ in Task { await reload(); if showsMade { await store.loadMade() } } }
   }
 
   func reload() async {
@@ -631,6 +661,103 @@ struct FilesPanel: View {
         problem = "\(f.name) could not be opened."
       }
     }
+  }
+}
+
+/// What Ola made, by kind, then what it downloaded and the links elsewhere (the website's panel).
+/// A thing opens as a file does here; the owner's Publish is on a page, in its row and its menu.
+struct MadeRows: View {
+  var store: OlaStore
+  var open: (String) -> Void
+  var page: (String) -> Void
+  var publish: (String) -> Void
+  var loading: String?
+  @Environment(\.openURL) private var openURL
+
+  var body: some View {
+    VStack(alignment: .leading, spacing: 0) {
+      if let m = store.made {
+        ForEach(m.groups) { g in
+          heading(g.title, count: g.things.count)
+          ForEach(g.things) { t in row(t) }
+        }
+        if m.things.isEmpty { Text(MadeWords.nothing).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s) }
+        if !m.sources.isEmpty {
+          heading(MadeWords.sources, count: m.sources.count)
+          lede(MadeWords.sourcesLede)
+          ForEach(m.sources) { t in row(t) }
+        }
+        if !m.links.isEmpty {
+          heading(MadeWords.elsewhere, count: m.links.count)
+          lede(MadeWords.elsewhereLede)
+          ForEach(m.links) { l in link(l) }
+        }
+      } else if let p = store.madeProblem {
+        Text(p).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText).padding(Space.s).fixedSize(horizontal: false, vertical: true)
+      } else {
+        ProgressView().controlSize(.small).padding(Space.s)
+      }
+    }
+  }
+
+  func heading(_ title: String, count: Int) -> some View {
+    (Text(title).font(OlaFont.sans(Metrics.meta, .semibold)).foregroundColor(Ola.ink2) + Text("  \(count)").font(OlaFont.sans(Metrics.meta)).foregroundColor(Ola.ink3))
+      .padding(.horizontal, 4).padding(.top, Space.m).padding(.bottom, 4)
+  }
+
+  func lede(_ text: String) -> some View {
+    Text(text).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).fixedSize(horizontal: false, vertical: true).padding(.horizontal, 4).padding(.bottom, 4)
+  }
+
+  var mayPublish: Bool { store.site?.offersPublish == true }
+
+  func row(_ t: MadeThing) -> some View {
+    let address = store.site?.address(of: t.file, copies: t.copies)
+    return HStack(alignment: .firstTextBaseline, spacing: 6) {
+      Image(systemName: MadeIcons.of(t.kind)).font(.system(size: Metrics.ui - 2)).foregroundStyle(Ola.ink3).frame(width: 16)
+      VStack(alignment: .leading, spacing: 1) {
+        Text(t.title).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink).lineLimit(2)
+        Text(madeLine(t, site: store.site)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(2).truncationMode(.tail)
+      }
+      Spacer(minLength: Space.xs)
+      if loading == t.file { ProgressView().controlSize(.mini) }
+      if mayPublish, t.publishable, let f = t.file {
+        Button(address == nil ? MadeWords.publish : MadeWords.published) { publish(f) }.buttonStyle(LinkButton(weight: .semibold))
+      }
+    }
+    .padding(.horizontal, 4).padding(.vertical, 4)
+    .contentShape(Rectangle())
+    .hoverFill(Ola.paperHover, radius: 4)
+    .onTapGesture { openThing(t) }
+    .contextMenu {
+      if t.file != nil { Button(MadeWords.open) { openThing(t) } }
+      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? "\(MadeWords.publish)\u{2026}" : "\(MadeWords.published)\u{2026}") { publish(f) } }
+      if let address {
+        Button(PublishWords.copy) { Pasteboard.copy(address) }
+        Button("Open \(MadeWords.short(address))") { if let u = URL(string: address) { openURL(u) } }
+      }
+    }
+  }
+
+  func openThing(_ t: MadeThing) {
+    guard let f = t.file else { return }
+    if f.lowercased().hasSuffix(".html") || f.lowercased().hasSuffix(".htm") { page(f) } else { open(f) }
+  }
+
+  func link(_ l: ProjectLink) -> some View {
+    HStack(alignment: .firstTextBaseline, spacing: 6) {
+      Image(systemName: "arrow.up.right.square").font(.system(size: Metrics.ui - 2)).foregroundStyle(Ola.ink3).frame(width: 16)
+      VStack(alignment: .leading, spacing: 1) {
+        Text(l.label).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+        Text(MadeWords.shortAddress(l.url)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
+        if let n = l.note { Text(n).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).fixedSize(horizontal: false, vertical: true) }
+      }
+      Spacer(minLength: 0)
+    }
+    .padding(.horizontal, 4).padding(.vertical, 4)
+    .contentShape(Rectangle())
+    .hoverFill(Ola.paperHover, radius: 4)
+    .onTapGesture { openURL(l.url) }
   }
 }
 

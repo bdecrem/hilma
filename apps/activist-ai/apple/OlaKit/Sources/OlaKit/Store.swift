@@ -1184,6 +1184,12 @@ public final class OlaStore {
     replaceQueue = []
     wrongMarks = []
     wrongAsked = []
+    // Another project: its own list and settings, read when shown.
+    made = nil
+    site = nil
+    madeProblem = nil
+    projectSettings = nil
+    settingsProblem = nil
   }
 
   /// "Add files": each chosen file sent to the project, one after another, a big one in pieces. A
@@ -1309,6 +1315,112 @@ public final class OlaStore {
       throw CloudProblem(WrongWords.failed)
     }
     if marked { wrongMarks.insert(t.id) } else { wrongMarks.remove(t.id) }
+  }
+
+  // MARK: Made by Ola, Publish and the project's Settings (the cloud; Dec 8, as the website does)
+
+  /// What Ola made, its sources and the links elsewhere; nil until read (or away from the cloud).
+  public private(set) var made: MadeList?
+  /// What of the project is published, and whether this person may publish.
+  public private(set) var site: SiteStatus?
+  /// Why the list could not be read just now.
+  public private(set) var madeProblem: String?
+
+  /// Reads the list and what is published. Both are looks: a project whose computer is off shows
+  /// what it had at the last stop, and stays off.
+  public func loadMade() async {
+    guard live, config?.account == true, let client else { return }
+    do {
+      made = try await client.projectMade()
+      madeProblem = nil
+    } catch {
+      if made == nil { madeProblem = CloudFiles.words(error) }
+    }
+    if let s = try? await client.siteStatus() { site = s }
+  }
+
+  /// The app server's look at what a publish yes would put online (the website's sheet asks it the
+  /// same): `whole` asks for the page's whole folder. Throws the app server's sentence.
+  public func sitePlan(page: String, whole: Bool) async throws -> SitePlan {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    let sel: JSON = whole ? ["folder": .string(PublishWords.folder(of: page) ?? "")] : ["page": .string(page)]
+    do {
+      guard let plan = SitePlan.from(try await client.sitePreview(sel), selection: sel) else { throw CloudProblem(PublishWords.failed) }
+      return plan
+    } catch let e as CloudProblem {
+      throw e
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// The owner's yes for exactly that list. What is published is read again.
+  public func publishSite(_ plan: SitePlan) async throws -> SiteDone {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    do {
+      let d = try await client.publishSite(plan)
+      if let s = try? await client.siteStatus() { site = s }
+      return d
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// Unpublish, after the person's second yes.
+  public func unpublishSite() async throws {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    do {
+      try await client.unpublishSite()
+      if let s = try? await client.siteStatus() { site = s }
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// The cloud project's Settings, as the website's page shows them; nil until read.
+  public private(set) var projectSettings: ProjectSettings?
+  /// Why a change or the read did not work, in the app server's words or the website's.
+  public var settingsProblem: String?
+  /// A fallback switch changed: the app refreshes what its box offers.
+  public var onProjectSettingsChanged: (() -> Void)?
+
+  public func loadProjectSettings() async {
+    guard live, config?.account == true, let client else { return }
+    do {
+      projectSettings = try await client.projectSettings()
+      if settingsProblem == SettingsWords.failed { settingsProblem = nil }
+    } catch {
+      if projectSettings == nil { settingsProblem = CloudFiles.words(error) }
+    }
+  }
+
+  /// One change, then the settings read again (the website's `act`).
+  private func changeSetting(_ f: (OpenCodeClient) async throws -> Void) async {
+    guard let client else { return }
+    settingsProblem = nil
+    do {
+      try await f(client)
+    } catch OlaError.server(_, let m) where !m.isEmpty {
+      settingsProblem = m
+    } catch {
+      settingsProblem = SettingsWords.failed
+    }
+    await loadProjectSettings()
+    onProjectSettingsChanged?()
+  }
+
+  /// A fallback switch; turning one on follows the person's yes to its consent.
+  public func setCloudFallback(_ f: Fallback, on: Bool) async { await changeSetting { try await $0.setFallback(f, on: on) } }
+  public func setStretch(_ m: StretchMode) async { await changeSetting { try await $0.setStretch(m) } }
+  public func setStretchTo(_ f: Fallback) async { await changeSetting { try await $0.setStretch(to: f) } }
+  public func setWebAlways(_ on: Bool) async { await changeSetting { try await $0.setWebAlways(on) } }
+
+  /// A fixture store only: the list, what is published and the settings, for screenshots.
+  public func previewMade(_ list: MadeList?, site: SiteStatus? = nil, settings: ProjectSettings? = nil) {
+    guard !live else { return }
+    made = list
+    self.site = site
+    projectSettings = settings
   }
 
   public func loadMadeBy() async {

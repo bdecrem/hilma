@@ -13,6 +13,8 @@ struct SnapshotFrame: View {
   var filesWidth: CGFloat = 248
   /// The other runtime's sessions, for the list's second section (OLA-143).
   var peer: OlaStore? = nil
+  /// Which view of the files panel to draw (a cloud project's Files or Made by Ola).
+  var filesTab: FilesPanel.Tab = .files
   @State private var draft = ""
 
   var body: some View {
@@ -34,7 +36,7 @@ struct SnapshotFrame: View {
         ConnectionBar(store: store)
         HStack(spacing: 0) {
           ConversationPane(store: store, draft: $draft).conversationPaper(treatment, filesShown: true)
-          FilesPanel(store: store).filesPaper(treatment).frame(width: filesWidth)
+          FilesPanel(store: store, tab: filesTab).filesPaper(treatment).frame(width: filesWidth)
         }
       }
       .background(treatment == .plain ? Ola.paper : Ola.room)

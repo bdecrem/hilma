@@ -509,6 +509,17 @@ struct SettingsScreen: View {
           Label { Text(machineLine) } icon: { Circle().fill(machineDot).frame(width: 8, height: 8) }
           if machineNeedsConnecting { Button("Connect Again\u{2026}") { place.setup = .machine } }
           LabeledContent("Server", value: AccountServer.name())
+          // The open project's Settings, as the website's page for it.
+          if let c = cloud, let slug = c.config?.cloudProject {
+            NavigationLink {
+              Form { CloudProjectSettingsSections(store: c) }
+                .navigationTitle(OlaCloud.names[slug] ?? slug)
+                .navigationBarTitleDisplayMode(.inline)
+                .onAppear { c.onProjectSettingsChanged = { Task { await PhoneChoices.refresh(c) } } }
+            } label: {
+              LabeledContent("Project", value: OlaCloud.names[slug] ?? slug)
+            }
+          }
           Button("Sign Out", role: .destructive) { signingOut = true }
         } else {
           Button("Sign In to Ola\u{2026}") { place.setup = .machine }

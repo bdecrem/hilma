@@ -1085,6 +1085,8 @@ export function makeFrontDesk(cfg = config()) {
     // the project's disk, and uploads in pieces. Each holds one transfer slot while it runs.
     // A card's small picture is not a reason to turn the computer on.
     if (p === '/api/thumb' && url.searchParams.get('look') === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
+    // Nor is the room a project takes, read by the apps' Settings (a look): "Not known just now."
+    if (p === '/api/disk' && req.method === 'GET' && req.headers['x-ola-look'] === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
     if (p === '/api/view/table' || p === '/api/thumb' || p === '/api/disk' || p.startsWith('/api/uploads')) {
       if (p.startsWith('/api/uploads') && !canRun) return json(res, 403, readOnly)
       const piece = p.startsWith('/api/uploads/') && req.method === 'PUT'
@@ -1567,6 +1569,10 @@ export function makeFrontDesk(cfg = config()) {
   //   POST|GET|PUT|DELETE /api/device/w/<project>/api/uploads[/<id>[/finish]]  a big file in pieces
   //   DELETE /api/device/w/<project>/api/files/<f>  a file deleted
   //   GET|POST|DELETE /api/device/w/<project>/api/wrong  "This was wrong" (OLA-235)
+  //   GET /api/device/w/<project>/api/project       what Ola made, its sources, the links elsewhere
+  //   GET /api/device/w/<project>/api/site          what is published; POST .../api/site/publish|unpublish (owner only)
+  //   GET /api/device/w/<project>/api/settings, /api/disk; POST .../api/settings/web,
+  //     /api/fallback/settings, /api/hosted/settings, /api/claude/settings  the project's Settings
   // Under /api/device/ the TLS front lets a pass through (ops/tls.mjs) and nowhere else. A write
   // needs no Origin or CSRF token: the pass is never sent by a browser on its own.
   // The person's projects, the one changed last first (projects.mjs, OLA-593): one list for the
@@ -1602,6 +1608,14 @@ export function makeFrontDesk(cfg = config()) {
     const fileChange = (req.method === 'POST' && rest === '/api/files') || (req.method === 'DELETE' && rest.startsWith('/api/files/')) || (req.method === 'POST' && rest === '/api/uploads') || /^\/api\/uploads\/[0-9a-f]{32}(\/finish)?$/.test(rest)
     // "This was wrong" under an answer of Ola's, and taking it back: the website's route and rules.
     const wrongMark = rest === '/api/wrong' && ['GET', 'POST', 'DELETE'].includes(req.method)
+    // Made by Ola, its sources and the links elsewhere, as the website's panel reads them (a look:
+    // with the computer off, what was kept at the stop).
+    const made = req.method === 'GET' && rest === '/api/project'
+    // Publish and Unpublish from that list (Dec 8): the website's routes and rule (the owner only).
+    const publishing = (req.method === 'GET' && rest === '/api/site') || (req.method === 'POST' && (rest === '/api/site/publish' || rest === '/api/site/unpublish'))
+    // A cloud project's Settings, as the website's page: the fallbacks and "When a request looks like
+    // a stretch" (the owner), web search and downloads (owners and members), the room it takes.
+    const projectSettings = (req.method === 'GET' && (rest === '/api/settings' || rest === '/api/disk')) || (req.method === 'POST' && ['/api/settings/web', '/api/fallback/settings', '/api/hosted/settings', '/api/claude/settings'].includes(rest))
     // A page's own address for a signed-in device to open in the browser (OLA-576): {url}, the same
     // short-lived link the website's Open sends a person to.
     if (m && req.method === 'GET' && rest === '/api/open-link') {
@@ -1611,7 +1625,7 @@ export function makeFrontDesk(cfg = config()) {
       if (ws.status !== 'active') return json(res, 423, CLOSED)
       return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
     }
-    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark)) return json(res, 404, NOT_FOUND)
+    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark && !made && !publishing && !projectSettings)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
     req.headers['x-ola-workspace'] = m[1]
     if (rest === '/oc/api/info' && req.method === 'GET') {
