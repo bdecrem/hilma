@@ -1,8 +1,38 @@
 # MRD at high quality on a budget: Opus with Inkmini
 
 The brief for whoever runs the next experiments, on any machine. Written Dec 4, 2026, from the
-terminal session on the M4 iMac and Bart's voice call that day. Nothing in "The experiments" has
-started.
+terminal session on the M4 iMac and Bart's voice call that day. The experiments ran Dec 7 and 8 on
+the MacBook Neo; this first section is where it stands.
+
+## Where it stands (Dec 8): the strategy is measured, the project is done for now
+
+In three lines (Bart asked for them):
+
+- **What we tested:** whether the free local model (Inkmini) can do the legal research so Opus only
+  decides, on all three jobs: new countries, updates to 2026, histories back to 2000. Argentina and
+  Chile were graded against Opus working alone; Colombia was done for real.
+- **What we found:** with Inkmini doing the research, Opus gives the same answers as Opus alone 97 to
+  98% of the time, at about a third of the cost. Inkmini cannot work alone or check the work: it
+  invents changes in the law and passes answers it should fail.
+- **What it saves:** an update costs $11.60 a country and a history $20.70, about $2,100 for all of
+  them against $4,350 on Opus alone. About $4,000 off the $19,000 plan, because the checks still run
+  on Claude. The whole test cost $78.36 at API prices (`python3 ink/spent.py`).
+
+Not settled, in order of what is worth doing next:
+
+1. The redo step (Fable, about $8 an answer, half of what checking a country costs) on a cheaper
+   model: the biggest saving left, untried.
+2. The quality of the full recipe (acts list + 8 fetches) on a whole country graded against Opus
+   alone: Colombia has nothing to grade against; Argentina and Chile were graded without them.
+3. The year 2000: some 1990s regulations (Argentina's Decreto 1023/94, Colombia's Decreto 2371/1996)
+   could not be opened by anyone; those answers need a person.
+4. The MRD pipeline is still paused: Colombia's answers are files only (`ink/results-fwd-packet/`,
+   `ink/results-back-packet/`), not in the database. Using them is Bart's call.
+
+To pick it up on another machine: this file ("The strategy as measured" below holds the table, the
+Colombia section the last run), the reports `ink/REPORT-*.md`, and section 12c of the factory
+handbook (`node scripts/venture/sync.mjs pull` brings it; it is private, not in git). Nothing is
+running.
 
 ## The goal (Bart, Dec 4)
 
