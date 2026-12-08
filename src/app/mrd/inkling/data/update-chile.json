@@ -1,0 +1,1253 @@
+{
+ "test": "update",
+ "country": "chile",
+ "compared_with": "opus",
+ "cost": 8.16,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": "Yes",
+   "reason": "The current LeyChile text of Ley 21.325 (2026 version) still has art. 4: 'El Estado adoptará todas las medidas … necesarias para asegurar el pleno ejercicio y goce de los derechos de los niños, niñas y adolescentes … cualquiera sea la situación migratoria de sus padres', and says child migrants who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley'. Art. 41 still requires referral of unaccompanied children to the child-protection authority and provides that a parent's irregular status 'no obstará la entrega del permiso de residencia' to the child. Art. 28 still refers to the 'interés superior del niño', and Decreto 177 art. 10(h) still includes '§ 5.- Situación de niños, niñas y adolescentes'. All of these predate 2023. The only amending act shown in the window (Ley 21.655) touches art. 131 only, and the 2025–2026 reform of Decreto 177 was withdrawn before Contraloría completed review (P7), so it is not in force. The answer is Yes on both dates. No practice evidence covering migrant children was readable (the SJM 2024 report could not be opened), so the starting rating 'Usually' is carried forward unchanged.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (D.O. 20-FEB-2024) Art. 2 (amending art. 131, second paragraph, of Ley 21.325)",
+     "url": null,
+     "note": "Extends reconducción (immediate return) to people who have already entered up to 10 km from the land border or into territorial waters, and extends the entry ban from 'seis meses' to 'un año'. It does not amend arts. 4, 28, 41 or 70 of Ley 21.325 or Decreto 177, so the child protections are unchanged."
+    }
+   ],
+   "missing": "The Ley 21.325 version history: the 2024 intermediate version ran only to 31-MAR-2025, so the amending act in force from April 2025 needs to be identified and checked against arts. 4, 28, 41 and 70. Also the version in force on 1 Jan 2023, the text of art. 22 No. 2 and Decreto 177 art. 45, and practice sources on migrant children for 2022–2025 (SJM 2024 report, INDH and Defensoría de la Niñez reports, UNICEF).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "The current text of Ley 21.325 art. 70 still requires the subcategories decree to cover '8. Extranjeros cuya residencia en Chile se justifique por razones humanitarias'. The current Decreto 177 art. 10(h) still subclassifies that permit into '§ 2.- Permiso para víctimas de violencia intrafamiliar o de género' and '§ 4.- Permiso especial para mujeres extranjeras en situación de embarazo'. Both were in force before 2023 and nothing shown amended them in the window. The 2026 draft amendment to Decreto 177 (which would add a role for SernamEG) was withdrawn on 27 Mar 2026 (P7), so it is not in force. The answer is Yes on both dates. No practice evidence about migrant women was readable, so the starting rating 'Usually' is carried forward.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (D.O. 20-FEB-2024) Art. 2 (amending art. 131 of Ley 21.325)",
+     "url": null,
+     "note": "Amends reconducción in art. 131 only. Art. 13, art. 70 No. 8 and Decreto 177's humanitarian subclasses for women are untouched, so the indicator is unaffected."
+    }
+   ],
+   "missing": "The text of Ley 21.325 art. 13 and art. 22 No. 2 (not shown), the amending act behind the April 2025 version of Ley 21.325, the Decreto 177 arts. 38–44 version history, and practice evidence on humanitarian permits for women victims of violence and pregnant women in 2022–2025 (SERMIG statistics, INDH, SJM).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "The current text of Ley 21.325 still has art. 42: 'Personas con discapacidad. El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422 … soliciten sus permisos de residencia'. It allows the application to be made 'a través de su cuidador, guardador o representante legal … o de un mandatario', and in cases of abandonment the State 'procurará una ayuda prioritaria'. This dates from the 2021 enactment, and no amending act shown touches it, so the answer is Yes on both dates. The starting citation's 'article 1 number 13' could not be verified. No practice evidence on migrants with disabilities was found for either period, so the starting rating 'Usually' is carried forward without support.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (D.O. 20-FEB-2024) Art. 2 (amending art. 131 of Ley 21.325)",
+     "url": null,
+     "note": "Amends reconducción only. Art. 42 (persons with disabilities) is not touched, so the indicator is unaffected."
+    }
+   ],
+   "missing": "The amending act behind the April 2025 version of Ley 21.325 (to confirm art. 42 is unchanged), the 1 Jan 2023 version, art. 1 and art. 22 No. 2, and any practice evidence on migrants with disabilities applying for residence permits (SERMIG, SENADIS, INDH, CRPD Committee concluding observations).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The starting answer relies on Ley 21.325, Art. 21 (\"Debido proceso\"). The researcher read Art. 21 in the original version (12-FEB-2022, P5) and in the version in force from 20-FEB-2024 to 31-MAR-2025 (P3). Both texts are the same: \"El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley... deberá asegurar un procedimiento e investigación racional y justo\". Neither says anything about force used at entry. The amending acts listed on LeyChile in the window are 21.590, 21.589, 21.610 and 21.655 (P1, P2), and nothing shown says any of them adds a ban on force at the border. The answer is \"No\" on both dates, so implementation is Does Not Apply.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "Ley 21.325, Art. 21 in the version in force from 01-ABR-2025 (the amending act behind that version is not named on the page shown). Chile's general police and military use-of-force laws in the window: Ley 21.560 (2023), the 2023 constitutional reform and decrees deploying the armed forces at the border, and any 2025 law on rules for the use of force. Ley 21.655's changes to reconducción, checked for any wording on coercion.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The only provision cited, Ley 21.325 Art. 21, is a general due-process and equal-protection clause. Its text is the same in the 2022-02-12 version (P5) and the 2024-02-20 version (P3), and it says nothing about lethal force. None of the material shows a new instrument in the window that bans lethal force against migrants at entry. The answer stays \"No\" on both dates, with implementation Does Not Apply.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "Ley 21.325 in the version in force from 01-ABR-2025. Any general law or regulation on the use of force (including firearms) passed between 2023 and 2025, for example a law on rules for the use of force, the border-deployment decrees and Ley 21.560. Their texts would need to be read to see whether they limit lethal force in a way that reaches border-entry situations.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": false
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": "Yes, the national law provides exemption",
+   "reason": "The starting answer (Yes, Usually) rests on Ley 20.507, Código Penal Arts. 411 bis–octies, Código Procesal Penal Art. 78 bis and Ley 21.325 Arts. 7 and 13. Ley 20.507 has a single version (P6). Art. 78 bis still requires the Ministerio Público to protect \"las personas objeto del tráfico ilícito de migrantes y víctimas de trata\". Ley 21.325's protective articles are the same in the 2022 and 2024 versions. The only amendment shown in the window is Ley 21.694's deletion of Art. 411 sexies, a cooperation-discount rule for defendants that does not affect victims. Practice evidence is the 2024 and 2025 US TIP reports (P8, P9), which rate Chile Tier 1. They cover trafficking victims in 2023–2024, not smuggled migrants, and report no penalisation of victims, though they note uneven services and limited screening of migrants. That supports keeping \"Usually\" on both dates. The starting answer may be generous: none of the text shown contains an express non-punishment clause, but that is a doubt about the first coding, not a change in the law.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-09-04: Ley 21.694 (modifica los cuerpos legales que indica para mejorar la persecución penal en materia de reincidencia y delitos de mayor connotación social) Art. primero No. 5 (Código Penal, Art. 411 sexies)",
+     "url": null,
+     "note": "Removed Código Penal Art. 411 sexies (\"Elimínase el artículo 411 sexies\"). That article let a court reduce the sentence of an accused who gave effective cooperation in trafficking or smuggling cases. It is a sentencing rule for defendants, not a protection for victims, so it does not touch the exemption of trafficked or smuggled migrants."
+    }
+   ],
+   "missing": "Version histories of Código Penal Arts. 411 bis–octies and Código Procesal Penal Art. 78 bis on LeyChile (only Ley 20.507's original text was shown). The text of Ley 21.325 Arts. 7, 9 and 13 (the passage around Art. 7 was not found on P3), including the 01-ABR-2025 version. Decreto 42/2005. Practice evidence on smuggled migrants, and evidence on whether trafficking victims were prosecuted or expelled around 2022–2023.",
+   "ours": "Yes, the national law provides exemption",
+   "ours_impl": "Usually",
+   "key": "Yes, the national law provides exemption",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": "Yes",
+   "reason": "Art. 134 no. 4 of Ley 21.325 gives foreigners held to carry out an expulsion the right to 'Comunicarse con su representante consular'. The wording is the same in the original text (in force 12-FEB-2022 to 06-AGO-2023, so on 1 Jan 2023; P12) and in the 2025-04-01 version (in force to 01-JUN-2026, so on 1 Jan 2026; P11). Art. 131 also guarantees people being turned back at the border the right to contact 'al cónsul de su respectivo país' (P11). The answer is Yes on both dates. No practice evidence was read for either date. The starting rating 'Effectively Always; Rarely' is not on the allowed scale, so I mapped it to the nearest allowed middle value, 'Sometimes; Usually', for both dates. That is not a change in practice.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 (amending Ley 21.325 de Migración y Extranjería) Ley 21.325, Art. 134 (final paragraph)",
+     "url": null,
+     "note": "Raised the longest time a person can be held to carry out an expulsion from 'cuarenta y ocho horas' to 'cinco días corridos' (in force 07-AGO-2023 according to the LeyChile version table). Right no. 4, 'Comunicarse con su representante consular', reads the same in the original 2022 text and in the 2025-04-01 version, so the consular indicator is not affected."
+    }
+   ],
+   "missing": "Practice evidence on consular notification and access for foreigners held under Art. 134 or turned back under Art. 131, for about 2021–2023 and 2024–2025. Possible sources: INDH reports on PDI detention sites, Defensoría de la Niñez/Defensoría Penal Pública, UN CMW/CAT concluding observations on Chile, the Corte Suprema amparo case law. The Ley 21.590 text in the Diario Oficial was not opened; only the LeyChile consolidated note was read.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Art. 134 of Ley 21.325 allows restrictions on and deprivation of liberty to carry out a final expulsion order. It then adds: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' (the measure shall never be applied to children or adolescents). The sentence reads the same in the version in force on 1 Jan 2023 (P12) and in the one in force on 1 Jan 2026 (P11). The amendments in between did not touch it: Ley 21.590 changed only the time limit, and Ley 21.655 changed Art. 131 (P10). The answer is Yes on both dates. The implementation rating 'Usually' is carried over from the starting coding because no practice evidence for either period was read.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 (amending Ley 21.325) Ley 21.325, Art. 134",
+     "url": null,
+     "note": "Only the longest permitted detention to carry out an expulsion changed, from 48 hours to 5 calendar days. The sentence 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' appears unchanged in both the 2022 and the 2025 versions, so the children's protection is untouched."
+    }
+   ],
+   "missing": "Practice evidence on whether children were detained or held with their families during expulsions or turn-backs at the border (Colchane and other northern crossings) in 2021–2023 and 2024–2025, e.g. Defensoría de la Niñez, INDH, UNICEF/UNHCR, CRC/CMW observations.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "On both dates, Art. 134 of Ley 21.325 says that once an expulsion order is final, 'se podrá someter al afectado a restricciones y privaciones de libertad' (the person may be subjected to restrictions and deprivation of liberty). Detention on the basis of migration status to carry out an expulsion is therefore allowed, not prohibited. Ley 21.590 lengthened the cap from 48 hours (P12) to five calendar days (P11), which widens rather than limits detention. The answer is No in 2023 and 2026, and implementation does not apply.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 (amending Ley 21.325) Ley 21.325, Art. 134 (final paragraph)",
+     "url": null,
+     "note": "Before: a person could be held 'únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas'. After: 'por un plazo máximo de cinco días corridos'. Detention on the basis of migration status to carry out an expulsion was permitted before and after; only its length grew, so the answer stays No."
+    },
+    {
+     "name": "2024-02-20: Ley 21.655 Ley 21.325, Art. 131 (second paragraph)",
+     "url": null,
+     "note": "Widened immediate return at the border (reconducción) to people who have already entered up to 10 km inside the land border or within the territorial sea. It does not create any ban on detention, so the answer is unchanged."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": "Yes",
+   "reason": "The starting answer rests on the constitutional amparo (Constitución Art. 21) and the Criminal Procedure Code amparo (Código Procesal Penal, Arts. 95 and 132). Neither the researcher's pages nor the Ley 21.325 version list show any amendment to these in the window. The only event is Ley 21.590 (in force 07-AUG-2023), which lengthened expulsion-execution detention in Art. 134 from 48 hours to five calendar days. That lengthens detention but leaves the means of challenging its legality, conditions and length unchanged, so the answer is 'Yes' on both dates. I found no practice evidence from either period (the SERMIG statistics and press items were not opened). So I keep the starting implementation rating; there is nothing to show a shift. One concern: the starting answer had no practice evidence behind 'Effectively Always', and longer detention could make challenges to length more common.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 (amending Ley 21.325 de Migración y Extranjería) Ley 21.325, Art. 134, final paragraph",
+     "url": null,
+     "note": "The cap on detention to carry out an administrative expulsion went from 'cuarenta y ocho horas' (48 hours) to 'cinco días corridos' (five calendar days). Ley 21.590 was published 07-AUG-2023, and the LeyChile version list starts the new version that day. This changes how long detention can last, not the remedies for challenging it, so the indicator's answer is unaffected."
+    }
+   ],
+   "missing": "I would need the consolidated texts and version histories (LeyChile) of Constitución Art. 21 and Código Procesal Penal Arts. 95 and 132 for 2023–2026. I would also need practice evidence on amparo actions by detained migrants in each period, for example INDH reports and Corte Suprema amparo rulings on Art. 134 detention.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": "Yes",
+   "reason": "The current text of Ley 21.325 Art. 134 (P2), and the 2024-02-20 version (P7), say detention is possible only 'Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad'. Detention therefore still requires a prior, final, individual expulsion order, which the text says 'shall be enforced' ('Ejecución de la medida de expulsión'). Art. 133 (revocation or suspension of expulsion) reads the same. Ley 21.590 changed only the length of detention, so the answer is 'Yes' on both dates. With no practice evidence read for either period, I keep the starting implementation rating. One concern: Art. 134 says detention 'se podrá' (may) be ordered once the expulsion order is final but sets no separate individual test of whether detention is needed. Also, the starting rating of 'Effectively Always' had no evidence behind it.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 (amending Ley 21.325 de Migración y Extranjería) Ley 21.325, Art. 134, final paragraph",
+     "url": null,
+     "note": "The maximum detention to carry out an expulsion went from 48 hours to five calendar days ('cinco días corridos'). The opening of Art. 134 still allows detention only 'Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión', so the requirement of a prior individual expulsion decision is unchanged."
+    }
+   ],
+   "missing": "I would need the amended Ley 21.325 text from Ley 21.655 Art. 2 on reconducción (immediate return), in force 20-FEB-2024, to check whether it allows deprivation of liberty without an individual decision. I would also need the history of Código Procesal Penal Art. 134 and practice evidence from INDH, UN treaty bodies or court rulings on how migrants were detained in each period.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "The starting answer cites Ley 21.325 Arts. 1(7), 3 and 13, Código Penal Arts. 150 A–D (inserted by Ley 21.154 and Ley 20.968), Decreto 808/1988 (which promulgated the Convention against Torture) and the Constitution. The Ley 21.325 version list (P5) shows only these window amendments: Ley 21.590 (Art. 134), Ley 21.589 (Arts. 131–132 bis), Ley 21.610, Ley 21.655 (reconducción) and Ley 21.730 (ministry name in Art. 1(12)). None touches the cited articles. The researcher found no amendment or ruling affecting the torture provisions, so the answer is 'Yes' on both dates. No practice evidence was read for either period, so I keep the starting implementation rating.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "I would need the version histories of Código Penal Arts. 150 A–D and Constitución Art. 19 No. 1 for 2023–2026, and the Ley 21.325 Art. 13 text. I would also need practice evidence on ill-treatment of migrants in each period, for example INDH reports, the CAT concluding observations on Chile, and reports on police conduct during expulsions and at the northern border.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": "Yes",
+   "reason": "The cited provisions did not change in the window. Decreto 296 shows 'Versión: Única - 12-FEB-2022', so art. 177 has never been amended. Art. 21 of Ley 21.325 ('El Estado asegurará a los extranjeros la igual protección de los derechos…') appears in the 2024-02-20 version, and the amending acts shown (21.590, 21.655) concern other articles. Ley 21.816 entered into force on 2 June 2026, after the window. Concern about the starting answer: art. 21 is a general equal-protection and due-process clause, and art. 177 sets out administrative control measures (taking a statement, fixing a domicile, periodic reporting). Neither expressly bars confiscation of identity documents, so the 'Yes' rests on an implied right. I keep it as the answer on its own date. No practice evidence was found for either date, so I keep the implementation rating at Usually, with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 Artículo único (amends art. 134 Ley 21.325)",
+     "url": null,
+     "note": "Replaces 'cuarenta y ocho horas' with 'cinco días corridos' in the final paragraph of art. 134 (detention to carry out expulsion). It does not touch art. 21 or anything about confiscating documents."
+    },
+    {
+     "name": "2024-02-20: Ley 21.655 Arts. 1 and 2 (amend Ley 20.430 and Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "Adds an initial stage to refugee status determination and changes the rules on reconducción (immediate return). It does not touch art. 21 of Ley 21.325 or art. 177 of Decreto 296."
+    }
+   ],
+   "missing": "The full list of laws amending Ley 21.325 up to 1 January 2026 (LeyChile 'Modificaciones' tab), and the text of art. 21 in the version in force on 1 January 2023 and on 1 January 2026. Practice evidence on confiscation of migrant workers' documents by employers or others, 2021–2026: Dirección del Trabajo, INDH, Defensoría, ILO, or US TIP reports on Chile.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": "Yes",
+   "reason": "LeyChile shows Ley 19.477 (Organic Law of the Civil Registry and Identification Service) with 'Última Versión - 11-ENE-2022, Última modificación: 14-MAY-2021 - Ley 21334', so nothing changed in the window. LeyChile shows Ley 4.808 with 'Última modificación: 17-MAY-2004 - Ley 19947' and notes that it was consolidated by DFL-1 of 2000. Under its art. 1 and art. 3, births are registered ('Las inscripciones de los nacimientos… se harán en el Registro Civil') with no distinction by the parents' status. Registro Civil Circular 14/2026 (April 2026, second-hand report) is after the window and deals with the 'hijo de extranjero transeúnte' annotation, not with whether births are registered. No practice source was found, so I keep the implementation rating at Usually, with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Art. 29 of Ley 4.808 as it now stands in DFL-1 of 2000 (Ministerio de Justicia), and the DFL's version history for 2023–2026. Practice evidence on registering births to irregular migrant parents in 2021–2026: Registro Civil data, INDH, UNHCR/UNICEF reports on the 'transeúnte' annotation.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "Art. 43 of Ley 21.325 ('Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación… La cédula… deberá expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia') appears in the consolidated text. Art. 106 fines late applications. The amending acts shown for the window (21.590, 21.655) do not touch arts. 43–45. The protection therefore stood on both dates. The only practice item read is a Corte de Santiago press release on rol 14.628-2026, dated 19 November 2026, which is after the window and only a press summary. It shows individual refusals being corrected by the court, not a shift during the window. I keep the starting rating for both dates, with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Art. 2 (amends Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "Changes the rules on reconducción (immediate return) of foreigners who enter irregularly. It does not touch arts. 43–45 or the obligation to issue documents."
+    },
+    {
+     "name": "2023-08-07: Ley 21.590 Artículo único (amends art. 134 Ley 21.325)",
+     "url": null,
+     "note": "Extends the detention period for expulsion from 48 hours to five calendar days. It does not touch arts. 43–45."
+    }
+   ],
+   "missing": "The text of arts. 43–45 in the versions in force on 1 January 2023 and 1 January 2026 (LeyChile idVersion), and what produced the 2025-03-31 version. Practice evidence for 2022–2025 on issuing cédulas to residents: SERMIG/Registro Civil processing data, Contraloría or INDH reports, the Diario Constitucional February 2025 report on refusals to reprint cédulas.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "No",
+   "reason": "The starting answer cites no provision. No migration-law amendment in the window (Ley 21.590, Ley 21.655) creates an offence of destroying migrants' documents. Concern about the starting answer: a 2019 law-review article (Scielo, second-hand) says Código Penal arts. 193 No. 8, 242, 245 and 470 No. 5 punish hiding or destroying official, public and private documents. If so, the answer could arguably be 'Yes' as in the Argentina, Colombia and Peru examples. Those articles were not read in the code text, so I keep 'No' on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "Código Penal arts. 193, 242, 245 and 470 (LeyChile idNorma=1984) and their version history for 2023–2026. Also any provision of Ley 21.325 or Ley 20.507 that penalises destroying or withholding migrants' documents.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": "Yes",
+   "reason": "Ley 21.325 art. 3 is in force in the consolidated text shown (P1): \"El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria\". LeyChile's version table (P1) lists the laws that amended Ley 21.325 in the window: Ley 21.590 (07-08-2023), 21.589 (18-08-2023), 21.610 (22-09-2023), 21.655 (20-02-2024) and the version starting 01-04-2025, which coincides with Ley 21.730. None of the pages shown contains wording that touches arts. 3 or 13 or equality before the courts. Ley 21.655's text (P3) deals with refugee screening and reconducción (art. 131), and Ley 21.730 (P2) deals with the ministries' remits. So the answer stays Yes on both dates. No practice evidence for either period was found, so the starting rating of 'Usually' is carried forward unchanged.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Ley 21.325 art. 13 (not found on P1), the 2023 consolidated text or a 'Comparar' view of arts. 3 and 13, the amending texts of Leyes 21.589, 21.590 and 21.610, and constitutional arts. 1 and 19 Nos. 2 and 3. Practice sources from 2021-2025 on migrants' equal treatment before courts and administrative bodies (INDH, Defensoría Penal Pública, UN treaty bodies).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Ley 21.325 art. 21: a state mandate to provide counsel to migrants who cannot pay. The version table on P1 shows no amending law whose text, as shown, reaches art. 21. Ley 21.655 (P3) amends only art. 131 of Ley 21.325 (reconducción) and Ley 20.430, and Ley 21.730 (P2) concerns the ministries' remits. So the answer stays Yes on 1 January 2023 and on 1 January 2026. No practice source on free counsel in migration-status proceedings was read for either period, so 'Sometimes' is carried forward and is low on evidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Ley 21.325 art. 21 (not found on P1) and its comparison across versions. The amending texts of Leyes 21.589, 21.590 and 21.610. Practice evidence for 2021-2025 on free legal aid in expulsion and residence proceedings (Corporación de Asistencia Judicial, Defensoría Penal Pública, SJM, INDH, Supreme Court amparo rulings on expulsions).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": "No",
+   "reason": "The starting answer says no law explicitly provides the right; in practice the Defensoría Penal Pública pays for interpretation from its own budget. None of the pages shown records any new instrument or amendment in the window, so the answer is No on both dates. The starting implementation rating of 'Usually' is kept. The DPP page (P5/P6) timed out and could not be read, so no practice text supports a change. Concern about the starting answer (not a change in the law): the Código Procesal Penal appears to provide interpreters for defendants who do not speak Spanish (e.g. art. 291), which a re-coding should check.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "The Código Procesal Penal provisions on interpreters (e.g. arts. 291 and 93) with their version history. The DPP page on foreign defendants' rights. Practice reports for 2021-2025 on interpretation in criminal proceedings (DPP, Poder Judicial, INDH).",
+   "ours": "No",
+   "ours_impl": "Usually",
+   "key": "No",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": "Yes",
+   "reason": "The starting 'Yes' rests on Ley 21.325, which does not criminalise unauthorised entry and treats it as an administrative infraction punishable by expulsion (arts. 112, 155). The version table on P1 lists no amendment in the window that adds a criminal offence; the only laws are Leyes 21.590, 21.589, 21.610, 21.655 and 21.730. Ley 21.655 (P3) widens reconducción, which is an administrative return, and removes the 'No Sanción por Ingreso Clandestino' heading and the second paragraph of art. 6 of Ley 20.430 for asylum seekers. We could not see the deleted text, but this does not criminalise entry by migrants generally. The answer is therefore Yes on both dates. The implementation rating of 'Rarely' reflects routine administrative sanctions (reconducción and expulsion), and the SciELO study (P8) documents these in both 2022 and 2023; the 2024 widening continues the same pattern rather than shifting the level.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (modifica la Ley 20.430 y la Ley 21.325) Art. 2 (amends art. 131 inciso segundo, Ley 21.325); Art. 1 No. 3 (amends art. 6, Ley 20.430)",
+     "url": null,
+     "note": "Published and in force 20-02-2024 (LeyChile shows Ley 21.325 changing version on that date). Art. 2 widens reconducción, an administrative measure, to people entering with forged documents, requires prior registration and raises 'seis meses' to 'un año'. Art. 1 No. 3 renames art. 6 of Ley 20.430, replacing the heading 'No Sanción por Ingreso Clandestino y Residencia Irregular.' with 'Refugio y Residencia Irregular.', and deletes its second paragraph. Neither creates a criminal offence of irregular entry, so the indicator is touched but not changed for migrants generally."
+    },
+    {
+     "name": "2025-07-23: Cociña-Cholaky et al., 'Reconducción de personas extranjeras en Chile' (Latin American Legal Studies, SciELO) —",
+     "url": null,
+     "note": "Practice evidence on irregular entrants generally, covering 2022 to January 2024. More than 10,000 reconducciones were carried out ('se reembarcaron 10.419') and Bolivia refused 23,763 returns (13,399 in 2022 and 9,361 in 2023). Administrative sanctions for irregular entry were applied routinely in both periods."
+    }
+   ],
+   "missing": "The text of Ley 21.325 arts. 112 and 155 (not found on P1) and their version comparison. The pre-2024 text of Ley 20.430 art. 6, to know what its deleted second paragraph said. Practice data for 2024-2025 (SERMIG management report P9, which could not be read).",
+   "ours": "Yes",
+   "ours_impl": "Rarely",
+   "key": "Yes",
+   "key_impl": "Rarely",
+   "same": true
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Ley 21.325 arts. 13 and 21 and on Código Procesal Penal art. 109, which gives victims' rights, including the right to file a complaint, to any victim without distinction by nationality. Nothing shown amends these provisions in the window. The Ley 21.325 version table (P1) lists only laws whose visible texts concern other matters (P2, P3), and no amendment to the Código Procesal Penal was found. So the answer is Yes on both dates. No 2021-2025 practice source was read, so the starting rating of 'Usually; Effectively Always' is carried forward.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Ley 21.325 arts. 13 and 21 and of Código Procesal Penal art. 109, with the Code's version history for 2023-2026. Practice evidence on migrant victims' access to criminal proceedings (Fiscalía, INDH, SJM, UN treaty bodies).",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Ley 21.325 arts. 13, 70, 71 and 77 and on Decreto 177 art. 10, which create temporary residence subcategories, including for victims of trafficking, smuggling and domestic or gender violence. LeyChile shows Decreto 177 with a single version: 'Versión: Única - 14-MAY-2022' (P4). So the decree did not change in the window. No amending law shown touches Ley 21.325 arts. 70, 71 or 77 (P1, P3). The answer is Yes on both dates. The MRD's split rating ('Effectively Always; Rarely') is not one of the allowed options, so it is coded here as the nearest midpoint, 'Sometimes; Usually', on both dates. The SJM yearbooks could not be read (P7), so no practice shift is established.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Ley 21.325 arts. 13, 70, 71 and 77 and of Decreto 177 art. 10 (not shown). SERMIG or SJM figures for 2021-2025 on residence permits granted to victims of trafficking, smuggling and violence (SJM Anuario 2023 and 2024, and the SERMIG Informe de Gestión 2022-2026).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Rarely",
+   "same": true
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "reason": "P7, the version in force from 01-APR-2025 to 01-JUN-2026, shows Arts. 88-90 of Ley 21.325 with no amendment notes. Art. 89 reads: 'Se revocarán las residencias o permanencias de quienes: 1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32...' Art. 90 reads: 'Podrán revocarse... 1. ... artículo 33 ... 4. No paguen las multas por infracciones graves impuestas por el Servicio.' In the current text (P4), the only annotated change to these articles is Ley 21.816's numeral 6 of Art. 88, dated 02.06.2026. The version table in P4 lists amending laws 21.590, 21.589, 21.610 and 21.655 (2023-2024) and a further change on 01-APR-2025, but none of them is noted inside Arts. 88-90. So the starting answer stands for both dates. A possible concern, separate from the change: Art. 32 targets serious offences, so 'only major convictions' could be argued. Art. 33 was not read, so I keep the starting answer.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2026-06-02: Ley N° 21.816 (D.O. 02.06.2026), amending Ley N° 21.325 de Migración y Extranjería Art. 88, new numeral 6",
+     "url": null,
+     "note": "Adds a mandatory ground for rejecting residence applications: being listed in the Registro de Pasajeros Infractores under Ley 18.287. It entered into force after 1 January 2026, so it does not count for either date. It moves the law further towards the 'any offence' option, not away from it."
+    }
+   ],
+   "missing": "The 1 January 2023 text (Texto Original 12-FEB-2022) was not opened directly; the absence of amendment notes in the 2025 and current texts stands in for it. Arts. 32-33 (the convictions grounds incorporated by reference) were not read in full, nor were their amendment notes.",
+   "ours": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "ours_impl": "Does Not Apply",
+   "key": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": "No",
+   "reason": "P8 shows Art. 4 of Ley 20.430 in the version in force from 20-FEB-2024, with no amendment note: protection 'comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde ... existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes'. It applies only to 'un solicitante de la condición de refugiado o refugiado'. No general immigration-law ban for other migrants was shown, so the starting 'No' carries to 2026. A possible concern, separate from the change: Art. 4 also covers asylum seekers, not only recognised refugees as the MRD citation says, so a 'Yes' could be argued. A disagreement with the first coder is not a change, though.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 (D.O. 20.02.2024), amending Ley N° 20.430 and Ley N° 21.325 Ley 20.430 Arts. 2 (new final paragraph), 3 (new final paragraph), 6, 26, new 28 bis",
+     "url": null,
+     "note": "Adds an initial admissibility stage, a 7-business-day filing deadline, a 'direct arrival' (60-day transit) condition for recognition, and a rule that a refugee is someone the authority has recognised. Art. 4 (No Devolución), including its torture/CIDT paragraph, carries no amendment note in the 2024 version. The ban stays limited to applicants and refugees, so the answer is unchanged."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": "Yes",
+   "reason": "Art. 4 of Ley 20.430 (P8, version from 2024-02-20, no amendment note) still says: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren'. Art. 2(1) keeps the Convention grounds. Ley 21.655 narrows who is recognised and who can apply (direct arrival, 7-day deadline, admissibility) but does not amend the ban, so 'Yes' holds on both dates. On implementation, the starting rating 'Usually; Rarely' is not two neighbouring levels and cannot be carried into the scale. P11 (Cociña-Cholaky et al. 2025) shows more than 10,000 reconducciones of irregular border entrants from 2022 to January 2024. It is about irregular entrants, not asylum screening, and shows no documented shift within the window. I therefore record no change in implementation and rate 2026 'Sometimes; Usually' with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 (D.O. 20.02.2024) Ley 20.430 Arts. 2 (final paragraph), 3 (final paragraph), 26 (filing deadline, duty to leave on rejection), 28 bis",
+     "url": null,
+     "note": "Before: Art. 4 non-refoulement for applicants and refugees, with no filing deadline or admissibility stage. After: Art. 4 unchanged, and Art. 3 still lists 'no devolución, incluida la prohibición de rechazo en frontera'. But recognition under Art. 2 nos. 1-2 now requires direct arrival, applications must be filed within 7 business days, and rejected applicants 'deberá hacer abandono voluntario'. This narrows who reaches the protection but leaves the ban itself in place."
+    }
+   ],
+   "missing": "The full text of the new Art. 28 bis (admissibility stage) and the 2024 amendment to reconducción in Ley 21.325 (Art. 131). Practice evidence on asylum seekers at the border for 2022-2025: UNHCR, the INDH, the UN CAT/CMW concluding observations, and the SJM monitoring report (P9, which could not be read).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": "No",
+   "reason": "Art. 4 of Ley 20.430 (P8, no amendment note) extends non-refoulement to danger to 'la seguridad de la persona', taking into account 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos'. It does so only for 'un solicitante de la condición de refugiado o refugiado'. Ley 21.655 restricted recognition under Art. 2 but added no broader ban, so the starting 'No' (no protection for migrants generally) holds on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 (D.O. 20.02.2024) Ley 20.430 Art. 2 (new final paragraph)",
+     "url": null,
+     "note": "Recognition under Art. 2 nos. 1 and 2 (including the Cartagena-type criterion of massive human-rights violations) is now limited to people who 'lleguen directamente', meaning a third-country stay of at most 60 days. Art. 4 is untouched, and protection outside the refugee framework remains absent, so the answer stays 'No'."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": "No",
+   "reason": "In both 2023 and 2026, neither Ley 21.325 nor Ley 20.430 requires the authorities to tell a person facing expulsion or refusal of entry that asylum may be available. Ley 21.655 (in force 20 Feb 2024) added Art. 26 inciso tercero, but that duty ('se les informará sobre los requisitos y plazos') arises only after the foreigner 'deberá informar ... sobre su intención de solicitar refugio'. That makes it information about the procedure for someone who has already asked, not advice about availability given before removal. The answer stays No on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (modifica Ley 20.430 y Ley 21.325) Ley 20.430 Art. 26 inciso tercero (replaced); Art. 29 (information to applicants)",
+     "url": null,
+     "note": "From 20 Feb 2024, a foreigner who tells the border authority they intend to seek refuge is taken to the PDI for registration, and 'se les informará sobre los requisitos y plazos que contempla el procedimiento'. This information duty starts only once the person has said they want refuge. The law still does not require anyone facing expulsion or refusal of entry to be told that asylum may be available, so the indicator is touched but not met."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": "No",
+   "reason": "Art. 4 of Ley 20.430 is identical in the 1 Jan 2023 version (P12) and the current text (P11). It bars removal 'al país donde su vida o libertad personal peligren' and 'hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona'. That is direct non-refoulement for asylum seekers and refugees only. It does not prohibit removal to a country that would then send the person on. Art. 5 (2023 text) only gives refugees 30 days to arrange admission elsewhere. Since no amendment in the window added a chain-refoulement ban, the starting No stands on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Ley 20.430 new Art. 28 bis",
+     "url": null,
+     "note": "Ley 21.655 added an initial stage to the asylum procedure. During that stage 'se dará cumplimiento al principio de no devolución, de conformidad con lo dispuesto en el artículo 4º'. It does not change Art. 4 and adds no ban on removal to a third country that might return the person onward (chain refoulement)."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": "Yes",
+   "reason": "In both 2023 (P9) and today, Art. 126 requires expulsion by 'resolución fundada' of the authority or by a criminal court, for grounds 'previstas en la ley'. Art. 130 adds that 'debiéndose analizar y decidir cada caso en forma individual', so the answer is Yes on both dates. Between the dates the protection changed. Ley 21.589 (18 Aug 2023) changed how expulsion procedures are notified. Ley 21.655 (20 Feb 2024) extended Art. 131 summary reconducción, which needs no expulsion resolution, to people already inside the territory near the border. I found no practice evidence to move the implementation rating, so I keep the starting level.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2023-08-07: Ley 21.590 Ley 21.325 Art. 134 inciso final",
+     "url": null,
+     "note": "The maximum detention allowed to carry out an administrative expulsion rose from 'cuarenta y ocho horas' to 'cinco días corridos'. This concerns how an expulsion is enforced, not its grounds or the individualised decision."
+    },
+    {
+     "name": "2023-08-18: Ley 21.589 Ley 21.325 Arts. 5, 132, 132 bis (new), 147, 166",
+     "url": null,
+     "note": "The start of an expulsion procedure may now be notified personally, by certified letter or by email. Notice by letter is deemed given on the third day after it reaches the post office, and by email on the third day after sending. The PDI now issues and notifies the act opening the procedure in Art. 32 N°3 cases. The individualised expulsion procedure itself remains."
+    },
+    {
+     "name": "2024-02-20: Ley 21.655 Ley 21.325 Art. 131 inciso segundo",
+     "url": null,
+     "note": "Before: immediate reconducción, with no expulsion resolution, applied to those caught 'intentando ingresar'. After: it also applies to those who have already entered, up to 10 km from the land border or in territorial waters ('intentando ingresar o habiendo ingresado ... hasta 10 kilómetros del límite fronterizo'). Registration is now required, and the provisional entry ban went from six months to one year. This widens summary removal outside the expulsion-decision procedure."
+    }
+   ],
+   "missing": "Practice evidence for both periods. The CNN Chile 2024 and 2026 articles and El Buho 2026 were named but not read, and the SERMIG Cuenta Pública 2025 PDF failed to load. Also: the full Arts. 126-136 as in force on 1 Jan 2026, and which law produced the version change at 31 Mar 2025 shown on P2.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": "Yes",
+   "reason": "Art. 132 still lets the person submit descargos after being notified that an expulsion procedure has started. Art. 141 is unchanged: 'El afectado por una medida de expulsión podrá reclamar ... ante la Corte de Apelaciones ... dentro del plazo de diez días corridos', and 'Su interposición suspenderá la ejecución de la orden de expulsión'. So the answer is Yes on both dates. The protection is not the same, however. Ley 21.589 allows notice by certified letter or email deemed given on the third day, and Ley 21.655 widened reconducción, which has no hearing. No practice evidence was read, so I keep the starting implementation rating with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2023-08-18: Ley 21.589 Ley 21.325 Art. 132 (and new Art. 132 bis, Arts. 5, 147)",
+     "url": null,
+     "note": "In Art. 132, 'en conformidad al artículo 147 y' was replaced by notification 'personalmente o por carta certificada ... salvo que éste hubiere registrado ... un correo electrónico', with deemed notice on the third day. 'Excepcionalmente, solo' became 'Sólo'. The period for filing descargos (defence submissions) after notification is kept, but it can now start from a presumed rather than actual notice."
+    },
+    {
+     "name": "2024-02-20: Ley 21.655 Ley 21.325 Art. 131 inciso segundo",
+     "url": null,
+     "note": "Immediate reconducción, which involves no descargos stage, now also covers people who have already entered up to 10 km from the land border. More people can be removed without first being able to submit reasons."
+    }
+   ],
+   "missing": "The full text of Art. 132 before and after Ley 21.589, to confirm the 10-day descargos period survives (P9 and P3 passages did not show it). Practice evidence for both periods: the CNN Chile 2026 article on more than 3,000 expulsions halted in court, El Buho 2026, the SERMIG Cuenta Pública, and INDH or Defensoría reports. Also which law produced the 31 Mar 2025 version change.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "reason": "The starting answer cites Ley 21.325, Arts. 86 and 88, Constitution Arts. 14, 16 and 17, and DS 5.142, Art. 8. The current text of Art. 86 (P6) reads 'no se otorgará carta de nacionalización a aquellos extranjeros ... condenados en los últimos diez años por hechos que en Chile merezcan la calificación de crímenes', with no amendment note. Its wording matches the original text (P1/P8). LeyChile's modification list (P12) shows amendments in the window only to Arts. 100, 131, 132, 147, 166, 5, 1 and 156; Art. 88 was changed only in June 2026. No legal change in the window, so the 2023 answer stands for 2026. The only practice source (P13, the naturalisation backlog) is about grants of citizenship, not about loss of citizenship after a conviction. Implementation therefore stays at the starting rating, and no practice evidence supports it for either date.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2026-06-02: Ley 21.816, Art. 3 (amending Ley 21.325) Ley 21.325, Art. 88",
+     "url": null,
+     "note": "Adds a numeral 6 to Art. 88, the grounds for rejecting residence applications. It was published on 2 June 2026, after the window, and concerns residence permits, not citizenship. It does not touch the indicator for 2023 or 2026."
+    }
+   ],
+   "missing": "The LeyChile version histories of the Constitution (Arts. 10-18, especially Arts. 11 and 17 on loss of nationality and suspension of citizenship) and of DS 5.142/1960, Art. 8. The 11th entry of the Ley 21.325 modification list, which P12 does not show. Any practice evidence (2021-2025) on cancellation of naturalisation letters after convictions.",
+   "ours": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "ours_impl": "Effectively Never; Rarely",
+   "key": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "key_impl": "Effectively Never; Rarely",
+   "same": true
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Ley 21.325, Arts. 78-79 (permanent residence open to temporary residents after 24 months), are shown unamended in the current text (P6). The naturalisation paragraph (Arts. 84-87) carries no amendment notes. The modification list (P12) shows no act in 2023-2025 touching Arts. 78-87, so the pathway exists unchanged on both dates. P13 documents a worsening backlog in 2024-2025, but SERMIG analysed 119,412 applications in 2025, and there is no 2023 baseline to show a full step down from 'Usually'. The implementation rating is therefore kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-12-31: SERMIG Departamento de Nacionalidad, Reporte 2025 (as reported by Radio Bío Bío, 13 March 2026) Ley 21.325, Arts. 84-87 (naturalisation)",
+     "url": null,
+     "note": "Pending naturalisation applications rose from 100,391 (2024) to 120,737 (2025), and 22,896 decrees that had passed review were left unsigned. This shows growing delays across all naturalisation applicants. There is no legal change."
+    }
+   ],
+   "missing": "The current and 2023 text of Constitution Arts. 13-14 with their version history. The full text of Ley 21.325, Art. 84, which P6 does not show in full. The 11th entry of P12. SERMIG naturalisation statistics for 2022-2023, to compare the backlog and grant rates.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Ley 21.325, Art. 70 (subcategories of temporary residence fixed by supreme decree, 'En ningún caso ese decreto supremo podrá afectar los derechos ya adquiridos') appears in the original text (P3/P8). The modification list (P12) shows no amendment to Art. 70 or Arts. 78-87 in the window, so the answer is unchanged. P13 does not separate humanitarian migrants from other applicants, so it cannot show a shift for this group. The starting implementation rating 'Effectively Never' is kept as the rating on its own date. It looks doubtful given the general naturalisation pathway, but a disagreement with the first coder is not a change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-12-31: SERMIG Departamento de Nacionalidad, Reporte 2025 (as reported by Radio Bío Bío, 13 March 2026) Ley 21.325, Arts. 84-87",
+     "url": null,
+     "note": "The naturalisation backlog reached 120,737 pending applications, plus 22,896 unsigned decrees, mainly affecting Venezuelans, Colombians and Peruvians. It is not specific to humanitarian migrants, and there is no legal change."
+    }
+   ],
+   "missing": "The current text of Art. 70 and the subcategory decree (humanitarian residence) with its 2023-2025 versions. Ley 20.430 provisions on refugees' access to permanent residence. Practice data on naturalisation of refugees and humanitarian residents for 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Never",
+   "key": "Yes",
+   "key_impl": "Effectively Never",
+   "same": true
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Current Art. 85 (P6) reads: 'También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada ... 1. Los que tengan la calidad de cónyuge de chileno ... 2. Los parientes de chilenos por consanguineidad hasta el segundo grado'. It carries no amendment note, and the modification list (P12) shows no act touching it between 2023 and 2026. The family pathway is therefore unchanged. P13 is general backlog evidence without a 2023 baseline or family-specific figures, so the starting implementation rating is kept for 2026.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-12-31: SERMIG Departamento de Nacionalidad, Reporte 2025 (as reported by Radio Bío Bío, 13 March 2026) Ley 21.325, Arts. 84-87",
+     "url": null,
+     "note": "The general naturalisation backlog grew by 20% in 2025 (120,737 pending, 22,896 decrees unsigned). This affects all pathways, including qualified naturalisation, but no family-specific data are given. There is no legal change."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "reason": "I found no amendment, new instrument or ruling between 1 Jan 2023 and 1 Jan 2026 that touches nationalisation or dual nationality. The 2026 consolidated Ley 21.325 shows no modification markers on the Nacionalización paragraph (Arts. 84–87), so the starting 'No' carries forward unchanged to 2026. Concern about the starting answer: P13 shows that the provision it cites, Decreto 5.142 Art. 3, was already 'Eliminado' by Ley 21.325 Art. 175 N° 11, with the consolidated version in force from 12-FEB-2022, i.e. before 1 Jan 2023. Chile's 2005 constitutional reform is also generally understood to have dropped the renunciation requirement. So the 2023 'No' looks doubtful. That is a disagreement with the first coder, not a change in the law within the window.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2022-02-12: Decreto 5.142 (1960), Fija el texto refundido de las disposiciones sobre nacionalización de extranjeros, as amended by Ley 21.325 Art. 175 N° 11 Art. 3",
+     "url": null,
+     "note": "LeyChile shows Art. 3 of Decreto 5.142 as 'Artículo 3.o Eliminado' by Ley 21.325 Art. 175 N° 11 (D.O. 20.04.2021). The consolidated version marking this runs from 12-FEB-2022. Art. 3 is the provision the starting answer relies on for the renunciation requirement. This took effect before the 2023–2026 window, so it does not explain any change between those dates. It does undercut the starting answer itself."
+    }
+   ],
+   "missing": "I would need the text of Constitución Política Arts. 10–11 (in force 2023 and 2026), Ley 21.325 Arts. 84–87 in full, and the 1958 Chile–Spain dual nationality agreement. These are needed to confirm whether any renunciation requirement survives after Decreto 5.142 Art. 3 was eliminated.",
+   "ours": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "ours_impl": "Does Not Apply",
+   "key": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": "Yes",
+   "reason": "Art. 19 of Ley 21.325 reads the same in the BCN versions in force on 1 Jan 2023 (P3), 22 Sep 2023 (P4), 20 Feb 2024 (P2) and 1 Jan 2026 (P5, version 01-ABR-2025 to 01-JUN-2026): \"Los residentes podrán solicitar la reunificación familiar con su cónyuge ... padres, hijos menores de edad, hijos con discapacidad, hijos solteros menores de 24 años que se encuentren estudiando...\". Ley 21.655 changed only Art. 3 of Ley 20.430 (the definition of refugee), not Art. 9 on reunification. The answer stays Yes on both dates. For implementation, the only practice item is one TC admission concerning a refugee. It is not enough to show a shift, so the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (amends Ley 20.430 and Ley 21.325) Art. 1 N°2 (adds final inciso to Art. 3 of Ley 20.430)",
+     "url": null,
+     "note": "Adds to Art. 3 of Ley 20.430: \"Se entenderá por refugiado la persona a quien se haya reconocido dicha calidad por la autoridad administrativa competente.\" The text shown does not touch Art. 9 (reunificación familiar) of Ley 20.430 or Art. 19 of Ley 21.325, so it does not change the indicator."
+    },
+    {
+     "name": "2025-10-20: Tribunal Constitucional, admisión a trámite de requerimiento de inaplicabilidad (Arts. 9 y 32 Ley 20.430; Art. 70 N°1 Ley 21.325) Arts. 9, 32 Ley 20.430; Art. 70 N°1 Ley 21.325",
+     "url": null,
+     "note": "Press report of an admission, with suspension, of an inaplicabilidad challenge brought by a Cuban child seeking reunification with her refugee mother. This is not a final ruling and creates no general rule. It shows that reunification for refugees is contested in individual cases. The law is unchanged."
+    }
+   ],
+   "missing": "Practice evidence for both periods on reunification of settled (non-refugee) residents: SERMIG grant and refusal data, INDH reports, the CMW/UPR observations. Also the consolidated text of Art. 9 of Ley 20.430 on BCN (seen only in a press quotation).",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": "Conditional",
+   "reason": "No amendment in the window to the cited provisions was shown. Art. 139 of Ley 21.325 (current text, P14) gives Ley 19.880 administrative remedies against any act under the law \"sin perjuicio de los demás recursos y acciones judiciales que procedan\". The only dedicated judicial appeal (Art. 141) covers expulsion, so judicial review of a refusal to reunify depends on general actions such as the recurso de protección (Constitution Art. 20). That supports the starting answer, Conditional, which is kept for both dates. No practice evidence documents a shift in implementation.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-10-20: Tribunal Constitucional, admisión a trámite de requerimiento de inaplicabilidad Arts. 9, 32 Ley 20.430; Art. 70 N°1 Ley 21.325",
+     "url": null,
+     "note": "Press report showing a refugee family using constitutional litigation (inaplicabilidad, admitted with suspension) to challenge norms blocking reunification. This is practice evidence of access to judicial avenues, not a change in the law."
+    }
+   ],
+   "missing": "Text of Constitution Art. 20 and its version history 2023–2026. The actual text of Ley 21.325 Art. 169 (seen only in the table of contents; the starting citation looks misplaced, since that article concerns authorities abroad). Arts. 139–142 of Ley 21.325 in the 2023-01-01 and 2026-01-01 versions, and the content of Ley 21.730 (2025). Court rulings (protección/amparo) on refused reunification applications in 2022–2025.",
+   "ours": "Conditional",
+   "ours_impl": "Usually",
+   "key": "Conditional",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": "Yes",
+   "reason": "Art. 19 of Ley 21.325 covers the \"cónyuge o ... aquella persona que mantenga una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio\". Its text is identical in the 1 Jan 2023 (P3) and 1 Jan 2026 (P5) versions. The marriage framework that makes same-sex spouses \"cónyuges\" predates the window, and no amendment in the window was shown. The answer stays Yes. No practice evidence on same-sex couples was found for either period, so the starting implementation rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence: SERMIG handling of same-sex spouse and partner reunification applications in 2022–2025. The text of the marriage statute (Ley 21.400) was not read but predates the window.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": "Yes",
+   "reason": "Art. 19 of Ley 21.325, identical in the 2023 (P3) and 2026 (P5) versions, grants residents the right to request reunification and sets no income, insurance or other resource condition. No amendment in the window adds one. The answer stays Yes for both dates. No practice evidence on resource requirements applied by SERMIG in either period was found, so the starting rating is kept with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Decreto 296/2022 (reglamento of Ley 21.325) and its versions 2023–2026, and the SERMIG requirements for the dependant/family-reunification residence permit, to check whether resource or solvency proof was added. Also the content of Ley 21.730 (2025) amendments to Ley 21.325.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The 'Yes' rests on Constitution Art. 19, which says 'La Constitución asegura a todas las personas' its rights, together with Ley 21.325 Art. 13: 'El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos' (P5, current text). The only amendment shown in the window is Ley 21.655 (published 20-02-2024). By its title it concerns reconducción, not Art. 13, so the answer is Yes on both dates. Concern about the starting answer: it cites Art. 19 No. 12, which covers opinion and information (P3). Freedom of conscience and worship is in Art. 19 No. 6, which was not shown. That is a citation error, not a change in the law. No practice evidence on religious freedom was found for either date: P7 (INDH 2025) covers only economic and social rights. So implementation stays at the starting 'Usually', with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (amends Ley 20.430 and Ley 21.325) Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "Ley 21.325 was amended only on 'la medida de reconducción o devolución inmediata de personas extranjeras que ingresen de forma irregular'. That does not touch Art. 13 (equal rights) or this indicator."
+    }
+   ],
+   "missing": "Three things: the LeyChile version history of the Constitution's Art. 19 (Nos. 6 and 12) for 2023–2025; the text of Ley 21.325 Art. 13 in the version in force on 1 January 2023, and which law made the version of 31-MAR-2025; and practice evidence on migrants' religious freedom in 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Constitution Art. 19 No. 12 assures 'a todas las personas' 'La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio' (P3). Ley 21.325 Art. 13 guarantees 'respecto de todo extranjero, la igualdad en el ejercicio de los derechos' (P5). No amendment to either provision in the window is shown, so the answer is Yes in both 2023 and 2026. No practice source addresses migrants' freedom of opinion; P7 is about social rights. Implementation therefore stays 'Usually' on both dates, with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "This amendment covers only reconducción and immediate return. Art. 13 of Ley 21.325 is untouched, so the indicator is not affected."
+    }
+   ],
+   "missing": "The constitutional version history for Art. 19 No. 12; the text of Ley 21.325 Art. 13 as of 1 January 2023, and what the 31-MAR-2025 version changed; and practice evidence on migrants' freedom of opinion.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 19 No. 12 guarantees to all persons freedom 'de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio' (P3). Ley 21.325 Art. 13 extends equal exercise of rights to 'todo extranjero' (P5). No change in the window is shown, so the answer is Yes on both dates. No documented practice on migrants' expression was found for either period. Implementation stays 'Usually', with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "This amendment covers only reconducción. Ley 21.325 Art. 13 is untouched, so freedom of expression is not affected."
+    }
+   ],
+   "missing": "The constitutional version history for Art. 19 No. 12; the 2023 text of Ley 21.325 Art. 13 and what the 2025 version changed; and practice evidence, for example INDH or UN reports on migrants' expression or protests.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": "No",
+   "reason": "The starting answer is 'No' because, in its view, irregular migrants cannot join trade unions. Art. 19 No. 15 ('El derecho de asociarse sin permiso previo', P3) and Ley 21.325 Art. 13 show no amendment in the window. No new instrument or ruling was shown that changes union access for irregular migrants. So 'No' and 'Does Not Apply' carry over to both dates. Concern about the starting answer: no text was cited showing that irregular migrants are barred from unions, and Art. 19 assures rights to 'todas las personas'. The starting 'No' may be wrong, but that is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "Four things: the Código del Trabajo provisions on union membership (Book III) and any amendments in 2023–2025; Constitution Art. 19 No. 19 and its history; the version history of Ley 20.500 Art. 1; and the 2023 text of Ley 21.325 Art. 13.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 19 No. 13 assures 'a todas las personas' 'El derecho a reunirse pacíficamente sin permiso previo y sin armas'; gatherings in public places are governed by 'las disposiciones generales de policía' (P3). Ley 21.325 Art. 13 guarantees foreigners equal exercise of rights (P5). No amendment in the window is shown, so the answer is Yes on both dates. No practice source on migrants' assemblies was found for either period. The starting rating 'Sometimes; Usually' is kept, with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "url": null,
+     "note": "This amendment covers only reconducción. Art. 13 is untouched, so assembly rights are not affected."
+    }
+   ],
+   "missing": "The constitutional version history for Art. 19 No. 13; the 2023 text of Ley 21.325 Art. 13 and what the 2025 version changed; and practice evidence on policing of protests by migrants, 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": "No right to vote in any election",
+   "reason": "I kept the starting answer for 2023 (a 'No', because the vote depended on 5 years' residence, not on lawful presence). Ley 21.773 replaced Art. 14 inciso primero. The new text says 'Los extranjeros avecindados en Chile por más de diez años ininterrumpidos… sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva'. The transitory provision says the change takes effect 'desde el año 2026', and the fines law it requires (Ley 21.779, P4) was published on 23 Oct 2025. The reform tightens the conditions, so lawful presence still creates no voting right and the answer stays No. Concern about the starting answer: Chile in fact lets long-term resident foreigners vote in all elections, including national ones, under Arts. 13-14 and Ley 20.568 Art. 3 (P1: the register includes 'extranjeros mayores de 17 años, que cumplan con los requisitos… de los artículos 13 y 14'). A coder could reasonably read that as a conditional national right. Whatever the right answer, the 2026 amendment narrows that right; it does not change the coded option.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2026-01-01: Ley N° 21.773, Modifica la Carta Fundamental en materia de derecho de sufragio de personas extranjeras (promulgated 1 Oct 2025, published 7 Oct 2025) Constitución Política, Art. 14 inciso primero (replaced); Art. 15 inciso segundo; new transitory provision 54",
+     "url": null,
+     "note": "Art. 14 used to give the vote to foreigners resident ('avecindados') in Chile for more than five years. The new text, in force 'desde el año 2026', requires 'más de diez años ininterrumpidos', counts residence only 'a partir del momento en que obtengan un permiso de residencia definitiva', and allows no exits of more than 90 days in any 12-month period. This narrows the voting right further. The right still depends on long permanent residence, not on lawful presence, so the coded answer does not change."
+    }
+   ],
+   "missing": "The pre-2026 wording of Art. 14 ('más de cinco años') is reconstructed from the amending act. No consolidated version of the Constitution in force on 1 Jan 2023 was read. Whether 'desde el año 2026' means exactly 1 January 2026 does not affect the answer.",
+   "ours": "No right to vote in any election",
+   "ours_impl": "Does Not Apply",
+   "key": "No right to vote in any election",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": "No right to run for public office in any election",
+   "reason": "The starting answer (no right to stand for election) cites no provision. The only instrument in the window the researcher read, Ley 21.773 (P3), changes only who may vote (Art. 14 inciso primero), the wording of Art. 15 inciso segundo and a transitory provision. It does not touch eligibility for office, so nothing shown gives lawfully present foreigners a right to run between 2023 and 2026. Answer and implementation (Does Not Apply) are unchanged.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "The constitutional and statutory eligibility rules for candidates were not read, and neither was their version history for 2023-2026. These are Constitución Arts. 13, 25, 48, 50 and 124; Ley 18.695 (Municipalidades) Art. 73; Ley 19.175 on regional governors and councillors; and DFL 2/2017 (Ley 18.700) on candidacies. They are needed to confirm that no amendment in the window opened candidacy to foreigners.",
+   "ours": "No right to run for public office in any election",
+   "ours_impl": "Does Not Apply",
+   "key": "No right to run for public office in any election",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": "Yes",
+   "reason": "Ley 21.325 art. 14 reads 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos' and art. 13 reads 'El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos'. Art. 14 was read in the original version (P9, in force 12-FEB-2022 to 06-AUG-2023). Art. 13 reads the same in the 2024-02-20 and 2025-04-01 versions (P3, P4); the 2025-04-01 version was in force on 1 Jan 2026. The amending acts listed in the version table (Ley 21.590, 21.589, 21.610, 21.655) concern other matters as far as shown, and Ley 21.655 only touches art. 131. So 'Yes' holds on both dates. The implementation rating is carried over from the starting answer because no practice evidence for either period was read.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 (amends Ley 20.430 and Ley 21.325) Art. 2 (amends art. 131 inc. 2 of Ley 21.325)",
+     "url": null,
+     "note": "Widened immediate reconducción at the border: 'intentando ingresar' became 'intentando ingresar o habiendo ingresado', a 10 km border zone was added, and 'seis meses' became 'un año'. It does not touch arts. 13–14 of Ley 21.325 or the equal-pay indicator."
+    }
+   ],
+   "missing": "Need: the 2025-04-01 version of art. 14 of Ley 21.325; the content of Ley 21.590, 21.589 and 21.610; the version history of Código del Trabajo art. 1 (and arts. 2 and 62 bis on non-discrimination) and of Constitution art. 16, 2023–2025; and practice sources such as Dirección del Trabajo enforcement data, INDH reports and CMW/UPR observations on wage gaps for migrant workers in 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": "Migrant workers have completely free choice of employment",
+   "reason": "Ley 21.325 art. 73 reads 'Los residentes temporales podrán desarrollar actividades remuneradas' (P9, original version). Decreto 177 art. 19 reads 'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones' (P13, version of 2022-05-14). No amending act shown touches these provisions, so the answer is unchanged. The implementation rating is carried over because no practice evidence was read.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 Art. 2 (art. 131 Ley 21.325)",
+     "url": null,
+     "note": "Changed only the reconducción rules in art. 131. Arts. 70 and 73 of Ley 21.325 and Decreto 177 art. 19 are not touched."
+    }
+   ],
+   "missing": "Need: arts. 70 and 73 of Ley 21.325 in the 2025-04-01 version; Decreto 177's version history 2023–2025, to see whether any amending decree changed art. 19; and practice sources on employer changes by temporary residents, e.g. SERMIG processing reports and INDH or CMW observations.",
+   "ours": "Migrant workers have completely free choice of employment",
+   "ours_impl": "Effectively Always",
+   "key": "Migrant workers have completely free choice of employment",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": "No",
+   "reason": "Ley 21.325 art. 74 reads 'El permiso de residencia temporal podrá otorgarse en calidad de titular o dependiente', and the spouse or cohabitant ('cónyuge o conviviente') may apply as a dependant (P9, original version). No amending act shown changes art. 74, so the starting 'No' carries to 2026. Concern about the starting answer: the shown excerpt is cut off before the article's later paragraphs, and art. 73 says 'Los residentes temporales podrán desarrollar actividades remuneradas' without excluding dependants. The 2023 'No' may therefore be questionable. That is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 Art. 2 (art. 131 Ley 21.325)",
+     "url": null,
+     "note": "Changed only the reconducción rules. It does not touch art. 74 of Ley 21.325 (dependants of temporary residents)."
+    }
+   ],
+   "missing": "Need: the full text of art. 74 of Ley 21.325 in both the 2022 and 2025-04-01 versions (the rest of the article, including any rule on dependants' paid work), Decreto 177 arts. 12–16 (family reunification) and their version history, and any SERMIG practice on dependants working.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": "Loss of employment does not affect immigration status",
+   "reason": "The decree that sets out the work-permit rules, Decreto 177, is listed on LeyChile as \"Versión: Única - 14-MAY-2022\" (P6, P8). Its Art. 21 is the same in the 2022 text and the 2024 text. It requires only that a worker renewing the permit has \"una relación laboral vigente al momento de la postulación\" (a current job when applying) and worked for at least 60% of the permit period. Art. 72 of Ley 21.325 (P4, version in force 20-FEB-2024 to 31-MAR-2025) sets how long the permit lasts and how it is extended; it says nothing about losing a job. The migration service's own guidance, updated 18 Dec 2025 (P7), says losing the job that was the basis for the permit \"will not, by itself, be grounds for its revocation\", except for the 90-day job-offer permit. No page shown records an amendment to these provisions between 2023 and 2026, so the starting answer stands for both dates. The MRD's 2023 rating, \"Effectively Always; Sometimes\", is not one of the allowed options. I record it as its midpoint, \"Usually\", for both dates. That reflects the job-offer exception and the employment condition for renewal; it is not a shift in practice.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The full version list ('Versiones') of Ley 21.325 and the text of Art. 72 in force on 1 Jan 2023 and on 1 Jan 2026. Only the interim 2024-02-20 version was shown. Also the Ley 21.590 and 21.610 amendments, to confirm they did not touch this article. Also practice evidence on revocations or non-renewals after job loss, e.g. the INDH Informe Anual 2025, which the researcher named but did not read. The SERMIG page is official guidance, not documented practice.",
+   "ours": "Loss of employment does not affect immigration status",
+   "ours_impl": "Usually",
+   "key": "Loss of employment does not affect immigration status",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": "Yes, migrants have a right to the same employment conditions and protections",
+   "reason": "Ley 21.325 art. 14 reads 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos ... Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado' (P9). No amending act shown touches it. In 2023–2025 the Código del Trabajo's general reforms (for example the 40-hour week) applied to all workers equally and did not differentiate by nationality; the text of those reforms was not shown. Answer unchanged. The implementation rating is carried over because no practice evidence was read.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 Art. 2 (art. 131 Ley 21.325)",
+     "url": null,
+     "note": "Changed only the reconducción rules. It does not touch art. 14 (labour rights) or the labour code."
+    }
+   ],
+   "missing": "Need: art. 14 of Ley 21.325 in the 2025-04-01 version; the version history of Código del Trabajo arts. 1–3 and 5 (and arts. 19–20 on the 85% Chilean-worker quota) for 2023–2025; and practice evidence such as Dirección del Trabajo enforcement data, INDH and CMW concluding observations on migrant labour conditions.",
+   "ours": "Yes, migrants have a right to the same employment conditions and protections",
+   "ours_impl": "Effectively Always",
+   "key": "Yes, migrants have a right to the same employment conditions and protections",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": "Equal access to all types of social security protections after some period of time",
+   "reason": "I kept the starting answer. It is based on Ley 21.325 Art. 16 para. 2: non-contributory, fully state-funded cash benefits go only to residents who have stayed in Chile for at least 24 months. The pages show that Ley 21.325 was amended in the window: Ley 21.655 (version from 20-FEB-2024) and an unnamed change that opened a new version on 1-APR-2025. No page shows that Art. 16 was changed, so the answer stays the same on both dates. Concern about the starting answer: the MRD's own citation says 'some, but not all types', which fits the 50-point option better than the 75-point option it chose. That is a disagreement with the first coder, not a change in the law. No practice evidence from either period was shown. SUSESO 2018 (P9) states only the legal principle of equal treatment for migrants. So the implementation rating is carried over and is not supported by evidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 (amending Ley 21.325 de Migración y Extranjería) Ley 21.325 (articles amended not shown; researcher says arts. 100/131)",
+     "url": null,
+     "note": "LeyChile shows a version of Ley 21.325 in force 'de 20-FEB-2024 a 31-MAR-2025', with 'Última modificación: 20-FEB-2024 - Ley 21655'. The page does not show which articles changed. Nothing shown suggests Art. 16 (social security) was touched, so it is not treated as changing the indicator."
+    },
+    {
+     "name": "2026-06-02: Ley 21.816 (amending Ley 21.325) not shown",
+     "url": null,
+     "note": "LeyChile lists 'Última modificación: 02-JUN-2026 - Ley 21816'. This is after 1 January 2026, so it does not affect the 2023–2026 comparison."
+    }
+   ],
+   "missing": "The text of Ley 21.325 Art. 16 in the versions in force on 1-JAN-2023 and 1-JAN-2026, and the 'Versiones' list for Art. 16 (including the amending law behind the version starting 01-APR-2025). Also practice evidence on migrant workers' access to contributory and non-contributory benefits in 2022–2025 (e.g. BCN report 'Beneficios Sociales Extranjeros' Aug 2025, P7, which could not be read; SUSESO/IPS data; INDH reports).",
+   "ours": "Equal access to all types of social security protections after some period of time",
+   "ours_impl": "Effectively Always",
+   "key": "Equal access to all types of social security protections after some period of time",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of unemployment benefits",
+   "reason": "The decisive words are in Ley 19.728 Art. 1 as now in force: 'Establécese un seguro obligatorio de cesantía... en favor de los trabajadores dependientes regidos por el Código del Trabajo'. Coverage depends on being a dependent worker under the Labour Code, not on nationality. So migrant workers with a work permit are covered on the same terms as Chileans. The researcher says Leyes 21.628, 21.666 and 21.735 changed contribution and benefit rules in 2023–2025. I could not verify that from page text, and in any case such changes apply to all workers alike and do not change the equal-access answer. No text of Ley 21.325 Arts. 13–14 was shown, but nothing indicates they were amended. No practice evidence from either period was shown (P9 states only the law), so the implementation rating is carried over and is not supported by evidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-03-26: Ley 21.735 (amending Ley 19.728, Seguro de Cesantía) Ley 19.728 (articles amended not shown)",
+     "url": null,
+     "note": "LeyChile shows 'Última modificación: 26-MAR-2025 - Ley 21735' for Ley 19.728. The current Art. 1 still sets up the compulsory insurance 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', with no nationality condition. The amendment's content is not shown. Nothing suggests it treats foreign workers differently, so it does not change the indicator."
+    }
+   ],
+   "missing": "The 'Versiones' of Ley 19.728 with the amending texts of Leyes 21.628, 21.666 and 21.735, to confirm no nationality or residence condition was added. The text of Ley 21.325 Arts. 13–14 and their version history. Practice evidence such as AFC Chile/SUSESO data on foreign beneficiaries of the Seguro de Cesantía in 2022–2025.",
+   "ours": "Yes, immediate equal access to all types of unemployment benefits",
+   "ours_impl": "Effectively Always",
+   "key": "Yes, immediate equal access to all types of unemployment benefits",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "reason": "Art. 75 of Ley 21.325 (P4, version in force 20-FEB-2024 to 31-MAR-2025) says temporary residents \"podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite\" (may apply for permanent residence only if their permit subcategory allows it). Permanent residence can be granted while the temporary permit is still valid, once the qualifying period has passed. So an avenue to permanent status exists on conditions. The only amendments visible in the pages shown are Ley 21.655 (20-FEB-2024, on reconducción and refugees), Ley 21.730 (D.O. 05.02.2025, the definition of 'Ministerio' in Art. 1 N°12) and Ley 21.816 (June 2026, after the window). None touches this provision, so the answer is unchanged for 2023 and 2026. Art. 55, which the starting answer cites, deals with border-zone documents and is not relevant. Arts. 78-79 did not appear in the extracts shown.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Arts. 78-79 of Ley 21.325 and the full 'Versiones' list showing the text in force on 1 Jan 2023 and on 1 Jan 2026. Also practice evidence on how permanent-residence applications from temporary workers are handled (SERMIG statistics, INDH 2025, SJM Anuario); none was read.",
+   "ours": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "ours_impl": "Usually",
+   "key": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": "No",
+   "reason": "Art. 75 of Ley 21.325 (P4) allows a temporary resident to apply for permanent residence \"sólo si la subcategoría migratoria de la cual son titulares lo admite\" (only if their permit subcategory allows it). Art. 76 leaves changes between subcategories to the supreme decree under Art. 70. The route to permanent status therefore depends on the type of permit, in 2023 and in 2026 alike. No amendment to Arts. 75-76 appears in the material.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "The full version history of Ley 21.325, Arts. 75-76 and 70, as in force on 1 Jan 2023 and 1 Jan 2026. Also the list in the supreme decree of which subcategories allow an application for permanent residence.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": "Yes, same as citizens",
+   "reason": "The starting answer rests on Arts. 13-14 of Ley 21.325 (equal rights for foreigners) and Art. 1 of the Código del Trabajo (Labour Code), which applies to all workers whatever their nationality. None of the pages shown records an amendment to these provisions between 1 Jan 2023 and 1 Jan 2026. The changes to Ley 21.325 visible in the material concern reconducción, refugees and the definition of 'Ministerio'. So the 2023 answer carries forward unchanged. However, the text of these articles itself did not appear in the extracts.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text of Arts. 13-14 of Ley 21.325 and Art. 1 of the Código del Trabajo, with their LeyChile version histories for 2023-2026. Also practice evidence on how labour inspectors and courts handle claims by migrant workers, e.g. the Dirección del Trabajo guidance and the INDH Informe Anual 2025; the researcher named these but did not read them.",
+   "ours": "Yes, same as citizens",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes, same as citizens",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": "Yes, for all visa types (including irregular migrants)",
+   "reason": "Article 15 of Ley 21.325 reads the same in the version in force on 1 January 2023 (P4, idVersion=2023-01-01) and in the current version of 2 June 2026 (P1). The wording is: \"Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales\" (resident foreigners or those with irregular status, as holders or dependants, have access to health care on the health authority's terms, equal to nationals). The article is unchanged from 2023 to 2026, so the answer stays 'Yes, for all visa types' on both dates. On practice, the INDH Annual Report 2025 (P9; shows practice; covers migrants generally, including those with irregular status, in 2023–2025) finds institutional barriers to health care. Foreigners without a RUN (national ID number) are excluded from the Registro Social de Hogares (the social-assistance register), but it says Fonasa (the public health insurer) has set up other ways for them to get access. That is gaps within a working system, not a documented shift from the 2023 level, so the starting rating is kept for 2026.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The 2025-12-31 version of Article 15 did not load (P5), so the text on 1 January 2026 is inferred from identical 2023 and June 2026 texts. Practice evidence for early 2023 is not in the packet: the CASEN/SJM health report was named but not read. An updated Fonasa circular on migrants without a RUN would also strengthen the implementation rating.",
+   "ours": "Yes, for all visa types (including irregular migrants)",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes, for all visa types (including irregular migrants)",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Article 18 of Ley 21.325 reads the same in the versions of 20 February 2024 (P3) and 1 June 2025 (P6). The wording is: \"Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales\" (holders of permanent residence have the same rights to own housing as nationals, subject to the other legal requirements). So the protection covers only permanent residents, which gives the 'certain statuses' option on both dates; no amending act touching Article 18 appears in the material. INDH 2025 (P9; shows practice; covers migrants generally in 2020–2025) reports that housing purchase subsidies require permanent residence and rental subsidies require temporary residence. It also reports that foreigners do receive subsidies (researcher's summary: 6.7% of beneficiaries in 2020–2024). The MRD's split rating ('Effectively Always' for permanent residents, 'Effectively Never' for others) cannot be entered on this scale. For the people the protection covers, it is recorded as 'Usually; Effectively Always', and no shift in practice between the periods is documented.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Article 18 in the version in force on 1 January 2023: P4's excerpt shows only Articles 14–16. Article 18 in the version in force on 1 January 2026, or the current text: P5 (2025-12-31) failed and P1 shows only Article 15. Also missing: the LeyChile list of amending acts for Ley 21.325 between June 2025 and January 2026, and the full INDH 2025 housing chapter (P7 failed) for beneficiary data by migration status.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": "Yes (including irregular migrants)",
+   "reason": "Article 17 of Ley 21.325 reads the same in the LeyChile print versions dated 2023-01-01 (P8) and 2026-06-02 (P6). It says: \"El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres...\" (\"The State shall guarantee access to preschool, primary and secondary education to foreign minors established in Chile, on the same conditions as nationals. This right may not be denied or limited because of their irregular migration status or that of either parent.\") Because the text is the same on a date before and a date after 1 Jan 2026, and no amending act touching Article 17 was seen, the answer on both dates is 'Yes (including irregular migrants)'. The latest amendment to Ley 21.325 (Ley 21.816, 2 June 2026, P7) concerns fare evasion on public transport, not education. For implementation, the only practice source is the MINEDUC portal (P13, 2026). It describes the IPE (Provisional School Identifier), which lets children without a Chilean RUN or with irregular status enrol and receive school benefits. That shows the mechanism in current use, but it is administrative information rather than an independent assessment. No source from around 2023 and no ombudsman, UN or NGO finding was opened, so nothing documents a shift and the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence for each period on school enrolment of irregular migrant children, for example Defensoría de la Niñez or INDH reports, CRC/CMW concluding observations, UNICEF or Servicio Jesuita a Migrantes reports for 2022-2023 and 2025. Also the full LeyChile version list for Ley 21.325, to confirm that no intermediate version changed Article 17 between 2023 and 2026.",
+   "ours": "Yes (including irregular migrants)",
+   "ours_impl": "Effectively Always",
+   "key": "Yes (including irregular migrants)",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 127,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to public adult educational institutions and services to migrants (such as degree-level course and vocational training) commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Article 17(4) of Ley 21.325 reads the same in the 2023-01-01 and 2026-06-02 prints (P8, P6). It says: \"Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales. Asimismo, podrán optar a la gratuidad universitaria, conforme a lo dispuesto en la letra a) del artículo 103 de la ley Nº 21.091\" (\"Foreigners may access higher education institutions on equal terms with nationals. They may also apply for free university tuition under letter a) of Article 103 of Ley 21.091\"). The current text of Article 103(a) of Ley 21.091 (P10) limits free tuition to \"chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile\" (\"Chilean nationals, foreigners with permanent residence, or foreigners with residence who completed secondary school in Chile\"). Article 1 of Ley 21.091 states higher education is a right for all, without arbitrary discrimination. On both dates, equal free access therefore depends on residence status, and the starting answer ('certain statuses') holds. The amendments to Ley 21.091 seen after the window (Ley 21.827, 12 Aug 2026; Ley 21.850, 17 Oct 2026, P11–P12) do not touch Article 1 or 103. Ley 21.850 changes only transitional Article 34 and suspends new entries to free tuition in 2028-2029. The MINEDUC portal (P13, 2026) shows foreign applicants using the FUAS to apply for free tuition and the scholarship for foreigners (Beca Juan Gómez Millas). It also says the school identifier (IPE) 'does not continue into higher education', which is consistent with status-dependent access. Starting-answer concern: Article 17(4) gives every foreigner equal access to higher-education institutions as such, so the 'permanent residents' framing really describes the free-tuition rule. The answer is kept either way.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The version of Ley 21.091 in force on 1 Jan 2023 (21-NOV-2019 version) and the text of Ley 21.707 (in force 2 Nov 2024, inside the window). These are needed to confirm Ley 21.707 did not amend Article 103(a); the researcher did not open it. Also needed: rules on public adult basic education and SENCE vocational training for migrants by status, and practice evidence for 2023 and 2025, such as MINEDUC or SERMIG data on foreign students' access to free tuition, INDH reports, or reports by migrant organisations.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Three provisions decide this, all as currently in force. Ley 21.325 Art. 13 says the State 'promoverá la debida protección contra la discriminación ... cualquiera que sea su etnia, nacionalidad o idioma' and requires 'criterios de admisión no discriminatoria' (P5). Constitution Art. 19 No. 2 says 'Ni la ley ni autoridad alguna podrán establecer diferencias arbitrarias' (P3). The only amending act shown in the window, Ley 21.655, deals with reconducción and refugees. So the answer is Yes on both dates. Practice evidence: INDH (P7, December 2025) documents administrative barriers since March 2022, such as migrants without a RUN being excluded from the Registro Social de Hogares; this applies on both dates and shows no shift. The Ipsos survey (P9, July 2026) measures social discrimination, not conduct by authorities, and falls after the window. Implementation stays 'Usually' on both dates.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley 21.655 Art. 2 (amendments to Ley 21.325 on reconducción); Art. 1 (amendments to Ley 20.430)",
+     "url": null,
+     "note": "This law added a direct-arrival requirement for refugee status and changed reconducción of irregular entrants. It does not amend Ley 21.325 Arts. 3 or 13, or Constitution Art. 19 No. 2, so the anti-discrimination answer is unchanged."
+    }
+   ],
+   "missing": "The text of Ley 21.325 Arts. 3 and 13 in the version in force on 1 January 2023; what the 31-MAR-2025 version of Ley 21.325 amended; the full text of Ley 21.655 Art. 2; and practice evidence on discrimination by authorities from around 2022–2023.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": "No, there is no opportunity for irregular migrant workers to regularize",
+   "reason": "The starting answer names Ley 21.325 Art. 155 N° 8 as the provision that only empowers the Ministry/Undersecretariat to set up regularisation mechanisms. The current consolidated text (P10) reads: 'establecimiento de mecanismos de regularización de extranjeros que se encuentren en condición migratoria irregular, fijando los requisitos correspondientes…'. N° 9 covers humanitarian temporary residence permits. Neither carries a modification marker. In-window amendments to Ley 21.325 are Leyes 21.590, 21.589, 21.610, 21.655 (Art. 131, reconducción) and 21.730 (Art. 156, ministry supervision). None of them touches the regularisation authority. So the 2023 answer carries forward unchanged. Arguably Art. 155 N° 8–9 already gave a conditional route in 2023, but that is a doubt about the starting coding, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "I would need the body text of Ley 21.325 Art. 69, with its version history. I would also need any decree or resolution issued 2023–2025 under Art. 155 N° 8 that opened a regularisation process (the 2023 biometric empadronamiento was a registration, not a regularisation), plus practice evidence from SERMIG and NGOs.",
+   "ours": "No, there is no opportunity for irregular migrant workers to regularize",
+   "ours_impl": "Does Not Apply",
+   "key": "No, there is no opportunity for irregular migrant workers to regularize",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": "Yes",
+   "reason": "Ley 21.325 art. 13 commits the State to 'la debida protección contra la discriminación ... cualquiera que sea su etnia, nacionalidad o idioma' and gives remedies to foreigners 'afectados por una acción u omisión que importe una discriminación arbitraria'. That text is identical in the 2024-02-20 and 2025-04-01 versions (P3, P4), and the 2025-04-01 version was in force on 1 Jan 2026. No event shown alters the protection. The implementation rating is carried over because no practice evidence for either period was read.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-20: Ley N° 21.655 Art. 2 (art. 131 Ley 21.325)",
+     "url": null,
+     "note": "Changed only the reconducción rules. Arts. 1, 3, 7 and 13 of Ley 21.325 on non-discrimination are not touched."
+    }
+   ],
+   "missing": "Need: the text of arts. 1(7), 3 and 7 of Ley 21.325 in the 2025-04-01 version; Constitution art. 19 No. 2 and Ley 20.609 (Ley Zamudio) history 2023–2025; and practice sources on racial discrimination against migrants, e.g. INDH annual reports, CERD/CMW concluding observations, the UPR 2023/24 and Ley Zamudio case data.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": "Yes",
+   "reason": "In the current consolidated text (P10), Ley 21.325 Art. 173 ('Prevención de la apatridia') provides: 'Cualquier persona nacida en el territorio nacional que se encontrare en alguna de las excepciones del numeral 1 del artículo 10 de la Constitución Política que de otro modo fuese apátrida, será considerada como chilena por nacimiento'. It also presumes that foundlings are Chilean. The article carries no modification marker. The in-window amendments (Leyes 21.655 and 21.730) touch Arts. 131 and 156 only, so the 'Yes' holds for both dates. The starting implementation rating 'Usually; Effectively Never' is not one of the allowed options. I rate 'Usually' for 2026 as a continuation. No practice evidence from either period was gathered, so this rating is inferred.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "I would need practice evidence for 2022–2025 on how Registro Civil and SERMIG apply Art. 173 to children born in Chile to foreign parents. Possible sources: Defensoría de la Niñez/INDH reports, UNHCR Chile statelessness reports, CRC/CMW concluding observations, Corte Suprema amparo/protección rulings on 'hijo de extranjero transeúnte'. I would also need the reglamento (Decreto 296/2022) provisions on statelessness determination.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  }
+ ]
+}

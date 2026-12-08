@@ -1,0 +1,1519 @@
+{
+ "test": "dossier",
+ "country": "chile",
+ "compared_with": "cornell",
+ "cost": 4.96,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": null,
+   "reason": "Law No. 21.325 (Ley de Migración y Extranjería), Art. 41, says children and adolescents who apply for temporary residence \"se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre\" (shall be granted it immediately and with full validity, whatever the migration status of their parents). Unaccompanied children must be referred to the child-protection authority \"con el objeto de resguardar sus derechos\" (to safeguard their rights). Other provisions give children more than adults: Art. 16 grants equal benefits from the day they enter the country whatever the parents' status, Art. 19 gives priority to child family-reunification requests, and Art. 19 of the Children's Code (Law No. 21.430) grants foreign children the same rights as Chilean children \"con independencia de su situación administrativa\" (whatever their administrative status). I read these from a LeyChile version dated 20 February 2024; I assume these articles were not changed in the seven weeks after 31 December 2023. For implementation, the researcher reports over 10,000 humanitarian visas for children in 2022 and Supreme Court orders making the migration service (SERMIG) resume children's regularisation cases, but also gaps at the border and for unaccompanied children; none of these sources were opened.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Articles 28, 41, 17, 19, 22.2",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "name": "Código de la Niñez y la Adolescencia (Ley N° 21.430) Article 19",
+     "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf"
+    }
+   ],
+   "missing": "The practice sources themselves: the SJM 2023 report on humanitarian visas, the actual Supreme Court amparo rulings (not the press-office note), and the SJM 2024 monitoring report on unaccompanied children at the border. Also confirmation that Arts. 16, 19 and 41 read the same on 31 December 2023.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": null,
+   "reason": "Law No. 21.325, Art. 13, requires the State to protect foreign women \"cualquiera que sea su situación migratoria\" (whatever their migration status), so that they suffer no gender-based discrimination or violence. It also gives \"Las mujeres embarazadas, víctimas de trata de personas, o de violencia de género o intrafamiliar\" (pregnant women and victims of trafficking or of gender or domestic violence) \"un trato especial por el Estado\" (special treatment by the State), and lets the migration service grant them a visa regulating their stay. Art. 22.2 names women among the vulnerable groups the National Migration Policy must address. For implementation, the researcher reports that very few such visas were granted (about one per year for violence victims in 2022–2023, 77 for pregnant women and 17 for trafficking victims in 2022) and that access is barred by the need to apply through a public institution; this is unchecked and second-hand.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 13",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 22.2",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "missing": "The Asociación de Magistradas Chilenas 2024 article and the SJM report giving visa counts for violence and trafficking victims and pregnant women; SERMIG statistics on Art. 13 visas for 2022–2023.",
+   "ours": "Yes",
+   "ours_impl": "Rarely; Sometimes",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": null,
+   "reason": "Law No. 21.325, Art. 42 (\"Personas con discapacidad\", persons with disabilities), says the State \"propenderá a crear todas las condiciones necesarias\" (shall strive to create all the conditions needed) so that people with disabilities can apply for residence permits. They may apply through a caregiver, guardian or specially appointed agent, and where they are abandoned or have no representative the State \"procurará una ayuda prioritaria\" (shall seek to provide priority help) with their permits. Art. 19 also allows family reunification with \"hijos con discapacidad\" (children with disabilities) of any age, and Art. 22.2 names persons with disabilities as a vulnerable group for the migration policy. The researcher found no documented practice for 2019–2023, so the rating is a middle-level inference and not based on evidence of breach or of compliance.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 42",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 19",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "missing": "Any practice evidence: SERMIG data on permits requested through representatives under Art. 42 or on reunification with children with disabilities, and reports by the National Disability Service (SENADIS), the national human-rights institute (INDH), SJM or the UN Committee on the Rights of Persons with Disabilities on migrants with disabilities in Chile.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": null,
+   "reason": "No protection of this right in Chile. Ley de Migración y Extranjería (Ley N° 21.325), Art. 24 only says that 'the entry of persons into the national territory and exit from it must take place through authorised crossings, with travel documents and provided there are no legal prohibitions applying to them.' Art. 25 lets the President designate authorised crossings by supreme decree, and close them 'when necessary for internal and external security, public health or the safety of persons.' Neither article says anything about whether officers or agents may use force to stop people entering, still less forbids it. The packet contains no other norm that prohibits force as a means of preventing entry, so the answer is No and implementation does not apply. For context only, and not used for the rating: the unopened sources describe a militarised northern border in 2023 (armed forces deployed alongside Carabineros) and turn-backs of irregular migrants.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325), 2021 (in 2023 version) Art. 24 (Forma de ingreso y egreso); Art. 33 (Prohibiciones facultativas)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Only Arts. 24-25 of Ley 21.325 were supplied. To confirm that nothing addresses force at entry, I would need to read: (1) the general rules on the use of force by police (Carabineros and PDI) and by armed forces deployed at the border in 2023, meaning the Interior Ministry's use-of-force decree and Carabineros protocols, and the rules of use of force issued under the 2023 constitutional reform on protecting critical infrastructure/borders; (2) the rest of Ley 21.325 on border control, refusal of entry and immediate return ('reconducción'); (3) its regulation (Decreto 296/2022).",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": null,
+   "reason": "No protection of this right in Chile. The only legal text supplied is Ley N° 21.325, Arts. 24-25. These set the lawful way to enter ('through authorised crossings, with travel documents') and the power to close crossings. They neither prohibit nor limit lethal force against people trying to enter. The packet contains no statute, decree or binding ruling that bars officers or agents from using lethal force to prevent entry, or that limits firearm use to threats to life in a way that would cover the border. On the packet as it stands, the answer is No. The researcher did not open the HRW and El País sources on border militarisation, and I have not used them.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325), 2021 (in 2023 version) Art. 24 (Forma de ingreso y egreso); Art. 33 (Prohibiciones facultativas)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Whether the answer should be Yes, as in the Peru and Colombia examples based on general firearm-necessity rules, depends on texts not in the packet: (1) the Interior Ministry's general use-of-force decree for police, and Carabineros protocols on firearm use, which would need to limit firearms to imminent threats to life or serious injury; (2) the rules of use of force for armed forces deployed at the northern border in 2023 under the constitutional reform on critical infrastructure and its implementing decree; (3) any 2023 change to police legitimate-defence rules. Each would need to be read in its version in force on 31 Dec 2023.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": null,
+   "reason": "No protection of this right in Chile. Ley N° 20.507 (2011) created the crimes of migrant smuggling and trafficking in the Código Penal (Penal Code). Art. 411 bis punishes 'whoever, for profit, facilitates or promotes the illegal entry into the country of a person who is not a national or resident.' Art. 411 quáter punishes trafficking. Both target the smuggler or trafficker, and neither contains a non-punishment clause for the victim. L2, the former Art. 33 bis of Decreto Ley N° 1.094, gave trafficking victims only the right to apply for temporary residence of at least six months and protection from repatriation where they faced grave danger. It did not exempt them from prosecution, and the 2023 law, Ley 21.325, replaced that decree. The academic study by Navarro-Dolmestch and Dufraix-Tapia (E2) confirms that Chilean law 'lacks an express norm' on not prosecuting trafficking victims. They argue for applying the principle directly, which shows that statute does not supply it. Nothing in the packet exempts smuggled migrants either.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 20.507 (Tipifica los delitos de tráfico ilícito de migrantes y trata de personas, 08.04.2011); Código Penal Arts. 411 bis, 411 quáter, 411 sexies (Código Penal); Ley 20.507 art. 1; Decreto Ley N° 1.094 art. 33 bis",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319"
+    },
+    {
+     "name": "Decreto Ley N° 1.094 (1975), as amended by Ley N° 20.507, Art. 3 Artículo 33 bis",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319"
+    }
+   ],
+   "missing": "The packet's migration-law source (DL 1.094, Art. 33 bis) was replaced by Ley 21.325 in 2021. I would need to read Ley 21.325 in its 2023 version, especially its provisions on protecting and assisting victims of trafficking and smuggling and its rules on administrative penalties for irregular entry, to confirm that it creates no exemption. I would also need any Fiscalía (public prosecutor) instruction on not prosecuting victims. The 2023 US TIP Report (E1) would cover practice.",
+   "ours": "No, government may punish trafficked or smuggled migrants",
+   "ours_impl": "Does Not Apply",
+   "key": "Yes, the national law provides exemption",
+   "key_impl": "Usually",
+   "same": false
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 134 gives foreigners deprived of liberty to execute an expulsion the right to '4. Comunicarse con su representante consular' (communicate with their consular representative). This is a specific statutory duty to allow consular communication for detained migrants, so the answer is Yes. For implementation, the researcher's sources only show that few expulsions took place (about 735 in 2023). None of them document whether consular contact is actually provided, so the rating is inferred.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134. Once an expulsion order is final, the affected person may be subjected to restrictions and deprivation of liberty to carry it out. Foreigners deprived of liberty in this way have the right, among others, to '4. Communicate with their consular representative.' They also have the right to contact family members, legal representatives and lawyers (no. 1), to be informed in writing within two hours of their rights under the law, the Constitution and ratified human rights treaties (no. 2), and to request an interpreter (no. 5). The statutory guarantee covers migrants held under the only form of immigration detention the law provides, the detention to execute a final expulsion. Chile is also a party to the 1963 Vienna Convention on Consular Relations, whose Article 36 sets out the general obligation. However, its promulgating decree was not reviewed here, so this coding rests on the statute. The text reviewed is the 2021 consolidated version. Art. 134 was later amended in 2023 (detention period), but nothing reviewed suggests that numeral 4 changed.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 134, numeral 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf"
+    }
+   ],
+   "missing": "The version of Art. 134 in force on 31 Dec 2023 (LeyChile version after Ley 21.590). The decree promulgating the Vienna Convention on Consular Relations in Chile. Practice evidence on consular notification and access during expulsion detentions, 2019-2023: INDH reports on the 2021 expulsion flights, Defensoría de la Niñez/INDH monitoring of PDI facilities, UN CMW/CAT concluding observations on Chile.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always; Rarely",
+   "same": true
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 134 says of the only immigration deprivation-of-liberty measure: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' (in no case will this measure be applied to children or adolescents). Art. 4 adds that foreign children who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley' (will not be subject to the sanctions in this law). Together these are an express prohibition, so the answer is Yes. The implementation rating relies on the researcher's unopened summaries that no child immigration detention was documented, so confidence is low.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 4 and 134. Article 134 allows a foreigner subject to a final expulsion order to be subjected to 'restrictions and deprivations of liberty' in order to carry out the expulsion. It then states that 'in no case will this measure be applied to children or adolescents.' Article 4 (best interests of the child) requires the State to ensure the full exercise of children's rights 'regardless of the migration status of their parents or of the adults who care for them.' It also provides that 'foreign children and adolescents who commit a migration infraction will not be subject to the sanctions provided for in this law.' Because detention for executing an expulsion is the only form of immigration detention the law provides, and the law excludes children from it, Chilean law prohibits detaining children on the basis of their migration status. The prohibition covers all migrant children, whatever their status or that of their parents. The text reviewed is the 2021 consolidated version. Art. 134 was amended in 2023, but nothing reviewed suggests the exclusion of children was removed.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf"
+    }
+   ],
+   "missing": "The version of Art. 134 in force on 31 Dec 2023. Opened practice sources on children at the northern border (Colchane) and in expulsion or reconduction procedures, 2019-2023: Defensoría de la Niñez reports, INDH annual reports, UNICEF/UNHCR Chile, CRC concluding observations.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 134 expressly allows a foreigner with a final expulsion order to be subjected to 'restricciones y privaciones de libertad' (restrictions and deprivations of liberty), limited to 'un plazo máximo de cuarenta y ocho horas' (a maximum of forty-eight hours) in the 2021 text. The researcher says the 2023 amendment raised this to five days. Either way, the law allows detention on immigration grounds rather than prohibiting it, so the answer is No and implementation is Does Not Apply.\n\nCitation: No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, provides that 'once the resolution ordering the expulsion is final, the affected person may be subjected to restrictions and deprivations of liberty.' This may take place only at the person's home or in police premises specially set up for the purpose, kept apart from people detained for other legal reasons. The 2021 text sets the limit as follows: 'the affected person may be deprived of liberty solely to carry out the expulsion for a maximum period of forty-eight hours.' According to the researcher, Ley 21.590 (2023) extended this maximum to five calendar days. That amended text was not reviewed here, but the change does not affect the answer. Article 137 limits the administrative control measures for other breaches of the law to taking a statement, fixing a place of residence and periodic reporting, all of which are non-custodial. Detention is therefore restricted to the execution stage and accompanied by safeguards (Art. 134, nos. 1-6). Children are excluded. National law still permits migrants to be deprived of liberty solely on the basis of their immigration situation, so it does not prohibit migrant detention.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325), as amended by Ley 21.590 (7-ago-2023) Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 137",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf"
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": null,
+   "reason": "Constitution Art. 21 lets anyone 'arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes' go to court, which may order immediate release or 'que se reparen los defectos legales'. Its third paragraph extends the remedy to 'cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual', which reaches unlawful conditions. Art. 134 of Ley 21.325 sets a 48-hour maximum and fixed conditions for detention for expulsion, so detention that runs longer or breaks those conditions becomes unlawful and can be challenged through amparo. Art. 141 adds a suspensive court appeal against the expulsion itself.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Articles 19 N°7 and 21, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 134 and 141. Under Article 19 N°7(b), 'no one may be deprived of personal liberty nor have it restricted except in the cases and in the manner determined by the Constitution and the laws.' Article 21 (amparo/habeas corpus) allows 'every individual who is arrested, detained or imprisoned in breach of the Constitution or the laws' to apply, personally or through anyone on their behalf, to the court. The court may have the person brought before it and 'shall decree their immediate release or have the legal defects repaired.' The same remedy covers anyone who 'unlawfully suffers any other deprivation, disturbance or threat to their right to personal liberty and individual security.' This reaches the legality of detention and unlawful conditions. Under Article 134 of Ley 21.325, a person may be detained to carry out an expulsion only once the order is final, 'for a maximum period of forty-eight hours.' The detention must take place at home or in specially equipped police premises, kept separate from other detainees and meeting health, hygiene and habitability standards. No child may be detained. Detention beyond 48 hours or in breach of these conditions is unlawful and can be challenged through amparo. Article 141 adds a court appeal against the expulsion order before the Court of Appeals, filed within ten days, which suspends enforcement, with free legal aid 'on equal terms with nationals'. Amparo is open to every person, including irregular migrants.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile Art. 21 (recurso de amparo/habeas corpus)",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "name": "Constitución Política de la República de Chile Art. 19 N°7 (b)",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 141 (recurso judicial)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 134 (ejecución de la medida de expulsión)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Practice evidence for 2019-2023: the 2023 Corte Suprema amparo ruling (E2) itself, Defensoría de la Niñez and INDH reports on the 2021 expulsion operations and the amparos filed against them, and any court ruling applying amparo to the conditions of migration detention.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 130 bans collective expulsions, 'debiéndose analizar y decidir cada caso en forma individual'. Art. 126 requires a 'resolución fundada' for each expulsion. Under Art. 134, detention ('se podrá someter al afectado a restricciones y privaciones de libertad') is discretionary and only possible once that individual expulsion order is final. Following the MRD's own Argentina coding, this counts as an individualized determination, but no provision requires a separate, reasoned finding that detention itself is necessary.\n\nCitation: National law in Chile protects this right in the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 126, 130 and 134. Article 130 provides that 'foreigners and their family members may not be subject to collective expulsion measures, each case having to be analysed and decided individually.' Article 126 provides that expulsion 'may be decreed by a reasoned resolution of the competent administrative authority, or by the court with criminal jurisdiction.' Under Article 134, detention depends on that individual decision: only 'once the resolution ordering the expulsion is final and enforceable' may the person concerned be subjected to 'restrictions and deprivations of liberty.' The power is optional ('podrá'), so it is exercised case by case. Detention is limited to 48 hours and 'in no case shall this measure be applied to children or adolescents.' The Political Constitution (Constitución Política de la República), Article 19 N°7(c), also requires that no one be arrested or detained except 'by order of a public official expressly empowered by law' and served in legal form. The individual assessment the law requires attaches to the expulsion decision. No provision demands a separate reasoned finding that detention itself is necessary or proportionate in the individual case. The protection covers all foreigners subject to expulsion, including irregular migrants and holders of transitory permits.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 130 (prohibición de expulsiones colectivas)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 134 (ejecución de la medida de expulsión)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 126 (expulsión del territorio)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Ley 21.325 Art. 132 as in force on 31 Dec 2023 (the 'resolución fundada' quote was not verified). For practice: the Cámara de Diputados and SciELO expulsion studies (E1, E2), and INDH, Defensoría or Corte Suprema findings on the 2021-2023 group expulsion flights and whether individual assessment was carried out.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": null,
+   "reason": "Constitution Art. 19 assures 'a todas las personas' the right to 'integridad física y psíquica' and states 'Se prohíbe la aplicación de todo apremio ilegítimo'. 'Apremio ilegítimo' means any unlawful coercion or ill-treatment, so the clause covers both torture and lesser cruel, inhuman or degrading treatment, and it applies to everyone regardless of nationality. Ley 21.325 Art. 3 requires the State to protect migrants' human rights 'sin importar su condición migratoria'. The Criminal Code offences of torture and cruel treatment were cited by the researcher but the quote was not verified, so I do not rely on them.\n\nCitation: National law in Chile protects this right in the Political Constitution of the Republic (Constitución Política de la República), Article 19 N°1, and the Migration and Aliens Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 3. Article 19 'assures to all persons' 'the right to life and to the physical and psychological integrity of the person' and provides that 'the application of any illegitimate coercion is prohibited' ('se prohíbe la aplicación de todo apremio ilegítimo'). The ban is not limited to torture: it covers every form of unlawful coercion or ill-treatment, which includes cruel, inhuman or degrading treatment. Because it is assured to 'all persons', it applies to nationals and foreigners alike. Article 3 of Ley 21.325 provides that 'the State shall protect and respect the human rights of foreign persons who are in Chile, regardless of their migratory status, including those covered by Law N° 20.430' (refugees and asylum seekers). It also binds the State to guarantee the rights in the Constitution and in ratified human rights treaties in force, which include the UN Convention against Torture. Article 134 of the same law adds specific safeguards for migrants held for expulsion: health, hygiene and habitability standards, medical treatment, contact with lawyers and consular representatives, and an interpreter. The Criminal Code also criminalises torture and cruel, inhuman or degrading treatment, but that text was not verified for this coding. The protection covers all migrants, regular and irregular, and asylum seekers and refugees.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile Art. 19 N°1",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Artículo 3 (promoción, respeto y garantía de derechos)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Criminal Code torture provisions (Ley 20.968 amendments) as in force on 31 Dec 2023. For practice: the INDH 2022 report (E1), the US State Department 2022 report (E2), the Committee against Torture's concluding observations on Chile, and INDH or press reporting on treatment of migrants at the Colchane border and during the 2021 expulsion operations.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": null,
+   "reason": "The only provision supplied, Ley 21.325 Article 137, lists the control measures the authorities may take against foreigners who break the law: 'Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica'. It says nothing about employers or private persons keeping migrants' identity documents. A keyword search of the consolidated Ley 21.325 found no 'confisc' or 'decomiso', and no labour-code, trafficking-law or penal provision was produced. On this record the law does not give the specific protection, so the answer is No and implementation is Does Not Apply. A possible route to Yes is Chile's ratification of the Migrant Workers Convention (Art. 21) through Constitution Art. 5, but that was not examined, and a treaty counts only if it is directly applicable.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Article 137 (Título IX)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Three things: the full text of Ley 21.325 and its regulation (DS 296/2022), searched for 'retener'/'retención' of documents; the Código del Trabajo and the trafficking provisions in the Código Penal (Ley 20.507), checked for any ban on keeping workers' documents; and whether Chilean courts apply ICRMW Art. 21 directly under Constitution Art. 5(2).",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": false
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": null,
+   "reason": "Ley 21.430 Article 26 gives every child the right 'desde su nacimiento… a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación'. It adds that these rights 'no se verán afectados ni serán restringidos de manera alguna por la irregularidad migratoria de cualquiera de sus padres', so registration does not depend on the parents' migration status. The researcher read no practice source. The Usually rating is inferred: hospital births are routinely registered, and the known gaps concern recording the nationality of children of irregular migrants (the 'hijo de extranjero transeúnte' cases) more than registration itself. That inference is not documented in this packet.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430) Article 26 (Derecho a la identidad)",
+     "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf"
+    }
+   ],
+   "missing": "Practice evidence for 2019–2023, such as Registro Civil statistics, UNHCR or INDH reports on registration of children of irregular migrants (including the 'transeúnte' nationality annotations), and UN Committee on the Rights of the Child observations on Chile. It would also help to check the Registro Civil law (Ley 4.808) for the registration obligation itself.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": null,
+   "reason": "Ley 21.325 Article 43 requires temporary and permanent residents to obtain a cédula de identidad from the Registro Civil within 30 days. The card 'deberá expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia', which ties the identity document to the residence permit. Article 44 also requires a Rol Único Nacional (national ID number) to be assigned to any foreigner who needs public or private services. The mandate covers regular residents fully; irregular migrants get only an identifying number. For implementation the researcher read no reports and points only to known backlogs in residence and cédula processing and to appeals-court orders, so this rating is low-confidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 43 (Cédula de identidad)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 44 (Solicitud de Rol Único Nacional)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Practice sources such as SERMIG and Contraloría data on backlogs in residence permits and cédulas for 2021–2023, appeals-court protección rulings ordering SERMIG or the Registro Civil to issue them, and INDH or UN treaty-body observations. It would also help to see the Ley 21.325 provisions on what residence permits record about permission to work.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": null,
+   "reason": "The researcher's source cannot be used. The quoted text ('prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses', Arts. 292/293) is from Colombia's Criminal Code on a Colombian site, and the script did not verify it. The Yes rests on my own unverified recollection that Chile's Código Penal punishes destroying documents: officials who destroy documents entrusted to them (around Art. 242), private persons who defraud by 'destruyendo o inutilizando… algún documento' (Art. 470 no. 5), and the general damage-to-property offences. These would apply to any person's documents, including migrants' cédulas. These articles were not read in this packet and must be checked before any citation. No practice evidence was read, so the Usually rating is inferred.",
+   "change": "",
+   "sources": [],
+   "missing": "The Chilean Código Penal as in force on 31 December 2023, read on LeyChile: Art. 242 (officials destroying documents), Art. 470 no. 5, the damage offences (Arts. 484–488) and any provision on public documents. Also any practice evidence of prosecutions where migrants' documents were destroyed.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), articles 13 and 21. Article 21 (\"Due process\") provides that \"the State shall ensure to foreigners the equal protection of the rights established in the law, the Political Constitution of the Republic and the international human rights treaties ratified by Chile and in force\". It also requires \"a rational and fair procedure and investigation\" before any sanction under the law is imposed, \"with special consideration to what is provided in number 3 of its article 19\" of the Constitution, the constitutional guarantee of equal protection of the law. Article 13 adds that \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights, without prejudice to the requirements and sanctions that the law establishes for particular cases\". It also lets foreigners affected by arbitrary discrimination \"bring the actions that correspond, according to the nature of the right affected\". These provisions cover all foreigners whatever their migration status, before administrative, civil and criminal bodies. I relied on the statute's text; the researcher's quote of Constitution art. 19 no. 3 was not verified on a page and is only cited here through Law 21.325's cross-reference to it. Implementation: the HRW World Report 2023 excerpt I was shown says that Carabineros (the national police) used their detention powers \"in a discriminatory way… particularly against migrants\". The researcher's reports of about 400 Supreme Court rulings annulling expulsions for lack of due process, and HRW's 2021 note on rulings protecting deported Venezuelans, were not opened. Courts do hear migrants' claims, but there is a documented pattern of due-process gaps in expulsions, so I rate this Usually.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Migration and Foreigners Law (Ley de Migración y Extranjería), No. 21.325 (2021) arts. 13, 21",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Version of Law 21.325 in force on 31 Dec 2023 (the PDF was generated on 02-Aug-2021) to confirm arts. 13 and 21 are unchanged; text of Constitution art. 19 no. 3; the Supreme Court expulsion rulings themselves (or the La Tercera / HRW 2021 pieces) as practice evidence.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Migration and Foreigners Law (Ley N° 21.325), article 21. In proceedings to impose the sanctions in that law (which include expulsion), the State must ensure a rational and fair procedure, and it \"shall arrange the necessary means to provide legal advice and defence to those foreigners who cannot obtain them by themselves\". This is a statutory duty to provide legal aid at public expense to foreigners without means in sanction proceedings about their migration status, comparable to Argentina's Law 25.871 art. 86. The right depends on lacking means and is tied to sanction proceedings under the migration law. The statute does not name the body that provides the aid; in practice this is the Legal Assistance Corporations (Corporaciones de Asistencia Judicial, CAJ). I did not see art. 141 and do not cite it, and the researcher's quote of Constitution art. 19 no. 3 was not verified. Implementation: the researcher points to a CAJ Biobío migrants unit and a 2023 agreement between the CAJ Metropolitana and the Jesuit Migrant Service, and to a 2025 report that migrants avoid legal help out of fear. None of these was opened, and the 2025 report falls outside the 2019-2023 window. Legal aid exists but its coverage of expulsion proceedings appears partial and means-tested, so I rate this Sometimes, with low confidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Migration and Foreigners Law (Ley N° 21.325), arts. 21, 141 arts. 21, 141",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Version of Law 21.325 art. 21 in force on 31 Dec 2023, and art. 141 (judicial appeal against expulsion); practice evidence from 2019-2023, e.g. Defensoría Penal Pública / CAJ data on representation in expulsion cases, INDH or UN treaty-body findings on legal aid in expulsions.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Criminal Procedure Code (Código Procesal Penal, Ley N° 19.696), article 291. It provides that \"those who cannot speak or do not know how to speak the Castilian language shall intervene in writing or by means of interpreters\" and that \"the accused who is deaf or who cannot understand the Castilian language shall be assisted by an interpreter who will communicate to him the content of the acts of the trial\". Article 325 requires the court to check that the interpreters summoned are available when the oral trial opens. The duty rests on the court and applies to every accused person regardless of nationality or status, so it reaches all migrants. The text does not say \"free of charge\"; I read it as a state duty because the court must provide the interpreter. It is written for the oral trial stage; I did not see the provisions on earlier stages such as investigation and detention hearings. Implementation: the researcher found no practice source. The only exhibit is the Code itself, which is not evidence of how it is applied. I rate this Usually on the assumption that a mandatory, court-administered rule is applied in the main, with low confidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Procedural Criminal Code (Código Procesal Penal), Law No. 19.696 (2000) art. 291",
+     "url": "https://www.pjud.cl/docs/download/628"
+    }
+   ],
+   "missing": "Criminal Procedure Code version in force on 31 Dec 2023 (the PDF is dated 2009) and any provisions on interpretation at the investigation and detention stages (e.g. arts. 93-94 on the accused's rights); practice evidence from 2019-2023 such as Defensoría Penal Pública reports on foreign defendants, Poder Judicial interpreter data, or INDH findings.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "No",
+   "key_impl": "Usually",
+   "same": false
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Migration and Foreigners Law (Ley N° 21.325), article 9, headed \"No criminalización\": \"Irregular migration does not constitute a crime.\" Law 21.325 replaced Decree-Law 1094 of 1975, under which clandestine entry had been an offence. Irregular entry therefore carries no criminal sanction for any migrant. Administrative consequences such as expulsion or return at the border remain possible, so the protection covers criminal sanctions only. Implementation: practice since 2021-2022 shows no criminal prosecution for irregular entry as such, but administrative removal and border expulsions continue. The researcher cites Senate and BioBioChile figures from 2023 of about 35,000 clandestine entries and 187 expulsions; these were not opened. The HRW 2023 excerpt I was shown does not address this point. I rate this Usually on the criminal side, with medium confidence because the practice evidence is second-hand.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Migration and Foreigners Law (Ley N° 21.325), arts. 9, 4 arts. 9, 4",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Version of Law 21.325 art. 9 in force on 31 Dec 2023; practice sources from 2019-2023 confirming that no criminal charges were brought for irregular entry, e.g. the Senate advisory report, INDH or HRW passages on border expulsions and reconducción.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Rarely",
+   "same": true
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Criminal Procedure Code (Código Procesal Penal, Ley N° 19.696), articles 108, 109 and 111, and the Migration and Foreigners Law (Ley N° 21.325), article 13. Article 108 defines the victim simply as \"the person offended by the crime\". Under article 109 \"the victim may intervene in the criminal proceeding\" with rights including to \"present a querella\" (a private criminal complaint), seek protection measures, bring civil claims, be heard, and challenge dismissals or acquittals. Article 111 provides that \"the querella may be filed by the victim\". None of these provisions turns on nationality or migration status. Article 13 of Law 21.325 adds that the State guarantees \"with respect to every foreigner, equality in the exercise of rights\", and that foreign women who are victims of trafficking or of gender or domestic violence \"shall have access to all institutions and mechanisms that safeguard their wellbeing\". All migrant victims, irregular ones included, are covered on the same terms as citizens. Implementation: the only practice source is a 2025 La Prensa Austral article, not opened and outside the window, saying migrants avoid reporting crimes for fear of exposing irregular status. That is a practical barrier rather than a denial by the authorities. I rate this Usually, with low confidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Procedural Criminal Code (Código Procesal Penal), Law No. 19.696 (2000) arts. 6, 108-109",
+     "url": "https://www.pjud.cl/docs/download/628"
+    },
+    {
+     "name": "Migration and Foreigners Law (Ley N° 21.325), art. 13 art. 13",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Criminal Procedure Code version in force on 31 Dec 2023 (the PDF is dated 2009; art. 109 was later amended); practice evidence from 2019-2023, e.g. Fiscalía or INDH reports on migrant victims' reporting and participation as querellantes.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": null,
+   "reason": "National law in Chile protects this right in the Migration and Foreigners Law (Ley N° 21.325), articles 7, 13 and 71. Under article 71, victims of trafficking (Penal Code art. 411 quáter) who are not nationals or permanent residents \"shall have the right to submit an application for temporary residence for a minimum period of twelve months\" in which to decide on criminal and civil actions or to regularise their status. It adds that \"in no case may the repatriation of victims\" be ordered where there is serious danger to them in the country of origin. Under article 13, women victims of trafficking, gender or domestic violence, or migrant smuggling receive special treatment, and \"the National Migration Service may grant a visa regulating their stay\". Article 7 says the State \"will seek that trafficking victims can regularise their migration situation\". The avenue is limited to victims of trafficking, smuggling and gender or domestic violence; there is no general status route for victims of other crimes. The residence for trafficking victims is a right to apply, while the visa for the other groups is discretionary. Implementation: the researcher cites the migration service's trafficking-victim residence subcategory and official trafficking statistics for 2011-2022 (347 identified victims), but neither was opened. Few victims are identified and there is no data on visas granted to violence victims, so I rate this Sometimes, with low confidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Migration and Foreigners Law (Ley N° 21.325), arts. 71, 74, 13, 10 arts. 71, 74, 13, 10",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Version of Law 21.325 arts. 13 and 71 in force on 31 Dec 2023 and Decree 177/2022 subcategories; practice data from 2019-2023 on permits granted to trafficking, smuggling and violence victims (the Mesa Intersectorial de Trata statistical report, the 2022 annual report of the Protocolo Intersectorial de Trata, US TIP reports).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Effectively Always; Rarely",
+   "same": true
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": null,
+   "reason": "Under the Migration and Aliens Law (Ley de Migración y Extranjería, Ley 21.325), Art. 89 makes revocation mandatory for residents who 'Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32' ('fall within any of the prohibitions in Article 32'). Art. 90 allows (but does not require) revocation for the Art. 33 grounds and for a suspended criminal case for the Art. 32 No. 5 crimes. Art. 128 limits expulsion of residents to Art. 32 Nos. 1, 5 and 8 and similar grounds. Loss of status is therefore tied to criminal convictions, not to minor offences. One caveat cuts the other way: Art. 90.4 also allows revocation for not paying 'multas por infracciones graves' ('fines for serious infractions'), which are administrative. The implementation rating rests only on a press report of one 2023 Supreme Court case (revocation after a rape conviction with a 5-year effective prison term). That fits revocation being reserved for serious crimes, but it is not systematic evidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 89, 90-93",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 128",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "I have not seen the text of Ley 21.325 Arts. 32 and 33, which list the offences. The researcher's quote of Art. 32.5 was not found on any page they read. I would need to read both articles to confirm that only crimes ('crimen o simple delito'), not petty offences ('faltas'), are covered. I would also need to check the LeyChile version in force on 31-12-2023, since the source text is the April 2021 one and Ley 21.589 of 2023 may have amended it. For practice I would need SERMIG data or Supreme Court case law on how proportionate revocations and expulsions of residents are, for example cases annulled because of family ties.",
+   "ours": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "ours_impl": "Usually",
+   "key": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": null,
+   "reason": "The Refugee Protection Law (Ley 20.430), Art. 4, bans expulsion 'o cualquier medida que tenga por efecto la devolución' ('or any measure that has the effect of return') of asylum seekers and refugees. It says this protection covers return to a country where 'existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes' ('there are substantial grounds for believing the person could be subjected to torture or to cruel, inhuman or degrading treatment or punishment'). Art. 3 adds the ban on rejection at the border. The coverage is asylum seekers and refugees. Ley 21.325 Art. 10 extends non-return to holders of complementary protection, but excludes anyone convicted of a crime ('crimen o simple delito'). The practice rating comes from the researcher's unverified summary of the 2023 report by the Jesuit Migrant Service (SJM): very low recognition rates, and no mechanism to identify protection needs in expulsion and immediate border return ('reconducción') procedures. That points to gaps, not to systematic compliance.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010) Art. 3-4",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 10",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "The SJM 2023 passages shown are only the table of contents. I would need to read its sections 3 ('Sistema de protección internacional') and 4 ('Medidas de expulsión') and its conclusions. I would also need UN CAT or Human Rights Committee observations, or INDH and UNHCR reports for 2019-2023, on immediate border returns and mass expulsions, including the 2021 flights.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": null,
+   "reason": "Ley 20.430, Art. 4, bans expulsion or any return of an asylum seeker or refugee 'al país donde su vida o libertad personal peligren' ('to the country where their life or personal freedom is in danger'). This applies to persons meeting the Art. 2 refugee definition, which rests on persecution grounds. Art. 3 adds the ban on rejection at the border. Ley 21.325 Art. 97 names the grounds outright for political asylees: no expulsion to a country where their freedom 'peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas' ('is in danger because of race, religion, nationality, membership of particular social groups or political opinions'). Art. 10 gives complementary-protection holders the same protection. On practice, the researcher reports from the SJM 2023 report (unverified) low grant rates and no screening for protection needs in expulsion and immediate border returns. That supports 'Sometimes'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010) Art. 1-4",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 97",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "I would need the actual SJM 2023 text on expulsions and immediate border returns, not just the table of contents. I would also need the Scielo 2023 article on obstacles to asylum (not opened), and UNHCR, INDH or UN treaty-body findings on rejection at the northern border, including denied pre-admissibility of asylum claims.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Usually; Rarely",
+   "same": true
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": null,
+   "reason": "Ley 20.430, Art. 4, bans return to where 'su vida o libertad personal peligren' ('their life or personal freedom is in danger') or 'la seguridad de la persona' ('the person's security') is at risk. It directs that 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos' ('a persistent situation of gross, flagrant or mass violations of human rights') be taken into account. Art. 2 No. 2 extends refugee status to people fleeing mass human-rights violations. Ley 21.325 Art. 10 bars expelling complementary-protection holders to where their 'derecho a la vida, integridad física o la libertad personal' ('right to life, physical integrity or personal freedom') is at risk. The protection covers asylum seekers, refugees and complementary-protection holders. The implementation rating rests on the researcher's unverified summary of SJM 2023, which describes weak identification of protection needs in expulsions.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 20.430, Establece disposiciones sobre protección de refugiados (2010) Art. 4 (and 3)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2022-02-12"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley 21.325) Art. 3 and 10",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "I would need the SJM 2023 report sections on expulsions and complementary protection, and UNHCR, INDH or UN treaty-body (CAT, CMW, HRC) reports for 2019-2023 on expulsion flights and immediate border returns. I would also need the 31-12-2023 version of Ley 21.325 to confirm Art. 10 was unchanged.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": null,
+   "reason": "No protection of this right in Chile. Under Art. 131 of the Migration and Aliens Law (Ley N° 21.325), a migrant facing reconducción or reembarco at the border is entitled 'a ser oído… a ser informado del procedimiento de reconducción o reembarco… y los recursos procedentes', but the article says nothing about being told that asylum may be available. The duty in Art. 26 of the Refugee Protection Law (Ley N° 20.430) to inform the person 'acerca del procedimiento' applies, as the researcher's secondary source describes it, only after the person has already expressed a wish to seek asylum. So the law has no duty to advise anyone of asylum before expulsion or refusal of entry.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 21.325 (Ley de Migración y Extranjería), 21.325, 2021 Art. 131 (Reconducción o devolución inmediata)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley N° 20.430 (Establece disposiciones sobre protección de refugiados), 20.430, 2010 Art. 26 (Ingreso al Territorio y Presentación de la Solicitud)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502023000100137&lng=en&nrm=iso&tlng=en"
+    }
+   ],
+   "missing": "The text of Ley 20.430 Art. 26 itself (seen only as paraphrased in the 2023 Valdivia article), and the refugee regulation (DS 837/2010, Arts. 36–37). Also the general information-duty articles of Ley 21.325 and its regulation, to confirm that none of them requires advice on asylum before expulsion or refusal of entry.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": null,
+   "reason": "No protection of this right in Chile. Art. 4 of the Refugee Protection Law (Ley 20.430), in force on 31 Dec 2023 (the Ley 21.655 amendment of Feb 2024 visibly touches Art. 3, not Art. 4), bars 'la expulsión o cualquier medida que tenga por efecto la devolución… al país donde su vida o libertad personal peligren'. It also bars return 'hacia las fronteras de un país' where the person risks torture or ill-treatment. Art. 97 of Ley 21.325 likewise bars expelling a political asylee 'hacia el país donde su libertad peligre'. These are direct non-refoulement rules, limited to asylum seekers, refugees and asylees. Neither law forbids expulsion to a third country likely to refoule the person onward; Art. 5 of Ley 20.430 even gives refugees 30 days to obtain admission to 'otro país' without requiring that country to protect them. This matches the MRD's Colombia coding, where a broad non-refoulement rule was coded 'No'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 20.430 (Establece disposiciones sobre protección de refugiados), 20.430, 2010 Art. 4 (No Devolución)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "name": "Ley N° 21.325, 21.325, 2021 Art. 97 (Refugiado)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": null,
+   "reason": "National law in Chile protects this right in Ley 21.325. Art. 130 says 'Los extranjeros… no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual'. Art. 132 requires expulsions to be 'impuestas por resolución fundada del Director Nacional del Servicio'. Art. 129 lists individual circumstances to weigh (family ties, children, contributions), and Art. 5 of Ley 20.430 limits expelling refugees and asylum seekers to national security or public order grounds 'conforme a los procedimientos legales vigentes'. Border reconducción under Art. 131 is an exception: it needs no new resolution, only written grounds. On practice, the 2026 UCSC study of 2022–2025 Supreme Court rulings (abstract only, and partly outside the 2019–2023 window) finds 'insuficiente fundamentación individualizada' in administrative decisions, with courts correcting them after the fact. That suggests the rule is generally followed but with a recurring gap; the evidence covers expelled migrants in general.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 21.325, 21.325, 2021 Art. 130 (Prohibición de expulsiones colectivas)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley N° 20.430, 20.430, 2010 Art. 5 (La Expulsión)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    }
+   ],
+   "missing": "For the law: the full text of Ley 21.325 Art. 126 (the passage shown is Art. 35, not Art. 126). For practice from 2019–2023: the 2022 Valdivia article on expulsions (not opened), Supreme Court and appeals-court rulings annulling the 2021 mass-expulsion orders, INDH reports, and the UN Committee on Migrant Workers' 2021 concluding observations on Chile.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": null,
+   "reason": "National law in Chile protects this right in Ley 21.325. Art. 141 lets the person 'reclamar… ante la Corte de Apelaciones' within ten days, says 'Su interposición suspenderá la ejecución de la orden de expulsión', and gives free legal defence through the Corporaciones de Asistencia Judicial. Art. 132 requires a 'resolución fundada'; the researcher quotes it as giving ten days to file descargos before the decision, but that clause is not in the visible text and is unverified. For refugees, Art. 5 of Ley 20.430 gives the right to 'presentar todo tipo de pruebas exculpatorias y recurrir'. A limit: border reconducción (Art. 131) can only be appealed from abroad, and the appeal does not suspend the measure. On practice, the UCSC study (abstract only) finds 'ausencia de defensa técnica previa' and an only 'fragmentaria' corrective role for the courts, so the right is honoured with significant gaps.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 21.325, 21.325, 2021 Art. 132 (Forma de disponer la medida)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley N° 21.325, 21.325, 2021 Art. 141 (Recurso judicial)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "The full text of Ley 21.325 Art. 132, to verify the clause giving ten days for descargos (the passage shown is Art. 91), and Art. 147 on notification. For practice: the 2022 Valdivia article (not opened), Corte Suprema and Corte de Apelaciones rulings from 2021–2023 on expulsions carried out before reclamations could be filed, and INDH and UN treaty-body findings.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": null,
+   "reason": "Constitution Art. 11(3) says Chilean nationality is lost \"por cancelación de la carta de nacionalización\". Supreme Decree (Decreto Supremo) No. 5.142 of 1960, Art. 8 (the version dated 12-Feb-2022, which was in force on 31-Dec-2023), allows the carta to be cancelled where events make the holder \"indigno\" (unworthy) or for conviction \"por alguno de los delitos contemplados en la ley número 12,927\". Law 12.927 is the State Security Law. So only specific serious crimes count as a conviction ground, not any offence. Cancellation needs agreement of the Council of Ministers and a presidential decree, and can be appealed to the Supreme Court under Constitution Art. 12. Constitution Art. 17 takes away 'ciudadanía' (political rights) after an afflictive sentence, but this applies to all Chileans and does not touch nationality. On practice, the researcher found no documented cancellations in 2019-2023, so the rating rests on the absence of a documented pattern, not on positive evidence.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Art. 11",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "name": "Constitución Política de la República de Chile (1980) Art. 17",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "name": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior Art. 8",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "name": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021) Arts. 84-87",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "Practice evidence on carta cancellations for 2019-2023: Supreme Court Art. 12 nationality appeals on pjud.cl, Contraloría dictámenes on cancellation decrees, and SERMIG/Ministry of the Interior data on cancelled cartas. E1 covers only approvals of applications.",
+   "ours": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "key_impl": "Effectively Never; Rarely",
+   "same": true
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": null,
+   "reason": "Decree 5.142, Art. 2 gives a general route open to economic migrants: a carta \"podrá otorgarse ... a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia ... y que sean titulares del permiso de permanencia definitiva\". Constitution Art. 10(3) and Law 21.325 Arts. 84 and 86 back this route; Art. 86 bars applicants with recent convictions. On practice, infomigra (2023), using SERMIG data, reports 13,762 cartas approved out of 32,030 requests in 2013-2022. For 2021-2022 it reports roughly 3 in 10 approved (4,939 of 14,882), with about a one-year wait. The route works, but is selective and slow. These figures cover all applicants and are not broken down by type of migrant.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "name": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021) Arts. 84-85",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "name": "Constitución Política de la República de Chile (1980) Art. 10",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    }
+   ],
+   "missing": "The Law 21.325 articles on how temporary (work) residents reach residencia definitiva (about Arts. 78-80), in the version in force on 31-Dec-2023. Also the SERMIG 2021-2022 statistics report itself and the La Tercera article (E2), which were not opened.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": null,
+   "reason": "Decree 5.142, Art. 2 is open to any foreign national with five years' residence and permanent residence, so refugees and humanitarian residents can use it once they hold permanent residence. The same article clearly expects refugee parents to obtain a carta: minors whose parent \"tenga la calidad de refugiados reconocidos por Chile\" may naturalise once a parent \"haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal\". There is no practice data specific to refugees or humanitarian migrants. The rating is inferred from the overall approval rate of about 1 in 3 (E1), which covers all applicants.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "name": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior Art. 2 (general rule)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    }
+   ],
+   "missing": "The Refugee Law (Law 20.430), Art. 13 or the equivalent, on whether recognised refugees receive permanent residence; the Law 21.325 rules on humanitarian residence leading to residencia definitiva; the Senate 2022 note (E2, not opened); and any SERMIG, UNHCR or INDH data on naturalisation of refugees.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Effectively Never",
+   "same": true
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": null,
+   "reason": "Law 21.325, Art. 85 creates 'nacionalización calificada' for permanent residents with \"dos años de residencia continuada\" who are the spouse of a Chilean (for at least two years, with the marriage registered in Chile), relatives of Chileans up to the second degree, or adopted by Chileans. Decree 5.142, Art. 2 also lets children of foreign nationals aged 14 or over apply after five years with permanent residence. On practice, the approval statistics (about 3 in 10 for 2021-2022, per E1) are not broken down by the family route, so the rating is inferred from the overall figures.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley N° 21.325, Ley de Migración y Extranjería (20-Apr-2021) Art. 85",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    },
+    {
+     "name": "Decreto Supremo N° 5.142 (13-Oct-1960), Ministerio del Interior Art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "name": "Constitución Política de la República de Chile (1980) Art. 10",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    }
+   ],
+   "missing": "A LeyChile check that Law 21.325, Art. 85 was unchanged on 31-Dec-2023 (the packet text was generated in April 2021); SERMIG data broken down for the qualified/family route; and the La Tercera article (E1), which was not opened.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": null,
+   "reason": "The Constitution as amended by Ley 20.050 (2005), Art. 10 No. 3, makes Chilean 'foreigners who obtain a naturalization certificate in accordance with the law'. Unlike the pre-2005 text, it does not require them to renounce their former nationality, and it does not depend on the country of origin. Ley 21.325, Art. 84, sends naturalization to Decreto Supremo 5.142/1960, and the passages contain no renunciation requirement. The INDH analysis (E1) says the reform allows a second nationality to coexist with Chilean nationality, and the 2006 Circular 100 applied the reform immediately. On practice, the only source is an expat guide (E2) saying naturalized foreigners keep their original nationality under Chilean law. I found no documented breach, but the practice evidence is second-hand.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980), as amended by Ley 20.050 (2005) Art. 10, N°3 and art. 11, N°1",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "name": "Ley 21.325, Ley de Migración y Extranjería (2021) Art. 84",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf"
+    }
+   ],
+   "missing": "The consolidated text of Decreto Supremo 5.142/1960 as in force on 31 Dec 2023 (especially the articles on the application and the swearing-in), to confirm that it no longer requires renouncing the former nationality. Also, official SERMIG guidance or data on naturalizations from 2019 to 2023.",
+   "ours": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": null,
+   "reason": "Law on Migration and Foreigners (Ley de Migración y Extranjería, Ley N° 21.325), Art. 19, provides that \"residents may request family reunification with their spouse or with the person in a relationship that, under the applicable law, produces effects equivalent to marriage, parents, minor children, children with disabilities, unmarried children under 24 who are studying and minors under their personal care or guardianship\". Decree No. 177 of 2022 (Decreto N° 177), Art. 12, makes this a temporary residence permit for family reunification, open to relatives of a holder of permanent residence (residencia definitiva), so it covers settled migrants. As in the Argentine example, immediate family is covered, and parents are included without a dependency test, but other non-dependent relatives (siblings, adult children who are not studying) are not; temporary residents rely on dependent permits instead (Decree 177, Art. 12, final paragraph). On practice, the appeals court and Supreme Court ruling (Rol 11130-2024, as reported by ImmiChile) shows a 2023 reunification application still undecided after more than a year. Reports in 2023 that Sermig refused entry to Haitian children for reunification are known only from headlines. The avenue therefore works, but with serious delays and some refusals.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Art. 19 Ley 21.325",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Decreto N° 177 (2022) — Subcategorías migratorias de Residencia Temporal, Ministerio del Interior y Seguridad Pública Párrafo Primero arts. 12–14, Decreto 177/2022; art. 50 Decreto 296/2022",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733"
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": null,
+   "reason": "Ley 21.325, Art. 139, gives migrants affected by any act or decision under the law, except expulsion, only the administrative appeals of Law No. 19.880 (Ley Nº 19.880), \"without prejudice to the other judicial remedies and actions that may apply\". A specific judicial appeal to the Court of Appeals exists only for expulsion (Art. 141). Refusals of family reunification therefore reach the courts only through the general constitutional actions (recurso de protección or amparo), which require showing that a guaranteed constitutional right was illegally or arbitrarily affected. That makes the remedy conditional, like the Colombian tutela example. In practice the Santiago Court of Appeals and the Supreme Court (Rol Amparo-610-2024 / 11130-2024) dismissed an amparo over a reunification application left undecided for more than a year; the 90-day orders the researcher cites are not shown in the passages.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Art. 139–140 Ley 21.325; Ley 19.880",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Text of Constitution Arts. 20–21 as in force in 2023, and actual court rulings (e.g., Rol 115.064-2022 or protección rulings) that reviewed Sermig refusals of reunification on the merits, to confirm the scope of judicial review and how often it succeeds.",
+   "ours": "Conditional",
+   "ours_impl": "Sometimes",
+   "key": "Conditional",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": null,
+   "reason": "Ley 21.325, Art. 19, and Decree 177/2022, Art. 12(a), cover the \"spouse\" and any relationship that \"under the applicable law, produces effects equivalent to marriage\". Law No. 21.400 (Ley N° 21.400, published 10 December 2021, in force March 2022) regulates \"marriage between persons of the same sex, under equal conditions\" and replaces \"husband or wife\" with \"spouse\" (cónyuge) in the Civil Code. Same-sex spouses, and registered partners whose relationship has equivalent effects, therefore fall within the reunification framework. Sermig's reunification page also lists civil-union partners of Chilean citizens. No documented same-sex refusal was found, but there is no published practice evidence specific to same-sex couples either.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) / Decreto N° 177 (2022) Art. 19 Ley 21.325; arts. 12–16 Decreto 177/2022",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Ley N° 21.400 — Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio entre personas del mismo sexo Ley 21.400",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1169572"
+    }
+   ],
+   "missing": "Ley 19.947 Art. 80 as amended by Ley 21.400 (recognition of foreign same-sex marriages), Ley 20.830 on civil unions, and any Sermig or NGO (Movilh) practice data on same-sex reunification applications 2022–2023.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": null,
+   "reason": "Decree 177/2022, Arts. 12–13, and Decree No. 296 of 2022 (Decreto N° 296), Art. 50, set the conditions for reunification. The sponsor must hold permanent residence, and the applicant must prove the family link (marriage, civil-union or birth certificate) and provide a criminal-record certificate. None of the text shown requires income, insurance or means. Sermig's own requirements page for the reunification subcategory lists only identity documents, a criminal record certificate, a photo and the certificate proving the link. The income-linked dependent route for temporary residents (Art. 74 of Ley 21.325) is separate. Practice evidence on resource demands specifically is lacking; the documented problems are delays, not income tests.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) / Decreto N° 177 (2022) / Decreto N° 296 (2022) Art. 19 Ley 21.325; arts. 12–16 Decreto 177/2022; art. 50 Decreto 296/2022",
+     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/02/12/43177/01/2086865.pdf"
+    }
+   ],
+   "missing": "Full text of Decree 177/2022 Arts. 14–16 and the 'other requirements' referred to in Decree 296 Art. 50, plus Sermig's 2023 version of the requirements page (the version shown was updated in 2026), to confirm no economic-means condition applied on 31 December 2023.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": null,
+   "reason": "Constitution Art. 19 No. 6 guarantees \"freedom of conscience, the manifestation of all beliefs and the free exercise of all cults\" that do not offend morals, good customs or public order. Nothing in the text limits this to citizens. Law No. 21.325, Art. 13 makes it binding for migrants: \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\". Art. 1 No. 7 of the same law names \"religion or belief\" as a ground of arbitrary discrimination. The 2023 State Department report notes no problems, and no source reports state interference with migrants' religion. The practice evidence is general rather than specific to migrants, and the religious-freedom report itself was not opened.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Artículo 19, N° 6",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": null,
+   "reason": "Constitution Art. 19 No. 12 guarantees \"the freedom to express opinion and to inform, without prior censorship, in any form and by any medium\", with no restriction by nationality. Law No. 21.325, Art. 1 No. 7 lists \"ideology or political opinion\" among the grounds of arbitrary discrimination, which covers migrants whatever their status. Art. 13 guarantees every foreigner equality in exercising rights. The 2023 State Department report says the government generally respected these freedoms, and no source reports migrants being targeted for their opinions. That evidence is general, not specific to migrants.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Artículo 19, N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": null,
+   "reason": "Constitution Art. 19 No. 12 protects the freedom \"to express opinion and to inform, without prior censorship, in any form and by any medium\", subject to liability under a qualified-quorum law. Law No. 21.325, Art. 13 provides that \"the State shall guarantee, with respect to every foreigner, equality in the exercise of rights\", which applies this to all migrants. The 2023 State Department report says the government \"generally respected this right\", but its evidence is not about migrants. I rate Usually rather than Always because migrant-specific monitoring is missing. Media laws (e.g. any nationality requirement for media directors under Law 19.733) were not checked.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Artículo 19, N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "Law No. 19.733 (press freedom law), for any nationality requirements for media directors or owners; practice evidence specific to migrants (INDH reports, migrant organisations).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": null,
+   "reason": "Constitution Art. 19 No. 15 guarantees \"the right to associate without prior permission\" to all persons. Law No. 21.325, Art. 14 makes the union side equal: \"Foreigners shall enjoy the same rights in labour matters as Chileans\", and employers must meet their labour obligations \"regardless of the irregular migration status of the foreigner hired\". Art. 1 No. 7 lists unionisation as a protected ground. The State Department says the freedoms of association were \"generally respected\", but the packet has no evidence on migrant workers specifically: the ILO source was not opened. The researcher cited Art. 19 No. 19 (the right to unionise), but that text does not appear in the passage.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Artículo 19, N° 15 y N° 19",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 14",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "Constitution Art. 19 No. 19 (as in force in 2023) and the Labour Code union provisions (Book III), to confirm there is no nationality requirement for union membership or leadership; practice evidence on migrant workers' unionisation (Dirección del Trabajo, ILO supervisory comments).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": null,
+   "reason": "Constitution Art. 19 No. 13 guarantees \"the right to assemble peacefully without prior permission and without arms\". Gatherings in public places are governed by general police regulations, and nothing restricts the right by nationality. Law No. 21.325, Art. 13 guarantees \"every foreigner equality in the exercise of rights\". The State Department report says the right was generally respected, but nothing in the packet is specific to migrants. Migrants' exposure to expulsion over public-order conduct (not examined here) argues against rating Always.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980) Artículo 19, N° 13",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "Practice evidence specific to migrants (e.g. INDH reports on expulsions of foreigners after protests in 2019–2020); the Freedom House 2023 report was not opened.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": null,
+   "reason": "Constitution Art. 14 provides that \"foreigners residing [avecindados] in Chile for more than five years, and who meet the requirements of the first paragraph of Article 13 [age 18, no conviction to an afflictive penalty], may exercise the right of suffrage in the cases and forms determined by law.\" The provision does not limit this to local elections, so it covers national elections too. Ley Nº 21.325, Art. 174 adds that for Art. 14 purposes residence \"shall be counted from when the foreigner obtains a temporary residence permit\", which means the right belongs to lawfully resident migrants. On practice, DecideChile (E1), working from Servel rolls, shows foreigners automatically on the electoral roll (2.8% of the roll in 2021, 3.4% in 2023) and voting in large numbers (66,710 in the 2021 municipal and constituent-assembly elections, 315,537 in the 2022 plebiscite). Roll-completeness complaints are reported but not documented in the packet, so the rating is Usually rather than Effectively Always.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980, con modificaciones) Art. 14",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley Nº 21.325) Art. 174",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "missing": "",
+   "ours": "Right to vote in national elections",
+   "ours_impl": "Usually",
+   "key": "No right to vote in any election",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": null,
+   "reason": "Constitution Art. 13 gives the right \"to stand for popular elective office\" only to citizens, and citizens are defined as \"Chileans\" aged 18. Art. 14 gives resident foreigners only \"the right of suffrage\". Its second paragraph lets naturalized persons stand only \"after five years of holding their naturalization papers\", which confirms that foreigners as such cannot stand at any level. Ley 21.325 Art. 174 concerns suffrage only. Because the protection answer is the lowest option, implementation does not apply.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Constitución Política de la República de Chile (1980, con modificaciones) Art. 14 (second paragraph)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    }
+   ],
+   "missing": "For completeness, the candidate-eligibility articles of the organic laws on Municipalities (Ley 18.695) and on Regional Government (Ley 19.175), which are expected to require citizenship; these were not in the packet.",
+   "ours": "No right to run for public office in any election",
+   "ours_impl": "Does Not Apply",
+   "key": "No right to run for public office in any election",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 14 decides it: foreigners 'gozarán de los mismos derechos en materia laboral que los chilenos', and employers must meet their labour obligations even when the worker's status is irregular. Labour Code Art. 2 bans distinctions based on 'nacionalidad', 'ascendencia nacional' or 'raza' that 'anular o alterar la igualdad de oportunidades o de trato en el empleo'. Together these cover pay. The implementation rating is weak: the Labour Directorate (DT) report was never opened, and the 2022 survey measures discrimination in general, not pay.\n\nCITATION: National law in Chile protects this right in the Migration and Aliens Law (Ley N° 21.325 de Migración y Extranjería), Article 14, and the Labour Code (Código del Trabajo), Article 2. Article 14 of Ley 21.325 states that \"foreigners shall enjoy the same labour rights as Chileans, without prejudice to the requirements and sanctions that the law establishes for specific cases\". It adds that \"every employer must comply with its legal labour obligations, regardless of the irregular migratory status of the foreign worker hired\", without prejudice to sanctions the Labour Inspectorate may impose. Article 2 of the Labour Code defines acts of discrimination as \"distinctions, exclusions or preferences based on race, colour, ... nationality, national ancestry, ... language ... or any other motive, that have the purpose of nullifying or altering equality of opportunity or treatment in employment and occupation\". The only exception is distinctions based on the qualifications a job requires. Equality of treatment in employment includes remuneration, so a nationality-based pay difference for the same work is unlawful. Article 13 of Ley 21.325 also obliges the State to guarantee every foreigner \"equality in the exercise of rights\". Chile has no separate statute on equal pay for migrants; the protection works through these general equal-treatment rules. It reaches regular migrants and, through the second paragraph of Article 14, workers in irregular status as well. Chile promulgated the Migrant Workers Convention by Decree N° 84 of 2005, but its articles were not read here and are not relied on.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 14",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Código del Trabajo Article 2",
+     "url": "https://www.dt.gob.cl/portal/1626/articles-95516_recurso_1.pdf"
+    }
+   ],
+   "missing": "Practice evidence on pay for migrants specifically: the DT's Informe anual trabajadores extranjeros 2022 (on complaints about wages), ILO or INE/CASEN analysis of migrant–national wage gaps for the same job, and labour-court rulings on wage discrimination by nationality. The Migrant Workers Convention Art. 25 text, if it is to be cited.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 73: 'Los residentes temporales podrán desarrollar actividades remuneradas' — the permit is not limited to one employer. Decree 177 Art. 19 settles the change-of-employer question: a temporary-residence holder 'podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones'. The only tie to an employer is the initial 90-day permit linked to a job offer. The 85% Chilean-staff quota in Labour Code Art. 19 limits employers, not the worker's right to change jobs. No practice evidence was found, so the rating is inferred.\n\nCITATION: National law in Chile protects this right in the Migration and Aliens Law (Ley N° 21.325), Article 73, and Supreme Decree N° 177 of 2022 of the Ministry of the Interior and Public Security on temporary-residence subcategories (Decreto N° 177), Article 19. Article 73 provides that \"temporary residents may carry out remunerated activities\". It also requires the Migration Service to grant immediately a work authorisation to foreigners who have started a residence application in Chile that would let them work. Article 19 of Decree 177 states that \"the termination of the contract that served as the basis for granting the permit shall not by itself be grounds for its revocation; so a foreigner who already holds the temporary residence permit may change employer without needing to inform the National Migration Service\". The one exception is the 90-day permit in Article 18 of the Decree, which is linked to the formal job offer of a specific employer. If the contract with that employer is not concluded, the permit is cancelled. Article 9 of the Decree allows holders to change temporary-residence subcategory if they meet its requirements. Two limits remain. Article 19 of the Labour Code requires at least 85% of the workers of an employer with more than 25 employees to be Chilean; Article 20 sets out how this is computed, excluding specialist technical staff and treating foreigners with a Chilean spouse, civil partner or children as Chilean. The protection covers lawful temporary residents; migrants in irregular status hold no work authorisation.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 73",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Decreto N° 177 (Ministerio del Interior y Seguridad Pública, 2022) Article 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733"
+    }
+   ],
+   "missing": "Practice evidence on whether temporary residents actually change employers without immigration consequences (SERMIG statistics, DT reports, NGO or academic reports such as Servicio Jesuita a Migrantes). The full Decree 177 Arts. 18 and 26–30 on seasonal and labour-opportunity permits, to confirm whether they are employer-tied. The consolidated version of Decree 177 in force on 31 Dec 2023.",
+   "ours": "Migrant workers have completely free choice of employment",
+   "ours_impl": "Usually",
+   "key": "Migrant workers have completely free choice of employment",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 74 lists 'El cónyuge o conviviente del residente temporal' as a dependant and states 'Los dependientes estarán habilitados para realizar actividades remuneradas'. The regulation may restrict only dependants in No. 2 (children), not spouses. So a spouse who holds a dependant permit may work with no separate work authorisation. No practice data exist on whether spouses are refused work.\n\nCITATION: National law in Chile protects this right in the Migration and Aliens Law (Ley N° 21.325), Article 74, read with Article 1 No. 6, and in Supreme Decree N° 177 of 2022 (Decreto N° 177), Article 10(a), which provides for the family reunification permit. Article 74 provides that a temporary residence permit may be granted as principal holder or as dependant. It lists among those who may apply as dependants \"1. The spouse or cohabiting partner of the temporary resident\". It then states: \"Dependants shall be authorised to carry out remunerated activities. The regulation shall establish the conditions and restrictions to which the dependants of number 2 of the preceding paragraph shall be subject\". Number 2 covers children. So the power to restrict work applies only to children, and spouses and cohabiting partners may work in any lawful activity without a separate work permit. Under Article 1 No. 6, dependant permits are subject to \"the validity of the residence permit of the principal holder\". Article 77 lets dependants apply to become principal holders, and allows a permit for dependants if the principal holder dies or the relationship ends. The spouse must prove the marriage or \"genuine cohabitation\", and the principal holder must prove income enough to support them. The general limits on all foreigners, such as the 85% Chilean-staff quota in Labour Code Article 19, still apply. Spouses of Chileans are counted as Chilean for that quota (Article 20 No. 3).",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 74",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Decree 177 Arts. 12–16 (family reunification permit text), which were not shown beyond the table of contents. The Ley 21.325 provisions on dependants of permanent residents. Any practice evidence (SERMIG data, NGO reports) on dependant spouses' access to formal work.",
+   "ours": "Yes, unrestricted right to work",
+   "ours_impl": "Usually",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": null,
+   "reason": "Decreto 177, art. 19 says that the end of the contract on which the permit was granted \"will not by itself be grounds for its revocation\", and the holder \"may change employer without informing\" the Servicio Nacional de Migraciones (SERMIG). However, art. 21(a) makes renewal of the work permit depend on having \"a current employment relationship at the time of application\" and on having worked for \"at least 60% of the period\" of the permit. So a worker who does not find new work before the permit runs out cannot renew on that basis, which is the Peru-style 50 option; permits not tied to employment are unaffected. Ley 21.325, art. 90(2) only allows (does not require) revocation for failing the conditions to keep a permit. No practice evidence was found, so the 'Usually' rating rests only on the absence of any documented pattern of breach.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (Establishing the Subcategorías Migratorias de Residencia Temporal) art. 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública art. 21",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "name": "Ley No. 21.325 de Migración y Extranjería arts. 90 (revocation facultative) and 14 (labor rights)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "missing": "Decreto 177 art. 18, second paragraph (the 90-day permit exception referred to in art. 19) and arts. 28-30 (labour-opportunities permit); any SERMIG, INDH, Defensoría or NGO material from 2019-2023 on revocations or refused renewals after job loss.",
+   "ours": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "ours_impl": "Usually",
+   "key": "Loss of employment does not affect immigration status",
+   "key_impl": "Effectively Always; Sometimes",
+   "same": false
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": null,
+   "reason": "Ley 21.325 Art. 14 grants foreigners 'los mismos derechos en materia laboral que los chilenos', and the Labour Code applies without regard to nationality. Labour Code Art. 2 bans nationality-based distinctions altering 'igualdad ... de trato en el empleo'. The nationality quota in Art. 19 governs hiring numbers, not working conditions. Practice sources (DT report, ACNUDH note) were not opened, so the rating rests on the researcher's summary.\n\nCITATION: National law in Chile protects this right in the Migration and Aliens Law (Ley N° 21.325), Articles 13 and 14, and the Labour Code (Código del Trabajo), Article 2. Article 14 of Ley 21.325 states that \"foreigners shall enjoy the same labour rights as Chileans, without prejudice to the requirements and sanctions that the law establishes for specific cases\". It also states that \"every employer must comply with its legal labour obligations, regardless of the irregular migratory status of the foreign worker hired\". Article 13 obliges the State to guarantee \"equality in the exercise of rights\" to every foreigner and to promote protection against discrimination. Article 2 of the Labour Code classes as discrimination any distinction based on \"nationality, national ancestry\", race or language that nullifies or alters \"equality of opportunity or of treatment in employment and occupation\". So the Labour Code's rules on working hours, overtime, weekly rest, holidays, health and safety, and dismissal apply to foreign workers on the same terms as to Chileans. The main nationality rule in the Code is Article 19, which requires at least 85% of an employer's workforce to be Chilean where it employs more than 25 people. Article 20 sets out how this is computed, excluding specialist technical staff and counting foreigners with Chilean family as Chilean. That rule limits access to jobs, not the conditions of those employed. Migrants with work authorisation therefore have the same employment conditions and protections as citizens, and Article 14 keeps employers' obligations in place even for irregular workers.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 14",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Código del Trabajo Article 19",
+     "url": "https://www.dt.gob.cl/portal/1626/articles-95516_recurso_1.pdf"
+    }
+   ],
+   "missing": "The DT Informe anual trabajadores extranjeros 2022 (complaint subjects and inspection outcomes), ACNUDH/INDH reports, and ILO studies on migrant working conditions in Chile, 2019–2023. Labour-court rulings applying Art. 14 or the tutela laboral procedure to migrants.",
+   "ours": "Yes, migrants have a right to the same employment conditions and protections",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes, migrants have a right to the same employment conditions and protections",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": null,
+   "reason": "Law No. 21.325 on Migration and Foreigners (Ley de Migración y Extranjería), Art. 16(1), gives foreigners access to social security benefits \"on equal terms with nationals, provided they meet the requirements established by the laws governing those matters\", so contributory schemes (pensions, unemployment insurance) apply from the start. Art. 16(2) adds a condition for non-contributory benefits that are fully funded by the state and paid as direct cash transfers, where the benefit's own law sets no minimum-stay rule: only \"Residents ... who have remained in Chile, in that capacity, for a minimum period of twenty-four months\" are entitled. That waiting period can be waived on humanitarian or health-alert grounds (Art. 16(3)) and does not apply to children (Art. 16(5)). Full equality therefore comes only after a period of residence, which fits the 75 option. The only practice evidence is the unemployment-insurance administrator's (AFC's) guidance: foreign workers on a Labour Code contract are affiliated with the same rights as nationals, and a temporary contribution number (NIC) is used until they receive their permanent tax ID (RUT). By the researcher's account, informality and documentation hurdles leave gaps, which supports 'Usually'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Art. 14, art. 15, art. 16 (as in force on 31 Dec 2023)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Art. 16 (segundo inciso)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "1) The LeyChile version history of Law No. 21.325, to confirm Art. 16 was unchanged as of 31 Dec 2023 (the text supplied was generated on 02-Aug-2021). 2) Real practice evidence for 2019-2023, which the packet lacks: Superintendencia de Pensiones data on migrant contributors, the Asociación de AFP report (E2) and Superintendencia de Pensiones page (E3), neither of which was opened, plus findings by the national human-rights institute (INDH), the UN Committee on Migrant Workers (CMW) or the ILO on migrants' access to contributory and non-contributory benefits, including the Universal Guaranteed Pension (PGU, Law No. 21.419) and its residence requirements. 3) The constitutional social-security guarantee (Art. 19 No. 18), which is not in the packet. The Art. 19 No. 2 quote could not be found in the source and was not used.",
+   "ours": "Equal access to all types of social security protections after some period of time",
+   "ours_impl": "Usually",
+   "key": "Equal access to all types of social security protections after some period of time",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": null,
+   "reason": "Law No. 19.728 establishing unemployment insurance (Ley que establece un Seguro de Desempleo), Art. 1, sets up a compulsory unemployment insurance \"in favour of dependent workers governed by the Labour Code\". Under Art. 2, every new employment relationship brings automatic affiliation. The only exclusions are apprentices, people under 18 and some pensioners; nationality and length of stay play no part. Law No. 21.325, Art. 14, gives foreigners \"the same labour rights as Chileans\", and Art. 16(1) gives them equal access to social security benefits. The 24-month residence rule in Art. 16(2) covers only non-contributory, fully state-funded cash transfers, so it does not reach this contributory insurance. AFC's guidance confirms that foreign workers on a Labour Code contract have \"exactly the same rights to the Insurance as any national worker\". The practice evidence is thin (only agency guidance). It points to administrative friction around registration and tax IDs (NIC/RUT), not exclusion, so 'Usually'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Art. 14",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "AFC Chile (Seguro de Cesantía — trabajadores extranjeros) ¿Tengo derecho al Seguro de Cesantía?",
+     "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/"
+    },
+    {
+     "name": "Ley N° 19.728 de 2001 (Seguro de Desempleo) Art. 1",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    }
+   ],
+   "missing": "1) The version of Law No. 19.728 in force on 31 Dec 2023: the text supplied is the latest version (last amended 2025), though Arts. 1-2 as quoted reflect the 2020 amendment by Law No. 21.269. 2) Any separate unemployment subsidy outside the insurance scheme, checked for nationality conditions. 3) Practice evidence for 2019-2023: AFC or Superintendencia de Pensiones statistics on claims paid to foreign workers, the payment rules under the COVID-era Employment Protection Law (Law No. 21.227) applied to migrants, and any INDH or ILO findings on obstacles to claiming.",
+   "ours": "Yes, immediate equal access to all types of unemployment benefits",
+   "ours_impl": "Usually",
+   "key": "Yes, immediate equal access to all types of unemployment benefits",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": null,
+   "reason": "Ley 21.325, art. 75 lets temporary residents apply for definitive residence \"only if the migratory subcategory they hold allows it\", once the period set for that subcategory has been completed. Decreto 177, art. 10 says the holders of the listed permits \"will be entitled to apply for definitive residence\", and the work permit for paid activities (letter b) is not among the exclusions (d, f, g, k). The legal route therefore exists for most temporary migrant workers, seasonal workers excepted. The 'Usually' rating rests on the researcher's unopened report of large numbers of definitive-residence grants by SERMIG (e.g. 2022); known processing backlogs keep it below 'Effectively Always'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley No. 21.325 de Migración y Extranjería art. 75 and 79",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022) art. 10",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022) art. 10, letter b",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "missing": "The SERMIG 2023 statistics report itself (definitive-residence grants and rejections for work-permit holders) and any audit or NGO reporting on processing backlogs; the article setting the qualifying residence period for the work subcategory.",
+   "ours": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "ours_impl": "Usually",
+   "key": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": null,
+   "reason": "Ley 21.325, art. 75 makes the route to definitive residence depend on whether \"the migratory subcategory ... allows it\". Decreto 177, art. 10 excludes the permits in letters d), f), g) and k), and letter d) is the permit for seasonal workers. The chance to switch to permanent status therefore depends on the type of visa.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley No. 21.325 de Migración y Extranjería art. 75",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022) art. 10",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": null,
+   "reason": "Ley 21.325, art. 14: \"Foreigners shall enjoy the same labour rights as Chileans\", and every employer must meet its legal labour obligations \"regardless of the irregular migratory status of the foreign worker hired\". Migrant workers therefore have the same contractual remedies as nationals (Inspección del Trabajo, labour courts), whatever their status. On practice, the researcher reports (unopened) Dirección del Trabajo data showing about 7,264 complaints by migrants in 2022, which shows the mechanism is used. Nothing was found on how those complaints were resolved, or on barriers for irregular or informal workers, hence 'Sometimes; Usually'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley No. 21.325 de Migración y Extranjería art. 14",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Decreto Supremo No. 177 del Ministerio del Interior y Seguridad Pública (2022) art. 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "missing": "The Dirección del Trabajo 2022 annual report on foreign workers (complaint outcomes and inspection results), the Labour Code provisions on contract-breach claims (e.g. arts. 10, 168, 420), and INDH, UN CMW or NGO reports from 2019-2023 on migrants' access to labour justice, especially irregular workers.",
+   "ours": "Yes, same as citizens",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes, same as citizens",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": null,
+   "reason": "Article 15 of Ley 21.325 says foreigners who are \"residentes o en condición migratoria irregular\" (residents or in an irregular migration situation), \"ya sea en su calidad de titulares o dependientes\" (whether as main holders or dependants), \"tendrán acceso a la salud ... en igualdad de condiciones que los nacionales\" (will have access to health care on equal terms with nationals). This expressly covers irregular migrants, so the top option applies. The phrase \"conforme a los requisitos que la autoridad de salud establezca\" (subject to the requirements the health authority sets) leaves procedure to the health authority but keeps the guarantee of equal conditions. The practice sources were not opened. As the researcher summarises them, they describe access that mostly works (about 72% of migrants were enrolled in FONASA, the public health insurer) with documented gaps: about 16% of migrants had no coverage, compared with about 1.7% of Chileans, and there were barriers linked to status, lack of information and discrimination. That fits 'Usually'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley Nº 21.325) Article 15",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "(1) The LeyChile version of Ley 21.325 Article 15 in force on 31 Dec 2023. The excerpt is a 2021 print, so I need to confirm that later amendments such as Ley 21.589 left it unchanged. (2) The health-authority rules that put it into effect: Decreto 67/2015 of the Ministry of Health (MINSAL) on FONASA access for migrants without documents, and the MINSAL migrant health policy. (3) The texts of the practice studies (PMC10513483, PMC10515012, PMC12465819, MDPI 2411-5118/6/3/47), plus INDH or Defensoría reports from 2019–2023 on health care being refused to irregular migrants.",
+   "ours": "Yes, for all visa types (including irregular migrants)",
+   "ours_impl": "Usually",
+   "key": "Yes, for all visa types (including irregular migrants)",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": null,
+   "reason": "Article 18 of Ley 21.325 gives equal housing rights only to \"extranjeros titulares de residencia definitiva\" (foreigners holding permanent residence): they \"gozarán de los mismos derechos en materia de vivienda propia que los nacionales\" (will enjoy the same rights as nationals regarding home ownership). The DS1 home-purchase subsidy page of the housing ministry (MINVU) requires a foreigner's identity card showing \"residencia definitiva\". The rental subsidy, per the Infomigra summary, requires a valid foreigner's identity card, which means a regular status. Irregular migrants are therefore excluded, so the conditional option applies. For implementation, the 2026 CASEN-based study finds migrants have about twice the odds of living in informal settlements (campamentos). It links this to subsidies that depend on documented income and legal residence, which suggests only partial take-up even among regular migrants. That gives a low-confidence 'Sometimes'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Ley Nº 21.325) Article 18",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ministerio de Vivienda y Urbanismo — D.S.1 / Tramo 1: Subsidio habitacional para comprar una vivienda de hasta 1.100 UF (2023) Beneficiary eligibility",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/"
+    },
+    {
+     "name": "Ministerio de Vivienda y Urbanismo / Infomigra (2023) — Subsidio de Arriendo Regular, 2023 Eligibility for foreigners",
+     "url": "https://www.infomigra.org/las-personas-extranjeras-pueden-postular-al-subsidio-de-arriendo/"
+    }
+   ],
+   "missing": "(1) The decrees themselves as in force on 31 Dec 2023: DS 1/2011, DS 49/2011 and DS 52/2013 of MINVU, including their nationality and residence requirements. The rental-subsidy requirement is currently known only from a secondary page (Infomigra). (2) The LeyChile version of Ley 21.325 Article 18 in force on that date. (3) Practice evidence from 2019–2023 on how regular migrants fare when applying for MINVU subsidies, such as MINVU allocation statistics by nationality and INDH or Defensoría reports. The Special Rapporteur's 2017 statement falls outside the period and was not opened.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Sometimes",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Effectively Always; Effectively Never",
+   "same": true
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": null,
+   "reason": "Law 21.325 (Ley de Migración y Extranjería), Art. 17, says the State \"shall guarantee access to preschool, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals\". It adds that this right \"may not be denied or limited because of their irregular migratory status or that of either parent\". General Education Act No. 20.370, Art. 4, requires the State to finance \"a free system intended to ensure access [to basic and secondary education] for the whole population\", so access is both free and on equal terms whatever the child's status. Implementation is rated Usually from the researcher's unverified summary: Mineduc enrolment data and policy, plus UNICEF and Fundación Gesta reports of supervision, continuity and dropout gaps. None of these practice sources was opened, so the rating rests on second-hand material.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Migration and Foreigners Law), Law 21.325 Article 17",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Ley General de Educación (General Education Act), Law 20.370 Article 4",
+     "url": "https://iura.cl/20370/4"
+    }
+   ],
+   "missing": "The legal side is settled by Art. 17 of Law 21.325 and Art. 4 of Law 20.370. Still needed: the version of Law 20.370 Art. 4 in force on 31 Dec 2023 (the text shown is a 2026 consolidation), and the practice sources themselves (UNICEF Chile 2022 technical note, Fundación Gesta 2023 study, Mineduc 2023–2026 foreign-student policy with enrolment figures). These would confirm how irregular children without a RUN, using the provisional school identifier (IPE), are actually enrolled, and whether school places are short in high-migration regions.",
+   "ours": "Yes (including irregular migrants)",
+   "ours_impl": "Usually",
+   "key": "Yes (including irregular migrants)",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 127,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to public adult educational institutions and services to migrants (such as degree-level course and vocational training) commensurate with citizens?",
+   "start": null,
+   "reason": "Law 21.325, Art. 17(2), says foreigners \"may access higher education institutions on equal conditions with nationals\", but sends free tuition (gratuidad) to Higher Education Law No. 21.091, Art. 103(a). That article limits gratuidad to \"Chileans, foreigners with permanent residence, or foreigners with residence\", and residents must also \"have completed secondary education in Chile\". Irregular migrants and non-resident foreigners are therefore shut out of the publicly funded terms citizens get, and temporary residents face an extra condition. On the material available, no statute was found guaranteeing irregular adults equal access to adult or vocational education. Implementation is rated Usually: the researcher reports 2023 FUAS student-aid data showing over 11,000 foreign beneficiaries (mostly residency holders) and no reported general refusal to enrol; SERMIG's 2024 guidance confirms in practice that residency is required.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley de Migración y Extranjería (Migration and Foreigners Law), Law 21.325 Article 17 (second paragraph, and the gratuity sentence)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "name": "Ley de Educación Superior (Higher Education Law), Law 21.091 Article 103, letter a",
+     "url": "https://iura.cl/21091/103"
+    }
+   ],
+   "missing": "Still needed: (1) the version of Law 21.091 Art. 103(a) in force on 31 Dec 2023 (the text shown is a 2026 consolidation); (2) the rules for youth and adult education (EPJA) and public vocational training (SENCE/CFT), and whether enrolment needs a RUN or regular status; (3) Decree 333/2019 on gratuidad; (4) the practice sources themselves (Mineduc EPJA portal, the 2023 FUAS release, 2019–2023 reports on irregular adults' access). The SERMIG guidance was read but dates from 2024 and is guidance rather than evidence of practice.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Usually",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": null,
+   "reason": "Law No. 21.325, Art. 1 No. 7 defines arbitrary discrimination by state agents or private parties as including discrimination based on \"nationality, migration status (situación migratoria)\". Art. 13 says the State \"shall promote due protection against discrimination\" and that \"foreigners affected by an act or omission amounting to arbitrary discrimination may bring the corresponding actions\". Law No. 20.609, Art. 2 also lists \"nationality\" and provides a court action against discrimination. On practice, the researcher reports that the State Department found discrimination against immigrants in health, employment and education, xenophobia against Haitians and Venezuelans, and the 2023 anti-immigrant march in Iquique. That suggests a pattern of breach, but those passages and the Ombudsman report were not actually shown.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 20.609 (Ley que Establece Medidas contra la Discriminación, 2012) Artículo 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) Artículo 1, N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf"
+    }
+   ],
+   "missing": "The discrimination section of the 2023 State Department report (not in the excerpt); INDH annual reports and court rulings under Law 20.609 involving migrants; the Defensor del Pueblo report cited (it is not a Chilean institution and should be verified).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": null,
+   "reason": "Ley 21.325, Art. 155 No. 8, gives the Undersecretariat power to set up 'mechanisms to regularize foreigners who are in an irregular migratory situation', with requirements set 'with the aim of facilitating and promoting migratory regularity'. Art. 155 No. 9 allows temporary residence on humanitarian grounds 'regardless of the migratory status of the beneficiary'. The Eighth Transitory Article opened a 180-day window for people who entered through authorized crossings before 18 March 2020, and the CGR confirmed that process was carried out (Resolución Exenta 1.769/2021). On practice, the route was time-limited and excluded people who entered through unauthorized crossings. Infomigra (E2) shows those people are channelled into expulsion proceedings, with only case-by-case humanitarian relief. This supports a rating of 'Sometimes'.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 21.325, Ley de Migración y Extranjería (2021) Art. 155, N°8",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley 21.325, Ley de Migración y Extranjería (2021) Octavo Transitorio",
+     "url": "https://www.diarioconstitucional.cl/2022/04/28/mecanismo-excepcional-permite-entender-regularizada-la-situacion-migratoria-de-un-extranjero-desde-el-ingreso-de-su-solicitud-ya-que-concede-el-permiso-temporal-desde-tal-oportunidad/"
+    }
+   ],
+   "missing": "Data on how many applications under the Eighth Transitory Article were granted or refused. Any regularization mechanism actually adopted under Art. 155 No. 8 between 2021 and 2023. Practice reports covering irregular migrant workers: INDH, CRC/CMW concluding observations, the Servicio Jesuita a Migrantes, and HRW or Amnesty on the 2023 empadronamiento biométrico.",
+   "ours": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "ours_impl": "Sometimes",
+   "key": "No, there is no opportunity for irregular migrant workers to regularize",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": null,
+   "reason": "Ley 20.609 Art. 2 defines arbitrary discrimination by State agents or private parties, 'en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad', and Arts. 3–4 create a court action for it. Ley 21.325 Art. 1 No. 7 adds 'raza o etnia, la nacionalidad, situación migratoria', and Art. 13 commits the State to protect migrants from discrimination 'cualquiera que sea su etnia, nacionalidad'. Labour Code Art. 2 lists 'raza, color'. Practice: the 2022 survey shows about 40% of migrants report discrimination, but by nationality rather than race; the ACNUDH note was not opened.\n\nCITATION: National law in Chile protects this right in the Law Establishing Measures against Discrimination (Ley N° 20.609 que establece medidas contra la discriminación), Articles 1–4; the Migration and Aliens Law (Ley N° 21.325), Article 1 No. 7 and Article 13; and the Labour Code (Código del Trabajo), Article 2. Article 2 of Ley 20.609 defines arbitrary discrimination as \"any distinction, exclusion or restriction lacking reasonable justification, carried out by State agents or private persons, that causes deprivation, disturbance or threat to the legitimate exercise of fundamental rights ... in particular when based on grounds such as race or ethnicity, nationality ...\". Articles 3 and 4 give anyone directly affected a court action against arbitrary discrimination. Ley 21.325 repeats the definition in Article 1 No. 7 and adds \"migratory status\" as a ground. Its Article 13 obliges the State to promote protection against discrimination for foreigners \"whatever their ethnicity, nationality or language\". Article 14 allows foreigners affected by arbitrary discrimination to bring the appropriate actions. In employment, Article 2 of the Labour Code prohibits distinctions based on \"race, colour, ... nationality, national ancestry\". All of these apply to every person regardless of migratory status, so the prohibition covers regular and irregular migrants, asylum seekers and refugees. Ley 20.609 allows distinctions justified by the legitimate exercise of another fundamental right.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 20.609 (Establece medidas contra la discriminación) Article 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092"
+    },
+    {
+     "name": "Ley de Migración y Extranjería (Ley N° 21.325) Article 1 N°7",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    }
+   ],
+   "missing": "Practice evidence on racial or ethnic discrimination specifically, not by nationality: the ACNUDH note itself, INDH annual reports, CERD concluding observations on Chile, and data on how Ley 20.609 actions brought by migrants turn out (e.g., Movilh/INDH tallies or Poder Judicial statistics).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": null,
+   "reason": "In the passages, Chilean law only defines statelessness (Ley 21.325, Art. 1 No. 2) and creates a procedure 'to determine the stateless status of foreigners who request it' (Art. 155 No. 10). Neither provision grants nationality. Constitution Art. 10 No. 1 excludes children of 'transient foreigners' from jus soli and only lets them 'opt' for Chilean nationality. The 'qualified naturalization' grounds in Art. 85 do not include stateless people. So neither stateless migrants nor children who would otherwise be stateless are guaranteed citizenship. The 1961 Convention (Decreto 112/2018) is referred to only as something the Council must 'consider', and nothing in the passages shows it is directly applied to confer nationality.",
+   "change": "",
+   "sources": [
+    {
+     "name": "Ley 21.325, Ley de Migración y Extranjería (2021) Art. 1, N°2",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf"
+    },
+    {
+     "name": "Ley 21.325, Ley de Migración y Extranjería (2021) Art. 155, N°10",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf"
+    }
+   ],
+   "missing": "The full Ley 21.325 and its regulation (DS 296/2022), to check for any naturalization facility for stateless people. Whether Chilean courts or the Registro Civil apply Art. 1 of the 1961 Convention directly to children born in Chile who would otherwise be stateless (e.g. Corte Suprema rulings on 'hijo de extranjero transeúnte').",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Never",
+   "same": false
+  }
+ ]
+}

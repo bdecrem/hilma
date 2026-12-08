@@ -1,0 +1,1437 @@
+{
+ "test": "update",
+ "country": "argentina",
+ "compared_with": "opus",
+ "cost": 8.91,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": "Yes",
+   "reason": "The child-specific core is unchanged in the texts shown. Art. 10 of Ley 25.871 still guarantees family reunification with 'hijos solteros menores', and art. 3 still includes international human-rights commitments. Ley 26.061 and the Convention on the Rights of the Child (approved by Ley 23.849, with constitutional rank under art. 75(22)) are unchanged; Decreto 1086/2024 changed only the regulation of Ley 26.061, on education and freedom of expression, not migration. So the answer is 'Yes' on both dates. But DNU 366/2025 replaced cited art. 29 (more criminal-record impediments, with the family-unity exemption not visible) and added art. 23 ñ (statutory residence for resident migrants' minor children), so the protections are not the same. For implementation I kept the starting 'Rarely'. The practice sources shown are only a UNICEF/CAREF landing page (a 2023–24 project with no findings visible) and a Fundación DHI summary describing general regression since 2024. Neither documents practice towards migrant children, so I cannot show a shift.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), art. 8, amending Ley 25.871 Ley 25.871 art. 29 (impedimentos)",
+     "url": null,
+     "note": "Art. 29, one of the provisions the starting answer cites, was replaced in full, in force from publication on 29/5/2025. The 2023 text (P4) ended with a clause letting the DNM 'admitir, excepcionalmente, por razones humanitarias o de reunificación familiar' foreigners covered by the impediments. The new text adds wider criminal-record grounds; the excerpts shown are cut before its final paragraph, so I could not confirm whether the family-unity exemption, which protects parents of minors, survives."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, art. 6, amending Ley 25.871 Ley 25.871 art. 23 inc. ñ)",
+     "url": null,
+     "note": "Adds a statutory temporary-residence subcategory: 'Reunificación familiar: ... hijo soltero menor a DIECIOCHO (18) años no emancipado ... de un residente permanente o temporario'. The DNM must take into account the scope of art. 10. This creates residence in the statute itself for the minor children of residents. Art. 10 (family reunification with 'hijos solteros menores') is shown unamended."
+    }
+   ],
+   "missing": "The full text of the new art. 29 as replaced by DNU 366/2025, especially its last paragraph on exceptions for humanitarian or family-reunification reasons, and the amended art. 62 exemption clause. The 2023 consolidated version of art. 29 as amended by Decreto 138/2021. Practice evidence specific to migrant children for 2022–2025, e.g. the CAREF/UNICEF report PDF (it could not be read), Defensoría/PPN findings, and the CRC/CMW concluding observations.",
+   "ours": "Yes",
+   "ours_impl": "Rarely",
+   "key": "Yes",
+   "key_impl": "Rarely",
+   "same": true
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "The starting answer rests on general provisions: art. 75(22)–(23) of the Constitution and CEDAW, art. 13 of Ley 25.871, and art. 3 of Ley 26.485. The only amendment shown in the window is Ley 27.736, which adds 'incluso en los espacios digitales' to art. 3(d). That broadens a general women's guarantee but leaves its migration-relevant content unchanged. P3 shows art. 13 of Ley 25.871 is not among the articles DNU 366/2025 replaced, and the researcher reports it unamended. So the answer is 'Yes' on both dates. No practice source shown is specific to migrant women; the Fundación DHI page describes general regression only. I therefore keep 'Rarely; Sometimes'.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-10-23: Ley 27.736 (Ley Olimpia), art. 2, amending Ley 26.485 Ley 26.485 art. 3 inc. d)",
+     "url": null,
+     "note": "Inc. d) went from respect for women's 'dignidad, reputación e identidad' to 'Que se respete su dignidad, reputación e identidad, incluso en los espacios digitales' (B.O. 23/10/2023). This extends a general guarantee for all women to digital spaces. It does not touch women's vulnerability in migration, and the protection the starting answer relies on is otherwise intact."
+    }
+   ],
+   "missing": "The current and 2023 text of art. 13 of Ley 25.871 (not shown in any excerpt). Practice evidence on migrant women 2022–2025, e.g. CEDAW concluding observations, reports from the Defensoría del Pueblo or the Ministerio de Mujeres (dissolved in 2023–24), and CAREF/CELS reports.",
+   "ours": "Yes",
+   "ours_impl": "Rarely; Sometimes",
+   "key": "Yes",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": "No",
+   "reason": "The starting coder answered 'No' for 2023 even though art. 23(h) (residence extended to companions of disabled persons in medical treatment) and art. 10 (reunification with 'hijos mayores con capacidades diferentes') were already in force. The only disability-relevant change in the window is DNU 366/2025's art. 23 ñ. It repeats art. 10's existing disability criterion as a residence subcategory, so by the starting coder's standard the law does not provide more for disabled migrants than in 2023. The answer stays 'No' on both dates, and implementation is 'Does Not Apply'. There is one concern about the starting answer, which is not a change in the law. Under the MRD's Colombia example (beneficiary visa for disabled persons regardless of age), art. 10 and now art. 23 ñ could support 'Yes' on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, art. 6, amending Ley 25.871 Ley 25.871 art. 23 inc. ñ)",
+     "url": null,
+     "note": "Adds a temporary-residence subcategory for family reunification, covering an 'hijo soltero menor ... o mayor con capacidades diferentes, de un residente permanente o temporario'. Art. 10 already guaranteed reunification with 'hijos mayores con capacidades diferentes' before 2023 (unamended in P3). The new inciso therefore restates an existing entitlement as a residence category rather than creating a new disability protection. Art. 23(h) was not replaced."
+    }
+   ],
+   "missing": "The 2023 consolidated text of art. 23(h) and of Decreto 616/2010 arts. 22–23, to see whether a residence category for disabled adult children already existed in the regulation before art. 23 ñ. The current text of art. 75(23) of the Constitution.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "Neither the Ley 25.871 text in force on 1 January 2023 nor the text in force on 1 January 2026 contains any prohibition on officers using force to stop migrants entering. The 2025 changes from DNU 366/2025 (arts. 35, 37 and 114) widen border rejection and flagrancy. In art. 37 the words \"perseguida por la fuerza pública\" assume pursuit by the security forces rather than forbid it. The 2023 answer of \"No\" stands on both dates, and implementation is \"Does Not Apply\".",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (amending Ley de Migraciones N° 25.871) Art. 10 of the DNU (substituting Ley 25.871 art. 35); art. 11 (art. 37); art. 32 (art. 114); art. 34 (repealing arts. 81, 84, 110)",
+     "url": null,
+     "note": "In force from publication on 29 May 2025 (\"Vigencia: a partir del día de su publicación en el BOLETÍN OFICIAL\"). The decree widened immediate border rejection in art. 35: the DNM \"procederá al inmediato rechazo en frontera e impedirá el ingreso al territorio nacional a todo extranjero\", now including anyone \"cuyo ingreso irregular sea advertido al momento de realizarse o inmediatamente después\". Art. 37 defines flagrancy to include a person who \"es perseguida por la fuerza pública\", and art. 114 sets the make-up of the Auxiliary Migration Police. None of these words prohibits or regulates the use of force to prevent entry, so the indicator is unaffected."
+    }
+   ],
+   "missing": "The use-of-force rules of the federal security forces (Ministerio de Seguridad resolutions on use of force and firearms for Gendarmería, Prefectura, PSA and PFA) and any changes to them in 2023–2025. Also the current text and version history of Decreto 616/2010 art. 35 (only page 1 of its amendments list was shown), and Constitution arts. 18 and 25.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The migration law text in force on both dates says nothing about lethal force, either before or after DNU 366/2025. No instrument read prohibits lethal force as a way to prevent entry. The 2023 answer of \"No\" stands on both dates, with implementation \"Does Not Apply\".",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (amending Ley de Migraciones N° 25.871) Art. 10 of the DNU (substituting Ley 25.871 art. 35); art. 32 (art. 114)",
+     "url": null,
+     "note": "In force from 29 May 2025, the decree widened immediate border rejection (\"procederá al inmediato rechazo en frontera e impedirá el ingreso\") and reset the make-up of the Auxiliary Migration Police. It neither adds nor removes any rule on lethal force, so the indicator is unaffected."
+    }
+   ],
+   "missing": "The general use-of-force and firearms rules of the federal security forces (Ministerio de Seguridad resolutions and any 2023–2025 replacements) were not read. These are the most likely place for a general limit on lethal force that could reach border operations.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": "No, government may punish trafficked or smuggled migrants",
+   "reason": "The 2023 answer rests on Ley 26.364 art. 5. That article exempts trafficking victims, but no provision exempts smuggled migrants. The amendments list for Ley 26.364 shows DNU 195/2024 as the only change in the window, and its art. 11 replaced only arts. 18 and 21. No new instrument read extends non-punishment to smuggled migrants, so the answer of \"No, government may punish trafficked or smuggled migrants\" stands on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-02-26: Decreto DNU 195/2024 Art. 11 (substituting Ley 26.364 arts. 18 and 21)",
+     "url": null,
+     "note": "In force from publication (art. 17: \"entrará en vigencia a partir de la fecha de su publicación\"). The decree recreated the Federal Council and the Executive Committee against trafficking under the Ministerio de Seguridad. It did not touch Ley 26.364 art. 5 (non-punishability of trafficking victims), so the indicator is unaffected."
+    }
+   ],
+   "missing": "The text of Ley 26.364 art. 5 itself (consolidated version) was not shown in the page text. Also missing: the rest of the Ley 26.364 amendments list (pages 2–5), and whether DNU 366/2025 touched Ley 25.871 arts. 116–121 (crimes against the migration order / smuggling).",
+   "ours": "No, government may punish trafficked or smuggled migrants",
+   "ours_impl": "Does Not Apply",
+   "key": "No, government may punish trafficked or smuggled migrants",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": "Yes",
+   "reason": "Regulatory Decree 616/2010 (Decreto 616/2010), art. 61, still reads (P15): \"Se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena sobre Relaciones Consulares ... aprobada por Ley Nº 17.081\" (the person's right to information on consular assistance must be protected under the Vienna Convention, approved by Law 17.081). The list of amending norms for Decreto 616/2010 (P6) shows only Dirección Nacional de Migraciones dispositions on residence permits in 2023-2024, none touching art. 61. DNU 366/2025 replaced art. 61 of Ley 25.871 (P1), but the decree's art. 61, which carries the consular clause, was not amended. The Vienna Convention, approved by Ley 17.081, still binds Argentina, so the answer is Yes on both dates. There is no practice evidence in the packet for either period. The MRD's starting rating, \"Usually; Rarely\", is not one of the allowed options because the two levels are not neighbours. I kept \"Usually\" for both dates on the basis of that starting rating, not new evidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "I would need the text of Ley 17.081 (Vienna Convention, arts. 36-37) as published on InfoLEG. I would also need practice evidence on consular notification of detained or expelled foreigners for 2021-2025, for example from the Comité Nacional para la Prevención de la Tortura (CNPT) guide (P8, which could not be read), Defensoría General de la Nación (MPD) reports, or UN treaty-body observations.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "The starting answer was No: no statute expressly prohibits detaining children because of their migrant status. The provisions on retention (detention) in Ley 25.871, arts. 70-72, and Decreto 616/2010, arts. 70-71 (P4, P15), have no child exception. The excerpts of DNU 366/2025 shown (P7, P12, P1) say nothing about detaining minors. Its only mention of minors is a preamble line that \"quedarán a salvo los derechos de los menores\" (the rights of minors affected by residence cancellations and entry bans will be safeguarded), and that is about family reunification. No amendment or ruling in the window creates the protection, so the answer is No on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 arts. 13, 25 (amending Ley 25.871 arts. 53 bis-type inspection powers, 70, 78)",
+     "url": null,
+     "note": "The decree widened preventive retention (detention) of foreigners. The excerpts shown contain no exception for children. Its only reference to minors, in the preamble, protects family reunification. It does not create a ban on detaining child migrants."
+    }
+   ],
+   "missing": "I would need the full text of DNU 366/2025, checked for any provision on children. I would also need Ley 26.061 (comprehensive protection of children) and any 2023-2025 rulings on detaining migrant children. The Convention on the Rights of the Child and Ley 26.202 were not re-read.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "In 2023, Ley 25.871, art. 70 (original text, P4, restored by Decreto 138/2021, P1/P2/P5) allowed courts to order retention of a foreigner \"al solo y único efecto de cumplir aquélla\" (solely to carry out the expulsion). Decreto 616/2010, art. 70 (P15) allowed retention for up to 15 days. That limits detention but does not prohibit it, so the answer was No. DNU 366/2025, in force from 29 May 2025, widened retention: it can be requested \"aun cuando el acto de expulsión no se encuentre firme ni consentido\" (even when the expulsion order is not yet final) on security, defence or public-health grounds, and art. 78 allows it during appeal. The answer is therefore still No on 1 January 2026, and implementation does not apply. The practice sources (Chequeado, P11; CAREF, P10) count expulsions, not detention.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 (B.O. 29/5/2025, in force from publication) Ley 25.871 art. 70 (new text), art. 78 (replaced by art. 25 DNU 366/2025), inspection power 'g) solicitar la retención preventiva' (incorporated by art. 13)",
+     "url": null,
+     "note": "Before: on 1 January 2023, art. 70 of Ley 25.871 was in its 2004 text, restored by Decreto 138/2021. It allowed retention once expulsion was final, and only exceptionally before that, \"al solo y único efecto de cumplir aquélla\" (solely to carry out the expulsion). After: art. 70 allows retention before expulsion is final \"cuando mediaren razones de seguridad pública, defensa nacional o salud pública\" (on grounds of public security, national defence or public health), and art. 78 allows retention at any stage of the appeal. This widens detention; it does not prohibit it."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": "Yes",
+   "reason": "The 'Yes' rests mainly on Constitution Art. 43 (habeas corpus covers physical liberty and the 'agravamiento ilegítimo de la forma o condiciones de detención', i.e. unlawful worsening of the form or conditions of detention) and on Ley 23.098. Nothing shown amends either one. The only cited provision that changed is Ley 25.871 Art. 70, replaced by DNU 366/2025 from 29 May 2025. The new text keeps migrant detention ('retención') under judicial order 'mediante resolución fundada', limited to carrying out the expulsion, so detention remains open to judicial challenge. The answer is 'Yes' on both dates. Implementation stays 'Usually': no practice source on habeas corpus or detention review for migrants was found for either period. The Chequeado piece (P4) covers expulsion numbers for convicted people and NGO criticism of the decree, not detention review, so the rating is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 19 (substituting Ley 25.871, art. 70); also art. 25 (substituting art. 78) Ley 25.871, Art. 70 (and Art. 78)",
+     "url": null,
+     "note": "Art. 70 was replaced. Under the new text, retención (detention pending removal) still needs a court order, requested 'mediante resolución fundada' (by reasoned decision), with 'como único objetivo cumplir con la expulsión' (its sole purpose being to carry out the expulsion). The DNM may now ask for retention before the expulsion is final on public-security, national-defence or public-health grounds. The family-tie safeguard now reads 'podrá suspender' (may suspend), with checking within 48 business hours. New Art. 78 lets the court in the expulsion appeal order the retention. The amendment touches the cited provision, but judicial control of detention remains and the constitutional habeas corpus remedy is untouched, so the answer is unchanged. The consolidated text shows other articles of the decree in force from publication; Art. 70's own note is cut off."
+    }
+   ],
+   "missing": "Constitution Art. 43 and Ley 23.098 Art. 3 (InfoLEG consolidated text and amendment list). The 2023 text of Ley 25.871 Art. 70 as restored by Decreto 138/2021, including any limit on how long retention may last, compared with the full 2025 text (the shown text is cut off). The vigencia note for Art. 70 in the consolidated text. Practice evidence on habeas corpus and judicial review of migrant retention in 2021–2025 (CELS, CAREF, Defensoría General de la Nación, PPN).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": "Yes",
+   "reason": "The consolidated Ley 25.871 (P3) shows Art. 66 with no amendment note: 'Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente' (foreigners and their families may not be subject to collective expulsion; each expulsion case shall be examined and decided individually). The 2025 Art. 70 still requires a reasoned judicial order for each retention ('solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada'), so detention remains an individual decision on both dates. The answer is 'Yes' in 2023 and 2026. The starting rating of 'Effectively Always' is kept. The only practice item (P4, Chequeado) shows faster expulsions of convicted foreigners and NGO claims that the decree 'vulnera el debido proceso' (violates due process). That is criticism of the law, not documented detention without individual assessment, so it does not support a recorded shift.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 19 (substituting Ley 25.871, art. 70) Ley 25.871, Art. 70",
+     "url": null,
+     "note": "Art. 70 was replaced. Retention still needs a court order, requested by the DNM 'mediante resolución fundada' (by reasoned decision) for the sole purpose of carrying out the expulsion. As an exception, it may be sought before the expulsion is final on public-security, national-defence or public-health grounds. Each detention still needs a case-specific judicial decision, so the individualised-determination answer stays the same. Art. 66 is not amended."
+    }
+   ],
+   "missing": "The 2023 text of Art. 70 (as restored by Decreto 138/2021) and the full 2025 text. Practice evidence on how retention orders were issued after DNU 366/2025 (court decisions, CELS/CAREF/PPN reports on retentions, any rulings on the decree's validity).",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "reason": "The answer rests on the UN Convention against Torture, given constitutional rank by Constitution Art. 75 inc. 22, and on Ley 25.871 Art. 5. Nothing shown changes either one between 2023 and 2026; P3 shows Art. 5 with no amendment note. DNU 366/2025 rewrote Art. 6, which is not cited and does not bear on torture. The starting answer therefore stands on both dates. I think the starting answer is wrong, though that is not a change in the law. The Convention with constitutional rank also bans cruel, inhuman or degrading treatment (CAT Art. 16), and so do the American Convention Art. 5 and Constitution Art. 18, which suggests 'Yes'. Also, the starting citation's paraphrase of Art. 5 ('equality between nationals and migrants') is closer to Art. 6. No practice source on torture or ill-treatment of migrants was found for either period, so 'Usually' is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1 (substituting Ley 25.871, art. 6) Ley 25.871, Art. 6",
+     "url": null,
+     "note": "Art. 6 now provides equal access to protection and rights 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria' (according to each migration category's rights and obligations), in force from publication. It is not a cited provision and does not touch the torture/CIDT prohibition. Art. 5, the one cited, shows no amendment note."
+    }
+   ],
+   "missing": "Constitution Arts. 18 and 75 inc. 22 and Ley 23.338 approving the CAT (to confirm they are unchanged). Practice evidence on ill-treatment of migrants in detention or police custody for 2021–2025 (Procuración Penitenciaria de la Nación, Comité Nacional para la Prevención de la Tortura, UN Committee against Torture concluding observations, CELS).",
+   "ours": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "ours_impl": "Usually",
+   "key": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": "No",
+   "reason": "The starting answer (1 January 2023) is 'No': no Argentine law gives migrant workers a specific right not to have their identity documents confiscated by private parties. The researcher shows no page recording a 2023–2025 statute, decree or ruling that adds such a protection. DNU 366/2025 (P1), the one major migration reform in the window, rewrote articles of Ley 25.871 on health, admission categories and residence, but none of the passages shown deal with confiscation of documents. With no event recorded, the answer stays 'No' on both dates and the implementation is 'Does Not Apply'.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "The researcher opened no page for this indicator. To confirm, I would need the consolidated texts and version histories ('normas que modifican') of: Ley 26.364/26.842 on trafficking (including art. 145 bis of the Criminal Code and any rule on keeping victims' documents); Ley 20.744 (Ley de Contrato de Trabajo); Ley 25.871 as amended by DNU 366/2025 (whole text, for any rule on document retention); and Criminal Code arts. 140 and 294, to see whether they reach an employer who withholds documents.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Ley 24.540 art. 1 ('Every child born alive or dead and his mother must be identified') and Ley 26.413 on civil registration. For Ley 24.540, the 'normas que modifican' page (P2) says 'No se encontraron normas vinculadas', so no amending act is listed. The only change in the window is DNU 366/2025, which amended the naturalisation articles of Ley 346. It left art. 1 inc. 1 (birthright citizenship regardless of the parents' nationality) and the registration rules intact. The answer is 'Yes' on both dates. No practice evidence covers either period, so the starting rating of Effectively Always is kept for both.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley 346 de Ciudadanía Ley 346 arts. 2 (substituted by art. 37), 2 bis (added by art. 38), 3, 4, 5 (repealed by art. 43)",
+     "url": null,
+     "note": "Ley 346 art. 2 (naturalisation) now requires 2 years of 'continua y legal' residence and adds an investment route; arts. 3–5 were repealed, in force from publication on 29/5/2025. Art. 1 inc. 1 (citizenship for those born in Argentina 'sea cual fuere la nacionalidad de sus padres') is unchanged, and nothing here touches the duty to register births. It does not affect the indicator."
+    }
+   ],
+   "missing": "I would need the consolidated text and amendment history of Ley 26.413 (arts. 27–40, 54), plus the Ley 24.540 text itself (P2 shows a heading of '3 normas' but lists none). For practice, I would need evidence for 2022–2025 on birth registration of children of irregular migrants, e.g. RENAPER statistics, UNICEF/CRC reports or Defensoría del Pueblo findings. None was read.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "In the consolidated Ley 25.871 (P4), arts. 30–33 show no amendment note. Art. 30: 'Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria'. Art. 33: the document 'deberá dejarse expresa y visible constancia de' the holder's nationality, the permanent or temporary nature of the residence and its term. Decreto 616/2010 art. 30 (P6) still requires DNM to notify RENAPER and residents to apply for the DNI. DNU 366/2025 amended arts. 20 and 22 (residencia precaria and permanent-residence requirements) but not the provisions on documents, so the answer is 'Yes' on both dates. No practice source was read for either period, so the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley de Migraciones 25.871 Ley 25.871 art. 20 (substituted by art. 4 of DNU 366/2025)",
+     "url": null,
+     "note": "Art. 20 now caps the 'residencia precaria' at 'hasta NOVENTA (90) días corridos', renewable by reasoned decision. It still lets holders 'permanecer, egresar, ingresar, trabajar y estudiar', but it no longer counts towards arraigo or naturalisation. This changes the conditions of the provisional status document, not the duty to issue identity documents (arts. 30–33)."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley de Migraciones 25.871 Ley 25.871 art. 22 (substituted by art. 5 of DNU 366/2025)",
+     "url": null,
+     "note": "Permanent-residence applicants must now prove 'medios económicos suficientes' and the absence of disqualifying criminal records. This tightens access to permanent status but does not change the issuing of the DNI to people admitted as residents. The consolidated text (P4) shows the substitution note, even though the researcher's quote was not matched by the script."
+    }
+   ],
+   "missing": "I would need the amendment history of Decreto 616/2010 art. 30, and confirmation that DNU 366/2025 was not rejected by Congress before 1/1/2026. For practice, I would need evidence for 2022–2025 on DNI issuance and residence-procedure backlogs at DNM/RENAPER, e.g. the Infobae 4 Jan 2026 article, CELS/PROMIGRA reports or Defensoría findings. None was read.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Criminal Code art. 294, which punishes anyone who suppresses or destroys 'in whole or in part, a document so that it may be detrimental' to another person; it applies to any document, migrants' included. The material shows no amendment to art. 294 in 2023–2025: P5 lists amending acts to Ley 11.179, but only page 1 of 17, all pre-2000. DNU 366/2025 (P1) amends Leyes 346, 24.521, 25.871 and 26.206, not the Criminal Code. The answer is 'Yes' on both dates. No practice evidence was read, so the starting rating of Usually is kept for both.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "I would need the current text of Criminal Code art. 294 and the full list of amending acts (P5 pages 2–17), especially any 2023–2025 entries; the text itself was not shown. For practice, I would need evidence on prosecution of destruction of migrants' documents in the window. None was read.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The constitution (arts. 18 and 75.22) and Ley 25.871 arts. 3.g and 12 are unchanged; the consolidated text in P2 shows no amendment note on them. Art. 6 was replaced by DNU 366/2025, in force from 29 May 2025. It keeps the guarantee of equal access to 'justicia' on the same terms as nationals, but now 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. So the answer is Yes on both dates, but the protection is qualified differently. The practice pages (CAREF on expulsions, Fundación DHI on general regression) say nothing about how migrants are treated in the courts, so they do not show a shift in practice and the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (art. 1), amending Ley de Migraciones N° 25.871 Ley 25.871, art. 6",
+     "url": null,
+     "note": "Art. 6 was replaced. It still guarantees immigrants 'acceso igualitario ... a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales' and still lists 'justicia'. The new text adds that this applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which ties equal access to justice to a person's migration category. InfoLEG gives the date in force as publication day, B.O. 29/5/2025."
+    }
+   ],
+   "missing": "The original pre-2025 Spanish text of art. 6 (InfoLEG texto original or 'redacción anterior'); the constitution (arts. 18, 75.22) read directly; whether Congress rejected DNU 366/2025 or a court suspended it before 1 January 2026; practice evidence on migrants' treatment before administrative, civil and criminal courts in 2021–2025 (MPD, PPN, UN treaty bodies).",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": "Yes",
+   "reason": "Art. 86 was replaced by DNU 366/2025, in force from publication on 29 May 2025. It still grants 'asistencia jurídica gratuita' in administrative and judicial proceedings that order return or expulsion. However, the person must now prove a lack of means ('acrediten carecer de medios económicos'), and denial of entry is no longer covered. So the right exists on both dates but in narrower form in 2026. The pre-2025 text is reconstructed only from the MRD's English citation. No practice source on public-defender assistance was actually read, so the starting implementation rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (art. 28), amending Ley de Migraciones N° 25.871 Ley 25.871, art. 86",
+     "url": null,
+     "note": "Before: foreigners without financial means had free legal assistance in proceedings that 'may lead to' denial of entry, return or expulsion (per the MRD citation). After: free legal assistance only for foreigners who 'acrediten carecer de medios económicos', and only in proceedings 'que dispongan su retorno a su país de origen u ordenen su expulsión'. Denial of entry is no longer mentioned. This narrows the right but does not remove it."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (art. 10), amending Ley de Migraciones N° 25.871 Ley 25.871, art. 35",
+     "url": null,
+     "note": "Decisions refusing entry at the border can now be challenged 'exclusivamente desde el exterior, mediante petición efectuada ante las delegaciones diplomáticas'. This shows that border-refusal proceedings now sit outside the in-country counsel guarantee."
+    }
+   ],
+   "missing": "The original Spanish text of art. 86 before 2025 (InfoLEG texto original); Decreto 616/2010 art. 86 as currently in force (P3 returned 'page not found' and P4 did not show art. 86); Ley 27.149 art. 35.e; the MPD's reports on migration proceedings for 2022–2025 (mpd.gov.ar PERSONASMOVILIDAD2024.pdf), which the researcher named but did not read.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": "Yes",
+   "reason": "The decisive criminal-procedure rule, art. 268 of the Código Procesal Penal de la Nación ('el juez nombrará un intérprete...'), is not among the provisions DNU 366/2025 replaced. The interpreter clause in Ley 25.871 art. 86 was kept word for word when the article was replaced. The answer is therefore Yes on both dates and the protection is unchanged. No practice evidence covering the window was read, so implementation stays at the starting level.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (art. 28), amending Ley de Migraciones N° 25.871 Ley 25.871, art. 86",
+     "url": null,
+     "note": "Art. 86 was replaced, but its interpreter sentence survives unchanged: 'Además, tendrán derecho a la asistencia de un intérprete si no comprenden o hablan el idioma oficial'. That sentence concerns migration proceedings. The interpreter right in criminal proceedings (Código Procesal Penal art. 268) is not touched by the DNU."
+    }
+   ],
+   "missing": "Art. 268 of the Código Procesal Penal de la Nación and its version history; the matching interpreter provision of the Código Procesal Penal Federal (Ley 27.063), which was being brought into force in more jurisdictions in 2024–2025; practice evidence on interpretation for foreign defendants (MPD, CCPR concluding observations).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": "No",
+   "reason": "The starting answer for 2023 is 'No' and is kept as given. The DNU 366/2025 amendments to arts. 34–37, in force from 29 May 2025, only changed the administrative consequences of irregular entry (expulsion and border refusal under 'flagrancia'). They added no criminal offence and no exemption, so nothing changed on this indicator and the answer is 'No' on both dates. Concern about the starting answer: its own citation says 'Immigration offenses can not be criminalized' and that irregular entry gives rise only to administrative sanctions, which looks more like a 'Yes'. That is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (arts. 9–11), amending Ley de Migraciones N° 25.871 Ley 25.871, arts. 34, 35, 37",
+     "url": null,
+     "note": "Arts. 34, 35 and 37 were replaced. Under new art. 37, a foreigner who enters through an unauthorized place or avoids migration control 'será pasible de expulsión'; if caught in the act ('flagrancia'), the person is refused entry at the border under art. 35. These remain administrative measures. No criminal sanction for unauthorized entry was created or removed."
+    }
+   ],
+   "missing": "Ley 25.871 arts. 34–37 as they stood before May 2025 (InfoLEG texto original); the Código Penal, to confirm there is no offence of unauthorized entry; the MRD's basis for coding 'No'.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": "Yes",
+   "reason": "The rule that decides this indicator is Ley 27.372, which grants rights to 'víctimas' with no distinction by nationality or migration status. It sits alongside art. 20 of the constitution (foreigners enjoy the civil rights of citizens) and art. 5 of Ley 25.871, whose text in P2 carries no amendment note. Art. 6 of Ley 25.871 was qualified by DNU 366/2025 ('de acuerdo con ... cada categoría migratoria'), but that does not change a victim's standing as complainant under Ley 27.372. The answer is Yes on both dates. No practice evidence on migrant victims was read, so the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The text and version history of Ley 27.372 (InfoLEG), which the researcher did not actually open; the victim and complainant provisions of the Código Procesal Penal Federal; practice evidence on migrant victims' access to criminal proceedings (MPD, DOVIC, UN reports).",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": "Yes",
+   "reason": "Art. 23.m of Ley 25.871 in the consolidated text still reads 'Razones Humanitarias: Extranjeros que invoquen razones humanitarias que justifiquen a juicio de la Dirección Nacional de Migraciones un tratamiento especial', with no amendment note. The 2025 DNU only added inciso ñ. The avenue to status that the starting answer relies on therefore exists on both dates. The CAREF and DHI pages do not address victims of crime, so no shift in practice is documented and the starting rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (art. 6), amending Ley de Migraciones N° 25.871 Ley 25.871, art. 23.ñ",
+     "url": null,
+     "note": "DNU 366/2025 added a new inciso ñ (residence for family reunification) to art. 23. Inciso m (humanitarian reasons), which is the avenue for trafficking and smuggling victims, carries no amendment note and is unchanged. The event does not touch the indicator."
+    }
+   ],
+   "missing": "Decreto 616/2010 art. 23.m, which lists trafficking and smuggling victims (P3 failed and P4 did not reach art. 23); Ley 26.364 art. 6 (as amended by Ley 26.842); practice data on humanitarian residence granted to crime victims in 2021–2025 (DNM, PROTEX, UNHCR/IOM).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "reason": "On 1 January 2023, art. 29(c) of Ley 25.871 barred residence only for listed trafficking and laundering offences or crimes carrying three years or more, and art. 62(b) cancelled residence only for intentional crimes carrying more than five years or for repeated offending. DNU 366/2025 replaced both articles from 29-05-2025. A 'condena' now includes any sentence 'independientemente de si se encontrare firme o no', a 'procesamiento' counts as an 'antecedente', and the humanitarian and family exception must be read restrictively. Only criminal offences still trigger the loss of residence; administrative offences do not. So the answer stays 'only major convictions (e.g., criminal offenses)', but the protection is clearly narrower: not the same. Implementation evidence: rising expulsions of convicted migrants under DNM data, 2023 to 2025 (Chequeado), which covers convicted foreigners of all statuses. It points to Sometimes on 1 January 2026, down from Sometimes; Usually in 2023.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), art. 8, replacing art. 29 of Ley de Migraciones N° 25.871 Ley 25.871, art. 29",
+     "url": null,
+     "note": "Before: entry and residence were barred only by convictions or records for arms, people or drug trafficking, money laundering, or crimes carrying three years' imprisonment or more (recitals of P1, original text in P8). After: the consolidated text (P2) says 'se entenderá por condena a toda sentencia condenatoria, independientemente de si se encontrare firme o no', and 'antecedente' now includes the 'auto de procesamiento'. The recitals say the change aims to 'endurecer los supuestos contemplados por los artículos 29 y 62' because 'numerosos delitos castigados con pena privativa de la libertad no resultan impedientes'. The exception for humanitarian reasons and family reunification stays, but it is narrowed and must be interpreted restrictively. In force from publication on 29-05-2025."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025, replacing art. 62 of Ley 25.871 Ley 25.871, art. 62",
+     "url": null,
+     "note": "The old art. 62(b) cancelled residence for a conviction 'por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante' (quoted in the recitals, P1). The DNU replaced art. 62 to toughen these grounds; the consolidated text (P2) shows the new art. 62 with a humanitarian and family-reunification exception. Its inciso (b) was not visible on the pages shown."
+    },
+    {
+     "name": "2024-2025: Dirección Nacional de Migraciones expulsion data (Chequeado access-to-information request) Ley 25.871, arts. 29, 62 and 64",
+     "url": null,
+     "note": "Expulsions of convicted foreigners ('extrañamiento de condenados') ran at 1.1 a day in 2022 and 1.21 in 2023. They rose to 1.69 a day in 2024 (620 in the year) and 1.74 a day in the first quarter of 2025, and the government announced the first expulsions under DNU 366/2025."
+    }
+   ],
+   "missing": "The full new texts of art. 29(c)-(d) and art. 62(b) of Ley 25.871 as replaced by DNU 366/2025. The pages shown cut off at 'por delitos qu…', and the researcher's quoted text on convictions carrying under three years and on 'cualquier delito doloso' could not be checked. If that text is confirmed, the 2026 answer may move to 'any conviction'. Also: independent practice reports on cancellations of residence (CELS, CAREF, Defensoría General de la Nación) for 2022-2025.",
+   "ours": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "ours_impl": "Sometimes",
+   "key": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "Art. 7 of Ley 26.165 expressly bars expelling, returning or extraditing refugees and pending asylum seekers where the 'derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes' is at risk. Its consolidated text has no amendment note, and DNU 942/2024 changed other articles only. CAT art. 3 keeps constitutional rank under art. 75 inc. 22, and art. 23(m) of Decreto 616/2010 is still in the current text with no 2025 amendment listed. So the answer is 'Yes' on both dates. The only practice evidence is criticism of the 2025 regulation's rejection 'in limine' (CELS in Chequeado), and it concerns asylum seekers. No documented refoulement case was found, so implementation stays at Sometimes.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-10-22: Decreto DNU 942/2024, amending Ley 26.165 Ley 26.165, arts. 9, 11, 12, 50",
+     "url": null,
+     "note": "Replaced the rules on exclusion (art. 9), cessation (art. 11) and procedure. Arts. 2, 7 and 39 were left untouched, and the consolidated text (P7) carries no amendment note on them. Art. 7 still says no refugee or asylum seeker 'podrá ser expulsado, devuelto o extraditado … cuando haya razones fundadas para creer que estaría en peligro … el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes'."
+    },
+    {
+     "name": "2025-09-12: Decreto 646/2025, new regulation of Ley 26.165 (repealing Decretos 251/1990, 942/1995 and 102/2007) Annex I, arts. 3 and 7; art. 41 ('rechazo in limine')",
+     "url": null,
+     "note": "Regulates the non-refoulement principle (art. 7: applied 'de conformidad con las normas de derecho internacional pertinentes' and art. 57 of the law). It extends arts. 1 and 2 to applicants 'hasta tanto su solicitud no fuere denegada mediante resolución firme', and adds rejection 'in limine' within 10 days. In force the day after publication on 11-09-2025. The ban itself is unchanged; the new procedure bears on implementation."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025, art. 8 (replacing art. 29 of Ley 25.871) Ley 25.871, art. 29",
+     "url": null,
+     "note": "The humanitarian exception survives ('por motivos acreditados y fundados en razones humanitarias…'), but humanitarian admission is now barred 'en ningún caso' for persons convicted or with records for intentional crimes against life, sexual integrity or the constitutional order. The ban on returning people to torture rests on art. 7 of Ley 26.165 and CAT art. 3 (constitutional rank, art. 75 inc. 22), which did not change."
+    }
+   ],
+   "missing": "Practice evidence on actual returns for 2022-2025: UNHCR, CELS/CAREF, Defensoría General de la Nación, CAT/CMW observations on Argentina. Also page 2 of the list of norms amending Decreto 616/2010.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": "Yes",
+   "reason": "Art. 2 of Ley 26.165 is unchanged. So is art. 7, which bars return where 'estaría en peligro su derecho a la vida, a la libertad', for refugees as defined by persecution on Convention grounds in art. 4(a). Art. 22.8 of the American Convention keeps constitutional rank through art. 75 inc. 22 of the Constitution. The answer is 'Yes' on both dates. DNU 942/2024 and Decreto 646/2025 tightened procedure and exclusion but left the ban intact. The practice evidence covers asylum seekers only: NGO criticism of the express procedure and 67% of 2024 cases closed by abandonment. It does not document refoulement, so Sometimes is held on both dates, with low-to-medium confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-10-22: Decreto DNU 942/2024, amending Ley 26.165 Ley 26.165, arts. 9, 11, 12, 50",
+     "url": null,
+     "note": "Exclusion and cessation grounds were rewritten. Art. 2 (protection 'con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera', applied to both refugees and applicants), art. 7 and art. 39 were not amended (P7). The non-refoulement ban stands."
+    },
+    {
+     "name": "2025-09-12: Decreto 646/2025 (regulation of Ley 26.165) Annex I, arts. 3, 7, 41",
+     "url": null,
+     "note": "A new regulation that confirms the non-refoulement principle under international law. It adds rejection 'in limine' of manifestly unfounded claims and sends people with refugee status abroad back to their first country of asylum. This changes procedure but not the ban."
+    }
+   ],
+   "missing": "Practice evidence on refoulement or rejection at the border for 2022-2025 (UNHCR, CELS, CAREF, Defensoría General de la Nación, CAT observations), and any case law applying the 2025 rejection 'in limine'.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": "Yes",
+   "reason": "Art. 7 of Ley 26.165 is unchanged in the consolidated text. It bars return where 'estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona', and arts. 2-3 extend this to applicants. Art. 23(m)(1)-(2) of Decreto 616/2010 also still stands: it gives humanitarian residence to people 'amparadas por el Principio de No Devolución' and to those who would face human-rights violations if returned. So the answer is 'Yes' on both dates. The rewrite of art. 29 by DNU 366/2025 narrowed the humanitarian exception for certain offenders. That is worth noting, but it does not take away the ban. Implementation evidence is thin and covers asylum seekers only, so Sometimes is held.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025, art. 8 (replacing art. 29 of Ley 25.871) Ley 25.871, art. 29",
+     "url": null,
+     "note": "The humanitarian exception is kept ('Excepcionalmente, por motivos acreditados y fundados en razones humanitarias…'). It now requires restrictive interpretation and cannot be used 'en ningún caso' for persons convicted or with records for intentional crimes against life, sexual integrity or the constitutional order. This narrows the route for non-refugees but does not remove the ban."
+    },
+    {
+     "name": "2024-10-22: Decreto DNU 942/2024 Ley 26.165, arts. 9, 11, 12, 50",
+     "url": null,
+     "note": "Arts. 2, 3 and 7 of Ley 26.165 were not amended. Art. 7 still protects refugees and pending asylum seekers against return where their 'derecho a la vida, a la libertad y a la seguridad de su persona' would be endangered."
+    },
+    {
+     "name": "2025-09-12: Decreto 646/2025 Annex I, art. 7",
+     "url": null,
+     "note": "A new regulation of Ley 26.165 that keeps the non-refoulement principle and reads it in line with international law."
+    }
+   ],
+   "missing": "Practice evidence on returns of non-refugee migrants facing serious human-rights risks, 2022-2025. Also page 2 of the list of norms amending Decreto 616/2010, and any 2025-2026 changes to art. 23(m).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": "No",
+   "reason": "The starting answer (No, 1 January 2023) cites no provision. The only new instrument in the window is Decreto 646/2025. Its art. 7.3 applies only 'Cuando... una persona extranjera solicite el reconocimiento de la condición de refugiado', so the person has to ask first. Its art. 41 duty to inform is owed to 'los solicitantes', meaning people who have already applied. Neither provision requires authorities to tell a person facing expulsion or refusal at the border that asylum may be available. The law gave no such right in 2023 or in 2026, so 'Does Not Apply' stands.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-09-11: Decreto Reglamentario N° 646/2025 (Reglamentación de la Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Anexo I art. 7, inc. 3; art. 41",
+     "url": null,
+     "note": "This is the first regulation of Ley 26.165 (published in the Boletín Oficial on 11/09/2025). Under art. 7.3, if a foreign national asks for refugee status before an imminent expulsion, the Dirección Nacional de Migraciones (DNM) must consult the Comisión Nacional para los Refugiados (CONARE), and the expulsion is suspended if CONARE finds protection needs. Art. 41 requires information to be given only to people who have already applied. Neither provision requires anyone to be told that asylum is available before expulsion or refusal of entry, so the indicator's answer does not change."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": "Yes",
+   "reason": "Art. 8 of Ley 26.165, as it stands in the consolidated text, still says the expulsion of a refugee 'sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición'. That is the wording the starting answer quotes. The 2024 decrees amended other articles (art. 9 is shown), and Decreto 646/2025 only regulates art. 8. The protection covers refugees and asylum seekers only, as in 2023, so there is no change. I have a concern about the starting answer itself: it says 'Yes' but its citation says there is no protection for all migrants, and it gives 'Does Not Apply' for implementation, which does not fit a 'Yes'. I kept both as the first coder gave them. No practice evidence on the expulsion of refugees was found for either period.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-10-22: Decreto N° 942/2024 (DNU), Modificación de la Ley Nº 26.165 art. 1 (replacing art. 9 of Ley 26.165)",
+     "url": null,
+     "note": "This decree replaced art. 9 of Ley 26.165 (exclusions from refugee status). The consolidated text still shows art. 8, the chain-refoulement clause, worded as before. It touches the indicator only indirectly, by widening who is excluded from refugee status."
+    },
+    {
+     "name": "2025-09-11: Decreto Reglamentario N° 646/2025, Anexo I arts. 7 and 8",
+     "url": null,
+     "note": "This regulation sets out how non-refoulement applies. Under art. 7.2, a person holding refugee status from a first country of asylum is 'reconducida al primer país de asilo'. Under art. 8, after a final expulsion decision, the DNM or CONARE may ask 'un país seguro dispuesto a recibirlo' to admit the person. This implements art. 8 of the Law; it neither narrows nor widens the ban on expelling a refugee to a state that would not protect them from onward return."
+    }
+   ],
+   "missing": "The InfoLEG version history ('normas que modifican') for Ley 26.165, art. 8, and the full text of Decreto 819/2024 and Decreto 942/2024. These would confirm that no amendment note follows art. 8, since the P13 excerpt is cut off mid-article. Practice evidence on refugee expulsions (CONARE, UNHCR) for 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Does Not Apply",
+   "key": "Yes",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": "Yes",
+   "reason": "In both 2023 and 2026, expulsion under Ley 25.871 required a DNM decision on grounds the law lists and that relate to the person's own conduct or situation (arts. 61, 62), followed by review (art. 74), so the answer stays 'Yes'. DNU 366/2025 broadened the art. 62 grounds: 'hubiese sido condenado... por delito doloso que merezca pena privativa de libertad, cualquiera fuese la modalidad de cumplimiento', where the earlier text required a sentence 'mayor de cinco (5) años'. It also rewrote arts. 69 and 74. The protection therefore still exists but is not the same. The practice sources are CAREF (expulsions carried out rising since 2023; 920 in 2025) and Chequeado (organisations say the decree 'vulnera el debido proceso'). They show expulsions rising and criticism of the law, but no documented pattern of expulsions without an individual legal decision. I keep 'Usually' for 2026, with low practice confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU N° 366/2025, amending Ley de Migraciones N° 25.871 arts. 15, 16, 18, 21 et seq. (replacing arts. 61, 62, 69, 74 of Ley 25.871); art. 34 (repealing arts. 81, 84, 110)",
+     "url": null,
+     "note": "The decree was in force from its publication on 29/5/2025. Art. 61 still requires a summons to regularise, after which the DNM 'decretará su expulsión con efecto suspensivo' and acts as a party before the judge who reviews it. Art. 62 widens the grounds for cancelling residence and expelling. Before, the ground was a conviction for an intentional crime carrying more than five years; now it is any intentional crime carrying deprivation of liberty, including convictions abroad, plus failing to disclose a criminal record. Art. 69 now allows 'residencia precaria' while criminal proceedings are pending. Expulsion still rests on statutory grounds tied to the individual and on a reasoned DNM decision that is open to review, so the protection remains but with different content."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": "Yes",
+   "reason": "In 2023, art. 74 of Ley 25.871 provided review 'en sede administrativa y judicial' when 'se decrete su expulsión', with the remedies of arts. 75–84 (P6, original text). In 2026, art. 74(c) still provides that review. DNU 366/2025, however, removed administrative review of the Director's acts, halved the judicial deadline to 15 days, required legal representation, and repealed arts. 81 and 84. Migrants can still state their reasons and have the case reviewed before expulsion, so the answer stays 'Yes', but the content is not the same. Chequeado and CAREF report faster expulsions and NGO claims that the decree 'vulnera el debido proceso'. That is mostly a critique of the law, not documented case-level denial of review, so I keep the implementation rating with low practice confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU N° 366/2025, amending Ley de Migraciones N° 25.871 arts. 21–25 (replacing arts. 74–80 of Ley 25.871); art. 34 (repealing arts. 81 and 84); also arts. 86 and 89",
+     "url": null,
+     "note": "The decree was in force from its publication on 29/5/2025. Before it, the law allowed reconsideration, hierarchical appeal and an alzada appeal decided by the Minister (arts. 79–81), or a judicial appeal within 30 working days (art. 84). After it, administrative review of acts of the Director Nacional is excluded ('No procederá la revisión en sede administrativa de los actos dictados por el Director Nacional de Migraciones'), those acts exhaust the administrative route, the judicial appeal must be filed within 15 working days (art. 76) before the federal administrative chambers, in writing and with a lawyer (art. 77), and arts. 81 and 84 are repealed. Review of expulsion orders still exists under art. 74(c)."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": "Convictions do not affect citizenship status",
+   "reason": "The starting answer rests on Ley 346 having no provision that strips citizenship after a conviction. The only amendment in the window, Título III of DNU 366/2025 (arts. 37-43, shown in full in P1), deals with acquiring citizenship and repeals arts. 3, 4, 5 and 11. It adds no ground for loss. The 'condenado judicialmente' wording it quotes from Ley 25.871 art. 62 is about cancelling a foreigner's residence, not citizenship. So the answer is the same on both dates. Implementation is kept from the starting rating because there is no practice evidence either way.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, Título III (arts. 37-43) Arts. 37-43 (Ley 346 arts. 2, 2 bis, 6, 6 bis-quáter; arts. 3, 4, 5, 11 repealed)",
+     "url": null,
+     "note": "DNU 366/2025 rewrote the requirements and procedure for naturalisation under Ley 346. It took effect on publication. None of the amended or added articles provides for loss of citizenship after a conviction, so it does not touch this indicator."
+    }
+   ],
+   "missing": "The full consolidated text of Ley 346 arts. 7-10 and Ley 23.059 (P2 shows only arts. 2-6 and 12-14), to confirm there is no ground for loss or suspension linked to convictions. Also any practice source (DNM, RENAPER, court decisions) on whether naturalised citizens with convictions have been denaturalised in 2021-2025. None was opened.",
+   "ours": "Convictions do not affect citizenship status",
+   "ours_impl": "Effectively Always",
+   "key": "Convictions do not affect citizenship status",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Both dates give 'Yes'. In 2023, Constitution art. 20 and Ley 346 art. 2 inc. 1 gave a two-year residence route. On 1 January 2026, art. 2 as replaced by DNU 366/2025 art. 37 still gives one: 'en forma continua y legal durante los DOS (2) años ... sin haber realizado ninguna salida al exterior'. It also adds an investment route (art. 2 inc. 2, Decreto 524/2025). Because the residence must now be legal, any trip abroad breaks continuity and the DNM decides instead of the courts, the protection exists on both dates but is not the same. For implementation in 2026, press reports (P8, P10) say the DNM opened the digital procedure only more than four months after the decree and published its instructions about ten months later. Federal courts split over the DNU (Paraná, August 2025). This shows disruption around the reference date, so I lowered the rating from 'Usually; Effectively Always'. That rests on press reports about naturalisation applicants in general, so I hold it with limited confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 Art. 37 (replacing Ley 346 art. 2), art. 38 (adding art. 2 bis), art. 39 (replacing art. 6), art. 43 (repealing arts. 3, 4, 5, 11)",
+     "url": null,
+     "note": "Before: two continuous years of residence, with the application made to the federal judges. After: 'residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud', with continuity meaning 'sin haber realizado ninguna salida al exterior'. Applications now go to the DNM instead of the courts, and a new route opens for those who made 'una inversión relevante en el país' 'cualquiera sea el tiempo de su residencia'. In force on publication (P2: 'Vigencia: a partir del día de su publicación'). The pathway remains, on stricter conditions."
+    },
+    {
+     "name": "2025-07-31: Decreto 524/2025 Arts. 1-3",
+     "url": null,
+     "note": "Sets the procedure for citizenship by investment. Applications go to the Agencia de Programas de Ciudadanía por Inversión, which consults security and financial-intelligence bodies and recommends approval or rejection to the DNM. This adds a route for investors and does not remove the residence route."
+    },
+    {
+     "name": "2025-08-28: Juzgado Federal n°1 de Paraná, CNE 9345/2025 'Mondragón Herrera' (press report only) Título III of DNU 366/2025",
+     "url": null,
+     "note": "According to a press report, the court declared Título III invalid 'con efectos restringidos al caso particular sometido a decisión'. The order binds only the parties, so it counts as practice evidence of litigation and disruption, not a general rule. The ruling itself was not read."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Humanitarian migrants have no specific track. Both before and after the DNU they use the general naturalisation route in Constitution art. 20 and Ley 346 art. 2, so the answer is 'Yes' on both dates. DNU 366/2025 art. 37 made the route stricter: residence must be 'continua y legal', with 'ninguna salida al exterior'. A press report on the Esquel case (P9, decided after the window) says the DNM refuses to count time on residencia precaria. That bears directly on asylum seekers, so the protection is not the same. The 2026 implementation rating comes from evidence on naturalisation applicants in general (P8, P10). Nothing specific to refugees or asylum seekers was found, so confidence is low.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 Art. 37 (replacing Ley 346 art. 2), art. 39 (replacing art. 6), art. 43",
+     "url": null,
+     "note": "The general two-year route, which humanitarian migrants use (there is no separate humanitarian track), now requires residence 'en forma continua y legal' with no exits abroad, and the DNM decides. Before, two continuous years were enough. Time spent on precarious residence, which asylum seekers hold, may no longer count."
+    }
+   ],
+   "missing": "Ley 26.165 and Ley 25.871 art. 23 inc. k, to confirm which residence category recognised refugees and humanitarian residents receive and whether it counts as 'legal' residence under the new art. 2. Also DNM guidance or practice on counting precarious residence for asylum seekers, and any UNHCR, CAREF or CELS report on refugees naturalising in 2021-2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "On 1 January 2023 family migrants had the general two-year route plus, per the starting citation, a shortened route for spouses of Argentines under art. 2 inc. 2(7). On 1 January 2026 the replaced art. 2 (DNU 366/2025 art. 37, consolidated in P2) has only the two-year route ('continua y legal ... sin haber realizado ninguna salida al exterior') and the investment route. The family-specific shortcut is gone, but a pathway remains, so the answer is 'Yes' on both dates and the protection is not the same. Art. 12 is unchanged in P2. The implementation rating is lowered on the same disruption evidence as q65 (P8, P10), which covers naturalisation applicants in general and nothing specific to family migrants.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 Art. 37 (replacing Ley 346 art. 2 in full), art. 43 (repealing arts. 3, 4, 5, 11)",
+     "url": null,
+     "note": "Art. 2 was replaced in full. The new text has only inc. 1 (two years 'continua y legal', no exits) and inc. 2 (relevant investment). The earlier list of qualities allowing naturalisation 'cualquiera sea el tiempo de su residencia', including the spouse case the starting answer cites as art. 2(2)(7), no longer appears. Family migrants keep the general two-year route, and art. 12 is unchanged."
+    }
+   ],
+   "missing": "The pre-2025 text of Ley 346 art. 2 inc. 2, including the spouse ground (InfoLEG 'texto original' or a pre-May-2025 consolidated version), read directly to confirm what was removed. Also practice evidence on family migrants naturalising in 2021-2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "reason": "The 2023 answer rests on the absence of any renunciation requirement in Argentine law and on the CSJN 'Padilla, Miguel' ruling. The only change to Ley 346 in the window, DNU 366/2025 (in force from publication on 29/5/2025), rewrites the naturalization conditions (arts. 2 and 6). It adds no requirement to give up the nationality of origin, and searches of the decree for 'nacionalidad de origen', 'doble nacionalidad' and 'renuncia' found nothing. No new ruling was shown. The answer and the inherited implementation rating therefore stay the same. I have a concern about the starting answer: Padilla was never read in full, and its citation and dual-nationality holding are taken from secondary sources only.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), Title III arts. 37-43 (substituting arts. 2 and 6 of Ley 346, adding arts. 2 bis, 6 bis, 6 ter; repealing arts. 3, 4, 5 and 11)",
+     "url": null,
+     "note": "Naturalization under Ley 346 art. 2 now requires 2 years of 'continua y legal' residence with no trips abroad, or a 'inversión relevante', and the DNM now grants it instead of the courts. Nothing in the text shown requires naturalized persons to give up their nationality of origin. The terms 'nacionalidad de origen', 'doble nacionalidad' and 'renuncia' do not appear in the decree, so this does not touch the indicator."
+    }
+   ],
+   "missing": "The full text of Ley 346 as consolidated on 1/1/2023 and 1/1/2026 (P3 failed to load). The full text of CSJN 'Padilla, Miguel' (Fallos 330:1436, 2007) and any later CSJN rulings on keeping the nationality of origin. Any DNM practice data or reports on naturalizations after the 2025 transfer of competence.",
+   "ours": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "ours_impl": "Effectively Always",
+   "key": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": "Yes",
+   "reason": "Ley 25.871 art. 10 and Decreto 616/2010 arts. 10 and 22(b) were not amended. They still give permanent residents an avenue to bring a 'cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años… o mayor con capacidad diferente' (P7). DNU 366/2025, in force well before 1 January 2026, added a statutory temporary reunification category in art. 23(ñ). It also made permanent residence conditional on proof of economic means (art. 22) and tightened the family waiver in art. 29. The avenue therefore exists on both dates, and the starting 'Yes' is kept, but its terms differ. There is no practice evidence of its own for either period; P9 is a procedure page, not practice, so the implementation rating carries over the MRD's.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 5 (replaces Ley 25.871 art. 22)",
+     "url": null,
+     "note": "Before, Ley 25.871 art. 22 had no means requirement; the DNU's own recitals call the requirement new ('también es necesario establecer'). Now anyone applying for permanent residence, including relatives of permanent residents under Decreto 616/2010 art. 22(b), must 'acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales'. This narrows the permanent-residence route to reunification."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 6 (adds Ley 25.871 art. 23 inc. ñ)",
+     "url": null,
+     "note": "Adds 'Reunificación familiar' as a temporary-residence subcategory in the statute itself. It covers the 'cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario', for up to 3 years and renewable, read with art. 10. The same immediate-family circle now has a statutory reunification route."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 8 (replaces Ley 25.871 art. 29)",
+     "url": null,
+     "note": "Under the waiver of entry impediments on family-reunification grounds, the applicant must now prove 'en forma fehaciente la convivencia, interés afectivo y económico del grupo familiar'. The waiver must be read restrictively. This touches reunification only for migrants who fall under an impediment."
+    }
+   ],
+   "missing": "The DNU 366/2025 article on entry into force (it must fall before 1 January 2026 either way: published 29 May 2025, with the 8-day default). Any Congressional rejection of the DNU under Ley 26.122. The pre-2025 text of Ley 25.871 art. 22 from InfoLEG. Data on reunification grants or denials by the DNM for 2022–2025, or CAREF/CELS reports (P8 could not be read).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": "Yes",
+   "reason": "In both 2023 (per the MRD citation) and 2026, art. 74 gives administrative and judicial review when the DNM 'deniegue la admisión o la permanencia de un extranjero'. That covers refusals of residence on family-reunification grounds, so the answer stays 'Yes'. DNU 366/2025 replaced art. 74, limiting administrative review, and rewrote art. 89 to confine judicial control to legality, due process and reasonableness. The remedy is therefore not the same. No practice evidence from either period was shown, so the MRD's implementation rating is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 21 (replaces Ley 25.871 art. 74)",
+     "url": null,
+     "note": "The new art. 74 keeps 'revisión en sede administrativa y judicial' where 'a) Se deniegue la admisión o la permanencia de un extranjero', so a reunification refusal can still be challenged in court. It excludes administrative review of acts of the Director Nacional."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 29 (replaces Ley 25.871 art. 89)",
+     "url": null,
+     "note": "The judicial remedy under arts. 76–77 and the court's decision 'se limitarán al control de legalidad, debido proceso y de razonabilidad del acto motivo de impugnación'. This sets the scope of judicial review of refusals."
+    }
+   ],
+   "missing": "The pre-DNU texts of Ley 25.871 arts. 74 and 89 (InfoLEG texto actualizado as of 2023), to confirm how far the 2025 text narrows review. The DNU's entry-into-force article and whether Congress rejected it. Case law or CAREF/CELS/Defensoría reports on judicial challenges to family-reunification refusals, 2021–2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": "Yes",
+   "reason": "The reunification provisions still use 'cónyuge': Decreto 616/2010 art. 22(a)-(b) (P7) and the new Ley 25.871 art. 23(ñ) added by DNU 366/2025 (P3). Under Ley 26.618 marriage, and so the term 'spouse', is not limited by the sex of the parties. P7 also shows Disposición DNM 4880/2015 still annotated as in force: it treats registered 'unión convivencial' with Argentine or resident partners as equivalent to marriage for arts. 22, 29, 62 and 10. Nothing shown amends these on the same-sex point. No practice evidence specific to same-sex couples was found for either period, so the MRD's 'Usually' is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The InfoLEG version history of Ley 26.618 and Disposición 4880/2015. Practice evidence such as DNM data, FALGBT or Defensoría reports on same-sex spouses' residence applications, 2021–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": "Yes",
+   "reason": "The starting 'Yes' rests on Ley 25.871 arts. 3(e) and 10 and Decreto 616/2010 arts. 22(b)/23, which imposed no resource conditions; these were not amended. Since DNU 366/2025, the permanent-residence route requires proof of 'medios económicos suficientes'. The new art. 23(ñ) temporary reunification route, though, carries no income or insurance requirement in the statute or in the DNM requirements list (P9). Reunification therefore remains available regardless of resources, through the temporary category, while the permanent route is now resource-conditioned: same answer, different protection. The art. 34 health-insurance declaration applies only 'una vez reglamentada' (art. 123 bis), and no regulation was shown. There is no practice evidence for either period, so implementation is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 5 (replaces Ley 25.871 art. 22)",
+     "url": null,
+     "note": "A permanent-residence applicant 'deberá acreditar que cuenta con los medios económicos suficientes para subsistir en el país'. The recitals present this as new. Family members of permanent residents seeking permanent residence (Decreto 616/2010 art. 22(b)) now face a resource condition."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025) Art. 6 (adds Ley 25.871 art. 23 inc. ñ)",
+     "url": null,
+     "note": "Adds a temporary 'Reunificación familiar' residence for immediate relatives of permanent or temporary residents, with no means requirement in the text. The DNM's procedure page lists identity, criminal-record certificates, domicile, regular entry and proof of the family tie, but no income or insurance."
+    }
+   ],
+   "missing": "Whether the regulation of the new art. 22 (means requirement) or of the art. 34 insurance declaration was issued before 1 January 2026, and whether it reaches art. 23(ñ) applicants. The DNU's entry-into-force clause and any Congressional rejection. Practice evidence from DNM, CAREF or CELS (P8 could not be read) on means-based refusals of family applicants.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "No",
+   "key_impl": "Does Not Apply",
+   "same": false
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The protection does not change. Constitution art. 20 still provides that foreigners 'gozan ... de todos los derechos civiles del ciudadano; pueden ... ejercer libremente su culto'. That text is quoted as in force in the recitals of DNU 366/2025 (P1). The consolidated Ley 25.871 (P2/P3) keeps art. 13, which treats acts motivated by 'religión' as discriminatory, and art. 14(c), on 'expresiones ... religiosas de los inmigrantes', unchanged. DNU 366/2025 rewrote only art. 6 (plus arts. 7, 8 and 20), and none of those concerns belief. No practice source shows a pattern of interference with migrants' religion in either period, so I keep the starting rating. Pages opened: P1, P2, P3, P4.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 art. 6 (also arts. 7, 8)",
+     "url": null,
+     "note": "Art. 6 was replaced, in force on publication (B.O. 29/5/2025). Equal access is now granted 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria' and is aimed at social services, health, education, justice and work. Arts. 5, 13 and 14(c) are untouched, and nothing in the amendment concerns religion or belief, so this indicator is not affected."
+    }
+   ],
+   "missing": "The constitution's own text of arts. 14, 20 and 75(22) and its amendment history (InfoLEG Ley 24.430), to confirm that no amendment was made in 2023–2025. Also practice evidence specific to migrants' religious freedom for both periods.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The starting answer rests on constitution arts. 14 and 20 ('todos los derechos civiles del ciudadano') and on the treaties given constitutional rank by art. 75(22). Nothing in the material shows any of them amended. The consolidated Ley 25.871 still contains art. 13, which treats acts determined by 'ideología, opinión política' as discriminatory. DNU 366/2025 changed only art. 6 and service-access provisions. Amnesty 2025 (P4) records shrinking civic space for the general population, but nothing on interference with migrants' holding of opinions, so I keep the rating. Pages opened: P1, P2, P4.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 art. 6",
+     "url": null,
+     "note": "Art. 6's equality clause was qualified by 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', in force 29/5/2025. Arts. 5, 13 (which covers 'ideología, opinión política o gremial') and 14(c) are unchanged. Freedom of opinion is not affected."
+    }
+   ],
+   "missing": "The constitution's text of art. 14 and its amendment history. Also practice evidence on migrants specifically for 2022–2023 and 2025.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The law is unchanged on both dates. Constitution art. 14 (publishing ideas without prior censorship for every 'habitante'), art. 20 and art. 75(22) are not shown to have been amended. DNU 366/2025 touched only art. 6 of Ley 25.871 and service-access provisions. On implementation, Amnesty 2025 (P4) documents a deterioration of freedom of expression and civic space since December 2023, which is after the 1 January 2023 baseline. I therefore lower the rating from Effectively Always to Usually. This evidence covers the general population and journalists, not migrants specifically, so confidence is low. Pages opened: P1, P2, P4.",
+   "change": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 art. 6",
+     "url": null,
+     "note": "Art. 6 was replaced with a category-dependent equality clause, in force 29/5/2025. Arts. 5, 13 and 14(c) and the constitutional guarantee of expression are untouched, so expression rights are not affected."
+    },
+    {
+     "name": "2025: Practice: Amnesty International, Argentina 2025 n/a",
+     "url": null,
+     "note": "Amnesty reports that 'nine UN mandate holders warned of the deterioration of freedoms and civic space in Argentina since December 2023', and that more than 60 media professionals faced harassment by senior officials. This is a shift in practice affecting the general population, migrants included. It is not migrant-specific."
+    }
+   ],
+   "missing": "The constitution's text of art. 14 and its amendment history. Also practice evidence specific to migrants' expression (for example, CELS or UN reports on threats to expel foreigners for protest or speech) for 2022–2023 and 2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Effectively Always",
+   "same": true
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The protection does not change. The right to associate, including joining unions, rests on constitution arts. 14, 14 bis and 20 and on the art. 75(22) treaties, and the material shows no amendment to any of them. The 2025 change to art. 6 of Ley 25.871 concerns access to services by migration category, not association. Amnesty 2025 (P4) mentions risks to association from DNU 941/2025, but that is a legal measure, not documented practice against migrants, so the Usually rating stands. Pages opened: P2, P4.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 art. 6",
+     "url": null,
+     "note": "Art. 6 (cited alongside art. 5) was replaced, adding 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', in force 29/5/2025. The constitutional right to associate (arts. 14, 14 bis, 20) is untouched, and art. 13 still covers 'opinión política o gremial'."
+    }
+   ],
+   "missing": "The constitution's texts of arts. 14 and 14 bis and their amendment history. Also practice evidence on migrants' union membership for both periods.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The law is unchanged. The constitutional basis (arts. 14 and 20, and the art. 75(22) treaties) is not shown to have been amended, and DNU 366/2025 does not touch assembly. Amnesty 2025 (P4) documents increasing repression of peaceful protest after the December 2023 protest protocol, which is a shift after the 2023 baseline. I lower the rating from Usually to Sometimes; Usually. The evidence covers protesters generally, not migrants as such, so confidence is low. The starting citation has its own problems: it cites the art. 14 association wording for assembly and calls art. 14(c) '17.C'. These are noted but not treated as a change. Pages opened: P2, P4.",
+   "change": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 art. 6",
+     "url": null,
+     "note": "Art. 6 was replaced with a category-dependent equality clause, in force 29/5/2025. Art. 14(c), which the starting answer cites as '17.C', is unchanged. Assembly is not affected."
+    },
+    {
+     "name": "2025: Practice: Amnesty International, Argentina 2025 (Resolution 943/2023 protest protocol) n/a",
+     "url": null,
+     "note": "Amnesty reports: 'Restrictions on and repression of peaceful protests, including through the unlawful use of force, continued to increase after the entry into force of Resolution 943/2023'. At least 1,341 people were allegedly injured by state agents between December 2024 and November 2025. This is general-population practice, not migrant-specific."
+    }
+   ],
+   "missing": "The constitution's text and amendment history. Also migrant-specific practice on assembly for both periods, such as reports of detention or expulsion threats against foreigners at protests (CELS, UN special procedures, the Procuración Penitenciaria).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": "No right to vote in any election",
+   "reason": "The starting answer (No right to vote in any election, Does Not Apply, as of 1 Jan 2023) stands, because no amendment, repeal, new instrument or ruling between 2023 and 2026 is shown. The national electoral observatory page (P2, 2025) still says: 'Los extranjeros residentes en nuestro país no pueden ejercer el derecho al voto en elecciones nacionales, pero sí están habilitados para hacerlo en elecciones provinciales y/o municipales según lo establezca la normativa vigente de cada provincia... a excepción de la provincia de Formosa'. That is the same position the 2023 citation describes (23 of 24 jurisdictions). Practice in 2025 (P5: 2,592 registered migrants voting for municipal councillors in Mendoza; P6: foreign residents voting only for provincial or municipal offices) shows provincial voting working as before, so nothing changed in law or practice. Concern about the starting answer, apart from any change: provincial constitutions and laws in almost every province give lawfully resident foreigners a local vote. On the MRD's options, 'Right to vote in local or regional elections' looks closer than 'No'. That disagreement is not a change between 2023 and 2026.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "The national Constitution art. 37 and the Código Electoral Nacional (Ley 19.945) art. 1 were not read directly, and no version history (InfoLEG 'normas que modifican') was shown for them. Version histories of the provincial electoral laws (e.g. Mendoza Ley 1.079) for 2023-2025 were not shown, nor the CAREF 2025 report (P1, unreadable).",
+   "ours": "No right to vote in any election",
+   "ours_impl": "Does Not Apply",
+   "key": "No right to vote in any election",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": "No right to run for public office in any election",
+   "reason": "The Buenos Aires Province Constitution art. 191 inc. 3, as now on InfoLEG (P4), still reads: 'Serán elegibles todos los ciudadanos mayores de veinticinco años... y si son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial'. Inc. 6 adds that foreign councillors may not exceed one third of the council. This is the same provision the 2023 citation relies on. No amendment of it, and no change to the national requirement of Argentine nationality for elective office, is shown for 2023-2026, so the starting answer carries forward. Concern about the starting answer, apart from any change: under art. 191.3, lawfully resident foreigners can run for municipal councillor in Buenos Aires Province. That could support 'Right to run for public office in local or regional elections', but this is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "No version history of the Buenos Aires Province Constitution was shown, only its current text. The national Constitution's nationality requirements (arts. 48, 55, 89) were not read. No practice evidence on foreigners standing for office in 2023-2026 was found.",
+   "ours": "No right to run for public office in any election",
+   "ours_impl": "Does Not Apply",
+   "key": "No right to run for public office in any election",
+   "key_impl": "Does Not Apply",
+   "same": true
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": "Yes",
+   "reason": "In the consolidated text (P4), art. 56 still says the law 'no eximirá al empleador ... del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria'. Const. art. 14bis ('igual remuneración por igual tarea') was not changed in the window. The DNU 366/2025 changes to arts. 6 and 53 came into force on 29 May 2025. They limit equality by migratory category and bar unauthorised work, but they do not remove equal pay for migrants working lawfully. So the answer is Yes on both dates. The practice material in the packet says nothing specific about wage parity for migrants, so I keep the starting rating 'Sometimes; Usually' for both dates.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025), art. 1, replacing art. 6 of Ley de Migraciones N° 25.871 Ley 25.871 art. 6",
+     "url": null,
+     "note": "Art. 6 was replaced. Equal access to the 'mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... trabajo, empleo' now holds only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. The consolidated text notes it was in force from publication. The guarantee is narrowed by category, but this does not remove equal pay for migrants who are allowed to work. Equal pay still rests on Const. art. 14bis and on Ley 25.871 art. 56, which is unchanged."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 12, replacing art. 53 of Ley 25.871 Ley 25.871 art. 53",
+     "url": null,
+     "note": "The new art. 53 bars irregular residents, and regular residents 'no ... habilitado por la autoridad migratoria', from paid work. Art. 56 is unchanged and still keeps employers' labour-law obligations and acquired rights 'cualquiera sea su condición migratoria'. Pay protection for work actually done therefore stands."
+    }
+   ],
+   "missing": "The consolidated text of Ley 20.744 art. 81 and Const. art. 14bis. The pre-2025 text of Ley 25.871 art. 53 (to compare with the new wording). Practice evidence on migrant wage parity for 2021–2023 and 2024–2025, e.g. the ILO 2025 study (P6, which could not be read), Ministry of Labour inspection data, and UN treaty body findings.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "reason": "Art. 23(a) still defines the 'trabajador migrante' as authorised 'con permiso para trabajar bajo relación de dependencia' for up to three extendable years. Art. 23(l) (Mercosur nationality) and art. 19 (limited categories of employment) appear unchanged in P4, and Decree 616/2010 art. 23(a) and (l) are as before. The starting answer (employer-linked, change requires a new application) therefore holds on both dates. The DNU 366/2025 changes to arts. 22 and 53 tighten the conditions around that answer but do not move it to another option.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 5, replacing art. 22 of Ley 25.871 Ley 25.871 art. 22",
+     "url": null,
+     "note": "Applicants for permanent residence must now show 'medios económicos suficientes para subsistir en el país' and no disqualifying criminal record. This makes the route from a temporary worker permit to permanent residence (and with it free choice of employment) harder. It does not change the employer-linked 'trabajador migrante' category (art. 23 a) or the Mercosur nationality category (art. 23 l), which are unchanged."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 12, replacing art. 53 of Ley 25.871 Ley 25.871 art. 53",
+     "url": null,
+     "note": "Irregular residents, and regular residents not authorised by the migration authority, may not work. Under art. 53(d), a person who 'desempeñare actividades para las cuales no estuviera habilitado de acuerdo con su categoría migratoria' counts as irregular. This confirms that work is tied to the permit category. The structure of the indicator answer is unchanged."
+    }
+   ],
+   "missing": "The pre-2025 text of Ley 25.871 arts. 22, 51 and 53. A consolidated version history of Decreto 616/2010 and Ley 25.164 art. 4. Practice evidence on employer changes and on Mercosur residence processing in 2022–2025: DNM statistics, and the CELS/ombudsman reports on post-DNU residence denials (P7 covers only the 2025–2026 residence conditions).",
+   "ours": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "ours_impl": "Usually",
+   "key": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": "Yes, unrestricted right to work",
+   "reason": "The new art. 23(ñ) gives spouses of residents their own temporary-residence route. Nothing in its text, or in the other provisions shown, limits their right to work. Before the change, spouses were admitted through arts. 22/23 and Decree 616/2010 (art. 23, last part), equally without a separate work permit. So 'Yes, unrestricted right to work' holds on both dates. The new art. 53 wording ('resida regularmente pero no se encuentre habilitado por la autoridad migratoria') could in principle bite, but nothing shown applies it to family-reunification residents.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 6, adding art. 23(ñ) to Ley 25.871 Ley 25.871 art. 23 inc. ñ",
+     "url": null,
+     "note": "This adds a temporary-residence subcategory, 'Reunificación familiar', for the 'cónyuge ... de un residente permanente o temporario', valid up to three years or the principal's authorised period. In force from publication. The text sets no restriction on work. Spouses keep the residence-based work rights of temporary residents, so the indicator answer does not change."
+    }
+   ],
+   "missing": "Ley 25.871 art. 51 (work rights by residence category), pre- and post-2025. Decree 616/2010 arts. 22–23 on family members. Any DNM disposition implementing art. 23(ñ). Practice evidence on spouses' work authorisation. P7 concerns permanent-residence means tests and does not cover spouses.",
+   "ours": "Yes, unrestricted right to work",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes, unrestricted right to work",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "reason": "The 2023 starting answer rests on Ley 25.871 art. 61 and Decreto 616/2010 art. 61. Under the decree, a migrant who has 'desnaturalizado los motivos' of admission is given 'un plazo que no exceda de TREINTA (30) días', extendable by 30 days, to regularise. DNU 366/2025 left that mechanism in place but changed the statutory duty from 'deberá conminarlo' (original text, P7) to 'podrá intimarlo' (P1/P2, in force 29/5/2025). The option therefore stays the same, but the protection is not the same: the statute now makes it discretionary. For 2026 practice, I rely on the Buenos Aires provincial ombudsman (Defensoría del Pueblo bonaerense, P13, covering 2025–26). It reports that DNM 'las conmina a hacer abandono del país' when migrants cannot prove the required means. That is practice evidence about regular migrants seeking residence, not specifically about job loss, so 2026 implementation is lowered to Sometimes with low confidence. The 2023 rating (Sometimes; Usually) is the MRD's own, and no practice source for 2023 was read.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (amending Ley de Migraciones 25.871) Art. 15 (substitutes Ley 25.871 art. 61)",
+     "url": null,
+     "note": "Before: the original art. 61 was back in force after Decreto 138/2021 repealed DNU 70/2017. It said DNM 'deberá conminarlo a regularizar su situación en el plazo perentorio que fije'. After: DNM 'podrá intimarlo a regularizar su situación en el plazo perentorio que fije'. The statutory grace period to regularise is now discretionary instead of mandatory. Decreto 616/2010 art. 61 still sets 30 days plus a 30-day extension, so the indicator's option does not change, but the statutory guarantee is weaker. In force from publication on 29/5/2025."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 Arts. 12 and 16 (substitute Ley 25.871 arts. 53 and 62)",
+     "url": null,
+     "note": "New art. 53(d) treats as irregular anyone who 'hubiere desnaturalizado las condiciones que motivaron el otorgamiento de su residencia'. New art. 62 rewrites the grounds for cancelling a residence, including (f) 'hubiese desnaturalizado las razones que motivaron su concesión'. These are the routes by which a worker who loses the job behind the permit becomes irregular. They are background to the indicator and do not change its option."
+    }
+   ],
+   "missing": "The amendment history of Decreto 616/2010 art. 61 (only page 1 of 69 amending norms was shown, and the texto actualizado was unavailable). The full pre-2025 text of Ley 25.871 art. 62 (the old incisos c–f). Practice evidence on regular migrant workers who lost their jobs, for both 2023 and 2025–26 (e.g. the DPN Informe II_2024003, which was not read).",
+   "ours": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "ours_impl": "Sometimes",
+   "key": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": "Yes, migrants have a right to the same employment conditions and protections",
+   "reason": "The indicator is limited to migrants with a valid work permit. For them, Const. art. 14bis and Ley 25.871 arts. 5 and 56 ('no eximirá al empleador ... de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria') still give the same labour protections as nationals. The category qualifier that DNU 366/2025 added to art. 6 does not affect people authorised to work. The answer is the same on both dates. No period-specific practice evidence shows a shift, so 'Sometimes' stays.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871 Ley 25.871 art. 6",
+     "url": null,
+     "note": "Equal access to labour and employment protections is now 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. This indicator covers only migrants with a valid work permit, whose category includes the right to work. For them the qualifier does not reduce employment protections. Art. 5 and art. 56 are unchanged."
+    }
+   ],
+   "missing": "The text of Const. art. 14bis and of Ley 20.744 (LCT) arts. 17 and 81. Practice evidence on labour conditions of documented migrant workers in 2021–2025: the ILO 2025 report (P6, unreadable), Ministry of Labour inspection data, CESCR/CMW concluding observations.",
+   "ours": "Yes, migrants have a right to the same employment conditions and protections",
+   "ours_impl": "Sometimes",
+   "key": "Yes, migrants have a right to the same employment conditions and protections",
+   "key_impl": "Sometimes",
+   "same": true
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": "Equal access to all types of social security protections after some period of time",
+   "reason": "On 1 January 2023 the original art. 6 of Ley 25.871 guaranteed migrants and their families equal access 'en las mismas condiciones ... que los nacionales' to social security, without qualification. The starting answer (75) put the limits in programme-specific residence periods. DNU 366/2025, in force 29 May 2025, rewrote art. 6 so that equal access applies only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', and rewrote art. 8 so that equal public-health access is limited to permanent residents. By 1 January 2026, then, access for workers with a valid work permit depends on visa type, which is the 50 option. Ley 24.241 art. 19, the contributory pension rule (30 years of contributions, no nationality condition), is unchanged in the consolidated text (P6), so the protection is narrowed, not removed. Implementation is kept at Sometimes for both dates. The only practice source (García 2024) shows barriers for migrants in 2020-21 non-contributory programmes and the IFE. Nothing documents practice in 2025-26.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1 (substitutes art. 6 of Ley 25.871) Ley 25.871, art. 6",
+     "url": null,
+     "note": "Before: the State 'asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a ... seguridad social'. After: equal access of 'los inmigrantes' (families dropped) applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which makes equal access to social security depend on the migration category. In force on publication, 29 May 2025 (DNU art. 47; InfoLEG note 'Vigencia: a partir del día de su publicación')."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 3 (substitutes art. 8 of Ley 25.871) Ley 25.871, art. 8",
+     "url": null,
+     "note": "The new art. 8 gives equal access to the public health system only to permanent residents ('Los extranjeros residentes permanentes podrán acceder al sistema de salud público en igualdad de condiciones que los ciudadanos argentinos'). Outside emergencies, national establishments give ordinary care only on presentation of health insurance or prior payment. This is a social-protection benefit that now depends on residence category. In force 29 May 2025."
+    }
+   ],
+   "missing": "Whether the Comisión Bicameral or Congress rejected or upheld DNU 366/2025 by 1 January 2026. The 2023-2026 residence rules of the non-contributory programmes (pensiones no contributivas, AUH, PUAM) and any ANSES implementing rules after the DNU. Practice evidence from 2025-26 (CELS, PROMI/Defensoría, UN treaty bodies, UPR) on migrant workers' access to social security.",
+   "ours": "Access to some, but not all types of social security protections (e.g., no equal access under this program; or access depending on visa type)",
+   "ours_impl": "Sometimes",
+   "key": "Equal access to all types of social security protections after some period of time",
+   "key_impl": "Sometimes",
+   "same": false
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": "Equal access to all types of unemployment benefits after a duration of stay",
+   "reason": "Ley 24.013 art. 112 covers workers 'cuyo contrato de trabajo se rija por la Ley de Contrato de Trabajo' and domestic workers. Art. 113 requires 'situación legal de desempleo' and at least six months of contributions in the three years before termination. Neither rule distinguishes by nationality or migration category, before or after Decreto 90/2023, so the starting answer (75) holds on both dates. DNU 366/2025 narrowed the cited art. 6 of Ley 25.871 by qualifying equal access 'de acuerdo con ... cada categoría migratoria', so the protection differs in text, but no unemployment-specific category rule is shown. The answer therefore stays at 75. No practice evidence specific to migrants' unemployment benefits was read for either period, so the starting implementation (Rarely; Sometimes) is carried over at low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2023-06-01: Decreto N° 90/2023, art. 1 Ley 24.013, art. 112, first paragraph",
+     "url": null,
+     "note": "The first paragraph of art. 112 was replaced, extending the unemployment-benefit title to workers under the LCT and to domestic workers under Ley 26.844 (B.O. 24/2/2023, 'Vigencia: a partir del primer día del cuarto mes posterior a su publicación', i.e. 1 June 2023). The rule has no nationality or migration-category condition, so it does not change the migrant-specific answer."
+    },
+    {
+     "name": "2024-07-09: Ley N° 27.742 (Ley de Bases), art. 99 Ley 24.013, arts. 8-17",
+     "url": null,
+     "note": "Arts. 8-17 of Ley 24.013 were repealed (B.O. 8/7/2024, in force the next day). Title IV (arts. 111 ff., sistema integral de prestaciones por desempleo) remains in the consolidated text. This does not touch the indicator."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1 Ley 25.871, art. 6",
+     "url": null,
+     "note": "The cited equality clause now guarantees migrants' equal access to 'trabajo, empleo y seguridad social' only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. The unemployment-benefit regime itself (Ley 24.013 arts. 112-113) still sets no category condition. In force 29 May 2025."
+    }
+   ],
+   "missing": "Practice evidence on migrant workers' access to the prestación por desempleo (ANSES data, CELS/Defensoría reports, ILO) for 2022-23 and 2025-26. Any ANSES or Ministry of Labour rule after DNU 366/2025 that conditions the benefit on residence category. Congress's treatment of DNU 366/2025. The status of Ley 26.202 (art. 54 of the Migrant Workers Convention).",
+   "ours": "Equal access to all types of unemployment benefits after a duration of stay",
+   "ours_impl": "Rarely; Sometimes",
+   "key": "Equal access to all types of unemployment benefits after a duration of stay",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "reason": "In both years the route to permanent residence is Decreto 616/2010 art. 22(c): 'Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más' for MERCOSUR nationals, three years for others (P11). No amendment to it was shown. So the answer is Yes on both dates. From 29/5/2025, Ley 25.871 art. 22 adds requirements of sufficient economic means and no criminal record, and precarious residence no longer counts toward arraigo. The protection therefore exists in both years but is not the same. For 2026 practice, the Defensoría del Pueblo bonaerense (P13) reports that 'medios económicos suficientes' is undefined and applied discretionarily, so implementation is lowered from Usually (2023, the MRD's rating) to Sometimes; Usually. The pre-2025 text of art. 22 was reconstructed from the substitution annotation and P13's statement that the new wording 'incorpora' the means requirement.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 (amending Ley 25.871) Art. 5 (substitutes Ley 25.871 art. 22)",
+     "url": null,
+     "note": "New art. 22 requires every applicant for permanent residence to 'acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales'. The P2 annotation reads 'Artículo sustituido por art. 5º del Decreto Nº 366/2025 ... Vigencia: a partir del día de su publicación'. The avenue from temporary to permanent residence stays open, but with new conditions."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 Art. 4 (substitutes Ley 25.871 art. 20)",
+     "url": null,
+     "note": "Time spent on a 'residencia precaria' now expressly 'no ... resulta residencia válida a los efectos de acreditar arraigo, necesario para la obtención de la residencia permanente'. This narrows how the arraigo period can be counted."
+    }
+   ],
+   "missing": "The 2023 consolidated text of Ley 25.871 art. 22 and art. 20, to confirm the means requirement and the arraigo exclusion were new. The full list of amendments to Decreto 616/2010 art. 22 (page 2 of the norms list). The CAREF report (P12), which could not be read. Practice data on permanent-residence grants to temporary workers for 2022–23 and 2025.",
+   "ours": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": "Yes",
+   "reason": "Decreto 616/2010 art. 22(c) grants arraigo to anyone who has 'gozado de residencia temporaria' for 2 or 3 continuous years, with no restriction to particular art. 23 subcategories. This held in 2023 and, with no amendment shown, in 2026. DNU 366/2025's new conditions apply to all applicants regardless of visa type, so the answer stays Yes. A concern about the starting answer, separate from any change: transitory residents under art. 24, including 'trabajadores migrantes estacionales', do not hold 'residencia temporaria'. They therefore cannot accrue arraigo, in 2023 as in 2026. No practice evidence specific to visa type was found for either period, so implementation is kept at the MRD's Usually.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 Arts. 4–6 (Ley 25.871 arts. 20, 22, 23 ñ)",
+     "url": null,
+     "note": "Adds requirements for permanent residence (means, no criminal record), excludes residencia precaria from the arraigo period, and adds the 'reunificación familiar' temporary subcategory. The new requirements apply to every applicant whatever the temporary subcategory, so they do not make the switch depend on visa type."
+    }
+   ],
+   "missing": "The amendment list for Decreto 616/2010 art. 22 beyond page 1. Practice evidence on whether DNM grants arraigo-based permanence across all temporary subcategories, before and after 2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": "Yes",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": "Yes, same as citizens",
+   "reason": "Ley 25.871 art. 56 does not appear in the list of articles amended by DNU 366/2025 (P7 lists arts. 6, 7, 8, 20, 22, 23, 25, 29, 34, 35, 37, 53, 54, 61, 62, 63 and others, but not 56). Decreto 616/2010 art. 56 still provides that, to protect the rights in Ley 25.871 art. 56, foreigners may use free legal services, which 'no podrán negarles atención debido a la falta de documentación argentina o a su calidad de extranjeros' (P11). The new art. 53 bars irregular or unauthorised migrants from working but does not touch employers' obligations or workers' redress. Nothing shown changed the Ley de Contrato de Trabajo's equal treatment of foreign workers. Concern about the starting answer: LCT art. 153 deals with vacations, so the equality basis is better placed in other LCT provisions such as arts. 17 and 81; LCT art. 153 was not read. No practice source for either period was read, so the MRD's Sometimes; Usually is kept with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The current and 2023 texts of Ley 20.744 (LCT), including arts. 17, 81 and 153, and whether Ley 27.742 (2024) or later reforms touched them. The current text of Ley 25.871 art. 56 itself. Practice evidence on migrant workers' labour claims (e.g. DPN Informe II_2024003, ILO, or labour-court data) for 2022–23 and 2025.",
+   "ours": "Yes, same as citizens",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes, same as citizens",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": "Yes, for all visa types (including irregular migrants)",
+   "reason": "On 1 Jan 2023 the original art. 8 of Ley 25.871 (P8; no amendment to arts. 6 or 8 appears before DNU 366/2025 in the amendments list, P5) said health access could not be denied 'en ningún caso ... cualquiera sea su situación migratoria'. That supports the starting answer 'Yes, for all visa types'. DNU 366/2025, in force from 29/5/2025 (P7 footnote: 'Vigencia: a partir del día de su publicación'), keeps only emergency care for everyone. It gives equal access to the public health system to 'residentes permanentes' only and requires insurance or payment for others in national facilities. On 1 Jan 2026 the answer is therefore limited to certain statuses. The Cámara Nacional Electoral annulment reported for 30 June 2026 (P6, a law-firm note) falls outside the window and is about citizenship, so I did not use it. Implementation: I kept 'Usually' for 2023 because nothing shows a shift before 2023. For 2026 I rated 'Usually' for the narrower protection that remains. CAREF's summary (P16) documents restrictions in several provinces and in CABA during 2024–2025 and barriers for migrants without a permanent-resident DNI. Those barriers largely follow the new law, but they also suggest gaps.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (DNU-2025-366-APN-PTE), art. 3, replacing art. 8 of Ley 25.871 Ley 25.871, art. 8",
+     "url": null,
+     "note": "Before: 'No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria' (original text, P8). After (in force from publication, B.O. 29/5/2025): access is guaranteed to all only 'En casos de emergencia'; 'Los extranjeros residentes permanentes podrán acceder al sistema de salud público en igualdad de condiciones que los ciudadanos argentinos'; otherwise, in national-state facilities, routine care 'solo se brindará ... contra la presentación de un seguro de salud o la previa cancelación del servicio'. This narrows equal access from all migrants to permanent residents."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871 Ley 25.871, art. 6",
+     "url": null,
+     "note": "Before: equal access 'a los inmigrantes y sus familias' to the same protection as nationals, including health. After: the same equal access but 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria', which ties health access to migration category."
+    }
+   ],
+   "missing": "For practice, only CAREF's summary pages (P15, P16) could be read; the full Informe N°10 and the DNU 366/2025 report were not. The packet has no practice source of its own for 2022–2023, and nothing shows whether emergency care for irregular migrants is actually given after the DNU.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Usually",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Usually",
+   "same": true
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "The starting answer rests on Constitution art. 14 bis, Ley 25.871 art. 6 and Ley 24.464; it was already limited to certain statuses because local programmes require citizenship or permanent residence. Ley 24.464 shows no amendment in the window: its amendments list (P9/P10) has no 2023–2026 entries, and the consolidated text (P4) shows changes only up to Ley 27.467 of 2018. Art. 14 bis is unchanged. Art. 6 was narrowed by DNU 366/2025 to apply 'de acuerdo con ... cada categoría migratoria'. The option stays 'certain statuses', but the statutory basis now itself makes access category-dependent, so the protection in 2026 is not the same as in 2023. I kept implementation at 'Rarely' for both dates because there is no readable practice evidence of a shift. The FACIAM report (P17) is a Cáritas Española report, not about Argentina, and the IOM reports (P11–P13) could not be opened.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871 Ley 25.871, art. 6",
+     "url": null,
+     "note": "Before: the State 'asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos...' (P8). After (in force from B.O. 29/5/2025): the same equal access, but 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. This makes equal access to social services and public goods, which is the cited basis for housing, depend on migration category."
+    }
+   ],
+   "missing": "Practice evidence on migrants' access to public housing in Argentina for 2022–2025: the IOM report 'Acceso al hábitat de personas migrantes residentes en barrios populares del AMBA' (2023) and the IOM/R4V 2024 report on living conditions and access to rights, neither of which could be opened. Also any provincial or national housing programme rules (e.g. Procrear, FONAVI adjudication rules) that set nationality or residence requirements in the window.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Rarely",
+   "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "key_impl": "Rarely",
+   "same": true
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": "Yes (including irregular migrants)",
+   "reason": "In both years Ley 25.871 art. 7 entitles foreigners to be admitted as pupils at the primary level 'aun cuando su condición migratoria fuera irregular', and their migration status 'no podrá ser causa de discriminación alguna'. Free provision comes from Ley 26.206 (art. 4 gratuity for all inhabitants). DNU 366/2025, in force from 29 May 2025, rewrote arts. 6 and 7 of Ley 25.871 and art. 143 of Ley 26.206. It narrowed the guarantees to initial, primary and secondary levels but kept primary access for irregular and undocumented migrants. So the answer stays 'Yes (including irregular migrants)'. No practice evidence was read for either date, so the starting implementation rating is carried forward and no shift in practice is shown.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), art. 2, substituting Ley 25.871 art. 7 Ley 25.871, art. 7",
+     "url": null,
+     "note": "Before: per the decree's preamble, 'En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo ... primario, secundario, terciario o universitario'. After (in force from publication, 29/5/2025): 'Los extranjeros tendrán derecho, aun cuando su condición migratoria fuera irregular, a ser admitidos como alumnos en un establecimiento educativo inicial, primario o secundario ... su situación migratoria no podrá ser causa de discriminación alguna'. Tertiary and university levels were dropped. Primary-level access for irregular migrants is kept, so the indicator is not affected."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, art. 1, substituting Ley 25.871 art. 6 Ley 25.871, art. 6",
+     "url": null,
+     "note": "Art. 6 was substituted. It now ensures immigrants equal access to the rights nationals enjoy, including education, but 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. This is a general equality clause. For primary schooling, the specific guarantee in art. 7 still covers irregular migrants, so the answer does not change. The pre-2025 wording of art. 6 is not in the packet."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, art. 36, substituting Ley de Educación Nacional N° 26.206 art. 143 Ley 26.206, art. 143",
+     "url": null,
+     "note": "The new art. 143 requires the Nation, the Provinces and CABA to 'garantizar a las personas migrantes sin Documento Nacional de Identidad (D.N.I.), el acceso y las condiciones para la permanencia en los niveles inicial, primario y secundario', on presentation of documents from the country of origin. Access to primary education for undocumented migrants is kept. According to the researcher, the earlier text covered all levels and also 'egreso' (completion), but the packet does not show that earlier text."
+    }
+   ],
+   "missing": "I would need: (1) the pre-2025 text of Ley 25.871 art. 6 and of Ley 26.206 art. 143, via InfoLEG 'texto original' or a past version; (2) the current text of Ley 26.206 art. 4, to confirm the gratuity clause is unchanged (the InfoLEG page failed with a proxy error); (3) practice evidence for each period, for example the CAREF 2024 report on migrant children's access to education (could not be parsed), Defensoría del Pueblo or UN CRC/CMW findings, and any reports on how schools applied the DNU 366/2025 rules after May 2025.",
+   "ours": "Yes (including irregular migrants)",
+   "ours_impl": "Usually; Effectively Always",
+   "key": "Yes (including irregular migrants)",
+   "key_impl": "Usually; Effectively Always",
+   "same": true
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Art. 13 of Ley 25.871 still defines as discriminatory acts based on 'nacionalidad' and other grounds that 'arbitrariamente impidan, obstruyan, restrinjan' the exercise of rights, so the answer stays Yes. However, the cited arts. 6–8 changed on 29/5/2025. Previously they barred status-based restriction of education and health 'en ningún caso'. They now permit differentiation 'de acuerdo con ... cada categoría migratoria' and limit the status-blind guarantees to school levels and emergencies, so the protection is narrower and not the same. On implementation, INADI's dissolution (Decreto 696/2024, P7) and the Fundación DHI 2025 report (P6), which describes criminalisation and charging for essential services 'en violación abierta de la normativa vigente', support lowering the rating from Usually to Sometimes; Usually. P6 is a summary page only. Separately, I note that art. 13 does not name migration status as a ground. Pages opened: P1, P2, P3, P5, P6, P7.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia N° 366/2025 (amending Ley 25.871) Ley 25.871 arts. 6, 7, 8",
+     "url": null,
+     "note": "Before the change, art. 7 said 'En ningún caso la irregularidad migratoria ... impedirá su admisión como alumno' at all levels including university, and art. 8 said health and social assistance access could not be restricted 'en ningún caso ... cualquiera sea su situación migratoria'. From 29/5/2025, art. 6 equality applies 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. Art. 7 now protects only inicial/primario/secundario admission 'aun cuando su condición migratoria fuera irregular'. Art. 8 guarantees access regardless of status only 'en casos de emergencia', with equal public-health access limited to permanent residents. Art. 13 is unchanged."
+    },
+    {
+     "name": "2024-08-06: Decreto N° 696/2024 Ley 24.515 (INADI)",
+     "url": null,
+     "note": "Dissolved the Instituto Nacional contra la Discriminación, la Xenofobia y el Racismo and repealed Ley 24.515, moving its resources to the Ministry of Justice. This removes the specialised enforcement body, which bears on implementation, not on the Ley 25.871 prohibition."
+    }
+   ],
+   "missing": "The full text of the Fundación DHI report, and practice evidence on status-based discrimination from 2022–2023 (the INADI and Defensoría reports) and from 2025 (CELS, UN treaty bodies). Also the original text of Decreto 696/2024 for its entry-into-force clause.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "reason": "Ley 25.871 art. 17 is unchanged: 'El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros'. Art. 61 still lets DNM, taking into account profession, family ties and length of stay, call on the migrant to regularize before expulsion. However, DNU 366/2025 replaced the mandatory duty with 'podrá intimarlo', so the opportunity exists on both dates but is no longer guaranteed. I kept implementation at Usually because the material does not quantify any shift in practice. CAREF (2026) shows only that administrative expulsion orders follow failures to regularize, for example for lack of a valid document from the country of origin. That covers irregular migrants generally for 2019-2026, with no rates given.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, art. 15 Ley 25.871 art. 61 (substituted)",
+     "url": null,
+     "note": "Before, DNM had to ('shall', per the MRD's 2023 quote) order an irregular migrant to regularize before ordering expulsion. Now it has discretion: 'la DIRECCIÓN NACIONAL DE MIGRACIONES podrá intimarlo a regularizar su situación en el plazo perentorio que fije a tal efecto'. The consolidated text records 'Artículo sustituido por art. 15 del Decreto Nº 366/2025 ... Vigencia: a partir del día de su publicación'. A regularization route survives, but it is now discretionary."
+    },
+    {
+     "name": "2024-09-16: Disposición DI-2024-388-APN-DNM#JGM (Régimen Especial de Regularización Migratoria para Nativos de la República Bolivariana de Venezuela), extended by Disposición 1177/2024 arts. 1-3; Anexo I art. 2",
+     "url": null,
+     "note": "A temporary special regularization regime for Venezuelan nationals, in force 10 days after publication on 6/9/2024, running 90 days, then extended 'por única vez' for 30 days from 20/12/2024. While it ran, art. 61 expulsions of applicants were suspended. It had lapsed before 1/1/2026, so it does not change the 2026 answer."
+    }
+   ],
+   "missing": "The 1/1/2023 consolidated text of Ley 25.871 art. 61 (the 'deberá' wording is reconstructed from the MRD quote, not read). Any judicial suspension or congressional rejection of DNU 366/2025 before 1/1/2026. Full DNM and CAREF data on regularizations granted versus administrative expulsion orders for 2022-2025.",
+   "ours": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "ours_impl": "Usually",
+   "key": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": "Yes",
+   "reason": "In the consolidated text (P4), art. 13 of Ley 25.871 still defines as discriminatory acts 'determinados por motivos tales como etnia, religión, nacionalidad ... o caracteres físicos' that impair equal exercise of rights. P4 shows no amendment note on art. 13, and DNU 366/2025 does not touch it. The protection is the same on both dates. The practice material is either a general workplace survey not specific to migrants (P9, 2025: 11% cite skin colour) or about residence conditions (P7). Neither shows a shift, so 'Sometimes' stays with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Ley 23.592 (anti-discrimination act) and its history. INADI's dissolution in 2024 (Decreto 696/2024), which may bear on implementation. Practice evidence on racial and ethnic discrimination against migrants in 2021–2025: INADI reports, CERD concluding observations, CELS reports.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": "Yes",
+   "key_impl": "Rarely; Sometimes",
+   "same": true
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": "Yes",
+   "reason": "Ley 27.512 art. 17 ('Toda persona apátrida tiene derecho a naturalizarse, de conformidad con la ley 346 ... y las facilidades otorgadas en la presente ley') and art. 59 (priority treatment, fee waivers, free legal aid, document exemptions, and applications by guardians for unaccompanied stateless children) read the same in the text shown, and no amendment is recorded. The answer is Yes on both dates. However, Ley 346, which art. 17 incorporates, was tightened by DNU 366/2025 (legal residence, no trips abroad, DNM as the granting authority), so the protection is not the same. Implementation carries the MRD rating forward. No practice evidence specific to stateless naturalizations was found; the CONARE and UNHCR sources named cover mostly refugees and were not read.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025, arts. 37, 39, 43 Ley 346 arts. 2 and 6 (substituted); arts. 3, 4, 5, 11 (repealed)",
+     "url": null,
+     "note": "Ley 27.512 art. 17 sends stateless persons' naturalization to Ley 346, and Ley 346 now requires 2 years of 'continua y legal' residence 'sin haber realizado ninguna salida al exterior'. The DNM now grants the carta de naturalización instead of the federal courts. The decree's recitals call this a change to the 'supuestos bajo los cuales se puede acceder a la ciudadanía argentina'. The route to citizenship stays, under stricter conditions."
+    },
+    {
+     "name": "2023-11-27: Resolución CONARE 1016/2023, Plan Nacional de Reasentamiento y Vías Complementarias de Admisión art. 1",
+     "url": null,
+     "note": "Creates a resettlement and admission plan for refugees, stateless persons and others needing international protection. It concerns admission, not citizenship, and leaves Ley 27.512 arts. 17 and 59 untouched."
+    }
+   ],
+   "missing": "The version history of Ley 27.512 (the actualización page failed). The 1/1/2023 text of Ley 346 arts. 1-2 (P3 failed), and whether art. 1 on ius soli was touched. Whether any court or Congress suspended DNU 366/2025's Ley 346 provisions before 1/1/2026. CONARE statistics on stateless recognitions and naturalizations for 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": "Yes",
+   "key_impl": "Sometimes; Usually",
+   "same": true
+  }
+ ]
+}

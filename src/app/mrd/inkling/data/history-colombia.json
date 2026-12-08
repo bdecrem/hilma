@@ -1,0 +1,3161 @@
+{
+ "test": "history",
+ "country": "colombia",
+ "compared_with": null,
+ "cost": 18.47,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": "Yes",
+   "reason": "The protection rests on Constitution art. 44 and the CRC (Ley 12 de 1991), which make children's rights prevail for every child in the territory, including migrant children; both were in force throughout 2000-2020. Ley 1098 de 2006 art. 9 adds 'prevalecerán los derechos de estos' in every administrative decision. The migration decrees add children as beneficiaries (Decreto 4000 de 2004 art. 53; Decreto 834 de 2013 art. 9) and refugee family extension to 'hijos menores de edad' (Decreto 2840 de 2013 art. 25). No repeal removed the protection, so the answer is Yes on every date; the content grew over time.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 53",
+     "url": null,
+     "note": "New beneficiary rule: visas can be granted to dependent 'hijos', and a beneficiary who entered as a minor and finished higher studies may apply for a visa as titular. Repealed by art. 76 of Decreto 834 de 2013. This adds a child-related migration rule."
+    },
+    {
+     "name": "2007-05-08: Ley 1098 de 2006 (Código de la Infancia y la Adolescencia) Arts. 1-11",
+     "url": null,
+     "note": "Replaced the Código del Menor. It sets out comprehensive protection, the best interest of the child and prevalence of children's rights for all children in the national territory, and entered into force six months after promulgation. It strengthens the protection; it does not create it."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 9",
+     "url": null,
+     "note": "Beneficiary visas for 'hijos menores de veinticinco (25) años que dependan económicamente del titular'. Replaced Decreto 4000 de 2004 art. 53."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Art. 25",
+     "url": null,
+     "note": "Refugee status can be extended to 'los hijos menores de edad' of a recognised refugee. Compiled as art. 2.2.3.1.6.13 of Decreto 1067 de 2015."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "url": null,
+     "note": "Compilation that carries over the child beneficiary and refugee family-unity rules. Art. 2.2.1.11.9 was later repealed by art. 45 of Decreto 1743 de 2015, with visas moving to ministerial resolutions."
+    }
+   ],
+   "missing": "The texts of Constitution art. 44 and Ley 12 de 1991 (my read of the constitution page returned only the opening chunk), Decreto 2737 de 1989, Decreto 2371 de 1996 and Decreto 2107 de 2001. Practice evidence on migrant children before 2018.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "The starting answer rests on general laws protecting women and victims that apply to everyone in the territory, foreign women included. The earliest of these, Ley 360 de 1997 (art. 15: 'Toda persona víctima de los delitos contra la libertad sexual... tiene derecho a'), was already in force in 2000. Later instruments added women-specific and migration-linked protections: Ley 985 de 2005 art. 7 (trafficking victims: 'Retorno de las víctimas a su lugar de origen... alojamiento adecuado; asistencia médica') and Ley 1257 de 2008 art. 1 ('para todas las mujeres'). No event removes the protection, so the answer is Yes on every date, but the content in 2000 was thinner and largely gender-neutral.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2005-08-26: Ley 985 de 2005 Art. 7",
+     "url": null,
+     "note": "Created assistance programmes for trafficking victims: return to their place of origin, security, adequate housing, medical, psychological and legal assistance, and medium-term help. This adds a migration-linked protection that is relevant to women."
+    },
+    {
+     "name": "2008-12-04: Ley 1257 de 2008 Arts. 1, 8",
+     "url": null,
+     "note": "A women-specific law guaranteeing all women a life free of violence. Victims get comprehensive care and free legal assistance, in addition to the rights in Ley 360 de 1997 art. 15. Art. 7 was later amended by Ley 2136 de 2021."
+    },
+    {
+     "name": "2019-02-25: Corte Constitucional, Sentencia T-074 de 2019 —",
+     "url": null,
+     "note": "Holds that all foreigners, regularised or not, are entitled to basic emergency care; the case concerned a pregnant Venezuelan woman. It reiterates a general rule on emergency care and does not create a women-specific statute."
+    },
+    {
+     "name": "2019-06-28: Corte Constitucional, Sentencia T-298 de 2019 —",
+     "url": null,
+     "note": "Prenatal care for an irregular Venezuelan pregnant woman; the case was closed as moot (hecho superado). This is practice evidence of refusals of care and of judicial correction."
+    }
+   ],
+   "missing": "Constitution art. 43 and the pre-2021 text of Ley 1257 art. 7; Ley 294 de 1996; Ley 906 de 2004 art. 11; Decreto 1069 de 2014; Ley 1719 de 2014. Practice evidence on migrant women before 2019 (Defensoría del Pueblo, UNHCR, UN Women).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "The decisive words first appear in Decreto 834 de 2013 art. 9 ('Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad... será titular de visa en calidad de beneficiario') and Decreto 2840 de 2013 art. 25(4) ('Los hijos en condiciones de discapacidad'). The predecessor visa rule I could read, Decreto 4000 de 2004 art. 53, has no disability clause. So the answer is No on 2000, 2005 and 2010 and Yes from 2013; in 2020 the refugee provision (Decreto 1067 art. 2.2.3.1.6.13) still supports the starting Yes. A No only marks the absence of a disability-specific migration rule; general disability laws (Ley 1346 de 2009, Ley 1618 de 2013) do not address migration.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 9",
+     "url": null,
+     "note": "Replaced Decreto 4000 de 2004 art. 53, which had no disability clause. A child over 25 with a disability who cannot care for himself or herself becomes eligible for a beneficiary visa. This creates the protection."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Art. 25(4)",
+     "url": null,
+     "note": "Refugee status can be extended to 'los hijos en condiciones de discapacidad de acuerdo con los preceptos de la legislación colombiana'."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "url": null,
+     "note": "Compiled both provisions. Art. 2.2.1.11.9 is marked '(Derogado por el Art. 45 del Decreto 1743 de 2015)', with visa rules moving to ministerial resolutions (Res. 5512/2015, then Res. 6045/2017, not read). The refugee disability extension stayed in force through 2020."
+    }
+   ],
+   "missing": "Decreto 4503 de 2009, especially its family-unity article (cancilleria and ACNUR blocked; ICBF redirected); Decreto 2450 de 2002; Decreto 2107 de 2001; Decreto 2371 de 1996; Decreto 941 de 2014; Resoluciones 532 and 5512 de 2015 and 6045 de 2017 (beneficiary disability clause after Decreto 1743 de 2015). Any practice evidence on migrants with disabilities.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "Decreto 1355 de 1970 art. 29 says force may be used 'Solo cuando sea estrictamente necesario … para impedir la perturbación del orden público'. Its successor, Ley 1801 de 2016 art. 166, calls force a 'último recurso físico'. Neither text, nor any migration decree of 2001-2015, prohibits the use of force to prevent migrants from entering. The 'No' therefore holds on every date and no protection was repealed in between.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2017-01-29: Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana Arts. 22, 166, 242, 243",
+     "url": null,
+     "note": "Replaced Decreto-ley 1355 de 1970 (art. 242). It took effect six months after its promulgation on 29 July 2016 (art. 243). Art. 166 makes force a 'último recurso físico', but neither the old nor the new code prohibits force to prevent migrants entering. The answer stays No."
+    },
+    {
+     "name": "2017-06-23: Resolución 2903 de 2017, Policía Nacional (Reglamento para el uso de la fuerza) Art. 5",
+     "url": null,
+     "note": "Regulates police force and firearms by reference to the UN Basic Principles. It contains no prohibition on force to prevent entry, so the answer stays No."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "Yes",
+   "reason": "The 2020 'Yes' rests on Ley 1801 art. 166 and on Resolución 2903 de 2017, which incorporates the rule that lethal weapons may be used intentionally only 'cuando sea estrictamente inevitable para proteger una vida'. Both took effect in 2017. Before that, Decreto 1355 de 1970 governed. Its only firearms limit was for fugitives (art. 30: 'las armas de fuego no pueden emplearse contra fugitivo sino cuando éste las use…'), and art. 31 allowed collective use of firearms against aggressors, so it did not restrict lethal force to protecting life. Constitution art. 11 ('derecho a la vida es inviolable') was in force throughout, but it is a general principle and does not by itself give a 'Yes'. A reader who treats art. 11 as decisive would code 'Yes' on every date; that is why confidence is only medium.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2017-01-29: Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana Arts. 166, 242, 243",
+     "url": null,
+     "note": "Repeals Decreto-ley 1355 de 1970 (art. 242), with effect six months after its promulgation on 29 July 2016 (art. 243). Under the old arts. 29-31, force was allowed when strictly necessary for public order, with a firearms limit only for fugitives. New art. 166 defines force as a necessary, proportional means and a 'último recurso físico para proteger la vida e integridad física'. This is one of the provisions behind the 2020 'Yes'."
+    },
+    {
+     "name": "2017-06-23: Resolución 2903 de 2017, Policía Nacional Art. 5 (incorporating UN Basic Principles, principle 9)",
+     "url": null,
+     "note": "Incorporates the rule that firearms may be used only in defence against imminent danger of death or serious injury, and that 'sólo se podrá hacer uso intencional de armas letales cuando sea estrictamente inevitable para proteger una vida'. This is the specific lethal-force limit behind the 2020 'Yes'."
+    }
+   ],
+   "missing": "Earlier Policía Nacional regulations on firearms and use of force in force between 2000 and 2016 (e.g. the Reglamento de Vigilancia Urbana y Rural, and any pre-2017 use-of-force resolution), which might have contained a lethal-force rule like Resolución 2903's. Also the full text of Resolución 2903 de 2017 arts. 7-13 (the police PDF could not be read).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": "Yes, the national law provides exemption",
+   "reason": "The 2020 'Yes' rests on Código Penal art. 188, Ley 985 de 2005 and Decreto 1069 de 2014 art. 2. None of these texts expressly exempts trafficked or smuggled migrants from prosecution. Ley 985 has no non-punishment clause (searches for 'punibilidad', 'exención' and 'no será' found nothing). Art. 188 only punishes whoever facilitates irregular entry or exit. So the starting answer is doubtful on its own date, although it is kept. Going back in time, the victim-protection framework the 'Yes' depends on began with Ley 985 (in force 29 Aug 2005). Before then only offender-focused criminal provisions existed, so 2000 and 2005 are coded at the lowest option.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2001-07-24: Ley 599 de 2000, Código Penal Art. 188",
+     "url": null,
+     "note": "Replaces Decreto 100 de 1980 and creates the offence of facilitating entry into or exit from the country without meeting legal requirements. It punishes the smuggler, not the migrant. The entry-into-force date comes from the task's act list, not from page text."
+    },
+    {
+     "name": "2002-07-19: Ley 747 de 2002 Arts. 1-2 (Código Penal arts. 188, 188A, 188B)",
+     "url": null,
+     "note": "Rewrites art. 188 and adds the trafficking offence (art. 188A) and aggravating circumstances (art. 188B). These are offences aimed at perpetrators, with no protection for victims."
+    },
+    {
+     "name": "2005-01-01: Ley 890 de 2004 Art. 14",
+     "url": null,
+     "note": "Raises the penalties for arts. 188 and 188A 'a partir del 1o. de enero de 2005'. It does not touch victims' liability."
+    },
+    {
+     "name": "2005-08-29: Ley 985 de 2005 Arts. 1, 3, 7, 8",
+     "url": null,
+     "note": "Adopts measures to protect and assist trafficking victims, 'tanto las residentes o trasladadas en el territorio nacional', and rewrites art. 188A. It contains no express non-punishment clause, but it is the victim-protection framework the 2020 'Yes' cites."
+    },
+    {
+     "name": "2014-06-12: Decreto 1069 de 2014 Art. 2",
+     "url": null,
+     "note": "Defines direct victims of trafficking, keeping that status even where the victim consented and whether or not the perpetrator is caught. This is the article cited for the 2020 answer."
+    }
+   ],
+   "missing": "Ley 599 de 2000 art. 188 in its original 2001 text and Decreto 100 de 1980 (trata de mujeres, art. 312). Practice evidence on whether trafficking victims and smuggled migrants were prosecuted around 2010 and 2015 (US TIP reports, UNODC study, Defensoría), and on smuggled migrants as distinct from trafficking victims. Also Decreto 4786 de 2008 (national strategy).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": "Yes",
+   "reason": "The decisive words are VCCR art. 36(1)(a), as approved by Ley 17 de 1971: 'Los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía ... los nacionales del Estado que envía, deberán tener la misma libertad de comunicarse con los funcionarios consulares'. The treaty is ratified, approved by law and applied directly under Constitution art. 93, and it was unchanged from 2000 to 2020. The decree article the MRD cites (Decreto 1067 art. 2.2.1.3.1, from Decreto 952 de 2014) only places Colombia's honorary consuls under the Convention; it adds nothing for foreigners in Colombia and is not needed for the Yes.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1971-11-18: Ley 17 de 1971 (approves the Vienna Convention on Consular Relations) Convention art. 36",
+     "url": null,
+     "note": "Baseline from before the window. Incorporates VCCR art. 36: consular officials and their nationals may communicate freely; detained nationals must be told of their rights. Still in force from 2000 to 2020."
+    },
+    {
+     "name": "2014-05-29: Decreto 952 de 2014 Art. 1",
+     "url": null,
+     "note": "Honorary consular offices and consuls are 'se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971'. It refers back to the treaty and creates no separate right for migrants, so the answer does not change."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.3.1",
+     "url": null,
+     "note": "Compiles Decreto 952 de 2014 art. 1 as art. 2.2.1.3.1 with the same text. No change for the indicator."
+    }
+   ],
+   "missing": "Practice evidence on consular notification of detained foreigners in Colombia for 2000-2015 (e.g. Defensoría del Pueblo or UN reports). Any implementing provision in criminal procedure (Ley 600 de 2000, Ley 906 de 2004) or in Ley 65 de 1993 (the page I read showed only its first part, with no consular clause).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "The 2020 Yes can only rest on the child-specific rule in Ley 1098 de 2006 art. 21 ('no podrán ser detenidos ni privados de su libertad, salvo por las causas ... definidos en el presente código'). Constitution arts. 28 and 44 were unchanged throughout and do not produce a Yes for adults (q19). Its predecessor, Código del Menor art. 16, prohibited only 'detención arbitraria' and assumed minors could be 'privado de su libertad', so before 8 May 2007 there was no specific prohibition. Concern about the starting answer: art. 21 is not migration-specific, and Decreto 1067 art. 2.2.1.13.3.2 still allows 36-hour retention of 'un extranjero' with no exception for minors, so the 2020 Yes is debatable. I keep it as given.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2007-05-08: Ley 1098 de 2006, Código de la Infancia y la Adolescencia Arts. 4, 21, 216, 217",
+     "url": null,
+     "note": "Replaces the Código del Menor. Art. 16 of the old code barred only arbitrary detention; new art. 21 bars detaining children except on grounds and by procedures set in the code itself, and none of these is migration status. In force six months after promulgation (DO 46.446, 8 Nov 2006), i.e. from 8 May 2007."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Art. 109 (later Decreto 1067 de 2015 art. 2.2.1.13.3.2)",
+     "url": null,
+     "note": "Allows preventive retention of up to 36 hours for a foreigner facing deportation or expulsion, with no exception for minors. This is the regime that applied to children before and after Ley 1098."
+    },
+    {
+     "name": "2017-01-29: Ley 1801 de 2016, Código Nacional de Policía y Convivencia Arts. 168, 242, 243",
+     "url": null,
+     "note": "Repeals Decreto-ley 1355 de 1970 and takes effect six months after promulgation. Art. 168 (judicial apprehension) has nothing specific to children or migrants; the old art. 168 dealt with bullfighting. No effect on the indicator."
+    }
+   ],
+   "missing": "Decreto 2371 de 1996 (the migration regime in force on 1 Jan 2000) and the full Decreto 4000 de 2004, to check for any provision on minors in migration retention. Ley 1098 art. 187 in full. Practice evidence on detention or retention of migrant children (ICBF, Defensoría, UNICEF) for 2007-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "The decisive words are in Decreto 4000 de 2004 art. 109, now Decreto 1067 de 2015 art. 2.2.1.13.3.2: a foreigner 'podrá ser conducido ... a las instalaciones' to verify identity or status, and one facing deportation or expulsion 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas'. The law authorises detention based on migration status rather than prohibiting it. I found no earlier protection in the window that was repealed. The answer is No on every date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 whole decree",
+     "url": null,
+     "note": "New visa and foreigner-control regime replacing Decreto 2371 de 1996. Nothing seen in it prohibits detention for migration status."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Art. 109",
+     "url": null,
+     "note": "Authorises taking foreigners to migration offices to verify identity or status, and 36-hour preventive retention of those facing deportation or expulsion. This is the opposite of a prohibition, so the answer stays No."
+    },
+    {
+     "name": "2013-06-23: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Repeals Decreto 4000 arts. 1-98 and 114-125 but keeps arts. 99-113, including art. 109. In force 60 days after issue on 24 Apr 2013. The retention power continued."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.13.3.2",
+     "url": null,
+     "note": "Compiles Decreto 4000 art. 109 with unchanged wording ('podrá ser retenido preventivamente hasta por treinta y seis (36) horas'). No change for the indicator."
+    }
+   ],
+   "missing": "Text of Decreto 2371 de 1996 (in force 1 Jan 2000 until Oct 2001) and Decreto 2107 de 2001's articles on control and deportation, to confirm that no prohibition existed then. The official date Decreto 4000 de 2004 took effect (the leads say 1 Feb 2005).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": "Yes",
+   "reason": "The decisive words are in Constitution art. 30: 'Quien estuviere privado de su libertad, y creyere estarlo ilegalmente, tiene derecho a invocar ante cualquier autoridad judicial, en todo tiempo... el Habeas Corpus', which covers legality and length. Art. 86 (tutela) and art. 29 (due process in 'toda clase de actuaciones judiciales y administrativas') reach conditions and procedure. All three have been in force unchanged since 1991. The migration decrees changed only the detention power: art. 147 of 2001 had no time limit, and art. 109 of 2004 / 2.2.1.13.3.2 of 2015 set 36 hours. They did not change the remedies, so the starting 'Yes' holds on every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 147 (and art. 148)",
+     "url": null,
+     "note": "New migration decree, replacing the 1996 regime. Art. 147: a foreigner in deportation or expulsion proceedings 'podrá ser retenido preventivamente o sometido a vigilancia', with no time limit. Art. 148: arrest of up to 30 days for not leaving after deportation, 'de conformidad con el procedimiento establecido por el Código Nacional de Policía'. These set the detention whose legality can be challenged; the appeal remedies (Constitution arts. 30 and 86) are untouched."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Arts. 101, 109",
+     "url": null,
+     "note": "Replaced Decreto 2107. Art. 109 limits preventive retention to 'hasta por treinta y seis (36) horas'. Under art. 101, deportation is ordered by reasoned resolution open to administrative appeals. The date shown is publication: entry into force was reportedly two months later and was not verified. The appeal remedies are not changed."
+    },
+    {
+     "name": "2013-06-24: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Repeals Decreto 4000 arts. 1-98 and 114-125 but keeps arts. 99-113, including the art. 109 retention rule. In force 60 days after its issue on 24 Apr 2013. No change for the indicator."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Arts. 2.2.1.13.1.1, 2.2.1.13.3.2",
+     "url": null,
+     "note": "Compiles Decreto 4000 art. 101 (deportation; 'proceden los recursos del procedimiento administrativo') and art. 109 (36 h retention) without substantive change."
+    }
+   ],
+   "missing": "Decreto 2371 de 1996 (the migration regime in force on 1 Jan 2000; the cancilleria PDF was not readable); Decreto 4000 de 2004 art. 125 (entry into force); Ley 1095 de 2006 (statutory habeas corpus law) and the habeas corpus articles of Ley 600 de 2000; any practice source on migrants' use of habeas corpus or tutela against DAS or Migración Colombia retention before 2019.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": "Yes",
+   "reason": "Constitution art. 28 ('mandamiento escrito... por motivo previamente definido en la ley') has applied since 1991. The migration decrees tie any retention to the person's own situation: 'cuando se haga necesario verificar su identidad y/o situación de permanencia' or 'objeto de un trámite de deportación o expulsión' (2001 art. 147; 2004 art. 109; 2015 art. 2.2.1.13.3.2). Deportation requires a 'Resolución motivada'. No event in the window removed the individualised basis, so 'Yes' holds throughout.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 147",
+     "url": null,
+     "note": "Retention allowed only for the foreigner 'que sea objeto de un trámite de deportación o expulsión', i.e. linked to an individual proceeding. This keeps the individualised basis."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Arts. 101, 109",
+     "url": null,
+     "note": "Grounds for taking a foreigner in are specified (identity or status verification, or an individual proceeding), with a 36-hour cap; deportation is by reasoned resolution. The date is publication; entry into force (reportedly two months later) was not verified. Individualisation is kept."
+    },
+    {
+     "name": "2013-06-24: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Leaves Decreto 4000 arts. 99-113 (incl. art. 109) in force. No change."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.13.3.2",
+     "url": null,
+     "note": "Art. 109 compiled with the authority's name updated to Migración Colombia. No substantive change."
+    },
+    {
+     "name": "2017-01-29: Ley 1801 de 2016 (Código Nacional de Seguridad y Convivencia Ciudadana) Art. 168",
+     "url": null,
+     "note": "Police apprehension for judicial purposes only of a person 'señalada de haber cometido infracción penal o sorprendida en flagrante delito', who must be taken 'de inmediato' before a judicial authority. This is an individualised ground. It came after 2015 and does not affect the earlier dates."
+    }
+   ],
+   "missing": "Decreto 2371 de 1996 (text in force on 1 Jan 2000); the pre-2017 police code (Decreto 1355 de 1970) on apprehension; Decreto 4000 art. 125 (entry into force); practice sources on DAS detentions of migrants 2000-2012. 'Ley 437 de 2011' cited by the MRD could not be identified.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "Constitution art. 12, read on the Senate's consolidated text, says 'Nadie será sometido... a torturas ni a tratos o penas crueles, inhumanos o degradantes'. It covers both torture and CIDT for every person regardless of nationality and has not been amended since 1991. No event in 2000-2020 narrowed it, so 'Yes' holds on all dates. The rulings the MRD cites (T-530/2019, SU-397/2021) come later or concern practice; the answer does not depend on them.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.13.3.2",
+     "url": null,
+     "note": "Compiles the 36-hour retention rule for foreigners. It sets the context in which ill-treatment of detained migrants could arise, but does not change the constitutional prohibition."
+    }
+   ],
+   "missing": "Practice evidence on treatment of migrants in DAS or Migración Colombia custody for 2000-2015 (e.g. CAT or CMW concluding observations, Defensoría reports); Ley 589 de 2000 and Ley 599 de 2000 art. 178 (criminalisation of torture), which were not read; constitution art. 100 (not reached in the page read).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": "Yes",
+   "reason": "The decisive words are 'Ninguna autoridad ... podrá retener ... la cédula de extranjería, el pasaporte' and 'Queda prohibido retenerlos para ingresar a cualquier dependencia pública o privada'. The 1995 original (read on Función Pública) already protected foreigners' passports and cédulas, so the answer is Yes on every date. The 2005 amendment widened the circle of authorities bound and the documents covered, so the protection in 2020 is not identical to that of 2000. The MRD's Concepto 3/2011 was not read and is not needed for the answer.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "1995-12-05: Decreto 2150 de 1995 Art. 18 (original text)",
+     "url": null,
+     "note": "Bars public-administration authorities from retaining identity documents, expressly including the cédula de extranjería and the passport, and bars retaining them as a condition for entering any public or private premises. This is the protection in force on 1 January 2000."
+    },
+    {
+     "name": "2005-07-08: Ley 962 de 2005 Art. 23 (amends art. 18 Decreto 2150 de 1995)",
+     "url": null,
+     "note": "Widens the ban from 'autoridad de la Administración Pública' to 'Ninguna autoridad' and adds driving licence, judicial record, military card and 'cualquier otro documento de las personas'. The ban on retention for entering premises is kept. This broadens the protection."
+    }
+   ],
+   "missing": "No practice evidence on retention of migrants' passports or documents (by employers, landlords or authorities) for 2000-2015, e.g. Defensoría or anti-trafficking reports. The entry-into-force date of Ley 962 de 2005 is taken from its July 2005 date of issue.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": "Yes",
+   "reason": "The decisive words are Decree 1260 of 1970, art. 44(1): 'se inscribirán: 1. Los nacimientos que ocurran en el territorio nacional'. This is unconditional as to the parents' nationality or migration status and has been in force unchanged since 1970. Ley 1098 de 2006 added children's right to immediate registration without changing the answer. Resolution 8617 of 2021, cited by the MRD, postdates the window.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2006-11-08: Ley 1098 de 2006 (Código de la Infancia y la Adolescencia) Arts. 25, 29",
+     "url": null,
+     "note": "Adds a statutory right to identity: children must be registered immediately after birth, and registration of all children must be guaranteed within the first month. This reinforces Decree 1260, art. 44, which already required registration of every birth in the territory."
+    },
+    {
+     "name": "2019-08-20: Registraduría Nacional, Resolución 8470 de 2019 —",
+     "url": null,
+     "note": "Practice evidence: until 19 August 2019, children of Venezuelan parents born in Colombia were registered with the note 'No válido para demostrar nacionalidad'; 26,533 such registrations had been made by July 2019. This shows registration was available whatever the parents' status, and it bears on nationality rather than on registration."
+    }
+   ],
+   "missing": "The vigencia notes of Decreto 1260 arts. 44-48 for 2000-2020 (only the current text was shown); the Ley 1098 vigencia article (entry into force six months after promulgation, not shown); practice evidence on registration of migrants' children before 2015 (e.g. UNHCR or Defensoría reports on births to irregular parents).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "The decisive words are 'otorgará/expedirá ... un documento de identidad, denominado cédula de extranjería', found continuously in Decreto 2107/2001 art. 117, Decreto 4000/2004 art. 77 and Decreto 834/2013 art. 33. Together with the visa, which records category and permitted activity, this mandates documents recognising identity and residence/work status. The successive decrees replaced one another without breaking the mandate. The 1 January 2000 text (Decreto 2371 de 1996) was not readable and is inferred.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 117-118",
+     "url": null,
+     "note": "Replaces Decreto 2371 de 1996 and mandates that the DAS issue a cédula de extranjería, valid for the length of the visa, to registered foreigners over 18. The mandate continues."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 77-78",
+     "url": null,
+     "note": "Re-enacts the cédula mandate for holders of visas valid for more than 3 months (excluding visitors and preferential visas), with 5-yearly renewal for indefinite visas. The mandate continues."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 33 (repeals Decreto 4000 via art. 76)",
+     "url": null,
+     "note": "Migración Colombia takes over issuance and cédulas are now issued to minors as well. The mandate continues and is later compiled in Decreto 1067 de 2015."
+    },
+    {
+     "name": "2017-08-02: Resolución 6045 de 2017 Art. 24",
+     "url": null,
+     "note": "Makes the cédula de extranjería or the resident visa proof of residence. Consistent with the mandate."
+    }
+   ],
+   "missing": "Text of Decreto 2371 de 1996 (the cédula provision in force on 1 January 2000; the Cancillería normograma is Cloudflare-blocked); the vigencia note giving Decreto 834 de 2013's exact entry into force; practice evidence on cédula issuance under the DAS and Migración Colombia.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "The decisive words are 'El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba', applying to anyone, in Decreto 100/1980 art. 223 and then Ley 599/2000 art. 292. Migrants' cédulas de extranjería and visas are public documents. The 2001 recodification and the 2005 penalty increase did not change the protection.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1982-01-01: Ley 43 de 1982 Art. 3 (amending art. 223 Decreto 100 de 1980)",
+     "url": null,
+     "note": "Sets the text of the offence of destroying public documents that was in force on 1 January 2000. The date is approximate (year only)."
+    },
+    {
+     "name": "2001-07-24: Ley 599 de 2000 (Código Penal) Arts. 292-293",
+     "url": null,
+     "note": "Replaces Decreto 100 de 1980, arts. 223-224, with materially identical offences of destroying, suppressing or concealing public and private documents. The protection continues."
+    },
+    {
+     "name": "2005-01-01: Ley 890 de 2004 Art. 14",
+     "url": null,
+     "note": "Raises the penalties for arts. 292-293 from 1 January 2005. The scope of the offence is unchanged."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The decisive words are in Constitution art. 100: foreigners 'disfrutarán en Colombia de los mismos derechos civiles que se conceden a los colombianos' and 'gozarán ... de las garantías concedidas a los nacionales'. Art. 29 applies due process to all judicial and administrative proceedings, and art. 229 guarantees 'toda persona' access to justice. None of these changed between 2000 and 2020, so the answer is Yes on every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2005-01-01: Ley 906 de 2004 (Código de Procedimiento Penal) Art. 4; art. 533 (vigencia); art. 530 (phase-in)",
+     "url": null,
+     "note": "The new criminal procedure code bars national origin and language as grounds for discrimination in criminal proceedings. It applies to crimes committed after 1 Jan 2005 and was phased in by judicial district from 2005 to 2008. It confirms the existing constitutional protection and does not change the answer."
+    }
+   ],
+   "missing": "Practice evidence for 2000-2015 (e.g. Defensoría del Pueblo reports, Corte Constitucional tutela rulings on foreigners' access to justice). I did not read the Código General del Proceso text.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": "Yes",
+   "reason": "The starting 'Yes' cites Constitution art. 29 and Ley 941 de 2005 arts. 2 and 43. Ley 941 is confined to criminal matters (art. 1: 'en materia penal'). The broader basis is Ley 24 de 1992 art. 21, in force throughout: public defence covers 'representación judicial o extrajudicial' to guarantee access 'a las decisiones de cualquier autoridad pública', including contencioso-administrativo matters, for people who cannot pay. Because Ley 24 was in force before 2000, the answer is Yes on every date. Concern: no statute expressly guarantees state-paid counsel in migration (deportation or expulsion) proceedings, so the starting 'Yes' rests on a broad reading of Ley 24 and art. 29.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2005-01-14: Ley 941 de 2005 (Sistema Nacional de Defensoría Pública) Arts. 1, 2",
+     "url": null,
+     "note": "Organises free public defence for persons in 'imposibilidad económica o social'. Its stated purpose (art. 1) is access to justice 'en materia penal', so it does not by itself reach migration-status proceedings."
+    },
+    {
+     "name": "2014-01-06: Decreto 25 de 2014 Art. 28",
+     "url": null,
+     "note": "Repealed Ley 941 arts. 20-22 and Ley 24 de 1992 art. 18 (Defensoría's internal structure). This does not touch the coverage provisions."
+    }
+   ],
+   "missing": "Practice evidence on whether the Defensoría actually represented foreigners in DAS or Migración Colombia deportation and expulsion proceedings in 2000-2015. I did not read Ley 941 art. 43.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": "Yes",
+   "reason": "Ley 906 art. 144 decides it: 'El imputado, el acusado o la víctima serán asistidos por un traductor ... en caso de no poder entender o expresarse en el idioma oficial'. Before it, Ley 600 art. 147 and Decreto 2700 de 1991 required that 'se utilizará un intérprete'. The protection existed throughout, and its wording became an explicit right of the accused and the victim with Ley 906. The 2000 basis (Decreto 2700) comes only from search snippets.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2001-07-24: Ley 600 de 2000 (Código de Procedimiento Penal) Art. 147",
+     "url": null,
+     "note": "Replaced Decreto 2700 de 1991 and kept the rule that an interpreter is used when a person cannot express themselves in Spanish."
+    },
+    {
+     "name": "2002-08-28: Acuerdo 1518 de 2002, Sala Administrativa CSJ Honoraria, num. 4 'Traductores e intérpretes'",
+     "url": null,
+     "note": "Sets the fees paid to court interpreters as auxiliaries of justice. Supports provision at the court's initiative; it does not change the answer."
+    },
+    {
+     "name": "2005-01-01: Ley 906 de 2004 Art. 144; arts. 530, 533",
+     "url": null,
+     "note": "Phased in by district from 2005 to 2008, this code states a right of the accused and the victim to be 'asistidos por un traductor', a more explicit rights formulation than Ley 600 art. 147."
+    }
+   ],
+   "missing": "The text of Decreto 2700 de 1991's interpreter article (e.g. https://www.cancilleria.gov.co/normograma/compilacion/docs/codigo_procedimiento_penal_1991.htm; my read failed, budget exhausted); Corte Constitucional T-956/2013 read in full; any practice evidence on interpreters for foreign defendants in 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": "Yes",
+   "reason": "Throughout 2000-2020 the only consequences of irregular entry shown in the material are administrative: fines (Ley 15 de 1968 art. 3; Decreto 4000 art. 98, carried into Decreto 1067 art. 2.2.1.13.1), deportation and expulsion by administrative resolution. No criminal code version creates an offence of unauthorised entry by the migrant. The starting 'Yes' therefore holds on every date. Concern: the Yes rests on the absence of an offence rather than on an express exemption, and the MRD's cited arts. 3 and 23 of Decreto 4062 are organisational provisions.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2011-10-31: Decreto-Ley 4062 de 2011 Arts. 3, 4",
+     "url": null,
+     "note": "Transfers migration control from the DAS to Migración Colombia. Sanctions for breaching migration rules remain fines under Ley 15 de 1968 art. 3 and Decreto 4000 de 2004 art. 98, i.e. administrative only."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Arts. 2.2.1.13.1-2.2.1.13.2.1",
+     "url": null,
+     "note": "Compiles the administrative sanctions regime (sourced from Decreto 4000 de 2004 arts. 98-104): fines, deportation and expulsion. It creates no crime of unauthorised entry."
+    }
+   ],
+   "missing": "I did not read the texts of Decreto 2371 de 1996, Decreto 2107 de 2001 or Decreto 4000 de 2004 (sanctions chapters), nor Decreto 100 de 1980 / Ley 599 de 2000 art. 188. I found no practice evidence on prosecutions of migrants for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": "Yes",
+   "reason": "Ley 906 art. 11, 'El Estado garantizará el acceso de las víctimas a la administración de justicia', is read with art. 4, which bans discrimination by 'origen nacional', and Constitution art. 100. Together they give migrant victims the same access as citizens. Before Ley 906, Ley 600 art. 45 let any 'personas naturales ... perjudicadas' join as parte civil. The right existed throughout and was broadened in form with the move from the parte civil model to the victim's-rights model.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2001-07-24: Ley 600 de 2000 Arts. 45, 47",
+     "url": null,
+     "note": "Replaced Decreto 2700 de 1991. Injured persons, whatever their nationality, may bring the civil action within the criminal process as 'parte civil'."
+    },
+    {
+     "name": "2005-01-01: Ley 906 de 2004 Arts. 4, 11, 530, 533",
+     "url": null,
+     "note": "Victims become participants with a catalogue of rights: access to justice, to be heard, to information, to appeal, and to legal assistance. National origin may not be used to discriminate. Phased in from 2005 to 2008."
+    }
+   ],
+   "missing": "The text of Decreto 2700 de 1991 on parte civil (my read failed). Practice evidence on migrant victims' participation in criminal proceedings for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": "No",
+   "reason": "The migration sanction regime's exoneration grounds (Decreto 4000 art. 99, carried into Decreto 1067 art. 2.2.1.13.2) contain no victim-of-crime category, and Ley 985 de 2005 art. 7 grants assistance only. So on 2000, 2005 and 2010 there was no avenue, and the answer is No. Concern about the starting answer: from June 2014, Decreto 1069 de 2014 art. 9 orders Migración Colombia to process 'regularizar su permanencia' for foreign trafficking victims and to guide those who wish to remain 'de forma regular'. That is arguably a (narrow) avenue to status for trafficking victims, which would make the 2020 'No', and therefore the 2015 'No', questionable. Because the starting answer stands, I keep 'No' for 2015 and flag the doubt here.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2005-08-26: Ley 985 de 2005 Art. 7",
+     "url": null,
+     "note": "Creates assistance programmes for trafficking victims (return if requested, safety, accommodation, medical and legal help). It provides no immigration status or relief from expulsion."
+    },
+    {
+     "name": "2014-06-12: Decreto 1069 de 2014 (regulating Ley 985 de 2005) Art. 9",
+     "url": null,
+     "note": "For foreign trafficking victims, Migración Colombia is informed 'con el fin de adelantar los trámites correspondientes para regularizar su permanencia en el país'. If the victim wants to stay, they receive 'orientación e información adecuada para su permanencia en el mismo de forma regular'. This touches the indicator. It is limited to trafficking victims and mainly aimed at return."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.13.2",
+     "url": null,
+     "note": "Compiles the Decreto 4000 art. 99 exoneration grounds (fortuitous event, indigence, international agreement, the authority's convenience). There is no victim-of-crime ground."
+    }
+   ],
+   "missing": "Whether Decreto 1069 de 2014 art. 9 (compiled in Decreto 1066 de 2015) was applied as a regularisation route, and whether the visa resolutions (Res. 5512 de 2015, Res. 6045 de 2017) included a category for crime or trafficking victims. I did not read the texts of Decreto 2371 de 1996, 2107 de 2001 or 4000 de 2004.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "reason": "At every date, deportation could follow from administrative fines (\"multado ... y ser renuente\" in 1996 and 2001; \"sancionado económicamente dos o más veces dentro del mismo año calendario\" from 2004), and expulsion could follow from a prison conviction. Minor administrative offences can therefore end a stay, which keeps the lowest option throughout. Resolución 2357 de 2020 took effect only in late 2020 and is not needed for any date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1997-01-08: Decreto 2371 de 1996 Arts. 195, 197",
+     "url": null,
+     "note": "This was the baseline in force on 1 January 2000. Deportation follows from an unpaid DAS fine (art. 195.2), and expulsion follows from a prison conviction (art. 197.1). It touches the indicator."
+    },
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Arts. 141, 143",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 with the same grounds. Art. 141.2 orders deportation for an unpaid DAS fine. Art. 143 lists the expulsion grounds; its original text did not list a domestic conviction."
+    },
+    {
+     "name": "2002: Decreto 1384 de 2002 Art. 3 (adds numeral 10 to Decreto 2107 art. 143)",
+     "url": null,
+     "note": "Adds a final criminal conviction without accessory expulsion as a ground for expulsion. It restores the conviction ground and does not change the answer."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Arts. 102, 104",
+     "url": null,
+     "note": "Replaces Decreto 2107 de 2001. Art. 102.11 orders deportation for two or more financial sanctions in one calendar year, and art. 104 allows expulsion for a prison sentence. The answer is unchanged."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Arts. 2.2.1.13.1.2, 2.2.1.13.2.1",
+     "url": null,
+     "note": "Compiles the Decreto 4000 de 2004 grounds (arts. 102, 104), which Decreto 834 de 2013 had kept in force. The content is unchanged."
+    }
+   ],
+   "missing": "I could not read the original text of Decreto 4000 de 2004 (arts. 102 and 104 are known only from the Decreto 1067 attributions), the text of Decreto 1384 de 2002 itself, or Decreto 2073 de 1999. No practice evidence was read for any period.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "The decisive words are \"tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición\" (Decreto 4503 de 2009, art. 1(c); repeated in Decreto 2840 de 2013, art. 1(c)), combined with the bar on returning refugees and applicants. That text first appears in November 2009. The Decreto 2450 de 2002 text has no torture ground. A Yes for 2000 and 2005 would require the CAT, through Ley 70 de 1986 and art. 93 of the Constitution, to count as incorporated, and I did not read that text.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2002-10-31: Decreto 2450 de 2002 Arts. 2, 20",
+     "url": null,
+     "note": "Refugee procedure based on the 1951 Convention definition only. There is no ground tied to torture or cruel, inhuman or degrading treatment."
+    },
+    {
+     "name": "2009-11-19: Decreto 4503 de 2009 Arts. 1(c), 19",
+     "url": null,
+     "note": "Repeals Decreto 2450 de 2002 and adds as a refugee ground the risk of torture or cruel, inhuman or degrading treatment on expulsion or return. Art. 19 bars the return of refugees and pending applicants. From this date the indicator is answered Yes."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Arts. 1(c), 32",
+     "url": null,
+     "note": "Repeals Decreto 4503 de 2009 and keeps the torture ground (art. 1(c)). Art. 32 states the non-refoulement principle. The protection continues."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.3.1.6.20",
+     "url": null,
+     "note": "Compiles Decreto 2840 de 2013, art. 32, word for word."
+    }
+   ],
+   "missing": "I did not read Decreto 1598 de 1995 (could not be opened), Ley 70 de 1986 approving the CAT, or any Corte Constitucional ruling applying CAT art. 3 before 2009. No practice evidence (UNHCR, CAT observations, Defensoría) was read for any period.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": "Yes",
+   "reason": "In 2020 the answer rests on \"No se devolverá al solicitante de refugio a otro país ... donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas\" (Decreto 1067 art. 2.2.3.1.6.20). The same ban existed earlier: in Decreto 4503 de 2009, art. 19, and before that through art. 33 of the Refugee Convention, approved by statute and invoked in Decreto 2450 de 2002, art. 20. The protection existed throughout, but it moved from reference to the treaty to an express article in a decree.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2002-10-31: Decreto 2450 de 2002 Art. 20 and considerandos",
+     "url": null,
+     "note": "Replaces Decreto 1598 de 1995. Expulsion of refugees is to be examined under arts. 32-33 of the Convention, which the considerandos say were approved by law. The protection comes by reference to the Convention."
+    },
+    {
+     "name": "2009-11-19: Decreto 4503 de 2009 Art. 19",
+     "url": null,
+     "note": "First express non-refoulement article in a decree, covering refugees and pending applicants on the Convention grounds plus gender. It strengthens the existing protection."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Art. 32",
+     "url": null,
+     "note": "Replaces art. 19 of the 2009 decree with the art. 32 non-refoulement principle for asylum seekers. The scope is equivalent."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.3.1.6.20",
+     "url": null,
+     "note": "Compiles Decreto 2840 de 2013, art. 32, unchanged. This is the provision behind the 2020 answer."
+    }
+   ],
+   "missing": "I could not read Decreto 1598 de 1995 (the text in force on 1 January 2000) or Ley 35 de 1961 itself. No practice evidence (UNHCR, CAT/HRC observations, Defensoría del Pueblo) was read for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": "Yes",
+   "reason": "The 2020 answer rests on a non-refoulement rule protecting \"vida, libertad e integridad personal\" (Decreto 1067 art. 2.2.3.1.6.20). Its predecessors are Decreto 4503 de 2009, art. 19 (\"vida, integridad o su libertad peligre\"), and, before 2009, art. 33 of the Refugee Convention, which protects life and freedom and was invoked by Decreto 2450 de 2002, art. 20. The protection existed on every date. Its form and breadth changed in 2009, with the Cartagena ground and an express article.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2002-10-31: Decreto 2450 de 2002 Arts. 2, 20",
+     "url": null,
+     "note": "Refugee procedure using only the Convention definition. Expulsion is examined under arts. 32-33, so there is life- and freedom-based protection by reference to the treaty."
+    },
+    {
+     "name": "2009-11-19: Decreto 4503 de 2009 Arts. 1(b), 19",
+     "url": null,
+     "note": "Adds the Cartagena ground (threats to life, safety or freedom from generalised violence or massive human-rights violations) and an express non-refoulement rule protecting life, integrity and liberty. This widens the protection."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Arts. 1(b), 32",
+     "url": null,
+     "note": "Keeps the Cartagena definition and the non-refoulement principle protecting life, liberty and integrity."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.3.1.6.20",
+     "url": null,
+     "note": "Compiles Decreto 2840 de 2013, art. 32, unchanged."
+    }
+   ],
+   "missing": "I could not read Decreto 1598 de 1995, Ley 35 de 1961 or Ley 16 de 1972 (American Convention). No practice evidence on returns of asylum seekers or refugees in 2000-2015 was read.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": "No",
+   "reason": "In every regime from 2000 to 2020 (Decreto 2371/1996 art. 194, Decreto 2107/2001 art. 140, Decreto 4000/2004 art. 101, Decreto 834/2013 art. 28, Decreto 1067/2015 2.2.1.13.1.1), deportation and refusal of entry are decided by motivated resolution or immediate return. None of the texts tells the authority to inform the person that asylum may be available. The refugee decrees deal only with claims already made. No repealed protection was found.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Arts. 140-143",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 as the rules on deportation and expulsion (motivated DAS resolution plus vía gubernativa appeals). It created no duty to advise of asylum."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Arts. 28-29, 76",
+     "url": null,
+     "note": "Refusal of entry: an immediate return order, 'Contra esta decisión no procede ningún recurso', with no asylum information. Art. 76 repealed most of Decreto 4000 de 2004, which itself provided no advice duty."
+    },
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Arts. 15, 32",
+     "url": null,
+     "note": "New refugee procedure. It applies to applicants and contains no duty to inform people of asylum before they are expelled or refused entry."
+    }
+   ],
+   "missing": "Texts of the refugee decrees Decreto 1598 de 1995, Decreto 2450 de 2002 and Decreto 4503 de 2009 (the Cancillería and ICBF copies were blocked), to confirm they contain no information duty at the border.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": "No",
+   "reason": "The only non-refoulement wording found ('No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre') protects against direct return to a dangerous country. It does not mention onward or chain expulsion. Before 2013, the treaty incorporated by Ley 35 de 1961 gave only the Article 33 obligation. The earlier refugee decrees could not be read.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2013-12-06: Decreto 2840 de 2013 Art. 32",
+     "url": null,
+     "note": "Adds an express non-refoulement rule for asylum seekers: 'No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre…'. It does not bar removal to a country that would itself expel the person onward, so the indicator is unchanged."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 2.2.3.1.6.20",
+     "url": null,
+     "note": "Compiles Decreto 2840 art. 32 word for word. No change."
+    }
+   ],
+   "missing": "Texts of Decreto 1598 de 1995, Decreto 2450 de 2002 and Decreto 4503 de 2009 (non-refoulement articles); the Cancillería and ICBF copies were blocked.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": "Yes",
+   "reason": "In every period the decisive words are that deportation and expulsion are ordered 'mediante resolución motivada' against a foreigner 'incurso en cualquiera de las causales' that the regulation lists (Decreto 2371/1996 art. 194; Decreto 2107/2001 art. 140; Decreto 4000/2004 arts. 101, 104; Decreto 1067/2015 2.2.1.13.1.1, 2.2.1.13.2.1). These sit under the due-process clause of Constitución art. 29. Resolución 2357 de 2020, cited by the MRD, came into force after 1 January 2020 and is not needed. The open-ended security ground in 2.2.1.13.2.2 is a limit but existed throughout.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Arts. 140-143",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 arts. 194 ff. Deportation is still by motivated DAS resolution on listed grounds. Substance unchanged."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Arts. 101-104",
+     "url": null,
+     "note": "Replaced Decreto 2107 de 2001. Deportation (art. 101) and expulsion (art. 104) are still by 'Resolución motivada' on listed grounds. Its exact entry into force (reportedly two months after publication) was not seen in the text."
+    },
+    {
+     "name": "2012-07-02: Ley 1437 de 2011 Arts. 47, 49",
+     "url": null,
+     "note": "A general sanctioning procedure: charges stating the facts, then a final act individualising the person and analysing facts and evidence. It reinforces the individual, lawful decision. The in-force date comes from the country list, not from the text."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Repealed Decreto 4000 arts. 1-98 and 114-125, leaving the deportation and expulsion articles (99-113) in force. No change to the indicator."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 2.2.1.13.1.1, 2.2.1.13.2.1",
+     "url": null,
+     "note": "Compiles Decreto 4000 arts. 101 and 104: Migración Colombia orders deportation and expulsion 'mediante Resolución motivada' on listed grounds. No change in substance."
+    }
+   ],
+   "missing": "Decreto 2371 de 1996 expulsion articles (only art. 194 on deportation was seen); the original text of Decreto 4000 de 2004 with its entry-into-force clause; practice evidence for 2000-2015 (Defensoría, DAS-era tutela rulings such as T-321/96, T-956/13).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": "Yes",
+   "reason": "From 1996 to 2020 the migration decrees let a foreigner contest a deportation or expulsion resolution through administrative appeals with suspensive effect before it is carried out. Examples: Decreto 2371/1996 art. 194 'proceden los recursos de la vía gubernativa que se concederán en el efecto suspensivo'; Decreto 2107/2001 art. 140; Decreto 4000/2004 arts. 101, 104; Decreto 1067 2.2.1.13.2.1. From 2012, Ley 1437 arts. 47 and 74 add a descargos stage. The gap with no appeal after a visa cancellation existed throughout and does not mark a change.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 140",
+     "url": null,
+     "note": "Kept vía gubernativa appeals with suspensive effect against deportation (as in Decreto 2371/1996 art. 194). It bars appeals where deportation follows a visa cancellation."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Arts. 101, 104",
+     "url": null,
+     "note": "Kept appeals against deportation (no appeal after a visa cancellation) and suspensive-effect appeals against expulsion. Substance unchanged."
+    },
+    {
+     "name": "2012-07-02: Ley 1437 de 2011 Arts. 47, 74",
+     "url": null,
+     "note": "Replaced Decreto 01 de 1984. Charges, 15 days for 'descargos' and evidence, then reposición and apelación against final acts. Continuity of the right."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 2.2.1.13.1.1, 2.2.1.13.2.1",
+     "url": null,
+     "note": "Compiles the deportation appeal ('proceden los recursos del procedimiento administrativo') and the expulsion appeal ('recursos de la sede administrativa, que se concederán en el efecto suspensivo'). No change in substance."
+    }
+   ],
+   "missing": "Decreto 01 de 1984 provisions on vía gubernativa and descargos (2000-2012); Decreto 2371 de 1996 expulsion articles; practice evidence for 2000-2015 (Defensoría del Pueblo, Corte Constitucional T-956/13 and T-295/18 read in full).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "reason": "Art. 24 of Ley 43 de 1993 limits loss of nationality by adoption to renunciation and to 'delitos contra la existencia y seguridad del Estado y el régimen constitucional', i.e. only serious crimes. Art. 20 allows nullity for a crime abroad that predates settling in Colombia and gives rise to extradition. Both texts stood unchanged from 1993 until Ley 2332 de 2023, so the answer is the same on every date. There is no documented revocation practice, so the implementation rating simply carries over the starting rating.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence on revocation or nullity of naturalisation for crimes between 2000 and 2020 (e.g. Cancillería data or Consejo de Estado nullity cases); none was found.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Art. 5 of Ley 43 de 1993, in both versions, opens naturalisation to any foreigner with 5 years of continuous domicile. Nothing limits it to non-economic categories, so economic migrants have a pathway on every date. The 2005 rewrite counts domicile only from the Visa de Residente, which changes the terms but not the answer. Art. 4 keeps naturalisation 'soberano y discrecional'.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2005-07-08: Ley 962 de 2005 Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "url": null,
+     "note": "Before: naturalisation after 5 years of continuous domicile (1 year for Latin Americans and Caribbean nationals). After: 5 years of domicile counted from the issue of a resident visa ('titular de visa de residente'; par. 2). The pathway for economic migrants stays, under stricter conditions."
+    }
+   ],
+   "missing": "Naturalisation statistics or practice reports for 2000-2015 (Cancillería); none were found, so the implementation ratings are not evidenced.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "The general naturalisation route in art. 5 of Ley 43 de 1993 is not limited by migrant category, so humanitarian migrants have a pathway on every date. Before July 2005 domicile was enough; after it, a resident visa was needed. Decreto 4000 de 2004 shows a refugee temporary visa chapter alongside resident visa chapters, but I could not read how refugees moved to residence. Ley 1997 de 2019 concerns nationality by birth for children of Venezuelans, not naturalisation.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2005-07-08: Ley 962 de 2005 Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "url": null,
+     "note": "Domicile for naturalisation now counts only from the issue of a resident visa. For refugees and other humanitarian migrants this means the path runs through a resident visa first; before, continuous domicile was enough."
+    }
+   ],
+   "missing": "The text of the resident-visa articles for refugees in Decreto 4000 de 2004 (arts. 47-49, repealed, shown only as notes), Decreto 834 de 2013 and Resoluciones 532/5512 de 2015; also any practice data on refugee naturalisation 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Art. 5 of Ley 43 de 1993 gave spouses of Colombians a 2-year route from 1993. Ley 962 de 2005 extended it to permanent partners and parents of Colombian children, and C-029 de 2009 to same-sex partners, while requiring a resident visa. So the answer is Yes on every date, but the protection's scope changed. The C-029 date is taken from the Gestor note only; I did not read the ruling itself.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2005-07-08: Ley 962 de 2005 Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "url": null,
+     "note": "The 2-year reduced term, which covered only spouses of Colombians, now also covers permanent partners and parents of Colombian children. Domicile now counts from the resident visa."
+    },
+    {
+     "name": "2009: Corte Constitucional, Sentencia C-029 de 2009 Ley 43 de 1993 art. 5 (as amended)",
+     "url": null,
+     "note": "Held the 2-year reduction for spouses and permanent partners constitutional on condition that it applies equally to same-sex couples, which widens the family pathway."
+    }
+   ],
+   "missing": "Practice data on naturalisation of family members (2000-2015); the full text of C-029 de 2009 was not read.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "reason": "Ley 43 de 1993 art. 14 (title 'Derecho del naturalizado a conservar su nacionalidad de origen'), in its text since Decreto Ley 2150 de 1995 art. 81, says: 'Los nacionales por adopción no están obligados a renunciar a su nacionalidad de origen o de adopción.' Renouncing is optional; under the parágrafo it is only recorded if the person wants it. The Gestor Normativo shows no amendment to art. 14 between 2000 and 2020; the law was repealed only by Ley 2332 de 2023. The answer is therefore the same on every date. No practice sources were found for any period; the implementation rating carries over the starting rating.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence on naturalisation and dual nationality, 2000-2015 (Cancillería naturalisation statistics or reports). The text of Constitución art. 96 (original and as amended by Acto Legislativo 01 de 2002), which also exempts nationals by adoption from renouncing their nationality of origin, was not read.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": "Conditional",
+   "reason": "In every regime from 2001 on, the decisive words limit beneficiary visas to the spouse/partner, parents and children 'que dependan económicamente' of the visa holder: Decreto 2107 art. 92, Decreto 4000 art. 53, Decreto 834 art. 9, Resolución 6045 art. 26. That is an avenue for immediate, dependent family only, which matches the starting answer of Conditional, so the answer holds across the period. The 2000 answer is reconstructed, because Decreto 2371 de 1996 could not be read.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Arts. 92, 94",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996. Beneficiary visas went to the economically dependent spouse, partner, parents and children of a visa holder ('dependientes económicamente del extranjero'), with proof of the tie and of dependency. Immediate, dependent family only."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Art. 53",
+     "url": null,
+     "note": "Repealed Decreto 2107 (art. 125) and restated the beneficiary rule almost word for word: 'cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero'. Same scope. The date of entry into force (reportedly 2 months after publication) was not confirmed from the text."
+    },
+    {
+     "name": "2013: Decreto 834 de 2013 (art. 9, amended by Decreto 941 de 2014 art. 4) Art. 9",
+     "url": null,
+     "note": "Art. 76 repealed Decreto 4000 arts. 33-55. The new art. 9 limited beneficiary visas to dependent spouse/partner, parents and children under 25, plus disabled older children. Same Conditional scope."
+    },
+    {
+     "name": "2017-08-02: Resolución 6045 de 2017 Arts. 26, 29",
+     "url": null,
+     "note": "The beneficiary visa covers 'miembros del núcleo familiar, dependientes económicos' of a holder of an M or R visa. This is the regime on 1 Jan 2020 and the scope is the same."
+    }
+   ],
+   "missing": "Text of Decreto 2371 de 1996, the beneficiary article in force on 1 Jan 2000 (the Cancillería PDF was blocked by Cloudflare). Decreto 4000 de 2004's article on entry into force. Any practice evidence on beneficiary visas from 2000 to 2015, e.g. T-338/2015 and T-214/2014 read in full.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": "Conditional",
+   "reason": "The decisive words are 'no procede recurso alguno' against visa denials (Decreto 2107 art. 20; Decreto 4000 art. 19). They leave only the tutela of Constitución art. 86, which is available only where a fundamental right such as family unity is violated. That supports Conditional on every date, unchanged from 1991.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 20",
+     "url": null,
+     "note": "Excludes any administrative appeal against the denial or cancellation of a visa, leaving tutela as the remedy. This continues the conditional answer rather than changing it."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Arts. 10, 19",
+     "url": null,
+     "note": "Restates that no appeal lies against a visa denial (art. 19) or the cancellation order (art. 10). No change for the indicator."
+    }
+   ],
+   "missing": "Decreto 2371 de 1996 (the regime in force on 1 Jan 2000). Decreto 01 de 1984 (CCA) on judicial review of discretionary visa acts. Tutela rulings on family-reunification refusals read in full, as practice evidence for each period.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Rarely"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": "Yes",
+   "reason": "The decisive words are those of C-075/2007's operative part: the Ley 54 regime 'se aplica también a las parejas homosexuales'. Read together with the visa decrees' 'compañero(a) permanente ... de conformidad con la legislación nacional vigente', they bring same-sex partners into the beneficiary and spouse/partner visa framework from February 2007. Same-sex marriage arrived only in 2016, so in 2010 and 2015 recognition was partial (Conditional). Before 2007 there was none.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2007-02-07: Corte Constitucional, Sentencia C-075 de 2007 Ley 54 de 1990 (as amended by Ley 979 de 2005)",
+     "url": null,
+     "note": "Holds Ley 54 constitutional 'en el entendido que el régimen de protección en ella contenido se aplica también a las parejas homosexuales'. Same-sex couples meeting the conditions of a de facto marital union become 'compañeros permanentes', a status the visa rules recognise."
+    },
+    {
+     "name": "2016-04-28: Corte Constitucional, Sentencia SU-214 de 2016 —",
+     "url": null,
+     "note": "Same-sex civil marriage, so same-sex spouses qualify. The researcher reports this date but neither it nor I read the ruling. It is the event behind the 2020 Yes and is listed here as unverified."
+    }
+   ],
+   "missing": "SU-214 de 2016 and C-577 de 2011 read in full. C-029 de 2009, on whether it reached migration rules. Any Cancillería practice or rulings on visas for same-sex partners between 2007 and 2016.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": "No",
+   "reason": "Every regime read requires the sponsor to show the family member's economic dependency and to take economic responsibility: Decreto 2107 art. 94(b)-(c), Decreto 4000 art. 53, Decreto 834 art. 9, Resolución 5512/2015 art. 22, Resolución 6045 art. 58.3. Reunification free of resource conditions never existed, so the answer is No on every date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 94",
+     "url": null,
+     "note": "The beneficiary visa needs proof of economic dependency and the sponsor's undertaking of responsibility. A resource condition that continues into later regimes."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Art. 53",
+     "url": null,
+     "note": "Same dependency-based rule. No change for the indicator."
+    },
+    {
+     "name": "2013: Decreto 834 de 2013 (as amended by Decreto 941 de 2014) Art. 9",
+     "url": null,
+     "note": "Requires 'previa prueba del vínculo o parentesco, o dependencia económica'. The resource condition stays."
+    },
+    {
+     "name": "2017-08-02: Resolución 6045 de 2017 Art. 58.3",
+     "url": null,
+     "note": "Requires the holder's written 'declaración de dependencia y responsabilidad económica por los gastos inherentes al viaje y/o estadía'. This is the basis of the 2020 No."
+    }
+   ],
+   "missing": "Text of Decreto 2371 de 1996 (the regime on 1 Jan 2000) and the visa resolution in force on 1 Jan 2015 (before Resolución 532 de 2015).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The answer rests on Constitution arts. 18 ('No one shall be disturbed because of their convictions or beliefs'), 19 ('Every person has the right to freely profess their religion') and 100 (foreigners enjoy 'the same civil rights granted to Colombians'), read with art. 13. These texts were the same from 2000 to 2020, and I found no statute that used art. 100 to restrict this right, so the answer is Yes on every date. The implementation rating is inferred, because there is no migrant-specific practice evidence for 2000-2015. Pages relied on: P4 (Constitution, arts. 13 and 18-20) and the Senate page for art. 100, which I read.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "An official list of actos legislativos 2000-2019 confirming that none amended arts. 13, 18, 19 or 100 (the Wikipedia and SUIN list pages, P1 and P5, did not load). Practice evidence on migrants' religious freedom for 2000-2015, such as US State Department International Religious Freedom reports on Colombia or Defensoría reports.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The answer rests on Constitution arts. 18 and 20 ('every person' may express their thought and opinions; no one may be disturbed for their convictions or compelled to reveal them), read with arts. 13 and 100. These texts were unchanged from 2000 to 2020, and I identified no art. 100 restriction on this right. The answer is Yes on every date. The implementation rating is inferred, because there is no migrant-specific evidence. Pages relied on: P4 and the art. 100 text on secretariasenado.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "An official record of actos legislativos 2000-2019 confirming that arts. 13, 18, 20 and 100 were not amended. Migrant-specific practice evidence for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 20 guarantees 'to every person' freedom of expression and states 'There shall be no censorship'. Art. 100 gives foreigners the same civil rights as Colombians, and art. 13 bars discrimination for national origin. None of these articles changed between 2000 and 2020, so the answer is Yes on every date. The implementation rating is inferred: the only practice source (P10) is about journalists in general.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "An official confirmation that no acto legislativo 2000-2019 amended art. 20 or art. 100. Practice evidence on migrants' expression for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "On 1 January 2000, Labour Code art. 384 still made unions operate only if 'at least two thirds' of members were 'Colombian citizens' and made foreigners ineligible for leadership; art. 388(a) required board members to be Colombian. That was a statutory restriction under art. 100, so the answer is No. C-385/2000 and Ley 584 de 2000 lifted the membership limits, but Ley 584 kept the rule that boards may not be 'in its majority' foreign. C-311/2007 called this an 'ostensible violation of art. 13' and struck it, so 2005 is still No and full equality dates from 3 May 2007. The 2005 'No' is a judgement call: joining was equal, and only majority control of union boards was restricted.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2000-04-05: Corte Constitucional, Sentencia C-385 de 2000 Código Sustantivo del Trabajo arts. 384, 388, 422, 432",
+     "url": null,
+     "note": "It struck down art. 384 entirely: unions no longer needed to be two-thirds Colombian, and foreigners were no longer barred from leadership posts. It also struck the 'ser colombiano' / 'colombianos' requirements in arts. 388, 422 and 432, holding that national origin is irrelevant to the right of union association. This removed the bar on foreigners joining and leading unions."
+    },
+    {
+     "name": "2000-06-14: Ley 584 de 2000 arts. 1, 9, 10, 14, 16 (Labour Code arts. 353, 384, 388, 422, 432)",
+     "url": null,
+     "note": "Art. 9 repealed Labour Code art. 384 (the nationality rule) and art. 1 rewrote art. 353 (right of association). Arts. 10 and 14 rewrote arts. 388 and 422, adding the rule: 'In no case may the board… be composed in its majority of foreign persons.' Foreigners' union leadership therefore remained restricted."
+    },
+    {
+     "name": "2007-05-03: Corte Constitucional, Sentencia C-311 de 2007 Labour Code arts. 422 and 388, second paragraph (as amended by Ley 584 de 2000, arts. 14 and 10)",
+     "url": null,
+     "note": "It struck down the ban on foreign majorities on union and federation boards as discrimination by national origin contrary to Constitution arts. 13 and 39. From then on, union rights were equal for foreign workers."
+    }
+   ],
+   "missing": "No practice evidence on migrant workers' union membership for any period (for example ILO CEACR comments on Convention 87 or ENS/CUT reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 37 ('Any part of the people may assemble and demonstrate publicly and peacefully') together with art. 100's equal civil rights for foreigners is the basis of the answer. Neither text changed between 2000 and 2020. No law limiting foreigners' assembly appears in the material, so the answer is Yes on every date. The implementation rating mirrors the starting 'Sometimes' because there is no dated migrant-specific evidence of a shift.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "An official confirmation that no acto legislativo amended art. 37 or art. 100. Practice evidence on migrants' assemblies for 2000-2015. The Decreto 1355 de 1970 police-code rules on public meetings that applied before Ley 1801 de 2016.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": "No right to vote in any election",
+   "reason": "Before Ley 1070 de 2006, the only rule was Constitution art. 100, which reserves political rights to nationals and merely permits a law ('la ley podrá conceder') to extend the local vote. From 31 July 2006, Ley 1070 grants a municipal and district vote only to resident foreigners: resident visa, 5 continuous years of residence, resident cédula de extranjería, registration. It does not reach lawfully present migrants as such. The MRD coded this 'No' in 2020 and 2023, as it did for Chile's similar 5-year permanent-residence rule. Because the law did not change between 2006 and 2020, 2010 and 2015 follow the starting answer, and 2000 and 2005 are 'No' a fortiori. Concern: a stricter reading would give 'Right to vote in local or regional elections' from 31 July 2006. If so, that would apply equally to 2010, 2015 and 2020, and it is a coding-convention question, not a change in the law.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1991-07-04: Constitución Política de Colombia de 1991 Art. 100",
+     "url": null,
+     "note": "Baseline in force throughout 2000-2020: 'Los derechos políticos se reservan a los nacionales, pero la ley podrá conceder a los extranjeros residentes en Colombia el derecho al voto en las elecciones y consultas populares de carácter municipal o distrital.' It only empowers the legislature and gives no right itself."
+    },
+    {
+     "name": "2006-03-29: Corte Constitucional, Sentencia C-238 de 2006 (prior review of the bill that became Ley 1070) Proyecto art. 4 parágrafo 2",
+     "url": null,
+     "note": "According to the vigencia note on secretariasenado, the bill's art. 4 parágrafo 2 was declared 'INEXEQUIBLE' before enactment. The core rule on resident foreigners voting in municipal and district elections survived, so the ruling does not change the indicator. I did not read the ruling itself."
+    },
+    {
+     "name": "2006-07-31: Ley 1070 de 2006 (por medio de la cual se reglamenta el voto de extranjeros residentes en Colombia) Arts. 1, 2, 4, 5",
+     "url": null,
+     "note": "Lets resident foreigners vote in elections for mayor, municipal and district councils and local administrative boards (JAL), and in municipal and district consultations. Conditions: a resident visa, 'cinco (5) años continuos e ininterrumpidos de residencia', a resident cédula de extranjería and registration. The law came into force on its publication date (Diario Oficial 46.346) and was not amended between 2006 and 2020. It touches the indicator, but under the MRD's convention it does not change the coded answer."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": "No right to run for public office in any election",
+   "reason": "Art. 99 makes being a 'ciudadano en ejercicio' an indispensable condition 'para ser elegido'. Art. 100 reserves political rights to nationals and allows the law to extend only 'el derecho al voto', not candidacy. Neither article was amended in 2000-2020, and Ley 1070 de 2006 covers voting only, so the answer is 'No' on every date, matching the starting answer.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1991-07-04: Constitución Política de Colombia de 1991 Arts. 99, 100",
+     "url": null,
+     "note": "Art. 99: 'La calidad de ciudadano en ejercicio es condición previa e indispensable para ejercer el derecho de sufragio, para ser elegido...'. Art. 100 reserves political rights to nationals and allows only the local vote to be extended. Neither article was amended between 2000 and 2020, so this baseline excludes foreign candidates on every date."
+    },
+    {
+     "name": "2006-07-31: Ley 1070 de 2006 Arts. 1-2",
+     "url": null,
+     "note": "Covers only voting by resident foreigners in municipal and district elections and says nothing on candidacy. It does not change this indicator."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": "Yes",
+   "reason": "The decisive words are in CST art. 143(2), in force throughout 2000-2020: 'No pueden establecerse diferencias en el salario por razones de ... nacionalidad, raza'. CST art. 2 extends the Code to all inhabitants regardless of nationality. The MRD citation's 'art. 138' is in fact art. 143, and its 'Ley 146 de 2004' is in fact Ley 146 de 1994. The only change in the window was Ley 1496 de 2011, which added a burden-shifting presumption.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2010-12-29: Ley 1429 de 2010 (Ley de Formalización y Generación de Empleo), art. 65 parágrafo 3 CST arts. 74-75",
+     "url": null,
+     "note": "Repealed the 90%/80% quota of Colombian workers and the rule that national workers doing the same work as foreigners may demand equal pay and conditions. The equal-pay rule in art. 143, which covers nationality, was not affected, so the answer does not change."
+    },
+    {
+     "name": "2011-12-29: Ley 1496 de 2011, art. 7 CST art. 143",
+     "url": null,
+     "note": "Added 'género' to the barred grounds (nationality and race were kept) and added para. 3, which presumes any salary difference unjustified until the employer shows objective factors. This strengthens the protection; the answer stays Yes."
+    }
+   ],
+   "missing": "Practice evidence on wage discrimination against migrant workers for 2000-2015 (labour inspection data, ILO/CMW observations on Colombia, e.g. CMW concluding observations of 2009 and 2015). The amending-act text of Ley 1496 de 2011 was seen only through the consolidated CST notes.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "reason": "On every date the text ties the work permit to the sponsoring employer. In 1996: 'podrá autorizar ... el cambio de empleador'. In 2001: the visa lapses 'Por cambio de empleador', with a new application within 30 days. In 2004: art. 85 'para el empleador o contratante que avaló su solicitud', and art. 9.9. In 2017: art. 20 'exclusivamente para el cargo, entidad'. A change is possible only through a new visa or authorisation, which matches the 50-point option throughout. Open-permit categories (spouse of a national, refugee, resident, and Mercosur from 2017) existed alongside.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 arts. 13, 92, 176",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996. The visa now lapses automatically on a change of employer, with 30 days to apply for a new visa in Colombia. Most provisions took effect two months after publication (art. 175). The employer-tied structure is unchanged."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 arts. 9.9, 85",
+     "url": null,
+     "note": "Replaced Decreto 2107 (art. 125). Same rule: the visa ends on a change of employer except for spouse/parent-of-national, refugee and resident visas, and the worker must work for the employer that sponsored the visa unless the Ministry authorises a change."
+    },
+    {
+     "name": "2010-12-29: Ley 1429 de 2010, art. 65 par. 3 CST arts. 74-75",
+     "url": null,
+     "note": "Removed the quota of Colombian workers that limited how many foreigners employers could hire. This widened migrants' access to jobs, but the visa tie to a specific employer remained."
+    },
+    {
+     "name": "2013-04-24: Decreto 834 de 2013 art. 76",
+     "url": null,
+     "note": "Repealed most of Decreto 4000 de 2004. Visa requirements moved to ministerial resolutions (Res. 4130 de 2013, later Res. 532 and 5512 de 2015)."
+    },
+    {
+     "name": "2017-08-02: Resolución 6045 de 2017 arts. 13, 20, 23",
+     "url": null,
+     "note": "V/M/R visa system. Job-based M and V visas carry a permit 'exclusivamente para el cargo, entidad o profesión'. Family, Mercosur and refugee M visas and R visas carry an open permit. The structure is the same."
+    }
+   ],
+   "missing": "Decreto 834 de 2013 (text on work permits and visa termination) and Resolución 4130 de 2013 work-permit provisions, both in force on 1 Jan 2015; the entry-into-force article of Decreto 4000 de 2004 (whether it governed on 1 Jan 2005); Decreto 2622 de 2009 amendments; any practice evidence on visa changes 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": "No",
+   "reason": "Every text from 1996 to 2017 bars work for the spouse or partner on a beneficiary visa: 'la ocupación del beneficiario será hogar o estudiante y no podrá autorizarse ocupación diferente' (1996 art. 24; 2001 art. 92; 2004 art. 53), then 'no permite trabajar' (2017 art. 28). No protection existed between 2000 and 2020 that was later repealed. The spouse must obtain a visa of his or her own in order to work.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 art. 92",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 art. 24 with the same rule: beneficiary occupation limited to 'hogar o estudiante'. The answer stays No."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 art. 53",
+     "url": null,
+     "note": "Same rule carried over: 'no podrá autorizarse ocupación diferente'. The answer stays No."
+    },
+    {
+     "name": "2017-08-02: Resolución 6045 de 2017 arts. 26, 28, 29",
+     "url": null,
+     "note": "The beneficiary visa for spouse or partner of an M, R or some V holders: 'La visa en calidad de beneficiario no permite trabajar' (art. 28). The answer stays No."
+    }
+   ],
+   "missing": "Decreto 834 de 2013 and Resolución 4130 de 2013 provisions on beneficiary visas and work, in force on 1 Jan 2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "reason": "Throughout 2000-2020, visas tied to a job or an employer ended, or had to be replaced, when employment ended. A fixed window to obtain a new visa without leaving the country existed at every date: 'dentro del mes siguiente' (D. 2371/1996 art. 15), then 'dentro de los treinta (30) días siguientes a la ocurrencia del hecho' (D. 2107/2001 art. 13; D. 4000/2004 art. 9; D. 834/2013 art. 15), then 30 business days (Res. 6045/2017 art. 65). Visas not tied to work (spouse, refugee, resident) were exempt. This matches the middle option at every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 (repeals Decreto 2371 de 1996, art. 176) Art. 13, num. 3(e)-(f), parágrafo 2",
+     "url": null,
+     "note": "Replaced the 1996 rule (new visa within one month of the conditions ending; change of employer within 30 days) with automatic lapse ('caducidad') on change of employer or end of the authorised activity, plus a 30-day window to request a new visa. Same answer option."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 9 (9.9, 9.10), parágrafo 2; arts. 125-126",
+     "url": null,
+     "note": "Repealed Decreto 2107 (except arts. 28-38) and took effect two months after publication on 1 Dec 2004. It kept termination on change of employer or end of activity, exempted spouse, parent, refugee and resident visas, and kept the 30-day window for a new visa. Same answer."
+    },
+    {
+     "name": "2009-07-13: Decreto 2622 de 2009 Art. 2 (amends num. 9.9 of Decreto 4000 de 2004)",
+     "url": null,
+     "note": "Reworded 9.9; the exemption no longer lists the parent-of-a-national visa. The rule for work-based visas is unchanged."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 15 num. 5 and parágrafo; art. 76",
+     "url": null,
+     "note": "Repealed Decreto 4000. The visa ends when its enabling conditions change or end, with 30 days to request a new visa from inside Colombia. Same answer."
+    },
+    {
+     "name": "2017-10-31: Resolución 6045 de 2017 Art. 65",
+     "url": null,
+     "note": "Effective 90 days after publication on 2 Aug 2017. It gives 30 business days of automatic regular stay after early termination of a visa, to leave or apply for a new one. This is the rule behind the 2020 starting answer."
+    }
+   ],
+   "missing": "I have no practice evidence for any period on how the DAS, the Ministry or Migración Colombia applied the 30-day rule. I did not read Decreto 2073 de 1999 to check whether it amended arts. 15/150 of Decreto 2371 before 2000. I did not read the text of Decreto 1067 de 2015 art. 2.2.1.11.1.12 or Resolución 6045 art. 63.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": "Yes, migrants have a right to the same employment conditions and protections",
+   "reason": "CST art. 2 makes the whole Code (hours, overtime, rest, holidays, dismissal, occupational safety) apply to all inhabitants 'sin consideración a su nacionalidad'. Art. 10 gives all workers 'las mismas protección y garantías', and art. 13 makes these an unwaivable minimum. These texts were in force on every date. The 2010 and 2011 changes did not alter the protection for migrant workers.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2010-12-29: Ley 1429 de 2010, art. 65 par. 3 CST arts. 74-75",
+     "url": null,
+     "note": "Repealed the quota of Colombian workers and the equal-conditions rule for nationals working beside foreigners. Equal treatment of migrant workers continues under CST arts. 2, 10 and 13, so the answer is unchanged."
+    },
+    {
+     "name": "2011-12-29: Ley 1496 de 2011, art. 2 CST art. 10",
+     "url": null,
+     "note": "Equality of workers clause rephrased to add gender and sex. Equal 'protección y garantías' for all workers kept; the answer is unchanged."
+    }
+   ],
+   "missing": "Practice evidence on working conditions of migrant workers 2000-2015 (labour inspection, CMW concluding observations 2009/2015, ILO CEACR).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of social security protections",
+   "reason": "The deciding words are Ley 100 de 1993 art. 3 ('a todos los habitantes del territorio nacional') and art. 153 ('obligatoria para todos los habitantes en Colombia… corresponde a todo empleador la afiliación de sus trabajadores'), with art. 15 placing everyone with a work contract in mandatory affiliation. These words, including the clause on foreigners, are in every version between 2000 and 2020. The only amendment, Ley 797 de 2003, kept that clause, and C-834 de 2007 confirmed that foreigners have the right to social security. So the starting answer holds on every date. Implementation is carried over because I found no practice evidence for 2000–2015.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2003-01-29: Ley 797 de 2003, art. 3 (modifies Ley 100 de 1993 art. 15) Ley 100 de 1993 art. 15",
+     "url": null,
+     "note": "Rewrote who must join the pension system: mandatory affiliation now also covers contractors and independent workers. Both the earlier text and the new one say 'Los extranjeros que en virtud de un contrato de trabajo permanezcan en el país y no estén cubiertos por algún régimen de su país de origen o de cualquier otro', so foreign workers' coverage did not change."
+    },
+    {
+     "name": "2007-10-10: Corte Constitucional, Sentencia C-834 de 2007 Ley 789 de 2002 art. 1",
+     "url": null,
+     "note": "Upheld 'los colombianos' in the definition of the social protection system. The Court held that this wording 'no discriminó a los extranjeros, ni les vulneró sus derechos al trabajo y a la seguridad social', and that foreigners in Colombia may join and stay in the Sistema General de Seguridad Social on the terms the law sets. It confirms the existing right and does not change it."
+    }
+   ],
+   "missing": "The consolidated text of Constitution arts. 48 and 100 and CST arts. 10 and 13 (the pages for these were blocked or failed to load); the text of Ley 1438 de 2011 art. 3 amending Ley 100 art. 153; and any practice evidence from 2000–2015 on whether foreign workers with work visas were actually affiliated (Ministry of Labour or ILO reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of unemployment benefits",
+   "reason": "The starting answer rests on cesantías (CST art. 249) and the CST art. 65 duty to pay them, which cover every worker regardless of nationality, together with the equality rules in Constitution arts. 13 and 100. Nothing between 2000 and 2020 added a nationality condition. Ley 789 de 2002 and Ley 1636 de 2013 changed and widened unemployment protection, with access tied to contributions to the Cajas. C-834 de 2007 held that the reference to 'colombianos' in Ley 789 does not breach foreigners' rights. So the answer is the same on every date. Implementation is carried over because I found no practice evidence for those dates.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2002-12-27: Ley 789 de 2002 arts. 1, 8, 9, 29 (CST art. 65)",
+     "url": null,
+     "note": "Replaced CST art. 65 (non-payment penalty at termination) and created a scheme of subsidies and services for the unemployed through the Cajas de Compensación. Art. 1 frames the system as being for 'los colombianos'. None of these provisions sets a nationality condition on cesantías or severance-related payments."
+    },
+    {
+     "name": "2007-10-10: Corte Constitucional, Sentencia C-834 de 2007 Ley 789 de 2002 art. 1",
+     "url": null,
+     "note": "Declared art. 1 constitutional and held that naming Colombians 'no discriminó a los extranjeros, ni les vulneró sus derechos al trabajo y a la seguridad social'. The answer does not change."
+    },
+    {
+     "name": "2013-06-18: Ley 1636 de 2013 arts. 1-2, 12; art. 48 (repeal of Ley 789 art. 8)",
+     "url": null,
+     "note": "Created the Mecanismo de Protección al Cesante, made up of the employment service, training, FOSFEC benefits and cesantías accounts. Benefits are tied to contributions to the Cajas, not to nationality. It replaced Ley 789's unemployment subsidy, so protection grew and foreign workers were not excluded."
+    }
+   ],
+   "missing": "The consolidated text of CST arts. 10, 13 and 249 (all CST pages were blocked or failed to load); the repealed text of Ley 789 de 2002 art. 8 and its regulation (Decreto 827 de 2003), to check for any nationality or ID condition on the 2003–2013 subsidy; Ley 1636 art. 13 (access requirements); and practice evidence from 2000–2015 on foreign workers' access to cesantías or FOSFEC.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "reason": "At every date a decree provided a route from temporary to resident status after 5 continuous years on a temporary visa: D. 2371/1996 art. 144, D. 2107/2001 art. 88, D. 4000/2004 art. 51 (as amended in 2009), and D. 834/2013 art. 8. Temporary worker visas were among the eligible categories, so the answer is 'Yes' at every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 88",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 art. 144 (5 years on a temporal inmigrante or ordinaria visa). Kept the 5-year path from temporary to Residente Calificado and added 3 years for spouses and parents of Colombians."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 51",
+     "url": null,
+     "note": "Same 5-year path (3 years for spouse or parent), with the list of excluded visa types. Effective two months after publication on 1 Dec 2004."
+    },
+    {
+     "name": "2009-07-13: Decreto 2622 de 2009 Art. 15 (replaces art. 51 of Decreto 4000)",
+     "url": null,
+     "note": "Restated the 5-year path for Temporal visa holders, added parents of Colombians and adult beneficiaries, and revised the exclusions. The path for temporary workers continues."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 8",
+     "url": null,
+     "note": "RE visa after 5 years on listed TP visas, or 3 years on TP-10. Same answer."
+    },
+    {
+     "name": "2017-10-31: Resolución 6045 de 2017 Art. 21",
+     "url": null,
+     "note": "R visa after 2 years (M visas under numerals 1-3 of art. 17) or 5 years (other M visas). Basis of the 2020 answer."
+    }
+   ],
+   "missing": "I found no practice evidence on how resident visas were granted to former temporary workers in any period. I did not check whether Decreto 2073 de 1999 amended art. 144 of Decreto 2371. I did not read the visa resolutions of 2013-2014 that set the TP codes in force on 1 Jan 2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": "No",
+   "reason": "Every regime in the window ties eligibility for residence to the type of temporary visa held. D. 2371/1996 excluded students and medical-treatment visas. D. 2107/2001 and D. 4000/2004 (as amended in 2009) list visas that 'No podrán solicitar Visa de Residente Calificado'. D. 834/2013 lists only certain TP codes. So the answer is 'No' throughout.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Art. 88 parágrafo 2",
+     "url": null,
+     "note": "Replaced the exclusions in D. 2371/1996 art. 144 with a longer list of visas that cannot lead to Residente Calificado. Still conditional on visa type."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 51",
+     "url": null,
+     "note": "Kept a list of excluded visa types. Still conditional."
+    },
+    {
+     "name": "2009-07-13: Decreto 2622 de 2009 Art. 15, parágrafo 1",
+     "url": null,
+     "note": "Revised the exclusion list. Still conditional."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 8",
+     "url": null,
+     "note": "Positive list of eligible TP visas. Still conditional."
+    },
+    {
+     "name": "2017-10-31: Resolución 6045 de 2017 Art. 21",
+     "url": null,
+     "note": "Only M visas (and R beneficiaries) count toward the R visa; V visas, including those for temporary work, do not. Still conditional."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": "Yes, but limited",
+   "reason": "Migrant workers' access to labour redress rests on Constitution art. 100 and the Labour Code's nationality-neutral rules (art. 10 'Todos los trabajadores... tienen la misma protección y garantías'; compensation under arts. 64-65). None of these changed in substance between 2000 and 2020 as far as the material shows. The starting answer 'Yes, but limited' (limited to regular migrants with a formal contract) therefore applies at every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2011-12-29: Ley 1496 de 2011 Art. 2 (amends CST art. 10)",
+     "url": null,
+     "note": "Equality-of-workers clause rewritten to cover men and women workers and to name gender or sex among the abolished distinctions. Equal protection of all workers is unchanged, so the indicator is not affected. The entry-into-force date is assumed to be publication; I did not see it in the text."
+    }
+   ],
+   "missing": "I did not read CST arts. 64, 65 and 249 or their vigencia notes (Ley 789 de 2002 art. 28 amending art. 64 is unread). I did not read the 1999-2015 version of Constitution arts. 13, 25 and 100. I found no practice evidence (Ministerio del Trabajo inspections, Defensoría or ILO reports) on migrant workers' labour claims for any period.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Decisive words: Ley 100 art. 168, emergency care for 'todas las personas, independientemente de la capacidad de pago', and Decreto 412/1992 art. 2 (now 2.5.3.2.2). These guarantee emergency care to everyone. Full access comes through affiliation, which on every date required a lawful status: a work contract or identity document for foreigners, and from 2017 the PEP. Irregular migrants have had only emergency or basic care, so the answer is the middle option on every date. The 2017 instruments (Decreto 866, Decreto 2228, SU-677) widened the protection within that category, hence 'not the same'.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "1993-12-23: Ley 100 de 1993 Arts. 157, 168",
+     "url": null,
+     "note": "Baseline in force throughout. Art. 168 requires initial emergency care for all persons regardless of ability to pay. Art. 157 builds affiliation around 'todo colombiano', with the contributory regime for people with a work contract."
+    },
+    {
+     "name": "1992: Decreto 412 de 1992 Art. 2 (compiled as Decreto 780 de 2016 art. 2.5.3.2.2)",
+     "url": null,
+     "note": "Baseline duty of all health institutions to give initial emergency care 'independientemente de la capacidad socioeconómica'. It was compiled without change in Decreto 780 de 2016."
+    },
+    {
+     "name": "2017-05-27: Decreto 866 de 2017 Art. 1 (substitutes Decreto 780 de 2016, Libro 2, Parte 9, Título 2, Capítulo 6, arts. 2.9.2.6.1 ff.)",
+     "url": null,
+     "note": "Sets up transfers of surplus ECAT/Fosyga funds to pay for initial emergency care of nationals of bordering countries, including irregular migrants. It extends funding of emergency care to them but not full affiliation."
+    },
+    {
+     "name": "2017-11-15: Corte Constitucional, Sentencia SU-677 de 2017 —",
+     "url": null,
+     "note": "Unification ruling with a general rule: 'los extranjeros con permanencia irregular ... tienen derecho a recibir atención básica y de urgencias con cargo al régimen subsidiado cuando carezcan de recursos económicos'. This confirms and somewhat widens irregular migrants' access."
+    },
+    {
+     "name": "2017-12: Decreto 2228 de 2017 Art. 1 (modifies Decreto 780 de 2016 art. 2.1.5.1)",
+     "url": null,
+     "note": "The vigencia note shows art. 2.1.5.1 (subsidised-regime populations) was modified by Decreto 2228 de 2017. The listed group 'Migrantes venezolanos sin capacidad de pago ... con Permiso Especial de Permanencia - PEP vigente' gives poor regularised Venezuelans subsidised affiliation, which widens the class of covered statuses. Exact date not shown in the page text."
+    }
+   ],
+   "missing": "Practice evidence for 2000-2015 on foreigners' health access (Defensoría or tutela statistics). Decreto 806 de 1998 and Decreto 1703 de 2002 on affiliation of foreigners and the documents accepted before Decreto 2353 de 2015. Original text and dates of Decreto 2228 de 2017 and Resolución 3015 de 2017. Ley 1122 de 2007 and Ley 1438 de 2011 to confirm they did not change foreigners' access.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Before Decreto 057 de 2021, no housing rule addressed migrants. Eligibility rested on household income, and the postulation documents ask for a 'Fotocopia de la cédula de ciudadanía de los mayores de 18 años'. I found no dated event in 2000-2020 that changed foreigners' eligibility, so the starting answer is carried back unchanged. Concern: the cédula de ciudadanía requirement suggests that foreigners, even regular ones, were in effect excluded from the general FONVIVIENDA and Caja subsidies before 2021, so the 2020 'Yes, for certain statuses' looks generous and 'No' may be more accurate. This is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2015-05-26: Decreto 1077 de 2015 Arts. 2.1.1.1.1.1.3, 2.1.1.1.1.1.4 and postulation documents",
+     "url": null,
+     "note": "Compiles the earlier subsidy rules (e.g. Decreto 2190 de 2009 art. 3) without substantive change. Eligibility is by household income, and postulation requires a 'cédula de ciudadanía' copy for adults. It does not change migrants' position."
+    },
+    {
+     "name": "2021: Decreto 057 de 2021 Art. 10 (adds Sección 9, arts. 2.1.1.6.9.1 ff. to Decreto 1077 de 2015)",
+     "url": null,
+     "note": "Creates a rental subsidy for Venezuelan migrant households with cédula de extranjería or a valid PEP. This is outside the window and does not bear on the answers for 2000-2015."
+    }
+   ],
+   "missing": "The subsidy regulations in force in 2000 and 2005 (Decreto 824 de 1999, Decreto 975 de 2004) and Decreto 2190 de 2009 in its original text, to check identity-document and nationality requirements. The vigencia note for the postulation-documents article in Decreto 1077. Practice evidence on foreigners' access to housing subsidies before 2020. Ley 3 de 1991 itself (researcher's E1 and E2 are unverified).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": "Yes (including irregular migrants)",
+   "reason": "Three texts decide this. The first is CMW art. 30, made part of national law by Ley 146 de 1994 and effective only from 1 July 2003: access to public schools 'no podrá denegarse ni limitarse a causa de la situación irregular'. The second is Decreto 1860 de 1994 art. 4 / Decreto 1075 art. 2.3.3.1.2.3, which covers 'todos los residentes ... sin discriminación alguna' but does not mention migration status. The third is the 2017-2018 circulars and Decreto 1288 de 2018. Before July 2003 there was no express guarantee for children in an irregular situation, so 2000 is coded as conditional. Between 2005 and 2013, Decreto 4000 de 2004 told schools to demand a study visa; I treat this as a lower-ranking rule that conflicts with the statute-incorporated guarantee and affects implementation, not as a change to the protection answer. A reviewer could reasonably code 2010 as conditional instead.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2003-07-01: International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (approved by Ley 146 de 1994) Art. 30",
+     "url": null,
+     "note": "The Convention entered into force internationally under art. 87(1). From then on, Ley 146's text 'El acceso de los hijos de trabajadores migratorios a las instituciones de enseñanza preescolar o las escuelas públicas no podrá denegarse ni limitarse a causa de la situación irregular' had effect in Colombia. This is the express protection for children in an irregular situation."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Reporting-duties article immediately preceding art. 84 (number not shown in the text read)",
+     "url": null,
+     "note": "Schools had to demand from foreign students of regular courses 'la visa que los faculte para realizar sus estudios antes de la iniciación de clases' and to inform the DAS. This was a regulatory visa condition on enrolment that contradicts CMW art. 30."
+    },
+    {
+     "name": "2007-05-08: Ley 1098 de 2006 (Código de la Infancia y la Adolescencia) Arts. 1-3",
+     "url": null,
+     "note": "Under art. 3, every person under 18 holds rights under the code 'sin discriminación alguna'. In force six months after promulgation (art. 216). It is a general framework and does not deal specifically with migration status."
+    },
+    {
+     "name": "2013: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Repealed Decreto 4000 de 2004, including the student-visa provisions. The repeal note 'Derogado por el art. 76, Decreto Nacional 834 de 2013' appears on arts. 39 and 84; I did not see the note on the school-visa paragraph itself."
+    },
+    {
+     "name": "2015-05-26: Decreto 1075 de 2015 Arts. 2.3.3.1.2.1, 2.3.3.1.2.3",
+     "url": null,
+     "note": "Decreto 1860 de 1994 arts. 2 and 4 were compiled without substantive change. The text still reads 'Todos los residentes en el país sin discriminación alguna...' and carries the source note '(Decreto 1860 de 1994, artículo 4)'."
+    },
+    {
+     "name": "2018-04-10: Circular Conjunta 16 de 2018 (MEN–Migración Colombia) Whole text",
+     "url": null,
+     "note": "An instructivo for children arriving from Venezuela. As described in T-185/21, it allows Venezuelan children to enrol in public schools 'aún si estos no cuentan con PEP o visa'. I did not see the circular's own text."
+    },
+    {
+     "name": "2018-07-25: Decreto 1288 de 2018 Whole text (validation of studies; adds to Decreto 1075 de 2015)",
+     "url": null,
+     "note": "Guarantees RAMV registrants access to the institutional offer, including education, and provides free validation and placement of Venezuelan students."
+    }
+   ],
+   "missing": "Constitution arts. 44 and 67 (text not shown in this session). The entry into force of Decreto 4000 de 2004 (published 1 Dec 2004) and the number of its school-visa article. The school/enrolment provisions of Decreto 2371 de 1996 and Decreto 2107 de 2001 (in force on 2000-01-01 and 2005-01-01) and of Decreto 834 de 2013 (2015). The text of Circulares Conjuntas 01/2017 and 16/2018. Practice evidence on enrolment of migrant children before 2016 (Defensoría, Dejusticia, UNICEF).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 127,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to public adult educational institutions and services to migrants (such as degree-level course and vocational training) commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Ley 30 de 1992 arts. 5 and 14 open higher education to those who meet academic conditions, without any nationality bar. Decreto 860 de 2003 expressly covers 'personas nacionales o extranjeras'. The visa regime (Decreto 4000 art. 39 and the duty on establishments to demand 'la visa que los faculte para realizar sus estudios') limits access to foreigners with a regular status. No event between 2000 and 2020 widened access to irregular migrants or removed the regular-status condition, so the conditional answer holds on every date. The starting citation's reliance on T-068/12 is doubtful: as read, that ruling concerns an ICETEX loan for a student and says nothing about foreigners' access.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2003-04-09: Decreto 860 de 2003 Arts. 1-3",
+     "url": null,
+     "note": "Sets admission requirements for 'personas nacionales o extranjeras' with secondary or higher studies completed abroad (a convalidated bachiller title and an equivalent Examen de Estado; postgraduate admission without convalidation). In force on publication, 9 April 2003. It makes access easier for foreign-educated applicants but does not change which migration statuses may study."
+    },
+    {
+     "name": "2004-12-01: Decreto 4000 de 2004 Art. 39 and the reporting-duties article preceding art. 84",
+     "url": null,
+     "note": "Created the Visa Temporal Estudiante for studies in public or private establishments and required educational establishments to demand the student visa of foreign students before classes. This confirms the condition of regular status."
+    },
+    {
+     "name": "2013: Decreto 834 de 2013 Art. 76",
+     "url": null,
+     "note": "Repealed Decreto 4000 art. 39 ('Derogado por el art. 76, Decreto Nacional 834 de 2013'). The student-visa regime continued under the new migration decree and visa resolutions; the requirement of regular status did not lapse."
+    },
+    {
+     "name": "2014: Ley 1740 de 2014 Art. 25 (repeals Ley 30 de 1992 art. 32)",
+     "url": null,
+     "note": "Affects inspection and oversight only. Ley 30 arts. 5 and 14 are unchanged, so it does not touch the indicator."
+    },
+    {
+     "name": "2018-07-25: Decreto 1288 de 2018 Art. 6",
+     "url": null,
+     "note": "Orders special measures for convalidating higher-education degrees from Venezuela for RAMV/PEP holders. These are regularised Venezuelans, so the status-based scope is unchanged."
+    }
+   ],
+   "missing": "The visa decree in force on 2000-01-01 (Decreto 2371 de 1996) and its student-visa and school-reporting provisions. Decreto 834 de 2013 and the 2013-2015 visa resolutions on study. SENA admission rules for foreigners. Any practice evidence on migrants' access to public universities or SENA before 2020.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Art. 13's ban on discrimination for 'national … origin', together with art. 100, was in force unchanged from 2000 to 2020. C-385/2000 and C-311/2007, both read, apply art. 13 to strike rules disadvantaging foreigners as such. The answer is therefore Yes on every date. Implementation is held at the starting 'Sometimes' because there is no dated evidence of a shift and no migrant-specific practice evidence for 2000-2015.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2000-04-05: Corte Constitucional, Sentencia C-385 de 2000 Constitution arts. 13 and 100 (review of Labour Code arts. 384, 388, 422, 432)",
+     "url": null,
+     "note": "It applied art. 13 to foreigners. Restrictions under art. 100 'cannot be invoked by the legislator in an abstract manner' and must be 'express, necessary, minimal and indispensable'. This confirms rather than changes the existing Yes."
+    },
+    {
+     "name": "2007-05-03: Corte Constitucional, Sentencia C-311 de 2007 Constitution art. 13 (review of Labour Code arts. 388 and 422)",
+     "url": null,
+     "note": "It held that unequal treatment based 'on the national origin of the worker' is expressly banned by art. 13. This confirms the protection without changing it."
+    }
+   ],
+   "missing": "An official confirmation that no acto legislativo amended art. 13 or art. 100. The text of Ley 1482 de 2011, a possible added criminal protection. Practice evidence on discrimination against migrants for 2000-2015 (Defensoría del Pueblo reports, CERD concluding observations on Colombia 2009/2015).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "reason": "The decisive words are 'podrá en cualquier momento ordenar la regularización de extranjeros' (Decreto 4000 art. 124, then Decreto 834 art. 62, then Decreto 1067 art. 2.2.1.11.7.10). They only empower the Government; they open no route by themselves. The MRD treats an enabling power alone as 'No', as in its Chile 2023 coding. Actual routes existed only while the windows of Decreto 2107 de 2001 (2001-2002) and Decreto 3970 de 2008 (2008-2009) were open, neither on a coded date, and then from the 2017 PEP onward, which supports the starting 'Yes' for 2020. Caveat: Decreto 4000 (art. 80) and Decreto 834 may have let overstayers pay a fine and get a safe-conduct pass to apply for a visa inside Colombia. I saw this only in search snippets and could not read it. If the text confirms it, 2010 and 2015 would be 'Yes'.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2001-10-08: Decreto 2107 de 2001 Arts. 163-164 (Título X, Regularización de extranjeros); art. 14 par. 2; art. 176",
+     "url": null,
+     "note": "Replaced Decreto 2371 de 1996 and opened a one-time window: 'El extranjero que hubiese ingresado al país con anterioridad al treinta y uno (31) de diciembre de 2000 y se encuentre en permanencia irregular ... podrá regularizar su situación migratoria', applications due 'dentro de los ciento veinte (120) días calendario siguientes a la fecha de publicación'. The window had closed before 1 Jan 2005."
+    },
+    {
+     "name": "2005-02-01: Decreto 4000 de 2004 Art. 124; arts. 125-126",
+     "url": null,
+     "note": "Repealed most of Decreto 2107 and kept only a standing power: 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' Art. 126 puts entry into force two months after publication (DO 45749, 1 Dec 2004), contrary to the Gestor Normativo's date of 1 Dec 2004."
+    },
+    {
+     "name": "2008-10-14: Decreto 3970 de 2008 Arts. 1, 2, 11, 12, 13",
+     "url": null,
+     "note": "Used art. 124 to order a regularisation: 'El extranjero que hubiere ingresado al país antes del 1 de abril de 2008 y se encuentre en permanencia irregular, podrá regularizar su situación migratoria', applying 'dentro de los 180 días calendario siguientes' to its entry into force, 30 days after publication. Employers were not fined meanwhile (art. 11) and the grant stayed discretionary (art. 12). The window closed before 1 Jan 2010."
+    },
+    {
+     "name": "2013-04-25: Decreto 834 de 2013 Art. 62 (and art. 76, repealing Decreto 4000)",
+     "url": null,
+     "note": "Re-enacted the same standing power: 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' The answer does not change. The entry-into-force date is the researcher's and was not shown in the page text."
+    },
+    {
+     "name": "2015-05-26: Decreto 1067 de 2015 Art. 2.2.1.11.7.10",
+     "url": null,
+     "note": "Compiled Decreto 834 art. 62 word for word: 'ARTÍCULO 2.2.1.11.7.10. De la regularización. El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros. (Decreto 834 de 2013, art. 62)'. I verified this on the Gestor Normativo (i=74000)."
+    },
+    {
+     "name": "2017-07-25: Resolución 5797 de 2017 (Ministerio de Relaciones Exteriores) Arts. 1-2",
+     "url": null,
+     "note": "Created the Permiso Especial de Permanencia for Venezuelans present in Colombia who entered with a passport through an official crossing, have no criminal record and face no expulsion. It is discretionary, lasts 90 days and is renewable. Later rounds and the PEP-RAMV (2018) reached further. This gives the regularisation opportunity behind the 'Yes' of 1 Jan 2020."
+    }
+   ],
+   "missing": "The text of Decreto 2371 de 1996 (in force on 1 Jan 2000), to check for any regularisation route. Decreto 4000 de 2004 art. 80 (salvoconducto for 'el extranjero que pudiendo solicitar visa en el territorio nacional, haya incurrido en permanencia irregular') and the matching provision of Decreto 834 de 2013, i.e. any standing in-country regularisation for overstayers. The publication date of Decreto 3970 de 2008 and any extension of its window. Practice data on the 2001 and 2008 regularisations.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": "Yes",
+   "reason": "Constitution art. 13 bans discrimination on grounds of 'raza, origen nacional' for all persons and has been in force since 1991. Art. 100 gives foreigners the same civil rights, Ley 146 de 1994 incorporates the CMW art. 7 non-discrimination clause, and CST art. 143 bars pay differences on racial grounds. Ley 2136 de 2021 art. 4, cited by the MRD, postdates 2020 and is irrelevant for the earlier dates. The answer is Yes on every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Constitution art. 13 text on an official portal (not opened in this session); Ley 1482 de 2011 text (criminal anti-discrimination, Nov 2011) to record as an event; practice evidence on racial discrimination against migrants 2000-2015 (CERD concluding observations on Colombia, Defensoría reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": "No",
+   "reason": "I keep the starting 'No' on every date, because no event between 2010 and 2020 narrowed the law. Starting-answer concern: since Ley 962 de 2005 art. 39, Ley 43 de 1993 art. 5 parágrafo 3 has said that children of foreigners born in Colombia 'a los cuales ningún Estado les reconozca la nacionalidad, serán colombianos y no se les exigirá prueba de domicilio'. That is arguably a statutory guarantee for children who would otherwise be stateless (but not for stateless adult migrants). If so, 'Yes' would be right from 2005 on, including on 1 Jan 2020, and the answer for 2000 would stay 'No'. Under the instructions I record this as a concern, not a change. Nothing seen suggests a protection existed in 2000 and was later repealed.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2005-07-08: Ley 962 de 2005 Art. 39 (amending Ley 43 de 1993 art. 5, incl. parágrafo 3)",
+     "url": null,
+     "note": "Added to art. 5: 'los hijos de extranjeros nacidos en territorio colombiano a los cuales ningún Estado les reconozca la nacionalidad, serán colombianos y no se les exigirá prueba de domicilio', with proof by a statement from the parents' consulate. This bears directly on the indicator. The date is the law's date from the country list; the page text does not show it."
+    },
+    {
+     "name": "2012-11-19: Ley 1588 de 2012 Approval of the 1954 and 1961 Conventions (1961 Convention art. 1)",
+     "url": null,
+     "note": "Congress approved the 1954 and 1961 statelessness conventions. Art. 1 of the 1961 Convention requires nationality for 'la persona nacida en su territorio que de otro modo sería apátrida'. The treaty binds only once ratified; ratification of the 1961 Convention is not shown."
+    },
+    {
+     "name": "2019-09-16: Ley 1997 de 2019 Art. 1 (parágrafo added to Ley 43 de 1993 art. 2)",
+     "url": null,
+     "note": "Presumed residence and intent to stay for Venezuelan parents, regular or irregular, and for asylum seekers, so their children born in Colombia from 1 Jan 2015 qualify for nationality. This happened after 2015, before the starting date."
+    },
+    {
+     "name": "2019-10-07: Ratification of the 1954 Convention relating to the Status of Stateless Persons —",
+     "url": null,
+     "note": "Colombia ratified the 1954 Convention ('Que el 7 de octubre de 2019, Colombia ratificó...'), according to a later resolution's recitals. It offers naturalisation facilities, not a guarantee of nationality. This happened after 2015."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": null,
+   "same": null
+  }
+ ]
+}

@@ -1,0 +1,4178 @@
+{
+ "test": "history",
+ "country": "chile",
+ "compared_with": "opus",
+ "cost": 10.96,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": "No",
+   "reason": "The 2023 'Yes' rests on Ley 21.325 (Arts. 7, 22 No. 2, 28, 41, 70) and Decreto 177, all published in 2021 or later. Before that, the DL 1.094 page shows no child-specific terms. The only child-specific statutory rule before 2020 is Ley 20.430 Chapter IV (unaccompanied or separated minors), and it is confined to asylum seekers. Because it was in force on the MRD's 2020 'No' date, it cannot justify a different answer for 2015. Possible concern about the starting answer: if Ley 20.430 Arts. 38-40 were read as a special child protection, the 2020 'No' (and the 2015 answer) could be questioned. The packet does not show the text of those articles.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430, Establece disposiciones sobre protección de refugiados Arts. 38-40 (Título IV, Capítulo IV); Art. 49",
+     "url": null,
+     "note": "Created a refugee statute containing a 'Procedimiento Especial para Menores no Acompañados o Separados de sus Familias', limited to asylum seekers and refugees. Art. 49 repealed DL 1.094's refugee provisions. It was still in force in 2020, when the MRD coded 'No', so it does not change the answer between the task's dates."
+    },
+    {
+     "name": "2021-04-20: Ley 21.325 de Migración y Extranjería Arts. 22 No. 2, 28, 41, 70",
+     "url": null,
+     "note": "Introduced the best interest of the child and special rules for migrant children. Art. 22 No. 2 calls for 'especial preocupación por grupos vulnerables como niños, niñas, adolescentes'. The law was published in 2021 and took effect in 2022, after every date in this task."
+    },
+    {
+     "name": "2022-02-12: Decreto Ley 1.094 Whole text",
+     "url": null,
+     "note": "DL 1.094 was repealed ('Esta norma ha sido derogada el 12-FEB-2022'). This is after 2020."
+    }
+   ],
+   "missing": "Text of Ley 20.430 Arts. 38-40 and the version history of Ley 20.430. The 2000-2020 version history of DL 1.094 and DS 597, including any provision on minors in DL 1.094 Arts. 4/14 and DS 597. Any executive measures of 2017-2019 on visas for children (e.g., Ministry of the Interior circulars or the 2018 visa decrees). Practice sources for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": "No",
+   "reason": "The provisions behind the 2023 'Yes' (Ley 21.325 Arts. 13, 22 No. 2, 70 and Decreto 177 Art. 10) all postdate 2020. Their predecessor, DL 1.094, shows no women-specific terms ('mujer' is not found on P5). No women-specific protection was found that was enacted and later repealed between 2000 and 2020. The answer is therefore 'No' on every date, consistent with the starting answer.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2021-04-20: Ley 21.325 de Migración y Extranjería Arts. 13, 22 No. 2, 70",
+     "url": null,
+     "note": "Introduced special consideration for women. Art. 22 No. 2 lists 'mujeres' among the 'grupos vulnerables', and Art. 70 mandates humanitarian subcategories that Decreto 177 implements. The law took effect in 2022, after every date in this task."
+    },
+    {
+     "name": "2022-02-12: Decreto Ley 1.094 Whole text",
+     "url": null,
+     "note": "DL 1.094 was repealed on 12 February 2022, which is after 2020."
+    }
+   ],
+   "missing": "The 2000-2020 version history of DL 1.094, particularly Art. 33 bis (the temporary residence for trafficking victims reportedly added by Ley 20.507 in 2011). DS 597 and its amendments. Ley 20.507. Any pre-2020 circulars on residence for pregnant women or victims of violence. Practice sources for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": "No",
+   "reason": "The cited protection, Ley 21.325 Art. 42 with its reference to Ley 20.422, entered into force in 2022. Its predecessor, DL 1.094, contains no 'discapacidad' in the text searched, and Ley 20.430 is likewise silent. No disability protection was found that existed between 2000 and 2020 and was later repealed. The answer is 'No' on all dates.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2021-04-20: Ley 21.325 de Migración y Extranjería Arts. 1 No. 13, 22 No. 2, 42",
+     "url": null,
+     "note": "Art. 42 provides that 'El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad ... soliciten sus permisos de residencia', and allows applications through a caregiver or representative. The law took effect in 2022, after every date in this task."
+    },
+    {
+     "name": "2022-02-12: Decreto Ley 1.094 Whole text",
+     "url": null,
+     "note": "DL 1.094 was repealed on 12 February 2022, which is after 2020."
+    }
+   ],
+   "missing": "The DS 597 text and its amendment history. The DL 1.094 version history for 2000-2020. Ley 20.422, to check for any migration-related provision. Practice sources for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The 2020 answer is 'No': no Chilean statute in force from 2000 to 2020 says that officers may not use force to prevent migrants from entering. DL 1.094 (1975) regulated entry and refusal of entry without such a rule. Ley 21.325 art. 21 (due process) only came into force in 2022. No repealed or narrowed protection between 2000 and 2020 was found, so the answer stays 'No' on every date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "Two kinds of text were not opened. (1) The consolidated text and version history of DL 1.094 and DS 597/1984 on LeyChile, especially the provisions on entry control and refusal of entry. (2) Any rules on police use of force in force 2000-2020, such as the Carabineros and PDI organic laws (DL 2.460) and the 2019 Carabineros use-of-force protocols. These would confirm that none prohibited force against migrants at the border.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The 2020 answer is 'No'. No statute in force from 2000 to 2020 prohibits officers from using lethal force to stop migrants entering. DL 1.094 is silent on force at the border, and Ley 21.325 art. 21 came later and does not address it. No earlier protection was found that was repealed, so the answer is 'No' on every date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "The same texts as for q9 were not opened. (1) The consolidated text and versions of DL 1.094 and DS 597/1984. (2) The police and PDI rules on firearms in force 2000-2020: DL 2.460, the Carabineros organic law and any use-of-force protocols. Only these would show whether any of them specifically restricted lethal force at the border.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": "Yes, the national law provides exemption",
+   "reason": "The 2020 'Yes' rests on Ley 20.507. P1 shows it was published on 8 April 2011, with a single version to date. It treats smuggled and trafficked persons as objects or victims of the offences ('personas objeto del tráfico ilícito de migrantes y víctimas de trata') and gives them protection in the criminal process (CPP art. 78 bis). Before April 2011 there was no such law, only art. 367 bis, which it repealed. So the answer is 'No' for 2000, 2005 and 2010 and 'Yes' for 2015. Concern about the starting answer: the P1 text contains no express non-punishment clause (the reader did not find 'no será sancionada' or 'no se perseguirá'). Also, DL 1.094 made clandestine entry a crime (art. 69, not read here), so smuggled migrants may have remained exposed to prosecution in 2020. The 2020 'Yes' is kept as given.",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2011-04-08: Ley 20.507 que tipifica los delitos de tráfico ilícito de migrantes y trata de personas Art. 1 (CP arts. 411 bis-411 octies; repeal of art. 367 bis); Art. 2 (CPP art. 78 bis)",
+     "url": null,
+     "note": "Before, the Código Penal punished only promoting entry or exit for prostitution (art. 367 bis), with no protection for the persons moved. Ley 20.507 repealed art. 367 bis. It created the offences of migrant smuggling (art. 411 bis: 'El que con ánimo de lucro facilite o promueva la entrada ilegal al país de una persona que no sea nacional o residente') and trafficking (art. 411 quáter), both aimed at the facilitator. It also added CPP art. 78 bis: 'Protección de la integridad física y psicológica de las personas objeto del tráfico ilícito de migrantes y víctimas de trata de personas. El Ministerio Público adoptará las medidas necesarias... tendientes a asegurar la protección de las víctimas'. This is the framework the 2020 'Yes' rests on."
+    }
+   ],
+   "missing": "Pages not read: (1) Ley 20.507 Art. 3 (DL 1.094 art. 33 bis) and its remaining articles. (2) DL 1.094's consolidated versions, especially art. 69 on clandestine entry and whether it was applied to smuggled persons, and any exemption for them. (3) The Código Penal version history for art. 367 bis (1995-2011). (4) The text of Decreto 342/2004 / Decreto 42/2005 promulgating the Palermo Protocols. (5) Practice sources for around 2015: the Mesa Intersectorial 2011-2017 statistics, the US TIP reports and INDH reports on whether victims were prosecuted or expelled.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": "No",
+   "reason": "None of the DL 1.094 versions read for the window (P9, P10, P11, P12) gives detained migrants a right to communicate with consuls. Art. 85 mentions consular representatives only as able to arrange the departure of deserting crew members. The express right ('Comunicarse con su representante consular') first appears in Ley 21.325 art. 134, in force February 2022. Starting-answer concern: Chile promulgated the Vienna Convention on Consular Relations by Decreto 709 of 1968, and promulgated treaties generally have force of law in Chile. Article 36 of that Convention could therefore support 'Yes' for every date. That decree's text was not in the material, so the 'No' is kept.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2002-05-31: Decreto Ley 1.094 (new consolidated version; amending act not identified in the page text) Arts. 84-90",
+     "url": null,
+     "note": "A new consolidated version of DL 1.094 starts on 31-May-2002. Its control and expulsion articles (84-90) still contain no consular-communication right for detained migrants. No change for this indicator."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49 (as noted in DL 1.094)",
+     "url": null,
+     "note": "Repealed DL 1.094 provisions 'en todo aquello que guarde relación con los refugiados'. Arts. 81-90 unchanged; no change for this indicator."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 (new consolidated version)",
+     "url": null,
+     "note": "New DL 1.094 version in force from 08-Apr-2011 to 11-Feb-2022. The expulsion articles contain no consular-communication provision; no change for this indicator."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 134 no. 4",
+     "url": null,
+     "note": "Replaced DL 1.094. Art. 134 gives migrants detained for expulsion the right to 'Comunicarse con su representante consular'. This is after the window and explains the 2023 'Yes'."
+    }
+   ],
+   "missing": "Decreto 709/1968 (Vienna Convention on Consular Relations) on LeyChile, and whether Chilean courts treat its art. 36 as directly applicable. The full text of Decreto Supremo 597/1984 arts. 164-176. The DL 1.094 version in force from 1991 to 2002, to confirm the text on 1 January 2000. The consular-notification rules of the Código Procesal Penal (2000-2005 reform).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "Every DL 1.094 version read for 2000-2020 allows deprivation of liberty to enforce expulsion (art. 89: 'permanecerá privado de su libertad en un establecimiento carcelario o en el lugar que el Ministro del Interior o el Intendente determinen') and makes no exception for children. The child-specific bar comes only with Ley 21.325 art. 134 in 2022. Nothing found shows a child protection that was repealed or narrowed before 2020.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2002-05-31: Decreto Ley 1.094 (new consolidated version) Arts. 81-90",
+     "url": null,
+     "note": "New version from 31-May-2002. Art. 89 still provides for deprivation of liberty pending an expulsion appeal, with no exception for children. No change for this indicator."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49",
+     "url": null,
+     "note": "Repealed DL 1.094's refugee provisions; arts. 81-90 unchanged. No change for this indicator."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094",
+     "url": null,
+     "note": "New version from 08-Apr-2011. The expulsion and detention articles are unchanged and contain no child exception."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 134",
+     "url": null,
+     "note": "Bars the expulsion-related deprivation of liberty for children: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes'. This is after the window."
+    }
+   ],
+   "missing": "Decreto Supremo 597/1984 arts. 164-176 in full; only the table of contents was read. The DL 1.094 version in force from 1991 to 2002. Any rules on detaining minors in the child-protection laws (Ley 20.084 or SENAME rules).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "DL 1.094 art. 89 expressly provides that the migrant 'permanecerá privado de su libertad en un establecimiento carcelario' while an expulsion appeal is pending. Arts. 81-82 subject irregular migrants to 'control inmediato' and removal. Throughout 2000-2020 the law authorised detention on the basis of immigration status rather than prohibiting it, and no protection was repealed in that period.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2002-05-31: Decreto Ley 1.094 (new consolidated version) Arts. 81-90",
+     "url": null,
+     "note": "New version from 31-May-2002. Art. 89 (deprivation of liberty pending an expulsion appeal) and arts. 81-84 (control and removal) were retained. No change for this indicator."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49",
+     "url": null,
+     "note": "Repealed DL 1.094's refugee provisions; the detention and expulsion articles are unchanged."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094",
+     "url": null,
+     "note": "New version from 08-Apr-2011. Arts. 81-90 unchanged; detention for expulsion still authorised."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 134",
+     "url": null,
+     "note": "Replaces the DL 1.094 scheme and still allows 'restricciones y privaciones de libertad' to enforce a final expulsion order. Ley 21.590 (2023) later set the maximum at five days. All of this is after the window; the answer stays 'No'."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": "Yes",
+   "reason": "The decisive words are in CPP Art. 95 (P2): any person deprived of liberty may be brought before a judge 'con el objeto de que examine la legalidad de su privación de libertad y, en todo caso... las condiciones en que se encontrare', and the judge 'podrá ordenar la libertad del afectado'. Together with constitutional amparo (Art. 21), this covers legality, conditions and, through legality, length of detention, and it applies to every person regardless of nationality. Before the CPP took effect, constitutional amparo alone gave the same three-part protection. I record no dated event: the Ley 20.074 amendment of Art. 132 is not supported by any page text shown, and Art. 132 is not decisive anyway.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The LeyChile version history of Constitution Art. 21 and its 1980 text; the entry-into-force schedule of Ley 19.696 (gradual regional implementation 2000-2005); DL 1.094 Art. 89 in full (judicial reclamation of an expulsion and detention pending it); and practice sources on migrant amparos for 2000-2015 (INDH annual reports, Supreme Court amparo rulings).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": "Yes",
+   "reason": "The 2020 answer cannot rest on Ley 21.325 Arts. 133-134, which entered into force only in February 2022 (P11, P12: DL 1.094 'derogada el 12-FEB-2022'). Its predecessor is DL 1.094 Arts. 81-84, which were unchanged from 1975 to 2022 (P14, P16, P18). There, expulsion required a 'decreto supremo fundado' and control measures were imposed on the individual 'infractor' (P15, P17). Because nothing changed between 2000 and 2020, every date keeps the starting answer. The starting implementation pair 'Sometimes; Effectively Always' is not a valid option, so I use 'Sometimes; Usually' throughout and record no shift.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "DL 1.094 Art. 89 and Decreto Supremo 597/1984 provisions on detention pending expulsion, with their version histories; CPP Art. 134 text and history; and practice sources on administrative migrant detention for 2000-2015 (INDH reports on the Calle Santa Cruz facility, Supreme Court amparo rulings).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "The decisive words are in Ley 20.968 (P19), in force from 22 November 2016: 'Sustitúyese el artículo 150 A...' to criminalise torture, and the new heading covering 'otros tratos crueles, inhumanos o degradantes'. These provisions apply to any person, migrants included. Before 2016, the constitutional ban on 'apremios ilegítimos', the CAT (Decreto 808/1988, binding through Constitution Art. 5) and the old Art. 150 A already covered torture and ill-treatment. So the answer is 'Yes' on every date, and the protection's content changed in 2016.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2016-11-22: Ley 20.968 (modifica Código Penal, tipifica tortura y otros tratos crueles, inhumanos o degradantes) Art. 1 (Código Penal, Arts. 150 A-150 F and title of párrafo 4)",
+     "url": null,
+     "note": "The law replaced Penal Code Art. 150 A with a full definition of torture ('todo acto por el cual se inflija intencionalmente a una persona dolores o sufrimientos graves...', including discrimination grounded in 'la nación, la raza, la etnia'). It also added Arts. 150 C-F, including Art. 150 D on cruel, inhuman or degrading treatment, and renamed the paragraph 'De la tortura, otros tratos crueles, inhumanos o degradantes'. This strengthens the protection; the answer stays 'Yes', since the protection existed before through the Constitution, the CAT and the old Art. 150 A."
+    }
+   ],
+   "missing": "The pre-2016 text of Penal Code Arts. 150 A-B (Ley 19.567 wording) from LeyChile versions; Constitution Art. 19 No. 1 and Art. 5 texts; Decreto 808/1988; and practice evidence on ill-treatment of migrants in 2000-2015 (INDH annual reports, CAT concluding observations on Chile 2004/2009, UPR).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": "No",
+   "reason": "In the text shown, DL 1.094 arts. 52-53 only say that foreigners 'deberán inscribirse' and 'deberán solicitar cédula de identidad'. Nothing in the material forbids private parties or unauthorised persons from confiscating these documents, and the 2014 thesis treats retention of documents under art. 82 as part of the regime. Nothing shown changed this between 2000 and 2020, so the answer is 'No' on every date. Starting-answer concern: the MRD's 2023 citation, Ley 21.325 art. 21 (P8), is about due process ('Debido proceso'), not confiscation of documents, so it does not support the 2023 'Yes' either. This does not affect the 2020 'No'.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 (refugee protection) art. 1; art. 49 (per LeyChile note on DL 1.094)",
+     "url": null,
+     "note": "Created a separate regime for asylum seekers and refugees and repealed DL 1.094's refugee provisions. No provision shown protects migrant workers' identity documents against confiscation, so the indicator is not affected."
+    },
+    {
+     "name": "2022-02-12: Decreto Ley 1.094 (repealed by Ley 21.325) whole decree",
+     "url": null,
+     "note": "DL 1.094 was repealed on 12 Feb 2022 and replaced by Ley 21.325. This is after 2020; it is recorded only because it explains why the MRD's 2023 citation postdates the 2020 answer."
+    }
+   ],
+   "missing": "The text of DS 597/1984 (reglamento of DL 1.094) and of DL 1.094 arts. 81-83 in their versions in force in 2000-2015, including the provision on document retention mentioned in the researcher's unverified E2. Also the full text of Código Penal arts. 242-245 and the general offences against property.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Ley 4.808 art. 3 requires registering 'Los nacimientos que ocurran en el territorio de cada comuna', and art. 29 says who must request registration. Neither depends on the parents' nationality or migration status. Ley 19.477 art. 4 No. 2 makes registration a function of the Registro Civil. These provisions were in force throughout 2000-2020 with no substantive change, so the answer is 'Yes' on every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1996-10-19: Ley 19.477, Ley Orgánica del Servicio de Registro Civil e Identificación arts. 3, 4 No. 2",
+     "url": null,
+     "note": "Made it the Registro Civil's duty to 'Inscribir en el registro correspondiente los nacimientos', without distinguishing between nationals and foreigners. In force for the whole 2000-2020 period."
+    },
+    {
+     "name": "2000-05-30: DFL 1 (2000), Ministerio de Justicia, consolidated text of the Código Civil, Ley 4.808 and others Ley 4.808 as consolidated",
+     "url": null,
+     "note": "Consolidated the text of Ley 4.808 ('Esta norma ha sido refundida por DFL-1 ... 30-MAY-2000'). This was a consolidation only; the territorial birth-registration rule did not change."
+    },
+    {
+     "name": "2004-05-17: Ley 19.947 (amending Ley 4.808) marriage provisions",
+     "url": null,
+     "note": "Shown as the 'Última modificación' of Ley 4.808. It concerns civil marriage and does not touch birth registration."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "DL 1.094 art. 53 requires foreigners who must register to obtain a 'cédula de identidad ... con un plazo de validez igual al de su respectiva visación', and art. 52 provides a Certificado de Registro. Ley 19.477 art. 4 No. 4 has the Registro Civil 'otorgar los documentos oficiales que acreditan la identidad'. Together these mandate documents that record identity and residence status tied to the visa, and they were unchanged from 2000 to 2020. Implementation is carried over from the starting rating because no period-specific practice evidence was read.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 art. 1; art. 49",
+     "url": null,
+     "note": "Moved refugees and asylum seekers out of DL 1.094 (DL 1.094's refugee provisions were repealed) into their own regime. Registration and cédula rules for other migrants under DL 1.094 arts. 52-53 were not changed."
+    },
+    {
+     "name": "2022-02-12: Decreto Ley 1.094 / Ley 21.325 DL 1.094 arts. 52-53 replaced by Ley 21.325 arts. 43-45",
+     "url": null,
+     "note": "DL 1.094 was repealed and the MRD's 2023 citation, Ley 21.325, took over. This is after 2020; the 2020 answer rests on DL 1.094 arts. 52-53, which were in force throughout 2000-2020."
+    }
+   ],
+   "missing": "The DL 1.094 versions in force in 2000-2015, read directly through the LeyChile version comparison rather than inferred from the inline annotations of the 2022 text. Also the provisions of DS 597/1984 on registration, the cédula and visa stamping, and practice sources from 2000-2015 (for example DEM/Registro Civil reports, INDH or UPR material on delays in residence documents).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "No",
+   "reason": "The only Código Penal provisions found are about forgery (arts. 199-205) and about public employees' custody of documents (arts. 242-245, judged from the headings only). Neither makes it an offence for anyone to destroy a migrant's residence, work or identity document, and DL 1.094 has no such rule. Nothing shown changed between 2000 and 2020. Starting-answer concern: the text of art. 242 and of the general property-damage offences ('daños') was not shown. If those reach destruction of another person's document, the 'No' could be contested.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "The full text and version history of Código Penal arts. 242-245 and the 'daños' articles (arts. 484-488) as in force in 2000-2020, and any provision of DS 597/1984 on destroying or cancelling foreigners' documents.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The decisive words are in the Constitution's guarantees to 'todas las personas': equality before the law (Art. 19 No. 2) and 'igual protección de la ley en el ejercicio de sus derechos' (Art. 19 No. 3). These are not limited to nationals and were in force throughout 2000-2020. Ley 21.325 Art. 3 ('El Estado asegurará a los extranjeros la igualdad ante la ley', P11) postdates 2020. No amendment or ruling in the packet narrows this protection, so the answer is Yes on every date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2011-04-08: Ley 20.507 Art. segundo (adds CPP Art. 78 bis)",
+     "url": null,
+     "note": "Adds an obligation on the Ministerio Público to protect trafficking and smuggling victims during criminal proceedings. This extends protection and does not narrow general equal protection."
+    }
+   ],
+   "missing": "The constitutional text of Art. 19 Nos. 2-3 and its LeyChile version history for 2000-2020 (Ley 20.050 of 2005 and Ley 20.516 of 2011 amended Art. 19 No. 3). None of it was opened. No practice sources (INDH, UPR, Defensoría reports) were read for any period.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": "No",
+   "reason": "No text in the DL 1.094 regime shown (P15, P1) provides counsel at state expense in proceedings on a foreigner's status. The first such mandate is Ley 21.325 Art. 21 (P5), which postdates 2020. The 2020 'No' therefore holds for every earlier date. A search for a repealed earlier protection found none.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 Arts. 56, 68, 78",
+     "url": null,
+     "note": "Procedural adaptations: Art. 78 lets investigations of DL 1.094 offences begin only on a complaint by the Ministry of the Interior or Intendente, and Art. 68 bars remisión condicional. No counsel right was added."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Art. tercero (DL 1.094 Art. 33 bis)",
+     "url": null,
+     "note": "Adds residence for trafficking victims. It does not touch counsel in status proceedings."
+    }
+   ],
+   "missing": "The reglamento DS 597/1984 and its amendments. Also DL 1.094 Arts. 81-90 (expulsion procedure) in full, to confirm the absence of any free legal assistance clause.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": "Yes",
+   "reason": "CPP Art. 291 says the accused who cannot understand Spanish 'será asistido de un intérprete', but does not say at whose expense. The MRD's 2020 'Yes' rests on Defensoría practice, and is kept. Before the CPP, the old code (Art. 214) had a court-appointed interpreter for witnesses. No event removes interpretation, so the answer is Yes on all dates. The protection's legal basis changed with the 2000-2005 criminal procedure reform, so the change is coded as 'not the same'.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2000-10-12 (publication as given by the researcher, not verified on page; regional entry into force 2000-2005): Ley 19.696, Código Procesal Penal Art. 291",
+     "url": null,
+     "note": "Replaces the old Código de Procedimiento Penal. That code (as shown) provided interpreters for witnesses (Art. 214); the new code expressly gives the accused who does not understand Spanish an interpreter at trial."
+    }
+   ],
+   "missing": "The old Código de Procedimiento Penal provisions on the inculpado's declaration through an interpreter. The CPP's entry-into-force article (Art. 484) and its publication date on LeyChile. Ley 19.718 (Defensoría Penal Pública, 2001). Any Defensoría or Poder Judicial practice reports on interpreter provision from 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": "Yes",
+   "reason": "Starting-answer concern: DL 1.094 Art. 69, in force throughout 2000-2020 (P15), reads 'Los extranjeros que ingresen al país ... clandestinamente, serán sancionados con la pena de presidio menor en su grado máximo'. The 2020 'Yes' therefore looks wrong on its own date. The MRD citation relies on Ley 21.325 (2022), which decriminalised entry by migrants; Art. 112 now fines only facilitators. Following the instructions, the starting answer is kept, and since no event between 2000 and 2020 amended Art. 69, every earlier date carries the same answer. The only discretion in law was the Ministry's monopoly on initiating prosecution (Art. 78).",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 Arts. 68, 78",
+     "url": null,
+     "note": "Bars remisión condicional for Art. 68 offences. Investigations of Title II offences may start only on a complaint by the Ministry of the Interior or Intendente. Clandestine entry (Art. 69) stays a crime."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Art. tercero",
+     "url": null,
+     "note": "Amends DL 1.094 Art. 15 No. 2 and adds Art. 33 bis. Art. 69 is untouched."
+    }
+   ],
+   "missing": "The Art. 69 version history on LeyChile (confirming no amendment 2000-2020). Ley 20.430 (2010) provisions on non-penalisation of irregular entry of asylum seekers. Practice data on prosecutions under Art. 69 versus administrative expulsion (e.g. INDH and Ministry of the Interior reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": "Yes",
+   "reason": "CPP Art. 109 gives 'la víctima' (any victim, with no nationality or status condition) the right to intervene and to 'Presentar querella' (P21). Before the CPP, the old code let the offended party bring a querella. No event in 2000-2020 restricted foreigners' access, so the starting 'Yes' holds on every date. The 2020 implementation rating pairs non-neighbouring levels; for earlier dates 'Usually' is given without period evidence.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2000-10-12 (publication per researcher, unverified; regional entry into force 2000-2005): Ley 19.696, Código Procesal Penal Art. 109",
+     "url": null,
+     "note": "Replaces the old code. Art. 109 lists victims' rights, including 'b) Presentar querella', for any victim regardless of nationality. Victim access continues."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Art. segundo (CPP Art. 78 bis); Art. tercero (DL 1.094 Art. 33 bis)",
+     "url": null,
+     "note": "Adds protection of trafficking and smuggling victims during proceedings. Trafficking victims may get temporary residence during which they 'podrán decidir el ejercicio de acciones penales y civiles'. This extends access."
+    }
+   ],
+   "missing": "The old Código de Procedimiento Penal provisions on querella (and any bond requirement for foreign complainants). The CPP version history for Art. 109. Practice sources on migrant victims' access to complaints, e.g. Fiscalía and INDH reports from 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": "No",
+   "reason": "Starting-answer concern: Art. 33 bis, added to DL 1.094 by Ley 20.507 in force from 08-04-2011 and in force until 2022 (P25, P1 index), gives trafficking victims an avenue to temporary residence and relief from repatriation. That is an avenue 'as a result of being a victim of a crime', so the 2020 'No' appears wrong. Following the instructions, the starting answer is kept and no event between 2015 and 2020 changes it, so all dates are coded No. Before 2011 no avenue existed in the texts shown. On the law, 2000-2010 would be 'No' and 2015 and 2020 'Yes'.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49 (repeal of DL 1.094 refugee provisions)",
+     "url": null,
+     "note": "Repeals DL 1.094's provisions 'en todo aquello que guarde relación con los refugiados'. This concerns refugees, not crime victims."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Art. tercero No. 2 (new DL 1.094 Art. 33 bis)",
+     "url": null,
+     "note": "Before: no avenue for crime victims. After: trafficking victims 'tendrán derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de seis meses'. 'En ningún caso podrá decretarse la repatriación' where grave danger exists. This touches the indicator, though only for trafficking victims."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "reason": "The 2020 answer rests on DL 1.094, not on Ley 21.325. Ley 21.325 took effect on 12-FEB-2022: its art. 89 says 'Se revocarán las residencias...' and art. 90 says 'Podrán revocarse...', both tied to the conviction-based entry bans of arts. 32-33. Its predecessor rules on rejection and revocation (DL 1.094 arts. 15-16, 63-66) were in force throughout 2000-2020, and no amending event that bears on them is shown in page text. The answer is therefore carried back unchanged. Only the article headings of DL 1.094 were visible, not its text.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería (replacing Decreto Ley 1.094) arts. 88-90 (replacing DL 1.094 arts. 15-16, 63-66)",
+     "url": null,
+     "note": "Mentioned because the provisions the MRD cites come after 2020. P8 shows DL 1.094 'ha sido derogada el 12-FEB-2022' by Ley 21.325. Ley 21.325 arts. 89-90 (P4) require or allow revocation for persons covered by the art. 32/33 bans, which include convictions for any 'crimen o simple delito'. This falls outside the 2000-2020 window, so the 2000-2020 answers rest on DL 1.094."
+    }
+   ],
+   "missing": "I would need the full text and version history ('versiones') of DL 1.094 arts. 15, 16, 63-66 on LeyChile (idNorma=6483), in the versions in force on 1 January 2000, 2005, 2010 and 2015. I would also need the text of Ley 20.507 (2011) and of any other act that amended those articles, to confirm that minor or administrative offences could trigger revocation.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": "No",
+   "reason": "The 2020 'No' rests on the reading that Ley 20.430 art. 4's ban on return to 'tortura, a tratos o penas crueles, inhumanos o degradantes' covers only 'un solicitante de la condición de refugiado o refugiado'. Before 15-04-2010 the predecessor, DL 1.094 art. 39 (Ley 19.476, 1996), was narrower still: it covered only threats to life or freedom on persecution grounds and had no torture ground. So the answer is No on every date. Starting-answer concern: since 2010 art. 4 expressly bans torture-based refoulement for asylum seekers and refugees, the 'No' for 2015/2020 is debatable, but it is kept as the starting answer.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1996-10-21: Ley 19.476 (amending Decreto Ley 1.094) DL 1.094 art. 39",
+     "url": null,
+     "note": "Replaced art. 39 (in force 21-10-1996, before the window). The new text barred expelling a refugee, asylee or asylum seeker to a country where their life or freedom is in danger on the five persecution grounds. It has no torture or CIDT ground, so it does not give the indicator's protection. The page text shows it, though the script's match failed because of line breaks."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 que establece disposiciones sobre protección de refugiados art. 4",
+     "url": null,
+     "note": "Introduced an explicit ban on returning asylum seekers and refugees to a country where they risk torture or cruel, inhuman or degrading treatment. It covers only asylum seekers and refugees, so under the MRD's 2020 reading the answer stays 'No'."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": "Yes",
+   "reason": "The protection exists on every date. From 1996 to April 2010 it rested on DL 1.094 art. 39 ('no podrá ser expulsado hacia el país donde su vida o libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas'). From 15-04-2010 it rests on Ley 20.430 art. 4 ('No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera') read with art. 2(1). Because the source and scope changed in 2010, the change is 'not the same'. Implementation is carried back from 2020 without period evidence.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "1996-10-21: Ley 19.476 (amending Decreto Ley 1.094) DL 1.094 art. 39",
+     "url": null,
+     "note": "Before the window. Replaced art. 39 with a ban on expelling refugees, asylees and asylum seekers residing in Chile to a country where their life or freedom is at risk on the five persecution grounds. This is the protection in force on 1 January 2000, 2005 and 2010."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 que establece disposiciones sobre protección de refugiados arts. 2(1), 3, 4, 5",
+     "url": null,
+     "note": "Replaced the DL 1.094 refugee regime as the source of the ban. The ban now covers any measure with the effect of return, including rejection at the border, for asylum seekers and refugees. Art. 5 allows expulsion only exceptionally, for national security or public order. The protection continues in a different, broader form."
+    }
+   ],
+   "missing": "Practice evidence on asylum seekers and refugees at the border and in expulsion cases for c. 1998-2015 (UNHCR reports, INDH annual reports, UDP Informe Anual de Derechos Humanos, Committee against Torture and UPR findings on Chile). I would also need the LeyChile version history of DL 1.094 art. 39 between 1996 and 2010.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": "No",
+   "reason": "The 2020 'No' rests on Ley 20.430 arts. 2(2) and 4 protecting only 'un solicitante de la condición de refugiado o refugiado', not migrants generally. Before 15-04-2010, DL 1.094 art. 39 (Ley 19.476 text) was narrower still, limited to persecution on the five grounds. No broader ban existed and was repealed between 2000 and 2020 on the material shown, so the answer is No throughout.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1996-10-21: Ley 19.476 (amending Decreto Ley 1.094) DL 1.094 art. 39",
+     "url": null,
+     "note": "Before the window. The persecution-based ban on expelling refugees, asylees and asylum seekers was in force 2000-2010. It does not reach serious deprivations of fundamental rights for migrants generally."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 que establece disposiciones sobre protección de refugiados arts. 2(2), 4",
+     "url": null,
+     "note": "Added a definition covering generalized violence and massive human-rights violations, and a ban on returning asylum seekers and refugees where their life, liberty or safety is endangered. It is limited to refugees and asylum seekers, so under the MRD's 2020 reading the answer stays 'No'."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": "No",
+   "reason": "The 2020 answer of No stands for every date. The closest provision is Ley 20.430 art. 26, 'quien le proporcionará la información necesaria sobre el procedimiento'. It gives procedural information to someone who has already chosen to apply for asylum at a border post. It is not a duty to tell people facing expulsion or refusal of entry that asylum may be available. Neither the DL 1.094 or DS 597 text shown nor the Ley 20.507 amendment contains such a duty, and no such protection was found to have been repealed between 2000 and 2020.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 (Establece disposiciones sobre protección de refugiados) Arts. 3-5, 26, 49",
+     "url": null,
+     "note": "Replaced the refugee provisions of DL 1.094 (art. 49 repeals them) with a new regime: non-refoulement including at the border (arts. 3-4), and information on the procedure given only to people who apply at a border post (art. 26). It creates no duty to tell people facing expulsion or refusal of entry that asylum is available, so the indicator stays at No."
+    }
+   ],
+   "missing": "The full text of DL 1.094 arts. 34 bis-40 bis and of DS 597's refugee articles as in force in 2000-2010 (LeyChile idVersion=1975-07-19 / 2002-05-31), and of Decreto 837/2010 (the Ley 20.430 regulation), to confirm there was no duty to inform people about asylum.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": "No",
+   "reason": "The 2020 answer of No is kept. The decisive words are in Ley 20.430 art. 4: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución ... al país donde su vida o libertad personal peligren' (no expulsion or any measure that has the effect of return to the country where their life or personal freedom is in danger). The protection is tied to the dangerous country, and nothing addresses third countries or onward expulsion. Before 2010, DL 1.094 contained nothing broader in the text shown. A concern about the starting answer: 'cualquier medida que tenga por efecto la devolución' could be read to reach indirect refoulement through a third country for asylum seekers and refugees. If that reading were adopted, the change would date from 15.04.2010 and not before.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Arts. 3-5",
+     "url": null,
+     "note": "Brought in a statutory non-refoulement rule for asylum seekers and refugees, covering 'any measure that has the effect of return' to the country of danger and return toward borders where there is a risk of torture. It does not expressly ban expulsion to a third country that would send the person on, so the coding stays at No in line with the 2020 answer."
+    }
+   ],
+   "missing": "The full pre-2010 text of DL 1.094 arts. 34 bis-40 bis. Also any Corte Suprema ruling reading Ley 20.430 art. 4 to cover indirect (chain) refoulement, which would decide whether art. 4 reaches third countries.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": "Yes",
+   "reason": "The decisive words are in DL 1.094 art. 84: 'La medida de expulsión ... será dispuesta por decreto supremo fundado ... en el que se reservarán al afectado los recursos administrativos y judiciales legalmente procedentes' (expulsion shall be ordered by a reasoned supreme decree that reserves to the person the administrative and judicial remedies provided by law). The article carries only the 1983 Ley 18.252 annotations in the consolidated text, so it was in force unchanged from 2000 to 2020. The DL 1.094 version list shows amendments only by Ley 19.806 (2002), Ley 20.430 (2010), Ley 20.507 (2011) and Ley 21.325 (2021), and none of them altered art. 84. The answer is Yes on every date. Implementation for the past dates has no practice evidence and simply carries over the 2020 level.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 art. 68",
+     "url": null,
+     "note": "Added that conditional remission of the sentence does not apply to entry or exit offences committed with false documents. It does not touch the requirement that expulsion follow a reasoned decree, so the indicator is unaffected."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 5",
+     "url": null,
+     "note": "Expulsion of asylum seekers and refugees is allowed only exceptionally, for security or public order, and in accordance with the legal procedures. This narrows the grounds for that group. The answer stays Yes."
+    }
+   ],
+   "missing": "Practice evidence for 2000-2015: INDH annual reports, Corte Suprema amparo rulings annulling expulsion decrees for lack of reasons (e.g. 2013-2019), UN CMW concluding observations on Chile (2011), and UPR reports. Also the DL 1.094 version texts for 2002-2011, to confirm art. 84 directly rather than from its annotations.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": "Yes",
+   "reason": "The 2020 answer of Yes rests on the predecessor regime. DL 1.094 art. 84 reserves 'los recursos administrativos y judiciales legalmente procedentes' in every reasoned expulsion decree. The DS 597 reconsideration remedy against rejection or revocation, which has suspensive effect, must run its course before 'se dictará el correspondiente decreto fundado de expulsión' (the reasoned expulsion decree is issued). Ley 20.430 art. 5 adds an express right to present exculpatory evidence for asylum seekers and refugees from 2010. No amendment between 2000 and 2020 removed these remedies. The 'sin más trámite' expulsions of tourists and overstayers are a gap in coverage.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 5",
+     "url": null,
+     "note": "Gives asylum seekers and refugees an express right to present exculpatory evidence and to challenge expulsion administratively and in court. This adds to the existing DL 1.094 and DS 597 remedies, and the answer stays Yes."
+    }
+   ],
+   "missing": "The text of DL 1.094 art. 89 (judicial claim against expulsion, cut off in the material) and its version history. The DS 597 version history for the reconsideration article before art. 143. Practice evidence for 2000-2015, such as INDH reports, Corte Suprema amparo rulings on expulsions without a hearing, and UN CMW 2011 concluding observations.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "reason": "The decisive words are in Decreto 5142 Art. 8: cancellation must be founded on 'haber sido condenado por alguno de los delitos contemplados en la ley número 12,927' (crimes against State security) or on 'ocurrencias que hagan indigno al poseedor'. No minor or administrative offence is listed. The LeyChile version table (Texto Original 1960; Intermedio from 08-ENE-2016; Última 12-FEB-2022) shows no change to Art. 8 between 2000 and 2020, so the starting answer holds on every date. The starting implementation 'Rarely; Effectively Always' is not an allowed rating. With no documented cancellations, I rate 'Usually' at low confidence.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2016-01-08: Ley 20.888 amending Decreto 5142 Decreto 5142, Art. 2",
+     "url": null,
+     "note": "Added routes to naturalization in Art. 2 (children aged 14 or over; children of recognized refugees). It left Art. 8 on cancellation untouched, so it does not change this indicator."
+    }
+   ],
+   "missing": "Constitution Art. 11 (loss of nationality by cancellation of the carta / by conviction) and its amendment by Ley 20.050 (2005), read through LeyChile versions. The 1960 original text of Decreto 5142 Art. 8, to compare. Any data or rulings on cancellation of cartas de nacionalización from 2000 to 2019.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "Decreto 5142 Art. 2: 'Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República'. This route is open to any resident foreigner, including those who came to work and obtained permanencia definitiva under DL 1094 (Art. 31). No event between 2000 and 2020 removed it. The starting implementation 'Rarely; Usually' is not an allowed rating, so I give 'Usually', inferred without documented practice.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2016-01-08: Ley 20.888 amending Decreto 5142 Decreto 5142, Art. 2",
+     "url": null,
+     "note": "Art. 2 now requires applicants to be 'titulares del permiso de permanencia definitiva' and adds routes for children aged 14 or over and for children of refugees. The general five-year pathway open to economic migrants remains."
+    }
+   ],
+   "missing": "The pre-2016 wording of Decreto 5142 Art. 2 (LeyChile 'Texto Original' and comparison view). DL 1094 Arts. 23-26 and 41-42 as in force in 2000-2015. Naturalization statistics by year (the Subsecretaría del Interior 2019 note; DEM annual reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": "No",
+   "reason": "I keep the starting answer 'No' on every date, because no recorded event explains a different answer within 2000-2020. But the starting answer looks wrong on its own date (1 Jan 2020). Decreto 837 Art. 47 gives recognized refugees 'un permiso de residencia permanente'. Decreto 5142 Art. 2 opens naturalization to foreigners with more than five years' residence who hold permanencia definitiva. Since 2016, Art. 2 also expressly lets refugees' children naturalize once a parent 'haya obtenido la carta de nacionalización'. The 2023 MRD answer of 'Yes' fits the 2020 law too. If the 2020 answer were corrected to 'Yes', the earlier dates would most likely be 'Yes' as well.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 (refugee protection) Art. 49",
+     "url": null,
+     "note": "Repealed DL 1094's provisions 'en todo aquello que guarde relación con los refugiados' and replaced them with the new refugee regime. It changes how refugee residence is obtained, not the naturalization rule itself."
+    },
+    {
+     "name": "2011-02-17: Decreto 837 (reglamento of Ley 20.430) Art. 47",
+     "url": null,
+     "note": "Recognized refugees and their families receive 'un permiso de residencia permanente', which makes them eligible under Decreto 5142 Art. 2. This bears on the pathway."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888 amending Decreto 5142 Decreto 5142, Art. 2",
+     "url": null,
+     "note": "Minors whose parent is a recognized refugee 'podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal'. The law itself thus presupposes that refugee parents can naturalize."
+    }
+   ],
+   "missing": "The text of DL 1094 Art. 40 (residence of asylees and refugees) as in force in 2000-2010, and of DS 597 on refugees. Data on naturalization of refugees. The researcher's UNHCR/La Tercera recognition figures were never opened.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "The 2023 citation's Ley 21.325 Art. 85 ('nacionalización calificada') took effect only in 2022. On every date from 2000 to 2020 the pathway rested on Decreto 5142 Art. 2 ('más de cinco años de residencia'), reached through family-based residence under DL 1094 (Art. 32, wife of a Chilean as 'residente temporario'; Art. 31, permanencia definitiva). Ley 20.888 (2016) widened the route for children. The starting implementation 'Rarely; Usually' is not an allowed rating; I give 'Usually', inferred.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2016-01-08: Ley 20.888 amending Decreto 5142 Decreto 5142, Art. 2",
+     "url": null,
+     "note": "Added that 'los hijos de extranjeros que hayan cumplido 14 años de edad' with more than five years' residence and permanencia definitiva may apply, and that refugees' minor children naturalize with a parent. This extends the family pathway, which already existed through the general route."
+    }
+   ],
+   "missing": "The pre-2016 text of Decreto 5142 Art. 2. DL 1094 Art. 29 and Arts. 41-42 as in force in 2000-2015. Constitution Art. 10 (nationality by carta). Naturalization data broken down by family ties.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "reason": "The deciding words are in Decreto 5.142 art. 2, in force throughout 2000-2020: 'Será requisito para la concesión de la carta de nacionalización que el extranjero renuncie a su nacionalidad de origen, o a cualquier otra adquirida o que pudiere corresponderle.' The LeyChile annotations show that this sentence dates from DL 1.432 (1976). Ley 20.888 (2016) amended other parts of art. 2 only. Starting-answer concern: the MRD's own citation names the 1958 Chile–Spain dual-nationality convention as an exception. If that convention is directly applicable, the answer 'Conditional' may fit better on every date. Its text was not read, so the starting answer is kept.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2016-01-08: Ley 20.888, amending Decreto 5.142 (1960) on nacionalización de extranjeros Art. 2 (Ley 20.888 Art. Único N° 1 a)-c))",
+     "url": null,
+     "note": "Added the requirement to hold a permiso de permanencia definitiva and provisions for children of foreigners aged 14 or over and for children of refugees. The sentence 'Será requisito para la concesión de la carta de nacionalización que el extranjero renuncie a su nacionalidad de origen...' (annotated DL 1432 1976 ART 2°) was left untouched, so this amendment does not affect the indicator."
+    },
+    {
+     "name": "1960-10-29: Decreto 5.142 (1960), texto refundido de las disposiciones sobre nacionalización de extranjeros Art. 2",
+     "url": null,
+     "note": "The original text required renunciation of the nationality of origin before a notary. DL 1.432 (1976) reworded this into the clause in force throughout 2000-2020. This predates the window and is the basis of the 'No' on every date."
+    }
+   ],
+   "missing": "The 1958 Chile–Spain dual-nationality convention (Decreto 569) and its status in Chilean law. The full LeyChile version list of Decreto 5.142, to confirm that no version between 1976 and 2016 altered the renunciation clause. The version of Constitution art. 10/11 in force before Ley 20.050 (2005). Any practice evidence on renunciation in naturalisation files.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": "Conditional",
+   "reason": "The 2020 'Conditional' cannot rest on Ley 21.325 art. 19, which took effect only in February 2022. It rests on the discretionary DL 1.094/DS 597 family visas and, from April 2010, on Ley 20.430 art. 9 and DS 837 art. 11. The decisive words are those granting refugee status 'por extensión' to the 'cónyuge... o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes', subject to a 'genuino vínculo de dependencia'. This covers refugees only, with dependency conditions. The 2010 Ley 20.430 is the only dated event that touches the indicator. It changes the content of the protection but not the option.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430, Establece disposiciones sobre protección de refugiados Art. 9",
+     "url": null,
+     "note": "This created a statutory family-reunification right for refugees: 'Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela.' It adds a refugee-only avenue next to the general visa regime."
+    },
+    {
+     "name": "2011 (DS 837, Reglamento de la Ley 20.430; the researcher gives 2011-02-17, which the page excerpt does not show): Decreto Supremo 837 (Reglamento de la Ley 20.430) Art. 11, Art. 27 No. 2",
+     "url": null,
+     "note": "This regulates refugee reunification: '...siempre que acrediten dichos vínculos. El Subsecretario del Interior resolverá, en cada caso, las solicitudes de reunificación familiar, teniendo en cuenta la existencia de un genuino vínculo de dependencia...'. Under art. 27 No. 2 the Commission proposes acceptance or rejection of the applications."
+    },
+    {
+     "name": "2012-09-14 to 2017: Corte Suprema, amparo rulings (e.g. Rol 7.018-2012, Rol 62.195-2016, Rol 8.080-2017) —",
+     "url": null,
+     "note": "In expulsion amparos the Supreme Court weighed 'arraigo familiar', sometimes revoking expulsions as disproportionate. This is practice evidence on family unity, not on reunification avenues, and does not change the law."
+    }
+   ],
+   "missing": "The DL 1.094 and DS 597 article texts on family and dependent visas (e.g. DL 1.094 art. 29 and DS 597's dependent-visa articles) with their LeyChile version histories for 2000–2020; the official LeyChile text of Ley 20.430 art. 9; DEM/UNHCR practice data on family visas and refugee reunification for 2000–2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": "Conditional",
+   "reason": "The 2020 'Conditional' rests on the general constitutional actions (recurso de protección, Constitución art. 20, and amparo). These are open to foreigners but are conditioned on showing that a constitutional right was violated; there is no dedicated statutory appeal. The MRD's other citation, Ley 21.325 art. 169, was not in force before 2022 and in any case falls under 'Autoridades migratorias en el exterior' (P10 table of contents), not remedies. The researcher's Ley 20.430 arts. 43-44 event was not found in any page text and is not relied on. No dated event between 2000 and 2020 changes the answer.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2012-09-14 to 2017: Corte Suprema, amparo rulings (Rol 7.018-2012 and later) —",
+     "url": null,
+     "note": "In Rol 7.018-2012 the Supreme Court held that a revocation and expulsion that ignored the cohabitation and the children was disproportionate, and therefore 'ilegal y arbitraria'. This is practice showing the constitutional remedies are used for family-unity claims. The ruling is confined to its facts and does not change the law."
+    }
+   ],
+   "missing": "The text of Constitución art. 20 and its LeyChile version history for 2000–2020; Ley 20.430 arts. 43-44 text; DL 1.094 recourse provisions (Título II, Párrafo 2, arts. 78-80, 89); rulings from 2000–2010 on visa or family refusals.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Sometimes"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": "Yes",
+   "reason": "The 2020 'Yes' cannot rest on Ley 21.325 art. 19 ('relación que... produzca efectos equivalentes al matrimonio'), which was in force only from February 2022. Same-sex marriage arrived only with Ley 21.400 (P15 version table, 10 March 2022). On 1 January 2020 recognition rested at most on the Acuerdo de Unión Civil (from 22 October 2015) and on refugee 'convivencia' (from April 2010). I keep the 2020 answer but flag the concern: 'Conditional' would fit 2020 better, since no same-sex marital relationship existed and the immigration statute was silent. The two dated events explain the earlier answers: No until Ley 20.430, then Conditional (refugees only, cohabitation).",
+   "change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 9",
+     "url": null,
+     "note": "Refugee reunification now extends to the 'persona con la cual se halle ligado por razón de convivencia', with no sex requirement. This gives the first possible recognition of same-sex partners, for refugees only."
+    },
+    {
+     "name": "2015-10-22: Ley 20.830, Crea el Acuerdo de Unión Civil Título I (arts. 1-4)",
+     "url": null,
+     "note": "This created a civil union open to couples 'ya sean del mismo o distinto sexo' (P15). The version table shows 'Texto Original De 22-OCT-2015', with promulgation 13-ABR-2015 and publication 21-ABR-2015. It is the likely basis for the 2020 'Yes', but it is not marriage and it is not an immigration-law provision."
+    }
+   ],
+   "missing": "Ley 20.830 arts. 1-4 and any provision linking convivientes civiles to immigration or dependent visas; DEM circulars from 2015–2019 on dependent visas for AUC partners; the official LeyChile text of Ley 20.430 art. 9; practice data on same-sex partner visas.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "Conditional",
+     "implementation": "Rarely"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 3,
+   "same": false
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": "No",
+   "reason": "The 2020 'No' cannot rest on Ley 21.325 art. 19, which was in force only from 2022. It rests on the general DL 1.094/DS 597 regime, under which family visas for migrants generally carried no resource-free entitlement; the indicator asks about migrants generally. No resource-free right existed in 2000 and was later repealed. The only resource-free avenue, refugee reunification under Ley 20.430 art. 9 and DS 837 art. 11 (from 2010), covers refugees alone. That is a possible point against the starting answer, but it does not alter it under the coder's reading.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 9",
+     "url": null,
+     "note": "This created refugee reunification with no resource condition, only the family tie (P8). The avenue is limited to refugees and did not move the coder's 2020 answer for migrants generally."
+    },
+    {
+     "name": "2011 (DS 837; the researcher gives 2011-02-17, not shown in the excerpt): Decreto Supremo 837 Arts. 11, 13",
+     "url": null,
+     "note": "This requires 'que acrediten dichos vínculos' and a 'genuino vínculo de dependencia', with no means test. Art. 13 exempts accompanying family members 'del pago de derechos por los permisos de residencia'. It applies to refugees only."
+    }
+   ],
+   "missing": "The texts and version histories of DL 1.094 and DS 597 on dependent and family visas, including any means or solvency requirements, for 2000–2020; DEM requirement lists for dependent visas; practice data on refugee reunification decisions.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The decisive words are those of Art. 19 No. 6: 'La Constitución asegura a todas las personas ... la libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos'. They were in force throughout 2000-2020 and make no distinction by nationality. The 2020 answer cannot rest on Ley 21.325 Art. 13, which took effect only in February 2022; it rests on the Constitution alone, which did not change for this purpose. No event explains a different answer or rating on the earlier dates.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2005-09-22: Decreto 100 (2005), texto refundido de la Constitución Política Art. 19 No. 6",
+     "url": null,
+     "note": "DL 3.464's text was consolidated ('Esta norma ha sido refundida por DTO-100 ... 22-SEP-2005'). As far as the current text shows, the No. 6 guarantee to all persons was kept, so the indicator is not affected."
+    }
+   ],
+   "missing": "The texts of the amending acts listed in the constitutional version history (Ley 19.672 of 2000, 19.742 of 2001, 19.876 of 2003, 20.050 of 2005) and the version history of DTO-100 from 2005 to 2020, to confirm that Art. 19 No. 6 was untouched. Practice evidence (INDH annual reports, US State Department religious freedom reports) on migrants' religious practice in 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 19 No. 12 assures 'a todas las personas' the freedom to express opinions and to inform. In force throughout the period, it makes no distinction for foreigners, so the 2020 'Yes' rests on the Constitution: Ley 21.325 was not in force in 2020. No amendment shown changed what migrants could hold or believe relative to citizens.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-08-25: Ley 19.742 (amending the Constitución Política) Art. 19 No. 12 (per its subject; content not shown in packet)",
+     "url": null,
+     "note": "The version list records 'LEY 19742 MINISTERIO SECRETARÍA GENERAL DE GOBIERNO 25-AGO-2001'. The current No. 12 reads 'La ley regulará un sistema de calificación para la exhibición de la producción cinematográfica'. The change applies to everyone, migrants and citizens alike, and does not touch the freedom to hold opinions."
+    }
+   ],
+   "missing": "The texts of Ley 19.742 (2001) and Ley 20.050 (2005), and the DTO-100 version history to 2020, to confirm what was amended in No. 12. DL 1.094 Arts. 15-17 (refusal of entry and expulsion of foreigners who propagate certain doctrines) were not shown in the packet. Practice sources for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": "No",
+   "reason": "The starting answer 'No' is kept because no dated event between 2000 and 2020 changes migrants' expression rights. Concern about the starting answer: it looks inconsistent. Its own citation names Art. 19 No. 12, which assures 'a todas las personas' the freedom 'de emitir opinión y la de informar, sin censura previa', and the MRD codes q83 (opinion) 'Yes' on the same provision. The 'No' may reflect DL 1.094's entry bans and expulsion grounds for foreigners who propagate certain doctrines, but that text was not shown in the packet.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2001-08-25: Ley 19.742 (amending the Constitución Política) Art. 19 No. 12",
+     "url": null,
+     "note": "The version list records the amendment of 25-AGO-2001. The current No. 12 provides for a 'sistema de calificación' of films. The change is general and not migrant-specific, so it does not alter the answer."
+    }
+   ],
+   "missing": "DL 1.094 Arts. 15-17 and 63 (as in force 2000-2020) on banning entry and expelling foreigners for propagating doctrines, which would explain the 'No'. The texts of Ley 19.742 (2001) and Ley 20.050 (2005). The DTO-100 version history.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": "No",
+   "reason": "The starting answer rests on the MRD's view that irregular migrants cannot join trade unions. No dated event in 2000-2020 is shown to have altered that, and the researcher's search for a repealed protection (Código del Trabajo, DL 1.094) found none. So the answer is 'No' on every date. Concern about the starting answer: no provision excluding irregular migrants from unions was found, and Art. 19 No. 15 assures association to 'todas las personas'. The 'No' may be inaccurate, but a disagreement with the first coder is not a change in the law.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "Código del Trabajo Book III (sindicatos) as in force 2000-2020 and DL 1.094 / DS 597 provisions on work by foreigners without a visa, to confirm or refute the exclusion of irregular migrants. The text of Ley 20.500 Art. 1 and its date of entry into force.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "The decisive words are those of Art. 19 No. 13: 'La Constitución asegura a todas las personas ... El derecho a reunirse pacíficamente sin permiso previo y sin armas'. They were in force throughout 2000-2020, with no distinction for foreigners, so the 2020 'Yes' rests on the Constitution alone (Ley 21.325 was not in force). The MRD's 2020 rating pairs two non-neighbouring levels, which is not an allowed option; 'Rarely' is used as its midpoint. Without practice evidence for the earlier periods, it is carried over unchanged.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2005-09-22: Decreto 100 (2005), texto refundido de la Constitución Política Art. 19 No. 13",
+     "url": null,
+     "note": "The Constitution was consolidated by DTO-100. The current No. 13 still guarantees peaceful assembly without prior permission to all persons, so there is no effect on the indicator."
+    }
+   ],
+   "missing": "Practice evidence for 2000-2015 on migrants' demonstrations (INDH reports, press). The DTO-100 version history for No. 13 to 2020. DL 1.094 expulsion grounds as applied to foreigners taking part in protests.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Rarely"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": "No right to vote in any election",
+   "reason": "Under Constitution Art. 14, foreigners 'avecindados en Chile por más de cinco años' may vote 'en los casos y formas que determine la ley'. From 2000 to 2020 that was a conditional, residence-based right, and the MRD's starting answer codes it as 'No' (following its Colombia/Peru examples for conditional rights). The text was the same five-year rule on every date (P4 pre-2009 version; P14 2020), so no answer differs from the starting answer. I disagree with the starting answer itself: the five-year rule covered all elections, including national ones, and arguably supports 'Right to vote in national elections' for long-resident regular migrants. That is a disagreement with the first coder, not a change in the law. The researcher's claim that Ley 20.050 (2005) introduced the ten-year rule is contradicted by the page text: the 'diez años' wording carries the Ley 21.773 (2025) annotation, and P14 quotes the five-year rule in 2020.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2005-08-26: Ley N° 20.050 (constitutional reform) Constitution Art. 14",
+     "url": null,
+     "note": "LeyChile's consolidated text annotates Art. 14 with 'LEY N° 20.050 Art. 1° N° 7 D.O. 26.08.2005'. The 2020 report quoting the five-year rule shows that this amendment did not change the five-year residence condition for foreigners to vote. It does not change the indicator."
+    },
+    {
+     "name": "2012-01-31: Ley N° 20.568 Art. 1 (new Arts. 3 and 6 of Ley 18.556)",
+     "url": null,
+     "note": "Created the permanent Electoral Register, which includes foreigners meeting the requirements of Constitution Arts. 13–14, and provided for their automatic or on-request registration once their residence ('avecindamiento') is proven. This changed the registration procedure, not the eligibility condition."
+    },
+    {
+     "name": "2025-10-07: Ley N° 21.773 Constitution Art. 14",
+     "url": null,
+     "note": "After the study period, this law raised the requirement to more than ten uninterrupted years counted from definitive residence, with no absences of more than 90 days in any 12 months. Shown here only to place the 'diez años' text in time: it did not apply between 2000 and 2020."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": "No right to run for public office in any election",
+   "reason": "Art. 13 makes the right to 'optar a cargos de elección popular' a right of citizenship ('Son ciudadanos los chilenos...'). Art. 14 gives foreigners only the vote and opens public elected office only to 'nacionalizados ... después de cinco años'. This wording appears both in the pre-2009 text (P4) and in the current consolidated text (P7), and no 2000–2020 amendment shown gives foreigners the right to stand. The answer is the same as the starting answer on every date.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "The specific eligibility provisions for each office from 2000 to 2020, to confirm that none opened candidacy to non-citizens: the Constitution's eligibility articles for deputies, senators and president (e.g. Arts. 25, 44/46 before 2005, 48/50 after), the regional and municipal provisions (Art. 113 before 2005 → Art. 124), Ley 18.695 Orgánica Constitucional de Municipalidades on the eligibility of mayors and councillors, and Ley 19.175 on regional councillors, with their LeyChile version histories.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": "Yes",
+   "reason": "The decisive words are in Código del Trabajo art. 2: 'Los actos de discriminación son las distinciones, exclusiones o preferencias basadas en motivos de raza, color, ... nacionalidad ... que tengan por objeto anular o alterar la igualdad de oportunidades o de trato en el empleo'. This applied throughout 2000-2020 under the old DL 1.094 regime, which itself had no wage rule. No event shown removes it, so 'Yes' holds on every date. The 2020 implementation 'Sometimes; Effectively Always' is not a single option, so the neighbouring 'Sometimes; Usually' is used, supported by the CIPER 2008 evidence.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001 (Ley 19.759; date of entry into force not shown in the page text): Ley 19.759 amending Código del Trabajo Código del Trabajo art. 2 (discrimination paragraph)",
+     "url": null,
+     "note": "The marginal note 'L. 19.759 Art. único, Nº 2' sits on the sentence 'Son contrarios a los principios de las leyes laborales los actos de discriminación'. This reworded the non-discrimination clause. Nationality as a ground carries no later amendment note, so the protection was not narrowed."
+    },
+    {
+     "name": "2016-09-08: Ley 20.940 Código del Trabajo art. 2",
+     "url": null,
+     "note": "Added further grounds (the note 'Ley 20940 Art. 1 N° 1 D.O. 08.09.2016' sits near 'nacionalidad, ascendencia nacional'). It extends the list but does not create the nationality ground, so the indicator is unchanged."
+    }
+   ],
+   "missing": "Código del Trabajo art. 2 as in force on 1 Jan 2000 and 2005 (LeyChile versions before and after Ley 19.759, with its D.O. date); Constitution art. 19 No. 16 text; Dirección del Trabajo or INDH practice reports c.2000, 2010 and 2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "reason": "The 2020 answer rests on the DL 1.094 'residente sujeto a contrato' regime (arts. 23-25: the visa is granted on an employment contract, and ending the contract affects the visa). No page text shows an amendment of those articles between 2000 and 2020. The cited Ley 21.325 arts. 70 and 73 only took effect in 2022. The answer therefore stays the same on all dates.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 art. 49 (repealing DL 1.094 provisions on refugees)",
+     "url": null,
+     "note": "'deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados'. It does not touch the contract-visa articles, so the indicator is unaffected."
+    }
+   ],
+   "missing": "Full text of DL 1.094 arts. 23-25 and the corresponding DS 597 articles as in force 2000-2015 (LeyChile versions), plus their amendment list; practice reports on contract-visa holders changing employer.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": "No",
+   "reason": "DL 1.094 art. 49 makes the spouse of a resident foreigner eligible only to 'solicitar el cambio de su calidad'. Work then depended on the visa granted, so there was no automatic work right for spouses. The search for an earlier protection that was later repealed found none.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [],
+   "missing": "DS 597 provisions on dependants' visas (and any right to work attached to them) as in force 2000-2015; DL 1.094 arts. 29-32 full text.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "reason": "The decisive words are those of DL 1.094 art. 25: ending the contract 'será causal de caducidad' of the contract visa, 'sin perjuicio del derecho de su titular de solicitar una nueva visación o la permanencia definitiva'. They put contract-visa holders in the middle option, and other resident categories were not tied to employment. The texts read for 1983 and 2002-2010 show the same wording, and no amendment touching arts. 23-26 appears up to the 2022 repeal. The answer is therefore constant at all four dates, which matches the 2020 starting answer.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1975-07-19: Decreto Ley 1.094 (Establece normas sobre extranjeros en Chile) Arts. 23, 25",
+     "url": null,
+     "note": "Created the contract-linked residence visa. Ending the contract makes the visa lapse (15-day notice), but the holder may apply for a new visa or for permanent residence. This is the basis for the 50-point answer throughout 2000-2020."
+    },
+    {
+     "name": "2002-05-31: Ley 19.806 (normas adecuatorias a la reforma procesal penal) DL 1.094 (version 31-MAY-2002 to 14-ABR-2010)",
+     "url": null,
+     "note": "New version of DL 1.094. Art. 25 is textually identical to the 1983 wording, so the indicator is not affected."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49 (repeals the refugee provisions of DL 1.094)",
+     "url": null,
+     "note": "Repealed the refugee-related provisions of DL 1.094. The contract-visa rules were untouched, so the indicator is not affected."
+    }
+   ],
+   "missing": "The DL 1.094 versions in force 2010-2022 (e.g. idVersion 2011-04-08) for art. 25; D.S. 597/1984 arts. 39-40 in their period versions; any practice source (DEM/Interior circulars, INDH, Servicio Jesuita a Migrantes, UN CMW reports) on how contract-visa lapses were handled.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": "Yes, migrants have a right to the same employment conditions and protections",
+   "reason": "The Código del Trabajo applies to all workers regardless of nationality, and art. 2 bans nationality-based distinctions in 'trato en el empleo'. No event shown between 2000 and 2020 removes this, so 'Yes' holds throughout. The past ratings of 'Usually' rather than the 2020 'Effectively Always' rest on the documented abuses of c.2007. Those mostly concerned irregular workers, not permit holders.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001 (Ley 19.759; date of entry into force not shown in the page text): Ley 19.759 Código del Trabajo art. 2",
+     "url": null,
+     "note": "Reworded the non-discrimination clause while keeping the nationality ground, so equal treatment of foreign workers is unaffected."
+    }
+   ],
+   "missing": "Código del Trabajo arts. 1-5 and 19-20 as in force on 1 Jan 2000 and 2005; Dirección del Trabajo enforcement data on foreign workers with permits for 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": "Equal access to all types of social security protections after some period of time",
+   "reason": "The MRD's 2020 answer quotes Ley 21.325 art. 16, which took effect only in February 2022. On 1 January 2020 the answer must therefore rest on DL 1.094, which is silent on social security, and on the general social security laws, which apply to everyone. Whatever waiting period supports 'after some period of time' would have to come from residence requirements in particular benefit laws (for example the solidarity pillar), and none of that is in the packet. I am keeping the starting answer as it stands; whether it is correct for 2020 is a separate question I cannot settle from the packet. Between 2000 and 2020 no amendment I read changed the treatment of migrant workers, so all dates are unchanged.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería (published 20 April 2021) Art. 16",
+     "url": null,
+     "note": "Art. 16 gives foreigners social security 'en igualdad de condiciones que los nacionales'. It limits non-contributory, fully state-funded cash benefits to Residents who have 'permanecido en Chile... por un período mínimo de veinticuatro meses'. It came after 1 January 2020, so it changes none of the dates coded here and cannot be the basis of the 2020 answer."
+    },
+    {
+     "name": "2011-04-08: Decreto Ley 1.094 (as amended by Ley 20.507) Arts. 22-26 (residente sujeto a contrato)",
+     "url": null,
+     "note": "The version table lists amendments by Ley 20.430 (2010) and Ley 20.507 (2011). The work-visa articles I read (arts. 23-25, 2011-2022 version) still contain no social security rule, so these amendments do not touch the indicator."
+    }
+   ],
+   "missing": "I would need the texts in force in 2000-2020 of: DL 3.500 (1980) art. 1 and following; Ley 20.255 (2008) and its predecessor DL 869 (1975) on residence requirements for non-contributory pensions; and Ley 18.156 (exemption for foreign technicians). I would also need the Superintendencia de Pensiones 2017 and Minsal 2018 practice reports, plus any INDH or UN treaty-body findings on migrants' access to pensions in 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of unemployment benefits",
+   "reason": "The decisive words are in Ley 19.728 art. 1, 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', together with art. 2's automatic membership. Any dependent worker, foreign or Chilean, is covered on the same terms. Ley 21.325 arts. 13-14, which the MRD cites, took effect only in 2022; for 2000-2020, equality rests on Ley 19.728 and on the Código del Trabajo applying regardless of nationality. One possible concern with the starting answer: DL 1.094 art. 25 makes the end of the work contract a ground for the lapse ('caducidad') of the work-contract visa, which may undercut unemployed migrants' access in practice. Before May 2001 the answer depends on the subsidio de cesantía (DFL 150/1981), which I did not read.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001-05-14: Ley 19.728, Establece un Seguro de Desempleo Arts. 1-2",
+     "url": null,
+     "note": "It created a compulsory unemployment insurance 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', with automatic membership on starting work. It has no nationality condition, so it replaced or added to the earlier unemployment benefits without changing migrants' equal access."
+    },
+    {
+     "name": "2009-01-30: Ley 20.328 Ley 19.728 arts. 2, 5, 6",
+     "url": null,
+     "note": "It adjusted coverage exclusions and the contribution ceiling (90 UF, indexed). This is a parameter change and does not touch nationality. The later amendments to 2016 (Leyes 20.351, 20.530, 20.552, 20.595, 20.720, 20.829, 20.956) appear only in the version table and have no shown content bearing on migrants."
+    }
+   ],
+   "missing": "I would need the text of DFL 150 (1981) on the subsidio de cesantía as in force in 2000, and the original Ley 19.728 transitory articles giving when the insurance began operating. I would also need practice evidence on migrants' affiliation to and payouts from the AFC (Superintendencia de Pensiones, Dirección del Trabajo, INDH) for 2002-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "reason": "The decisive words are those of DL 1.094 art. 23: 'El residente sujeto a contrato podrá solicitar su permanencia definitiva al cumplir dos años de residencia'. They appear identically in the 1983 and 2002-2010 versions read, and art. 31 opens the same route to temporary residents. The 2020 answer rests on these predecessor provisions, not on Ley 21.325, which entered into force in 2022. No event changes the answer at any date.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1975-07-19: Decreto Ley 1.094 Arts. 23, 31, 41-42",
+     "url": null,
+     "note": "Contract residents may apply for permanent residence after two years and temporary residents after one year. This route was in force throughout 2000-2020."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 49",
+     "url": null,
+     "note": "Repealed the refugee provisions of DL 1.094 only. The permanent-residence routes for contract and temporary residents were unchanged."
+    }
+   ],
+   "missing": "The 2010-2022 versions of DL 1.094 arts. 23/31; D.S. 597 art. 40 and the permanencia definitiva articles (80-86) in period versions; practice evidence on grant rates for permanencia definitiva (DEM statistics, INDH reports).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": "No",
+   "reason": "Permanent residence under DL 1.094 depended on holding a resident visa, on conditions specific to each type (arts. 23, 28, 31). These category-specific conditions were unchanged across 2000-2020, so the 2020 'No' carries back. Concern about the starting answer: under DL 1.094 every resident visa category (contract, student, temporary, asylee) eventually led to permanencia definitiva, with only the waiting periods differing. A 'Yes' could be argued for 2020 as well. This is a disagreement with the coding, not a change in the law.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "1975-07-19: Decreto Ley 1.094 Arts. 23, 28, 31",
+     "url": null,
+     "note": "Sets a separate route to permanent residence for each resident visa category, with conditions that differ by visa. In force unchanged 2000-2020."
+    }
+   ],
+   "missing": "D.S. 597/1984 arts. 78-86 (change of status and permanencia definitiva) in period versions, to confirm whether any resident category was barred; practice evidence.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": "Yes, same as citizens",
+   "reason": "Código del Trabajo art. 1: 'Las relaciones laborales entre los empleadores y los trabajadores se regularán por este Código y por sus leyes complementarias'. It makes no distinction by nationality, so migrant workers have the same contractual and judicial remedies as nationals. Ley 21.325 arts. 13-14, cited for 2023, entered into force in 2022. The 2020 answer and the earlier dates rest on the Labour Code alone. No event in 2000-2020 changed this.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2003-01-16: Código del Trabajo (DFL 1, 16-ENE-2003) Art. 1",
+     "url": null,
+     "note": "Consolidated text of the Labour Code. Art. 1 applies the Code to all employer-worker relations, with no nationality distinction. It continues the earlier rule, so the answer does not change."
+    }
+   ],
+   "missing": "The 1994 consolidated Código del Trabajo (pre-2003) art. 1 and its version history; practice evidence on migrant workers' labour claims (Dirección del Trabajo statistics, INDH, UN CMW concluding observations 2011).",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": "Yes, for all visa types (including irregular migrants)",
+   "reason": "The decisive words for every date are in Constitution art. 19 n°9 (P6): 'El Estado protege el libre e igualitario acceso a las acciones de … salud'. This applies to all persons and its text is the same in all four snapshots. From October 2012, Ley 20.584 art. 2 adds 'Toda persona tiene derecho … sin discriminación arbitraria' (P3). Neither text distinguishes by migration status, and no event in the packet narrows access before 2020, so the 2020 answer 'Yes, for all' is carried back to 2000. The only change is in implementation: MINSAL's 2014 programme documents access barriers for irregular migrants. Ratings for 2000-2010 have no practice evidence behind them.",
+   "change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2012-10-01: Ley 20.584 (regula los derechos y deberes que tienen las personas en relación con acciones vinculadas a su atención en salud) Art. 2",
+     "url": null,
+     "note": "Before: no statutory right to health care free of arbitrary discrimination. After: 'Toda persona tiene derecho … sin discriminación arbitraria'. This adds a statutory basis for all persons, migrants included, but does not change the answer category. The art. 2 text is the same in the original version (1 Oct 2012 to 3 Dec 2015) and in the current text, despite the amendments of 2015, 2019 and 2021 to other articles."
+    },
+    {
+     "name": "2014-12-12: Ministerio de Salud, Resolución Exenta N°1266 (Programa de Acceso a la Atención de Salud a Personas Inmigrantes) —",
+     "url": null,
+     "note": "Administrative programme to overcome barriers to health care for immigrants, especially those without regular status: intercultural mediators, protocols, and a pilot in 4 regions from June 2015. This is practice evidence of barriers and of remedial action. It does not change the statutory answer."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Art. 15",
+     "url": null,
+     "note": "After the period examined. Creates an express right of resident and irregular foreigners to health access 'en igualdad de condiciones que los nacionales'. The 2020 citation relies on it, but on 1 January 2020 the answer rests on its predecessors: Constitution art. 19 n°9 and Ley 20.584 art. 2."
+    }
+   ],
+   "missing": "Four things are missing. (1) The version history of Constitution art. 19 n°9 on LeyChile (Decreto 100/2005), to confirm the text did not change between 2000 and 2020. (2) The administrative instruments that extended public health care to irregular migrants: MINSAL Ordinario 3229/2008, Circular A15/06 of 2008, and Decreto Supremo 67/2015 (published 2016), which made irregular migrants FONASA beneficiaries. (3) DS 110/2004, if relevant. (4) Practice sources: the UDP Informe de Derechos Humanos chapter on migrant health access (P4/P9, unreadable), CMW/CESCR concluding observations on Chile (2011, 2015), and INDH annual reports for 2010-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    }
+   ],
+   "same_dates": 0,
+   "same": false
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Before Ley 21.325, migrants' access to public housing rested on MINVU subsidy rules, not on DL 1.094, which has no housing article (P2). Those rules require foreigners to show a 'Cédula de Identidad para Extranjeros con permanencia definitiva y Certificado de Permanencia Definitiva' (P7). So only permanent residents qualify on every date, which matches the 2020 answer. The protection was not the same in 2000 and 2020: the five-year seniority requirement on the permanencia definitiva certificate was dropped in 2015 (P8, quoting MINVU). That source is secondary and the decrees themselves were not read.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "2015: Ministerio de Vivienda y Urbanismo, housing subsidy rules (as reported by MINVU, quoted in Banca Friendly 2019) —",
+     "url": null,
+     "note": "Before: foreigners needed a permanencia definitiva certificate at least five years old to apply for housing subsidies. After: 'El 2015 se eliminó el requisito de cinco años de antigüedad que debía tener el Certificado de Permanencia Definitiva', so permanent residents can apply as soon as they obtain the certificate. Access is widened within the same category: still only permanent residents. The source is secondary and the exact date is unknown."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Art. 18",
+     "url": null,
+     "note": "After the period examined. Makes statutory the rule that 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales'. This codifies the earlier administrative restriction to permanent residents."
+    }
+   ],
+   "missing": "The housing-subsidy regulations in force on each date, with their LeyChile version histories, are missing. They include DS 62/1984, DS 40/2004, DS 174/2005, DS 49/2011 and DS 1/2011 (the quoted DS 1/2011 passage was not found on any page read). Also missing: the MINVU resolution or decree that dropped the five-year requirement in 2015, with its date of entry into force, and practice evidence such as the SJM 2020 housing report (migrants received 0.8% of subsidies, 2002-2018) and INDH reports.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": "Yes (including irregular migrants)",
+   "reason": "The decisive words for 2020, before Ley 21.325 Art. 17 took effect in February 2022, are LGE Art. 4: \"debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población\". They are reinforced by Mineduc rules allowing enrolment regardless of migration status. Before September 2009 the basis was LOCE Art. 2, \"La educación es un derecho de todas las personas\". No text read sets a status-based condition at any date, so the answer stays \"Yes (including irregular migrants)\" throughout. Only implementation changes, with the 2005 Mineduc rule and the 2017 IPE (P9). Concern about the starting answer: \"Effectively Always\" for 2020 sits uneasily with P9's documented barriers for irregular children up to 2017, but it is kept.",
+   "change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "1990-03-10: Ley 18.962 Orgánica Constitucional de Enseñanza Art. 2",
+     "url": null,
+     "note": "Established that \"La educación es un derecho de todas las personas\". This was in force on 1 January 2000 and remained the basis until 2009. The 2000–2004 amendments to Art. 2 (Leyes 19.688, 19.712, 19.938, 19.979) do not touch migrants."
+    },
+    {
+     "name": "2005: Ministerio de Educación normativa (2005) enrolment regardless of migration status",
+     "url": null,
+     "note": "An administrative rule allowed migrant children to enrol \"al margen de la situación migratoria de sus familias\". It changed practice, not statute. It is known only from a secondary source."
+    },
+    {
+     "name": "2009-09-12: Ley 20.370 General de Educación Art. 4",
+     "url": null,
+     "note": "Replaced the LOCE for school education. It requires a free State-financed system to ensure access to basic and secondary education \"de toda la población\". The protection covers all children regardless of status, as before."
+    },
+    {
+     "name": "2017: Mineduc normativa (Mineduc 2016) – Identificador Provisorio Escolar IPE",
+     "url": null,
+     "note": "Pupils without a RUT receive a provisional school identifier that works as a RUT. It was meant to remove the barriers that irregular children faced in enrolment and benefits."
+    }
+   ],
+   "missing": "Constitución Art. 19 N°10 as worded 2000-2020, including Ley 19.876 (2003) and its history; the dated texts of the Mineduc 2003/2005 ordinarios (e.g. Oficio 07/1008(1531) of 2005) and Ord. 894/2016; LOCE versions as of 2000 and 2005 from LeyChile 'versiones'; practice reports (INDH, UNICEF, CRC observations) for c.2000-2010.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 127,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to public adult educational institutions and services to migrants (such as degree-level course and vocational training) commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "The 2020 answer rests on Ley 21.091. Art. 1 gives a right to higher education for all persons. Art. 103(a) restricts free tuition to Chileans, permanent residents, and residents who completed secondary school in Chile. Ley 21.325 Art. 17 was not in force until 2022. Before 2018 the right rested on LOCE Art. 2 and LGE Art. 4 (\"derecho de todas las personas\", all stages and levels), which is general and has no foreigner-specific rule. That makes the earlier coding fragile: under a strict reading pre-2018 could be \"No\". It is kept at the starting category because no text read shows a narrower or wider status rule, and Ley 21.091 is recorded as changing the content.",
+   "change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "sources": [
+    {
+     "name": "1990-03-10: Ley 18.962 Orgánica Constitucional de Enseñanza Arts. 2, Título III",
+     "url": null,
+     "note": "A general right to education for all persons, at all stages of life. It contains no foreigner-specific access rule. It was in force from 2000 until it was replaced in 2009, except Title III."
+    },
+    {
+     "name": "2009-09-12: Ley 20.370 General de Educación Art. 4",
+     "url": null,
+     "note": "Restated \"La educación es un derecho de todas las personas\" and replaced the LOCE except for higher education. It made no change for foreigners."
+    },
+    {
+     "name": "2018-05-29: Ley 21.091 sobre Educación Superior Art. 1, Art. 103",
+     "url": null,
+     "note": "Art. 1 makes higher education a right available to \"todas las personas ... sin discriminaciones arbitrarias\". Art. 103(a) limits free tuition to \"chileno, extranjero con permanencia definitiva, o extranjero con residencia\", the last only if they finished secondary school in Chile. The protection's content changed but its category did not. The date is the researcher's; the pages shown do not state it."
+    }
+   ],
+   "missing": "LOCE Title III and LGE adult-education provisions (e.g. LGE Art. 24) as of each date; DL 1.094 Arts. 27-28 (residente estudiante) and DS 597 on study rights by permit class; rules on State higher-education aid (Ley 20.027 CAE, scholarship decrees) and their nationality and residence requirements; the LeyChile page for Ley 21.091 showing its publication and in-force date; any practice evidence on migrant adults' access to higher, adult or vocational education 2000-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "No national law in force between 2000 and 2020 named migrant or immigration status as a prohibited ground. Art. 19 No. 2 is a general equality clause, and Ley 20.609 Art. 2 lists 'la nacionalidad' but not migrant status. The explicit protection came with Ley 21.325 Art. 13 ('cualquiera que sea su etnia, nacionalidad o idioma'), in force February 2022, which explains the MRD's 'Yes' in 2023. Concern about the starting answer: Ley 20.609's 'nacionalidad' ground could be read as reaching migrants from 2012, but the 2020 answer is kept.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2012-07-24: Ley 20.609, Establece medidas contra la discriminación Art. 2",
+     "url": null,
+     "note": "It created the definition of 'discriminación arbitraria' (grounds including 'la raza o etnia, la nacionalidad') and a judicial action (Art. 3). Nationality is a ground, but migrant or immigration status is not. The 2020 starting answer ('No') was coded with this law in force, so it does not change the answer."
+    }
+   ],
+   "missing": "",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "reason": "The deciding words are in DL 1.094 art. 81, identical in the versions of 2000-01-01 and 2011-04-15 (the 2011 version lasted until 2022): irregular entrants and overstayers are held under control 'mientras se regulariza su estada'. Art. 91 gives the Interior Ministry the task of applying the decree law. No version transition (2002, 2010, 2011) changed these articles, so the starting 'Yes' holds on every date. Implementation keeps the starting level because none of the named practice sources (1998 and 2007-08 regularisations) was actually read.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2002-05-31: Decreto Ley 1.094 (1975), version of 31 May 2002 (amending law not read; Ley 19.806 appears in the list of modifying laws' histories) multiple",
+     "url": null,
+     "note": "New version of DL 1.094 from 31 May 2002. Art. 81 reads the same in the 2000 (P4) and 2011 (P3) versions, so this amendment did not touch the regularisation wording."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 (refugees) Art. 49 (per the LeyChile note on DL 1.094)",
+     "url": null,
+     "note": "Repealed DL 1.094's provisions 'en todo aquello que guarde relación con los refugiados'. It does not touch art. 81 or 91, or regularisation of irregular migrant workers."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 (trafficking and smuggling) multiple",
+     "url": null,
+     "note": "Amended DL 1.094 and created the version in force from 8 April 2011 to 11 February 2022. Art. 81 in that version is identical to the 2000 text, so the indicator is not affected."
+    }
+   ],
+   "missing": "The regularisation provisions of the reglamento, DS 597 (1984). The amending law of the 31 May 2002 version. Practice sources covering irregular migrant workers in each period: documentation of the 1998 and 2007-2008 extraordinary regularisations, Departamento de Extranjería data on change-of-status grants, and INDH or UN reports of around 2010-2015.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": "Yes",
+   "reason": "Código del Trabajo art. 2 expressly names 'raza, color' among prohibited grounds of discrimination in employment, and Constitution art. 19 No. 2 bars arbitrary differences. Both applied throughout 2000-2020. No event shown narrows them, so the answer is 'Yes' on all dates.",
+   "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2001 (Ley 19.759; date of entry into force not shown in the page text): Ley 19.759 Código del Trabajo art. 2",
+     "url": null,
+     "note": "Reworded the discrimination clause, which names 'raza, color' as prohibited grounds. The protection is kept."
+    }
+   ],
+   "missing": "Código del Trabajo art. 2 text as of 2000; Constitution art. 19 No. 2 text; Ley 20.609 (2012) text and date; INDH reports c.2010-2015 on racial discrimination against migrants.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2005",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2010",
+     "answer": "Yes",
+     "implementation": "Usually"
+    },
+    {
+     "date": "2015",
+     "answer": "Yes",
+     "implementation": "Usually"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": "No",
+   "reason": "Before Ley 21.325 art. 173 (in force 2022), the only route was the option under Constitution art. 10 N° 1 ('podrán optar por la nacionalidad chilena'), regulated by Decreto 5.142 art. 10. That is a right to opt, with no guarantee for persons who would otherwise be stateless. I found no statute in the material that guaranteed such nationality between 2000 and 2020, so 'No' holds on every date. Possible concern: Chile's 2018 accession to the 1961 Convention on the Reduction of Statelessness, and the Supreme Court's case law of the 2010s that children of irregular migrants are not children of 'transeúntes', could bear on 2020. Neither was in the material, so the starting answer is kept.",
+   "change": "There have been no right protections neither in 2000 nor in 2020",
+   "sources": [
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Art. 173",
+     "url": null,
+     "note": "Introduced the rule that a person born in Chile who falls within the art. 10 N° 1 exceptions and would otherwise be stateless 'será considerada como chilena por nacimiento'. It came after the 2000-2020 window, which explains the MRD's 2023 'Yes' but not any earlier date."
+    }
+   ],
+   "missing": "The LeyChile version history of Constitution art. 10 (including Ley 20.050 of 2005). Chile's accession to the 1954 and 1961 statelessness conventions and whether they are directly applicable. Corte Suprema rulings of about 2014-2019 on the 'extranjero transeúnte' exception, and the Registro Civil's change of criteria. Practice reports by UNHCR, INDH or Clínica Jurídica on the 'hijo de extranjero transeúnte' registrations.",
+   "ours_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "key_dates": [
+    {
+     "date": "2000",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2005",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2010",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "date": "2015",
+     "answer": "No",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "same_dates": 4,
+   "same": true
+  }
+ ]
+}
