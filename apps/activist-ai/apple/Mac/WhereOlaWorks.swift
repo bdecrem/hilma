@@ -94,6 +94,8 @@ final class WhereOlaWorks {
   /// Screenshots only: a made-up project list, the first one open (OLA-596's sidebar shot).
   func previewProjects(_ list: [CloudProject]) {
     cloudProjects = list
+    // The first two are on, so the shot shows the dot in the sidebar and by the title.
+    cloudOn = Dictionary(uniqueKeysWithValues: list.prefix(2).map { ($0.slug, false) })
     if let p = list.first { accountCloud = OlaCloud.config(token: "made-up", project: p.slug) }
   }
 
