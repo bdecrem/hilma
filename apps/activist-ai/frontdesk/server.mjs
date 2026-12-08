@@ -346,8 +346,8 @@ export function makeFrontDesk(cfg = config()) {
   // project's own state folder (mode 600, removed with the project), dropped when the computer next
   // starts, so it is never older than the last stop. The web page marks the reads it makes just to
   // show the project (x-ola-look); those are answered from the file while the computer is off.
-  // Sending a request, opening a file, or POST /api/project/wake turns it on, as before. Other
-  // clients send no mark and wake the project by reading, as before.
+  // Sending a request, opening a file, or POST /api/project/wake turns it on, as before. The Mac
+  // and iPhone apps mark their reads the same way (Dec 8, OlaKit Client.swift `look`).
   const lookPath = (slug) => path.join(workspaces.stateDir(slug), 'look.json')
   look = {
     async save(slug) {
@@ -1074,6 +1074,9 @@ export function makeFrontDesk(cfg = config()) {
       const kept = look.of(req, ws.slug)
       if (kept?.files) return json(res, 200, kept.files)
     }
+    // A picture shown in a conversation (the apps mark it as a look) is not a reason to turn the
+    // computer on; a file the person opens is asked for without the mark, and is.
+    if (req.method === 'GET' && p.startsWith('/api/files/') && req.headers['x-ola-look'] === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
     // Every other route runs at least one `container exec`: one transfer slot each.
     const upload = p === '/api/files' && req.method === 'POST'
     let slot = null

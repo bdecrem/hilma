@@ -733,7 +733,7 @@ struct ConversationPane: View {
               ForEach(Array(turns.enumerated()), id: \.element.id) { i, t in
                 TurnView(turn: t, isLast: i == turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
                          askHosted: store.hostedOn ? { Task { await store.askHosted(t.request) } } : nil, hostedProvider: store.hosted.provider,
-                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0) },
+                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0, look: true) },
                          alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil))
                   .id(t.id)
               }

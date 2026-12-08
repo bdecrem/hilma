@@ -233,6 +233,8 @@ public final class OlaStore {
     // The first retry goes at once (250 ms), then doubling to 10 s (OLA-94).
     var backoff: UInt64 = 250
     var first = true
+    // A cloud project whose computer is off: what the app server kept is shown, once per rest.
+    var shownOff = false
     // A listener for a server the store has moved away from must not touch its state (2026-11-16:
     // after several switches an old listener set "connecting" over the new one's "open", for good).
     func current() -> Bool { !Task.isCancelled && self.client === client }
@@ -249,6 +251,7 @@ public final class OlaStore {
             backoff = 250
             await refresh(resync: !first)
             first = false
+            shownOff = false
             continue
           }
           handle(ev)
@@ -259,9 +262,26 @@ public final class OlaStore {
         return
       } catch {
         if !current() { return }
-        // A cloud project rests after a while unused, and its event stream alone does not wake it
-        // (as a website tab's does not). With the app in front, any other request does: the list.
-        if case OlaError.server(503, _) = error, config?.account == true, isActive { _ = try? await client.sessions() }
+        // A cloud project's computer is off (turned off, or stopped after a while unused). Looking
+        // never turns it on (Bart, Dec 8: "they just have some cached conversation history and turn
+        // on when the user engages by typing"): the conversation as it was at the stop is shown, and
+        // the stream is tried again every few seconds, so it is heard from the moment a request,
+        // here or anywhere else, turns the computer on.
+        if case OlaError.server(503, _) = error, config?.account == true {
+          if !shownOff, (try? await client.sessions(limit: 1)) != nil {
+            await refresh(resync: true)
+            shownOff = true
+            first = false
+          }
+          if shownOff {
+            guard current() else { return }
+            lostTimer?.cancel()
+            lostTimer = nil
+            connection = .open
+            try? await Task.sleep(nanoseconds: 3_000_000_000)
+            continue
+          }
+        }
         let why = (error as? OlaError)?.detail ?? error.localizedDescription
         if case .open = connection {
           // It was open: lost only if it is not back within lostAfter.
@@ -494,9 +514,9 @@ public final class OlaStore {
 
   /// The session list: in a cloud project every page of it, so the conversation reaches back to
   /// the project's first session.
-  func listSessions() async throws -> [SessionInfo] {
+  func listSessions(look: Bool = true) async throws -> [SessionInfo] {
     guard let client else { return [] }
-    return try await client.sessions(pages: oneConversation ? 20 : 1)
+    return try await client.sessions(pages: oneConversation ? 20 : 1, look: look)
   }
 
   /// A cloud project shows the root session used last.
@@ -584,6 +604,8 @@ public final class OlaStore {
       }
     } catch {
       if selectedID == main { older = o }
+      // The project's computer is off: the earlier part is inside it, and scrolling does not turn it on.
+      if case OlaError.server(503, _) = error, config?.account == true { return }
       note(error, "The earlier part of the conversation could not be loaded.")
       return
     }
@@ -600,6 +622,7 @@ public final class OlaStore {
       do { return try await client.messagePage(sid, cursor: cursor, limit: pageSize) }
       catch {
         if (error as? OlaError) == .unauthorized || wait > 3 || earlierRetryOff { throw error }
+        if case OlaError.server(503, _) = error, config?.account == true { throw error }
         try? await Task.sleep(nanoseconds: wait * 1_000_000_000)
         wait *= 3
       }
@@ -851,7 +874,8 @@ public final class OlaStore {
       // A cloud project: its one conversation, asked of the server first; a session is made only
       // when the project has none (OLA-598). The website follows the same rule.
       if oneConversation {
-        sessions = try await listSessions()
+        // The person is sending a request: the real list, which turns the project's computer on.
+        sessions = try await listSessions(look: false)
         if let id = projectConversation {
           selectedID = id
           return id
@@ -1144,10 +1168,10 @@ public final class OlaStore {
     if let t = try? await client.madeFileTimes() { fileTimes = t }
   }
 
-  public func read(_ path: String) async throws -> Data {
+  public func read(_ path: String, look: Bool = false) async throws -> Data {
     if let d = fixtureFiles[path] { return d }
     guard let client else { throw OlaError.unreachable("not connected") }
-    return try await client.read(path)
+    return try await client.read(path, look: look)
   }
 
   /// Open on a page in a cloud project (OLA-579): its own address on the apps domain, a one-time

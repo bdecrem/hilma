@@ -172,9 +172,14 @@ public final class OpenCodeClient: @unchecked Sendable {
     return c.url!
   }
 
-  func request(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, timeout: TimeInterval? = nil) -> URLRequest {
+  /// `look`: a read made only to show a cloud project says so (the website's x-ola-look). With the
+  /// project's computer off the app server answers it from what it kept at the last stop, and the
+  /// computer stays off (Bart, Dec 8: "all 3 apps should not turn on a VM just by looking at it").
+  /// A request, an answer, or a file the person opens goes without the mark and turns it on.
+  func request(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, timeout: TimeInterval? = nil, look: Bool = true) -> URLRequest {
     var r = URLRequest(url: url(path, query))
     r.httpMethod = method
+    if config.account, method == "GET", look { r.setValue("1", forHTTPHeaderField: "x-ola-look") }
     r.setValue(authorization, forHTTPHeaderField: "Authorization")
     r.setValue("application/json", forHTTPHeaderField: "Accept")
     if let timeout { r.timeoutInterval = timeout }
@@ -186,11 +191,11 @@ public final class OpenCodeClient: @unchecked Sendable {
   }
 
   @discardableResult
-  func send(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil) async throws -> (Data, HTTPURLResponse) {
+  func send(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, look: Bool = true) async throws -> (Data, HTTPURLResponse) {
     let data: Data
     let response: URLResponse
     do {
-      (data, response) = try await http.data(for: request(method, path, query: query, body: body))
+      (data, response) = try await http.data(for: request(method, path, query: query, body: body, look: look))
     } catch {
       throw OlaError.unreachable(error.localizedDescription)
     }
@@ -204,8 +209,8 @@ public final class OpenCodeClient: @unchecked Sendable {
     return (data, res)
   }
 
-  func json(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil) async throws -> JSON {
-    let (data, _) = try await send(method, path, query: query, body: body)
+  func json(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, look: Bool = true) async throws -> JSON {
+    let (data, _) = try await send(method, path, query: query, body: body, look: look)
     if data.isEmpty { return .null }
     guard let j = JSON.parse(data) else { throw OlaError.badReply(String(decoding: data.prefix(200), as: UTF8.self)) }
     return j
@@ -220,13 +225,13 @@ public final class OpenCodeClient: @unchecked Sendable {
 
   /// The sessions, the one used last first. `pages`: how many pages of `limit` to follow
   /// (`cursor.next`); a cloud project's one conversation reaches back through all of them (OLA-598).
-  public func sessions(limit: Int = 100, pages: Int = 1) async throws -> [SessionInfo] {
+  public func sessions(limit: Int = 100, pages: Int = 1, look: Bool = true) async throws -> [SessionInfo] {
     var out: [SessionInfo] = []
     var cursor: String?
     for _ in 0..<max(1, pages) {
       var q = [URLQueryItem(name: "limit", value: String(limit))]
       if let cursor { q.append(URLQueryItem(name: "cursor", value: cursor)) }
-      let j = try await json("GET", "/api/session", query: q)
+      let j = try await json("GET", "/api/session", query: q, look: look)
       out += j["data"].array.map(SessionInfo.init)
       guard j["data"].array.count == limit, let next = j["cursor"]["next"].string else { break }
       cursor = next
@@ -429,10 +434,12 @@ public final class OpenCodeClient: @unchecked Sendable {
   }
 
   /// A file's bytes, relative to the project folder.
-  public func read(_ path: String) async throws -> Data {
+  /// `look`: a picture shown in the conversation, not a file the person opened; with the cloud
+  /// project's computer off it is not read, and the computer stays off.
+  public func read(_ path: String, look: Bool = false) async throws -> Data {
     let encoded = path.split(separator: "/").map { $0.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? String($0) }.joined(separator: "/")
     // The cloud: the website's own download of one of the project's files.
-    if config.account { return try await send("GET", "/project/api/files/\(encoded)").0 }
+    if config.account { return try await send("GET", "/project/api/files/\(encoded)", look: look).0 }
     return try await send("GET", "/api/fs/read/\(encoded)").0
   }
 
