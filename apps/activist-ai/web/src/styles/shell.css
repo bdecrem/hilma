@@ -194,7 +194,7 @@
 /* ---- The orange dot by the project's name while its computer is on */
 .head-dot {
   flex: none;
-  margin: 0 0 0 var(--s2);
+  margin: 0;
 }
 .crumbs {
   align-items: center;

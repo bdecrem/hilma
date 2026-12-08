@@ -629,12 +629,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <span class="crumb-sep" aria-hidden="true">
               /
             </span>
-            <span class="crumb-here" aria-current="page">
-              {projectName() ?? 'Your project'}
-            </span>
             <Show when={!isNarrow()}>
               <Power />
             </Show>
+            <span class="crumb-here" aria-current="page">
+              {projectName() ?? 'Your project'}
+            </span>
           </Show>
           <Show when={p() && route() !== 'home' && !docked()}>
             <a href="#/">{p()!.name}</a>
@@ -690,8 +690,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
                   <button type="button" class="to-projects" aria-label="Your projects" onClick={openRail}>
                     <span class="menu-lines" aria-hidden="true" />
                   </button>
-                  <p class="project-title">{projectName() ?? 'Your project'}</p>
                   <Power />
+                  <p class="project-title">{projectName() ?? 'Your project'}</p>
                   <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
                     <Icon name="gear" size={20} />
                   </button>
@@ -705,12 +705,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <button type="button" class="to-projects" onClick={openRail}>
               <span class="menu-lines" aria-hidden="true" /> <span class="to-projects-word">Your projects</span>
             </button>
-            <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
-              {projectName() ?? 'Your project'}
-            </h1>
             <Show when={isNarrow()}>
               <Power />
             </Show>
+            <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
+              {projectName() ?? 'Your project'}
+            </h1>
             <Show when={p()}>
               <p class="project-sub">
                 {p()!.group} · {p()!.people.length > 1 ? `with ${people(p()!.people.filter((x) => x !== 'you'))}` : 'just you'}
