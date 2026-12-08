@@ -468,7 +468,9 @@ public final class OlaStore {
   public var hasEarlier: Bool { older.map { $0.session != nil || $0.queue?.isEmpty != true } ?? false }
   public private(set) var loadingEarlier = false
   /// Messages a page (opencode serves at most 200). Tests make it small.
-  public var pageSize = 200
+  /// 60, not 200 (Bart, Dec 8: the phone said the earlier part could not be loaded): a page of 200
+  /// messages with their tool output can be megabytes, more than a phone gets in the 20 s a read has.
+  public var pageSize = 60
 
   /// Where the next older part comes from: a session and the cursor to its next older page (nil
   /// for its newest), the messages read but not yet shown (the part of a turn whose request is on
@@ -564,7 +566,7 @@ public final class OlaStore {
           o.carry = []
         }
         let sid = o.session!
-        let page = try await client.messagePage(sid, cursor: o.cursor, limit: pageSize)
+        let page = try await earlierPage(client, sid, cursor: o.cursor)
         let all = o.carry + page.messages
         let fold: [JSON]
         if let next = page.older {
@@ -590,7 +592,22 @@ public final class OlaStore {
     older = o
   }
 
-  // MARK: sessions
+  /// One older page, tried again quietly twice (after 1 s, then 3 s) before the person is told:
+  /// a server restart or a weak signal lasts seconds, and the web app says nothing for those either.
+  private func earlierPage(_ client: OpenCodeClient, _ sid: String, cursor: String?) async throws -> (messages: [JSON], older: String?) {
+    var wait: UInt64 = 1
+    while true {
+      do { return try await client.messagePage(sid, cursor: cursor, limit: pageSize) }
+      catch {
+        if (error as? OlaError) == .unauthorized || wait > 3 || earlierRetryOff { throw error }
+        try? await Task.sleep(nanoseconds: wait * 1_000_000_000)
+        wait *= 3
+      }
+    }
+  }
+  /// Tests that plant a failing read turn the waits off.
+  public var earlierRetryOff = false
+
 
   /// Loads a session's history and any approval waiting in it.
   public func open(_ id: String) async {
