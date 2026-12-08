@@ -119,12 +119,103 @@ final class PhoneWhereState {
     await refreshOn()
   }
 
+  // The person's projects, as the Mac's sidebar and the website's column list them (Rail.tsx): the
+  // list on the home screen, "+" for an admin, Rename and Delete for a project's owner. The app
+  // server applies the same rules to all three.
+
+  /// The person's projects as the server last listed them, the one changed last first.
+  private(set) var projects: [CloudProject] = []
+  /// The person may make projects (an admin, as the website's "+" shows only to them).
+  private(set) var mayMakeProjects = false
+  /// "+" is making a project (it takes up to a minute).
+  private(set) var makingProject = false
+  /// What went wrong with the last change to a project, in the app server's words.
+  var projectProblem: String?
+  /// The project whose Rename or Delete dialog is up (the list's row and the conversation's "…" share them).
+  var renamingProject: CloudProject?
+  var deletingProject: CloudProject?
+
+  /// The cloud project on screen (its address), nil when the cloud is not.
+  func openSlug(_ store: OlaStore) -> String? { self.store(.cloud, store)?.config?.cloudProject }
+
+  /// A tap on a project in the list: the cloud shows that project, on its one conversation (the
+  /// store follows it as its sessions arrive, OLA-598). Reading never turns its computer on.
+  func openProject(_ slug: String, store: OlaStore) {
+    guard !fixture, let s = AccountKeeper.session else { return }
+    OlaCloud.chosen = slug
+    if mode == .machine {
+      let c = OlaCloud.config(token: s.token, project: slug)
+      if store.config != c { store.attach(c, orSaved: false) }
+    } else {
+      // The cloud comes on screen; `use` reads the project just chosen.
+      use(.machine, store: store)
+    }
+  }
+
+  /// "+": a project made at once, with no name asked; its first request names it (Bart, Dec 7).
+  /// True when it was made and is now on screen.
+  func newProject(store: OlaStore) async -> Bool {
+    guard !fixture, !makingProject, let s = AccountKeeper.session else { return false }
+    makingProject = true
+    projectProblem = nil
+    defer { makingProject = false }
+    switch await OlaCloud.newProject(s) {
+    case .success(let p):
+      projects.insert(p, at: 0)
+      OlaCloud.names[p.slug] = p.name
+      OlaCloud.roles[p.slug] = p.role
+      openProject(p.slug, store: store)
+      return true
+    case .failure(let e):
+      projectProblem = e.text
+      return false
+    }
+  }
+
+  func renameProject(_ slug: String, to name: String, store: OlaStore) async {
+    let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard !fixture, !name.isEmpty, let s = AccountKeeper.session else { return }
+    switch await OlaCloud.rename(s, project: slug, to: name) {
+    case .success(let kept):
+      if let i = projects.firstIndex(where: { $0.slug == slug }) { projects[i].name = kept }
+      OlaCloud.names[slug] = kept
+      // The open project's title follows at once.
+      store.projectNames[slug] = kept
+      peer?.projectNames[slug] = kept
+    case .failure(let e): projectProblem = e.text
+    }
+  }
+
+  /// Delete: true when the project is gone. The cloud then shows the next project, or none.
+  func deleteProject(_ slug: String, store: OlaStore) async -> Bool {
+    guard !fixture, let s = AccountKeeper.session else { return false }
+    switch await OlaCloud.delete(s, project: slug) {
+    case .success:
+      projects.removeAll { $0.slug == slug }
+      cloudOn[slug] = nil
+      if OlaCloud.chosen == slug {
+        OlaCloud.chosen = nil
+        if let next = projects.first { openProject(next.slug, store: store) } else if let st = self.store(.cloud, store) { st.attach(nil, orSaved: false) }
+      }
+      await refreshCloud(store: store)
+      return true
+    case .failure(let e):
+      projectProblem = e.text
+      return false
+    }
+  }
+
   /// The cloud's project, asked of the server (at launch; OLA-150): attached to whichever store
   /// holds the cloud, when it differs from the remembered one (or none was remembered yet).
   func refreshCloud(store: OlaStore) async {
-    guard !fixture, PhoneWhere.signedIn, let c = await PhoneWhere.refreshCloud() else { return }
-    store.projectNames = OlaCloud.names
-    peer?.projectNames = OlaCloud.names
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session, let (found, list) = try? await OlaCloud.resolve(s) else { return }
+    projects = list
+    mayMakeProjects = s.person.admin
+    for st in [store, peer].compactMap({ $0 }) {
+      st.projectNames = OlaCloud.names
+      st.projectRoles = OlaCloud.roles
+    }
+    guard let c = found else { return }
     if mode == .machine {
       if store.config != c { store.attach(c, orSaved: false) }
     } else if let peer, peer.config != c {
@@ -155,6 +246,59 @@ final class PhoneWhereState {
 }
 
 extension PhoneMode: Identifiable { public var id: String { rawValue } }
+
+/// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and
+/// the person is not a reader; Rename and Delete for its owner only. The list's row and the
+/// conversation's "…" show the same.
+struct PhoneProjectMenu: View {
+  var project: CloudProject
+  @Bindable private var place = PhoneWhereState.shared
+  var body: some View {
+    if place.cloudOn[project.slug] != nil, project.role != "viewer" {
+      Button("Turn Off", systemImage: "power") { Task { await place.turnOff(project.slug) } }
+    }
+    if project.role == "owner" {
+      Button("Rename", systemImage: "pencil") { place.renamingProject = project }
+      Button("Delete Project", systemImage: "trash", role: .destructive) { place.deletingProject = project }
+    }
+  }
+}
+
+extension View {
+  /// The projects' Rename and Delete dialogs and a refusal in the app server's words, once, at the
+  /// root (both the list and the conversation ask for them). `deleted` runs after the open project went.
+  func phoneProjectDialogs(store: OlaStore, deleted: @escaping () -> Void) -> some View { modifier(PhoneProjectDialogs(store: store, deleted: deleted)) }
+}
+
+private struct PhoneProjectDialogs: ViewModifier {
+  var store: OlaStore
+  var deleted: () -> Void
+  @Bindable private var place = PhoneWhereState.shared
+  @State private var newName = ""
+  func body(content: Content) -> some View {
+    content
+      .alert("Rename", isPresented: Binding(get: { place.renamingProject != nil }, set: { if !$0 { place.renamingProject = nil } })) {
+        TextField("The project\u{2019}s name", text: $newName)
+        Button("Rename") { if let p = place.renamingProject { let n = newName; Task { await place.renameProject(p.slug, to: n, store: store) } } }
+        Button("Cancel", role: .cancel) {}
+      }
+      .onChange(of: place.renamingProject) { _, p in if let p { newName = p.name } }
+      .confirmationDialog("Delete \u{201C}\(place.deletingProject?.name ?? "")\u{201D}?", isPresented: Binding(get: { place.deletingProject != nil }, set: { if !$0 { place.deletingProject = nil } }), titleVisibility: .visible) {
+        Button("Delete it for good", role: .destructive) {
+          if let p = place.deletingProject {
+            let wasOpen = place.openSlug(store) == p.slug
+            Task { if await place.deleteProject(p.slug, store: store), wasOpen { deleted() } }
+          }
+        }
+        Button("Keep it", role: .cancel) {}
+      } message: {
+        Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(place.projectProblem ?? "", isPresented: Binding(get: { place.projectProblem != nil }, set: { if !$0 { place.projectProblem = nil } })) {
+        Button("OK", role: .cancel) {}
+      }
+  }
+}
 
 /// "Lots of permissions" on the phone, one switch per runtime (OLA-142, meeting of 2026-11-18:
 /// "settings follow the runtime, not the product"): the cloud's, this phone's own, sent with each cloud

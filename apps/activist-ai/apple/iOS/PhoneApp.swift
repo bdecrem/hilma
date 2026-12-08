@@ -366,10 +366,23 @@ struct ConversationScreen: View {
     return store.selected?.title ?? "New session"
   }
 
+  /// The cloud project on screen, as the list knows it (its role says what its "…" offers).
+  private var project: CloudProject? {
+    guard let slug = store.config?.cloudProject else { return nil }
+    return PhoneWhereState.shared.projects.first { $0.slug == slug }
+  }
+
+  /// The cloud's "Lots of permissions" under the box: Settings' own switch (PhonePermissions).
+  private var cloudLots: Binding<Bool> {
+    let on = PhonePermissions.shared.mode(.cloud) == .lots
+    return Binding(get: { on }, set: { v in Task { await PhonePermissions.shared.set(v ? .lots : .ask, .cloud) } })
+  }
+
   var body: some View {
     VStack(spacing: 0) {
       ConnectionBar(store: store)
       ConversationPane(store: store, draft: $draft, columnWidth: 640, sidePadding: 18)
+        .environment(\.cloudLots, cloudLots)
     }
     .background(Ola.paper)
     .navigationTitle(title)
@@ -380,8 +393,8 @@ struct ConversationScreen: View {
       // The orange dot left of the project's name while its computer is on, as on the website.
       ToolbarItem(placement: .principal) {
         HStack(spacing: 7) {
-          if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] != nil {
-            Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On")
+          if let slug = store.config?.cloudProject, let on = PhoneWhereState.shared.cloudOn[slug] {
+            OnDot(working: on, size: 8)
           }
           Text(title).font(.headline).lineLimit(1)
         }
@@ -389,10 +402,10 @@ struct ConversationScreen: View {
       ToolbarItem(placement: .topBarTrailing) {
         Button { filesShown = true } label: { Image(systemName: "folder") }.tint(Ola.blue).accessibilityLabel("Files")
       }
-      // "…" for the project, as on the website's row: Turn off, while its computer is on.
-      if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] != nil {
+      // "…" for the project, as on the website's row: Turn off, Rename, Delete (each when it applies).
+      if let p = project, (PhoneWhereState.shared.cloudOn[p.slug] != nil && p.role != "viewer") || p.role == "owner" {
         ToolbarItem(placement: .topBarTrailing) {
-          Menu { Button("Turn Off", systemImage: "power") { Task { await PhoneWhereState.shared.turnOff(slug) } } } label: { Image(systemName: "ellipsis") }
+          Menu { PhoneProjectMenu(project: p) } label: { Image(systemName: "ellipsis") }
             .tint(Ola.blue).accessibilityLabel("More")
         }
       }

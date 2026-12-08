@@ -65,7 +65,12 @@ enum Snapshot {
       for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
         let one = OlaStore(fixture: Fixture.named("one-conversation"))
         one.previewAs(.cloud, project: "pagoda")
-        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        // A person who can only read the project: the website's sentence where the box would be.
+        let read = OlaStore(fixture: Fixture.named("one-conversation"))
+        read.previewAs(.cloud, project: "pagoda")
+        read.projectRoles["pagoda"] = "viewer"
+        write(SnapshotFrame(store: read, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).defaultAppStorage(suite), size: CGSize(width: 1440, height: 900), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-viewer-\(mode).png"), titled: false)
         let w = WhereOlaWorks(store: one)
         let ago = { (h: Double) in Date().addingTimeInterval(-h * 3600) }
         w.previewProjects([CloudProject(slug: "pagoda", name: "Pagoda", changedAt: ago(0.2)), CloudProject(slug: "city-night2", name: "City builder, night 2", changedAt: ago(1)),

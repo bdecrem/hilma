@@ -80,6 +80,7 @@ struct MacRoot: View {
   @Bindable private var chooser = NewSessionChooser.shared
   @Environment(\.openWindow) private var openWindow
   @Environment(\.treatment) private var treatment
+  @AppStorage(PermissionSettings.cloudKey) private var cloudLots = PermissionMode.lots.rawValue
 
   var body: some View {
     NavigationSplitView {
@@ -109,14 +110,16 @@ struct MacRoot: View {
     .navigationSubtitle(subtitle)
     .toolbar {
       // The orange dot left of the project's name while its computer is on, as on the website.
-      if let slug = store.config?.cloudProject, whereOla?.cloudOn[slug] != nil {
+      if let slug = store.config?.cloudProject, let on = whereOla?.cloudOn[slug] {
         ToolbarItem(placement: .navigation) {
-          Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On")
+          OnDot(working: on, size: 8)
         }
         .plainToolbarItem()
-        // "…" for the open project, as on the website's row: Turn off.
+      }
+      // "…" for the open project, as on the website's row: Turn off, Rename, Delete.
+      if let w = whereOla, let slug = store.config?.cloudProject, let p = w.cloudProjects.first(where: { $0.slug == slug }) {
         ToolbarItem(placement: .navigation) {
-          Menu { Button("Turn Off") { Task { await whereOla?.turnOff(slug) } } } label: { Image(systemName: "ellipsis") }
+          Menu { ProjectMenu(whereOla: w, project: p) } label: { Image(systemName: "ellipsis") }
             .menuIndicator(.hidden).accessibilityLabel("More")
         }
         .plainToolbarItem()
@@ -138,6 +141,9 @@ struct MacRoot: View {
       .plainToolbarItem()
     }
     .focusedSceneValue(\.olaDraft, $draft)
+    // "Lots of permissions" under a cloud conversation's box: Settings' own switch (Permissions).
+    .environment(\.cloudLots, Binding(get: { cloudLots == PermissionMode.lots.rawValue }, set: { cloudLots = ($0 ? PermissionMode.lots : .ask).rawValue }))
+    .projectDialogs(whereOla)
     .quickLookPreview($viewed)
     .sheet(isPresented: Binding(get: { chooser.shown && whereOla != nil }, set: { chooser.shown = $0 })) {
       if let whereOla { NewSessionSheet(whereOla: whereOla) { chooser.shown = false } }
@@ -285,9 +291,13 @@ struct Sidebar: View {
             // under it, however many sessions it holds.
             ForEach(w.cloudProjects) { p in
               let isOpen = p.slug == openProject
-              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) }, on: w.cloudOn[p.slug] != nil)
+              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) }, on: w.cloudOn[p.slug])
                 .tag("project/\(p.slug)")
-                .contextMenu { Button("Turn Off") { Task { await w.turnOff(p.slug) } }.disabled(w.cloudOn[p.slug] == nil) }
+                .contextMenu { ProjectMenu(whereOla: w, project: p) }
+            }
+            if w.makingProject {
+              Label { Text("Making a new project. This takes up to a minute.").foregroundStyle(.secondary) } icon: { ProgressView().controlSize(.small) }
+                .selectionDisabled()
             }
           } else if r == .cloud {
             // No list of projects (yet): the project on screen, as its one row (OLA-598).
@@ -308,8 +318,16 @@ struct Sidebar: View {
             }
           }
         } header: {
-          Text(r.label)
-            .help(hidden(r) ? "Show the \(r.name.lowercased()) sessions" : "Hide the \(r.name.lowercased()) sessions")
+          HStack {
+            Text(r.label)
+              .help(hidden(r) ? "Show the \(r.name.lowercased()) sessions" : "Hide the \(r.name.lowercased()) sessions")
+            // "+" by the Cloud's heading, for an admin, as on the website's column.
+            if r == .cloud, let w = whereOla, w.mayMakeProjects {
+              Spacer()
+              Button { Task { await w.newProject() } } label: { Image(systemName: "plus") }
+                .buttonStyle(.borderless).disabled(w.makingProject).accessibilityLabel("New Project")
+            }
+          }
         }
       }
     }
@@ -335,17 +353,67 @@ struct Sidebar: View {
 
 }
 
+/// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and the
+/// person is not a reader; Rename and Delete for its owner only. The row's context menu and the
+/// toolbar's "…" show the same.
+struct ProjectMenu: View {
+  var whereOla: WhereOlaWorks
+  var project: CloudProject
+  var body: some View {
+    if whereOla.cloudOn[project.slug] != nil, project.role != "viewer" {
+      Button("Turn Off") { Task { await whereOla.turnOff(project.slug) } }
+    }
+    if project.role == "owner" {
+      Button("Rename\u{2026}") { whereOla.renamingProject = project }
+      Button("Delete Project\u{2026}", role: .destructive) { whereOla.deletingProject = project }
+    }
+  }
+}
+
+extension View {
+  /// The Rename and Delete dialogs of the projects (ProjectMenu), and a refusal in the app server's words.
+  func projectDialogs(_ w: WhereOlaWorks?) -> some View { modifier(ProjectDialogs(whereOla: w)) }
+}
+
+private struct ProjectDialogs: ViewModifier {
+  var whereOla: WhereOlaWorks?
+  @State private var newName = ""
+  func body(content: Content) -> some View {
+    content
+      .alert("Rename", isPresented: Binding(get: { whereOla?.renamingProject != nil }, set: { if !$0 { whereOla?.renamingProject = nil } })) {
+        TextField("The project\u{2019}s name", text: $newName)
+        Button("Rename") {
+          if let w = whereOla, let p = w.renamingProject { let n = newName; Task { await w.renameProject(p.slug, to: n) } }
+        }
+        .disabled(newName.trimmingCharacters(in: .whitespaces).isEmpty)
+        Button("Cancel", role: .cancel) {}
+      }
+      .onChange(of: whereOla?.renamingProject) { _, p in if let p { newName = p.name } }
+      .confirmationDialog("Delete \u{201C}\(whereOla?.deletingProject?.name ?? "")\u{201D}?", isPresented: Binding(get: { whereOla?.deletingProject != nil }, set: { if !$0 { whereOla?.deletingProject = nil } }), titleVisibility: .visible) {
+        Button("Delete it for good", role: .destructive) {
+          if let w = whereOla, let p = w.deletingProject { Task { await w.deleteProject(p.slug) } }
+        }
+        Button("Keep it", role: .cancel) {}
+      } message: {
+        Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(whereOla?.projectProblem ?? "", isPresented: Binding(get: { whereOla?.projectProblem != nil }, set: { if !$0 { whereOla?.projectProblem = nil } })) {
+        Button("OK", role: .cancel) {}
+      }
+  }
+}
+
 /// A project in the sidebar's Cloud list (OLA-596): its name and when it last changed, drawn as a
 /// session's row is, so the cloud and this Mac read as two lists of the same kind.
 struct ProjectRow: View {
   var project: CloudProject
   var running: Bool = false
   var needsYou: Bool = false
-  /// Its computer is on.
-  var on: Bool = false
+  /// Its computer is on: false, or true while Ola is working there; nil while it is off.
+  var on: Bool? = nil
   var body: some View {
     SessionRow(session: SessionInfo(id: project.slug, title: project.name, created: project.changedAt ?? .distantPast, updated: project.changedAt ?? .distantPast),
-               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil, on: on)
+               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil, on: on != nil, working: on == true)
   }
 }
 
@@ -369,13 +437,16 @@ struct SessionRow: View {
   /// A cloud project: whether its computer is on (the orange dot left of its name, as on the
   /// website). nil for a session, which has no such dot and no room kept for one.
   var on: Bool? = nil
+  /// Ola is working in that project: the dot pulses, as on the website.
+  var working = false
 
   var body: some View {
     HStack(alignment: .firstTextBaseline, spacing: 6) {
       if let on {
-        Circle().fill(on ? Ola.vermilion : .clear).frame(width: 7, height: 7)
-          .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
-          .accessibilityLabel(on ? "On" : "").accessibilityHidden(!on)
+        Group {
+          if on { OnDot(working: working) } else { Color.clear.frame(width: 7, height: 7).accessibilityHidden(true) }
+        }
+        .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
       }
       VStack(alignment: .leading, spacing: 1) {
         Text(session.title).foregroundStyle(Ola.onRoom).lineLimit(1).truncationMode(.tail)

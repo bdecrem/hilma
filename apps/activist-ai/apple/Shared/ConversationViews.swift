@@ -561,6 +561,8 @@ struct Composer: View {
   var accessory: AnyView? = nil
   /// The Mac app's picked choices (/deepseek), for the "+" menu's commands as in the "/" list.
   var picks = false
+  /// "Lots of permissions" under the box, as on the website, in a cloud project (nil elsewhere).
+  var lots: Binding<Bool>? = nil
   @FocusState private var focused: Bool
 
   var empty: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
@@ -575,6 +577,23 @@ struct Composer: View {
   #endif
 
   var body: some View {
+    VStack(alignment: .trailing, spacing: Space.s) {
+      box
+      if let lots {
+        Toggle("Lots of permissions", isOn: lots)
+          .toggleStyle(.switch)
+          #if os(macOS)
+          .controlSize(.mini)
+          #else
+          .fixedSize()
+          #endif
+          .font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2)
+          .tint(Ola.blue)
+      }
+    }
+  }
+
+  private var box: some View {
     HStack(alignment: .bottom, spacing: Space.s) {
       plus.frame(height: button)
       TextField("Ask, or tell it what to do next", text: $text, axis: .vertical)
@@ -710,6 +729,8 @@ struct ConversationPane: View {
   @State private var endInView = true
   /// Where the "earlier" row's bottom is in the viewport (nil: not drawn).
   @State private var earlierEdge: CGFloat?
+  /// The cloud's "Lots of permissions", the same setting as in Settings (each app supplies it).
+  @Environment(\.cloudLots) private var cloudLots
 
   var body: some View {
     let convo = store.conversation
@@ -825,15 +846,24 @@ struct ConversationPane: View {
           .frame(maxWidth: columnWidth)
           .padding(.horizontal, sidePadding).padding(.top, Space.s)
       }
-      SlashMenu(draft: $draft, picks: store.offersEveryChoice)
-        .frame(maxWidth: columnWidth)
-        .padding(.horizontal, sidePadding)
-      // While Ola waits on a question, what is typed in the box is the answer, whatever the card's
-      // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
-      Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
-               accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil, picks: store.offersEveryChoice)
-        .frame(maxWidth: columnWidth)
-        .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+      if store.readOnly {
+        // A person who can only read the project: the website's one sentence where the box would be.
+        Text("You can read this project. Asking Ola and adding or deleting files are for its owner and members.")
+          .font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+          .frame(maxWidth: columnWidth, alignment: .leading)
+          .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+      } else {
+        SlashMenu(draft: $draft, picks: store.offersEveryChoice)
+          .frame(maxWidth: columnWidth)
+          .padding(.horizontal, sidePadding)
+        // While Ola waits on a question, what is typed in the box is the answer, whatever the card's
+        // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
+        Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
+                 accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil, picks: store.offersEveryChoice,
+                 lots: store.runtime == .cloud ? cloudLots : nil)
+          .frame(maxWidth: columnWidth)
+          .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+      }
     }
     .background(Ola.paper)
   }
@@ -1144,4 +1174,44 @@ struct StretchCard: View {
       Text(suggestion.target == .claude ? FallbackWords.claudeConsent : FallbackWords.hostedConsent(provider))
     }
   }
+}
+
+/// The cloud runtime's "Lots of permissions" for the box under a cloud conversation: the Mac's and
+/// the iPhone's own stored switch, the one their Settings show, so the two always agree.
+private struct CloudLotsKey: EnvironmentKey {
+  static let defaultValue: Binding<Bool>? = nil
+}
+
+extension EnvironmentValues {
+  var cloudLots: Binding<Bool>? {
+    get { self[CloudLotsKey.self] }
+    set { self[CloudLotsKey.self] = newValue }
+  }
+}
+
+/// The orange dot of a project whose computer is on, as on the website (Rail.tsx, `on-dot` in
+/// app.css). While Ola is working there it pulses gently, so a glance at the list says where work
+/// is going on; it holds still under Reduce Motion.
+struct OnDot: View {
+  var working: Bool
+  var size: CGFloat = 7
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+  var body: some View {
+    Group {
+      if working && !reduceMotion {
+        TimelineView(.animation(minimumInterval: 1 / 30)) { t in
+          // One breath every 0.9 s, the website's pace while working; never fully out.
+          let phase = t.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 0.9) / 0.9
+          dot.opacity(0.65 + 0.35 * cos(phase * 2 * .pi))
+        }
+      } else {
+        dot
+      }
+    }
+    .accessibilityElement()
+    .accessibilityLabel(working ? "On, Ola is working" : "On")
+  }
+
+  private var dot: some View { Circle().fill(Ola.vermilion).frame(width: size, height: size) }
 }

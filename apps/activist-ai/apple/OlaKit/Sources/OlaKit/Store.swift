@@ -181,6 +181,7 @@ public final class OlaStore {
     self.config = target
     client = target.map(OpenCodeClient.init)
     projectNames = OlaCloud.names
+    projectRoles = OlaCloud.roles
     sessions = []
     conversations = [:]
     files = [:]
@@ -467,6 +468,16 @@ public final class OlaStore {
 
   /// The projects' names by address (`OlaCloud.names`), kept here so a screen that shows one follows it.
   public var projectNames: [String: String] = OlaCloud.names
+
+  /// The person's role in each project (`OlaCloud.roles`).
+  public var projectRoles: [String: String] = OlaCloud.roles
+
+  /// A cloud project this person can only read (role "viewer"): no request box, as on the website.
+  public var readOnly: Bool { Self.readOnly(config: config, roles: projectRoles) }
+  nonisolated public static func readOnly(config: ServerConfig?, roles: [String: String]) -> Bool {
+    guard config?.account == true, let slug = config?.cloudProject else { return false }
+    return roles[slug] == "viewer"
+  }
 
   /// What the project's one conversation is called: the project's name, as on the website.
   public var projectTitle: String {

@@ -44,6 +44,13 @@ public enum OlaCloud {
     set { defaults.set(newValue, forKey: "ola.cloud.projectNames") }
   }
 
+  /// The person's role in each project by address (owner, member, viewer), as the server last listed
+  /// them: a viewer's project shows no request box, as on the website.
+  public static var roles: [String: String] {
+    get { defaults.dictionary(forKey: "ola.cloud.projectRoles") as? [String: String] ?? [:] }
+    set { defaults.set(newValue, forKey: "ola.cloud.projectRoles") }
+  }
+
   /// A project's opencode through the front desk, as this device.
   public static func config(token: String, project: String, base: URL = AccountAPI.configured) -> ServerConfig {
     var s = base.absoluteString
@@ -69,6 +76,7 @@ public enum OlaCloud {
     guard let j = JSON.parse(d) else { throw AccountError.badReply }
     let list = parse(j)
     names = Dictionary(list.map { ($0.slug, $0.name) }, uniquingKeysWith: { a, _ in a })
+    roles = Dictionary(list.map { ($0.slug, $0.role) }, uniquingKeysWith: { a, _ in a })
     return list
   }
 
@@ -91,6 +99,52 @@ public enum OlaCloud {
     r.httpBody = JSON.object(["slug": .string(project)]).data
     guard let (d, _) = try? await api.send(r, signedIn: true), let j = JSON.parse(d) else { return false }
     return j["ok"].bool == true
+  }
+
+  /// "+": a new project, made at once with no name; its first request names it (the website's rule,
+  /// Dec 7). Admins only: the server says no to anyone else.
+  public static func newProject(_ s: AccountSession, api: AccountAPI = AccountAPI()) async -> Result<CloudProject, CloudProblem> {
+    switch await change(s, "/api/device/projects", [:], fallback: "The project could not be made. Nothing was added.", api: api) {
+    case .success(let j):
+      guard !j["slug"].str.isEmpty else { return .failure(CloudProblem("The project could not be made. Nothing was added.")) }
+      return .success(CloudProject(slug: j["slug"].str, name: j["name"].string ?? j["slug"].str, role: "owner", changedAt: Date()))
+    case .failure(let p): return .failure(p)
+    }
+  }
+
+  /// Rename: the project's new name, as the server kept it. Its owner only.
+  public static func rename(_ s: AccountSession, project: String, to name: String, api: AccountAPI = AccountAPI()) async -> Result<String, CloudProblem> {
+    let r = await change(s, "/api/device/projects/rename", ["slug": .string(project), "name": .string(name)], fallback: "The name could not be changed. Try again in a moment.", api: api)
+    return r.map { $0["name"].string ?? name }
+  }
+
+  /// Delete: the project, its files, its conversation and any pages it published, for everyone. Its owner only.
+  public static func delete(_ s: AccountSession, project: String, api: AccountAPI = AccountAPI()) async -> Result<Void, CloudProblem> {
+    await change(s, "/api/device/projects/delete", ["slug": .string(project)], fallback: "The project could not be deleted. It is still here.", api: api).map { _ in () }
+  }
+
+  /// One POST of the projects' column; on a refusal, the server's own sentence (as the website shows it).
+  static func change(_ s: AccountSession, _ path: String, _ body: [String: JSON], fallback: String, api: AccountAPI) async -> Result<JSON, CloudProblem> {
+    var r = URLRequest(url: api.url(path))
+    r.httpMethod = "POST"
+    r.setValue("Bearer \(s.token)", forHTTPHeaderField: "Authorization")
+    r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+    r.httpBody = JSON.object(body).data
+    let watch = NoCredentials()
+    guard let (d, res) = try? await api.session.data(for: r, delegate: watch), let h = res as? HTTPURLResponse else {
+      return .failure(CloudProblem(watch.refusal != nil ? signedOutWords : "Ola didn\u{2019}t answer. Try again in a moment."))
+    }
+    if (200..<300).contains(h.statusCode), let j = JSON.parse(d) { return .success(j) }
+    return .failure(CloudProblem(problem(d, status: h.statusCode, fallback: fallback)))
+  }
+
+  static let signedOutWords = "You are signed out. Sign in again."
+
+  /// What to show for a refusal: the server's sentence, else the fallback (a 401 is a sign-out).
+  static func problem(_ d: Data, status: Int, fallback: String) -> String {
+    if status == 401 { return signedOutWords }
+    let m = JSON.parse(d)?["message"].string ?? ""
+    return m.isEmpty ? fallback : m
   }
 
   static func parseOn(_ j: JSON) -> [String: Bool] {
@@ -133,6 +187,12 @@ public enum OlaCloud {
 
   /// What the Cloud says when the account has no project on Ola yet.
   public static let noProject = "Your account has no project on Ola yet. Make one on app.ola.cx, or ask Ola\u{2019}s team."
+}
+
+/// A change to a project the server said no to, in its own words.
+public struct CloudProblem: Error, Equatable, Sendable {
+  public var text: String
+  public init(_ text: String) { self.text = text }
 }
 
 /// "Lots of permissions" in the cloud is the conversation's autonomy, as on the website (the front

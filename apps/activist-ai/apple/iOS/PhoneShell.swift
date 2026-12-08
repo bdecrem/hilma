@@ -105,6 +105,8 @@ struct PhoneShell: View {
     }
     .tint(Ola.blue)
     .preferredColorScheme(appearance == "light" ? .light : appearance == "dark" ? .dark : nil)
+    // A deleted project that was on screen: back to the list.
+    .phoneProjectDialogs(store: store) { path = [] }
     .task { await admin.refresh() }
     .onAppear {
       let a = ProcessInfo.processInfo.arguments
@@ -176,7 +178,48 @@ struct SessionsHome: View {
     return q.isEmpty ? list : list.filter { $0.title.lowercased().contains(q) || (st.previews[$0.id] ?? "").lowercased().contains(q) }
   }
 
-  var allEmpty: Bool { sections.allSatisfy { $0.store.sessions.isEmpty } }
+  var allEmpty: Bool { sections.allSatisfy { $0.store.sessions.isEmpty } && place.projects.isEmpty && !place.makingProject }
+
+  /// The cloud is listed by project (as the Mac's sidebar and the website's column) once the server
+  /// has said which are the person's; until then, the open project's one conversation.
+  func byProject(_ r: Runtime) -> Bool { r == .cloud && !place.projects.isEmpty }
+
+  func shownProjects() -> [CloudProject] {
+    let q = query.trimmingCharacters(in: .whitespaces).lowercased()
+    return q.isEmpty ? place.projects : place.projects.filter { $0.name.lowercased().contains(q) }
+  }
+
+  /// A tap on a project: its conversation. The one on screen opens as it is.
+  func openProject(_ p: CloudProject, in st: OlaStore) {
+    if place.openSlug(store) != p.slug || st !== store { place.openProject(p.slug, store: store) }
+    open(store.projectConversation ?? "")
+  }
+
+  @ViewBuilder func projectRows(_ st: OlaStore) -> some View {
+    let openSlug = place.openSlug(store)
+    ForEach(shownProjects()) { p in
+      let isOpen = p.slug == openSlug
+      Button { openProject(p, in: st) } label: {
+        SessionRow(session: SessionInfo(id: p.slug, title: p.name, created: p.changedAt ?? .distantPast, updated: p.changedAt ?? .distantPast),
+                   preview: isOpen ? st.projectConversation.flatMap { st.previews[$0] } : nil,
+                   running: isOpen && !st.running.isEmpty, unseen: false, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) },
+                   on: place.cloudOn[p.slug] != nil, working: place.cloudOn[p.slug] == true, showsTime: p.changedAt != nil)
+      }
+      .listRowBackground(Ola.paper)
+      .task(id: isOpen ? st.projectConversation : nil) { if isOpen, let id = st.projectConversation { await st.loadPreview(id) } }
+      .swipeActions {
+        if p.role == "owner" {
+          Button("Delete", systemImage: "trash") { place.deletingProject = p }.tint(Ola.vermilion)
+          Button("Rename", systemImage: "pencil") { place.renamingProject = p }.tint(Ola.ink3)
+        }
+      }
+      .contextMenu { PhoneProjectMenu(project: p) }
+    }
+    if place.makingProject {
+      Label { Text("Making a new project. This takes up to a minute.").foregroundStyle(Ola.ink2) } icon: { ProgressView() }
+        .font(.subheadline).listRowBackground(Ola.paper)
+    }
+  }
 
   /// A session of the runtime on screen opens as it is; one of the other runtime brings that
   /// runtime on screen first.
@@ -195,25 +238,29 @@ struct SessionsHome: View {
       ForEach(sections) { sec in
         let r = sec.runtime, st = sec.store
         Section {
-          ForEach(hidden(r) ? [] : shown(st)) { s in
-            Button { open(r, s, in: st) } label: {
-              SessionRow(session: s, preview: st.previews[s.id], running: st.running.contains(s.id), unseen: st.unseen.contains(s.id), needsYou: st.needsYou(s.id))
+          if byProject(r) {
+            if !hidden(r) { projectRows(st) }
+          } else {
+            ForEach(hidden(r) ? [] : shown(st)) { s in
+              Button { open(r, s, in: st) } label: {
+                SessionRow(session: s, preview: st.previews[s.id], running: st.running.contains(s.id), unseen: st.unseen.contains(s.id), needsYou: st.needsYou(s.id))
+              }
+              .listRowBackground(Ola.paper)
+              .task { await st.loadPreview(s.id) }
+              // A cloud session stays in its project, as on the website (OLA-150): no Delete there.
+              // Nor renamed: a cloud project is one conversation, not sessions of its own (OLA-598).
+              .swipeActions {
+                if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash") { target = st; deleting = s }.tint(Ola.vermilion) }
+                if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s }.tint(Ola.ink3) }
+              }
+              .contextMenu {
+                if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s } }
+                if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash", role: .destructive) { target = st; deleting = s } }
+              }
             }
-            .listRowBackground(Ola.paper)
-            .task { await st.loadPreview(s.id) }
-            // A cloud session stays in its project, as on the website (OLA-150): no Delete there.
-            // Nor renamed: a cloud project is one conversation, not sessions of its own (OLA-598).
-            .swipeActions {
-              if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash") { target = st; deleting = s }.tint(Ola.vermilion) }
-              if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s }.tint(Ola.ink3) }
+            if !hidden(r), st.sessions.isEmpty, !allEmpty || st !== store {
+              Text(emptyLine(r, st)).font(.subheadline).foregroundStyle(Ola.ink2).listRowBackground(Ola.paper)
             }
-            .contextMenu {
-              if !st.oneConversation { Button("Rename", systemImage: "pencil") { target = st; newTitle = s.title; renaming = s } }
-              if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash", role: .destructive) { target = st; deleting = s } }
-            }
-          }
-          if !hidden(r), st.sessions.isEmpty, !allEmpty || st !== store {
-            Text(emptyLine(r, st)).font(.subheadline).foregroundStyle(Ola.ink2).listRowBackground(Ola.paper)
           }
         } header: {
           // Which runtime: "Cloud (ola.cx)", "Local (your Mac)".
@@ -221,7 +268,7 @@ struct SessionsHome: View {
             Image(systemName: r.symbol)
             Text(r.label).fontWeight(.semibold)
             Spacer(minLength: 4)
-            if hidden(r) { Text("\(shown(st).count)").monospacedDigit() }
+            if hidden(r) { Text("\(byProject(r) ? shownProjects().count : shown(st).count)").monospacedDigit() }
             Image(systemName: "chevron.down").font(.caption2.weight(.semibold)).rotationEffect(.degrees(hidden(r) ? -90 : 0))
           }
           .font(.footnote).foregroundStyle(Ola.ink2).textCase(nil)
@@ -252,18 +299,29 @@ struct SessionsHome: View {
         case .open: ContentUnavailableView { Label("No sessions yet", systemImage: "bubble.left.and.text.bubble.right") } description: { Text("Start one, and choose where Ola works on it: on the Ola machine, or through your Mac.") } actions: { Button("New Session") { place.chooserShown = true }.buttonStyle(.borderedProminent) }
         default: EmptyView()
         }
-      } else if !query.isEmpty, sections.allSatisfy({ shown($0.store).isEmpty }) {
+      } else if !query.isEmpty, sections.allSatisfy({ byProject($0.runtime) ? shownProjects().isEmpty : shown($0.store).isEmpty }) {
         ContentUnavailableView.search(text: query)
       }
     }
     .searchable(text: $query, prompt: "Search")
-    .refreshable { for sec in sections { await sec.store.refresh() } }
+    .refreshable {
+      await place.refreshCloud(store: store)
+      for sec in sections { await sec.store.refresh() }
+    }
     .navigationTitle("Ola")
     .navigationBarTitleDisplayMode(.large)
     .toolbar {
       if gear {
         ToolbarItem(placement: .topBarLeading) {
           NavigationLink(value: "settings") { Image(systemName: "gearshape") }.accessibilityLabel("Settings")
+        }
+      }
+      // "+" for a new project, as on the website's column (admins): made at once, opened on its
+      // conversation, named by its first request.
+      if place.mayMakeProjects {
+        ToolbarItem(placement: .topBarTrailing) {
+          Button { Task { if await place.newProject(store: store) { open("") } } } label: { Image(systemName: "plus") }
+            .disabled(place.makingProject).accessibilityLabel("New Project")
         }
       }
       ToolbarItem(placement: .topBarTrailing) {
@@ -303,14 +361,27 @@ struct SessionRow: View {
   var running: Bool
   var unseen: Bool
   var needsYou: Bool
+  /// A cloud project: whether its computer is on (the orange dot left of its name, as on the
+  /// website). nil for a session, which has no such dot and no room kept for one.
+  var on: Bool? = nil
+  /// Ola is working in that project: the dot pulses.
+  var working = false
+  /// false for a project whose server sent no date.
+  var showsTime = true
 
   var body: some View {
     HStack(alignment: .top, spacing: 10) {
       VStack(alignment: .leading, spacing: 3) {
-        HStack(alignment: .firstTextBaseline) {
+        HStack(alignment: .firstTextBaseline, spacing: 7) {
+          if let on {
+            Group {
+              if on { OnDot(working: working) } else { Color.clear.frame(width: 7, height: 7).accessibilityHidden(true) }
+            }
+            .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
+          }
           Text(session.title).font(.headline).foregroundStyle(Ola.ink).lineLimit(1)
           Spacer(minLength: 6)
-          Text(shortTime(session.updated)).font(.subheadline).foregroundStyle(Ola.ink3).monospacedDigit()
+          if showsTime { Text(shortTime(session.updated)).font(.subheadline).foregroundStyle(Ola.ink3).monospacedDigit() }
         }
         HStack(alignment: .firstTextBaseline, spacing: 6) {
           Hopping(running: running) { hopping in
