@@ -30,6 +30,7 @@ const rows = Object.values(roster).flat().map(r => ({ id: r[0], name: r[1], year
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim()
 const SUFFIX = /^(jr|sr|ii|iii|iv)\.?$/i
+const PHD_AGE = 29 // median age at the doctorate for US social scientists, roughly; marked as an estimate
 const PARTICLE = /\b(van|von|de|der|den|du|da|di|del|la|le|ten|ter)\s*$/i
 
 function split(name) {
@@ -82,6 +83,83 @@ function givenFits(label, given) {
   return true
 }
 
+
+// The full authority record (MARC): birth date (046 $f), the notes that cite where facts came from (670:
+// "data sheet (b. 1942)", "Thesis (Ph. D.)--Harvard, 1965"), the affiliation (373) and field (372, 374).
+async function record(uri) {
+  const id = uri.split('/').pop()
+  const file = path.join(CACHE, `rec-${id}.json`)
+  if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'))
+  for (let a = 0; a < 6; a++) {
+    try {
+      const res = await fetch(`https://id.loc.gov/authorities/names/${id}.marcxml.xml`, { headers: { 'user-agent': UA } })
+      if (res.status === 429 || res.status >= 500) { await sleep(3000 * (a + 1)); continue }
+      if (!res.ok) return null
+      const x = await res.text()
+      const fields = {}
+      for (const m of x.matchAll(/<marcxml:datafield tag="(\d{3})"[^>]*>([\s\S]*?)<\/marcxml:datafield>/g)) {
+        const subs = [...m[2].matchAll(/<marcxml:subfield code="(.)">([\s\S]*?)<\/marcxml:subfield>/g)].map(s => [s[1], s[2].replace(/&amp;/g, '&')])
+        ;(fields[m[1]] ||= []).push(subs)
+      }
+      const txt = t => (fields[t] || []).map(f => f.map(s => s[1]).join(' '))
+      const born046 = (fields['046'] || []).flatMap(f => f.filter(s => s[0] === 'f').map(s => s[1]))[0] || null
+      const out = { born046, notes: txt('670'), aff: txt('373'), field: [...txt('372'), ...txt('374')] }
+      fs.writeFileSync(file, JSON.stringify(out))
+      await sleep(250)
+      return out
+    } catch { await sleep(3000 * (a + 1)) }
+  }
+  return null
+}
+
+// Birth from a record: 046, else a "b. 1942" / "born 1942" / "b. 12-02-42" note. PhD year from a thesis note.
+function fromRecord(rec) {
+  if (!rec) return {}
+  let b = null
+  if (rec.born046) { const m = rec.born046.match(/^(\d{4})(?:-(\d{2})-(\d{2}))?/); if (m) b = { y: +m[1], date: m[2] ? `${m[1]}-${m[2]}-${m[3]}` : null } }
+  const all = rec.notes.join(' ; ')
+  if (!b) {
+    const m = all.match(/\b(?:b\.|born)\s*(?:[A-Za-z]+\.?\s+\d{1,2},?\s+)?(1[89]\d\d|20[01]\d)\b/i)
+    if (m) b = { y: +m[1], date: null }
+  }
+  let phd = null
+  for (const n of rec.notes) {
+    const m = n.match(/(?:Thesis|Diss(?:ertation)?)\b[^;]*?\b(?:Ph\.?\s?D|D\.?\s?Phil|doctoral)[^;]*?\b(19\d\d|20[012]\d)\b/i)
+    if (m) { phd = +m[1]; break }
+  }
+  return { b, phd }
+}
+
+const words = s => new Set(norm(s).split(' ').filter(w => w.length > 3 && !['university', 'college', 'institute', 'school', 'state', 'department'].includes(w)))
+function score(rec, r) {
+  if (!rec) return 0
+  const hay = norm([...rec.notes, ...rec.aff, ...rec.field].join(' '))
+  let sc = 0
+  for (const w of words(r.inst || '')) if (hay.includes(w)) sc += 2
+  for (const w of words(r.field || '')) if (hay.includes(w)) sc += 1
+  return sc
+}
+
+async function deeper(r, named) {
+  // One person per uri, at most eight looked at.
+  const uris = [...new Set(named.map(h => h.uri))].slice(0, 8)
+  const recs = []
+  for (const u of uris) recs.push({ uri: u, label: named.find(h => h.uri === u).label, rec: await record(u) })
+  for (const c of recs) { Object.assign(c, fromRecord(c.rec)); c.sc = score(c.rec, r) }
+  const plausible = c => { const y = c.b ? c.b.y : c.phd ? c.phd - PHD_AGE : null; return y != null && r.year - y >= 27 && r.year - y <= 80 }
+  let pick = null
+  if (recs.length === 1) pick = recs[0]
+  else {
+    const ranked = recs.filter(plausible).sort((a, b) => b.sc - a.sc)
+    if (ranked.length === 1 && ranked[0].sc > 0) pick = ranked[0]
+    else if (ranked.length > 1 && ranked[0].sc > 0 && ranked[0].sc > ranked[1].sc) pick = ranked[0]
+  }
+  if (!pick) return null
+  if (pick.b && plausible({ b: pick.b })) return { status: 'found', y: pick.b.y, date: pick.b.date, label: pick.label, uri: pick.uri, how: recs.length > 1 ? 'library, matched on institution/field' : 'library record notes' }
+  if (pick.phd && plausible({ phd: pick.phd })) return { status: 'estimated', y: pick.phd - PHD_AGE, phd: pick.phd, label: pick.label, uri: pick.uri, how: 'estimated from PhD year' }
+  return null
+}
+
 async function one(r) {
   const { last, given } = split(r.name)
   if (!given.length) return { status: 'no given name' }
@@ -96,11 +174,11 @@ async function one(r) {
   if (people.size > 1) {
     const full = norm(given.join(' '))
     const narrowed = named.filter(h => norm((h.label.split(',')[1] || '').replace(/\(.*?\)/g, '').replace(/\d{4}.*$/, '')) === full)
-    if (new Set(narrowed.map(h => h.uri)).size !== 1) return { status: 'ambiguous', candidates: named.map(h => h.label).join(' | ') }
+    if (new Set(narrowed.map(h => h.uri)).size !== 1) return (await deeper(r, named)) || { status: 'ambiguous', candidates: named.map(h => h.label).join(' | ') }
     named = narrowed
   }
   const best = named[0]
-  if (!best.b) return { status: 'no birth date in library' }
+  if (!best.b) return (await deeper(r, [best])) || { status: 'no birth date in library', label: best.label, uri: best.uri }
   const age = r.year - best.b.y
   if (age < 27 || age > 80) return { status: 'implausible age, likely another person', candidates: best.label }
   return { status: 'found', y: best.b.y, date: best.b.date, label: best.label, uri: best.uri }
@@ -127,38 +205,46 @@ async function worker() {
 await Promise.all([worker(), worker()])
 
 const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`
+// Web search results for whoever the catalogs could not settle (fellow-ages-web.json, written by search
+// agents once: { id: { born?, date?, phd?, source, evidence } }).
+const WEB = 'scripts/semibart/fellow-ages-web.json'
+const web = fs.existsSync(WEB) ? JSON.parse(fs.readFileSync(WEB, 'utf8')) : {}
 const out = [['id', 'name', 'fellowship', 'institution', 'field', 'birth_year', 'birth_date', 'age_at_fellowship', 'precision', 'source', 'library_heading', 'wikidata_birth_year', 'agree', 'note']]
 const ages = []
 rows.forEach((r, i) => {
-  const L = results[i], wd = vital[r.id]?.born ?? null
-  let by = null, date = null, src = '', precision = '', note = ''
-  if (L.status === 'found') { by = L.y; date = L.date; src = 'Library of Congress' }
-  else if (wd && r.year - wd >= 27 && r.year - wd <= 80) { by = wd; src = 'Wikidata' }
-  if (L.candidates) note = 'library: ' + L.status + ': ' + L.candidates
-  else if (L.status === 'ambiguous') note = 'library: several people of this name: ' + L.candidates
-  else if (L.status !== 'found') note = 'library: ' + L.status
+  const L = results[i], wd = vital[r.id]?.born ?? null, w = web[r.id]
+  const ok = y => y && r.year - y >= 27 && r.year - y <= 80
+  let by = null, date = null, src = '', precision = '', note = '', est = false
+  if (L.status === 'found') { by = L.y; date = L.date; src = 'Library of Congress' + (L.how ? ` (${L.how})` : '') }
+  else if (ok(wd)) { by = wd; src = 'Wikidata' }
+  else if (w && ok(w.born)) { by = w.born; date = w.date || null; src = 'web: ' + w.source }
+  else if (L.status === 'estimated') { by = L.y; est = true; src = `Library of Congress (PhD ${L.phd}, minus ${PHD_AGE})` }
+  else if (w && w.phd && ok(w.phd - PHD_AGE)) { by = w.phd - PHD_AGE; est = true; src = `web (PhD ${w.phd}, minus ${PHD_AGE}): ${w.source}` }
+  if (L.candidates && L.status !== 'found') note = 'library: ' + L.status + ': ' + L.candidates
+  else if (!['found', 'estimated'].includes(L.status)) note = 'library: ' + L.status
+  if (w?.evidence) note = (note ? note + ' | ' : '') + 'web: ' + w.evidence
   const age = by ? ageOn(by, date, r.year) : null
-  if (by) precision = date ? 'exact date' : 'birth year (±1)'
+  if (by) precision = est ? 'estimate from PhD year (±5)' : date ? 'exact date' : 'birth year (±1)'
   const agree = L.status === 'found' && wd ? (L.y === wd ? 'yes' : 'NO') : ''
-  if (age != null) ages.push({ year: r.year, age, dead: false })
+  if (age != null) ages.push({ year: r.year, age, est })
   out.push([r.id, r.name, r.years, r.inst, r.field, by, date, age, precision, src, L.label || '', wd, agree, note])
 })
 fs.writeFileSync(path.join(OUT, 'fellows.csv'), out.map(row => row.map(q).join(',')).join('\n') + '\n')
 
-// Cohorts: five-year bins by first fellowship year.
+// Cohorts: five-year bins by first fellowship year; the mean from real birth years, and with estimates.
 const bins = {}
-rows.forEach(r => { const b = Math.floor(r.year / 5) * 5; (bins[b] ||= { n: 0, ages: [] }).n++ })
-ages.forEach(a => bins[Math.floor(a.year / 5) * 5].ages.push(a.age))
-const cr = [['cohort', 'fellows', 'with_age', 'coverage', 'mean_age', 'median_age', 'youngest', 'oldest']]
+rows.forEach(r => { const b = Math.floor(r.year / 5) * 5; (bins[b] ||= { n: 0, real: [], all: [] }).n++ })
+ages.forEach(a => { const x = bins[Math.floor(a.year / 5) * 5]; x.all.push(a.age); if (!a.est) x.real.push(a.age) })
+const mean = a => a.length ? (a.reduce((s, x) => s + x, 0) / a.length).toFixed(1) : ''
+const median = a => { a = a.slice().sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : '' }
+const cr = [['cohort', 'fellows', 'with_birth_year', 'mean_age_birth_years', 'median_age_birth_years', 'with_any_age', 'coverage', 'mean_age_incl_estimates', 'median_age_incl_estimates']]
 for (const b of Object.keys(bins).map(Number).sort()) {
-  const a = bins[b].ages.slice().sort((x, y) => x - y)
-  const mean = a.length ? (a.reduce((s, x) => s + x, 0) / a.length).toFixed(1) : ''
-  const med = a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : ''
-  cr.push([`${b}-${String(b + 4).slice(2)}`, bins[b].n, a.length, Math.round(100 * a.length / bins[b].n) + '%', mean, med, a[0] ?? '', a[a.length - 1] ?? ''])
+  const x = bins[b]
+  cr.push([`${b}-${String(b + 4).slice(2)}`, x.n, x.real.length, mean(x.real), median(x.real), x.all.length, Math.round(100 * x.all.length / x.n) + '%', mean(x.all), median(x.all)])
 }
 fs.writeFileSync(path.join(OUT, 'cohorts.csv'), cr.map(row => row.map(q).join(',')).join('\n') + '\n')
 
 const st = {}; results.forEach(r => st[r.status] = (st[r.status] || 0) + 1)
-console.log('library:', st, '| with an age:', ages.length, '| exact dates:', out.filter(r => r[8] === 'exact date').length,
+console.log('library:', st, '| with an age:', ages.length, '| estimates:', ages.filter(a => a.est).length, '| exact dates:', out.filter(r => r[8] === 'exact date').length,
   '| library vs wikidata disagree:', out.filter(r => r[12] === 'NO').length)
 console.log(cr.map(r => r.join('\t')).join('\n'))
