@@ -3,6 +3,10 @@
 Set up 2026-11-17. Bart: "create a test flight setup, and test flight builds for the macOS and the iOS
 apps", once he has accepted Apple's updated Program License Agreement.
 
+**From the M4 iMac (2026-12-07).** The upload key `748UX45NAP` was copied there from the M1 iMac and
+`asc-setup.mjs` minted that Mac's profile, so `ship-via-mini.sh ios` works from either iMac. The M4 does
+not know the mini's Tailscale host key: run it with `MINI=admin@171.66.240.175`.
+
 ## The one command
 
 ```bash
