@@ -1,0 +1,103 @@
+{
+ "name": "forward-colombia-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Decreto 2150 de 1995 art. 18, as replaced by Ley 962 de 2005 art. 23, reads in the consolidated text (P2): \"Ninguna autoridad podrá retener la cédula de ciudadanía, la cédula de extranjería, el pasaporte ... o cualquier otro documento de las personas ... Queda prohibido retenerlos para ingresar a cualquier dependencia pública o privada\" (no authority may retain the cédula de extranjería, passport or any other document, and retaining them to enter any public or private premises is prohibited). The compilation's notes list only the 2005 amendment, plus two earlier decrees that were struck down, and nothing between 2023 and 2026. The answer is therefore Yes on both dates. I did not open the 2011 ministry concept. Concern about the starting answer: the article mainly binds authorities. It reaches private parties only when documents are held as a condition of entry, so it does not squarely cover confiscation by employers. That is a question about the original coding, not a change.",
+   "packet": "thin",
+   "missing": "A dated version history of Decreto 2150/1995 art. 18 on SUIN-Juriscol (the Alcaldía compilation lists no post-2005 change). Practice evidence on document retention for each period. The 2025 US TIP report I opened mentions trafficking victims who are given identity documents, and victims prosecuted for false documents, but says nothing about employers confiscating documents. So the 'Usually' rating on both dates is inferred, not documented.",
+   "confidence": "low"
+  },
+  "q29": {
+   "question_id": 29,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-08-21",
+     "instrument": "Resolución 9820 de 2025 (Registraduría Nacional del Estado Civil), Diario Oficial 53.211 of 13 Aug 2025",
+     "article": "Art. 1 (modifies art. 3 of Resolución 8617 de 2021)",
+     "kind": "amended",
+     "what_changed": "The 'Primero la Niñez' measure for children of Venezuelans born in Colombia was due to run until 20 Aug 2025. This resolution extends it for two more years from 00:00 on 21 Aug 2025, with a further automatic two-year extension. It keeps the registration documents, which now include the PEP-Tutor and PPT. It concerns the nationality annotation on the birth record rather than the duty to register, so it continues the protection and does not change the answer.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Decreto 1260 de 1970 art. 44 (P1) requires the birth register to include \"Los nacimientos que ocurran en el territorio nacional\" (births occurring in the national territory), whatever the parents' status. Ley 1098 de 2006 art. 25 says children \"deberán ser inscritos inmediatamente después de su nacimiento, en el registro del estado civil\" (must be entered in the civil register immediately after birth), and art. 29 says \"En el primer mes de vida deberá garantizarse el registro civil de todos los niños y las niñas\" (civil registration of all children must be guaranteed in their first month). I read both articles in the current text, with no amendment notes on them. The only event in the window, Res. 9820/2025, extends the Venezuelan nationality measure, so the answer is Yes on both dates. For practice, FIP and Universidad de los Andes (P10, 2025) report 94,305 children registered with Colombian nationality between Aug 2019 and Mar 2025. They also report persistent structural barriers, and the Cancillería concept quoted in P6 notes unregistered children. The rating stays Sometimes; Usually on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q31": {
+   "question_id": 31,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Resolución 5477 de 2022 art. 102 (P8, current consolidated text) requires the electronic visa to contain the holder's identity, \"Tipo de visa\" (type of visa), \"La actividad autorizada\" (the authorised activity) and \"La mención sobre el permiso de trabajo cuando proceda\" (a note of the work permit where applicable). The 2023-2025 amending resolutions (10434/2023, 9316/2024, 12509/2024) touch other articles (22, 80, 90, 106, 118, 123), not art. 102. I could not open Res. 2061/2020 art. 8 (cédula de extranjería). New Venezuelan documents (the PPT certificate and the PEP-Tutor) widen documentation but do not change the answer. Yes on both dates. I keep the original 'Effectively Always' for implementation. No practice source from the window was opened. A September 2026 press report of more than 150,000 PPTs issued but uncollected falls outside the window and concerns collection, not issuance.",
+   "packet": "thin",
+   "missing": "Res. 2061 de 2020 art. 8, with its vigencia notes (SUIN returned an empty page). Res. 1054/2023, Res. 2189/2024, Decreto 1209/2024 and Res. 2451/2025 in full. Practice data on visa and cédula de extranjería issuance times for 2022-2025.",
+   "confidence": "low"
+  },
+  "q33": {
+   "question_id": 33,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Código Penal (Ley 599 de 2000) art. 292, read in the Gestor Normativo consolidated text: \"El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses\" (whoever destroys, suppresses or conceals a public document that can serve as evidence faces 32 to 144 months in prison), with a higher penalty for public servants. Art. 293 covers private documents. A cédula de extranjería, visa or PPT is a public document. The only amendment notes on these articles are the 2004 penalty increase (Ley 890). Ley 2292 de 2023 does not touch arts. 286-296. Yes on both dates. Implementation is carried over from the starting rating; no practice evidence specific to migrants was found for either period.",
+   "packet": "thin",
+   "missing": "Practice evidence on prosecution of document destruction affecting migrants. A 2023 academic study (Rochlin) reportedly mentions migrants' documents torn up by officials or armed actors; it was not opened.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 6,
+  "searches": 2,
+  "reads": 4,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 51,
+  "out_tokens": 4306,
+  "tokens": {
+   "input": 1230,
+   "output": 4306,
+   "cache_read": 160721,
+   "cache_write": 46392
+  },
+  "cost_usd": 0.4834
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+   "find": "ARTÍCULO 292 | ARTICULO 292 | ARTÍCULO 293"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106",
+   "find": "ARTÍCULO 25 | ARTÍCULO 29"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/colombia/",
+   "find": "document | passport | birth | registration"
+  },
+  {
+   "url": "https://www.analitica.com/actualidad-internacional/migracion-colombia-da-60-dias-a-venezolanos-para-reclamar-sus-ppt-pendientes/",
+   "find": "150.000 | PPT | aprobados"
+  }
+ ],
+ "searches": [
+  "Colombia trafficking report Venezuelan migrants employers retain identity documents passports confiscated 2024",
+  "Migración Colombia PPT entregados pendientes de entrega 2025 informe migrantes venezolanos"
+ ]
+}

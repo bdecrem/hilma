@@ -1,0 +1,82 @@
+{
+ "name": "forward-colombia-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-05-19",
+     "instrument": "Ley 2294 de 2023 (Plan Nacional de Desarrollo 2022-2026)",
+     "article": "Art. 154",
+     "kind": "enacted",
+     "what_changed": "Adds a financing rule: 'La Nación cofinanciará las atenciones en salud de la población migrante no afiliada', using surplus resources that go through ADRES to departments and districts, and 'Esto podrá aplicarse una vez garantizado el aseguramiento en salud.' It funds care for unaffiliated migrants but leaves the entitlement rules unchanged: full services still depend on affiliation, which requires a valid document, and others get initial emergency care. It does not change the answer.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-200 de 2025",
+     "article": "N/A (tutela)",
+     "kind": "practice",
+     "what_changed": "The health bodies refused the services his doctor ordered for a Venezuelan migrant in an irregular situation with terminal cancer 'por no contar con afiliación al Sistema General de Seguridad Social en Salud (SGSSS) ni documento válido'. The Court restates its case-law rules on emergency care for migrants 'regularizadas o no'. This is evidence that in 2024-2025 services were still denied to irregular migrants beyond emergency care. It is a ruling on one person's facts and does not change the law.",
+     "relied_on": [
+      "T-200-25 read by coder"
+     ]
+    }
+   ],
+   "reason": "The cited provision, Decreto 780 de 2016 art. 2.5.3.2.2, still reads that institutions 'están obligadas a prestar atención inicial de urgencia independientemente de la capacidad socioeconómica'. No amendment from the 2023-2025 window appears in the consolidated text (P2). Beyond emergency care, access still depends on SGSSS affiliation with a valid document (PPT, PEP, CE, salvoconducto). Ley 2294/2023 art. 154 only co-finances care for unaffiliated migrants, so the 'certain statuses' answer holds on both dates. On practice: affiliation grew to 1.55 million Venezuelans by 2024 (MinSalud figures reported by Consultorsalud, P9), while T-200/2025 shows non-emergency services still refused to irregular migrants. 'Sometimes' stands for both dates, with no documented shift.",
+   "packet": "thin",
+   "missing": "Version histories of Decreto 780/2016 arts. 2.5.3.2.2 and 2.1.3.5 (documents valid for affiliation). The texts of Resolución 1823 de 2024 (affiliation form, PDF unreadable) and Resolución 1271 de 2023: the copy opened (P7) is a PILA resolution, not the migrant-affiliation act it was listed as. The MinSalud June 2024 affiliation report (PDF unreadable). Practice reports for around 2022-2023 (Defensoría, UNHCR health bulletins) to confirm the 2023 rating independently.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Decreto 1077 de 2015, Section 9 (arts. 2.1.1.6.9.1-2.1.1.6.9.4, added by Decreto 57 de 2021), still provides the rental housing subsidy for a 'hogar migrante' of Venezuelan nationals whose adult members 'cuenten con cédula de extranjería vigente, Permiso Especial de Permanencia (PEP), vigente, o el instrumento que defina el Gobierno nacional'. The last amendment shown is Decreto 1104 de 2022 (art. 2.1.1.6.9.3, subsidy amounts), which predates the window. No amending act from 2023-2025 appears in the consolidated text. Irregular migrants remain excluded, so the regular-migrant answer holds on both dates. The listed 2023-2025 acts (PND, health and visa resolutions) do not touch Section 9.",
+   "packet": "thin",
+   "missing": "The Notas de Vigencia for Section 9, which were collapsed on the page (needed to confirm no 2023-2025 amendment). The texts of MinVivienda Resoluciones 0845/2025 and 0926/2025 on subsidy allocations to migrant households (PDFs not read). SU-016/2021. Practice evidence on housing-subsidy uptake by migrants around 2022-2023 and 2025: none was read, so the 'Sometimes; Usually' rating is carried over without support from documented practice.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 5,
+  "calls": 3,
+  "searches": 1,
+  "reads": 2,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 45,
+  "out_tokens": 3516,
+  "tokens": {
+   "input": 1224,
+   "output": 3516,
+   "cache_read": 152097,
+   "cache_write": 44227
+  },
+  "cost_usd": 0.4542
+ },
+ "opened": [
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1077_2015.htm",
+   "find": "ARTÍCULO 2.1.1.6.9.2 | ARTÍCULO 2.1.1.6.9.3 | ARTÍCULO 2.1.1.6.9.4"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-200-25.htm",
+   "find": "T-209 de 2024 | atención inicial de urgencias | no han regularizado"
+  }
+ ],
+ "searches": [
+  "Colombia migrantes irregulares acceso salud barreras 2024 informe atención solo urgencias PPT afiliación"
+ ]
+}

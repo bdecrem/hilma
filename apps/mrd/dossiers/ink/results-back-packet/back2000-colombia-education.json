@@ -1,0 +1,252 @@
+{
+ "name": "back2000-colombia-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "In force: Constitution arts. 13, 44, 67 (I did not read their text in this session) and Decreto 1860 de 1994 art. 4: 'Todos los residentes en el país sin discriminación alguna, recibirán como mínimo un año de educación preescolar y nueve años de educación básica'. That wording is tied to residence and does not mention migration status. Ley 146 de 1994 had approved the Migrant Workers Convention, but the Convention entered into force only on 1 July 2003, so art. 30, the express guarantee for children in an irregular situation, had no effect yet. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "The Migrant Workers Convention (approved by Ley 146 de 1994) had been in force since 1 July 2003. Its art. 30 says children's access to public schools 'no podrá denegarse ni limitarse a causa de la situación irregular'. Decreto 1860 de 1994 art. 4 (all residents, without discrimination) continued alongside it. Decreto 4000 de 2004 was published in December 2004, but I did not confirm that it was in force on this date, and I did not read the school provisions of the Decreto 2107 de 2001 regime that was in force then. I found no practice evidence for this period, so the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "The answer stays Yes because CMW art. 30, made part of national law by statute (Ley 146 de 1994), together with Decreto 1860 art. 4 and Ley 1098 de 2006 (in force from 8 May 2007), guaranteed access regardless of status. However, a lower-ranking decree contradicted it: Decreto 4000 de 2004 told schools to 'exigir a los estudiantes extranjeros de cursos regulares la visa que los faculte para realizar sus estudios antes de la iniciación de clases' and to report them to the DAS. That is an official instruction to the authorities that works against the guarantee. I have no documented practice from this period, so the rating rests on that instruction and confidence is low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "CMW art. 30 and Decreto 1860 art. 4 were still in force (the latter compiled in May 2015 as Decreto 1075 art. 2.3.3.1.2.3). Decreto 834 de 2013 art. 76 repealed the Decreto 4000 visa articles (the repeal note is shown on arts. 39 and 84). I did not read whether Decreto 834 imposed a similar duty on schools. Practice evidence is thin: the Magis 2022 review lists Ministry of Education Circulars 45 de 2015 and 07 de 2016, issued after this date to deal with the enrolment of children arriving from Venezuela."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2003-07-01",
+     "instrument": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (approved by Ley 146 de 1994)",
+     "article": "Art. 30",
+     "kind": "new_instrument",
+     "what_changed": "The Convention entered into force internationally under art. 87(1). From then on, Ley 146's text 'El acceso de los hijos de trabajadores migratorios a las instituciones de enseñanza preescolar o las escuelas públicas no podrá denegarse ni limitarse a causa de la situación irregular' had effect in Colombia. This is the express protection for children in an irregular situation.",
+     "relied_on": [
+      "P7",
+      "OHCHR page read by coder (ohchr.org instrument page: 'Entry into force: 1 July 2003, in accordance with article 87(1)')"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Reporting-duties article immediately preceding art. 84 (number not shown in the text read)",
+     "kind": "new_instrument",
+     "what_changed": "Schools had to demand from foreign students of regular courses 'la visa que los faculte para realizar sus estudios antes de la iniciación de clases' and to inform the DAS. This was a regulatory visa condition on enrolment that contradicts CMW art. 30.",
+     "relied_on": [
+      "Gestor Normativo Decreto 4000 de 2004 (norma.php?i=51460), read by coder"
+     ]
+    },
+    {
+     "date": "2007-05-08",
+     "instrument": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia)",
+     "article": "Arts. 1-3",
+     "kind": "new_instrument",
+     "what_changed": "Under art. 3, every person under 18 holds rights under the code 'sin discriminación alguna'. In force six months after promulgation (art. 216). It is a general framework and does not deal specifically with migration status.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2013",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "repealed",
+     "what_changed": "Repealed Decreto 4000 de 2004, including the student-visa provisions. The repeal note 'Derogado por el art. 76, Decreto Nacional 834 de 2013' appears on arts. 39 and 84; I did not see the note on the school-visa paragraph itself.",
+     "relied_on": [
+      "Gestor Normativo Decreto 4000 de 2004 (i=51460), read by coder"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1075 de 2015",
+     "article": "Arts. 2.3.3.1.2.1, 2.3.3.1.2.3",
+     "kind": "renumbered",
+     "what_changed": "Decreto 1860 de 1994 arts. 2 and 4 were compiled without substantive change. The text still reads 'Todos los residentes en el país sin discriminación alguna...' and carries the source note '(Decreto 1860 de 1994, artículo 4)'.",
+     "relied_on": [
+      "E2",
+      "P16"
+     ]
+    },
+    {
+     "date": "2018-04-10",
+     "instrument": "Circular Conjunta 16 de 2018 (MEN–Migración Colombia)",
+     "article": "Whole text",
+     "kind": "new_instrument",
+     "what_changed": "An instructivo for children arriving from Venezuela. As described in T-185/21, it allows Venezuelan children to enrol in public schools 'aún si estos no cuentan con PEP o visa'. I did not see the circular's own text.",
+     "relied_on": [
+      "E4",
+      "P11",
+      "P2"
+     ]
+    },
+    {
+     "date": "2018-07-25",
+     "instrument": "Decreto 1288 de 2018",
+     "article": "Whole text (validation of studies; adds to Decreto 1075 de 2015)",
+     "kind": "new_instrument",
+     "what_changed": "Guarantees RAMV registrants access to the institutional offer, including education, and provides free validation and placement of Venezuelan students.",
+     "relied_on": [
+      "E5",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Three texts decide this. The first is CMW art. 30, made part of national law by Ley 146 de 1994 and effective only from 1 July 2003: access to public schools 'no podrá denegarse ni limitarse a causa de la situación irregular'. The second is Decreto 1860 de 1994 art. 4 / Decreto 1075 art. 2.3.3.1.2.3, which covers 'todos los residentes ... sin discriminación alguna' but does not mention migration status. The third is the 2017-2018 circulars and Decreto 1288 de 2018. Before July 2003 there was no express guarantee for children in an irregular situation, so 2000 is coded as conditional. Between 2005 and 2013, Decreto 4000 de 2004 told schools to demand a study visa; I treat this as a lower-ranking rule that conflicts with the statute-incorporated guarantee and affects implementation, not as a change to the protection answer. A reviewer could reasonably code 2010 as conditional instead.",
+   "packet": "thin",
+   "missing": "Constitution arts. 44 and 67 (text not shown in this session). The entry into force of Decreto 4000 de 2004 (published 1 Dec 2004) and the number of its school-visa article. The school/enrolment provisions of Decreto 2371 de 1996 and Decreto 2107 de 2001 (in force on 2000-01-01 and 2005-01-01) and of Decreto 834 de 2013 (2015). The text of Circulares Conjuntas 01/2017 and 16/2018. Practice evidence on enrolment of migrant children before 2016 (Defensoría, Dejusticia, UNICEF).",
+   "confidence": "low"
+  },
+  "q127": {
+   "question_id": 127,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Ley 30 de 1992 art. 5 makes higher education accessible to 'quienes demuestren poseer las capacidades requeridas y cumplan con las condiciones académicas', and art. 14 sets the admission requirements (bachiller title and Examen de Estado). Under the visa regime, foreigners studying needed a student visa, so access was open to foreigners in a regular status. I did not read the regime in force on this date (Decreto 2371 de 1996). I found no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Ley 30 arts. 5 and 14 were unchanged. Decreto 860 de 2003 (in force 9 April 2003) let 'personas nacionales o extranjeras' who finished secondary school abroad enter undergraduate programmes with a convalidated title and an equivalent exam, which helped foreign applicants but did not extend access to irregular migrants. A student visa was still required. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 art. 39 created the Visa Temporal Estudiante for studies 'en establecimientos educativos públicos o privados'. Another of its articles required establishments to 'exigir a los estudiantes extranjeros de cursos regulares la visa que los faculte para realizar sus estudios' and to report them to the DAS. Access was therefore tied to regular status. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Ley 30 and Decreto 860 were unchanged. Decreto 834 de 2013 art. 76 repealed the Decreto 4000 visa articles, and from then on visa categories, including those allowing study, were set by Foreign Ministry resolution. Ley 1740 de 2014 repealed Ley 30 art. 32, which does not concern access. I found no practice evidence on migrants' access to public higher or vocational education."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2003-04-09",
+     "instrument": "Decreto 860 de 2003",
+     "article": "Arts. 1-3",
+     "kind": "new_instrument",
+     "what_changed": "Sets admission requirements for 'personas nacionales o extranjeras' with secondary or higher studies completed abroad (a convalidated bachiller title and an equivalent Examen de Estado; postgraduate admission without convalidation). In force on publication, 9 April 2003. It makes access easier for foreign-educated applicants but does not change which migration statuses may study.",
+     "relied_on": [
+      "P17"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 39 and the reporting-duties article preceding art. 84",
+     "kind": "new_instrument",
+     "what_changed": "Created the Visa Temporal Estudiante for studies in public or private establishments and required educational establishments to demand the student visa of foreign students before classes. This confirms the condition of regular status.",
+     "relied_on": [
+      "Gestor Normativo Decreto 4000 de 2004 (i=51460), read by coder"
+     ]
+    },
+    {
+     "date": "2013",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "repealed",
+     "what_changed": "Repealed Decreto 4000 art. 39 ('Derogado por el art. 76, Decreto Nacional 834 de 2013'). The student-visa regime continued under the new migration decree and visa resolutions; the requirement of regular status did not lapse.",
+     "relied_on": [
+      "Gestor Normativo Decreto 4000 de 2004 (i=51460), read by coder"
+     ]
+    },
+    {
+     "date": "2014",
+     "instrument": "Ley 1740 de 2014",
+     "article": "Art. 25 (repeals Ley 30 de 1992 art. 32)",
+     "kind": "repealed",
+     "what_changed": "Affects inspection and oversight only. Ley 30 arts. 5 and 14 are unchanged, so it does not touch the indicator.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2018-07-25",
+     "instrument": "Decreto 1288 de 2018",
+     "article": "Art. 6",
+     "kind": "new_instrument",
+     "what_changed": "Orders special measures for convalidating higher-education degrees from Venezuela for RAMV/PEP holders. These are regularised Venezuelans, so the status-based scope is unchanged.",
+     "relied_on": [
+      "E2",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Ley 30 de 1992 arts. 5 and 14 open higher education to those who meet academic conditions, without any nationality bar. Decreto 860 de 2003 expressly covers 'personas nacionales o extranjeras'. The visa regime (Decreto 4000 art. 39 and the duty on establishments to demand 'la visa que los faculte para realizar sus estudios') limits access to foreigners with a regular status. No event between 2000 and 2020 widened access to irregular migrants or removed the regular-status condition, so the conditional answer holds on every date. The starting citation's reliance on T-068/12 is doubtful: as read, that ruling concerns an ICETEX loan for a student and says nothing about foreigners' access.",
+   "packet": "thin",
+   "missing": "The visa decree in force on 2000-01-01 (Decreto 2371 de 1996) and its student-visa and school-reporting provisions. Decreto 834 de 2013 and the 2013-2015 visa resolutions on study. SENA admission rules for foreigners. Any practice evidence on migrants' access to public universities or SENA before 2020.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 3,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 200,
+  "out_tokens": 20411,
+  "tokens": {
+   "input": 1251,
+   "output": 20411,
+   "cache_read": 381247,
+   "cache_write": 95089
+  },
+  "cost_usd": 1.2392
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913",
+   "find": "Decreto 1860 de 1994, artículo 4 | Decreto 1860 de 1994, artículo 3"
+  },
+  {
+   "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers",
+   "find": "Entry into force | Article 30 | Article 87"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0146_1994.html",
+   "find": "Diario Oficial | C-106 | exequible"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "Visa Temporal Estudiante podrá | planteles | matricul | ARTÍCULO 97"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "establecimientos educativos | estudiantes extranjeros | instituciones educativas"
+  }
+ ],
+ "searches": [
+  "Decreto 4000 de 2004 visa estudiante \"planteles educativos\" extranjeros matrícula informar DAS",
+  "Convención Internacional protección derechos todos los trabajadores migratorios entró en vigor 1 de julio de 2003 Colombia ratificó 24 de mayo de 1995",
+  "\"Decreto 4000 de 2004\" visa estudiante temporal extranjeros funcionpublica gestor normativo"
+ ]
+}

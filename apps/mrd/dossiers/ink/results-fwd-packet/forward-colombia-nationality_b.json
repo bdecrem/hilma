@@ -1,0 +1,140 @@
+{
+ "name": "forward-colombia-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2026": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023 (Diario Oficial No. 52.529 de 25 de septiembre de 2023)",
+     "article": "Arts. 28, 34, 54, 55",
+     "kind": "replaced",
+     "what_changed": "Ley 43 de 1993 is repealed ('La presente ley deroga la Ley 43 de 1993', art. 54) with effect from promulgation, 25 Sep 2023 ('tendrá vigencia desde su promulgación', art. 55). The rule that naturalised persons keep their nationality of origin is restated in art. 28: 'Los naturalizados no están obligados a renunciar a su nacionalidad de origen o de adopción'. Art. 34 confirms dual nationality. The substance of the protection is unchanged.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "own read of https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm (arts. 28, 54, 55)"
+     ]
+    }
+   ],
+   "reason": "On 1 Jan 2023, art. 14 of Ley 43 de 1993 let naturalised persons keep their nationality of origin. That is the starting answer; I did not read the article myself and reconstruct it from its replacement. Ley 2332 de 2023 repealed Ley 43 and has been in force since 25 Sep 2023. Its art. 28 says 'Los naturalizados no están obligados a renunciar a su nacionalidad de origen o de adopción'. That rule covers all naturalised foreigners and has no country-of-origin condition, so the answer is 'Yes' on both dates: the instrument changed, but the protection did not. I found no practice evidence of shifts or breaches, so implementation stays at the starting level.",
+   "packet": "thin",
+   "missing": "The text and version history of Ley 43 de 1993 art. 14, as consolidated on SUIN or the Senate site, to confirm the 2023 wording. Practice sources on naturalisation without renunciation in 2022-2025, such as Cancillería naturalisation statistics.",
+   "confidence": "medium"
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2026": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025",
+     "instrument": "Resolución 2451 de 2025 (Migración Colombia)",
+     "article": "Art. 24 (amending art. 17 of Resolución 2357 de 2020)",
+     "kind": "amended",
+     "what_changed": "The consolidated text of Resolución 2357 de 2020 shows only art. 17 (delegation of sanctioning competence) as amended: 'Artículo modificado por el artículo 24 de la Resolución 2451 de 2025'. Art. 16 carries no amendment note. This is a procedural change only and does not touch the regularisation route in art. 16.",
+     "relied_on": [
+      "own read of https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+      "own read of https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+     ]
+    }
+   ],
+   "reason": "Art. 16 of Resolución 2357 de 2020 is still in the consolidated text with no amendment note. It lets Migración Colombia commute deportation for irregular stay into a fine, 'a criterio de la autoridad migratoria', where there is proven family unity, a special medical situation, or employment or study. After that, the foreigner 'deberá tramitar una visa en la categoría que corresponda… dentro de los 30 días calendario'. That gives irregular migrants a conditional route to regularise on both dates. The ETPV framework (Decreto 216 de 2021 / Res. 971 de 2021) also remained in place. The answer is 'Yes' in 2023 and 2026. Later Venezuelan-specific routes (PEP-Tutor under Decreto 1209 de 2024, Visa V Visitante Especial under Res. 12509 de 2024) may widen the route, but I have not read them and do not rely on them. I read no practice evidence, so implementation stays at the starting 'Usually', with low confidence.",
+   "packet": "thin",
+   "missing": "Texts of Decreto 216 de 2021 and Res. 971 de 2021 and their amendments in 2023-2025 (Res. 515/2023, Res. 1054/2023, Res. 2189/2024). Decreto 1209 de 2024 (PEP-Tutor) and Res. 12509 de 2024 (Visa V Especial), to judge whether the routes widened. Practice data: Migración Colombia PPT issuance figures, R4V/IOM/UNHCR reports on PPT delays and pending applications, and Defensoría reports for 2022-2025.",
+   "confidence": "low"
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "article": "Art. 4 parágrafo 2; arts. 25, 26, 27",
+     "kind": "new_instrument",
+     "what_changed": "A new statute in force since promulgation on 25 Sep 2023 (art. 55). Under art. 4 par. 2, children of foreigners born in Colombia 'a los cuales ningún Estado les reconozca la nacionalidad podrán inscribirse como colombianos por nacimiento sin la exigencia del domicilio', once recognised as stateless. Under art. 27, minors born abroad and recognised as stateless 'les otorgará la nacionalidad colombiana por adopción mediante acto administrativo'. Under art. 25, recognised stateless adults may apply free of charge after one year of residence-visa domicile, without knowledge exams.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores), Diario Oficial 52622",
+     "article": "Whole resolution (regulates arts. 65-67 Ley 2136 de 2021; implements arts. 25-27 Ley 2332)",
+     "kind": "new_instrument",
+     "what_changed": "In force 28 Dec 2023. Sets the procedure for recognising stateless persons and the facilities for their naturalisation, and modifies Resolución 5477 de 2022 (the cited art. 80 stateless visa is reportedly repealed; not verified in the text). It puts into operation the recognition step that Ley 2332 arts. 4 par. 2 and 27 require.",
+     "relied_on": [
+      "E2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The starting answer for 1 Jan 2023 was 'No'. It rested on Res. 5477 de 2022 art. 80, which gave only a stateless visa leading to discretionary naturalisation; I keep it as given. Ley 2332 de 2023, in force since 25 Sep 2023, now gives statutory entitlements. Under art. 4 par. 2, stateless children born in Colombia to foreign parents 'podrán inscribirse como colombianos por nacimiento sin la exigencia del domicilio'. Under art. 27, minors recognised as stateless are granted nationality ('les otorgará la nacionalidad colombiana por adopción'). Stateless adults get facilitated naturalisation under art. 25. Res. 10434 de 2023 regulates the recognition procedure. So the 2026 answer is 'Yes'. A possible concern about the starting answer: constitutional case law and the temporary rule for Venezuelan children under Ley 1997 de 2019 might already have supported a 'Yes' in 2023, but that is a disagreement with the first coder, not a change in the law. I read no practice evidence, so the 2026 implementation rating is inferred.",
+   "packet": "thin",
+   "missing": "Text of Res. 5477 de 2022 art. 80 and of Res. 10434 de 2023 art. 75, to verify the repeal. Ley 2136 de 2021 arts. 65-67 (my read could not locate them on the Senate page), and Ley 1997 de 2019 / Ley 43 art. 2 as of 2023. Practice evidence for 2024-2025: UNHCR/Registraduría data on stateless-recognition and nationality decisions under Res. 10434, and the 'Primero la Niñez' registrations.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 1,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 102,
+  "out_tokens": 10479,
+  "tokens": {
+   "input": 1233,
+   "output": 10479,
+   "cache_read": 321165,
+   "cache_write": 59996
+  },
+  "cost_usd": 0.7496
+ },
+ "opened": [
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm",
+   "find": "ARTÍCULO 28 | VIGENCIA | DEROGATORIA | Ley 43 de 1993 | Diario Oficial"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+   "find": "ARTÍCULO 65 | ARTÍCULO 66 | ARTÍCULO 67 | apátrida"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+   "find": "PERSONAS APÁTRIDAS | apatridia | nacionalidad colombiana | naturalización"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm",
+   "find": "promulgación | deroga | ARTÍCULO 4o"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 16 | regularización | Modificado | Derogado | Notas de Vigencia"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "CAUSAL DE SANCIÓN ECONÓMICA | Resumen de Notas de Vigencia | Resolución 2945 | Resolución 3770"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 16 | ARTÍCULO 17 | Resolución 1238 | Resolución 2023 | Resolución 2024"
+  }
+ ],
+ "searches": [
+  "Resolución 2357 de 2020 Migración Colombia artículo 16 regularización permanencia irregular"
+ ]
+}

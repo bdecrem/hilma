@@ -1,0 +1,146 @@
+{
+ "name": "forward-colombia-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The consolidated Constitution (Senado, updated 30 Nov 2026) still reads, art. 18: \"Se garantiza la libertad de conciencia. Nadie será molestado por razón de sus convicciones o creencias\"; art. 19: \"Toda persona tiene derecho a profesar libremente su religión\"; art. 13 bars discrimination for \"origen nacional ... religión\"; and art. 100 says \"Los extranjeros disfrutarán en Colombia de los mismos derechos civiles que se conceden a los colombianos\". No amendment to these articles appears in the vigencia notes, and none of the acts listed for the window affects them. So the answer is Yes on both dates. The MRD's 2023 rating, \"Effectively Always; Sometimes\", pairs two ratings that are not neighbours and cannot be entered on the scale. The 2026 rating sets out the same picture: no documented pattern of interference with migrants' religion or belief. It is not a change in practice.",
+   "packet": "thin",
+   "missing": "Practice evidence on migrants' religious freedom in Colombia in 2022-2025, for example the US State Department International Religious Freedom Report on Colombia or Defensoría del Pueblo reports. HRW World Report 2025 (P2) does not mention religion. The implementation rating is inferred from the absence of reported breaches.",
+   "confidence": "medium"
+  },
+  "q83": {
+   "question_id": 83,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 20 of the Constitution, which I read in the current consolidated text, says \"Se garantiza a toda persona la libertad de expresar y difundir su pensamiento y opiniones\". Art. 18 says no one will be \"molestado por razón de sus convicciones\". Art. 100 gives foreigners \"los mismos derechos civiles que se conceden a los colombianos\". Neither the vigencia notes nor the listed acts of 2023-2025 change these articles, so the answer is Yes on both dates. The MRD's non-adjacent 2023 rating cannot be entered on the scale, and I found no documented shift in practice.",
+   "packet": "thin",
+   "missing": "Migrant-specific practice evidence on freedom of opinion for 2022-2025. HRW 2025 (P2) covers threats to journalists in general, not migrants.",
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 20 of the Constitution, unchanged in the consolidated text, says \"Se garantiza a toda persona la libertad de expresar y difundir su pensamiento y opiniones ... No habrá censura.\" Arts. 13 and 100 extend this equally to foreigners (\"los mismos derechos civiles que se conceden a los colombianos\"). The power in art. 100 to restrict foreigners' civil rights for public-order reasons has not been used in the window, as far as the material shows. The answer is Yes on both dates. HRW 2025 (P2) says Colombia \"sigue siendo uno de los países más peligrosos para los periodistas\". That is general practice, not about migrants, and it is not a shift between 2023 and 2026.",
+   "packet": "thin",
+   "missing": "Practice evidence specific to migrants' expression, for example FLIP or Defensoría reports on threats to Venezuelan journalists and migrant leaders in 2022-2025.",
+   "confidence": "medium"
+  },
+  "q87": {
+   "question_id": 87,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (labour reform)",
+     "article": "Art. 37; Art. 70",
+     "kind": "new_instrument",
+     "what_changed": "Art. 37 adds that \"Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales\". Art. 70 says the law \"rige a partir de su promulgación\" (June 2025). It reinforces equal labour guarantees, union rights among them, for all migrant workers, but it does not amend arts. 353-354 of the Código Sustantivo del Trabajo or the constitutional basis.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 38: \"Se garantiza el derecho de libre asociación\". Art. 39: \"Los trabajadores y empleadores tienen derecho a constituir sindicatos\". CST art. 353, last amended by Ley 584 de 2000, and art. 354, last amended by Ley 50 de 1990, give workers the right to join unions with no nationality condition, and the consolidated text shows no amendment in 2023-2025. Art. 100 extends these rights to foreigners. Ley 2466 art. 37 confirms equal labour guarantees regardless of migration status but does not alter what the cited provisions already gave. The answer is Yes on both dates, with no change.",
+   "packet": "thin",
+   "missing": "Practice evidence on migrant workers' unionisation in 2022-2025, for example from the ILO, ENS (Escuela Nacional Sindical) or CUT. None was found.",
+   "confidence": "medium"
+  },
+  "q89": {
+   "question_id": 89,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Constitution art. 37, which I read in the current text: \"Toda parte del pueblo puede reunirse y manifestarse pública y pacíficamente. Sólo la ley podrá establecer de manera expresa los casos en los cuales se podrá limitar\". Together with art. 100's equal civil rights for foreigners, this is unchanged throughout the window. The answer is Yes on both dates. No migrant-specific evidence of a shift in practice was found.",
+   "packet": "thin",
+   "missing": "Practice evidence on migrants' participation in protests and on any expulsions linked to protest, for example Migración Colombia expulsions of foreigners during protests or Defensoría reports for 2022-2025.",
+   "confidence": "medium"
+  },
+  "q131": {
+   "question_id": 131,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (labour reform)",
+     "article": "Art. 37; Art. 15 (amending CST art. 57, num. 14); Art. 70",
+     "kind": "new_instrument",
+     "what_changed": "Before this law, the prohibition rested on Constitution arts. 13 (\"origen nacional\") and 100. Art. 37 now states expressly: \"El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria ... gozarán de las mismas garantías laborales concedidas a las nacionales\". CST art. 57 num. 14, as amended, obliges employers to place workers \"sin ningún tipo de discriminación, especialmente de mujeres, jóvenes, migrantes\". The law took effect on promulgation (art. 70), before 1 Jan 2026. This adds an express statutory bar on discrimination by migration status in employment.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 13, unchanged, grants equal treatment \"sin ninguna discriminación por razones de ... origen nacional\", and art. 100 equal civil rights and guarantees for foreigners. Both carry the Yes on both dates. Between the two dates, Ley 2466 de 2025 art. 37 added an express statutory rule that migration status cannot bar labour and social-security guarantees, and CST art. 57 num. 14 added an employer duty to place migrants without discrimination. The protection exists on both dates but its content widened, so it is not the same. The 'Sometimes' rating is carried over: there is no documented practice shift, and HRW 2025 (P2) still reports gaps for migrants.",
+   "packet": "thin",
+   "missing": "Practice evidence on xenophobic discrimination against migrants in 2022-2025, for example Defensoría del Pueblo, R4V/GIFMM surveys, or CERD/CMW concluding observations on Colombia. HRW 2025 covers Darién, trafficking and the PPT, not discrimination as such.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 0,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 69,
+  "out_tokens": 6614,
+  "tokens": {
+   "input": 1236,
+   "output": 6614,
+   "cache_read": 160400,
+   "cache_write": 46065
+  },
+  "cost_usd": 0.5293
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "VIGENCIA Y DEROGATORIAS | rige a partir | ARTÍCULO 37"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+   "find": "ARTICULO 13. | ARTICULO 18. | ARTICULO 19. | ARTICULO 20. | ARTICULO 37. | ARTICULO 38. | ARTICULO 39. | ARTICULO 100."
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr011.html",
+   "find": "ARTICULO 353 | ARTICULO 354"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr001.html",
+   "find": "ARTICULO 37. | ARTICULO 38. | ARTICULO 39. "
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr002.html",
+   "find": "ARTICULO 100."
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr012.html",
+   "find": "ARTICULO 353 | ARTICULO 354"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr003.html",
+   "find": "ARTICULO 100."
+  }
+ ],
+ "searches": []
+}

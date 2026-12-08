@@ -1,0 +1,370 @@
+{
+ "name": "back2000-colombia-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Código Sustantivo del Trabajo art. 143 (original text, in force since 1950): 'A trabajo igual ... debe corresponder salario igual' and 'No pueden establecerse diferencias en el salario por razones de edad, sexo, nacionalidad, raza...'. Art. 2 applies the Code to all inhabitants 'sin consideración a su nacionalidad'. Ley 146 de 1994 approved the Migrant Workers Convention (art. 25: equal remuneration). No practice evidence for this period was read; the rating carries the starting rating, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Same provisions as 2000: CST arts. 2 and 143 in their original text, plus Ley 146 de 1994. Nothing changed between 2000 and 2005. No practice evidence was read for the period; rating carried, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "CST art. 143 (original text) still in force. Art. 74, which included the rule that national workers doing the same work as foreigners may demand equal pay, was repealed only by Ley 1429 de 2010 (29 Dec 2010), and art. 143 already covered nationality. No practice evidence was read; rating carried, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "CST art. 143 as amended by art. 7 of Ley 1496 de 2011 (29 Dec 2011): it keeps 'nacionalidad, raza' among the barred grounds and adds that any salary difference 'se presumirá injustificado hasta tanto el empleador demuestre factores objetivos de diferenciación'. No practice evidence was read; rating carried, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2010-12-29",
+     "instrument": "Ley 1429 de 2010 (Ley de Formalización y Generación de Empleo), art. 65 parágrafo 3",
+     "article": "CST arts. 74-75",
+     "kind": "repealed",
+     "what_changed": "Repealed the 90%/80% quota of Colombian workers and the rule that national workers doing the same work as foreigners may demand equal pay and conditions. The equal-pay rule in art. 143, which covers nationality, was not affected, so the answer does not change.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011, art. 7",
+     "article": "CST art. 143",
+     "kind": "amended",
+     "what_changed": "Added 'género' to the barred grounds (nationality and race were kept) and added para. 3, which presumes any salary difference unjustified until the employer shows objective factors. This strengthens the protection; the answer stays Yes.",
+     "relied_on": [
+      "E2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in CST art. 143(2), in force throughout 2000-2020: 'No pueden establecerse diferencias en el salario por razones de ... nacionalidad, raza'. CST art. 2 extends the Code to all inhabitants regardless of nationality. The MRD citation's 'art. 138' is in fact art. 143, and its 'Ley 146 de 2004' is in fact Ley 146 de 1994. The only change in the window was Ley 1496 de 2011, which added a burden-shifting presumption.",
+   "packet": "thin",
+   "missing": "Practice evidence on wage discrimination against migrant workers for 2000-2015 (labour inspection data, ILO/CMW observations on Colombia, e.g. CMW concluding observations of 2009 and 2015). The amending-act text of Ley 1496 de 2011 was seen only through the consolidated CST notes.",
+   "confidence": "medium"
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Decreto 2371 de 1996, Título VII, art. 150: 'El Ministerio de Relaciones Exteriores podrá autorizar al extranjero el cambio de empleador o de ocupación cuando ... se encuentren causas justificadas', with a new application and a new contract filed within 30 days (art. 151). CST arts. 74-75 also capped foreign staff at 10% (ordinary) and 20% (specialised). No practice evidence for the period; rating carried, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Decreto 2107 de 2001 (repealed Decreto 2371, art. 176). Under art. 13, the visa lapses 'Por cambio de empleador', and the foreigner 'podrá solicitar nueva visa sin necesidad de salir del territorio nacional ... dentro de los treinta (30) días'. Decreto 4000 de 2004 (published 1 Dec 2004, entry into force uncertain) keeps the same rule in art. 9.9 and art. 85. Either text gives the same answer. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Decreto 4000 de 2004 art. 85: 'El extranjero deberá ejercer la profesión ... autorizada en la visa para el empleador o contratante que avaló su solicitud', with change only on Ministry authorisation. Under art. 9.9 the visa ends on a change of employer, except spouse-of-national, refugee and resident visas, and para. 2 allows a new visa within 30 days. The CST quotas were still in force (repealed 29 Dec 2010). No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013 (24 Apr 2013) repealed Decreto 4000 (art. 76), and the visa requirements were set by Resolución 4130 de 2013 until Resolución 532 de 2015. The 834 text on work permits was not read. The answer is carried from the continuity between the 2004 rule and Resolución 6045 de 2017 (art. 20: employer-specific permit for job-based M visas, open permit for spouse/Mercosur/refugee/R visas). No practice evidence; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "arts. 13, 92, 176",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996. The visa now lapses automatically on a change of employer, with 30 days to apply for a new visa in Colombia. Most provisions took effect two months after publication (art. 175). The employer-tied structure is unchanged.",
+     "relied_on": [
+      "read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "arts. 9.9, 85",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2107 (art. 125). Same rule: the visa ends on a change of employer except for spouse/parent-of-national, refugee and resident visas, and the worker must work for the employer that sponsored the visa unless the Ministry authorises a change.",
+     "relied_on": [
+      "P12",
+      "E2"
+     ]
+    },
+    {
+     "date": "2010-12-29",
+     "instrument": "Ley 1429 de 2010, art. 65 par. 3",
+     "article": "CST arts. 74-75",
+     "kind": "repealed",
+     "what_changed": "Removed the quota of Colombian workers that limited how many foreigners employers could hire. This widened migrants' access to jobs, but the visa tie to a specific employer remained.",
+     "relied_on": [
+      "E1 (q95)",
+      "P3"
+     ]
+    },
+    {
+     "date": "2013-04-24",
+     "instrument": "Decreto 834 de 2013",
+     "article": "art. 76",
+     "kind": "replaced",
+     "what_changed": "Repealed most of Decreto 4000 de 2004. Visa requirements moved to ministerial resolutions (Res. 4130 de 2013, later Res. 532 and 5512 de 2015).",
+     "relied_on": [
+      "P11",
+      "read: cancilleria resolucion_minrelaciones_4130_2013.htm"
+     ]
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "arts. 13, 20, 23",
+     "kind": "new_instrument",
+     "what_changed": "V/M/R visa system. Job-based M and V visas carry a permit 'exclusivamente para el cargo, entidad o profesión'. Family, Mercosur and refugee M visas and R visas carry an open permit. The structure is the same.",
+     "relied_on": [
+      "E1",
+      "P13"
+     ]
+    }
+   ],
+   "reason": "On every date the text ties the work permit to the sponsoring employer. In 1996: 'podrá autorizar ... el cambio de empleador'. In 2001: the visa lapses 'Por cambio de empleador', with a new application within 30 days. In 2004: art. 85 'para el empleador o contratante que avaló su solicitud', and art. 9.9. In 2017: art. 20 'exclusivamente para el cargo, entidad'. A change is possible only through a new visa or authorisation, which matches the 50-point option throughout. Open-permit categories (spouse of a national, refugee, resident, and Mercosur from 2017) existed alongside.",
+   "packet": "thin",
+   "missing": "Decreto 834 de 2013 (text on work permits and visa termination) and Resolución 4130 de 2013 work-permit provisions, both in force on 1 Jan 2015; the entry-into-force article of Decreto 4000 de 2004 (whether it governed on 1 Jan 2005); Decreto 2622 de 2009 amendments; any practice evidence on visa changes 2000-2015.",
+   "confidence": "medium"
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2371 de 1996 art. 24: beneficiary visas for spouse or partner, with 'la ocupación del beneficiario será hogar o estudiante y no podrá autorizarse ocupación diferente'. The spouse needs his or her own visa to work."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 art. 92 uses the same words: 'la ocupación del beneficiario será hogar o estudiante y no podrá autorizarse ocupación diferente'. Decreto 4000 de 2004 art. 53 repeats it, so the answer is the same whichever governed on that date."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 53: beneficiaries (spouse, partner, parents, children) 'la ocupación del beneficiario será hogar o estudiante y no podrá autorizarse ocupación diferente'."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 and Resolución 4130 de 2013 governed; their beneficiary work rule was not read. The answer is carried from the unbroken rule before (Decreto 4000 art. 53) and after (Resolución 6045 de 2017 art. 28: 'La visa en calidad de beneficiario no permite trabajar'). Low confidence for this date."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "art. 92",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996 art. 24 with the same rule: beneficiary occupation limited to 'hogar o estudiante'. The answer stays No.",
+     "relied_on": [
+      "read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+      "read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "art. 53",
+     "kind": "replaced",
+     "what_changed": "Same rule carried over: 'no podrá autorizarse ocupación diferente'. The answer stays No.",
+     "relied_on": [
+      "P12"
+     ]
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "arts. 26, 28, 29",
+     "kind": "new_instrument",
+     "what_changed": "The beneficiary visa for spouse or partner of an M, R or some V holders: 'La visa en calidad de beneficiario no permite trabajar' (art. 28). The answer stays No.",
+     "relied_on": [
+      "E1",
+      "P13",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Every text from 1996 to 2017 bars work for the spouse or partner on a beneficiary visa: 'la ocupación del beneficiario será hogar o estudiante y no podrá autorizarse ocupación diferente' (1996 art. 24; 2001 art. 92; 2004 art. 53), then 'no permite trabajar' (2017 art. 28). No protection existed between 2000 and 2020 that was later repealed. The spouse must obtain a visa of his or her own in order to work.",
+   "packet": "thin",
+   "missing": "Decreto 834 de 2013 and Resolución 4130 de 2013 provisions on beneficiary visas and work, in force on 1 Jan 2015.",
+   "confidence": "high"
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "CST art. 2 ('rige ... para todos sus habitantes, sin consideración a su nacionalidad'), art. 10 (original text: 'Todos los trabajadores son iguales ante la ley, tienen las mismas protección y garantías') and art. 13 (the Code's rights are a minimum that cannot be waived). Constitution arts. 13, 25 and 100; Ley 146 de 1994 (Convention art. 25). No practice evidence for the period; rating carried, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions, unchanged since 2000. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions. CST art. 74 (quota, and equal conditions for nationals working alongside foreigners) was still in force until 29 Dec 2010; it restricted hiring, not the conditions of workers already hired. No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "CST art. 10 as amended by Ley 1496 de 2011 (adds 'género o sexo'; equality otherwise unchanged); arts. 2 and 13 unchanged. No practice evidence; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2010-12-29",
+     "instrument": "Ley 1429 de 2010, art. 65 par. 3",
+     "article": "CST arts. 74-75",
+     "kind": "repealed",
+     "what_changed": "Repealed the quota of Colombian workers and the equal-conditions rule for nationals working beside foreigners. Equal treatment of migrant workers continues under CST arts. 2, 10 and 13, so the answer is unchanged.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011, art. 2",
+     "article": "CST art. 10",
+     "kind": "amended",
+     "what_changed": "Equality of workers clause rephrased to add gender and sex. Equal 'protección y garantías' for all workers kept; the answer is unchanged.",
+     "relied_on": [
+      "E2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "CST art. 2 makes the whole Code (hours, overtime, rest, holidays, dismissal, occupational safety) apply to all inhabitants 'sin consideración a su nacionalidad'. Art. 10 gives all workers 'las mismas protección y garantías', and art. 13 makes these an unwaivable minimum. These texts were in force on every date. The 2010 and 2011 changes did not alter the protection for migrant workers.",
+   "packet": "thin",
+   "missing": "Practice evidence on working conditions of migrant workers 2000-2015 (labour inspection, CMW concluding observations 2009/2015, ILO CEACR).",
+   "confidence": "medium"
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitución Política de 1991 art. 13 (equal protection 'sin ninguna discriminación por razones de sexo, raza, origen nacional o familiar...'), with art. 100 extending civil rights to foreigners. Ley 146 de 1994 approved the Migrant Workers Convention (art. 7: no distinction by race, colour, ethnic origin). CST art. 143 bars pay differences by race. No Colombian practice evidence for the period was read (CIDH 2001 report P14 is general, not Colombia-specific); rating carried, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions as 2000. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions. No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions. Ley 1482 de 2011 (anti-discrimination offences, Código Penal arts. 134A-134C, including race) is reported in the act list but its text was not read here. No practice evidence; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Constitution art. 13 bans discrimination on grounds of 'raza, origen nacional' for all persons and has been in force since 1991. Art. 100 gives foreigners the same civil rights, Ley 146 de 1994 incorporates the CMW art. 7 non-discrimination clause, and CST art. 143 bars pay differences on racial grounds. Ley 2136 de 2021 art. 4, cited by the MRD, postdates 2020 and is irrelevant for the earlier dates. The answer is Yes on every date.",
+   "packet": "thin",
+   "missing": "Constitution art. 13 text on an official portal (not opened in this session); Ley 1482 de 2011 text (criminal anti-discrimination, Nov 2011) to record as an event; practice evidence on racial discrimination against migrants 2000-2015 (CERD concluding observations on Colombia, Defensoría reports).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 0,
+  "reads": 8,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 108,
+  "out_tokens": 12311,
+  "tokens": {
+   "input": 1262,
+   "output": 12311,
+   "cache_read": 635014,
+   "cache_write": 127337
+  },
+  "cost_usd": 1.3876
+ },
+ "opened": [
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275",
+   "find": "Artículo 28 | no permite trabajar | Artículo 26 | Artículo 17 | Artículo 61"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "beneficiario | Artículo 125 | Artículo 126 | Visa Temporal Trabajador | no podrá"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "BENEFICIARIOS | dependencia económica | Artículo 61 | Artículo 62 | actividad remunerada | Artículo 132"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+   "find": "beneficiario | hogar | cambio de empleador | ocupación | empleador o contratante | rige"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "dos (2) meses | Artículo  85 | rige a partir | Artículo  127 | Artículo  128"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+   "find": "calidad de beneficiario | calidad de Beneficiario | dependen económicamente | no podrá autorizarse | ARTÍCULO 176 | ARTÍCULO 177"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "beneficiario | cambio de empleador | caducidad | hogar"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_4130_2013.htm",
+   "find": "beneficiario | permiso de trabajo | cambio de empleador | trabajar | derog"
+  }
+ ],
+ "searches": []
+}

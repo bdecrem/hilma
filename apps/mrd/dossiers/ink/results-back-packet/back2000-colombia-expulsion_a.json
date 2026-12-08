@@ -1,0 +1,383 @@
+{
+ "name": "back2000-colombia-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2371 de 1996 (DO 42.952, 8 Jan 1997; repealed by Decreto 2107 de 2001) was in force. Its art. 195.2 orders deportation for \"Haber sido multado por el DAS y ser renuente a la cancelación\", and art. 197.1 allows expulsion for \"Haber sido condenado a pena de prisión\". Administrative fines can therefore end a foreigner's stay. No practice evidence was read; the rating follows from the lowest option."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 was still in force, because Decreto 4000 de 2004 took effect only in 2005. Its art. 141.2 orders deportation for \"Haber sido multado por el DAS, y ser renuente a la cancelación\". Art. 143, numeral 10, added by Decreto 1384 de 2002, allows expulsion for a final criminal conviction (\"sentencia condenatoria debidamente ejecutoriada\"). The structure is the same as in 2000. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 was in force. Its art. 102 makes deportation follow from \"Haber sido sancionado económicamente dos o más veces dentro del mismo año calendario por parte de una misma entidad pública\", and its art. 104 allows expulsion for a prison sentence. I took the article attributions from the Decreto 1067 compilation, not from the 2004 text itself. No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 had replaced most of Decreto 4000 de 2004 but kept arts. 102-106 in force. Those articles were later compiled in Decreto 1067 de 2015 as arts. 2.2.1.13.1.2 (numeral 11, repeated fines lead to deportation) and 2.2.1.13.2.1 (prison conviction leads to expulsion). The rule is unchanged. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1997-01-08",
+     "instrument": "Decreto 2371 de 1996",
+     "article": "Arts. 195, 197",
+     "kind": "enacted",
+     "what_changed": "This was the baseline in force on 1 January 2000. Deportation follows from an unpaid DAS fine (art. 195.2), and expulsion follows from a prison conviction (art. 197.1). It touches the indicator.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm"
+     ]
+    },
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 141, 143",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996 with the same grounds. Art. 141.2 orders deportation for an unpaid DAS fine. Art. 143 lists the expulsion grounds; its original text did not list a domestic conviction.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    },
+    {
+     "date": "2002",
+     "instrument": "Decreto 1384 de 2002",
+     "article": "Art. 3 (adds numeral 10 to Decreto 2107 art. 143)",
+     "kind": "amended",
+     "what_changed": "Adds a final criminal conviction without accessory expulsion as a ground for expulsion. It restores the conviction ground and does not change the answer.",
+     "relied_on": [
+      "E3",
+      "P9"
+     ]
+    },
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 102, 104",
+     "kind": "replaced",
+     "what_changed": "Replaces Decreto 2107 de 2001. Art. 102.11 orders deportation for two or more financial sanctions in one calendar year, and art. 104 allows expulsion for a prison sentence. The answer is unchanged.",
+     "relied_on": [
+      "P2"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.1.2, 2.2.1.13.2.1",
+     "kind": "renumbered",
+     "what_changed": "Compiles the Decreto 4000 de 2004 grounds (arts. 102, 104), which Decreto 834 de 2013 had kept in force. The content is unchanged.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "At every date, deportation could follow from administrative fines (\"multado ... y ser renuente\" in 1996 and 2001; \"sancionado económicamente dos o más veces dentro del mismo año calendario\" from 2004), and expulsion could follow from a prison conviction. Minor administrative offences can therefore end a stay, which keeps the lowest option throughout. Resolución 2357 de 2020 took effect only in late 2020 and is not needed for any date.",
+   "packet": "thin",
+   "missing": "I could not read the original text of Decreto 4000 de 2004 (arts. 102 and 104 are known only from the Decreto 1067 attributions), the text of Decreto 1384 de 2002 itself, or Decreto 2073 de 1999. No practice evidence was read for any period.",
+   "confidence": "medium"
+  },
+  "q49": {
+   "question_id": 49,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The refugee regulation then in force, Decreto 1598 de 1995, could not be read. No migration or refugee decree I read for this period contains a ban on return tied to torture. The Convention against Torture (CAT) was approved by Ley 70 de 1986, but I did not read that law, so I do not rely on it. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2450 de 2002 was in force. Its refugee definition (art. 2) covers only the 1951 Convention grounds, and the words \"tortura\" and \"devolución\" do not appear in the text. Art. 20 refers expulsion of refugees only to arts. 32-33 of the Refugee Convention, which are about persecution. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4503 de 2009 (19 Nov 2009) defines as a refugee anyone facing \"tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición\" (art. 1(c)). Art. 19 bars returning refugees and pending applicants. No practice evidence was read; I rated \"Sometimes\" to match the starting rating."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013 was in force: art. 1(c) keeps the torture-based refugee definition, and art. 32 sets the non-refoulement principle. Both were compiled in Decreto 1067 de 2015 (art. 2.2.3.1.6.20) in May 2015. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2002-10-31",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Arts. 2, 20",
+     "kind": "new_instrument",
+     "what_changed": "Refugee procedure based on the 1951 Convention definition only. There is no ground tied to torture or cruel, inhuman or degrading treatment.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2450_2002.htm"
+     ]
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Arts. 1(c), 19",
+     "kind": "replaced",
+     "what_changed": "Repeals Decreto 2450 de 2002 and adds as a refugee ground the risk of torture or cruel, inhuman or degrading treatment on expulsion or return. Art. 19 bars the return of refugees and pending applicants. From this date the indicator is answered Yes.",
+     "relied_on": [
+      "E2",
+      "P13",
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_4503_2009.htm"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Arts. 1(c), 32",
+     "kind": "replaced",
+     "what_changed": "Repeals Decreto 4503 de 2009 and keeps the torture ground (art. 1(c)). Art. 32 states the non-refoulement principle. The protection continues.",
+     "relied_on": [
+      "E3",
+      "P10"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 2840 de 2013, art. 32, word for word.",
+     "relied_on": [
+      "E4",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are \"tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición\" (Decreto 4503 de 2009, art. 1(c); repeated in Decreto 2840 de 2013, art. 1(c)), combined with the bar on returning refugees and applicants. That text first appears in November 2009. The Decreto 2450 de 2002 text has no torture ground. A Yes for 2000 and 2005 would require the CAT, through Ley 70 de 1986 and art. 93 of the Constitution, to count as incorporated, and I did not read that text.",
+   "packet": "thin",
+   "missing": "I did not read Decreto 1598 de 1995 (could not be opened), Ley 70 de 1986 approving the CAT, or any Corte Constitucional ruling applying CAT art. 3 before 2009. No practice evidence (UNHCR, CAT observations, Defensoría) was read for any period.",
+   "confidence": "low"
+  },
+  "q51": {
+   "question_id": 51,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The 1951 Convention and its Protocol were approved by statute (Ley 35 de 1961 and Ley 65 de 1979, as the considerandos of Decreto 2450 de 2002 state), so art. 33 is part of Colombian law. The American Convention on Human Rights, binding since 1973 (P13), also applies. Decreto 1598 de 1995 could not be read. No practice evidence was read; I rated \"Sometimes\" to match the starting rating, with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Under Decreto 2450 de 2002, art. 20, the Comisión Asesora examines expulsion of refugees \"en los términos de los artículos 32 y 33 de la Convención\", which brings in the Convention's non-refoulement rule. There is no express non-refoulement article in the decree. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4503 de 2009, art. 19: \"Ningún refugiado o solicitante ... podrá ser devuelto a las fronteras de los territorios donde su vida, integridad o su libertad peligre por causa de su raza, religión, nacionalidad, género, pertenencia a determinado grupo social u opiniones políticas.\" No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013, art. 32 (\"No se devolverá al solicitante de refugio a otro país...\"), was in force, and was compiled as Decreto 1067 art. 2.2.3.1.6.20 in May 2015. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2002-10-31",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Art. 20 and considerandos",
+     "kind": "new_instrument",
+     "what_changed": "Replaces Decreto 1598 de 1995. Expulsion of refugees is to be examined under arts. 32-33 of the Convention, which the considerandos say were approved by law. The protection comes by reference to the Convention.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2450_2002.htm"
+     ]
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 19",
+     "kind": "replaced",
+     "what_changed": "First express non-refoulement article in a decree, covering refugees and pending applicants on the Convention grounds plus gender. It strengthens the existing protection.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_4503_2009.htm"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "replaced",
+     "what_changed": "Replaces art. 19 of the 2009 decree with the art. 32 non-refoulement principle for asylum seekers. The scope is equivalent.",
+     "relied_on": [
+      "E3",
+      "P10"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 2840 de 2013, art. 32, unchanged. This is the provision behind the 2020 answer.",
+     "relied_on": [
+      "E4",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "In 2020 the answer rests on \"No se devolverá al solicitante de refugio a otro país ... donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas\" (Decreto 1067 art. 2.2.3.1.6.20). The same ban existed earlier: in Decreto 4503 de 2009, art. 19, and before that through art. 33 of the Refugee Convention, approved by statute and invoked in Decreto 2450 de 2002, art. 20. The protection existed throughout, but it moved from reference to the treaty to an express article in a decree.",
+   "packet": "thin",
+   "missing": "I could not read Decreto 1598 de 1995 (the text in force on 1 January 2000) or Ley 35 de 1961 itself. No practice evidence (UNHCR, CAT/HRC observations, Defensoría del Pueblo) was read for 2000-2015.",
+   "confidence": "low"
+  },
+  "q53": {
+   "question_id": 53,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 33 of the 1951 Convention, approved by statute (Ley 35 de 1961), bars return where life or freedom is threatened. The American Convention art. 22.8 (binding since 1973, per P13) bars return where the right to life or personal freedom is at risk. Decreto 1598 de 1995 was not read. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2450 de 2002, art. 20, applies arts. 32-33 of the Convention to expulsion of refugees, protecting against return where life or freedom is threatened. The decree has no wider Cartagena-type ground. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4503 de 2009, art. 19, bars return where \"su vida, integridad o su libertad peligre\". Art. 1(b) adds the Cartagena ground: \"su vida, seguridad o libertad han sido amenazadas por violencia generalizada ... violación masiva de los derechos humanos\". No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013, arts. 1(b) and 32, were in force, and were compiled in Decreto 1067 de 2015 in May 2015. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2002-10-31",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Arts. 2, 20",
+     "kind": "new_instrument",
+     "what_changed": "Refugee procedure using only the Convention definition. Expulsion is examined under arts. 32-33, so there is life- and freedom-based protection by reference to the treaty.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_2450_2002.htm"
+     ]
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Arts. 1(b), 19",
+     "kind": "replaced",
+     "what_changed": "Adds the Cartagena ground (threats to life, safety or freedom from generalised violence or massive human-rights violations) and an express non-refoulement rule protecting life, integrity and liberty. This widens the protection.",
+     "relied_on": [
+      "own read: cancilleria.gov.co/normograma/compilacion/docs/decreto_4503_2009.htm",
+      "P10"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Arts. 1(b), 32",
+     "kind": "replaced",
+     "what_changed": "Keeps the Cartagena definition and the non-refoulement principle protecting life, liberty and integrity.",
+     "relied_on": [
+      "E3",
+      "P10"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 2840 de 2013, art. 32, unchanged.",
+     "relied_on": [
+      "E4",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer rests on a non-refoulement rule protecting \"vida, libertad e integridad personal\" (Decreto 1067 art. 2.2.3.1.6.20). Its predecessors are Decreto 4503 de 2009, art. 19 (\"vida, integridad o su libertad peligre\"), and, before 2009, art. 33 of the Refugee Convention, which protects life and freedom and was invoked by Decreto 2450 de 2002, art. 20. The protection existed on every date. Its form and breadth changed in 2009, with the Cartagena ground and an express article.",
+   "packet": "thin",
+   "missing": "I could not read Decreto 1598 de 1995, Ley 35 de 1961 or Ley 16 de 1972 (American Convention). No practice evidence on returns of asylum seekers or refugees in 2000-2015 was read.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 8,
+  "searches": 1,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 129,
+  "out_tokens": 14477,
+  "tokens": {
+   "input": 1259,
+   "output": 14477,
+   "cache_read": 559681,
+   "cache_write": 110736
+  },
+  "cost_usd": 1.2808
+ },
+ "opened": [
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4503_2009.htm",
+   "find": "devolución | tortura | Derogado | Vigencia"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2450_2002.htm",
+   "find": "devolución | devuelto | tortura | expulsión | derogado"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "expulsión | condenado | multado | deportado"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "pena de prisión | DEPORTACION | EXPULSION | renuente | delitos comunes | derogado"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1598_1995.htm",
+   "find": "devolución | devuelto | expulsión | tortura | derogado"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "ARTÍCULO 197 | ARTÍCULO 198 | ARTÍCULO 199 | ARTÍCULO 200"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4503_2009.htm",
+   "find": "expulsión | expulsar | salvoconducto | regresar | peligre"
+  }
+ ],
+ "searches": [
+  "Decreto 1598 de 1995 refugiados \"no podrá ser devuelto\" OR \"devuelto a las fronteras\" texto"
+ ]
+}

@@ -25,14 +25,14 @@ Different answers:
 
 ## Chile
 
-- Chunks run: 17 of 18. Indicators graded: 60 (Opus answered 64).
-- Same protection answer as Opus: **235 of 240 (98%)** (four dates per indicator).
+- Chunks run: 18 of 18. Indicators graded: 64 (Opus answered 64).
+- Same protection answer as Opus: **251 of 256 (98%)** (four dates per indicator).
 - Answers Opus has changing: 1 (q13). Opus on Inkmini's packets has the same change for **1**.
 - Changes Opus on Inkmini's packets has where Opus has none: **1** (q77).
-- Same implementation rating: 201 of 240 (84%). Same value on the instrument's change scale: 50 of 60 (83%).
-- Dated events (amendments, repeals, rulings) Opus recorded: 177; Opus on Inkmini's packets recorded an event with the same law number or month for **49 of 177 (28%)**. Opus on Inkmini's packets recorded 101 events, 56 with no counterpart in Opus's.
-- Time: 18 min, $10.32 at API prices. Opus alone on all 18 chunks: $39.76, 866 min.
-- Opus called the packet thin for 53 of 60 (q9, q11, q13, q15, q17, q3, q5, q7, q27, q31, q33, q21, q23, q25, q35, q37, q39, q41, q43, q47, q51, q63, q65, q67, q69, q71, q133, q137, q93, q81, q83, q85, q87, q89, q73, q75, q77, q79, q109, q111, q95, q97, q99, q103, q135, q101, q113, q115, q117, q119, q123, q125, q127).
+- Same implementation rating: 217 of 256 (85%). Same value on the instrument's change scale: 54 of 64 (84%).
+- Dated events (amendments, repeals, rulings) Opus recorded: 194; Opus on Inkmini's packets recorded an event with the same law number or month for **54 of 194 (28%)**. Opus on Inkmini's packets recorded 106 events, 57 with no counterpart in Opus's.
+- Time: 20 min, $10.96 at API prices. Opus alone on all 18 chunks: $39.76, 866 min.
+- Opus called the packet thin for 57 of 64 (q9, q11, q13, q15, q17, q3, q5, q7, q27, q31, q33, q21, q23, q25, q35, q37, q39, q41, q43, q55, q57, q59, q61, q47, q51, q63, q65, q67, q69, q71, q133, q137, q93, q81, q83, q85, q87, q89, q73, q75, q77, q79, q109, q111, q95, q97, q99, q103, q135, q101, q113, q115, q117, q119, q123, q125, q127).
 
 Different answers:
 - q77 (family) 2015-01-01: Opus "No" · Opus on Inkmini's packets "Conditional"
@@ -43,4 +43,4 @@ Different answers:
 
 ## Together
 
-Same answer 453 of 468 (97%); Opus's changes found 3 of 8; changes invented 4; Opus's events found 163 of 389 (42%); 40 min, $22.19 against $76.84 for Opus alone.
+Same answer 469 of 484 (97%); Opus's changes found 3 of 8; changes invented 4; Opus's events found 168 of 406 (41%); 41 min, $22.83 against $76.84 for Opus alone.

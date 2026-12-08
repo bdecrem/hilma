@@ -156,11 +156,11 @@ Argentina, 57 indicators on four dates (228 date-answers), against Opus alone ($
   Inkmini pass that fetches what Opus named, then Opus decides those questions again.
 - For Colombia the back2000 acts list now asks for the texts in force on the first date too.
 
-Chile (Dec 7, 60 of 64 indicators; one job never started and is rerun by `ink/run-after.sh`), against Opus alone ($39.76):
-Inkmini alone 199 of 240 date-answers the same (83%) with 8 moves that are not there; Opus on its packets 235 of 240 (98%),
-the one moving answer found, 1 move too many, implementation 84% the same, $10.32. Opus alone has only one answer moving in
+Chile (Dec 7; the one job that never started was run on Dec 8, so all 64 indicators), against Opus alone ($39.76):
+Inkmini alone 215 of 256 date-answers the same (84%) with 8 moves that are not there; Opus on its packets 251 of 256 (98%),
+the one moving answer found, 1 move too many, implementation 85% the same, $10.96. Opus alone has only one answer moving in
 Chile, so this shows the decider (it repairs Inkmini's errors), not the history. Both countries with the packet recipe:
-453 of 468 (97%), 3 of Opus's 8 moving answers, $22.19 against $76.84 (29%).
+469 of 484 (97%), 3 of Opus's 8 moving answers, $22.83 against $76.84 (30%).
 
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 
@@ -168,24 +168,24 @@ About $19,000: 25 new countries coded and checked, the six test countries correc
 (about $100 a country with checks), 77 back (about $60 a country and date). Five to six weeks of the
 whole Max limit.
 
-## The strategy as measured (Dec 7; one run each, two countries; API prices)
+## The strategy as measured (Dec 7 and 8; one run each, three countries; API prices)
 
 | Job | Who does what | Cost a country | Quality measured | Claude alone |
 |---|---|---|---|---|
 | 1. New country, first coding | Inkmini searches and reads, a script cuts the passages, Opus decides without web | $5 | Chile: 50 of 64 against Cornell, the same as Opus alone | $20 |
 | 1. Its checks | Source check: Inkmini, $0. Second reader: Opus, about $77. Redo: Fable, about $8 an answer | about $210 to $250 | Source check 58 of 64 the same as Sonnet; Inkmini as second reader passes 11 of the 13 Opus fails; redo untried on anything cheaper | $238 to $281 |
-| 2. Update 2023 to 2026 | Opus lists the acts once ($1.50), Inkmini researches each chunk with the list, Opus decides and may fetch 8 texts | about $17 (estimate; $8.50 measured without list and fetches) | Without: 124 of 127 the same as Opus alone, 1 of its 3 changed answers. With both: Chile's missed change found (one chunk) | $31 |
-| 3. Back to 2000 | The same recipe | about $13 to $17 (estimate; $11 measured without) | 453 of 468 date-answers the same; 3 of Opus's 8 moving answers (4 with fetches on two chunks). Year 2000 under a replaced regime is not reliable from either | $38 |
+| 2. Update 2023 to 2026 | Opus lists the acts once ($1.50), Inkmini researches each chunk with the list, Opus decides and may fetch 8 texts | $11.60 measured on Colombia ($1.30 the list, $10.29 deciding); $8.50 without list and fetches | Without: 124 of 127 the same as Opus alone, 1 of its 3 changed answers. With both: Chile's missed change found (one chunk) | $31 |
+| 3. Back to 2000 | The same recipe | $20.70 measured on Colombia ($2.23 the list, $18.47 deciding); $11 without list and fetches | 469 of 484 date-answers the same; 3 of Opus's 8 moving answers (4 with fetches on two chunks). Year 2000 under a replaced regime is not reliable from either | $38 |
 
-- All 46 updates and 77 histories: about $2,100 with the full recipe (about $1,240 without list and
-  fetches) against about $4,350 for Opus alone.
+- All 46 updates and 77 histories: about $2,100 with the full recipe at Colombia's measured prices
+  (46 × $11.60 + 77 × $20.70; about $1,240 without list and fetches) against about $4,350 for Opus alone.
 - The checks are where the $19,000 is, and Inkmini takes only the cheapest of them: coding, histories
   and the source check together save roughly $4,000 of the $19,000. The second reader and the redo stay
   on Claude; the redo ($8 an answer, half a country's check cost) is the next thing worth trying cheaper.
-- Not measured: a whole country with the list and the fetches (single chunks only), the redo on a
-  cheaper model, any country outside Latin America.
-- Paid on Dec 7: $46.74 of the $50 stop. Colombia's Opus passes (about $20) were not run; Inkmini's
-  Colombia runs are saved in `ink/results/` and Opus can decide from them later.
+- Not measured: the quality of the full recipe on a whole country (Colombia has no Opus-alone answers
+  to compare with; Argentina and Chile were graded without list and fetches), the redo on a cheaper
+  model, any country outside Latin America.
+- Paid: $78.36 ($46.74 on Dec 7 up to the $50 stop; $31.62 on Dec 8 after Bart's yes to about $80).
 
 ### The two additions, tried Dec 7 (`ink/REPORT-forward-leads*.md`, `ink/REPORT-back2000-back-fill-packet.md`)
 
@@ -198,16 +198,27 @@ whole Max limit.
   changed nothing in total (25 of 32 both ways, $1.90 against $1.63): the 1994 regulation behind the
   year-2000 answers could not be opened by anyone, Opus alone included.
 
-### Colombia (night of Dec 7 to 8): Inkmini's half is done, Opus's is not
+### Colombia (Dec 7 to 8): the whole recipe on a country nobody had done (`ink/REPORT-forward-colombia.md`, `ink/REPORT-back2000-colombia.md`)
 
-- Update, with Opus's list of 25 acts: 18 chunks in 75 minutes; Inkmini reports 4 changed answers
-  (q57, q117, q127, q137). History, with Inkmini's own list of 24 acts: 18 chunks in about 145 minutes;
-  it reports 8 moving answers. Both unchecked, and Inkmini alone is not to be trusted on either count.
-- Opus did not decide: $46.74 was paid, the stop is $50. To finish, about $17 each:
-  `node cc/ink-opus.mjs colombia --mode packet --step forward --tag fwd-packet --leads acts --fill 8` and
-  `... --step back2000 --tag back-packet --leads acts-ink --fill 8`.
-- Chile's lost back2000 chunk ran on Inkmini (all 18 now: 215 of 256 the same as Opus alone); Opus has
-  not decided that chunk either (`--only expulsion_b`, about $0.60).
+Bart's yes on Dec 8 lifted the $50 stop to about $80. There are no Opus-alone answers for Colombia, so
+this measures cost and what Opus overrules, not agreement with the expensive way. `ink/beside.py` prints it.
+
+- Update, Inkmini with Opus's list of 25 acts: 18 chunks, 75 minutes, $0. Opus deciding with the list
+  and 8 fetches a chunk: 22 minutes, **$10.29** (17 searches and 68 pages of its own). Same answer as
+  Inkmini on 63 of 64. **3 answers change since 2023**: q57 (chain refoulement, ruling T-060-25),
+  q117 (labour rights whatever the status, Ley 2466 of 2025), q137 (stateless children, Ley 2332 of
+  2023). Opus dropped Inkmini's fourth (q127).
+- History, Inkmini with its own list of 24 acts: 18 chunks, 142 minutes, $0. Opus's own list for the
+  decider: 104 acts, $2.23. Opus deciding: 38 minutes, **$18.47** (24 searches, 92 pages of its own).
+  Same answer as Inkmini on 237 of 256 date-answers (93%). **7 answers move over time** (q7, q13, q17,
+  q49, q77, q87, q125): 4 of Inkmini's 8, 3 Inkmini did not have. Opus dropped q51, q53, q91 and q133.
+- Opus still names a text it could not read for most indicators (the regulations of the 1990s: Decreto
+  2371 of 1996, Decreto 1598 of 1995), and says where a different reading of the instrument would flip
+  the answer (q91: the municipal vote of Ley 1070 of 2006 reaches residents of five years only).
+- Chile's last history chunk is decided too (all 64: 251 of 256, above).
+- Paid in all: **$78.36** (`python3 ink/spent.py`); Dec 8 was $31.62.
+- Nothing is in the database: the results are files in `ink/results-fwd-packet/` and
+  `ink/results-back-packet/`, ready for when the pipeline is switched back on.
 
 ## The experiments
 

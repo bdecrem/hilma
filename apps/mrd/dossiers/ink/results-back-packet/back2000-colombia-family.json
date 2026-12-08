@@ -1,0 +1,326 @@
+{
+ "name": "back2000-colombia-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Usually",
+     "basis": "On 1 Jan 2000 the visa regime was Decreto 2371 de 1996. I could not open its text (the Cancillería PDF is behind Cloudflare). Its successor, Decreto 2107 de 2001, kept the same family-visa structure: visas for the spouse or partner of a Colombian, and beneficiary visas for a visa holder's spouse, partner, parents and children who depend on them economically. So the answer is reconstructed as Conditional. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Usually",
+     "basis": "Decreto 2107 de 2001, art. 92 (in force from 8 Oct 2001) let a visa holder's 'cónyuge, compañero(a) permanente, padres e hijos, dependientes económicamente del extranjero' receive a beneficiary visa, with proof of the family tie and of dependency (art. 94). Non-dependent relatives were excluded. Decreto 4000 de 2004, art. 53 repeated the rule, so the answer is the same whichever decree was in force on that day. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Usually",
+     "basis": "Decreto 4000 de 2004, art. 53 allowed beneficiary visas for the 'cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero'. A beneficiary who stopped being dependent had to apply for a visa in their own right. Decreto 2622 de 2009 repealed arts. 34-35 (the visa for parents of Colombians) but did not touch art. 53. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013, art. 9 (as amended by art. 4 of Decreto 941 de 2014) allowed beneficiary visas for the spouse, permanent partner, parents and children under 25 'que dependan económicamente del titular'. Only holders of NE-2 to NE-4, some TP and RE visas could sponsor. Resolución 6045 de 2017, arts. 26 and 29 later kept the same scope for 2020. The researcher named T-338/2015 and T-214/2014 but did not read them, so there is no practice evidence I can rely on."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 92, 94",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996. Beneficiary visas went to the economically dependent spouse, partner, parents and children of a visa holder ('dependientes económicamente del extranjero'), with proof of the tie and of dependency. Immediate, dependent family only.",
+     "relied_on": [
+      "P9",
+      "E1"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53",
+     "kind": "replaced",
+     "what_changed": "Repealed Decreto 2107 (art. 125) and restated the beneficiary rule almost word for word: 'cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero'. Same scope. The date of entry into force (reportedly 2 months after publication) was not confirmed from the text.",
+     "relied_on": [
+      "P8",
+      "E2"
+     ]
+    },
+    {
+     "date": "2013",
+     "instrument": "Decreto 834 de 2013 (art. 9, amended by Decreto 941 de 2014 art. 4)",
+     "article": "Art. 9",
+     "kind": "replaced",
+     "what_changed": "Art. 76 repealed Decreto 4000 arts. 33-55. The new art. 9 limited beneficiary visas to dependent spouse/partner, parents and children under 25, plus disabled older children. Same Conditional scope.",
+     "relied_on": [
+      "P5",
+      "P4"
+     ]
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Arts. 26, 29",
+     "kind": "new_instrument",
+     "what_changed": "The beneficiary visa covers 'miembros del núcleo familiar, dependientes económicos' of a holder of an M or R visa. This is the regime on 1 Jan 2020 and the scope is the same.",
+     "relied_on": [
+      "P3",
+      "E4"
+     ]
+    }
+   ],
+   "reason": "In every regime from 2001 on, the decisive words limit beneficiary visas to the spouse/partner, parents and children 'que dependan económicamente' of the visa holder: Decreto 2107 art. 92, Decreto 4000 art. 53, Decreto 834 art. 9, Resolución 6045 art. 26. That is an avenue for immediate, dependent family only, which matches the starting answer of Conditional, so the answer holds across the period. The 2000 answer is reconstructed, because Decreto 2371 de 1996 could not be read.",
+   "packet": "thin",
+   "missing": "Text of Decreto 2371 de 1996, the beneficiary article in force on 1 Jan 2000 (the Cancillería PDF was blocked by Cloudflare). Decreto 4000 de 2004's article on entry into force. Any practice evidence on beneficiary visas from 2000 to 2015, e.g. T-338/2015 and T-214/2014 read in full.",
+   "confidence": "medium"
+  },
+  "q75": {
+   "question_id": 75,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "The acción de tutela (Constitución art. 86; Decreto 2591 de 1991) was available against refusals that violate fundamental rights such as family unity. The visa regime (Decreto 2371 de 1996, not read) appears to have given no ordinary appeal. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Decreto 2107 de 2001, art. 20: 'Contra el acto administrativo que niegue el otorgamiento o cancele una visa no procede recurso alguno.' Tutela stayed the only route, and only where a fundamental right was violated. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Decreto 4000 de 2004, art. 19 kept the same bar: 'Contra el acto administrativo que niegue el otorgamiento una visa no procede recurso alguno'. Tutela was the remedy. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Under Decreto 834 de 2013 visa refusals stayed discretionary, and tutela (art. 86) was still the route where a fundamental right was at stake. The researcher named tutela rulings (T-214/2014, T-338/2015) but did not read them, so there is no practice evidence I can rely on."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 20",
+     "kind": "enacted",
+     "what_changed": "Excludes any administrative appeal against the denial or cancellation of a visa, leaving tutela as the remedy. This continues the conditional answer rather than changing it.",
+     "relied_on": [
+      "P9",
+      "P10",
+      "E1"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 10, 19",
+     "kind": "replaced",
+     "what_changed": "Restates that no appeal lies against a visa denial (art. 19) or the cancellation order (art. 10). No change for the indicator.",
+     "relied_on": [
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The decisive words are 'no procede recurso alguno' against visa denials (Decreto 2107 art. 20; Decreto 4000 art. 19). They leave only the tutela of Constitución art. 86, which is available only where a fundamental right such as family unity is violated. That supports Conditional on every date, unchanged from 1991.",
+   "packet": "thin",
+   "missing": "Decreto 2371 de 1996 (the regime in force on 1 Jan 2000). Decreto 01 de 1984 (CCA) on judicial review of discretionary visa acts. Tutela rulings on family-reunification refusals read in full, as practice evidence for each period.",
+   "confidence": "medium"
+  },
+  "q77": {
+   "question_id": 77,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Spouse and partner visas and beneficiary visas referred to marriage and to the 'compañero(a) permanente' of Ley 54 de 1990. Ley 54 covered heterosexual couples only, an exclusion the Corte upheld in C-098 de 1996 (as recounted in C-075/07). Same-sex couples could not marry. There was no recognition."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change: Decreto 2107 de 2001, arts. 56 and 92 recognised marriage and heterosexual permanent partnership only. The same-sex partnership rulings came only from 2007."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Since C-075 de 2007 the permanent-union regime of Ley 54 de 1990 'se aplica también a las parejas homosexuales'. Decreto 4000 arts. 33 and 53 grant visas to the 'compañero(a) permanente ... de conformidad con la legislación nacional vigente'. So same-sex partners could qualify, but same-sex marriage did not exist. I found no practice evidence on visas for same-sex partners."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Same-sex permanent partners were covered by Decreto 834 de 2013, art. 9 read with C-075/2007 (and C-577/2011, not read). Civil marriage for same-sex couples came only with SU-214 de 2016 (28 Apr 2016, not read), after this date. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2007-02-07",
+     "instrument": "Corte Constitucional, Sentencia C-075 de 2007",
+     "article": "Ley 54 de 1990 (as amended by Ley 979 de 2005)",
+     "kind": "ruling",
+     "what_changed": "Holds Ley 54 constitutional 'en el entendido que el régimen de protección en ella contenido se aplica también a las parejas homosexuales'. Same-sex couples meeting the conditions of a de facto marital union become 'compañeros permanentes', a status the visa rules recognise.",
+     "relied_on": [
+      "C-075-07 read in this session"
+     ]
+    },
+    {
+     "date": "2016-04-28",
+     "instrument": "Corte Constitucional, Sentencia SU-214 de 2016",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Same-sex civil marriage, so same-sex spouses qualify. The researcher reports this date but neither it nor I read the ruling. It is the event behind the 2020 Yes and is listed here as unverified.",
+     "relied_on": [
+      "E3"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of C-075/2007's operative part: the Ley 54 regime 'se aplica también a las parejas homosexuales'. Read together with the visa decrees' 'compañero(a) permanente ... de conformidad con la legislación nacional vigente', they bring same-sex partners into the beneficiary and spouse/partner visa framework from February 2007. Same-sex marriage arrived only in 2016, so in 2010 and 2015 recognition was partial (Conditional). Before 2007 there was none.",
+   "packet": "thin",
+   "missing": "SU-214 de 2016 and C-577 de 2011 read in full. C-029 de 2009, on whether it reached migration rules. Any Cancillería practice or rulings on visas for same-sex partners between 2007 and 2016.",
+   "confidence": "low"
+  },
+  "q79": {
+   "question_id": 79,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under Decreto 2371 de 1996 (not read), the successor regime suggests that beneficiary visas required economic dependency on the sponsor and a sponsor's undertaking. Reconstructed, with no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001, art. 94 required 'b) Prueba de la dependencia económica' and 'c) Nota por la cual el titular de la visa se hace responsable de la permanencia del beneficiario y su salida del país'. These are resource conditions."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004, art. 53 limited beneficiary visas to relatives 'quienes dependen económicamente del extranjero'. The sponsor's economic responsibility was still required."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013, art. 9 required proof of 'dependencia económica'. The later Resolución 5512 de 2015, art. 22 required a letter in which the holder 'se hace responsable de la permanencia del beneficiario' and declares the dependency. Resolución 6045 de 2017, art. 58.3 (the 2020 regime) required a declaration of 'dependencia y responsabilidad económica'."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 94",
+     "kind": "replaced",
+     "what_changed": "The beneficiary visa needs proof of economic dependency and the sponsor's undertaking of responsibility. A resource condition that continues into later regimes.",
+     "relied_on": [
+      "P9"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53",
+     "kind": "replaced",
+     "what_changed": "Same dependency-based rule. No change for the indicator.",
+     "relied_on": [
+      "P8"
+     ]
+    },
+    {
+     "date": "2013",
+     "instrument": "Decreto 834 de 2013 (as amended by Decreto 941 de 2014)",
+     "article": "Art. 9",
+     "kind": "replaced",
+     "what_changed": "Requires 'previa prueba del vínculo o parentesco, o dependencia económica'. The resource condition stays.",
+     "relied_on": [
+      "P5"
+     ]
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 58.3",
+     "kind": "new_instrument",
+     "what_changed": "Requires the holder's written 'declaración de dependencia y responsabilidad económica por los gastos inherentes al viaje y/o estadía'. This is the basis of the 2020 No.",
+     "relied_on": [
+      "P3",
+      "E3"
+     ]
+    }
+   ],
+   "reason": "Every regime read requires the sponsor to show the family member's economic dependency and to take economic responsibility: Decreto 2107 art. 94(b)-(c), Decreto 4000 art. 53, Decreto 834 art. 9, Resolución 5512/2015 art. 22, Resolución 6045 art. 58.3. Reunification free of resource conditions never existed, so the answer is No on every date.",
+   "packet": "thin",
+   "missing": "Text of Decreto 2371 de 1996 (the regime on 1 Jan 2000) and the visa resolution in force on 1 Jan 2015 (before Resolución 532 de 2015).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 143,
+  "out_tokens": 11510,
+  "tokens": {
+   "input": 1257,
+   "output": 11510,
+   "cache_read": 441128,
+   "cache_write": 101400
+  },
+  "cost_usd": 1.1292
+ },
+ "opened": [
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "en calidad de beneficiario | dependencia económica | no procede recurso | entrará a regir | rige a partir"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "no procede recurso | rige a partir | dos (2) meses | Visa Temporal Cónyuge"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "DE LOS BENEFICIARIOS | dependan económicamente | dependen económicamente | calidad de Beneficiario"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_2371_1996_pr002.pdf",
+   "find": "beneficiario | Cónyuge de Nacional | dependan económicamente | recurso"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-075-07.htm",
+   "find": "RESUELVE | parejas homosexuales | EXEQUIBLE"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-075-07.htm",
+   "find": "en el entendido que el régimen de protección | Declarar la EXEQUIBILIDAD"
+  }
+ ],
+ "searches": [
+  "Decreto 2371 de 1996 visas beneficiario cónyuge hijos dependencia económica texto",
+  "\"Decreto 2371 de 1996\" visas \"en calidad de beneficiario\" alcaldiabogota OR funcionpublica OR suin"
+ ]
+}

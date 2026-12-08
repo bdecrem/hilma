@@ -1,0 +1,229 @@
+{
+ "name": "back2000-colombia-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Ley 43 de 1993 (in force 1 Feb 1993), art. 24: nationality by adoption 'se perderá por renuncia, por delitos contra la existencia y seguridad del Estado y el régimen constitucional'. Art. 20 adds judicial nullity where the naturalised person 'hubiese cometido algún delito en otro país antes de radicarse en Colombia y que éste de lugar a la extradición'. Neither article was amended between 2000 and 2020. I found no practice evidence for this period, so the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Arts. 20 and 24 of Ley 43 de 1993 are unchanged. Ley 962 de 2005 (8 Jul 2005) amended only arts. 3, 5, 6 and 9, so it did not touch them. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same text as on the previous dates. The consolidated texts show no amendment note on arts. 20 or 24. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same text. Decreto 2106 de 2019 later added a paragraph to art. 25 (recovery of nationality), which does not touch loss for crimes. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 24 of Ley 43 de 1993 limits loss of nationality by adoption to renunciation and to 'delitos contra la existencia y seguridad del Estado y el régimen constitucional', i.e. only serious crimes. Art. 20 allows nullity for a crime abroad that predates settling in Colombia and gives rise to extradition. Both texts stood unchanged from 1993 until Ley 2332 de 2023, so the answer is the same on every date. There is no documented revocation practice, so the implementation rating simply carries over the starting rating.",
+   "packet": "enough",
+   "missing": "Practice evidence on revocation or nullity of naturalisation for crimes between 2000 and 2020 (e.g. Cancillería data or Consejo de Estado nullity cases); none was found.",
+   "confidence": "medium"
+  },
+  "q65": {
+   "question_id": 65,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Original art. 5 of Ley 43 de 1993: a carta de naturaleza could be granted to foreigners 'que durante los 5 años inmediatamente anteriores ... hayan estado domiciliados en el país en forma continua' (1 year for Latin Americans and Caribbean nationals by birth, subject to reciprocity). This was a general pathway open to economic migrants, with no resident-visa requirement. No practice evidence; the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Original art. 5 still in force; Ley 962 de 2005 is dated and published 8 Jul 2005, after this date. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Art. 5 as rewritten by art. 39 of Ley 962 de 2005 (DO 45.963, 8 Jul 2005): 5 years of continuous domicile, and 'el extranjero titular de visa de residente'. Par. 2: domicile counts only from the issue of the Visa de Residente. The pathway remains, on stricter terms. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Same as 2010; art. 5 was not amended again before 2020. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005",
+     "article": "Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "kind": "amended",
+     "what_changed": "Before: naturalisation after 5 years of continuous domicile (1 year for Latin Americans and Caribbean nationals). After: 5 years of domicile counted from the issue of a resident visa ('titular de visa de residente'; par. 2). The pathway for economic migrants stays, under stricter conditions.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Art. 5 of Ley 43 de 1993, in both versions, opens naturalisation to any foreigner with 5 years of continuous domicile. Nothing limits it to non-economic categories, so economic migrants have a pathway on every date. The 2005 rewrite counts domicile only from the Visa de Residente, which changes the terms but not the answer. Art. 4 keeps naturalisation 'soberano y discrecional'.",
+   "packet": "enough",
+   "missing": "Naturalisation statistics or practice reports for 2000-2015 (Cancillería); none were found, so the implementation ratings are not evidenced.",
+   "confidence": "low"
+  },
+  "q67": {
+   "question_id": 67,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Original art. 5 of Ley 43 de 1993 offered naturalisation to any foreigner with 5 years of continuous domicile, without regard to status, so refugees resident in Colombia were covered. There is no refugee-specific route. No practice evidence on refugee naturalisation; the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Original art. 5 still in force (Ley 962 de 2005 dates from 8 Jul 2005). No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 5 as amended by Ley 962 de 2005 requires 5 years counted from a resident visa. Decreto 4000 de 2004 had a 'Visa temporal de refugiado o asilado' (art. 47) and resident visa categories (arts. 48-52), but their text was not read. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same art. 5. The visa rules were now under Decreto 834 de 2013 / Decreto 1067 de 2015 and the visa resolutions, which I did not read for the refugee-to-resident route. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005",
+     "article": "Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "kind": "amended",
+     "what_changed": "Domicile for naturalisation now counts only from the issue of a resident visa. For refugees and other humanitarian migrants this means the path runs through a resident visa first; before, continuous domicile was enough.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The general naturalisation route in art. 5 of Ley 43 de 1993 is not limited by migrant category, so humanitarian migrants have a pathway on every date. Before July 2005 domicile was enough; after it, a resident visa was needed. Decreto 4000 de 2004 shows a refugee temporary visa chapter alongside resident visa chapters, but I could not read how refugees moved to residence. Ley 1997 de 2019 concerns nationality by birth for children of Venezuelans, not naturalisation.",
+   "packet": "thin",
+   "missing": "The text of the resident-visa articles for refugees in Decreto 4000 de 2004 (arts. 47-49, repealed, shown only as notes), Decreto 834 de 2013 and Resoluciones 532/5512 de 2015; also any practice data on refugee naturalisation 2000-2015.",
+   "confidence": "low"
+  },
+  "q69": {
+   "question_id": 69,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Original art. 5 of Ley 43 de 1993 gave a reduced term 'A los extranjeros casados con colombianos que durante los 2 años inmediatamente anteriores ... hayan estado domiciliados en el país en forma continua'. No practice evidence; the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The original text still applied, with the 2-year term for spouses of Colombians; Ley 962 de 2005 came later (8 Jul 2005). No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 5 as amended by art. 39 of Ley 962 de 2005: the term falls to 2 years where the foreigner is married to, or a permanent partner of, a Colombian, or has Colombian children, counted from the resident visa. Sentencia C-029 de 2009 declared this 'EXEQUIBLE ... en el entendido de que la misma se aplica también ... a los integrantes de parejas del mismo sexo'. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text, with the C-029 de 2009 conditioning. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005",
+     "article": "Art. 39 (amending Ley 43 de 1993 art. 5)",
+     "kind": "amended",
+     "what_changed": "The 2-year reduced term, which covered only spouses of Colombians, now also covers permanent partners and parents of Colombian children. Domicile now counts from the resident visa.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P6"
+     ]
+    },
+    {
+     "date": "2009",
+     "instrument": "Corte Constitucional, Sentencia C-029 de 2009",
+     "article": "Ley 43 de 1993 art. 5 (as amended)",
+     "kind": "ruling",
+     "what_changed": "Held the 2-year reduction for spouses and permanent partners constitutional on condition that it applies equally to same-sex couples, which widens the family pathway.",
+     "relied_on": [
+      "P1"
+     ]
+    }
+   ],
+   "reason": "Art. 5 of Ley 43 de 1993 gave spouses of Colombians a 2-year route from 1993. Ley 962 de 2005 extended it to permanent partners and parents of Colombian children, and C-029 de 2009 to same-sex partners, while requiring a resident visa. So the answer is Yes on every date, but the protection's scope changed. The C-029 date is taken from the Gestor note only; I did not read the ruling itself.",
+   "packet": "enough",
+   "missing": "Practice data on naturalisation of family members (2000-2015); the full text of C-029 de 2009 was not read.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 5,
+  "calls": 3,
+  "searches": 0,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 58,
+  "out_tokens": 6048,
+  "tokens": {
+   "input": 1253,
+   "output": 6048,
+   "cache_read": 181656,
+   "cache_write": 70409
+  },
+  "cost_usd": 0.7202
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "Artículo 21 | Artículo 22 | Artículo 23 | Artículo 24 | Artículo 9"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "refugiado | VISA DE RESIDENTE | cinco (5) años"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html",
+   "find": "Diario Oficial | VIGENCIA Y DEROGATORIAS | ARTÍCULO 40"
+  }
+ ],
+ "searches": []
+}

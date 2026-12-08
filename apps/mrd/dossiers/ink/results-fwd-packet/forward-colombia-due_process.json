@@ -1,0 +1,136 @@
+{
+ "name": "forward-colombia-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "n/a (tutela against Migración Colombia)",
+     "kind": "practice",
+     "what_changed": "A review chamber found that Migración Colombia breached a migrant's due process in a sanction proceeding. It had not told him what the proceeding was or what it could lead to, and it ignored the reasonable-time guarantee. The ruling applies existing constitutional guarantees and binds only the parties, so it is evidence of practice and the law did not change.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on Constitution art. 100 (foreigners enjoy the same civil rights as Colombians), arts. 29 and 229, and the Código General del Proceso. None of the material shows any amendment to these between 2023 and 2026, and none of the listed acts touches them. T-357/25, dated 28 Aug 2025, applies the guarantees to a migrant in a Migración Colombia sanction proceeding and finds lapses in practice (no information about the nature and consequences of the proceeding, no reasonable time). That is consistent with the starting rating of 'Sometimes; Usually' and does not show a shift. The answer is Yes on both dates, with no change.",
+   "packet": "thin",
+   "missing": "Version history of Constitution arts. 29, 100 and 229 and of Ley 1564 de 2012 (only general knowledge that they are unamended). Practice evidence for 2022–2023 and 2025 on migrants' access to courts (Defensoría del Pueblo reports, UPR/CERD/CMW observations).",
+   "confidence": "medium"
+  },
+  "q37": {
+   "question_id": 37,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer cites Constitution art. 29 and Ley 941 de 2005 arts. 2 and 43. The consolidated Ley 941 on secretariasenado (updated Nov 2026) shows art. 2 with no amendment note: it covers persons who 'por sus condiciones económicas o sociales se encuentran en circunstancias de desigualdad manifiesta para proveerse, por sí mismas, la defensa de sus derechos'. No act in the window amends these provisions. Concern about the starting answer, kept apart from any change: art. 1 of Ley 941 limits the system's purpose to access to justice 'en materia penal', so it does not clearly reach migration-status proceedings before Migración Colombia. That disagreement is with the first coder and is not a change in the law. T-357/25 concerns information and defence rights in sanction proceedings, not state-funded counsel. Because no event changes anything, the answer stays Yes with no change.",
+   "packet": "thin",
+   "missing": "Ley 941 de 2005 art. 43 text and its vigencia notes. Any rule providing free legal aid in Migración Colombia expulsion or deportation proceedings. Practice evidence on public defenders in migration proceedings, 2022–2025.",
+   "confidence": "low"
+  },
+  "q39": {
+   "question_id": 39,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Ley 906 de 2004 art. 144, the CSJ interpreter agreements (Acuerdo 1518/2002, PSAA10-7339/2010) and tutela case law. I opened the consolidated Ley 906 on secretariasenado, but the passage with art. 144 was not returned. None of the acts listed for the window (Ley 2292 de 2023 deals with women heads of household) amends interpretation in criminal proceedings. No practice source for 2023–2026 was found, so the 'Usually' rating is carried over unchanged with low confidence.",
+   "packet": "thin",
+   "missing": "Text and vigencia notes of Ley 906 de 2004 art. 144. Current status of Acuerdo 1518/2002 and PSAA10-7339/2010. Practice evidence on interpreters for foreign defendants, 2022–2025.",
+   "confidence": "low"
+  },
+  "q41": {
+   "question_id": 41,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-187 de 2025",
+     "article": "n/a (footnote 52 quoting SU-543 de 2023)",
+     "kind": "practice",
+     "what_changed": "The ruling restates, for refugees, 'la obligación de no penalizar o sancionar por ingreso o presencia irregular' and orders late RUMV/PPT registration for an elderly Venezuelan woman. It reflects that regularisation is the response to irregular entry; it binds only the parties and does not change the law.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The consolidated Decreto 1067 de 2015 defines irregular entry in art. 2.2.1.11.2.4 ('Ingreso al país por lugar no habilitado… sin la correspondiente documentación'). The sanctions it carries are administrative (fines under Resolución 2357 de 2020 arts. 14–15, deportation); none of the texts shown makes irregular entry a crime. Art. 2.2.1.11.2.4 carries no amendment note. Decreto 89 de 2025 replaces the refugee title from 1 Jul 2025 and changes the salvoconducto article, but it does not criminalise entry. Concern about the starting answer: Decreto 4062 arts. 3 and 23 are organisational provisions, not an exemption. The answer is Yes on both dates, with no change.",
+   "packet": "thin",
+   "missing": "Código Penal (Ley 599 de 2000), to confirm there is no offence of irregular entry and that art. 188 punishes smugglers only. Practice data on how irregular entrants are handled, 2022–2025.",
+   "confidence": "medium"
+  },
+  "q43": {
+   "question_id": 43,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "In the consolidated Ley 906 de 2004 (secretariasenado), art. 4 forbids using 'el origen nacional… la lengua' as a ground of discrimination in criminal proceedings. Art. 11 provides that 'El Estado garantizará el acceso de las víctimas a la administración de justicia', with no distinction by nationality. Neither article shows an amendment in the window, and no listed act touches them. No practice source on migrant victims was read, so the starting rating is carried over.",
+   "packet": "thin",
+   "missing": "Vigencia notes of Ley 906 arts. 4 and 11 for 2023–2025. Practice evidence on migrant victims filing complaints (Fiscalía, Defensoría, UNHCR/IOM, GIFMM reports), 2022–2025.",
+   "confidence": "medium"
+  },
+  "q45": {
+   "question_id": 45,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2, in the MinTIC consolidated text with no amendment note, allows exoneration only for 'caso fortuito o fuerza mayor; … indigencia…; … acuerdo internacional…; o, así lo considere conveniente la autoridad migratoria'. Resolución 2357 de 2020 art. 23 repeats the same list. Being a crime victim appears in neither. The window's acts (Decreto 1209/2024 PEP-Tutor, Res. 12509/2024 Visitante Especial, Decreto 89/2025 refugee procedure) do not create a status tied to victimisation. Possible concern about the starting answer: trafficking-victim assistance rules (Ley 985 de 2005, Decreto 1066 de 2015) may provide migration documentation for foreign victims, but these predate 2023 and were not read. The answer is No on both dates.",
+   "packet": "thin",
+   "missing": "Ley 985 de 2005 and Decreto 1066 de 2015 (trafficking-victim assistance), to see whether they provide migration regularisation for foreign victims. Resolución 5477 de 2022 visa categories (any humanitarian or victim visa) and their amendments in 2023–2025.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 7,
+  "calls": 5,
+  "searches": 1,
+  "reads": 4,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 58,
+  "out_tokens": 6008,
+  "tokens": {
+   "input": 1236,
+   "output": 6008,
+   "cache_read": 194249,
+   "cache_write": 58060
+  },
+  "cost_usd": 0.6202
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0941_2005.html",
+   "find": "ARTÍCULO 2o | ARTÍCULO 43 | Notas de Vigencia | extranjero"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0906_2004.html",
+   "find": "ARTÍCULO 144 | ARTÍCULO 11. DERECHOS DE LAS VÍCTIMAS | ARTÍCULO 4o. IGUALDAD"
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "Decreto 89 de 2025 | ingreso irregular | no será sancionado | 2.2.1.13.2."
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "no sanción | sancionará | asistencia jurídica | representación legal | víctima de trata | intérprete"
+  }
+ ],
+ "searches": [
+  "Decreto 089 de 2025 refugiado \"ingreso irregular\" sanción solicitante condición de refugiado texto"
+ ]
+}

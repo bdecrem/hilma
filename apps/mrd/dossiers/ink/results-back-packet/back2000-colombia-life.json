@@ -1,0 +1,250 @@
+{
+ "name": "back2000-colombia-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On this date police force was governed by the Código Nacional de Policía (Decreto 1355 de 1970). Its arts. 29-31 allowed force 'only when strictly necessary' to keep public order and to prevent offences. Nothing in it, or in the migration decrees of the time, prohibits force to stop migrants entering. There is no practice evidence because the answer is the lowest option."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The same Decreto 1355 de 1970 regime applied. The visa and foreigner-control decrees that replaced each other (Decreto 2107 de 2001, then Decreto 4000 de 2004) deal with admission, not with force. No prohibition is in force. The rating is Does Not Apply."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 1355 de 1970 arts. 29-31 were still in force and contain no prohibition on force to prevent entry. The answer and rating are unchanged."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 1355 de 1970 was still in force; Ley 1801 de 2016 had not yet been enacted. Migration control was under Decreto 834 de 2013. No provision prohibits force at entry, so the rating is Does Not Apply."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana",
+     "article": "Arts. 22, 166, 242, 243",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto-ley 1355 de 1970 (art. 242). It took effect six months after its promulgation on 29 July 2016 (art. 243). Art. 166 makes force a 'último recurso físico', but neither the old nor the new code prohibits force to prevent migrants entering. The answer stays No.",
+     "relied_on": [
+      "P8",
+      "P10",
+      "E7",
+      "E8"
+     ]
+    },
+    {
+     "date": "2017-06-23",
+     "instrument": "Resolución 2903 de 2017, Policía Nacional (Reglamento para el uso de la fuerza)",
+     "article": "Art. 5",
+     "kind": "new_instrument",
+     "what_changed": "Regulates police force and firearms by reference to the UN Basic Principles. It contains no prohibition on force to prevent entry, so the answer stays No.",
+     "relied_on": [
+      "P6",
+      "E9"
+     ]
+    }
+   ],
+   "reason": "Decreto 1355 de 1970 art. 29 says force may be used 'Solo cuando sea estrictamente necesario … para impedir la perturbación del orden público'. Its successor, Ley 1801 de 2016 art. 166, calls force a 'último recurso físico'. Neither text, nor any migration decree of 2001-2015, prohibits the use of force to prevent migrants from entering. The 'No' therefore holds on every date and no protection was repealed in between.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q11": {
+   "question_id": 11,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The rules in force were Decreto 1355 de 1970 arts. 29-31 and Constitution art. 11, which is a general right-to-life clause. Art. 30 limits firearms only against fugitives, and art. 31 allows collective use of firearms against groups of aggressors. No rule restricts lethal force to protecting life, and none speaks to entry. The specific limit the 2020 'Yes' rests on (Ley 1801 art. 166 and Res. 2903/2017) did not yet exist. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The Decreto 1355 de 1970 regime was unchanged. Nothing restricted lethal force to protecting life or barred its use to prevent entry."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The Decreto 1355 de 1970 regime was unchanged (arts. 29-31). No specific lethal-force rule applied."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 1355 de 1970 was still in force. Ley 1801 de 2016 (in force 29 Jan 2017) and Resolución 2903 of 23 June 2017 came later; together they produce the 2020 'Yes'."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana",
+     "article": "Arts. 166, 242, 243",
+     "kind": "replaced",
+     "what_changed": "Repeals Decreto-ley 1355 de 1970 (art. 242), with effect six months after its promulgation on 29 July 2016 (art. 243). Under the old arts. 29-31, force was allowed when strictly necessary for public order, with a firearms limit only for fugitives. New art. 166 defines force as a necessary, proportional means and a 'último recurso físico para proteger la vida e integridad física'. This is one of the provisions behind the 2020 'Yes'.",
+     "relied_on": [
+      "P8",
+      "P10",
+      "E2",
+      "E3"
+     ]
+    },
+    {
+     "date": "2017-06-23",
+     "instrument": "Resolución 2903 de 2017, Policía Nacional",
+     "article": "Art. 5 (incorporating UN Basic Principles, principle 9)",
+     "kind": "new_instrument",
+     "what_changed": "Incorporates the rule that firearms may be used only in defence against imminent danger of death or serious injury, and that 'sólo se podrá hacer uso intencional de armas letales cuando sea estrictamente inevitable para proteger una vida'. This is the specific lethal-force limit behind the 2020 'Yes'.",
+     "relied_on": [
+      "P6",
+      "E4"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Yes' rests on Ley 1801 art. 166 and on Resolución 2903 de 2017, which incorporates the rule that lethal weapons may be used intentionally only 'cuando sea estrictamente inevitable para proteger una vida'. Both took effect in 2017. Before that, Decreto 1355 de 1970 governed. Its only firearms limit was for fugitives (art. 30: 'las armas de fuego no pueden emplearse contra fugitivo sino cuando éste las use…'), and art. 31 allowed collective use of firearms against aggressors, so it did not restrict lethal force to protecting life. Constitution art. 11 ('derecho a la vida es inviolable') was in force throughout, but it is a general principle and does not by itself give a 'Yes'. A reader who treats art. 11 as decisive would code 'Yes' on every date; that is why confidence is only medium.",
+   "packet": "thin",
+   "missing": "Earlier Policía Nacional regulations on firearms and use of force in force between 2000 and 2016 (e.g. the Reglamento de Vigilancia Urbana y Rural, and any pre-2017 use-of-force resolution), which might have contained a lethal-force rule like Resolución 2903's. Also the full text of Resolución 2903 de 2017 arts. 7-13 (the police PDF could not be read).",
+   "confidence": "medium"
+  },
+  "q13": {
+   "question_id": 13,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "None of the instruments the 2020 answer rests on was in force. Decreto 100 de 1980 was still the criminal code (Ley 599 de 2000 took effect only in July 2001), and there was no trafficking-victim protection law. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Código Penal art. 188 (smuggling) and art. 188A (trafficking, added by Ley 747 de 2002) were in force; Ley 890 de 2004 raised their penalties from 1 Jan 2005. These provisions punish the offenders and give victims no status or protection. Ley 985 de 2005, the victim-protection framework, came into force only on 29 Aug 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes",
+     "basis": "Ley 985 de 2005, in force since 29 Aug 2005, was in place. It provides protection and assistance for trafficking victims, including those moved within Colombia (arts. 1, 7, 8), and keeps the art. 188A offence aimed at the trafficker. This puts the framework the 2020 'Yes' rests on in place. No practice evidence specific to the non-punishment of victims in this period was read; the rating follows the starting answer."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes",
+     "basis": "In addition to Ley 985, Decreto 1069 de 2014 (in force 12 June 2014) art. 2 grants victim status 'independientemente de que se identifique, aprehenda, procese o condene al autor' and 'aun cuando esta haya dado su consentimiento'. The practice source found (a UNODC press note of 2015) is not about non-punishment, so the rating is low-confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2001-07-24",
+     "instrument": "Ley 599 de 2000, Código Penal",
+     "article": "Art. 188",
+     "kind": "new_instrument",
+     "what_changed": "Replaces Decreto 100 de 1980 and creates the offence of facilitating entry into or exit from the country without meeting legal requirements. It punishes the smuggler, not the migrant. The entry-into-force date comes from the task's act list, not from page text.",
+     "relied_on": [
+      "P2",
+      "E1"
+     ]
+    },
+    {
+     "date": "2002-07-19",
+     "instrument": "Ley 747 de 2002",
+     "article": "Arts. 1-2 (Código Penal arts. 188, 188A, 188B)",
+     "kind": "amended",
+     "what_changed": "Rewrites art. 188 and adds the trafficking offence (art. 188A) and aggravating circumstances (art. 188B). These are offences aimed at perpetrators, with no protection for victims.",
+     "relied_on": [
+      "P2",
+      "E2"
+     ]
+    },
+    {
+     "date": "2005-01-01",
+     "instrument": "Ley 890 de 2004",
+     "article": "Art. 14",
+     "kind": "amended",
+     "what_changed": "Raises the penalties for arts. 188 and 188A 'a partir del 1o. de enero de 2005'. It does not touch victims' liability.",
+     "relied_on": [
+      "E3"
+     ]
+    },
+    {
+     "date": "2005-08-29",
+     "instrument": "Ley 985 de 2005",
+     "article": "Arts. 1, 3, 7, 8",
+     "kind": "new_instrument",
+     "what_changed": "Adopts measures to protect and assist trafficking victims, 'tanto las residentes o trasladadas en el territorio nacional', and rewrites art. 188A. It contains no express non-punishment clause, but it is the victim-protection framework the 2020 'Yes' cites.",
+     "relied_on": [
+      "P1",
+      "E4"
+     ]
+    },
+    {
+     "date": "2014-06-12",
+     "instrument": "Decreto 1069 de 2014",
+     "article": "Art. 2",
+     "kind": "new_instrument",
+     "what_changed": "Defines direct victims of trafficking, keeping that status even where the victim consented and whether or not the perpetrator is caught. This is the article cited for the 2020 answer.",
+     "relied_on": [
+      "P3",
+      "E5"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Yes' rests on Código Penal art. 188, Ley 985 de 2005 and Decreto 1069 de 2014 art. 2. None of these texts expressly exempts trafficked or smuggled migrants from prosecution. Ley 985 has no non-punishment clause (searches for 'punibilidad', 'exención' and 'no será' found nothing). Art. 188 only punishes whoever facilitates irregular entry or exit. So the starting answer is doubtful on its own date, although it is kept. Going back in time, the victim-protection framework the 'Yes' depends on began with Ley 985 (in force 29 Aug 2005). Before then only offender-focused criminal provisions existed, so 2000 and 2005 are coded at the lowest option.",
+   "packet": "thin",
+   "missing": "Ley 599 de 2000 art. 188 in its original 2001 text and Decreto 100 de 1980 (trata de mujeres, art. 312). Practice evidence on whether trafficking victims and smuggled migrants were prosecuted around 2010 and 2015 (US TIP reports, UNODC study, Defensoría), and on smuggled migrants as distinct from trafficking victims. Also Decreto 4786 de 2008 (national strategy).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 5,
+  "calls": 3,
+  "searches": 0,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 84,
+  "out_tokens": 9584,
+  "tokens": {
+   "input": 1248,
+   "output": 9584,
+   "cache_read": 160733,
+   "cache_write": 90074
+  },
+  "cost_usd": 0.9368
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "ARTÍCULO 243 | seis (6) meses después | deroga el Decreto 1355"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945",
+   "find": "ARTICULO 30 | ARTICULO 31 | armas de fuego"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": "Artículo 7 | extranjer | migratori | Artículo 8"
+  }
+ ],
+ "searches": []
+}

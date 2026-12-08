@@ -1,0 +1,271 @@
+{
+ "name": "back2000-colombia-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 17 de 1971 (Diario Oficial 33.462, 18 Nov 1971) approves the 1963 Vienna Convention on Consular Relations. Its art. 36(1)(a) says consular officials 'podrán comunicarse libremente con los nacionales del Estado que envía', and nationals have 'la misma libertad de comunicarse con los funcionarios consulares'. This was in force and part of Colombian law through art. 93 of the Constitution. I found no practice evidence for this period, so the rating carries over the 2020 rating and confidence is low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change: Ley 17 de 1971 and VCCR art. 36 were still in force. The migration decrees of the period (Decreto 2107 de 2001, then Decreto 4000 de 2004) do not touch the treaty obligation. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change: Ley 17 de 1971 and VCCR art. 36 were in force. The transfer of migration functions from the DAS to Migración Colombia (2011) is later and does not affect the obligation. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "VCCR art. 36 via Ley 17 de 1971. From 29 May 2014, Decreto 952 de 2014 art. 1 also states that honorary consular offices are governed by the 1963 Convention (later compiled as Decreto 1067 de 2015 art. 2.2.1.3.1). That article concerns Colombia's own honorary consuls and does not change the indicator. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1971-11-18",
+     "instrument": "Ley 17 de 1971 (approves the Vienna Convention on Consular Relations)",
+     "article": "Convention art. 36",
+     "kind": "enacted",
+     "what_changed": "Baseline from before the window. Incorporates VCCR art. 36: consular officials and their nationals may communicate freely; detained nationals must be told of their rights. Still in force from 2000 to 2020.",
+     "relied_on": [
+      "own read: normograma.dian.gov.co ley_0017_1971"
+     ]
+    },
+    {
+     "date": "2014-05-29",
+     "instrument": "Decreto 952 de 2014",
+     "article": "Art. 1",
+     "kind": "enacted",
+     "what_changed": "Honorary consular offices and consuls are 'se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971'. It refers back to the treaty and creates no separate right for migrants, so the answer does not change.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.3.1",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 952 de 2014 art. 1 as art. 2.2.1.3.1 with the same text. No change for the indicator.",
+     "relied_on": [
+      "E2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are VCCR art. 36(1)(a), as approved by Ley 17 de 1971: 'Los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía ... los nacionales del Estado que envía, deberán tener la misma libertad de comunicarse con los funcionarios consulares'. The treaty is ratified, approved by law and applied directly under Constitution art. 93, and it was unchanged from 2000 to 2020. The decree article the MRD cites (Decreto 1067 art. 2.2.1.3.1, from Decreto 952 de 2014) only places Colombia's honorary consuls under the Convention; it adds nothing for foreigners in Colombia and is not needed for the Yes.",
+   "packet": "thin",
+   "missing": "Practice evidence on consular notification of detained foreigners in Colombia for 2000-2015 (e.g. Defensoría del Pueblo or UN reports). Any implementing provision in criminal procedure (Ley 600 de 2000, Ley 906 de 2004) or in Ley 65 de 1993 (the page I read showed only its first part, with no consular clause).",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The children's rule in force was Decreto 2737 de 1989 (Código del Menor), art. 16, which bars only 'detención arbitraria' and expressly contemplates 'El menor privado de su libertad'. It does not confine children's detention to grounds set in the code, and no migration rule exempted minors. Constitution arts. 28 and 44 apply equally to adults, for whom the answer is No. Decreto 2371 de 1996, the migration decree in force on this date, was not read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Código del Menor art. 16 was still in force; it was repealed only from 8 May 2007. Decreto 4000 de 2004 art. 109 allowed any foreigner facing deportation or expulsion to be held for up to 36 hours and contains no exception for children (the text was read as compiled in Decreto 1067 de 2015)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia) took effect on 8 May 2007. Art. 21: children 'no podrán ser detenidos ni privados de su libertad, salvo por las causas y con arreglo a los procedimientos previamente definidos en el presente código'. Art. 4 applies the code to foreign children in the territory, and art. 217 repealed the Código del Menor. I found no practice evidence on child migrants for this period; the rating carries over the 2020 rating, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 1098 de 2006 art. 21 was unchanged. Decreto 834 de 2013 kept Decreto 4000 art. 109 (36-hour retention of foreigners) without a child exception. The first immigration holding rooms opened in 2013 (Global Detention Project), but I found no evidence specific to children; low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2007-05-08",
+     "instrument": "Ley 1098 de 2006, Código de la Infancia y la Adolescencia",
+     "article": "Arts. 4, 21, 216, 217",
+     "kind": "replaced",
+     "what_changed": "Replaces the Código del Menor. Art. 16 of the old code barred only arbitrary detention; new art. 21 bars detaining children except on grounds and by procedures set in the code itself, and none of these is migration status. In force six months after promulgation (DO 46.446, 8 Nov 2006), i.e. from 8 May 2007.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "own read: medellin.gov.co codigo_menor.htm"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109 (later Decreto 1067 de 2015 art. 2.2.1.13.3.2)",
+     "kind": "enacted",
+     "what_changed": "Allows preventive retention of up to 36 hours for a foreigner facing deportation or expulsion, with no exception for minors. This is the regime that applied to children before and after Ley 1098.",
+     "relied_on": [
+      "E2",
+      "P1"
+     ]
+    },
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016, Código Nacional de Policía y Convivencia",
+     "article": "Arts. 168, 242, 243",
+     "kind": "replaced",
+     "what_changed": "Repeals Decreto-ley 1355 de 1970 and takes effect six months after promulgation. Art. 168 (judicial apprehension) has nothing specific to children or migrants; the old art. 168 dealt with bullfighting. No effect on the indicator.",
+     "relied_on": [
+      "E2",
+      "P16",
+      "P5",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The 2020 Yes can only rest on the child-specific rule in Ley 1098 de 2006 art. 21 ('no podrán ser detenidos ni privados de su libertad, salvo por las causas ... definidos en el presente código'). Constitution arts. 28 and 44 were unchanged throughout and do not produce a Yes for adults (q19). Its predecessor, Código del Menor art. 16, prohibited only 'detención arbitraria' and assumed minors could be 'privado de su libertad', so before 8 May 2007 there was no specific prohibition. Concern about the starting answer: art. 21 is not migration-specific, and Decreto 1067 art. 2.2.1.13.3.2 still allows 36-hour retention of 'un extranjero' with no exception for minors, so the 2020 Yes is debatable. I keep it as given.",
+   "packet": "thin",
+   "missing": "Decreto 2371 de 1996 (the migration regime in force on 1 Jan 2000) and the full Decreto 4000 de 2004, to check for any provision on minors in migration retention. Ley 1098 art. 187 in full. Practice evidence on detention or retention of migrant children (ICBF, Defensoría, UNICEF) for 2007-2015.",
+   "confidence": "low"
+  },
+  "q19": {
+   "question_id": 19,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under Decreto 2371 de 1996 (not read), and with nothing in Decreto 2107 de 2001 or later decrees prohibiting it, no provision bars detaining migrants for their status. Constitution art. 28 is a general liberty guarantee and is not a specific prohibition. No protection was found that was later repealed."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 109 expressly allows a foreigner facing deportation or expulsion to be 'retenido preventivamente hasta por treinta y seis (36) horas', and allows a foreigner to be taken to migration offices to verify identity or status."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 109 was still in force; Decreto 2622 de 2009 did not touch it, as far as the record shows."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 art. 76 repealed most of Decreto 4000 but not arts. 99-113, so art. 109 survived. It was compiled as Decreto 1067 de 2015 art. 2.2.1.13.3.2 (26 May 2015). Holding rooms for migrants operated from 2013 (Global Detention Project)."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "whole decree",
+     "kind": "replaced",
+     "what_changed": "New visa and foreigner-control regime replacing Decreto 2371 de 1996. Nothing seen in it prohibits detention for migration status.",
+     "relied_on": [
+      "E1",
+      "P15"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109",
+     "kind": "enacted",
+     "what_changed": "Authorises taking foreigners to migration offices to verify identity or status, and 36-hour preventive retention of those facing deportation or expulsion. This is the opposite of a prohibition, so the answer stays No.",
+     "relied_on": [
+      "E2",
+      "P1"
+     ]
+    },
+    {
+     "date": "2013-06-23",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Repeals Decreto 4000 arts. 1-98 and 114-125 but keeps arts. 99-113, including art. 109. In force 60 days after issue on 24 Apr 2013. The retention power continued.",
+     "relied_on": [
+      "E3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 4000 art. 109 with unchanged wording ('podrá ser retenido preventivamente hasta por treinta y seis (36) horas'). No change for the indicator.",
+     "relied_on": [
+      "E4",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Decreto 4000 de 2004 art. 109, now Decreto 1067 de 2015 art. 2.2.1.13.3.2: a foreigner 'podrá ser conducido ... a las instalaciones' to verify identity or status, and one facing deportation or expulsion 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas'. The law authorises detention based on migration status rather than prohibiting it. I found no earlier protection in the window that was repealed. The answer is No on every date.",
+   "packet": "thin",
+   "missing": "Text of Decreto 2371 de 1996 (in force 1 Jan 2000 until Oct 2001) and Decreto 2107 de 2001's articles on control and deportation, to confirm that no prohibition existed then. The official date Decreto 4000 de 2004 took effect (the leads say 1 Feb 2005).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 2,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 159,
+  "out_tokens": 9176,
+  "tokens": {
+   "input": 1258,
+   "output": 9176,
+   "cache_read": 511194,
+   "cache_write": 82969
+  },
+  "cost_usd": 0.9426
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2737_1989.html",
+   "find": "detenido | privado de la libertad | privados de la libertad | libertad personal | extranjero"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0065_1993.html",
+   "find": "cónsul | consular | extranjeros"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/codigo_menor.htm",
+   "find": "Artículo 16 | detención arbitraria | extranjero | derogado"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/codigo_menor.htm",
+   "find": "Artículo 16 | detención arbitraria | extranjero | Ley 1098"
+  },
+  {
+   "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0017_1971.htm",
+   "find": "Artículo 36 | comunicarse | sin dilación"
+  }
+ ],
+ "searches": [
+  "Decreto 2737 de 1989 Código del Menor texto \"privado de la libertad\" menor artículo",
+  "\"Ley 17 de 1971\" \"Convención de Viena sobre Relaciones Consulares\" aprueba"
+ ]
+}

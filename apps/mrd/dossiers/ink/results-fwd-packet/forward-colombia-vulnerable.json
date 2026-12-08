@@ -1,0 +1,133 @@
+{
+ "name": "forward-colombia-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2024-09-26",
+     "instrument": "Decreto 1209 de 2024 (Ministerio de Relaciones Exteriores), amending Decreto 1067 de 2015",
+     "article": "Art. 1 (replaces art. 2.2.1.11.2.5) and new Subsección 1, Sección 2, Cap. 11, Tít. 1, Parte 2, Libro 2 of Decreto 1067 de 2015",
+     "kind": "amended",
+     "what_changed": "Creates a new child-centred permit, the PEP-TUTOR, for Venezuelan legal representatives or custodians of children who hold a PPT: \"para crear y regular el Permiso Especial de Permanencia para representantes legales o custodios de niñas, niños y adolescentes (PEP-TUTOR)\". The recitals rest it on the best interest of the child and on \"la obligación de protección integral de las niñas, niños y adolescentes\". It adds to the child-specific protections in migration that existed in 2023. Under Art. 3 of the decree it was in force from publication and enforceable three months later. Migración Colombia began issuing the permit on 1 Sep 2025 (press report P16).",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P16"
+     ]
+    },
+    {
+     "date": "2024-12-04",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022",
+     "article": "Art. 3, par. 3 (new Visa V – Visitante Especial); Art. 4 (vigencia)",
+     "kind": "amended",
+     "what_changed": "For the new Visitante Especial visa for Venezuelans, the migration authority \"aplicará el enfoque diferencial por razón de género, edad, situación de discapacidad ... removiendo cualquier obstáculo administrativo\". This adds an age-based differential approach to the visa procedure. The resolution was in force from issuance, enforceable within three months, and valid for two years, so it was in force on 1 Jan 2026.",
+     "relied_on": [
+      "E2",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "I keep the starting 'Yes' for 2023. Res. 971/2021 Título IV was read in its current text and shows no amendment notes. Art. 25 applies \"los principios de corresponsabilidad, no discriminación, interés superior, prevalencia de derechos y unidad familiar\". Art. 26 par. 1 keeps the RUMV open for children until 2031. Art. 34 exempts children from most PPT cancellation grounds. Between 2023 and 2026 the framework was added to: Decreto 1209/2024 created the PEP-TUTOR to regularise the caregivers of child PPT holders, and Res. 12509/2024 added an age-differential approach. The answer stays 'Yes', but the protections are not the same. Practice: Decreto 1209's recitals note that RUMV registration for adults closed on 24 Nov 2023 while it stayed open for children, and the PEP-TUTOR became operational on 1 Sep 2025 (press report). That points to continued, broadly effective application, so I keep 'Usually'. I found no systematic-failure evidence for either period.",
+   "packet": "thin",
+   "missing": "Not read: Decreto 216/2021 art. 12; Res. 2357/2020 arts. 11 and 16; the version history of Ley 1098/2006; the text of Res. 2451/2025; Sentencia T-356/2023 and Circular 038/2023 on school access for migrant children. Also missing are independent practice reports for 2022–2025 (UNICEF, Defensoría, R4V) on unaccompanied children and access to the PPT.",
+   "confidence": "medium"
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2024-12-04",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022",
+     "article": "Art. 3, par. 3 (Visa V – Visitante Especial); Art. 4",
+     "kind": "amended",
+     "what_changed": "Adds a gender-differential rule to a migration procedure: the authority \"aplicará el enfoque diferencial por razón de género ... removiendo cualquier obstáculo administrativo que impida a los nacionales venezolanos adelantar este trámite\". This is a new gender-specific migration provision alongside the 2023 framework. It was in force on 1 Jan 2026, within its two-year validity.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-213 de 2025",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "Practice evidence from a tutela ruling. A hospital denied prenatal check-ups to an irregular pregnant Venezuelan woman with HIV, and the first-instance judge refused protection in October 2024. The Court reiterated that the State must \"proteger especial y reforzadamente los derechos de las mujeres migrantes en estado de gestación\". The ruling shows a continuing gap in practice. It does not change the law.",
+     "relied_on": [
+      "P13"
+     ]
+    }
+   ],
+   "reason": "I keep the starting 'Yes'. It rests on the violence-against-women and trafficking statutes and on the tutela precedent on pregnant migrant women. The researcher did not re-read those statutes, and no amending act touching them is shown. Res. 12509/2024 par. 3 adds an express gender-differential approach to the Visitante Especial visa, so the protections in 2026 are not the same as in 2023. T-213/2025 documents health authorities and a lower court denying prenatal care to an irregular migrant woman in 2024, which supports keeping 'Sometimes' for 2026. I found no evidence of a shift in practice from 2023.",
+   "packet": "thin",
+   "missing": "Not re-read: the version histories of Leyes 360/1997, 1146/2007, 1257/2008, 1719/2014 and 985/2005, and Decretos 1069/2014 and 1066/2015. Ley 2292/2023 was not read; it needs checking for whether it applies to foreign women. The practice sources missing are reports on migrant women for both periods (Defensoría, R4V GBV sub-sector, UNHCR, CEDAW).",
+   "confidence": "low"
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2024-12-04",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022",
+     "article": "Art. 3, par. 3 (Visa V – Visitante Especial); Art. 4",
+     "kind": "amended",
+     "what_changed": "Adds a disability-differential rule to a visa procedure: the authority will apply the \"enfoque diferencial por razón de ... situación de discapacidad\" and remove administrative obstacles, provided the applicant proves the barrier they face. This sits alongside the unchanged Res. 5477/2022 art. 93 and was in force on 1 Jan 2026.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-507 de 2025",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Tutela ruling on regularisation after a refugee claim is rejected. It states that the authorities' duty to inform includes \"ofrecer asistencia diferenciada a mujeres, personas adultas mayores, personas con discapacidad, niñas, niños y adolescentes\". It confirms the differential-assistance standard. I use it as supporting and practice evidence, not as the basis for the answer.",
+     "relied_on": [
+      "P17"
+     ]
+    }
+   ],
+   "reason": "Res. 5477/2022 art. 93 was read in its current consolidated text and is unchanged. Beneficiaries include children who, \"siendo mayores de 25, presenten algún tipo de discapacidad debidamente calificada que les impida tener independencia económica\". The starting 'Yes' therefore holds for both dates. Res. 12509/2024 added an express disability-differential approach for the Visitante Especial visa, so the protections are not the same. There is little practice evidence. T-507/2025 states the differential-assistance standard, and the T-365/2024 case on an applicant with a cognitive impairment was not read. I keep 'Usually' with low confidence.",
+   "packet": "thin",
+   "missing": "Not read: the full version history of Res. 5477/2022 art. 93 (the Cancillería normograma was blocked); Decreto 89/2025 (refugee procedure) for vulnerability or disability provisions; Sentencia T-365/2024. Also missing are practice reports on migrants with disabilities for 2022–2025.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 3,
+  "calls": 1,
+  "searches": 0,
+  "reads": 1,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 37,
+  "out_tokens": 4411,
+  "tokens": {
+   "input": 1223,
+   "output": 4411,
+   "cache_read": 115975,
+   "cache_write": 63018
+  },
+  "cost_usd": 0.6114
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+   "find": "Créase | Vigencia | interés superior | 2.2.1.11.2.5.1"
+  }
+ ],
+ "searches": []
+}

@@ -1,0 +1,146 @@
+{
+ "name": "forward-colombia-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer_2026": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "Arts. 74-76 (amending arts. 22 and 90 and repealing art. 80 of Resolución 5477 de 2022)",
+     "kind": "amended",
+     "what_changed": "Repealed art. 80 (Visa M Apátrida) and redrafted arts. 22 and 90 of Res. 5477. It did not touch arts. 107-111 on early termination of a visa, so the indicator is unaffected.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Res. 5477 de 2022 art. 109 says early termination happens 'cuando cambien las circunstancias por las cuales fue otorgada' or at the request of the person or company that backed the visa. Par. 3 adds: 'Dentro de los treinta (30) días calendario siguientes a la notificación, el extranjero deberá salir del país o solicitar una nueva visa.' The consolidated text (forseti.defensoria) has no amendment note on arts. 109-110; it shows such a note on art. 80, which Res. 10434 de 2023 repealed. Res. 9316 de 2024 (arts. 106, 118, 123) could not be opened, but by its title it covers visa transfers and the foreigner ID card (cédula), not termination. Both dates therefore keep the 30-day rule for employment-linked visas, while family, refugee and other visa holders are not affected. I found no practice evidence for either period, so the 'Usually' rating is the starting coder's.",
+   "packet": "enough",
+   "missing": "Text of Resolución 9316 de 2024 (Cancillería normograma blocked by Cloudflare; leyex blocked), to confirm it leaves arts. 109-111 alone. Practice evidence on termination of M Trabajador / V visas after job loss, for 2023 and 2025.",
+   "confidence": "medium"
+  },
+  "q113": {
+   "question_id": 113,
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 76 (replacing art. 90 of Resolución 5477 de 2022, Visa R por tiempo acumulado)",
+     "kind": "amended",
+     "what_changed": "Art. 90 was rewritten as part of the statelessness reform. The new table still lets M visa holders move to an R visa and still sets 'M Trabajador 5 años' (also 5 years for Socio, Profesional Independiente and Inversionista). The route for temporary workers is unchanged.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The consolidated art. 90 is marked '<Artículo modificado por el artículo 76 de la Resolución 10434 de 2023>'. It grants an R visa to 'el extranjero que ha permanecido en el territorio nacional como titular de las visas Migrante (M) vigentes', with 'M Trabajador 5 años'. The starting citation gives the same 5-year requirement for the original 2022 text. Holders of an M Trabajador visa could therefore reach permanent residence on both dates. In force from 28 Dec 2023 (Diario Oficial 52.622). No practice evidence was found for either period, so 'Usually' is the starting rating.",
+   "packet": "enough",
+   "missing": "The pre-2023 wording of art. 90 (the consolidated page's 'Legislación Anterior' note was not displayed); practice data on R visa grants by accumulated time.",
+   "confidence": "medium"
+  },
+  "q115": {
+   "question_id": 115,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "Arts. 74 and 76 (arts. 22 and 90 of Resolución 5477 de 2022)",
+     "kind": "amended",
+     "what_changed": "Art. 22 (visa types) and art. 90 were redrafted, but only Migrante (M) visas still count toward a Visa R por tiempo acumulado. Visitor work categories (V Trabajador agrícola de temporada, Asistencia Técnica, Prestador de Servicios-obra o labor, Práctica laboral) still cannot lead to permanent status, so the answer does not change.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Before and after Res. 10434 de 2023, art. 90 limits the accumulated-time R visa to holders of 'las visas Migrante (M) vigentes', listed by category. Art. 23 adds that 'La Visa de Visitante se expide para aquellas actividades en las que el titular realiza una actividad temporal en el país, sin ánimo de establecer domicilio.' Whether a temporary worker can settle therefore depends on visa type on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q117": {
+   "question_id": 117,
+   "answer_2026": "Yes, same as citizens",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Reforma Laboral), Diario Oficial 53.160",
+     "article": "Art. 37 (Trabajadores migrantes); art. 70 (vigencia)",
+     "kind": "new_instrument",
+     "what_changed": "Before this law, the protection relied on Constitution art. 100 and Labour Code art. 10, and the starting coding treated it as limited to regular migrants with a formal contract. Art. 37 now provides that 'El estatus migratorio no será impedimento para la exigencia de las garantías laborales' and that foreign workers 'sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales'. It adds 'a los trabajadores migrantes se les garantizará el acceso a la justicia laboral'. Under art. 70 the law 'rige a partir de su promulgación', which was 25 June 2025.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "On 1 January 2023 the starting answer 'Yes, but limited' rested on Constitution arts. 13, 25 and 100 and Labour Code arts. 10, 64 and 65, read as covering regular migrants with formal contracts. Ley 2466 de 2025, in force since 25 June 2025, expressly gives every foreign worker, whatever their migration status, the same labour guarantees as nationals and guaranteed access to labour courts. On 1 January 2026 the statutory protection is therefore the same as for citizens. I could not obtain practice evidence: the ILO and IOM PDFs would not open and the El Tiempo article was paywalled. The implementation rating is the starting coder's 'Sometimes; Usually' for both dates, unchanged for lack of evidence of a shift.",
+   "packet": "thin",
+   "missing": "Practice evidence for 2022-2023 and 2025: ILO 'Informe Barreras Colombia' (2024), ILO 'Trabajo decente para personas desplazadas' (Jan 2024), IOM informe final (2024), Ministry of Labour inspection data on claims by migrant workers. Also Corte Constitucional T-246 de 2024, read in full.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 2,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 70,
+  "out_tokens": 5997,
+  "tokens": {
+   "input": 1236,
+   "output": 5997,
+   "cache_read": 404641,
+   "cache_write": 67234
+  },
+  "cost_usd": 0.7384
+ },
+ "opened": [
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 109 | ARTÍCULO 110 | ARTÍCULO 111 | ARTÍCULO 90 | ARTÍCULO 81"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "artículo 76 de la Resolución 10434 | Por tiempo acumulado | ARTÍCULO 82 | ARTÍCULO 111"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "rige a partir | VIGENCIA Y DEROGATORIAS | ARTÍCULO 10. | ARTÍCULO 10o"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2024-08/Informe_Barreras_Colombia.pdf",
+   "find": "informalidad | derechos laborales | justicia | despido | inspección"
+  },
+  {
+   "url": "https://www.eltiempo.com/justicia/investigacion/explotacion-laboral-la-tragedia-invisibilizada-de-los-migrantes-venezolanos-en-colombia-3449681",
+   "find": "2023 | informalidad | Ministerio del Trabajo | demanda | inspector | salario"
+  }
+ ],
+ "searches": [
+  "trabajadores migrantes venezolanos Colombia vulneración derechos laborales informalidad acceso justicia laboral informe 2024",
+  "Defensoría del Pueblo trabajadores migrantes explotación laboral Colombia salarios no pagados venezolanos 2023"
+ ]
+}

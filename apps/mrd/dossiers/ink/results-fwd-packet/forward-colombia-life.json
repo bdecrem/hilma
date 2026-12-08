@@ -1,0 +1,125 @@
+{
+ "name": "forward-colombia-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023 (amending Código Nacional de Seguridad y Convivencia Ciudadana, Ley 1801 de 2016)",
+     "article": "Art. 4 (replaces art. 166 of Ley 1801 de 2016)",
+     "kind": "amended",
+     "what_changed": "Art. 166 (use of force) was reworded and a least-harm paragraph was added ('sólo podrá utilizar los medios de fuerza autorizados por ley o reglamento ... aquellos que causen menor daño'). The listed cases where force may be used ('prevenir ... comportamientos contrarios a la convivencia', 'hacer cumplir ... obligaciones de ley') still say nothing on migrants or border entry, so the answer stays No. In force on promulgation, 25 Aug 2023 (art. 7 'rige a partir de la fecha de su promulgación').",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P3"
+     ]
+    },
+    {
+     "date": "2025-12-01",
+     "instrument": "Resolución 04240 de 2025 (Policía Nacional), modelo para el uso diferenciado y proporcional de la fuerza",
+     "article": "whole resolution",
+     "kind": "new_instrument",
+     "what_changed": "A new police regulation on graduated use of force was issued before 17 Dec 2025 (El Espectador report). Its text was not readable. A search snippet says it repealed Resolución 02903 de 2017, but no page text shown confirms this. Nothing reported suggests it prohibits force to prevent migrants from entering, so the answer stays No.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The starting answer (No, 1 Jan 2023) stands. Neither Ley 1801 art. 166 as amended by Ley 2318 de 2023 nor the police use-of-force rules contain any prohibition on using force to stop migrants from entering. Force is regulated in general terms, as a 'último recurso físico' for coexistence and public safety. No event in the window adds such a prohibition, so the answer is No on both dates and implementation is Does Not Apply.",
+   "packet": "thin",
+   "missing": "The primary text of Resolución 04240 de 2025 and of Resolución 02903 de 2017 (both PDFs could not be read), to confirm the repeal and that neither mentions border or migrant entry. Also the current text of Decreto 1067 de 2015 Cap. 11 (border control, inadmission) with its version history.",
+   "confidence": "medium"
+  },
+  "q11": {
+   "question_id": 11,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023 (amending Ley 1801 de 2016)",
+     "article": "Art. 4 (replaces art. 166 of Ley 1801 de 2016)",
+     "kind": "amended",
+     "what_changed": "Art. 166 still defines force as 'necesario, proporcional y racional ... como último recurso físico para proteger la vida e integridad física de las personas'. The amendment adds that police must choose the means 'que causen menor daño a la integridad de las personas'. The restraint on force that the starting answer relied on is kept and slightly tightened, and nothing is removed. In force 25 Aug 2023.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P3"
+     ]
+    },
+    {
+     "date": "2025-12-01",
+     "instrument": "Resolución 04240 de 2025 (Policía Nacional)",
+     "article": "whole resolution",
+     "kind": "new_instrument",
+     "what_changed": "A new use-of-force model was reported on 17 Dec 2025. Firearms may be used only when dissuasive means prove ineffective, and 'en ningún caso está permitido emplear medidas extremas para salvaguardar un bien jurídico o bienes materiales que resulten inferiores a la vida o a la integridad física de las personas'. It reportedly replaces Resolución 02903 de 2017, one of the cited sources, but that repeal appears only in a search snippet, not in page text read. The lethal-force restraint continues, so the answer is unchanged.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The starting answer (Yes, Usually, 1 Jan 2023) rests on Constitution art. 11, Police Code art. 166 and the use-of-force regulation. Art. 166 as amended in 2023 still confines force to a necessary, proportional last resort to protect life. The 2025 police resolution, as reported, still bars extreme measures to protect interests worth less than life. No event in the window removes the restraint on lethal force, so the answer stays Yes. No practice evidence on border lethal force was found for either date, so implementation is left at the starting 'Usually'.",
+   "packet": "thin",
+   "missing": "The primary text of Resolución 04240 de 2025 (its repeal clause, firearms articles and date of entry into force) and Resolución 02903 de 2017 arts. 7-13 (PDFs could not be read). Practice evidence on lethal force at the Venezuelan border, 2021-2025 (Defensoría del Pueblo, OHCHR Colombia, HRW).",
+   "confidence": "low"
+  },
+  "q13": {
+   "question_id": 13,
+   "answer_2026": "Yes, the national law provides exemption",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "No amendment to Código Penal art. 188, Ley 985 de 2005 or Decreto 1069 de 2014 was shown entering into force between 1 Jan 2023 and 1 Jan 2026. Ley 985 art. 2 gained an express non-criminalisation principle ('no sean revictimizadas, criminalizadas o perseguidas, exclusivamente por la comisión de delitos como consecuencia de la trata de personas') only through Ley 2608 de 2026, which is after the window. Ley 2356 de 2024 concerns penal benefits for convicted offenders and is not a change for victims; its quoted list was not verified on the page shown. The starting answer therefore carries through to 2026, with implementation kept at 'Sometimes' in the absence of practice evidence. Concern about the starting answer: before 2026, neither art. 188, Ley 985 nor Decreto 1069 art. 2 (as read) expressly exempts trafficked or smuggled migrants from prosecution; smuggled migrants in particular have no exemption. On the MRD's rules the 2023 answer looks doubtful, but it is kept as the starting answer.",
+   "packet": "thin",
+   "missing": "The date of entry into force of Ley 2608 de 2026 (to confirm it is after 1 Jan 2026) and the full pre-2026 version history of Ley 985 de 2005 and Código Penal arts. 188-188A. Practice evidence on criminalisation of trafficking and smuggling victims, 2021-2025 (US TIP Report on Colombia, Defensoría, UNODC).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 6,
+  "calls": 4,
+  "searches": 1,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 57,
+  "out_tokens": 5636,
+  "tokens": {
+   "input": 1229,
+   "output": 5636,
+   "cache_read": 265933,
+   "cache_write": 60053
+  },
+  "cost_usd": 0.6414
+ },
+ "opened": [
+  {
+   "url": "https://policia.edu.co/wp-content/uploads/2026/10/ABC-resolucion-04240-de-2025-version-final.pdf",
+   "find": "deroga | arma de fuego | letal | expedición | migrante"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+   "find": "Fecha de Expedición | Fecha de Entrada en Vigencia | Diario Oficial | vigencia"
+  },
+  {
+   "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0985_2005.htm",
+   "find": "Ley 2608 | modificado por | adicionado por | criminalizadas | migratoria"
+  }
+ ],
+ "searches": [
+  "Resolución 04240 de 2025 Policía Nacional uso diferenciado y proporcional de la fuerza deroga Resolución 02903 de 2017"
+ ]
+}

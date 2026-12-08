@@ -1,0 +1,267 @@
+{
+ "name": "back2000-colombia-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Ley 43 de 1993 art. 14, as replaced by art. 81 of Decreto Ley 2150 de 1995 (before the window), was in force: 'Los nacionales por adopción no están obligados a renunciar a su nacionalidad de origen o de adopción'. It applies to every naturalised person. No practice evidence was found for this period, so the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Art. 14 of Ley 43 de 1993 had the same text. Ley 962 de 2005 amended arts. 3, 5 and 6 of Ley 43, but not art. 14. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Art. 14 was unchanged, with the 1995 text, and no amendment is noted on the Gestor Normativo. No practice evidence was found; nothing documents that naturalised persons were made to renounce their nationality of origin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Art. 14 was unchanged until Ley 2332 de 2023, which falls outside the window. No practice evidence was found, so the rating follows the starting rating."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Ley 43 de 1993 art. 14 (title 'Derecho del naturalizado a conservar su nacionalidad de origen'), in its text since Decreto Ley 2150 de 1995 art. 81, says: 'Los nacionales por adopción no están obligados a renunciar a su nacionalidad de origen o de adopción.' Renouncing is optional; under the parágrafo it is only recorded if the person wants it. The Gestor Normativo shows no amendment to art. 14 between 2000 and 2020; the law was repealed only by Ley 2332 de 2023. The answer is therefore the same on every date. No practice sources were found for any period; the implementation rating carries over the starting rating.",
+   "packet": "thin",
+   "missing": "Practice evidence on naturalisation and dual nationality, 2000-2015 (Cancillería naturalisation statistics or reports). The text of Constitución art. 96 (original and as amended by Acto Legislativo 01 de 2002), which also exempts nationals by adoption from renouncing their nationality of origin, was not read.",
+   "confidence": "medium"
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2371 de 1996 was in force; its repeal by art. 176 of Decreto 2107 de 2001 appears on P8. I could not read its text, and no regularisation provision or programme in force on that date was found. The first regularisation window seen is in Decreto 2107 de 2001 (Title X). There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 was still in force: by its art. 126, Decreto 4000 de 2004 took effect two months after publication on 1 Dec 2004, i.e. 1 Feb 2005. Its art. 163 window covered only people who entered before 31 Dec 2000, and applications closed 120 days after publication (early 2002). Art. 14 par. 2 barred irregular stayers from applying for a visa inside Colombia unless 'cuando así lo determine el Gobierno Nacional'. No window was open."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 124 only empowered the Government to 'ordenar la regularización'. Decreto 3970 de 2008 used that power for foreigners who entered before 1 Apr 2008: 180 days to apply, from its entry into force 30 days after publication. The window had closed by about mid-2009, so on this date there was only the enabling power and no open route."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 art. 62 had the same text as Decreto 4000 art. 124 (an enabling power only), and no regularisation programme was open. The PEP (Resolución 5797 de 2017, 25 Jul 2017) came later and explains the 'Yes' on 1 Jan 2020."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 163-164 (Título X, Regularización de extranjeros); art. 14 par. 2; art. 176",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Decreto 2371 de 1996 and opened a one-time window: 'El extranjero que hubiese ingresado al país con anterioridad al treinta y uno (31) de diciembre de 2000 y se encuentre en permanencia irregular ... podrá regularizar su situación migratoria', applications due 'dentro de los ciento veinte (120) días calendario siguientes a la fecha de publicación'. The window had closed before 1 Jan 2005.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 124; arts. 125-126",
+     "kind": "replaced",
+     "what_changed": "Repealed most of Decreto 2107 and kept only a standing power: 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' Art. 126 puts entry into force two months after publication (DO 45749, 1 Dec 2004), contrary to the Gestor Normativo's date of 1 Dec 2004.",
+     "relied_on": [
+      "E2",
+      "P14"
+     ]
+    },
+    {
+     "date": "2008-10-14",
+     "instrument": "Decreto 3970 de 2008",
+     "article": "Arts. 1, 2, 11, 12, 13",
+     "kind": "new_instrument",
+     "what_changed": "Used art. 124 to order a regularisation: 'El extranjero que hubiere ingresado al país antes del 1 de abril de 2008 y se encuentre en permanencia irregular, podrá regularizar su situación migratoria', applying 'dentro de los 180 días calendario siguientes' to its entry into force, 30 days after publication. Employers were not fined meanwhile (art. 11) and the grant stayed discretionary (art. 12). The window closed before 1 Jan 2010.",
+     "relied_on": [
+      "https://colombia.justia.com/nacionales/decretos/decreto-no-3970/gdoc/"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 62 (and art. 76, repealing Decreto 4000)",
+     "kind": "replaced",
+     "what_changed": "Re-enacted the same standing power: 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' The answer does not change. The entry-into-force date is the researcher's and was not shown in the page text.",
+     "relied_on": [
+      "E3",
+      "P13"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.7.10",
+     "kind": "renumbered",
+     "what_changed": "Compiled Decreto 834 art. 62 word for word: 'ARTÍCULO 2.2.1.11.7.10. De la regularización. El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros. (Decreto 834 de 2013, art. 62)'. I verified this on the Gestor Normativo (i=74000).",
+     "relied_on": [
+      "E4",
+      "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+     ]
+    },
+    {
+     "date": "2017-07-25",
+     "instrument": "Resolución 5797 de 2017 (Ministerio de Relaciones Exteriores)",
+     "article": "Arts. 1-2",
+     "kind": "new_instrument",
+     "what_changed": "Created the Permiso Especial de Permanencia for Venezuelans present in Colombia who entered with a passport through an official crossing, have no criminal record and face no expulsion. It is discretionary, lasts 90 days and is renewable. Later rounds and the PEP-RAMV (2018) reached further. This gives the regularisation opportunity behind the 'Yes' of 1 Jan 2020.",
+     "relied_on": [
+      "E5",
+      "P16"
+     ]
+    }
+   ],
+   "reason": "The decisive words are 'podrá en cualquier momento ordenar la regularización de extranjeros' (Decreto 4000 art. 124, then Decreto 834 art. 62, then Decreto 1067 art. 2.2.1.11.7.10). They only empower the Government; they open no route by themselves. The MRD treats an enabling power alone as 'No', as in its Chile 2023 coding. Actual routes existed only while the windows of Decreto 2107 de 2001 (2001-2002) and Decreto 3970 de 2008 (2008-2009) were open, neither on a coded date, and then from the 2017 PEP onward, which supports the starting 'Yes' for 2020. Caveat: Decreto 4000 (art. 80) and Decreto 834 may have let overstayers pay a fine and get a safe-conduct pass to apply for a visa inside Colombia. I saw this only in search snippets and could not read it. If the text confirms it, 2010 and 2015 would be 'Yes'.",
+   "packet": "thin",
+   "missing": "The text of Decreto 2371 de 1996 (in force on 1 Jan 2000), to check for any regularisation route. Decreto 4000 de 2004 art. 80 (salvoconducto for 'el extranjero que pudiendo solicitar visa en el territorio nacional, haya incurrido en permanencia irregular') and the matching provision of Decreto 834 de 2013, i.e. any standing in-country regularisation for overstayers. The publication date of Decreto 3970 de 2008 and any extension of its window. Practice data on the 2001 and 2008 regularisations.",
+   "confidence": "low"
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 43 de 1993 art. 1 gave nationality by birth to children of foreigners only where a parent was 'domiciliado en la República'. The 1993 text of art. 5 seen on P1 contains no stateless-child clause. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 962 de 2005, which added the stateless-child clause to art. 5, came after this date."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "This keeps the starting 'No', since no event between 2010 and 2020 narrowed the law. But Ley 43 art. 5 as amended by art. 39 of Ley 962 de 2005 already said that stateless children of foreigners born in Colombia 'serán colombianos' (see the concern in the reason). The 1954 and 1961 conventions were not yet approved."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2010. Ley 1588 de 2012 had approved the 1954 and 1961 conventions, but no text shown proves ratification before 2019. The Ley 962 clause was still in force."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005",
+     "article": "Art. 39 (amending Ley 43 de 1993 art. 5, incl. parágrafo 3)",
+     "kind": "amended",
+     "what_changed": "Added to art. 5: 'los hijos de extranjeros nacidos en territorio colombiano a los cuales ningún Estado les reconozca la nacionalidad, serán colombianos y no se les exigirá prueba de domicilio', with proof by a statement from the parents' consulate. This bears directly on the indicator. The date is the law's date from the country list; the page text does not show it.",
+     "relied_on": [
+      "P1",
+      "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+     ]
+    },
+    {
+     "date": "2012-11-19",
+     "instrument": "Ley 1588 de 2012",
+     "article": "Approval of the 1954 and 1961 Conventions (1961 Convention art. 1)",
+     "kind": "enacted",
+     "what_changed": "Congress approved the 1954 and 1961 statelessness conventions. Art. 1 of the 1961 Convention requires nationality for 'la persona nacida en su territorio que de otro modo sería apátrida'. The treaty binds only once ratified; ratification of the 1961 Convention is not shown.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    },
+    {
+     "date": "2019-09-16",
+     "instrument": "Ley 1997 de 2019",
+     "article": "Art. 1 (parágrafo added to Ley 43 de 1993 art. 2)",
+     "kind": "amended",
+     "what_changed": "Presumed residence and intent to stay for Venezuelan parents, regular or irregular, and for asylum seekers, so their children born in Colombia from 1 Jan 2015 qualify for nationality. This happened after 2015, before the starting date.",
+     "relied_on": [
+      "P1"
+     ]
+    },
+    {
+     "date": "2019-10-07",
+     "instrument": "Ratification of the 1954 Convention relating to the Status of Stateless Persons",
+     "article": "—",
+     "kind": "new_instrument",
+     "what_changed": "Colombia ratified the 1954 Convention ('Que el 7 de octubre de 2019, Colombia ratificó...'), according to a later resolution's recitals. It offers naturalisation facilities, not a guarantee of nationality. This happened after 2015.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "I keep the starting 'No' on every date, because no event between 2010 and 2020 narrowed the law. Starting-answer concern: since Ley 962 de 2005 art. 39, Ley 43 de 1993 art. 5 parágrafo 3 has said that children of foreigners born in Colombia 'a los cuales ningún Estado les reconozca la nacionalidad, serán colombianos y no se les exigirá prueba de domicilio'. That is arguably a statutory guarantee for children who would otherwise be stateless (but not for stateless adult migrants). If so, 'Yes' would be right from 2005 on, including on 1 Jan 2020, and the answer for 2000 would stay 'No'. Under the instructions I record this as a concern, not a change. Nothing seen suggests a protection existed in 2000 and was later repealed.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 8,
+  "searches": 3,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 176,
+  "out_tokens": 15335,
+  "tokens": {
+   "input": 1258,
+   "output": 15335,
+   "cache_read": 539822,
+   "cache_write": 90159
+  },
+  "cost_usd": 1.1306
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "ningún Estado | Ley 962 de 2005 | Artículo 22"
+  },
+  {
+   "url": "https://normograma.mincultura.gov.co/mincultura/compilacion/docs/decreto_1067_2015.htm",
+   "find": "DE LA REGULARIZACIÓN | 2.2.1.11.7.10"
+  },
+  {
+   "url": "https://colombia.justia.com/nacionales/decretos/decreto-no-3970/gdoc/",
+   "find": "Artículo 1 | regularizar | días | ingresado"
+  },
+  {
+   "url": "https://www.cidh.oas.org/annualrep/99span/capitulo6migrantes2.htm",
+   "find": "regulariz | 2371 | amnist"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "DE LA REGULARIZACIÓN | ordenar la regularización | haya incurrido en permanencia irregular"
+  }
+ ],
+ "searches": [
+  "Decreto 3970 de 2008 regularización de extranjeros Colombia",
+  "\"Decreto 2371 de 1996\" regularización extranjeros permanencia irregular texto",
+  "Decreto 2371 de 1996 gestor normativo funcionpublica visas control de extranjeros \"permanencia irregular\""
+ ]
+}

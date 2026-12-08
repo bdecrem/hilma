@@ -1,0 +1,315 @@
+{
+ "name": "back2000-colombia-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The 1991 Constitution was in force with the same texts as today. Art. 18 guarantees freedom of conscience: 'No one shall be disturbed because of their convictions or beliefs.' Art. 19: 'Every person has the right to freely profess their religion.' Art. 13 bans discrimination for 'national origin… religion', and art. 100 gives foreigners 'the same civil rights granted to Colombians'. I found no practice evidence on migrants for this period, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Arts. 13, 18, 19 and 100 are unchanged; the only reform shown in this chapter, to art. 15 (Acto Legislativo 2 de 2003, struck down in C-816/2004), does not touch them. I found no practice evidence on migrants' religious freedom, so the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The provisions are unchanged and no law limited this right for foreigners under art. 100. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The provisions are unchanged. The only practice sources (Amnesty 2014/15, FECOLPER 2015) are about the general population and journalists, not about migrants' religious freedom. The rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The answer rests on Constitution arts. 18 ('No one shall be disturbed because of their convictions or beliefs'), 19 ('Every person has the right to freely profess their religion') and 100 (foreigners enjoy 'the same civil rights granted to Colombians'), read with art. 13. These texts were the same from 2000 to 2020, and I found no statute that used art. 100 to restrict this right, so the answer is Yes on every date. The implementation rating is inferred, because there is no migrant-specific practice evidence for 2000-2015. Pages relied on: P4 (Constitution, arts. 13 and 18-20) and the Senate page for art. 100, which I read.",
+   "packet": "thin",
+   "missing": "An official list of actos legislativos 2000-2019 confirming that none amended arts. 13, 18, 19 or 100 (the Wikipedia and SUIN list pages, P1 and P5, did not load). Practice evidence on migrants' religious freedom for 2000-2015, such as US State Department International Religious Freedom reports on Colombia or Defensoría reports.",
+   "confidence": "medium"
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution art. 20 guarantees 'to every person the freedom to express and disseminate their thought and opinions'. Art. 18 says no one 'shall be disturbed because of their convictions… nor compelled to reveal them'. Art. 13 bans discrimination for political or philosophical opinion and national origin, and art. 100 extends civil rights to foreigners. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The provisions are unchanged and no restrictive law is in the material. I found no practice evidence on migrants."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The provisions are unchanged. I found no practice evidence on migrants."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The provisions are unchanged. FECOLPER 2015 documents attacks on journalists in general, not interference with migrants holding opinions. The rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The answer rests on Constitution arts. 18 and 20 ('every person' may express their thought and opinions; no one may be disturbed for their convictions or compelled to reveal them), read with arts. 13 and 100. These texts were unchanged from 2000 to 2020, and I identified no art. 100 restriction on this right. The answer is Yes on every date. The implementation rating is inferred, because there is no migrant-specific evidence. Pages relied on: P4 and the art. 100 text on secretariasenado.",
+   "packet": "thin",
+   "missing": "An official record of actos legislativos 2000-2019 confirming that arts. 13, 18, 20 and 100 were not amended. Migrant-specific practice evidence for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 20: 'Every person is guaranteed the freedom to express and disseminate their thought and opinions… There shall be no censorship.' Arts. 13 and 100 extend this to foreigners. I found no practice evidence on migrants; the general climate of violence against the press is not migrant-specific."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 20 is unchanged and no law restricts foreigners' expression. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The provisions are unchanged. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The provisions are unchanged. FECOLPER 2015 (P10) records 179 press-freedom violations against journalists generally, not migrants, so the evidence covers the wrong group and the rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 20 guarantees 'to every person' freedom of expression and states 'There shall be no censorship'. Art. 100 gives foreigners the same civil rights as Colombians, and art. 13 bars discrimination for national origin. None of these articles changed between 2000 and 2020, so the answer is Yes on every date. The implementation rating is inferred: the only practice source (P10) is about journalists in general.",
+   "packet": "thin",
+   "missing": "An official confirmation that no acto legislativo 2000-2019 amended art. 20 or art. 100. Practice evidence on migrants' expression for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution arts. 38 and 39 guaranteed association and union rights, but the Labour Code (Código Sustantivo del Trabajo) still restricted foreigners. Art. 384 provided: 'No union may operate whose membership is not composed, at least as to two thirds, of Colombian citizens… no foreigner is eligible for leadership posts.' Art. 388(a) required board members to 'be Colombian', and art. 432 required collective-bargaining delegates to be 'colombianos'. These rules were struck down by C-385/2000 on 5 April 2000 and art. 384 was repealed by Ley 584 de 2000 on 14 June 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "After C-385/2000 and Ley 584 de 2000, foreigners could join and form unions freely. However, arts. 388 and 422 as rewritten by Ley 584 (arts. 10 and 14) provided: 'In no case may the board of directors be composed in its majority of foreign persons.' Their right of union participation was therefore not commensurate with citizens' until C-311/2007."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "C-311/2007 (3 May 2007) declared the second paragraph of art. 422 unconstitutional and extended the ruling to the same paragraph of art. 388. It held that 'to enjoy the right of union association, the national origin of persons is irrelevant'. Constitution arts. 38, 39, 13 and 100 and Labour Code art. 353 (as amended by Ley 584 de 2000) now apply equally. I found no migrant-specific practice evidence; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The provisions are unchanged since 2007. I found no practice evidence on migrant workers' union membership; the general anti-union climate in Colombia is not migrant-specific. The rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2000-04-05",
+     "instrument": "Corte Constitucional, Sentencia C-385 de 2000",
+     "article": "Código Sustantivo del Trabajo arts. 384, 388, 422, 432",
+     "kind": "ruling",
+     "what_changed": "It struck down art. 384 entirely: unions no longer needed to be two-thirds Colombian, and foreigners were no longer barred from leadership posts. It also struck the 'ser colombiano' / 'colombianos' requirements in arts. 388, 422 and 432, holding that national origin is irrelevant to the right of union association. This removed the bar on foreigners joining and leading unions.",
+     "relied_on": [
+      "C-385-00 read by me: https://www.corteconstitucional.gov.co/relatoria/2000/C-385-00.htm"
+     ]
+    },
+    {
+     "date": "2000-06-14",
+     "instrument": "Ley 584 de 2000",
+     "article": "arts. 1, 9, 10, 14, 16 (Labour Code arts. 353, 384, 388, 422, 432)",
+     "kind": "amended",
+     "what_changed": "Art. 9 repealed Labour Code art. 384 (the nationality rule) and art. 1 rewrote art. 353 (right of association). Arts. 10 and 14 rewrote arts. 388 and 422, adding the rule: 'In no case may the board… be composed in its majority of foreign persons.' Foreigners' union leadership therefore remained restricted.",
+     "relied_on": [
+      "E1",
+      "P8",
+      "P7"
+     ]
+    },
+    {
+     "date": "2007-05-03",
+     "instrument": "Corte Constitucional, Sentencia C-311 de 2007",
+     "article": "Labour Code arts. 422 and 388, second paragraph (as amended by Ley 584 de 2000, arts. 14 and 10)",
+     "kind": "ruling",
+     "what_changed": "It struck down the ban on foreign majorities on union and federation boards as discrimination by national origin contrary to Constitution arts. 13 and 39. From then on, union rights were equal for foreign workers.",
+     "relied_on": [
+      "E2",
+      "P9",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "On 1 January 2000, Labour Code art. 384 still made unions operate only if 'at least two thirds' of members were 'Colombian citizens' and made foreigners ineligible for leadership; art. 388(a) required board members to be Colombian. That was a statutory restriction under art. 100, so the answer is No. C-385/2000 and Ley 584 de 2000 lifted the membership limits, but Ley 584 kept the rule that boards may not be 'in its majority' foreign. C-311/2007 called this an 'ostensible violation of art. 13' and struck it, so 2005 is still No and full equality dates from 3 May 2007. The 2005 'No' is a judgement call: joining was equal, and only majority control of union boards was restricted.",
+   "packet": "enough",
+   "missing": "No practice evidence on migrant workers' union membership for any period (for example ILO CEACR comments on Convention 87 or ENS/CUT reports).",
+   "confidence": "medium"
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 37: 'Any part of the people may assemble and demonstrate publicly and peacefully. Only the law may expressly establish the cases in which the exercise of this right may be limited.' Arts. 13 and 100 extend this to foreigners. I found no practice evidence on migrants; the rating is carried from the starting rating, with no documented shift."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 37 is unchanged. The material shows no law restricting foreigners' assembly. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The provisions are unchanged. I found no migrant-specific practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The provisions are unchanged; the Police Code (Ley 1801 de 2016) came into force only in 2017. The researcher's Amnesty 2014/15 source on protest policing covers the general population, not migrants, and was not read. The rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 37 ('Any part of the people may assemble and demonstrate publicly and peacefully') together with art. 100's equal civil rights for foreigners is the basis of the answer. Neither text changed between 2000 and 2020. No law limiting foreigners' assembly appears in the material, so the answer is Yes on every date. The implementation rating mirrors the starting 'Sometimes' because there is no dated migrant-specific evidence of a shift.",
+   "packet": "thin",
+   "missing": "An official confirmation that no acto legislativo amended art. 37 or art. 100. Practice evidence on migrants' assemblies for 2000-2015. The Decreto 1355 de 1970 police-code rules on public meetings that applied before Ley 1801 de 2016.",
+   "confidence": "low"
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 13: all persons 'shall enjoy the same rights, freedoms and opportunities without any discrimination for reasons of sex, race, national or family origin'. Art. 100 grants foreigners the same civil rights and guarantees, subject to limits set by law. C-385/2000 (5 April 2000) soon applied art. 13 to strike nationality-based limits on foreign workers. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The provisions are unchanged. C-385/2000 held that restrictions on foreigners' rights under art. 100 'cannot be invoked in an abstract manner' and must be 'express, necessary, minimal'. I found no migrant-specific discrimination evidence for the period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The provisions are unchanged. C-311/2007 again struck a distinction based on 'the national origin of the worker' as contrary to art. 13. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The provisions are unchanged. Ley 1482 de 2011, which criminalises discrimination including on nationality, is listed but was not read. I found no migrant-specific practice evidence; the rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2000-04-05",
+     "instrument": "Corte Constitucional, Sentencia C-385 de 2000",
+     "article": "Constitution arts. 13 and 100 (review of Labour Code arts. 384, 388, 422, 432)",
+     "kind": "ruling",
+     "what_changed": "It applied art. 13 to foreigners. Restrictions under art. 100 'cannot be invoked by the legislator in an abstract manner' and must be 'express, necessary, minimal and indispensable'. This confirms rather than changes the existing Yes.",
+     "relied_on": [
+      "C-385-00 read by me"
+     ]
+    },
+    {
+     "date": "2007-05-03",
+     "instrument": "Corte Constitucional, Sentencia C-311 de 2007",
+     "article": "Constitution art. 13 (review of Labour Code arts. 388 and 422)",
+     "kind": "ruling",
+     "what_changed": "It held that unequal treatment based 'on the national origin of the worker' is expressly banned by art. 13. This confirms the protection without changing it.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "Art. 13's ban on discrimination for 'national … origin', together with art. 100, was in force unchanged from 2000 to 2020. C-385/2000 and C-311/2007, both read, apply art. 13 to strike rules disadvantaging foreigners as such. The answer is therefore Yes on every date. Implementation is held at the starting 'Sometimes' because there is no dated evidence of a shift and no migrant-specific practice evidence for 2000-2015.",
+   "packet": "thin",
+   "missing": "An official confirmation that no acto legislativo amended art. 13 or art. 100. The text of Ley 1482 de 2011, a possible added criminal protection. Practice evidence on discrimination against migrants for 2000-2015 (Defensoría del Pueblo reports, CERD concluding observations on Colombia 2009/2015).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 7,
+  "calls": 5,
+  "searches": 0,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 98,
+  "out_tokens": 10409,
+  "tokens": {
+   "input": 1261,
+   "output": 10409,
+   "cache_read": 258877,
+   "cache_write": 75786
+  },
+  "cost_usd": 0.8623
+ },
+ "opened": [
+  {
+   "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/codigo_sustantivo_trabajo.htm",
+   "find": "ARTICULO 384 | ARTICULO 388 | ARTICULO 422 | colombiano"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2000/C-385-00.htm",
+   "find": "RESUELVE | colombianos | extranjeros | 384"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr003.html",
+   "find": "ARTICULO 100"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2000/C-385-00.htm",
+   "find": "INEXEQUIBLE | DECISION | Notifíquese"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2000/C-385-00.htm",
+   "find": "Declarar | DECLARAR | Primero | Cópiese"
+  }
+ ],
+ "searches": []
+}

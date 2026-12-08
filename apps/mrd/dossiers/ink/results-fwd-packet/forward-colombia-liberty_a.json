@@ -1,0 +1,128 @@
+{
+ "name": "forward-colombia-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Decreto 1067 de 2015 art. 2.2.1.11.3.1 (inadmission); due process of migrants",
+     "kind": "practice",
+     "what_changed": "Tutela ruling, binding only on the parties. It found that in February 2024 Migración Colombia 'no se demostró que se les hubiere proporcionado asistencia jurídica y consular o diplomática' to three Cameroonian women refused entry at the Bogotá airport. This is evidence of a gap in practice. It does not change the law.",
+     "relied_on": [
+      "P9"
+     ]
+    },
+    {
+     "date": "2023-04-29",
+     "instrument": "Decreto 657 de 2023",
+     "article": "adds Libro 2 Parte 2 Título 2 Cap. 5 to Decreto 1067 de 2015",
+     "kind": "amended",
+     "what_changed": "Adds a chapter on declaring frontier zones and special frontier development units. It has nothing on consular communication and does not touch the indicator.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The Vienna Convention on Consular Relations, approved by Ley 17 de 1971, imposes the obligation, and it was in force on both dates. Decreto 1067 de 2015 art. 2.2.1.3.1 reads 'se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971' and its only source note is '(Decreto 952 de 2014, art. 1)', with no 2023-2025 amendment note (P3). Decreto 657 de 2023 concerns frontier zones only. Concern about the starting answer: art. 2.2.1.3.1 governs Colombia's honorary consuls abroad, so the protection for foreigners in Colombia really rests on the Convention as incorporated by Ley 17 de 1971 (VCCR art. 36). T-060-25 records one documented lapse in an airport inadmission case (2024), and T-056-24 restates the notification standard. One case does not show a systematic shift, so implementation is kept at both dates.",
+   "packet": "enough",
+   "missing": "I did not open the text of Ley 17 de 1971. Practice evidence for 2022-2023 is lacking, and so is wider evidence beyond a single 2024 case (for example a Defensoría del Pueblo report on consular notification of detained foreigners). The implementation rating therefore has low-medium support.",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-08-05",
+     "instrument": "Ley 2530 de 2025",
+     "article": "art. 17 (adds numeral 20 to art. 20 of Ley 1098 de 2006)",
+     "kind": "amended",
+     "what_changed": "Adds 'El desamparo derivado por la pérdida de la madre o mujer ... víctima del delito de feminicidio' to the list of threats children are protected against in art. 20. Arts. 21 and 187 are untouched, so the indicator is not affected.",
+     "relied_on": [
+      "P4"
+     ]
+    },
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023",
+     "article": "Modifies arts. 8 and 166 of Ley 1801 de 2016",
+     "kind": "amended",
+     "what_changed": "Bans the use of animals to deter protests and amends the Police Code's principles. Art. 168 (aprehensión con fin judicial) is not amended, so the indicator is not affected.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Ley 1098 de 2006 art. 21 still reads 'Los niños, las niñas y los adolescentes no podrán ser detenidos ni privados de su libertad, salvo por las causas y con arreglo a los procedimientos previamente definidos en el presente código', with no amendment note. Art. 187's last change was by Ley 1453 de 2011 (secretariasenado). Ley 1801 de 2016 art. 168 carries no 2023-2025 amendment, and Ley 2318 de 2023 touched only other articles. The cited provisions were therefore the same on both dates, and the starting 'Yes' stands. I found no practice evidence specific to children in migration custody in either period, so the starting implementation rating is kept.",
+   "packet": "enough",
+   "missing": "No practice evidence on whether migrant children were held in migration custody in 2022-2025 was available, such as ICBF/Migración Colombia data or Defensoría reports. The implementation rating carries over from the starting answer. I did not read Decreto 89 de 2025 (the new refugee procedure) for rules on children.",
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Decreto 1067 de 2015 arts. 2.2.1.11.3.1, 2.2.1.13.3.2",
+     "kind": "practice",
+     "what_changed": "Tutela ruling, binding only on the parties. It found that Migración Colombia violated the personal liberty of women refused entry and held about five days in February 2024 ('se les restringió la libertad por un tiempo no contemplado en la legislación nacional'). It requires proportionality and consideration of alternatives, but it does not prohibit migration-status detention or repeal the 36-hour preventive retention.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.3.2 still allows that a foreigner subject to deportation or expulsion 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva'. Its only source note is '(Decreto 4000 de 2004, art. 109)', with no 2023-2025 amendment (P3). No act or general ruling in the window prohibits detention on the basis of migration status. The answer is 'No' on both dates, so implementation is 'Does Not Apply'.",
+   "packet": "enough",
+   "missing": "I did not read Decreto 89 de 2025 (new refugee procedure, in force from mid-2025). It could contain rules on retaining asylum seekers, but a refugee-specific rule would not change the answer for migrants generally.",
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 6,
+  "calls": 3,
+  "searches": 0,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 128,
+  "out_tokens": 4356,
+  "tokens": {
+   "input": 1229,
+   "output": 4356,
+   "cache_read": 157213,
+   "cache_write": 40948
+  },
+  "cost_usd": 0.4428
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+   "find": "ARTÍCULO 21. | ARTÍCULO 187."
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr003.html",
+   "find": "ARTÍCULO 168"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006_pr003.html",
+   "find": "ARTÍCULO 187"
+  }
+ ],
+ "searches": []
+}

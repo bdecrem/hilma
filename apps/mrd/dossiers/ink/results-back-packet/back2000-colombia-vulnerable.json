@@ -1,0 +1,296 @@
+{
+ "name": "back2000-colombia-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The starting answer rests on the Constitution (art. 44, children's rights prevail) and Ley 12 de 1991 (CRC, part of the bloque de constitucionalidad under art. 93). Both were in force in 2000 and cover all children in the territory whatever their nationality. The migration decree then in force (Decreto 2371 de 1996) and the Código del Menor (Decreto 2737 de 1989) were not read. I found no practice evidence for this period; the rating is carried back from the 2020 rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same constitutional and CRC basis. Decreto 2107 de 2001 governed visas on this date: Decreto 4000 de 2004 was published in December 2004 and took effect two months later. I did not read Decreto 2107. I found no practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 1098 de 2006 (in force May 2007) adds best interest of the child and prevalence of rights (arts. 6, 8, 9) for all children in the national territory. Decreto 4000 de 2004 art. 53 allowed dependent children as visa beneficiaries and let a beneficiary who entered as a minor apply for a visa as titular. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 1098 de 2006 remained in force. Decreto 834 de 2013 art. 9 provided beneficiary visas for children under 25. Decreto 2840 de 2013 art. 25 extended refugee status to 'los hijos menores de edad'. The only practice evidence is from 2018 (ICBF serving 59,250 Venezuelan children); there is none from around 2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53",
+     "kind": "new_instrument",
+     "what_changed": "New beneficiary rule: visas can be granted to dependent 'hijos', and a beneficiary who entered as a minor and finished higher studies may apply for a visa as titular. Repealed by art. 76 of Decreto 834 de 2013. This adds a child-related migration rule.",
+     "relied_on": [
+      "P11"
+     ]
+    },
+    {
+     "date": "2007-05-08",
+     "instrument": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia)",
+     "article": "Arts. 1-11",
+     "kind": "new_instrument",
+     "what_changed": "Replaced the Código del Menor. It sets out comprehensive protection, the best interest of the child and prevalence of children's rights for all children in the national territory, and entered into force six months after promulgation. It strengthens the protection; it does not create it.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 9",
+     "kind": "replaced",
+     "what_changed": "Beneficiary visas for 'hijos menores de veinticinco (25) años que dependan económicamente del titular'. Replaced Decreto 4000 de 2004 art. 53.",
+     "relied_on": [
+      "E4",
+      "P2"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25",
+     "kind": "new_instrument",
+     "what_changed": "Refugee status can be extended to 'los hijos menores de edad' of a recognised refugee. Compiled as art. 2.2.3.1.6.13 of Decreto 1067 de 2015.",
+     "relied_on": [
+      "E5",
+      "P13",
+      "P20"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "kind": "replaced",
+     "what_changed": "Compilation that carries over the child beneficiary and refugee family-unity rules. Art. 2.2.1.11.9 was later repealed by art. 45 of Decreto 1743 de 2015, with visas moving to ministerial resolutions.",
+     "relied_on": [
+      "E6",
+      "P20"
+     ]
+    }
+   ],
+   "reason": "The protection rests on Constitution art. 44 and the CRC (Ley 12 de 1991), which make children's rights prevail for every child in the territory, including migrant children; both were in force throughout 2000-2020. Ley 1098 de 2006 art. 9 adds 'prevalecerán los derechos de estos' in every administrative decision. The migration decrees add children as beneficiaries (Decreto 4000 de 2004 art. 53; Decreto 834 de 2013 art. 9) and refugee family extension to 'hijos menores de edad' (Decreto 2840 de 2013 art. 25). No repeal removed the protection, so the answer is Yes on every date; the content grew over time.",
+   "packet": "thin",
+   "missing": "The texts of Constitution art. 44 and Ley 12 de 1991 (my read of the constitution page returned only the opening chunk), Decreto 2737 de 1989, Decreto 2371 de 1996 and Decreto 2107 de 2001. Practice evidence on migrant children before 2018.",
+   "confidence": "medium"
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 360 de 1997, the first instrument the starting answer cites, was in force. Its art. 15 gives every victim of sexual crimes the right to dignified treatment, information and free medical and psychological services, regardless of nationality. Its art. 11 made trafficking across borders for prostitution an offence (art. 311 of the old Penal Code). I found no practice evidence for this period; the rating is carried back, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 360 de 1997 art. 15 was still in force. Ley 906 de 2004 (victims' rights) was being phased in from 1 January 2005; I did not read it. Ley 985 de 2005 (trafficking victim assistance) came only in August 2005. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 985 de 2005 art. 7 provides immediate assistance to trafficking victims, including return to their place of origin, housing and medical and legal help. Ley 1257 de 2008 art. 1 guarantees 'para todas las mujeres una vida libre de violencia', and art. 8 gives victims comprehensive care. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The same laws applied, plus Decreto 1069 de 2014 (trafficking assistance) and Ley 1719 de 2014; I read neither. I found no practice evidence from around 2015. The court rulings on pregnant irregular migrants (T-074/19, T-298/19) date from 2019."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2005-08-26",
+     "instrument": "Ley 985 de 2005",
+     "article": "Art. 7",
+     "kind": "new_instrument",
+     "what_changed": "Created assistance programmes for trafficking victims: return to their place of origin, security, adequate housing, medical, psychological and legal assistance, and medium-term help. This adds a migration-linked protection that is relevant to women.",
+     "relied_on": [
+      "P-Ley985 read by coder: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416"
+     ]
+    },
+    {
+     "date": "2008-12-04",
+     "instrument": "Ley 1257 de 2008",
+     "article": "Arts. 1, 8",
+     "kind": "new_instrument",
+     "what_changed": "A women-specific law guaranteeing all women a life free of violence. Victims get comprehensive care and free legal assistance, in addition to the rights in Ley 360 de 1997 art. 15. Art. 7 was later amended by Ley 2136 de 2021.",
+     "relied_on": [
+      "E3",
+      "P19"
+     ]
+    },
+    {
+     "date": "2019-02-25",
+     "instrument": "Corte Constitucional, Sentencia T-074 de 2019",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Holds that all foreigners, regularised or not, are entitled to basic emergency care; the case concerned a pregnant Venezuelan woman. It reiterates a general rule on emergency care and does not create a women-specific statute.",
+     "relied_on": [
+      "P4"
+     ]
+    },
+    {
+     "date": "2019-06-28",
+     "instrument": "Corte Constitucional, Sentencia T-298 de 2019",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Prenatal care for an irregular Venezuelan pregnant woman; the case was closed as moot (hecho superado). This is practice evidence of refusals of care and of judicial correction.",
+     "relied_on": [
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on general laws protecting women and victims that apply to everyone in the territory, foreign women included. The earliest of these, Ley 360 de 1997 (art. 15: 'Toda persona víctima de los delitos contra la libertad sexual... tiene derecho a'), was already in force in 2000. Later instruments added women-specific and migration-linked protections: Ley 985 de 2005 art. 7 (trafficking victims: 'Retorno de las víctimas a su lugar de origen... alojamiento adecuado; asistencia médica') and Ley 1257 de 2008 art. 1 ('para todas las mujeres'). No event removes the protection, so the answer is Yes on every date, but the content in 2000 was thinner and largely gender-neutral.",
+   "packet": "thin",
+   "missing": "Constitution art. 43 and the pre-2021 text of Ley 1257 art. 7; Ley 294 de 1996; Ley 906 de 2004 art. 11; Decreto 1069 de 2014; Ley 1719 de 2014. Practice evidence on migrant women before 2019 (Defensoría del Pueblo, UNHCR, UN Women).",
+   "confidence": "low"
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "I read no disability-specific migration provision in force. Decreto 2371 de 1996 and Decreto 1598 de 1995 (refugees) could not be read. General disability laws were not migration-specific. The protection appears in 2013."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 governed visas on this date. Decreto 4000 de 2004 art. 53, effective February 2005, names dependent 'hijos' with no disability clause. I could not read Decreto 2107 or Decreto 2450 de 2002 (refugees)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 53 (beneficiaries: 'cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente') contains no disability provision. Decreto 4503 de 2009 (refugees, in force November 2009) could not be read. A search snippet suggests it referred to 'la incapacidad del hijo'; if confirmed, this date would be Yes."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013 art. 9: 'Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad y no se pueda valer por sí mismo, será titular de visa en calidad de beneficiario'. Decreto 2840 de 2013 art. 25 extends refugee status to 'los hijos en condiciones de discapacidad'. I found no practice evidence; the rating is carried back from 2020, low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 9",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Decreto 4000 de 2004 art. 53, which had no disability clause. A child over 25 with a disability who cannot care for himself or herself becomes eligible for a beneficiary visa. This creates the protection.",
+     "relied_on": [
+      "E2",
+      "P2",
+      "P11"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25(4)",
+     "kind": "new_instrument",
+     "what_changed": "Refugee status can be extended to 'los hijos en condiciones de discapacidad de acuerdo con los preceptos de la legislación colombiana'.",
+     "relied_on": [
+      "E3",
+      "P13"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "kind": "replaced",
+     "what_changed": "Compiled both provisions. Art. 2.2.1.11.9 is marked '(Derogado por el Art. 45 del Decreto 1743 de 2015)', with visa rules moving to ministerial resolutions (Res. 5512/2015, then Res. 6045/2017, not read). The refugee disability extension stayed in force through 2020.",
+     "relied_on": [
+      "E4",
+      "P20"
+     ]
+    }
+   ],
+   "reason": "The decisive words first appear in Decreto 834 de 2013 art. 9 ('Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad... será titular de visa en calidad de beneficiario') and Decreto 2840 de 2013 art. 25(4) ('Los hijos en condiciones de discapacidad'). The predecessor visa rule I could read, Decreto 4000 de 2004 art. 53, has no disability clause. So the answer is No on 2000, 2005 and 2010 and Yes from 2013; in 2020 the refugee provision (Decreto 1067 art. 2.2.3.1.6.13) still supports the starting Yes. A No only marks the absence of a disability-specific migration rule; general disability laws (Ley 1346 de 2009, Ley 1618 de 2013) do not address migration.",
+   "packet": "thin",
+   "missing": "Decreto 4503 de 2009, especially its family-unity article (cancilleria and ACNUR blocked; ICBF redirected); Decreto 2450 de 2002; Decreto 2107 de 2001; Decreto 2371 de 1996; Decreto 941 de 2014; Resoluciones 532 and 5512 de 2015 and 6045 de 2017 (beneficiary disability clause after Decreto 1743 de 2015). Any practice evidence on migrants with disabilities.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 1,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 162,
+  "out_tokens": 14704,
+  "tokens": {
+   "input": 1254,
+   "output": 14704,
+   "cache_read": 461254,
+   "cache_write": 104889
+  },
+  "cost_usd": 1.2195
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+   "find": "ARTICULO 43 | ARTICULO 44 | ARTICULO 93 | ARTICULO 100"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "dependen económicamente | dependan económicamente | discapacidad | minusv | Artículo  53"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": "extranjer | Artículo 7 | mujeres"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0360_1997.html",
+   "find": "ARTÍCULO 15 | DERECHOS DE LA VÍCTIMA"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm",
+   "find": "Unidad de la Familia | incapacidad del hijo | menores de edad | derog"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/decreto_4503_2009.htm",
+   "find": "Unidad de la Familia | incapacidad del hijo | Derogado"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2009/7275.pdf",
+   "find": "Unidad de la Familia | incapacidad del hijo | Deróguese | deroga"
+  }
+ ],
+ "searches": [
+  "Decreto 4503 de 2009 refugiado \"unidad de la familia\" hijos discapacidad gestor normativo"
+ ]
+}

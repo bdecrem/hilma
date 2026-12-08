@@ -1,0 +1,1686 @@
+{
+ "name": "acts-back2000-colombia",
+ "output": {
+  "acts": [
+   {
+    "instrument": "Constitución Política de Colombia de 1991 (arts. 13, 28-31, 44, 48-49, 67, 93, 96, 100)",
+    "kind": "constitutional reform",
+    "date": "1991-07-07",
+    "in_force": null,
+    "amends": "Baseline in force on 2000-01-01",
+    "what_changes": "Baseline: equality and non-discrimination (art. 13); foreigners have the same civil rights and guarantees as nationals, subject to limits set by law, and local voting may be extended to them by law (art. 100); nationality by birth and by adoption (art. 96, amended 2002); international human-rights treaties take precedence (art. 93); rights of children, health, social security and education.",
+    "groups": [
+     "civil_liberties",
+     "political",
+     "nationality_a",
+     "nationality_b",
+     "due_process",
+     "liberty_b",
+     "health_housing",
+     "education",
+     "labor_a",
+     "labor_c",
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2371 de 1996 (27 dic.), por el cual se dictan disposiciones sobre expedición de visas, control de extranjeros y otras disposiciones en materia de inmigración",
+    "kind": "decree or regulation",
+    "date": "1996-12-27",
+    "in_force": null,
+    "amends": "Main migration regulation in force on 2000-01-01; repealed by art. 176 of Decreto 2107 de 2001",
+    "what_changes": "Baseline on 2000-01-01: visa categories, change of category, beneficiaries/family visas, control of foreigners, DAS powers, fines, deportation and expulsion, and the duties of employers and others to report foreigners. Replaced by Decreto 2107 de 2001 on 2001-10-08.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_a",
+     "expulsion_b",
+     "liberty_a",
+     "liberty_b",
+     "personhood",
+     "nationality_b",
+     "due_process"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_2371_1996.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2073 de 1999 (migration; repealed together with Decreto 2371 de 1996)",
+    "kind": "decree or regulation",
+    "date": "1999-01-01",
+    "in_force": null,
+    "amends": "Probably amended Decreto 2371 de 1996; repealed by art. 176 of Decreto 2107 de 2001",
+    "what_changes": "A 1999 migration decree that was still in force on 2000-01-01 (it was repealed by Decreto 2107 de 2001). I could not check its exact date or what it contained. The date field is a placeholder (year only).",
+    "groups": [
+     "family",
+     "labor_b",
+     "expulsion_b",
+     "personhood"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2408 de 1999, establishes models for documents of idoneidad of foreigners",
+    "kind": "decree or regulation",
+    "date": "1999-01-01",
+    "in_force": null,
+    "amends": "Repealed by art. 125 of Decreto 4000 de 2004",
+    "what_changes": "Set the document formats for foreigners (identity/idoneidad documents). In force on 2000-01-01 and repealed by Decreto 4000 de 2004. The exact date is unconfirmed; the date field is a placeholder (year only).",
+    "groups": [
+     "personhood"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1598 de 1995, estatuto para refugiados / procedure for refugee status",
+    "kind": "decree or regulation",
+    "date": "1995-09-22",
+    "in_force": null,
+    "amends": "Refugee regulation in force on 2000-01-01; replaced by Decreto 2450 de 2002",
+    "what_changes": "Baseline refugee procedure: Comisión Asesora, application, salvoconducto and non-refoulement. Replaced in October 2002.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "nationality_a",
+     "due_process"
+    ],
+    "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2001/0081.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 43 de 1993 (1 feb.), normas sobre adquisición, renuncia, pérdida y recuperación de la nacionalidad colombiana; and its regulation Decreto 1869 de 1994",
+    "kind": "law",
+    "date": "1993-02-01",
+    "in_force": null,
+    "amends": "Baseline nationality law (art. 8 amended by art. 78 Decreto 2150 de 1995); later amended by Ley 962 de 2005 (arts. 3, 5, 6, 9) and Ley 1997 de 2019 (art. 2 parágrafo); repealed by Ley 2332 de 2023",
+    "what_changes": "Baseline: naturalisation is discretionary. Residence requirement of 5 years, reduced for spouses of Colombians and for Latin Americans; documentation requirements; dual nationality; stateless children born in Colombia; loss and recovery of nationality. Art. 5 was later declared conditionally constitutional by the Corte Constitucional (ruling number to be checked).",
+    "groups": [
+     "nationality_a",
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 35 de 1961 (approves 1951 Refugee Convention) and Ley 65 de 1979 (approves 1967 Protocol)",
+    "kind": "law",
+    "date": "1961-01-01",
+    "in_force": null,
+    "amends": "Treaty baseline",
+    "what_changes": "Incorporates non-refoulement and the refugee definition, which underlie all the refugee decrees. The date field is a placeholder (year only).",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "nationality_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 146 de 1994, approves the International Convention on the Protection of the Rights of All Migrant Workers and Members of their Families",
+    "kind": "law",
+    "date": "1994-07-13",
+    "in_force": null,
+    "amends": "Treaty baseline",
+    "what_changes": "The migrant workers' convention is part of the bloque de constitucionalidad; Decreto 216 de 2021 cites it (arts. 68-69) on irregular work. Relevant for equal labour treatment and regularisation. Date unconfirmed.",
+    "groups": [
+     "labor_a",
+     "labor_b",
+     "labor_c",
+     "nationality_b",
+     "expulsion_b",
+     "liberty_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 17 de 1971 (approves the Vienna Convention on Consular Relations) and Ley 70 de 1986 (approves UN Convention against Torture)",
+    "kind": "law",
+    "date": "1971-01-01",
+    "in_force": null,
+    "amends": "Treaty baseline",
+    "what_changes": "Consular notification and access for detained foreigners (VCCR art. 36); the ban on torture and on return to a risk of torture (CAT art. 3). The date field is a placeholder (year only).",
+    "groups": [
+     "liberty_a",
+     "liberty_b",
+     "expulsion_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Código Sustantivo del Trabajo (Decretos 2663 y 3743 de 1950, adopted by Ley 141 de 1961), arts. 10, 74-75",
+    "kind": "decree with force of law",
+    "date": "1950-08-05",
+    "in_force": null,
+    "amends": "Labour baseline",
+    "what_changes": "Equal treatment of workers (art. 10). Arts. 74-75 required a minimum share of Colombian workers (90% ordinary, 80% specialised staff) until Ley 1429 de 2010 repealed them. Contract-breach remedies apply regardless of nationality.",
+    "groups": [
+     "labor_a",
+     "labor_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 100 de 1993, Sistema de Seguridad Social Integral",
+    "kind": "law",
+    "date": "1993-12-23",
+    "in_force": null,
+    "amends": "Social security and health baseline",
+    "what_changes": "Baseline for pension, health (contributory and subsidised regimes) and occupational risks, including affiliation of foreigners holding a cédula de extranjería. Amended by Ley 797 de 2003, Ley 1122 de 2007 and Ley 1438 de 2011.",
+    "groups": [
+     "labor_c",
+     "health_housing"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 115 de 1994, Ley General de Educación",
+    "kind": "law",
+    "date": "1994-02-08",
+    "in_force": null,
+    "amends": "Education baseline",
+    "what_changes": "Rules on access to basic and adult education. Later regulated in Decreto 1075 de 2015.",
+    "groups": [
+     "education"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0115_1994.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1260 de 1970, Estatuto del Registro del Estado Civil",
+    "kind": "decree with force of law",
+    "date": "1970-07-27",
+    "in_force": null,
+    "amends": "Birth registration baseline",
+    "what_changes": "Birth registration of everyone born in Colombia, including children of foreign parents. Basis for the later Registraduría measures (Resolución 8470 de 2019).",
+    "groups": [
+     "personhood",
+     "nationality_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1260_1970.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 100 de 1980 (Código Penal) and Decreto 2700 de 1991 (Código de Procedimiento Penal)",
+    "kind": "decree with force of law",
+    "date": "1980-01-23",
+    "in_force": null,
+    "amends": "Criminal baseline on 2000-01-01; replaced by Ley 599 de 2000 and Ley 600 de 2000 from 2001-07-24",
+    "what_changes": "Baseline criminal law and procedure: trafficking (trata de mujeres), interpreter, defence, victims as parte civil, and accessory expulsion of foreigners.",
+    "groups": [
+     "due_process",
+     "life",
+     "liberty_b",
+     "expulsion_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 01 de 1984, Código Contencioso Administrativo",
+    "kind": "decree with force of law",
+    "date": "1984-01-02",
+    "in_force": null,
+    "amends": "Administrative procedure baseline; replaced by Ley 1437 de 2011 from 2012-07-02",
+    "what_changes": "Administrative appeals (recursos de reposición y apelación) and judicial review (nulidad y restablecimiento) against deportation, expulsion and visa decisions.",
+    "groups": [
+     "expulsion_b",
+     "family",
+     "due_process"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 65 de 1993, Código Penitenciario y Carcelario",
+    "kind": "law",
+    "date": "1993-08-19",
+    "in_force": null,
+    "amends": "Detention baseline; amended by Ley 1709 de 2014",
+    "what_changes": "Conditions of detention, treatment of detained foreigners and consular communication in prisons.",
+    "groups": [
+     "liberty_a",
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0065_1993.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 3 de 1991, Sistema Nacional de Vivienda de Interés Social / subsidio familiar de vivienda",
+    "kind": "law",
+    "date": "1991-01-15",
+    "in_force": null,
+    "amends": "Housing baseline",
+    "what_changes": "Housing subsidy rules (who is eligible). Check whether foreigners are excluded, here and in later rules (Decreto 2190 de 2009, Ley 1537 de 2012, Decreto 1077 de 2015).",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 589 de 2000, tipifica genocidio, desaparición forzada, desplazamiento forzado y tortura",
+    "kind": "law",
+    "date": "2000-07-06",
+    "in_force": null,
+    "amends": "Decreto 100 de 1980 (Código Penal)",
+    "what_changes": "Makes torture and enforced disappearance crimes, applicable to anyone.",
+    "groups": [
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0589_2000.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 599 de 2000, Código Penal",
+    "kind": "law",
+    "date": "2000-07-24",
+    "in_force": "2001-07-24",
+    "amends": "Replaces Decreto 100 de 1980",
+    "what_changes": "New criminal code: art. 188 tráfico de migrantes (smuggling), art. 178 torture, art. 147 ff., and accessory penalty of expulsion of foreigners (art. 43). Unauthorised entry itself is not a crime.",
+    "groups": [
+     "life",
+     "due_process",
+     "liberty_b",
+     "expulsion_a"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 600 de 2000, Código de Procedimiento Penal",
+    "kind": "law",
+    "date": "2000-07-24",
+    "in_force": "2001-07-24",
+    "amends": "Replaces Decreto 2700 de 1991",
+    "what_changes": "Criminal procedure until Ley 906 de 2004 was phased in: right to an interpreter, defence, and the victim as parte civil.",
+    "groups": [
+     "due_process",
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0600_2000.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2107 de 2001 (8 oct.), disposiciones sobre expedición de visas, control y regularización de extranjeros",
+    "kind": "decree or regulation",
+    "date": "2001-10-08",
+    "in_force": null,
+    "amends": "Repeals Decreto 2371 de 1996 and Decreto 2073 de 1999 (art. 176); itself repealed by Decreto 4000 de 2004 except arts. 28-38",
+    "what_changes": "New visa system: visa categories, beneficiaries, change of category, regularisation, deportation and expulsion, sanctions, salvoconducto. DAS was the control authority.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_a",
+     "expulsion_b",
+     "liberty_a",
+     "personhood",
+     "nationality_b",
+     "due_process"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 715 de 2001, normas orgánicas en materia de recursos y competencias (SGP: health and education)",
+    "kind": "law",
+    "date": "2001-12-21",
+    "in_force": null,
+    "amends": "Ley 60 de 1993",
+    "what_changes": "Gives departments and municipalities responsibility for care of the 'población pobre no asegurada', the basis for financing emergency care of uninsured migrants. Also governs education funding.",
+    "groups": [
+     "health_housing",
+     "education"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0715_2001.html",
+    "opened": false
+   },
+   {
+    "instrument": "Acto Legislativo 01 de 2002, por medio del cual se reforma el artículo 96 de la Constitución Política",
+    "kind": "constitutional reform",
+    "date": "2002-01-31",
+    "in_force": null,
+    "amends": "Constitución art. 96",
+    "what_changes": "Reforms who is Colombian by birth and by adoption: children of Colombians born abroad who later settle in Colombia or register at a consulate; dual nationality is kept. Issued 25 Jan 2002, published in Diario Oficial 44.693 on 31 Jan 2002.",
+    "groups": [
+     "nationality_a",
+     "nationality_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/acto_legislativo_01_2002.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1384 de 2002 (migration; amended Decreto 2107 de 2001)",
+    "kind": "decree or regulation",
+    "date": "2002-01-01",
+    "in_force": null,
+    "amends": "Decreto 2107 de 2001; repealed by art. 125 Decreto 4000 de 2004",
+    "what_changes": "Amended the 2001 visa and control rules. I could not check its content or exact date; the date field is a placeholder (year only).",
+    "groups": [
+     "family",
+     "labor_b",
+     "expulsion_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 747 de 2002, reforma Código Penal (trata de personas, art. 188A)",
+    "kind": "law",
+    "date": "2002-07-19",
+    "in_force": null,
+    "amends": "Ley 599 de 2000 art. 188; adds arts. 188A, 188B",
+    "what_changes": "Rewrites the smuggling offence (art. 188) and creates the offence of trafficking in persons (art. 188A) with aggravating circumstances. Penalties were later raised by Ley 890 de 2004.",
+    "groups": [
+     "life",
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 2450 de 2002 (30 oct.), procedimiento para el reconocimiento de la condición de refugiado",
+    "kind": "decree or regulation",
+    "date": "2002-10-30",
+    "in_force": null,
+    "amends": "Replaces Decreto 1598 de 1995; repealed by Decreto 4503 de 2009",
+    "what_changes": "Refugee status procedure 2002-2009: application, Comisión Asesora, salvoconducto, appeals, non-refoulement.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "due_process"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4503_2009.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 800 de 2003, aprueba la Convención contra la Delincuencia Organizada Transnacional y su Protocolo contra la trata (Palermo)",
+    "kind": "law",
+    "date": "2003-03-13",
+    "in_force": null,
+    "amends": "Treaty incorporation",
+    "what_changes": "Approves the Palermo trafficking and smuggling protocols: protection of victims and of smuggled migrants. Date unconfirmed.",
+    "groups": [
+     "life",
+     "due_process"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 3521 de 2003 (migration; amended Decreto 2107 de 2001)",
+    "kind": "decree or regulation",
+    "date": "2003-12-01",
+    "in_force": null,
+    "amends": "Decreto 2107 de 2001; repealed by Decreto 4000 de 2004",
+    "what_changes": "Amended the visa and control rules. Content and exact date not checked; the date field is a placeholder.",
+    "groups": [
+     "family",
+     "labor_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1239 de 2003, crea la Comisión Nacional Intersectorial de Migración",
+    "kind": "decree or regulation",
+    "date": "2003-05-01",
+    "in_force": null,
+    "amends": "Migration policy institutions",
+    "what_changes": "Creates the intersectoral migration commission (policy coordination). Indirect relevance only. Exact date not checked; the date field is a placeholder.",
+    "groups": [
+     "nationality_b"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Comunidad Andina Decisión 545 (Instrumento Andino de Migración Laboral, 2003) and Decisión 583 (Instrumento Andino de Seguridad Social, 2004); Decisión 503 (2001, identity documents for travel)",
+    "kind": "other",
+    "date": "2003-06-25",
+    "in_force": null,
+    "amends": "Supranational law directly applicable in Colombia",
+    "what_changes": "Andean workers get equal labour treatment and equal social security, and Andean identity cards are accepted for travel. Dates unconfirmed.",
+    "groups": [
+     "labor_a",
+     "labor_c",
+     "personhood"
+    ],
+    "url": "https://www.comunidadandina.org",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 797 de 2003, reforma Sistema General de Pensiones",
+    "kind": "law",
+    "date": "2003-01-29",
+    "in_force": null,
+    "amends": "Ley 100 de 1993",
+    "what_changes": "Pension reform, including compulsory affiliation of foreign workers who are not covered by their own country's system.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0797_2003.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 906 de 2004, Código de Procedimiento Penal (accusatory system)",
+    "kind": "law",
+    "date": "2004-08-31",
+    "in_force": "2005-01-01",
+    "amends": "Replaces Ley 600 de 2000 (phased in by district from 2005 to 2008)",
+    "what_changes": "Rights to an interpreter (art. 8) and to a public defender, victims' rights to take part in proceedings (arts. 11, 132 ff.), and judicial review of detention (control de garantías).",
+    "groups": [
+     "due_process",
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0906_2004.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 890 de 2004, modifica el Código Penal (aumento de penas)",
+    "kind": "law",
+    "date": "2004-07-07",
+    "in_force": "2005-01-01",
+    "amends": "Ley 599 de 2000 (art. 14 raises penalties incl. arts. 188, 188A)",
+    "what_changes": "Raises penalties for smuggling and trafficking from 1 Jan 2005.",
+    "groups": [
+     "life"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 4000 de 2004 (30 nov.), disposiciones sobre la expedición de visas, control de extranjeros y otras disposiciones en materia de migración",
+    "kind": "decree or regulation",
+    "date": "2004-12-01",
+    "in_force": "2005-02-01",
+    "amends": "Repeals Decreto 2107 de 2001 (except arts. 28-38), Decretos 2408 de 1999, 1384 de 2002, 3521 de 2003; amended by Decreto 2622 de 2009 and others; largely repealed by art. 76 Decreto 834 de 2013 (remaining parts compiled in Decreto 1067 de 2015)",
+    "what_changes": "Main migration regulation 2005-2013: visa categories and beneficiaries (family), change of visa, cédula de extranjería, duties to report foreign workers and guests, sanctions, deportation (art. 101-102) and expulsion (art. 104-105) by DAS resolution with administrative appeals. Takes effect 2 months after publication; Title XIV chapters II and III apply immediately.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_a",
+     "expulsion_b",
+     "liberty_a",
+     "liberty_b",
+     "personhood",
+     "nationality_b",
+     "due_process"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 941 de 2005, organiza el Sistema Nacional de Defensoría Pública",
+    "kind": "law",
+    "date": "2005-01-14",
+    "in_force": null,
+    "amends": "Ley 24 de 1992",
+    "what_changes": "State-funded defence in criminal matters, available to everyone. Check whether it reaches migration proceedings.",
+    "groups": [
+     "due_process"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0941_2005.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 962 de 2005 (antitrámites), arts. 38-41",
+    "kind": "law",
+    "date": "2005-07-08",
+    "in_force": null,
+    "amends": "Ley 43 de 1993 arts. 3, 5, 6, 9",
+    "what_changes": "Naturalisation now requires 5 years of residence counted from the resident visa (2 years for spouses or permanent partners of Colombians or parents of Colombian children; 1 year for Latin Americans subject to reciprocity). The President may waive requirements. Stateless children born in Colombia are Colombian without proof of domicile.",
+    "groups": [
+     "nationality_a",
+     "nationality_b"
+    ],
+    "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 985 de 2005 (26 ago.), medidas contra la trata de personas y normas para la atención y protección de las víctimas",
+    "kind": "law",
+    "date": "2005-08-26",
+    "in_force": null,
+    "amends": "Ley 599 de 2000 art. 188A, 188B; new trafficking framework",
+    "what_changes": "Trafficking offence and victim-protection system: immediate and medium-term assistance, including for foreign victims (migration regularisation and safe return). Creates the Comité Interinstitucional.",
+    "groups": [
+     "life",
+     "due_process",
+     "vulnerable"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1070 de 2006 (31 jul.), reglamenta el voto de extranjeros residentes en Colombia",
+    "kind": "law",
+    "date": "2006-07-31",
+    "in_force": null,
+    "amends": "Implements Constitución art. 100",
+    "what_changes": "Foreign residents may vote in municipal and district elections and consultations if they hold a resident visa, have 5 continuous years of residence and a residence cédula de extranjería, and register with the Registraduría. Does not cover standing for office.",
+    "groups": [
+     "political"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1070_2006.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1098 de 2006, Código de la Infancia y la Adolescencia",
+    "kind": "law",
+    "date": "2006-11-08",
+    "in_force": "2007-05-08",
+    "amends": "Replaces Decreto 2737 de 1989 (Código del Menor)",
+    "what_changes": "Protection of all children in the territory: birth registration and identity (art. 25), health, education, the restoration-of-rights procedure (ICBF), and limits on deprivation of liberty of children.",
+    "groups": [
+     "vulnerable",
+     "personhood",
+     "education",
+     "health_housing",
+     "liberty_a"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1122 de 2007, modifica el Sistema General de Seguridad Social en Salud",
+    "kind": "law",
+    "date": "2007-01-09",
+    "in_force": null,
+    "amends": "Ley 100 de 1993",
+    "what_changes": "Health system reform: affiliation and emergency care.",
+    "groups": [
+     "health_housing",
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1122_2007.html",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia C-075 de 2007 (and C-811 de 2007, C-336 de 2008, C-029 de 2009, C-577 de 2011)",
+    "kind": "court ruling",
+    "date": "2007-02-07",
+    "in_force": null,
+    "amends": "Ley 54 de 1990 and other laws on permanent unions",
+    "what_changes": "Extends recognition of permanent unions to same-sex couples step by step (property, health, pension, and in C-029/09 many other rights). Relevant for partner visas and beneficiaries.",
+    "groups": [
+     "family"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-075-07.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia C-834 de 2007 (10 oct.)",
+    "kind": "court ruling",
+    "date": "2007-10-10",
+    "in_force": null,
+    "amends": "Ley 789 de 2002 art. 1 (Sistema de Protección Social 'para los colombianos')",
+    "what_changes": "Holds that foreigners hold fundamental rights on equal terms within the limits of art. 100, and that the reference to Colombians in the social protection system is not discriminatory. Leading ruling on foreigners' rights, social security and labour.",
+    "groups": [
+     "labor_c",
+     "labor_a",
+     "civil_liberties",
+     "health_housing"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-834-07.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 4786 de 2008, adopta la Estrategia Nacional Integral contra la Trata de Personas 2007-2012",
+    "kind": "decree or regulation",
+    "date": "2008-12-19",
+    "in_force": null,
+    "amends": "Regulates Ley 985 de 2005",
+    "what_changes": "National anti-trafficking strategy, including protection and assistance for foreign victims. Date unconfirmed.",
+    "groups": [
+     "life",
+     "vulnerable"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1257 de 2008, normas de sensibilización, prevención y sanción de formas de violencia y discriminación contra las mujeres",
+    "kind": "law",
+    "date": "2008-12-04",
+    "in_force": null,
+    "amends": "Código Penal, Ley 294 de 1996 and others",
+    "what_changes": "Rights of women victims of violence to protection, health care, housing and legal assistance, regardless of nationality.",
+    "groups": [
+     "vulnerable",
+     "due_process"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1257_2008.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2622 de 2009 (13 jul.), modifica y adiciona el Decreto 4000 de 2004 sobre expedición de visas y control de extranjeros",
+    "kind": "decree or regulation",
+    "date": "2009-07-13",
+    "in_force": null,
+    "amends": "Decreto 4000 de 2004 (several articles, e.g. art. 98 obligations); repealed by Decreto 834 de 2013",
+    "what_changes": "Amends visa categories, registration and reporting duties, and sanctions in the 2004 regime.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_b",
+     "personhood"
+    ],
+    "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=1771920",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 3970 de 2008 (possible amendment of Decreto 4000 de 2004)",
+    "kind": "decree or regulation",
+    "date": "2008-10-01",
+    "in_force": null,
+    "amends": "Decreto 4000 de 2004 (to check)",
+    "what_changes": "Possible amendment of the visa decree. Unconfirmed lead: check the vigencia notes of Decreto 4000 on SUIN. The date field is a placeholder.",
+    "groups": [
+     "family",
+     "labor_b"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia C-893 de 2009 (conditional exequibility of Ley 43 de 1993 art. 5, as amended by Ley 962 de 2005)",
+    "kind": "court ruling",
+    "date": "2009-12-02",
+    "in_force": null,
+    "amends": "Ley 43 de 1993 art. 5",
+    "what_changes": "Conditional ruling on the reciprocity requirement for naturalisation of Latin Americans. The ruling number and date are my inference from the vigencia note; confirm them.",
+    "groups": [
+     "nationality_a"
+    ],
+    "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia C-288 de 2009",
+    "kind": "court ruling",
+    "date": "2009-04-22",
+    "in_force": null,
+    "amends": "Law approving a migration-related treaty (to check)",
+    "what_changes": "Restates that foreigners in principle have the same rights as nationals, with equal treatment in transit and stay. Check which law it reviewed.",
+    "groups": [
+     "civil_liberties",
+     "nationality_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/c-288_2009.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 4503 de 2009 (19 nov.), modifica el procedimiento para el reconocimiento de la condición de refugiado",
+    "kind": "decree or regulation",
+    "date": "2009-11-19",
+    "in_force": null,
+    "amends": "Repeals Decreto 2450 de 2002; repealed by art. 38 Decreto 2840 de 2013",
+    "what_changes": "Refugee procedure 2009-2013: time limits for applying, salvoconducto, Comisión Asesora, appeals, non-refoulement, and family members.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "due_process",
+     "family"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4503_2009.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1346 de 2009, aprueba la Convención sobre los Derechos de las Personas con Discapacidad",
+    "kind": "law",
+    "date": "2009-07-31",
+    "in_force": null,
+    "amends": "Treaty incorporation",
+    "what_changes": "Rights of persons with disabilities, including migrants.",
+    "groups": [
+     "vulnerable"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1429 de 2010, Ley de Formalización y Generación de Empleo",
+    "kind": "law",
+    "date": "2010-12-29",
+    "in_force": null,
+    "amends": "Repeals Código Sustantivo del Trabajo arts. 74 and 75 (art. 65)",
+    "what_changes": "Removes the required minimum share of Colombian workers, so employers may hire foreigners freely.",
+    "groups": [
+     "labor_a"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1429_2010.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1437 de 2011, Código de Procedimiento Administrativo y de lo Contencioso Administrativo",
+    "kind": "law",
+    "date": "2011-01-18",
+    "in_force": "2012-07-02",
+    "amends": "Replaces Decreto 01 de 1984",
+    "what_changes": "Administrative appeals and judicial review (nulidad y restablecimiento, medidas cautelares) for deportation, expulsion, visa denials and refugee decisions.",
+    "groups": [
+     "expulsion_b",
+     "family",
+     "due_process"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1437_2011.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1438 de 2011, reforma el Sistema General de Seguridad Social en Salud",
+    "kind": "law",
+    "date": "2011-01-19",
+    "in_force": null,
+    "amends": "Ley 100 de 1993, Ley 1122 de 2007",
+    "what_changes": "Universal health coverage goals and emergency care. Basis for care of uninsured people.",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1438_2011.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1453 de 2011 (Seguridad Ciudadana)",
+    "kind": "law",
+    "date": "2011-06-24",
+    "in_force": null,
+    "amends": "Ley 599 de 2000 (adds arts. 188C tráfico de niñas, niños y adolescentes, 188D uso de menores), Ley 906 de 2004",
+    "what_changes": "New offences of child trafficking and use of minors; changes to criminal procedure, including detention rules.",
+    "groups": [
+     "life",
+     "vulnerable",
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1453_2011.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1465 de 2011, crea el Sistema Nacional de Migraciones",
+    "kind": "law",
+    "date": "2011-06-29",
+    "in_force": null,
+    "amends": "New",
+    "what_changes": "Framework for migration policy (mainly Colombians abroad) built on human-rights principles.",
+    "groups": [
+     "civil_liberties"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1465_2011.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto-Ley 4062 de 2011, crea la Unidad Administrativa Especial Migración Colombia (and Decreto 4057 de 2011, supresión del DAS)",
+    "kind": "decree with force of law",
+    "date": "2011-10-31",
+    "in_force": null,
+    "amends": "Transfers DAS migration functions",
+    "what_changes": "Migration Colombia becomes the authority for migration control, foreigners' register, verification, deportation and expulsion.",
+    "groups": [
+     "expulsion_b",
+     "personhood",
+     "liberty_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1482 de 2011 (antidiscriminación), amended by Ley 1752 de 2015",
+    "kind": "law",
+    "date": "2011-11-30",
+    "in_force": null,
+    "amends": "Ley 599 de 2000 (adds arts. 134A-134C)",
+    "what_changes": "Makes discrimination and harassment on grounds of race, nationality, sex, religion and other grounds crimes (Ley 1752 de 2015, 3 June 2015, adds disability).",
+    "groups": [
+     "civil_liberties",
+     "labor_a"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1482_2011.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1565 de 2012, incentivos para el retorno de colombianos",
+    "kind": "law",
+    "date": "2012-07-31",
+    "in_force": null,
+    "amends": "New; regulated by Decreto 1000 de 2013 and Decreto 1288 de 2018",
+    "what_changes": "Return support. Mainly for nationals, but relevant to mixed families coming from Venezuela.",
+    "groups": [
+     "family"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1565_2012.html",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1618 de 2013, garantiza el pleno ejercicio de los derechos de las personas con discapacidad",
+    "kind": "law",
+    "date": "2013-02-27",
+    "in_force": null,
+    "amends": "Statutory law implementing CRPD",
+    "what_changes": "Special protections for persons with disabilities.",
+    "groups": [
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1618_2013.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 834 de 2013, disposiciones en materia migratoria",
+    "kind": "decree or regulation",
+    "date": "2013-04-24",
+    "in_force": null,
+    "amends": "Repeals most of Decreto 4000 de 2004 (art. 76); compiled in Decreto 1067 de 2015",
+    "what_changes": "New migration rules: Migration Colombia's powers, visas (categories set by resolution), entry permits, irregular stay (art. 27), causes for refusing entry, register and cédula de extranjería, duties to report, and sanctions. Date of 24 April 2013 is from memory; confirm.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_a",
+     "expulsion_b",
+     "personhood",
+     "nationality_b",
+     "liberty_a"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 1701 de 2013, Migración Colombia, Política institucional de Derechos Humanos",
+    "kind": "resolution or administrative act",
+    "date": "2013-01-01",
+    "in_force": null,
+    "amends": "Internal policy",
+    "what_changes": "Human-rights policy and procedures for migration officers: treatment during verification and detention, and vulnerable groups. Date unconfirmed; the date field is a placeholder (year only).",
+    "groups": [
+     "liberty_b",
+     "vulnerable"
+    ],
+    "url": "https://www.migracioncolombia.gov.co/normativa-y-documentacion/politicas/politicas-y-lineamientos",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 1636 de 2013, Mecanismo de Protección al Cesante",
+    "kind": "law",
+    "date": "2013-06-18",
+    "in_force": null,
+    "amends": "New",
+    "what_changes": "Unemployment protection scheme (Fondo FOSFEC) for workers who paid into Cajas de Compensación. Check whether foreigners can access it.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1636_2013.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2840 de 2013, procedimiento para el reconocimiento de la condición de refugiado",
+    "kind": "decree or regulation",
+    "date": "2013-12-06",
+    "in_force": null,
+    "amends": "Repeals Decreto 4503 de 2009 (art. 38); compiled in Decreto 1067 de 2015 (Parte 2, Libro 2, Título 3)",
+    "what_changes": "Current refugee procedure: application deadline, salvoconducto, Comisión Asesora (CONARE), reposición appeal, non-refoulement, family extension, and children. Date from memory; confirm.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "due_process",
+     "family",
+     "vulnerable"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia T-956 de 2013",
+    "kind": "court ruling",
+    "date": "2013-12-19",
+    "in_force": null,
+    "amends": "Interpretation of deportation/expulsion rules",
+    "what_changes": "Due process for foreigners in migration sanction proceedings and family unity when deporting or expelling.",
+    "groups": [
+     "expulsion_b",
+     "family",
+     "due_process"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2013/t-956-13.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1709 de 2014, reforma Código Penitenciario y Carcelario",
+    "kind": "law",
+    "date": "2014-01-20",
+    "in_force": null,
+    "amends": "Ley 65 de 1993, Ley 599 de 2000, Ley 906 de 2004",
+    "what_changes": "Detention conditions, dignity in prisons, and alternatives to imprisonment.",
+    "groups": [
+     "liberty_b"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1709_2014.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1069 de 2014, reglamenta parcialmente la Ley 985 de 2005",
+    "kind": "decree or regulation",
+    "date": "2014-06-12",
+    "in_force": null,
+    "amends": "Regulates Ley 985 de 2005; compiled in Decreto 1066 de 2015",
+    "what_changes": "Assistance for trafficking victims (immediate and medium-term: health, accommodation, legal help, migration regularisation) and the competent authorities.",
+    "groups": [
+     "life",
+     "due_process",
+     "vulnerable"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 532 de 2015 (2 feb.), Ministerio de Relaciones Exteriores, disposiciones en materia de visas",
+    "kind": "resolution or administrative act",
+    "date": "2015-02-02",
+    "in_force": null,
+    "amends": "Visa resolution under Decreto 834 de 2013; repealed by Resolución 5512 de 2015",
+    "what_changes": "Visa categories (business, temporary, resident) and their beneficiaries. The visa resolutions of 2013-2014 that came before it are not yet identified.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "nationality_a"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_6045_2017.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1751 de 2015, Ley Estatutaria de Salud",
+    "kind": "law",
+    "date": "2015-02-16",
+    "in_force": null,
+    "amends": "Health system",
+    "what_changes": "Health is a fundamental right; emergency care cannot be refused (art. 14).",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1751_2015.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1067 de 2015 (26 may.), Decreto Único Reglamentario del Sector Administrativo de Relaciones Exteriores",
+    "kind": "decree or regulation",
+    "date": "2015-05-26",
+    "in_force": null,
+    "amends": "Compiles Decreto 834 de 2013, remaining Decreto 4000 de 2004, Decreto 2840 de 2013, nationality and consular regulations",
+    "what_changes": "Single compiled text: migration control (Parte 2, Título 1, Capítulo 11), deportation and expulsion (Capítulo 13: grounds, administrative appeals, expulsion appeals with suspensive effect), refugee procedure (Título 3), and nationality. Amended many times (Decretos 1743 de 2015, 1814 de 2015, 1325 de 2016, 1288 de 2018, ...).",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "expulsion_a",
+     "expulsion_b",
+     "personhood",
+     "nationality_a",
+     "nationality_b",
+     "liberty_a",
+     "due_process"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Decretos únicos reglamentarios of 26 May 2015: Decreto 1066 de 2015 (Interior, incl. trafficking), Decreto 1069 de 2015 (Justicia), Decreto 1072 de 2015 (Trabajo), Decreto 1075 de 2015 (Educación), Decreto 1077 de 2015 (Vivienda); Decreto 780 de 2016 (6 May 2016, Salud)",
+    "kind": "decree or regulation",
+    "date": "2015-05-26",
+    "in_force": null,
+    "amends": "Compile sectoral regulations",
+    "what_changes": "Compiled sectoral rules: trafficking victim assistance, labour (later the PEPFF), school enrolment, housing subsidy eligibility, and health affiliation (Decreto 780, later amended for migrants).",
+    "groups": [
+     "life",
+     "labor_a",
+     "labor_c",
+     "education",
+     "health_housing"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1743 de 2015, modifica el Decreto 1067 de 2015",
+    "kind": "decree or regulation",
+    "date": "2015-08-31",
+    "in_force": null,
+    "amends": "Decreto 1067 de 2015 arts. 2.2.1.11.2 (art. 43), 2.2.1.11.4.1 (art. 52), 2.2.1.13.1.3 (art. 69) and many others",
+    "what_changes": "Rewrites much of the migration chapter: discretionary authority to admit foreigners, register of foreigners, and the re-entry ban after deportation (6 months to 10 years). Exact date unconfirmed.",
+    "groups": [
+     "expulsion_b",
+     "personhood",
+     "family",
+     "labor_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 5512 de 2015 (4 sept.), Ministerio de Relaciones Exteriores, disposiciones en materia de visas",
+    "kind": "resolution or administrative act",
+    "date": "2015-09-04",
+    "in_force": null,
+    "amends": "Repeals Resolución 532 de 2015; repealed by Resolución 6045 de 2017",
+    "what_changes": "Visa types: business (NE), temporary (TP, incl. spouse or permanent partner of a Colombian, refugee, Mercosur) and resident (RE). Beneficiaries: spouse or permanent partner, parents, and dependent children under 25.",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "nationality_a",
+     "nationality_b"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=71484",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto Legislativo 1770 de 2015 (estado de emergencia económica, social y ecológica en municipios de frontera) and Decreto Legislativo 1772 de 2015 (7 sept.), reunificación familiar de colombianos deportados/expulsados de Venezuela",
+    "kind": "decree with force of law",
+    "date": "2015-09-07",
+    "in_force": null,
+    "amends": "Emergency measures; reviewed by Corte Constitucional C-670 de 2015 and C-702 de 2015",
+    "what_changes": "Venezuelan spouses or partners of Colombians deported from Venezuela get special entry and stay permits, and naturalisation requirements are waived or relaxed.",
+    "groups": [
+     "family",
+     "nationality_a",
+     "nationality_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1772_2015.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1814 de 2015 (14 sept.), reglamenta el Decreto 1772 de 2015",
+    "kind": "decree or regulation",
+    "date": "2015-09-14",
+    "in_force": null,
+    "amends": "Adds Título 6 to Parte 2, Libro 2 of Decreto 1067 de 2015",
+    "what_changes": "Creates a free Permiso Especial de Ingreso y Permanencia and a Permiso Especial Temporal de Permanencia for Venezuelan spouses or partners of deported Colombians, and exempts them from naturalisation requirements.",
+    "groups": [
+     "family",
+     "nationality_a",
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1814_2015.html",
+    "opened": true
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia C-683 de 2015 (same-sex adoption) and SU-214 de 2016 (28 abr., same-sex civil marriage)",
+    "kind": "court ruling",
+    "date": "2016-04-28",
+    "in_force": null,
+    "amends": "Código Civil art. 113 interpretation",
+    "what_changes": "Same-sex couples may marry civilly; relevant to recognising foreign spouses for visas and naturalisation.",
+    "groups": [
+     "family"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2016/SU214-16.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1036 de 2016, Estrategia Nacional para la Lucha contra la Trata de Personas 2016-2018",
+    "kind": "decree or regulation",
+    "date": "2016-06-24",
+    "in_force": null,
+    "amends": "Decreto 1066 de 2015",
+    "what_changes": "Updated anti-trafficking strategy (prevention, protection, assistance, investigation).",
+    "groups": [
+     "life",
+     "vulnerable"
+    ],
+    "url": "https://www.suin-juriscol.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1801 de 2016, Código Nacional de Policía y Convivencia",
+    "kind": "law",
+    "date": "2016-07-29",
+    "in_force": "2017-01-30",
+    "amends": "Replaces Decreto 1355 de 1970",
+    "what_changes": "Police powers: 'traslado por protección', use of force, and the rules on assembly and protest (arts. 47 ff.), which also apply to foreigners.",
+    "groups": [
+     "civil_liberties",
+     "liberty_b",
+     "life"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1325 de 2016, modifica el Decreto 1067 de 2015 (permisos)",
+    "kind": "decree or regulation",
+    "date": "2016-08-10",
+    "in_force": null,
+    "amends": "Repeals Decreto 1067 arts. 2.2.1.11.2.6-2.2.1.11.2.11 (art. 3); amends art. 2.2.1.11.2.5",
+    "what_changes": "Takes entry and stay permits out of the decree and lets Migración Colombia set them by resolution. Exact date unconfirmed.",
+    "groups": [
+     "personhood",
+     "labor_b",
+     "nationality_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 1220 de 2016, Migración Colombia, Permisos de Ingreso y Permanencia, Permisos Temporales de Permanencia, Tarjeta de Movilidad Fronteriza",
+    "kind": "resolution or administrative act",
+    "date": "2016-08-12",
+    "in_force": null,
+    "amends": "Implements Decreto 1325 de 2016",
+    "what_changes": "Visitor permits (PIP and PTP: types, maximum stay, cancellation), the border transit card (TMF) and border transit authorisation. Later amended (e.g. Resolución 1845 de 2017).",
+    "groups": [
+     "personhood",
+     "labor_b",
+     "nationality_b"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_1220_2016.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 866 de 2017, atenciones iniciales de urgencia a nacionales de países fronterizos",
+    "kind": "decree or regulation",
+    "date": "2017-05-25",
+    "in_force": null,
+    "amends": "Adds chapter to Decreto 780 de 2016 (art. 2.9.2.6.1 ff.)",
+    "what_changes": "Leftover health funds may pay for initial emergency care of uninsured nationals of neighbouring countries, including irregular migrants.",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=81836",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencias T-250 de 2017 and T-421 de 2017 (health of Venezuelan migrants)",
+    "kind": "court ruling",
+    "date": "2017-04-25",
+    "in_force": null,
+    "amends": "Interpretation",
+    "what_changes": "Irregular migrants' right to emergency health care and their duty to regularise. Dates approximate.",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 5797 de 2017 (25 jul.), Ministerio de Relaciones Exteriores, crea el Permiso Especial de Permanencia (PEP); Resolución 1272 de 2017 (28 jul.), Migración Colombia, implementa el PEP",
+    "kind": "resolution or administrative act",
+    "date": "2017-07-25",
+    "in_force": null,
+    "amends": "New regularisation mechanism",
+    "what_changes": "Regularisation of Venezuelans who entered with a passport through an official crossing before 28 July 2017 and have no criminal record. The PEP lasts 90 days, renewable up to 2 years, allows any lawful work, and serves as identification.",
+    "groups": [
+     "nationality_b",
+     "personhood",
+     "labor_a",
+     "labor_b",
+     "health_housing",
+     "education"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/listados/tematica2.jsp?subtema=30717&cadena=",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 6045 de 2017 (2 ago.), Ministerio de Relaciones Exteriores, disposiciones en materia de visas",
+    "kind": "resolution or administrative act",
+    "date": "2017-08-02",
+    "in_force": "2017-11-01",
+    "amends": "Repeals Resolución 5512 de 2015; replaced by Resolución 5477 de 2022",
+    "what_changes": "Three visa types: visitor (V), migrant (M) and resident (R). Defines spouse/partner and family (beneficiary) visas, Mercosur and refugee migrant visas, and the path to residence after continuous time in M status. Effective 90 days after publication (approximate date).",
+    "groups": [
+     "family",
+     "labor_a",
+     "labor_b",
+     "nationality_a",
+     "nationality_b"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_6045_2017.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 3015 de 2017, Ministerio de Salud, incluye el PEP como documento válido de identificación en los sistemas de información del Sistema de Protección Social",
+    "kind": "resolution or administrative act",
+    "date": "2017-08-18",
+    "in_force": null,
+    "amends": "Health/protection information systems",
+    "what_changes": "PEP holders can enrol in health and social protection using the PEP. Exact date unconfirmed.",
+    "groups": [
+     "health_housing",
+     "labor_c",
+     "personhood"
+    ],
+    "url": "https://www.minsalud.gov.co",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia SU-677 de 2017 (15 nov.)",
+    "kind": "court ruling",
+    "date": "2017-11-15",
+    "in_force": null,
+    "amends": "Interpretation of health system rules",
+    "what_changes": "Irregular migrants are entitled to emergency care, including prenatal care and childbirth for a pregnant Venezuelan woman.",
+    "groups": [
+     "health_housing",
+     "vulnerable"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2017/SU677-17.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 2228 de 2017 (27 dic.), modifica art. 2.1.5.1 del Decreto 780 de 2016 (afiliados al Régimen Subsidiado)",
+    "kind": "decree or regulation",
+    "date": "2017-12-27",
+    "in_force": null,
+    "amends": "Decreto 780 de 2016 art. 2.1.5.1",
+    "what_changes": "Poor Venezuelan PEP holders can join the subsidised health regime. Further amended by Decreto 064 de 2020 (outside the window).",
+    "groups": [
+     "health_housing",
+     "labor_c"
+    ],
+    "url": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%202228%20DEL%2027%20DE%20DICIEMBRE%20DE%202017.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1873 de 2017 (Presupuesto 2018), art. 140",
+    "kind": "law",
+    "date": "2017-12-20",
+    "in_force": null,
+    "amends": "Annual budget",
+    "what_changes": "Orders the government to design a comprehensive humanitarian care policy for migrants from Venezuela (health, etc.). Unconfirmed lead.",
+    "groups": [
+     "health_housing",
+     "vulnerable"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1873_2017.html",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 0740 de 2018 (5 feb.), Ministerio de Relaciones Exteriores, nuevo término PEP",
+    "kind": "resolution or administrative act",
+    "date": "2018-02-05",
+    "in_force": null,
+    "amends": "Resolución 5797 de 2017",
+    "what_changes": "Second PEP round, for Venezuelans present on 2 February 2018; 4 months to apply.",
+    "groups": [
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/listados/tematica2.jsp?subtema=30717&cadena=",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 542 de 2018 (21 mar.), Registro Administrativo de Migrantes Venezolanos (RAMV)",
+    "kind": "decree or regulation",
+    "date": "2018-03-21",
+    "in_force": null,
+    "amends": "New",
+    "what_changes": "Registration census of Venezuelans, including irregular ones (6 April-8 June 2018). The basis for the PEP-RAMV.",
+    "groups": [
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=159606",
+    "opened": true
+   },
+   {
+    "instrument": "Circular Conjunta 16 de 2018 (10 abr.), Ministerio de Educación Nacional y Migración Colombia, instructivo para la atención de niños, niñas y adolescentes procedentes de Venezuela en establecimientos educativos",
+    "kind": "resolution or administrative act",
+    "date": "2018-04-10",
+    "in_force": null,
+    "amends": "Education enrolment rules (Decreto 1075 de 2015)",
+    "what_changes": "Venezuelan children may enrol in public schools whatever their migration status, using an alternative ID (NES) and level-placement tests. Earlier MEN circulars, e.g. Circular 7 de 2016, are not confirmed.",
+    "groups": [
+     "education",
+     "vulnerable"
+    ],
+    "url": "https://www.mineducacion.gov.co/1780/w3-article-368675.html",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia T-210 de 2018",
+    "kind": "court ruling",
+    "date": "2018-06-01",
+    "in_force": null,
+    "amends": "Interpretation",
+    "what_changes": "Irregular migrants' right to emergency care, extended in exceptional cases to treatment of serious illness (cancer). Date approximate.",
+    "groups": [
+     "health_housing"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/2018/t-210-18.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Corte Constitucional, Sentencia T-295 de 2018 (and other 2018-2019 tutela rulings on migrants)",
+    "kind": "court ruling",
+    "date": "2018-07-24",
+    "in_force": null,
+    "amends": "Interpretation",
+    "what_changes": "Due process and rights of Venezuelan migrants (expulsion/deportation, documents). Check T-295/18 and the Uniandes 'Bitácora jurisprudencial' list of other 2018-2019 rulings. Date approximate.",
+    "groups": [
+     "expulsion_b",
+     "due_process",
+     "personhood"
+    ],
+    "url": "https://www.corteconstitucional.gov.co/relatoria/",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 1288 de 2018 (25 jul.), medidas para garantizar el acceso de las personas inscritas en el RAMV a la oferta institucional",
+    "kind": "decree or regulation",
+    "date": "2018-07-25",
+    "in_force": null,
+    "amends": "Decreto 1067 de 2015 (arts. 2.2.1.7.9, 2.2.1.7.10, 2.2.1.8.x) and PEP",
+    "what_changes": "RAMV registrants get the PEP and access to health, education, early childhood, work and degree recognition. Includes measures for returnees and mixed families.",
+    "groups": [
+     "nationality_b",
+     "health_housing",
+     "education",
+     "labor_a",
+     "personhood",
+     "family"
+    ],
+    "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 6370 de 2018 (1 ago.), Ministerio de Relaciones Exteriores, PEP para inscritos en el RAMV; Resolución 2033 de 2018, Migración Colombia (implementation)",
+    "kind": "resolution or administrative act",
+    "date": "2018-08-01",
+    "in_force": null,
+    "amends": "Resolución 5797 de 2017",
+    "what_changes": "Gives the PEP to RAMV registrants, including those who entered irregularly: regularisation regardless of how they entered.",
+    "groups": [
+     "nationality_b",
+     "personhood",
+     "labor_b"
+    ],
+    "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6370_2018.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 4386 de 2018 (9 oct.), Ministerio del Trabajo, crea el Registro Único de Trabajadores Extranjeros en Colombia (RUTEC)",
+    "kind": "resolution or administrative act",
+    "date": "2018-11-08",
+    "in_force": null,
+    "amends": "Employer reporting duties",
+    "what_changes": "Employers and contractors must register foreign workers. Signed 9 Oct 2018, published in Diario Oficial 50.771 on 8 Nov 2018.",
+    "groups": [
+     "labor_a",
+     "labor_b"
+    ],
+    "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_mtra_4386_2018.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Documento CONPES 3950 (23 nov. 2018), Estrategia para la atención de la migración desde Venezuela",
+    "kind": "other",
+    "date": "2018-11-23",
+    "in_force": null,
+    "amends": "Policy document",
+    "what_changes": "National policy for Venezuelan migration covering health, education, children, work, housing and water.",
+    "groups": [
+     "health_housing",
+     "education",
+     "labor_a",
+     "vulnerable",
+     "nationality_b"
+    ],
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=159606",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 10677 de 2018 (18 dic.), Ministerio de Relaciones Exteriores, and Resolución 3317 de 2018, Migración Colombia, nuevo término PEP",
+    "kind": "resolution or administrative act",
+    "date": "2018-12-18",
+    "in_force": null,
+    "amends": "Resolución 5797 de 2017",
+    "what_changes": "Third PEP round, for Venezuelans with a passport present on 17 Dec 2018; 4 months to apply from 21 Dec 2018.",
+    "groups": [
+     "nationality_b",
+     "personhood"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/listados/tematica2.jsp?subtema=30717&cadena=",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 872 de 2019 (5 mar.), Ministerio de Relaciones Exteriores, ingreso, tránsito y salida de venezolanos con pasaporte vencido",
+    "kind": "resolution or administrative act",
+    "date": "2019-03-05",
+    "in_force": null,
+    "amends": "Entry requirements; repealed by Resolución 2231 de 2021",
+    "what_changes": "Venezuelan passports remain valid for entry, transit and stay for up to 10 years after expiry.",
+    "groups": [
+     "personhood",
+     "nationality_b"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_0872_2019.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1955 de 2019, Plan Nacional de Desarrollo 2018-2022",
+    "kind": "law",
+    "date": "2019-05-25",
+    "in_force": null,
+    "amends": "Various",
+    "what_changes": "May contain provisions on migrant integration and on health and social protection for migrants. Unconfirmed lead.",
+    "groups": [
+     "health_housing",
+     "labor_c"
+    ],
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1955_2019.html",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 2540 de 2019 (21 may.), Ministerio de Relaciones Exteriores, and Resolución 1465 de 2019, Migración Colombia: PEP for Venezuelan former members of armed and police forces",
+    "kind": "resolution or administrative act",
+    "date": "2019-05-21",
+    "in_force": null,
+    "amends": "Resolución 5797 de 2017",
+    "what_changes": "PEP for Venezuelan military and police deserters (humanitarian regularisation).",
+    "groups": [
+     "nationality_b",
+     "expulsion_a"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=83950",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 2634 de 2019 (Cancillería) and Resolución 1567 de 2019 (Migración Colombia): renovación del PEP; Resoluciones 6667 de 2019 (Cancillería) and 3870 de 2019 (Migración)",
+    "kind": "resolution or administrative act",
+    "date": "2019-05-28",
+    "in_force": null,
+    "amends": "Resolución 5797 de 2017",
+    "what_changes": "Renews the PEP for 2 more years for first- and second-round holders. Exact dates unconfirmed.",
+    "groups": [
+     "nationality_b",
+     "labor_b",
+     "personhood"
+    ],
+    "url": "https://www.alcaldiabogota.gov.co/sisjur/listados/tematica2.jsp?subtema=30717&cadena=",
+    "opened": true
+   },
+   {
+    "instrument": "Resolución 8470 de 2019 (5 ago.), Registraduría Nacional del Estado Civil, 'Válido para demostrar nacionalidad' (Primero la Niñez)",
+    "kind": "resolution or administrative act",
+    "date": "2019-08-05",
+    "in_force": null,
+    "amends": "Birth registration practice under Ley 43 de 1993 and Decreto 1260 de 1970",
+    "what_changes": "Children born in Colombia since 19 Aug 2015 to Venezuelan parents who do not meet the domicile requirement, and who are at risk of statelessness, are registered as Colombian nationals.",
+    "groups": [
+     "nationality_b",
+     "personhood",
+     "vulnerable"
+    ],
+    "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30038146",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución 3548 de 2019, Ministerio de Relaciones Exteriores, crea el Permiso Especial Complementario de Permanencia (PECP); Resolución 2278 de 2019, Migración Colombia (implementation)",
+    "kind": "resolution or administrative act",
+    "date": "2019-11-01",
+    "in_force": null,
+    "amends": "New",
+    "what_changes": "Venezuelans whose refugee claims were rejected can obtain a 90-day permit, renewable up to 2 years, as an alternative to expulsion. Exact date unconfirmed.",
+    "groups": [
+     "nationality_b",
+     "expulsion_b",
+     "expulsion_a"
+    ],
+    "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_3548_2019.htm",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 1997 de 2019 (16 sept.), régimen especial y excepcional para adquirir la nacionalidad colombiana por nacimiento, para hijos de venezolanos en situación de migración regular o irregular, o solicitantes de refugio",
+    "kind": "law",
+    "date": "2019-09-16",
+    "in_force": null,
+    "amends": "Ley 43 de 1993 art. 2 (adds parágrafo)",
+    "what_changes": "Residence and intent to stay are presumed for Venezuelan parents, regular or irregular, and asylum seekers, so their children born in Colombia from 1 Jan 2015 until 2 years after the law are Colombian.",
+    "groups": [
+     "nationality_b",
+     "personhood",
+     "vulnerable"
+    ],
+    "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+    "opened": true
+   }
+  ],
+  "searched": "Opened: the Cancillería normograma of Decreto 4000 de 2004 (vigencia notes and the repeal article 125: it repealed Decreto 2107 de 2001 except arts. 28-38, and Decretos 2408 de 1999, 1384 de 2002 and 3521 de 2003); Decreto 2107 de 2001 (header and notes; it repealed Decretos 2371 de 1996 and 2073 de 1999); and Decreto 1067 de 2015 (consolidated text with modification notes: Decretos 1743 de 2015, 1325 de 2016, 1288 de 2018 and 1209 de 2024; the deportation and expulsion sections). Also opened: Ley 43 de 1993 on Secretaría del Senado (amendments by Ley 962 de 2005, Ley 1997 de 2019 and Decreto 2150 de 1995); Código Penal arts. 188-188B (Ley 747 de 2002, Ley 890 de 2004); Decreto 1814 de 2015; the Alcaldía Bogotá thematic list of PEP acts (2017-2020); and the Decreto 216 de 2021 considerandos (Decreto 542 de 2018, Resolución 872 de 2019, CONPES 3950). Searches whose snippets confirmed numbers and dates: refugee decrees (1598/1995, 2450/2002, 4503/2009, 2840/2013); Ley 985 and Decreto 1069 de 2014; Decreto 866 de 2017, Resolución 3015 de 2017 and Decreto 2228 de 2017; the PEP resolutions; Resolución 8470 de 2019; Resolución 4386 de 2018 (RUTEC); Ley 1429 de 2010; the visa resolutions 532/2015, 5512/2015 and 6045/2017; Ley 1070 de 2006; Acto Legislativo 01 de 2002; Circular Conjunta 16 de 2018; Decretos 1770/1772 de 2015; C-834/07, T-956/13, C-288/09, SU-677/17, T-210/18; and Resolución 1220 de 2016. Failed: a Función Pública page fetched by wrong ID, the Migración Colombia policy page (no PEP list), the Cancillería normograma tree pages (blocked by Cloudflare), Refworld (Cloudflare), and every PDF (the Uniandes 'Bitácora jurisprudencial', Decreto 216 PDF, ACNUR texts), which the reader could not open. One combined date search for Decretos 834/2840/1743/1325 returned nothing.",
+  "gaps": "Not confirmed from the text: the exact dates of Decreto 834 de 2013 (24 Apr), Decreto 2840 de 2013 (6 Dec), Decreto 1743 de 2015, Decreto 1325 de 2016, Resolución 3015 de 2017, Resolución 3548 de 2019 and the 2019 PEP renewal resolutions. Not identified: the contents of Decreto 2073 de 1999, Decreto 1384 de 2002, Decreto 3521 de 2003 and Decreto 3970 de 2008 (the last may not amend Decreto 4000 at all). Visa resolutions under Decreto 4000 (2005-2013) and under Decreto 834 before Resolución 532 de 2015 were not found; check the Cancillería normograma 'visas' list. Not checked: DAS and Migración Colombia resolutions on the deportation and expulsion procedure, salvoconductos and holding facilities (e.g. on administrative detention 'puesta a disposición' up to 36 hours, Decreto 1067 art. 2.2.1.13.x), and any Migración Colombia sanctions-procedure resolution. Not checked either: Registraduría resolutions implementing Ley 1070 (registration of foreign voters for 2007-2019 elections), Mercosur Residence Agreement adherence (2012), bilateral social security agreements (Spain, Chile, etc.), Decreto 2190 de 2009 and Ley 1537 de 2012 on housing eligibility for foreigners, MEN circulars before 2018, the 2016-2019 Ministerio de Salud circulars on migrants (e.g. Circular 025 de 2017), and Consejo de Estado annulment rulings on migration decrees. Many Corte Constitucional tutela rulings of 2000-2019 on refugees (e.g. T-704/03), expulsion, education and birth registration were not systematically listed; use the Uniandes Bitácora and the Corte relatoria search. Just outside the window and not listed: Decreto 064 de 2020 (20 Jan 2020), Decreto 117 de 2020 (PEPFF), and Resoluciones 0240/0238 de 2020."
+ },
+ "meta": {
+  "turns": 45,
+  "calls": 43,
+  "searches": 24,
+  "reads": 19,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 620,
+  "out_tokens": 47143,
+  "tokens": {
+   "input": 1253,
+   "output": 47143,
+   "cache_read": 1385169,
+   "cache_write": 125663
+  },
+  "cost_usd": 2.2251
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=62506",
+   "find": "Modificado por | Adicionado por | Decreto 1743 | Decreto 1814 | refugiado | expulsión | Permiso Especial"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "Resumen de Notas de Vigencia | Modificado por el Decreto | Derogado | Decreto 2107 | Decreto 3970 | Decreto 4980 | Decreto 1000"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+   "find": "Resumen de Notas de Vigencia | Decreto 1743 de 2015 | Decreto 1514 | Decreto 1288 | Decreto 1325 | Decreto 2228"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+   "find": "PERMISO ESPECIAL DE PERMANENCIA | Decreto 1325 de 2016 | Decreto 1067 de 2015 modificado | Decreto 2840 de 2013, art. 1> | EXPULSIÓN. | DEPORTACIÓN. | Decreto 1692 | Decreto 1970"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+   "find": "deroga | Diario Oficial | empezará a regir | Decreto 2371"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2107_2001.htm",
+   "find": "deroga los Decretos | deroga el Decreto | Decreto 2268 | 1995 | 1996 | regirá"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/arbol/44653.htm",
+   "find": null
+  },
+  {
+   "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+   "find": "Jurisprudencia Vigencia | Corte Constitucional | Ley 1997 | Ley 962 | C-"
+  },
+  {
+   "url": "https://www.refworld.org/legal/decreees/natlegbod/2013/96572",
+   "find": "Fecha | 2450 | rige"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html",
+   "find": "ARTÍCULO 188. | ARTÍCULO 188-A | ARTÍCULO 188-B | ARTÍCULO 188-C | ARTÍCULO 188-D"
+  },
+  {
+   "url": "https://www.migracioncolombia.gov.co/normativa-y-documentacion/politicas/politicas-y-lineamientos",
+   "find": null
+  },
+  {
+   "url": "https://www.sispro.gov.co/observatorios/onmigracionysalud/Paginas/Normatividad.aspx",
+   "find": null
+  },
+  {
+   "url": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/normatividad/Decretos/DECRETO_216_DEL_1_DE_MARZO_DE_2021.pdf",
+   "find": "Resolución | Decreto 542 | Decreto 1288 | Decreto 117 | Ley 1997 | CONPES"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_0240_2020.htm",
+   "find": "Resolución | Decreto"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=160443",
+   "find": "Resolución | Decreto 542 | Decreto 1288 | Decreto 117"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1814_2015.html",
+   "find": "ARTÍCULO 1 | ARTÍCULO 2 | Diario Oficial | Decreto 1772 | visa | nacionalidad"
+  },
+  {
+   "url": "https://migracionderecho.uniandes.edu.co/wp-content/uploads/Bitacora-jurisprudencial-de-la-migracion.pdf",
+   "find": "Sentencia T- | Sentencia SU- | Sentencia C-"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/listados/tematica2.jsp?subtema=30717&cadena=",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=159606",
+   "find": "Decreto 542 | Decreto 1288 | CONPES | Resolución 1845 | Resolución 3167 | Ley 1873 | Ley 1955 | Decreto 1067 de 2015"
+  }
+ ],
+ "searches": [
+  "Decreto 1067 de 2015 sector Relaciones Exteriores gestor normativo funcionpublica norma.php",
+  "Decreto 4000 de 2004 visas control extranjeros deportación expulsión modificado Decreto 2622 de 2009 Decreto 3970 de 2008",
+  "\"Decreto 2408 de 1999\" extranjeros",
+  "Decreto 2371 de 1996 visas control extranjeros derogado Decreto 2107 de 2001",
+  "Decreto 4503 de 2009 procedimiento reconocimiento condición de refugiado deroga Decreto 2450 de 2002 Decreto 1598 de 1995",
+  "Ley 43 de 1993 nacionalidad notas de vigencia modificada Ley 962 de 2005 Ley 1997 de 2019 secretariasenado",
+  "Ley 985 de 2005 trata de personas reglamentada Decreto 1069 de 2014 Decreto 4786 de 2008 Decreto 1036 de 2016 Ley 747 de 2002 Ley 1453 de 2011 artículo 188",
+  "Decreto 866 de 2017 atención inicial de urgencias nacionales países fronterizos; Decreto 2228 de 2017 afiliación migrantes venezolanos PEP; Resolución 3015 de 2017 PEP documento identificación SGSSS",
+  "Resolución 5797 de 2017 Permiso Especial de Permanencia; Resolución 1272 de 2017; Resolución 0740 de 2018; Resolución 10677 de 2018; Resolución 2540 de 2019 PEP Migración Colombia lista",
+  "Decreto 216 de 2021 gestor normativo considerando \"Resolución 6370 de 2018\" \"Resolución 2540 de 2019\" \"Decreto 1288 de 2018\"",
+  "Resolución 6370 de 2018 PEP RAMV Decreto 542 de 2018 Registro Administrativo de Migrantes Venezolanos Decreto 1288 de 2018 Resolución 3317 de 2018",
+  "Resolución 8470 de 2019 Registraduría \"válido para demostrar nacionalidad\" Primero la niñez hijos de venezolanos Ley 1997 de 2019 16 de septiembre",
+  "Resolución 4386 de 2018 Ministerio del Trabajo RUTEC registro único de trabajadores extranjeros; Ley 1429 de 2010 deroga artículos 74 y 75 Código Sustantivo del Trabajo proporción trabajadores nacionales",
+  "Corte Constitucional SU-677 de 2017 migrante irregular salud urgencias T-210 de 2018 T-250 de 2017 T-421 de 2017 T-295 de 2018 expulsión debido proceso migrantes línea jurisprudencial",
+  "Decreto 1770 de 2015 estado de emergencia frontera; Decreto 1772 de 2015 medidas excepcionales; Decreto 1814 de 2015 registro civil nacionalidad colombianos deportados Venezuela",
+  "Resolución 6045 de 2017 visas deroga Resolución 5512 de 2015 deroga Resolución 532 de 2015 Resolución 4130 de 2013 tipos de visa",
+  "Ley 1070 de 2006 voto extranjeros residentes Colombia reglamentada Registraduría resolución inscripción extranjeros cinco años residencia",
+  "Acto Legislativo 01 de 2002 modifica artículo 96 Constitución nacionalidad fecha",
+  "Circular conjunta 16 de 2018 Ministerio de Educación Migración Colombia instructivo atención niños niñas adolescentes procedentes de Venezuela matrícula; Circular 7 de 2016 MEN",
+  "Decreto 2228 de 2017 modifica Decreto 780 de 2016 afiliación régimen subsidiado migrantes venezolanos PEP; Decreto 064 de 2020; Ley 1873 de 2017 artículo 140 atención humanitaria migrantes",
+  "Corte Constitucional extranjeros sentencia C-834 de 2007 seguridad social; T-956 de 2013 expulsión; C-288 de 2009; T-215 de 1996 derechos de los extranjeros",
+  "Resolución 2540 de 2019 Migración Colombia PEP nuevo término; Resolución 3548 de 2019 PEP; Resolución 1567 de 2019 PEP tercera fase; Resolución 0238 de 2020",
+  "\"Decreto 834 de 2013\" abril 24 migración \"Decreto 2840 de 2013\" diciembre 6 refugiado \"Decreto 2450 de 2002\" \"Decreto 1325 de 2016\" \"Decreto 1743 de 2015\" agosto 31",
+  "Migración Colombia Resolución 1220 de 2016 Tarjeta de Movilidad Fronteriza; Resolución 872 de 2019 pasaporte vencido venezolanos; Resolución 1845 de 2017"
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "name": "back2000-colombia-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "In force: Ley 100 de 1993 art. 168 (initial emergency care must be given 'a todas las personas, independientemente de la capacidad de pago') and Decreto 412 de 1992 art. 2 (later compiled as Decreto 780 de 2016 art. 2.5.3.2.2), so everyone, irregular migrants included, had emergency care. Fuller care required affiliation under Ley 100 art. 157, which is framed around 'todo colombiano'; foreigners could join only through a work contract or other lawful status. I found no practice evidence for this period, so the rating carries the 2020 level forward."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same provisions as in 2000 (Ley 100 arts. 157 and 168; Decreto 412 de 1992 art. 2). I saw no amendment touching migrants' health access between 2000 and 2005. There is no practice evidence for this period, so the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same regime: emergency care for everyone (Ley 100 art. 168) and affiliation only for foreigners who hold a lawful status. I did not read Ley 1122 de 2007 and assume it left these rules as they were. I found no practice evidence for this period. SU-677/17 shows the Court had already confirmed foreigners' standing to bring tutela in T-269/08, which suggests foreigners sometimes had to litigate to get access."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same regime on this date. Ley 1751 de 2015 (Feb 2015), Decreto 780 de 2016 (a compilation only) and the 2017 measures came later. For practice, SU-677/17 cites tutela cases on foreigners' health (T-1088/12, T-314/16), so access depended partly on litigation. This is thin evidence on both regular and irregular migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "1993-12-23",
+     "instrument": "Ley 100 de 1993",
+     "article": "Arts. 157, 168",
+     "kind": "enacted",
+     "what_changed": "Baseline in force throughout. Art. 168 requires initial emergency care for all persons regardless of ability to pay. Art. 157 builds affiliation around 'todo colombiano', with the contributory regime for people with a work contract.",
+     "relied_on": [
+      "own read: secretariasenado ley_0100_1993_pr003"
+     ]
+    },
+    {
+     "date": "1992",
+     "instrument": "Decreto 412 de 1992",
+     "article": "Art. 2 (compiled as Decreto 780 de 2016 art. 2.5.3.2.2)",
+     "kind": "enacted",
+     "what_changed": "Baseline duty of all health institutions to give initial emergency care 'independientemente de la capacidad socioeconómica'. It was compiled without change in Decreto 780 de 2016.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P1"
+     ]
+    },
+    {
+     "date": "2017-05-27",
+     "instrument": "Decreto 866 de 2017",
+     "article": "Art. 1 (substitutes Decreto 780 de 2016, Libro 2, Parte 9, Título 2, Capítulo 6, arts. 2.9.2.6.1 ff.)",
+     "kind": "amended",
+     "what_changed": "Sets up transfers of surplus ECAT/Fosyga funds to pay for initial emergency care of nationals of bordering countries, including irregular migrants. It extends funding of emergency care to them but not full affiliation.",
+     "relied_on": [
+      "own read: P1 page ('Capítulo sustituido por el Art. 1 del Decreto 866 de 2017')",
+      "own read: SU-677/17"
+     ]
+    },
+    {
+     "date": "2017-11-15",
+     "instrument": "Corte Constitucional, Sentencia SU-677 de 2017",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Unification ruling with a general rule: 'los extranjeros con permanencia irregular ... tienen derecho a recibir atención básica y de urgencias con cargo al régimen subsidiado cuando carezcan de recursos económicos'. This confirms and somewhat widens irregular migrants' access.",
+     "relied_on": [
+      "own read: corteconstitucional SU677-17"
+     ]
+    },
+    {
+     "date": "2017-12",
+     "instrument": "Decreto 2228 de 2017",
+     "article": "Art. 1 (modifies Decreto 780 de 2016 art. 2.1.5.1)",
+     "kind": "amended",
+     "what_changed": "The vigencia note shows art. 2.1.5.1 (subsidised-regime populations) was modified by Decreto 2228 de 2017. The listed group 'Migrantes venezolanos sin capacidad de pago ... con Permiso Especial de Permanencia - PEP vigente' gives poor regularised Venezuelans subsidised affiliation, which widens the class of covered statuses. Exact date not shown in the page text.",
+     "relied_on": [
+      "P1",
+      "own read: P1 vigencia note"
+     ]
+    }
+   ],
+   "reason": "Decisive words: Ley 100 art. 168, emergency care for 'todas las personas, independientemente de la capacidad de pago', and Decreto 412/1992 art. 2 (now 2.5.3.2.2). These guarantee emergency care to everyone. Full access comes through affiliation, which on every date required a lawful status: a work contract or identity document for foreigners, and from 2017 the PEP. Irregular migrants have had only emergency or basic care, so the answer is the middle option on every date. The 2017 instruments (Decreto 866, Decreto 2228, SU-677) widened the protection within that category, hence 'not the same'.",
+   "packet": "thin",
+   "missing": "Practice evidence for 2000-2015 on foreigners' health access (Defensoría or tutela statistics). Decreto 806 de 1998 and Decreto 1703 de 2002 on affiliation of foreigners and the documents accepted before Decreto 2353 de 2015. Original text and dates of Decreto 2228 de 2017 and Resolución 3015 de 2017. Ley 1122 de 2007 and Ley 1438 de 2011 to confirm they did not change foreigners' access.",
+   "confidence": "low"
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Housing subsidies came under Ley 3 de 1991 (subsidio familiar de vivienda) and its regulations, with eligibility set by household income; I could not read the regulations in force in 2000. The starting answer is kept because I found no dated event between 2000 and 2020 that changes foreigners' eligibility. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "The same Ley 3 de 1991 subsidy regime applied, and I saw no migrant-specific change. There is no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Decreto 2190 de 2009, now compiled in Decreto 1077 de 2015 Sección 2.1.1.1.1, governs eligibility by income ('hogares ... cuyos ingresos ... no sean superiores a cuatro (4) salarios mínimos'). The compiled postulation documents ask for 'Fotocopia de la cédula de ciudadanía de los mayores de 18 años', a document only Colombians hold. There is no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Same regime; Decreto 1077 de 2015 (May 2015) only compiled it. The first migrant-specific housing rule, Decreto 057 de 2021 (Sección 2.1.1.6.9, PEP or cédula de extranjería holders), postdates 2020. There is no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1077 de 2015",
+     "article": "Arts. 2.1.1.1.1.1.3, 2.1.1.1.1.1.4 and postulation documents",
+     "kind": "new_instrument",
+     "what_changed": "Compiles the earlier subsidy rules (e.g. Decreto 2190 de 2009 art. 3) without substantive change. Eligibility is by household income, and postulation requires a 'cédula de ciudadanía' copy for adults. It does not change migrants' position.",
+     "relied_on": [
+      "E3",
+      "P2",
+      "own read: P2"
+     ]
+    },
+    {
+     "date": "2021",
+     "instrument": "Decreto 057 de 2021",
+     "article": "Art. 10 (adds Sección 9, arts. 2.1.1.6.9.1 ff. to Decreto 1077 de 2015)",
+     "kind": "amended",
+     "what_changed": "Creates a rental subsidy for Venezuelan migrant households with cédula de extranjería or a valid PEP. This is outside the window and does not bear on the answers for 2000-2015.",
+     "relied_on": [
+      "E4",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Before Decreto 057 de 2021, no housing rule addressed migrants. Eligibility rested on household income, and the postulation documents ask for a 'Fotocopia de la cédula de ciudadanía de los mayores de 18 años'. I found no dated event in 2000-2020 that changed foreigners' eligibility, so the starting answer is carried back unchanged. Concern: the cédula de ciudadanía requirement suggests that foreigners, even regular ones, were in effect excluded from the general FONVIVIENDA and Caja subsidies before 2021, so the 2020 'Yes, for certain statuses' looks generous and 'No' may be more accurate. This is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "The subsidy regulations in force in 2000 and 2005 (Decreto 824 de 1999, Decreto 975 de 2004) and Decreto 2190 de 2009 in its original text, to check identity-document and nationality requirements. The vigencia note for the postulation-documents article in Decreto 1077. Practice evidence on foreigners' access to housing subsidies before 2020. Ley 3 de 1991 itself (researcher's E1 and E2 are unverified).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 6,
+  "searches": 0,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 115,
+  "out_tokens": 11178,
+  "tokens": {
+   "input": 1251,
+   "output": 11178,
+   "cache_read": 303344,
+   "cache_write": 76264
+  },
+  "cost_usd": 0.8913
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813",
+   "find": "Decreto 2228 de 2017 | Decreto 866 de 2017 | nacionales de los países fronterizos | cédula de extranjería"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+   "find": "cédula de extranjería | cédula de ciudadanía | nacionalidad colombiana"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html",
+   "find": "extranjeros | todo colombiano participará | todos los habitantes"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993_pr003.html",
+   "find": "ARTÍCULO 157 | todo colombiano | ARTÍCULO 168 | atención inicial de urgencias"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2017/SU677-17.htm",
+   "find": "atención de urgencias | extranjeros que se encuentran en Colombia | regla | T-314 de 2016 | T-421 de 2017"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+   "find": "Fotocopia de la cédula de ciudadanía de los mayores de 18 años. | Documentos para la postulación"
+  }
+ ],
+ "searches": []
+}

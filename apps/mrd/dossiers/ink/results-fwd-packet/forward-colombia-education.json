@@ -1,0 +1,118 @@
+{
+ "name": "forward-colombia-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer_2026": "Yes (including irregular migrants)",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-12",
+     "instrument": "Corte Constitucional, Sentencia T-356 de 2023 (Expediente T-8.977.661)",
+     "article": "paras. 108-113 and resolutive part",
+     "kind": "ruling",
+     "what_changed": "This tutela ruling protected an undocumented Venezuelan student whose school refused her diploma because she had no PPT, and it urged the Ministry of Education to issue guidelines. It applies the existing constitutional right to education to one case and binds only the parties, so it adds no new general rule. It counts as practice evidence (a school and Migración Colombia failing in 2021-2022) and leaves the answer as it was.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2023-11-21",
+     "instrument": "Circular 038 de 2023, Ministerio de Educación Nacional",
+     "article": "full text (lineamientos de acceso y permanencia de población migrante)",
+     "kind": "new_instrument",
+     "what_changed": "This is ministerial guidance, not a regulation. It tells schools to enrol, keep and graduate migrant pupils who show any identification document, even when no regularisation process is under way. That confirms and operationalises the protection that already existed for children of every status, which the 2023 coding cited through Circulares Conjuntas 1/2017 and 16/2018. The answer does not change.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "casadelasestrategias.com page (quote of the circular)"
+     ]
+    }
+   ],
+   "reason": "Decreto 1075 de 2015, art. 2.3.3.1.2.3 (current text, P5) says: \"Todos los residentes en el país sin discriminación alguna, recibirán como mínimo un año de educación preescolar y nueve años de educación básica\" (\"All residents of the country without any discrimination shall receive at least one year of preschool and nine years of basic education\"). Nothing in the material shows an amendment to it, to the Constitution (arts. 44 and 67) or to Ley 146 de 1994 between 2023 and 2026. T-356/2023 binds only its parties, and Circular 038/2023 is guidance in the same direction as the circulars already cited, so the answer is 'Yes (including irregular migrants)' on both dates. Practice evidence: El Tiempo (19 Nov 2024), citing MEN SIMAT figures, reports 623,059 Venezuelan pupils enrolled in 2023 and 609,160 in 2024, with coverage close to 90% in both years, so there was no shift in practice between the two dates. Gaps remain: in Apartadó (Casa de las Estrategias, 2024) schools still require a PPT, visa or cédula de extranjería before a migrant can graduate, despite the circular, and in T-356 the school refused the diploma. I keep 'Sometimes' as the starting rating. Concern about the starting answer: the enrolment data would support 'Usually', but that is a disagreement with the first coder, not a change.",
+   "packet": "thin",
+   "missing": "The full text of Circular 038 de 2023 (MEN PDF articles-422283_recurso_02.pdf could not be parsed; I used the circular's operative sentence as quoted by casadelasestrategias.com). The version history of Decreto 1075 art. 2.3.3.1.2.3 (only the current text was read). Constitution arts. 44 and 67, Ley 146 de 1994 art. 30, and Circulares Conjuntas 1/2017 and 16/2018 were not read. Practice evidence covers Venezuelan migrants (regular and irregular), not other nationalities.",
+   "confidence": "medium"
+  },
+  "q127": {
+   "question_id": 127,
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-12",
+     "instrument": "Corte Constitucional, Sentencia T-356 de 2023",
+     "article": "para. 110",
+     "kind": "ruling",
+     "what_changed": "The Court notes that \"la falta de un documento de identificación válido en Colombia puede impedir que los migrantes venezolanos accedan al grado de bachiller y continúen su proceso de formación\" (lack of a valid Colombian ID can stop Venezuelan migrants from graduating and continuing their education) and only \"instará\" (urges) the Ministry to issue guidelines on access to higher and technical/technological education. It sets no binding general rule on higher-education admission, so the answer does not change.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2023-11-21",
+     "instrument": "Circular 038 de 2023, Ministerio de Educación Nacional",
+     "article": "lineamientos for higher education institutions",
+     "kind": "new_instrument",
+     "what_changed": "The circular says that where no regularisation process is under way, school and institution heads \"facilitarán el acceso, permanencia y la graduación de los programas de educación básica y superior en los niveles de educación profesional, técnica profesional y tecnológica, con la presentación de cualquier documento que permita identificar al estudiante\" (shall facilitate access to, continued study in and graduation from basic and higher education programmes on presentation of any identifying document). It touches the indicator, but it is non-binding ministerial guidance addressed to autonomous universities. It does not amend Ley 30 de 1992 or Decreto 860 de 2003, and its annexed procedure still pushes families to regularise status before higher-education access. I therefore do not treat it as changing the legal answer.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "casadelasestrategias.com page (quote of the circular)"
+     ]
+    }
+   ],
+   "reason": "The provisions cited for 2023 (Constitution arts. 13 and 67, Ley 30 de 1992 arts. 5 and 14, Decreto 860 de 2003 arts. 1-3, T-068/2012) were not amended by any act shown in the material, and regular status remains the legal requirement for admission. Circular 038/2023 asks institutions to 'facilitate' access with any ID document. It is soft guidance and does not create a right to admission on equal terms with citizens for irregular migrants, so the answer stays 'regular migrants only' on both dates. The only practice evidence after 2023 (Casa de las Estrategias, Apartadó, 2024) shows the circular going unapplied: a valid Colombian document is still required. That source concerns school graduation, not adult or higher education, so I keep 'Sometimes' with low confidence.",
+   "packet": "thin",
+   "missing": "The full text of Circular 038 de 2023 and its annexed instructivo (the MEN PDF could not be parsed; I relied on the secondary quote and search snippets). Ley 30 de 1992 arts. 5 and 14 and Decreto 860 de 2003 arts. 1-3 with their version histories. SENA and ICETEX admission rules for foreigners in 2023-2025. Practice evidence specific to migrants' access to universities and SENA in 2022-2025 (e.g. Defensoría, R4V/GIFMM, MEN reports).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 3,
+  "reads": 4,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 115,
+  "out_tokens": 5608,
+  "tokens": {
+   "input": 1232,
+   "output": 5608,
+   "cache_read": 321175,
+   "cache_write": 50378
+  },
+  "cost_usd": 0.5791
+ },
+ "opened": [
+  {
+   "url": "https://www.mineducacion.gov.co/portal/micrositios-preescolar-basica-y-media/Matriculas/422283:Informacion-para-Migrantes",
+   "find": "038 | educación superior | Permiso por Protección Temporal | documento de identificación"
+  },
+  {
+   "url": "https://cundinetapp.cundinamarca.gov.co/aplicaciones/gobernacion/centroDocumental/doc-educacion.nsf/0/A6B94370715520D205258BEB006DE58D/$FILE/ANEXO%20COMUNICADO%20000137%20ACCESO%20EDUCATIVO%20POBLACION%20MIGRANTE.pdf",
+   "find": "superior | situación migratoria | gratuidad | sin importar"
+  },
+  {
+   "url": "https://casadelasestrategias.com/desde-las-fronteras-hasta-las-aulas-desafios-y-oportunidades-en-el-camino-educativo-de-los-migrantes-en-apartado/",
+   "find": "Circular 038 | documento válido | universidad | SENA | matrícula"
+  },
+  {
+   "url": "https://casadelasestrategias.com/desde-las-fronteras-hasta-las-aulas-desafios-y-oportunidades-en-el-camino-educativo-de-los-migrantes-en-apartado/",
+   "find": "038 | educación superior | PPT | cédula de extranjería"
+  }
+ ],
+ "searches": [
+  "Circular 038 de 2023 Ministerio de Educación migrantes educación superior \"instituciones de educación superior\" documento admisión PPT texto",
+  "\"Circular 038\" 2023 MEN migrantes \"educación superior\" salvoconducto pasaporte matrícula universidades lineamientos resumen",
+  "\"facilitarán el acceso, permanencia y la graduación\" circular 038 migrante"
+ ]
+}

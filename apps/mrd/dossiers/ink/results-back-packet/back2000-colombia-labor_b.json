@@ -1,0 +1,375 @@
+{
+ "name": "back2000-colombia-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually",
+     "basis": "Decreto 2371 de 1996, art. 15: 'Si las condiciones en virtud de las cuales el extranjero obtuvo su visa se modifican o se extinguen deberá solicitar, dentro del mes siguiente al hecho una visa en categoría correspondiente a las nuevas condiciones'. Under art. 150, a change of employer needed Ministry authorisation, applied for 'Dentro de los treinta (30) días calendario siguientes a la ocurrencia del hecho'. I found no practice evidence for this period. The rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually",
+     "basis": "Decreto 2107 de 2001, art. 13 (in force from 8 Oct 2001) was still in force on this date, because Decreto 4000 de 2004 took effect only two months after its publication on 1 Dec 2004 (art. 126). Art. 13 made the visa lapse 'Por terminación de la actividad autorizada' or 'Por cambio de empleador'. Its parágrafo 2 allowed a new visa to be requested from inside Colombia 'dentro de los treinta (30) días siguientes a la ocurrencia del hecho'. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually",
+     "basis": "Decreto 4000 de 2004 (in force 1 Feb 2005), art. 9. Numeral 9.9 was amended by art. 2 of Decreto 2622 de 2009 (DO 13 Jul 2009): the visa ends 'Por cambio de empleador o terminación de la actividad autorizada', except for spouse, refugee and resident visas. Parágrafo 2 gives 30 days to apply for a new visa without leaving the country. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013 (DO 25 Apr 2013), art. 15.5: the visa ends 'Si las condiciones en virtud de las cuales el extranjero obtuvo la visa se modifican o extinguen'. Its parágrafo allows a new visa to be requested within 30 days. Later events: compilation into Decreto 1067 de 2015, then Resolución 6045 de 2017, art. 65 (30 business days of regular stay). Neither changes the answer. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001 (repeals Decreto 2371 de 1996, art. 176)",
+     "article": "Art. 13, num. 3(e)-(f), parágrafo 2",
+     "kind": "replaced",
+     "what_changed": "Replaced the 1996 rule (new visa within one month of the conditions ending; change of employer within 30 days) with automatic lapse ('caducidad') on change of employer or end of the authorised activity, plus a 30-day window to request a new visa. Same answer option.",
+     "relied_on": [
+      "E1",
+      "P11",
+      "P10",
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm"
+     ]
+    },
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 9 (9.9, 9.10), parágrafo 2; arts. 125-126",
+     "kind": "new_instrument",
+     "what_changed": "Repealed Decreto 2107 (except arts. 28-38) and took effect two months after publication on 1 Dec 2004. It kept termination on change of employer or end of activity, exempted spouse, parent, refugee and resident visas, and kept the 30-day window for a new visa. Same answer.",
+     "relied_on": [
+      "E2",
+      "P8",
+      "P4"
+     ]
+    },
+    {
+     "date": "2009-07-13",
+     "instrument": "Decreto 2622 de 2009",
+     "article": "Art. 2 (amends num. 9.9 of Decreto 4000 de 2004)",
+     "kind": "amended",
+     "what_changed": "Reworded 9.9; the exemption no longer lists the parent-of-a-national visa. The rule for work-based visas is unchanged.",
+     "relied_on": [
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2622_2009.htm"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 15 num. 5 and parágrafo; art. 76",
+     "kind": "new_instrument",
+     "what_changed": "Repealed Decreto 4000. The visa ends when its enabling conditions change or end, with 30 days to request a new visa from inside Colombia. Same answer.",
+     "relied_on": [
+      "E3",
+      "P9"
+     ]
+    },
+    {
+     "date": "2017-10-31",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 65",
+     "kind": "new_instrument",
+     "what_changed": "Effective 90 days after publication on 2 Aug 2017. It gives 30 business days of automatic regular stay after early termination of a visa, to leave or apply for a new one. This is the rule behind the 2020 starting answer.",
+     "relied_on": [
+      "E5",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Throughout 2000-2020, visas tied to a job or an employer ended, or had to be replaced, when employment ended. A fixed window to obtain a new visa without leaving the country existed at every date: 'dentro del mes siguiente' (D. 2371/1996 art. 15), then 'dentro de los treinta (30) días siguientes a la ocurrencia del hecho' (D. 2107/2001 art. 13; D. 4000/2004 art. 9; D. 834/2013 art. 15), then 30 business days (Res. 6045/2017 art. 65). Visas not tied to work (spouse, refugee, resident) were exempt. This matches the middle option at every date.",
+   "packet": "thin",
+   "missing": "I have no practice evidence for any period on how the DAS, the Ministry or Migración Colombia applied the 30-day rule. I did not read Decreto 2073 de 1999 to check whether it amended arts. 15/150 of Decreto 2371 before 2000. I did not read the text of Decreto 1067 de 2015 art. 2.2.1.11.1.12 or Resolución 6045 art. 63.",
+   "confidence": "medium"
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decreto 2371 de 1996, art. 144: 'El extranjero que haya sido titular de visa temporal inmigrante u ordinaria, excepto en la categoría de estudiante o tratamiento médico, por más de cinco (5) años ininterrumpidos, podrá solicitar visa de residente calificado'. I found no practice evidence. The rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decreto 2107 de 2001, art. 88 (in force until Decreto 4000 took effect on 1 Feb 2005): a Residente Calificado visa for a holder of a 'Visa Temporal durante cinco (5) años continuos e ininterrumpidos', or 3 years for the spouse or parent of a Colombian. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decreto 4000 de 2004, art. 51, as replaced by art. 15 of Decreto 2622 de 2009: a Residente Calificado visa for a Temporal visa holder after 'cinco (5) años continuos e ininterrumpidos' of regular stay. Temporal Trabajador holders are not excluded. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013, art. 8: an RE visa for anyone who has held a TP-3, TP-4, TP-5, TP-7 or TP-9 visa for five continuous years, or a TP-10 for three years. Resolución 6045 de 2017, art. 21 later continued the path (5 years in M status, 2 years for family and Mercosur). I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 88",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996 art. 144 (5 years on a temporal inmigrante or ordinaria visa). Kept the 5-year path from temporary to Residente Calificado and added 3 years for spouses and parents of Colombians.",
+     "relied_on": [
+      "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm"
+     ]
+    },
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51",
+     "kind": "new_instrument",
+     "what_changed": "Same 5-year path (3 years for spouse or parent), with the list of excluded visa types. Effective two months after publication on 1 Dec 2004.",
+     "relied_on": [
+      "E1",
+      "P8",
+      "P4"
+     ]
+    },
+    {
+     "date": "2009-07-13",
+     "instrument": "Decreto 2622 de 2009",
+     "article": "Art. 15 (replaces art. 51 of Decreto 4000)",
+     "kind": "amended",
+     "what_changed": "Restated the 5-year path for Temporal visa holders, added parents of Colombians and adult beneficiaries, and revised the exclusions. The path for temporary workers continues.",
+     "relied_on": [
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2622_2009.htm"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8",
+     "kind": "new_instrument",
+     "what_changed": "RE visa after 5 years on listed TP visas, or 3 years on TP-10. Same answer.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    },
+    {
+     "date": "2017-10-31",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21",
+     "kind": "new_instrument",
+     "what_changed": "R visa after 2 years (M visas under numerals 1-3 of art. 17) or 5 years (other M visas). Basis of the 2020 answer.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "At every date a decree provided a route from temporary to resident status after 5 continuous years on a temporary visa: D. 2371/1996 art. 144, D. 2107/2001 art. 88, D. 4000/2004 art. 51 (as amended in 2009), and D. 834/2013 art. 8. Temporary worker visas were among the eligible categories, so the answer is 'Yes' at every date.",
+   "packet": "thin",
+   "missing": "I found no practice evidence on how resident visas were granted to former temporary workers in any period. I did not check whether Decreto 2073 de 1999 amended art. 144 of Decreto 2371. I did not read the visa resolutions of 2013-2014 that set the TP codes in force on 1 Jan 2015.",
+   "confidence": "medium"
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2371 de 1996, art. 144 limited the switch to holders of 'visa temporal inmigrante u ordinaria, excepto en la categoría de estudiante o tratamiento médico', so access depended on visa type."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001, art. 88 parágrafo 2: 'No podrán solicitar Visa de Residente Calificado los titulares de Visa: Preferencial; Cortesía; Negocios; Tripulante; Temporal en las categorías Estudiante, Empresarial, Especial para Tratamiento Médico... Visitante y Turismo'."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004, art. 51, as replaced by Decreto 2622 de 2009 art. 15, parágrafo 1, excludes Negocios, Visitante, Temporal for medical treatment and other visa types."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013, art. 8 opens the RE visa only to holders of TP-3, TP-4, TP-5, TP-7 and TP-9 (5 years) or TP-10 (3 years); other TP visas, such as TP-13 technical assistance, do not lead to residence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 88 parágrafo 2",
+     "kind": "replaced",
+     "what_changed": "Replaced the exclusions in D. 2371/1996 art. 144 with a longer list of visas that cannot lead to Residente Calificado. Still conditional on visa type.",
+     "relied_on": [
+      "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm"
+     ]
+    },
+    {
+     "date": "2005-02-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51",
+     "kind": "new_instrument",
+     "what_changed": "Kept a list of excluded visa types. Still conditional.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2009-07-13",
+     "instrument": "Decreto 2622 de 2009",
+     "article": "Art. 15, parágrafo 1",
+     "kind": "amended",
+     "what_changed": "Revised the exclusion list. Still conditional.",
+     "relied_on": [
+      "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2622_2009.htm"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8",
+     "kind": "new_instrument",
+     "what_changed": "Positive list of eligible TP visas. Still conditional.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    },
+    {
+     "date": "2017-10-31",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21",
+     "kind": "new_instrument",
+     "what_changed": "Only M visas (and R beneficiaries) count toward the R visa; V visas, including those for temporary work, do not. Still conditional.",
+     "relied_on": [
+      "E3",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Every regime in the window ties eligibility for residence to the type of temporary visa held. D. 2371/1996 excluded students and medical-treatment visas. D. 2107/2001 and D. 4000/2004 (as amended in 2009) list visas that 'No podrán solicitar Visa de Residente Calificado'. D. 834/2013 lists only certain TP codes. So the answer is 'No' throughout.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution art. 100 (foreigners enjoy the same civil rights as nationals) and Código Sustantivo del Trabajo art. 10 (equality of workers), together with its compensation rules (arts. 64-65), applied regardless of nationality. I did not read arts. 64-65 or the pre-2002 version of art. 64, and no amendment that changes the answer is shown in the material. I found no practice evidence for this period; the rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same constitutional and labour-code framework. Art. 64 CST was reportedly amended by Ley 789 de 2002 (compensation scales), but I did not read that text. It concerns amounts, not migrants' access to redress. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same framework. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same framework. CST art. 10 was amended by Ley 1496 de 2011 to read 'Todos los trabajadores y trabajadoras son iguales ante la ley, tienen la misma protección y garantías'. This keeps equal protection without reference to nationality. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011",
+     "article": "Art. 2 (amends CST art. 10)",
+     "kind": "amended",
+     "what_changed": "Equality-of-workers clause rewritten to cover men and women workers and to name gender or sex among the abolished distinctions. Equal protection of all workers is unchanged, so the indicator is not affected. The entry-into-force date is assumed to be publication; I did not see it in the text.",
+     "relied_on": [
+      "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo.html"
+     ]
+    }
+   ],
+   "reason": "Migrant workers' access to labour redress rests on Constitution art. 100 and the Labour Code's nationality-neutral rules (art. 10 'Todos los trabajadores... tienen la misma protección y garantías'; compensation under arts. 64-65). None of these changed in substance between 2000 and 2020 as far as the material shows. The starting answer 'Yes, but limited' (limited to regular migrants with a formal contract) therefore applies at every date.",
+   "packet": "thin",
+   "missing": "I did not read CST arts. 64, 65 and 249 or their vigencia notes (Ley 789 de 2002 art. 28 amending art. 64 is unread). I did not read the 1999-2015 version of Constitution arts. 13, 25 and 100. I found no practice evidence (Ministerio del Trabajo inspections, Defensoría or ILO reports) on migrant workers' labour claims for any period.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 95,
+  "out_tokens": 10309,
+  "tokens": {
+   "input": 1259,
+   "output": 10309,
+   "cache_read": 523593,
+   "cache_write": 104747
+  },
+  "cost_usd": 1.1485
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo.html",
+   "find": "ARTICULO 10. IGUALDAD DE LOS TRABAJADORES | ARTICULO 64. TERMINACION UNILATERAL | Ley 789 de 2002"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr002.html",
+   "find": "ARTICULO 64 | Ley 789 de 2002 | ARTICULO 65. INDEMNIZACION POR FALTA DE PAGO"
+  },
+  {
+   "url": "https://www.cidh.oas.org/annualrep/99span/capitulo6migrantes2.htm",
+   "find": "2371 | empleador | residente | Colombia"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "Residente Calificado | cambio de empleador | caducidad | treinta (30) días"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "Residente Calificado | ARTÍCULO 152"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2622_2009.htm",
+   "find": "9.9 | Residente Calificado | Diario Oficial | rige"
+  }
+ ],
+ "searches": [
+  "Decreto 2371 de 1996 visas \"Residente Calificado\" \"cambio de empleador\" texto",
+  "\"Decreto 2371 de 1996\" visa temporal trabajador residente calificado cinco años caducidad"
+ ]
+}

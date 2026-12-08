@@ -1,0 +1,91 @@
+{
+ "name": "forward-colombia-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer_2026": "Yes, immediate equal access to all types of social security protections",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Labour Reform Act), Diario Oficial 53.160",
+     "article": "Art. 37 (Trabajadores Migrantes); art. 70 (vigencia: 'rige a partir de su promulgación')",
+     "kind": "new_instrument",
+     "what_changed": "Adds an express statutory rule: 'El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social', and foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales'. It was in force from 25 June 2025. It backs up the existing equal-access answer and does not change the answer category.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-06-17",
+     "instrument": "Corte Constitucional, Auto A-841 de 2025 (Expediente D-15.989) on Ley 2381 de 2024 (pension reform)",
+     "article": "Ley 2381 de 2024 (whole law); section 'Suspensión de la entrada en vigencia de la Ley 2381 de 2024'",
+     "kind": "ruling",
+     "what_changed": "The Court found a curable procedural defect and suspended the pension reform's entry into force. No text shown places a nationality-based rule in the reform. The pension rules that cover migrant workers therefore did not change in a way that touches the indicator.",
+     "relied_on": [
+      "E2",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The starting answer (1 Jan 2023) rests on Constitution arts. 13, 48 and 100, Labour Code (CST) arts. 10 and 13, and Ley 100 de 1993 arts. 3, 4 and 153. Mandatory affiliation of all inhabitants and employers' duty to affiliate their workers apply without regard to nationality. No amendment to those provisions between 2023 and 2026 is shown. The one new instrument, Ley 2466 de 2025 art. 37 (in force 25 June 2025 under art. 70), confirms that 'migration status shall not be an impediment to claiming labour and social-security guarantees.' The suspended pension reform (Auto A-841/2025) did not change the rule for migrants. So the answer stays 'immediate equal access' on both dates. Neither period has practice evidence: the only practice-type source (MinSalud's affiliation page) describes the law only, so the implementation rating is carried over from the starting answer.",
+   "packet": "thin",
+   "missing": "I did not read the version histories of Ley 100 de 1993 arts. 3, 4, 15 and 153 (secretariasenado notas de vigencia) or of CST arts. 10 and 13. Art. 15 of Ley 100 also needs checking: it has an optional-affiliation rule for foreign workers in pensions. Several other items were not shown: Ley 2294/2023 art. 154; Resoluciones 1271/2023 and 1823/2024 (health affiliation documents); and the Court's later decision on Ley 2381 after Auto 841. No practice evidence was found for 2023 or 2025: the R4V labour-market bulletin was not readable, and no ILO, Defensoría or DANE data on social-security affiliation of migrant workers was shown.",
+   "confidence": "low"
+  },
+  "q111": {
+   "question_id": 111,
+   "answer_2026": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Labour Reform Act), Diario Oficial 53.160",
+     "article": "Art. 37 (Trabajadores Migrantes); art. 70 (vigencia)",
+     "kind": "new_instrument",
+     "what_changed": "From 25 June 2025, foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales' whatever their migration status, and migration status is no bar to labour and social-security guarantees. This confirms equal treatment for end-of-employment entitlements. It does not change the answer category, and nothing shown amends CST arts. 65 or 249.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on Constitution arts. 13, 25 and 100 and on CST arts. 65 and 249 (severance pay and the employer's payment obligations at the end of a contract), which make no distinction by nationality. The material shows no amendment or repeal of these articles between 1 Jan 2023 and 1 Jan 2026. Ley 2466 de 2025 art. 37, in force on promulgation on 25 June 2025, guarantees foreign workers 'the same labour guarantees granted to nationals.' That reinforces the existing protection without changing it. The answer is the same on both dates, and with no practice evidence the starting implementation rating is carried over.",
+   "packet": "thin",
+   "missing": "I did not read the notas de vigencia for CST arts. 65 and 249. Ley 1636 de 2013 (Mecanismo de Protección al Cesante) was not shown either: it is the actual unemployment-benefit scheme, and its rules for foreigners matter here. No practice evidence covers either date, such as Cajas de Compensación or Ministerio del Trabajo data on migrants receiving cesante benefits or severance pay.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 3,
+  "calls": 1,
+  "searches": 0,
+  "reads": 1,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 32,
+  "out_tokens": 2837,
+  "tokens": {
+   "input": 1220,
+   "output": 2837,
+   "cache_read": 70964,
+   "cache_write": 38812
+  },
+  "cost_usd": 0.381
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "VIGENCIA Y DEROGATORIAS | rige a partir | ARTÍCULO 37"
+  }
+ ],
+ "searches": []
+}
