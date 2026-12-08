@@ -112,6 +112,13 @@ final class PhoneWhereState {
     if on != cloudOn { cloudOn = on }
   }
 
+  /// "Turn off" on a project: its computer stops, and the dot goes out.
+  func turnOff(_ slug: String) async {
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { return }
+    if await OlaCloud.turnOff(s, project: slug) { cloudOn[slug] = nil }
+    await refreshOn()
+  }
+
   /// The cloud's project, asked of the server (at launch; OLA-150): attached to whichever store
   /// holds the cloud, when it differs from the remembered one (or none was remembered yet).
   func refreshCloud(store: OlaStore) async {

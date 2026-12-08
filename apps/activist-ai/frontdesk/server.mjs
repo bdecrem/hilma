@@ -1500,6 +1500,20 @@ export function makeFrontDesk(cfg = config()) {
     // like in the web app"), asked every few seconds, so it is not counted as the person working.
     if (p === '/api/device/projects/on') return req.method === 'GET' ? json(res, 200, { on: workspaces.onNow(projectsOf(dev.personId).map((x) => x.slug)) }) : json(res, 405, { error: 'method' })
     seen(dev.personId)
+    // Turn off on a project's "…" in the apps (Bart, Dec 8: "like we have on the web app"): the
+    // website's own route, for a device.
+    if (p === '/api/device/projects/off') {
+      if (req.method !== 'POST') return json(res, 405, { error: 'method' })
+      const body = await readJson(req, 16 * 1024)
+      const w = membership(dev.personId, body?.slug)
+      if (!w || w.status !== 'active') return json(res, 404, NOT_FOUND)
+      if (w.role !== 'owner' && w.role !== 'member') return json(res, 403, { error: 'read_only', message: 'You can read this project, but not turn its computer off. Ask its owner.' })
+      try {
+        return json(res, 200, { ok: true, was: (await workspaces.turnOff(w.slug)) ? 'on' : 'off' })
+      } catch {
+        return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
+      }
+    }
     if (p === '/api/device/projects') return req.method === 'GET' ? json(res, 200, { projects: projectsOf(dev.personId) }) : json(res, 405, { error: 'method' })
     const m = /^\/api\/device\/w\/([^/]{1,40})(\/.*)$/.exec(p)
     const rest = m?.[2] ?? ''
@@ -1618,7 +1632,7 @@ export function makeFrontDesk(cfg = config()) {
     // What this release serves (only past the door with a device's pass): the Mac app compares skills.
     if (p === '/api/device/version' && req.method === 'GET') return json(res, 200, release)
     // A signed-in device (the Mac app, the command line): its pass, no cookie, no Origin (devices.mjs).
-    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
+    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p === '/api/device/projects/off' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
     if (devices.enabled && (p === '/api/device/sites' || p.startsWith('/api/device/sites/'))) return deviceSites(req, res, p)
     if (devices.isDeviceRoute(p)) return devices.handle(req, res, p)
     const writes = req.method !== 'GET' && req.method !== 'HEAD'

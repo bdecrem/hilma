@@ -111,7 +111,13 @@ struct MacRoot: View {
       // The orange dot left of the project's name while its computer is on, as on the website.
       if let slug = store.config?.cloudProject, whereOla?.cloudOn[slug] != nil {
         ToolbarItem(placement: .navigation) {
-          Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On").help("On")
+          Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On")
+        }
+        .plainToolbarItem()
+        // "…" for the open project, as on the website's row: Turn off.
+        ToolbarItem(placement: .navigation) {
+          Menu { Button("Turn Off") { Task { await whereOla?.turnOff(slug) } } } label: { Image(systemName: "ellipsis") }
+            .menuIndicator(.hidden).accessibilityLabel("More")
         }
         .plainToolbarItem()
       }
@@ -281,6 +287,7 @@ struct Sidebar: View {
               let isOpen = p.slug == openProject
               ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) }, on: w.cloudOn[p.slug] != nil)
                 .tag("project/\(p.slug)")
+                .contextMenu { Button("Turn Off") { Task { await w.turnOff(p.slug) } }.disabled(w.cloudOn[p.slug] == nil) }
             }
           } else if r == .cloud {
             // No list of projects (yet): the project on screen, as its one row (OLA-598).

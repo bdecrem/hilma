@@ -547,14 +547,9 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
       </div>
       <Show when={!only()}>
       <div class="said-ola" classList={{ 'said-claude': byClaude(), 'said-hosted': byHosted(), 'said-second': bySecond() }}>
-        <Show
-          when={byOther()}
-          fallback={
-            <p class="who">
-              <span class="ola-dot" aria-hidden="true" /> Ola
-            </p>
-          }
-        >
+        {/* Ola's own answer has no name or mark: the request sits in its box on the right, and what
+            is outside it is Ola's (Bart, Dec 8). An answer by another model still says whose it is. */}
+        <Show when={byOther()}>
           <p class="who">
             <span class={byClaude() ? 'claude-dot' : bySecond() ? 'second-dot' : 'hosted-dot'} aria-hidden="true" />
             <span>

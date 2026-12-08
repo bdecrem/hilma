@@ -82,6 +82,17 @@ public enum OlaCloud {
     return parseOn(j)
   }
 
+  /// Turns a project's computer off, as the website's "Turn off" does. false when the server said no.
+  public static func turnOff(_ s: AccountSession, project: String, api: AccountAPI = AccountAPI()) async -> Bool {
+    var r = URLRequest(url: api.url("/api/device/projects/off"))
+    r.httpMethod = "POST"
+    r.setValue("Bearer \(s.token)", forHTTPHeaderField: "Authorization")
+    r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+    r.httpBody = JSON.object(["slug": .string(project)]).data
+    guard let (d, _) = try? await api.send(r, signedIn: true), let j = JSON.parse(d) else { return false }
+    return j["ok"].bool == true
+  }
+
   static func parseOn(_ j: JSON) -> [String: Bool] {
     Dictionary(j["on"].array.compactMap { p in p["slug"].str.isEmpty ? nil : (p["slug"].str, p["working"].bool ?? false) }, uniquingKeysWith: { a, _ in a })
   }

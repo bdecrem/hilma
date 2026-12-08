@@ -1368,7 +1368,7 @@ async function fallbackChecks(engine, label) {
   })
   // After the card's 180 ms entrance, so a screenshot shows it as it rests.
   const shot = async (name, page = pg) => SHOTS && (await page.waitForTimeout(400), await page.screenshot({ path: path.join(SHOTS, `${label}-${name}.png`), fullPage: false }))
-  const who = async () => (await lastTurn(pg).locator('.said-ola .who').innerText()).replace(/\s+/g, ' ').trim()
+  const who = async () => ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').replace(/\s+/g, ' ').trim()
   const dev = (p, method = 'GET') => pg.evaluate(([p, method]) => fetch(p, { method }).then((r) => r.json()), [p, method])
   const settings = (p, body) => pg.evaluate(([p, body]) => fetch(p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.status), [p, body])
   const card = () => pg.locator('.stretch-card')
@@ -2124,7 +2124,7 @@ async function commandChecks(engine, label) {
       await waitDone(pg)
       const req = await lastTurn(pg).locator('.request').innerText()
       const mark = await lastTurn(pg).locator('.said-you .engine-mark').innerText()
-      const who = (await lastTurn(pg).locator('.said-ola .who').innerText()).replace(/\s+/g, ' ').trim()
+      const who = ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').replace(/\s+/g, ' ').trim()
       const after = (await dev('/__dev/role?to=owner', 'POST')).claudeOnce
       const info = await dev('/api/claude')
       const files = await dev('/api/files')
@@ -2171,7 +2171,7 @@ async function commandChecks(engine, label) {
       await ask('/ola say hi on one line')
       await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
-      const who = (await lastTurn(pg).locator('.said-ola .who').innerText()).trim()
+      const who = ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').trim()
       const req = await lastTurn(pg).locator('.request').innerText()
       assert(who === 'Ola' && req === 'say hi on one line', `${who} / ${req}`)
     })

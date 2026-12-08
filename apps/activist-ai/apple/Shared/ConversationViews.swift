@@ -111,27 +111,33 @@ struct ClaudeMark: View {
   }
 }
 
-/// Your words: set in the interface face at reading size, so they read as yours and Ola's answer
-/// (in Literata) as its. "You" and the time are small and out of the way.
+/// Your words: a shaded box on the right, as on the website; everything outside it is Ola's, so
+/// neither side needs a mark (Bart, Dec 8: "the claude code app just does right flush for the user,
+/// left flush for claude"). The time is small and out of the way.
 struct RequestView: View {
   var turn: Turn
   var body: some View {
-    HStack(alignment: .firstTextBaseline, spacing: Space.m) {
-      Text(turn.nudge == true ? "Ola" : "You").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.ink3)
-        .frame(width: Metrics.youColumn, alignment: .leading)
-      Text(turn.request).font(OlaFont.sans(Metrics.reading)).foregroundStyle(Ola.ink).lineSpacing(2)
-        .fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
-      Spacer(minLength: Space.s)
-      if turn.engine == .claude { ClaudeMark() }
-      if turn.engine == .hosted { ClaudeMark(text: HostedPick.name(turn.model) ?? "Hosted open model") }
-      Text(turn.at.formatted(date: .omitted, time: .shortened)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).monospacedDigit()
+    HStack(spacing: 0) {
+      Spacer(minLength: 56)
+      VStack(alignment: .leading, spacing: 3) {
+        HStack(alignment: .firstTextBaseline, spacing: Space.s) {
+          // A nudge is Ola's own words to itself; a request needs no name.
+          if turn.nudge == true { Text("Ola").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.ink3) }
+          Text(turn.at.formatted(date: .omitted, time: .shortened)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).monospacedDigit()
+          if turn.engine == .claude { ClaudeMark() }
+          if turn.engine == .hosted { ClaudeMark(text: HostedPick.name(turn.model) ?? "Hosted open model") }
+        }
+        Text(turn.request).font(OlaFont.sans(Metrics.reading)).foregroundStyle(Ola.ink).lineSpacing(2)
+          .fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+      }
+      .padding(.horizontal, Space.m).padding(.vertical, Space.s + 2)
+      .background(RoundedRectangle(cornerRadius: 10).fill(Ola.details))
+      // On the box's lower left edge (Bart, 2026-11-18: "put reactions on the left").
+      .overlay(alignment: .bottomLeading) {
+        if let r = turn.reaction { ReactionChip(reaction: r).offset(x: Space.s, y: 13) }
+      }
     }
-    .padding(.bottom, turn.reaction == nil ? Space.m : Space.m + 8)
-    .overlay(alignment: .bottom) { Rectangle().fill(Ola.rule).frame(height: 1) }
-    // On the left, under "You" (Bart, 2026-11-18: "put reactions on the left").
-    .overlay(alignment: .bottomLeading) {
-      if let r = turn.reaction { ReactionChip(reaction: r).offset(y: 11) }
-    }
+    .padding(.bottom, turn.reaction == nil ? Space.s : Space.s + 12)
   }
 }
 

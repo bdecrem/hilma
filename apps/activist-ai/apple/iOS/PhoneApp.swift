@@ -389,6 +389,13 @@ struct ConversationScreen: View {
       ToolbarItem(placement: .topBarTrailing) {
         Button { filesShown = true } label: { Image(systemName: "folder") }.tint(Ola.blue).accessibilityLabel("Files")
       }
+      // "…" for the project, as on the website's row: Turn off, while its computer is on.
+      if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] != nil {
+        ToolbarItem(placement: .topBarTrailing) {
+          Menu { Button("Turn Off", systemImage: "power") { Task { await PhoneWhereState.shared.turnOff(slug) } } } label: { Image(systemName: "ellipsis") }
+            .tint(Ola.blue).accessibilityLabel("More")
+        }
+      }
     }
     .onAppear {
       if !id.isEmpty, store.selectedID != id { store.selectedID = id }

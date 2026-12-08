@@ -78,6 +78,13 @@ final class WhereOlaWorks {
     let on = await OlaCloud.on(s)
     if on != cloudOn { cloudOn = on }
   }
+
+  /// "Turn off" on a project: its computer stops, and the dot goes out.
+  func turnOff(_ slug: String) async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { return }
+    if await OlaCloud.turnOff(s, project: slug) { cloudOn[slug] = nil }
+    await refreshOn()
+  }
   /// A self-test's stand-in for the cloud (never set by the app).
   nonisolated(unsafe) static var cloudOverride: ServerConfig?
 
