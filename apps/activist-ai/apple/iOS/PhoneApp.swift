@@ -86,7 +86,8 @@ struct OlaPhoneApp: App {
         // Which projects are on, asked every few seconds while the app is in front (the website's dot).
         .task {
           while !Task.isCancelled {
-            if phase == .active { await PhoneWhereState.shared.refreshOn() }
+            // The app's state as it is now, not the scene phase this task was made with.
+            if UIApplication.shared.applicationState == .active { await PhoneWhereState.shared.refreshOn() }
             try? await Task.sleep(nanoseconds: 4_000_000_000)
           }
         }

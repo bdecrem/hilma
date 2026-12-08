@@ -37,6 +37,15 @@ final class WhereOlaWorks {
     self.peer = peer ?? OlaStore(config: nil)
     self.account = account
     for s in [self.store, self.peer] { s.onForeignModels = { [weak self] in self?.foreignModels() } }
+    // Which projects are on, asked every few seconds while the app is in front (the website's dot).
+    // Kept here, not in a view's task: a view's task held the nil this object was before sign-in
+    // finished, and asked nothing (build 45 showed no dot).
+    Task { [weak self] in
+      while let self {
+        if NSApp.isActive { await self.refreshOn() }
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+      }
+    }
   }
 
   /// The runtime on screen.

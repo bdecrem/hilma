@@ -107,13 +107,6 @@ struct MacRoot: View {
     }
     .navigationTitle(title)
     .navigationSubtitle(subtitle)
-    // Which projects are on, asked every few seconds while the app is in front (the website's dot).
-    .task {
-      while !Task.isCancelled {
-        if NSApp.isActive { await whereOla?.refreshOn() }
-        try? await Task.sleep(nanoseconds: 4_000_000_000)
-      }
-    }
     .toolbar {
       // The orange dot left of the project's name while its computer is on, as on the website.
       if let slug = store.config?.cloudProject, whereOla?.cloudOn[slug] != nil {
