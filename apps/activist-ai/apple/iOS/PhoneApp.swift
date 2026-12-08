@@ -580,7 +580,7 @@ struct PhoneMadeRows: View {
       }
       if m.things.isEmpty { Text(MadeWords.nothing).foregroundStyle(Ola.ink3).listRowBackground(Ola.paper) }
       if !m.sources.isEmpty {
-        Section { ForEach(m.sources) { t in row(t) } } header: { Text("\(MadeWords.sources)  \(m.sources.count)") } footer: { Text(MadeWords.sourcesLede) }
+        Section { ForEach(m.sources) { t in row(t) } } header: { Text("\(MadeWords.sources)  \(m.sources.count)") }
       }
       if !m.links.isEmpty {
         Section {
@@ -594,7 +594,7 @@ struct PhoneMadeRows: View {
             }
             .listRowBackground(Ola.paper)
           }
-        } header: { Text("\(MadeWords.elsewhere)  \(m.links.count)") } footer: { Text(MadeWords.elsewhereLede) }
+        } header: { Text("\(MadeWords.elsewhere)  \(m.links.count)") }
       }
     } else if let p = store.madeProblem {
       Text(p).foregroundStyle(Ola.vermilionText).listRowBackground(Ola.paper)

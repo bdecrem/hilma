@@ -684,12 +684,10 @@ struct MadeRows: View {
         if m.things.isEmpty { Text(MadeWords.nothing).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s) }
         if !m.sources.isEmpty {
           heading(MadeWords.sources, count: m.sources.count)
-          lede(MadeWords.sourcesLede)
           ForEach(m.sources) { t in row(t) }
         }
         if !m.links.isEmpty {
           heading(MadeWords.elsewhere, count: m.links.count)
-          lede(MadeWords.elsewhereLede)
           ForEach(m.links) { l in link(l) }
         }
       } else if let p = store.madeProblem {
@@ -705,9 +703,6 @@ struct MadeRows: View {
       .padding(.horizontal, 4).padding(.top, Space.m).padding(.bottom, 4)
   }
 
-  func lede(_ text: String) -> some View {
-    Text(text).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).fixedSize(horizontal: false, vertical: true).padding(.horizontal, 4).padding(.bottom, 4)
-  }
 
   var mayPublish: Bool { store.site?.offersPublish == true }
 
