@@ -553,6 +553,8 @@ struct Composer: View {
   var stop: () -> Void
   /// Beside the send button: the engine pull-down (OLA-155), when more than Ola is on.
   var accessory: AnyView? = nil
+  /// The Mac app's picked choices (/deepseek), for the "+" menu's commands as in the "/" list.
+  var picks = false
   @FocusState private var focused: Bool
 
   var empty: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
@@ -568,6 +570,9 @@ struct Composer: View {
 
   var body: some View {
     HStack(alignment: .bottom, spacing: Space.s) {
+      #if os(macOS)
+      plus.frame(height: button)
+      #endif
       TextField("Ask, or tell it what to do next", text: $text, axis: .vertical)
         .textFieldStyle(.plain)
         .font(OlaFont.serif(Metrics.reading))
@@ -589,7 +594,12 @@ struct Composer: View {
           .help("Send (Return)").accessibilityLabel("Send")
       }
     }
-    .padding(.leading, Space.m).padding(.trailing, 6).padding(.vertical, 6)
+    #if os(macOS)
+    .padding(.leading, 6)
+    #else
+    .padding(.leading, Space.m)
+    #endif
+    .padding(.trailing, 6).padding(.vertical, 6)
     .background(RoundedRectangle(cornerRadius: corner).fill(Ola.field))
     .overlay(RoundedRectangle(cornerRadius: corner).strokeBorder(focused ? Ola.ink3.opacity(0.6) : Ola.ruleStrong, lineWidth: 1))
     .shadow(color: .black.opacity(focused ? 0.06 : 0.03), radius: 3, y: 1)
@@ -597,6 +607,28 @@ struct Composer: View {
     .onAppear { focused = true }
     #endif
   }
+
+  #if os(macOS)
+  /// "+" at the left of the box, as in Messages: Ola's skills, then the commands of the "/" list.
+  /// Nothing is sent from it: a skill puts "/word " at the start of the draft, a command does what
+  /// picking it in the "/" list does.
+  private var plus: some View {
+    Menu {
+      ForEach(SkillCommand.allCases, id: \.self) { s in
+        Button { text = s.put(in: text); focused = true } label: { Text(s.label); Text("/\(s.rawValue)") }
+      }
+      Divider()
+      ForEach(SlashCommand.matches("/", picks: picks), id: \.self) { c in
+        Button { text = "/\(c.rawValue) "; focused = true } label: { Text(c.summary); Text("/\(c.rawValue)") }
+      }
+    } label: {
+      Image(systemName: "plus").font(.system(size: button * 0.55, weight: .medium))
+        .foregroundStyle(Ola.ink3).frame(width: button, height: button).contentShape(Rectangle())
+    }
+    .menuStyle(.button).buttonStyle(.plain).menuIndicator(.hidden).fixedSize()
+    .accessibilityLabel("Add")
+  }
+  #endif
 }
 
 /// A small, quiet pull-down: the label in small grey type with a chevron, the system menu under it.
@@ -801,7 +833,7 @@ struct ConversationPane: View {
       // While Ola waits on a question, what is typed in the box is the answer, whatever the card's
       // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
       Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
-               accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil)
+               accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil, picks: store.offersEveryChoice)
         .frame(maxWidth: columnWidth)
         .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
     }
@@ -834,7 +866,11 @@ struct ConversationPane: View {
       return
     }
     // An unknown command is not sent: the text stays, and the menu says so.
-    if case .unknown = SlashCommand.parse(t.trimmingCharacters(in: .whitespacesAndNewlines)) { return }
+    let trimmed = t.trimmingCharacters(in: .whitespacesAndNewlines)
+    // A skill word with nothing after it ("/design") is not sent: the text stays.
+    if let (_, rest) = SkillCommand.parse(trimmed) {
+      if rest.isEmpty { return }
+    } else if case .unknown = SlashCommand.parse(trimmed) { return }
     // Claude asked for where it cannot run (the phone): the red line says why, the words stay (OLA-421).
     if store.refusesClaudeHere(t) { return }
     draft = ""
@@ -994,8 +1030,8 @@ struct SlashMenu: View {
   var picks = false
   var body: some View {
     let typed = draft.trimmingCharacters(in: .whitespaces)
-    let matches = SlashCommand.matches(typed, picks: picks)
-    let unknown: Bool = { if case .unknown = SlashCommand.parse(typed), !typed.isEmpty, matches.isEmpty { return true }; return false }()
+    let matches = SlashItem.matches(typed, picks: picks)
+    let unknown: Bool = { if case .unknown = SlashCommand.parse(typed), SkillCommand.parse(typed) == nil, !typed.isEmpty, matches.isEmpty { return true }; return false }()
     if typed.hasPrefix("/") && (!matches.isEmpty || unknown) {
       VStack(alignment: .leading, spacing: 0) {
         if unknown {
@@ -1003,10 +1039,10 @@ struct SlashMenu: View {
         }
         ForEach(matches, id: \.self) { c in
           Button {
-            draft = "/\(c.rawValue) "
+            draft = "/\(c.word) "
           } label: {
             HStack(spacing: 10) {
-              Text("/\(c.rawValue)").font(OlaFont.mono(Metrics.ui)).foregroundStyle(Ola.ink)
+              Text("/\(c.word)").font(OlaFont.mono(Metrics.ui)).foregroundStyle(Ola.ink)
               Text(c.summary).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink2)
               Spacer()
             }

@@ -49,6 +49,100 @@ public enum SlashCommand: String, CaseIterable, Sendable {
   public static func listed(picks: Bool) -> [SlashCommand] { allCases.filter { picks || $0 != .deepseek } }
 }
 
+/// Ola's skills as "/" words (the Mac's "+" menu and the "/" list, in step with the web app):
+/// "/design make a page" sends "Use Ola's designer skill. make a page", the sentence
+/// workspace/plugins/ola-skillcue recognizes for designer, app-designer and sound.
+public enum SkillCommand: String, CaseIterable, Sendable {
+  case design, app, sound, chart, excel, report, publish
+
+  /// The skill's own name (skills/<name>).
+  public var skill: String {
+    switch self {
+    case .design: "designer"
+    case .app: "app-designer"
+    case .sound: "sound"
+    case .chart: "chart"
+    case .excel: "workbook"
+    case .report: "report"
+    case .publish: "publish"
+    }
+  }
+
+  public var label: String {
+    switch self {
+    case .design: "Design a page"
+    case .app: "Design app screens"
+    case .sound: "Sound"
+    case .chart: "Chart"
+    case .excel: "Excel file"
+    case .report: "Report"
+    case .publish: "Publish"
+    }
+  }
+
+  /// A skill word at the very start ("/" and the word, then a space, a line break or the end) and
+  /// the request after it; nil for anything else.
+  public static func parse(_ text: String) -> (skill: SkillCommand, rest: String)? {
+    guard text.hasPrefix("/") else { return nil }
+    let body = text.dropFirst()
+    let word = body.prefix { !$0.isWhitespace }
+    guard let s = SkillCommand(rawValue: word.lowercased()) else { return nil }
+    return (s, body.dropFirst(word.count).trimmingCharacters(in: .whitespacesAndNewlines))
+  }
+
+  /// What is sent for "/word rest": nil when there is no request after the word (it is not sent).
+  public func request(_ rest: String) -> String? {
+    rest.isEmpty ? nil : "Use Ola's \(skill) skill. \(rest)"
+  }
+
+  /// The text to send for what was typed: the skill sentence, or the text as it is.
+  public static func expand(_ text: String) -> String {
+    guard let (s, rest) = parse(text), let r = s.request(rest) else { return text }
+    return r
+  }
+
+  /// The skills the "/" list shows for what is typed so far, after the commands.
+  public static func matches(_ text: String) -> [SkillCommand] {
+    guard text.hasPrefix("/"), !text.contains(" "), !text.contains("\n") else { return [] }
+    let typed = text.dropFirst().lowercased()
+    return allCases.filter { $0.rawValue.hasPrefix(typed) }
+  }
+
+  /// The draft after picking this skill: "/word " at the start, a "/word" already there replaced,
+  /// anything typed after it kept.
+  public func put(in draft: String) -> String {
+    var rest = Substring(draft)
+    if rest.hasPrefix("/") { rest = rest.dropFirst().drop { !$0.isWhitespace } }
+    rest = rest.drop { $0 == " " || $0 == "\t" }
+    return "/\(rawValue) " + rest
+  }
+}
+
+/// A row of the "/" list: a command or a skill.
+public enum SlashItem: Hashable, Sendable {
+  case command(SlashCommand)
+  case skill(SkillCommand)
+
+  public var word: String {
+    switch self {
+    case .command(let c): c.rawValue
+    case .skill(let s): s.rawValue
+    }
+  }
+
+  public var summary: String {
+    switch self {
+    case .command(let c): c.summary
+    case .skill(let s): s.label
+    }
+  }
+
+  /// The commands first, then the skills.
+  public static func matches(_ text: String, picks: Bool = false) -> [SlashItem] {
+    SlashCommand.matches(text, picks: picks).map { .command($0) } + SkillCommand.matches(text).map { .skill($0) }
+  }
+}
+
 public enum Reaction: String, CaseIterable, Codable, Sendable {
   case eyes, thanks, ok, done, party, think, oops
 

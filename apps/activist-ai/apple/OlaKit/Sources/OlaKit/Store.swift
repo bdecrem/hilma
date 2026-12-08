@@ -754,7 +754,11 @@ public final class OlaStore {
 
   /// What Bart typed: a slash command, or a request for the engine chosen beside the composer.
   public func send(_ text: String) async {
-    let typed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+    let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+    // A skill word ("/design make a page") is a request in the skill's sentence, sent as any request;
+    // the word alone is not sent (the box keeps it).
+    if let (_, rest) = SkillCommand.parse(trimmed), rest.isEmpty { return }
+    let typed = SkillCommand.expand(trimmed)
     switch SlashCommand.parse(typed) {
     case .unknown:
       problem = Problem(text: "No such command. Type / to see the commands.")

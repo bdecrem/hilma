@@ -785,6 +785,19 @@ disabled ("Not yet on the Ola machine"), and the phone shows Claude turns but ca
 surfaces)" (`OlaKit/Commands.swift`). The reaction rules reach opencode as an `instructions` file in
 both configs (machine and this Mac) and Claude Code through its system prompt.
 
+**The + in the box (Mac only, 2026-12-07).** A "+" at the left of the composer (as in Messages) is a
+native menu: Ola's skills, then the commands the "/" list shows. Skills are `SkillCommand` in
+`OlaKit/Commands.swift`: /design (designer), /app (app-designer), /sound, /chart, /excel (workbook),
+/report, /publish. Picking one puts "/design " at the start of the draft (a "/word" already there is
+replaced, the rest kept) and sends nothing; a command row does what picking it in the "/" list does.
+Typing "/" lists the commands, then the skills. "/design make a page" sends "Use Ola's designer
+skill. make a page" as an ordinary request on the chosen engine (the sentence
+`workspace/plugins/ola-skillcue` recognizes; the web app sends the same); "/design" alone is not
+sent. Each row's "/word" is the menu item's second line (a Button label of two Texts, the native
+subtitle on macOS 14.4 and later). The Mac app has no way to add files, so the menu has no Add Files
+row. Checks: `SkillCommandsTests` (it also prints the menu's rows); a headless snapshot cannot open a
+menu.
+
 Proved: `swift test` 10 of 10 (commands, the marker on the first line only, unknown names,
 reaction-only replies, 👀 then ✅; Stop with a stand-in for Claude Code leaves nothing running);
 `OLA_CLAUDE=1 swift run olakit-selftest` against the real Claude Code, four tiny requests (a streamed
