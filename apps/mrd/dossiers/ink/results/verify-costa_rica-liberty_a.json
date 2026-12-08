@@ -1,0 +1,165 @@
+{
+ "name": "verify-costa_rica-liberty_a",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 15,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley General de Migración y Extranjería N.º 8764, art. 31(7) (as served on SCIJ/SINALEVI): every foreign person subject to migration control and procedures must be informed of the reasons for their apprehension, 'be offered the possibility of communication, including that required for consular assistance', access to a lawyer at their own expense, an interpreter where needed, and full access to the administrative file. This is a statutory obligation to enable consular communication for all foreigners in migration proceedings (regular, irregular, asylum seekers). It is reinforced by the Migration Control Regulation (Decreto Ejecutivo 36769-G), art. 12(b) (Migration Police must escort a foreigner to his/her consular representation for identification and documentation) and by art. 31(5)(b) (30-day detention clock starts once the consulate identifies the person). Outside migration proceedings, US/criminal arrests are covered by the Vienna Convention on Consular Relations (1963), directly applicable under Const. art. 7. Caveat: the statute frames communication as an offer, not a personal notification duty, and consular communication is not mandatory (it may be declined), consistent with asylum confidentiality; that still satisfies the indicator's 'obligation to allow consular officials and migrants to communicate'.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is about practice: the Global Detention Project's Costa Rica profile records consular assistance as provided and built into routine deportation practice (the 30-day detention clock starts at consular identification), and in 2023 the Inter-American Court held that Costa Rica did not violate a detained US national's right to be informed of consular assistance, since he remained in contact with consular authorities after arrest. No systematic denial found. Caveat: the evidence base is thin—mostly one treaty-body outcome and one GDPH profile, with no ombudsman or treaty-body finding of widespread denial; for the 2025 third-country deportees at CATEM, consular contact was largely unwanted/irrelevant. Confidence medium-low.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería 8764, arts. 6(7), 31(5), 31(7)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Control Migratorio 36769-G, arts. 12(b), 14, 20",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC"
+     },
+     {
+      "title": "Global Detention Project profile, Costa Rica",
+      "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica"
+     }
+    ]
+   },
+   {
+    "question_id": 17,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read the Migration Control Regulation (Decreto Ejecutivo 36769-G, arts. 14, 20) and Ley 8764 arts. 6(7) and 31(5)(c). Regulation art. 20 provides that Migration Police may temporarily apprehend foreigners for up to 24 hours to investigate their migration status, 'salvo personas menores de edad que serán puestas a disposición del Patronato Nacional de la Infancia'—minors are excluded from migration apprehension and handed to PANI. Regulation art. 14 adds that unaccompanied or risk-situated minors are always accompanied by a Migration Police member until delivered to PANI. Law 8764 art. 6(7) requires guaranteeing migrant children's rights under international conventions with special regard to their best interest, and art. 31(5)(c) requires dignified, respectful treatment taking into account generational specificities. Law 7739 (Código de la Niñez y la Adolescencia) applies without distinction of nationality. Limits: the ban on apprehending child migrants is set by executive regulation, not by statute alone; the Law does not expressly forbid detention of a child with its accompanied family (children who accompany their families may thus still be held in the family's detention). The protection covers all migrant children, accompanied or unaccompanied.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is about practice for the same people (migrant children). Routinereferrals to PANI are reported and the Global Detention Project lists accompanied and unaccompanied minors as prohibited from detention in law. But there is a documented serious breach: in Feb. 2025 about 200 third-country nationals deported from the US were held at CATEM, including 81 children, some as young as 2; Sala Constitucional Voto 2025-019485 (hábeas corpus) found unlawful detention and ordered release within 15 days, yet children reportedly remained at CATEM for weeks/months and a complaint was filed before the Committee on the Rights of the Child; the Defensoría asked PANI for a report. The rule generally holds but with a recent, documented failure—Hence 'Sometimes; Usually', not 'Usually'.",
+    "read": [
+     {
+      "title": "Reglamento de Control Migratorio 36769-G, art. 20",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Control Migratorio 36769-G, art. 14",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 6(7)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Voto 2025-019485, Revista de la Sala Constitucional",
+      "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf"
+     }
+    ]
+   },
+   {
+    "question_id": 19,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "No protection against detention on the basis of migration status. Read Ley 8764 art. 31(5): foreign persons may only be detained as provided by the Constitution and laws, and for the application of migration law this right may be limited under exceptional circumstances where no less burdensome measure exists—(a) precautionary apprehension for a maximum of 24 hours to verify migration status (extendable in special situations by a justified Director General resolution), and (b) after the origin consulate identifies the person, administrative detention not exceeding 30 calendar days, extendable in special and justified situations by the Director General. Art. 18(12)-(13) of the same Law empowers the Migration Police to apprehend for up to 24 hours and to transfer persons subject to deportation to apprehension centers. Art. 31(5)(c) requires dignified conditions. The Migration Control Regulation (Decreto 36769-G), arts. 5 and 20, defines administrative detention and confirms the 24-hour apprehension, excluding only minors from the apprehension step (not from administrative detention), and art. 20 confirms that detainees are subject to art. 31(5)(a)-(c) and (7). Constitutional/treaty rights (ICCPR art. 9; American Convention art. 7; habeas corpus under Ley 7135 art. 2) discipline and can review detention but do not ban it. Safeguards exist (exceptional measure, review by habeas corpus and the Migration Administrative Tribunal) but do not prohibit it—the option 'No' is correct.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "The protection answer is the lowest option ('No'), so implementation is not coded per the MRD's rules. For context, GDPH confirms detention is used for unauthorised entry/stay and removal (two dedicated facilities, criticized for sanitary conditions), with no statistics disclosed and a maximum period not set by law (reports of >6 months). Voto 2025-019485 documents unlawful detention of US deportees. No systematic 'enforcement' evidence beyond these.",
+    "read": [
+     {
+      "title": "Ley 8764, art. 31(5)(a)-(c)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 18(12)-(13)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Control Migratorio 36769-G, arts. 5, 20",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC"
+     },
+     {
+      "title": "Global Detention Project profile, Costa Rica",
+      "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 15,
+  "searches": 1,
+  "reads": 14,
+  "out_tokens": 5385,
+  "peak_context": 38456,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 79
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | artículo 6"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 20 | Artículo 12 | Artículo 14 | Artículo 5"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "presuntiva | aprehensión | 24 horas | treinta días | administrativo"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "restricción | libertad personal | 30 días | aprehensión administrativa"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "libertad | aprehender | limitar"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | 5) | 6) | 30 días | treinta días"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "CAPÍTULO I DERECHOS"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "3) Las personas extranjeras estarán"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "5) Las personas extranjeras únicamente"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "7) Toda persona extranjera"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 12"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 14"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71185&strTipM=TC",
+   "find": "Artículo 20.—"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/costa-rica",
+   "find": "consular | consulate | detention | minors"
+  }
+ ],
+ "searches": [
+  "Costa Rica CATEM menores 81 niños Sala Constitucional 2025-019485 sentencia"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "name": "verify-costa_rica-civil_liberties",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 81,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read the consolidated Constitution (SCIJ 871): art. 75 (Roman Catholic as religion of the State, 'without preventing the free exercise in the Republic of other cults that are not opposed to universal morality or good customs'), art. 19 (foreigners have the same individual and social duties and rights as Costa Ricans, with exceptions/limitations set by the Constitution and laws; 'no pueden intervenir en los asuntos políticos del país'), art. 28 ('Nadie puede ser inquietado ni perseguido por la manifestación de sus opiniones... ni por acto alguno que no infrinja la ley'), art. 33 ('Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana'). Ley 8764 art. 31 (read on SCIJ 66139): foreigners enjoy the constitutional rights of Costa Ricans 'salvo las limitaciones que esta establezca', read in line with ratified human-rights conventions. None of the exceptions concerns religion or conscience. ICCPR art. 18 and ACHR art. 12 directly applicable via Const. art. 7. Confirmed Yes.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually; Effectively Always",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No targeted study of religious freedom for migrants was carried out; rating is inferred from the absence of reported state interference (amparo available to foreigners; Sala Constitucional applies arts. 19/33 to strike nationality distinctions, e.g. 2023-030411). Thin evidence; confidence low, but no documented pattern of state suppression found, so the rating is not wrong.",
+    "read": [
+     {
+      "title": "Constitución Política SCIJ art. 19, 28, 33, 75",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 arts. 7, 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 83,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Constitution arts. 28 ('Nadie puede ser inquietado ni perseguido por la manifestación de sus opiniones'; private actions not harming morals/order or third parties 'están fuera de la acción de la ley') and 19 (foreigners have the same individual rights; the bar on 'intervenir en los asuntos políticos' is an external-action prohibition, not a ban on holding opinions). Ley 8764 art. 31 (SCIJ 66139) gives foreigners the constitutional rights of Costa Ricans 'salvo las limitaciones'; ICCPR art. 19(1) directly applicable. Yes confirmed.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually; Effectively Always",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No reports found of state sanctions on migrants for holding opinions; 2023 reports describe xenophobic hate speech (third-party, not state) and presidential rhetoric about deporting migrants who 'misbehave'. That treats conduct, not beliefs; consistent with a 'Usually' level, gaps exist from xenophobic rhetoric but no systematic state suppression. Low-medium confidence.",
+    "read": [
+     {
+      "title": "Constitución Política arts. 19, 28 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 art. 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 85,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Const. art. 29 ('Todos pueden comunicar sus pensamientos de palabra o por escrito, y publicarlos sin previa censura'), art. 19 (foreigners have the same individual rights but 'No pueden intervenir en los asuntos políticos del país') and Ley 8764 art. 31 (foreigners enjoy constitutional rights 'salvo las limitaciones que esta establezca'). The art. 19 bar on foreigners intervening in political affairs is a constitutional limit not shared by citizens and is carried into the foreigners chapter, mirroring Mexico's art. 33 coding; TSE-published doctrine confirms the Sala grounds the bar in national sovereignty. Expression on non-political matters is protected, but commensurate expression (political expression) is not; No confirmed.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Protection answer is the lowest option, so the rating is 'Does Not Apply' by definition; the EFE/TSE evidence is contextual context, not practice evidence.",
+    "read": [
+     {
+      "title": "Constitución Política arts. 19, 29, 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 art. 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 87,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Const. art. 25 ('Los habitantes de la República... derecho de asociarse para fines lícitos'; 'Nadie podrá ser obligado a formar parte de asociación alguna'), art. 60 (employers and workers 'podrán sindicalizarse libremente' but 'Queda prohibido a los extranjeros ejercer dirección o autoridad en los sindicatos'), and Código de Trabajo art. 345(e) (SCIJ 8045: board members must be Costa Ricans or foreigners married to Costa Ricans with at least five years' permanent residence 'conforme el derecho común', with 2018 Sala Constitucional vote 2018-017697 annulling only the 'en todo caso, mayores de edad' phrase, not the foreign-spouse requirement). Migrants may join unions but most foreigners are barred from union leadership, not commensurate with citizen rights. No confirmed.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Protection answer is the lowest option, so 'Does Not Apply' is correct. The constitutional bar and Labour Code art. 345(e) are in force in the consolidated text (verified on SCIJ); no practice evidence is required for this level.",
+    "read": [
+     {
+      "title": "Constitución Política arts. 25, 60 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Código de Trabajo arts. 345(e), 404 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC"
+     },
+     {
+      "title": "Sala Constitucional 2018-017697 (Boletín Judicial 2019-15-02)",
+      "url": "https://www.imprentanacional.go.cr/pub-boletin/2019/02/bol_15_02_2019.html"
+     }
+    ]
+   },
+   {
+    "question_id": 89,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Const. art. 26 ('Todos tienen derecho de reunirse pacíficamente y sin armas, ya sea para negocios privados, o para discutir asuntos políticos y examinar la conducta pública de los funcionarios'; public-place meetings regulated by law) and art. 19 (foreigners 'No pueden intervenir en los asuntos políticos del país'). The art. 26 guarantee includes political affairs and officials' conduct, which art. 19 denies foreigners; Ley 8764 art. 31 repeats 'salvo las limitaciones que esta establezca'. This parallels Mexico's assembly coding (No). No confirmed.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Protection answer is the lowest option, so 'Does Not Apply'. Context evidence (2023 Paso Canoas detentions and presidential threats of deportation for 'misbehaving' migrants) is not needed for the rating.",
+    "read": [
+     {
+      "title": "Constitución Política arts. 19, 26 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 art. 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 131,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Const. art. 33 ('Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana'), art. 19 (foreigners have same rights), Ley 8764 arts. 3, 7 (migration policy, human-rights respect, integration), 31 (equal constitutional rights, interpreted via ratified human-rights treaties; the Migration Council tasked with 'actions that prevent discrimination' against the foreign population) and Código de Trabajo art. 404 (discrimination at work prohibited on grounds including 'ascendencia nacional', added 2024 by Ley 10437). Sala Constitucional 2023-030411 (verified via vLex/Sala press releases) annulled art. 13 of the Ley Orgánica del Colegio de Médicos, which barred foreigners from the governing board, as an unjustified differentiation between nationals and foreigners, under arts. 19 and 33. Yes confirmed.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is practice: Sala Constitucional strikes nationality distinctions (2023-030411, verified); VOA 2023 report of ~50% increase in online xenophobic hate speech toward Nicaraguans and NGO claims that presidential rhetoric fuels it; CERD and 1999-era findings on absence of explicit antidiscrimination norms. Coverage is predominantly on Nicaraguan/refugee and irregular migrants; labour migrants not separately covered, so the rating is low-medium confidence but not wrong. Whether 'Sometimes' vs 'Usually' is borderline; the 2023 hate-speech spike and absence of a comprehensive statute justify 'Sometimes' rather than 'Usually'.",
+    "read": [
+     {
+      "title": "Constitución Política arts. 19, 33 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 arts. 3, 7, 31 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Código de Trabajo art. 404 SCIJ",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC"
+     },
+     {
+      "title": "Sentencia 2023-030411 (vLex)",
+      "url": "https://vlex.co.cr/vid/sentencia-n-2023030411-sala-1044745759"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 9,
+  "searches": 3,
+  "reads": 6,
+  "out_tokens": 5961,
+  "peak_context": 38098,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 89
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "artículo 19 | artículo 25 | artículo 26 | artículo 28 | artículo 29 | artículo 31 | artículo 33 | artículo 60 | artículo 75"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 29 | ARTÍCULO 33 | ARTÍCULO 60 | ARTÍCULO 75"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 7 | Artículo 31 | artículo 3"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "ARTÍCULO 345 | ARTÍCULO 404"
+  },
+  {
+   "url": "https://www.imprentanacional.go.cr/pub-boletin/2019/02/bol_15_02_2019.html",
+   "find": "017697 | artículo 345 | extranjeros | Central"
+  }
+ ],
+ "searches": [
+  "artículo 345 Código de Trabajo \"Central\" extranjeros sindicatos costarricenses 2018 Sala Constitucional 017697",
+  "\"345\" Código de Trabajo \"extranjeros\" \"Central American\" OR \"centroamericanos\" sindicato Junta Directiva 2022",
+  "Sala Constitucional 2023-030411 Colegio de Médicos extranjeros juntas gobierno inconstitucional"
+ ]
+}

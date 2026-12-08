@@ -1,0 +1,158 @@
+{
+ "name": "verify-costa_rica-vulnerable",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 3,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 itself: art. 6(7) (migration policy to guarantee migrant girls/boys/adolescents' rights incl. the best-interest principle: 'Se tendrá especialmente en cuenta el interés superior de estas personas'); art. 11 (Migration Council must call PANI whenever a minor is involved); art. 65 (minors unaccompanied, or whose majority is uncertain, may not be rejected: 'En ningún supuesto podrán rechazarse personas menores de edad no acompañadas ni a las personas de las que no exista certeza de su mayoría de edad'; PANI takes temporary representation and shelter); art. 31(5)(c) — detention conditions respect 'género, generacional o discapacidad'; art. 31(7) — apprehension treatment takes account of 'género, edad, discapacidad y otros'; art. 33 (as reformed by Ley 10493) — minors exempt from fees. Read Código de la Niñez y la Adolescencia (Ley 7739) arts. 3 and 17 — applies to every minor regardless of nationality of child or parents, and migration authorities must assess entry/stay 'en resguardo del interés propio de este grupo'. Read Reglamento 37112-G (art. 140-141 region unverified; the definition of DEPENDENTE includes minors; reg 36831-G art. 47: 'Bajo ninguna circunstancia procederá la aprehensión de personas menores de edad, sean estos acompañados, no acompañados o separados', with immediate PANI notification; art. 10: differentiated approach includes 'personas menores de edad no acompañados'). Strong set of special protections for migrant children.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice is documented: in Feb. 2025 the US deported ~200 third-country nationals (including ~79-81 minors per DGME's report) to the CATEM-Sur; the Sala Constitucional (Voto 2025-019485, 4-3) held their liberty violated and ordered release, the Defensoría asked PANI for a report on their health, HRW documented unsuitable conditions and no real asylum access, and civil-society groups report non-compliance through 2026. Ordinary practice (PANI referral, custody regularisation, fee exemptions) is documented; failure recurred in 2025. So child-specific protections are applied in the routine, but broken at the border/detention stage. Note the evidence is mostly about the 2025 deportees; I did not verify in the source itself. Confidence medium.",
+    "read": [
+     {
+      "title": "Ley 8764, arts. 6(7), 11, 31(5)(c), (7), 33, 65",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Código de la Niñez y la Adolescencia, arts. 3 and 17",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas, arts. 10, 47",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Sala Constitucional, Voto 2025-019485 (search)",
+      "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/HTML/Voto_nro._2025-019485.htm"
+     }
+    ]
+   },
+   {
+    "question_id": 5,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764: art. 3 (integration on base of 'equidad de género'); art. 31(5)(c) (detention 'considerando ... las especificidades de género, generacional o discapacidad') and art. 31(7) (apprehension treatment considers 'género, edad, discapacidad y otros'); art. 94(10) (special category for 'Víctima de trata de personas o hijos o hijas sobrevivientes de víctimas de femicidio', reformed by Ley 10263); art. 106(1) (refugee definition includes 'género' as a ground of persecution). Read Reglamento 36831-G: art. 10 ('Enfoque diferenciado ... women and men víctimas de violencia basada en género ... desde el ingreso al país hasta la ... integración') and art. 11 ('Enfoque de Género ... variables sexo, género'). Belém do Pará (ratified 1996) and CEDAW are directly applicable under Const. art. 7. Unlike a blanket 'No', the law clearly treats women as a vulnerable group with specific provisions; its stand-alone domestic-violence-victim residence category is absent, but the protections are designed for migrant women specifically (refugees, detention, apprehension).",
+    "implementation_verdict": "wrong",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence points to 'Sometimes', not 'Sometimes; Usually': the 2023 CEDAW Committee (CEDAW/C/CRI/CO/8) flags the long refugee-status process that leaves refugee/asylum-seeking women and girls without the identity documents to work, access health and housing, and urges more resources for the Refugee Unit; UNHCR reports its gender-based-violence services run at reduced capacity in 2026; the ~178,000-case asylum backlog limits practical reach. There is no documented flourishing of gender-differentiated protection. The first coder's evidence covers asylum/refugee women; regular-migrant women and labour migrants are not covered. Confidence medium-low; collection of evidence about women migrants generally is thin.",
+    "read": [
+     {
+      "title": "Ley 8764, arts. 3, 31(5)(c), (7), 94(10), 106(1)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas, arts. 10, 11",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "CEDAW/C/CRI/CO/8 (2023)",
+      "url": "https://docs.un.org/es/CEDAW/C/CRI/CO/8"
+     }
+    ]
+   },
+   {
+    "question_id": 7,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764: art. 2(7)? Not needed; art. 31(5)(c) and (7) require disability-specific treatment in detention and apprehension ('género, edad, discapacidad'); art. 33 (as reformed by Ley 10493) exempts 'las personas mayores de edad con discapacidad' from the US$25/US$5 payments; def. of DEPENDENTE in Reglamento 37112-G (children and adult children/siblings/parents with disability, no age limit, 'menores con discapacidad o mayores con discapacidad'). Read Reglamento 37112-G: art. 6 (person with physical disability who cannot sign may fingerprint or request 'NO FIRMA' witnessed by two officials); definition of DEPENDENTE includes adult children/siblings with disability. Read Reglamento 36831-G: art. 47 (special coordination procedure applies to 'personas adultas mayores o con problemas de discapacidad'); art. 62 (document-fee waivers for persons menores de edad, adultos mayores o personas con discapacidad); art. 64 (refugee family reunification includes 'parientes con discapacidad' regardless of the ordinary age rules); art. 87 (refugees with 1st-degree CR relative: 'los hijos menores ... o mayores con discapacidad y los hermanos menores de edad o mayores con discapacidad' may seek permanent residence). Clear, disability-specific provisions for all migrants and refugees.",
+    "implementation_verdict": "not_supported",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "The first coder's single evidence source (CRHoy 2024 on general disability rights; the 2025 national disability bulletin) covers Costa Rica's disability system generally, not migrants with disabilities. No migrant-specific practice evidence (court cases, DGME/Defensoría findings) was found. The disability-specific rules are administrative (fees, dependency, signature accommodation) applied through routine DGME procedures; absent evidence that they are applied (or refused) to migrants, 'Usually' is not supported. Rate low confidence and flag low confidence: disability-specific migrant practice is undocumented in the sources I found.",
+    "read": [
+     {
+      "title": "Ley 8764, arts. 31(5)(c), (7), 33",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Extranjería, definition of DEPENDENTE; arts. 6 and (fee exempting)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas, arts. 47, 62, 64, 87",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 15,
+  "searches": 2,
+  "reads": 13,
+  "out_tokens": 5797,
+  "peak_context": 52006,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 98
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 6 | Artículo 11 | Artículo 31 | Artículo 33 | Artículo 65 | Artículo 94 | Artículo 106"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 17"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31 | ARTÍCULO 33 | ARTÍCULO 65 | ARTÍCULO 94 | ARTÍCULO 106"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "derecho de acceso a una vivienda | específico | reducido | menores | Artículo 65 | exentos | cuotas"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 65 | menores no acompañados | masacre | ARTÍCULO 94 | ARTÍCULO 106 | violencia de género | femicid"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "SEXO | género | sexo | 106 | persecutoria"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "106.- el término refugiado | 106.- El reconocimiento | persecutoria | fundada en raza"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "defin"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "ARTÍCULO 10 | ARTÍCULO 11 | ARTÍCULO 47 | ARTÍCULO 62 | ARTÍCULO 64 | ARTÍCULO 87"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "problemas de discapacidad | discapacidad | 62 | 64 | 87 | Artículo 62"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 62.— | Artículo 64.— | Artículo 87.—"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 33 | Artículo 43 | Artículo 140 | Artículo 6.— | DEPENDIENTE"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 43.- | Artículo 140.- | parentesco | DEPENDIENTE | discapacidad"
+  }
+ ],
+ "searches": [
+  "Costa Rica CATEM voto 2025-019485 menores deportados Estados Unidos PANI",
+  "Costa Rica CEDAW 2023 conclusiones observaciones refugio mujeres acceso documentación"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "name": "verify-costa_rica-labor_b",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 101,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Loss of employment automatically implies the loss of immigration status",
+    "protection_reason": "Read Ley 8764 art. 129(1) (verbatim in the SCIJ consolidated text): the Dirección General 'shall cancel the authorisation of stay and residence' when the foreigner 'ceases to meet the requirements taken into account at the time of authorising their entry or legal stay'. Read art. 33(3): foreigners must leave when their stay authorisation expires, 'salvo que medie la solicitud de un cambio de categoría o una prórroga' (a category-change application or a renewal), so an application pending keeps the duty-to-leave suspended. Read art. 80: temporary residents may only do the paid activities DGME authorises; the temporary-worker category is employer-linked. The Immigration Regulation (37112-G) makes the special-category/temporary-worker grant depend on an employer request and a Ministry of Labour recommendation (arts. 108-109), and specific-occupation workers depend on a hiring person. No grace period or 'find a new job' window is granted anywhere in the law or regulation. So for all employment-tied regular statuses, losing the job means losing the permit (with a due-process cancellation procedure), with only a pending change-of-category/renewal as a narrow escape. Migrants whose status is not job-linked (permanent residents, family-based, refugees, asylum seekers, stateless persons) keep it after job loss, as the citation states. The chosen option is the 0 option, which matches the absence of any grace period.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "The protection answer is the lowest option, so implementation is coded Does Not Apply under the MRD rule. The one citation (Observador, 2021) reports thousands of residence grants, not cancellations, and does not break cancellations down by loss of employment, so no documented practice evidence supports any higher level. Legitimate 'Does Not Apply'.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería № 8764 — art. 129, 33, 80, 125",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 113,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+    "protection_reason": "Read Ley 8764 art. 78(1): foreigners whose spouse and first-degree relatives 'have enjoyed temporary residence for three consecutive years' (art. 78(1)), with spouse and first-degree relatives (art. 78(2) family-link route to Costa Rican citizens) may opt for permanent residency. Read art. 125: DGME 'shall authorise the change of category and subcategory, in accordance with article 78' for a US$200 fee. Read arts. 94-95: the temporary-worker categories (art. 94(2)-(3), (11)) are 'special categories' that generate no definitive-permanence rights except for asylees and stateless persons; special-category foreigners can change category while in the country by meeting requirements (art. 96). So some temporary migrants (those who hold temporary residence under art. 79 subcategories, e.g. executives, specialised technicians/professionals) do have an avenue to permanence after three years; others (special-category workers) only via a further category change. The citation's reading is correct.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is one 2021 observador article citing DGME (37,820 files resolved, 16,423 approved); it is a practice report about residence grants, not a legal provision. No reports of blanket refusal. Processing delays are reported, so 'Usually' with known gaps is a fair read, though confidence is modest (single source, no 2025-26 data).",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería № 8764 — arts. 78, 79, 125",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 115,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Ley 8764 art. 78(1) (three-year temporary residence → permanent) and art. 94: temporary workers, cross-border workers, specific-occupation workers, business visitors and project-linked workers (arts. 94(1)-(3), (11)) are 'special categories'; art. 95 provides 'Las categorías especiales no generarán derechos de permanencia definitiva, salvo las de asilados y apátridas' (special categories do not generate definitive-permanence rights, except for asylees and stateless persons). Read art. 96: special-category foreigners may change category while in the country only by meeting the target category's requirements. Read art. 94 and 95 together with art. 125 (change of category per art. 78): time spent as a special-category temporary worker never counts toward the art. 78(1) three-year window. So the route is visa-type-dependent: only temporary-residence subcategories (art. 79) qualify directly; most 'temporary' labour migrants do not. Answer 'No' is correct.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Protection answer is the 0-level option, so implementation is coded Does Not Apply under the MRD rule; the single coder's legal analysis establishes the visa-type dependence, and no separate practice source is needed.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería № 8764 — arts. 94, 95, 96, 125",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 117,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, same as citizens",
+    "protection_reason": "Read the SDIJ translation of Ley 8764 art. 31 (rights of foreigners) and the Labour Code as reformed by Ley 9343: art. 404 'Se prohíbe toda discriminación en el trabajo por razones de edad, etnia, sexo, religión, raza, orientación sexual, estado civil, opinión política, ascendencia nacional, origen social, filiación, discapacidad, afiliación sindical...'; art. 406 bars dismissal on those grounds; art. 420 (labour jurisdiction) settles individual and collective conflicts; art. 454 gives free legal assistance to workers earning under two base salaries. Combined with Ley 8764 art. 31 (foreigners enjoy the individual and social rights recognised for Costa Ricans; access to justice and due process), migrant workers have the same redress remedies as citizens for breach of contract. Const. art. 19 and art. 68 (equal wages) reinforce this. The protection answer is correct.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "The cited US State Department 2024 Country Report on Costa Rica is practice evidence (it reports enforcement practice, not laws). It found wage/overtime/safety enforcement effective in San José but less effective in rural areas 'where large numbers of migrants were employed', with few inspectors, no fine power, habitual back-pay delays, and migrant farmworkers 'often more vulnerable to labor exploitation'. That is a fair Sometimes; Usually read, though the evidence is concentrated on rural migrants and the San José-focused 2024 child-labor report, so confidence is modest-to-medium.",
+    "read": [
+     {
+      "title": "Código de Trabajo — art. 404 (Ley 9343)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_articulo.aspx?param1=NRA&nValor1=1&nValor2=8045&nValor3=109068&nValor5=47431"
+     },
+     {
+      "title": "Ley 9343 Reforma Procesal Laboral (MTSS)",
+      "url": "https://www.mtss.go.cr/elministerio/despacho/rpl/Ley%209343%20Reforma%20Procesal%20Laboral.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "out_tokens": 5170,
+  "peak_context": 36841,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 79
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 129 | Artículo 78 | Artículo 79 | Artículo 94 | Artículo 95 | Artículo 96 | Artículo 125 | Artículo 80 | Artículo 33"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 94 | ARTÍCULO 95 | ARTÍCULO 96 | ARTÍCULO 125 | ARTÍCULO 129 | ARTÍCULO 80."
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 129"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "404 | 406 | 420 | 454"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "discriminación | ascendencia nacional | artículo 454 | asistenci"
+  }
+ ],
+ "searches": [
+  "Costa Rica Ley 8764 artículo 129 cancelación permanencia residencia temporal",
+  "Código de Trabajo Costa Rica artículo 404 discriminación ascendencia nacional Ley 9343"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "name": "verify-costa_rica-expulsion_b",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 55,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Ley 8764 arts. 31(8) (right to seek/receive asylum), 65 (rejection acta, no-suspensive consular challenge, no asylum advisory), 209-210 and the Refugee Regulation arts. 123(a), 134: duties to inform/refer only after a claim is expressed or apparent; no provision requires anyone to be told of the availability of asylum before expulsion or refusal of entry. The Sala Constitucional Voto 2025-019485 (24 June 2025) found authorities had failed to tell about 200 US deportees of refuge/asylum at entry and ordered individual decisions + release, but its rule is confined to persons admitted on humanitarian grounds and establishes no general duty at the border; it does not reach the indicator's situation (expulsion/refusal of entry). No provision found imposing the duty. International instruments (1951 Convention art. 33; ACHR art. 22) apply directly but do not impose an external information duty in the MRD's sense (they prohibit refoulement, not require advice).",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "No protection exists, so implementation is not rated. Context: HWR (March 2025) reported deportation/departure orders issued to ~200 US deportees did not mention the right to seek asylum; Civil-society groups at CATEM-Sur reported lack of asylum information in their languages; the Defensoría (March 2026) said corrective procedure came only ~a year later, with only 34 of 200 leaving CATEM after filing claims. These reports confirm the right is poorly implemented, but the rating remains Does Not Apply because the protection is absent.",
+    "read": [
+     {
+      "title": "Ley 8764 (arts. 31, 65, 115, 119, 122, 207-222)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas (arts. 39, 40, 123)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Voto 2025-019485 (Revista Sala Constitucional PDF)",
+      "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf"
+     }
+    ]
+   },
+   {
+    "question_id": 57,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Ley 8764 art. 31(9) (no asylum seeker/refugee expelled/deported/rejected to another country, whether or not of origin, where life is at risk), art. 115 (no deportation to country of origin), art. 184 (deportation to country of origin or a third country that admits); Refugee Regulation art. 39 (no expulsion/return to a country where life/safety/freedom is at risk on account of race, religion, nationality, gender, social group or political opinion); Const. art. 31 (no expulsion of a politically persecuted person to the country of persecution). These rules cover only direct danger in the receiving country. No provision bans expulsion to a third country where the person is likely to be refouled onward (chain refoulement); the direct-rules cited are consistent with the MRD's Colombia-style 'No'. The Inter-American Court's indirect-refoulement reading (AC-21/14) and ACHR art. 22(8) apply directly but are not written into any Costa Rican statute or regulation.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "No protection, so not rated. Context only: 40+ human-rights organisations (Refugees International, 2025) criticised chain deportations to Costa Rica; deportees later left through assisted voluntary return (Defensoría, 2026). These are practice observations but no evidence bars or is tested on the absence of a chain-refoulement rule.",
+    "read": [
+     {
+      "title": "Ley 8764 (art. 31(9), 115, 184)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas (arts. 39-40)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Constitución Política (art. 31)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 59,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764: deportation is orderable only on the individual grounds in art. 183 (clandestine entry, false documents, overstay, failure to obey a leave-order); art. 184 orders deportation to origin or a third country that admits; art. 186 defines expulsion as a reasoned resolution by the Ministry; art. 209 requires stating the facts and charges before an oral hearing; art. 210 requires the resolution to be duly notified; art. 215 requires investigation and a 3-day exculpatory-evidence period; art. 122/Reg. art. 40 (refugees: national-security/public-order grounds only, reasoned decision, exculpatory evidence, appeal). Expulsions thus follow a decision reached in accordance with law and individual facts. Exceptions narrow: art. 214 conmination-to-leave needs no extra procedure, and art. 222 bars appeals against deportation — but the deportation itself still rests on individualised grounds and an individual resolution.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "DGME ordinarily issues individual deportation/expulsion resolutions; Sala Constitucional reviews via habeas corpus/amparo. Documented breach: Voto 2025-019485 found ~200 US deportees held at CATEM without individualised resolution, ordered release/individual decisions; Defensoría (2026) described procedures as improvised, with a D.JUR extension resolution only in January 2026. This is a documented failure for one specific group (US deportees), but deportations/expulsions otherwise proceed by individualised reasoned acts — consistent with Usually rather than Usually; Effectively Always.",
+    "read": [
+     {
+      "title": "Ley 8764 (arts. 183-186, 209-210, 215-217, 122)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas (art. 40)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Sala Constitucional vota 2025-019485 (delfino.cr report)",
+      "url": "https://delfino.cr/2025/06/sala-constitucional-ordena-liberar-a-migrantes-deportados-desde-estados-unidos-y-acogidos-por-costa-rica"
+     }
+    ]
+   },
+   {
+    "question_id": 61,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764: deportation — art. 209 requires stating facts/charges 'immediately granting an oral hearing' (audiencia oral) for the foreign person to exercise the right of defence; art. 210 makes the resolution follow only after the hearing, duly notified. Expulsion — art. 215 grants 3 working days to submit exculpatory evidence; art. 216 authorises a revocation/appeal (with suspensive effect; 'La impugnación de la orden de expulsión suspenderá la ejecución de esta'); art. 217 executes only once final; art. 122/Reg. art. 40 give refugees confidential oral hearing, exculpatory evidence and appeal. For irregular migrants, no appeal lies against deportation/rejection (art. 222) and rejection at the border can be challenged only at the consulate 'without suspensive effect' (art. 65) — but the person is still given a hearing and the opportunity to submit reasons before being ordered out. Habeas corpus/amparo (Ley 7135) remain as fallback for all.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Expulsion of lawful residents runs through the evidentiary/appeal stages with suspension (art. 216), but deportation is summary (art. 207) and unappealable administratively (art. 222), so review for irregular migrants rests on habeas corpus/amparo and is uneven. Documented failure: Voto 2025-019485 — ~200 US deportees held without individual decisions, no access to information or hearing; Defensoría (2026) reported improvised procedures and long corrective delays; FIDH documents weak legal representation in forced-removal procedures (older report). Review on deportation is therefore uneven; expulsion is procedurally sound — hence Sometimes; Usually.",
+    "read": [
+     {
+      "title": "Ley 8764 (arts. 65, 207-210, 215-217, 222)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas (art. 40)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Sala Constitucional 2025-019485 (delfino/observations)",
+      "url": "https://delfino.cr/2025/06/sala-constitucional-ordena-liberar-a-migrantes-deportados-desde-estados-unidos-y-acogidos-por-costa-rica"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 10,
+  "searches": 1,
+  "reads": 9,
+  "out_tokens": 5346,
+  "peak_context": 38969,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 85
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "art. 31 | art. 64 | art. 65 | art. 115 | art. 122 | arts. 183–186 | arts. 209-210 | arts. 215-217 | art. 222 | art. 184"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | expulsión | deportación | asilo"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ideces que"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 183 | Artículo 184 | Artículo 186 | Artículo 209 | Artículo 210"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 209 | ARTÍCULO 210 | ARTÍCULO 215 | ARTÍCULO 216 | ARTÍCULO 217 | ARTÍCULO 222 | ARTÍCULO 115 | ARTÍCULO 122"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 215 | ARTÍCULO 216 | ARTÍCULO 217 | ARTÍCULO 222 | ARTÍCULO 207 | ARTÍCULO 65 | ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 215"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 216 | ARTÍCULO 217 | ARTÍCULO 222"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 39 | Artículo 40 | Artículo 123 | Artículo 124 | Artículo 127 | Artículo 134"
+  }
+ ],
+ "searches": [
+  "Voto 2025-019485 Sala Constitucional deportados Estados Unidos CATEM asilo"
+ ]
+}

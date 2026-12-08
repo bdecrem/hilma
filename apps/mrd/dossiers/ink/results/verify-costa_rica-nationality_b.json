@@ -1,0 +1,128 @@
+{
+ "name": "verify-costa_rica-nationality_b",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 71,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Conditional, depending on the country of origin or some other consideration",
+    "protection_reason": "Read Ley 1155 (1950) as amended: the current (1991 amendment, Ley 7234) text of art. 11 requires the naturalising foreigner to 'make a written promise to continue residing regularly and stably in the country, together with a statement in the same form of renouncing his nationality, in the cases where this last is necessary' (SCIJ, nValor2=8258&nValor3=8864). The original 1950 text (as reflected in Justia and the corteidh.or.cr PDF) exempted nationals of countries with which Costa Rica has a dual-nationality treaty (the 1964 convention with Spain). So a naturalising migrant may retain his/her nationality of origin only where the law does not require renunciation - depending on the state of origin/treaty status. Constitutional art. 16 (costarricense quality is not lost and is irrenunciable, Ley 7514 of 1995) protects Costa Ricans who acquire another nationality; it does not erase the renunciation requirement for foreigners who naturalise, so it does not turn the option into an unconditional 'Yes'. Verified: Constitution art. 14 (residence periods) and art. 16.",
+    "implementation_verdict": "not_supported",
+    "implementation_answer": "Rarely",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "The only evidence named is statutory (art. 11 of Ley 1155, plus the 1964 Spain convention). No court, TSE/Registro Civil, ombudsman or NGO finding on how the renunciation clause is applied in practice was found. Statutory text is not practice evidence, so the claimed 'Usually' cannot be credited; confidence is low. I would rate this low-confidence 'Rarely/Not supported' rather than 'Usually'. The 2024 reform cycle and the TSE coding file do not add practice data.",
+    "read": [
+     {
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8258&nValor3=8864&strTipM=TC",
+      "title": "Ley 1155 arts. 11-11 bis (Ley 7234 amendment), SCIJ"
+     },
+     {
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+      "title": "Constitution arts. 13, 14, 16 - SCIJ"
+     }
+    ]
+   },
+   {
+    "question_id": 133,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+    "protection_reason": "Verified in Ley 8764: art. 6(1) promotes 'regularización e integración de las comunidades inmigrantes'; art. 7(6) commits the state to 'facilitación necesaria de procesos de regularización de las personas que se encuentren en el territorio nacional'; art. 93 authorises special migration categories 'con el fin de regular situaciones migratorias que, por su naturaleza, requieran un tratamiento diferente'; art. 94 lists the special categories (incl. temporary workers and workers in specific occupations); art. 73 gives foreign spouses of Costa Ricans conditional residence after one-year then three-year renewals. These are conditional channels (special categories, agricultural-sector regularisation by Decreto 42406-MAG-MGP as reformed, and DGME Resolution DG-0064-05-2026 in La Gaceta 98 of 29 May 2026, opening a Complementary Special Temporary Category 1 Sept. 2026-1 Sept. 2027 for Nicaraguan/Cuban/Venezuelan/Colombian nationals whose asylum claims are pending or denied), not a general standing mechanism. 'Yes, after certain conditions' fits. Not an ICRMW signatory, so no treaty guarantee.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "The named evidence is press/official-record practice: El Observador (2020) reports only ~5,300 agricultural workers had regularised by the deadline; Tico Times (Aug 2026) and El Observador (Sept 2026) report the DG-0064-05-2026 category is open for ~10,000 expected grants against an asylum backlog of ~178,000, with 98 first-day applications, some incomplete. These are about the same group (irregular/asylum-pending migrants) though the sources are press rather than institutional reports, so confidence is medium, not high. 'Sometimes' is the right level.",
+    "read": [
+     {
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+      "title": "Ley 8764 arts. 6, 7, 73, 93, 94 - SCIJ"
+     },
+     {
+      "url": "https://migracion.go.cr/categoria-temporal-complementaria/",
+      "title": "DGME - Categoría Temporal Complementaria DG-0064-05-2026"
+     }
+    ]
+   },
+   {
+    "question_id": 137,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Confirmed. Constitution art. 13(3) - Costa Ricans by birth include 'the child of foreign parents born in Costa Rica who is registered as Costa Rican' - and art. 13(4) (infant of unknown parents found in Costa Rica). Art. 10 of Ley 1155 allows either parent to ask the Civil Registry, during the child's minority, to register the child as Costa Rican by birth; art. 11BIS deals with adults born in Costa Rica. For adults, the facilitated route exists: art. 32 of the 1954 Convention (implemented by Reglamento/Decreto 12-2012, art. 74 on naturalisation for persons declared stateless or stateless refugees, verified in the UNHCR/ACNUR brief and TSE's own 'Naturalización para personas declaradas en condición de apátrida' procedure). Article 7 of the Constitution gives treaties (1954 and 1961 Conventions) supra-legal rank. Children who would otherwise be stateless therefore have a constitutional guarantee contingent on registration, plus facilitated adult naturalisation. 'Yes' is right, though the guarantee for adults is not automatic.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Named evidence is practice about the same people: the 'Chiriticos' late birth-registration campaign (UNHCR, 2018) reaching Ngäbe-Buglé/indigenous migrant families at risk of statelessness, and the TSE granting nationality to a person recognised as stateless (elmundo.cr, 2018). Those are documented practice, though confined to indigenous/frontier migrants; broader migrant-statelessness practice is thin, so confidence is medium. 'Usually' is defensible, with the caveat that the cited record covers a narrow group.",
+    "read": [
+     {
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+      "title": "Constitution arts. 13, 14, 16 - SCIJ"
+     },
+     {
+      "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-apatrida-refugiado.pdf",
+      "title": "TSE - Naturalización para personas declaradas en condición de apátrida o refugiado apátrida"
+     },
+     {
+      "url": "https://conamaj.poder-judicial.go.cr/images/pdf/058.pdf",
+      "title": "Conamaj - Prevención de la apatridia (UNHCR/Conamaj)"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 12,
+  "searches": 4,
+  "reads": 8,
+  "out_tokens": 6704,
+  "peak_context": 34526,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 119
+ },
+ "opened": [
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "artículo 10 | artículo 11 | apátrida | renuncia | trata convenio"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "artículo 13 | artículo 14 | artículo 16"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38386&nValor3=40467&strTipM=TC",
+   "find": "artículo 10 | artículo 11 | renuncia de su nacionalidad | apátrida | tratamiento"
+  },
+  {
+   "url": "https://docs.costa-rica.justia.com/nacionales/leyes/ley-1155.doc",
+   "find": "renuncia | doble nacionalidad"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8258&nValor3=8864&strTipM=TC",
+   "find": "renuncia | doble nacionalidad | tratado"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "artículo 6 | artículo 7 | artículo 73 | artículo 93 | artículo 94 | regularización"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTICULO 93 | ARTÍCULO 93 | ARTICULO 94 | ARTÍCULO 94 | ARTÍCULO 73"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/requisitosytramites/Naturalizacion-apatrida-refugiado.pdf",
+   "find": "apátrida | naturalización"
+  }
+ ],
+ "searches": [
+  "Ley 1155 Opciones y Naturalizaciones artículo 11 renuncia nacionalidad extranjera texto",
+  "Resolución DG-0064-05-2026 Categoría Especial Temporal Complementaria migración",
+  "Ley 1155 apátrida naturalización declarada apátrida Registro Civil",
+  "\"Naturalización\" \"apátrida\" Costa Rica TSE requisito procedimiento artículo"
+ ]
+}

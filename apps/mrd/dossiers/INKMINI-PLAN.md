@@ -72,7 +72,13 @@ Graded against Cornell's hand coding for 2023: how many protection answers are t
 
 - **Source check, Costa Rica, 64 answers:** Inkmini gave the same pass or fail as Sonnet 5.5 for 58
   of 64, no false alarms, 6 misses; 35 minutes, $0 (`ink.py sources`).
-- **Second reader and redo:** never tried on Inkmini.
+- **Second reader, Costa Rica, 64 answers (Dec 7; `ink/REPORT-verify.md`): not usable.** Of the 13
+  answers Opus failed as second reader (Nov 17), Inkmini failed 2 and passed 11; of the 51 Opus
+  passed, it failed 3. It confirmed 59 of 64. Nearly all of Opus's fails are on the implementation
+  rating ("not supported", "wrong"), and that is what Inkmini lets through (same implementation
+  verdict 44 of 64; same protection verdict 63 of 64). 30 minutes, $0, 44 searches, 150 pages.
+  The second reader stays on Claude.
+- **Redo:** never tried on Inkmini.
 
 ### What the checks cost on Claude (Nov 17 to 20; `COST-TEST.md`, `CAUGHT.md`)
 

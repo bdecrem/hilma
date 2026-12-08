@@ -1,0 +1,167 @@
+{
+ "name": "verify-costa_rica-nationality_a",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 63,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Convictions do not affect citizenship status",
+    "protection_reason": "Read Constitución Política art. 16 (Ley 7514/1995): 'La calidad de costarricense no se pierde y es irrenunciable' — Costa Rican status cannot be lost or renounced. Article 104 footnote confirms it makes loss of nationality moot. Law on Options and Naturalisation (Ley 1155, Ley 10508/2024 reform): art. 15 excludes naturalisation for intentional crimes over three years (eligibility only); art. 18 provides for nullity 'de pleno derecho' only where the naturalisation was fraudulently obtained (fraudulent false information or prior conviction of art. 15 offences) — a defect of the original grant, which the indicator excludes. No provision strips a person of citizenship for a post-grant conviction. The 2024 draft (expediente 23.800) to nullify nationality for post-grant serious convictions was criticized as unconstitutional under art. 16 and sent back to first debate; what was enacted (Ley 10508) tightens eligibility, not post-grant loss. 1961 Statelessness Convention and ACHR art. 20(3) are also directly applicable under art. 7. Answer matches.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Effectively Always",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No documented case in the last five years of a naturalised Costa Rican losing nationality over a post-grant conviction. The 2023-24 political push (bill 23.800) to strip nationality from naturalised persons linked to organised crime was flagged by opposition and sent back to first debate, and the enacted Ley 10508 kept the eligibility/nullity reform fraud-based. Evidence is press and parliamentary/court-related reporting about the same group (naturalized migrants). No breach pattern documented.",
+    "read": [
+     {
+      "title": "Constitución Política (Sinalevi) - arts. 14, 15, 16, 17",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "El Observador: bill 23.800 (2024)",
+      "url": "https://observador.cr/proyecto-que-busca-quitar-nacionalidad-costarricense-a-naturalizados-es-inconstitucional-en-su-estado-actual/"
+     },
+     {
+      "title": "Justia: Ley 1155 (original text, arts. 11/18)",
+      "url": "https://costa-rica.justia.com/nacionales/leyes/ley-1155/gdoc/"
+     }
+    ]
+   },
+   {
+    "question_id": 65,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Constitution arts. 14 (2)-(3) (5 years for Central Americans by birth, Spaniards and Ibero-Americans; 7 years for others, all subject to legal requirements) and 15 (conduct, profession, Spanish, history exam, oath). Ley 1155 art. 11 (adulthood, good conduct, domicile period, profession, Spanish, history exam, no conviction for intentional crimes) and Reglamento TSE 12-2012 art. 8(d)/9/11 accept any migratory-category document as proof of official residence, so work-based residence counts. Application goes to the Civil Registry Section of Options and Naturalisations, appealable to the TSE. Economic migrants have a clear pathway.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "La Nación (July 2025) reports naturalisation letters rose from 2,018 (2014) to 5,541 (2024), with ~8,000 pending applications, resolution times over a year and up to 18 months for staff shortfalls vs a 285-working-day target; TSE roll data (El Observador) show 94,533 naturalised voters in 2026. Practice is well documented and matches the economic-migrant group covered by the route. Delays are known; rate Usually.",
+    "read": [
+     {
+      "title": "Constitución Política (Sinalevi) - arts. 14, 15",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Justia: Ley 1155 text",
+      "url": "https://costa-rica.justia.com/nacionales/leyes/ley-1155/gdoc/"
+     },
+     {
+      "title": "La Nación: naturalización 2025",
+      "url": "https://www.nacion.com/el-pais/naturalizarse-para-huir-del-papeleo-el-costo/V6EDWLKJDBEZ5M43LKAH2HCNKI/story/"
+     }
+    ]
+   },
+   {
+    "question_id": 67,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "General route: Constitution arts. 14(2)-(3) and 15; Ley 1155 arts. 11 and 15 (as amended by Law 10508, 2024: intentional crime in last ten years punished over three years bars naturalisation, exempting recognised refugees whose pre-status conviction was known to the Comisión de Visas Restringidas y Refugio or the Tribunal Administrativo Migratorio). Refugee documents (DGME, any category) are accepted as proof of residence (Reglamento art. 8(d)). Stateless persons and stateless refugees get a special, faster route: two years of official residence from the declaration date plus good conduct (Reglamento art. 73-76, Decreto TSE 2-2017; Procedure Sheet 'Naturalización para personas declaradas apátrida o refugiado apátrida'). 1954 Statelessness Convention art. 32 and 1951 Refugee Convention art. 34 are directly applicable. Humanitarian migrants thus have a pathway.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "La Prensa (2025): only ~15,000-16,000 Nicaraguans recognised of ~190,000 pending claims; under 4% of Nicaraguan claims since 2018 approved — the five-/seven-year clock rarely starts for the main group of humanitarian migrants. CEJIL analysis (La Prensa, 2023) notes document exemptions apply only to stateless persons and stateless refugees, leaving ordinary refugees dependent on country-of-origin documents. No TSE figures on refugee naturalisation found (low confidence on figures). Legal route exists; practical implementation limited — Usually Low, i.e. Sometimes, confirmed.",
+    "read": [
+     {
+      "title": "Constitución Política (Sinalevi) - arts. 14, 15",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Justia: Ley 1155 text, art. 15",
+      "url": "https://costa-rica.justia.com/nacionales/leyes/ley-1155/gdoc/"
+     },
+     {
+      "title": "La Prensa (2025): refugee recognition",
+      "url": "https://www.laprensani.com/2025/07/11/nacionales/3500103-mas-de-190-mil-nicaraguenses-han-pedido-refugio-en-costa-rica-solo-16-mil-lo-han-obtenido"
+     }
+    ]
+   },
+   {
+    "question_id": 69,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Constitution art. 14(5) (Ley 7879/1999): naturalisation available to foreign persons who on marrying Costa Ricans lose their nationality, and to those 'married two years to Costa Ricans' who also 'resided for that same period in the country'; Sala Constitucional Res. 3435-92 reads it gender-neutrally. Art. 17: acquisition of nationality extends to minor children. Ley 1155 arts. 1/11 b; Reglamento TSE 12-2012 art. 24 (marriage): adult, married two years to a Costa Rican duly registered at the Civil Registry, resided two years in Costa Rica after the marriage, no art. 15 conviction; arts. 4(j)/36 ff. regulate naturalisation by transcendence of a parent. A two-year residence route, far shorter than the 5-7 year route, is the family-migrant pathway.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "La Nación (2025): marriage and parental-transcendence are main drivers of rising naturalisation (5,541 letters in 2024); TSE sheets list both routes as free. Sala Constitucional 2022 found the TSE at fault for 'inaction and delay' on a marriage-based application pending since 2020; general resolution times exceed a year, and ~1,200 sham marriages were uncovered (file suspensions). Law honoured in the main with documented gaps — Usually, confirmed.",
+    "read": [
+     {
+      "title": "Constitución Política (Sinalevi) - art. 14(5), art. 17",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Reglamento TSE 12-2012 art. 24 (Sinalevi)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_articulo.aspx?param1=NRA&nValor1=1&nValor2=73206&nValor3=100163&nValor5=25"
+     },
+     {
+      "title": "La Nación: TSE delay 2022",
+      "url": "https://www.nacion.com/sucesos/judiciales/sala-iv-condena-al-tse-por-atraso-en-responder/OMHHTJNTUFHLVBYVYY6CHY7FPY/story/"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 15,
+  "searches": 6,
+  "reads": 9,
+  "out_tokens": 6074,
+  "peak_context": 31795,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 281
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 16 | Artículo 14 | Artículo 15 | Artículo 17"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 11 | Artículo 15 | Artículo 18 | Artículo 3"
+  },
+  {
+   "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117724/L%2010508%20CRI.pdf",
+   "find": "Artículo 15 | Artículo 18 | exención | refugiado"
+  },
+  {
+   "url": "https://costa-rica.justia.com/nacionales/leyes/ley-1155/gdoc/",
+   "find": "Artículo 15 | Artículo 18 | exención"
+  },
+  {
+   "url": "https://observador.cr/proyecto-que-busca-quitar-nacionalidad-costarricense-a-naturalizados-es-inconstitucional-en-su-estado-actual/",
+   "find": "artículo 15 | artículo 18 | refugiado | 10508"
+  },
+  {
+   "url": "https://costaricalaw.com/wp-content/uploads/2025/06/leyopcionesynaturalizaciones.pdf",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_norma.aspx?nValor1=1&nValor2=38386&nValor3=118007&param1=NRM&strTipM=VS",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.asamblea.go.cr/sd/Lists/Archivo_Leyes/DispForm.aspx?ID=1781&ContentTypeId=0x010027F4CF5CCAE4F047BABD7F5711AD329C",
+   "find": "Artículo 15 | Artículo 18 | refugiado"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_articulo.aspx?param1=NRA&nValor1=1&nValor2=73206&nValor3=100163&nValor5=25",
+   "find": "artículo 24 | artículo 74 | matrimonio | apátrida"
+  }
+ ],
+ "searches": [
+  "Ley de Opciones y Naturalizaciones 1155 artículo 11 artículo 15 artículo 18 reformas 10508 texto",
+  "Ley 10508 reforma artículo 18 \"nulidad\" naturalización refugiado",
+  "\"Ley N° 10508\" Costa Rica reforma opciones naturalizaciones 2024",
+  "scij pgrweb \"Ley 1155\" opciones naturalizaciones texto vigente",
+  "La Nación naturalización extranjeros TSE 5541 2024 registros pendientes naturalización",
+  "naturalización por matrimonio Costa Rica Reglamento 12-2012 artículo 24"
+ ]
+}
