@@ -199,7 +199,7 @@ computer", which is for a connection that is really gone. `full-machine.mjs` pla
 
 **The "+" under the message box.** One button, the plus alone (named "Add"), opens a menu built on
 `MenuButton` in `src/components/AskMenu.tsx` (the same pattern and look as "Ask another model"):
-Add files, the seven skills (`/design`, `/app`, `/sound`, `/chart`, `/excel`, `/report`,
+Add files, the eight skills (`/design`, `/app`, `/sound`, `/chart`, `/excel`, `/report`, `/quotes`,
 `/publish`), then the commands. The rules are in `../README.md`, "Slash commands and reactions (all
 surfaces)"; the words are `COMMANDS` and `SKILLS` in `src/lib/commands.ts`.
 

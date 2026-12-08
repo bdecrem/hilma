@@ -4,9 +4,9 @@ import XCTest
 /// Ola's skills as "/" words: the Mac's "+" menu and the "/" list (apple/README.md, "The + in the box").
 final class SkillCommandsTests: XCTestCase {
   func testSkillData() {
-    XCTAssertEqual(SkillCommand.allCases.map(\.rawValue), ["design", "app", "sound", "chart", "excel", "report", "publish"])
-    XCTAssertEqual(SkillCommand.allCases.map(\.skill), ["designer", "app-designer", "sound", "chart", "workbook", "report", "publish"])
-    XCTAssertEqual(SkillCommand.allCases.map(\.label), ["Design a page", "Design app screens", "Sound", "Chart", "Excel file", "Report", "Publish"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.rawValue), ["design", "app", "sound", "chart", "excel", "report", "quotes", "publish"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.skill), ["designer", "app-designer", "sound", "chart", "workbook", "report", "batch-quotes", "publish"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.label), ["Design a page", "Design app screens", "Sound", "Chart", "Excel file", "Report", "Quotes from many documents", "Publish"])
   }
 
   func testParseAndSentence() {
@@ -54,6 +54,6 @@ final class SkillCommandsTests: XCTestCase {
     rows.append("---")
     rows += SlashCommand.matches("/", picks: true).map { "\($0.summary)  /\($0.rawValue)" }
     print("+ menu (Mac, picks on):\n" + rows.joined(separator: "\n"))
-    XCTAssertEqual(rows.count, 7 + 1 + SlashCommand.allCases.count)
+    XCTAssertEqual(rows.count, 8 + 1 + SlashCommand.allCases.count)
   }
 }

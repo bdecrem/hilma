@@ -28,6 +28,7 @@ export const SKILLS: { word: string; skill: string; label: string }[] = [
   { word: 'chart', skill: 'chart', label: 'Chart' },
   { word: 'excel', skill: 'workbook', label: 'Excel file' },
   { word: 'report', skill: 'report', label: 'Report' },
+  { word: 'quotes', skill: 'batch-quotes', label: 'Quotes from many documents' },
   { word: 'publish', skill: 'publish', label: 'Publish' },
 ]
 

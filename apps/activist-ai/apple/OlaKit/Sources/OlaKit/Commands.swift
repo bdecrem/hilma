@@ -53,7 +53,7 @@ public enum SlashCommand: String, CaseIterable, Sendable {
 /// "/design make a page" sends "Use Ola's designer skill. make a page", the sentence
 /// workspace/plugins/ola-skillcue recognizes for designer, app-designer and sound.
 public enum SkillCommand: String, CaseIterable, Sendable {
-  case design, app, sound, chart, excel, report, publish
+  case design, app, sound, chart, excel, report, quotes, publish
 
   /// The skill's own name (skills/<name>).
   public var skill: String {
@@ -64,6 +64,7 @@ public enum SkillCommand: String, CaseIterable, Sendable {
     case .chart: "chart"
     case .excel: "workbook"
     case .report: "report"
+    case .quotes: "batch-quotes"
     case .publish: "publish"
     }
   }
@@ -76,6 +77,7 @@ public enum SkillCommand: String, CaseIterable, Sendable {
     case .chart: "Chart"
     case .excel: "Excel file"
     case .report: "Report"
+    case .quotes: "Quotes from many documents"
     case .publish: "Publish"
     }
   }

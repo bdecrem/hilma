@@ -2014,6 +2014,7 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/chart` | Chart | chart |
 | `/excel` | Excel file | workbook |
 | `/report` | Report | report |
+| `/quotes` | Quotes from many documents | batch-quotes |
 | `/publish` | Publish | publish |
 
 `/design make a page for our block party` sends the request "Use Ola's designer skill. make a page
@@ -2023,7 +2024,7 @@ workspace plugin `ola-skillcue` recognizes for designer, app-designer and sound
 command: with nothing after it nothing is sent and the text stays, and while a run works it waits
 like any other request. The list is `SKILLS` in `web/src/lib/commands.ts`.
 
-**The "+" under the message box (web).** It opens a menu: Add files, then the seven skills, then the
+**The "+" under the message box (web).** It opens a menu: Add files, then the eight skills, then the
 commands, each with its `/word` faint on the right, the way a Mac menu shows a shortcut. A skill row
 puts its word at the start of the text (replacing a `/word` already there, keeping the rest) and
 puts the cursor at the end; nothing is sent. A command row does what choosing it in the `/` list
