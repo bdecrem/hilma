@@ -106,6 +106,8 @@
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
 # its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
+# 2.4.2-34 (Bart, Dec 8, a share image that read "Indie Terno"): ola-draw asks for a picture with no words in it, and
+# AGENTS.md says to describe the scene only and set any title on top in code. Builds on 2.4.2-33.
 # 2.4.2-33 (Bart, Dec 7: "let's just add these new instructions to those skills"): the No AI Slop Design rules in the
 # designer (11) and app-designer (4) skills. Both still load only when asked for by name. Builds on 2.4.2-32.
 # 2.4.2-32 (Bart, Dec 4: "use the ask instead button for this"): opencode.jsonc names `ola/second`, the second model on
