@@ -21,8 +21,13 @@ struct TurnView: View {
   var load: ((String) async -> Data?)?
   /// Files this turn made that neither its steps nor the record know (the cloud's file list by time).
   var alsoMade: [String] = []
+  /// "This was wrong" under it (a cloud project, as the website's WrongMark): kept as a test or not,
+  /// and the yes or the Undo (nil: not offered here).
+  var wrongMarked = false
+  var markWrong: ((_ marked: Bool, _ why: String) async throws -> Void)? = nil
   /// "and 2 more pictures" pressed: every picture inline.
   @State private var allPictures = false
+  @State private var askingWrong = false
 
   var body: some View {
     VStack(alignment: .leading, spacing: Space.l) {
@@ -63,17 +68,82 @@ struct TurnView: View {
           }
         }
       }
+      // Once marked, or while the person is asked: the card, or the kept line with Undo.
+      if let markWrong, wrongMarked || askingWrong {
+        WrongCard(marked: wrongMarked, asking: $askingWrong, act: markWrong)
+      }
       // Every finished request, whatever came of it and whoever did it (OLA-337): a failed one, the
       // first of a session, one after a question card, one with files, a thank-you.
-      if let retry, TryAgain.offered(turn, choices: tryAgain) {
-        HStack {
+      let again = retry != nil && TryAgain.offered(turn, choices: tryAgain)
+      let wrongLink = markWrong != nil && !wrongMarked && !askingWrong
+      if again || wrongLink {
+        HStack(alignment: .firstTextBaseline) {
+          if wrongLink {
+            Button(WrongWords.ask) { askingWrong = true }.buttonStyle(LinkButton(color: Ola.ink3, weight: .regular))
+          }
           Spacer(minLength: 0)
-          QuietMenu(label: "Try again with", help: "Send this request again, to the model you choose") {
-            ForEach(tryAgain) { c in Button(c.name) { retry(c) } }
+          if again, let retry {
+            QuietMenu(label: "Try again with", help: "Send this request again, to the model you choose") {
+              ForEach(tryAgain) { c in Button(c.name) { retry(c) } }
+            }
           }
         }
         // Where the latest one is drawn, so the conversation can say whether all of it is in view.
         .background(GeometryReader { g in Color.clear.preference(key: LastTryAgainFrame.self, value: isLast ? g.frame(in: .named(LastTryAgainFrame.space)) : nil) })
+      }
+    }
+  }
+}
+
+/// "This was wrong" (OLA-235), the website's WrongMark: one yes that says exactly what is kept, an
+/// optional reason, and Undo once kept.
+struct WrongCard: View {
+  var marked: Bool
+  @Binding var asking: Bool
+  var act: (_ marked: Bool, _ why: String) async throws -> Void
+  @State private var why = ""
+  @State private var busy = false
+  @State private var problem: String?
+
+  var body: some View {
+    if marked {
+      HStack(alignment: .firstTextBaseline, spacing: Space.s) {
+        Text(WrongWords.kept).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        Button(WrongWords.undo) { run(false) }.buttonStyle(LinkButton()).disabled(busy)
+      }
+    } else {
+      VStack(alignment: .leading, spacing: Space.s) {
+        Text(WrongWords.title).font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
+        Text(WrongWords.body).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        VStack(alignment: .leading, spacing: 4) {
+          Text(WrongWords.why).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2)
+          TextField("", text: $why, axis: .vertical).lineLimit(2...5).textFieldStyle(.plain).font(OlaFont.sans(Metrics.ui)).field()
+            .accessibilityLabel(WrongWords.why)
+        }
+        if let problem { Text(problem).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText) }
+        HStack(spacing: Space.s) {
+          Button(WrongWords.yes) { run(true) }.buttonStyle(OlaButton(kind: .primary))
+          Button(WrongWords.notNow) { asking = false; problem = nil }.buttonStyle(OlaButton(kind: .ghost))
+        }
+        .disabled(busy)
+      }
+      .padding(Space.m)
+      .frame(maxWidth: .infinity, alignment: .leading)
+      .background(RoundedRectangle(cornerRadius: 8).fill(Ola.details))
+    }
+  }
+
+  func run(_ mark: Bool) {
+    busy = true
+    problem = nil
+    Task {
+      defer { busy = false }
+      do {
+        try await act(mark, String(why.prefix(2000)))
+        asking = false
+        why = ""
+      } catch {
+        problem = (error as? CloudProblem)?.text ?? WrongWords.failed
       }
     }
   }
@@ -142,8 +212,12 @@ struct RequestView: View {
 }
 
 extension Metrics {
-  /// The box's model pick: one width whatever it says (OLA-344).
+  /// The box's model pick: one width whatever it says (OLA-344); narrower on a phone's box.
+  #if os(macOS)
   static let pickWidth: CGFloat = 196
+  #else
+  static let pickWidth: CGFloat = 128
+  #endif
   /// The step icons and "You" share one left column, so the words after them line up.
   static let youColumn: CGFloat = 24
 }
@@ -563,6 +637,8 @@ struct Composer: View {
   var picks = false
   /// "Lots of permissions" under the box, as on the website, in a cloud project (nil elsewhere).
   var lots: Binding<Bool>? = nil
+  /// "Add files" first in the "+" menu, in a cloud project the person may change (nil elsewhere).
+  var addFiles: AddFiles? = nil
   @FocusState private var focused: Bool
 
   var empty: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
@@ -632,6 +708,18 @@ struct Composer: View {
   /// picking it in the "/" list does.
   private var plus: some View {
     Menu {
+      if let addFiles {
+        // The iPhone has two places to pick from: the Files app and the photo library.
+        if let photos = addFiles.photos {
+          Menu("Add files") {
+            Button("Files", systemImage: "folder", action: addFiles.files)
+            Button("Photos", systemImage: "photo", action: photos)
+          }
+        } else {
+          Button("Add files", action: addFiles.files)
+        }
+        Divider()
+      }
       ForEach(SkillCommand.allCases, id: \.self) { s in
         Button { text = s.put(in: text); focused = true } label: { Text(s.label); Text("/\(s.rawValue)") }
       }
@@ -731,6 +819,8 @@ struct ConversationPane: View {
   @State private var earlierEdge: CGFloat?
   /// The cloud's "Lots of permissions", the same setting as in Settings (each app supplies it).
   @Environment(\.cloudLots) private var cloudLots
+  /// "Add files" (each app opens its own pickers).
+  @Environment(\.addFiles) private var addFiles
 
   var body: some View {
     let convo = store.conversation
@@ -761,7 +851,8 @@ struct ConversationPane: View {
                 TurnView(turn: t, isLast: i == turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
                          askHosted: store.hostedOn ? { Task { await store.askHosted(t.request) } } : nil, hostedProvider: store.hosted.provider,
                          tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0, look: true) },
-                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil))
+                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil),
+                         wrongMarked: store.wrongMarks.contains(t.id), markWrong: store.offersWrong(t) ? { marked, why in try await store.setWrong(t, marked: marked, why: why) } : nil)
                   .id(t.id)
               }
             } else if store.selectedID == nil {
@@ -798,6 +889,8 @@ struct ConversationPane: View {
         }
         .onChange(of: convo?.turns.last?.steps.count) { _, _ in withAnimation(.easeOut(duration: 0.12)) { proxy.scrollTo("end", anchor: .bottom) } }
         .onChange(of: store.selectedID) { _, _ in proxy.scrollTo("end", anchor: .bottom) }
+        // Which answers this person kept as a test, for each conversation shown (a look).
+        .task(id: "\(store.selectedID ?? "")|\(store.earlier.count)|\(store.mayChangeFiles)") { await store.loadWrongMarks() }
       }
       .overlay(alignment: .bottom) {
         if let a = convo?.approval {
@@ -860,7 +953,7 @@ struct ConversationPane: View {
         // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
         Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
                  accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil, picks: store.offersEveryChoice,
-                 lots: store.runtime == .cloud ? cloudLots : nil)
+                 lots: store.runtime == .cloud ? cloudLots : nil, addFiles: store.mayChangeFiles ? addFiles : nil)
           .frame(maxWidth: columnWidth)
           .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
       }
@@ -1186,6 +1279,33 @@ extension EnvironmentValues {
   var cloudLots: Binding<Bool>? {
     get { self[CloudLotsKey.self] }
     set { self[CloudLotsKey.self] = newValue }
+  }
+}
+
+/// "Add files" in a cloud project: the app's own pickers, the Files app's and, on the iPhone, the photo library's.
+struct AddFiles {
+  var files: () -> Void
+  var photos: (() -> Void)? = nil
+}
+
+private struct AddFilesKey: EnvironmentKey {
+  static let defaultValue: AddFiles? = nil
+}
+
+extension EnvironmentValues {
+  var addFiles: AddFiles? {
+    get { self[AddFilesKey.self] }
+    set { self[AddFilesKey.self] = newValue }
+  }
+}
+
+extension View {
+  /// "There is already a file called … Replace it with this one?", as the website asks it.
+  func replaceFileAlert(_ store: OlaStore) -> some View {
+    alert(CloudFiles.replaceQuestion(store.replaceAsk?.lastPathComponent ?? ""), isPresented: Binding(get: { store.replaceAsk != nil }, set: { _ in })) {
+      Button("Replace") { Task { await store.answerReplace(true) } }
+      Button("Cancel", role: .cancel) { Task { await store.answerReplace(false) } }
+    }
   }
 }
 

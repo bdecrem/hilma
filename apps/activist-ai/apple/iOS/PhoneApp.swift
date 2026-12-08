@@ -1,6 +1,8 @@
 import OlaKit
+import PhotosUI
 import QuickLook
 import SwiftUI
+import UniformTypeIdentifiers
 
 @main
 struct OlaPhoneApp: App {
@@ -93,6 +95,9 @@ struct OlaPhoneApp: App {
         }
         // Each runtime's switch, read again whenever the runtime on screen changes.
         .task(id: store.config?.url) { if !PhoneWhereState.shared.fixture { await PhonePermissions.shared.refresh() } }
+        // A cloud project's models for "Try again with" and the box, as the Mac offers them.
+        .task(id: store.config?.url) { await PhoneChoices.refresh(store) }
+        .task(id: peer.config?.url) { await PhoneChoices.refresh(peer) }
         .onChange(of: phase) { _, p in
           for s in [store, peer] {
             s.isActive = p == .active
@@ -358,6 +363,9 @@ struct ConversationScreen: View {
   @State private var draft = ""
   @State private var filesShown = false
   @State private var viewed: ViewedItem?
+  /// "Add files" from the box's "+": the Files app's picker, or the photo library's.
+  @State private var importing = false
+  @State private var choosingPhotos = false
 
   /// A cloud project's one conversation is named after the project (OLA-598). A property of its own:
   /// written inside `body`, Xcode 26.3 gave up type-checking the whole chain.
@@ -383,7 +391,10 @@ struct ConversationScreen: View {
       ConnectionBar(store: store)
       ConversationPane(store: store, draft: $draft, columnWidth: 640, sidePadding: 18)
         .environment(\.cloudLots, cloudLots)
+        .environment(\.addFiles, store.mayChangeFiles ? AddFiles(files: { importing = true }, photos: { choosingPhotos = true }) : nil)
     }
+    // The chosen files go to the project, and the Files sheet shows them arriving.
+    .phoneAddFiles(store, files: $importing, photos: $choosingPhotos) { filesShown = true }
     .background(Ola.paper)
     .navigationTitle(title)
     .navigationBarTitleDisplayMode(.inline)
@@ -435,10 +446,17 @@ struct PhoneFiles: View {
   @State private var preview: URL?
   @State private var page: String?
   @State private var folder = ""
+  @State private var importing = false
+  @State private var choosingPhotos = false
+  /// The file whose Delete waits for the person's yes.
+  @State private var deleting: FileEntry?
 
   var body: some View {
     NavigationStack {
       List {
+        if FilesActivity.shown(store) {
+          FilesActivity(store: store).listRowBackground(Ola.paper)
+        }
         ForEach(store.files[folder] ?? []) { f in
           Button {
             if f.isDirectory { folder = f.path; Task { await store.loadFiles(f.path) } }
@@ -448,6 +466,9 @@ struct PhoneFiles: View {
             Label(f.name, systemImage: f.isDirectory ? "folder" : "doc").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
           }
           .listRowBackground(Ola.paper)
+          .swipeActions {
+            if store.mayChangeFiles, !f.isDirectory { Button("Delete") { deleting = f }.tint(Ola.vermilion) }
+          }
         }
       }
       .scrollContentBackground(.hidden)
@@ -460,7 +481,27 @@ struct PhoneFiles: View {
             Button("Up") { folder = (folder.dropLast() as Substring).split(separator: "/").dropLast().joined(separator: "/").appending(folder.split(separator: "/").count > 1 ? "/" : "") }
           }
         }
+        if store.mayChangeFiles {
+          ToolbarItem(placement: .topBarTrailing) {
+            Menu {
+              Button("Files", systemImage: "folder") { importing = true }
+              Button("Photos", systemImage: "photo") { choosingPhotos = true }
+            } label: { Text("Add files") }
+            .disabled(store.uploading != nil)
+          }
+        }
       }
+      // Delete, with the website's words: the path, what it means, and Keep it.
+      .confirmationDialog(CloudFiles.deleteTitle(deleting?.path ?? ""), isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+        if let f = deleting {
+          Button(CloudFiles.deleteButton(f.path), role: .destructive) { Task { await store.deleteFile(f.path) } }
+          Button(CloudFiles.keep, role: .cancel) {}
+        }
+      } message: {
+        Text(CloudFiles.deleteNotice)
+      }
+      .phoneAddFiles(store, files: $importing, photos: $choosingPhotos) {}
+      .replaceFileAlert(store)
       .task { await store.loadFiles(folder) }
       .refreshable { await store.loadFiles(folder) }
       .quickLookPreview($preview)
@@ -500,5 +541,95 @@ enum UIScheme {
   static func room(_ scheme: ColorScheme) -> Color {
     _ = scheme
     return Ola.room
+  }
+}
+
+/// "Add files" on the iPhone: the Files app's picker and the photo library's, each choice sent to the
+/// cloud project (`OlaStore.upload`). A photo becomes a file named for when it was picked; one the
+/// phone keeps as HEIC goes as JPEG, which every program on the project's computer reads.
+struct PhoneAddFiles: ViewModifier {
+  var store: OlaStore
+  @Binding var files: Bool
+  @Binding var photos: Bool
+  var then: () -> Void
+  @State private var picked: [PhotosPickerItem] = []
+
+  func body(content: Content) -> some View {
+    content
+      .fileImporter(isPresented: $files, allowedContentTypes: [.item], allowsMultipleSelection: true) { r in
+        guard case .success(let urls) = r, !urls.isEmpty else { return }
+        then()
+        Task { await store.upload(urls) }
+      }
+      .photosPicker(isPresented: $photos, selection: $picked, matching: .images)
+      .onChange(of: picked) { _, items in
+        guard !items.isEmpty else { return }
+        picked = []
+        then()
+        Task {
+          let urls = await Self.files(items)
+          if urls.count < items.count { store.filesProblem = "A photo could not be read from the library." }
+          await store.upload(urls)
+        }
+      }
+  }
+
+  /// Each photo as a file in this app's temporary folder.
+  static func files(_ items: [PhotosPickerItem]) async -> [URL] {
+    let dir = FileManager.default.temporaryDirectory.appendingPathComponent("ola-uploads", isDirectory: true)
+    try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+    let f = DateFormatter()
+    f.locale = Locale(identifier: "en_US_POSIX")
+    f.dateFormat = "yyyy-MM-dd 'at' HH.mm.ss"
+    let stamp = f.string(from: .now)
+    var out: [URL] = []
+    for (i, item) in items.enumerated() {
+      guard var data = try? await item.loadTransferable(type: Data.self) else { continue }
+      let type = item.supportedContentTypes.first
+      var ext = type?.preferredFilenameExtension ?? "jpg"
+      if let type, !type.conforms(to: .jpeg), !type.conforms(to: .png), !type.conforms(to: .gif), let jpeg = UIImage(data: data)?.jpegData(compressionQuality: 0.9) {
+        data = jpeg
+        ext = "jpg"
+      }
+      let url = dir.appendingPathComponent("Photo \(stamp)\(items.count > 1 ? " \(i + 1)" : "").\(ext)")
+      guard (try? data.write(to: url)) != nil else { continue }
+      out.append(url)
+    }
+    return out
+  }
+}
+
+extension View {
+  func phoneAddFiles(_ store: OlaStore, files: Binding<Bool>, photos: Binding<Bool>, then: @escaping () -> Void) -> some View {
+    modifier(PhoneAddFiles(store: store, files: files, photos: photos, then: then))
+  }
+}
+
+/// "Try again with" and the box's choice on the iPhone, in a cloud project: the same models the Mac
+/// offers there (WhereOlaWorks.refreshCloudHosted), as the project's app server answers. Claude runs
+/// only on a Mac, so the phone's list is Ola, the hosted open model and its picked choices. Asking is a
+/// look: it never turns the project's computer on.
+@MainActor
+enum PhoneChoices {
+  static func refresh(_ s: OlaStore) async {
+    guard s.config?.account == true else {
+      if s.offersEveryChoice {
+        s.offersEveryChoice = false
+        s.hosted = HostedStatus(unavailable: HostedStatus.notSetUp)
+        s.nextChoice = .ola
+      }
+      return
+    }
+    // The store may still be connecting: asked again for up to half a minute.
+    for attempt in 0..<10 {
+      if attempt > 0 { try? await Task.sleep(nanoseconds: 3_000_000_000) }
+      guard !Task.isCancelled else { return }
+      guard let j = await s.cloudFallback() else { continue }
+      s.hosted = HostedStatus.from(fallback: j)
+      s.hostedOn = false
+      s.offersEveryChoice = true
+      if !s.nextOnly, !s.choices.contains(s.nextChoice) { s.nextChoice = .ola }
+      return
+    }
   }
 }

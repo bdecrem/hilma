@@ -1148,6 +1148,8 @@ export function makeFrontDesk(cfg = config()) {
     // A picture shown in a conversation (the apps mark it as a look) is not a reason to turn the
     // computer on; a file the person opens is asked for without the mark, and is.
     if (req.method === 'GET' && p.startsWith('/api/files/') && req.headers['x-ola-look'] === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
+    // A reader's delete is refused before anything turns the computer on.
+    if (req.method === 'DELETE' && p.startsWith('/api/files/') && !canRun) return json(res, 403, readOnly)
     // Every other route runs at least one `container exec`: one transfer slot each.
     const upload = p === '/api/files' && req.method === 'POST'
     let slot = null
@@ -1561,6 +1563,10 @@ export function makeFrontDesk(cfg = config()) {
   //   POST /api/device/w/<project>/api/hosted/run  one request on the hosted model or a picked choice
   //   GET /api/device/w/<project>/api/site/preview  the files a publish yes would put online (owner only)
   //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
+  //   POST /api/device/w/<project>/api/files?name=  one file added, as the website's Upload
+  //   POST|GET|PUT|DELETE /api/device/w/<project>/api/uploads[/<id>[/finish]]  a big file in pieces
+  //   DELETE /api/device/w/<project>/api/files/<f>  a file deleted
+  //   GET|POST|DELETE /api/device/w/<project>/api/wrong  "This was wrong" (OLA-235)
   // Under /api/device/ the TLS front lets a pass through (ops/tls.mjs) and nowhere else. A write
   // needs no Origin or CSRF token: the pass is never sent by a browser on its own.
   // The person's projects, the one changed last first (projects.mjs, OLA-593): one list for the
@@ -1591,6 +1597,11 @@ export function makeFrontDesk(cfg = config()) {
     const sitePreview = req.method === 'GET' && rest === '/api/site/preview'
     // A big build's plan for the apps' yes card (OLA-575), as the website reads it.
     const buildPlan = req.method === 'GET' && rest === '/api/build-plan'
+    // Add files and Delete in the apps (Dec 8: "as the website does"): the website's own routes, with
+    // their limits, their sentences and their rule (owners and members), in one piece or in pieces.
+    const fileChange = (req.method === 'POST' && rest === '/api/files') || (req.method === 'DELETE' && rest.startsWith('/api/files/')) || (req.method === 'POST' && rest === '/api/uploads') || /^\/api\/uploads\/[0-9a-f]{32}(\/finish)?$/.test(rest)
+    // "This was wrong" under an answer of Ola's, and taking it back: the website's route and rules.
+    const wrongMark = rest === '/api/wrong' && ['GET', 'POST', 'DELETE'].includes(req.method)
     // A page's own address for a signed-in device to open in the browser (OLA-576): {url}, the same
     // short-lived link the website's Open sends a person to.
     if (m && req.method === 'GET' && rest === '/api/open-link') {
@@ -1600,7 +1611,7 @@ export function makeFrontDesk(cfg = config()) {
       if (ws.status !== 'active') return json(res, 423, CLOSED)
       return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
     }
-    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan)) return json(res, 404, NOT_FOUND)
+    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
     req.headers['x-ola-workspace'] = m[1]
     if (rest === '/oc/api/info' && req.method === 'GET') {

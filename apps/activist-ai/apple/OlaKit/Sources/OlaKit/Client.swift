@@ -125,7 +125,7 @@ public struct ModelInfo: Identifiable, Equatable, Sendable, Hashable {
 /// opencode 2.3.0's V2 HTTP API, the routes the apps use. Every call is async and throws OlaError.
 public final class OpenCodeClient: @unchecked Sendable {
   public let config: ServerConfig
-  private let http: URLSession
+  let http: URLSession
   private let streamSession: URLSession
 
   public init(_ config: ServerConfig) {
@@ -142,7 +142,7 @@ public final class OpenCodeClient: @unchecked Sendable {
     streamSession = URLSession(configuration: s)
   }
 
-  private var authorization: String {
+  var authorization: String {
     config.viaMac || config.account ? "Bearer \(config.password)" : "Basic " + Data("opencode:\(config.password)".utf8).base64EncodedString()
   }
 
@@ -168,7 +168,12 @@ public final class OpenCodeClient: @unchecked Sendable {
       path.removeFirst("/project".count)
     }
     c.percentEncodedPath = base + path
-    if !query.isEmpty { c.queryItems = query }
+    if !query.isEmpty {
+      c.queryItems = query
+      // A "+" left as it is reads as a space on the server (URLSearchParams): a file called
+      // "a+b.csv" would arrive as "a b.csv".
+      c.percentEncodedQuery = c.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+    }
     return c.url!
   }
 
@@ -199,6 +204,11 @@ public final class OpenCodeClient: @unchecked Sendable {
     } catch {
       throw OlaError.unreachable(error.localizedDescription)
     }
+    return try Self.checked(data, response)
+  }
+
+  /// A reply as `send` reads it: a 401 is `unauthorized`, any other refusal the server's own sentence.
+  static func checked(_ data: Data, _ response: URLResponse) throws -> (Data, HTTPURLResponse) {
     guard let res = response as? HTTPURLResponse else { throw OlaError.badReply("no HTTP response") }
     if res.statusCode == 401 { throw OlaError.unauthorized }
     if !(200..<300).contains(res.statusCode) {

@@ -81,6 +81,8 @@ struct MacRoot: View {
   @Environment(\.openWindow) private var openWindow
   @Environment(\.treatment) private var treatment
   @AppStorage(PermissionSettings.cloudKey) private var cloudLots = PermissionMode.lots.rawValue
+  /// "Add files" chosen: the system's file picker.
+  @State private var importing = false
 
   var body: some View {
     NavigationSplitView {
@@ -92,6 +94,13 @@ struct MacRoot: View {
         ConnectionBar(store: store)
         ConversationPane(store: store, draft: $draft)
           .conversationPaper(treatment, filesShown: filesShown)
+          // Files dropped on the conversation are added to the project, as "Add files" does.
+          .dropDestination(for: URL.self) { urls, _ in
+            let files = urls.filter(\.isFileURL)
+            guard store.mayChangeFiles, !files.isEmpty else { return false }
+            add(files)
+            return true
+          }
       }
       .background(treatment == .plain ? Ola.paper : Ola.room)
       // Each column's smallest and largest size are fixed here, never read from what is in it
@@ -144,6 +153,12 @@ struct MacRoot: View {
     // "Lots of permissions" under a cloud conversation's box: Settings' own switch (Permissions).
     .environment(\.cloudLots, Binding(get: { cloudLots == PermissionMode.lots.rawValue }, set: { cloudLots = ($0 ? PermissionMode.lots : .ask).rawValue }))
     .projectDialogs(whereOla)
+    // "Add files", in the box's "+" and in the Files panel.
+    .environment(\.addFiles, store.mayChangeFiles ? AddFiles(files: { importing = true }) : nil)
+    .fileImporter(isPresented: $importing, allowedContentTypes: [.item], allowsMultipleSelection: true) { r in
+      if case .success(let urls) = r, !urls.isEmpty { add(urls) }
+    }
+    .replaceFileAlert(store)
     .quickLookPreview($viewed)
     .sheet(isPresented: Binding(get: { chooser.shown && whereOla != nil }, set: { chooser.shown = $0 })) {
       if let whereOla { NewSessionSheet(whereOla: whereOla) { chooser.shown = false } }
@@ -158,6 +173,12 @@ struct MacRoot: View {
       store.onView = { item in MacViewer.open(item, store: store, openWindow: openWindow) { viewed = $0 } }
     }
     .onChange(of: store.selectedID) { _, id in savedSelection = id }
+  }
+
+  /// The files go to the project, and the Files panel shows them arriving.
+  func add(_ urls: [URL]) {
+    filesShown = true
+    Task { await store.upload(urls) }
   }
 
   var subtitle: String { Self.subtitle(store) }
@@ -530,7 +551,10 @@ struct FilesPanel: View {
   @State private var preview: URL?
   @State private var loading: String?
   @State private var problem: String?
+  /// The file whose Delete waits for the person's yes.
+  @State private var deleting: FileEntry?
   @Environment(\.openWindow) private var openWindow
+  @Environment(\.addFiles) private var addFiles
 
   var folder: String { store.projectFolder.replacingOccurrences(of: "/Users/admin", with: "~") }
 
@@ -542,6 +566,9 @@ struct FilesPanel: View {
           Text(folder).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle).help(folder)
         }
         Spacer()
+        if let addFiles, store.mayChangeFiles {
+          Button("Add files", action: addFiles.files).buttonStyle(LinkButton(weight: .semibold)).disabled(store.uploading != nil)
+        }
         Button { Task { await reload() } } label: {
           Image(systemName: "arrow.clockwise").font(.system(size: Metrics.ui - 1, weight: .medium)).frame(width: 24, height: 22).contentShape(Rectangle())
             .hoverFill(Ola.paperHover)
@@ -550,9 +577,14 @@ struct FilesPanel: View {
       }
       .padding(.leading, Space.l).padding(.trailing, Space.s).padding(.vertical, Space.s + 2)
       Rectangle().fill(Ola.rule).frame(height: 1)
+      if FilesActivity.shown(store) {
+        FilesActivity(store: store).padding(.horizontal, Space.l).padding(.vertical, Space.s)
+        Rectangle().fill(Ola.rule).frame(height: 1)
+      }
       ScrollView {
         VStack(alignment: .leading, spacing: 0) {
-          FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading)
+          FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading,
+                     delete: store.mayChangeFiles ? { deleting = $0 } : nil)
           if store.files[""]?.isEmpty == true {
             Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
           }
@@ -564,6 +596,15 @@ struct FilesPanel: View {
       }
     }
     .background(Ola.margin)
+    // Delete, with the website's words: the path, what it means, and Keep it.
+    .confirmationDialog(CloudFiles.deleteTitle(deleting?.path ?? ""), isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+      if let f = deleting {
+        Button(CloudFiles.deleteButton(f.path), role: .destructive) { Task { await store.deleteFile(f.path) } }
+        Button(CloudFiles.keep, role: .cancel) {}
+      }
+    } message: {
+      Text(CloudFiles.deleteNotice)
+    }
     .quickLookPreview($preview)
     .task { if store.files[""] == nil { await reload() } }
     .onChange(of: store.running.count) { _, _ in Task { await reload() } }
@@ -600,6 +641,8 @@ struct FolderRows: View {
   var open: (FileEntry) -> Void
   var page: (String) -> Void
   var loading: String?
+  /// Delete in a file's context menu (a cloud project the person may change).
+  var delete: ((FileEntry) -> Void)? = nil
   @State private var expanded: Set<String> = []
 
   var body: some View {
@@ -635,8 +678,11 @@ struct FolderRows: View {
         } else { open(f) }
       }
       .help(f.isDirectory ? f.path : "Quick Look \(f.name)")
+      .contextMenu {
+        if let delete, !f.isDirectory { Button("Delete\u{2026}") { delete(f) } }
+      }
       if f.isDirectory, expanded.contains(f.path) {
-        FolderRows(store: store, path: f.path, depth: depth + 1, open: open, page: page, loading: loading)
+        FolderRows(store: store, path: f.path, depth: depth + 1, open: open, page: page, loading: loading, delete: delete)
       }
     }
   }

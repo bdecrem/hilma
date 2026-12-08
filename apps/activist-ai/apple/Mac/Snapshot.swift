@@ -65,7 +65,15 @@ enum Snapshot {
       for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
         let one = OlaStore(fixture: Fixture.named("one-conversation"))
         one.previewAs(.cloud, project: "pagoda")
-        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).environment(\.addFiles, AddFiles(files: {})).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        // Add files and "This was wrong" (Dec 8): a big file on its way, a zip unpacked, the last
+        // answer kept as a test.
+        let files = OlaStore(fixture: Fixture.named("one-conversation"))
+        files.previewAs(.cloud, project: "pagoda")
+        files.previewFileWork(uploading: .init(name: "minutes-2019-2026.pdf", sent: 37_400_000, total: 92_100_000),
+                              notes: ["agendas.zip was unpacked into the folder agendas: 14 files, one name made plain. Ola reads the documents in it now; scanned pages take longer."],
+                              wrong: Set([files.conversation?.turns.last?.id].compactMap { $0 }))
+        write(SnapshotFrame(store: files, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).environment(\.addFiles, AddFiles(files: {})).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1100), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-files-\(mode).png"), titled: false)
         // A person who can only read the project: the website's sentence where the box would be.
         let read = OlaStore(fixture: Fixture.named("one-conversation"))
         read.previewAs(.cloud, project: "pagoda")

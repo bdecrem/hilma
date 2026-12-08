@@ -137,6 +137,17 @@ public final class OlaStore {
     config = r == .cloud ? ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", account: true) : ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", viaMac: true, macName: "Bart\u{2019}s iMac")
   }
 
+  /// A fixture store only: what the files list shows after Add files, and the answers kept as a
+  /// test (screenshots of both).
+  public func previewFileWork(uploading: Uploading? = nil, status: String? = nil, notes: [String] = [], problem: String? = nil, wrong: Set<String> = []) {
+    guard !live else { return }
+    self.uploading = uploading
+    filesStatus = status
+    uploadNotes = notes
+    filesProblem = problem
+    wrongMarks = wrong
+  }
+
   /// A fixture store only: replaces a conversation, for frame-by-frame renders of a made-up run.
   public func previewSet(_ id: String, _ conversation: Conversation, running: Bool) {
     guard !live else { return }
@@ -193,6 +204,7 @@ public final class OlaStore {
     selectedID = nil
     macHello = nil
     forgetEarlier()
+    forgetFileWork()
     connection = target == nil ? .notSetUp : .connecting
     start()
   }
@@ -495,6 +507,8 @@ public final class OlaStore {
   /// What was said before the conversation's loaded turns, oldest first: turns like any other,
   /// from older pages of its session and from the project's older sessions.
   public private(set) var earlier: [Turn] = []
+  /// The session each of `earlier`'s turns is in (a mark on a turn names its session).
+  private var earlierSessions: [String: String] = [:]
   /// More was said before `earlier`.
   public var hasEarlier: Bool { older.map { $0.session != nil || $0.queue?.isEmpty != true } ?? false }
   public private(set) var loadingEarlier = false
@@ -519,6 +533,7 @@ public final class OlaStore {
 
   private func forgetEarlier() {
     earlier = []
+    earlierSessions = [:]
     older = nil
     windowStart = nil
   }
@@ -612,6 +627,7 @@ public final class OlaStore {
           o.carry = []
         }
         added = Conversation.turns(fromMessages: fold, directory: sessions.first { $0.id == sid }?.directory)
+        for t in added { earlierSessions[t.id] = sid }
       }
     } catch {
       if selectedID == main { older = o }
@@ -1124,6 +1140,176 @@ public final class OlaStore {
   }
 
   private var fixtureFiles: [String: Data] = [:]
+
+  /// Every folder of the files list that has been opened, read again (after an upload or a delete).
+  public func reloadFiles() async {
+    await loadFiles("")
+    for key in files.keys where !key.isEmpty { await loadFiles(key) }
+  }
+
+  // MARK: adding and deleting files (the cloud; Dec 8, as the website does)
+
+  /// A file on its way: how much of it has arrived.
+  public struct Uploading: Equatable, Sendable {
+    public var name: String
+    public var sent: Int
+    public var total: Int
+    public init(name: String, sent: Int, total: Int) {
+      self.name = name
+      self.sent = sent
+      self.total = total
+    }
+  }
+  public private(set) var uploading: Uploading?
+  /// The words above the files list after a change ("survey.csv is now on Ola's computer.").
+  public var filesStatus: String?
+  /// What the app server said it did with a file (a zip unpacked, a database added to Data).
+  public private(set) var uploadNotes: [String] = []
+  /// Why a file was not sent or not deleted, in the app server's words.
+  public var filesProblem: String?
+  /// A file whose name is already taken, waiting for the person's yes to replace it.
+  public private(set) var replaceAsk: URL?
+  private var replaceQueue: [URL] = []
+  private var sentNames: [String] = []
+
+  /// Files can be added and deleted here: a cloud project this person may change.
+  public var mayChangeFiles: Bool { config?.account == true && !readOnly }
+
+  private func forgetFileWork() {
+    uploading = nil
+    filesStatus = nil
+    uploadNotes = []
+    filesProblem = nil
+    replaceAsk = nil
+    replaceQueue = []
+    wrongMarks = []
+    wrongAsked = []
+  }
+
+  /// "Add files": each chosen file sent to the project, one after another, a big one in pieces. A
+  /// name already there is asked about once the rest are sent (`replaceAsk`).
+  public func upload(_ urls: [URL]) async {
+    guard mayChangeFiles, uploading == nil, !urls.isEmpty else { return }
+    filesProblem = nil
+    filesStatus = nil
+    uploadNotes = []
+    sentNames = []
+    for u in urls {
+      if case .exists = await sendFile(u, replace: false) { replaceQueue.append(u) }
+    }
+    await afterSending()
+  }
+
+  /// The answer to "Replace it with this one?": yes sends it again over the old one; either way the
+  /// next file waiting is asked about.
+  public func answerReplace(_ yes: Bool) async {
+    guard let u = replaceAsk else { return }
+    replaceAsk = nil
+    if yes { _ = await sendFile(u, replace: true) }
+    await afterSending()
+  }
+
+  private func afterSending() async {
+    if replaceQueue.isEmpty {
+      if let s = CloudFiles.sent(sentNames) { filesStatus = s }
+    } else {
+      replaceAsk = replaceQueue.removeFirst()
+    }
+    await reloadFiles()
+    await loadFileTimes()
+  }
+
+  enum Sent { case sent, exists, failed }
+
+  private func sendFile(_ url: URL, replace: Bool) async -> Sent {
+    guard let client else { return .failed }
+    let name = url.lastPathComponent
+    let scoped = url.startAccessingSecurityScopedResource()
+    defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+    let values = try? url.resourceValues(forKeys: [.fileSizeKey, .isDirectoryKey])
+    if values?.isDirectory == true {
+      filesProblem = CloudFiles.notSent(name, "It is a folder. Add the files in it.")
+      return .failed
+    }
+    let size = values?.fileSize ?? 0
+    filesStatus = CloudFiles.sending(name)
+    uploading = Uploading(name: name, sent: 0, total: size)
+    defer { uploading = nil }
+    do {
+      let r: JSON
+      if CloudFiles.goesInPieces(name: name, size: size) {
+        let handle = try FileHandle(forReadingFrom: url)
+        defer { try? handle.close() }
+        r = try await client.uploadInPieces(name: name, size: size, replace: replace, read: { offset, length in
+          try handle.seek(toOffset: UInt64(offset))
+          return try handle.read(upToCount: length) ?? Data()
+        }, progress: { [weak self] n in Task { @MainActor in if self?.uploading?.name == name { self?.uploading?.sent = n } } })
+      } else {
+        r = try await client.upload(name: name, data: try Data(contentsOf: url), replace: replace)
+      }
+      sentNames.append(name)
+      if let n = CloudFiles.note(r) { uploadNotes.append(n) }
+      return .sent
+    } catch is FileExists {
+      return .exists
+    } catch {
+      filesProblem = CloudFiles.notSent(name, CloudFiles.words(error))
+      return .failed
+    }
+  }
+
+  /// Delete, after the person's yes: the file is gone from the project's computer.
+  @discardableResult
+  public func deleteFile(_ path: String) async -> Bool {
+    guard mayChangeFiles, let client else { return false }
+    do {
+      try await client.deleteFile(path)
+      filesStatus = CloudFiles.deleted(path)
+      filesProblem = nil
+      await reloadFiles()
+      return true
+    } catch {
+      filesProblem = CloudFiles.words(error)
+      return false
+    }
+  }
+
+  // MARK: "This was wrong" (OLA-235, as the website's WrongMark)
+
+  /// The turns this person kept as a test, in the conversation on screen.
+  public private(set) var wrongMarks: Set<String> = []
+  private var wrongAsked: Set<String> = []
+
+  /// The session a shown turn is in: an earlier one's own, else the conversation on screen.
+  public func session(of t: Turn) -> String? {
+    if let s = earlierSessions[t.id] { return s }
+    return conversation?.turns.contains { $0.id == t.id } == true ? selectedID : nil
+  }
+
+  /// "This was wrong" goes under this turn.
+  public func offersWrong(_ t: Turn) -> Bool { mayChangeFiles && session(of: t) != nil && WrongWords.offered(t) }
+
+  /// Reads the marks of each session shown that was not read yet (a look).
+  public func loadWrongMarks() async {
+    guard config?.account == true, !readOnly, let client else { return }
+    for s in Set([selectedID].compactMap { $0 } + earlierSessions.values) where !wrongAsked.contains(s) {
+      wrongAsked.insert(s)
+      if let marked = try? await client.wrongMarks(session: s) { wrongMarks.formUnion(marked) }
+    }
+  }
+
+  /// The yes, or Undo. Throws the words to show under the card when it did not reach the app server.
+  public func setWrong(_ t: Turn, marked: Bool, why: String = "") async throws {
+    guard let client, let s = session(of: t) else { throw CloudProblem(WrongWords.failed) }
+    do {
+      if marked { try await client.markWrong(session: s, turn: t.id, why: why.trimmingCharacters(in: .whitespacesAndNewlines)) } else { try await client.unmarkWrong(session: s, turn: t.id) }
+    } catch let OlaError.server(_, m) where !m.isEmpty {
+      throw CloudProblem(m)
+    } catch {
+      throw CloudProblem(WrongWords.failed)
+    }
+    if marked { wrongMarks.insert(t.id) } else { wrongMarks.remove(t.id) }
+  }
 
   public func loadMadeBy() async {
     guard let madeBy else { return }
