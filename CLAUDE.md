@@ -137,6 +137,26 @@ Do not publish pages, previews, or any work product for Bart as claude.ai Artifa
 
 This rule came from the SILT track (2026-09-02): the page was posted as an artifact and Bart said "Don't ever post artifacts you make for me on Claude.ai. We have our own hosting." No exceptions.
 
+## No AI slop design: every screen, every project (2026-12-07)
+
+Bart's standing design instruction (source: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb ).
+The full text is `docs/no-ai-slop-design.md`: read it before building or changing anything a person looks at
+(a page, a screen, an app, a share image, a deck), in every project, Ola included, and put its path in
+the brief of any agent that does such work. Before showing the result, run its checklist (section 4).
+
+The rule: every visual choice and every word must help the person understand what this is, where they
+are, or what to do next. If it only shows that the maker knew how to make it, delete it.
+
+- No small uppercase monospace labels above headings, no `//`, no numbered section tags.
+- No copy about how it is built or what the server is doing; words are about the person's task.
+- No status badges or pulsing dots for a normal, permanent state. A badge is for an exception.
+- No purple or indigo defaults, no gradients or blurred glows where a flat color works.
+- No cards inside cards, no grids of identical bordered cards; spacing and type size do the structure.
+- No emoji in headings or controls; icons only from one set, and only where they add meaning.
+- No marketing verbs (elevate, unlock, supercharge, seamless), no slogans, no hint that repeats its button.
+- Not the "tasteful AI" look by default either (cream paper, editorial serif with a mono font,
+  terracotta or sage): the look comes from the subject.
+
 ## Flag when Extra High effort may help
 
 At the start of a non-trivial feature or debugging request — and again after I've scoped it and read the relevant code — flag to Bart (one line, with the reason) when it may be worth switching the effort level to Extra High via `/effort`. I can't flip the switch myself; I only flag and Bart decides.
