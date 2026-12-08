@@ -72,6 +72,20 @@ public enum OlaCloud {
     return list
   }
 
+  /// Which of the person's projects have their computer on now (the orange dot, as on the website):
+  /// each one's address, and whether Ola is working in it. Empty from a server that cannot say.
+  public static func on(_ s: AccountSession, api: AccountAPI = AccountAPI()) async -> [String: Bool] {
+    var r = URLRequest(url: api.url("/api/device/projects/on"))
+    r.setValue("Bearer \(s.token)", forHTTPHeaderField: "Authorization")
+    r.setValue("application/json", forHTTPHeaderField: "Accept")
+    guard let (d, _) = try? await api.send(r, signedIn: true), let j = JSON.parse(d) else { return [:] }
+    return parseOn(j)
+  }
+
+  static func parseOn(_ j: JSON) -> [String: Bool] {
+    Dictionary(j["on"].array.compactMap { p in p["slug"].str.isEmpty ? nil : (p["slug"].str, p["working"].bool ?? false) }, uniquingKeysWith: { a, _ in a })
+  }
+
   static func parse(_ j: JSON) -> [CloudProject] {
     j["projects"].array.compactMap { p in
       let slug = p["slug"].str

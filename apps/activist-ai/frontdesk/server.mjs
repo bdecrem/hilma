@@ -1477,6 +1477,7 @@ export function makeFrontDesk(cfg = config()) {
   // reach the same projects, conversations and files as that person's browser, through the same
   // membership checks (workspaceRoute), and nothing else:
   //   GET /api/device/projects                     the person's projects, as /api/me lists them
+  //   GET /api/device/projects/on                  which of them have their computer on, as /api/projects/on
   //   ANY /api/device/w/<project>/oc/<opencode>    the web's one list of opencode routes (proxy.mjs)
   //   GET /api/device/w/<project>/oc/api/info      answered here: the pass and the membership work
   //   GET /api/device/w/<project>/api/files[/<f>]  the file list and a download
@@ -1492,6 +1493,9 @@ export function makeFrontDesk(cfg = config()) {
   async function deviceCloud(req, res, url, p) {
     const dev = devices.deviceFor(req)
     if (!dev) return json(res, 401, { error: 'signed_out' })
+    // Which of the person's projects have their computer on: the apps' orange dot (Bart, Dec 8: "just
+    // like in the web app"), asked every few seconds, so it is not counted as the person working.
+    if (p === '/api/device/projects/on') return req.method === 'GET' ? json(res, 200, { on: workspaces.onNow(projectsOf(dev.personId).map((x) => x.slug)) }) : json(res, 405, { error: 'method' })
     seen(dev.personId)
     if (p === '/api/device/projects') return req.method === 'GET' ? json(res, 200, { projects: projectsOf(dev.personId) }) : json(res, 405, { error: 'method' })
     const m = /^\/api\/device\/w\/([^/]{1,40})(\/.*)$/.exec(p)
@@ -1611,7 +1615,7 @@ export function makeFrontDesk(cfg = config()) {
     // What this release serves (only past the door with a device's pass): the Mac app compares skills.
     if (p === '/api/device/version' && req.method === 'GET') return json(res, 200, release)
     // A signed-in device (the Mac app, the command line): its pass, no cookie, no Origin (devices.mjs).
-    if (devices.enabled && (p === '/api/device/projects' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
+    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
     if (devices.enabled && (p === '/api/device/sites' || p.startsWith('/api/device/sites/'))) return deviceSites(req, res, p)
     if (devices.isDeviceRoute(p)) return devices.handle(req, res, p)
     const writes = req.method !== 'GET' && req.method !== 'HEAD'

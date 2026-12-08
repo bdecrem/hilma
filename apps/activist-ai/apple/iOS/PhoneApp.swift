@@ -83,6 +83,13 @@ struct OlaPhoneApp: App {
           // The cloud is the person's project on app.ola.cx: which one, asked again at each launch.
           Task { await PhoneWhereState.shared.refreshCloud(store: store) }
         }
+        // Which projects are on, asked every few seconds while the app is in front (the website's dot).
+        .task {
+          while !Task.isCancelled {
+            if phase == .active { await PhoneWhereState.shared.refreshOn() }
+            try? await Task.sleep(nanoseconds: 4_000_000_000)
+          }
+        }
         // Each runtime's switch, read again whenever the runtime on screen changes.
         .task(id: store.config?.url) { if !PhoneWhereState.shared.fixture { await PhonePermissions.shared.refresh() } }
         .onChange(of: phase) { _, p in
@@ -369,6 +376,15 @@ struct ConversationScreen: View {
     .toolbarBackground(Ola.paper, for: .navigationBar)
     .toolbarBackground(.visible, for: .navigationBar)
     .toolbar {
+      // The orange dot left of the project's name while its computer is on, as on the website.
+      ToolbarItem(placement: .principal) {
+        HStack(spacing: 7) {
+          if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] != nil {
+            Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On")
+          }
+          Text(title).font(.headline).lineLimit(1)
+        }
+      }
       ToolbarItem(placement: .topBarTrailing) {
         Button { filesShown = true } label: { Image(systemName: "folder") }.tint(Ola.blue).accessibilityLabel("Files")
       }

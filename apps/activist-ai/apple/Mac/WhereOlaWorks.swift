@@ -60,6 +60,15 @@ final class WhereOlaWorks {
   private(set) var cloudProjects: [CloudProject] = []
   /// Why the cloud has nothing to show (no project yet), or nil.
   private(set) var cloudProblem: String?
+  /// The projects whose computer is on now (the orange dot by a project's name, as on the website).
+  private(set) var cloudOn: [String: Bool] = [:]
+
+  /// Asks which projects are on (every few seconds while the app is in front). Changes nothing else.
+  func refreshOn() async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
+    let on = await OlaCloud.on(s)
+    if on != cloudOn { cloudOn = on }
+  }
   /// A self-test's stand-in for the cloud (never set by the app).
   nonisolated(unsafe) static var cloudOverride: ServerConfig?
 

@@ -102,6 +102,16 @@ final class PhoneWhereState {
     }
   }
 
+  /// The projects whose computer is on now (the orange dot by the project's name, as on the website).
+  private(set) var cloudOn: [String: Bool] = [:]
+
+  /// Asks which projects are on (every few seconds while the app is in front). Changes nothing else.
+  func refreshOn() async {
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
+    let on = await OlaCloud.on(s)
+    if on != cloudOn { cloudOn = on }
+  }
+
   /// The cloud's project, asked of the server (at launch; OLA-150): attached to whichever store
   /// holds the cloud, when it differs from the remembered one (or none was remembered yet).
   func refreshCloud(store: OlaStore) async {

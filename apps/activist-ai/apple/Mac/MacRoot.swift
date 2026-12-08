@@ -107,7 +107,21 @@ struct MacRoot: View {
     }
     .navigationTitle(title)
     .navigationSubtitle(subtitle)
+    // Which projects are on, asked every few seconds while the app is in front (the website's dot).
+    .task {
+      while !Task.isCancelled {
+        if NSApp.isActive { await whereOla?.refreshOn() }
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+      }
+    }
     .toolbar {
+      // The orange dot left of the project's name while its computer is on, as on the website.
+      if let slug = store.config?.cloudProject, whereOla?.cloudOn[slug] != nil {
+        ToolbarItem(placement: .navigation) {
+          Circle().fill(Ola.vermilion).frame(width: 8, height: 8).accessibilityLabel("On").help("On")
+        }
+        .plainToolbarItem()
+      }
       // The system's toolbar with plain symbols (OLA-207: no chunky backgrounds behind them).
       if store.gatewayModels.count > 1 {
         ToolbarItem {
@@ -272,7 +286,7 @@ struct Sidebar: View {
             // under it, however many sessions it holds.
             ForEach(w.cloudProjects) { p in
               let isOpen = p.slug == openProject
-              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) })
+              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) }, on: w.cloudOn[p.slug] != nil)
                 .tag("project/\(p.slug)")
             }
           } else if r == .cloud {
@@ -327,9 +341,11 @@ struct ProjectRow: View {
   var project: CloudProject
   var running: Bool = false
   var needsYou: Bool = false
+  /// Its computer is on.
+  var on: Bool = false
   var body: some View {
     SessionRow(session: SessionInfo(id: project.slug, title: project.name, created: project.changedAt ?? .distantPast, updated: project.changedAt ?? .distantPast),
-               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil)
+               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil, on: on)
   }
 }
 
@@ -350,9 +366,17 @@ struct SessionRow: View {
   var waiting: String? = nil
   /// false for a project whose server sent no date.
   var showsTime = true
+  /// A cloud project: whether its computer is on (the orange dot left of its name, as on the
+  /// website). nil for a session, which has no such dot and no room kept for one.
+  var on: Bool? = nil
 
   var body: some View {
     HStack(alignment: .firstTextBaseline, spacing: 6) {
+      if let on {
+        Circle().fill(on ? Ola.vermilion : .clear).frame(width: 7, height: 7)
+          .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
+          .accessibilityLabel(on ? "On" : "").accessibilityHidden(!on)
+      }
       VStack(alignment: .leading, spacing: 1) {
         Text(session.title).foregroundStyle(Ola.onRoom).lineLimit(1).truncationMode(.tail)
         if needsYou { Text(waiting ?? "Needs your yes").font(.system(size: Metrics.meta, weight: .medium)).foregroundStyle(Ola.vermilionText) }
