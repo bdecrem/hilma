@@ -1,0 +1,472 @@
+{
+ "name": "back2000-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Access to some, but not all types of social security protections (e.g., no equal access under this program; or access depending on visa type)",
+     "implementation": "Sometimes",
+     "basis": "Pre-2001: no unemployment insurance (Ley 19.728 dates from 2001); migrant workers with valid permits could use the contributory previsional system (DL 3.500, 1981) and FONASA/ISAPRE salud, but there is no documented practice for this period; no 24-month or any other waiting rule for migrants existed in Chile's 2000 legal order (DL 1094/1975 did not establish one). Confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 19 N°2 (igualdad ante la ley) and N°18 (derecho a la seguridad social) apply to all people; DL 3.500 (pensiones) is universal; Ley 19.728 (Seguro de Cesantía, 2001) covers dependent workers from the first day of work. No waiting-period rule for migrants (the 24-month rule of Ley 21.325 art. 16 is new in 2022). Practice evidence before 2010 is thin; CASEN-2006-era data not reviewed."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes",
+     "basis": "Same as 2005; in 2010 the Seguro de Cesantía was in force (amended 2008/2009) and the previsional system (DL 3.500) and salud schemes (FONASA/ISAPRE) apply to migrant workers on equal terms. CASEN/Minsal evidence (2013-2015 cohorts) shows international migrants use the health system less than nationals, indicating real-world underuse; no published 2010-specific estimate reviewed."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes",
+     "basis": "Reference points are the Minsal 'Política de salud de migrantes internacionales' (2018, based on CASEN 2013/2015): lower use of the health system by international migrants (e.g., up to 42% non-use of AUGE-GES in Antofagasta) and 2015-era CASEN showing unequal access; Superintendencia de Pensiones reports migrant pension coverage gaps. Immigration irregularity and informal employment limit effective access, including for regularized migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República (art. 19 N°2 y N°18)",
+     "article": "art. 19 N°2 (igualdad ante la ley) y N°18 (derecho a la seguridad social)",
+     "role": "other_in_force",
+     "in_force": "1975-09-11? today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 3.500 'Sobre Seguro Social' (1981)",
+     "article": "art. 1",
+     "role": "other_in_force",
+     "in_force": "1981-03-18? today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 de 1975 (Ley de Extranjería)",
+     "article": "art. 22-26 (visación de residente sujeto a contrato)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 - 2022-02-11",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (2021)",
+     "article": "art. 16 para. 2",
+     "role": "cited",
+     "in_force": "2022-02-12 - today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 19.728 (Seguro de Cesantía)",
+     "article": "art. 1",
+     "role": "other_in_force",
+     "in_force": "2001-05-14 - today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094 (Ministerio del Interior)",
+     "article": "DL 1094 en general",
+     "kind": "enacted",
+     "what_changed": "Establishes rules for foreigners in Chile; refugees/asilo under art. 23 ff (later amended). It contains no social-security protection or waiting-period rule for migrants.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "Decreto Ley 1094 · Establece Normas Sobre Extranjeros en Chile · Ministerio del Interior"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Establece disposiciones sobre protección de refugiados)",
+     "article": "art. 49",
+     "kind": "amended",
+     "what_changed": "Repealed the refugee provisions of DL 1094 (the 'Art. 49 de la Ley 20430... deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados'); not directly about social security for migrant workers.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "passage": null
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (trata de personas)",
+     "article": "DL 1094 (modificaciones)",
+     "kind": "amended",
+     "what_changed": "Amended DL 1094 (version 08-ABR-2011), responding to trafficking law; no direct effect on the social-security indicator.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "Ley 20507 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA; SUBSECRETARÍA DEL INTERIOR 08-ABR-2011"
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 de Migración y Extranjería (Ministerio del Interior)",
+     "article": "art. 16 para. 2",
+     "kind": "enacted",
+     "what_changed": "ESTABLISHED the 24-month waiting rule for non-contributory direct monetary social-security benefits for migrants (effective 2022-02-12), replacing the pre-2022 regime; the MRD's 2023 citation rests on this.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "passage": "Respecto de aquellas prestaciones y beneficios de seguridad social no contributivos financiados en su totalidad con recursos fiscales, que impliquen transferencias monetarias directas, respecto de los cuales no se establezcan, en forma directa o indirecta, requisitos de acceso que involucren una cierta permanencia mínima en el país, se entenderá que sólo tendrán derecho a ellas aquellos Residentes, ya sea en su calidad de titular o dependientes, que hayan permanecido en Chile, en tal calidad, por un período mínimo de veinticuatro meses"
+    }
+   ],
+   "repealed_search": "Not applicable: the starting answer is not the lowest option.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Política de salud de migrantes internacionales en Chile (Minsal, 2018, basado en CASEN 2013/2015)",
+     "url": "https://www.minsal.cl/wp-content/uploads/2015/09/2018.01.22.POLITICA-DE-SALUD-DE-MIGRANTES.pdf",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Migrantes y pensiones / Superintendencia de Pensiones (estudio sobre cobertura previsional de migrantes)",
+     "url": "https://www.spensiones.cl/portal/institucional/594/articles-11103_recurso_1.pdf",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Contexto social y estatuto de los migrantes en Chile (Academia Judicial, MD-15, 2022)",
+     "url": "https://academiajudicial.cl/wp-content/uploads/2021/09/MD-15-Contexto-social-y-estatuto-de-los-Migrantes-actualizado-marzo-2022.pdf",
+     "year": 2022,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 24-month rule of Ley 21.325 art. 16 para. 2 (new 2022) is not in force on 1 Jan 2020; the 2020 answer is anchored only by the MRD's 2023 citation, which post-dates 2020. The 2020-era protection is reconstructed from the Constitución (art. 19 N°2/N°18), DL 1094 (1975), the universal previsional system (DL 3.500/1981) and Ley 19.728 (2001), none of which imposes a 24-month waiting period or visa-type condition. No historical DL 3.500 or Código del Trabajo text was read in full; Constitución quoted from secondary sources. Dates of DL 3.500 unverified.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile version 2024-02-20)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "DL 1094 (LeyChile, idNorma=6483)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 intermedio (LeyChile, 2020-02-27)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2020-02-27&idParte=8257120"
+    },
+    {
+     "title": "Ley 19.728 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    }
+   ],
+   "starting_answer_concern": "The citation cited (Ley 21.325 art. 16 para. 2) post-dates 1 Jan 2020 (in force 2022-02-12); the 24-month rule for non-contributory direct monetary benefits is new in 2022. In 2020 Chile had no waiting-period rule for migrants' social-security access: Constitución art. 19 N°2/N°18, the universal previsional system (DL 3.500), salud schemes and Ley 19.728 (Seguro de Cesantía) apply equally to migrant workers (and irregular migrants under Ley 21.325 is irrelevant). The starting answer's substance should therefore be 'immediate equal access', not 'after some period of time'; kept as the starting answer per the task.",
+   "confidence": "medium",
+   "notes": "MRD's starting implementation rating (Effectively Always) likely overstates practice: CASEN/Minsal and Superintendencia de Pensiones evidence show underuse; rate Sometimes."
+  },
+  "q111": {
+   "question_id": 111,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No access to any unemployment benefits",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 19.728 (Seguro de Cesantía) was enacted 2001 and published 14-MAY-2001, after 2000-01-01. No Ley 19.728 or other unemployment insurance existed at this date; only indemnización (severance) provisions of the Código del Trabajo, which are not unemployment benefits and which did not discriminate by nationality. Implementation: no entitlement exists."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Sometimes",
+     "basis": "Ley 19.728 in force (2001) with no nationality distinction: art. 1 'Establécese un seguro obligatorio de cesantía... en favor de los trabajadores dependientes regidos por el Código del Trabajo'. Art. 2 covers 'trabajadores dependientes que inicien o reinicien actividades laborales', with no waiting period. Workers with valid permits are beneficiaries on equal terms. Thin practice evidence for this period (Seguro de Cesantía was new in 2001)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually",
+     "basis": "Ley 19.728 amended by Ley 20.328 (2009-01-30) and Ley 20.351 (2009-05-30), both in force at this date; no nationality distinction, no waiting period in the law. Direction of implementation (Seguro de Cesantía payments via SMLsch) predates the 2015 changes; evidence: Seguro de Cesantía payments for all workers (no migrant-specific reporting), but irregular employment remains a real-world gap."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually",
+     "basis": "Ley 19.728 as amended by Ley 20.595 (2012-05-17), Ley 20.720 (2014), Ley 20.829 (2015-04-25) in force at this date; no waiting period, no nationality condition. Administrative practice (Fondos de Cesantía home collections, IsApR/IsApRE payments, Dirección del Trabajo/MinTrabajo reporting) applies equally to migrants without a permit-type condition. No specific 2015 study of migrant cesantía reviewed."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 19.728 (Establece un Seguro de Cesantía)",
+     "article": "art. 1",
+     "role": "cited",
+     "in_force": "2001-05-14 - today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (2021)",
+     "article": "art. 13 (Igualdad de derechos y obligaciones) y art. 14 (Derechos laborales)",
+     "role": "cited",
+     "in_force": "2022-02-12 - today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Código del Trabajo",
+     "article": "arts. 1-26 (igualdad, sin distinción de nacionalidad)",
+     "role": "other_in_force",
+     "in_force": "2003-01-16 - today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Política de la República",
+     "article": "art. 19 N°2 (igualdad ante la ley)",
+     "role": "predecessor",
+     "in_force": "1975-09-11? today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-05-14",
+     "instrument": "Ley 19.728 (Establece un Seguro de Cesantía)",
+     "article": "art. 1 y art. 2",
+     "kind": "enacted",
+     "what_changed": "Created the Seguro de Cesantía benefit for all dependent workers under the Código del Trabajo, with no waiting period or nationality condition.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "Artículo 1º.- Establécese un seguro obligatorio de cesantía, en adelante \"el Seguro\", en favor de los trabajadores dependientes regidos por el Código del Trabajo, en las condiciones previstas en la presente ley."
+    },
+    {
+     "date": "2008-09-03",
+     "instrument": "Ley 20.288 (modificaciones al Seguro de Cesantía)",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Amended Ley 19.728 (version 29-SEP-2008 al 29-ENE-2009); quantitative/operational adjustments.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20288 MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL; SUBSECRETARIA DE PREVISION SOCIAL 03-SEP-2008"
+    },
+    {
+     "date": "2009-01-30",
+     "instrument": "Ley 20.328",
+     "article": "art. 1 N°3",
+     "kind": "amended",
+     "what_changed": "Adjustment of the imponible tope for cesantía payments; D.O. 30.01.2009.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20328Art. 1 Nº 3 a)D.O. 30.01.2009"
+    },
+    {
+     "date": "2009-05-30",
+     "instrument": "Ley 20.351",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20351, 30-MAY-2009.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20351 MINISTERIO DE HACIENDA 30-MAY-2009"
+    },
+    {
+     "date": "2011-10-13",
+     "instrument": "Ley 20.530",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20530, 13-OCT-2011.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20530 MINISTERIO DE PLANIFICACION 13-OCT-2011"
+    },
+    {
+     "date": "2011-12-17",
+     "instrument": "Ley 20.552",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20552, 17-DIC-2011.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20552 MINISTERIO DE HACIENDA 17-DIC-2011"
+    },
+    {
+     "date": "2012-05-17",
+     "instrument": "Ley 20.595",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20595, 17-MAY-2012.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20595 MINISTERIO DE DESARROLLO SOCIAL; SUBSECRETARIA DE EVALUACION SOCIAL 17-MAY-2012"
+    },
+    {
+     "date": "2014-10-09",
+     "instrument": "Ley 20.720",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20720 (2014). Uncertain day/date; not fully verified.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20720 MINISTERIO DE ECONOMIA; FOMENTO Y TURISMO; SUBSECRETARIA DE ECONOMIA Y EMPRESAS DE MENOR TAMAÑO 09-ENE-2014"
+    },
+    {
+     "date": "2015-04-25",
+     "instrument": "Ley 20.829 (Ley 20.829)",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20829, 25-ABR-2015.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20829 MINISTERIO DEL TRABAJO Y PREVISION SOCIAL 25-ABR-2015"
+    },
+    {
+     "date": "2016-10-26",
+     "instrument": "Ley 20.956",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime; version table: LEY 20956, 26-OCT-2016.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 20956 MINISTERIO DE HACIENDA 26-OCT-2016"
+    },
+    {
+     "date": "2020-09-04",
+     "instrument": "Ley 21.263",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime (version 04-SEP-2020); LEY 21263 per version table.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 21263 MINISTERIO DEL TRABAJO Y PREVISION SOCIAL 04-SEP-2020"
+    },
+    {
+     "date": "2020-09-21",
+     "instrument": "Ley 21.269",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Modification of the Seguro de Cesantía regime (version 21-SEP-2020); LEY 21269 per version table.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+     "passage": "LEY 21269 MINISTERIO DEL TRABAJO Y PREVISION SOCIAL 21-SEP-2020"
+    }
+   ],
+   "repealed_search": "Not applicable: the starting answer (immediate equal access) is not the lowest option.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Guía contratacion de trabajadores extranjeros (Junta de Gobierno / sjmchile)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Guia-Contratacion-de-Trabajadores-Extranjeros-1.pdf",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Superintendencia de Pensiones - Convenio de seguridad social",
+     "url": "https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-10260.html",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Cited arts 13-14 of Ley 21.325 post-date 1 Jan 2020 (in force 2022-02-12); the 2020 basis is Ley 19.728 (2001, in force) + Constitución art. 19 N°2. Historical versions of Código del Trabajo are not fully read; the Ley 20.720/20.829 dates are as per the LeyChile version table and not independently verified.",
+   "sources_opened": [
+    {
+     "title": "Ley 19.728 (LeyChile versiones)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    },
+    {
+     "title": "Ley 21.325 arts. 13-16 (LeyChile 2024-02-20)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "starting_answer_concern": "Arts 13-14 of Ley 21.325 post-date 1 Jan 2020; for that date the protection rests on Ley 19.728 art. 1 (2001, in force) and Constitución art. 19 N°2. Substance of the answer (immediate equal access) survives; the citation is anachronistic. Also note: Ley 19.728 art. 1 covers 'trabajadores dependientes regidos por el Código del Trabajo' — i.e., employees, with no waiting period and no nationality condition.",
+   "confidence": "medium",
+   "notes": "MRD starting implementation (Effectively Always) is almost certainly overstated; documented practice is uneven (irregular employment, irregular migrants not covered by cesantía, employer obligations unclear in practice)."
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 33,
+  "searches": 18,
+  "reads": 15,
+  "out_tokens": 24820,
+  "peak_context": 46890,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 356
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13 | Artículo 14 | Artículo 16 | versiones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 16"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 13 | Artículo 14 | Artículo 16"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 13 | Artículo 14 | Artículo 16"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 13 | Artículo 14 | Artículo 16"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "igualdad en el ejercicio|derechos laborales|no contributivos"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Chile/Decreto-Ley%20N%C2%B0%201.094,%20estableciendo%20normas%20sobre%20extranjeros%20en%20Chile%20-%201975.pdf",
+   "find": "derechos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "derechos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+   "find": "Artículo 1 | Tipo Versión | Modificación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2020-02-27&idParte=8257120",
+   "find": "Artículo 5 | Artículo 6 | Artículo 7 | Artículo 8 | Artículo 9 | trabajo"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/630",
+   "find": "extranjero"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "extranjero"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "history"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+   "find": "Intermedio"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+   "find": "LEY 20351 | LEY 20920 | LEY 20830"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración y Extranjería artículo 16 versión historia",
+  "Decreto Ley 1094 1975 Extranjería Chile artículos pensiones seguro social",
+  "Ley 21325 \"Artículo 16\" \"beneficios de no contributivos\"",
+  "Ley 21325 \"Artículo 13\" \"Artículo 14\" extranjeros derechos",
+  "Decreto Ley 1094 Chile artículo trabajadores extranjeros igualdad derechos",
+  "Decreto Ley 1094 Chile \"igualdad de condiciones que los chilenos\"",
+  "Ley 19728 Seguro de Cesantía historia versiones modificaciones",
+  "Código del Trabajo Chile artículo extranjeros derechos igualdad",
+  "\"Código del Trabajo\" Chile \"extranjeros\" artículo Igual trato",
+  "\"igualdad de condiciones\" contratación chilenos extranjeros Código del Trabajo ley",
+  "Código del Trabajo Chile artículo 25 N° 1 extranjeros \"no menos favorable\"",
+  "Ley 21325 versiones 2024 2025 modificaciones artículos 13 14 16",
+  "Constitución Chile artículo 19 seguridad social extranjeros igualdad",
+  "Chile migrantes trabajadores acceso seguridad social 2005 2010 informe OIT",
+  "Chile migrantes \"seguridad social\" CODEN 2014 2015 informe",
+  "Chile UPR 2013 migrantes seguridad social recomendaciones",
+  "Ley 20430 decreto ley 1094 modificaciones 2010 asilo refugiados",
+  "Ley 20720 Chile cesantía 2014 fecha"
+ ]
+}

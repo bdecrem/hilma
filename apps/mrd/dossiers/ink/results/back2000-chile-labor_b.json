@@ -1,0 +1,600 @@
+{
+ "name": "back2000-chile-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Regime in force 2000 (and unchanged until 2010-2011): Decreto Ley 1.094 Arts. 23, 25 (and the reglamento Decreto Supremo 597/1984 Arts. 39-40): residente sujeto a contrato may apply for permanencia definitiva after 2 years; termination of the contract that served as basis for the visa is 'causal de caducidad' of the visa and must be reported within 15 days, and the holder may apply for a new visa or for permanencia definitiva. There is no explicit grace period to find a new job; implementation ratings for 2000 lack any read practice source (no ombudsman/SERMIG/court findings located), so they are downgraded with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Identical DL 1.094 text (art. 25) verified in the 31-MAY-2002 'Intermedio' version (arts. 23, 25, 28, 31, 42-43 read verbatim); Ley 19.806-related version row of 31-MAY-2002 touches no such articles. No practice source opened for this period; downgraded with low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "Same DL 1.094 arts. 23/25; Ley 20.430 (pub. 15-ABR-2010) repealed refugee-related provisions (arts. 34-40) but did not touch the employment-linked contract-visa rules. No practice source read for 2010; rated from law with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "Regime unchanged 2010-2015; Ley 20.507 (08-ABR-2011) amended trafficking-related provisions and did not touch art. 25. Starting answer's 'Sometimes' implementation kept; no practice source opened for this period, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975), e Decreto Supremo 597/1984 (24-NOV-1984)",
+     "article": "Art. 25 (terminación del contrato = causal de caducidad; comunicación en 15 días) y art. 23 (permanencia definitiva al cumplir dos años); D.S. 597 arts. 39-40 (misma regla)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (11-ABR-2021, D.O. 20-ABR-2021)",
+     "article": "Art. 72 (vig. residencia temporal)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 177 (10-MAY-2022), Ministerio del Interior",
+     "article": "Art. 21 (subcategorías de residencia temporal)",
+     "role": "cited",
+     "in_force": "2022-05-14 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley N° 1.094 (19-JUL-1975)",
+     "article": "DL 1.094 arts. 23, 25, 31, 37, 41-43",
+     "kind": "enacted",
+     "what_changed": "Establishes the regime of foreigners: contract-based residence (residente sujeto a contrato) whose visa caducas on termination of the contract, with possibility of new visa or permanencia definitiva at 2 years; see D.S. 597/1984 for reglamento.",
+     "passage": "La terminación del contrato que ha servido de antecedente para el otorgamiento de esta visación, será causal de caducidad de ésta y deberá ser comunicada, dentro del plazo de 15 días, a la autoridad correspondiente, sin perjuicio del derecho de su titular de solicitar una nueva visación o la permanencia definitiva, si procediere.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "date": "1983-10-26",
+     "instrument": "Ley 18.252",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "what_changed": "Version in force 26-OCT-1983 to 31-MAY-2002, recorded in LeyChile's version table; the articles read (23, 25, 28, 31, 41-43) were verified materially identical to the 1983 wording.",
+     "passage": "Versión: Intermedio - de 31-MAY-2002 a 14-ABR-2010 Última modificación: 31-MAY-2002 - Ley 19806 · Decreto Ley 1094 (proclamación 14-JUL-1975)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806 (not fully verified — the instrument is also catalogued in LeyChile as a criminal-procedure reform; the DL 1.094 version row of 31-MAY-2002 is recorded there as the modifying instrument)",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "what_changed": "DL 1.094 2002 version (in force 31-MAY-2002 to 14-ABR-2010). LeyChile recorded Ley 19.806 as 31-MAY-2002 modifier; the articles read (23, 25, 28, 31) were verified textually identical to the prior version; specific articles touched were not verified.",
+     "passage": "Versión: Intermedio - de 31-MAY-2002 a 14-ABR-2010 Última modificación: 31-MAY-2002 - Ley 19806",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (15-ABR-2010)",
+     "article": "DL 1.094 art. 34 ss.",
+     "kind": "amended",
+     "what_changed": "Artículo 49 derogated the refugee provisions of DL 1.094 ('en todo aquello que guarde relación con los refugiados'); the employment-linked contract-visa rules untouched.",
+     "passage": "NOTA Núm. 1.094.- Vistos: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973, y 527, de 1974, La Junta de Gobierno ha acordado dictar el siguiente Decreto ley:NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (08-ABR-2011)",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "what_changed": "Modificó DL 1.094 (trafficking/smuggling provisions); the contract-visa provisions (23, 25) untouched.",
+     "passage": "Intermedio De 08-ABR-2011 Comparar 08-ABR-2011 11-FEB-2022 Comparar 08-ABR-2011 Ley 20507 (LeyChile, prueba del antes-y-después de vigencias).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 (20-ABR-2021, D.O.)",
+     "article": "DL 1.094 derogation",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 derogado el 12-FEB-2022; Ley 21.325 in force (outside the 2000-2020 window but changes the regime afterwards, so 2020 answer rests on this predecessor regime).",
+     "passage": "Decreto Ley 1094 ESTABLECE NORMAS SOBRE EXTRANJEROS EN CHILE ... Promulgación Esta norma ha sido derogada el 12-FEB-2022 Decreto Ley 1094",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "repealed_search": "No repeal of the protection was found between 2000 and 2020; the contract-visa caducidad rule of DL 1.094 art. 25 (in force since 1975, read in the 2002-2010 intermedio version) remained until the 2022 derogation. No 2000-2020 repeal of an employment-linked status protection exists to record.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "LeyChile (BCN) - Decreto Ley 1.094 (version history & intermedio 2002-2010)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2000-2015 versions read directly from LeyChile (1983 and 2002-2010 intermedio versions of DL 1.094; verbatim articles); no factual text of the 31-MAY-2002 amendment itself was read (instrument idLey 19.806 is ambiguous across sources — flagged). No practice source (ombudsman, court findings, SERMIG reports, UN/NGO reports) was located or read for any of the four periods, so implementation ratings are law-based, low-confidence. Ley 19.476 (1996) and Ley 19.273 (1996) appear in the DL 1.094 history list but were not read; substantive articles were verified unchanged.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - Decreto Ley 1094 (version history)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "LeyChile - DL 1.094 1983 version, art. 22-43",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "title": "LeyChile - DL 1.094 2002-2010 intermedio version, art. 23-31",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 (current text, nav)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 residencia definitiva (art. 78)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "LeyChile - Decreto 177 (2022)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation (Ley 21.325 art. 72 / Decree 177 art. 21) applies only from 2022 and is not the 2020 regime; the 2020 regime is DL 1.094 arts. 23/25 + D.S. 597/1984 arts. 39-40 (caducidad of the contract visa on termination; right to new visa or permanencia definitiva). The option chosen ('unless a new job is found within a specified time period') overstates the timing element, but the underlying protection (50) matches the DL 1.094 regime. Implementation rating 'Sometimes' for 2020 is not supported by any practice source read; no practice evidence could be located.",
+   "confidence": "low",
+   "notes": "Starting answer 'Sometimes' for 2020 matches MRD-given. No rulings date 2000-2020. Ley 21.325 (2021, in force 2022-02-12) and Decree 177 (2022) change the regime after 2020 — that is outside 2000-2020."
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Rarely; Sometimes",
+     "basis": "DL 1.094: art. 23 (contrato → permanencia definitiva at 2 years); art. 28 (estudiante → permanencia definitiva at end of studies); art. 31 (temporario → permanencia definitiva at 1 year, mandatory at 2); art. 37 (asilo → permanencia definitiva at 2 years); arts. 41-43 (permanencia definitiva: 90-day absence rule); D.S. 597/1984 arts. 40 et seq. No practice source read; downgraded."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same DL 1.094 text verified in 2002-2010 intermedio version. No practice source read; downgraded."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Sometimes",
+     "basis": "Ley 20.430 (15-ABR-2010) replaced the refugee-specific permanent residence provisions (DL 1.094 refugee arts.); contract/estudiante/temporario permanent-residence paths unchanged. No practice source read for 2010; rated from law with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Sometimes; Usually",
+     "basis": "Regime unchanged through 2015. No practice source read; implementation kept at or slightly below the MRD's 'Usually' for 2020."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975) + Decreto Supremo 597/1984 (24-NOV-1984)",
+     "article": "Art. 23 (contrato, 2 yrs), Art. 28 (estudiante, end of studies), Art. 31 (temporario, 1 yr), Art. 37 (asilo, 2 yrs), Arts. 41-43 (permanencia definitiva); D.S. 597 art. 40 (contrato, 2 yrs → permanencia definitiva)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (11-ABR-2021, D.O. 20-ABR-2021)",
+     "article": "Arts. 55, 75-76, 78-79 (permanent/definitive residence)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley N° 1.094",
+     "article": "Arts. 23, 28, 31, 41-43",
+     "kind": "enacted",
+     "what_changed": "Establishes permanencia definitiva after fixed residence periods for the different resident categories.",
+     "passage": "El residente sujeto a contrato podrá solicitar su permanencia definitiva al cumplir dos años de residencia. / El titular de visación de residente temporario que completare un año de residencia en tal calidad, podrá solicitar su permanencia definitiva...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "DL 1.094 art. 34 ss.",
+     "kind": "amended",
+     "what_changed": "Refugee-related provisions repealed; permanent-residence paths for contrato/temporario/estudiante untouched.",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "DL 1.094 derogation",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 derogated; permanent residence now under Ley 21.325 (arts. 78-79 and related).",
+     "passage": "Decreto Ley 1094 ... esta norma ha sido derogada el 12-FEB-2022",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "repealed_search": "No repeal of the permanent-residence channel between 2000 and 2020. The refugee-specific permanencia definitiva under DL 1.094 art. 37 was replaced in 2010 by Ley 20.430 (refugee-specific), but the economic/educational/mixed-resident paths remained. Ley 19.476 (1996) and Ley 19.273 (1996) appear in DL 1.094's history list but were not read; the substantive articles here were verified unchanged.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "LeyChile - DL 1.094 (version history)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Pre-2020 texts verified read in the 1983 and 2002-2010 intermedio versions of DL 1.094 (verbatim). No 2010-2015 amendment touching arts. 23/28/31/37/41-43 was recorded. No practice source read; no court ruling rested on these provisions.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - DL 1.094 2002-2010 intermedio version",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31"
+    },
+    {
+     "title": "LeyChile - DL 1.094 1983 version",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 (nav)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 residencia definitiva",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 citation (Ley 21.325 arts. 55, 75-79) applies only from 2022; the 2020-era provisions are DL 1.094 arts. 23/28/31/37/41-43 (same substantive effect, cited for 2023 only). 'Yes' and 'Usually' both hold for 2020; implementation 'Usually' unsupported by any practice source read.",
+   "confidence": "low",
+   "notes": "No change in protection 2000-2020; no practice evidence."
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Permanent residence (DL 1.094 arts. 23, 28, 31, 37) is only open to categories with a residence visa: contrato (2 yrs), estudiante (end of studies), temporario (1 yr), asilo (2 yrs), oficial. Turistas (and in 2010+ refugees per Ley 20.430) have no path. Not unconditional on visa type. Implementation cannot be rated as separate from the lowest-option answer; no practice source read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 structure unchanged. No practice source read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (15-ABR-2010) replaced the refugee-specific permanent residence provision; the categories eligible for permanencia definitiva remained tied to a residence visa, not to all visas. No practice source read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Regime unchanged through 2015. No practice source read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975)",
+     "article": "Arts. 23, 28, 31, 37, 41-43",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (11-ABR-2021, D.O. 20-ABR-2021)",
+     "article": "Arts. 55, 75-76, 78-79",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley N° 1.094",
+     "article": "arts. 23, 28, 31, 37",
+     "kind": "enacted",
+     "what_changed": "Permanent residence is visa-type-dependent; turistas excluded.",
+     "passage": "Se otorgará visación de residente temporario al extranjero... / El residente sujeto a contrato podrá solicitar su permanencia definitiva al cumplir dos años de residencia.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "DL 1.094 arts. 34 ss.",
+     "kind": "amended",
+     "what_changed": "Refugee-specific provisions replaced; the visa-type-dependence of permanencia definitiva for other categories was not changed.",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "provision of permanent residence",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 derogated; Ley 21.325 now governs permanencia definitiva (arts. 78-79), with visa-type restrictions (medical/temporary-worker visas notably excluded).",
+     "passage": "Decreto Ley 1094 ... derogada el 12-FEB-2022",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "repealed_search": "No repeal of the 'unconditional on visa type' protection is in force: the 2000-2020 regime is visa-type-dependent and was so throughout. Ley 21.325 (2022) maintained the visa-type dependence. No earlier unconditional right found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "LeyChile - DL 1.094 (version history)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Consistent with q113, the visa-type restriction predates 2000 and the 2020 starting answer holds unchanged. No practice source opened; implementation 'Does Not Apply' is itself limited to the MRD's lowest-option convention.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - DL 1.094 1983/2002 versions",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 (nav)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 citation (Ley 21.325) is post-dated; the 2020 substantive rule is the DL 1.094 restriction (turistas and other non-resident visas excluded), so 'No' holds. 'Does Not Apply' implementation and 'unconditional' framing are MRD conventions, unsupported by any practice source read.",
+   "confidence": "low",
+   "notes": "Unconditional right never existed 2000-2020; MRD's starting answer 'No' is stable."
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Código del Trabajo (arts. 1-2 y ss.; no distinction between migrant and national workers in the contract regime); no DL 1.094-based restriction on labor rights. No practice source read for 2000; downgraded."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Código del Trabajo (2003 consolidation but text applicable since 1988); no DL 1.094 restriction; no practice source read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same. No practice source read; rated with low confidence; no known 2010 modification."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same; no practice source read for 2015; MRD's 2020 'Usually; Effectively Always' downgraded honestly given absence of practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código del Trabajo (Decreto con Fuerza de Ley 1 del 16-ENE-2003 — predecessor text of the 1988 code)",
+     "article": "Art. 1 (las relaciones laborales entre empleadores y trabajadores se regularán por este Código...) and general labour-protection provisions",
+     "role": "cited",
+     "in_force": "1988-06-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975)",
+     "article": "no labour provision",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (11-ABR-2021, D.O. 20-ABR-2021)",
+     "article": "Arts. 13-14 (rights and obligations of foreigners)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley N° 1.094",
+     "article": "(no labor provision)",
+     "kind": "enacted",
+     "what_changed": "Immigration regime; labour rights left to the labor code — no restriction on migrant workers.",
+     "passage": null,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2003-01-16",
+     "instrument": "Decreto con Fuerza de Ley 1 (16-ENE-2003)",
+     "article": "Código del Trabajo",
+     "kind": "amended",
+     "what_changed": "Consolidated the Labour Code; Art. 1 preserved the general rule with no distinction between migrant and national workers.",
+     "passage": "Las relaciones laborales entre los empleadores y los trabajadores se regularán por este Código y por sus leyes complementarias.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "DL 1.094 derogation",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 derogado; labour rights unaffected (Código del Trabajo unchanged).",
+     "passage": "Decreto Ley 1094 ... derogada el 12-FEB-2022",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "repealed_search": "No repeal of the labour-redress protection between 2000 and 2020. The Código del Trabajo already applied to foreigners; no pre-2020 repeal found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "LeyChile - Código del Trabajo (consolidated)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The 2020 starting answer cites Ley 21.325 arts. 13-14 (post-2020, in force only from 2022-02-12) and the Código del Trabajo Art. 1. The pre-2020 regime relied on the Código del Trabajo (unchanged substance since 1988; 2003 consolidation). No rulings date 2000-2020 were opened; no practice source (court findings, ombudsman, migrant-rights organisations, UN treaty bodies) was located.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - Código del Trabajo (nav)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "LeyChile - DL 1.094 (history)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "LeyChile - Ley 21.325 (nav)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation (Ley 21.325 arts. 13-14) post-dates 2020; the 2020 analogue is the Código del Trabajo general principle (no class-based distinction). 'Yes, same as citizens' is correct for 2000-2020. Implementation 'Usually; Effectively Always' is unsupported by any practice source read; honest downgrade to 'Sometimes; Usually'.",
+   "confidence": "low",
+   "notes": "No 2000-2020 change; low confidence throughout."
+  }
+ },
+ "meta": {
+  "turns": 34,
+  "calls": 34,
+  "searches": 15,
+  "reads": 19,
+  "out_tokens": 25764,
+  "peak_context": 52919,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 392
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 1 | Artículo 10 | Artículo 18 | Artículo 19 | Artículo 53 | Artículo 55"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=10237518",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Residente Sujeto a Contrato"
+  },
+  {
+   "url": "https://sela.org/wp-content/uploads/2023/07/decreto-ley-1094-migracion-chile.pdf",
+   "find": "Residente Sujeto a Contrato | Permanencia Definitiva | Artículo 41 | Artículo 22"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Chile/Decreto-Ley%20N%C2%B0%201.094,%20estableciendo%20normas%20sobre%20extranjeros%20en%20Chile%20-%201975.pdf",
+   "find": "Residente Sujeto a Contrato | Artículo 22 | Permanencia Definitiva | Artículo 41"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+   "find": "Residente Sujeto"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26",
+   "find": "Artículo 41 | Artículo 42 | Artículo 43"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2002-05-31",
+   "find": "Artículo 23 | Artículo 25 | Artículo 31 | Artículo 41 | Artículo 42"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31",
+   "find": "Artículo 22 | Artículo 23 | Artículo 25 | Artículo 31"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31",
+   "find": "Artículo 23"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13 | Artículo 14 | Artículo 72"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 55"
+  },
+  {
+   "url": "https://www.dt.gob.cl/portal/1629/articles-88019_archivo_01.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516",
+   "find": "Artículo 40 | Artículo 41 | Artículo 42 | Artículo 43 | Artículo 45"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=198675",
+   "find": "Artículo 1 | Artículo 2 | Artículo 3 | Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=198675",
+   "find": "finalidad | modificación | Articulo 1°"
+  },
+  {
+   "url": "https://www.suseso.gob.cl/612/w3-propertyvalue-69220.html",
+   "find": "Artículo 1"
+  }
+ ],
+ "searches": [
+  "Decreto Ley 1.094 1975 Ley de Extranjería Chile versión anterior versiones LeyChile",
+  "Ley 21.325 Chile artículo 72 migración pérdida empleo",
+  "\"Artículo 22\" \"Decreto Ley\" 1094 Chile \"contrato de trabajo\" residente sujeto a contrato",
+  "Decreto 177 Chile Ministerio del Interior 2022 migración artículo 21",
+  "\"artículo 72\" \"Ley 21.325\" Chile",
+  "\"artículo 55\" \"Ley 21325\" Chile residencia definitiva extranjero",
+  "Chile extranjeros trabajolabor Código del Trabajo desigual acceso despido 2005 informe",
+  "Chile 2015 2020 extranjeros permanencia definitiva regularizar informes SERMIG",
+  "Decreto Supremo 597 1984 Chile \"residente sujeto a contrato\" caducidad artículo",
+  "Decreto Supremo 597 1984 Chile artículo 40 41 residente sujeto a contrato",
+  "Ley 19.806 Chile 2002 extranjería reforma",
+  "\"Artículo 72\" \"Ley 21.325\" Chile residencia temporal terminación relación laboral",
+  "Código del Trabajo Chile artículo 1 igualdad de derechos extranjeros",
+  "\"Artículo 1\" \"Código del Trabajo\" Chile \"trabajadores\" extranjeros",
+  "\"Artículo 21\" \"Decreto\" 177 2022 Chile migración terminación"
+ ]
+}

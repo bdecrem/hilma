@@ -1,0 +1,249 @@
+{
+ "name": "back2000-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 (1975) governed foreigners. Its Párrafo 8 (arts. 52-53) requires registration and a cédula de identidad, but no provision shown forbids anyone from taking a migrant's identity documents. The same regime stayed in force until 12 Feb 2022. The rating is 'Does Not Apply' because the answer is the lowest option, so practice was not assessed."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000. DL 1.094 and its regulation, DS 597/1984, were in force, and no amending act shown adds a protection against confiscating documents."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. Ley 20.430 on refugees was published 15 Apr 2010, after this date. It covers asylum seekers and refugees only, and no text shown from it bars confiscation of documents."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 was still in force; its 2010 and 2011 intermediate versions are shown in the version list. A 2014 University of Chile thesis on 'retención de documentos' under DL 1.094 art. 82 and the 'tarjeta de extranjero infractor' shows that the regime itself provided for authorities to retain documents, not a protection against confiscation."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (refugee protection)",
+     "article": "art. 1; art. 49 (per LeyChile note on DL 1.094)",
+     "kind": "new_instrument",
+     "what_changed": "Created a separate regime for asylum seekers and refugees and repealed DL 1.094's refugee provisions. No provision shown protects migrant workers' identity documents against confiscation, so the indicator is not affected.",
+     "relied_on": [
+      "E3",
+      "P9"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094 (repealed by Ley 21.325)",
+     "article": "whole decree",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 was repealed on 12 Feb 2022 and replaced by Ley 21.325. This is after 2020; it is recorded only because it explains why the MRD's 2023 citation postdates the 2020 answer.",
+     "relied_on": [
+      "E4",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "In the text shown, DL 1.094 arts. 52-53 only say that foreigners 'deberán inscribirse' and 'deberán solicitar cédula de identidad'. Nothing in the material forbids private parties or unauthorised persons from confiscating these documents, and the 2014 thesis treats retention of documents under art. 82 as part of the regime. Nothing shown changed this between 2000 and 2020, so the answer is 'No' on every date. Starting-answer concern: the MRD's 2023 citation, Ley 21.325 art. 21 (P8), is about due process ('Debido proceso'), not confiscation of documents, so it does not support the 2023 'Yes' either. This does not affect the 2020 'No'.",
+   "packet": "thin",
+   "missing": "The text of DS 597/1984 (reglamento of DL 1.094) and of DL 1.094 arts. 81-83 in their versions in force in 2000-2015, including the provision on document retention mentioned in the researcher's unverified E2. Also the full text of Código Penal arts. 242-245 and the general offences against property.",
+   "confidence": "medium"
+  },
+  "q29": {
+   "question_id": 29,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "On this date the version of Ley 4.808 dated 20-OCT-1999 was in force. Art. 3 says that 'Los nacimientos que ocurran en el territorio de cada comuna' are entered in the birth register, with no condition on the parents' nationality or status. Art. 29 lists the people obliged to request registration (father, relatives, doctor or midwife, 'cualquiera persona mayor de dieciocho años', the mother). Ley 19.477 (1996) art. 4 No. 2 makes it a function of the Registro Civil to 'Inscribir en el registro correspondiente los nacimientos'. I found no practice evidence for this period; the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "DFL 1 of 30 May 2000 consolidated the text of Ley 4.808 without changing what it requires on births. Ley 19.947 (17 May 2004), the last modification of Ley 4.808, concerns marriage. The birth-registration duty is unchanged. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 4.808 arts. 3 and 29 and Ley 19.477 art. 4 were unchanged in substance. I found no practice evidence for this period; the rating carries over."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions. The version list of Ley 19.477 shows the original text running from 1996 to 2016, so art. 4 No. 2 was in force. The only practice source the researcher names (Registro Civil data reported in 2019 on the rise in registrations of children with a foreign parent in 2018) is after this date and was not read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1996-10-19",
+     "instrument": "Ley 19.477, Ley Orgánica del Servicio de Registro Civil e Identificación",
+     "article": "arts. 3, 4 No. 2",
+     "kind": "enacted",
+     "what_changed": "Made it the Registro Civil's duty to 'Inscribir en el registro correspondiente los nacimientos', without distinguishing between nationals and foreigners. In force for the whole 2000-2020 period.",
+     "relied_on": [
+      "E2",
+      "P12"
+     ]
+    },
+    {
+     "date": "2000-05-30",
+     "instrument": "DFL 1 (2000), Ministerio de Justicia, consolidated text of the Código Civil, Ley 4.808 and others",
+     "article": "Ley 4.808 as consolidated",
+     "kind": "replaced",
+     "what_changed": "Consolidated the text of Ley 4.808 ('Esta norma ha sido refundida por DFL-1 ... 30-MAY-2000'). This was a consolidation only; the territorial birth-registration rule did not change.",
+     "relied_on": [
+      "E3",
+      "P1"
+     ]
+    },
+    {
+     "date": "2004-05-17",
+     "instrument": "Ley 19.947 (amending Ley 4.808)",
+     "article": "marriage provisions",
+     "kind": "amended",
+     "what_changed": "Shown as the 'Última modificación' of Ley 4.808. It concerns civil marriage and does not touch birth registration.",
+     "relied_on": [
+      "E4",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Ley 4.808 art. 3 requires registering 'Los nacimientos que ocurran en el territorio de cada comuna', and art. 29 says who must request registration. Neither depends on the parents' nationality or migration status. Ley 19.477 art. 4 No. 2 makes registration a function of the Registro Civil. These provisions were in force throughout 2000-2020 with no substantive change, so the answer is 'Yes' on every date.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q31": {
+   "question_id": 31,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "DL 1.094 art. 52 requires foreigners over 18 (other than tourists and official residents) to register in the special foreigners' registers, for which a 'Certificado de Registro' is issued. Art. 53 requires them to obtain a cédula de identidad 'la que tendrá un plazo de validez igual al de su respectiva visación' (5 years for permanent residents). The visa classes, including residente sujeto a contrato, record work status. Ley 19.477 art. 4 No. 4 makes it the Registro Civil's function to 'otorgar los documentos oficiales que acreditan la identidad'. I found no practice evidence for this period; the starting rating carries over."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Same provisions. The only amending annotations on arts. 52-53 in the 2022 consolidated text are from Ley 18.252 (1983), so there was no change in 2000-2020. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Same provisions. Ley 20.430, published 15 Apr 2010, is after this date. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "DL 1.094 arts. 52-53 were unchanged; the intermediate versions of 2010 and 2011 do not touch them. From 2010 refugees fell under Ley 20.430 (not read on documents). The only practice sources the researcher names date from 2018 and were not read, so there is no practice evidence for this date."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 1; art. 49",
+     "kind": "new_instrument",
+     "what_changed": "Moved refugees and asylum seekers out of DL 1.094 (DL 1.094's refugee provisions were repealed) into their own regime. Registration and cédula rules for other migrants under DL 1.094 arts. 52-53 were not changed.",
+     "relied_on": [
+      "E3",
+      "P9"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094 / Ley 21.325",
+     "article": "DL 1.094 arts. 52-53 replaced by Ley 21.325 arts. 43-45",
+     "kind": "replaced",
+     "what_changed": "DL 1.094 was repealed and the MRD's 2023 citation, Ley 21.325, took over. This is after 2020; the 2020 answer rests on DL 1.094 arts. 52-53, which were in force throughout 2000-2020.",
+     "relied_on": [
+      "E4",
+      "P9",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "DL 1.094 art. 53 requires foreigners who must register to obtain a 'cédula de identidad ... con un plazo de validez igual al de su respectiva visación', and art. 52 provides a Certificado de Registro. Ley 19.477 art. 4 No. 4 has the Registro Civil 'otorgar los documentos oficiales que acreditan la identidad'. Together these mandate documents that record identity and residence status tied to the visa, and they were unchanged from 2000 to 2020. Implementation is carried over from the starting rating because no period-specific practice evidence was read.",
+   "packet": "thin",
+   "missing": "The DL 1.094 versions in force in 2000-2015, read directly through the LeyChile version comparison rather than inferred from the inline annotations of the 2022 text. Also the provisions of DS 597/1984 on registration, the cédula and visa stamping, and practice sources from 2000-2015 (for example DEM/Registro Civil reports, INDH or UPR material on delays in residence documents).",
+   "confidence": "medium"
+  },
+  "q33": {
+   "question_id": 33,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In the text shown, DL 1.094 contains no prohibition on destroying migrants' documents. The Código Penal headings shown cover forging passports and certificates (§ VI, arts. 199-205) and 'Infidelidad en la custodia de documentos' by public employees (§ VII, arts. 242-245). No general offence of destroying another person's identity or residence document was shown."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same provisions. No amendment shown adds a prohibition on destroying documents."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same provisions. No amendment shown."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same provisions. No amendment shown."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "The only Código Penal provisions found are about forgery (arts. 199-205) and about public employees' custody of documents (arts. 242-245, judged from the headings only). Neither makes it an offence for anyone to destroy a migrant's residence, work or identity document, and DL 1.094 has no such rule. Nothing shown changed between 2000 and 2020. Starting-answer concern: the text of art. 242 and of the general property-damage offences ('daños') was not shown. If those reach destruction of another person's document, the 'No' could be contested.",
+   "packet": "thin",
+   "missing": "The full text and version history of Código Penal arts. 242-245 and the 'daños' articles (arts. 484-488) as in force in 2000-2020, and any provision of DS 597/1984 on destroying or cancelling foreigners' documents.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 66,
+  "out_tokens": 7341,
+  "tokens": {
+   "input": 1248,
+   "output": 7341,
+   "cache_read": 58448,
+   "cache_write": 61887
+  },
+  "cost_usd": 0.6532
+ },
+ "opened": [],
+ "searches": []
+}

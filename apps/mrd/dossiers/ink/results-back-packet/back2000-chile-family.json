@@ -1,0 +1,262 @@
+{
+ "name": "back2000-chile-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes",
+     "basis": "The 2020 answer rests on the general regime that was in force before Ley 21.325: Decreto Ley 1.094 (1975) and DS 597 (1984). Ley 21.325 was not in force until February 2022; P1 shows DL 1.094 'derogada el 12-FEB-2022'. Under that regime family-linked residence visas were discretionary and depended on the visa category, and no event in the packet shows this changed between 2000 and 2020. Only the table of contents of DL 1.094 was shown (P1), so the family-visa articles themselves were not read. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same DL 1.094/DS 597 regime as in 2000, and no amending event is shown. P2 (Ferrada & Uribe 2021) says that before Ley 21.325 there was no internal regulation of reunification apart from Ley 20.430 and MINREL Circular 95, and that courts applied it only 'puntual y no sistemático'. That is general, not dated practice. There is no practice evidence specific to 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes",
+     "basis": "The general regime was unchanged. Ley 20.430 (refugees) was promulgated on 8 April 2010 and published on 15 April 2010 (P3), so it was not yet in force on this date. It is the next event and adds a refugee reunification avenue. There is no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Two avenues were in force: the discretionary DL 1.094 family visas, and Ley 20.430 art. 9 with DS 837 art. 11. These give refugees' spouses or cohabitants, ascendants, descendants and minors under guardianship the right to refugee status 'por extensión', subject to proof of the tie and of a 'genuino vínculo de dependencia'. This avenue is limited to refugees. For practice, P14 covers Supreme Court amparo rulings from 2012 to 2017, which weighed 'arraigo familiar' against expulsion. They concern family unity of migrants already in Chile, not admission of family members."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430, Establece disposiciones sobre protección de refugiados",
+     "article": "Art. 9",
+     "kind": "enacted",
+     "what_changed": "This created a statutory family-reunification right for refugees: 'Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela.' It adds a refugee-only avenue next to the general visa regime.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2011 (DS 837, Reglamento de la Ley 20.430; the researcher gives 2011-02-17, which the page excerpt does not show)",
+     "instrument": "Decreto Supremo 837 (Reglamento de la Ley 20.430)",
+     "article": "Art. 11, Art. 27 No. 2",
+     "kind": "new_instrument",
+     "what_changed": "This regulates refugee reunification: '...siempre que acrediten dichos vínculos. El Subsecretario del Interior resolverá, en cada caso, las solicitudes de reunificación familiar, teniendo en cuenta la existencia de un genuino vínculo de dependencia...'. Under art. 27 No. 2 the Commission proposes acceptance or rejection of the applications.",
+     "relied_on": [
+      "E2",
+      "P12"
+     ]
+    },
+    {
+     "date": "2012-09-14 to 2017",
+     "instrument": "Corte Suprema, amparo rulings (e.g. Rol 7.018-2012, Rol 62.195-2016, Rol 8.080-2017)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "In expulsion amparos the Supreme Court weighed 'arraigo familiar', sometimes revoking expulsions as disproportionate. This is practice evidence on family unity, not on reunification avenues, and does not change the law.",
+     "relied_on": [
+      "P14",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Conditional' cannot rest on Ley 21.325 art. 19, which took effect only in February 2022. It rests on the discretionary DL 1.094/DS 597 family visas and, from April 2010, on Ley 20.430 art. 9 and DS 837 art. 11. The decisive words are those granting refugee status 'por extensión' to the 'cónyuge... o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes', subject to a 'genuino vínculo de dependencia'. This covers refugees only, with dependency conditions. The 2010 Ley 20.430 is the only dated event that touches the indicator. It changes the content of the protection but not the option.",
+   "packet": "thin",
+   "missing": "The DL 1.094 and DS 597 article texts on family and dependent visas (e.g. DL 1.094 art. 29 and DS 597's dependent-visa articles) with their LeyChile version histories for 2000–2020; the official LeyChile text of Ley 20.430 art. 9; DEM/UNHCR practice data on family visas and refugee reunification for 2000–2015.",
+   "confidence": "low"
+  },
+  "q75": {
+   "question_id": 75,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "The constitutional recurso de protección (Constitución art. 20) and amparo were available against arbitrary or illegal administrative acts, including refusals of visas or residence, but only where a guaranteed constitutional right was affected. There was no specific statutory judicial remedy for reunification refusals. The article text was not shown in the packet. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Same constitutional remedies as in 2000. No event in the packet touches them. There is no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Unchanged. Ley 20.430's chapter 'Revisión de Actos Administrativos' (arts. 43-44, P3 table of contents) entered only in April 2010, and its text was not shown, so the researcher's claimed judicial-review event is unverified. There is no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Same constitutional remedies. P14 shows the Supreme Court hearing migrants' amparos from 2012 to 2017 and in some cases revoking expulsion or permit-revocation decisions because of family ties (Rol 7.018-2012). This is practice evidence that courts hear family-unity claims, but it concerns expulsion rather than reunification refusals."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2012-09-14 to 2017",
+     "instrument": "Corte Suprema, amparo rulings (Rol 7.018-2012 and later)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "In Rol 7.018-2012 the Supreme Court held that a revocation and expulsion that ignored the cohabitation and the children was disproportionate, and therefore 'ilegal y arbitraria'. This is practice showing the constitutional remedies are used for family-unity claims. The ruling is confined to its facts and does not change the law.",
+     "relied_on": [
+      "P14"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Conditional' rests on the general constitutional actions (recurso de protección, Constitución art. 20, and amparo). These are open to foreigners but are conditioned on showing that a constitutional right was violated; there is no dedicated statutory appeal. The MRD's other citation, Ley 21.325 art. 169, was not in force before 2022 and in any case falls under 'Autoridades migratorias en el exterior' (P10 table of contents), not remedies. The researcher's Ley 20.430 arts. 43-44 event was not found in any page text and is not relied on. No dated event between 2000 and 2020 changes the answer.",
+   "packet": "thin",
+   "missing": "The text of Constitución art. 20 and its LeyChile version history for 2000–2020; Ley 20.430 arts. 43-44 text; DL 1.094 recourse provisions (Título II, Párrafo 2, arts. 78-80, 89); rulings from 2000–2010 on visa or family refusals.",
+   "confidence": "low"
+  },
+  "q77": {
+   "question_id": 77,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No Chilean law recognised same-sex unions. The DL 1.094 family-visa regime referred to spouses, and marriage was between a man and a woman. Ley 20.430 and Ley 20.830 did not yet exist. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged from 2000. No instrument recognising same-sex partners was in force."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 20.430 (published 15 April 2010, P3) was not yet in force on this date."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "From April 2010, Ley 20.430 art. 9 and DS 837 art. 11 extend refugee status to 'la persona con la cual se halle ligado por razón de convivencia'. The wording sets no sex requirement, and DS 837 art. 10 forbids discrimination on 'estado civil... o por cualquier otra situación'. This recognises same-sex cohabiting partners of refugees only, and not as a marital relationship. The Acuerdo de Unión Civil (Ley 20.830) was in force only from 22 October 2015. There is no practice evidence of same-sex partner reunification for this period, so the rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 9",
+     "kind": "enacted",
+     "what_changed": "Refugee reunification now extends to the 'persona con la cual se halle ligado por razón de convivencia', with no sex requirement. This gives the first possible recognition of same-sex partners, for refugees only.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P8",
+      "P12"
+     ]
+    },
+    {
+     "date": "2015-10-22",
+     "instrument": "Ley 20.830, Crea el Acuerdo de Unión Civil",
+     "article": "Título I (arts. 1-4)",
+     "kind": "new_instrument",
+     "what_changed": "This created a civil union open to couples 'ya sean del mismo o distinto sexo' (P15). The version table shows 'Texto Original De 22-OCT-2015', with promulgation 13-ABR-2015 and publication 21-ABR-2015. It is the likely basis for the 2020 'Yes', but it is not marriage and it is not an immigration-law provision.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Yes' cannot rest on Ley 21.325 art. 19 ('relación que... produzca efectos equivalentes al matrimonio'), which was in force only from February 2022. Same-sex marriage arrived only with Ley 21.400 (P15 version table, 10 March 2022). On 1 January 2020 recognition rested at most on the Acuerdo de Unión Civil (from 22 October 2015) and on refugee 'convivencia' (from April 2010). I keep the 2020 answer but flag the concern: 'Conditional' would fit 2020 better, since no same-sex marital relationship existed and the immigration statute was silent. The two dated events explain the earlier answers: No until Ley 20.430, then Conditional (refugees only, cohabitation).",
+   "packet": "thin",
+   "missing": "Ley 20.830 arts. 1-4 and any provision linking convivientes civiles to immigration or dependent visas; DEM circulars from 2015–2019 on dependent visas for AUC partners; the official LeyChile text of Ley 20.430 art. 9; practice data on same-sex partner visas.",
+   "confidence": "low"
+  },
+  "q79": {
+   "question_id": 79,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under the discretionary DL 1.094/DS 597 regime, family visas were granted according to the sponsor's situation, and the packet shows no reunification right free of resource conditions. Searches of DL 1.094 and DS 597 found no repealed resource-free right. The article texts themselves were not shown. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged general regime. No event in the packet touches this indicator."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 20.430 was not yet in force (published 15 April 2010)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "For refugees only, Ley 20.430 art. 9 and DS 837 art. 11 condition reunification on proof of the family tie and a 'genuino vínculo de dependencia', with no income or insurance test. DS 837 art. 13 exempts accompanying family members from residence-permit fees. For migrants generally, the regime was unchanged, consistent with the 2020 'No'. There is no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 9",
+     "kind": "enacted",
+     "what_changed": "This created refugee reunification with no resource condition, only the family tie (P8). The avenue is limited to refugees and did not move the coder's 2020 answer for migrants generally.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2011 (DS 837; the researcher gives 2011-02-17, not shown in the excerpt)",
+     "instrument": "Decreto Supremo 837",
+     "article": "Arts. 11, 13",
+     "kind": "new_instrument",
+     "what_changed": "This requires 'que acrediten dichos vínculos' and a 'genuino vínculo de dependencia', with no means test. Art. 13 exempts accompanying family members 'del pago de derechos por los permisos de residencia'. It applies to refugees only.",
+     "relied_on": [
+      "E2",
+      "P12"
+     ]
+    }
+   ],
+   "reason": "The 2020 'No' cannot rest on Ley 21.325 art. 19, which was in force only from 2022. It rests on the general DL 1.094/DS 597 regime, under which family visas for migrants generally carried no resource-free entitlement; the indicator asks about migrants generally. No resource-free right existed in 2000 and was later repealed. The only resource-free avenue, refugee reunification under Ley 20.430 art. 9 and DS 837 art. 11 (from 2010), covers refugees alone. That is a possible point against the starting answer, but it does not alter it under the coder's reading.",
+   "packet": "thin",
+   "missing": "The texts and version histories of DL 1.094 and DS 597 on dependent and family visas, including any means or solvency requirements, for 2000–2020; DEM requirement lists for dependent visas; practice data on refugee reunification decisions.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 90,
+  "out_tokens": 10328,
+  "tokens": {
+   "input": 1248,
+   "output": 10328,
+   "cache_read": 47230,
+   "cache_write": 57556
+  },
+  "cost_usd": 0.676
+ },
+ "opened": [],
+ "searches": []
+}

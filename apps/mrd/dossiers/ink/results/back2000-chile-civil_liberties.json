@@ -1,0 +1,884 @@
+{
+ "name": "back2000-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution of Chile Art. 19 No. 6 (libertad de conciencia, manifestación de todas las creencias y ejercicio libre de todos los cultos) in force since 1980 (DL 3464 as amended); DL 1.094 (1975, Ley de Extranjería) governs migrants and contains no provision limiting it; applied to all persons including migrants. No documented practice of religious-freedom violations against migrants in the early 2000s found; rate from what exists, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same as 2000 — Art. 19 No. 6 and DL 1.094 (in force until 12-FEB-2022), same constitution (refunded by DTO-100 22-SEP-2005). No migration-specific right in law; no practice evidence found for this period; rate from what exists, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 19 No. 6 still in force; DL 1.094 still in force; refugees also covered by Law 20.430 (published 15-04-2010, regulation DS 837/2011), which is silent on religious freedom but applies rights of all persons. INDH 2010 annual report references migrants' situation (not fully read); no documented religious-freedom breach found for migrants; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Art. 19 No. 6 in force; Law 20.430 (refugees) and DL 1.094 in force; US State Dept Chile religious-freedom report (2015/2016) confirms constitutional freedom of conscience and worship and that religious discrimination is prohibited; scielo (2018) documents border discrimination but not religious freedom as such. No documented religious-freedom breach against migrants; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile (DL 3464, 1980; refundido DTO-100, 2005)",
+     "article": "Art. 19 No. 6 (libertad de conciencia, manifestación de todas las creencias y ejercicio libre de todos los cultos)",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975) — Ley de Extranjería",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021) — Ley de Migración y Extranjería",
+     "article": "Art. 13 (no specific right against religious discrimination)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672 (2000)",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded in the BCN version list ('ley 19672 ... 28-ABR-2000'); not read in full. Not verified whether it touched Art. 19 No. 6.",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000 Comparar Intermedio De 05-NOV-1999",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto-100 (2005)",
+     "article": "Constitución Política",
+     "kind": "renumbered",
+     "what_changed": "Refundido (consolidated) the constitution; same substance, recorded as 'refundido'.",
+     "passage": "Versión: Última Versión - 26-AGO-2005 ... Refundido por DTO-100",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2009-04-04",
+     "instrument": "Ley 20337 (2009)",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Record recorded in version history; 'MODIFICACIONCONCORDANCIAREGLAMENTORECTIFICACIONTEXTO' not read in full.",
+     "passage": "Última modificación: 04-ABR-2009 - Ley 20337 MODIFICACIONCONCORDANCIAREGLAMENTORECTIFICACIONTEXTO REFUNDIDO",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (2010) — Establece disposiciones sobre protección de refugiados",
+     "article": "Art. 1 (ambito de aplicación)",
+     "kind": "new_instrument",
+     "what_changed": "Refugees/solicitantes covered by law since 2010; does not add new civil rights but general constitutional rights continue to apply.",
+     "passage": "Artículo 1°.- Las disposiciones de esta ley se aplicarán a los solicitantes de la condición de refugiado o a los refugiados, desde que se...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Pavez-Soto & Colomés (2018), Derechos humanos y política migratoria, Polis 17(51)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "United States Department of State — 2015/2016 International Religious Freedom Report — Chile",
+     "url": "https://2009-2017.state.gov/documents/organization/256553.pdf",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitutional Art. 19 No. 6 read in its current text; the BCN version history lists LEY 19672 (28-ABR-2000), DTO-100 (2005), LEY 20337 (2009) but their exact content is not read. DL 1.094, Law 20.430, Law 20.609, Law 20.500 read in current text only; no window amendments recorded in BCN versiones. No rulings read.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN (Decreto Ley 3464)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Ley 20.430 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido"
+    },
+    {
+     "title": "Polis — Discriminación arbitraria en el control de fronteras (2018)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation for 2020/2023 cites Art. 19 No. 12, but freedom of conscience/religion is Art. 19 No. 6; the protection (Yes) stands on the correct No. 6. Also cites Law 21.325 Art. 13 (in force only from 2022) — for 2020 the protection comes from the Constitution and DL 1.094. No change in the underlying protection.",
+   "confidence": "low",
+   "notes": "Protection = Art. 19 No. 6 (all persons). The MRD's own Yes stands; main caveat is the wrong article number. Implementation evidence thin; INDH annual reports (2010-2016) reference migration and religious freedom but could not be read (PDFs not readable). No rulings found.",
+   "repealed_search": "not applicable"
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution Art. 19 No. 12 ('La libertad de emitir opinión y la de informar, sin censura previa') in force since 1980; DL 1.094 silent; no provision restricting opinion/expression for migrants. No practice evidence found; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same as 2000; constitution refunded 22-SEP-2005 (DTO-100) but substance unchanged. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 19 No. 12 in force; DL 1.094 in force; refugees covered by Law 20.430 (15-04-2010) without limiting this right. No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 19 No. 12 in force; Law 20.430 in force; scielo (2018) documents arbitrary PDI interpretations at borders; nothing about freedom of opinion per se; INDH 2016 report references migration rights (unread). Implementation inferred from known gaps; low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 12 (libertad de informar y de opinión)",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Art. 13 (igualdad de derechos)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded in the BCN version list; not read in full.",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto 100 (2005)",
+     "article": "Constitución Política",
+     "kind": "renumbered",
+     "what_changed": "Refundido — no change of substance.",
+     "passage": "Refundido por DTO-100",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2009-04-04",
+     "instrument": "Ley 20337",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Rectification recorded; not read in full.",
+     "passage": "Última modificación: 04-ABR-2009 - Ley 20337",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Pavez-Soto & Colomés (2018), Derechos humanos y política migratoria, Polis 17(51)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 19 No. 12 read in current text; amendments in 2000/2005/2009 not read in full. No rulings found. Starting citation largely rests on the Constitution; for 2020 it also cites Law 21.325 (not in force).",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Polis — Discriminación arbitraria (2018)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113"
+    }
+   ],
+   "starting_answer_concern": "MRD cites Law 21.325 Art. 13 (in force from 2022) — not operative for 2020; the protection rests on Art. 19 No. 12 (in force). Starting answer Yes is otherwise consistent.",
+   "confidence": "low",
+   "notes": "No rulings read. Freedom of opinion (q83) and information/expression (q85) are jointly governed by Art. 19 No. 12; MRD gave the same Yes to both in 2023.",
+   "repealed_search": "not applicable"
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution Art. 19 No. 12 (libertad de emitir opinión y de informar, sin censura previa) in force; DL 1.094 silent; no expression restriction on migrants. No practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same as 2000. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 19 No. 12 in force; Law 20.430 (2010) silent; DL 1.094 in force. No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution in force; scielo (2018) documents arbitrary PDI interpretations (not press). INDH reports reference migrant rights (unread). No direct expression-freedom case; implement from what exists, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 12",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded (28-ABR-2000); not read in full.",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto 100 (2005)",
+     "article": "Constitución Política",
+     "kind": "renumbered",
+     "what_changed": "Refundido; no change.",
+     "passage": "Refundido por DTO-100",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2009-04-04",
+     "instrument": "Ley 20337",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Rectification recorded; not read in full.",
+     "passage": "Última modificación: 04-ABR-2009 - Ley 20337",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Pavez-Soto & Colomés (2018), Derechos humanos y política migratoria, Polis 17(51)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 19 No. 12 read in current text only; no amendments to it read. No rulings found. Starting answer's 'No' is a coding inconsistency.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Polis — Discriminación arbitraria (2018)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113"
+    }
+   ],
+   "starting_answer_concern": "The MRD's own 2020 answer is 'No' with 'Does Not Apply', but the MRD's 2023 answer is 'Yes' ('Usually') citing the same Constitution Art. 19 No. 12 (plus Law 21.325 Art. 13, not in force then). Substantively, freedom of expression is protected for all persons since 1980; on 1 Jan 2020 the starting 'No' looks wrong.",
+   "confidence": "medium",
+   "notes": "Protection unchanged; starting answer kept as the MRD codes it, with the concern flagged. Implementation: no documented expression-freedom breach specific to migrants in 2000-2020; inferred rarely-sometimes. No rulings read.",
+   "repealed_search": "not applicable"
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution Art. 19 No. 15 protects association (including unions) for all persons, but the MRD's answer 'No' rests on irregular migrants' lack of protection; no specific union-membership restriction for irregular migrants identified in Código del Trabajo or DL 1.094 (searched; neither excludes irregular migrants by status). Implementation Does Not Apply (lowest option)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000. Law 20.500 (2011) not yet in force. MRD's 2023 answer also 'No'. Implementation Does Not Apply."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000/2005; DL 1.094, Law 20.430 (2010) do not restrict association; no specific irregular-migrant union barrier found in text read. Implementation Does Not Apply."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2010; Law 20.500 (2011) in force (Art. 1: 'Todas las personas tienen derecho a asociarse libremente'). MRD's 2023 answer 'No' still holds. Implementation Does Not Apply."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 15 (libertad de asociarse sin permiso previo)",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 20.500 (2011) — sobre asociaciones y participación ciudadana",
+     "article": "Art. 1 ('Todas las personas tienen derecho a asociarse libremente')",
+     "role": "cited",
+     "in_force": "2011-02-16 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded (not read in full).",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2011-02-16",
+     "instrument": "Ley 20.500 (2011)",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "All persons have the right to associate freely (non-profit associations); not specifically about migrants.",
+     "passage": "Artículo 1º. Todas las personas tienen derecho a asociarse libremente para la consecución de fines lícitos.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023143"
+    },
+    {
+     "date": "2011-02-16",
+     "instrument": "Ley 20.500 (2011)",
+     "article": "Art. 1",
+     "kind": "enacted",
+     "what_changed": "In force 16-FEB-2011 (published same day), new instrument — open.",
+     "passage": "Promulgación: 04-FEB-2011 · Publicación: 16-FEB-2011 · Versión: Única - 16-FEB-2011",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023143"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitution No. 15 read in current text; Ley 20.500 Art. 1 read in current text; the MRD's 'no protection for irregular migrants' is not found in a specific union/eligibility provision I could read (searched Código del Trabajo, DT rules). No rulings read.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 20.500 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023143"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    }
+   ],
+   "starting_answer_concern": "MRD cites Law 21.325 Art. 13 — in force only from 2022, so not operative in 2020; no union provision in DL 1.094. The 'irregular migrants cannot join trade unions' basis is unverified in the texts read: no provision read excludes them; the Código del Trabajo (Art 20 etc.) governs 85% workforce rules, not union rights.",
+   "confidence": "low",
+   "notes": "Answer No kept throughout (consistent with MRD 2023 answer 'No'). Implementation Does Not Apply at all dates because the protection answer is the lowest option. Evidence is thin — no union-membership ruling found.",
+   "repealed_search": "Not applicable — the protection is NOT repealed; the starting answer is the lowest option for irregular migrants; searched Código del Trabajo and DL 1.094 for union-membership exclusions, none found."
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution Art. 19 No. 13 (derecho a reunirse pacíficamente sin permiso previo y sin armas) in force since 1980; DL 1.094 silent. No practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same as 2000; constitution refunded 22-SEP-2005. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Art. 19 No. 13 in force; Law 20.430 (2010) silent; refugees can exercise this right under constitutional guarantees. No assembly-freedom-breach practice evidence found; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Art. 19 No. 13 in force; scielo (2018) documents border discrimination (not assembly). No assembly-freedom breach found for 2015; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 13 (derecho a reunirse pacíficamente sin permiso previo)",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded; not read in full.",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto 100 (2005)",
+     "article": "Constitución Política",
+     "kind": "renumbered",
+     "what_changed": "Refundido; no change.",
+     "passage": "Refundido por DTO-100",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "date": "2009-04-04",
+     "instrument": "Ley 20337",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Rectification recorded; not read in full.",
+     "passage": "Última modificación: 04-ABR-2009 - Ley 20337",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Pavez-Soto & Colomés (2018), Derechos humanos y política migratoria, Polis 17(51)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 19 No. 13 read in current text only; DL 1.094 and Law 21.325 cite no assembly right; no rulings read. Starting answer ('Yes') kept.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Polis — Discriminación arbitraria (2018)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113"
+    }
+   ],
+   "starting_answer_concern": "MRD cites Law 21.325 Art. 13 (in force only from 2022); not operative in 2020 — protection comes from Art. 19 No. 13 (in force since 1980). Starting answer Yes is otherwise consistent. Implementation starting answer 'Effectively Never; Sometimes' reflects the MRD's own split; for 2000-2015 no practice found.",
+   "confidence": "low",
+   "notes": "Assembly protection: Art. 19 No. 13. MRD's 2023 implementation 'Sometimes; Usually' vs starting 'Effectively Never; Sometimes' — record difference.",
+   "repealed_search": "not applicable"
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution Art. 19 No. 2 (igualdad ante la ley, no arbitrarias diferencias) in force since 1980 — general clause only; DL 1.094 silent; no specific prohibition of migrant-status discrimination (Ley 20.609 only in 2012). No practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000 — Cons. Art. 19 No. 2 only; general equality clause does not enumerate migrant status. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution No. 2 still the only general protection; DL 1.094 in force (repeal 2022); refugees covered by Law 20.430 (2010) without adding a specific anti-discrimination clause. No practice evidence; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 20.609 (published 24-JUL-2012, in force same day) prohibits arbitrary discrimination based on 'la raza o etnia, la nacionalidad, ... la ideología u opinión política, la religión o creencia, la sindicación o participación en organizaciones gremiales ... el sexo, el género, ...' (Art. 2), with a judicial action (Arts. 3-12). scielo (2018) documents border-control discrimination despite the law; INDH 2016 report references migration issues (unread). Rarely-Sometimes, low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 2 (igualdad ante la ley; no arbitrarias diferencias)",
+     "role": "cited",
+     "in_force": "1980-10-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 20.609 (2012) — Establece medidas contra la discriminación",
+     "article": "Art. 2 (definición de discriminación); Arts. 3-12 (acción de no discriminación arbitraria)",
+     "role": "other_in_force",
+     "in_force": "2012-07-24 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Arts. 3, 13",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "(no specific provision)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2012-07-24",
+     "instrument": "Ley 20.609 (2012)",
+     "article": "Art. 2",
+     "kind": "new_instrument",
+     "what_changed": "Prohibition of arbitrary discrimination including on grounds of nationality/raza/etnia with a judicial action; in force 24-JUL-2012 (published same day).",
+     "passage": "Artículo 2º.- Definición de discriminación arbitraria. Para los efectos de esta ley, se entiende por discriminación arbitraria toda distinción, exclusión o restricción que carezca de justificación razonable... en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092"
+    },
+    {
+     "date": "2000-04-28",
+     "instrument": "Ley 19672",
+     "article": "Constitución Política",
+     "kind": "amended",
+     "what_changed": "Constitutional amendment recorded (not read in full).",
+     "passage": "LEY 19672 MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA 28-ABR-2000",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    }
+   ],
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Pavez-Soto & Colomés (2018), Derechos humanos y política migratoria, Polis 17(51)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Constitution Art. 19 No. 2 read in current text; BCN version history recorded but content not read. Ley 20.609 read in current text; no amendments within 2012-2020 found in BCN versiones. No rulings read.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Chile — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129"
+    },
+    {
+     "title": "Artículo 19 — Iura Chile",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 20.609 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092"
+    },
+    {
+     "title": "Ley 21.325 — BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Polis — Discriminación arbitraria (2018)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 answer is 'No' with 'Does Not Apply', but Ley 20.609 (in force since 24-JUL-2012) prohibits arbitrary discrimination based on nationality and provides a judicial action, and the MRD's 2023 answer is 'Yes' ('Usually'). Starting answer looks wrong on 1 Jan 2020.",
+   "confidence": "medium",
+   "notes": "Answers No (2000/2005/2010) then Yes (2015); 2020 starting answer kept as 'No' but flagged. Implementation for 2015 rated from scielo 2018 practice evidence. No rulings read. Pre-2000/2005 evidence is thin: only the general equality clause exists, nothing documenting discrimination practice.",
+   "repealed_search": "Not applicable — the right was CREATED in 2012 (Ley 20.609) and never repealed; nothing repealed before 2020."
+  }
+ },
+ "meta": {
+  "turns": 46,
+  "calls": 46,
+  "searches": 21,
+  "reads": 25,
+  "out_tokens": 33536,
+  "peak_context": 68638,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 594
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=9959",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129",
+   "find": "igualdad ante la ley | manifestación de todas las creencias | libertad de reunión | libertad de conciencia"
+  },
+  {
+   "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+   "find": "igualdad ante la ley | libertad de expresión | libertad de reunión | libertad de conciencia"
+  },
+  {
+   "url": "https://iura.cl/cpr/19",
+   "find": "igualdad ante la ley | libertad de conciencia | libertad de expresión | libertad de reunión"
+  },
+  {
+   "url": "https://iura.cl/cpr/19",
+   "find": "6º"
+  },
+  {
+   "url": "https://iura.cl/cpr/19",
+   "find": "opinión y expresión | reunión"
+  },
+  {
+   "url": "https://iura.cl/cpr/19",
+   "find": "12º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 3 | Artículo 13"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/13.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 3 | Artículo 13"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Igualdad de derechos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Artículo 3.- | Igualdad de derechos y obligaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "igualdad | derechos humanos | discriminación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": null
+  },
+  {
+   "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-126512.html",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+   "find": "Artículo 1 | Artículo 2 | Promulgación | Publicación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129&idParte=8257042",
+   "find": "Los partidos políticos no podrán | libertad de trabajo"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-65682018000300113",
+   "find": null
+  },
+  {
+   "url": "https://upr-info.org/sites/default/files/documents/2014-03/a_hrc_wg.6_18_l.3_chile_e.pdf",
+   "find": "discrimination | migrants | freedom"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129&idParte=8257042",
+   "find": "Versiones | historia"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=7129&idParte=8257042",
+   "find": "Historia del Artículo 19"
+  }
+ ],
+ "searches": [
+  "Constitución Política de Chile artículo 19 número 2 libertad de conciencia religión",
+  "Ley 21.325 Migración y Extranjería artículo 13 derechos",
+  "bcn.cl leychile Constitución Política República de Chile idNorma artículo 19",
+  "Ley 21.325 artículo 3 derechos igualdad | artículo 13",
+  "\"Artículo 13\" \"Igualdad de derechos y obligaciones\" Ley 21.325 texto",
+  "Decreto Ley 1094 de 1975 Ley de Extranjería artículo derechos igualdad",
+  "Decreto Ley 1094 Artículo 1 texto \"derechos\"",
+  "Ley 20.500 artículo 1 asociaciones participación ciudadana texto",
+  "Ley 20.500 Chile promulgada publicada 2011 vigencia",
+  "Código del Trabajo Chile afiliación sindicatos extranjeros residentes",
+  "Código del Trabajo artículo 266 sindicato extranjeros texto",
+  "\"Código del Trabajo\" Chile \"extranjeros\" sindicato afiliación",
+  "\"se considerará también como chilenos\" extranjeros sindicato Código del Trabajo artículo",
+  "Código del Trabajo \"afiliarse\" sindicato extranjero \"trabajadores\" artículo 218 | 219 | 280",
+  "Chile Código del Trabajo sindicato \"extranjeros\" miembros",
+  "Código del Trabajo artículo 220 Chile sindicato requisitos afiliación",
+  "Ley 20.609 Chile discriminación texto 2009 nacionalidad origen",
+  "Ley 20.430 Chile 2010 refugiados promulgación publicación texto artículo 1",
+  "Instituto Nacional Derechos Humanos Chile informe discriminación migrantes refugiados 2010",
+  "Chile UPR 2010 Australia? Geneva UN Universal Periodic Review Chile 2010 migrantes discriminación",
+  "libertad expresión religiosa migrantes refugiados Chile informes 2015"
+ ]
+}

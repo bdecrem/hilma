@@ -1,0 +1,353 @@
+{
+ "name": "back2000-chile-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The 2020 'Yes' rests on the Constitution (Art. 1, Art. 19 No. 2 equality before the law, No. 3 equal protection in the exercise of rights), which applies to 'todas las personas'. Ley 21.325 Arts. 3 and 13 did not exist until 2021-2022. The packet shows no change to these articles before 2020, and the DL 1.094 version shown contains no rule limiting foreigners' standing in court. There is no practice evidence for this period, so the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same constitutional basis. The new Código Procesal Penal (Ley 19.696) was being rolled out by region. It applies to every 'persona' and does not distinguish by nationality. No event narrowed equal protection for foreigners. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change to Constitution Art. 19 Nos. 2-3 is shown, and DL 1.094 remained in force. Ley 20.430 (refugees, April 2010) dealt only with refugee matters. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Unchanged. Ley 20.507 (2011) added protections for trafficking and smuggling victims in the CPP (Art. 78 bis) and did not limit foreigners' standing. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "Art. segundo (adds CPP Art. 78 bis)",
+     "kind": "amended",
+     "what_changed": "Adds an obligation on the Ministerio Público to protect trafficking and smuggling victims during criminal proceedings. This extends protection and does not narrow general equal protection.",
+     "relied_on": [
+      "P25"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in the Constitution's guarantees to 'todas las personas': equality before the law (Art. 19 No. 2) and 'igual protección de la ley en el ejercicio de sus derechos' (Art. 19 No. 3). These are not limited to nationals and were in force throughout 2000-2020. Ley 21.325 Art. 3 ('El Estado asegurará a los extranjeros la igualdad ante la ley', P11) postdates 2020. No amendment or ruling in the packet narrows this protection, so the answer is Yes on every date.",
+   "packet": "thin",
+   "missing": "The constitutional text of Art. 19 Nos. 2-3 and its LeyChile version history for 2000-2020 (Ley 20.050 of 2005 and Ley 20.516 of 2011 amended Art. 19 No. 3). None of it was opened. No practice sources (INDH, UPR, Defensoría reports) were read for any period.",
+   "confidence": "low"
+  },
+  "q37": {
+   "question_id": 37,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 (in force 1975-2022) and its reglamento DS 597/1984 governed rejections, revocations and expulsions. The consolidated text (P15) contains no provision on free counsel for foreigners: a search for 'abogado' found nothing. The counsel mandate in Ley 21.325 Art. 21 dates only from 2021-2022."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 19.806 (D.O. 31.05.2002) amended DL 1.094 Arts. 56, 68 and 78 on procedure and the criminal regime. It added no counsel right in status proceedings. Public criminal defence covers criminal prosecutions, not administrative status or expulsion proceedings."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. No amendment to DL 1.094 Title II created state-funded counsel. Ley 20.430 (refugees, 2010) was not read and concerns refugees only."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 20.507 (2011) added Art. 33 bis (residence for trafficking victims) but no counsel right. The first provision on the point is Ley 21.325 Art. 21 ('deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica'), in force from 2021-2022."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "DL 1.094 Arts. 56, 68, 78",
+     "kind": "amended",
+     "what_changed": "Procedural adaptations: Art. 78 lets investigations of DL 1.094 offences begin only on a complaint by the Ministry of the Interior or Intendente, and Art. 68 bars remisión condicional. No counsel right was added.",
+     "relied_on": [
+      "E1",
+      "P15"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "Art. tercero (DL 1.094 Art. 33 bis)",
+     "kind": "amended",
+     "what_changed": "Adds residence for trafficking victims. It does not touch counsel in status proceedings.",
+     "relied_on": [
+      "E2",
+      "P25"
+     ]
+    }
+   ],
+   "reason": "No text in the DL 1.094 regime shown (P15, P1) provides counsel at state expense in proceedings on a foreigner's status. The first such mandate is Ley 21.325 Art. 21 (P5), which postdates 2020. The 2020 'No' therefore holds for every earlier date. A search for a repealed earlier protection found none.",
+   "packet": "thin",
+   "missing": "The reglamento DS 597/1984 and its amendments. Also DL 1.094 Arts. 81-90 (expulsion procedure) in full, to confirm the absence of any free legal assistance clause.",
+   "confidence": "medium"
+  },
+  "q39": {
+   "question_id": 39,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The old Código de Procedimiento Penal was in force. Art. 214: 'Si el testigo no supiere el idioma castellano, será examinado por medio de un intérprete'. Art. 186 requires translation of documents. The provision for the accused under the old code was not shown. No practice evidence exists for this period; the Defensoría Penal Pública, whose practice the 2020 answer rests on, did not yet exist."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The new Código Procesal Penal (Ley 19.696) was in force in most regions during the 2000-2005 rollout. Art. 291 provides: 'El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete'. No practice evidence was found; the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "CPP Art. 291 is in force nationwide. It names no payer; the 2020 coding rests on the Defensoría covering interpreters from its own budget. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "CPP Art. 291 is unchanged; the 2024 amendment by Ley 21.694 concerns remote appearance of victims and came later. Ley 20.507 (2011) did not alter the interpreter rule. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2000-10-12 (publication as given by the researcher, not verified on page; regional entry into force 2000-2005)",
+     "instrument": "Ley 19.696, Código Procesal Penal",
+     "article": "Art. 291",
+     "kind": "new_instrument",
+     "what_changed": "Replaces the old Código de Procedimiento Penal. That code (as shown) provided interpreters for witnesses (Art. 214); the new code expressly gives the accused who does not understand Spanish an interpreter at trial.",
+     "relied_on": [
+      "P17",
+      "P24",
+      "E1"
+     ]
+    }
+   ],
+   "reason": "CPP Art. 291 says the accused who cannot understand Spanish 'será asistido de un intérprete', but does not say at whose expense. The MRD's 2020 'Yes' rests on Defensoría practice, and is kept. Before the CPP, the old code (Art. 214) had a court-appointed interpreter for witnesses. No event removes interpretation, so the answer is Yes on all dates. The protection's legal basis changed with the 2000-2005 criminal procedure reform, so the change is coded as 'not the same'.",
+   "packet": "thin",
+   "missing": "The old Código de Procedimiento Penal provisions on the inculpado's declaration through an interpreter. The CPP's entry-into-force article (Art. 484) and its publication date on LeyChile. Ley 19.718 (Defensoría Penal Pública, 2001). Any Defensoría or Poder Judicial practice reports on interpreter provision from 2000-2015.",
+   "confidence": "low"
+  },
+  "q41": {
+   "question_id": 41,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "The starting 'Yes' is kept, but on this date DL 1.094 Art. 69 (text from Ley 18.252, 1983) punished foreigners who 'ingresen al país ... clandestinamente' with 'presidio menor en su grado máximo'. Entry through unauthorised places was also punished. Art. 78 made prosecution depend on a complaint by the Ministry of the Interior or Intendente. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 69 was unchanged. Ley 19.806 (2002) only touched Art. 68 (no remisión condicional) and Art. 78 (prosecution only on complaint of the Ministry or Intendente). Criminal sanctions for clandestine entry remained in law. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 69 was unchanged. Ley 20.430 (April 2010) may have exempted refugees and asylum seekers, but its text was not read. Art. 68 already disapplied the false-document offence for a foreigner making the Art. 35 asylum declaration. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Art. 69 was unchanged and remained in force until DL 1.094 was repealed on 12-02-2022 (P1). Ley 20.507 (2011) amended DL 1.094 Arts. 15 and 33 bis only. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "DL 1.094 Arts. 68, 78",
+     "kind": "amended",
+     "what_changed": "Bars remisión condicional for Art. 68 offences. Investigations of Title II offences may start only on a complaint by the Ministry of the Interior or Intendente. Clandestine entry (Art. 69) stays a crime.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "Art. tercero",
+     "kind": "amended",
+     "what_changed": "Amends DL 1.094 Art. 15 No. 2 and adds Art. 33 bis. Art. 69 is untouched.",
+     "relied_on": [
+      "P25"
+     ]
+    }
+   ],
+   "reason": "Starting-answer concern: DL 1.094 Art. 69, in force throughout 2000-2020 (P15), reads 'Los extranjeros que ingresen al país ... clandestinamente, serán sancionados con la pena de presidio menor en su grado máximo'. The 2020 'Yes' therefore looks wrong on its own date. The MRD citation relies on Ley 21.325 (2022), which decriminalised entry by migrants; Art. 112 now fines only facilitators. Following the instructions, the starting answer is kept, and since no event between 2000 and 2020 amended Art. 69, every earlier date carries the same answer. The only discretion in law was the Ministry's monopoly on initiating prosecution (Art. 78).",
+   "packet": "thin",
+   "missing": "The Art. 69 version history on LeyChile (confirming no amendment 2000-2020). Ley 20.430 (2010) provisions on non-penalisation of irregular entry of asylum seekers. Practice data on prosecutions under Art. 69 versus administrative expulsion (e.g. INDH and Ministry of the Interior reports).",
+   "confidence": "low"
+  },
+  "q43": {
+   "question_id": 43,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The old Código de Procedimiento Penal governed, and allowed the offended party to bring a querella with no nationality distinction. Its text on this point was not shown in the packet. Constitution Art. 19 No. 3 applied to all persons. No practice evidence exists for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The CPP (Ley 19.696) was being rolled out. Art. 109 gives 'la víctima' the rights to 'Presentar querella' and to sue for civil liability, with no nationality condition. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CPP Art. 109 is in force nationwide for all victims. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Unchanged. Ley 20.507 (2011) added CPP Art. 78 bis (prosecutors must protect trafficking and smuggling victims) and DL 1.094 Art. 33 bis (residence while deciding on criminal and civil actions). Both widen migrant victims' access. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2000-10-12 (publication per researcher, unverified; regional entry into force 2000-2005)",
+     "instrument": "Ley 19.696, Código Procesal Penal",
+     "article": "Art. 109",
+     "kind": "new_instrument",
+     "what_changed": "Replaces the old code. Art. 109 lists victims' rights, including 'b) Presentar querella', for any victim regardless of nationality. Victim access continues.",
+     "relied_on": [
+      "P17",
+      "P21",
+      "E1"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "Art. segundo (CPP Art. 78 bis); Art. tercero (DL 1.094 Art. 33 bis)",
+     "kind": "amended",
+     "what_changed": "Adds protection of trafficking and smuggling victims during proceedings. Trafficking victims may get temporary residence during which they 'podrán decidir el ejercicio de acciones penales y civiles'. This extends access.",
+     "relied_on": [
+      "E2",
+      "P25"
+     ]
+    }
+   ],
+   "reason": "CPP Art. 109 gives 'la víctima' (any victim, with no nationality or status condition) the right to intervene and to 'Presentar querella' (P21). Before the CPP, the old code let the offended party bring a querella. No event in 2000-2020 restricted foreigners' access, so the starting 'Yes' holds on every date. The 2020 implementation rating pairs non-neighbouring levels; for earlier dates 'Usually' is given without period evidence.",
+   "packet": "thin",
+   "missing": "The old Código de Procedimiento Penal provisions on querella (and any bond requirement for foreign complainants). The CPP version history for Art. 109. Practice sources on migrant victims' access to complaints, e.g. Fiscalía and INDH reports from 2000-2015.",
+   "confidence": "low"
+  },
+  "q45": {
+   "question_id": 45,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 contained no residence category or expulsion relief for crime victims. Paragraph 4 sub-section V on asylees and refugees concerns refugee status, not crime victims. Nothing in the shown text offers victims an avenue."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 19.806 (2002) created no avenue for victims."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged. Ley 20.430 (published 15.04.2010) repealed DL 1.094's refugee provisions after this date and concerns refugees only."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The starting 'No' is kept, since no event between 2015 and 2020 changed the law. However, from 08-04-2011 DL 1.094 Art. 33 bis (Ley 20.507) gave trafficking victims (CP Art. 411 quáter) who are not nationals or permanent residents the right to request temporary residence of at least six months. It also barred their repatriation where grave danger exists. That suggests the 2015 and 2020 answers should be Yes for trafficking victims."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49 (repeal of DL 1.094 refugee provisions)",
+     "kind": "repealed",
+     "what_changed": "Repeals DL 1.094's provisions 'en todo aquello que guarde relación con los refugiados'. This concerns refugees, not crime victims.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "Art. tercero No. 2 (new DL 1.094 Art. 33 bis)",
+     "kind": "amended",
+     "what_changed": "Before: no avenue for crime victims. After: trafficking victims 'tendrán derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de seis meses'. 'En ningún caso podrá decretarse la repatriación' where grave danger exists. This touches the indicator, though only for trafficking victims.",
+     "relied_on": [
+      "E2",
+      "P25"
+     ]
+    }
+   ],
+   "reason": "Starting-answer concern: Art. 33 bis, added to DL 1.094 by Ley 20.507 in force from 08-04-2011 and in force until 2022 (P25, P1 index), gives trafficking victims an avenue to temporary residence and relief from repatriation. That is an avenue 'as a result of being a victim of a crime', so the 2020 'No' appears wrong. Following the instructions, the starting answer is kept and no event between 2015 and 2020 changes it, so all dates are coded No. Before 2011 no avenue existed in the texts shown. On the law, 2000-2010 would be 'No' and 2015 and 2020 'Yes'.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 111,
+  "out_tokens": 12576,
+  "tokens": {
+   "input": 1254,
+   "output": 12576,
+   "cache_read": 75347,
+   "cache_write": 83095
+  },
+  "cost_usd": 0.931
+ },
+ "opened": [],
+ "searches": []
+}

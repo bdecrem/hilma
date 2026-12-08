@@ -1,0 +1,257 @@
+{
+ "name": "back2000-chile-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Rests on Código del Trabajo (DFL 1) art. 2, which treats as discrimination 'distinctions, exclusions or preferences based on ... nationality' that impair equality of treatment in employment, read with Constitution art. 19 No. 16. The text in force in 2000 was not read; it is reconstructed from the current consolidated text, where nationality carries no later amendment note. There is no practice evidence for c.2000, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same basis. Ley 19.759 (noted in the margin of art. 2) reworded the discrimination paragraph after 2000. The ground 'nacionalidad' was kept, so the answer does not change. Practice: CIPER (17 Jan 2008) reports labour complaints by foreigners at the Dirección del Trabajo, including unwritten contracts and unpaid social-security contributions, and few sanctions (57 in 2006). This covers migrants generally, many of them irregular."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "No change to art. 2 between 2005 and 2010 is shown. Ley 20.430 (April 2010) only displaced DL 1.094's refugee provisions. Practice evidence is the CIPER 2008 data on complaints and sanctions for 2006-2007, which is thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions; Ley 20.940 (D.O. 08.09.2016), which added grounds, came later. No practice source for c.2015 was opened (the INDH 2015 PDF could not be read), so the rating is carried forward with low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001 (Ley 19.759; date of entry into force not shown in the page text)",
+     "instrument": "Ley 19.759 amending Código del Trabajo",
+     "article": "Código del Trabajo art. 2 (discrimination paragraph)",
+     "kind": "amended",
+     "what_changed": "The marginal note 'L. 19.759 Art. único, Nº 2' sits on the sentence 'Son contrarios a los principios de las leyes laborales los actos de discriminación'. This reworded the non-discrimination clause. Nationality as a ground carries no later amendment note, so the protection was not narrowed.",
+     "relied_on": [
+      "P2"
+     ]
+    },
+    {
+     "date": "2016-09-08",
+     "instrument": "Ley 20.940",
+     "article": "Código del Trabajo art. 2",
+     "kind": "amended",
+     "what_changed": "Added further grounds (the note 'Ley 20940 Art. 1 N° 1 D.O. 08.09.2016' sits near 'nacionalidad, ascendencia nacional'). It extends the list but does not create the nationality ground, so the indicator is unchanged.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Código del Trabajo art. 2: 'Los actos de discriminación son las distinciones, exclusiones o preferencias basadas en motivos de raza, color, ... nacionalidad ... que tengan por objeto anular o alterar la igualdad de oportunidades o de trato en el empleo'. This applied throughout 2000-2020 under the old DL 1.094 regime, which itself had no wage rule. No event shown removes it, so 'Yes' holds on every date. The 2020 implementation 'Sometimes; Effectively Always' is not a single option, so the neighbouring 'Sometimes; Usually' is used, supported by the CIPER 2008 evidence.",
+   "packet": "thin",
+   "missing": "Código del Trabajo art. 2 as in force on 1 Jan 2000 and 2005 (LeyChile versions before and after Ley 19.759, with its D.O. date); Constitution art. 19 No. 16 text; Dirección del Trabajo or INDH practice reports c.2000, 2010 and 2015.",
+   "confidence": "low"
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually",
+     "basis": "Under DL 1.094, arts. 23-25 governed the 'residente sujeto a contrato' visa: it is granted on the basis of an employment contract (art. 24), and ending that contract affects the visa (art. 25). Only the article headings were readable, and the text was reconstructed from the 2022 consolidated version. There is no practice evidence for c.2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually",
+     "basis": "No amendment of arts. 23-26 is shown. Practice: CIPER 2008 describes the 2007-2008 regularisation (about 30,000 people) and dependence on employers ('si no te gusta, te vas'). This covers migrant workers generally."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.430 (2010) affected only the refugee provisions of DL 1.094, and Ley 20.507 (2011, not read) dealt with trafficking. The contract-visa articles are unchanged. Practice evidence is thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same statutory regime until Ley 21.325 took effect on 12 Feb 2022. Executive visa measures were not read. No practice source for c.2015 was opened."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 49 (repealing DL 1.094 provisions on refugees)",
+     "kind": "amended",
+     "what_changed": "'deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados'. It does not touch the contract-visa articles, so the indicator is unaffected.",
+     "relied_on": [
+      "E1",
+      "P12"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer rests on the DL 1.094 'residente sujeto a contrato' regime (arts. 23-25: the visa is granted on an employment contract, and ending the contract affects the visa). No page text shows an amendment of those articles between 2000 and 2020. The cited Ley 21.325 arts. 70 and 73 only took effect in 2022. The answer therefore stays the same on all dates.",
+   "packet": "thin",
+   "missing": "Full text of DL 1.094 arts. 23-25 and the corresponding DS 597 articles as in force 2000-2015 (LeyChile versions), plus their amendment list; practice reports on contract-visa holders changing employer.",
+   "confidence": "low"
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 art. 49 No. 2 lets 'el cónyuge y los hijos del extranjero que resida en el país con alguna visación' apply to change status. This requires an application, and dependants had no automatic authorisation to work. No provision granting automatic work rights was found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same text: art. 49 carries only the Ley 19.221 note, which predates 2000. No automatic right was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (2010) changed only the refugee provisions. No spouse work right was added."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. No amendment granting dependants automatic work rights is shown."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "DL 1.094 art. 49 makes the spouse of a resident foreigner eligible only to 'solicitar el cambio de su calidad'. Work then depended on the visa granted, so there was no automatic work right for spouses. The search for an earlier protection that was later repealed found none.",
+   "packet": "thin",
+   "missing": "DS 597 provisions on dependants' visas (and any right to work attached to them) as in force 2000-2015; DL 1.094 arts. 29-32 full text.",
+   "confidence": "medium"
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": "Código del Trabajo arts. 1-5 apply the labour statute to all workers without distinction, and art. 2 bans discrimination on nationality in 'igualdad de oportunidades o de trato en el empleo'. Arts. 19-20 (85% Chilean quota) limit hiring, not working conditions. The 2000 text is reconstructed; there is no practice evidence for c.2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": "Ley 19.759 reworded art. 2 but kept nationality as a ground. Practice: CIPER 2008 reports complaints about excessive working hours and rest days not respected, mostly in construction and domestic work, often involving undocumented workers rather than permit holders."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": "No relevant amendment is shown. Practice evidence (CIPER, 2006-2007) is thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": "Same provisions. No practice source for c.2015 was opened."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001 (Ley 19.759; date of entry into force not shown in the page text)",
+     "instrument": "Ley 19.759",
+     "article": "Código del Trabajo art. 2",
+     "kind": "amended",
+     "what_changed": "Reworded the non-discrimination clause while keeping the nationality ground, so equal treatment of foreign workers is unaffected.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The Código del Trabajo applies to all workers regardless of nationality, and art. 2 bans nationality-based distinctions in 'trato en el empleo'. No event shown between 2000 and 2020 removes this, so 'Yes' holds throughout. The past ratings of 'Usually' rather than the 2020 'Effectively Always' rest on the documented abuses of c.2007. Those mostly concerned irregular workers, not permit holders.",
+   "packet": "thin",
+   "missing": "Código del Trabajo arts. 1-5 and 19-20 as in force on 1 Jan 2000 and 2005; Dirección del Trabajo enforcement data on foreign workers with permits for 2000-2015.",
+   "confidence": "low"
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 19 No. 2 (equality, no arbitrary differences) and Código del Trabajo art. 2, which bans distinctions 'basadas en motivos de raza, color ... nacionalidad'. The 2000 text is reconstructed; there is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions after Ley 19.759 reworded art. 2, which kept race and color as grounds. Practice: CIPER 2008 cites OCIM (Observatorio de Control Interamericano de los Derechos de los Migrantes) on xenophobic violence against Peruvian migrants and the absence of anti-racism campaigns."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "No relevant amendment is shown in the page text. Practice evidence is CIPER 2008."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. Ley 20.609 (2012) was not read and is not recorded. No practice source for c.2015 was opened (the INDH 2015 PDF failed to load)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001 (Ley 19.759; date of entry into force not shown in the page text)",
+     "instrument": "Ley 19.759",
+     "article": "Código del Trabajo art. 2",
+     "kind": "amended",
+     "what_changed": "Reworded the discrimination clause, which names 'raza, color' as prohibited grounds. The protection is kept.",
+     "relied_on": [
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Código del Trabajo art. 2 expressly names 'raza, color' among prohibited grounds of discrimination in employment, and Constitution art. 19 No. 2 bars arbitrary differences. Both applied throughout 2000-2020. No event shown narrows them, so the answer is 'Yes' on all dates.",
+   "packet": "thin",
+   "missing": "Código del Trabajo art. 2 text as of 2000; Constitution art. 19 No. 2 text; Ley 20.609 (2012) text and date; INDH reports c.2010-2015 on racial discrimination against migrants.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 69,
+  "out_tokens": 8391,
+  "tokens": {
+   "input": 1251,
+   "output": 8391,
+   "cache_read": 45297,
+   "cache_write": 53412
+  },
+  "cost_usd": 0.5984
+ },
+ "opened": [],
+ "searches": []
+}

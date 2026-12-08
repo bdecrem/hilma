@@ -1,0 +1,490 @@
+{
+ "name": "back2000-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Constitution art. 21 (1980) and CPP arts. 95, 132 (Ley 19.696, published 2000-10-12, no amendments to art. 95; art. 132 amended by Ley 20.074, 2005) were both in force; all three aspects (legality, conditions, length) are reviewable by a juez de garantía under CPP, which was newly enacted. Implementation evidence ~2000 is thin: the 1980-era constitutional amparo is well documented but migration-specific practice hard to find; US Millennium-ish era of expulsion litigation not charted."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same provisions; Ley 20.074 (2005, promulgation 2005-11-09, publication 2005-11-14) amended art. 132 after this date, so on 1 Jan 2005 art. 132 read as enacted (fiscal present at first appearance, absence leads to freedom). Practice: amparo already being used in migration expulsion cases (mid-2000s); thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions; CPP arts. 95/132 amended several times through 2010s (Ley 20.359 etc.). Practice: amparo/habeas corpus used regularly; mid-2010s Haitian migrants amparo cases (2015) show the mechanism applied to migrants' detention/expulsion."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions. Practice: Haitian 2015 amparo case (2015), 2018 non-habeas tradition, and later 2019-2020 amparo practice (Arica courts + Suprema 2019-2020, 400 Suprema rulings on expulsion) shows wide use; I will rate 2015 as usually rather than effectively always given known gaps."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile, Art. 21",
+     "article": "21",
+     "role": "cited",
+     "in_force": "1980-11-11 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Código Procesal Penal (Law 19.696), Arts. 95, 132",
+     "article": "95",
+     "role": "cited",
+     "in_force": "2000-10-12 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Código Procesal Penal (Law 19.696), Arts. 95, 132",
+     "article": "132",
+     "role": "cited",
+     "in_force": "2000-10-12 to today (amended 2005-11-14 and again mid-2010s)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2005-11-14",
+     "instrument": "Ley 20.074",
+     "article": "art. 132, CPP",
+     "kind": "amended",
+     "what_changed": "Ley 20.074 (promulgation 2005-11-09, publication 2005-11-14) modified CPP art. 132 (comparecencia judicial). The pre-2005 text provided the fiscal/defendant at first appearance and freedom upon absence; the amended text lets the judge suspend the appearance briefly for the fiscal, allows the judge to order prisión preventiva in certain cases, and remains an appeal of legality/conditions of detention.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+     "passage": "Artículo 132. Comparecencia judicial. A la primera audiencia judicial del detenido deberá concurrir el fiscal o el abogado asistente del fiscal. La ausencia de éstos dará lugar a la liberación del detenido."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Recurso de amparo caso ingreso a Chile de ciudadanos haitianos (indh)",
+     "url": "https://bibliotecadigital.indh.cl/items/41a66dca-ac7f-47b0-8d79-8b08ce0aaf32",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Expulsiones de migrantes: los 400 fallos de la Suprema (La Tercera)",
+     "url": "https://www.latercera.com/investigacion-y-datos/noticia/expulsiones-de-migrantes-los-400-fallos-de-la-suprema-que-acorralan-al-gobierno/5IGAQWHXZZAPZGQ2TSMFPMS36M/",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The CPP version history was read from the LeyChile page; art. 95 showed no amendments. The exact amendment text of Ley 20.074 is not fully reproduced from a read document; it is recorded via the version-history listing.",
+   "sources_opened": [
+    {
+     "title": "Ley 19696 - Ley Chile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595"
+    },
+    {
+     "title": "Artículo 132 - Iura Chile",
+     "url": "https://iura.cl/cpp/132"
+    },
+    {
+     "title": "Art 95 - Iura Chile",
+     "url": "https://iura.cl/cpp/95"
+    },
+    {
+     "title": "Ley Chile - Ley 19696 idParte=8646607",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646607"
+    },
+    {
+     "title": "Recurso de amparo haitianos - INDH",
+     "url": "https://bibliotecadigital.indh.cl/items/41a66dca-ac7f-47b0-8d79-8b08ce0aaf32"
+    },
+    {
+     "title": "Amparo arica (CNN Chile)",
+     "url": "https://cnnchile.com/pais/corte-acogio-recurso-impedir-expulsion-extranjeros_20191007"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "MRD cited Constitution art. 21 and CPP arts 95, 132; both are statutes in force 2000-2020; no ruling was read in full, so the analysis rests on the texts (general rule), not court decisions."
+  },
+  "q23": {
+   "question_id": 23,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094 (1975), migrants could not be held in any migration detention regime: arts. 81-84 cover control (locality, reporting) and traslado/expulsión, but no detention of migrants for removal. Only criminal detention (CPP art. 134, art. 132 bis etc.) applied, individually determined by the juez de garantía. Implementation for a migration-detention right therefore does not apply."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000; DL 1.094 unchanged (iura.cl confirms arts. 81-84 had no amendments). No detention regime for migrants; migration control is individualized (locality, reporting) but is not detention."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; DL 1.094 as in force after 2010 (Ley 20.430 art. 49 repealed the refugee provisions of DL 1.094, not the control/expulsion provisions). Practice: Haitian migration flows met with control and amparo proceedings, not detention."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime through 2015; Haitian migration with mass expulsions and amparo practice, but no detention center for migrants. Ley 21.325 (2021, in force 2022-02-12) created the first detention-for-removal mechanism (art. 134) and did not apply on this date."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975), Arts. 81-84",
+     "article": "81-84",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Código Procesal Penal (Law 19.696), Art. 134",
+     "article": "134",
+     "role": "cited",
+     "in_force": "2000-10-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, Arts. 133-134",
+     "article": "133-134",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "Searched for a detention-for-migration-removal right in DL 1.094 (arts. 81-84, 83-86) and Decreto 597/1984: found only control/traslado/expulsión measures (individualized expungsion by decree/resolution, not detention). Deprecation found: DL 1.094 derogation 2022-02-12 (Ley 21.325 / Decreto 297/2022), but that post-dates 2020. No protection for detention of migrants existed 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Expulsión de extranjeros - amparo cases",
+     "url": "https://cnnchile.com/pais/corte-acogio-recurso-impedir-expulsion-extranjeros_20191007",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Lawson/Rodriguez, debido proceso en procedimientos de expulsión administrativa",
+     "url": "https://derecho.udp.cl/wp-content/uploads/2016/11/Lawson-y-Rodriguez-Debido-Proceso-en-Expulsion-Migrantes-Final.pdf",
+     "year": 2016,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "DL 1.094 article texts read via iura.cl and LeyChile (contents list). The MRD's 1 Jan 2020 answer cites Ley 21.325 arts 133/134 (in force since 2022), not the 2020 analogues; the predecessor provision for the 2020 date is DL 1.094 arts. 81-84, which has no detention regime.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1094 - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257120&idVersion=2022-02-12"
+    },
+    {
+     "title": "Decreto Ley 1094 art. 81 - Iura",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/81"
+    },
+    {
+     "title": "Decreto Ley 1094 art. 84 - Iura",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/84"
+    },
+    {
+     "title": "Decreto Ley 1094 art. 83 - Iura",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/83"
+    },
+    {
+     "title": "Decreto Ley 1094 art. 86 - Iura",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/86"
+    },
+    {
+     "title": "Ley 21325 - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21325 - Interior",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('Yes', citing Ley 21.325 arts. 133-134 and CPP art. 134, with implementation 'Sometimes; Effectively Always') is wrong as of 1 Jan 2020: Ley 21.325 only entered into force on 2022-02-12 and its predecessor (DL 1.094 arts. 81-84, no detention regime) provided no individualized detention decision for migrants. The mechanism of detention only for final expulsion orders (art. 134) is an innovation of 2021-2022 law.",
+   "confidence": "medium",
+   "notes": "The CPP art. 134 cited by the MRD is not the migration detention; it is the CPP rule for detention (criminal). Migrant-specific detention existed only after 2022."
+  },
+  "q25": {
+   "question_id": 25,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "CAT ratified by Decreto 808/1988 (since 1989) and Constitution art. 19 (no discrimination) apply to all persons; Penal Code art. 150 A did not yet exist (torture criminalized in 2010s). Torture/inhumane treatment generally prohibited; practice evidence thin (no migration-specific records; CAT reviews show problems in detention overall)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same regime. 1980s rubber-era practice of torture/atrocity documented by INDH and Amnesty; no migration-specific remedy; CAT reviews."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same protections. Practice: torture cases continue (1363 cases 2010-2017; INDH). Torture criminalized by Ley 20.477 (2012) / Ley 20.357 family with limited law; individual migrant torture cases documented (esp. in expulsion/control contexts)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same protections; Penal Code art. 150 A in force (Ley 20.968 only in 2016). Practice: documented torture/cruel treatment cases continue (INDH); UN CAT review and OAS CIDH monitoring continued; no migration-specific practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile, Art. 19",
+     "article": "19",
+     "role": "cited",
+     "in_force": "1980-11-11 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Código Penal, Art. 150 A",
+     "article": "150 A",
+     "role": "cited",
+     "in_force": "2000-10-12 to 2016-11-22 (amended by Ley 20.968)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Código Penal, Arts. 150 A-D (Ley 20.968)",
+     "article": "150 A-D",
+     "role": "cited",
+     "in_force": "2016-11-22 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 808/1988 (promulgation CAT)",
+     "article": "single article",
+     "role": "cited",
+     "in_force": "1988-12? to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325, Arts. 1(7), 3, 13",
+     "article": "1(7), 3, 13",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2016-11-22",
+     "instrument": "Ley 20.968",
+     "article": "art. 1",
+     "kind": "amended",
+     "what_changed": "Tipified torture and cruel, inhumane or degrading treatment: replaced 150 A (pre-existing) and added 150 C, 150 D and (150 E-F), and substituted the Penal Code paragraph 4 of Título III, libro II. Applies to migrants as applied to any person since the Penal Code does not discriminate.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847&idParte=9747819&idVersion=2016-11-22",
+     "passage": "3. Sustitúyese el artículo 150 A por el que sigue: \"Artículo 150 A.- El empleado público que, abusando de su cargo o sus funciones, aplicare, ordenare o consintiere en que se aplique tortura, será penado con presidio mayor en su grado mínimo...\""
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Cap4_Tortura (INDH)",
+     "url": "https://www.indh.cl/bb/wp-content/uploads/2018/01/Cap4_Tortura.pdf",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Chile sin Mecanismo Nacional de Prevención de la Tortura (Resumen Latinoamericano)",
+     "url": "https://www.resumenlatinoamericano.org/2017/06/01/chile-sin-mecanismo-nacional-de-prevencion-de-la-tortura",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The penal-code history of art. 150 A (pre-2016 version) was read via the Ley 20.968 page (art 1) and search snippets; the pre-2016 art. 150 A text is reconstructed from the substitution, not from a full antecedent text. CAT ratification by Decreto 808 of 1988 was noted via search; its text was not opened in full.",
+   "sources_opened": [
+    {
+     "title": "Ley 20968 - LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847&idParte=9747819&idVersion=2016-11-22"
+    },
+    {
+     "title": "INADO/leychile CPP",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595"
+    },
+    {
+     "title": "Carpeta tortura (INDH)",
+     "url": "https://www.indh.cl/bb/wp-content/uploads/2018/01/Cap4_Tortura.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('Yes', citing Ley 21.325 arts. 1(7), 3, 13 and arts. 150 A-D, Decreto 808/1988, Constitution) mixes a 2021-2022 law (Arts. 1(7), 3, 13) with a pre-2020 lineage (Constitution art. 19 non-discrimination, cat ratification by Decreto 808/1988, and the pre-2016 Penal Code art. 150 A). The substance of the protection is unchanged for 2000-2020.",
+   "confidence": "medium",
+   "notes": "Pre-2016 art. 150 A existed (from 2010s) and Ley 20.968 (2016) substituted it; older versions not fully reconstructed. Practice evidence is not migration-specific; it is read as general detention/treatment context, so confidence is medium."
+  }
+ },
+ "meta": {
+  "turns": 41,
+  "calls": 46,
+  "searches": 24,
+  "reads": 22,
+  "out_tokens": 17892,
+  "peak_context": 52860,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 617
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+   "find": "Artículo 95 | Artículo 132 | Artículo 95 Bis"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646607",
+   "find": null
+  },
+  {
+   "url": "https://leyes-cl.com/codigo_procesal_penal.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.u-cursos.cl/derecho/2025/1/D124A0740/2/material_docente/bajar?id=9037613&bajar=1",
+   "find": "Artículo 95|Artículo 132"
+  },
+  {
+   "url": "https://docs.chile.justia.com/nacionales/leyes/ley-n-19-696.pdf",
+   "find": "Artículo 95|Artículo 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646607",
+   "find": "Artículo 95"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646607",
+   "find": "Con todo, si la privación"
+  },
+  {
+   "url": "https://iura.cl/cpp/132",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646815",
+   "find": "Artículo 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1114374",
+   "find": "Artículo 133|Artículo 134|Artículo 1|Artículo 13|Artículo 3"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 133|Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Medidas de expulsión|Detención"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 133|Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 134|Artículo 133|Artículo 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257120&idVersion=2022-02-12",
+   "find": "Artículo 81|Artículo 82|Artículo 83"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "Artículo 81|Artículo 82|Artículo 83|Artículo 85|Artículo 86"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/81",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/84",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/86",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/82",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/83",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1096847&idParte=9747819&idVersion=2016-11-22",
+   "find": "Artículo 150 A|Art. 150 A|Artículo 150 B|Artículo 1°|Art. 1"
+  }
+ ],
+ "searches": [
+  "LeyChile Constitución Política Chile Articulo 21 version",
+  "Código Procesal Penal Ley 19.696 Articulo 95 132",
+  "Código Procesal Penal Chile \"Artículo 95\" detención",
+  "Ley Chile Ley 19696 \"Artículo 95\" \"Artículo 132\"",
+  "\"Artículo 95\" \"Amparo ante el juez de garantía\" Chile",
+  "\"Artículo 132\" \"Comparecencia judicial\" Chile CPP",
+  "Código Procesal Penal Chile \"Artículo 95\" modificado ley",
+  "Ley 19.696 texto original \"Artículo 95\" \"Amparo ante el juez\" 2000",
+  "Ley Chile Ley 20074 artículo 132",
+  "LeyChile Ley 21.325 Migración Extranjería artículo 133",
+  "Ley 21.325 \"Artículo 134\" detención migrantes",
+  "Decreto Ley 1094 1975 extranjería artículo detención retención migrantes",
+  "Decreto Ley 1094 artículo \"retención\" extranjero",
+  "Decreto Ley 1094 expulsión \"retención\" artículo 1975",
+  "\"Decreto Ley 1094\" expulsión artículos 76 77 78",
+  "\"Artículo 81\" \"Decreto Ley\" 1094 \"Medidas de Control\"",
+  "retención migratoria Chile antes 2022 DL 1094",
+  "Ley 20.968 tortura Código Penal artículo 150 A 2016",
+  "\"Artículo 150 A\" Código Penal antes 2016 ley 20.477",
+  "Ley 20.357 150 A Código Penal 2011",
+  "Constitución chilena artículo 19 número tortura prohibición",
+  "Chile 2015 habeas corpus migrants detention ombudsman amparo",
+  "Chile recurso de amparo migrantes expulsión 2018 2019",
+  "Chile migrantes tortura malos tratos detención 2010"
+ ]
+}

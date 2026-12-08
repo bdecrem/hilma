@@ -150,6 +150,12 @@ Argentina, 57 indicators on four dates (228 date-answers), against Opus alone ($
   Inkmini pass that fetches what Opus named, then Opus decides those questions again.
 - For Colombia the back2000 acts list now asks for the texts in force on the first date too.
 
+Chile (Dec 7, 60 of 64 indicators; one job never started and is rerun by `ink/run-after.sh`), against Opus alone ($39.76):
+Inkmini alone 199 of 240 date-answers the same (83%) with 8 moves that are not there; Opus on its packets 235 of 240 (98%),
+the one moving answer found, 1 move too many, implementation 84% the same, $10.32. Opus alone has only one answer moving in
+Chile, so this shows the decider (it repairs Inkmini's errors), not the history. Both countries with the packet recipe:
+453 of 468 (97%), 3 of Opus's 8 moving answers, $22.19 against $76.84 (29%).
+
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 
 About $19,000: 25 new countries coded and checked, the six test countries corrected, 46 forward

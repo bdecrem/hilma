@@ -1,0 +1,568 @@
+{
+ "name": "back2000-chile-family",
+ "output": {
+  "q73": {
+   "answers_by_date": [
+    {
+     "answer": "No",
+     "basis": "No statutory reunification framework in DL 1.094/DS 597 (arts 84-90 deal with control/expulsion, not reunification). Family ties were considered only as visa criteria (arts 19, 23, 29), not as a right of reunification for settled migrants. Amparo case law on family reunification existed but was exceptional (scielo.cl: 'La reagrupación familiar... principalmente por boca de la jurisprudencia').",
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Same regime as 2000 (DL 1.094 + DS 597, in force 12-FEB-2022); no statutory reunification right for regular/settled migrants; case law practice sporadic. Practice evidence thin before 2010.",
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "1 Jan 2010 — Ley 20.430 (promulgated 8-Apr-2010) not yet in force. DL 1.094 still in force with no reunification principle; case law amparo practice noted in the literature (2000s). Practice evidence thin.",
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "Conditional",
+     "basis": "Ley 20.430 (arts 3, 9) in force since Apr 2010: refugee/family members have a statutory reunification avenue (refugee status 'por extensión'); other settled migrants have none. Amparo case law (Rol 7.018-2012, Rol 9.098-2014, Rol 10.1756-2016) shows family-based intervention against expulsions, but no statutory migrant-reunification avenue. Practice thin; most evidence is court rulings (2012-2016), not reported statistics.",
+     "date": "2015-01-01",
+     "implementation": "Rarely"
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 3 and 9",
+     "date": "2010-04-08",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados (2010)",
+     "kind": "enacted",
+     "passage": "Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela.",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "what_changed": "Establishes a statutory right of family reunification for refugees (status by extension for spouses/convivientes, ascendants, descendants, minor children under wardship) — the first reunification framework in Chile. Before 2010, only amparo case law and DL 1.094 visa criteria existed."
+    },
+    {
+     "article": "Art. 11 (+ arts 26-27)",
+     "date": "2011-02-17",
+     "instrument": "Decreto Supremo 837/2011 (Reglamento de la Ley 20.430)",
+     "kind": "enacted",
+     "passage": "Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela, siempre que acrediten dichos vínculos. El Subsecretario del Interior resolverá, en cada caso, las solicitudes de reunificación familiar, teniendo en cuenta la existencia de un genuino vínculo de dependencia...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+     "what_changed": "Regulates the statutory reunification mechanism: Subsecretary decides on the 'genuino vínculo de dependencia'; the refugee Commission proposes reunification (art 27). Same content as art 9 of the law; no resource condition."
+    }
+   ],
+   "notes": "q73: MRD 2020 starting answer 'Conditional' (2023 citation: Ley 21.325 art 19 + Ley 20.430 arts 3, 9) is reproduced here; the only statutory reunification framework in force 2010-2020 was refugee-specific (Ley 20.430). The MRD's 2023 2020-recode 'Conditional' is consistent with this. DL 1.094 (1975) was repealed 12-FEB-2022 by Ley 21.325 (outside window); no version history for art 9 Ley 20.430 was read (its own text-not-available).",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several",
+     "shows": "practice",
+     "title": "La entidad de los vínculos de familia según la Corte Suprema de Chile (redalyc)",
+     "url": "https://www.redalyc.org/journal/4175/417554889009/html/",
+     "year": 2017
+    },
+    {
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several",
+     "shows": "practice",
+     "title": "La 'reagrupación familiar' como concepto y límite a los poderes del Estado de Chile (Ferrada & Uribe, Revista de Derecho, 2021)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225",
+     "year": 2021
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Ar. 19 y 29",
+     "history_read": "not_found",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "instrument": "Decreto Ley 1.094 (1975)",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 3 and 9",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-08 to 2022-02-12",
+     "instrument": "Ley 20.430",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 19",
+     "history_read": "current_text_only",
+     "in_force": "2022-02-12 to today",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "role": "cited"
+    }
+   ],
+   "question_id": 73,
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "sourcing_note": "Dating is solid for the statutes (enactment/repeal dates read from the BCN portal): Ley 20.430 (promulgated 2010-04-08, published 2010-04-15) and DS 837/2011 (2011-02-17, unamended in window). The DL 1.094/DS 597 version history and Ley 20.430 art 9 text are not read (only navigation/structure pages). Practice evidence thin and mostly court rulings of the 2012-2016 window; nothing documented for 2000-2005. Implementation rates for 2000-2010 are set low/Does-Not-Apply accordingly.",
+   "sources_opened": [
+    {
+     "title": "DL 1094, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 20.430, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "DS 837, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11"
+    },
+    {
+     "title": "La reagrupación familiar (scies)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225"
+    },
+    {
+     "title": "La entidad de los vínculos de familia (redalyc)",
+     "url": "https://www.redalyc.org/journal/4175/417554889009/html/"
+    },
+    {
+     "title": "Diario Constitucional Art 9 quote",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/"
+    }
+   ],
+   "starting_answer_concern": "None — the MRD's 2020 answer 'Conditional' (refugee route under Ley 20.430 + case law; no statutory migrant reunification for other settled migrants) is accurately captured. Ley 21.325 art 19 (2022) is only a 2023-citation."
+  },
+  "q75": {
+   "answers_by_date": [
+    {
+     "answer": "Conditional",
+     "basis": "Constitutional amparo (art. 20) is always available as a protection of fundamental rights; no statutory reunification remedy existed (DL 1.094 lacked any remedy for reunification). Case law developed the amparo route around the late-2000s.",
+     "date": "2000-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Conditional",
+     "basis": "Same as 2000 — constitution art. 20 amparo; no statutory review procedure. No documented implementation of reunification-remedy appeals in this period found.",
+     "date": "2005-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Conditional",
+     "basis": "Constitutional amparo + anticipating Ley 20.430 arts 43-44 (revision of administrative acts) which were promulgated 8-Apr-2010 — not yet in force on 1 Jan 2010. No statutory reunification remedy. Thin practice.",
+     "date": "2010-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Conditional",
+     "basis": "Constitutional amparo (always) + Ley 20.430 arts 43-44 (revision of administrative acts) in force since Apr 2010 + DS 837 arts 26-27 (administrative handling of reunification). Thin documented use; amparo cases on family grounds (Rol 7.018-2012; Rol 4.463-2013; Rol 9.098-2014) show the remedy is invoked but sparsely.",
+     "date": "2015-01-01",
+     "implementation": "Sometimes"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Arts 43-44",
+     "date": "2010-04-08",
+     "instrument": "Ley 20.430",
+     "kind": "enacted",
+     "passage": "Art. 43: Revisión de actos administrativos; Art. 44: los recursos judiciales se reservan a los afectados",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+     "what_changed": "Introduces the refugee-specific administrative+judicial review procedure for acts related to reunification (arts 43-44 of the law, applying to refugee reunification decisions)."
+    }
+   ],
+   "notes": "q75: The MRD citation quotes 'Ley 21325, article 169', but art. 169 of Ley 21.325 is 'Autoridades migratorias en el exterior' — not a remedy; the real remedy provisions are constitution art. 20 (amparo), Ley 20.430 arts 43-44 (refugee review) and case law.",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015",
+     "shows": "practice",
+     "title": "La entidad de los vínculos de familia según la Corte Suprema de Chile (redalyc)",
+     "url": "https://www.redalyc.org/journal/4175/417554889009/html/",
+     "year": 2017
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 20",
+     "history_read": "current_text_only",
+     "in_force": "1978 to today",
+     "instrument": "Constitución Política de la República de Chile",
+     "role": "cited"
+    },
+    {
+     "article": "Arts 43-44",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-08 to 2022-02-12",
+     "instrument": "Ley 20.430",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art 169",
+     "history_read": "current_text_only",
+     "in_force": "2022-02-12 to today",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "role": "cited"
+    }
+   ],
+   "question_id": 75,
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "sourcing_note": "Constitutional amparo has been available throughout (always). Ley 20.430 arts 43-44 (first statutory remedy for refugee reunification decisions) in force from 2010-04. 'Article 169' quoted by the MRD ('Law 21325, article 169') does not provide a remedy — art. 169 of Ley 21.325 covers foreign migration authorities; the review provisions are A 43-44 Ley 20.430. Practice evidence thin.",
+   "sources_opened": [
+    {
+     "title": "DL 1094, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 20.430",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "DS 837",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11"
+    },
+    {
+     "title": "La reagrupación familiar (scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225"
+    },
+    {
+     "title": "Visa-criteria amparo (redalyc)",
+     "url": "https://www.redalyc.org/journal/4175/417554889009/html/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2023-style citation (Ley 21.325 art. 169) is not an actual remedy provision; the remedy relies on constitution art. 20 (amparo) and, from 2010, Ley 20.430 arts 43-44. Keeping the MRD's 2020 answer 'Conditional'."
+  },
+  "q77": {
+   "answers_by_date": [
+    {
+     "answer": "No",
+     "basis": "Same-sex sexual marriage not recognized in Chile before 2015; no same-sex civil union. Reunification framework: none in law (DL 1.094); case-law amparo used for family unity without any same-sex recognition. No documented practice of recognizing same-sex relationships.",
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Same as 2000; no law recognizing same-sex relationships. Case law generally did not reach same-sex couples.",
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "1 Jan 2010 — Ley 20.430 not yet in force (promulgated 8-Apr-2010). No civil union regime. No documented practice of recognizing same-sex relationships under reunification.",
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "Conditional",
+     "basis": "Ley 20.430 arts 3/9 (in force Apr 2010) recognize refugee family members, including 'la persona con la cual se halle ligado por razón de convivencia' — covering same-sex convivientes. Ley 20.830 (civil unions) not yet in force on 1 Jan 2015 (vigencia from 22-Oct-2015). Regular migrants have no reunification framework. Thin practice; no reported same-sex reunification case found.",
+     "date": "2015-01-01",
+     "implementation": "Rarely"
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 9",
+     "date": "2010-04-08",
+     "instrument": "Ley 20.430",
+     "kind": "enacted",
+     "passage": "Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela.",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "what_changed": "Recognition of same-sex convivencia-spouses as family members in refugee reunification (no 'marital' condition — covers convivientes). No change to the migrant framework."
+    },
+    {
+     "article": "Arts 1-4",
+     "date": "2015-10-22",
+     "instrument": "Ley 20.830 (Acuerdo de Unión Civil)",
+     "kind": "new_instrument",
+     "passage": "Tiene texto diferido ... Promulgación: 13-ABR-2015 Publicación: 21-ABR-2015 ... Texto Original De 22-OCT-2015",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1075210",
+     "what_changed": "Legalizes unions between persons of the same sex (civil union, not full marriage) — in force from 22 Oct 2015. bears on recognition of same-sex relationships, not on the reunification framework itself."
+    }
+   ],
+   "notes": "q77: 2020 MRD starting answer 'Yes' (citation Ley 21.325 art 19) is kept as recorded; the correct statutory basis for that 2020 date is the refugee-based framework (Ley 20.430 arts 3/9), which recognizes same-sex convivencia only in the refugee context; same-sex marriage comes only in 2022 (outside window).",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015",
+     "shows": "law_only",
+     "title": "Ley 20.430/DS 837 arts 9/11 — refugee reunification covering convivencia (law-based)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+     "year": 2011
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 9",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-08 to today",
+     "instrument": "Ley 20.430",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 1",
+     "history_read": "version_history",
+     "in_force": "2015-10-22 to today",
+     "instrument": "Ley 20.830",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 19",
+     "history_read": "current_text_only",
+     "in_force": "2022-02-12 to today",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "role": "cited"
+    }
+   ],
+   "question_id": 77,
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "sourcing_note": "Ley 20.830 vigencia (22-Oct-2015, diferido) read from the BCN portal; text (arts 1-4) not read in full. Ley 20.430 art 9 text read via second-hand quote (TC article) — not via the portal. Implementation evidence essentially absent for 2000-2015. Confidence low for 2000-2010 answers (law-only).",
+   "sources_opened": [
+    {
+     "title": "Ley 20.830, BCN",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1075210"
+    },
+    {
+     "title": "Ley 20.430",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "DS 837",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11"
+    },
+    {
+     "title": "Diario Constitucional (TC art 9 review)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/"
+    }
+   ],
+   "starting_answer_concern": "MRD 2020 starting answer 'Yes' rests on Ley 21.325 art 19 (2022). In force from 2015 (22 Oct) only same-sex civil unions (not marriage) existed and only refugee reunification (art. 9, Ley 20.430) recognized same-sex convivientes; no statutory migrant reunification existed until 2022. Keep the 'Yes' as the recorded MRD answer; flag it."
+  },
+  "q79": {
+   "answers_by_date": [
+    {
+     "answer": "No",
+     "basis": "No statutory reunification right for migrants generally; no resource conditions to speak of (no right at all). Amparo case law (no income conditions mentioned) but no statutory right.",
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Same as 2000; no resource conditions at all (no right).",
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "1 Jan 2010 — Ley 20.430 not yet in force (promulgated 8-Apr-2010). No right; no resource-condition analysis possible.",
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "Yes",
+     "basis": "Ley 20.430 art 9 + DS 837 art 11 (in force Apr 2010) recognize refugee family reunification without income/insurance conditions — only a family-link/'genuino vínculo de dependencia' (no resources required). This right is refugee-specific (not migrants generally).",
+     "date": "2015-01-01",
+     "implementation": "Rarely"
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "confidence": "low",
+   "events": [
+    {
+     "article": "Art. 9",
+     "date": "2010-04-08",
+     "instrument": "Ley 20.430",
+     "kind": "enacted",
+     "passage": "Tendrán derecho a que se les reconozca el estatuto de refugiado por extensión, el cónyuge del refugiado o la persona con la cual se halle ligado por razón de convivencia, sus ascendientes, descendientes y los menores de edad que se encuentren bajo su tutela o curatela.",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "what_changed": "Reunification right for refugees with no income/insurance condition — only family-link/dependency condition."
+    },
+    {
+     "article": "Art. 11",
+     "date": "2011-02-17",
+     "instrument": "Decreto Supremo 837",
+     "kind": "enacted",
+     "passage": "El Subsecretario del Interior resolverá, en cada caso, las solicitudes de reunificación familiar, teniendo en cuenta la existencia de un genuino vínculo de dependencia, así como las costumbres, valores sociales y culturales...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+     "what_changed": "Reaffirms the no-resource-condition content of the refugee reunification avenue in the implementing regulation."
+    }
+   ],
+   "notes": "q79: 2020 MRD starting answer 'No' (citation Ley 21.325 art 19) is kept as MRD recorded it; on 1 Jan 2020 the only reunification right was refugee-specific and resource-condition-free. Change scale reflects 2000 'No' (nothing) vs starting 2020 'No' (MRD).",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "several",
+     "shows": "law_only",
+     "title": "Ley 20.430 arts 3/9, DS 837 art 11 (refugee reunification without income conditions)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+     "year": 2011
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 9",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-08 to 2022-02-12",
+     "instrument": "Ley 20.430",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 11",
+     "history_read": "current_text_only",
+     "in_force": "2011-02-17 to 2022-01-11",
+     "instrument": "Decreto Supremo 837",
+     "role": "other_in_force"
+    },
+    {
+     "article": "Art. 19",
+     "history_read": "current_text_only",
+     "in_force": "2022-02-12 to today",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "role": "cited"
+    }
+   ],
+   "question_id": 79,
+   "repealed_search": "Searched earlier and predecessor regimes for a resource-condition-free reunification right that was repealed between 2000 and 2020: DL 1.094 (1975) arts 84-90 (expulsion grounds) and arts 19/23/29 (visa criteria) contain no reunification right; DS 597 (1984) arts 167-176 (expulsion) likewise. No such right pre-existed before Ley 20.430. Ley 20.430 arts 3/9 + DS 837 art 11 (2010-2020) give refugee reunification WITHOUT resource conditions — never repealed (not repealed before 2020). Ley 20.430 art 9's version history could not be read (portal did not load the text). No protection was repealed.",
+   "rulings": [],
+   "sourcing_note": "Statutory dating is solid; the refugee reunification conditions (art 9 + DS 837 art 11) were read from the portal text — no income/insurance condition is required, only family link and 'genuino vínculo de dependencia'. Implementation evidence thin — ACNUR-type practice data (2010-2015) was not read (403 errors). Confidence low-medium; no court rulings relied on.",
+   "sources_opened": [
+    {
+     "title": "Ley 20.430",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "DS 837",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11"
+    },
+    {
+     "title": "Diario Constitucional (TC on art 9)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/"
+    },
+    {
+     "title": "Ley 21.325 art 19",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 starting answer 'No' (citation Ley 21.325 art 19) may understate the law of 1 Jan 2020: refugee reunification (Ley 20.430 arts 3/9 + DS 837 art 11) existed then and required NO income/insurance condition (only family-link/dependency). MRD implementation 'Does Not Apply' likewise ignores the refugee avenue. Kept as MRD recorded it; flagged."
+  }
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 34,
+  "searches": 15,
+  "reads": 19,
+  "out_tokens": 33857,
+  "peak_context": 59833,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 561
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+   "find": "reagrupación | reunificación | familia | hijo | cónyuge"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225",
+   "find": "reunificación | reagrupación | art. 167 | no existía"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "Artículo 9 | Artículo 3 | Reunificación"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/Proteccion/Buenas_Practicas/10800.pdf?file=fileadmin/Documentos/Proteccion/Buenas_Practicas/10800",
+   "find": "Artículo 9 | Ley 20.430"
+  },
+  {
+   "url": "https://repositorio.uchile.cl/bitstream/handle/2250/177648/Estatuto-juridico-de-las-personas-refugiadas-en-el-derecho-internacional-y-Chile-analisis-Ley-20430-y-reasentamiento.pdf?sequence=1",
+   "find": "Artículo 9 | Artículo 3 | Reunificación"
+  },
+  {
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F4756%2F1%2FHL20430.pdf",
+   "find": "Artículo 9 | Artículo 3 | Reunificación"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2010/7733.pdf",
+   "find": "Artículo 9 | Artículo 3"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+   "find": "Artículo 9 | Tendrán derecho"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+   "find": "Artículo 9 | Artículo 3"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225",
+   "find": "Ley 20.430 | artículo 3º y 9º | jurisprudencia | antes de la dictación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 19 | Artículo 169"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225",
+   "find": "amparo | recursos | judicial | Ley 20.430"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502021000200225",
+   "find": "Decreto Supremo Nº 837 | revisión de actos | expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+   "find": "reunificación"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 169"
+  },
+  {
+   "url": "https://www.redalyc.org/journal/4175/417554889009/html/",
+   "find": "Rol 7.018-2012 | reunificación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1075210",
+   "find": "Vigencia | Acuerdo de Unión Civil | mismo sexo"
+  }
+ ],
+ "searches": [
+  "Chile Decreto Ley 1094 Ley de Extranjería reunificación familiar artículo",
+  "Chile Ley 21.325 artículo 19 reunificación familiar versiones historia",
+  "Decreto Supremo 597 1984 chilena artículos 167 168 reunificación familiar",
+  "Ley 20.430 Chile artículos 3 y 9 reunificación familiar refugiados",
+  "\"Artículo 9\" \"Reunificación Familiar\" \"Ley 20.430\"",
+  "\"Artículo 9°.-\" \"Reunificación Familiar\" refugiado estatuto",
+  "Ley 20.430 \"Artículo 9\" \"Reunificación Familiar\" texto original 2010 boletín",
+  "Decreto Supremo 837 2011 Chile reglamento Ley 20.430 \"Reunificación familiar\" artículo 25",
+  "Ley 20.830 Chile matrimonio civil mismo sexo fecha vigencia noviembre 2015",
+  "Corte Suprema Chile amparo reunificación familiar pareja homosexual",
+  "Ley 21.325 artículo 19 texto \"Reunificación familiar\" \"rentas\"",
+  "Corte Suprema Chile amparo reunificación familiar hecho 2011 2012 expulsión extranjero hijo chileno",
+  "Chile refugiados reunificación familiar ACNUR 2013 2014 2015 informe",
+  "Ley 21.655 Chile abril 2024 modifica Ley 21.325 artículos reunificación",
+  "Decreto 837 Chile versiones modificaciones 2015 2016 2017 2018 2019 reglamento Ley 20.430"
+ ]
+}

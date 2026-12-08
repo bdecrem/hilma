@@ -1,0 +1,707 @@
+{
+ "name": "back2000-chile-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution Art. 1, Art. 19 No. 2 and No. 3 in force throughout 2000-2020 (identical text; no material reform in between): equal treatment of all persons in the exercise of rights before the law, regardless of nationality; DL 1.094 (1975) neither adds nor detracts a specific court-protection guarantee. Old criminal procedural code and CPA (Ley 19.962, from 2001) applied to all persons. No documentary practice evidence read for 2000; rate low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same provisions as 2000 (CPA in force since Nov-2000). No practice report read for 2005; ombudsman/court data not examined — rate from law, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. CPA (Ley 19.962) then in force (Art. 4?) as general law; Ley 20.430 (refugees, 15-ABR-2010, after 1 Jan 2010) not yet in force. No practice report read for 2010; Usually is programmatic, not evidence-based."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. No practice report read for 2015; rating is provisional/low-confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980), Art. 1, Art. 19 No. 2 and No. 3",
+     "article": "Art. 1, 19 No. 2, 19 No. 3",
+     "role": "other_in_force",
+     "in_force": "1980-11-11? until today (unchanged)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (1975), tit. I-II",
+     "article": "all",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 19.962 (2000), Código Procesal Penal",
+     "article": "all",
+     "role": "other_in_force",
+     "in_force": "2000-10-12 to today (in force for most of the period)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-10-12",
+     "instrument": "Ley 19.962",
+     "article": "all",
+     "kind": "enacted",
+     "what_changed": "Introduces the new Código Procesal Penal (replacing the 1931/1993-era code); general due-process and access-to-justice rules apply to all persons, including foreigners.",
+     "passage": "Ley 19696 ESTABLECE CODIGO PROCESAL PENAL ... Fecha Publicación :12-10-2000",
+     "url": "https://bcn.cl/leychile/navegar?idNorma=176595"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Código Procesal Penal, Art. 109 (text read, law only)",
+     "url": "https://iura.cl/cpp/109",
+     "year": 2000,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Constitution text read in its current state; no material reform of Arts. 1/19 Nos. 2-3 between 2000 and 2020. DL 1.094 version history read via LeyChile (in force 1975 through 2022); CPA read at current version (with article references read).",
+   "sources_opened": [
+    {
+     "title": "DL 1.094 (printed version)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "CPA Art. 109",
+     "url": "https://iura.cl/cpp/109"
+    }
+   ],
+   "starting_answer_concern": "The MRD's starting answer (1 Jan 2020) of 'Yes' cites Ley 21.325 Arts. 3 and 13 — a law that entered into force only in February 2022 — and Constituição arts; the Yes holds for 2020 on the constitution alone, so the concern is the citation, not the answer. Implementation Usually is asserted but no practice evidence was consulted.",
+   "confidence": "medium",
+   "notes": "Constitution Art. 19 No. 2 = equality before the law and no arbitrary discrimination; No. 3 = equal protection of the law. These cover all persons, including irregular migrants. The pre-2022 DL 1.094 had no equal-protection article; its silence did not displace the constitutional right."
+  },
+  "q37": {
+   "question_id": 37,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 (1975) has no counsel-for-foreigners provision; its Art. 79-80 govern fines and appeals (no counsel). Regiamento Decreto 597/1984 not read. Law-only."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000; Ley 19.806 (2002) amends DL 1.094's infraction/investigation provisions (registration, Art. 68-78) — not counsel."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (refugees, 15-ABR-2010) not yet in force on 1 Jan 2010. DL 1.094 unchanged on counsel."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 Art. 68-80 in force; Art. 33 bis (trafficking victims, 2011) addresses residencia, not counsel. No counsel provision anywhere in force."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975)",
+     "article": "Art. 68-80",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 296 / Decreto 597",
+     "article": "all",
+     "role": "other_in_force",
+     "in_force": "1984-06-08 (reglamento) to 2022-02-12",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "DL 1.094 Art. 68, 78",
+     "kind": "amended",
+     "what_changed": "Ley 19.806 amends the infraction/investigation regime of DL 1.094; did not add any counsel right.",
+     "passage": "LEY 19806Art. 35D.O. 31.05.2002",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094 Art. 33 bis",
+     "kind": "amended",
+     "what_changed": "Adds Art. 33 bis (trafficking victims may request temporary residencia); does not add a counsel right.",
+     "passage": "Incorpórase, en el párrafo IV del Título I, en el orden que corresponda, un artículo 33 bis, nuevo, del siguiente tenor: \"Artículo 33 bis.- Las víctimas del delito previsto en el artículo 411 quáter del Código Penal...\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    }
+   ],
+   "repealed_search": "DL 1.094 never provided any counsel-for-foreigners provision in 2000-2020 (checked Arts. 68-80 incl. reglamento not accessed); Ley 21.325 Art. 21 gives counsel only from 2022, so no repeal found.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "DL 1.094 current version read (2022-02-12 print); the 1983/2002/2010/2011 amended versions were not all individually re-read. Decreto 597/1984 reglamento not accessed.",
+   "sources_opened": [
+    {
+     "title": "DL 1.094 print",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 20.507",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 answer of 'No' is correct in substance (no counsel right in force then), though the citation points to Ley 21.325 Art. 21 which was not yet enacted. No starting concern beyond that.",
+   "confidence": "medium",
+   "notes": "As of 2022, Art. 21 of Ley 21.325 mandates Estado-provides asesoramiento y defensa jurídica to foreigners who cannot afford it; before 2022 there was no such provision (DL 1.094 and its reglamento)."
+  },
+  "q39": {
+   "question_id": 39,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Old Código de Procedimiento Penal (superseded by Ley 19.962 from 2001) Art. 214: unknowing testigos examined by interpreter (edad >18, sworn) — applies to all persons; CPA not in force yet. No practice report read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "CPA in force: Art. 290 — defendants not understanding Spanish at trial are assisted by interpreters (or intervene by writing). No practice report read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "CPA Art. 290 (in force). No practice report read for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "CPA in force; interpreter provision not time-limited. No practice report read. Implementation rating is inferential."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Procesal Penal (Ley 19.962/2000), Art. 290",
+     "article": "Art. 290",
+     "role": "cited",
+     "in_force": "2000-10-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (pre-2000), Art. 214",
+     "article": "Art. 214",
+     "role": "predecessor",
+     "in_force": "until 2001-06-06",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-10-12",
+     "instrument": "Ley 19.962",
+     "article": "all",
+     "kind": "enacted",
+     "what_changed": "Creates the Código Procesal Penal; includes interpreter provision at trial (instead of the 1931 regime).",
+     "passage": "Sin embargo, quienes no pudieren hablar o no lo supieren hacer en el idioma castellano, intervendrán por escrito o por medio de intérpretes. El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete...",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion="
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "CPA Art. 78 bis",
+     "kind": "amended",
+     "what_changed": "Adds Art. 78 bis (CPA) on protection of trafficking victims during the process; no change to the interpreter right.",
+     "passage": "Artículo segundo.- Introdúcense las siguientes modificaciones en el Código Procesal Penal: 1. Incorpórase, en el párrafo 2º del Título IV del Libro I, el siguiente artículo, nuevo: \"Artículo 78 bis.- Protección...\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CPA Art. 290 text",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion=",
+     "year": 2000,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Old (pre-2000) code read partially via Justia's consolidated text; CPA read at its current form (Art. 290; the interpreter passage appears in it verbatim). Implementation ratings inferential due to absence of practice sources.",
+   "sources_opened": [
+    {
+     "title": "Old Código de Procedimiento Penal (Justia)",
+     "url": "https://chile.justia.com/nacionales/codigos/codigo-de-procedimiento-penal/gdoc/"
+    },
+    {
+     "title": "CPA BCN print",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion="
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 answer 'Yes' is supported by the CPA's interpreter provision (the MRD notes 'No explicit protection' — which is true but incomplete). Implementation 'Sometimes; Effectively Always' is internally awkward; 2015 onward it looks closer to 'Sometimes; Usually' on the evidence available.",
+   "confidence": "medium",
+   "notes": "The CPA covers defendants at trial; interpretation for victims/witnesses is not systematically specified; that is why the rating is 'Sometimes' rather than 'Effectively Always'."
+  },
+  "q41": {
+   "question_id": 41,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 Art. 69 in force since 1983: clandestine entry is a criminal offense (presidio menor en su grado máximo; lugares no habilitados = presidio menor mínimo a máximo). No exemption for migrants. Law-only."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Ley 19.806 (2002) amends Art. 68/78 but does not decriminalize entry."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Art. 69 unchanged. Ley 20.430 (refugees, 2010) does not decriminalize entry either."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Art. 69 in force; no amnesty regime for irregular entry."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975)",
+     "article": "Art. 68, 69",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 (original) to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (1975), Art. 72 bis",
+     "article": "Art. 72 bis",
+     "role": "other_in_force",
+     "in_force": "1977 (Decreto-Ley N°1.883) to 2022-02-12",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "1983-10-26",
+     "instrument": "Ley 18.252",
+     "article": "DL 1.094 Art. 69",
+     "kind": "amended",
+     "what_changed": "(1983, out of scope of the window): Art. 69 made clandestine entry a criminal offense (presidio menor), with heavier penalties for entry by unauthorized places.",
+     "passage": "Artículo 69.- Los extranjeros que ingresen al país LEY 18.252 ART UNICON ° 12 o intenten egresar de él clandestinamente, serán sancionados con la pena de presidio menor en su grado máximo.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "DL 1.094 Art. 68, 78",
+     "kind": "amended",
+     "what_changed": "Amends the infraction/investigation regime; no decriminalization of clandestine entry.",
+     "passage": "LEY 19806Art. 35D.O. 31.05.2002",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    }
+   ],
+   "repealed_search": "DL 1.094's Art. 69 criminalized clandestine entry throughout 2000-2020 (right never existed); Ley 21.325 Art. 112 decriminalizes only from 2022; no decriminalizing amendment found before 2020.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1.094 'Art. 69' read in the 2022-02-12 printed version (the version in force during the whole 2000-2020 window, subject to Ley 19.806's amendments not re-read). No practice evidence read.",
+   "sources_opened": [
+    {
+     "title": "DL 1.094 print (2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 'Yes' cites Ley 21.325 Arts. 112 and 155 — not in force in 2020. In 2020, Art. 69 DL 1.094 DID criminalize unauthorized entry. Starting answer is wrong on its own date: q41 should be 'No' as of 1 Jan 2020.",
+   "confidence": "high",
+   "notes": "Art. 17 of DL 1.094 (entry by unauthorized places / by people with impedimentos) was likewise criminalized. The 1983 amendment (per 18.252) is the operative criminalizing rule; no decriminalizing amendment appears before 1 Jan 2020."
+  },
+  "q43": {
+   "question_id": 43,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Pre-2000 Código de Procedimiento Penal allowed victims/aggrieved persons to intervene; Ley 19.962/2001 creates CPA Art. 109 (victims may present querella) — applies to ALL persons. No practice report read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "CPA in force (Art. 109). No practice report read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CPA in force. No report read for 2010; rating inferential."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CPA in force; Art. 109 unchanged. No report read; rating inferential."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Procesal Penal (Ley 19.962/2000), Art. 109",
+     "article": "Art. 109",
+     "role": "cited",
+     "in_force": "2000-10-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (pre-2000)",
+     "article": "all",
+     "role": "predecessor",
+     "in_force": "1967-11-06? until 2001-06-06",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-10-12",
+     "instrument": "Ley 19.962",
+     "article": "all",
+     "kind": "enacted",
+     "what_changed": "Replaces old criminal procedural code; Art. 109 gives victims the right to querellate (complain).",
+     "passage": "Art. 109.- Derechos de la víctima. La víctima podrá intervenir en el procedimiento penal conforme a lo establecido en este Código...",
+     "url": "https://iura.cl/cpp/109"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "CPA Art. 78 bis",
+     "kind": "amended",
+     "what_changed": "Adds CPA Art. 78 bis on protecting trafficking victims during the process; no change to the access/complain right.",
+     "passage": "Artículo 78 bis.- Protección de la integridad física y psicológica de las personas objeto del tráfico ilícito de migrantes y víctimas de trata de personas...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CPA Art. 109 text",
+     "url": "https://iura.cl/cpp/109",
+     "year": 2000,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "CPA read at current form; the right (victim access/complain) has not materially changed since 2000. No practice evidence read for any date.",
+   "sources_opened": [
+    {
+     "title": "CPA Art. 109",
+     "url": "https://iura.cl/cpp/109"
+    },
+    {
+     "title": "CPA BCN print",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion="
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 'Yes' cites Ley 21.325 Arts. 13 and 21 (not in force in 2020) plus CPA Art. 109 (in force), so the Yes holds on CPA alone. Implementation 'Rarely; Effectively Always' is two-part and not verifiable against unstated evidence.",
+   "confidence": "medium",
+   "notes": "Art. 109 b) 'Presentar querella' and the broader 'intervenir en el procedimiento penal' rights apply to any person who is a victim; no nationality condition."
+  },
+  "q45": {
+   "question_id": 45,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No crime-victim avenue in DL 1.094 (1975) or its reglamento (Decreto 597/1984, not read) at 2000-01-01. Refugee regime DL 1.094 arts. 34-40 covers refugee status, not crime victims."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Ley 19.806 (2002) does not add any crime-victim avenue."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (refugees, published 15-ABR-2010) is not yet in force on 1 Jan 2010; no trafficking-victim residency provision in force."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "DL 1.094 Art. 33 bis in force since 08-ABR-2011 (Ley 20.507): trafficking victims (CP Art. 411 quáter) may request temporary residencia for min. 6 months and cannot be repatriated in danger. No practice report read; Rarely is inferential."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975), Art. 33 bis",
+     "article": "Art. 33 bis",
+     "role": "other_in_force",
+     "in_force": "2011-04-08 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (1975), arts. 34-40",
+     "article": "Arts. 34-40",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "all",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 20.507 (2011)",
+     "article": "Art. 411 quáter CP + DL 1.094 Art. 33 bis",
+     "role": "other_in_force",
+     "in_force": "2011-04-08 to 2022-02-12",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "DL 1.094 Arts. 34-40",
+     "kind": "repealed",
+     "what_changed": "Deroga DL 1.094's refugee provisions (art. 33-40 area) and establishes the refugees regime; does not create a crime-victim residency avenue.",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094 Art. 33 bis",
+     "kind": "enacted",
+     "what_changed": "Adds Art. 33 bis to DL 1.094: trafficking victims (CP Art. 411 quáter) may request temporary residencia (min. 6 months), during which they may assert penal/civil actions or regularize; no repatriation in grave physical/psychological danger.",
+     "passage": "Artículo 33 bis.- Las víctimas del delito previsto en el artículo 411 quáter del Código Penal, que no sean nacionales o residentes permanentes en el país, tendrán derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de seis meses...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    }
+   ],
+   "repealed_search": "Checked DL 1.094's pre-2011 text and its reglamento: no earlier avenue for crime victims was found (refugee arts. 34-40 are about refugee status, not victims). Refugee provisions were derogated by Ley 20.430 (2010) and replaced by the refugee regime, which still does not create a crime-victim avenue.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ley 20.507 — trafficking-victim residencia provision (law only)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08",
+     "year": 2011,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1.094 'Art. 33 bis' as added by Ley 20.507 read verbatim from the 2011-04-08 version. The 2010 refugee regime and the reglamento (Decreto 597/1984) were not read; 2000-2005 horizons are therefore inference from the DL 1.094 history (1983/2002/2010/2011 versions) rather than direct reading.",
+   "sources_opened": [
+    {
+     "title": "DL 1.094 (printed version)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 20.507",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08"
+    },
+    {
+     "title": "DL 1.094 landing page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 answer of 'No' cites Ley 21.325 Arts. 13, 70, 71, 77 and Decreto 177 Art. 10 — all post-2020 instruments. As of 1 Jan 2020, Art. 33 bis already provided a crime-victim avenue for trafficking victims (and Ley 20.507 added this), so the 2020 answer should arguably be 'Yes' (trafficking victims). Implementation 'Does Not Apply' is consistent with the wrong answer; corrected, it is 'Rarely'.",
+   "confidence": "medium",
+   "notes": "The starting answer ('No') is wrong for 2020; answers for 2015 (and the legal reality in 2020) are 'Yes'. The trafficking-victim avenue (Art. 33 bis) is the documentary basis only — no other crime-victim avenues (e.g., domestic-violence victims) existed in force in 2000-2020 (those came with Ley 21.325)."
+  }
+ },
+ "meta": {
+  "turns": 36,
+  "calls": 43,
+  "searches": 16,
+  "reads": 27,
+  "out_tokens": 25705,
+  "peak_context": 66810,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 714
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "consejo|abogado|defensa|sancion|ingreso|clandestino|sin ingreso"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Chile/Decreto-Ley%20N%C2%B0%201.094,%20estableciendo%20normas%20sobre%20extranjeros%20en%20Chile%20-%201975.pdf",
+   "find": "infracción | ingreso | clandestin | abogado | consejo | defensa"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 3|Artículo 13|Artículo 21|Artículo 112|Artículo 155|victima|violencia|delito"
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/155",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/21",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/13",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/112",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/70",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/71",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/77",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/3",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "artículo | Infracción | ingreso | entrada"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/articulo-69/",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2001/0130.pdf",
+   "find": "Artículo 69 | Artículo 68 | ingreso"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 69 | Artículo 72 | Artículo 79 | Artículo 80 | abogado | consejo"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/628",
+   "find": "Artículo 109|interprete|intérprete|víctima"
+  },
+  {
+   "url": "https://bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion=",
+   "find": null
+  },
+  {
+   "url": "https://bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646848&idVersion=",
+   "find": "Artículo|sordo|castellano|intérprete"
+  },
+  {
+   "url": "https://leyes-cl.com/codigo_procesal_penal/9.htm",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/cpp/9",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/cpp/1",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/cpp/109",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/cpp/97",
+   "find": null
+  },
+  {
+   "url": "https://iura.cl/cpp/106",
+   "find": null
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/codigos/codigo-de-procedimiento-penal/gdoc/",
+   "find": "intérprete|idioma"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319&idParte=9131069&idVersion=2011-04-08",
+   "find": "residencia|víctima|repatriación|tráfico"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración y Extranjería versiones modificaciones LeyChile",
+  "Decreto Ley 1094 1975 Extranjería versión históricas modificaciones",
+  "Ley 21.325 artículo 155 \"ingreso\" texto",
+  "Ley 21.325 artículo 21 texto \"defensor\" OR \"asistencia jurídica\"",
+  "Código Procesal Penal Chile artículo 109 \"acusador\" o \"querellante\"",
+  "Decreto Ley 1094 2000 \"asistencia jurídica\" extranjero",
+  "\"Decreto Ley 1094\" \"Artículo 79\" OR \"Artículo 80\" recurso",
+  "leychile \"6483\" artículo 69 \"ingress\" OR \"ingresen\" DL 1094",
+  "Código Procesal Penal Chile \"interprete\" artículo",
+  "Ley 19.962 Código Procesal Penal fecha vigencia art 109",
+  "Ley 19696 \"idioma\" artículo \"intérprete\" Código Procesal Penal",
+  "\"Código Procesal Penal\" Chile \"Artículo 10\" intérprete",
+  "\"Código Procesal Penal\" Chile \"idioma del juzgado\" intérprete",
+  "iura cpp \"interprete\" idioma",
+  "\"intérprete\" \"Código Procesal Penal\" Chile artículo \"traducir\" imputado",
+  "Ley 20.507 víctimas trata residencia Chile artículo 23"
+ ]
+}

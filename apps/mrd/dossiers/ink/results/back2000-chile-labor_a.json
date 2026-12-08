@@ -1,0 +1,619 @@
+{
+ "name": "back2000-chile-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Código del Trabajo arts 1–5 (unchanged since the 1994 Texto Refundido) applies to all workers, no nationality distinction; Constitución Art 19 N°2/16 (in force since 1980) guarantees equal treatment and freedom of work. Practice evidence for 2000 is sparse — flagged low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Same laws in force. CIPER (17 Jan 2008): labor complaints by foreign workers before the Dirección del Trabajo doubled in 2006–2007 (350 in 2006 → ~634 in 2007; 0.4% → 0.7%; sanctions 57 → 111); DT under–resourced ('faltan personal y medios'). Regular and irregular migrant workers both reach DT."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Same Código + Constitution unchanged. Same CIPER data covers late-2000s practice; no separate source for 2010. 2010 regularisation (~30k migrants) brought new migrants into regular status but generated no segregated wage-rights record."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Same code unchanged. INDH informes and Casen 2015 (465,319 migrants) indicate persistence of discrimination perceptions; DT enforcement remains thin. No new enforcement legislation 2000–2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto con Fuerza de Ley 1 (Código del Trabajo)",
+     "article": "arts 1–5 (Titulo Preliminar)",
+     "role": "other_in_force",
+     "in_force": "1979-01-01 to today (Texto Refundido, Ley 18.620)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 2 and No. 16",
+     "role": "other_in_force",
+     "in_force": "1980-11-11 to today (unchanged)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (refugees)",
+     "article": "art. 49 (derogation in DL 1.094)",
+     "kind": "amended",
+     "what_changed": "Ley 20.430 art. 49 derogated the refugee-related provisions of DL 1.094; does not touch equal-wage rules.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+     "passage": "NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CIPER Chile – ‘Inmigrantes II: Trabajadores sacan la voz y duplican denuncias laborales’ (17 Jan 2008)",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+     "year": 2008,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "No pre-2020 version of DL 1.094/DS 597 could be read directly (LeyChile/Iura show the title as derogated); the 2000–2015 text is reconstructed from the 2022 consolidated text and amending-law dates. Constitución unchanged. Medium overall, lower for 2000.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1094 LeyChile (I and II reads)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "LeyChile DL 1094 2022-02-12 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120"
+    },
+    {
+     "title": "Ley 21.325 article 73 text",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Código del Trabajo DFL 1 LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation (Ley 21.325 arts 13, 14; Arts 70/73) is a 2021/2022 text that does not apply to 1 Jan 2020; the 2020 answer rests on Código del Trabajo and Constitución §§19 N°2/16. Implementation 'Sometimes; Effectively Always' is treated as ~'Sometimes' (no evidence supports 'Effectively Always').",
+   "confidence": "medium",
+   "notes": "Código del Trabajo pre-2005 did not explicitly name nationality in its discrimination list; its arts 1–5 nonetheless applied to all workers (no nationality distinction). Equal wage is not a stand-alone Código provision — protection rests on equality/prohibition of discrimination and freedom of work."
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes",
+     "basis": " DL 1.094 arts 22–26 (residente sujeto a contrato) + DS 597 (1984): visa granted against a contract; change of employer → new visa. Practice evidence for 2000: sparse (none found; first DT statistics start 2006)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes",
+     "basis": " Same text in force. CIPER 2008: DT complaints by foreign workers doubled 2006–2007; DT understaffed — change of employer still applied with difficulty and awareness uneven."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": " Same DL 1.094 text (amended by Ley 20.430 art 49 in 2010 on refugee provisions only). 2007–2008 regularisation widened access; new-visa requirement for new employer remained in force."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": " DL 1.094 + DS 597 unchanged; last amendment Ley 20.507 (2011) irrelevant. INDH 2015/2018 reports; regularisation (2008) and growing practice; tie remains in force and observance usuAl."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094",
+     "article": "arts 22–26 (residente sujeto a contrato)",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597",
+     "article": "reglamento (residente sujeto a contrato)",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "arts 70, 73",
+     "role": "cited",
+     "in_force": "2022-02-12 to today (replaced DL 1.094)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 49",
+     "kind": "amended",
+     "what_changed": "Displaced the refugee-related provisions of DL 1.094; does not affect contract visa/employment tie.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+     "passage": "NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "(trafficking/smuggling)",
+     "kind": "amended",
+     "what_changed": "Last amendment to DL 1.094 (08-ABR-2011); trafficking-focused, no effect on employment articles.",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088475.pdf",
+     "passage": null
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CIPER Chile 17 Jan 2008 (denuncias laborales de extranjeros)",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+     "year": 2008,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "DL 1.094 and DS 597 pre-2020 text could not be read directly; answers reconstructed from the consolidated 2022 text and amending-law dates. No practice for 2000 (thin for 2005). Medium confidence.",
+   "sources_opened": [
+    {
+     "title": "DL 1094 LeyChile main page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 2022 consolidated text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120"
+    },
+    {
+     "title": "Ley 21.325 art 70/73 text",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/"
+    },
+    {
+     "title": "Código del Trabajo DFL 1",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    }
+   ],
+   "starting_answer_concern": "MRD citation (Law 21.325 arts 70, 73 + Decree 177 art 19) postdates 1 Jan 2020; for that date the operative text is DL 1.094 arts 22–26 + DS 597. 'Change of employer requires new work permit' rests on the contract-visa regime. Kept.",
+   "confidence": "medium",
+   "notes": "Ley 21.325 (2022) replaced DL 1.094 on 12 Feb 2022; it is not the basis of the 2020 answer. Article 73 read: 'Los residentes temporales podrán desarrollar actividades remuneradas.'"
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " No protection. DL 1.094 + DS 597: spouses/family of Chileans get ‘residente temporario’ (DS 597 art. 49) but are not automatically enabled to work; no automatic spouse-work right. No act granted one in 2000–2020."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Same. CIPER 2008: regularisation (2007–2008) covered irregular migrants; family members also required visas and work permits were not automatic."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Same DL 1.094/DS 597 in force; no spouse-automatic right added or removed 2000–2015. Ley 20.430/20.507 (2010–2011) do not touch this."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Same. No instrument in 2000–2020 granted an automatic right to work for the spouse/partner of a principal migrant; no ruling or decree."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094",
+     "article": "arts 32, 41, 49 (incl. cases 1–2: matrimonio/cónyuge de chileno; cónyuge y hijos de extranjero residente)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597",
+     "article": "art. 49 (spouse of Chilean = residente temporario)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 49",
+     "kind": "amended",
+     "what_changed": "Displaced refugee-related provisions of DL 1.094; no bearing on spouse work rights.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+     "passage": "NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    }
+   ],
+   "repealed_search": "Searched DL 1.094 art. 32 and art. 49 (spouse cases 1–2), DS 597 art. 49, and the 2010–2020 reforms; found no automatic right-to-work for spouses of principal migrants in any version and no such repeal. The closest provision — DS 597 art. 49 (spouse of Chilean → residente temporario) — is not an automatic right to work; visación and then legal work authorization are required.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CIPER Chile 17 Jan 2008 (regularization)",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+     "year": 2008,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "DL 1.094 and DS 597 are only readable as derogated; pre-2020 text reconstructed from the consolidated 2022 text + search snippets. No practice evidence beyond 2005–2008. Medium/low confidence.",
+   "sources_opened": [
+    {
+     "title": "DL 1094 LeyChile main page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 2022 consolidated text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120"
+    },
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer (No) is consistent: no automatic right to work for a spouse of a principal migrant exists in Chile before 2022. Caveat: art. 49 DL 1.094 case 2 allows the spouse of a foreign resident to change status to residente — an enabling route, not an automatic right.",
+   "confidence": "medium",
+   "notes": "In 2021/2022 (Ley 21.325 art. 74) dependents (cónyuge/conviviente) are habilitated to work; this grant is post-2020 and does not apply to the 2020–2000 period."
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Rarely; Sometimes",
+     "basis": " Código del Trabajo arts 1–5 (unchanged since 1994) applies to all workers without nationality distinction; Constitución 19 N°2/16. No local practice evidence for 2000 — flagged low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": " Same. CIPER 2008 (2006–2007 data): DT complaints doubled (350→634), 0.4%→0.7%; sanctions 57→111; DT under-resourced ('faltan personal y medios')."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": " Same law. DT statistics only; no dedicated migrant-labour unit; 2015 INDH perceptions show awareness lag."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": " Same Código. Regularisation (2007–2008) and growing 2015–2018 awareness; DT enforcement still weak — 'Usually', not 'Effectively Always'."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto con Fuerza de Ley 1 (Código del Trabajo)",
+     "article": "arts 1–3, 5",
+     "role": "other_in_force",
+     "in_force": "1979-01-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 2 and No. 16",
+     "role": "other_in_force",
+     "in_force": "1980-11-11 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094",
+     "article": "arts 22–26",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 49",
+     "kind": "amended",
+     "what_changed": "Displaced refugee-related provisions of DL 1.094 (does not touch labour conditions).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+     "passage": "NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+     "year": 2008,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Medium overall; low for 2000 (no local practice evidence) and medium-low for 2005–2010. Código del Trabajo pre-2020 versions not directly read; reconstructed from consolidated text.",
+   "sources_opened": [
+    {
+     "title": "Código del Trabajo DFL 1 LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "DL 1094 LeyChile main page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "Ley 21.325 art 73 page",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/"
+    }
+   ],
+   "starting_answer_concern": "Implementation 'Effectively Always' (2020) is too high vs. documented under-enforcement (DT complaint data, inspection gaps). The underlying 'Yes' protection is accurate.",
+   "confidence": "medium",
+   "notes": "Código del Trabajo lacks an express equal-conditions provision — protection via application to all workers. 85% local requirement (Código arts. 19–20) is an employer-quota, not a denial of protections to migrants."
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Constitución Art 19 N°2 (igualdad + no discrimination) in force since 1980. No migrant-specific anti-discrimination statute pre-2010; DL 1.094 has none. No local practice evidence for 2000 — low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": " Same Constitución + Código del Trabajo (all workers). CIPER 2008: discrimination/xenofobia reported 2006–2007; 2005 Chilean convenio failure for migrant-worker convention; INDH perceptions."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Constitución unchanged; Código del Trabajo discrimination provision (incl. nationality) in force in 2010. 2008 regularisation and 2010 Ley 20.430 (refugees) do not grant a migrant-specific non-discrimination protection; practice still 0.7% complaints."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": " Constitución 19 N°2 + current Código (discrimination incl. nationality). INDH 2015 informe; Casen 2015 (465,319 migrants); 2018 study shows 28.4% of migrants perceive workplace discrimination (law_only/perceptions — practice-leaning)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 2",
+     "role": "cited",
+     "in_force": "1980-11-11 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto con Fuerza de Ley 1 (Código del Trabajo)",
+     "article": "arts 1–5",
+     "role": "other_in_force",
+     "in_force": "1979-01-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094",
+     "article": "arts 1, 13 (no migrant-specific anti-discrimination protection)",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "art. 49",
+     "kind": "amended",
+     "what_changed": "Refugees protection imported; not an anti-discrimination protection.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+     "passage": "NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+     "year": 2008,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Medium overall; low for 2000. Constitución and Código del Trabajo not directly verified pre-2020; both unchanged, reconstructed from current text. 2015 relies on search-level INDH/Casen figures, not opened PDFs.",
+   "sources_opened": [
+    {
+     "title": "Código del Trabajo DFL 1 LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "DL 1094 LeyChile main page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "Ley 21.325 art 73 page",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "CIPER Chile 17 Jan 2008",
+     "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/"
+    }
+   ],
+   "starting_answer_concern": "MRD citation (Law 21.325 arts 1, 3, 7, 13) is a 2021/2022 text; for 1 Jan 2020 the protection rests on Constitución Art 19 N°2 and the Código del Trabajo. Non-discrimination for migrants is not otherwise spelled out in DL 1.094. The 2020 answer 'Yes' is kept.",
+   "confidence": "medium",
+   "notes": "The 2020 starting answer and the 2023 MRD answer both rest on Constitución/Código (no migrant-specific protection in DL 1.094 era). Implementation thin for 2000."
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 40,
+  "searches": 24,
+  "reads": 16,
+  "out_tokens": 30482,
+  "peak_context": 65866,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 560
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 16 | Artículo 19 | Declaración | trabajo | Artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "Artículo 1 | Extranjeros | igualdad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "Artículo 2 nacido | Artículo 3 | Artículo 5"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "Artículo 4 bis | sueldo mínimo | Extranjeros"
+  },
+  {
+   "url": "https://www.dt.gob.cl/portal/1629/articles-62225_recurso_1.pdf",
+   "find": "Artículo 1 | Artículo 4 | Artículo 5 | Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 22 | Artículo 23 | Artículo 24 | Artículo 25 | Artículo 26"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/5100438.pdf",
+   "find": "Artículo 22 | Artículo 23 | Artículo 41"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 22 | Artículo 41 | Artículo 17"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 17 | Artículo 22"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "Artículo 22 | Artículo 25 | Artículo 26 | Artículo 24"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 70 | Artículo 73"
+  },
+  {
+   "url": "https://www.ciperchile.cl/2008/01/17/inmigrantes-ii-trabajadores-sacan-la-voz-y-duplican-denuncias-por-abusos-laborales/",
+   "find": "denuncias | Dirección del Trabajo | extranjeros | años"
+  },
+  {
+   "url": "http://www.cenem.utalca.cl/docs/publicaciones/informe_discriminacion_inmigrantes.pdf",
+   "find": "discriminación | hallazgos | conclusiones"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=6483&idParte=8256994&idVersion=2002-05-31",
+   "find": "Modificaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+   "find": "Artículo 49 | 20430"
+  },
+  {
+   "url": "https://indh.cl/wp-content/uploads/2015/12/informe-anual/Informe-Anual-INDH-2015.pdf",
+   "find": "migrante | discriminación"
+  }
+ ],
+ "searches": [
+  "Chile Código del Trabajo artículo 1 igualdad extranjeros texto",
+  "Decreto Ley 1.094 Chile extranjería artículos 70 73 versión anterior",
+  "Código del Trabajo Chile artículo 4 \"discriminación\" texto 2004 igualdad nacionalidad",
+  "Ley 20.840 Código del Trabajo extranjeros igualdad contratación",
+  "\"Artículo 1\" \"Código del Trabajo\" Chile \"Las relaciones laborales\" texto",
+  "Chile Constitución artículo 19 N°16 \"libertad de trabajo\" 2000 texto",
+  "Decreto Ley 1094 \"Artículo 22\" \"residente sujeto a contrato\"",
+  "Decreto Ley 1094 Chile \"Artículo 17\" trabajo extranjeros texto",
+  "Decreto Ley 1094 Chile \"Artículo 32\" mujer extranjera casada chileno",
+  "DL 1094 Chile artículo 41 \"permanencia definitiva\" texto",
+  "Ley 21.325 Chile \"Artículo 70\" \"Artículo 73\" trabajo",
+  "Decreto Ley 1094 Chile modificaciones versión 2000 2005 2010 2015",
+  "Chile migrantes discriminación trabajo informe 2008 Dirección del Trabajo extranjeros",
+  "LeyChile Decreto Ley 1094 \"versiones\" 2004 2005 2009",
+  "Chile migrantes 2015 legislación extranjeros denuncias laborales extranjeros Discriminación informe 2015",
+  "Decreto Supremo 597 Chile 1984 reglamento DL 1094 cónyuge residencia trabajo",
+  "Chile extranjeros \"cónyuge\" residencia 2010 \"autorización\" trabajo DL 1094",
+  "\"Decreto 597\" Chile \"autorización de trabajo\" residente temporario artículo",
+  "\"Decreto Ley 1094\" modificó \"Ley 20178\" OR \"Ley 20507\" OR \"Ley 20430\" 2000-2010",
+  "\"31-MAY-2002\" \"Decreto Ley 1094\" Ley",
+  "\"Decreto Ley 1094\" \"31 de mayo de 2002\"",
+  "Chile 2015-2018 INDH migrantes discriminación laboral informe",
+  "\"Ley 20.005\" Chile discriminación nacionalidad Código del Trabajo 18.03.2005",
+  "leychile Ley 20507 artículos texto publicado 08-ABR-2011"
+ ]
+}

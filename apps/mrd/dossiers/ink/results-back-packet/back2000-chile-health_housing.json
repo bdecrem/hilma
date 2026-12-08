@@ -1,0 +1,154 @@
+{
+ "name": "back2000-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "On this date the only provision in the packet is Constitution art. 19 n°9 (P6), which is unchanged over the whole period: 'El Estado protege el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud' for every person, whatever their migration status. DL 1.094 has no health article (P2, search for 'salud' found nothing). No event in the packet narrows the protection between this date and 2020, so the starting answer carries back. There is no practice evidence for this period, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same provisions as in 2000: Constitution art. 19 n°9, with no health provision in DL 1.094. The packet shows no amendment touching health access between 2000 and 2005. There is no practice evidence for this period, so the rating is inferred and confidence is low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 19 n°9 is still the basis. Ley 20.430 (refugees, April 2010) postdates this date and does not touch general health access. Ley 20.584 was not yet in force. The packet has no practice evidence for this period. The 2008 MINSAL circulars on irregular pregnant women and children are not in the packet."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "In force on this date: Constitution art. 19 n°9 and Ley 20.584 art. 2, in force 1 October 2012 (P3): 'Toda persona tiene derecho … a que ellas sean dadas oportunamente y sin discriminación arbitraria.' For practice, MINSAL's page on Res. Ex. 1266 of 12 December 2014 describes a programme created to 'superar las barreras de acceso a la atención… que afecta a la población inmigrante, en especial la no regulada'. That page documents access barriers for migrants, especially irregular ones, around 2014-2015, and remedial action from 2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2012-10-01",
+     "instrument": "Ley 20.584 (regula los derechos y deberes que tienen las personas en relación con acciones vinculadas a su atención en salud)",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Before: no statutory right to health care free of arbitrary discrimination. After: 'Toda persona tiene derecho … sin discriminación arbitraria'. This adds a statutory basis for all persons, migrants included, but does not change the answer category. The art. 2 text is the same in the original version (1 Oct 2012 to 3 Dec 2015) and in the current text, despite the amendments of 2015, 2019 and 2021 to other articles.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P5"
+     ]
+    },
+    {
+     "date": "2014-12-12",
+     "instrument": "Ministerio de Salud, Resolución Exenta N°1266 (Programa de Acceso a la Atención de Salud a Personas Inmigrantes)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "Administrative programme to overcome barriers to health care for immigrants, especially those without regular status: intercultural mediators, protocols, and a pilot in 4 regions from June 2015. This is practice evidence of barriers and of remedial action. It does not change the statutory answer.",
+     "relied_on": [
+      "E3"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 15",
+     "kind": "new_instrument",
+     "what_changed": "After the period examined. Creates an express right of resident and irregular foreigners to health access 'en igualdad de condiciones que los nacionales'. The 2020 citation relies on it, but on 1 January 2020 the answer rests on its predecessors: Constitution art. 19 n°9 and Ley 20.584 art. 2.",
+     "relied_on": [
+      "E4",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words for every date are in Constitution art. 19 n°9 (P6): 'El Estado protege el libre e igualitario acceso a las acciones de … salud'. This applies to all persons and its text is the same in all four snapshots. From October 2012, Ley 20.584 art. 2 adds 'Toda persona tiene derecho … sin discriminación arbitraria' (P3). Neither text distinguishes by migration status, and no event in the packet narrows access before 2020, so the 2020 answer 'Yes, for all' is carried back to 2000. The only change is in implementation: MINSAL's 2014 programme documents access barriers for irregular migrants. Ratings for 2000-2010 have no practice evidence behind them.",
+   "packet": "thin",
+   "missing": "Four things are missing. (1) The version history of Constitution art. 19 n°9 on LeyChile (Decreto 100/2005), to confirm the text did not change between 2000 and 2020. (2) The administrative instruments that extended public health care to irregular migrants: MINSAL Ordinario 3229/2008, Circular A15/06 of 2008, and Decreto Supremo 67/2015 (published 2016), which made irregular migrants FONASA beneficiaries. (3) DS 110/2004, if relevant. (4) Practice sources: the UDP Informe de Derechos Humanos chapter on migrant health access (P4/P9, unreadable), CMW/CESCR concluding observations on Chile (2011, 2015), and INDH annual reports for 2010-2015.",
+   "confidence": "low"
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always",
+     "basis": "DL 1.094 has no housing provision (P2, search for 'vivienda' found nothing). Before 2015, MINVU subsidy rules admitted foreigners only with permanencia definitiva, apparently held for five years (P8, quoting MINVU). The housing-subsidy decree in force in 2000 was not read, so this answer is a reconstruction. There is no practice evidence for this period; the starting rating is kept with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always",
+     "basis": "As in 2000: access to housing subsidies only for foreigners with permanencia definitiva, apparently with a five-year seniority requirement (P8). The subsidy decrees in force were not read, and there is no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always",
+     "basis": "No change shown in the packet. Subsidy access was still limited to permanent residents with a five-year permanencia definitiva certificate (P8). DS 1/2011 postdates this date, and its text was not found on any page read. There is no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Effectively Always",
+     "basis": "Still limited to permanent residents. According to MINVU as quoted in P8, the five-year seniority requirement on the permanencia definitiva certificate was eliminated during 2015. That date is unknown and may fall after 1 January 2015, so the requirement probably still applied on this date. There is no practice evidence on how applications by permanent residents were handled."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2015",
+     "instrument": "Ministerio de Vivienda y Urbanismo, housing subsidy rules (as reported by MINVU, quoted in Banca Friendly 2019)",
+     "article": "—",
+     "kind": "amended",
+     "what_changed": "Before: foreigners needed a permanencia definitiva certificate at least five years old to apply for housing subsidies. After: 'El 2015 se eliminó el requisito de cinco años de antigüedad que debía tener el Certificado de Permanencia Definitiva', so permanent residents can apply as soon as they obtain the certificate. Access is widened within the same category: still only permanent residents. The source is secondary and the exact date is unknown.",
+     "relied_on": [
+      "E3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 18",
+     "kind": "new_instrument",
+     "what_changed": "After the period examined. Makes statutory the rule that 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales'. This codifies the earlier administrative restriction to permanent residents.",
+     "relied_on": [
+      "E4",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "Before Ley 21.325, migrants' access to public housing rested on MINVU subsidy rules, not on DL 1.094, which has no housing article (P2). Those rules require foreigners to show a 'Cédula de Identidad para Extranjeros con permanencia definitiva y Certificado de Permanencia Definitiva' (P7). So only permanent residents qualify on every date, which matches the 2020 answer. The protection was not the same in 2000 and 2020: the five-year seniority requirement on the permanencia definitiva certificate was dropped in 2015 (P8, quoting MINVU). That source is secondary and the decrees themselves were not read.",
+   "packet": "thin",
+   "missing": "The housing-subsidy regulations in force on each date, with their LeyChile version histories, are missing. They include DS 62/1984, DS 40/2004, DS 174/2005, DS 49/2011 and DS 1/2011 (the quoted DS 1/2011 passage was not found on any page read). Also missing: the MINVU resolution or decree that dropped the five-year requirement in 2015, with its date of entry into force, and practice evidence such as the SJM 2020 housing report (migrants received 0.8% of subsidies, 2002-2018) and INDH reports.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 3,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 1,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 86,
+  "out_tokens": 10591,
+  "tokens": {
+   "input": 1244,
+   "output": 10591,
+   "cache_read": 85158,
+   "cache_write": 49789
+  },
+  "cost_usd": 0.6239
+ },
+ "opened": [],
+ "searches": []
+}

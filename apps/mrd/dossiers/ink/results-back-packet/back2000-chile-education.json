@@ -1,0 +1,178 @@
+{
+ "name": "back2000-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "In force: Ley 18.962 (LOCE), Art. 2: \"La educación es un derecho de todas las personas\", with the State's duty to give it special protection and to promote education \"en todos los niveles\" (P2). Neither this text nor DL 1.094 (P4, which never mentions \"educ\") conditions school access on migration status. The packet has no practice evidence for c.2000. P9 does say a Mineduc rule letting children enrol regardless of their families' status came only in 2005, and that irregular children faced barriers. The rating is inferred and low-confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same LOCE Art. 2 text (P2). The amendments up to that date (Ley 19.688 of 2000, Ley 19.712 of 2001, Ley 19.938 and Ley 19.979 of 2004) concern pregnancy, other State duties and fines, not migrants. The Mineduc 2005 enrolment rule (P9) is dated to 2005 without a month, so it is not shown to be in effect on 1 January 2005. There is no direct practice evidence for c.2005, so confidence is low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.370 (LGE, published 12-SEP-2009) replaced the LOCE's school provisions. Art. 4 says basic and secondary education are compulsory, \"debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población\" (P3). The wording is wider but the category is unchanged. Practice: from 2005 a Mineduc rule allowed enrolment regardless of migration status (P9, secondary account). However, irregular children often received only provisional enrolment and could not get benefits or certificates."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Usually",
+     "basis": "LGE Art. 4 is still in force (P3; the law was restated by DFL 2 of 2010 without a change to the substance shown). Practice c.2015 (P9, Poblete & Galaz 2017): 30,625 foreign pupils were enrolled. Children in irregular status were admitted, but documented gaps remained: provisional enrolment only, exclusion from food grants and the SEP subsidy, and difficulty certifying studies. These gaps were addressed by the Identificador Provisorio Escolar (IPE) from 2017."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1990-03-10",
+     "instrument": "Ley 18.962 Orgánica Constitucional de Enseñanza",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Established that \"La educación es un derecho de todas las personas\". This was in force on 1 January 2000 and remained the basis until 2009. The 2000–2004 amendments to Art. 2 (Leyes 19.688, 19.712, 19.938, 19.979) do not touch migrants.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2005",
+     "instrument": "Ministerio de Educación normativa (2005)",
+     "article": "enrolment regardless of migration status",
+     "kind": "practice",
+     "what_changed": "An administrative rule allowed migrant children to enrol \"al margen de la situación migratoria de sus familias\". It changed practice, not statute. It is known only from a secondary source.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    },
+    {
+     "date": "2009-09-12",
+     "instrument": "Ley 20.370 General de Educación",
+     "article": "Art. 4",
+     "kind": "replaced",
+     "what_changed": "Replaced the LOCE for school education. It requires a free State-financed system to ensure access to basic and secondary education \"de toda la población\". The protection covers all children regardless of status, as before.",
+     "relied_on": [
+      "E3",
+      "P3"
+     ]
+    },
+    {
+     "date": "2017",
+     "instrument": "Mineduc normativa (Mineduc 2016) – Identificador Provisorio Escolar",
+     "article": "IPE",
+     "kind": "practice",
+     "what_changed": "Pupils without a RUT receive a provisional school identifier that works as a RUT. It was meant to remove the barriers that irregular children faced in enrolment and benefits.",
+     "relied_on": [
+      "E5",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The decisive words for 2020, before Ley 21.325 Art. 17 took effect in February 2022, are LGE Art. 4: \"debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población\". They are reinforced by Mineduc rules allowing enrolment regardless of migration status. Before September 2009 the basis was LOCE Art. 2, \"La educación es un derecho de todas las personas\". No text read sets a status-based condition at any date, so the answer stays \"Yes (including irregular migrants)\" throughout. Only implementation changes, with the 2005 Mineduc rule and the 2017 IPE (P9). Concern about the starting answer: \"Effectively Always\" for 2020 sits uneasily with P9's documented barriers for irregular children up to 2017, but it is kept.",
+   "packet": "thin",
+   "missing": "Constitución Art. 19 N°10 as worded 2000-2020, including Ley 19.876 (2003) and its history; the dated texts of the Mineduc 2003/2005 ordinarios (e.g. Oficio 07/1008(1531) of 2005) and Ord. 894/2016; LOCE versions as of 2000 and 2005 from LeyChile 'versiones'; practice reports (INDH, UNICEF, CRC observations) for c.2000-2010.",
+   "confidence": "low"
+  },
+  "q127": {
+   "question_id": 127,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually",
+     "basis": "LOCE Art. 2 makes education \"un derecho de todas las personas\" across \"las distintas etapas de la vida\" and requires the State to promote it \"en todos los niveles\" (P2). Title III governs higher-education institutions but has no access or gratuity rule for foreigners. Status limits came through immigration permits (e.g. DL 1.094's 'residente estudiante' permit, P4, of which only the heading was seen). There is no practice evidence on adult or higher education for this period; the rating is low-confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually",
+     "basis": "Same LOCE framework (P2); the amendments up to 2004 do not touch foreigners. There is no practice evidence in the packet on adults' access, so confidence is low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually",
+     "basis": "Ley 20.370 (LGE, 12-SEP-2009), Art. 4: \"La educación es un derecho de todas las personas\" (P3). The LOCE's higher-education title remained. There is no foreigner-specific access rule and no practice evidence on adult or higher education, so confidence is low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Usually",
+     "basis": "Same LGE framework. Ley 21.091 (2018) did not yet exist. P9 covers children, not adults, so there is no practice evidence for this group. The rating is held at the starting level with low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "1990-03-10",
+     "instrument": "Ley 18.962 Orgánica Constitucional de Enseñanza",
+     "article": "Arts. 2, Título III",
+     "kind": "enacted",
+     "what_changed": "A general right to education for all persons, at all stages of life. It contains no foreigner-specific access rule. It was in force from 2000 until it was replaced in 2009, except Title III.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2009-09-12",
+     "instrument": "Ley 20.370 General de Educación",
+     "article": "Art. 4",
+     "kind": "replaced",
+     "what_changed": "Restated \"La educación es un derecho de todas las personas\" and replaced the LOCE except for higher education. It made no change for foreigners.",
+     "relied_on": [
+      "E2",
+      "P3"
+     ]
+    },
+    {
+     "date": "2018-05-29",
+     "instrument": "Ley 21.091 sobre Educación Superior",
+     "article": "Art. 1, Art. 103",
+     "kind": "new_instrument",
+     "what_changed": "Art. 1 makes higher education a right available to \"todas las personas ... sin discriminaciones arbitrarias\". Art. 103(a) limits free tuition to \"chileno, extranjero con permanencia definitiva, o extranjero con residencia\", the last only if they finished secondary school in Chile. The protection's content changed but its category did not. The date is the researcher's; the pages shown do not state it.",
+     "relied_on": [
+      "E3",
+      "E4",
+      "P10",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer rests on Ley 21.091. Art. 1 gives a right to higher education for all persons. Art. 103(a) restricts free tuition to Chileans, permanent residents, and residents who completed secondary school in Chile. Ley 21.325 Art. 17 was not in force until 2022. Before 2018 the right rested on LOCE Art. 2 and LGE Art. 4 (\"derecho de todas las personas\", all stages and levels), which is general and has no foreigner-specific rule. That makes the earlier coding fragile: under a strict reading pre-2018 could be \"No\". It is kept at the starting category because no text read shows a narrower or wider status rule, and Ley 21.091 is recorded as changing the content.",
+   "packet": "thin",
+   "missing": "LOCE Title III and LGE adult-education provisions (e.g. LGE Art. 24) as of each date; DL 1.094 Arts. 27-28 (residente estudiante) and DS 597 on study rights by permit class; rules on State higher-education aid (Ley 20.027 CAE, scholarship decrees) and their nationality and residence requirements; the LeyChile page for Ley 21.091 showing its publication and in-force date; any practice evidence on migrant adults' access to higher, adult or vocational education 2000-2015.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 77,
+  "out_tokens": 8667,
+  "tokens": {
+   "input": 1242,
+   "output": 8667,
+   "cache_read": 38542,
+   "cache_write": 46955
+  },
+  "cost_usd": 0.5514
+ },
+ "opened": [],
+ "searches": []
+}

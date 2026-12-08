@@ -1,0 +1,576 @@
+{
+ "name": "back2000-chile-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Rarely",
+     "basis": "Decree 5142 art. 8 (unchanged since 1960) provides cancellation only where the carta was granted with infraction of art. 3 (fraud) or where the holder became 'indigno' or was convicted of crimes under Ley 12.927 (1958, Seguridad Interior del Estado). The MRD's own 2020-coding citation (arts. 86/88 of Ley 21.325, in force February 2022) postdates this date; the 2020 regime is the predecessor. No practice evidence on cancellations in this decade; authorities did not cancel carta on convictions of ordinary crimes."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Rarely",
+     "basis": "Same Decreto 5142 art. 8 regime. No data on cancelations published for this period; practice was not systematic and mainly in State-security contexts. Thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Rarely",
+     "basis": "Same regime (Ley 20.430 of 2010 does not touch nationality; Ley 18.005/20.888 later added family/child pathways, not conviction grounds). No statistics on carta cancellations in 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Rarely",
+     "basis": "Decreto 5142 art. 8 (art. 2 amended by Ley 20.888 of 08.01.2016, not art. 8). No documented practice of convictions leading to citizenship loss; cancellations were very rare and subject to Consejo de Ministros agreement and presidential decree."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "Decreto 5142 (Ministerio del Interior), 1960",
+     "article": "Artículo 8 (regla de cancelación) y Artículo 2 (regla de otorgamiento)",
+     "role": "predecessor",
+     "in_force": "1960-10-13 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Arts. 14, 16, 17",
+     "role": "cited",
+     "in_force": "today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Arts. 86, 88 (post-2020)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 12.927 (1958)",
+     "article": "Delitos contemplados (Seguridad Interior del Estado)",
+     "role": "other_in_force",
+     "in_force": "1958-08-06 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 (D.O. 08.01.2016)",
+     "article": "Decreto 5142, Art. 2 inciso 2 y 3",
+     "kind": "amended",
+     "what_changed": "Expanded the Art. 2 grant (children ≥14 with definitive residence; children of recognized refugees). Did not touch Art. 8 (loss of citizenship).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "passage": "Con Ley 20888Art. ÚNICO N° 1 b)D.O. 08.01.2016 todo, también podrán solicitar carta de nacionalización los hijos de extranjeros que hayan cumplido 14 años de edad..."
+    }
+   ],
+   "repealed_search": "not applicable (answer is not the lowest option)",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior — nuevos chilenos reciben sus cartas de nacionalización (Sept 2019)",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "sourcing_note": "Decreto 5142 history (1960 base; DL 1432/1976 and Ley 18.005/1981 on Art. 4/6; Ley 20.888/2016 on Art. 2; Ley 21.325/2021-2022 current) read in full on LeyChile. The MRD 2020 citation (arts. 86/88 of Ley 21.325) postdates 1 Jan 2020; the 2020 answer sits on Decreto 5142 and the Constitution. Cancellation practice is undocumented; implementation is low-confidence.",
+   "sources_opened": [
+    {
+     "title": "Decreto 5142 (texto refundido de nacionalización) — versiones y texto",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "title": "Subsecretaría del Interior — cifras nacionalización 2010-2019",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/"
+    },
+    {
+     "title": "Ley 20.430 — texto",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 citation cites Ley 21.325 arts. 86/88 (in force Feb 2022) and is not its 2020 basis; the correct 2020 basis is Decreto 5142 arts. 2 and 8 plus the Constitution. Answer was kept: only convictions under Ley 12.927 (1958) or gross 'indignidad'/fraud lead to cancellation, i.e., major criminal offenses. Its implementation rating 'Rarely; Effectively Always' is non-standard; I cannot read the underlying evidence and rate Rarely with low confidence.",
+   "confidence": "medium",
+   "notes": "Decreto 5142 art. 8 requires Consejo de Ministros agreement and presidential decree for cancellation; 'indignidad' is a subjective ground (art. 8). Ley 12.927 is 'Seguridad Interior del Estado' (1958). Art. 88 of Ley 21.325 (rechazo y revocación de permisos) is unrelated to nationality loss; the MRD's citation appears to misread it."
+  },
+  "q65": {
+   "question_id": 65,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Pathway: DL 1094 (residente temporario → permanencia definitiva after 1 yr) + Decreto 5142 art. 2 (18 yrs + >5 yrs residencia + permanencia definitiva + renuncia). No published statistics for 2000; practice documented only much later."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same regime; SERMIG/Anuario statistics from 2005 are not indexed; no numbers on carta grant in 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same regime; from 2010 refugees entered a parallel pathway (permanencia permanente). Subsecretaría del Interior figures for 2010-2019 (11,246 cartas) indicate roughly 1,100/yr across a foreign-resident population of hundreds of thousands — very low rate."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same regime; Ley 20.888 (08.01.2016) adds children ≥14 as a route, not for adults; no data on adult economic-migrant pathway specifically; ~1,100/yr carta across the population."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "Decreto 5142 (1960)",
+     "article": "Artículo 2 (otorgamiento)",
+     "role": "predecessor",
+     "in_force": "1960-10-13 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "DL 1094 (1975)",
+     "article": "Arts. 31, 41 (residente temporario → permanencia definitiva)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Arts. 13, 14",
+     "role": "cited",
+     "in_force": "today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Arts. 78-83 (post-2020)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 (D.O. 08.01.2016)",
+     "article": "Decreto 5142, Art. 2 inciso 2",
+     "kind": "amended",
+     "what_changed": "Expanded grant to children ≥14 of foreigners with >5 years residencia + definitive residence; added refugees' children. Did not change economic-migrant pathway.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "passage": "Con Ley 20888Art. ÚNICO N° 1 b)D.O. 08.01.2016 todo, también podrán solicitar carta de nacionalización los hijos de extranjeros que hayan cumplido 14 años de edad, tengan más de cinco años de residencia en el territorio de la República..."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior — cifras nacionalización 2010-2019 (Sept 2019)",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "sourcing_note": "Decree 5142 art. 2 wording and amendments read in full on LeyChile (1960 originals; DL 1432/1976 renuncia requirement; Ley 18.005/1981; Ley 20.888/2016). Practice evidence covers 2010-2019, not 2000-2005 — evidence for 2000/2005 is thin and implementation lower confidence.",
+   "sources_opened": [
+    {
+     "title": "Decreto 5142 — texto y versiones",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "title": "DL 1094 — texto e índices",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 — páginas in print",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Subsecretaría del Interior — cifras",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 citation (arts. 78-83 of Ley 21.325) postdates 1 Jan 2020; the correct 2020 basis is Decreto 5142 art. 2 + DL 1094 arts. 31/41. Answer 'Yes' is retained (same underlying pathway). Implementation 'Rarely; Usually' is non-standard; I rate Rarely–sometimes with low-medium confidence; the 2019 Subsecretaría figures cover 2010-2019, not 2000-2005.",
+   "confidence": "medium",
+   "notes": "Pathway is practical via permanencia definitiva (effectively unlimited residence) — low rate, not zero."
+  },
+  "q67": {
+   "question_id": 67,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "DL 1094 arts. 34-40 (asilados/refugiados: visación de residente con asilo político, with permanencia definitiva after residence; art. 42) + Decreto 5142 art. 2 (18 yrs + >5 yrs residencia + permanencia definitiva). Pathway exists; no statistics; recognition under DL 1094 regime was not systematic."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same DL 1094 + Decreto 5142 regime; Ley 20.430 (2010) not yet in force; no data on carta concedida to asylum-seekers/refugees in this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 20.430 (published 15.04.2010) repeals DL 1094 refugee provisions and Decreto 837 (17.02.2011) art. 47 grants permanencia permanente to recognized refugees; pathway to carta under Decreto 5142 art. 2 is open; recognition rates ~3.2% (2010-2021), carta almost never observed."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same regime; no served statistics on cartas for refugees; recognition remains ~3.2%; carta almost never observed."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "DL 1094 (1975)",
+     "article": "Arts. 34-40 (asilados políticos y refugiados), arts. 41-42 (permanencia definitiva)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12 (refugee arts repealed by Ley 20.430)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "Ley 20.430, art. 49",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 837 (2011)",
+     "article": "Artículo 47 (permiso de residencia permanente)",
+     "role": "other_in_force",
+     "in_force": "2011-02-17 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 5142 (1960)",
+     "article": "Artículo 2",
+     "role": "predecessor",
+     "in_force": "1960-10-13 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Arts. 70, 84 (post-2020)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (D.O. 15.04.2010)",
+     "article": "Art. 49",
+     "kind": "repealed",
+     "what_changed": "Repealed, in relation to refugees, DL 1094's provisions (arts. 34-40), replaced by the new refugee regime (Ley 20.430 + Decreto 837/2011), under which recognized refugees obtain permanencia permanente — opening the same citizenship pathway as other permanent residents.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "NOTA Núm. 1.094.- ... El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    },
+    {
+     "date": "2011-02-17",
+     "instrument": "Decreto 837 (2011)",
+     "article": "Artículo 47",
+     "kind": "new_instrument",
+     "what_changed": "Regulates the refugee status: recognized refugees (and families) receive a permiso de residencia permanente, equivalent to permanencia definitiva, enabling them to apply for carta de nacionalización under Decreto 5142 art. 2.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+     "passage": "Artículo 47.- Documentación de residencia. A las personas a quienes se les haya reconocido la condición de refugiado y sus familias, se les otorgará un permiso de residencia permanente..."
+    }
+   ],
+   "repealed_search": "No repealed protection found: a citizenship pathway for humanitarian migrants existed throughout 2000-2020 — DL 1094 arts. 34-42 (2000) and Ley 20.430/Decreto 837 art. 47 (from 2010-2011), both feeding into Decreto 5142 art. 2. Refugee recognition provisions of DL 1094 were replaced in 2010 by Ley 20.430, but the pathway (permanente residencia → carta) survived.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "La Tercera / ACNUR — refugiados en Chile, 2010–2021 (~3.2% aprobación)",
+     "url": "https://www.latercera.com/nacional/noticia/refugiados-en-chile-desde-2010-solo-32-de-las-solicitudes-se-han-aprobado/AL5ECURXTZAUDI32B2DXATWZ6U/",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Subsecretaría del Interior — cifras carta nacionalización 2010-2019 (2019)",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "sourcing_note": "Decreto 5142 versioned history read; Ley 20.430/Decreto 837 text read. Practice evidence is thin — UNHCR/La Tercera figures on refugee recognition (~3.2%); Carta grants not broken down by refugee status. Implementation low confidence.",
+   "sources_opened": [
+    {
+     "title": "DL 1094 — texto e índices",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 (versión 2022)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 20.430 — texto",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Decreto 837 (reglamento Ley 20.430) — artículo 47",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11"
+    },
+    {
+     "title": "La Tercera — tasa de aprobación refugio 2010-2021",
+     "url": "https://www.latercera.com/nacional/noticia/refugiados-en-chile-desde-2010-solo-32-de-las-solicitudes-se-han-aprobado/AL5ECURXTZAUDI32B2DXATWZ6U/"
+    },
+    {
+     "title": "Subsecretaría del Interior — cifras nacionalización 2010-2019",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 answer 'No' cites art. 70 of Ley 21.325 (in force Feb 2022, postdates 2020) and is not its 2020 basis. The pre-2022 regime (DL 1094 arts. 34-42, Decreto 5142 art. 2, and from 2010 Ley 20.430 + Decreto 837 art. 47) provides the pathway in all relevant years. The starting answer is wrong on the law; 'Yes' is recorded with the concern noted.",
+   "confidence": "medium",
+   "notes": "In the 2021 text, Art. 42 of DL 1094 (2-year residence for asilados políticos) was part of the repealed refugee package; verification of its exact content from secondary sources only — flagged in sourcing note."
+  },
+  "q69": {
+   "question_id": 69,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "DL 1094 art. 32 (spouse of Chilean = residente temporario) → permanencia definitiva (arts. 31, 41-42) → Decreto 5142 art. 2 (18 yrs + >5 yrs + permanencia definitiva + renuncia). Family-specific shortcut absent in 5142; no statistics."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same regime; Ley 20.430/Decreto 837 not yet in force for refugees' family linkage; no data on carta for family migrants."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same regime; Ley 20.888 pending (2016). Subinterior figures (11,246 cartas in 2010-2019) indicate ~1,100/yr — low rate across the population; family-linked grants not broken out."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same regime; Ley 20.888 (08.01.2016) adds 14-year-olds and children of recognized refugees; carta ~1,100/yr across population; family-linked grants not broken out."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "reconstructed_from_amending_acts",
+   "provisions": [
+    {
+     "instrument": "Decreto 5142 (1960)",
+     "article": "Artículo 2",
+     "role": "predecessor",
+     "in_force": "1960-10-13 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "DL 1094 (1975)",
+     "article": "Arts. 31, 32, 41-42",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Código Civil",
+     "article": "Art. 133 (referenced in Ley 21.325 art. 85, post-2020)",
+     "role": "other_in_force",
+     "in_force": "today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (2021)",
+     "article": "Art. 85 (post-2020)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 (D.O. 08.01.2016)",
+     "article": "Decreto 5142, Art. 2",
+     "kind": "amended",
+     "what_changed": "Expanded grant: children of foreigners ≥14 with >5 years residencia + definitive residence; children of recognized refugees (noquisito). Added a family-linked route but the core pathway (5-year residence) unchanged.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "passage": "Los Ley 20888Art. ÚNICO N° 1 c)D.O. 08.01.2016 menores de 18 años, cuyo padre o madre tenga la calidad de refugiados reconocidos por Chile, podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior — cifras carta nacionalización 2010-2019 (Sept 2019)",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "sourcing_note": "Decreto 5142 Art. 2 and its amendments read in full on LeyChile. Family-linked grants not broken out; implementation low-medium confidence; no data 2000-2005.",
+   "sources_opened": [
+    {
+     "title": "Decreto 5142 — texto y versiones",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "title": "DL 1094 — texto e índices",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 (versión 2022)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Subsecretaría del Interior — cifras",
+     "url": "https://subinterior.gob.cl/noticias/2019/09/24/nuevos-chilenos-reciben-sus-cartas-de-nacionalizacion-en-la-moneda/"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2020 citation (Art. 85 of Ley 21.325, Codice Civil art. 133) postdates 1 Jan 2020; the correct 2020 basis is Decreto 5142 art. 2 + DL 1094 family provisions (art. 32). Answer 'Yes' retained. Implementation 'Rarely; Usually' is non-standard; rated Rarely–Sometimes with low-medium confidence (family-linked breakdown unavailable).",
+   "confidence": "medium",
+   "notes": "The 2016 expansion (14-year-olds) is a family-linked niche; the core pathway existed since 1960."
+  }
+ },
+ "meta": {
+  "turns": 31,
+  "calls": 34,
+  "searches": 15,
+  "reads": 19,
+  "out_tokens": 22726,
+  "peak_context": 51075,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 376
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 70 | Artículo 78 | Artículo 79 | Artículo 80 | Artículo 81 | Artículo 82 | Artículo 83 | Artículo 85 | Artículo 86 | Artículo 88"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=2671894",
+   "find": "Artículo 70"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 70 | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 88"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 70 | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 88"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 70 | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 8 | nacionalización | pérdida"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 3"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://www.camara.cl/verDoc.aspx?prmID=312781&prmTipo=DOCUMENTO_COMISION",
+   "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88 | Artículo 70"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "Artículo 70 | Artículo 78 | Artículo 79 | Artículo 80 | Artículo 81 | Artículo 82"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "Subcategorías"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "refugiado | refugiados | permanente"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=9740639",
+   "find": "Artículo 34"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "Artículo 41 | Artículo 34 bis | Artículo 42 | Artículo 43"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 32"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Texto Original | 2016 | Intermedio | Historia de la Ley"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "nacionalidad | naturalización | nacionalizar"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=9112573&idVersion=2022-01-11",
+   "find": "Artículo 47"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículos 78 79 80 81 82 83 nacionalidad",
+  "Chile Decreto Ley 1094 artículos nacionalidad naturalización 1975",
+  "\"Artículo 85\" \"Ley 21.325\" nacionalización esposo",
+  "\"Artículo 86\" \"Ley 21.325\" pérdida nacionalidad",
+  "Chile Decreto Ley 747 nacionalidad 1974 código de la nacionalidad",
+  "\"Artículo 70\" \"Ley 21.325\" \"refugiado\" nacionalización",
+  "\"Artículo 86\" nacionalización \"impedimentos\" 21.325 texto",
+  "Ley 20.430 Chile refugiados nacionalidad residencia definitiva artículo",
+  "Decreto Ley 1094 Chile Artículo 41 \"permanencia definitiva\"",
+  "Decreto Ley 1094 Chile Artículo 37 refugiado asfilo político texto",
+  "Decreto 837 Chile 17 febrero 2011 artículo permiso residencia permanente refugiados nacionalización",
+  "Chile ley 12.927 6 agosto 1958 delitos",
+  "DL 1094 \"mujer extranjera, casada con chileno\" artículo 32",
+  "Chile número de cartas de nacionalización otorgadas 2010 2015 Migraciones estadística",
+  "Chile refugiados reconocidos Ley 20.430 2014 2015 cifras nacionalidad"
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "name": "back2000-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1094 (1975), reglamento DS 597 (1984): no provision prohibits confiscation of identity documents by anyone; indeed the regime contemplated retention of travel documents (art. 82/83 of DL 1094 — 'retención de la documentación de viaje', devuelta al zarpe — and the 'tarjeta de extranjero infractor' regime, documented in a 2014 UChile thesis). No practice evidence found for 2000; confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1094/DS 597 regime as 2000 (unchanged; Ley 20.430 not yet in force). No practice evidence found for 2005; confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1094/DS 597 regime (Ley 20.430 2010 did not prohibit document retention for migrant workers). No practice evidence found for 2010 specifically; the 2014 UChile thesis documents the retention practice of that period. Confidence low-medium."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1094/DS 597 regime (derogation only in February 2022). Document-retention practice documented around that time: 2014 UChile thesis; late-2018 press on retention of cédulas. Confidence low-medium."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1094 (1975), estableciendo normas sobre extranjeros en Chile",
+     "article": "arts. 52-53 (cédula de identidad), art. 82-83 (control/expulsión, retención de documentación)",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984), reglamento de DL 1094",
+     "article": "art. 8 (documentos idóneos), arts. sobre retención de documentación y control",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Código Penal chileno (1874)",
+     "article": "arts. 199-205 (falsificación de pasaportes), 242-245 (infidelidad en la custodia de documentos)",
+     "role": "other_in_force",
+     "in_force": "1874 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325, de Migración y Extranjería (2021)",
+     "article": "art. 21 (debido proceso)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today (post-2020; MRD's 2023 citation)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 296/2022 (reglamento de Ley 21.325)",
+     "article": "art. 177",
+     "role": "cited",
+     "in_force": "2022-02-12 to today (post-2020; MRD's 2023 citation)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1094",
+     "article": "arts. 52-53",
+     "kind": "enacted",
+     "what_changed": "Established the foreigner-control regime: foreigners over 18 (excluding tourists and official residents) must register and obtain a cédula de identidad with validity equal to their visación. Notably, no right not to have identity documents confiscated; art. 82/83 and the reglamento contemplated retention of travel documents of infractores.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idParte=0&idVersion=2022-02-12",
+     "passage": "Artículo 52.- Los extranjeros mayores de 18 años, con excepción de los turistas y residentes oficiales, deberán inscribirse... Artículo 53.- ...los extranjeros obligados a registrarse... deberán solicitar cédula de identidad dentro del plazo señalado en el artículo 52..."
+    },
+    {
+     "date": "1984-11-24",
+     "instrument": "Decreto Supremo 597",
+     "article": "art. 8 (documentos idóneos)",
+     "kind": "enacted",
+     "what_changed": "Reglamento under DL 1094; expressly contemplated 'previa retención de la documentación de viaje, la que será devuelta a su titular al momento de viaje o zarpe de la nave o aeronave'.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516",
+     "passage": "...la cual permitirá el desembarco previa retención de la documentación de viaje, la que será devuelta a su titular al momento..."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "arts. 1-13",
+     "kind": "new_instrument",
+     "what_changed": "New refugee protection regime; does not prohibit document retention for migrant workers.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "passage": "Artículo 1°.- Las disposiciones de esta ley se aplicarán a los solicitantes de la condición de refugiado o a los refugiados, desde que se..."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 (2021) / Decreto 296/2022",
+     "article": "arts. 21, 177",
+     "kind": "repealed",
+     "what_changed": "DL 1094 derogated and replaced by Ley 21.325 (2021), in force 2022-02-12; DS 296/2022 reglamento. Post-2020; recorded for the starting-answer citation (Ley 21.325 art. 21 is about due process, not document confiscation).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "Esta norma ha sido derogada el 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Searched DL 1094 and its reglamento DS 597 (1984) and the 2014 UChile thesis for any protection against confiscation/retention of identity documents between 2000 and 2020. Found no such protection: the regime contemplated document retention (travel documents returned at zarpe; 'tarjeta de extranjero infractor') and the Código Penal only penalises falsification and custodia of documents by public officers (arts. 199-205, 242-245), not destruction/retention by anyone. No earlier protection found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "La retención de documentos en el Decreto Ley 1094 y la tarjeta de extranjero infractor (UChile thesis)",
+     "url": "https://repositorio.uchile.cl/handle/2250/129982?show=full",
+     "year": 2014,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Ni la cédula ni el celular pueden ser retenidos por la autoridad (Diario La Nación)",
+     "url": "https://lanacionweb.com/nacional/ni-la-cedula-ni-el-celular-pueden-ser-retenidos-por-la-autoridad/",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2020 starting answer cites Ley 21.325 art. 21 and DS 296/2022 art. 177 (both 2022), which postdate the 2020 date; the 2020 answer therefore rests on DL 1094 (arts. 52-53) and the reglamento DS 597/1984. The pre-2022 texts were read via the LeyChile consolidated text and its version list; the retention provisions were not fully re-read line by line. No ruling found; DL 1094 repealed 2022-02-12. Practice evidence for 2000-2010 is thin.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1094 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 arts 52-53 (BCN imprimir)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idParte=0&idVersion=2022-02-12"
+    },
+    {
+     "title": "Decreto Supremo 597 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    },
+    {
+     "title": "Ley 20.430 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido"
+    },
+    {
+     "title": "Ley 21.325 (BCN imprimir)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2024-02-20"
+    },
+    {
+     "title": "UChile thesis: retención de documentos en DL 1094",
+     "url": "https://repositorio.uchile.cl/handle/2250/129982?show=full"
+    },
+    {
+     "title": "Código Penal (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('No', citing Ley 21.325 art. 21 and DS 296/2022 art. 177) cites provisions that entered into force only in 2022, after the 1 January 2020 date. On 2020-01-01 the governing regime was DL 1094 + DS 597, which also provided no such right; the 2020 answer is nonetheless correct, but the citation is misplaced. Additionally, Ley 21.325 (2021) art. 21 is about due process, not document confiscation.",
+   "confidence": "low",
+   "notes": "For 2020 the MRD wrote 'No'. 2023 MRD answer 'Yes' (post-2022 law) is consistent; no pre-2022 protection existed."
+  },
+  "q29": {
+   "question_id": 29,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 4.808 (1930, refundada 30-MAY-2000 by DFL 1) arts. 1-3, 29 and Ley 19.477 (1996) arts. 3-4: registration of births is a universal obligation, not nationality-conditioned. No practice evidence specific to 2000 found; rating from later/periodial practice (Registro Civil registration flow; 2018: 12% of registered children had foreign parents). Confidence low-medium."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions (DFL 1 2000; Ley 19.477 1996). No 2005 practice evidence found; rating from 2018 Registro Civil figure (12% of registered children had foreign parents). Confidence medium-low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force. Registration practice documented: Registro Civil registers births of foreign-parent children (2018 figure; ChileAtiende flow). Confidence medium."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions. 2018 Registro Civil data: 12% of children registered in 2018 had at least one foreign parent; migrant-parent birth registration is routine (ChileAtiende). Confidence medium."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 4.808 (1930), sobre Registro Civil",
+     "article": "art. 1-3, art. 29",
+     "role": "cited",
+     "in_force": "1930-02-10 to today (refundada by DFL 1, 2000-05-30)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "DFL 1 (2000), refundición de Código Civil + Ley 4.808",
+     "article": "tit. Registro Civil arts. (inscripción de nacimientos)",
+     "role": "other_in_force",
+     "in_force": "2000-05-30 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 19.477 (1996), Ley Orgánica del Servicio de Registro Civil e Identificación",
+     "article": "art. 3 (objeto), art. 4 (funciones: inscribir nacimientos)",
+     "role": "cited",
+     "in_force": "1996-10-19 to today",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "1930-02-10",
+     "instrument": "Ley 4.808",
+     "article": "arts. 1-3, 29",
+     "kind": "enacted",
+     "what_changed": "Organized Registro Civil; births inscribed without nationality distinction; art. 29 charges the parents/near relative/doctor or any adult with requiring the inscripción.",
+     "url": "https://www.suseso.cl/612/w3-propertyvalue-133847.html",
+     "passage": "Art. 29. Están obligados a requerir la inscripción las siguientes personas: 1.o El padre, si es conocido y puede declararlo; ... 3.o El médico o partera que haya asistido al parto..."
+    },
+    {
+     "date": "1996-10-19",
+     "instrument": "Ley 19.477",
+     "article": "arts. 3-4",
+     "kind": "enacted",
+     "what_changed": "Created the Servicio de Registro Civil e Identificación; charged it with registering births among 'actos y hechos vitales' and 'inscribir en el registro correspondiente los nacimientos'.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844",
+     "passage": "Artículo 3°.- El Servicio velará por la constitución legal de la familia y tendrá por objeto principal registrar los actos y hechos vitales... Artículo 4°.- Son funciones del Servicio: ... 2. Inscribir en el registro correspondiente los nacimientos, matrimonios y defunciones..."
+    },
+    {
+     "date": "2000-05-30",
+     "instrument": "DFL 1, Ministerio de Justicia",
+     "article": "Registro Civil (refundición de Ley 4.808)",
+     "kind": "replaced",
+     "what_changed": "Refundición of Ley 4.808 (and civil code); consolidated text in force from 2000.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986",
+     "passage": "FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL CODIGO CIVIL; DE LA LEY Nº4.808, SOBRE REGISTRO CIVIL..."
+    },
+    {
+     "date": "2004-05-17",
+     "instrument": "Ley 19.477 (modificación)",
+     "article": "art. 4",
+     "kind": "amended",
+     "what_changed": "Last modification of Ley 4.808 noted as 17-MAY-2004 (per leychile version note).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+     "passage": "Última modificación: 17-MAY-2004"
+    }
+   ],
+   "repealed_search": "Not applicable (answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Registro Civil detectó importante alza en inscripciones de niños con al menos un padre extranjero en 2018 (CNN Chile)",
+     "url": "https://www.cnnchile.com/pais/12-de-los-ninos-inscritos-en-el-2018-fueron-de-padres-extranjeros/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Inscripción de nacimiento — ChileAtiende",
+     "url": "https://www.chileatiende.gob.cl/fichas/3394-inscripcion-de-nacimiento",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DFL 1 (2000) and Ley 19.477 (1996) read via leychile version history and current consolidated text; Ley 4.808's 1930 text read via the LeyChile consolidated page. No rulings found. Practice evidence is largely 2018-2019-era, not 2000-2005.",
+   "sources_opened": [
+    {
+     "title": "Ley 4.808 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928"
+    },
+    {
+     "title": "Ley 4.808 art. 29 (SUSESO)",
+     "url": "https://www.suseso.cl/612/w3-propertyvalue-133847.html"
+    },
+    {
+     "title": "DFL 1 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=172986"
+    },
+    {
+     "title": "Ley 19.477 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844"
+    },
+    {
+     "title": "CNN Chile 2019",
+     "url": "https://www.cnnchile.com/pais/12-de-los-ninos-inscritos-en-el-2018-fueron-de-padres-extranjeros/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes) cites Ley 19.477 and Ley 4.808 art. 29 — both predate 2020 and continue in force; no misplacement.",
+   "confidence": "medium",
+   "notes": "Implementation ratings for 2000-2005 rest on late-period practice (thin)."
+  },
+  "q31": {
+   "question_id": 31,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "DL 1094 (arts. 52-53) requires cédula de identidad for foreigners >18 (excluding tourists and official residents); DS 597/1984 reglamento implements. Practice evidence thin for 2000 (no 2000 source found); rating from later practice (superdesalud 2018 data: cédula for extranjeros; Registro Civil issues). Confidence medium-low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same DL 1094/DS 597 regime. No 2005-specific practice source found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same regime; Ley 20.430 2010 concerns refugee status, not civil identity. Practice: superdesalud 2018 migration review (cédula de identidad para extranjeros issuance); Registro Civil 'primera obtención extranjero/a' flow."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same regime; 2018 Registro Civil figure (12% of registered children had foreign parents) and ChileAtiende cédula-for-foreigners flow show routine issuance."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "arts. 52-53 (cédula de identidad; inscripción 30 días; foreigners >18, excluding tourists and official residents)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984), reglamento",
+     "article": "art. 8+",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 21.325, de Migración y Extranjería (2021)",
+     "article": "arts. 43-45",
+     "role": "cited",
+     "in_force": "2022-02-12 to today (post-2020; MRD 2023 citation)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 296/2022",
+     "article": "reglamento: issuance of documents to foreigners with residency permits",
+     "role": "cited",
+     "in_force": "2022-02-12 to today (post-2020)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1094",
+     "article": "arts. 52-53",
+     "kind": "enacted",
+     "what_changed": "Mandatory foreigner registration and cédula de identidad for foreigners >18 (excluding tourists and official residents), validity = visación; permanencia definitiva cédula = 5 years. Children of foreigners born in Chile: cédula per registro civil (note 1.1).",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idParte=0&idVersion=2022-02-12",
+     "passage": "Artículo 52.- Los extranjeros mayores de 18 años, con excepción de los turistas y residentes oficiales, deberán inscribirse... Artículo 53.- ...los extranjeros obligados a registrarse... deberán solicitar cédula de identidad dentro del plazo señalado en el artículo 52..."
+    },
+    {
+     "date": "1984-11-24",
+     "instrument": "Decreto Supremo 597",
+     "article": "art. 8",
+     "kind": "enacted",
+     "what_changed": "Reglamento implementing DL 1094; identity/document requirements.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516",
+     "passage": "Artículo 8°.- Tendrán el carácter de documentos idóneos, los pasaportes auténticos y vigentes..."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "arts. 1-13",
+     "kind": "new_instrument",
+     "what_changed": "Refugee regime; does not change the civil identity/cédula mandate.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido",
+     "passage": "Artículo 1°.- Las disposiciones de esta ley se aplicarán a los solicitantes de la condición de refugiado o a los refugiados..."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 / Decreto 296/2022",
+     "article": "arts. 43-45, DS 296 reglamento",
+     "kind": "replaced",
+     "what_changed": "DL 1094 repealed; Ley 21.325 in force 2022-02-12 with documents for permiso de residencia (post-2020; MRD's 2023 citation).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "Esta norma ha sido derogada el 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Not applicable (answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migrantes un nuevo Chile (superdesalud 2018)",
+     "url": "https://www.superdesalud.gob.cl/difusion/665/articles-17136_recurso_1.pdf",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "ChileAtiende — Cédula de identidad para extranjeros",
+     "url": "https://www.chileatiende.gob.cl/fichas/3337-cedula-de-identidad-para-extranjeros-obtencion-y-renovacion",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1094 consolidated text and version history read; DFL 1 2000 refundición noted but not re-read in full. Practice sources are 2018-era; no 2000-2010 practice source found.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1094 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 arts 52-53 (BCN imprimir)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idParte=0&idVersion=2022-02-12"
+    },
+    {
+     "title": "Decreto 597 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    },
+    {
+     "title": "Ley 20.430 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=Diferido"
+    },
+    {
+     "title": "Superdesalud 2018",
+     "url": "https://www.superdesalud.gob.cl/difusion/665/articles-17136_recurso_1.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes) cites Ley 21.325 arts. 43-45 and the DS 296/2022 reglamento — both 2022 instruments that postdate 1 January 2020. The 2020 answer rests on DL 1094 arts. 52-53 and DS 597/1984, which give the same answer; no misplacement of the substance, but the cited provisions are post-2020.",
+   "confidence": "medium",
+   "notes": "Implementation for 2000-2005 is thin (no 2000-2010 practice source); 2015-era ratings from 2018 data."
+  },
+  "q33": {
+   "question_id": 33,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No protection of identity-document destruction in Chilean law in force 2000 (DL 1094/reglamento and Código Penal arts. 199-205, 242-245; no general prohibition against destruction/suppression of documents). No practice evidence found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. No practice evidence found for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime (Ley 20.430 2010 doesn't add such a protection). No practice evidence found for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. No practice evidence found for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Código Penal chileno (1874)",
+     "article": "arts. 199-205 (falsificación de pasaportes/certificados), arts. 242-245 (infidelidad en la custodia de documentos)",
+     "role": "other_in_force",
+     "in_force": "1874 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1094 (1975)",
+     "article": "arts. 52-53 (no destruction prohibition)",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1874-11-12",
+     "instrument": "Código Penal",
+     "article": "arts. 199-205, 242-245",
+     "kind": "enacted",
+     "what_changed": "Penalized falsification of pasaportes and custodia of documents by officials; no general destruction prohibition for migrants' identity documents.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+     "passage": "§ VI. De la falsificación de pasaportes, portes de armas i certificados. Artículo 199..."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "arts. 43-45",
+     "kind": "repealed",
+     "what_changed": "DL 1094 replaced (post-2020; starting answer 'No' cites the 2023/2020 legal sources). Still no protection of the destruction of migrant documents.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "Esta norma ha sido derogada el 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Searched Código Penal, DL 1094 and reglamento DS 597 (1984) for a protection against destruction of migrant identity documents (or 'suppression'/'destrucción de documentos' by any person) between 2000 and 2020. Found none: falsification/custodia provisions only (art. 199-205, 242-245), not a general destruction prohibition (the 2019 SciELO analysis notes Chile's law lacks an explicit destruction/supresión rule). No earlier protection found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "El documento como objeto material de las falsedades documentales (SciELO)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-33992019000100419",
+     "year": 2019,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Código Penal read via consolidated 2026 text; 1874 original not re-read. No rulings found. Practice evidence is law-only.",
+   "sources_opened": [
+    {
+     "title": "Código Penal (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984"
+    },
+    {
+     "title": "Decreto Ley 1094 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "SciELO article (Chilean criminal law on documents)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-33992019000100419"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (No) is correctly low for 2020; no starting misplacement — the MRD wrote 'No protection' and that holds pre-2020 too.",
+   "confidence": "medium",
+   "notes": ""
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 32,
+  "searches": 17,
+  "reads": 15,
+  "out_tokens": 25165,
+  "peak_context": 54576,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 518
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+   "find": "Artículo 29"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+   "find": "nacimiento|recién nacido|inscribir"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928&idVersion=2004-05-17",
+   "find": "Artículo 29|nacimiento lo hizo|plazo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=24928&idVersion=2004-05-17",
+   "find": "Artículo 29|inscripción|nacimiento"
+  },
+  {
+   "url": "https://www.suseso.cl/612/w3-propertyvalue-133847.html",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 21|identidad|document"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10193482",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 21|Cédula|cédula|document"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2024-02-20",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "confisc|incaut|retener|cédula"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idParte=0&idVersion=2022-02-12",
+   "find": "Artículo 52"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+   "find": "destruir|destroy|suprimir|ocultar|documento"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844",
+   "find": "Artículo|inscribir|nacimiento"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "modified versions|Modificaciones|Ley"
+  },
+  {
+   "url": "https://repositorio.uchile.cl/handle/2250/129982?show=full",
+   "find": "retención|document"
+  }
+ ],
+ "searches": [
+  "Ley 19.477 Registro Civil Chile Registro Civil ley",
+  "Chile Código Penal destruir documento artículo 424",
+  "Ley 4.808 Registro Civil Chile artículo 29",
+  "Decreto Ley 1.094 1975 Extranjería Chile versiones artículos",
+  "\"Ley 4.808\" \"Artículo 29\" inscripción nacimiento",
+  "Decreto Ley 1094 artículo identidad extranjero cédula ficha residencia",
+  "Decreto 296 de 2022 artículo 177 documentación",
+  "Ley 21.325 artículo 21 Chile",
+  "Chile Código Penal \"destruye\" OR \"destrucción\" documento artículo 423 424",
+  "Decreto Ley 1094 \"cédula de identidad\" reterner OR incaut OR retención",
+  "Chile DL 1094 retener pasaporte extranjero infractor tarjeta",
+  "Chile inscripción nacimiento hijos extranjeros Registro Civil 2018 2019",
+  "Chile servicio migraciones cédula extranjeros 2018 2019 registro extranjeros práctica",
+  "Decreto Ley 1094 chile modificó ley 19.748 OR ley 19.935 OR ley 20.442 OR ley 19.992 periodo 2000 2020",
+  "Decreto Supremo 597 1984 reglamento extranjeros Chile retención documentos infractores",
+  "DFL 1 30-MAY-2000 registro civil ley 4808 refundido",
+  "Ley 20.430 refugio Chile 2010 artículo"
+ ]
+}

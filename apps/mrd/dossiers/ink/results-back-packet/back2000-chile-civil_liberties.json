@@ -1,0 +1,298 @@
+{
+ "name": "back2000-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Constitution (DL 3.464, 1980) Art. 19 No. 6 was in force: 'La Constitución asegura a todas las personas: ... 6º.- La libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden público.' It covers all persons, migrants included. DL 1.094 has no religion clause. No practice evidence on migrants' religious freedom from this period was found, so the starting rating is carried over, with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same Art. 19 No. 6. The constitutional amendments the BCN version list shows for 2000-2003 (Leyes 19.672, 19.742, 19.876) are not shown to touch No. 6, and the current text of No. 6 is the same guarantee to 'todas las personas'. No practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same guarantee, carried into the consolidated text of the Constitution (DTO-100, 22-SEP-2005) unchanged in substance as far as the current text shows. Ley 20.430 (2010) on refugees adds nothing on religion. No practice evidence specific to this right."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same Art. 19 No. 6, unchanged; Ley 21.325 Art. 13 was not yet in force (2022). The only practice source (Pavez-Soto & Colomés 2018) is about arbitrary discrimination at border control, not religious practice. The rating is carried over, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto 100 (2005), texto refundido de la Constitución Política",
+     "article": "Art. 19 No. 6",
+     "kind": "replaced",
+     "what_changed": "DL 3.464's text was consolidated ('Esta norma ha sido refundida por DTO-100 ... 22-SEP-2005'). As far as the current text shows, the No. 6 guarantee to all persons was kept, so the indicator is not affected.",
+     "relied_on": [
+      "P2",
+      "P4",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of Art. 19 No. 6: 'La Constitución asegura a todas las personas ... la libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos'. They were in force throughout 2000-2020 and make no distinction by nationality. The 2020 answer cannot rest on Ley 21.325 Art. 13, which took effect only in February 2022; it rests on the Constitution alone, which did not change for this purpose. No event explains a different answer or rating on the earlier dates.",
+   "packet": "thin",
+   "missing": "The texts of the amending acts listed in the constitutional version history (Ley 19.672 of 2000, 19.742 of 2001, 19.876 of 2003, 20.050 of 2005) and the version history of DTO-100 from 2005 to 2020, to confirm that Art. 19 No. 6 was untouched. Practice evidence (INDH annual reports, US State Department religious freedom reports) on migrants' religious practice in 2000-2015.",
+   "confidence": "low"
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution Art. 19 No. 12 ('la libertad de emitir opinión y la de informar', assured to 'todas las personas') was in force for migrants and citizens alike. Ley 21.325 Art. 13, cited for 2023, did not exist. No practice evidence for this period; the starting rating is carried over."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same Art. 19 No. 12. The amendment the version list records for 25-AGO-2001 (Ley 19.742) concerned the same number, but the current text shows only a classification system for films and no restriction tied to nationality, so the holding of opinions was not affected. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same guarantee in the consolidated Constitution (DTO-100, 2005). No migrant-specific practice evidence on the holding of opinions."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same guarantee, unchanged. Pavez-Soto & Colomés (2018) documents discrimination at border control around 2015, not interference with opinions. The rating is carried over, low to medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-08-25",
+     "instrument": "Ley 19.742 (amending the Constitución Política)",
+     "article": "Art. 19 No. 12 (per its subject; content not shown in packet)",
+     "kind": "amended",
+     "what_changed": "The version list records 'LEY 19742 MINISTERIO SECRETARÍA GENERAL DE GOBIERNO 25-AGO-2001'. The current No. 12 reads 'La ley regulará un sistema de calificación para la exhibición de la producción cinematográfica'. The change applies to everyone, migrants and citizens alike, and does not touch the freedom to hold opinions.",
+     "relied_on": [
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Art. 19 No. 12 assures 'a todas las personas' the freedom to express opinions and to inform. In force throughout the period, it makes no distinction for foreigners, so the 2020 'Yes' rests on the Constitution: Ley 21.325 was not in force in 2020. No amendment shown changed what migrants could hold or believe relative to citizens.",
+   "packet": "thin",
+   "missing": "The texts of Ley 19.742 (2001) and Ley 20.050 (2005), and the DTO-100 version history to 2020, to confirm what was amended in No. 12. DL 1.094 Arts. 15-17 (refusal of entry and expulsion of foreigners who propagate certain doctrines) were not shown in the packet. Practice sources for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The starting answer for 2020 is 'No', and no event between 2000 and 2020 changed what the law provided to migrants on expression. Constitution Art. 19 No. 12 covered all persons throughout; DL 1.094 was in force throughout. The answer therefore stays at 'No' (see the concern in the reason)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 19.742 (in force 25-AGO-2001, per the version list) replaced film censorship with classification for everyone. It creates no migrant-specific protection or restriction, so it does not move the answer away from the starting answer."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change: same Constitution (consolidated 2005) and DL 1.094 regime."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change: same Constitution and DL 1.094 regime; Ley 21.325 was not yet in force."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-08-25",
+     "instrument": "Ley 19.742 (amending the Constitución Política)",
+     "article": "Art. 19 No. 12",
+     "kind": "amended",
+     "what_changed": "The version list records the amendment of 25-AGO-2001. The current No. 12 provides for a 'sistema de calificación' of films. The change is general and not migrant-specific, so it does not alter the answer.",
+     "relied_on": [
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The starting answer 'No' is kept because no dated event between 2000 and 2020 changes migrants' expression rights. Concern about the starting answer: it looks inconsistent. Its own citation names Art. 19 No. 12, which assures 'a todas las personas' the freedom 'de emitir opinión y la de informar, sin censura previa', and the MRD codes q83 (opinion) 'Yes' on the same provision. The 'No' may reflect DL 1.094's entry bans and expulsion grounds for foreigners who propagate certain doctrines, but that text was not shown in the packet.",
+   "packet": "thin",
+   "missing": "DL 1.094 Arts. 15-17 and 63 (as in force 2000-2020) on banning entry and expelling foreigners for propagating doctrines, which would explain the 'No'. The texts of Ley 19.742 (2001) and Ley 20.050 (2005). The DTO-100 version history.",
+   "confidence": "low"
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Starting answer 'No' (the MRD considers that irregular migrants cannot join unions). Constitution Art. 19 No. 15 ('El derecho de asociarse sin permiso previo') covered all persons throughout 2000-2020. No event between 2000 and 2020 is shown to have created or removed migrant-specific union rights, so the answer stays 'No'."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change in Art. 19 No. 15 or the DL 1.094 regime shown in the packet."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change. Ley 20.430 (2010) on refugees is not shown to add any association rights."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.500 (2011) on associations was in force (its 'Todas las personas tienen derecho a asociarse libremente' was not verified on a read page). It is general and does not address union membership of irregular migrants. Answer unchanged."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "The starting answer rests on the MRD's view that irregular migrants cannot join trade unions. No dated event in 2000-2020 is shown to have altered that, and the researcher's search for a repealed protection (Código del Trabajo, DL 1.094) found none. So the answer is 'No' on every date. Concern about the starting answer: no provision excluding irregular migrants from unions was found, and Art. 19 No. 15 assures association to 'todas las personas'. The 'No' may be inaccurate, but a disagreement with the first coder is not a change in the law.",
+   "packet": "thin",
+   "missing": "Código del Trabajo Book III (sindicatos) as in force 2000-2020 and DL 1.094 / DS 597 provisions on work by foreigners without a visa, to confirm or refute the exclusion of irregular migrants. The text of Ley 20.500 Art. 1 and its date of entry into force.",
+   "confidence": "low"
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution Art. 19 No. 13: 'El derecho a reunirse pacíficamente sin permiso previo y sin armas', assured to all persons and in force throughout. The starting rating 'Effectively Never; Sometimes' is not an allowed option; its midpoint 'Rarely' is used. No practice evidence for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same Art. 19 No. 13. The amendments in the version list (2000-2005) are not shown to touch it. No practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same guarantee in the consolidated Constitution (DTO-100, 2005). No migrant-specific practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same guarantee; Ley 21.325 was not yet in force. No practice source on migrants' assemblies around 2015 (Pavez-Soto & Colomés covers border control only). The rating is carried over, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2005-09-22",
+     "instrument": "Decreto 100 (2005), texto refundido de la Constitución Política",
+     "article": "Art. 19 No. 13",
+     "kind": "replaced",
+     "what_changed": "The Constitution was consolidated by DTO-100. The current No. 13 still guarantees peaceful assembly without prior permission to all persons, so there is no effect on the indicator.",
+     "relied_on": [
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of Art. 19 No. 13: 'La Constitución asegura a todas las personas ... El derecho a reunirse pacíficamente sin permiso previo y sin armas'. They were in force throughout 2000-2020, with no distinction for foreigners, so the 2020 'Yes' rests on the Constitution alone (Ley 21.325 was not in force). The MRD's 2020 rating pairs two non-neighbouring levels, which is not an allowed option; 'Rarely' is used as its midpoint. Without practice evidence for the earlier periods, it is carried over unchanged.",
+   "packet": "thin",
+   "missing": "Practice evidence for 2000-2015 on migrants' demonstrations (INDH reports, press). The DTO-100 version history for No. 13 to 2020. DL 1.094 expulsion grounds as applied to foreigners taking part in protests.",
+   "confidence": "low"
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Only Constitution Art. 19 No. 2 ('Ni la ley ni autoridad alguna podrán establecer diferencias arbitrarias') applied, a general equality clause. DL 1.094 contains no non-discrimination clause, and Ley 20.609 did not yet exist. No prohibition of discrimination on grounds of migrant status."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same situation: general equality clause only, no specific prohibition."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same situation. Ley 20.430 (2010) covers refugees only and is not shown to prohibit discrimination on grounds of migrant status."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.609 (published and in force 24-JUL-2012) prohibits arbitrary discrimination based on, among other grounds, 'la nacionalidad'. The MRD's 2020 answer is 'No' with this same law in force, so the answer stays 'No' for 2015. Migrant status as such is not listed; Ley 21.325 Art. 13 came only in 2022."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2012-07-24",
+     "instrument": "Ley 20.609, Establece medidas contra la discriminación",
+     "article": "Art. 2",
+     "kind": "new_instrument",
+     "what_changed": "It created the definition of 'discriminación arbitraria' (grounds including 'la raza o etnia, la nacionalidad') and a judicial action (Art. 3). Nationality is a ground, but migrant or immigration status is not. The 2020 starting answer ('No') was coded with this law in force, so it does not change the answer.",
+     "relied_on": [
+      "E1",
+      "P12"
+     ]
+    }
+   ],
+   "reason": "No national law in force between 2000 and 2020 named migrant or immigration status as a prohibited ground. Art. 19 No. 2 is a general equality clause, and Ley 20.609 Art. 2 lists 'la nacionalidad' but not migrant status. The explicit protection came with Ley 21.325 Art. 13 ('cualquiera que sea su etnia, nacionalidad o idioma'), in force February 2022, which explains the MRD's 'Yes' in 2023. Concern about the starting answer: Ley 20.609's 'nacionalidad' ground could be read as reaching migrants from 2012, but the 2020 answer is kept.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 85,
+  "out_tokens": 9693,
+  "tokens": {
+   "input": 1254,
+   "output": 9693,
+   "cache_read": 75978,
+   "cache_write": 81763
+  },
+  "cost_usd": 0.8626
+ },
+ "opened": [],
+ "searches": []
+}

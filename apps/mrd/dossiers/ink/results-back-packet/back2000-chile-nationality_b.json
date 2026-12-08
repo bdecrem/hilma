@@ -1,0 +1,207 @@
+{
+ "name": "back2000-chile-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 5.142 (1960), art. 2, as amended by DL 1.432 (1976), made it a condition of the carta de nacionalización that the foreigner 'renuncie a su nacionalidad de origen, o a cualquier otra adquirida o que pudiere corresponderle'. The original 1960 text already required renunciation 'por instrumento otorgado ante notario público' (P10). No practice evidence was found; the lowest option means implementation does not apply."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "The renunciation clause of Decreto 5.142 art. 2 was unchanged. The LeyChile annotations show no amendment to it between the 1976 DL 1.432 annotation and the end of the decree's history. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "Same renunciation requirement in Decreto 5.142 art. 2. No relevant amendment, and no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "Same text. Ley 20.888 (D.O. 08.01.2016) later added the permanencia definitiva requirement and provisions for minors, but left the renunciation clause intact. It took effect after this date and does not change the answer for 2020 either."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888, amending Decreto 5.142 (1960) on nacionalización de extranjeros",
+     "article": "Art. 2 (Ley 20.888 Art. Único N° 1 a)-c))",
+     "kind": "amended",
+     "what_changed": "Added the requirement to hold a permiso de permanencia definitiva and provisions for children of foreigners aged 14 or over and for children of refugees. The sentence 'Será requisito para la concesión de la carta de nacionalización que el extranjero renuncie a su nacionalidad de origen...' (annotated DL 1432 1976 ART 2°) was left untouched, so this amendment does not affect the indicator.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    },
+    {
+     "date": "1960-10-29",
+     "instrument": "Decreto 5.142 (1960), texto refundido de las disposiciones sobre nacionalización de extranjeros",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "The original text required renunciation of the nationality of origin before a notary. DL 1.432 (1976) reworded this into the clause in force throughout 2000-2020. This predates the window and is the basis of the 'No' on every date.",
+     "relied_on": [
+      "E1",
+      "P10",
+      "P15",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The deciding words are in Decreto 5.142 art. 2, in force throughout 2000-2020: 'Será requisito para la concesión de la carta de nacionalización que el extranjero renuncie a su nacionalidad de origen, o a cualquier otra adquirida o que pudiere corresponderle.' The LeyChile annotations show that this sentence dates from DL 1.432 (1976). Ley 20.888 (2016) amended other parts of art. 2 only. Starting-answer concern: the MRD's own citation names the 1958 Chile–Spain dual-nationality convention as an exception. If that convention is directly applicable, the answer 'Conditional' may fit better on every date. Its text was not read, so the starting answer is kept.",
+   "packet": "thin",
+   "missing": "The 1958 Chile–Spain dual-nationality convention (Decreto 569) and its status in Chilean law. The full LeyChile version list of Decreto 5.142, to confirm that no version between 1976 and 2016 altered the renunciation clause. The version of Constitution art. 10/11 in force before Ley 20.050 (2005). Any practice evidence on renunciation in naturalisation files.",
+   "confidence": "medium"
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually",
+     "basis": "In the version of DL 1.094 in force on 2000-01-01 (LeyChile, P4), art. 81 subjects foreigners who entered irregularly or overstayed to control 'mientras se regulariza su estada o se dispone la aplicación de las sanciones correspondientes'. Art. 91 gives the Ministerio del Interior, through the Departamento de Extranjería, the task of applying the decree law. The researcher names a 1998 regularisation process (press), but did not open that source, so there is no practice evidence I can verify. The rating keeps the starting level."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually",
+     "basis": "The version of DL 1.094 in force from 31 May 2002 applied. The art. 81 text is the same in the 2000 and 2011 versions read, so it was unchanged. No verified practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually",
+     "basis": "Arts. 81 and 91 were unchanged. Ley 20.430 (in force 15 April 2010) repealed only the refugee provisions, and it came after this date. A 2007-2008 extraordinary regularisation is reported (press and a Cámara report the researcher did not open), so it is unverified."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually",
+     "basis": "The version of 8 April 2011 (after Ley 20.507) stayed in force until 11 February 2022 with art. 81 unchanged (P3, P2 version table). No verified practice evidence for this period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Decreto Ley 1.094 (1975), version of 31 May 2002 (amending law not read; Ley 19.806 appears in the list of modifying laws' histories)",
+     "article": "multiple",
+     "kind": "amended",
+     "what_changed": "New version of DL 1.094 from 31 May 2002. Art. 81 reads the same in the 2000 (P4) and 2011 (P3) versions, so this amendment did not touch the regularisation wording.",
+     "relied_on": [
+      "E4",
+      "P2",
+      "P4",
+      "P3"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (refugees)",
+     "article": "Art. 49 (per the LeyChile note on DL 1.094)",
+     "kind": "amended",
+     "what_changed": "Repealed DL 1.094's provisions 'en todo aquello que guarde relación con los refugiados'. It does not touch art. 81 or 91, or regularisation of irregular migrant workers.",
+     "relied_on": [
+      "E2",
+      "P2"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (trafficking and smuggling)",
+     "article": "multiple",
+     "kind": "amended",
+     "what_changed": "Amended DL 1.094 and created the version in force from 8 April 2011 to 11 February 2022. Art. 81 in that version is identical to the 2000 text, so the indicator is not affected.",
+     "relied_on": [
+      "E3",
+      "P2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The deciding words are in DL 1.094 art. 81, identical in the versions of 2000-01-01 and 2011-04-15 (the 2011 version lasted until 2022): irregular entrants and overstayers are held under control 'mientras se regulariza su estada'. Art. 91 gives the Interior Ministry the task of applying the decree law. No version transition (2002, 2010, 2011) changed these articles, so the starting 'Yes' holds on every date. Implementation keeps the starting level because none of the named practice sources (1998 and 2007-08 regularisations) was actually read.",
+   "packet": "thin",
+   "missing": "The regularisation provisions of the reglamento, DS 597 (1984). The amending law of the 31 May 2002 version. Practice sources covering irregular migrant workers in each period: documentation of the 1998 and 2007-2008 extraordinary regularisations, Departamento de Extranjería data on change-of-status grants, and INDH or UN reports of around 2010-2015.",
+   "confidence": "low"
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution art. 10 N° 1 excluded children of foreigners in their government's service and children of 'extranjeros transeúntes' from ius soli. It gave them only the right to opt ('podrán optar por la nacionalidad chilena'). Decreto 5.142 art. 10 regulated that option. Neither instrument guarantees nationality to those who would otherwise be stateless, and DL 1.094 contains no such clause. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same position: the right to opt only, and no statelessness safeguard in statute. The pre-2005 constitutional wording was not read; the current art. 10 N° 1 wording has the same exception and option."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change found. Ley 20.430 (2010) concerns refugees, not nationality."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change found. The express safeguard ('Cualquier persona nacida en el territorio nacional ... que de otro modo fuese apátrida, será considerada como chilena por nacimiento') came only with Ley 21.325 art. 173, in force 12 February 2022."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 173",
+     "kind": "new_instrument",
+     "what_changed": "Introduced the rule that a person born in Chile who falls within the art. 10 N° 1 exceptions and would otherwise be stateless 'será considerada como chilena por nacimiento'. It came after the 2000-2020 window, which explains the MRD's 2023 'Yes' but not any earlier date.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Before Ley 21.325 art. 173 (in force 2022), the only route was the option under Constitution art. 10 N° 1 ('podrán optar por la nacionalidad chilena'), regulated by Decreto 5.142 art. 10. That is a right to opt, with no guarantee for persons who would otherwise be stateless. I found no statute in the material that guaranteed such nationality between 2000 and 2020, so 'No' holds on every date. Possible concern: Chile's 2018 accession to the 1961 Convention on the Reduction of Statelessness, and the Supreme Court's case law of the 2010s that children of irregular migrants are not children of 'transeúntes', could bear on 2020. Neither was in the material, so the starting answer is kept.",
+   "packet": "thin",
+   "missing": "The LeyChile version history of Constitution art. 10 (including Ley 20.050 of 2005). Chile's accession to the 1954 and 1961 statelessness conventions and whether they are directly applicable. Corte Suprema rulings of about 2014-2019 on the 'extranjero transeúnte' exception, and the Registro Civil's change of criteria. Practice reports by UNHCR, INDH or Clínica Jurídica on the 'hijo de extranjero transeúnte' registrations.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 54,
+  "out_tokens": 6219,
+  "tokens": {
+   "input": 1245,
+   "output": 6219,
+   "cache_read": 38776,
+   "cache_write": 44996
+  },
+  "cost_usd": 0.4918
+ },
+ "opened": [],
+ "searches": []
+}

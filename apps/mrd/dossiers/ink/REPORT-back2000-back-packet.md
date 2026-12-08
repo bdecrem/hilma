@@ -23,6 +23,24 @@ Different answers:
 - q119 (health_housing) 2000-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "No"
 - q123 (health_housing) 2000-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "No"
 
+## Chile
+
+- Chunks run: 17 of 18. Indicators graded: 60 (Opus answered 64).
+- Same protection answer as Opus: **235 of 240 (98%)** (four dates per indicator).
+- Answers Opus has changing: 1 (q13). Opus on Inkmini's packets has the same change for **1**.
+- Changes Opus on Inkmini's packets has where Opus has none: **1** (q77).
+- Same implementation rating: 201 of 240 (84%). Same value on the instrument's change scale: 50 of 60 (83%).
+- Dated events (amendments, repeals, rulings) Opus recorded: 177; Opus on Inkmini's packets recorded an event with the same law number or month for **49 of 177 (28%)**. Opus on Inkmini's packets recorded 101 events, 56 with no counterpart in Opus's.
+- Time: 18 min, $10.32 at API prices. Opus alone on all 18 chunks: $39.76, 866 min.
+- Opus called the packet thin for 53 of 60 (q9, q11, q13, q15, q17, q3, q5, q7, q27, q31, q33, q21, q23, q25, q35, q37, q39, q41, q43, q47, q51, q63, q65, q67, q69, q71, q133, q137, q93, q81, q83, q85, q87, q89, q73, q75, q77, q79, q109, q111, q95, q97, q99, q103, q135, q101, q113, q115, q117, q119, q123, q125, q127).
+
+Different answers:
+- q77 (family) 2015-01-01: Opus "No" · Opus on Inkmini's packets "Conditional"
+- q119 (health_housing) 2000-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "Yes, for all visa types (including irregular migrants)"
+- q119 (health_housing) 2005-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "Yes, for all visa types (including irregular migrants)"
+- q119 (health_housing) 2010-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "Yes, for all visa types (including irregular migrants)"
+- q119 (health_housing) 2015-01-01: Opus "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)" · Opus on Inkmini's packets "Yes, for all visa types (including irregular migrants)"
+
 ## Together
 
-Same answer 218 of 228 (96%); Opus's changes found 2 of 7; changes invented 3; Opus's events found 114 of 212 (54%); 22 min, $11.87 against $37.08 for Opus alone.
+Same answer 453 of 468 (97%); Opus's changes found 3 of 8; changes invented 4; Opus's events found 163 of 389 (42%); 40 min, $22.19 against $76.84 for Opus alone.

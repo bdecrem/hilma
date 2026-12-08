@@ -1,0 +1,400 @@
+{
+ "name": "back2000-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Law: Constitution art. 19 n°9 (in force since 1980) protects 'el derecho a la protección de la salud' and 'el libre e igualitario acceso a las acciones de promoción, protección y recuperación de la salud' for all persons — a general principle reaching migrants plus no migrant-specific right. Pre-2012 there was no specific migrant health provision (Ley 20.584 dates from 2012); emergency care was available but non-emergency access for irregular migrants was not guaranteed by law. Practice evidence for 2000 is thin/not found; the only practice sources I could find date from 2015 onward."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same law as 2000 (Constitution art. 19 n°9; Código Sanitario, no migrant-specific right). No specific 2005 practice evidence found; published accounts of migrant-health access start with the 2015 UDP report and the 2015 Programa de Acceso."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 19 n°9 plus in force from 15-ABR-2010 Ley 20.430 (Establece disposiciones sobre protección de refugiados) and regulation Decreto 837/2010 covering refugees/asylum seekers. No Ley 20.584 yet (2012). Practice: pre-2015, provision through Atención Primaria/emergency was uneven; UDP/Minsal later reports criticize lack of comprehensive coverage of irregular migrants before 2015."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution art. 19 n°9, Ley 20.584 art. 2 (in force 01-OCT-2012) — 'toda persona tiene derecho... a que ellas sean dadas oportunamente y sin discriminación arbitraria' — Ley 20.430 (refugiados), and the Programa de Acceso a la Atención de Salud de Personas Migrantes (Resolución Exenta N°1266, 12-DIC-2014, in force January 2015; Orientaciones Técnicas de Piloto Ordinario N°1942, 06-JUL-2015). Practice: Minsal/UDP reporting and CASEN data around 2015 show improved access for irregular migrants but persistent gaps."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile, art. 19 n°9",
+     "article": "Art. 19 n°9",
+     "role": "other_in_force",
+     "in_force": "1980-11-11 until today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 20.584 (24-ABR-2012), art. 2",
+     "article": "Art. 2",
+     "role": "cited",
+     "in_force": "2012-10-01 until today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 21.325 (20-ABR-2021), art. 15",
+     "article": "Art. 15",
+     "role": "cited",
+     "in_force": "2022-02-12 until today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984), reglamento del DL 1.094",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "1984 until 2022-02-11",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "DL 1094 (1975)",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "1975-07-19 until 2022-02-11 (derogado)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2012-04-24",
+     "instrument": "Ley 20.584",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Introduces the general right of every person to receive health care without arbitrary discrimination, applying to migrants including irregular ones.",
+     "url": "https://bcn.cl/leychile/N?f=2012-10-01&i=1039348&p=",
+     "passage": "Artículo 2º.- Toda persona tiene derecho, cualquiera que sea el prestador que ejecute las acciones de promoción, protección y recuperación de su salud y de su rehabilitación, a que ellas sean dadas oportunamente y sin discriminación arbitraria, en las formas y condiciones que determinan la Constitución y las leyes."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "—",
+     "kind": "new_instrument",
+     "what_changed": "Establishes refugee protection rules; replaced DL 1.094 provisions on refugees (art. 49). Covers asylum seekers/refugees' access to health via the refugees regulation Decreto 837/2010.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados."
+    },
+    {
+     "date": "2014-12-12",
+     "instrument": "Resolución Exenta N°1266 (Ministerio de Salud)",
+     "article": "—",
+     "kind": "new_instrument",
+     "what_changed": "Creates the Programa de Acceso a la Atención de Salud a Personas Inmigrantes — practice/implementation instrument for migrants, in force 2015.",
+     "url": "https://www.minsal.cl/salud-del-inmigrante/",
+     "passage": "Se crea el Programa de Acceso a la Atención de Salud a Personas Inmigrantes, Resolución Exenta Nº 1266 del 12 de diciembre de 2014, para…"
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "Art. 15",
+     "kind": "new_instrument",
+     "what_changed": "Deroga DL 1.094; enacts a specific migrant-health right: resident foreigners and irregular foreigners (as titulares or dependientes) have access to health on equal footing with nationals.",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "passage": "Artículo 15.- Derecho al acceso a la salud. Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales."
+    }
+   ],
+   "repealed_search": "Not applicable (main answer is not the lowest option). For completeness: DL 1.094 (1975) contained no health right, so no repealed health provision — none found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Política de Salud de Migrantes Internacionales (Ministerio de Salud / Universidad Diego Portales)",
+     "url": "https://www.minsal.cl/salud-migrantes/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "El acceso a la salud de las personas migrantes en Chile (Universidad Diego Portales, Informe de Derechos Humanos)",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/CAP207.20ACCESO20SALUD20PERSONAS20MIGRANTES.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2000/2005 rest on the unchanged Constitution art. 19 n°9 (read in full at iura.cl). 2010/2015 rest on Ley 20.584 art. 2 as enacted (2012), read in its 2012-2015 text. Ley 20.584 art. 2 text in 2020 is identical to 2012 as far as I could check; version history confirms changes 2015/2019/2021 that I did not verify in full. Practice evidence for 2000 and 2005 does not exist; I relied on nothing for those dates beyond the legal text.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de la República de Chile, art. 19",
+     "url": "https://iura.cl/cpr/19"
+    },
+    {
+     "title": "Ley 20.584 (Texto Original 2012)",
+     "url": "https://bcn.cl/leychile/N?f=2012-10-01&i=1039348&p="
+    },
+    {
+     "title": "Ley 20.584 current text (art. 2)",
+     "url": "https://bcn.cl/leychile/navegar?idNorma=1039348&idParte=9252054&idVersion="
+    },
+    {
+     "title": "Ley 21.325, art. 15",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "DL 1094 (1975), version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8256994"
+    },
+    {
+     "title": "Ministerio de Salud — Salud del Inmigrante",
+     "url": "https://www.minsal.cl/salud-del-inmigrante/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is right for 2020: Constitution art. 19 n°9 and Ley 20.584 art. 2 already cover all persons. However the 2023 citation's Ley 21.325 art. 15 (Feb 2022) was not in force in 2020 — the 2020 answer therefore must rest on the two earlier provisions, which it does.",
+   "confidence": "medium",
+   "notes": "MRD's own 2020 rating: 'Effectively Always; Usually' — I keep it as starting. I rate 2015 lower ('Sometimes; Usually') because pre-2015 practice was thin and CASEN/UDP figures showed persistent gaps for irregular migrants. The 2015 Programa de Acceso (Res. Exenta 1266/2014) is a practice measure, not a statute."
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Pre-2011 housing-subsidy system required legal-status residence (no housing right in DL 1.094 or in statutory housing law); foreigners were directed toward Permanencia Definitiva. Practice evidence for 2000 is not found; Minvu/CASEN data from 2002-2018 show migrant subsidy uptake around 0.8%."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Same: housing access restricted to permanent residents/with long residency. No specific 2005 practice evidence found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Pre-DS1/2011, housing-subsidy rules (DS 1/1995 successor schemes) required legal residency/permanencia definitiva and (until 16-MAR-2018 via DS 116/2014) a 5-year antigüedad certificate. Practice: same 0.8% uptake figure 2002-2018."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "DS1/2011 requires 'Cédula de Identidad para Extranjeros con permanencia definitiva' (with 5-year antigüedad until April-2015; the 5-year requirement was eliminated in 2015 per the Minvu-cited 2019 article). Practice: Minvu FAQ confirms permanent-status requirement; CASEN/report figure ~0.8% of subsidies 2002-2018 to migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "DL 1.094 (1975)",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "1975-07-19 until 2022-02-11 (derogado)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 1/2011 (Sistema Integrado de Subsidio Habitacional)",
+     "article": "—",
+     "role": "other_in_force",
+     "in_force": "2011 until today (amended)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (20-ABR-2021), art. 18",
+     "article": "Art. 18",
+     "role": "cited",
+     "in_force": "2022-02-12 until today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2011-09-08",
+     "instrument": "Decreto Supremo 1/2011 (Ministerio de Vivienda y Urbanismo)",
+     "article": "—",
+     "kind": "enacted",
+     "what_changed": "Sistema Integrado de Subsidio Habitacional — foreigners are required to present 'Cédula de Identidad para Extranjeros en la que conste su permanencia definitiva'.",
+     "url": "https://www.minvu.gob.cl/wp-content/uploads/2020/07/DS_-1_2011_ACT_23_07_2020-Sistema-Integrado-de-Subsidio-Habitacional.pdf",
+     "passage": "Identidad para Extranjeros, en la que conste su permanencia definitiva y entregar fotocopia de ella así como el Certificado para acreditar la vigencia de…"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (8-ABR-2011)",
+     "article": "—",
+     "kind": "amended",
+     "what_changed": "Modifies DL 1.094 — trafficking provisions (does not touch housing).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8256994",
+     "passage": "Intermedio De 08-ABR-2011 Comparar 08-ABR-2011 11-FEB-2022"
+    },
+    {
+     "date": "2015-04-01",
+     "instrument": "Ministerio de Vivienda y Urbanismo (DS 116/2014, act 16-MAR-2018, via Banca Friendly/Minvu)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "Retirement of the 5-year antigüedad requirement for permanent-status foreigners (2015), leaving only the permanencia definitiva requirement.",
+     "url": "https://www.bancafriendly.com/2019/11/26/puedo-acceder-a-un-subsidio-habitacional-en-chile-si-soy-extranjero/",
+     "passage": "El 2015 se eliminó el requisito de cinco años de antigüedad que debía tener el Certificado de Permanencia Definitiva."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325, art. 18",
+     "article": "Art. 18",
+     "kind": "new_instrument",
+     "what_changed": "Creates the statutory right: 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales.'",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "passage": "Artículo 18.- Derecho de acceso a la vivienda propia. Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales."
+    }
+   ],
+   "repealed_search": "Searched DL 1.094's full TOC and version history for any housing provision: none found (no vivienda article in DL 1.094; housing regulated by housing-subsidy law/regulation). The pre-2022 authorization for housing for foreigners was the DS 1/2011 requirement of permanencia definitiva, not a repealed statute — no repealed housing protection found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Minvu — Preguntas frecuentes requisitos subsidio habitacional",
+     "url": "https://www.minvu.gob.cl/preguntas-frecuentes/informacion-general-de-subsidios/que-requisitos-basicos-debo-cumplir-para-postular-a-un-subsidio-habitacional-/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Banca Friendly — ¿Puedo solicitar un subsidio habitacional en Chile si soy extranjero?",
+     "url": "https://www.bancafriendly.com/2019/11/26/puedo-acceder-a-un-subsidio-habitacional-en-chile-si-soy-extranjero/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "SJM Chile / Minvu informe — Acceso a la vivienda y condiciones de habitabilidad de la población migrante (0.8% of subsidies 2002-2018)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/Informe-3-Vivienda-2020.pdf",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The statutory housing-law history is weak for 2000-2010 (the subsidy system is administered by Minvu without a housing article in DL 1.094); I reconstructed from DS 1/2011 and from a 2019-2024 Minvu source. For 2000, no regulation could be read; the answer rests on the general permanencia definitiva requirement that predates DS 1/2011.",
+   "sources_opened": [
+    {
+     "title": "DL 1094 — version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8256994"
+    },
+    {
+     "title": "Minvu FAQ — requisitos subsidio habitacional",
+     "url": "https://www.minvu.gob.cl/preguntas-frecuentes/informacion-general-de-subsidios/que-requisitos-basicos-debo-cumplir-para-postular-a-un-subsidio-habitacional-/"
+    },
+    {
+     "title": "Banca Friendly — subsidio habitacional extranjeros",
+     "url": "https://www.bancafriendly.com/2019/11/26/puedo-acceder-a-un-subsidio-habitacional-en-chile-si-soy-extranjero/"
+    },
+    {
+     "title": "DS 1/2011 (Minvu)",
+     "url": "https://www.minvu.gob.cl/wp-content/uploads/2020/07/DS_-1_2011_ACT_23_07_2020-Sistema-Integrado-de-Subsidio-Habitacional.pdf"
+    },
+    {
+     "title": "Ley 21.325 art. 15/18",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    }
+   ],
+   "starting_answer_concern": "As of 1 January 2020 there was NO statutory housing right for migrants — the MRD's citation (Ley 21.325 art. 18) was not in force. The 2020 answer is nonetheless defensible on the regulation's permanencia definitiva requirement and the 2015 removal of the 5-year antigüedad — but the 2020 rating ('Effectively Always') looks overstated once the 0.8% uptake figure is considered; implementation was rare for migrants before 2015 and uneven after. 2023 MRD implementation also reads low-side ('Effectively Always; Effectively Never') and should be read with care.",
+   "confidence": "low",
+   "notes": "Housing protection answered 'Yes, but only for certain visa types' to keep the MRD's wording; the substantive 2020-era protection is a Minvu requirement of permanencia definitiva, not a statute. Implementation ratings for 2000-2010 are thin and low-confidence."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 25,
+  "searches": 13,
+  "reads": 12,
+  "out_tokens": 21585,
+  "peak_context": 46275,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 279
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 18 | Artículo 15 | vigencia | versiones"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 15.- Derecho al acceso a la salud"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8256994",
+   "find": "salud | vivienda | artículo"
+  },
+  {
+   "url": "https://bcn.cl/leychile/N?f=2012-10-01&i=1039348&p=",
+   "find": "Artículo 2 | Historia | 1.- Historia | histórico"
+  },
+  {
+   "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/CAP207.20ACCESO20SALUD20PERSONAS20MIGRANTES.pdf",
+   "find": "enero 2015 | Programa de Acceso | práctica | 2015 | seguro"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8256994",
+   "find": "Historia de la Ley | modificatorias | versiones"
+  },
+  {
+   "url": "https://bcn.cl/leychile/navegar?idNorma=1039348&idParte=9252054&idVersion=",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://bcn.cl/leychile/navegar?idNorma=1039348&idParte=9252054&idVersion=",
+   "find": "Toda persona tiene derecho"
+  },
+  {
+   "url": "https://iura.cl/cpr/19",
+   "find": "9° | protección de la salud | derecho a la salud"
+  },
+  {
+   "url": "https://www.minvu.gob.cl/preguntas-frecuentes/informacion-general-de-subsidios/que-requisitos-basicos-debo-cumplir-para-postular-a-un-subsidio-habitacional-/",
+   "find": "extranjeros | permanencia definitiva | cédula"
+  },
+  {
+   "url": "https://www.bancafriendly.com/2019/11/26/puedo-acceder-a-un-subsidio-habitacional-en-chile-si-soy-extranjero/",
+   "find": "extranjero | permanencia definitiva | requisitos"
+  },
+  {
+   "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/CAP-7.-ACCESO-SALUD-PERSONAS-MIGRANTES.pdf",
+   "find": "enero 2015 | Programa de Acceso | 2015 | irregulares"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 artículo 18 housing Chile vivienda",
+  "Ley 21.325 artículo 15 salud extranjeros Chile",
+  "Decreto Ley 1094 1975 salud extranjeros artículo",
+  "Chile decreto ley 1094 vivienda extranjeros derecho acceso vivienda",
+  "Ley 20.584 Chile artículo 2 derechos atención salud",
+  "Ley 21325 modificado Ley 21655 2024 vivienda salud",
+  "Constitución chilena artículo 19 número 9 derecho a la salud",
+  "Ley 21.655 Chile 2024 modificación artículo 18 vivienda artículo 15 salud",
+  "Chile subsidio habitacional extranjeros residencia requisitos 2018 2019",
+  "Chile refugiados migrantes salud acceso efectivo informe 2015",
+  "Programa de Acceso a la Atención de Salud de las Personas Migrantes 2015 Chile decreto exento",
+  "Universidad Diego Portales informe salud migrantes 2015 acceso emergencia irregulares Chile",
+  "Decreto Supremo 1 de 2011 subsidio habitacional extranjeros permanencia definitiva vigencia"
+ ]
+}
