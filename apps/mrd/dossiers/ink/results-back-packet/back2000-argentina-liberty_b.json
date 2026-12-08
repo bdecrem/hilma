@@ -1,0 +1,192 @@
+{
+ "name": "back2000-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "In force: Ley 23.098 art. 3 (habeas corpus against 'Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente' and 'Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad'), Constitución art. 43 (1994; text not read in this packet), and Ley 22.439 arts. 40, 78(b), 82 (appeal to the Ministerio del Interior against 'la expulsión, la detención o la libertad provisional'; detention not 'mayor del estrictamente indispensable'). This covers legality, conditions and length. I found no practice evidence for this period, so the rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 (BO 21-01-2004) replaced Ley 22.439. Detention now becomes judicial 'retención' (art. 70), limited to 'el estrictamente indispensable', with suspension of execution while a recourse is pending (art. 82). Habeas corpus (Ley 23.098 art. 3) is unchanged, so all three components remain. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same provisions as 2005: original Ley 25.871 arts. 70 and 82, plus Ley 23.098 art. 3. Decreto 616/2010 (May 2010) had not yet been issued. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Original Ley 25.871 art. 70 and Ley 23.098 art. 3 still in force. DNU 70/2017 (art. 21, which replaced art. 70 with a 30-day limit and suspended the retention clock while recourses are pending) came later, in 2017. The PPN and Global Detention Project sources the researcher named cover about 2015–2020, but none was read in full, so I have no read practice evidence for this date."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "arts. 70, 82",
+     "kind": "replaced",
+     "what_changed": "The DNM's administrative detention under Ley 22.439 art. 40, appealable to the Ministerio del Interior under art. 78(b), was replaced by judicially ordered 'retención' under art. 70. The retention may not exceed 'el estrictamente indispensable para hacer efectiva la expulsión'. The answer stays the same because habeas corpus covers legality and conditions throughout, and both regimes set a length limit.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017 (BO 30-01-2017)",
+     "article": "art. 21 (replacing art. 70 of Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Art. 70 now sets a retention period of 'TREINTA (30) días corridos, prorrogables' for final expulsions, but 'Las acciones o procesos recursivos suspenderán el cómputo del plazo de retención'. Judicial control remains and habeas corpus is untouched, so the answer does not change.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The answer turns on Ley 23.098 art. 3, which lets anyone challenge detention 'sin orden escrita de autoridad competente' (legality) or an 'Agravación ilegítima de la forma y condiciones' of detention (conditions). It applies to everyone and has been in force since 1984. Length is covered by the 'estrictamente indispensable' limit, in Ley 22.439 art. 40 before 2004 and Ley 25.871 art. 70 after; Ley 22.439 art. 78(b) also allowed an appeal against 'la detención'. No event between 2000 and 2020 removed any of the three components, so the answer is 'Yes' on every date. With no dated practice evidence, implementation stays at the starting level.",
+   "packet": "thin",
+   "missing": "Constitución Nacional art. 43 (the page failed to load), the InfoLEG amendment list for Ley 23.098, the version of Ley 22.439 in force in 2000 (only the original text was read), and practice sources for 2000–2015 (e.g. PPN annual reports, CELS reports on detention under Ley 22.439, Global Detention Project profile).",
+   "confidence": "low"
+  },
+  "q23": {
+   "question_id": 23,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 22.439 art. 40: 'Decretada la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, podrán ordenar su detención mediante resolución fundada, al solo y único efecto de cumplir aquélla.' This requires a reasoned decision for each person, and ACHR art. 22.9 (constitutional rank since 1994) bars collective expulsion. However, art. 39 allowed immediate expulsion 'ante la sola constatación del hecho'. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 (BO 21-01-2004) art. 66 provides 'Cada caso de expulsión será examinado y decidido individualmente', and art. 70 provides judicial retention 'mediante resolución fundada' and, exceptionally, 'cuando las características del caso lo justificare'. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same text as 2005; original arts. 66 and 70 unchanged. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Original arts. 66 and 70 still in force. The 2017 DNU only reinforced case-specific grounds for preventive retention ('en virtud de las circunstancias particulares de hecho y de derecho en el caso concreto'). The Global Detention Project (2020 profile) says immigration detention is 'rarely applied' but publishes no data on individual assessment. No practice source covering 2015 was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "arts. 66, 70",
+     "kind": "replaced",
+     "what_changed": "Detention by DNM/Ministry 'resolución fundada' (Ley 22.439 art. 40) was replaced by judicial retention 'mediante resolución fundada' (art. 70). Art. 66 adds an express requirement that each expulsion be 'examinado y decidido individualmente'. An individualized, reasoned decision was required both before and after, so the answer does not change.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017 (BO 30-01-2017)",
+     "article": "art. 21 (replacing art. 70 of Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Preventive retention before an expulsion order is final now requires a judicial order based on 'las circunstancias particulares de hecho y de derecho en el caso concreto'. The individualized determination is kept, so the answer does not change.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The answer rests on detention ordered person by person 'mediante resolución fundada': Ley 22.439 art. 40 until January 2004, then Ley 25.871 art. 70. From 2004 this is reinforced by art. 66, 'Cada caso de expulsión será examinado y decidido individualmente'. No dated event between 2000 and 2020 removed the reasoned, individual decision, so the answer is 'Yes' on every date. The 2000 answer is weaker than the later ones: Ley 22.439 had no equivalent of art. 66, and art. 39 allowed immediate expulsion on the mere finding of irregular entry. With no practice evidence for 2000–2015, implementation stays at the starting level.",
+   "packet": "thin",
+   "missing": "ACHR art. 22.9 and Constitución art. 75 inc. 22 texts; the version of Ley 22.439 and its regulations in force in 2000; practice sources on how detention decisions were made in 2000–2015 (CELS/FIDH migrants report, PPN 'Familias migrantes y detención', MPD report on procedural guarantees in expulsion; none could be read).",
+   "confidence": "low"
+  },
+  "q25": {
+   "question_id": 25,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Same legal base as the starting answer, all already in force in 2000: UNCAT, approved by Ley 23.338 (BO 26-02-1987) and given constitutional rank in 1994 (art. 75 inc. 22); and Código Penal art. 144 ter (Ley 23.097, in force 7-11-1984). No event in 2000–2020 changed them. I found no practice evidence on migrants for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Unchanged. Ley 25.871 art. 5 (equal treatment, 2004), cited by the starting answer, adds no specific protection against torture. I found no practice evidence on migrants for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Unchanged provisions. I found no practice evidence on migrants for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Unchanged provisions. Ley 26.827 (2012/2013, national torture-prevention system) is reported but its text was not read, and in any case it is a prevention mechanism, not a change to the right. The PPN/RNCT torture registry reports for 2015 were named but not read, so there is no read practice evidence on migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "art. 5",
+     "kind": "enacted",
+     "what_changed": "Equal-treatment clause: 'El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos'. Cited by the starting answer, but it is a general equality clause and does not change the torture protection.",
+     "relied_on": [
+      "P2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The answer rests on the UN Convention against Torture, approved by Ley 23.338 (1987) and given constitutional rank in 1994, and on Código Penal art. 144 ter (1984). Both predate 2000 and were unchanged until 2020, so the answer is the same on every date. The starting answer itself looks wrong (this is not a change in the law): the Convention as incorporated covers 'otros tratos o penas crueles, inhumanos o degradantes' in its title and in art. 16. Código Penal art. 144 bis (a secondary source quotes it 'según InfoLeg') punishes 'severidades, vejaciones, o apremios ilegales', and ACHR art. 5 also has constitutional rank. A full 'Yes' was arguably correct in 2000 as well as 2020. No practice evidence on migrants was read for any date, so implementation stays at the starting level.",
+   "packet": "thin",
+   "missing": "Constitución art. 75 inc. 22 text (page failed); official InfoLEG text and amendment history of Código Penal arts. 144 bis–144 quinquies (only secondary sources); Ley 26.827 text; practice sources on ill-treatment of migrants in detention, 2000–2015 (PPN annual reports, RNCT reports, CAT concluding observations on Argentina 2004 and 2017).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 63,
+  "out_tokens": 7226,
+  "tokens": {
+   "input": 1246,
+   "output": 7226,
+   "cache_read": 58501,
+   "cache_write": 65458
+  },
+  "cost_usd": 0.6743
+ },
+ "opened": [],
+ "searches": []
+}

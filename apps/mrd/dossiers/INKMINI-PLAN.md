@@ -133,6 +133,23 @@ Graded against Opus alone (Nov 20), which is the expensive way's answer, not the
   missed answer. Every Inkmini job gets it as leads (`ink.py forward chile --tag leads --leads acts`).
   Chile is rerun this way tonight (`ink/run-night.sh`), then Colombia with its own list (25 acts, $1.30).
 
+### Job 3 with Inkmini, back to 2000 (Dec 7; `ink/REPORT-back2000.md`, `ink/REPORT-back2000-back-packet.md`)
+
+Argentina, 57 indicators on four dates (228 date-answers), against Opus alone ($37.08).
+
+| | Same answer | Opus's 7 moving answers, same history | Moves Opus does not have | Same implementation | Cost, time |
+|---|---|---|---|---|---|
+| Inkmini alone | 211 (93%) | 1 | 7 | 47% | $0, 167 min |
+| Opus on Inkmini's packets | 218 (96%) | 2 | 3 | 72% | $11.87, 22 min |
+| One answer held on all four dates | about 217 (95%) | 0 | 0 | | |
+
+- Not good enough yet: on the answers that move over time, the recipe has Opus's history for 2 of 7.
+- 8 of the 10 differing date-answers are for 1 January 2000. Each rests on a text of the old regime no
+  job opened: the 1994 regulation of the 1981 law, a 1998 disposition, one article of the old law.
+- Opus on the packets names the missing text every time (`missing`). Next step, not run: a second free
+  Inkmini pass that fetches what Opus named, then Opus decides those questions again.
+- For Colombia the back2000 acts list now asks for the texts in force on the first date too.
+
 ### What the whole plan costs on Claude alone (`PLAN.md`, "Size")
 
 About $19,000: 25 new countries coded and checked, the six test countries corrected, 46 forward

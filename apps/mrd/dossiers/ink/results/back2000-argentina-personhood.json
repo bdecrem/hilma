@@ -1,0 +1,615 @@
+{
+ "name": "back2000-argentina-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No protection of this right in force 1 Jan 2000. Ley 22.439 (1981) only prescribed issuance of the Documento Nacional de Identidad to foreigners (arts 98-100); nothing prohibited its confiscation. Ley 25.871 (in force only from 21 Jan 2004) likewise contains no prohibition. Ley 26.364/842 (trafficking) does not include doc-retention as a separate offense for migrant-worker documents. Implementation: no practice source covers the absence of a confiscation regime; rating Does Not Apply."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (2003-12-17, in force 21 Jan 2004) arts 30-33 mandate issuance of the DNI; no right not to have identity documents confiscated by anyone other than an authorized official. No instrument introduced such a right in 2000-2020. Implementation: no evidence of confiscation prosecutions or controls found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 616/2010 (BO 3/5/2010, not yet in force on 1 Jan 2010) §3 permits the DNM to retain, on-board/at entry, the personal documents of in-transit passengers with a certification ('La DIRECCION NACIONAL DE MIGRACIONES podrá retener la documentación personal del pasajero... para: que provea una certificación en la que constará su nombre...'), but this is a permitted retention for in-transit passengers, not a confiscation prohibition for migrant workers. Coerced retention of documents is criminalized only through generic trafficking/exploitation offenses (Ley 26.364, 26.842), not as an identity-document protection. No evidence found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DNU 70/2017 (27 Jan 2017) did not add a confiscation prohibition; arts 20,29,62,63 replacements and art 20 bis/62bis relate to admission and cancellation of residency. No instrument in this period protects against confiscation of identity documents by anyone other than a duly authorized official. No practice evidence found."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Código Penal de la Nación (Ley 11.179), art. 294",
+     "article": "294",
+     "role": "other_in_force",
+     "in_force": "1921-today (texto T.O. 1984; sin mención de modificación en 2000-2020)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981), arts 98-100 (predecessor de la Ley 25.871)",
+     "article": "98-100",
+     "role": "predecessor",
+     "in_force": "1981-2004 (BO 21/1/2004, derogada por art. 124 de la Ley 25.871)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 de Migraciones (2003), arts 30-33",
+     "article": "30-33",
+     "role": "other_in_force",
+     "in_force": "2004-01-21 until 2020 (no modificado por DNU 70/2017)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.364/26.842 (trata de personas)",
+     "article": "145 bis/ter (CP)",
+     "role": "other_in_force",
+     "in_force": "2008-2012",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (B.O. 21/1/2004)",
+     "article": "124",
+     "kind": "replaced",
+     "what_changed": "Replaced the 'Ley General de Migraciones y de Fomento de la Inmigración' Ley 22.439 (1981); art. 30-33 of 25.871 mandated DNI issuance to permanent/temporary residents. No confiscation prohibition introduced.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+     "passage": "(Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el BOLETÍN OFICIAL)."
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (BO 3/5/2010)",
+     "article": "30",
+     "kind": "new_instrument",
+     "what_changed": "Regulates Ley 25.871; art. 30 sets 60-day DNI enrolment and communication to RENAPER. Permite la retención de documentación personal de pasajeros en tránsito (con certificación) — una retención permitida, no prohibida.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "passage": "La DIRECCION NACIONAL DE MIGRACIONES podrá retener la documentación personal del pasajero, en cuyo caso lo proveerá de una certificación en la que constará su nombre y apellido, tipo y número de documento y el plazo de su estadía en el país."
+    },
+    {
+     "date": "2017-01-27",
+     "instrument": "Decreto DNU 70/2017 (BO 30/1/2017)",
+     "article": "2, 3, 4, 7",
+     "kind": "amended",
+     "what_changed": "Replaced art. 20 (precaria 180→90 días), added arts 20 bis y 62 bis, replaced arts 29, 62, 63, and Cap. I del Título II (categories). Did NOT amend arts 30-33 (documents) nor introduce confiscation prohibition.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 20.- Los extranjeros serán admitidos para ingresar y permanecer en el país en las categorías de “residentes permanentes”, “residentes temporarios”, o “residentes transitorios”. Hasta tanto se formalice el trámite correspondiente, la Autoridad de Aplicación podrá conceder una autorización de “residencia precaria”... Su validez será de hasta NOVENTA (90) días corridos..."
+    }
+   ],
+   "repealed_search": "Searched for a protection existing 2000-2020 and repealed: Ley 22.439's arts 98-100 (mandated DNI issuance but contained no confiscation prohibition); CP arts 292-299 (penalize destruction/falsification of any document with harm, not a confiscation ban); Ley 26.364/26.842 (trata) — no separate offense for document retention/confiscation in the 2000-2020 window (the projected CP '145 quáter' — 'con fin de explotación sustrajere, retuviere o destruyere documentos destinados a la acreditación de la identidad de la persona o su estado migratorio' — appears only in an 2012 legislative project, never enacted); Ley 25.871/DNU 70/2017 (documents arts 30-33 unchanged) and Decreto 616/2010 (permitted retention of in-transit passengers, no confiscation ban). Findings: nothing repealed that would have guaranteed migrant workers' identity documents; the right never existed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "RENAPER – Sistema Estadístico de Población (DNI for foreign residents)",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Low-confidence: no instrument in the window protects migrant workers' identity documents; Ley 25.871 was read as of its 2003 original text (art. 30), and no repeal/narrowing of a 2000-2020 protection was found. Only the CP art 294 wording is certain (read in several official/legal sources); its 2000-2020 amendment history was not fully read (CP norms-modifican page not opened).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "DNU 70/2017 — texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "Código Penal — texto actualizado (arts. 292-293)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546/actualizacion"
+    },
+    {
+     "title": "Ley 26.842 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto"
+    },
+    {
+     "title": "RENAPER – Población extranjera identificada (app)",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No protection of 'right not to have identity documents confiscated by anyone' in Argentina in the period. Closest provisions: (i) Ley 22.439 arts 98-100 and Ley 25.871 arts 30-33 mandate DNI issuance to migrants; (ii) CP art 294 punishes destruction of any document with harm (applies only if harm results); (iii) trafficking law punishes exploitation incl. coercion but has no standalone 'document confiscation' offense; (iv) Decreto 616/2010 art 18 permits DNM to retain in-transit passengers' documents with certification. Under the 2023 instrument the starting answer 'No' holds for 2000-2020. Not to be confused with CP art 292-293 (falsification) or the proposed art 145 quáter."
+  },
+  "q29": {
+   "question_id": 29,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 24.540 (in force 22 Sep 1995) art. 1 obliges the identification of every newborn and its mother in accordance with that law (text read), and Ley 26.413 (enacted only in 2008) was not in force; civil status was then governed by Decreto Ley 8204/63. The right applies regardless of migratory status by express text (art. 1 of 24.540: 'Todo niño nacido vivo o muerto y su madre deben ser identificados de acuerdo con las disposiciones de esta ley'). No period-specific practice source found (only general subregistro reports). Rate conservatively: Sometimes."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 24.540 art. 1 unchanged; Ley 346 arts 1-3 (citizenship/birth, unchanged in substance) and CNA art. 20 (foreigners' rights) in force. Ley 26.413 (2008) not yet in force. No reporting on birth registration of children of migrants in the 2005 period was opened (unicef/IDAB subregistro reports were referenced in search results but not opened). Rate conservatively: Sometimes."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 26.413 (in force 1 Oct 2008) arts 27-31 mandate inscripción of births 'en el territorio de la Nación' and obligates hospitals/pregnant mothers to notify; Decreto 90/2009 (BO 5/2/2009), in force 5 Feb 2009, established an administrative regime for births of children never registered or in process as of Ley 26.413's entry into force, prorogation by Decreto 92/2010 (BO 26/1/2010). No migrant-specific practice source read (RENAPER registry stats came from a 2026 app). Rate: Usually, low-medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 26.413 (arts 27-40, 54 for registration) unchanged since 2008; Decreto 90/2009 in force (prorogado by Decreto 92/2010 until 5 Feb 2011). Ley 26.618 (B.O. 22/7/2010) amended art. 36 (note: only inferred from registry-text references, not read in full). No period birth-registration practice source for migrant children was opened; RENAPER registry statistics show massive birth registrations overall. Rate: Usually, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 24.540 (Identificación de Recién Nacidos), art. 1",
+     "article": "1",
+     "role": "cited",
+     "in_force": "1995-09-22 until today (no amendments found 2000-2020)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Constitución Nacional, art. 20",
+     "article": "20",
+     "role": "cited",
+     "in_force": "1994-12-22 until today (unchanged in 2000-2020)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 346 (Ciudadanía), arts 1-3",
+     "article": "1-3",
+     "role": "cited",
+     "in_force": "1869-10-01; restored by Ley 23.059 (1984); arts 2-3 amended/renewed across 1977-2017",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.413 (Registro del Estado Civil y Capacidad de las Personas), arts 27-40, 54",
+     "article": "27-40, 54",
+     "role": "cited",
+     "in_force": "2008 (sancionada 10 Sep 2008, promulgada 1 Oct 2008) until 2020",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 8204/63 (predecessor of Registro Civil)",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "1963-2008",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 90/2009",
+     "article": "1-4",
+     "role": "other_in_force",
+     "in_force": "2009-02-05 (prorrogado by Decreto 92/2010 hasta 2011-02-05)",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2008-10-01",
+     "instrument": "Ley 26.413 (BO ~Nov 2008)",
+     "article": "1-4, 27-40",
+     "kind": "enacted",
+     "what_changed": "Repealed Decreto Ley 8204/63 and established registration of civil state/capacity of all persons, obliging registration of births in national territory; art. 27 registers births occurring in the country (with provincial/national offices).",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/norma.htm",
+     "passage": "Establécese que todos los actos o hechos que den origen, alteren o modifiquen el estado civil y la capacidad de las personas deberán inscribirse en los correspondientes registros de las provincias, de la Nación y de la Ciudad Autónoma de Buenos Aires."
+    },
+    {
+     "date": "2009-02-05",
+     "instrument": "Decreto 90/2009 (BO 5/2/2009)",
+     "article": "1",
+     "kind": "enacted",
+     "what_changed": "Establishes a temporary administrative regime to register births of children aged 1-12 never registered or in process as of Ley 26.413 entry into force.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-163423/texto",
+     "passage": "Que mediante el artículo 1º del Decreto Nº 90/2009 se estableció por el término de UN (1) año a partir de su publicación, prorrogable por UN (1) año más, un régimen administrativo para la inscripción de nacimientos de niños de UN (1) año a DOCE (12) años de edad, en los casos en que a la fecha de la entrada en vigencia de la Ley Nº 26.413, no hubiese sido inscripto su nacimiento o cuya inscripción estuviese aún en trámite."
+    },
+    {
+     "date": "2010-01-19",
+     "instrument": "Decreto 92/2010 (BO 26/1/2010)",
+     "article": "1",
+     "kind": "amended",
+     "what_changed": "Prorroga Decreto 90/2009 for one more year from 11 Feb 2010.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-163423/texto",
+     "passage": "Prorrógase la vigencia del Decreto Nº 90 del 5 de febrero de 2009, por el plazo de UN (1) año, contado a partir del 11 de febrero de 2010."
+    },
+    {
+     "date": "2010-07-22",
+     "instrument": "Ley 26.618 (B.O. 22/7/2010)",
+     "article": "32-36",
+     "kind": "amended",
+     "what_changed": "Modifies Ley 26.413 provisions on declaring/registering births (only referenced in the actualized text; 26.618 itself not read).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26413-145345/actualizaci%C3%B3n",
+     "passage": "art. 36 de la Ley N° 26.618 B.O. 22/7/2010) d) Nombre, apellido, documento y domicilio del declarante; e) Marginalmente se consignará el número del documento nacional de identidad del inscripto."
+    }
+   ],
+   "repealed_search": "Searched for repealed protections 2000-2020: Ley 24.540 art. 1 (1995) was in force 2000-2020 and was not repealed (no modification found); Decreto Ley 8204/63 (pre-2008 civil-status regime) was repealed by Ley 26.413 (2008) — I read the 26.413 original text ('Decreto Ley 8204/63' is derogado); Ley 346 arts 3-4 existed in 2000-2020 (derogated only in 2025 by DNU 366/2025) and its art. 2 was replaced by DNU 70/2017 (2017) then by 138/2021 (2021). No protection protected birth registration of migrant children and was repealed in this period; the regime strengthened (Ley 26.413 + Decreto 90/2009).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "RENAPER – Estadísticas de población (DNI) app",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating is fairly solid for Ley 26.413 (sancionada 10 Sep 2008, promulgada 1 Oct 2008), Decreto 90/2009 (BO 5/2/2009) and Decreto 92/2010 (BO 26/1/2010). Ley 346's pre-2020 text was read at its current (2025) actualizado page, which reflects 2025 replacements of arts 2-3; arts 1 and 3 were NOT replaced before 2025, but the 2020 content of arts 2-3 is reconstructed from that page's antecedents note (DNU 70/2017 art. 27; Decreto 138/2021). Ley 26.618 and Decreto Ley 8204/63 were not read in full.",
+   "sources_opened": [
+    {
+     "title": "Ley 24.540",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-27386/texto"
+    },
+    {
+     "title": "Ley 26.413 — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26413-145345/actualizaci%C3%B3n"
+    },
+    {
+     "title": "Ley 26.413 — norma (infoleg)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/norma.htm"
+    },
+    {
+     "title": "Decreto 92/2010 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-163423/texto"
+    },
+    {
+     "title": "Ley 346 — texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Ley 346 — resumen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854"
+    },
+    {
+     "title": "RENAPER app (foreigners)",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Starting answer 'Yes' rests mainly on Ley 24.540 art. 1 and, from 2008, on Ley 26.413; Constitution art. 20 and Ley 346 reinforce. No first-order practice source on birth registration of migrant children could be opened in the 2000-2015 window (only RENAPER registry stats from a 2026 app). The current actualizado I read for Ley 346 shows arts 2-3 replaced by DNU 366/2025 — do not cite the current text for 2000-2020; arts 1 (birth citizenship) and 3 (child of naturalized citizen) were unchanged before 2020, while art 2 naturalization text changed in 2017 and 2021."
+  },
+  "q31": {
+   "question_id": 31,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Predecessor regime: Ley 22.439 arts 98-100 (1981) mandates issuance of DNI to foreigners — all permanent residents, and temporary residents for ≥1 year ('Los extranjeros admitidos en la República como 'residentes permanentes'... gozan... derechos civiles de los argentinos'; 'Solamente podrán obtener el Documento Nacional de Identidad, los extranjeros que acrediten haber sido autorizados... residir en forma permanente'; arts 99-100 specify temporary residents ≥1 year and the inscription particulars). No practice source for the 2000 period opened; rate conservatively: Sometimes."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (BO 21/1/2004; replaces Ley 22.439, art 124) arts 30-33 mandate DNI issuance (30: permanent/temporary residents may obtain the DNI; 31: refugees/asylum seekers; 32: temporary residents get a DNI for the subcategory term; 33: document contents). Practice evidence: CELS (2005) — 'Dos años de la nueva Ley de Migraciones... DNM... RENAPER... para tramitar el Documento Nacional de Identidad' (report not opened; used as second-hand signal for regular migrants). Rate: Usually, low-medium confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts 30-33 in force; Decreto 616/2010 (BO 3/5/2010) — art. 30) — not yet in force on this date. No period practice source opened for the DNI (general CELS/RENAPER stats from later years). Rate: Usually, low-medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts 30-33; Decreto 616/2010 in force (art. 30: communication to RENAPER; 60-day DNI enrolment; certified copies of RENAPER communication); DNU 70/2017 (not in force yet on 2015-01-01) not included. Document issuance infrastructure documented via RENAPER (2026 app); no 2010-2015 practice source opened. Rate: Usually; Effectively Always, medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 de Migraciones (BO 21/1/2004), arts 20, 22-26, 30-33",
+     "article": "20, 22-26, 30-33",
+     "role": "cited",
+     "in_force": "2004-01-21 until today (in 2000-2020); arts 20, 22-26 amended by DNU 70/2017 in 2017",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010 (May 2010), art. 30",
+     "article": "30",
+     "role": "cited",
+     "in_force": "2010-05-03 until today (in 2000-2020; modified by 138/2021 in 2021)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 22.439 (1981), arts 98-100",
+     "article": "98-100",
+     "role": "predecessor",
+     "in_force": "1981-04-23 (BO 27/03/1981) until 2004-01-21",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto DNU 70/2017 (BO 30/1/2017), art. 2",
+     "article": "20, 29, 62, 63, 20 bis, 62 bis",
+     "role": "other_in_force",
+     "in_force": "2017-01-30 until 2021-03-05 (repealed by Decreto 138/2021)",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (BO 21/1/2004)",
+     "article": "30",
+     "kind": "enacted",
+     "what_changed": "Enacted 17/12/2003; repealed Ley 22.439 (art. 124); arts 30-33 mandated DNI issuance to migrants (permanent/temporary residents; refugee/asylum seekers; 32 runs the term of the subcategory).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 30. — Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria. ARTICULO 31. — Los solicitantes de refugio o asilo, con autorización de residencia precaria, podrán obtener su Documento Nacional de Identidad una vez reconocidos como 'refugiados' o 'asilados' por la autoridad competente."
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (BO 3/5/2010)",
+     "article": "30",
+     "kind": "enacted",
+     "what_changed": "Regulates Ley 25.871; art. 30 sets DNI enrolment within 60 days, and mandates DNM → RENAPER communication.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "passage": "ARTICULO 30.- La DIRECCION NACIONAL DE MIGRACIONES comunicará inmediatamente a la DIRECCION NACIONAL DEL REGISTRO NACIONAL DE LAS PERSONAS toda residencia permanente, o temporaria que sea otorgada por un plazo de UN (1) año o más."
+    },
+    {
+     "date": "2017-01-27",
+     "instrument": "Decreto DNU 70/2017 (BO 30/1/2017)",
+     "article": "2, 4, 6, 7",
+     "kind": "amended",
+     "what_changed": "Replaced art. 20 (precaria 180→90 días; added exception of solicitud sobreimpedimento) and arts 29/62/63 (expulsion); added 20 bis and 62 bis. Arts 30-33 (documents) NOT amended.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 20.- Los extranjeros serán admitidos... Su validez será de hasta NOVENTA (90) días corridos...”"
+    }
+   ],
+   "repealed_search": "Searched for repealed protections 2000-2020: Ley 22.439 arts 98-100 (with DNI mandate) repealed by Ley 25.871 in 2004 — the replacement successor (art. 30-33) retains the same protection; no earlier protection that vanished showed. Ley 26.165 (refugees, in force 2006) provides for reflect asylum authorization (not DNI issuance directly). No repeal of identity-document mandate found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "RENAPER app (foreigners)",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Solid for citing: Ley 25.871 arts 30-33 (texto original pre-DNU 70/2017), Decreto 616/2010 art. 30 (infoleg text), Ley 22.439 arts 98-100 (original text). Thin for practice around 2000/2005 (no sources opened for the 2000 period; CELS 2005 report cited but not read). RENAPER app stats (2026) only for the 2020 implementation rating context.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 — texto actualizado (2026)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010 — texto",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "DNU 70/2017 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "RENAPER app (foreigners)",
+     "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer 'Yes' for 2020 — confirmed: arts 30-33 remained unchanged through DNU 70/2017 (which replaced arts 20, 29, 62, 63 and added 20 bis/62 bis). For 2000, the predecessor regime (Ley 22.439 arts 98-100) provided a DNI mandate for permanent residents and ≥1-year temporary residents (not refugee/asylum seekers (no 25.871 art 31 equivalent) or ≤1-year temporary residents, unlike 25.871). This difference is reflected in the 2000 implementation being rated 'Sometimes' rather than 'Usually'."
+  },
+  "q33": {
+   "question_id": 33,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Código Penal art. 294 (Ley 11.179, in force 1921-present): 'El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores, en los casos respectivos.' Identity documents of migrant workers are 'documentos' covered by the offense ('documento' unqualified). No period-specific practice source for CP 294 prosecutions regarding migrant documents opened; rate matching starting rating with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CP art. 294 unchanged; no amendment in 2000-2020. No prosecution/practice source opened for 2005. Rate matching starting rating with low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CP art. 294 unchanged; no amendment in 2000-2020. A similar generic provision in arts 292-293 (falsification) is in force alongside. No practice source opened. Rate matching starting rating with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "CP art. 294 unchanged; no period-specific practice source opened. Rate matching starting rating with low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Penal de la Nación (Ley 11.179), art. 294",
+     "article": "294",
+     "role": "cited",
+     "in_force": "1921-1984 (texto T.O. 1984); 1984 until today (not amended 2000-2020)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "Searched for repealed protections 2000-2020: CP art. 294 remained unchanged through the whole window (no amendment found in the 2000-2020 period; the closest modern amendment was Ley 24.410 (BO 2/1/1995) affecting arts 292-293 and 297, NOT art. 294). Ley 24.410 (1995) and Ley 17.567/67 (1968, per resumen) touched other articles; no repeal of art. 294 found. Also searched trafficking law (Ley 26.364/26.842) — no destruction-of-identity-document offense (only exploitation + coercion offenses); no repealed protection found.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "CP art. 294's text is read in several legal sources (textually stable since 1921, T.O. 1984); the normas-modifican page for arts 292-294 was not opened, so the 1921-1984 amendment chain is unverified. No 2000-2020 amendment to art. 294 was found; no practice evidence (prosecutions, statistics) was opened, so implementation is matched to the MRD's starting rating ('Usually') at low confidence.",
+   "sources_opened": [
+    {
+     "title": "Código Penal — texto actualizado (art. 292-293)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546/actualizacion"
+    },
+    {
+     "title": "Ley 24.410 — texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-791/texto"
+    },
+    {
+     "title": "Ley 11179 — texto original (1900-1921)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16546/texto"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Starting answer 'Yes' at 2020 is confirmed as of 1 Jan 2000 ('art. 294, el que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores, en los casos respectivos'). No 2000-2020 events for art. 294; implementation 'Usually' is inherited from the MRD's starting rating with no direct practice evidence opened."
+  }
+ },
+ "meta": {
+  "turns": 31,
+  "calls": 39,
+  "searches": 21,
+  "reads": 18,
+  "out_tokens": 31269,
+  "peak_context": 63483,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 557
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 20 | Artículo 22 | Artículo 23 | Artículo 24 | Artículo 25 | Artículo 26 | Artículo 30 | Artículo 31 | Artículo 32 | Artículo 33"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-27386/texto",
+   "find": "ARTICULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "Artículo 20 | Articulo 20 | Artículo 30 | Articulo 30 | DOCUMENTOS"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 30 | DOCUMENTO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "ARTICULO 2 | ARTICULO 3 | ARTICULO 4 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | DOCUMENTO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26413-145345/actualizaci%C3%B3n",
+   "find": "ARTICULO 27 | ARTICULO 54 | Nacimiento"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16546/texto",
+   "find": "ARTICULO 294"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/actualizacion",
+   "find": "DOCUMENTO | IDENTIDAD | Documento Nacional | ciudadanía | identidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "DOCUMENTO | RESIDENCIA | migrantes | identific"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-11179-16546/actualizacion",
+   "find": "equiparados a los documentos destinados a acreditar la identidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-791/texto",
+   "find": "ARTICULO 294 | art. 294 | ARTICULO 9"
+  },
+  {
+   "url": "https://www.unicef.org/argentina/media/751/file/Registro%20de%20nacimientos.pdf",
+   "find": "extranjero | migrant | inmigrante | registro"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-163423/texto",
+   "find": "ARTICULO | REGISTRO | extranjeros | nacimiento"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/norma.htm",
+   "find": "Sanción | Publicación | Boletín Oficial"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2012_arg_ley26842_0.pdf",
+   "find": "documentos | estado migratorio | 145"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto",
+   "find": "documentos | 145"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": "1°|Artículo 1|Artículo 2|Artículo 3"
+  },
+  {
+   "url": "https://estadisticas.renaper.gob.ar/app_extranjeros/",
+   "find": "extranjeros | DNI"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina art 20 22 26 30 texto original",
+  "Ley 24.540 identificación recién nacidos Argentina texto",
+  "DNU 70/2017 Ley 25.871 modificaciones artículos 20 22 26 30 33 Boletín Oficial",
+  "Ley 26.413 Registro Estado Civil Capacidad Personas Argentina texto actualizado artículos 27 40 54",
+  "Código Penal argentino artículo 294 destrucción documentos texto",
+  "Ley 346 ciudadanía Argentina artículos 1 2 3 texto",
+  "artículo 294 Código Penal Argentina modificaciones",
+  "Ley 22.439 Argentina 1981 migraciones documentos registro",
+  "migrantes \"retención de documentos\" Argentina Ley 26.364 tráficos",
+  "Argentina \"Documento Nacional de Identidad\" extranjeros 2005 2015 migraciones registro",
+  "Ley 26.364 trata de personas Argentina artículo retención documentos delito",
+  "artículo 145 ter Código Penal trata personas documentos",
+  "artículo 145 quater Código Penal Argentina texto vigente documentos acreditación identidad",
+  "Ley 24.410 modificaciones artículo 294 Código Penal",
+  "\"artículo 294\" Código Penal Argentina \"25\" modificatoria",
+  "Argentina registro civil nacimientos extranjeros inmigrantes irregular RENAPER 2010 2015 informe",
+  "Argentina DNI extranjeros otorgado migrantes 2000 2005 RENAPER informe",
+  "Argentina registro civil de nacimiento extranjeros residentes indocumentados embarazo irregular 2010",
+  "Ley 346 Argentina de ciudadanía 1969 resumen fecha",
+  "Ley 26.842 2012 trata personas artículo 145 bis documentos estado migratorio",
+  "argentina.gob.ar Ley 26842 texto artículos 145"
+ ]
+}

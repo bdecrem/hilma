@@ -1,0 +1,372 @@
+{
+ "name": "back2000-argentina-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "In force: Constitución art. 14 (in force since 1994 reform, art 14 bis not needed); ICESCR art. 13 (Ley 23.313, 1986, with constitutional rank via Art. 75 inc. 22 since 1994); Ley Federal de Educación 24.195 art. 3 (access to all population) and arts. 8 (no discrimination), which was in force 1993-2006. Ley 22.439 (1981), in force until Jan 2004, contains no education provision (checked arts. 106-107, which deal with inspection). Practice: CELS/FIDH Informe 2002 (around 2001) documents denial of enrollment and of secondary-certificate completion for migrant children without DNI; evidence thin. No documented proof of systematic full implementation: the law was nominally honored but negatively applied in practice."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "In force since 2004-01-21: Ley 25.871 art. 6 (equal access to educación, in all jurisdicciones) and art. 7 (irregular migrants admitted to all types of education, public or private, nacional/provincial/municipal, inicial/primario/secundario/terciario/universitario). Also Ley 26.206 not yet in force (enacted 2006-12-28). Practice: CELS 2002 evidence remains the closest; nothing newer found; law only otherwise."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "In force: Ley 25.871 arts. 6-7 unchanged; Ley 26.206 arts. 4 and 141 (migrantes sin DNI) in force since 2006-12-28. Decreto 616/2010 (May 2010) not in force on 2010-01-01 (published 06-05-2010, reglamentates Ley 25.871, art. 7 gives education access to irregular migrants in all levels). Practice: thin; academic studies (RELAP/Redalyc, ~2016, about 2008-2014 enrollment without DNI) document that irregular children are enrolled in primaria but face administrative hurdles. Implementation rating rests on law plus thin practice; confidence low-medium."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "In force: Ley 25.871 arts. 6-7 (unchanged before 2025), Ley 26.206 arts. 4 and 141 in force, Decreto 616/2010 art. 7 (May 2010), Ley 27.045 (BO 07-01-2015, first day of the year, so NOT in force on 2015-01-01 if counting by publication; Ley 27.045's first-day effect). Practice: thin; CELS 2002 (still the closest), UNICEF/CAREF reports show persistent administrative barriers (dnI, documentation) despite the legal coverage; the 2013-14 Bolivian arrival wave raised enrollment of irregular children. Rate on law + limited evidence: 'Sometimes; Usually'."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, art. 14 (Ley 24.430, 1994 reform)",
+     "article": "art. 14",
+     "role": "cited",
+     "in_force": "1994-12-13 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Pacto Internacional de Derechos Económicos, Sociales y Culturales, art. 13 (Ley 23.313)",
+     "article": "art. 13",
+     "role": "cited",
+     "in_force": "1986-05-13 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 (2004), art. 6",
+     "article": "art. 6",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871 (2004), art. 7",
+     "article": "art. 7",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2025-05-29",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.206, art. 4",
+     "article": "art. 4",
+     "role": "cited",
+     "in_force": "2006-12-28 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.206, art. 141 (migraciones)",
+     "article": "art. 141",
+     "role": "other_in_force",
+     "in_force": "2006-12-28 to 2025-05-29",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley Federal de Educación 24.195, arts. 3 y 8",
+     "article": "art. 3, 8",
+     "role": "predecessor",
+     "in_force": "1993-05-05 to 2006-12-28",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "legal regime",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamentación), art. 7",
+     "article": "art. 7",
+     "role": "other_in_force",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Ley de Migraciones), arts. 6-7 — BO 21/1/2004",
+     "article": "arts. 6-7",
+     "kind": "enacted",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación… ARTICULO 7° — En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "what_changed": "Institutes a migration law: equal access of migrants to education (art. 6) and non-discrimination of irregular migrants as students in all levels (art. 7). New instrument; also repeals Ley 22.439 (art. 124)."
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871, art. 124",
+     "article": "art. 124",
+     "kind": "repealed",
+     "passage": "Derógase la ley 22.439, su decreto reglamentario 1023/94 y toda otra norma contraria a la presente ley",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+     "what_changed": "Repeals Ley 22.439 (1981) and its implementing regulation — the predecessor migration law with no education-specific provision."
+    },
+    {
+     "date": "2006-12-28",
+     "instrument": "Ley 26.206 (Ley de Educación Nacional), art. 132 — BO 28/12/2006",
+     "article": "art. 4",
+     "kind": "replaced",
+     "passage": "ARTICULO 4º — El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires tienen la responsabilidad principal e indelegable de proveer una educación integral, permanente y de calidad para todos/as los/as habitantes de la Nación, garantizando la igualdad, gratuidad y equidad… (art. 141: El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (DNI), el acceso y las condiciones para la permanencia y el egreso de todos los niveles del sistema educativo, mediante la presentación de documentos emanados de su país de origen, conforme lo establecido por el artículo 7º de la Ley Nº 25.871.)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-123542/texto",
+     "what_changed": "Replaced Ley 24.195 (1993) (derogation by art. 132 of Ley 26.206). Art. 4 guarantees equality/gratuity for all inhabitants; Art. 141 guarantees access for migrants without DNI, referencing Ley 25.871 art. 7."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010 (Reglamentación de la Ley 25.871), art. 7 — BO 06/05/2010",
+     "article": "art. 7",
+     "kind": "enacted",
+     "passage": "ARTICULO 7º.- El MINISTERIO DE EDUCACION dictará las normas y dispondrá las medidas necesarias para garantizar a los extranjeros, aún en situación de irregularidad migratoria, el acceso a los distintos niveles educativos con el alcance previsto en la Ley Nº 26.206",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "what_changed": "Implementing decree (May 2010): education authority to guarantee access for irregular migrants in all levels, per Ley 26.206. A first regulatory implementation instrument for the right in the period."
+    },
+    {
+     "date": "2015-01-07",
+     "instrument": "Ley 27.045 (BO 07/01/2015), arts. 2-4 — not in force on 2015-01-01",
+     "article": "arts. 16-19",
+     "kind": "amended",
+     "passage": "(Ley 26.206 art. 16: 'El Ministerio de Educación y las autoridades jurisdiccionales competentes asegurarán el cumplimiento de la obligatoriedad escolar… (Artículo sustituido por art. 2° de la Ley N° 27.045 B.O. 07/01/2015)')",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
+     "what_changed": "Expands obligatoriedad to 4-17 (arts. 16-19 of Ley 26.206) with BO 07-01-2015; does not amend art. 4 or art. 141 or arts. 6-7 of Ley 25.871; not in force on 2015-01-01."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (BO 30/01/2017)",
+     "article": "ley 25.871, caps.",
+     "kind": "amended",
+     "passage": "SUSTITUYESE LA DENOMINACION DEL CAPITULO I DEL TITULO II DE LA LEY N° 25.871… nuevos arts. 20 (capital), 22, 25",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Restructured migration-law provisions after expulsion/detention; did NOT modify Ley 25.871 arts. 6-7 or 8 — listed to be complete, touching the indicator only marginally (employment-related)."
+    }
+   ],
+   "repealed_search": "Not applicable — the 2020 answer ('Yes') is not the lowest option, so no repeal search is required. For completeness: earlier education law 24.195 arts. 3 and 8 were repealed in Dec 2006 by Ley 26.206 (not before 2020), yielding broader equality-words rather than narrower text; Ley 22.439 (1981) had no education provision, so nothing analogous was narrowed or repealed for the cited provisions before 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migrantes: ley inconstitucional y práctica arbitraria (Capítulo XII, Derechos Humanos en Argentina: Informe 2002) — CELS/FIDH",
+     "url": "https://www.cels.org.ar/common/documentos/informe_2002_cap_12.pdf",
+     "year": 2002,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2000"
+    },
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina — CAREF/UNICEF, Informe Nº 2",
+     "url": "https://www.unicef.org/argentina/media/21886/file/CAREF%20+%20UNICEF%20Informe%20Ni%C3%B1as%20ni%C3%B1os%20y%20adolescentes%20migrantes%20en%20Argentina%20-%20vf.pdf.pdf",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "El acceso a la educación de niños, niñas y adolescentes migrantes — CAREF, Informe Nº 3",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Migrantes en el sistema educativo argentino. Un estudio sobre la presencia de alumnos extranjeros en los estudios de nivel superior — Redalyc",
+     "url": "https://www.redalyc.org/pdf/2991/299145847006.pdf",
+     "year": 2016,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 26.206 art. 4 and Ley 25.871 arts. 6-7 were only amended after 2020 (Decreto 366/2025, May 2025, which kept art. 4 unchanged and replaced art. 7 with a narrower version); both arts. 6-7 were read as they stood in 2004-2020 (identical to the original 2004 text). Lei 26.206 art. 4 was never amended in 2000-2020 (only arts. 16-19 by Ley 27.045 on 07-01-2015). For 2000 the former law (24.195) and predecessor Ley 22.439 were read in their original forms; Ley 24.195 art. 3 ('toda la población') and art. 8 were never amended in 2000-2006 — the 2004-2020 text had no version history. Practice for 2000 and 2005 is thin: only the CELS/FIDH 2002 report (around 2001) documents denial, which is what rates those years low.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871, texto actualizado (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871, texto original (anexos infoleg)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Ley 26.206, texto actualizado (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion"
+    },
+    {
+     "title": "Ley 26.206, texto original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-123542/texto"
+    },
+    {
+     "title": "Ley 24.195, texto original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24195-17009/texto"
+    },
+    {
+     "title": "Ley 22.439, texto original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Decreto 616/2010, texto (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Decreto DNU 366/2025, texto (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 23.313, texto original (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23313-23782/texto"
+    },
+    {
+     "title": "Ley 25.871 (OAS, original)",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "title": "Decreto 70/2017 (arg.)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "Constitución Nacional, art. 14 (abc.gob.ar)",
+     "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-08/Constitucion%20Nacional.pdf"
+    },
+    {
+     "title": "Ley 25.871 (infoleg anexo texact)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "CAREF/UNICEF, Informe Nº 2 (unicef.org)",
+     "url": "https://www.unicef.org/argentina/media/21886/file/CAREF%20+%20UNICEF%20Informe%20Ni%C3%B1as%20ni%C3%B1os%20y%20adolescentes%20migrantes%20en%20Argentina%20-%20vf.pdf.pdf"
+    },
+    {
+     "title": "CAREF, Informe Nº 3 (caref.org.ar)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf"
+    },
+    {
+     "title": "CELS/FIDH, Capítulo XII (informe_2002_cap_12.pdf)",
+     "url": "https://www.cels.org.ar/common/documentos/informe_2002_cap_12.pdf"
+    },
+    {
+     "title": "Redalyc, 'Migrantes en el sistema educativo argentino'",
+     "url": "https://www.redalyc.org/pdf/2991/299145847006.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "2020 starting answer kept as the MRD coded (Yes (incl. irregular); Usually; Effectively Always). MRD notes: 'the MRD's own wording of the answer: Yes; the MRD's own implementation rating: Effectively Always; Usually'. Note: on 1 January 2020 the consolidated Ley 26.206 art. 141 guaranteed access for migrantes sin DNI (the starting citation named only arts. 4 and the Constitution/ICESCR arts. 6-7 of Ley 25.871, not art. 141) — this is an additional provision, not a discrepancy. Implementation 2000 and 2005 is based on the single dated source (CELS/FIDH 2002); confidence is medium-low for those dates. No rulings cited; a ruling would only be needed if a 2020 answer relied on it and it were doubtful."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 35,
+  "searches": 21,
+  "reads": 14,
+  "out_tokens": 15159,
+  "peak_context": 52018,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 440
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 6 | ARTICULO 7 | REGLAMENTACION | Modifican | Sustit"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/123542/actualizacion",
+   "find": "ARTICULO 4 | Modificaciones | Sustit"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=92016",
+   "find": "ARTICULO 6 | ARTICULO 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24195-17009/texto",
+   "find": "ARTICULO 1 | ARTICULO 2 | ARTICULO 3"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | original"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTICULO 2 | ARTICULO 1"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 6 | ARTICULO 7 | ARTICULO 8"
+  },
+  {
+   "url": "https://www.cels.org.ar/web/wp-content/uploads/2002/06/IA2002.-Hechos-2001-12-Migrantes-ley-inconstitucional-y-practica-arbitraria.pdf",
+   "find": "educación | escolarización | niños | primaria"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-123542/texto",
+   "find": "ARTICULO 143"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-123542/texto",
+   "find": "migrante"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23313-23782/texto",
+   "find": "Sancionada | Publicada | Boletín"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "educación"
+  },
+  {
+   "url": "https://www.redalyc.org/pdf/2991/299145847006.pdf",
+   "find": "artículo 7 | acceso | irregular"
+  }
+ ],
+ "searches": [
+  "Ley 26.206 Argentina artículo 4 historia versiones anterior",
+  "Ley 25.871 artículos 6 7 educación vigencia",
+  "infoleg.gob.ar Ley 26.206 texto actualizado",
+  "infoleg.gob.ar Ley 25.871 texto actualizado artículos 6 7",
+  "Ley 25.871 artículo 7 anterior texto original 2004 \"admisión como alumnos\"",
+  "Ley 24.195 1993 artículos educación extranjeros Ley Federal de Educación",
+  "Ley 25.871 artículo 7 modifican Decreto 366/2025 texto anterior educación",
+  "Ley 22.439 artículo educación extranjeros niños escuelas 1981",
+  "\"En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno\"",
+  "DNU 70/2017 Ley 25.871 modificación artículo 6 artículo 7 educación",
+  "Constitución Nacional Argentina artículo 14 texto enseñanza y aprendizaje",
+  "Argentina extranjeros irregulares educación primaria gratuita niños informe 2000",
+  "Argentina niños extranjeros escuela irregular artículo 7 ley de migraciones informe",
+  "Argentina migrantes niños escuelas irregular artículo 7 ley migraciones 2010 informe",
+  "Argentina escolarización migrantes 2015 situación",
+  "Decreto 616/2010 artículo 7 educación migrantes",
+  "Ley 26.206 deroga reemplaza Ley 24.195 1993",
+  "Convención sobre Derechos Económicos Sociales y Culturales Argentina ratificación Ley 23.313",
+  "CELS 2001 \"práctica arbitraria\" migrantes escuela educación niños irregulares",
+  "Ley 25.871 deroga Ley 22.439 artículo",
+  "UNICEF o CEPAL 2011 educación migrantes niños Argentina irregular"
+ ]
+}

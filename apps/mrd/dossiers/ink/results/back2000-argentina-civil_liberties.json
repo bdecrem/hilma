@@ -1,0 +1,996 @@
+{
+ "name": "back2000-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 14 ('profesar libremente su culto'), 20 ('ejercer libremente su culto') and 75 inc. 22 (treaties with constitutional rank: Universal Declaration, American Declaration, American Convention art. 12, Covenant art. 18), in force since the 1994 reform, apply to all inhabitants, including migrants. Ley 22.439 arts. 1-5, 15 (1981) gave civil rights of Argentines only to permanent residents ('gozan en su territorio de los derechos civiles de los argentinos'). No migrant-specific religion-freedom law yet (Ley 25.871 not in force until Jan 2004). Practice around 2000: State Department 2000 report says the constitution/law provide freedom of religion and the government respects it generally; no migrant-specific evidence found (low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 in force (since 2004-01-21) arts. 5, 6, 13 (discrimination ban incl. religion), 14 let. c (cultural, social, religious expressions); Constitution arts. 14, 20; treaties via 75.22. Ley 26.202 not yet in force (2007). Practice around 2005: State Department 2005 report notes freedom of religion generally respected and October 2005 easing of religious-group registration requirements (not migration-specific). No migrant-specific evidence found (low confidence on migrants)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 5, 6, 13, 14 let. c in force (original 2004 text unchanged through 2017); Ley 26.202 (2007) art. 12 (freedom of thought, conscience, religion for migrant workers and family) in force since Jan 2007; Constitution and treaties. Practice around 2010: State Department 2010 report: freedom of religion; government celebrated Freedom of Religion Day and cosponsored multicultural religious-studies colloquium; no migrant-specific religion evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force (DNU 70/2017 only from Feb 2017 changed other articles). Practice around 2015: State Department 2015 report: constitution provides freedoms of religion/assembly/association; generally respected; no migrant-specific evidence found (low confidence on migrants)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994), arts. 14, 20, 75 inc. 22",
+     "article": "arts. 14, 20, 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de Migraciones 25.871",
+     "article": "arts. 5, 6, 13, 14.c",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981, Ley Videla)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 26.202 (2006), Migrant Workers Convention",
+     "article": "art. 12",
+     "role": "cited",
+     "in_force": "2007-01-17 today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 5, 6, 13, 14.c",
+     "kind": "enacted",
+     "passage": "ARTICULO 5° — El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato... ARTICULO 13. — A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted Ley 25.871 (2004): equal-treatment guarantee (art. 5), non-discrimination incl. religion (art. 13), religious-expression integration (art. 14.c). Repealed Ley 22.439 (art. 124)."
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202",
+     "article": "art. 12",
+     "kind": "enacted",
+     "passage": "Artículo 12. Los trabajadores migratorios y sus familiares tendrán derecho a la libertad de pensamiento, de conciencia y de religión...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+     "what_changed": "Ratified 1990 Migrant Workers Convention; protects freedom of thought/conscience/religion for migrant workers and family from 2007."
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010",
+     "article": "(regulations)",
+     "kind": "new_instrument",
+     "passage": "Decreto 616/2010 aprobó la reglamentación de la Ley de Migraciones N° 25.871.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-271245/texto",
+     "what_changed": "Regulated Ley 25.871 in May 2010."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "art. 62 and others",
+     "kind": "amended",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871... ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "From Feb 2017 amended Ley 25.871 (arts. 20, 29, 62 etc.); did not amend arts. 5, 6, 13, 14.c."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "U.S. State Dept, Country Report on Human Rights Practices 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "U.S. State Dept, Country Report on Human Rights Practices 2005/2006 (religious groups)",
+     "url": "https://2001-2009.state.gov/g/drl/rls/hrrpt/2006/78877.htm",
+     "year": 2006,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2005"
+    },
+    {
+     "title": "U.S. State Dept, Country Report on Human Rights Practices 2015",
+     "url": "https://2009-2017.state.gov/documents/organization/253197.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitution and Ley 25.871 (2004-2020 text) read from portal; Ley 26.202 read from texto original; Ley 22.439/1981 read from texto original (pre-2004 regime). No version-history read of Ley 25.871 beyond the 2020 text. Practice evidence is general (not migrant-specific) and 2000/2005 thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 texto actualizado",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 26.202 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto"
+    },
+    {
+     "title": "Constitution of Argentina (art. 14, 20, 75)",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "DNU 70/2017 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    },
+    {
+     "title": "State Dept 2005/2006 report",
+     "url": "https://2001-2009.state.gov/g/drl/rls/hrrpt/2006/78877.htm"
+    }
+   ],
+   "starting_answer_concern": "Implementation 'Effectively Always' is not clearly supported by practice evidence (reports say freedoms are generally respected, no migrant-specific breach record); 'Usually' is the more defensible rating. The law content itself is correct.",
+   "confidence": "medium",
+   "notes": "Non-migrant religion freedom; art 12 of Ley 26.202 limits scope to migrant workers and family. No separate rule for irregular migrants beyond art 13 of Ley 25.871, which bans religious discrimination."
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 14, 20, 75 inc. 22. Ley 22.439 arts. 15 (civil rights for permanent residents). 2000 State report: constitution/laws provide freedom to hold opinions; generally respected. No migrant-specific evidence (low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) arts. 5, 6, 13, 14.c; Constitution; treaties. 2005/2006 State report: freedom of expression/press generally respected; no migrant-specific evidence (low confidence)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. 2010 State report: freedom of speech/press generally respected; independent media; OPEC/Argentina affair; no migrant-specific evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions (DNU 70/2017 not yet). 2015 State report: constitution provides freedom of expression; generally respected; independent media active. No migrant-specific evidence (low confidence)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994)",
+     "article": "arts. 14, 20, 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 5, 6, 13, 14.c",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.202 (2006)",
+     "article": "art. 12 (cited)",
+     "role": "cited",
+     "in_force": "2007-01-17 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6, 13",
+     "kind": "enacted",
+     "passage": "ARTICULO 13. — ... se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2004: equal-treatment guarantee and discrimination ban (incl. political opinion)."
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202",
+     "article": "art. 12",
+     "kind": "enacted",
+     "passage": "Libertad de pensamiento, de conciencia y de religión... libertad de manifestar su religión o creencia...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+     "what_changed": "Article 12 convention (cited by MRD) — freedom to hold opinion/religion for migrant workers from 2007."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "art. 62 etc.",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Amending DNU from Feb 2017; did not touch arts. 5-6, 13, 14.c."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "State Dept Country Report 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "State Dept Country Report 2015",
+     "url": "https://www.state.gov/report/custom/3339d8e285/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "State Dept Country Report 2000/2006",
+     "url": "https://2001-2009.state.gov/g/drl/rls/hrrpt/2006/78877.htm",
+     "year": 2006,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read from portal and original texts; practice evidence not migrant-specific.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Constitution Argentina",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    },
+    {
+     "title": "State Dept custom report (2015-2019)",
+     "url": "https://www.state.gov/report/custom/3339d8e285/"
+    }
+   ],
+   "starting_answer_concern": "Implementation 'Effectively Always' not well supported; 'Usually' is more defensible given press-freedom concern and no migrant-specific evidence.",
+   "confidence": "medium",
+   "notes": "MRD cites art 12 of Ley 26.202 (thought/conscience/religion) — arguably the closest convention provision for holding opinions; Constitution art 14 covers holding opinions ('de publicar sus ideas por la prensa sin censura previa')."
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 14, 20 ('de publicar sus ideas por la prensa sin censura previa' / foreigners' civil rights); art 75 inc. 22 treaties (UDHR art 19/20, American Convention arts. 15-16, Covenant art 19/22). Ley 22.439 art. 15 for permanent residents. Practice: 2000 State report — freedom of expression generally respected. No migrant-specific evidence (low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) arts. 5, 6, 13, 14.c; Constitution; treaties. 2005/2006 State report: freedom of speech/press generally respected."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. 2010 State report: freedom of speech and press generally respected; March 2010 CPI criticism of government press pressure, but no judicial restriction. No migrant-specific evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. 2015 State report: constitution provides freedom of expression; government generally respected; journalists attacked occasionally; no migrant-specific evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994)",
+     "article": "arts. 14, 20, 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6, 13, 14.c",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.202 (2006)",
+     "article": "art. 26 (cited)",
+     "role": "cited",
+     "in_force": "2007-01-17 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6, 13",
+     "kind": "enacted",
+     "passage": "ARTICULO 5° — El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato... ARTICULO 13. — ... se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2004: equal treatment and non-discrimination for migrants."
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202",
+     "article": "art. 26",
+     "kind": "enacted",
+     "passage": "Artículo 26. Los Estados Partes reconocerán el derecho de los trabajadores migratorios... a: a) Participar en las reuniones y actividades de los sindicatos...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+     "what_changed": "Convention ratified; art. 26 association/participation duties for migrant workers from 2007 (MRD cited it for expression)."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "art. 62 etc.",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Amending DNU; arts 5-6, 13, 14.c unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "State Dept Country Report 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "State Dept Country Report 2015",
+     "url": "https://www.state.gov/report/custom/3339d8e285/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read from portal and originals; practice general not migrant-specific.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 26.202 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto"
+    },
+    {
+     "title": "Constitution Argentina",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    }
+   ],
+   "starting_answer_concern": "Starting 2020 implementation 'Usually; Effectively Always' is defensible but weak given press-freedom concerns (CPI criticism 2010; journalist attacks 2015).",
+   "confidence": "medium",
+   "notes": "No right in law solely for migrants; Constitution art 14 universal."
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 14 ('de asociarse con fines útiles'), 14 bis, 20; art 75 inc. 22 treaties (UDHR art 20, American Convention arts. 15-16, Covenant art 22). Ley 22.439 art. 15 for permanent residents. Practice 2000: general freedom of association respected; no migrant-specific record (low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) arts. 5, 6, 13, 14.c; Constitution; treaties. 2005 report: freedom of association generally respected."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same. Ley 26.202 (2007) art. 26 (association rights for migrant workers and family) in force. 2010 report: freedom of assembly and association generally respected."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same. 2015 report: constitution provides freedoms of assembly and association; generally respected; some protester-restriction complaints. No migrant-specific evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994)",
+     "article": "arts. 14, 14 bis, 20, 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.202 (2006)",
+     "article": "art. 26",
+     "role": "cited",
+     "in_force": "2007-01-17 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6",
+     "kind": "enacted",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2004: equal access for migrants (incl. union/association rights as part of social/work rights)."
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202",
+     "article": "art. 26",
+     "kind": "enacted",
+     "passage": "Artículo 26. Los Estados Partes reconocerán el derecho de los trabajadores migratorios y sus familiares a: a) Participar en las reuniones y actividades de los sindicatos o de cualesquiera otras asociaciones...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+     "what_changed": "From 2007: association/union participation protection for migrant workers."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "art. 62 etc.",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Amending DNU; arts 5-6 unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "State Dept Country Report 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "State Dept Country Report 2015",
+     "url": "https://www.state.gov/report/custom/3339d8e285/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "State Dept report 2001",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2001/wha/8278.htm",
+     "year": 2001,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2000"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read from portal and originals; practice general not migrant-specific.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 26.202 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto"
+    },
+    {
+     "title": "Constitution Argentina",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    },
+    {
+     "title": "State Dept custom report",
+     "url": "https://www.state.gov/report/custom/3339d8e285/"
+    }
+   ],
+   "starting_answer_concern": "Starting 2020 implementation 'Usually; Effectively Always' is generous given protest-restriction complaints and no migrant-specific record.",
+   "confidence": "medium",
+   "notes": "Union-specific provisions for migrants are indirect (Ley 25.871 art. 6 lists work/social rights)."
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 14 ('asociarse'), 20 ('derechos civiles'), 75 inc. 22 treaties (UDHR art 20, American Convention arts. 15-16, Covenant art 22 — peaceful assembly per convention as association). Ley 22.439 art. 15 for permanent residents. Practice 2000: freedom of assembly respected per US State report. No migrant-specific evidence (low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) arts. 5, 6, 14.c (integration incl. social/cultural expressions); Constitution; treaties. 2005 report: freedom of assembly respected."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions; art. 14.c explicitly favors integration initiatives incl. social expressions — assembly-adjacent. 2010 report: freedom of assembly and association generally respected."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force. 2015 report: freedoms of peaceful assembly and association generally respected; local NGOs report restrictions imposed by Ministry of Security. No migrant-specific evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994)",
+     "article": "arts. 14, 20, 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 5-6, 14.c",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.202 (2006)",
+     "article": "art. 26",
+     "role": "cited",
+     "in_force": "2007-01-17 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "art. 14.c",
+     "kind": "enacted",
+     "passage": "ARTICULO 14. ... favorecerá las iniciativas tendientes a la integración de los extranjeros en su comunidad de residencia, especialmente las tendientes a: ... c) Al conocimiento y la valoración de las expresiones culturales, recreativas, sociales, económicas y religiosas de los inmigrantes",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2004: art. 14.c favors integration and social/cultural expression of migrants."
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202",
+     "article": "art. 26",
+     "kind": "enacted",
+     "passage": "Artículo 26 ... derecho de trabajadores migratorios ... a: a) Participar en las reuniones y actividades de los sindicatos o de cualesquiera otras asociaciones...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+     "what_changed": "Convention ratified; participation/association duties for migrant workers from 2007."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "art. 62 etc.",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Amending DNU; arts 5-6, 14.c unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "State Dept Country Report 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "State Dept Country Report 2015",
+     "url": "https://www.state.gov/report/custom/3339d8e285/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "State Dept report 2001",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2001/wha/8278.htm",
+     "year": 2001,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2000"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read from portal and originals; practice general not migrant-specific.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 26.202 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto"
+    },
+    {
+     "title": "Constitution Argentina",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    },
+    {
+     "title": "State Dept custom report",
+     "url": "https://www.state.gov/report/custom/3339d8e285/"
+    }
+   ],
+   "starting_answer_concern": "Starting 2020 implementation 'Usually; Effectively Always' is generous given protest-restriction complaints (2015) and no migrant-specific record.",
+   "confidence": "medium",
+   "notes": "Art. 14 of Ley 25.871 (not 17.C) favors social/cultural integration; cited by MRD as assembly-adjacent."
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution arts. 16 ('Todos sus habitantes son iguales ante la ley'), 75 inc. 22 treaties. Ley 22.439 art. 15 gave civil rights only to permanent residents ('residentes permanentes'). No migrant-status discrimination ban in force before Dec 2003 — migrants without residency had only general equality (law-only, low confidence)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) art. 13 (express discrimination ban incl. religion, nationality, opinion) and arts. 6-8 (equal access to health, education, justice, social services, etc.). Practice 2005: general equal-treatment administration. No migrant-specific report found (low confidence)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force. 2010 State report: discrimination against national/racial/ethnic minorities generally not a problem; 2010 census noted Afro-Argentine population; INADI documented discrimination faced by migrants (2008-09 DAIA book). No contrary evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force; DNU 70/2017 not yet. 2015 report notes laws discriminating against migrants in social-rights access (globalnaps.org summary, weak). No stronger migrant-discrimination finding found; UPR contributions later confirm integration focus."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Argentina (Ley 24.430, 1994)",
+     "article": "art. 16 (and 14)",
+     "role": "cited",
+     "in_force": "1994-12-15 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 13; arts. 6-8",
+     "role": "cited",
+     "in_force": "2004-01-21 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "art. 15",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "art. 13; arts. 6-8",
+     "kind": "enacted",
+     "passage": "ARTICULO 13. — A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2004: first explicit ban on discrimination against migrants (ethnicity, religion, nationality, ideology, political or union opinion, sex, gender, economic position, physical traits)."
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010",
+     "article": "(regulations)",
+     "kind": "new_instrument",
+     "passage": "Decreto 616/2010 aprobó la Reglamentación de la Ley de Migraciones N° 25.871.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-271245/texto",
+     "what_changed": "Regulated Ley 25.871 May 2010."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "art. 62 etc.",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6º — Sustitúyese el artículo 62 de la Ley N° 25.871...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "DNU from Feb 2017; did not amend arts 6-8, 13."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes on 2020).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "State Dept Country Report 2010",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "Global Naps globalnaps.org matrix (2017)",
+     "url": "https://globalnaps.org/wp-content/uploads/2017/10/argentina.pdf",
+     "year": 2017,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 text read from portal; art. 6-8 read in original; practice thin/law-only for 2000.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Constitution Argentina",
+     "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15"
+    },
+    {
+     "title": "State Dept 2010 report",
+     "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm"
+    },
+    {
+     "title": "Global Naps Argentina report",
+     "url": "https://globalnaps.org/wp-content/uploads/2017/10/argentina.pdf"
+    }
+   ],
+   "starting_answer_concern": "Starting 2020 implementation 'Usually' is defensible; the lower implementation note (~'Sometimes' in 2000/2005) reflects the pre-2004 gap, not any change at other dates.",
+   "confidence": "medium",
+   "notes": "q131's real predecessor (Ley 22.439) protected only permanent residents; the equal-treatment ban (art. 13) and access-to-rights arts. 6-8 were new in 2004."
+  }
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 24,
+  "searches": 9,
+  "reads": 15,
+  "out_tokens": 17927,
+  "peak_context": 42638,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 410
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 5 | ARTICULO 6 | ARTICULO 13 | ARTICULO 14 | ARTICULO 17"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 5 | ARTICULO 6 | ARTICULO 13 | ARTICULO 14"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 5 | ARTICULO 6 | ARTICULO 13 | ARTICULO 14"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15",
+   "find": "Artículo 14 | Artículo 14 bis | Artículo 16 | Artículo 20 | Artículo 75"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_024430_1994_12_15",
+   "find": "22."
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "ARTICULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "derechos civiles | residente permanente | igualdad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+   "find": "12 | 26"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26202-124232/texto",
+   "find": "Artículo 26 | Artículo 27 | Artículo 28"
+  },
+  {
+   "url": "https://www.refworld.org/reference/annualreport/usdos/2001/en/25982",
+   "find": "freedom of religion | freedom of assembly | freedom of association | freedom of speech | migrants"
+  },
+  {
+   "url": "https://2009-2017.state.gov/j/drl/rls/hrrpt/2010/wha/154491.htm",
+   "find": "Freedom of religion | Freedom of speech | Freedom of assembly | Migrants"
+  },
+  {
+   "url": "https://webarchive.archive.unhcr.org/20230608012045mp_/https://www.refworld.org/topic,50ffbce528c,50ffbce52f8,571612a515,0,,,ARG.html",
+   "find": "Freedom of religion | Freedom of the press | Freedom of assembly | migrants"
+  },
+  {
+   "url": "https://2009-2017.state.gov/documents/organization/253197.pdf",
+   "find": "Freedom of religion | Freedom of assembly | Freedom of association | Freedom of speech | Migrants"
+  },
+  {
+   "url": "https://www.state.gov/report/custom/3339d8e285/",
+   "find": "Freedom | migrant | Assembly"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "ARTICULO|ARTÍCULO"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto actualizado art. 5 6 13 14",
+  "Ley 22.439 Argentina 1981 Ley General de Migraciones texto",
+  "Decreto 70/2017 modifica Ley 25.871 articulos",
+  "Argentina 1994 reforma Constitución art. 14 14 bis 20 texto",
+  "Ley 26.202 Argentina Convención Internacional Trabajadores Migratorios texto art. 12 art. 26",
+  "Argentina migrants freedom of expression religion assembly 2000 2005 report",
+  "Argentina 2010 2015 migrants rights assembly expression human rights report",
+  "state.gov 2015 country report Argentina freedom of speech assembly religion migrants",
+  "Decreto 70/2017 \"artículo 6\" o \"art. 6\" Ley 25.871"
+ ]
+}

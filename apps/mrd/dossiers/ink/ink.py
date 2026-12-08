@@ -684,6 +684,11 @@ ACTS_SCHEMA = {"type": "object", "required": ["acts", "searched", "gaps"], "prop
     "gaps": {"type": "string", "description": "what you could not check"}}}
 
 
+# back2000 on Argentina (Dec 7): 8 of the 10 answers that differed from Opus alone were on the first date, and each rested on a text of
+# the old regime that no job opened (the 1994 regulation of the 1981 law, a 1998 disposition, one article of the old law).
+OLD_REGIME = """- Also every text already in force on {d0}, however old, that the answer for that day rests on: the migration, nationality and foreign-labour laws of that day, and above all their regulations and the administrative dispositions under them (admission categories, change of category, family admission, grounds of expulsion, duties to report migrants, access to health, schooling and work). The regulation often holds the rule the law leaves to the executive. Give each its own date, and say in `what_changes` what it provided and when it was replaced."""
+
+
 def acts_job(slug, step):
     c, (d0, d1) = H.MRD_COUNTRIES[slug], WINDOW[step]          # history.py's own entry: its portals name the key instruments, as its jobs do
     groups = "\n".join(f"- {ch['key']} ({ch['label']}): " + " ".join(Q[str(q)]["text"] for q in ch["questions"]) for ch in C.CODEBOOK["chunks"])
@@ -693,6 +698,7 @@ What belongs on the list
 - Laws, constitutional reforms, decrees with force of law, regulations, ministerial resolutions and administrative acts, and court rulings of general effect, published or entering into force from {d0} to {d1}, that amend, replace, regulate, suspend or repeal a rule on any of the indicator groups below.
 - Not only migration law. Include general acts that change rules applying to migrants: criminal law and procedure, detention, the use of force by police or armed forces (also at the border), expulsion, labour, social security, health, education, housing, nationality, voting, trafficking and smuggling, discrimination, courts and legal aid.
 - Be generous. A researcher can discard a lead in a minute; they cannot find an act nobody told them about.
+{OLD_REGIME.format(d0=d0) if step == 'back2000' else ''}
 
 The indicator groups (use these keys in `groups`)
 {groups}

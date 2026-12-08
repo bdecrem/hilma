@@ -1,0 +1,201 @@
+{
+ "name": "back2000-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "The starting answer rests mainly on the Convention on the Rights of the Child, which has had constitutional rank under art. 75 inc. 22 since 1994 and was approved by Ley 23.849 (1990). That basis was already in force on this date. The migration statute then in force, Ley 22.439 (P4), has no child-specific rule: searches of its text for 'menores' and 'niño' found nothing. I found no practice evidence for this period, so I kept the 2020 rating, with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 now replaced Ley 22.439. Its art. 10 guarantees family reunification with 'hijos solteros menores', art. 3(d) makes reunification a policy objective, and art. 23(h) extends residence to those accompanying minors under medical treatment (P2). The constitutional-rank Convention still applied. There is no practice evidence for this period, so the rating is carried over, with low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 26.061 (published in the Boletín Oficial on 26-10-2005) was now in force. Its art. 2 makes the Convention mandatory in every administrative or judicial decision about persons under 18 anywhere in the territory, and art. 3 defines the best interest of the child. Decreto 616/2010 was published on 6 May 2010, after this date. There is no practice evidence for this period, so the rating is carried over, with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Same law as 2010, plus Decreto 616/2010, art. 9: for minors' residence applications, 'bastará la presentación y autorización de uno de los progenitores o del tutor'. The only practice source is the 2018 UN Committee on the Rights of the Child dialogue (P5). An expert noted stigmatisation of migrants 'which could lead to their deportation'; the government claimed it had a protocol for unaccompanied children in place since 2012. This is thin evidence, and it does not justify moving away from the 2020 'Rarely' rating."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01 (entry into force of Ley 25.871; exact date not shown in the page text)",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 3(d), 10, 23(h)",
+     "kind": "new_instrument",
+     "what_changed": "This replaced Ley 22.439, which had no child-specific rule. It added migration-specific protections: reunification with unmarried minor children and residence for those accompanying minors under medical treatment. It strengthens the answer but does not flip it, because the Convention already applied.",
+     "relied_on": [
+      "P2",
+      "P4",
+      "E1"
+     ]
+    },
+    {
+     "date": "2005-10-26",
+     "instrument": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes",
+     "article": "Arts. 1-3",
+     "kind": "new_instrument",
+     "what_changed": "Covers all children 'que se encuentren en el territorio'. It makes the Convention mandatory in every administrative or judicial measure and defines the best interest of the child. This adds to the protection.",
+     "relied_on": [
+      "E2"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010 (regulation of Ley 25.871)",
+     "article": "Art. 9",
+     "kind": "new_instrument",
+     "what_changed": "Makes it easier to file residence applications for minors: one parent or the guardian is enough.",
+     "relied_on": [
+      "E4",
+      "P6"
+     ]
+    },
+    {
+     "date": "2017-01 (day after publication)",
+     "instrument": "DNU 70/2017",
+     "article": "Art. 4 (replaced art. 29 of Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Kept the family-reunification exception to bars on entry and stay, but now requires proof that the family lives together. This affects children only indirectly, and the protection remains.",
+     "relied_on": [
+      "E6",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Two things decide this: the constitutional rank of the Convention on the Rights of the Child (art. 75 inc. 22, since 1994), which is the core of the starting answer's citation, and art. 10 of Ley 25.871, 'reunificación familiar ... con ... hijos solteros menores'. The Convention was in force on every date, so the answer stays Yes throughout. Ley 25.871 (2004), Ley 26.061 (2005) and Decreto 616/2010 added migration-specific and best-interest protections, so the protections in 2000 and 2020 are not the same. Ley 22.439 contained no child-specific rule.",
+   "packet": "thin",
+   "missing": "The texts of Constitution art. 75 inc. 22 and of Ley 23.849 (Convention arts. 3, 10 and 22) were not shown. Ley 22.439's regulation, Decreto 1023/94, was not shown either. The entry-into-force date of Ley 25.871 does not appear in the pages shown, and there is no practice evidence for 2000-2012 (for example Defensoría del Pueblo reports or CAREF/CELS reports from that period).",
+   "confidence": "low"
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "CEDAW had constitutional rank under art. 75 inc. 22, and art. 75 inc. 23 called for positive measures for women. These were in force on this date and are the core of the starting answer. Ley 22.439 has no provision on women. There is no practice evidence for this period, so the rating is carried over, with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871, art. 13 is now in force. It treats as discriminatory acts or omissions based on 'sexo, género' that impair rights (P2). There is no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 26.485 on violence against women came into force in 2009, according to the researcher; its text was not shown to me. Art. 13 of Ley 25.871 is unchanged. Practice sources were only named (the 2010 survey on violence against women), not read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "The law is the same as in 2010. I read no practice source. The IOM 2018 and Infobae 2017 items were named but not opened, so the 2020 rating is carried over, with low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01 (entry into force of Ley 25.871)",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Art. 13",
+     "kind": "new_instrument",
+     "what_changed": "Defines discrimination in the migration context to include 'sexo, género'. This adds to, but does not create, the protection the starting answer relies on.",
+     "relied_on": [
+      "P2",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on CEDAW's constitutional rank and art. 75 inc. 23, both in force throughout, together with art. 13 of Ley 25.871 ('motivos tales como ... sexo, género') and Ley 26.485. So the answer is Yes on every date, with additions after 2004 and 2009. Concern about the starting answer: none of these provisions gives vulnerable migrant women special protection compared with other migrants. Art. 13 is a general non-discrimination clause, and Ley 26.485 is not specific to migrants. On a strict reading the 2020 answer could be No. I have kept it as instructed.",
+   "packet": "thin",
+   "missing": "I would need the texts of Ley 26.485 (art. 3 and its entry into force), Ley 23.179 (CEDAW), Constitution art. 75 inc. 22-23, and Ley 26.364 (trafficking, 2008), plus any practice source on migrant women covering 2000-2015.",
+   "confidence": "low"
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 was in force. The passages shown contain no disability-specific migration provision (P4), but the text was not searched for disability terms. The only basis is the general art. 75 inc. 23 of the Constitution. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 is in force. Art. 10 covers reunification with 'hijos mayores con capacidades diferentes', and art. 23(h) extends medical-treatment residence to companions of 'discapacitados'. The starting coder did not treat these as a general protection, and both remain unchanged up to 2020."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change. Decreto 616/2010 (May 2010) came after this date, and no disability-specific provision has been shown in it."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change. The only amendments to Ley 25.871 shown (Disposición 4880/2015 and DNU 70/2017) do not concern disability."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01 (entry into force of Ley 25.871)",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 10, 23(h)",
+     "kind": "new_instrument",
+     "what_changed": "Introduced reunification with adult children with disabilities, and extended medical-treatment residence to companions of disabled patients. Both are unchanged up to 2020, and the starting coder held them insufficient for a Yes.",
+     "relied_on": [
+      "P2",
+      "E1"
+     ]
+    }
+   ],
+   "reason": "Two narrow mentions decide this: art. 10 of Ley 25.871 ('hijos mayores con capacidades diferentes') and art. 23(h) (residence extended to companions of 'discapacitados'). The starting coder treated these as not amounting to special protection, and they were neither repealed nor narrowed between 2004 and 2020. I found no repealed protection, and the passages of Ley 22.439 shown have none. So the answer is No on every date. Concern about the starting answer: the MRD's Colombia example codes reunification eligibility for disabled persons regardless of age as Yes. On that standard, art. 10 could support Yes from 2004 onward.",
+   "packet": "thin",
+   "missing": "Ley 22.439 and Decreto 1023/94 searched for 'discapac'/'incapac'; Decreto 616/2010 arts. 10 and 23 searched for disability provisions.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 64,
+  "out_tokens": 7047,
+  "tokens": {
+   "input": 1246,
+   "output": 7047,
+   "cache_read": 46509,
+   "cache_write": 53272
+  },
+  "cost_usd": 0.5705
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,334 @@
+{
+ "name": "back2000-argentina-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Federal law in force on this date (Constitución Nacional, 1994 reform, Art. 37; Código Nacional Electoral) guarantees no right to vote to migrants in national elections; only provinces and CABA regulate local voting, and by 2000 several provinces did so (BA Ley 11.700/1995 + Ley 12.312/1999; La Pampa Decreto 525/91). No federal protection exists. Implementation is Does Not Apply because the answer is the lowest option; no documented practice evidence for 2000 was found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same federal regime (Ley 25.871/2004 in force, Art. 11 only guarantees consultation on local decisions, not the right to vote): nationality is required for national election rights; only provincial/municipal electoral regimes (BA, Córdoba, La Pampa, etc.) grant migrants local voting. No practice evidence documented for 2005; implementation Does Not Apply as the answer is the lowest option."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Federal regime unchanged; by 2010 provincial regimes include Córdoba (Ley 9.571/2008, electores extranjeros) and BA (Ley 11.700/1995, amended by Ley 12.312/1999, Ley 14.470/2012). Implementation evidence before 2010 is not documented; Does Not Apply as the answer is the lowest option."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "By 2015 the provincial-level right for migrants was consolidated across provinces (BA with automatic registration since 1999; Córdoba with Ley 9.571/2008), but the federal right to vote remained absent; the MRD answer is the federal-level lowest option. Implementation is Does Not Apply; the practice evidence available (Íconos/FLACSO 2024, BA automatic registration) shows registration obstacles and limits but is not specific to 2015 — low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Ley 24.430)",
+     "article": "Art. 37",
+     "role": "cited",
+     "in_force": "1995-01-11 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución de la Provincia de Buenos Aires (1994)",
+     "article": "Art. 191.2 (electores extranjeros)",
+     "role": "other_in_force",
+     "in_force": "1994-09-15 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 11.700 de la Provincia de Buenos Aires (1995)",
+     "article": "arts. 1-7",
+     "role": "other_in_force",
+     "in_force": "1995-12-11 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 9.571 de la Provincia de Córdoba (2008)",
+     "article": "Art. 1-5",
+     "role": "other_in_force",
+     "in_force": "2008-12-29 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1994-09-15",
+     "instrument": "Constitución de la Provincia de Buenos Aires (1994)",
+     "article": "Art. 191",
+     "kind": "enacted",
+     "what_changed": "BA Constitution enacted; Art. 191.2 grants foreigners the right to vote as municipal/local electors and Art. 191.3 allows foreigners to be candidates (with conditions).",
+     "url": "https://www.argentina.gob.ar/normativa/provincial/ley-0-123456789-0abc-defg-000-0001bvorpyel/actualizacion",
+     "passage": "2° Serán electores los ciudadanos inscriptos en el registro electoral del distrito y además los extranjeros mayores de edad, que sepan leer y escribir en idioma nacional, con dos años de residencia inmediata en el municipio..."
+    },
+    {
+     "date": "1995-01-11",
+     "instrument": "Ley 24.430",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "what_changed": "1994 reform replaces the 1853 Constitution; Art. 37 re-establishes universal/equal/secret/obligatory suffrage and guarantees political-rights exercise 'con arreglo al principio de la soberanía popular y de las leyes que se dicten en consecuencia'. No federal right to vote for foreigners.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+     "passage": "Artículo 37.- Esta Constitución garantiza el pleno ejercicio de los derechos políticos... El sufragio es universal, igual, secreto y obligatorio."
+    },
+    {
+     "date": "1995-12-11",
+     "instrument": "Ley 11.700 de la Provincia de Buenos Aires",
+     "article": "arts. 1-7",
+     "kind": "enacted",
+     "what_changed": "BA law allows foreigners with 2 years' immediate residency to be electorates; Junta Electoral constitutes a special registry of electorates.",
+     "url": "https://intranet.hcdiputados-ba.gov.ar/includes/ley_completa.php?vnroley=11700",
+     "passage": "PERMITIENDO A LOS EXTRANJEROS CON DOS -2- AÑOS DE RESIDENCIA INMEDIATA EN LA PROVINCIA SER ELECTORES."
+    },
+    {
+     "date": "1999-08-23",
+     "instrument": "Ley 12.312 de la Provincia de Buenos Aires",
+     "article": "arts. 2 y 3",
+     "kind": "amended",
+     "what_changed": "Modifies Ley 11.700 — automatic registration of foreigners; special registry.",
+     "url": "https://intranet.hcdiputados-ba.gov.ar/includes/ley_completa.php?vnroley=11700",
+     "passage": "LEY 12312 — Modifica artículos 2 y 3."
+    },
+    {
+     "date": "2008-12-29",
+     "instrument": "Ley 9.571 de la Provincia de Córdoba",
+     "article": "Art. 1-5",
+     "kind": "enacted",
+     "what_changed": "Código Electoral Provincial: foreigners registered in the special registry may vote.",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+     "passage": "Córdoba ... Ley 9.571 - Código Electoral de la Provincia de Córdoba"
+    },
+    {
+     "date": "2012",
+     "instrument": "Ley 14.470 de la Provincia de Buenos Aires",
+     "article": "art. 7",
+     "kind": "amended",
+     "what_changed": "Modifies Ley 11.700 (art. 7) and Ley 5.109 — voting by foreigners with document cívic.",
+     "url": "https://intranet.hcdiputados-ba.gov.ar/includes/ley_completa.php?vnroley=11700",
+     "passage": "Ley 14470 — (Art. 20) Sustituye art. 7 de la presente ley."
+    }
+   ],
+   "repealed_search": "No protection was repealed before 2020 that existed 2000-2020 at the federal level: federal law never granted migrants a national right to vote. Provincial regimes were successively enacted/amended (Ley 11.700/1995, Ley 12.312/1999, Ley 14.470/2012; Ley 9.571 Córdoba/2008); the BA regime remained in force and was not repealed before 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Voto inmigrante en la provincia de Buenos Aires: la política subnacional de empadronamiento bajo la lupa",
+     "url": "https://www.redalyc.org/journal/509/50976360005/movil/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Federal-level answer is stable 2000-2020 (no amendment to Ley 24.430 Art. 37 nor to Código Nacional Electoral was found; no ruling on the indicator). Province-level dates are reconstructed from secondary sources; no BA/Córdoba texts read in full, so confidence is medium. Practice evidence for 2000-2015 is thin; the main evidence (Íconos/FLACSO 2024; CCaref 2023) covers 2019-2024.",
+   "sources_opened": [
+    {
+     "title": "Constitución de la Nación Argentina de 1853 (infoleg)",
+     "url": "https://www.infoleg.gob.ar/?page_id=3873"
+    },
+    {
+     "title": "TEXTO ORIGINAL - Ley 24430 - Constitución Nacional",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/804/texto"
+    },
+    {
+     "title": "Voto de extranjeros residentes en Argentina (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina"
+    },
+    {
+     "title": "Constitución de la Provincia de Buenos Aires (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/provincial/ley-0-123456789-0abc-defg-000-0001bvorpyel/actualizacion"
+    },
+    {
+     "title": "Ley 11.700 - Texto ley completa (BA)",
+     "url": "https://intranet.hcdiputados-ba.gov.ar/includes/ley_completa.php?vnroley=11700"
+    },
+    {
+     "title": "Voto inmigrante en la provincia de Buenos Aires (Íconos/FLACSO 2024)",
+     "url": "https://www.redalyc.org/journal/509/50976360005/movil/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation records that 23 of 24 provinces allow migrants to vote in local/regional elections, yet codes the answer as 'No right to vote in any election' (federal-level). The starting answer is kept per the MRD; the federal option is the one the starting answer uses, and no 2000-2020 event changes the federal regime.",
+   "confidence": "medium",
+   "notes": "Federal regime unchanged; provinces grant local voting rights since 1995 (BA), 1999 (BA auto-registration), 2008 (Córdoba). No rulings found. Implementation is Does Not Apply (lowest-option answer) for all dates; no practice evidence specific to 2000 or 2005 was found."
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "On this date, federal law required nationality for national elected office; national elected office (nationwide deputies/senate) was reserved to Argentine citizens. BA Constitution (1994) Art. 191.3 already allowed foreigners (with 5 years of residency) to be municipal Councillors (concejales) — the only province granting this. No practice evidence for 2000 found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. Federal citizenship requirement unchanged; BA Art. 191.3 remained in force since 1994 without known amendment; no federal protection for foreigners to stand for national office. No practice evidence for 2005 found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; BA Art. 191.3 unchanged; other provincial regimes granting local elections for foreigners did not expand to 'stand for office'. No practice evidence for 2010 found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; the MRD 2023 citation notes BA Constitution Art. 191.3 remains the only basis for migrants to stand for election, plus federal citizenship requirement; no documented practice evidence around 2015 specific to this right."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Ley 24.430)",
+     "article": "Arts. 37-38 (national election citizenship requirement)",
+     "role": "cited",
+     "in_force": "1995-01-11 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución de la Provincia de Buenos Aires (1994)",
+     "article": "Art. 191.3",
+     "role": "cited",
+     "in_force": "1994-09-15 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución de la Provincia de Buenos Aires (1994)",
+     "article": "Art. 191.6",
+     "role": "other_in_force",
+     "in_force": "1994-09-15 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1994-09-15",
+     "instrument": "Constitución de la Provincia de Buenos Aires (1994)",
+     "article": "Art. 191.3",
+     "kind": "enacted",
+     "what_changed": "BA Constitution enacted; Art. 191.3 (elected municipal Councillors) allows foreigners with ≥5 years of residency and inscribed in the special registry; Art. 191.6 caps foreign Councillors at one third of the Council.",
+     "url": "https://www.argentina.gob.ar/normativa/provincial/ley-0-123456789-0abc-defg-000-0001bvorpyel/actualizacion",
+     "passage": "3° Serán elegibles todos los ciudadanos mayores de veinticinco años, que sepan leer y escribir, vecinos del distrito, con un año de domicilio anterior a la elección y sí son extranjeros, tengan además cinco años de residencia y estén inscriptos en el registro especial."
+    }
+   ],
+   "repealed_search": "No federally-granted right to stand for election existed between 2000 and 2020 and was repealed: nationality is required for national congress (and the federal Constitution does not grant foreigners any right to stand). In BA, Art. 191.3 (1994) remained in force and was not repealed before 2020.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "No practice evidence was found for 2000 or 2015 (and none found for 2010/2005). The only practice-related source (Íconos/FLACSO 2024) covers the BA voting registry, not candidacy. No rulings found. Medium confidence.",
+   "sources_opened": [
+    {
+     "title": "Constitución de la Provincia de Buenos Aires (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/provincial/ley-0-123456789-0abc-defg-000-0001bvorpyel/actualizacion"
+    },
+    {
+     "title": "Constitución de la Provincia de Buenos Aires (juntaelectoral.gba.gov.ar)",
+     "url": "https://www.juntaelectoral.gba.gov.ar/docs/texto_const.htm"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation confirms BA Constitution Art. 191.3 as the only basis for migrants standing for election (municipal Councillors), and notes that at the federal level nationality is required; the starting answer is kept as given. No event in 2000-2020 changed this picture; nothing in the cited text shows the protection would have been otherwise.",
+   "confidence": "medium",
+   "notes": "No practice evidence specific to candidacy; the right rests on provincial, not federal, law. Implementation is Does Not Apply (lowest option) for all dates. No rulings found."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 29,
+  "searches": 16,
+  "reads": 13,
+  "out_tokens": 15194,
+  "peak_context": 37941,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 468
+ },
+ "opened": [
+  {
+   "url": "https://www.infoleg.gob.ar/?page_id=3873",
+   "find": null
+  },
+  {
+   "url": "https://www.infoleg.gob.ar/?page_id=3873",
+   "find": "Artículo 37 | Artículo 35 | Artículo 38"
+  },
+  {
+   "url": "https://leyes-ar.com/constitucion_buenos_aires/191.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.mseg.gba.gov.ar/areas/marconormativo/Leyes%20provinciales/Constitucion%20de%20la%20Provincia%20de%20Buenos%20Aires.pdf",
+   "find": "concejal"
+  },
+  {
+   "url": "https://www.juntaelectoral.gba.gov.ar/docs/texto_const.htm",
+   "find": "Artículo 191 | concejales"
+  },
+  {
+   "url": "https://www.derecho.uba.ar/publicaciones/pensar-en-derecho/revistas/7/el-derecho-de-sufragio-de-los-extranjeros.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.elsevier.es/es-revista-revista-mexicana-ciencias-politicas-sociales-92-pdf-download-S0185191814708104",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/observatorioelectoral/normativa-electoral/voto-de-extranjeros-residentes-en-argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "find": "Artículo 37 | Decimosexta"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/provincial/ley-0-123456789-0abc-defg-000-0001bvorpyel/actualizacion",
+   "find": "artículo 191 | concejales"
+  },
+  {
+   "url": "https://intranet.hcdiputados-ba.gov.ar/includes/ley_completa.php?vnroley=11700",
+   "find": null
+  },
+  {
+   "url": "https://www.redalyc.org/journal/509/50976360005/movil/",
+   "find": null
+  },
+  {
+   "url": "https://www.redalyc.org/journal/509/50976360005/movil/",
+   "find": "2015 | 2008 | padrón | registrad"
+  }
+ ],
+ "searches": [
+  "Constitución de la Nación Argentina artículo 37 texto original elecciones provincial",
+  "Migrantes votar elecciones provinciales Argentina 23 provincias derecho",
+  "Constitución Argentina artículo 37 1994 \"derechos políticos\" texto actualizado",
+  "votos extranjeros provincias Argentina elecciones provinciales leyes 2000 2010 inmigrantes",
+  "Buenos Aires Convención Constituyente 1994 \"Art. 191\" concejales extranjeros",
+  "\"Art. 191\" \"Constitución de la Provincia de Buenos Aires\" concejales extranjeros texto",
+  "ley 9571 Santa Fe 2008 electores extranjeros voto provincial",
+  "Ley 24.430 1994 reforma constitución 1 enero 1995 artículo 37 fecha vigencia",
+  "Constitución de la Provincia de Buenos Aires 1994 artículos 191 concejales extranjeros reformas 2000",
+  "\"Constitución de la Provincia de Buenos Aires\" 1994 reforma 2000",
+  "CCaref informe \"Voto Migrante En Argentina\" 2023 provincias tiempo historia",
+  "\"Ley 11.700\" Buenos Aires electores extranjeros",
+  "\"Ley 12.312\" Buenos Aires 2009 electores extranjeros",
+  "\"Ley 14.470\" Buenos Aires electores extranjeros",
+  "\"Ley 14.470\" \"Buenos Aires\" 2016 OR 2017 OR 2019",
+  "\"14.470\" \"Ley\" \"Buenos Aires\" \"Electores\" 2019"
+ ]
+}

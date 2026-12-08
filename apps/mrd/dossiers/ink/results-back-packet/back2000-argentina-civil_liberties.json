@@ -1,0 +1,376 @@
+{
+ "name": "back2000-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "The 1994 Constitution was in force. Art. 14 says all inhabitants may 'profesar libremente su culto' and art. 20 says foreigners 'gozan... de todos los derechos civiles del ciudadano; ... ejercer libremente su culto'. ICCPR art. 18 and ACHR art. 12 had constitutional rank under art. 75 inc. 22. Ley 22.439 art. 15 gave civil-rights parity by statute only to permanent residents, but the constitution covers all foreigners. I found no practice evidence for this period, so the rating carries forward the 2020 level."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "The same constitutional provisions applied. Ley 25.871 (in force 21/1/2004) replaced Ley 22.439: art. 5 guarantees equal treatment and art. 13 treats acts motivated by 'religión' as discriminatory. There is no practice evidence specific to migrants or to this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Also in force: Ley 26.202 (published 17/1/2007), which approves the Migrant Workers Convention, whose art. 12 gives migrant workers and their families 'la libertad de pensamiento, de conciencia y de religión'. The 2010 US State Department report refers religion to its separate religious-freedom report, which was not read. No migrant-specific practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "No change to the constitution, to Ley 25.871 arts. 5, 13 and 14 (the consolidated text shows no amendment notes on them) or to Ley 26.202. DNU 70/2017 came later and concerns expulsion procedure. There is no migrant-specific practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439)",
+     "article": "arts. 5, 13, 14 c), 124",
+     "kind": "replaced",
+     "what_changed": "Replaced the 1981 law, whose art. 15 gave civil-rights parity only to permanent residents. Added a statutory equal-treatment guarantee (art. 5), a ban on discrimination on grounds including religion (art. 13) and support for migrants' religious expressions (art. 14 c). The constitutional Yes is unchanged; the statutory layer is broader.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202 (approving the Migrant Workers Convention)",
+     "article": "Convention art. 12",
+     "kind": "new_instrument",
+     "what_changed": "Added a treaty guarantee of freedom of thought, conscience and religion for migrant workers and their families, with supra-legal rank. The date given is publication in the Boletín Oficial.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The decisive words are Constitution art. 20, 'ejercer libremente su culto' together with 'todos los derechos civiles del ciudadano', and art. 14, 'profesar libremente su culto'. Both were in force throughout 2000–2020 and cover all foreigners. Ley 25.871 (2004) and Ley 26.202 (2007) added statutory and treaty protections but did not change the answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Constitution arts. 14 ('publicar sus ideas por la prensa sin censura previa', for all inhabitants), 19 and 20 ('todos los derechos civiles del ciudadano'), plus ICCPR art. 19 with constitutional rank under art. 75 inc. 22. Ley 22.439 art. 15 gave statutory parity only to permanent residents. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Ley 25.871 (in force 21/1/2004) adds art. 13, which treats acts motivated by 'ideología, opinión política o gremial' as discriminatory, and art. 5 on equal treatment. There is no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "No change; Ley 26.202 (2007) is also in force. The 2010 US State Department report says the government 'generally respected' freedom of speech. That covers the general population, not migrants specifically."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "No amendment to the cited provisions. There is no migrant-specific practice evidence for this period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439)",
+     "article": "arts. 5, 13",
+     "kind": "replaced",
+     "what_changed": "Added a statutory equal-treatment guarantee and a ban on discrimination for ideology or political opinion, replacing Ley 22.439, whose art. 15 gave parity only to permanent residents. The constitutional protection is unchanged.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202 (Migrant Workers Convention)",
+     "article": "Convention",
+     "kind": "new_instrument",
+     "what_changed": "Treaty protections for migrant workers' civil freedoms approved by statute. The date given is publication.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The answer rests on Constitution arts. 14 and 20, both unchanged since 1994: all inhabitants may publish their ideas without prior censorship, and foreigners enjoy all the civil rights of citizens. Ley 25.871 art. 13 (2004) strengthened the statutory layer but did not change the answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution art. 14 ('publicar sus ideas por la prensa sin censura previa', for all inhabitants) and art. 20 (foreigners have all the civil rights of citizens) were in force, as were ICCPR art. 19 and ACHR art. 13 with rank under art. 75 inc. 22. I found no practice evidence for this period, so the 2020 level is carried forward."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts. 5 and 13 were added from 21/1/2004. There is no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change; Ley 26.202 is also in force. The 2010 US State Department report says 'The constitution provides for freedom of speech and of the press, and the government generally respected these rights', and notes friction between the government and the media. That concerns the general population only."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No amendment. There is no migrant-specific practice evidence. The 2019 report records attacks on journalists covering protests, which concerns the general population."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439)",
+     "article": "arts. 5, 13",
+     "kind": "replaced",
+     "what_changed": "Added a statutory equal-treatment guarantee and a non-discrimination provision (ideology, political opinion) for migrants. The constitutional Yes is unchanged.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202 (Migrant Workers Convention)",
+     "article": "Convention",
+     "kind": "new_instrument",
+     "what_changed": "Treaty guarantees for migrant workers approved by statute. The date given is publication.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The decisive words are Constitution art. 14, which lets 'todos los habitantes' publish their ideas without prior censorship, read with art. 20's grant to foreigners of all the civil rights of citizens. Both were in force unchanged from 2000 to 2020. Later statutes added to the protection but did not change the answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution art. 14 gives all inhabitants the right 'de asociarse con fines útiles'. Art. 14 bis guarantees 'organización sindical libre y democrática'. Art. 20 gives foreigners all the civil rights of citizens. ICCPR art. 22 and ACHR art. 16 had rank under art. 75 inc. 22. Ley 22.439 art. 15 gave statutory parity only to permanent residents. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 (in force 21/1/2004): art. 6 guarantees equal access to rights including 'trabajo, empleo', and art. 13 bans discrimination for 'opinión política o gremial'. There is no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 26.202 (2007) approved the Convention, whose art. 26 recognises migrant workers' right to 'Afiliarse libremente a cualquier sindicato'. The 2010 US State Department report says the government 'generally respected' freedom of assembly and association. That covers the general population only."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No amendment to the cited provisions. There is no migrant-specific practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439)",
+     "article": "arts. 5, 6, 13",
+     "kind": "replaced",
+     "what_changed": "Added statutory equal treatment and equal access to work-related rights, and banned discrimination for union opinion. Replaced a law whose art. 15 limited parity to permanent residents.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202 (Migrant Workers Convention)",
+     "article": "Convention art. 26",
+     "kind": "new_instrument",
+     "what_changed": "Treaty right of migrant workers and their families to join and take part in unions and associations. The date given is publication.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 14 ('asociarse con fines útiles'), art. 14 bis (free union organisation) and art. 20 (foreigners' civil rights) give the Yes on every date. Ley 25.871 and Convention art. 26, read on the portal, added specific migrant protections from 2004 and 2007.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution arts. 14 ('peticionar a las autoridades', 'asociarse con fines útiles'), 20 (foreigners have all civil rights) and 75 inc. 22 (ICCPR art. 21, ACHR art. 15). Ley 22.439 art. 15 gave statutory parity only to permanent residents. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts. 5, 13 and 14 c) were added from 21/1/2004. There is no migrant-specific practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 26.202 (2007) is also in force. The 2010 US State Department report says 'The constitution provides for freedom of assembly and association, and the government generally respected these rights in practice'. That covers the general population only."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No amendment. There is no migrant-specific practice evidence. The 2019 report notes CELS concerns about restrictions on protest, which concerns the general population."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439)",
+     "article": "arts. 5, 13, 14 c)",
+     "kind": "replaced",
+     "what_changed": "Added a statutory equal-treatment guarantee, a non-discrimination provision and the promotion of migrants' cultural and social expressions. The constitutional protection is unchanged.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2007-01-17",
+     "instrument": "Ley 26.202 (Migrant Workers Convention)",
+     "article": "Convention art. 26",
+     "kind": "new_instrument",
+     "what_changed": "Right to take part in meetings and activities of unions and associations. The date given is publication.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The constitutional basis was in force throughout: art. 14's rights for 'todos los habitantes', art. 20's civil-rights parity for foreigners, and the assembly provisions of the ICCPR and ACHR with art. 75 inc. 22 rank. Note that the 2023 citation calls Ley 25.871 art. 14 c) '17.C'; the quoted text is in art. 14 c). Later instruments added protection without changing the answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) was in force. In the text read I found no ban on discrimination against migrants, and art. 15 grants 'los derechos civiles de los argentinos' only to 'residentes permanentes'. That is a distinction by migration status, not a prohibition. Constitution arts. 16 and 20 are general equality clauses; I read no court ruling applying them to migrant status."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 has been in force since 21/1/2004 (Ley 22.439 'derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación'). Art. 13 treats acts motivated by 'nacionalidad' and other grounds as discriminatory. Art. 6 gives immigrants equal access to rights, and arts. 7–8 bar irregular status from blocking education and health care. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Unchanged. Decreto 616/2010 regulated the law in May 2010, which is after this date and unverified in the packet. The 2010 US State Department report mentions the implementing legislation ('provides full recognition of migrants' rights'), but that is law, not practice."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Arts. 6–8 and 13 were not amended before 2020; the consolidated text shows art. 6 amended only in 2025, by DNU 366/2025. There is no practice evidence on discrimination against migrants for this period, so I keep the 2020 level."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (repealing Ley 22.439, the 'Ley Videla')",
+     "article": "arts. 5, 6, 7, 8, 13, 124",
+     "kind": "replaced",
+     "what_changed": "Before: Ley 22.439 had no ban on discrimination against migrants and limited civil-rights parity to permanent residents (art. 15). After: art. 13 defines discrimination on grounds including nationality, and arts. 6–8 guarantee equal access to rights regardless of migration status (education and health even for irregular migrants).",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The 2020 Yes rests on Ley 25.871 art. 13 ('se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como... nacionalidad') and arts. 6–8, all in force from 21 January 2004. The predecessor Ley 22.439 contains no such ban, and its art. 15 ties parity to permanent residence, so 1 January 2000 is No. Constitution art. 16 is a general equality clause and does not by itself give a Yes without rulings applying it to migrants.",
+   "packet": "thin",
+   "missing": "Ley 23.592 (1988 anti-discrimination act) and whether it covers nationality or migrant status. CSJN rulings before 2000 applying arts. 16/20 to foreigners (e.g. Repetto, 1988). The full Ley 22.439 text and its regulation (Decreto 1023/94) for provisions on irregular migrants. Practice evidence on discrimination against migrants for 2004–2015 (INADI, CELS, UN CMW/CERD observations).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 81,
+  "out_tokens": 9886,
+  "tokens": {
+   "input": 1255,
+   "output": 9886,
+   "cache_read": 57415,
+   "cache_write": 63170
+  },
+  "cost_usd": 0.7097
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,177 @@
+{
+ "name": "back2000-argentina-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 1 January 2000 the migration regime was Ley 22.439 (1981). Its full text (P2) does not contain the word 'salud' and has no provision guaranteeing migrants access to health care. The ICESCR (art. 12, constitutional rank under art. 75 inc. 22) gives everyone a general right to health but no specific guarantee of equal access for migrants, so under the instrument it does not count as a Yes. No practice evidence for this period was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 was in force from its publication (B.O. 21/1/2004). Its art. 8 says access to health care 'No podrá negársele o restringírsele en ningún caso ... cualquiera sea su situación migratoria', and art. 6 guarantees equal access including 'salud'. No practice source from around 2005 was read, so the implementation rating is inferred from the 2020 rating (low confidence)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Usually",
+     "basis": "Arts. 6 and 8 of Ley 25.871 were unchanged. The researcher points to Argentina's 2012 UPR response on removing barriers to migrant women's access to health care, but that page was not opened, so the implementation evidence is second-hand and thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Usually",
+     "basis": "Arts. 6 and 8 were unchanged. DNU 70/2017, which came later, amended other articles and does not mention health. The 2019 IOM study on migrants' access to social services was named, but the reader got a 403 error, so no practice evidence was actually read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 6, 8",
+     "kind": "new_instrument",
+     "what_changed": "Created an explicit guarantee of equal access to health ('salud') for immigrants (art. 6). Art. 8 bars any denial or restriction of access to health care 'cualquiera sea su situación migratoria'. Before this, Ley 22.439 had no such provision.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1"
+     ]
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 22.439 (Ley General de Migraciones y de Fomento de la Inmigración)",
+     "article": "Whole law (repealed by art. 124 of Ley 25.871)",
+     "kind": "repealed",
+     "what_changed": "The predecessor law, which had no health-access guarantee, was repealed with effect from publication of Ley 25.871 (B.O. 21/1/2004).",
+     "relied_on": [
+      "E2",
+      "P2"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "DNU 70/2017",
+     "article": "Amends arts. 20, 29, 62, 63 and others of Ley 25.871; not arts. 6 or 8",
+     "kind": "amended",
+     "what_changed": "Changed admission, expulsion and detention rules. The decree text does not contain 'salud', so arts. 6 and 8 were left untouched. It does not affect this indicator.",
+     "relied_on": [
+      "E3",
+      "P5"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "DNU 366/2025",
+     "article": "Arts. 6, 8 of Ley 25.871",
+     "kind": "amended",
+     "what_changed": "Limited art. 8 to emergency care for all foreigners and equal access for permanent residents. This is after the window and is noted only for context; it does not affect the 2000–2020 answers.",
+     "relied_on": [
+      "P6",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in art. 8 of Ley 25.871 (in force from 21/1/2004): access to health 'No podrá negársele o restringírsele en ningún caso ... cualquiera sea su situación migratoria', together with the equal-access clause in art. 6. Nothing in the window amended either article; DNU 70/2017 does not touch them. Ley 22.439, in force on 1/1/2000, has no health provision (the word 'salud' does not appear in it), and the general ICESCR right does not create a specific equal-access guarantee for migrants. So 2000 is No and 2005, 2010 and 2015 are Yes for all statuses.",
+   "packet": "thin",
+   "missing": "Practice evidence: the 2012 UPR documents (A/HRC/22/4 and Argentina's national report), the 2019 IOM study 'Estudio sobre acceso a servicios sociales de las personas migrantes' (the reader got a 403), CELS/CAREF reports from about 2005–2015, and Defensoría del Pueblo findings. Also Decreto 616/2010, art. 8 (the regulation of art. 8), and the parts of Ley 22.439 on reporting obligations of public institutions (e.g. arts. 102–103), to confirm the pre-2004 position.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 1 January 2000 the provisions in force were Constitution art. 14 bis ('el acceso a una vivienda digna', a general social right) and Ley 24.464 art. 1 (the federal housing system for the 'población de recursos insuficientes'). Ley 24.464 says nothing about nationality, and Ley 22.439 has no housing guarantee for migrants (it only promotes temporary lodging for immigrants, art. 7 f). No equal-access clause for migrants existed until Ley 25.871 art. 6. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 art. 6 (from 21/1/2004) requires the State 'en todas sus jurisdicciones' to ensure immigrants equal access to 'servicios sociales, bienes públicos'. Art. 5 makes equal treatment conditional on satisfying the conditions for entry and stay, which limits it to regular migrants. The rating follows the MRD's note on local programmes requiring citizenship or permanent residence; no practice source from around 2005 was read (low confidence)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Art. 6 was unchanged. The 2006 amendment of Ley 24.464 by Ley 26.182 only changed the disability quota in art. 12 inc. e. No practice evidence specific to this period was read; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Art. 6 and Ley 24.464 were unchanged, and DNU 70/2017 (later) did not touch art. 6. The only practice evidence is the MRD note on local exclusions and the 2022 RID-UNRN report on migrants and housing, which could not be read and covers the period after 2015. Low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Art. 6 (read with art. 5)",
+     "kind": "new_instrument",
+     "what_changed": "Created an equal-access guarantee for immigrants and their families to 'servicios sociales, bienes públicos', binding 'el Estado en todas sus jurisdicciones'. Art. 5 makes equal treatment conditional on meeting entry and stay conditions. This is the provision on which the conditional Yes rests.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 22.439",
+     "article": "Whole law (repealed by art. 124 of Ley 25.871)",
+     "kind": "repealed",
+     "what_changed": "The predecessor law, which had no housing-access guarantee for migrants, was repealed.",
+     "relied_on": [
+      "E2",
+      "P2"
+     ]
+    },
+    {
+     "date": "2006-12-20",
+     "instrument": "Ley 26.182",
+     "article": "Art. 12 inc. e of Ley 24.464",
+     "kind": "amended",
+     "what_changed": "Replaced the criteria for selecting beneficiaries with a 5% preferential quota for persons with disabilities. Nationality and migration status are not addressed, so the change does not affect this indicator.",
+     "relied_on": [
+      "E3",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "The answer turns on Ley 25.871 art. 6: 'asegurará el acceso igualitario a los inmigrantes ... en las mismas condiciones ... que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos'. Art. 5 limits equal treatment to migrants 'siempre que satisfagan las condiciones establecidas para su ingreso y permanencia', which supports the 'certain statuses' answer from 2004 on. Before 2004, only Constitution art. 14 bis (a general right to decent housing) and Ley 24.464 (silent on nationality) applied. Silence and general principles are not a guarantee commensurate with citizens, so 2000 is No. Another coder could treat 14 bis plus Ley 24.464 as enough for 2000; I did not, because neither speaks to migrants.",
+   "packet": "thin",
+   "missing": "Practice evidence: the 2022 RID-UNRN report 'Migrantes y vivienda' (it could not be read), provincial and CABA housing-programme rules on nationality and residence requirements in force from about 2005 to 2015, and CELS, CAREF and Defensoría reports on housing exclusions. Also any case law applying art. 6 or art. 14 bis to migrants' access to public housing (e.g. TSJ CABA or CSJN rulings).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 51,
+  "out_tokens": 5753,
+  "tokens": {
+   "input": 1243,
+   "output": 5753,
+   "cache_read": 44545,
+   "cache_write": 50054
+  },
+  "cost_usd": 0.5193
+ },
+ "opened": [],
+ "searches": []
+}
