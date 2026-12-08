@@ -5,11 +5,11 @@ import { createEffect, createResource, createSignal, For, on, onCleanup, Show } 
 import type { JSX } from 'solid-js'
 import type { Ola } from '../lib/ola.ts'
 import type { AskTarget, CompareInfo, CompareResultLine, Problem, Step, Turn } from '../lib/types.ts'
-import { AskMenu, type AskOption } from './AskMenu.tsx'
+import { AskMenu, MenuButton, type AskOption, type MenuRow } from './AskMenu.tsx'
 import { runSummary, stepVerb } from '../lib/conversation.ts'
 import { JOB_PROPOSED } from '../lib/steps.ts'
 import { projectPaths } from '../lib/blocks.ts'
-import { COMMANDS, commandMatches, parseCommand, reactionOnly, REACTIONS, shown, turnReaction, type CommandName } from '../lib/commands.ts'
+import { COMMANDS, parseCommand, reactionOnly, REACTIONS, shown, SKILLS, slashMatches, turnReaction, withSkillWord, type CommandName } from '../lib/commands.ts'
 import { clock } from '../lib/format.ts'
 import { Answer } from './Answer.tsx'
 import { Icon } from './Icon.tsx'
@@ -211,7 +211,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
   // "No such command" at once. Escape puts the menu away until the text changes.
   let input: HTMLTextAreaElement | undefined
   const typedWord = () => props.draft.trim()
-  const matches = () => commandMatches(typedWord())
+  const matches = () => slashMatches(typedWord())
   const [active, setActive] = createSignal(0)
   const [dismissed, setDismissed] = createSignal(false)
   createEffect((prev: string | undefined) => {
@@ -237,6 +237,25 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     run(`/${name}`)
     queueMicrotask(() => input?.focus())
   }
+  /** A skill chosen (the "/" list or the "+" menu): its word at the start of the draft, the rest kept, the caret at the end. Nothing is sent. */
+  const pickSkill = (word: string) => {
+    const d = withSkillWord(props.draft, word)
+    props.setDraft(d)
+    queueMicrotask(() => {
+      if (!input) return
+      input.focus()
+      input.setSelectionRange(d.length, d.length)
+    })
+  }
+  const choose = (m: { word: string; skill: boolean }, fromKeys: boolean) => (m.skill ? pickSkill(m.word) : pick(m.word as CommandName, fromKeys))
+  /** The "+" under the box: Add files, then the skills, then the commands. */
+  const plusRows = (): MenuRow[] => [
+    { label: 'Add files', act: props.onAddFiles },
+    'divider',
+    ...SKILLS.map((k): MenuRow => ({ label: k.label, word: k.word, act: () => pickSkill(k.word) })),
+    'divider',
+    ...COMMANDS.map((c): MenuRow => ({ label: c.summary, word: c.name, act: () => pick(c.name, false) })),
+  ]
   const onKey = (e: KeyboardEvent) => {
     if (e.isComposing) return
     const list = matches()
@@ -248,7 +267,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
       }
       if ((e.key === 'Enter' && !e.shiftKey) || e.key === 'Tab') {
         e.preventDefault()
-        pick(list[Math.min(active(), list.length - 1)], true)
+        choose(list[Math.min(active(), list.length - 1)], true)
         return
       }
     }
@@ -341,11 +360,11 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
           <section class="command-help" aria-label="Commands">
             <p class="command-help-title">Commands</p>
             <dl>
-              <For each={COMMANDS}>
+              <For each={[...COMMANDS.map((c) => ({ word: c.name, label: c.summary })), ...SKILLS]}>
                 {(c) => (
                   <div>
-                    <dt>/{c.name}</dt>
-                    <dd>{c.summary}</dd>
+                    <dt>/{c.word}</dt>
+                    <dd>{c.label}</dd>
                   </div>
                 )}
               </For>
@@ -398,18 +417,18 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 <Show when={matches().length}>
                   <ul id="command-list" role="listbox" aria-label="Commands">
                     <For each={matches()}>
-                      {(name, i) => (
+                      {(m, i) => (
                         <li
-                          id={`command-${name}`}
+                          id={`command-${m.word}`}
                           role="option"
                           aria-selected={i() === active()}
                           classList={{ active: i() === active() }}
                           onMouseDown={(e) => e.preventDefault()}
                           onMouseEnter={() => setActive(i())}
-                          onClick={() => pick(name, false)}
+                          onClick={() => choose(m, false)}
                         >
-                          <span class="command-name">/{name}</span>
-                          <span class="command-summary">{COMMANDS.find((c) => c.name === name)!.summary}</span>
+                          <span class="command-name">/{m.word}</span>
+                          <span class="command-summary">{m.label}</span>
                         </li>
                       )}
                     </For>
@@ -430,7 +449,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
               aria-autocomplete="list"
               aria-expanded={menuOpen() && matches().length > 0}
               aria-controls={menuOpen() && matches().length ? 'command-list' : undefined}
-              aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)]}` : undefined}
+              aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)].word}` : undefined}
               value={props.draft}
               placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Your next request…' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Ask Ola…'}
               onInput={(e) => props.setDraft(e.currentTarget.value)}
@@ -456,9 +475,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
           </div>
           <div class="composer-tools">
             <div class="composer-foot">
-              <button type="button" class="link-button on-paper" onClick={props.onAddFiles}>
-                <Icon name="plus" size={16} /> Add files
-              </button>
+              <MenuButton name="Add" buttonLabel="Add" buttonClass="link-button on-paper composer-add" class="composer-add-menu" rows={plusRows()} button={<Icon name="plus" size={18} />} />
             </div>
             <div class="autonomy lots-perms" classList={{ on: s().autonomy === 'go' }}>
               {/* One switch, not two look-alike buttons (OLA-127: tapping the chosen one seemed to do nothing),

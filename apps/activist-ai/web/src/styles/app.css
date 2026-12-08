@@ -3277,6 +3277,62 @@ button.thing-action {
   color: var(--ink-3);
   font-size: var(--fs-meta);
 }
+/* Opened below the button when there is more room there (MenuButton measures); scrolls when taller than its room. */
+.ask-menu-list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.ask-menu-list.down {
+  bottom: auto;
+  top: calc(100% + var(--s1));
+}
+.ask-menu-divider {
+  height: 1px;
+  margin: var(--s1) 0;
+  background: var(--hairline);
+}
+/* A row with its "/word" on the right, the way a Mac menu shows a shortcut. */
+.ask-menu-item.has-word {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s5);
+  min-height: 36px;
+  padding: var(--s1) var(--s4);
+}
+.ask-menu-item.has-word .ask-menu-name {
+  font-weight: 450;
+}
+.ask-menu-word {
+  color: var(--ink-3);
+  font-size: var(--fs-meta);
+  white-space: nowrap;
+}
+/* The "+" under the composer: Add files, the skills and the commands. */
+.composer-add-menu .ask-menu-list {
+  min-width: 260px;
+  max-width: min(480px, calc(100vw - 2 * var(--s5)));
+}
+.composer-add-menu .ask-menu-item {
+  flex-direction: row;
+  align-items: center;
+  min-height: 36px;
+  padding: var(--s1) var(--s4);
+}
+.composer-add-menu .ask-menu-name {
+  font-weight: 450;
+}
+.composer-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  min-height: 34px;
+}
+.composer-add[aria-expanded='true'] {
+  background: var(--sunk);
+  color: var(--ink);
+}
 
 /* The menu is a popover over the conversation, attached to the top of the text box. */
 .composer-row {

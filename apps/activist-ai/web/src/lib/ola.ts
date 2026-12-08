@@ -8,7 +8,7 @@ import { applyClaudeEvent, applyEvent, contextOf, emptyConversation, mergeResync
 import { describeApproval, handoffPrompt, handoffWords, precheck, STRETCH_CHECKS, stuckReason, type Stuck } from './steps.ts'
 import type { AskTarget, Autonomy, ClaudeInfo, Connection, Engine, Fallback, HostedInfo, Problem, SecondInfo, Stretch, StretchReason, Suggestion, Turn } from './types.ts'
 import { claude, desk, DeskError, deskHeaders, fallback, hosted, LOOK, second, workspace } from './api.ts'
-import { parseCommand } from './commands.ts'
+import { parseCommand, skillRequest } from './commands.ts'
 import { deadAnswer, deadQuestion, isDeadHandoff, isHostedPokeFix, isPokeFix, pokeAfter, pokeAgain, pokeHosted, type Dead } from './poke.ts'
 import { answerFromWords, composerState, type ComposerState } from './composer.ts'
 
@@ -1022,6 +1022,13 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       return { keep: false }
     }
     if (p.kind === 'unknown') return say('No such command. Type / to see the commands.')
+    if (p.kind === 'skill') {
+      if (!p.rest) return { keep: true }
+      if (busy()) return say(BUSY)
+      if (state.connection === 'lost' && !state.held) return { keep: true }
+      void send(skillRequest(p.skill, p.rest))
+      return { keep: false }
+    }
     const { name, rest } = p
     if (name === 'help') return setState('help', true), { keep: false }
     if (name === 'files') return { keep: false, files: true }

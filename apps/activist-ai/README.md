@@ -2004,6 +2004,32 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/files` | Shows or hides the files panel (Mac, web), or opens the files list (phone). |
 | `/help` | Lists the commands. |
 
+**Skills as commands.** Seven of Ola's skills are `/` words too, listed after the commands:
+
+| Word | Label | Skill |
+|---|---|---|
+| `/design` | Design a page | designer |
+| `/app` | Design app screens | app-designer |
+| `/sound` | Sound | sound |
+| `/chart` | Chart | chart |
+| `/excel` | Excel file | workbook |
+| `/report` | Report | report |
+| `/publish` | Publish | publish |
+
+`/design make a page for our block party` sends the request "Use Ola's designer skill. make a page
+for our block party" on whichever model is chosen beside the composer. That sentence is what the
+workspace plugin `ola-skillcue` recognizes for designer, app-designer and sound
+(`web/test/commands.test.ts` checks it against the plugin). A skill word is a request, not a
+command: with nothing after it nothing is sent and the text stays, and while a run works it waits
+like any other request. The list is `SKILLS` in `web/src/lib/commands.ts`.
+
+**The "+" under the message box (web).** It opens a menu: Add files, then the seven skills, then the
+commands, each with its `/word` faint on the right, the way a Mac menu shows a shortcut. A skill row
+puts its word at the start of the text (replacing a `/word` already there, keeping the rest) and
+puts the cursor at the end; nothing is sent. A command row does what choosing it in the `/` list
+does. The menu opens above the button when it fits, else below, and scrolls when it is taller than
+the room it has.
+
 The command word is never sent to the model as part of the request. The transcript shows the request
 without the command, with the "Claude" mark where it applies. A command is recognized only at the very
 start of the message, as `/` and a word, followed by a space, a line break or the end.

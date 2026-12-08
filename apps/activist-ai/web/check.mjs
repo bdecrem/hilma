@@ -191,6 +191,12 @@ await check('the home renders the project, its conversation, and its Artifacts b
   for (const k of ['dashboard', 'document', 'chart', 'table', 'site']) assert(kinds.includes(k), `no ${k}`)
   assert(await page.getByRole('link', { name: 'Data' }).first().isVisible(), 'no Data tab beside the conversation')
   assert(await page.getByRole('button', { name: 'Add files' }).first().isVisible(), 'no Add files')
+  // The composer's "+" opens a menu: Add files, the skills, the commands.
+  const plus = page.locator('.drawer .composer').getByRole('button', { name: 'Add', exact: true })
+  await plus.click()
+  const rows = await page.locator('.drawer .composer [role="menu"] [role="menuitem"]').allInnerTexts()
+  assert(rows[0] === 'Add files' && rows.some((r) => r.includes('Design a page') && r.includes('/design')) && rows.some((r) => r.includes('/help')), `the + menu has ${rows.join(' | ')}`)
+  await page.keyboard.press('Escape')
   assert(await page.locator('#ask-input').isVisible(), 'no place to ask on the page')
   return `${kinds.length} things`
 })
