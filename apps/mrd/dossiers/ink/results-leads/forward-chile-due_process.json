@@ -1,0 +1,451 @@
+{
+ "name": "forward-chile-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented change in practice. Foreigners in Chile are subject to the ordinary courts; Ley 21.325 arts. 3 and 13 guarantee equal treatment and no discrimination. No amendment in the window touched these provisions; the 2023-2026 reforms (Ley 21.589 notification, Ley 21.590 detention, Ley 21.655 reconducción, Ley 21.730 institutional transfer) concern the expulsion procedure, not equal access to justice. Rated from the starting MRD answer; no dedicated practice source found, so confidence is medium.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 3",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 13",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Arts. 1, 19 N° 2 and 3",
+     "enacted": "1980-09-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Consolidated texts read from LeyChile/LegalAtlas; no amending act in 2023-2026 touched arts. 3, 13 or the cited constitutional provisions. No practice source was found specifically on migrants in courts.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Art. 3 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/3"
+    },
+    {
+     "title": "Ley 21.325 Art. 13 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/13"
+    },
+    {
+     "title": "Ley 21.325 (LeyChile, 2024-02-20 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer kept: 'Yes' (equal protection for all migrants). MRD's own wording: 'Yes (to both, and for all migrants)'."
+  },
+  "q37": {
+   "question_id": 37,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "Practice: Corporaciones de Asistencia Judicial (CAJ) provide legal aid; a 2025 news account reports CAJ in the south 'atencion focalizada a extranjeros como población vulnerable', i.e. a documented specialisation of free legal aid for foreigners. In 2023 the CAJ was the entry point; its legal-aid scope for foreigners is documented as focalized but uneven. No change in the window: Ley 21.655, Ley 21.589 and Ley 21.590 do not touch art. 21, and Ley 21.780 (Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas) only began to apply from 2026-04-01, after the cutoff, so it does not change the law in force on 1 January 2026. Implementation remains 'Sometimes'.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-11-13",
+     "instrument": "Ley 21.780, crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+     "article": "Título I",
+     "kind": "new_instrument",
+     "what_changed": "Creates a national public legal-aid and victims' advocacy service replacing the Corporaciones de Asistencia Judicial. Published 13 Nov 2025 and was to start operating 1 April 2026, i.e. after 1 January 2026, so it does not change the law in force on either date; recorded for context.",
+     "passage": "Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas... El Servicio comenzará a funcionar el 1 de abril de 2026.",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1218455"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Corporación de Asistencia Judicial brinda atención focalizada a extranjeros como población vulnerable",
+     "url": "https://www.ovejeronoticias.cl/2025/12/corporacion-de-asistencia-judicial-brinda-atencion-focalizada-a-extranjeros-como-poblacion-vulnerable/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 21 text read (LeyChile/LegalAtlas, BCN 2026/2024-02-20 version; no amending act in the window touches it). No practice source specifically on art. 21 legal aid for migrant-status proceedings — only general CAJ attention to foreigners.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Art. 21 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/21"
+    },
+    {
+     "title": "Ley 21.780 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1218455"
+    },
+    {
+     "title": "CAJ focalized attention to foreigners (OvejeroNoticias)",
+     "url": "https://www.ovejeronoticias.cl/2025/12/corporacion-de-asistencia-judicial-brinda-atencion-focalizada-a-extranjeros-como-poblacion-vulnerable/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer kept: 'Yes' via art. 21 (state must provide asesoramiento y defensa jurídica to foreigners who cannot provide for themselves). Implementation remains 'Sometimes' as given by the MRD."
+  },
+  "q39": {
+   "question_id": 39,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Starting answer: 'No' protection on the books, with the Public Criminal Defense Office securing interpretation in practice from its own budget (Usually). No act in the window gives migrants a right to government-provided interpretation in criminal proceedings: Ley 21.644 (2026-01-01) creates the Fiscalía Supraterritorial; Ley 21.694 (2024-09-04) extends police detention for foreigners with unknown records; Ley 21.780 (legal aid/victims' service) begins 2026-04-01. So protection stays 'No' both dates; implementation stays 'Usually' (practice via CAJ/Public Criminal Defense). Confidence low-medium: no primary source confirms interpretation-in-criminal-proceedings practice for migrants specifically.",
+   "provisions": [],
+   "events": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Starting answer for q39 cites no legal source; no provision guaranteeing interpretation at government expense in criminal proceedings was found. Ley 21.694/21.644/21.780 do not create one.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.694 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's own implementation rating ('Usually') is inconsistent with the absence of a legal protection in the same line — an 'Usually' suggests a documented right being met, but no such right was cited. Flagged as an inconsistency; starting answer kept per MRD convention.",
+   "confidence": "medium",
+   "notes": "Starting answer kept: 'No' protection; implementation 'Usually' as given by MRD. Practice evidence not independently verified."
+  },
+  "q41": {
+   "question_id": 41,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "implementation_2023": "Rarely",
+   "implementation_2026": "Rarely",
+   "implementation_then_now": "2023: exemption rested on Ley 21.325 arts. 112/155 (civil-sanctions waiver and humanitarian-permit power) plus the now-repealed non-sanction clause for clandestine entry in Ley 20.430 art. 6 (asylum seekers). From 2024-02-20 the asylum-seeker non-sanction clause was repealed (Ley 21.655) and reconducción was widened (up to 10 km inside the border), so the protection is no longer the same as in 2023 — it narrowed at the margin. Implementation: reconducción volumes (6,543 in 2023; 4,235 in 2024; 5,057 in 2025) and no criminal sanctions for entry — exemption from civil/criminal sanctions remains rare in practice (Rarely both dates).",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 112",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 155",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20.430",
+     "article": "Art. 6",
+     "enacted": "2010-06-29",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 de 2024",
+     "article": "Ley 21.325, art. 131; Ley 20.430, art. 6",
+     "kind": "amended",
+     "what_changed": "Ley 20.430 art. 6 inciso segundo ('No Sanción por Ingreso Clandestino y Residencia Irregular') was repealed; denomination replaced by 'Refugio y Residencia Irregular'. Ley 21.325 art. 131 was widened: reconducción now applies to those who 'intentando ingresar o habiendo ingresado' and within 10 km of the border (instead of only at the border line).",
+     "passage": "3) En el artículo 6º: a) Reemplázase, en el inciso primero, su denominación \"No Sanción por Ingreso Clandestino y Residencia Irregular.\", por la siguiente: \"Refugio y Residencia Irregular.\". b) Suprímese el inciso segundo. […] Artículo 2º.- Modifícase el inciso segundo del artículo 131 de la ley Nº 21.325...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "En un año, Chile ha reconducido 4.027 migrantes irregulares hacia Bolivia",
+     "url": "https://www.latercera.com/nacional/noticia/en-un-ano-chile-ha-reconducido-4027-migrantes-irregulares-hacia-bolivia-y-el-45-son-de-nacionalidad-venezolana/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 21.655 operative text was read in full from LeyChile; articles 112 and 155 were read as current. The pre-2024 text of Ley 20.430 art. 6 (non-sanction for clandestine entry) is reconstructed from the amending act itself, which states it is 'suprimido'.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Art. 112 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/112"
+    },
+    {
+     "title": "Ley 21.325 Art. 155 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/155"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "La Tercera, reconducción stats",
+     "url": "https://www.latercera.com/nacional/noticia/en-un-ano-chile-ha-reconducido-4027-migrantes-irregulares-hacia-bolivia-y-el-45-son-de-nacionalidad-venezolana/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer reads arts. 112 and 155 as creating a right to exemption from civil sanctions for unauthorized entry; in reality art. 112 merely preserves pending criminal liability for facilitators and sanctions facilitators, while the actual non-sanction provision for irregular entrants was Ley 20.430 art. 6 (repealed 2024). Starting answer kept per convention; see events.",
+   "confidence": "medium",
+   "notes": "Exemption for non-asylum-seekers (art. 155 N° 9 humanitarian-permit power) survives unchanged; the narrowing is specific to asylum seekers and the widened reconducción from 2024-02-20."
+  },
+  "q43": {
+   "question_id": 43,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Right unchanged: CPP art. 109 (victim participation in the procedure, no nationality distinction) and Ley 21.325 arts. 13, 21 are unchanged in the window. Practice: victims in general access proceedings through the ordinary State mechanisms (jurisdiction, CAJ and, from 2026-04-01, the new Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas — not yet in force on 1 January 2026). No documented shift in the 2023-2026 window for migrant victims specifically; rating kept. No practice source on migrant victims specifically, so confidence medium.",
+   "provisions": [
+    {
+     "instrument": "Código Procesal Penal",
+     "article": "Art. 109",
+     "enacted": "2000-09-29",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Arts. 13, 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "CPP art. 109 and Ley 21.325 arts. 13/21 were verified as current; no amending act in the window touches CPP art. 109 (Ley 21.694 touches arts. 131-157 bis; Ley 21.644 and 21.780 do not). No practice source found on migrant victims of crime; CPP art. 109 not directly read in the version in force on 1 Jan 2023, so history is reconstructed.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Art. 3 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/3"
+    },
+    {
+     "title": "Ley 21.325 Art. 21 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/21"
+    },
+    {
+     "title": "Ley 21.780 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1218455"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer kept: 'Yes' and implementation 'Usually; Effectively Always' (MRD's own rating: 'Effectively Always; Usually')."
+  },
+  "q45": {
+   "question_id": 45,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "implementation_then_now": "Right unchanged: Ley 21.325 arts. 13, 70, 71, 77 (trafficking victims' residencia temporal; domestic-violence-victims' titles) and Decreto 177/2022 art. 10 (permiso by humanitarian grounds for victims of domestic or gender violence) are all still in force on both dates. Ley 21.655 (2024-02-20) widened reconducción (border + 10 km) but did not remove any victim-relief provision; Ley 21.589 (2023-08-18) amended expulsion-notification procedure only, not relief for victims. Practice: recognition of trafficking-victim visas continues (SERMIG humanitarian-visa practice), and CAJ reports specialised attention to foreigners in 2025; neither the rating nor the protection changed. The MRD's own split rating 'Effectively Always; Rarely' was entered as 'Effectively Always' on both dates as the single representative value; the split remains documented in the MRD's own notes. Confidence medium; no dedicated practice source specific to trafficking-victim visas found, only SERMIG public information pages.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Arts. 13, 70, 71, 77",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177 (Ministerio del Interior y Seguridad Pública, 2022)",
+     "article": "Art. 10",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589 de 2023",
+     "article": "Ley 21.325, arts. 5, 132, 147, 166",
+     "kind": "amended",
+     "what_changed": "Added alternative notification methods (last known address / email) for the start of expulsion proceedings. Does not modify the victims' relief provisions (arts. 71, 77) or remove it.",
+     "passage": "MODIFICA LA LEY Nº 21.325... con el objeto de agregar formas alternativas de notificación del inicio de los procedimientos administrativos de expulsión",
+     "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=117122"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Residencia para víctimas de trata de personas (SERMIG)",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/trafficking/",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 13, 70, 71, 77, 155 read as current and flagged as unchanged in the window; Decreto 177 art. 10 quoted via its BCN/LeyChile metadata (the body could not be opened); Ley 21.589's operative text was not read in full — only its title — so its effect is noted, not relied on.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Art. 13 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/13"
+    },
+    {
+     "title": "Ley 21.325 Art. 70 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/70"
+    },
+    {
+     "title": "Ley 21.325 Art. 71 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/71"
+    },
+    {
+     "title": "Ley 21.325 Art. 77 (LegalAtlas)",
+     "url": "https://legalatlas.cl/ley-comentada/1158549/77"
+    },
+    {
+     "title": "Ley 21.589 (NATLEX)",
+     "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=117122"
+    },
+    {
+     "title": "Decreto 177 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333807"
+    }
+   ],
+   "starting_answer_concern": "Starting answer cites Arts. 13, 70, 71, 77 and Decreto 177 art. 10; it is accurate. One omission: the humanitarian-visa route to immigration status in art. 13 (women victims of trafficking, gender or intrafamiliar violence) and art. 70(8) are practical routes; the starting answer does not flag that implementation of these routes is only patchy (only public information, not verified practice).",
+   "confidence": "medium",
+   "notes": "Starting answer kept: 'Yes'; implementation reported as 'Effectively Always' on both dates (the MRD's own split rating 'Effectively Always; Rarely' is documented in notes; the separator is not a valid scale pair)."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 30,
+  "searches": 11,
+  "reads": 19,
+  "out_tokens": 23434,
+  "peak_context": 59871,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 373
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": "Artículo 3.-|Artículo 13.-|Artículo 21.-|Artículo 155.-|Artículo 112.-|Artículo 131.-|Artículo 70.-|Artículo 71.-|Artículo 77.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": "Artículo 13|Artículo 21|Artículo 112|Artículo 155"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 13|Artículo 21|Artículo 112|Artículo 155"
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/155",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2|Artículo 131|Artículo 6"
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/112",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1157819&version=2024-02-20",
+   "find": "Artículo 6"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2024-02-20",
+   "find": "Artículo 6"
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/3",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/21",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/13",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/70",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/71",
+   "find": null
+  },
+  {
+   "url": "https://legalatlas.cl/ley-comentada/1158549/77",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1176043&idParte=10333807&idVersion=2022-05-14",
+   "find": "Víctimas de violencia"
+  },
+  {
+   "url": "https://tools.investchile.gob.cl/hubfs/Decreto-177_14-MAY-2022.pdf?hsLang=en-gb",
+   "find": "Víctimas de violencia"
+  },
+  {
+   "url": "https://www.latercera.com/nacional/noticia/en-un-ano-chile-ha-reconducido-4027-migrantes-irregulares-hacia-bolivia-y-el-45-son-de-nacionalidad-venezolana/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile art. 155 112 versiones modifica",
+  "Chile Ley 21.655 2024 modifica Ley 21.325 artículo 131 texto",
+  "Ley 20.430 Chile artículo 6 \"No sanción\" ingreso clandestino",
+  "\"Decreto 177\" Chile víctimas trata violencia reforma residencia artículo 10",
+  "Decreto 177 2022 \"violencia intrafamiliar\" artículo 10 subcategorías texto",
+  "Código Procesal Penal Chile artículo 109 víctima de denuncia",
+  "Ley 21.589 Chile modifica Ley 21.325 notificación expulsión artículo 144",
+  "Ley 21.780 Chile Servicio Nacional de Acceso a la Justicia Defensoría de Víctimas entrada en vigencia",
+  "Chile acceso a la justicia extranjeros asistencia jurídica 2024 2025 Corporación de Asistencia Judicial",
+  "Chile reconducción Ley 21.655 personas migrantes frontera cifras 2024 2025",
+  "Chile 2024 2025 visas víctimas trata personas residencia temporal SERMIG cifras"
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "name": "forward-chile-labor_b",
+ "output": {
+  "q101": {
+   "answer_2023": "Loss of employment does not affect immigration status",
+   "answer_2026": "Loss of employment does not affect immigration status",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "low",
+   "events": [],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "No documented practice shift between 2023 and 2026. The starting MRD rating ('Effectively Always; Sometimes') does not match any allowed value, so it is replaced by a single honest rating: 'Sometimes' for both dates, low confidence. The Dirección del Trabajo confirms that established equality of labor rights exists for foreign workers, and SERMIG open data shows issuance of residence permits continues, but no inspection/ombudsman finding specific to job-loss-then-permit-renewal was read. Subcategorías tied to employment (e.g., 'oportunidades laborales') must evidence continued remunerated activity (at least 60% of the period) for renewal — a renewal condition, not an automatic loss of status.",
+   "notes": "The cited Decreto 177 art. 21 (renewal requires ≥60% activity in the period) is read as a renewal condition, not automatic revocation. No amendment in the window touches arts. 13-14, 72 or Decreto 177 art. 21. The MRD's own two-part rating is not representable in the allowed scale; replaced with 'Sometimes' for both dates, with rationale above.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both",
+     "shows": "law_only",
+     "title": "Migrantes – Dirección del Trabajo",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 72",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 21",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "instrument": "Decreto Supremo 177, de 2022 (subcategorías de residencia temporal)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 101,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile text, artículos 13-14, 55, 72, 75-79, 80-81)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322"
+    },
+    {
+     "title": "Decreto 177 de 2022 (LeyChile text, art. 21)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333807"
+    },
+    {
+     "title": "Dirección del Trabajo – Migrantes",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html"
+    },
+    {
+     "title": "Cámara Abierta – reglamento N.º 264/2025 que modifica decreto N.º 177 (retirado 2026)",
+     "url": "https://camaraabierta.cl/monitoreo/reglamentos-cgr/152"
+    }
+   ],
+   "sourcing_note": "The window's amending acts that touch Ley 21.325 (Ley 21.590 art. 134, Ley 21.589 notification arts., Ley 21.610 art. 100, Ley 21.655 arts. 131/art. 28 bis, Ley 21.730 art. sexto) none touch the provisions cited here, so the text in force in the window is the text read. No version history was read in full; confidence is limited to a reconstruction from the amending-act list.",
+   "starting_answer_concern": "The starting answer is kept (not re-coded). Note also that employment-linked subcategorías (e.g., 'oportunidades laborales') treat renewal, not initial status, as dependent on continued remunerated activity; loss of the job does not itself revoke the permit. The MRD's implementation rating is unrepresentable and is replaced here."
+  },
+  "q113": {
+   "answer_2023": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No practice shift documented in the window. SERMIG open data (RT/RD acogidas and resueltas) reports the continued issuance of permanent residence permits; its 2025-2026 statistics report is a law-only/aggregate source, not practice verification. Known gaps: processing times and backlog are documented but specific approval-rate outcomes for temporary workers migrating to permanent status are not read from a verified practice source. The starting rating is kept as 'Usually' for both dates.",
+   "notes": "Citation anomaly: the starting citation names Art. 55 of Ley 21.325, but art. 55 is about border-zone residents (registro vecinal fronterizo) and says nothing about permanent residence; the operative provisions are arts. 75, 76, 78, 79 (and 80-81 for dependents). Kept as the starting coder did, but flagged. No in-window amendment to arts. 55, 75-79. Decree 177 was under a 2026 CGR regulation process (N.º 264/2025, withdrawn 2026-03-27), so no change in the window.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "SERMIG – Datos abiertos (Residencias Temporales y Residencias Definitivas acogidas y resueltas)",
+     "url": "https://serviciomigraciones.cl/en/migration-studies/open-data/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 55",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 75, 76, 78, 79",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 113,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile text, artículos 13-14, 55, 72, 75-79, 80-81)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322"
+    },
+    {
+     "title": "Cámara Abierta – reglamento N.º 264/2025 que modifica decreto N.º 177 (retirado 2026)",
+     "url": "https://camaraabierta.cl/monitoreo/reglamentos-cgr/152"
+    }
+   ],
+   "sourcing_note": "Current text read; in-window amendments to Ley 21.325 (Ley 21.590, 21.589, 21.610, 21.655, 21.730) do not touch these articles, so the 2023-2026 text is the text read. Version history not read in full.",
+   "starting_answer_concern": "The starting answer is kept as-is, but the citation's Art. 55 is mis-matched: it does not provide the permanent-residence avenue (see arts. 75, 78, 79). Nothing in the coding changed on that basis."
+  },
+  "q115": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "The implementation question does not apply because the protection is conditional on visa type (not unconditional): only subcategorías of residencia temporal that expressly admit postulation to residencia definitiva qualify (arts. 75, 79, 80-81), and Decreto 177 fixes which subcategorías may do so. No in-window amendment changes arts. 75-79 or Decreto 177's subcategorías (the 2025-2026 regulatory project N.º 264/2025 was withdrawn in March 2026, after the window). Not applicable for both dates.",
+   "notes": "The starting answer ('No') and its citation are kept; the MRD gave no URLs, and the citation is materially sound: permanencia-transitoria and medical-treatment-style visas do not admit permanent status. Ley 21.325 arts. 75 and 79 limit the switch to subcategorías that expressly allow it. Decreto 359/2025 amends permanencia transitoria subcategorías (Decreto Supremo 23/2022), not arts. 75-79; no change to this indicator.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Arts. 75, 76, 78, 79",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 115,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile text, artículos 13-14, 55, 72, 75-79, 80-81)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322"
+    },
+    {
+     "title": "Cámara Abierta – reglamento N.º 264/2025 que modifica decreto N.º 177 (retirado 2026)",
+     "url": "https://camaraabierta.cl/monitoreo/reglamentos-cgr/152"
+    }
+   ],
+   "sourcing_note": "Current text read; in-window amendments to Ley 21.325 in the window (Ley 21.590, 21.589, 21.610, 21.655, 21.730) do not touch the permanent-residence provisions. Decreto 359/2025 touches permanencia transitoria (Decreto Supremo 23/2022), not arts. 75-79. No practice evidence read; answer and implementation kept from the MRD.",
+   "starting_answer_concern": "Starting answer is kept. Citation lacks URLs; the underlying reason (visa-type dependence) is materially correct and can be traced to arts. 75, 79 and Decreto 177 subcategorías."
+  },
+  "q117": {
+   "answer_2023": "Yes, same as citizens",
+   "answer_2026": "Yes, same as citizens",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "No in-window amendment touches Ley 21.325 arts. 13-14 or Código del Trabajo art. 1. The DT confirms that migration status does not change labor rights (article 14 of Ley 21.325: 'Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado'). Albeit no 2026 inspection report was read, the Dirección del Trabajo continues to run the same standard (denuncias/sanciones for foreign workers); Ley 21.561 (40-hour workweek) and Ley 21.643 (Ley Karin) do not touch art. 1. Implementation rating kept as at 1 January 2023.",
+   "notes": "Ley 21.595 (economic crimes) and Ley 21.643 (Ley Karin) amend the Código del Trabajo but in other articles (Ley 21.643: arts. 2, 160, 211-A ff.; not art. 1). Ley 21.561 amends working-time provisions. Article 1 text unchanged in window. No practice evidence read specific to employer breach; kept from MRD ('Usually; Effectively Always').",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants",
+      "all_migrants"
+     ],
+     "period": "both",
+     "shows": "law_only",
+     "title": "Dirección del Trabajo – Migrantes (los trabajadores extranjeros migrantes tienen los mismos derechos laborales que los trabajadores chilenos)",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 13-14",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 1",
+     "enacted": "1931-05-10",
+     "history_read": "current_text_only",
+     "instrument": "Código del Trabajo",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 117,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile text, artículos 13-14)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322"
+    },
+    {
+     "title": "Dirección del Trabajo – Migrantes",
+     "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html"
+    }
+   ],
+   "sourcing_note": "Current text of arts. 13-14 of Ley 21.325 read (igualdad of rights); Código del Trabajo art. 1 (sin distinción entre chilenos y extranjeros) unchanged by the window's amendments. No version history read; reconstruction based on the amending-act list.",
+   "starting_answer_concern": "Starting answer ('Yes, same as citizens') kept. Coder's implementation mark reads 'Usually; Effectively Always' in its summary, 'Effectively Always; Usually' in its notes; treated as the same two-group rating for both dates. No employer-breach-specific practice source was read, so the rating's specificity is thin."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 26,
+  "searches": 12,
+  "reads": 14,
+  "out_tokens": 15613,
+  "peak_context": 44635,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 196
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 72 | Artículo 55 | Artículo 75 | Artículo 76 | Artículo 78 | Artículo 79 | Artículo 13 | Artículo 14"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 13 | Artículo 14 | Artículo 55 | Artículo 72"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 72 | Artículo 55 | Artículo 75 | Artículo 76 | Artículo 78 | Artículo 79"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 72."
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": "La vigencia de la residencia temporal"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": "Artículo 55 | Artículo 13.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": "Artículo 75 | Artículo 76"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": "Artículo 78 | Artículo 79 | Artículo 81"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221322",
+   "find": "Artículo 14.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333807",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://camaraabierta.cl/monitoreo/reglamentos-cgr/152",
+   "find": null
+  },
+  {
+   "url": "https://www.dt.gob.cl/portal/1626/w3-propertyvalue-168776.html",
+   "find": "misma | menos | derechos"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 72 migración pérdida empleo",
+  "Decreto 177 Chile migración art. 21",
+  "\"Artículo 72\" \"Ley 21.325\" residencia temporal vacante empleo",
+  "Ley 21.325 artículos 75 76 78 79 residencia definitiva texto",
+  "\"Artículo 72.-\" \"residencia temporal\" \"ley 21.325\" vigencia",
+  "\"Artículo 76\" \"residencia definitiva\" requisitos \"ley 21.325\" \"subcategorías\"",
+  "Decreto 177 mayo 2022 Chile residencia temporal modificado 2024 2025",
+  "modifica decreto N° 177 de 2022 subcategorías residencia temporal Chile",
+  "\"decreto N° 177\" 2022 Chile modificación 2024 OR 2025",
+  "Ley 21.325 modificada 2024 OR 2025 artículos 55 72 75 78 79",
+  "Chile residencia definitiva migrantes 2023 2024 SERMIG estadísticas tramitación residencia temporal",
+  "Defensoría del Pueblo Chile migrantes derechos laborales inspección trabajo extranjeros 2024"
+ ]
+}

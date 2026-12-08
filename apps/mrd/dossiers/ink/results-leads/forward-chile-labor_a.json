@@ -1,0 +1,466 @@
+{
+ "name": "forward-chile-labor_a",
+ "output": {
+  "q95": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Starting rating 'Effectively Always' seems too generous given the documented complaints of migrant workers: the Dirección del Trabajo logs thousands of denuncias/reclamos by workers/as extranjeros/as each year (e.g., 7.264 denuncias for 2022, ~12.9% of all complaints, maulehoy.cl), and the 2025 DT informe continues this. 2023: estimated Usually based on these figures and the national policy decree (Decreto 181/2023). 2026: Usually as well; no report shows a wholesale collapse. Gaps: ratings for undocumented migrants rest largely on the DT tracking and on Ley 21.325's equal-rights clause (art. 14), which the DT applies to irregular workers; no source documents a dedicated equal-pay enforcement program.",
+   "notes": "Starting answer is the starting answer (Yes); keep it. Cited arts 13-14 of Ley 21.325 were not amended in the window (Ley 21.590/21.589/21.655 do not touch them; Ley 21.730 art. 6 only suppresses 'y Seguridad Pública'). Código del Trabajo art. 1 (non-discrimination by nationality) not amended in the window. Constitución art. 16 unchanged. Implementation starting rating 'Effectively Always' looks too high; evidence suggests Usually.",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants",
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Informe 2025. Denuncias, reclamos y trámites de personas extranjeras (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023",
+     "shows": "practice",
+     "title": "Denuncias de trabajadores/as extranjeros/as llegan al 12,9% (maulehoy.cl)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/",
+     "year": 2023
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 13, 14",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 1",
+     "enacted": "2003-01-16",
+     "history_read": "current_text_only",
+     "instrument": "Código del Trabajo (DFL 1)",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 16",
+     "enacted": "1980-09-11",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 95,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Código del Trabajo (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "DT 2025 Informe (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html"
+    },
+    {
+     "title": "Maule hoy 2023 (denuncias extranjeros)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/"
+    }
+   ],
+   "sourcing_note": "Provision texts read via LeyChile portal (art. 13/14 confirmed from search snippets; art. 14 confirmed via Lizama/Prieto summaries). Código del Trabajo art. 1 confirmed via search snippet (pjud.cl) and DT. Version-history portal tabs were not fully readable; amendments verified through the Acts list. Implementation judged from DT and press evidence.",
+   "starting_answer_concern": "Starting implementation rating 'Effectively Always' looks too generous; Usually is more consistent with the complaint pattern."
+  },
+  "q97": {
+   "answer_2023": "Migrant workers have completely free choice of employment",
+   "answer_2026": "Migrant workers have completely free choice of employment",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Starting implementation 'Effectively Always' looks high. Regular migrants may work in any sector (arts 70, 73, reglamento, and Decreto 177 art. 19), but employers are required to keep the work permit and workers file complaints/reclamos often (DT 2025 informe continues this). No new evidence of unrestricted-choice coverage in either period — Usually both years, one rating point below the starting figure.",
+   "notes": "Starting answer kept. Ley 21.655 (Feb 2024) amends Ley 21.325 art. 131 (reconducción), not arts 70/73. Ley 21.730 (Feb 2025) art. 6 amends Ley 21.325 (rebranding 'Seguridad Pública'), not these articles. Decreto 359/2025 amends Decreto 23/2022 (permanencia transitoria subcategorías), not Decreto 177 art. 19. Not a dated change in this window.",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Informe 2025. Denuncias, reclamos y trámites de personas extranjeras (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 70, 73",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 19",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "instrument": "Decreto 177 (subcategorías)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 97,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Decreto 177 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    },
+    {
+     "title": "DT 2025 informe (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html"
+    }
+   ],
+   "sourcing_note": "Arts 70/73 verified via DT/search snippets and Ley 21.325 portal page (TOC; art. 73 text from search snippet of interior.gob.cl and leychile version 2024-02-20). Decreto 177 not fully re-read; art. 19 text read via bcn.cl search snippet.",
+   "starting_answer_concern": "Starting implementation rating 'Effectively Always' looks high; and the starting answer ('completely free choice') does not account for the fact that work authorization is still a permit-based, Servicio-granted right rather than an absolute constitutional right — acceptable MRD option, though."
+  },
+  "q99": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No documented scheme in the cited instruments gives a spouse/partner automatic, unrestricted right to work; the spouse/partner migrant must apply for a dependent's visa/permiso (dependiente), which then may permit work subject to the permit class — on the MRD scale, 'No' for an automatic right. No change in the window. Implementation 'Does Not Apply' retained.",
+   "notes": "Starting answer kept. No dated event in the window touches spouses/partners of principal migrants in this field; Ley 21.655/21.730 do not touch the dependiente/spouse provisions.",
+   "past_versions": "not_available",
+   "practice_sources": [],
+   "provisions": [],
+   "question_id": 99,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "sourcing_note": "No cited provisions. Ley 21.325 portal opened but article text for 'dependiente'/spouse work not directly read. Cautious: option 'No' is consistent with the MRD's starting answer and the available law; a dependent permiso (art. 6/7 definitions and reglamento) is the closest right, not an automatic right to work.",
+   "starting_answer_concern": "Stronger 2022 dependent/permiso work conditions may exist, but the MRD option 'No' is consistent with the starting answer; no source shows an automatic unrestricted right."
+  },
+  "q103": {
+   "answer_2023": "Yes, migrants have a right to the same employment conditions and protections",
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Código del Trabajo, art. 2",
+     "date": "2024-08-01",
+     "instrument": "Ley 21.643 (Ley Karin), publicada 15-ENE-2024, en vigencia 01-AGO-2024",
+     "kind": "amended",
+     "passage": "\"En el artículo 2°: a) Reemplázase el inciso segundo por el siguiente: 'Las relaciones laborales deberán siempre fundarse en un trato libre de violencia, compatible con la dignidad de la persona y con perspectiva de género, lo que, para efectos de este Código, implica la adopción de medidas tendientes a promover la igualdad y a erradicar la discriminación basada en dicho motivo. Son contrarias a lo anterior, entre otras conductas, las siguientes: a) El acoso sexual... b) El acoso laboral...'\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
+     "what_changed": "Art. 2 of the Código del Trabajo was re-drafted to redefine the non-discrimination and dignity standard, adding definitions of acoso sexual, acoso laboral, acoso por terceros and violencia, and employer prevention/investigation protocols. This touches q103's equal-conditions/protection scope but does not narrow migrant's protections."
+    },
+    {
+     "article": "Código del Trabajo, arts. 22, 25 bis, 31, 34 bis, 106, 109, 149, 152 ter D (working hours)",
+     "date": "2024-04-26",
+     "instrument": "Ley 21.561 (Ley 40-horas), publicada 26-ABR-2023, rige gradual desde 2024-04-26",
+     "kind": "amended",
+     "passage": "\"Artículo 1.- Modifícase el Código del Trabajo de la siguiente forma: 1. En el artículo 22: ... Redúcese la duración de la jornada ordinaria de trabajo de cuarenta y cinco a cuarenta horas por semana...\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191554",
+     "what_changed": "Gradual reduction of working week from 45 to 40 hours for all workers, foreigners included. Not a cited provision (arts 1-3, 5), but touches the 'hours of work' element of the indicator."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023: DT registers thousands of complaints/reclamos by migrant workers (2022: 7.264, ~12.9%); no documented pattern of mass non-compliance, but partial enforcement. 2026: 2025 informe continues; Ley Karin prevention regime took effect 1 Aug 2024, adding new obligations. Usually both years; implementation of the amended art. 2 and the 40-hour week is still being enforced (DT registration keeps growing).",
+   "notes": "Starting answer kept. Ley 21.561 (in force 2024-04-26) reduces hours gradually 45→40; Ley 21.643 (in force 2024-08-01) rewrote art. 2. Ley 21.724 (2025-01-03) modified Ley 21.643 (sector public); Ley 21.755 (2025-07-11) amended Ley 21.561 (technical). No changes to cited arts 1, 3, 5.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants",
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Informe 2025. Denuncias, reclamos y trámites de personas extranjeras (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023",
+     "shows": "practice",
+     "title": "Denuncias de trabajadores/as extranjeros/as (maulehoy.cl, 2023)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/",
+     "year": 2023
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 1, 3, 5",
+     "enacted": "2003-01-16",
+     "history_read": "amending_acts",
+     "instrument": "Código del Trabajo (DFL 1)",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 2",
+     "enacted": "2003-01-16",
+     "history_read": "amending_acts",
+     "instrument": "Código del Trabajo (DFL 1)",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 14",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 103,
+   "sources_opened": [
+    {
+     "title": "Código del Trabajo (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "Ley 21.643 (Ley Karin) (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096"
+    },
+    {
+     "title": "Ley 21.561 (Ley 40 horas) (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191554"
+    },
+    {
+     "title": "DT 2025 informe (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html"
+    },
+    {
+     "title": "Maule hoy (2023)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/"
+    }
+   ],
+   "sourcing_note": "Ley 21.643 and Ley 21.561 passages read from LeyChile portal (text visible). Código del Trabajo art. 1 text from search snippets; arts. 2/3/5 read indirectly; no full version history read.",
+   "starting_answer_concern": "Starting implementation rating 'Effectively Always' looks too high; Usually is more consistent with the complaint pattern."
+  },
+  "q135": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Código del Trabajo, art. 2",
+     "date": "2024-08-01",
+     "instrument": "Ley 21.643 (Ley Karin), publicada 15-ENE-2024",
+     "kind": "amended",
+     "passage": "\"En el artículo 2°: a) Reemplázase el inciso segundo por el siguiente: 'Las relaciones laborales deberán siempre fundarse en un trato libre de violencia, compatible con la dignidad de la persona y con perspectiva de género, lo que, para efectos de este Código, implica la adopción de medidas tendientes a promover la igualdad y a erradicar la discriminación basada en dicho motivo.'\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
+     "what_changed": "Non-discrimination re-drafted into harassment/dignity/gender-based focus; the definitions of acoso and violencia and employer duties are additive (race/ethnicity non-discrimination unaffected). Cited provisions (Ley 21.325 art. 1, 3, 7, 13; Constitución art. 19 N°2) unamended."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023 and 2026: Usually, based on DT's annual reporting of migrant-worker complaints/reclamos (2022: ~12.9%; 2025 informe continues), plus reports of discrimination in precarious sectors. No documented collapse. Starting rating 'Usually' retained.",
+   "notes": "Starting answer kept. Ley 21.600-LE no changes to Ley 21.325 arts 1, 3, 7, 13 or Constitución art. 19 N°2 in the window. Código del Trabajo art. 2 by Ley Karin (2024-08-01) is additive, not a narrowing of race/ethnicity non-discrimination; recorded only for context.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants",
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Informe 2025. Denuncias, reclamos y trámites de personas extranjeras (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023",
+     "shows": "practice",
+     "title": "Denuncias de trabajadores/as extranjeros/as (maulehoy.cl, 2023)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/",
+     "year": 2023
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 1, 3, 7, 13",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 19 N°2",
+     "enacted": "1980-09-11",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 135,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Código del Trabajo (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436"
+    },
+    {
+     "title": "Ley 21.643 (Ley Karin) (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096"
+    },
+    {
+     "title": "DT 2025 informe (DT)",
+     "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html"
+    },
+    {
+     "title": "Maule hoy (2023)",
+     "url": "https://maulehoy.cl/2023/03/17/denuncias-de-trabajadores-y-trabajadoras-extranjeras-llegan-al-129-del-total-interpuesto-en-2022-ante-la-direccion-del-trabajo/"
+    }
+   ],
+   "sourcing_note": "Ley 21.325 and Código del Trabajo text read indirectly; Ley 21.643 read directly. No full version history read.",
+   "starting_answer_concern": null
+  }
+ },
+ "meta": {
+  "turns": 34,
+  "calls": 35,
+  "searches": 16,
+  "reads": 19,
+  "out_tokens": 19714,
+  "peak_context": 54580,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 310
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "Artículo 1 | Artículo 2 | Artículo 3 | Artículo 5"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191570",
+   "find": "Artículo 13 | Artículo 14 | Artículo 70 | Artículo 73"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13 | Artículo 14 | Artículo 70 | Artículo 73 | Artículo 1 | Artículo 3 | Artículo 7"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Los extranjeros"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 13.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=1",
+   "find": "Versiones | Vigencia | Ley 21.655"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-21325-303570/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1210815",
+   "find": "artículo 6 | artículo 156 | artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1210815",
+   "find": "Artículo sexto"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1210815",
+   "find": "21.325"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+   "find": "Artículo 1°"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/630",
+   "find": "Artículo 1°"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/Codigo_Trabajo_Chile.pdf",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
+   "find": "Artículo primero"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1200096",
+   "find": "artículo 2°"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/7963287.pdf",
+   "find": "Artículo 70"
+  },
+  {
+   "url": "https://www.dt.gob.cl/portal/1629/w3-propertyvalue-191852.html",
+   "find": "extranjera"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 14"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191554",
+   "find": "promulgación | publicación | vigencia"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 versiones historia \"Ley 21.655\" modificaciones art 13 14",
+  "Chile código del trabajo artículo 1 igualdad nacionalidad extranjeros",
+  "Ley 21.325 bcn.cl navegar idNorma",
+  "Ley 21.325 modificada 2024 2025 \"art\" modificaciones Márquez OR Ley 21.730 OR Ley 21.558",
+  "Ley 21.730 artículo 6 Ley 21.325 migración",
+  "\"Artículo 1\" \"Código del Trabajo\" \"relaciones laborales\" nacionalidad discriminación",
+  "Ley 21.643 \"artículo 2\" Código del Trabajo acoso",
+  "Ley 21.724 03-enero-2025 modifica Ley 21.643",
+  "\"Artículo 70\" \"Ley 21.325\" residencia temporal",
+  "\"Artículo 73\" \"Ley 21.325\"",
+  "Ley 21.325 \"Artículo 73\" —",
+  "\"Decreto 177\" migración Chile artículo 19 permisos",
+  "Chile Dirección del Trabajo extranjeros discriminación aplicación 2024 2025",
+  "informe denuncias reclamos trámites personas extranjeras Dirección del Trabajo 2023",
+  "\"Artículo 14\" \"Ley 21.325\" \"derechos\"",
+  "Ley 21.561 bcn.cl idNorma jornada laboral"
+ ]
+}

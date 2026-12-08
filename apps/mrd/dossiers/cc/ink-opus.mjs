@@ -2,6 +2,7 @@
 //
 //   node cc/ink-opus.mjs chile --mode scratch --tag opus   [--model claude-opus-5-5] [--effort high] [--workers 3] [--only labor_c,family]
 //   node cc/ink-opus.mjs chile --mode packet  --tag packet
+//   node cc/ink-opus.mjs argentina --mode packet --step back2000 --tag back-fill-packet --fill 8     (the decider may fetch a missing text: 8 search/read calls)
 //   node cc/ink-opus.mjs argentina --mode packet --step forward --tag fwd-packet     (forward / back2000: Opus decides the history job from Inkmini's packet)
 //
 // scratch: the model searches, reads and decides, with the brief and the tools Inkmini had (ink/ink.py job|tool|accept:
@@ -23,7 +24,7 @@ const args = process.argv.slice(2), slug = args[0]
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d }
 const MODE = opt('--mode', 'scratch'), TAG = opt('--tag'), MODEL = opt('--model', 'claude-opus-5-5'), EFFORT = opt('--effort', 'high')
 const STEP = opt('--step', 'code')
-const EXTRA = [...(opt('--leads') ? ['--leads', opt('--leads')] : []), ...(opt('--from') ? ['--from', opt('--from')] : [])]   // the acts list, and which Inkmini run the packets come from
+const EXTRA = [...(opt('--leads') ? ['--leads', opt('--leads')] : []), ...(opt('--from') ? ['--from', opt('--from')] : []), ...(opt('--fill') ? ['--fill', opt('--fill')] : [])]   // the acts list, and which Inkmini run the packets come from
 const WORKERS = Number(opt('--workers', MODE === 'packet' ? 2 : 3)), ONLY = opt('--only') ? opt('--only').split(',') : null
 if (!slug || !TAG || !['scratch', 'packet'].includes(MODE)) { console.error('usage: node cc/ink-opus.mjs <slug> --mode scratch|packet --tag <name> [--model m] [--effort e] [--workers n] [--only keys]'); process.exit(2) }
 const RESULTS = join(DOSSIERS, 'ink', `results-${TAG}`); mkdirSync(RESULTS, { recursive: true })

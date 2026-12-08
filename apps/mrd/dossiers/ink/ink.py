@@ -630,6 +630,13 @@ DECIDER = """You are the coder who decides. A researcher has already searched an
 Call `submit` once with every indicator, the options copied verbatim. In `events` list only the events your answers rest on or that touch the indicator; `relied_on` names the researcher's events and pages you used, e.g. ["E1", "P4"]."""
 
 
+# --fill N (Dec 7): the decider may make N search/read calls of its own, for the text it would otherwise only name in `missing`.
+# Argentina back2000: 8 of 10 differing date-answers rested on a text of the old regime that was not in the packet, and Opus named
+# it each time; Chile forward q11: the decree was read by Inkmini but the two articles that decide it were not in what it was shown.
+FILL = 0
+FILLER = """- You have {n} calls of `read` and `web_search` in all, for one purpose: a text an answer depends on that you have not been shown. Typical cases: other articles of a law whose page is listed below (`read` the same URL with `find`), an act named in the material or on the country's list whose text is not shown, the regulation or administrative rule in force on a date. Text you read yourself counts as page text. Do not redo the researcher's work: where the material settles an indicator, decide without a call. Where a call fails, say so in `missing`."""
+
+
 def hist_packet_schema(step, schema):
     it = schema["properties"]["answers"]["items"]["properties"]
     ev = {"type": "array", "description": "the dated events that bear on the indicator, each supported by page text shown to you; empty if none",
@@ -654,7 +661,12 @@ def hist_packet_job(slug, step, key):
     assert 0 < a < b, "history.py's tools line changed"
     text, _ = hist_packet(slug, step, key)
     leads = acts_text(slug, step, key).replace("read an act's text before you rely on it, and record it", "rely on an act only where its text is among the pages shown to you (name in `missing` an act that looks relevant and is not), and record it")
-    system = j["system"][:a] + "\n" + DECIDER + leads + j["system"][b:] + "\n\n" + text
+    decider = DECIDER
+    if FILL:
+        decider = DECIDER.replace("You have no web access: decide from that material.", "Decide from that material; you may fetch a missing text yourself (below).") + "\n" + FILLER.format(n=FILL)
+        assert decider.count("fetch a missing text") == 1
+        leads = leads.replace("among the pages shown to you (name", "among the pages shown to you or read by you (name")
+    system = j["system"][:a] + "\n" + decider + leads + j["system"][b:] + "\n\n" + text
     schema = hist_packet_schema(step, j["schema"])
     fields = (lambda x: [("answer_2026", x.get("answer_2026"))]) if step == "forward" else _fields(step)
     val = validate_hist(schema, j["qids"], fields)
@@ -898,7 +910,7 @@ def job(slug, key, mode, step="code"):
         return dict(name=f"acts-{step}-{slug}", system=system, user=user, schema=ACTS_SCHEMA, web=True, budget=ACTS_BUDGET)
     if step in HIST_BUDGET:                      # Opus deciding a forward / back2000 chunk from Inkmini's packet
         system, user, schema, _ = hist_packet_job(slug, step, key)
-        return dict(name=f"{step}-{slug}-{key}", system=system, user=user, schema=schema, web=False, budget=0)
+        return dict(name=f"{step}-{slug}-{key}", system=system, user=user, schema=schema, web=bool(FILL), budget=FILL)
     c = country(slug); c["slug"] = slug
     if key == "map":
         system, user = map_job(c)
@@ -946,10 +958,11 @@ def main():
     ap.add_argument("--only"); ap.add_argument("--effort", default="medium"); ap.add_argument("--redo", action="store_true")
     ap.add_argument("--tag", help="a variant run: its results go to ink/results-<tag>")
     ap.add_argument("--leads", help="give every history job the acts list in ink/results-<leads>/ (made with key `acts`)")
+    ap.add_argument("--fill", type=int, default=0, help="packet jobs of forward / back2000: the decider may make this many search/read calls for a missing text")
     ap.add_argument("--from", dest="src", help="packets are built from Inkmini's run in ink/results-<from> (default ink/results)")
     a = ap.parse_args()
-    global LEADS, INK
-    LEADS = a.leads
+    global LEADS, INK, FILL
+    LEADS = a.leads; FILL = a.fill
     if a.src:
         INK = os.path.join(HERE, f"results-{a.src}")
     if a.tag:

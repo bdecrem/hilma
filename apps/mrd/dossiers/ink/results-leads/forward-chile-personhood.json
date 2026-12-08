@@ -1,0 +1,341 @@
+{
+ "name": "forward-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Starting answer (1 Jan 2023) rated Usually. Through 2023-2026 there was no legal change to the cited provisions, and practice remained as documented: identity documents are not ordinarily confiscated, but they are handled by Registro Civil/SERMIG which repeatedly had to reissue/correct them (e.g. a Sept 2024 amparo ordering reprint of a stolen cédula while residence was pending, and 2024-2025 reports that the Registro Civil erroneously issued cédulas to migrants in transition of its identification system).",
+   "notes": "The cited provisions (Ley 21.325 art. 21, Decreto 296/2022 art. 177) are due-process/general-contravention clauses, not a specific anti-confiscation rule; the right is implied. No 2023-2026 amendment touches them.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "Corte de Santiago ordena reimprimir cédula robada a extranjero durante la tramitación de residencia definitiva",
+     "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Registro Civil bloquea documentos entregados por error a migrantes entre 2024 y 2025 (La Tercera / CIPER)",
+     "url": "https://www.latercera.com/nacional/noticia/ante-entregas-erroneas-de-cedulas-de-identidad-entre-2024-y-2025-registro-civil-recalca-normalizacion-de-su-sistema/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325, art. 21",
+     "article": "Art. 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 296/2022, art. 177",
+     "article": "Art. 177",
+     "enacted": "2022-02-12",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (art. 21)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Ley 21.325 (arts. 43-45)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221318"
+    },
+    {
+     "title": "Decreto 296/2022 (art. 177)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573&idParte=10310423"
+    },
+    {
+     "title": "Diario Constitucional, amparo 2024",
+     "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/"
+    },
+    {
+     "title": "La Tercera, cédula issuance errors",
+     "url": "https://www.latercera.com/nacional/noticia/ante-entregas-erroneas-de-cedulas-de-identidad-entre-2024-y-2025-registro-civil-recalca-normalizacion-de-su-sistema/"
+    }
+   ],
+   "sourcing_note": "Ley 21.325 had no window amendment to arts. 21/43-45; its latest version is a June 2026 amendment outside the window. Decreto 296/2022 showed a single version (12-FEB-2022). Art. 177 read from the consolidated text. Practice is press/amparo evidence, not official statistics.",
+   "starting_answer_concern": "The citation is not a specific no-confiscation rule: art. 21 is due process and art. 177 is the general contravention clause, so the 'Yes' rests on implication, not on a norm on identity documents."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both dates: the Registro Civil e Identificación registers births of migrant children without differentiating by nationality; there is no 2023-2026 amendment and no reported end of registration. Practice evidence is limited: official service descriptions (chileatiende, registrocivil.cl) confirm registration of migrant children's births and of births abroad of migrant children; a 2026 circular on 'transeúntes' post-dates 1 Jan 2026 and is not used. Rating left at Usually for both dates.",
+   "notes": "Ley 19.477 last amended 2021 (Ley 21.334); Ley 4.808 last modified in 2004 — no window amendments. Implementation evidence is service-level, not statistics.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "ChileAtiende - Inscripción de nacimiento (Registro Civil)",
+     "url": "https://www.chileatiende.gob.cl/fichas/3394-inscripcion-de-nacimiento",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Servicio de Registro Civil e Identificación - Canal de Trámites Nacimiento",
+     "url": "https://www.registrocivil.cl/principal/canal-tramites/nacimiento",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 19.477 (Ley Orgánica del Servicio de Registro Civil e Identificación)",
+     "article": "Arts. 1-4",
+     "enacted": "1996-10-19",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 4.808, art. 29",
+     "article": "Art. 29",
+     "enacted": "1930-02-10",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 19.477",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844"
+    },
+    {
+     "title": "Ley 4.808",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928"
+    }
+   ],
+   "sourcing_note": "Version histories read: Ley 19.477 last modified 2021-05-14 (Ley 21.334); Ley 4.808 last modified 2004 — no window amendments. Art. 29 of Ley 4.808 concerns who is obligated to request registration, not a migrant-specific duty.",
+   "starting_answer_concern": "The starting citation mis-states Ley 4.808 art. 29 as the basis for the right; that article lists who may request registration, not a migrant-specific registration command. The migrant-neutral duty rests on Ley 19.477 and the Servicio's general function."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "confidence": "high",
+   "events": [],
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "As of 1 Jan 2023: Servicio issued cédulas de identidad to residents on the basis of arts. 43-45 and the reglamento — rating Effectively Always. By 1 Jan 2026 the same legal mandate exists, but practice shows a documented dip: from late 2024 to mid-2025 the Sistema de Registro Civil suffered incongruences/inconsistencies of CODEX data with SERMIG, generating wrong cédulas (including for people not qualifying as residents), which were blocked and normalized only by May-June 2025; Corte de Santiago amparo (Sept 2024) ordered reissuance/reprinting of a stolen cédula. Some cédula issuance was repeatedly delayed or corrected, hence Usually rather than Effectively Always.",
+   "notes": "Arts. 43-45 and Decreto 296/2022 unchanged in the window. Ley 21.730 (2025) transfers some migration powers to the new Ministerio de Seguridad Pública (in force 2025-04-01) but leaves arts. 43-45 intact; Ley 21.589/21.590/21.610/21.655 touch expulsion/notification provisions, not documents.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "Corte de Santiago declara vigencia de cédula de identidad sustraída (amparo, Sept 2024)",
+     "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Registro Civil bloquea documentos entregados por error a migrantes entre 2024 y 2025 (CIPER/La Tercera)",
+     "url": "https://www.latercera.com/nacional/noticia/ante-entregas-erroneas-de-cedulas-de-identidad-entre-2024-y-2025-registro-civil-recalca-normalizacion-de-su-sistema/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325, arts. 43-45",
+     "article": "Arts. 43-45",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 296/2022 (reglamento)",
+     "article": "Art. 177 and related document provisions",
+     "enacted": "2022-02-12",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (arts. 43-45)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221318"
+    },
+    {
+     "title": "Decreto 296/2022 (art. 177)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573&idParte=10310423"
+    },
+    {
+     "title": "Diario Constitucional, amparo 2024",
+     "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/"
+    },
+    {
+     "title": "La Tercera, cédula issuance errors 2024-2025",
+     "url": "https://www.latercera.com/nacional/noticia/ante-entregas-erroneas-de-cedulas-de-identidad-entre-2024-y-2025-registro-civil-recalca-normalizacion-de-su-sistema/"
+    }
+   ],
+   "sourcing_note": "Arts. 43-45 text read from consolidated version; Ley 21.325 amendments in 2023-2026 (Ley 21.589, 21.590, 21.610, 21.655, 21.730) touched other articles (notification/expulsion, art. 100, reconducción, ministerial powers), not arts. 43-45. Decreto 296/2022 shown as a single 2022-02-12 version in LeyChile. Implementation is press/amparo evidence, not official statistics.",
+   "starting_answer_concern": "Starting rating 'Effectively Always' (1 Jan 2023) overstated practice given the documented 2024-2025 system incongruences and reissuance actions; that is a change in implementation, not in the law."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No material change. The cited provision set is empty (No protection), and nothing in 2023-2026 amends a document-destruction criminal rule in a way that could add a specific migrant-residency-document protection (Ley 21.694/2024 touched procedural/recidivism provisions, not document-destruction offences). Implementation is 'Does Not Apply' because no specific protection exists.",
+   "notes": "Legally, Chilean Código Penal art. 292 and art. 293 criminalise destruction, suppression or concealment of public or private documents (with art. 193 Nº 8); a cédula/permiso of a migrant is a document, so the starting 'No' is questionable — keep it as the starting answer and flag it. No new 2023-2026 instrument or ruling supplies a specific protection.",
+   "past_versions": "not_available",
+   "practice_sources": [],
+   "provisions": [],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (art. 21)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Ley 21.325 (arts. 43-45)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221318"
+    },
+    {
+     "title": "Diario Constitucional, amparo 2024 (cédula reissuance)",
+     "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/"
+    }
+   ],
+   "sourcing_note": "Starting answer records no specific provision; Código Penal (search results only, not opened in full) — no confirmation that art. 292/293 were read. No 2023-2026 amendment of document-offence provisions was found.",
+   "starting_answer_concern": "The 'No' looks wrong: Código Penal art. 292 bans destruction/suppression/concealment of documents in general (including public documents) and art. 293 those of private persons; this covers migrant identity/residency documents. The starting answer stands on change but not on correctness."
+  }
+ },
+ "meta": {
+  "turns": 31,
+  "calls": 32,
+  "searches": 17,
+  "reads": 15,
+  "out_tokens": 17144,
+  "peak_context": 50902,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 361
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 21 | Artículo 43 | Artículo 44 | Artículo 45 | versiones | afectaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 21.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 43.-"
+  },
+  {
+   "url": "https://minsegpublica.cl/wp-content/uploads/2025/06/Ley-21325-20-ABR-2021-MINISTERIO-DEL-INTERIOR-Y-SEGURIDAD-PUBLICA.pdf",
+   "find": "Artículo 21 | Artículo 43 | Artículo 44 | Artículo 45"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 21.- | Artículo 43.- | Artículo 44.- | Artículo 45.-"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 21.- | Artículo 43.- | Artículo 44.- | Artículo 45.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573&idParte=10310423",
+   "find": "Artículo 177"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573&idParte=10310423",
+   "find": "De las Medidas de Control Administrativo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221318",
+   "find": "Artículo 44|Artículo 45|Artículo 43"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844",
+   "find": "Historia | Versiones | año"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+   "find": "Versión | Última modificación | Artículo 29"
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/30/44186/01/2664615.pdf",
+   "find": "RESOLUCION | considera | 37.620"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2024/09/15/corte-de-santiago-declara-vigencia-de-cedula-de-identidad-sustraida-mientras-se-tramita-residencia-definitiva-y-ordena-al-registro-de-civil-la-reimpresion-del-documento/",
+   "find": "Artículo 43|vigencia|cédula|orden"
+  },
+  {
+   "url": "https://www.latercera.com/nacional/noticia/ante-entregas-erroneas-de-cedulas-de-identidad-entre-2024-y-2025-registro-civil-recalca-normalizacion-de-su-sistema/",
+   "find": "cédulas|extranjeros|2024|2025|error"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 21 documentos extranjeros confiscación",
+  "Ley 19.477 Chile Registro Civil nacimientos extranjeros",
+  "Ley 21.325 \"Artículo 43\" \"documento\" residencia",
+  "Ley 21.325 \"Artículo 21\" debido proceso migrantes",
+  "Decreto 296 2022 artículo 177 documentos extranjeros",
+  "\"Artículo 177\" Decreto 296 reglamento migración \"contravención\"",
+  "Ley 21.325 artículo 62 documento residencia",
+  "Ley 21.325 \"Artículo 44\" OR \"Artículo 45\" cédula identidad extranjero",
+  "Ley 21.325 confiscación documentos cédula identidad",
+  "Ley 4.808 artículo 29 registro civil nacimiento extranjero",
+  "Ley 19.477 versiones modificó 2023 OR 2024 OR 2025",
+  "Código Penal Chile artículo destrucción documentos \"ocultamiento\" documentos",
+  "SERMIG confiscación cédula identidad identidad extranjeros 2023 OR 2024 OR 2025",
+  "registro civil nacimiento extranjero 2024 Chile inscripción hijo migrante",
+  "Resolución exenta 19.106 Servicio Nacional de Migraciones 37.620",
+  "Ley 21.325 \"no podrá\" \"cédula\" confiscación retención",
+  "Registro Civil Chile inscripción nacimiento niños extranjeros 2024 Ministerio de Justicia cifras"
+ ]
+}

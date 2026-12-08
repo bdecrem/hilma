@@ -1,0 +1,317 @@
+{
+ "name": "back2000-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment automatically implies the loss of immigration status",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) art. 20: \"La autoridad de migración podrá cancelar la residencia temporaria o transitoria acordada, cuando se desnaturalizaren los motivos que se tuvieron en cuenta para otorgarla\"; art. 18 says temporaries must leave when their term expires; art. 37 lets the authority order a foreigner \"a hacer abandono del país\" or expel them. The law gives no period to regularise or find new work. Cancellation was discretionary (\"podrá\"), not literally automatic, but this is the closest option. The regulation (Decreto 1023/94) could not be read, and there is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 (in force 21/1/2004) repealed Ley 22.439. Its original art. 61 says the DNM \"deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión\", and art. 23 allows other temporary grounds (for example nationality, art. 23.l). The length of the period was not yet set because the law was unregulated until 2010. I found no practice evidence for this period, so the rating is carried from the starting answer."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same as 2005: Ley 25.871 art. 61 (original text) still required a summons to regularise within a deadline set by the DNM. Decreto 616/2010, which set the 30+30-day period, came after this date (BO 6/5/2010). No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 art. 61 plus Decreto 616/2010 art. 61: the DNM summons the person to regularise \"en un plazo que no exceda de TREINTA (30) días\", extendable by up to 30 more days. Later, DNU 70/2017 replaced art. 62 (cancellation) but did not touch art. 61. Practice evidence is only the ILO's 2015 study, of which only the landing page was seen; it is about South American labour migrants."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871, art. 124",
+     "article": "art. 124 (repeal of Ley 22.439)",
+     "kind": "replaced",
+     "what_changed": "Ley 22.439 was repealed. Its regime (discretionary cancellation of temporary residence under art. 20; under art. 37, an order to leave or expulsion, with no regularisation step) was replaced by Ley 25.871.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "art. 61 (original text)",
+     "kind": "new_instrument",
+     "what_changed": "Created a duty to summon an irregular foreigner to regularise within a deadline set by the DNM before expulsion. This is the basis of the 'unless regularised within a period' answer.",
+     "relied_on": [
+      "E1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 61",
+     "kind": "new_instrument",
+     "what_changed": "Set the regularisation period at a maximum of 30 days, extendable by up to 30 more, for those who have 'desnaturalizado los motivos' of their admission.",
+     "relied_on": [
+      "E3",
+      "P2"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "DNU 70/2017",
+     "article": "art. 6 (replacing art. 62 of Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Rewrote the grounds for cancelling residence, including inciso e) on 'desnaturalizado las razones'. Art. 61 and the regularisation window were left untouched, so the answer does not change.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Decisive words: Ley 22.439 art. 20 \"podrá cancelar la residencia temporaria ... cuando se desnaturalizaren los motivos\", with no window to regularise, against Ley 25.871 art. 61 \"deberá conminarlo a regularizar su situación en el plazo perentorio que fije\" and Decreto 616/2010 art. 61's 30+30 days. Replacing the 1981 law in January 2004 introduced the regularisation window, so 2000 is coded at the lowest option. Cancellation under 22.439 was discretionary rather than literally automatic, which makes the 2000 code uncertain. One concern about the starting citation: it cites art. 62.e/i/m, but the DNU 70/2017 version in force in 2020 had only incisos a–f.",
+   "packet": "thin",
+   "missing": "I would have to read: Decreto 1023/94 (Reglamento de Migración), the regulation in force in 2000, for any regularisation period or treatment of 'contratados' who lost their contract (the ACNUR PDF returned 403 and the argentina.gob.ar page was not found); and the original art. 62 of Ley 25.871. There is no practice evidence for any date.",
+   "confidence": "low"
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Ley 22.439 art. 12 sets the permanent/temporary/transitory categories and leaves conditions and subcategories to the Executive. The regulation in force (Decreto 1023/94) and DNM rules on changing from temporary to permanent residence appear only in search snippets, which I could not open, so this answer is not documented from page text. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (from 21/1/2004): art. 22 \"Se considerará 'residente permanente' a todo extranjero que, con el propósito de establecerse definitivamente en el país, obtenga de la Dirección Nacional de Migraciones una admisión en tal carácter\"; art. 23.a creates the migrant-worker temporary subcategory; art. 17 obliges the State to promote regularisation. No regulation yet and no practice evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Same provisions of Ley 25.871. Decreto 616/2010 art. 22.c (arraigo) came after this date. No practice evidence read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decreto 616/2010 art. 22.c: \"Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de ... MERCOSUR ... y TRES (3) años continuos o más, en los demás casos.\" Practice source: ILO 2015 study of South American labour migrants (landing page only)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "arts. 22, 23, 124",
+     "kind": "replaced",
+     "what_changed": "Replaced Ley 22.439 (art. 12, which delegated categories to the Executive) with statutory temporary subcategories, including migrant worker (art. 23.a), and permanent admission by the DNM (art. 22).",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P4",
+      "P5"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22.c",
+     "kind": "new_instrument",
+     "what_changed": "Codified the temporary-to-permanent route: 2 continuous years of temporary residence for MERCOSUR nationals, 3 years for others.",
+     "relied_on": [
+      "E3",
+      "P2"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "DNU 70/2017",
+     "article": "art. 2 (replacing art. 20 of Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Provisional residence ('residencia precaria') no longer counts toward arraigo for permanent residence. The route from temporary residence is unaffected.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Ley 25.871 art. 22 and Decreto 616/2010 art. 22.c (arraigo after 2 or 3 continuous years of temporary residence) carry the answer from 2004 on. For 2000 the route depended on regulations under Ley 22.439 art. 12 that I could not read, so the 2000 'Yes' is inferred. The protection existed in both 2000 and 2020, but its legal basis changed (new law in 2004, regulation in 2010).",
+   "packet": "thin",
+   "missing": "I would have to read: Decreto 1023/94 and DNM Disposición 0003/94 art. 4 (named in a snippet of Disposición 5717/98, whose page timed out) to confirm the temporary-to-permanent change before 2004; and any practice evidence on DNM grants of permanent residence for 2000–2015.",
+   "confidence": "low"
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Under Ley 22.439 art. 12, conditions for each subcategory were set by regulation (Decreto 1023/94), which I could not read. The answer is carried from the starting answer with no event shown. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 22 allows permanent admission of 'todo extranjero' seeking to settle, without limiting it to particular temporary subcategories of art. 23. No regulation yet and no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same as 2005. Decreto 616/2010 came after this date. No practice evidence read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 616/2010 art. 22.c applies arraigo to any 'residencia temporaria'. It adds that the applicant must meet \"las demás condiciones que determine la DIRECCION NACIONAL DE MIGRACIONES según el tipo de residencia temporaria de que se trate\". ILO 2015 is the only practice source and covers South American labour migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "arts. 22, 23",
+     "kind": "replaced",
+     "what_changed": "New statutory categories replaced Ley 22.439. Permanent admission is open to any foreigner meeting the conditions, whatever the temporary subcategory.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22.c",
+     "kind": "new_instrument",
+     "what_changed": "Arraigo after 2 or 3 years of any temporary residence, plus DNM conditions 'según el tipo de residencia temporaria'.",
+     "relied_on": [
+      "E3",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Decreto 616/2010 art. 22.c counts 'residencia temporaria' of any subcategory, which supports 'Yes'. A concern about the starting answer: the same clause lets the DNM set extra conditions by type of temporary residence. Seasonal workers, who are transitory residents under art. 24.e, are not covered by the arraigo route, so 'unconditional on visa type' is arguable. No event between 2000 and 2020 is shown to change the answer; the 2000 answer rests on the unread regulation.",
+   "packet": "thin",
+   "missing": "I would have to read: Decreto 1023/94 (the regulation in force in 2000) on changing category to permanent residence; and DNM implementing rules under Decreto 616/2010 art. 22.c on conditions by type of temporary residence.",
+   "confidence": "low"
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Usually",
+     "basis": "Ley de Contrato de Trabajo (Ley 20.744, LCT) art. 17 prohibits discrimination between workers \"por motivo de ... nacionalidad\". However, Ley 22.439 art. 109 (unamended) says the law does not exempt employers from labour obligations toward foreigners, \"salvo los casos en que al inicio de la relación laboral, éste residiera legalmente en el país y luego se transformare en ilegal o caducare la habilitación para trabajar\". That is a carve-out for workers whose status lapsed. No practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (21/1/2004) art. 56: the law does not exempt the employer from labour-law obligations toward the foreigner \"cualquiera sea su condición migratoria\", and rights acquired from work already done are kept \"cualquiera sea su condición migratoria\". Art. 16 adds that sanctions on employers \"no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores\". No practice evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Same provisions: Ley 25.871 arts. 16 and 56, and LCT art. 17. No practice evidence read for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Same provisions; Decreto 616/2010 art. 56 adds free legal advice that cannot be refused for lack of documents or because the person is foreign. Practice: the ILO 2015 study of South American migrant workers' informality (landing page only) indicates high informality, which limits redress in practice."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "art. 56 (and art. 124 repealing Ley 22.439, incl. art. 109)",
+     "kind": "replaced",
+     "what_changed": "Ley 22.439 art. 109 exempted employers from labour obligations where a lawfully hired foreigner later became irregular or lost work authorisation. Ley 25.871 art. 56 guarantees employer obligations and acquired rights \"cualquiera sea su condición migratoria\", which removes that limitation.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Decisive words: Ley 22.439 art. 109 \"salvo los casos en que ... luego se transformare en ilegal o caducare la habilitación para trabajar\" (limited) against Ley 25.871 art. 56 \"cualquiera sea su condición migratoria\" (full), with LCT art. 17 banning discrimination by nationality throughout. I read the texto actualizado of Ley 22.439 on InfoLEG; it shows no amendment to art. 109. The MRD citation's LCT art. 153 was not seen; art. 17 LCT is the relevant equality clause.",
+   "packet": "thin",
+   "missing": "I would have to read: LCT art. 153 as cited by the MRD (not seen); and practice evidence (labour inspection or court data on migrant workers' claims) for 2000–2015. The only practice source is the ILO 2015 landing page.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 1,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 268,
+  "out_tokens": 13012,
+  "tokens": {
+   "input": 1257,
+   "output": 13012,
+   "cache_read": 357456,
+   "cache_write": 85857
+  },
+  "cost_usd": 1.0182
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "cambio de categoría | residentes temporarios | legislación laboral | ARTICULO 12 | ARTICULO 22 | ARTICULO 37"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "desnaturalizado | e) | Asimismo, la Dirección Nacional de Migraciones podrá cancelar"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16176/texact.htm",
+   "find": "ARTICULO 109 | ARTICULO 20 | Ley 24.393 | Ley 23.860 | Ley 24.008"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/50000-54999/53248/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2001/0046.pdf",
+   "find": "contratado | cambio de calificación | residencia permanente | Contratados | ARTICULO 15"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-12325/texto",
+   "find": "contratado | cambio de | permanente | Contratados | desnaturaliz"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+   "find": "nacionalidad | Art. 17"
+  }
+ ],
+ "searches": [
+  "Decreto 1023/94 Reglamento de Migración residentes temporarios cambio de categoría residencia permanente contratados texto infoleg"
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "name": "forward-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Migración y Extranjería)",
+     "article": "Art. 7",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 22 No. 2",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 28",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 41",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 70",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177 (14-may-2022)",
+     "article": "Art. 45",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-27",
+     "instrument": "Decreto 181 (Interior, 2023) — Política Nacional de Migración y Extranjería",
+     "article": "Política Nacional (implementa Ley 21.325 art. 22)",
+     "kind": "new_instrument",
+     "what_changed": "New policy instrument restating the vulnerable-groups mandate (children, women, people with disabilities, adults) and the NIP/access-to-services framework; no change to the legal provisions.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+     "passage": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores"
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both dates: protection via the humanitarian-NNA residence permit (Decree 177 Art. 45) and the SERMIG Niñez Migrante programme; SERMIG's website (updating both periods) confirms the permit is free of fees, not a benefit extensible to the guardian, and that unaccompanied children/status-uncertain cases go to protection authorities applying the best-interest standard. Practice is documented only through SERMIG pages and report titles (SJM 2024 monitorización and SERMIG 2024-2025 progress report) that could not be opened — all sources are law_only or listed-but-unread, so the rating is medium-low confidence. No documented change in practice between 2023 and 2026; the same subcategory and programme apply on both dates.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 21.325's cited provisions were not modified in the window by any act I could read (Ley 21.655/21.590/21.589/21.610/21.730 do not touch arts. 7, 22.2, 28, 41, 70); the current text equals the text in force on both dates. The MRD starting citation mis-states art. 7 (which promotes migration regularity, not the best interest of the child) — the best-interest statement is in art. 28 and art. 14/45 of Decree 177.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (imprimir) — preamble, art. 7, 13, 22.2, 28, 41-42, 70",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Decreto 177 (14-may-2022), imprimir — arts. 38-45",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1176043"
+    },
+    {
+     "title": "Decreto 181 (Interior, 2023), imprimir — Política Nacional",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553"
+    },
+    {
+     "title": "SERMIG — Residencia Temporal niños, niñas y adolescentes",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/nna/"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "SERMIG — Residencia Temporal for children and adolescents (law_only description of procedural rules)",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/nna/",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "both"
+    }
+   ],
+   "starting_answer_concern": "Starting citation says art. 7 states the best interest of the child; art. 7 actually states migration-secure/orderly/regular policy and the refugio/human-trafficking exceptions; the best-interest statement is in art. 28 and in Decree 177 art. 45, plus art. 8 (interpretación) and the Niñez Migrante programme. Protection itself holds (child status is taken into account), but the quoted article is wrong.",
+   "confidence": "medium",
+   "notes": "Decree 181 (2023) is a policy instrument, not a right; no provision was amended/repealed. Ley 21.545 (2023) covers autism but not migration; unread, noted only."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 13",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 22 No. 2",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 70",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177",
+     "article": "Art. 43-44 (embarazo)",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177",
+     "article": "Art. 38-40 (violencia intrafamiliar o de género)",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-27",
+     "instrument": "Decreto 181 (Interior, 2023) — Política Nacional de Migración y Extranjería",
+     "article": "Política Nacional (implementa Ley 21.325 art. 22)",
+     "kind": "new_instrument",
+     "what_changed": "New policy instrument restating vulnerable-groups mandate and requiring integration of gender-plan instruments; no change to the legal provisions.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+     "passage": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores"
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both dates: Ley 21.325 Art. 22 No. 2 (vulnerability of women), Ley 21.325 Art. 7 (regu­larización of trafficking victims), and Decree 177 arts. 38-44 (special permit for domestic/gender-violence victims by Tribunal/Ministerio Público, and the pregnancy permit) give specific entitlements. SERMIG runs the pregnancy permit webpage (English, updated 14 January 2026) and the Apoya Mujer Migrante initiative; the cited 2024-2025 SERMIG progress report could not be opened. 2024 SJM monitorización and SERMIG gender annual report (2024) are practice sources I could not open, so evidence is low confidence and practice-specific data are not verified. No documented change between 2023 and 2026; the subcategory and the Apoya Mujer Migrante programme apply on both dates.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 70 (numeral 8, humanitarian visas) and Decree 177 arts. 38-44 were not amended in the window; Ley 21.325 Art. 22 No. 2 is unchanged. Ley 21.675 (2024 gender-violence law) is a relevant new instrument I did not read, noted as unverified.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (imprimir) — Art. 13, 22 No. 2, art. 70 numeral 8 context",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Decreto 177 (14-may-2022), imprimir — arts. 38-44",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1176043"
+    },
+    {
+     "title": "Decreto 181 (Interior, 2023), imprimir — Política Nacional",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553"
+    },
+    {
+     "title": "SERMIG — Residence for pregnant women",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/pregnancy/"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "SERMIG — Residence for pregnant women (law_only procedural description; mentions Apoya Mujer Migrante initiative)",
+     "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/pregnancy/",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "starting_answer_concern": "Starting citation is substantively correct (vulnerability of women recognized; pregnancy and gender-violence subcategories), but the MRD note that 'Decree 177 states in article 10' is wrong — the pregnancy and gender-violence subcategories are in Decree 177 arts. 38-44 (art. 10 is the general subcategorías provision).",
+   "confidence": "medium",
+   "notes": "Ley 21.675 (gender-violence law, 2024) unverified. Ley 21.730 (2025) transfers powers to new security ministry; does not touch the cited provisions."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 1 No. 13 (discapacidad)",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 22 No. 2",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 42",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-27",
+     "instrument": "Decreto 181 (Interior, 2023) — Política Nacional de Migración y Extranjería",
+     "article": "Política Nacional (implementa Ley 21.325 art. 22)",
+     "kind": "new_instrument",
+     "what_changed": "New policy instrument restating vulnerable-groups mandate; no change to legal provisions.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+     "passage": "con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores"
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both dates: art. 22 No. 2 and Art. 42 (disability migrants may apply through caregiver/guardian/representative; state must create necessary conditions; help in case of abandonment, with mechanisms to assist and support in the tramitación) plus Ley 20.422. SERMIG's vulnerable-groups service applies; the SJM reports and SERMIG gender/disability progress reports could not be opened, so practice evidence is low confidence. No documented change in practice between 2023 and 2026.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 42 and Art. 22 No. 2 were not amended in the window (Ley 21.325's window amendments — 21.655, 21.590, 21.589, 21.610, 21.730 — touch other articles). Ley 21.545 (2023, autism protections) unverified; no migration-specific protection is added by it.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (imprimir) — art. 22 No. 2; art. 1 No. 13 context",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.325 art. 42 (imprimir)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "Decreto 181 (Interior, 2023), imprimir — Política Nacional",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553"
+    }
+   ],
+   "practice_sources": [],
+   "starting_answer_concern": "Starting citation is substantively correct; the only weak point is that the MRD did not state which subcategory of Article 42's assistance applies, and no practice evidence is cited.",
+   "confidence": "medium",
+   "notes": "Ley 21.545 (2023, disability/autism) unread and not migration-specific; noted. Ley 21.730 (2025) transfers powers but not the cited provisions."
+  }
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 39,
+  "searches": 15,
+  "reads": 24,
+  "out_tokens": 12609,
+  "peak_context": 56951,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 264
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 7 | Artículo 13 | Artículo 22 | Artículo 28 | Artículo 41 | Artículo 42 | Artículo 70"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 7 | Artículo 13 | Artículo 22"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 7 | Artículo 13 | Artículo 22 | Artículo 28 | Artículo 41 | Artículo 42 | Artículo 70"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=1",
+   "find": "Artículo 42 | Artículo 70 | Artículo 7 | Artículo 13 | Artículo 22"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "Artículo 7.- | Artículo 13.- | Artículo 22.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "interés superior"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "Artículo 7.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "interés superior del niño"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+   "find": "Artículos 7 | Artículos 13 | Artículos 22 | Artículos 28 | Artículos 41 | Artículos 42 | Artículos 70"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+   "find": "Artículo 10 | Servicio Nacional de Migraciones | victima"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+   "find": "embarazo | niños, niñas y adolescentes | victimas"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1176043",
+   "find": "Artículo 45 | Artículo 43 | Artículo 38 | Artículo 42"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Artículo 42"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221345",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549",
+   "find": "Artículo 13.- | Artículo 22.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549",
+   "find": "Artículo 7.- | Artículo 70.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549",
+   "find": "N° 8 | numeral 8 | numeral 10 | numeral 11"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549",
+   "find": "a lo menos, las siguientes situaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+   "find": "niños | niñas | mujeres | discapacidad | NIP"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf",
+   "find": "embarazadas | niños | discapacidad | mujeres"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/nna/",
+   "find": null
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/pregnancy/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículos 7, 13, 22, 28, 41, 42, 70 texto",
+  "Decreto 177 Chile 2022 visas humanitarias niños y niñas",
+  "\"Ley 21.325\" \"Artículo 42\" discapacidad migrantes",
+  "\"Ley 21.325\" \"Artículo 70\" visas humanitarias",
+  "\"Artículo 7\" \"Ley 21.325\" \"interés superior\" niños",
+  "\"Artículo 13\" \"Ley 21.325\" derechos extranjeros",
+  "\"Artículo 22\" \"Ley 21.325\" política nacional de migración conservación enunciativa",
+  "\"Artículo 42\" \"Ley 21.325\" discapacidad \"discapacidad\"",
+  "bcn.cl leychile \"Artículo 42\" \"discapacidad\" idParte",
+  "bcn.cl leychile \"Artículo 70\" humanitarias idParte",
+  "\"Artículo 7\" \"Ley 21.325\" \"interés\" niños extranjeros principios",
+  "Ley 21.325 modificaciones versiones Ley 21.655 Ley 21.589 Ley 21.590 Ley 21.610 Ley 21.730",
+  "\"Decreto 177\" 2022 Chile modificado modificaciones",
+  "Chile migrantes niños personas con discapacidad protección implementación 2024 2025 informe",
+  "Chile mujeres embarazadas visas permiso embarazo 2024 implementación migrantes"
+ ]
+}

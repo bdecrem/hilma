@@ -1,0 +1,497 @@
+{
+ "name": "forward-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2023": "No",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "No law-only enforcement evidence could be opened for 2023 (the starting rating is 'Does Not Apply'). After Ley 21.655 (2024-02-20), Ley 20.430 arts. 26 and 28 bis expressly require the border authority to inform a person who manifests intent to apply of the refugee procedure, its requirements and plazos and of the possibility of contacting an ACNUR representative, and the initial stage requires information in the person's own language; the new stage and the admissibility screening have been criticized by the CIDH (2024) as restrictive. Implementation is hard to verify beyond the statute: documents/statistics are thin and evidence is law-only so far, hence Rarely; Sometimes with medium confidence.",
+   "provisions": [
+    {
+     "instrument": "Ley 20.430",
+     "article": "Arts. 26, 28 bis (Ley 20.430 arts. 2, 3, 6, 26, 29, 32, 33 as amended by Ley 21.655)",
+     "enacted": "2010-04-15",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 131",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 20.430 arts. 26, 28 bis; Ley 21.325 art. 131",
+     "kind": "amended",
+     "what_changed": "Ley 21.655 rewrote the reception/information stage for asylum seekers: a new initial admissibility stage (max 90 working days) with written notice in the applicant's own language and information about the procedure and the possibility of contacting ACNUR; the non-sanction clause for irregular entry (art. 6) was removed. Reconducción at the border was widened (10 km / mar territorial). This is the first explicit statutory advice duty to a person at the border/reconducible about asylum availability, in force 2024-02-20.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "passage": "se les informará sobre los requisitos y plazos que contempla el procedimiento conducente al reconocimiento de la condición de refugiado ... sobre la posibilidad de contactar a un representante del Alto Comisionado de las Naciones Unidas para los Refugiados"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CIDH — Chile: preocupación por reformas migratorias (2024)",
+     "url": "https://www.oas.org/es/cidh/jsForm/?File=%2Fes%2Fcidh%2Fprensa%2Fcomunicados%2F2024%2F093.asp",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "ACNUR/SJM — etapa de admisibilidad Ley 21.655 (solicitando la condición de refugiado)",
+     "url": "https://help.unhcr.org/chile/solicitando-la-condicion-de-refugiado/procedimiento-de-la-solicitud-de-reconocimiento-de-la-condicion-de-refugiada-o/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "SJM — Nueva ley que modifica el procedimiento (Ley 21.655)",
+     "url": "https://sjmchile.org/opinion/columna-nueva-ley-que-modifica-el-procedimiento-para-la-determinacion-de-la-condicion-de-refugiado/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The consolidated text and Ley 21.655's text were read directly; the pre-2024 text of Ley 20.430 art. 26 was not read. CIDH communication was read as a secondary report, not as a court ruling.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (consolidated)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "CIDH 2024 communication",
+     "url": "https://www.oas.org/es/cidh/jsForm/?File=%2Fes%2Fcidh%2Fprensa%2Fcomunicados%2F2024%2F093.asp"
+    },
+    {
+     "title": "ACNUR Chile – procedimiento de la solicitud",
+     "url": "https://help.unhcr.org/chile/solicitando-la-condicion-de-refugiado/procedimiento-de-la-solicitud-de-reconocimiento-de-la-condicion-de-refugiada-o/"
+    },
+    {
+     "title": "SJM — Nueva ley que modifica el procedimiento (Ley 21.655)",
+     "url": "https://sjmchile.org/opinion/columna-nueva-ley-que-modifica-el-procedimiento-para-la-determinacion-de-la-condicion-de-refugiado/"
+    }
+   ],
+   "starting_answer_concern": "The 2023 'No' was overtaken by the 2024 information-stage rewrite; the answer moved to 'Yes' — see the change note.",
+   "confidence": "medium",
+   "notes": "Answer change driven by Ley 21.655 (2024-02-20): new statutory duty in Ley 20.430 ss. 26/28 bis for border authorities to inform asylum seekers (and especially those in the initial stage) of the procedure, requirements and the possibility of contacting ACNUR, before expulsion follows the initial stage. Pre-2023 text of Ley 20.430 art. 26 was not read; if it already contained the same advice duty, the 2023 answer would not change. Non-refoulement in Ley 20.430 art. 4 is for those found eligible and does not ban chain refoulement."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No protection exists on either date: Ley 20.430 art. 4 (principio de no devolución / no refoulement) and the Ley 21.325 art. 131 carve-out ('se tendrá siempre en cuenta lo establecido en la ley Nº 20.430') keep persons from being returned to a country where their life/freedom is threatened, but neither prohibits reconduction/expulsion to a third country from where the person may be subjected to refoulement through a subsequent expulsion. In December 2024 Chile and Bolivia ratified an agreement allowing reconducción of persons of any nationality across the border (including third-country nationals), which is consistent with, not a change to, that framework.",
+   "provisions": [
+    {
+     "instrument": "Ley 20.430",
+     "article": "Art. 4",
+     "enacted": "2010-04-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 131 (reconducción)",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 art. 131; Ley 20.430 arts. 26, 28 bis",
+     "kind": "amended",
+     "what_changed": "Ley 21.655 widened the recondución power to people internado up to 10 km from the border or in the mar territorial and changed the identification/documentation requirements, but added no ban on recondución to a third country where the person may be subject to refoulement.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "passage": "o que se haya internado al territorio nacional hasta 10 kilómetros del límite fronterizo terrestre o dentro del mar territorial"
+    },
+    {
+     "date": "2024-12-20",
+     "instrument": "Acuerdo Chile–Bolivia (20-12-2024)",
+     "article": "—",
+     "kind": "practice",
+     "what_changed": "Chile and Bolivia ratified an agreement allowing the reconducción (return) of irregular migrants of any nationality across the border; documented, not a statutory framework change.",
+     "url": "https://www.infodefensa.com/texto-diario/mostrar/5121920/chile-bolivia-firman-acuerdo-permitira-reconduccion-migrantes-irregulares-frontera",
+     "passage": "Los gobiernos de Chile y Bolivia firmaron el 20 de diciembre en Santiago tres acuerdos en materias de control migratorio y seguridad en la frontera"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Informe sobre la aplicación de la reconducción (SJM / UDP 2025)",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Infodefensa — acuerdo Chile–Bolivia (2024-12-20)",
+     "url": "https://www.infodefensa.com/texto-diario/mostrar/5121920/chile-bolivia-firman-acuerdo-permitira-reconduccion-migrantes-irregulares-frontera",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Chain-refoulement question: no specific statutory provision was read; only Ley 20.430 arts. 4/28 bis and Ley 21.325 art. 131 current text. The Chile–Bolivia agreement was read only through news/government secondary coverage, not the official text.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (consolidated)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Infodefensa — acuerdo Chile–Bolivia",
+     "url": "https://www.infodefensa.com/texto-diario/mostrar/5121920/chile-bolivia-firman-acuerdo-permitira-reconduccion-migrantes-irregulares-frontera"
+    },
+    {
+     "title": "SJM 2024 anuario — reembarcos y expulsiones",
+     "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/"
+    },
+    {
+     "title": "UDP 2025 — recomendaciones/datos de reconducción",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('No') was correct and remains correct on both dates.",
+   "confidence": "high",
+   "notes": "Non-refoulement applies to asylum seekers/refugees (Ley 20.430 art. 4); Ley 21.655 added no chain-refoulement ban and, in some respects, narrowed protection (60-day 'direct arrival' rule; initial admissibility stage). Bolivia agreement is practice/international-agreement evidence, not a statutory change."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Practice shows formal expulsion resolutions remain the standard mechanism: expulsiones administrativas efectivas grew from 339 (2023) to 690 (2024, 5.5% fulfillment capacity), judiciales fell from 607 (2023) to 410 (2024), while reembarcos fell sharply (3,345 in 2022 → 2,588 in 2023 → 654 in H1 2024, then 5,664 reported in early 2025 and ~21.972/23.778 by 2025 per SJM); statutory changes (Ley 21.590 detention 5 days; Ley 21.589 email/certified-letter notification and art. 166 email duty; Ley 21.655 border recondución; Ley 21.730 ministry rename) do not strip the requirement that expulsion follow a formal, individually-considered decision. Judicial enforcement of expulsions remains rare, consistent with the 2023 'Usually; Effectively Always' starting rating.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Arts. 126-136",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Ley 21.325 art. 134 (inciso final)",
+     "kind": "amended",
+     "what_changed": "Changed the maximum deprivation of liberty for execution of an expulsion of a serious-misdemeanor-only case from 'cuarenta y ocho horas' to 'cinco días corridos'. Executed-expulsion detention is longer but the underlying formal requirement (resolución fundada del Director Nacional / tribunal) is unchanged.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1194911",
+     "passage": "la expresión \"cuarenta y ocho horas\" por la frase \"cinco días"
+    },
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Ley 21.325 arts. 132, 166",
+     "kind": "amended",
+     "what_changed": "Gave alternative notification channels for expulsion procedures (personal, certified letter to last recorded address — incl. email — and written confirmation at the last email/address recorded with the Servicio or Policía de Investigaciones) and required the police to request an email of contact at control/detention/self-report. The fundamental requirement of a reasoned resolution before expulsion is unchanged.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "passage": "personalmente o por carta certificada dirigida al último domicilio registrado en el Servicio o en la Policía de Investigaciones de Chile, salvo que éste hubiere registrado, ante cualquiera de ellas, un correo electrónico para su notificación"
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 art. 131",
+     "kind": "amended",
+     "what_changed": "Reconducción (expedited returns at the border) was widened to people who internado up to 10 km from the border or in the mar territorial, and the time limit for the Servicio to issue the prohibición de ingreso was extended (seis meses → un año). The still-formal, one-case-at-a-time expulsion framework (arts. 126-130, 132-136) is untouched.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "passage": "o que se haya internado al territorio nacional hasta 10 kilómetros del límite fronterizo terrestre o dentro del mar territorial"
+    },
+    {
+     "date": "2025-04-01",
+     "instrument": "Ley 21.730",
+     "article": "Ley 21.325 (art. sexto)",
+     "kind": "amended",
+     "what_changed": "Creates the Ministerio de Seguridad Pública; amends the title/institution references in Ley 21.325 (e.g., 'Ministerio del Interior y Seguridad Pública'). No change to the expulsion-decision provisions (arts. 126-136).",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210815",
+     "passage": "Artículo sexto.- Introdúcense las siguientes modificaciones en la ley N° 21.325, de Migración y Extranjería"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "SJM Anuario 2024 — reembarcos y expulsiones",
+     "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "UDP 2025 — capítulo 11 (reconducciones)",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Consolidated text gives the current rule with inline marks of the 2023-2024 amendments; the pre-2023 consolidated text was not directly read. Ley 21.589/21.590/21.655 change-data verified through LeyChile and the Ley 21.655 Act.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (consolidated)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.590",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Ley 21.730",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210815"
+    },
+    {
+     "title": "SJM — anuario 2024/2025",
+     "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/"
+    },
+    {
+     "title": "UDP 2025 informe — reconducciones",
+     "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf"
+    }
+   ],
+   "starting_answer_concern": "Protection answer is correct; implementation rating is retained from the starting answer. 2026 practice shows the formal-resolution framework persists but expulsions/detentions edge up.",
+   "confidence": "high",
+   "notes": "Article 130 (prohibición de expulsiones colectivas — individual analysis) is in force on both dates and was not modified in the window; Ley 21.589's 132 bis and the 2023-08 amendments do not touch art. 126/129 individuals-considered requirement."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Ley 21.325 art. 132 still requires notification before expulsion and art. 141 gives the 10-day judicial review before execution; art. 141 remains unchanged. Practice: few expulsions issued over 2023 (its own starting note), but administrative expulsions rose 339→690 in 2024 and reembarcos/reconducciones grew (2,588 in 2023; 654 H1 2024; 5,664 reported early 2025; ~23.778 projected 2025). The right to present reasons (10-day discharge) is enforced through formal procedure; the judicial review has been invoked and upheld in practice (Corte Suprema validated an electronic notification for a Venezuelan migrant, DOE 2023/2024) — but neither the discharge procedure nor the judicial review was changed in substance in the window, so the implementation rating is retained.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Arts. 132, 141",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Ley 21.325 arts. 132, 132 bis (notificación)",
+     "kind": "amended",
+     "what_changed": "Notification of the start of an expulsion procedure may now be effected personally or by certified letter to the last registered address (Servicio or Policía de Investigaciones) or by email; written confirmation of notification is deemed effected on the third day after receipt of the letter. The 10-day deadline to file discharges (art. 132) and the 10-day judicial review (art. 141) are unchanged.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "passage": "Efectuada dicha notificación tendrá un plazo de diez días"
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 art. 131",
+     "kind": "amended",
+     "what_changed": "Reconducción subject to immediate judicial review from abroad (consulate) — recurso no suspends execution; the non-application of arts. 132/141 to this measure was unchanged. Note: reconducción is not 'expulsión' under the law, so the 2023/2026 'Yes' is grounded in the expulsión procedure, not the recondución.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "passage": "Las medidas de reconducción o reembarco serán recurribles desde el exterior ante el Servicio"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "SJM Anuario 2024 — reembarcos y expulsiones",
+     "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "Corte Suprema — notificación por correo electrónico validada",
+     "url": "https://actualidadjuridica.doe.cl/corte-suprema-valido-expulsion-de-ciudadano-venezolano-notificada-via-correo-electronico/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Consolidated text and amendment marks read directly. The starting answer's few-expulsions observation for 2023 (the starting note) was carried over. Ley 21.589 made the 10-day discharge period look-alike in effect but did NOT change it; the art. 141 judicial review was not modified.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (consolidated)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.589 (via Ley 21.325)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "SJM — anuario 2024",
+     "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/"
+    },
+    {
+     "title": "Corte Suprema — email notification expulsion",
+     "url": "https://actualidadjuridica.doe.cl/corte-suprema-valido-expulsion-de-ciudadano-venezolano-notificada-via-correo-electronico/"
+    }
+   ],
+   "starting_answer_concern": "Protection answer is correct; implementation change not substantively documented, so the starting rating is retained; practice shows continued growth of administrative/border expulsions within the formal framework.",
+   "confidence": "medium",
+   "notes": "Art. 141 (judicial review, 10 days, suspensive) and the discharges period of art. 132 remain the key provisions; Ley 21.589 (notificación) and Ley 21.655 (reconducción) do not repeal either. The 2023/2026 implementation rating is retained from the starting answer."
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 34,
+  "searches": 17,
+  "reads": 17,
+  "out_tokens": 21124,
+  "peak_context": 56374,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 381
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 141"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 141"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=8909295",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "expulsión es la medida"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/131.htm",
+   "find": "reconducción"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 141"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º | Artículo 3º | artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º | Reconducción | modificar"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Modifícase"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 26 | Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&tipoVersion=0",
+   "find": "Artículo 26"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2025/07/Anuario-Estadistico-de-Movilidad-Humana-en-Chile-2024.pdf",
+   "find": "expulsión | reconducción"
+  },
+  {
+   "url": "https://sjmchile.org/noticias/anuario-de-movilidad-humana-revela-aumento-de-migrantes-en-regiones-y-mayor-participacion-electoral/",
+   "find": "reconductions | expulsiones | 2024 | 2025"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile art. 126 127 128 131 132 134 141 expulsión",
+  "Ley 21.655 Chile reconducción refugiados artículo 131 20.430",
+  "\"Artículo 126\" \"expulsión\" Ley 21.325 Chile \"definitiva\"",
+  "Ley 21.325 artículo 132 expulsión \"diez días\" notificación",
+  "Ley 21.655 modificación artículo 131 Ley 21.325 incisos \"reconducción\"",
+  "\"Artículo 2º\" \"inciso segundo del artículo 131\" \"Ley 21.325\" Ley 21.655 texto",
+  "Ley 21.655 art. 2 \"131\" \"intentando ingresar o habiendo ingresado\" \"10 kilómetros\"",
+  "Ley 21.325 \"asilo\" artículo 5 información \"solicitud de reconocimiento\"",
+  "Ley 20.430 \"Artículo 26\" \"informará\" refugiado \"siete días\" 2024",
+  "Chile reconducciones 2024 2025 cifra expulsiones Servicio Jesuita Migrantes",
+  "Chile Ley 21.655 práctica reconducción 2024 2025 observatorio",
+  "Chile Bolivia acuerdo reconducción diciembre 2024 personas cualquier nacionalidad",
+  "ACNUR Chile Ley 21.655 admisibilidad refugio repatriación comentarios",
+  "Ley 21.730 artículo 6 Ministerio Seguridad Pública Ley 21.325",
+  "anuario movilidad humana Chile 2025 reconducciones 2025 cifras",
+  "Ley 21.590 artículo 134 \"cinco días corridos\"",
+  "Ley 21.589 artículo único notificación expulsión correo electrónico último domicilio"
+ ]
+}

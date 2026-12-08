@@ -1,0 +1,156 @@
+{
+ "name": "forward-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "In the consolidated Ley 21.325 (P6), art. 89 requires revocation of the residence of anyone covered by the art. 32 prohibitions. Art. 32 N° 6 covers anyone \"condenados en Chile por crimen o simple delito\" whose sentence is not time-barred or served. Art. 90 allows revocation for the art. 33 prohibitions and for those who \"No paguen las multas por infracciones graves impuestas por el Servicio\". So administrative fines as well as criminal convictions can cost a migrant their status. The only amendment marker in arts. 88-90 is Ley 21.816 (D.O. 02.06.2026), which adds a refusal ground to art. 88 and falls after the window. Arts. 89 and 90 carry no marker from 2023-2025, so the starting answer stands on both dates. P10 (October 2026) shows these articles applied to residents, but it falls after the window and the answer is the lowest option, so the rating is Does Not Apply.",
+   "packet": "thin",
+   "missing": "The rest of art. 90 of Ley 21.325 after numeral 4. The LeyChile 'Versiones' list for Ley 21.325 with its 2023-2025 versions. The texts of Ley 21.589, Ley 21.590 and Ley 21.730 (art. sexto), to confirm none of them touched arts. 88-90 or the art. 32/33 grounds they cross-refer to.",
+   "confidence": "medium"
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430)",
+     "article": "Art. 1 N° 5 (new art. 28 bis Ley 20.430); art. 1 N° 1 (art. 2 final inciso)",
+     "kind": "amended",
+     "what_changed": "Adds an initial admissibility stage and limits refugee recognition under arts. 2(1)-(2) to people who arrive directly. New art. 28 bis says that during this stage \"se dará cumplimiento al principio de no devolución, de conformidad con lo dispuesto en el artículo 4º\". Art. 4 itself, including its torture/CIDT clause, was not amended; the amendments run from art. 2 to art. 33 in order and skip it. The protection keeps the same scope: refugee applicants and refugees only.",
+     "relied_on": [
+      "E1",
+      "E3",
+      "P8",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Art. 4 of Ley 20.430 (P1/P3, current text, no amendment marker) bars return of \"un solicitante de la condición de refugiado o refugiado\" to a country where \"existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes\". Ley 21.655 left this text unchanged and only confirmed it applies during the new admissibility stage. The starting answer (No, because the ban protects only asylum seekers and refugees, not migrants generally) therefore stands on both dates. Concern about the starting answer: art. 4 expressly names the torture/CIDT risk for both asylum seekers and refugees, so a 'Yes' limited to that group would be defensible. That is a disagreement with the first coder, not a change in the law.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430)",
+     "article": "Art. 1 N° 1 (art. 2 final inciso Ley 20.430)",
+     "kind": "amended",
+     "what_changed": "Recognition on persecution grounds (art. 2 N° 1) now goes only to people who \"lleguen directamente desde el territorio en que su vida o libertad esté amenazada\", meaning no more than 60 days in a third country. People who fear persecution but fail this test can be rejected and then lose the art. 4 protection.",
+     "relied_on": [
+      "E1",
+      "P8",
+      "P1"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430)",
+     "article": "Art. 1 N° 4(d) (art. 26 incisos 5-6) and N° 5 (new art. 28 bis)",
+     "kind": "amended",
+     "what_changed": "Claims must be filed within seven working days of entry. A new admissibility stage screens out \"manifiestamente infundada\" claims, and non-refoulement under art. 4 applies during that stage. This narrows who keeps applicant status and with it the protection.",
+     "relied_on": [
+      "E2",
+      "E3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 21.325)",
+     "article": "Art. 2 (art. 131 inciso 2 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Immediate reconducción now reaches people \"habiendo ingresado\" up to 10 km from the land border or in the territorial sea, not only those trying to enter. This widens summary return at the border.",
+     "relied_on": [
+      "E3",
+      "P8"
+     ]
+    },
+    {
+     "date": "2024-08-21",
+     "instrument": "Resolución exenta N° 14.440 (SERMIG), protocolo de reconducción",
+     "article": "Protocol text (reproduces art. 131 Ley 21.325 / reglamento)",
+     "kind": "practice",
+     "what_changed": "The operational protocol says people facing reconducción have the right \"a ser oído\" and that \"se tendrá siempre en cuenta lo establecido en la ley N° 20.430\". It is an administrative instruction, not a statutory change, and was repealed in August 2026, after the window.",
+     "relied_on": [
+      "P12"
+     ]
+    },
+    {
+     "date": "2025-12-31",
+     "instrument": "SERMIG open data for 2025 (reported by Infomigra, 20 June 2026)",
+     "article": "Arts. 26, 28 bis Ley 20.430",
+     "kind": "practice",
+     "what_changed": "In 2025 only 556 of 5,707 asylum claims (9.7%) were admitted to the procedure. 82.5% were treated as withdrawn and 7.7% were declared inadmissible as unfounded; 163 people were recognised as refugees and 987 claims rejected. Most applicants therefore lose applicant status early.",
+     "relied_on": [
+      "E6",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "Art. 4 of Ley 20.430 is unchanged on both dates. It bars expulsion or \"cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera\" of an applicant or refugee to a country where their \"vida o libertad personal peligren\". The persecution grounds come from art. 2 N° 1, so the answer stays 'Yes'. From 20 February 2024, Ley 21.655 narrowed who can hold that protection: the direct-arrival limit on recognition, the seven-day filing deadline, the admissibility screening and wider reconducción. The protection exists on both dates but is not the same. The 2023 rating ('Usually; Rarely') cannot be carried over as it stands. For 2026 I rate 'Sometimes', based on the 2025 SERMIG data (P11, asylum seekers) and the SciELO study of reconducción (P9: more than 10,000 reconducciones by January 2024, mainly in the north). Both show access to the procedure being cut off rather than documented returns to persecution.",
+   "packet": "thin",
+   "missing": "Practice evidence on returns of asylum seekers in 2022-2025: INDH annual reports, UNHCR Chile, UN CAT/HRC concluding observations, the UPR, Corte Suprema amparo rulings on expulsions or reconducción of asylum seekers. Also SERMIG data for 2022-2023 to compare with 2025.",
+   "confidence": "medium"
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430)",
+     "article": "Art. 1 N° 1 (art. 2 final inciso Ley 20.430)",
+     "kind": "amended",
+     "what_changed": "Recognition under art. 2 N° 2 (flight from generalised violence or massive human-rights violations threatening \"vida, seguridad o libertad\") is now limited to direct arrivals. This narrows further the refugee-only protection the starting answer describes; there is still no ban covering migrants generally.",
+     "relied_on": [
+      "E1",
+      "P8",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The starting answer (No for migrants generally; protected only for applicants and recognised refugees through Ley 20.430 arts. 2(2) and 4) is unchanged. Art. 4 still covers only \"un solicitante de la condición de refugiado o refugiado\" and was not amended. Ley 21.655 narrowed art. 2 N° 2 recognition to people who \"lleguen directamente\" and did not extend any ban to other migrants. The answer is No on both dates and the rating is Does Not Apply.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 59,
+  "out_tokens": 6144,
+  "tokens": {
+   "input": 1223,
+   "output": 6144,
+   "cache_read": 71024,
+   "cache_write": 77162
+  },
+  "cost_usd": 0.7539
+ },
+ "opened": [],
+ "searches": []
+}

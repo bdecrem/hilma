@@ -1,0 +1,267 @@
+{
+ "name": "forward-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2023": "Yes, for all visa types (including irregular migrants)",
+   "implementation_2023": "Usually; Effectively Always",
+   "answer_2026": "Yes, for all visa types (including irregular migrants)",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 15",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19",
+     "enacted": "1980-11-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20.584",
+     "article": "Art. 2",
+     "enacted": "2012-08-23",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-27",
+     "instrument": "Decreto N° 181, de 2023, del Ministerio del Interior y Seguridad Pública (Política Nacional de Migración y Extranjería)",
+     "article": "Política",
+     "kind": "new_instrument",
+     "what_changed": "Established the first national migration policy, including promoting a single identification number for migrants to access public services, promoting regularity, and eliminating barriers to health access; strengthens, but does not amend, art. 15's guarantee.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+     "passage": "Promover y facilitar que instituciones públicas soliciten el enrolamiento de las personas migrantes, con la finalidad de asignar un número identificatorio único a cada extranjero y extranjera que solicite acceder a los servicios sociales y otros"
+    }
+   ],
+   "implementation_then_now": "2023: art. 15 guarantees access to health for all migrants (resident or irregular, titulares or dependientes); FONASA enrolment and the Code Sanitario apply to nationals and migrants alike; IOM/Minsal guidance describe access, including provisional numbers for irregular migrants. Documented practice in this period broadly follows this, though registration/enrolment friction for irregular migrants is known. 2026: same statutory guarantee; the 2023 policy (Decreto 181) and FONASA enrolment remain the mechanism; 2025/2026 migratory-study and Budget evaluation documents confirm FONASA coverage for migrants. No documented shift in the window; rating unchanged. Caveat: most evidence is about the public system (FONASA/Minsal); evidence on ISAPRES treatment of irregular migrants is thinner.",
+   "practice_sources": [
+    {
+     "title": "IOM folleto derechos salud y educación (2024)",
+     "url": "https://chile.iom.int/sites/g/files/tmzbdl906/files/documents/2024-08/folletooim-derechosaludeducacion.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Ministerio de Salud - Salud del Inmigrante",
+     "url": "https://www.minsal.cl/salud-del-inmigrante/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Estudio Análisis de la Migración en Chile (Previsión Social, 2025)",
+     "url": "https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Evaluation ex ante - Acceso a la atención de salud a personas migrantes (Dipres, 2025)",
+     "url": "http://www.dipres.gob.cl/597/articles-341669_doc_pdf.pdf",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 15 read in force 2023-01-01 and in force 2026 (text identical). The 2026-01-01 snapshot could not be isolated directly from the portal, so it rests on the current text plus the amendment list (Lev 21.325 amended in window only at arts. 100, 131, 134, 6 — not art. 15). Decreto 181 read in full.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 - Ley de Migración y Extranjería (LeyChile, 2024-02-20 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 current version body",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221281"
+    },
+    {
+     "title": "Ley 21.325 text as of 2023-01-01",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01"
+    },
+    {
+     "title": "Decreto 181 de 2023 - Política Nacional de Migración y Extranjería",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553"
+    },
+    {
+     "title": "IOM folleto derechos salud y educación",
+     "url": "https://chile.iom.int/sites/g/files/tmzbdl906/files/documents/2024-08/folletooim-derechosaludeducacion.pdf"
+    },
+    {
+     "title": "Ministerio de Salud - Salud del Inmigrante",
+     "url": "https://www.minsal.cl/salud-del-inmigrante/"
+    },
+    {
+     "title": "Estudio Análisis de la Migración en Chile (Previsión Social 2025)",
+     "url": "https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"
+    },
+    {
+     "title": "Evaluation ex ante - Acceso a la atención de salud a personas migrantes (Dipres 2025)",
+     "url": "http://www.dipres.gob.cl/597/articles-341669_doc_pdf.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is sound on scope (all migrants, incl. irregular), but its implementation rating (Usually; Effectively Always) rests on little documented practice; no case-level practice was read.",
+   "confidence": "high",
+   "notes": "Art. 15 text identical in 2023 and 2026. Ley 21.655 (2024) amended Ley 21.325 only in arts. on reconducción/asilo (e.g., art. 131) — not art. 15. Decreto 181 (2023) strengthens, without repealing, the guarantee."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2023": "Rarely; Sometimes",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 18",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: art. 18 guarantees housing rights only to permanent residents (titulares de residencia definitiva); MINVU/Serviu programs (DS1, DS49, Programa para Sectores Medios) require residencia definitiva and a Cédula de Identidad para extranjeros with permanencia definitiva — implemented for permanent residents, unavailable to other statuses. 2026: same statutory text and same MINVU/Serviu requirements (residencia definitiva + Cédula de Identidad) document the same pattern; no new housing instrument or ruling appeared in the window. Rating unchanged. Evidence rests on program-requirements documents (law/requirements), not outcome data.",
+   "practice_sources": [
+    {
+     "title": "MINVU - DS1/Tramo 1: Subsidio habitacional (residencia definitiva required)",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Serviu Metropolitana - Fondo Solidario de Elección de Vivienda (D.S. 49)",
+     "url": "https://serviumetropolitana.minvu.gob.cl/fondo-solidario-de-eleccion-de-vivienda-ds49/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "MINVU - Programa para Sectores Medios Segundo Llamado 2026",
+     "url": "https://www.minvu.gob.cl/programa-para-sectores-medios-compra-o-construccion-de-vivienda-segundo-llamado-2026-y-llamado-especial-tramo-4/",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 18 read in the current text and in the 2023/2024 versions (identical). No amendment in the window. Implementation sources are program-requirements documents, not outcome data — rating inferred.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 current text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221281"
+    },
+    {
+     "title": "Ley 21.325 2024-02-20 version",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "MINVU DS1 subsidy requirements",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/"
+    },
+    {
+     "title": "Serviu Metropolitana DS49 requirements",
+     "url": "https://serviumetropolitana.minvu.gob.cl/fondo-solidario-de-eleccion-de-vivienda-ds49/"
+    },
+    {
+     "title": "MINVU Programa para Sectores Medios 2026",
+     "url": "https://www.minvu.gob.cl/programa-para-sectores-medios-compra-o-construccion-de-vivienda-segundo-llamado-2026-y-llamado-especial-tramo-4/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's dual starting rating (Effectively Always; Effectively Never) rates the two groups apart in a way the instrument does not allow (only neighbouring levels are permitted, so it was re-rated at Rarely; Sometimes). The substantive point it makes — access real for permanent residents, unavailable for other statuses — is borne out by the MINVU/Serviu requirements documents.",
+   "confidence": "medium",
+   "notes": "No amendment to art. 18 between 2023 and 2026. Ley 21.730 (2025) and Ley 21.816 (2026-06-02) do not touch housing."
+  }
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 13,
+  "searches": 4,
+  "reads": 9,
+  "out_tokens": 9503,
+  "peak_context": 33760,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 118
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221281",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01",
+   "find": "Artículo 15 | Artículo 18"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01",
+   "find": "Artículo 15.- | Artículo 18.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01",
+   "find": "Derecho al acceso a la salud"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221281",
+   "find": "Derecho al acceso a la salud"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+   "find": "Versiones | modificación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+   "find": "NIP | salud | identificación provisoria"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 15 salud migrantes versión",
+  "Decreto 181 Interior 2023 Política Nacional Migración Extranjería NIP salud",
+  "Chile extranjeros migrantes acceden salud irregular Fondo Nacional de Salud registro 2024 2025",
+  "Chile extranjeros residencia definitiva vivienda FOSIS MINVU programas vivienda acceso"
+ ]
+}

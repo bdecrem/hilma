@@ -1,0 +1,325 @@
+{
+ "name": "forward-chile-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer_2023": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "implementation_2023": "Effectively Never; Rarely",
+   "answer_2026": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "implementation_2026": "Effectively Never; Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Arts. 84-88",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 17 (also 13-16)",
+     "enacted": "1980-11-10",
+     "history_read": "amending_acts",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 8",
+     "enacted": "1960-10-13",
+     "history_read": "current_text_only",
+     "instrument": "Decreto Supremo 5142 (1960)",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Cancellation of carta de nacionalización is rare and administrative; no cancellation events were documented in 2023 or 2026 in evidence reviewed. Decree 5142 art. 8 has not been amended in the window; Constitution art. 17 (loss of citizenship by afflictive punishment; terrorism/drugs with afflictive punishment) similarly unchanged (Ley 21.773, 2025-10-07, amended only constitution arts. 14-15). Implementation level effectively the same both years, but practice evidence for cancellations (court/ombudsman) was not found and is untested.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read in current force; no amending act in the window touched arts. 84-88 of Ley 21.325, art. 17 of the Constitution, or Decree 5142 (Ley 21.655: art. 131 only; Ley 21.730: art. 6 only). 2023-day texts read as unchanged from current text; full version-history pages not read line-by-line. No practice source for cancellations was read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (print)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Decree 5142 (1960)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444&tipoVersion=0"
+    },
+    {
+     "title": "Constitution Chile 2021 (Constitute)",
+     "url": "https://constituteproject.org/constitution/Chile_2021.html?partial=true&cons_id=Chile_2021&lang=en"
+    }
+   ],
+   "starting_answer_concern": "The citation conflates impediments-to-grant (art. 86) with loss-of-citizenship (Constitution art. 17) and even art. 88 (residence-permit refusal); in fact the right is split between the constitutional loss regime and the art. 86 impediments. No source on cancellations was found, so implementation is untested.",
+   "confidence": "low",
+   "notes": "No events recorded: the window's acts (Ley 21.655 refugio/reconducción; Ley 21.730 Ministerio de Seguridad; Ley 21.590 art. 134; Ley 21.589 notifications; Ley 21.610 art. 100; Ley 21.773/21.779 voto) do not touch nationality provisions. Constitution art. 15 (sufragio) changed 2025-10-07 but not loss-of-citizenship."
+  },
+  "q65": {
+   "question_id": 65,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 13, 14",
+     "enacted": "1980-11-10",
+     "history_read": "amending_acts",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "amended"
+    },
+    {
+     "article": "Arts. 78-83",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: 5,786 cartas de nacionalización approvals (and 3,138 applications); 2026: same process, approvals reported ~93,319 analyses / ~112k grants reported for 2025. Coverage: regular/economic migrants (Venezuela, Colombia, Perú, Haití, Ecuador). No legal change. Implementation from aggregate 2024/2025 statistics; no court or ombudsman material read.",
+   "practice_sources": [
+    {
+     "title": "Estadísticas sobre solicitudes de nacionalidad y residencia en Chile (Ernesto Vera Rodríguez)",
+     "url": "https://ernestovera.com/estadisticas-de-migraciones-chile-sobre-nacionalidad/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Subsecretaría del Interior revela cifras de las solicitudes de nacionalización (Ernesto Vera Rodríguez)",
+     "url": "https://ernestovera.com/interior-revela-las-solicitudes-de-cartas-de-nacionalizacion/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 21.325 arts. 78-83 read in current force; Ley 21.655 (2024) amended only art. 131; Ley 21.730 (2025) only art. 6. Constitution art. 13/14: art. 14 amended 2025-10-07 (voting rights, 5->10 years), not the citizenship pathway. No court rulings read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (print)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Constitution Chile 2021 (Constitute)",
+     "url": "https://constituteproject.org/constitution/Chile_2021.html?partial=true&cons_id=Chile_2021&lang=en"
+    },
+    {
+     "title": "Estadísticas sobre solicitudes de nacionalidad y residencia en Chile (Ernesto Vera Rodríguez)",
+     "url": "https://ernestovera.com/estadisticas-de-migraciones-chile-sobre-nacionalidad/"
+    },
+    {
+     "title": "Subsecretaría del Interior revela cifras de las solicitudes de nacionalización",
+     "url": "https://ernestovera.com/interior-revela-las-solicitudes-de-cartas-de-nacionalizacion/"
+    }
+   ],
+   "starting_answer_concern": "The citation treats Constitution arts. 13-14 as the basis for citizenship; art. 14 is actually the voting-rights provision amended in October 2025 (Ley 21.773) to require 10 years of residence. The real citizenship pathway rests on Constitution art. 10/16-17 and Ley 21.325 arts. 78-87, which are unchanged.",
+   "confidence": "medium",
+   "notes": "Art. 13 (citizen = Chilean 18+ not convicted to afflictive punishment) and art. 14 (sufragio) both shifted or remained; see notes."
+  },
+  "q67": {
+   "question_id": 67,
+   "answer_2023": "Yes",
+   "implementation_2023": "Effectively Never",
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Never",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 70 (+ subcategorías incl. razones humanitarias)",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Ley 20.430 arts. 2, 3, 6",
+     "enacted": "2024-02-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 20.430 (Ley de Refugio), as amended by Ley 21.655",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (inciso final), Ley 20.430",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada. Se entenderá que llegan directamente quienes lo hacen en un viaje con escalas siempre que la estadía en un tercer país no se haya extendido por más de sesenta días.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Refugee eligibility narrowed: direct-arrival rule (<=60 days in a third country); new admissibility stage (manifestly unfounded); non-sanction clause for clandestine entry removed. The citizenship pathway for humanitarian migrants (residencia temporal -> residencia definitiva -> carta de nacionalización) is not removed, but fewer people can reach this status."
+    }
+   ],
+   "implementation_then_now": "2023 (before the Ley 21.655 reform): humanitarian subcategoría admissible for residencia definitiva and carta de nacionalización, but no refugee-specific practice evidence was read. 2026: Ley 21.655 (published 2024-02-20) tightened refugee eligibility — direct-arrival rule, manifestly unfounded stage, non-sanction clause removed — narrowing the humanitarian pathway in practice. No refugee-to-citizenship data or decisions for 2026 were read; implementation rating inherited from the starting answer (Effectively Never) with low confidence.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read in current force; Ley 21.655 text read in full (original passages). No practice sources for the humanitarian -> citizenship pathway were read; implementation is inherited and low-confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (print)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.655 (2024)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "Starting citation 'Law 21325, article 70' is vague — art. 70 is the subcategoría-decree article; the humanitarian subcategoría lives in Decree 23/2022 (numeral 8) which is not reviewed here. Implementation rating 'Effectively Never' has no underlying practice evidence.",
+   "confidence": "low",
+   "notes": "Ley 21.730 (2025-04-01, art. 6) transferred border/migration powers to the new Ministry of Seguridad Pública — not nationality-relevant. No practice sources opened for this indicator."
+  },
+  "q69": {
+   "question_id": 69,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 85",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 133",
+     "enacted": "1855-12-14",
+     "history_read": "current_text_only",
+     "instrument": "Código Civil (referenced by Ley 21.325 art. 85)",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Article 85 ('Nacionalización calificada': permanent residents with 2 years continuous residence and either spouse-of-Chilean >=2 years (marriage registered in Chile + civil code art. 133), or 1st/2nd-degree consanguinity or specified affinity, or adoptive ties, or child of a former Chilean) unchanged. 2023: 5,786 approvals overall in 2023 vs 3,138 applications; 2026: no further practice evidence read. Implementation inherited (Sometimes; Usually) — aggregate, not family-specific evidence.",
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior revela cifras de las solicitudes de nacionalización (Ernesto Vera Rodríguez)",
+     "url": "https://ernestovera.com/interior-revela-las-solicitudes-de-cartas-de-nacionalizacion/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law read in current force; art. 85 not amended in the window (Ley 21.655 touched art. 131 only; Ley 21.730 touched art. 6 only); civil-code art. 133 unchanged. Implementation from aggregate, non-family-specific statistics.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (print)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549"
+    },
+    {
+     "title": "Subsecretaría del Interior revela cifras de las solicitudes de nacionalización",
+     "url": "https://ernestovera.com/interior-revela-las-solicitudes-de-cartas-de-nacionalizacion/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer matches result. Implementation is asserted without family-specific source — aggregate stats (Venezuela, Colombia, Perú, Haití, Ecuador) don't verify the family-tie pathway specifically.",
+   "confidence": "medium",
+   "notes": "MRD starting rating recorded as 'Usually; Sometimes' in coder notes; final rating uses 'Sometimes; Usually'."
+  }
+ },
+ "meta": {
+  "turns": 27,
+  "calls": 28,
+  "searches": 13,
+  "reads": 15,
+  "out_tokens": 17977,
+  "peak_context": 52282,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 273
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 70 | Artículo 78 | Artículo 79 | Artículo 80 | Artículo 81 | Artículo 82 | Artículo 83 | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 70 | Artículo 78 | Artículo 83 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Nacionalización calificada | Impedimentos | Otorgamiento de la nacionalidad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549",
+   "find": "Nacionalización calificada | Impedimentos | Otorgamiento de la nacionalidad | Residencia definitiva"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 70.- | Artículo 78.- | Artículo 79.- | Artículo 80.- | Artículo 81.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549",
+   "find": "Artículo 70.- | Artículo 78.- | Artículo 79.- | Artículo 80.- | Artículo 81.- | Artículo 82.-"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+   "find": "Artículo 14 | Artículo 16 | Artículo 17"
+  },
+  {
+   "url": "https://pdba.georgetown.edu/Parties/Chile/Leyes/constitucion.pdf",
+   "find": "Artículo 14 | Artículo 16 | Artículo 17"
+  },
+  {
+   "url": "https://constituteproject.org/constitution/Chile_2021.html?partial=true&cons_id=Chile_2021&lang=en",
+   "find": "Article 14 | Article 16 | Article 17"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444&tipoVersion=0",
+   "find": "Artículo 8"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+   "find": "nacionalización | cartas de nacionalización"
+  },
+  {
+   "url": "https://ernestovera.com/estadisticas-de-migraciones-chile-sobre-nacionalidad/",
+   "find": "nacionalidad"
+  },
+  {
+   "url": "https://ernestovera.com/interior-revela-las-solicitudes-de-cartas-de-nacionalizacion/",
+   "find": "nacionalización"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 1"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile naturalización artículo 78 83 85 86 88 versión historia",
+  "Ley 21.325 \"Artículo 85\" nacionalización calificada",
+  "Decreto Supremo 5142 de 1960 art 8 nacionalización Chile",
+  "Ley 21.655 modifica Ley 21.325 art 131 reconducción",
+  "Constitución Chile artículo 14 nacionalidad 16 17 texto",
+  "Constitution Chile article 14 16 17 nationality lost citizenship text",
+  "Ley 21.773 2025 sufragio extranjeros arts 14 15 Constitución Chile",
+  "Chile Servicio Nacional de Migraciones cartas de nacionalización otorgadas 2023 2024 2025 estadísticas",
+  "Chile cartas de nacionalización 2024 2025 otorgadas estadísticas SERMIG",
+  "Ley 21.816 Chile 2026",
+  "Constitución Chile artículo 13 nacionalidad texto 2025",
+  "\"Decreto 5.142\" 2024 OR 2025 modificación nacionalización",
+  "SERMIG cartas de nacionalización 2023 2024 cantidad otorgadas"
+ ]
+}
