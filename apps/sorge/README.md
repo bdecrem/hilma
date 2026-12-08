@@ -6,4 +6,6 @@ on the old border between the two Germanys.
 
 Jim is writing a book, and Bart and Jim are working together on one chapter of it: German reunification.
 
+Claude's part: help them build a library for the chapter.
+
 Nothing is built yet.
