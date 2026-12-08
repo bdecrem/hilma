@@ -1,0 +1,360 @@
+{
+ "name": "forward-colombia-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "No change in the text or practice: Constitution arts. 13/18/19/20/100 untouched in the window (Acto Legislativo 02 de 2023 modified art. 138 only). No migrant-specific practice evidence on freedom of thought/conscience/religion was found in the window; HRW 2025 records general religious-liberty threats but not migrants specifically. The starting MRD rating 'Effectively Always; Sometimes' is not an allowed option; 'Sometimes' is carried as the conservative, evidence-honest level, identical on both dates.",
+   "notes": "Constitution arts. 13/18/19/20/100 unchanged. No window event touches this right. Implementation carried as 'Sometimes' (evidence-honest), not re-derived.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 18, 19, 20, 100",
+     "article": "13; 18; 19; 20; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "HRW World Report 2025 - Colombia",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    },
+    {
+     "title": "Ley 2466 de 2025 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html"
+    }
+   ],
+   "sourcing_note": "Constitutional texts read as current; no 2023-2026 version history consulted for arts 13/18/19/20/100 but nothing in the window touched them. Implementation rating lowered to 'Sometimes' (evidence-honest) with no migrant-specific practice found.",
+   "starting_answer_concern": "The starting implementation rating 'Effectively Always; Sometimes' was not an allowed option and had no evidence behind it; carried as 'Sometimes' both dates.",
+   "confidence": "low",
+   "events": []
+  },
+  "q83": {
+   "question_id": 83,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "No change: arts. 13, 20, 100 unchanged in the window (Acto Legislativo 02 de 2023 modified art. 138 only). HRW 2025 records at least five journalists murdered Jan-Jul 2025 and presidential stigmatization of critical media — general threats, not migrant-specific. Starting rating 'Effectively Always; Sometimes' not allowed; carried as 'Sometimes' on both dates.",
+   "notes": "No change.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 20, 100",
+     "article": "13; 20; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    }
+   ],
+   "sourcing_note": "No window events; ratings carried as 'Sometimes'.",
+   "starting_answer_concern": "Starting rating 'Effectively Always; Sometimes' not allowed and evidenceless; carried as 'Sometimes'.",
+   "confidence": "low",
+   "events": []
+  },
+  "q85": {
+   "question_id": 85,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "No change: arts. 13, 20, 100 unchanged; no migrant-specific ruling. HRW 2025 records the continued danger for journalists and presidential stigmatization of critical media in 2024-2025 (general, not migrant-specific). Starting rating 'Effectively Always; Sometimes' not allowed; carried as 'Sometimes' on both dates.",
+   "notes": "No change.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 20, 100",
+     "article": "13; 20; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    }
+   ],
+   "sourcing_note": "No window events; ratings carried as 'Sometimes'.",
+   "starting_answer_concern": "Starting rating not allowed and evidenceless; carried as 'Sometimes'.",
+   "confidence": "low",
+   "events": []
+  },
+  "q87": {
+   "question_id": 87,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "No change in the text: Constitution arts. 38/39/13/100 unchanged (Acto Legislativo 02 de 2023 modified art. 138 only); Código Sustantivo del Trabajo arts. 353/354 unchanged (last amended by Ley 584 de 2000 / Ley 50 de 1990, not in the window). Ley 2466 de 2025 art. 37 grants migrant workers the same labour/social-security guarantees and access to labour justice but does not amend the association provisions. HRW 2025 shows migrants face exploitation and trafficking risks but no association-specific practice; no change.",
+   "notes": "Ley 2466 art. 37 recorded as event (touches migrant labour guarantees, not association). Arts. 353/354 unchanged.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "Ley 2466 de 2025 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 38, 39, 100",
+     "article": "13; 38; 39; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo, Arts. 353, 354",
+     "article": "353; 354",
+     "enacted": "1950",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html"
+    },
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    }
+   ],
+   "sourcing_note": "Arts. 353/354 changed only by Ley 584/2000 and Ley 50/1990 (per search snippets); no 2023-2026 amendment. Implementation rating carried over; no migrant-specific labour-association practice evidence in window.",
+   "starting_answer_concern": "Rating carried over from MRD coding without evidence.",
+   "confidence": "low",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Reforma Laboral)",
+     "article": "Art. 37",
+     "kind": "amended",
+     "what_changed": "Adds that migration status is not a bar to claiming labour and social-security guarantees and that migrant workers enjoy the same labour guarantees as nationals and access to labour justice. It does not amend arts. 353/354 (freedom of association).",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+     "passage": "ARTÍCULO 37. TRABAJADORES MIGRANTES. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales... En todo caso a los trabajadores migrantes se les garantizará el acceso a la justicia laboral."
+    }
+   ]
+  },
+  "q89": {
+   "question_id": 89,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No change: arts. 37, 13, 100 unchanged (Acto Legislativo 02 de 2023 modified art. 138 only); no ruling or act bears on freedom of peaceful assembly for migrants in the window. HRW 2025 records large-scale migrant crossings and internal displacement but no assembly-specific practice for migrants; rating carried over.",
+   "notes": "No change.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 37, 100",
+     "article": "13; 37; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    }
+   ],
+   "sourcing_note": "No window events; ratings carried over.",
+   "starting_answer_concern": "Rating carried over from MRD coding without evidence.",
+   "confidence": "low",
+   "events": []
+  },
+  "q131": {
+   "question_id": 131,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "No change: Constitution arts. 13/100 unchanged (Acto Legislativo 02 de 2023 modified art. 138 only). Ley 2466 de 2025 (25 June 2025) adds employment-specific anti-discrimination measures for migrants (Art. 14) and equal labour guarantees regardless of migration status (Art. 37) — supportive, but do not amend the cited discrimination provisions. HRW 2025 records exploitation and trafficking risks for Venezuelan migrants (practice) consistent with 'Sometimes'; unchanged.",
+   "notes": "Ley 2466 arts. 14 and 37 recorded as events.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "Ley 2466 de 2025 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 100",
+     "article": "13; 100",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html"
+    },
+    {
+     "title": "World Report 2025: Colombia (HRW)",
+     "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia"
+    }
+   ],
+   "sourcing_note": "Art. 13/100 unchanged; Ley 2466 adds employment-specific rules but not amendments to the cited provisions. Ratings carried over; no migrant-specific discrimination-practice source located.",
+   "starting_answer_concern": "Rating 'Sometimes' carried over from MRD coding without evidence.",
+   "confidence": "low",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Reforma Laboral)",
+     "article": "Art. 14; Art. 37",
+     "kind": "amended",
+     "what_changed": "Art. 14: employers must implement actions to remove barriers to access/permanence and place migrants free of discrimination. Art. 37: migration status is not a bar to claiming labour/social-security guarantees; migrant workers enjoy the same guarantees as nationals and access to labour justice.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+     "passage": "14. Implementar acciones guiadas por la Unidad del Servicio Público de Empleo, en un término de doce (12) meses, para eliminar cualquier tipo de barrera de acceso o permanencia, y propiciar la colocación sin ningún tipo de discriminación, especialmente de mujeres, jóvenes, migrantes..."
+    },
+    {
+     "date": "2023-07-06",
+     "instrument": "Acto Legislativo 02 de 2023",
+     "article": "Art. 138",
+     "kind": "amended",
+     "what_changed": "Amended only art. 138 of the Constitution; does not touch arts. 13 or 100. Recorded for completeness.",
+     "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30046849",
+     "passage": "Por medio del cual se modifica el artículo 138 de la Constitución Política de Colombia de 1991."
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 9,
+  "searches": 7,
+  "reads": 2,
+  "out_tokens": 13386,
+  "peak_context": 34545,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 151
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "Articulo 37 | extranjer | migr| sindic"
+  },
+  {
+   "url": "https://www.hrw.org/es/world-report/2025/country-chapters/colombia",
+   "find": "migrante | migrantes | libertad | expresión | religiosa"
+  }
+ ],
+ "searches": [
+  "Ley 2466 de 2025 Colombia modificaciones Código Sustantivo del Trabajo artículos 353 354 libertad sindical",
+  "Ley 2466 de 2025 artículo \"353\" OR \"354\" Código Sustantivo del Trabajo sindical",
+  "Colombia 2023-2025 migrantes libertad religiosa protesta expresión reportes",
+  "\"353\" \"354\" Código Sustantivo del Trabajo reforma laboral Ley 2466",
+  "Colombia Constitución 2023 reforma artículos 13 20 38 39 37 100",
+  "Colombia julio 2023 acto legislativo reforma Constitución Diario Oficial 52.448",
+  "Colombia 2025 migrantes derechos humanos informe libertad de expresión persecución religión migrantes"
+ ]
+}

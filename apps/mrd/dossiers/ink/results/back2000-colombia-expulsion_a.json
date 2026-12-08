@@ -1,0 +1,748 @@
+{
+ "name": "back2000-colombia-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 666 de 1992 (in force: Art. 56, 60): criminal conviction (prisión, or common-law conviction in foreign territory) triggers expulsion; a minor administrative fine imposed on the DAS (multa) plus non-payment triggers deportation — minor administrative offenses therefore lead to loss of residence status. No practice evidence read; no migration agency records found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 (published Nov 2004, in force 1 Jan 2005): deportation grounds include 'haber sido multado/sancionado económicamente dos o más veces dentro del mismo año calendario' (minor administrative) and expulsion grounds include criminal convictions (arts. 102, 104-106); Decreto 2107 expulsion cause 10 (criminal conviction, added by Decreto 1384 de 2002). No practice evidence found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 still in force (replaced by Decreto 834 de 2013 on 25 April 2013): same deportation/expulsion causes. No practice evidence found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 (25 Apr 2013; derogated Decreto 4000, art. 76; compiled into Decreto 1067 de 2015): same regime — deportation for >2 administrative fines per year and expulsion for prison conviction (Decreto 1067 arts. 2.2.1.13.1.2 y 2.2.1.13.2.1). No practice evidence read for this period; MRD rates Does Not Apply."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto 666 de 1992 (por el cual se dictan disposiciones sobre expedición de visas, control de extranjeros)",
+     "article": "Art. 56 (deportación) y Art. 60 (expulsión)",
+     "role": "predecessor",
+     "in_force": "1992-12-28 to 2001-10-08 (replaced by Decreto 2107 de 2001)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143 (deportación art. 141; expulsión art. 143)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-11-30 (replaced by Decreto 4000 de 2004)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 102 (deportación) y 104-106 (expulsión)",
+     "role": "predecessor",
+     "in_force": "2004-11-30 to 2013-04-25 (replaced by Decreto 834 de 2013, Art. 76)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 29 y capítulo 13 (deportación/expulsión)",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26 (compiled by Decreto 1067 de 2015)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015 (Decreto Único Reglamentario del Sector Relaciones Exteriores)",
+     "article": "Art. 2.2.1.13.1.2 (causales de deportación) y 2.2.1.13.2.1 (de la expulsión)",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020 (UAEMC)",
+     "article": "Art. 15 (clasificación de infracciones) y arts. 35-36",
+     "role": "other_in_force",
+     "in_force": "from 2020-10-22 (DO 51.475) — NOT in force on 1 Jan 2020",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1992",
+     "instrument": "Decreto 666 de 1992",
+     "article": "Arts. 56, 60",
+     "kind": "enacted",
+     "what_changed": "Establishes deportation grounds (minor administrative fines: 'haber sido multado dos o más veces durante un año y fuere renuente a su cancelación') and expulsion grounds (prison conviction).",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_0666_1992.htm",
+     "passage": "ARTICULO 56. ... b). Haber sido multado dos o más veces durante un año y fuere renuente a su cancelación... ARTICULO 60. ... a). haber sido condenado a la pena de prisión cuya sentencia no contemple como accesoria la expulsión del territorio nacional."
+    },
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 666 de 1992 (deroga except arts. 29-38) and replaced the 1992 regime: same deportation/expulsion structure; expulsion art. 143 (criminal conviction in foreign territory; numeral 10 added in 2002).",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+     "passage": "ARTÍCULO 143. <Artículo derogado por el artículo 125 del Decreto 4000 de 2004> El Director del Departamento Administrativo de Seguridad, DAS, o sus delegados, ... podrá ordenar mediante resolución motivada la expulsión del territorio nacional, del extranjero que esté incurso en cualquiera de las causales mencionadas a continuación: ... 7. Haber sido condenado por delitos comunes en territorio extranjero. 9. Tener orden de captura expedida por autoridad extranjera comunicada por la Interpol."
+    },
+    {
+     "date": "2002",
+     "instrument": "Decreto 1384 de 2002",
+     "article": "Art. 3 (adds Decreto 2107 art. 143)",
+     "kind": "amended",
+     "what_changed": "Added numeral 10 to expulsion grounds: criminal conviction debidamente ejecutoriada (without expulsion as accessory).",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+     "passage": "10. <Numeral adicionado por el artículo 3 del Decreto 1384 de 2002. El nuevo texto es el siguiente:> Haber sido dictada en su contra sentencia condenatoria debidamente ejecutoriada, en que no contemple como accesoria la pena de expulsión del territorio nacional."
+    },
+    {
+     "date": "2004-11-30",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-106",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2107 de 2001 (art. 125, except arts. 29-38): deportation grounds (art. 102, incl. repeated administrative fines) and expulsion grounds (arts. 104-106); marked in Decreto 1067 compilation as (Decreto 4000 de 2004, art. 102 / art. 104 / art. 105 / art. 106).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "(Decreto 4000 de 2004, art. 102) — checks: 'Haber sido sancionado económicamente dos o más veces dentro del mismo año calendario...' ... (Decreto 4000 de 2004, art. 104)"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76 y arts. 29, 37",
+     "kind": "amended",
+     "what_changed": "Abroga Decreto 4000 de 2004 (Art. 76); retains deportation/expulsion structure — the compilation cites '(Decreto 834 de 2013, art. 29)' and '(Decreto 834 de 2013, art. 37)'.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "(Decreto 834 de 2013, art. 29)  ...  (Decreto 834 de 2013, art. 37)"
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1.2 y 2.2.1.13.2.1",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834 de 2013 (arts. 29, 37 as in force): deportation causes (incl. ≥2 administrative fines in one year → deportation) and expulsion causes (prisión conviction; fraud; informacion de inteligencia; extradition etc.)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.2.1. De la expulsión. ... 3 Haber sido condenado en Colombia a pena de prisión cuya sentencia no contemple como accesoria la expulsión del territorio Nacional. ... (Decreto 4000 de 2004, art. 104)"
+    }
+   ],
+   "repealed_search": "Decreto 2107 arts. 140-143 and Decreto 4000 art. 102/104-106 (replaced by Decreto 834 de 2013); Decreto 666 (arts. 56/60, 1992) repealed; Decreto 2450/4503 (refugees) repealed by later decrees. No protection existed that was repealed while the regime remained: the question is about loss of residence status itself, which is retained in all periods.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Fuente no obtenida (law-only)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating strong for 2013-2020 (Decreto 834/1067 texts read). 2000/2005 dating rests on Decreto 666 de 1992 (read, published 1992) and Decreto 4000 de 2004 as referenced in the Decreto 1067 compilation (art. 102/104 footnotes). The exact publication day of Decreto 4000 de 2004 is 2004-11-30 in secondary sources (task list says 2004-12-01); Decreto 1384 de 2002 date is not recorded in source. Resolution 2357 de 2020 was published 2020-10-22, after 1 Jan 2020; it is not cited for the 2020 answer.",
+   "sources_opened": [
+    {
+     "title": "Decreto 666 de 1992 - Compilación jurídica Cancillería",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_0666_1992.htm"
+    },
+    {
+     "title": "Decreto 2107 de 2001 (Astrea/Medellín)",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (Función Pública / Gestor Normativo)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Resolución 2357 de 2020 (SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "The 1 Jan 2020 starting citation relies on Resolución 2357 de 2020 (Art. 15, in force from DO 51.475 of 22 Oct 2020), which was NOT yet in force on Jan 1 2020. The historically correct citation for the 2020 answer is Decreto 1067 de 2015, arts 2.2.1.13.1.2 (deportation; minor administrative fines) and 2.2.1.13.2.1 (expulsion; prisión conviction). The starting answer (any conviction → loss of residence) nevertheless holds as the answer on its own date, so it is retained.",
+   "confidence": "medium",
+   "notes": "All expulsion/deportation grounds have persisted unchanged across 2000-2020 (1992 decree → 2107 → 4000 → 834 → 1067), so the answer is flat. 2000-2004 sourcing is weaker: Decreto 666 de 1992 (in force 1 Jan 2000) provides the 1992-2001 text; Decreto 2107 de 2001 (10 Oct 2001) replaced it. Decreto 1384 de 2002 is cited via the Decreto 2107 text but was not read itself. No practice evidence was read for any date; implementation kept at MRD's starting rating."
+  },
+  "q49": {
+   "question_id": 49,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No migration/refugee procedure in force managing refoulement on 1 Jan 2000: the refugee procedure decree (Decreto 2450 de 2002) was not yet adopted and no torture-based protection in national law could be located; no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2450 de 2002 (Oct 2002) — refugee recognition procedure — in force; it does NOT contain an express non-refoulement provision (CAT noted its incompleteness in 2008-2010; not read in full). Decreto 834/4000 provide deportation/expulsion grounds but no torture-based ban. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4503 de 2009 in force (Oct 2009): adopts the wide refugee definition (incl. torture-based, art. 1(c), read via Redalyc); no express 'no se devolverá' ban article was read (its art. 19 — 'Ningún refugiado o solicitante... podrá ser devuelto' — was not read in full). I do not count an unread ban → No."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013 in force (12/2013): Art. 32 'Principio de no devolución a otro país. No se devolverá al solicitante de refugio...' (vida/liberdade/intégridade); torture-based refugee definition (art. 1(c)); compiled by Decreto 1067 de 2015 (art. 2.2.3.1.6.20). Starting implementation of 2020 kept — no practice evidence read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Decreto 666 de 1992 / nothing refugee-specific",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "until 2001-10-08",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Definición (art. 2-like) y procedimiento",
+     "role": "predecessor",
+     "in_force": "2002-10-30 to 2009-11-19",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1 (torture-based refugee definition, art. 1(c))",
+     "role": "predecessor",
+     "in_force": "2009-11-19 to 2013-12-06",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32 (Principio de no devolución a otro país)",
+     "role": "predecessor",
+     "in_force": "2013-12-06 to 2015-05-26 (compiled by Decreto 1067 de 2015)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 4",
+     "role": "other_in_force",
+     "in_force": "from 2021 (NOT in force on 1 Jan 2020)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Art. 494",
+     "role": "other_in_force",
+     "in_force": "since 2005-01-01",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-10-30",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "all",
+     "kind": "new_instrument",
+     "what_changed": "Refugee recognition procedure (Comisión Asesora); does NOT include express non-refoulement principle (CAT 2008-2010 noted incompleteness) — text not read.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/arbol/44865.htm",
+     "passage": null
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Decreto 2450 de 2002; adopted Cartagena-based wide refugee definition incl. torture-based refoulement-risk (art. 1(c)).",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/",
+     "passage": "La legislación interna, para el caso colombiano, es el Decreto 4503 de 2009, que en su artículo 1 ratifica tanto la definición global que trae el Estatuto para los Refugiados, como la Declaración de Cartagena. Adicional a las categorías plasmadas en la Declaración, el artículo 1, en el numeral (c), expresa que también es refugiado quien tenga razones fundadas para creer que estaría en peligro de ser sometido a tortura en caso de que se procediera a su expulsión, devolución o extradición a su país de origen."
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "amended",
+     "what_changed": "Adds express non-refoulement principle: 'No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas.' (art. 32) &torture-based refugee definition (art. 1(c)) and repetition of the duty.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "ARTÍCULO 32. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 2840 de 2013 (Art. 32 unchanged: 'No se devolverá al solicitante de refugio... por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas').",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.3.1.6.20. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas. (Decreto 2840 de 2013, art. 32)"
+    }
+   ],
+   "repealed_search": "Searched: earlier refugee decrees (Decreto 2450 de 2002; Decreto 4503 de 2009) and Decreto 834/4000 — none contain an express non-refoulement ban in readable text. Decreto 2840 de 2013 art. 32 is the first express article (compiled into Decreto 1067 de 2015). Nothing that existed in 2000-2015 in the form of a torture-based ban was repealed; rather it was created in 2013.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "No practice evidence read (law-only)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Strong dating for 2013-2020 (Decreto 2840/1067 read). 2000-2013 rests on Decreto 4503 art. 1 (read via Redalyc article) and a CAT-related search note; Decreto 2450 de 2002 could not be opened or located in the portal. Events without opened text (in particular Decreto 2450 de 2002) are recorded but flagged as unverified.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 2840 de 2013 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Redalyc - Colombia y los flujos mixtos de migrantes",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer cites Ley 2136 de 2021 art. 4 (post-2020, not in force on 1 Jan 2020) and Código de Procedimiento Penal art. 494 (about extradition conditions, not torture-based refoulement). The correct 2020 citation is Decreto 1067 de 2015 art. 2.2.3.1.6.20 (compiled from Decreto 2840 de 2013 art. 32). The answer 'Yes' itself holds for 1 Jan 2020.",
+   "confidence": "medium",
+   "notes": "The starting answer's core provision (Decreto 1067 art. 2.2.3.1.6.20) is held unchanged from 2015 onward. Torture-based basis of the ban is not expressly named in the non-refoulement article; the torture-based protection lives in the refugee definition (art. 1(c) Decreto 2840 / 4503) and Decreto 1103/others. Implementation kept from the starting answer with no practice evidence read."
+  },
+  "q51": {
+   "question_id": 51,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No refugee procedure/migration ban on persecution-based refoulement in national law on 1 Jan 2000; no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2450 de 2002 (in force) — refugee procedure without the non-refoulement ban explicitly codified (CAT noted incompleteness 2008-2010; not read in full); Decreto 4000 art. 102/104-106 (deportation/expulsion) provide no persecution-based ban. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4503 de 2009 (in force) — wide refugee definition incl. Cartagena Declaration grounds (art. 1, read via Redalyc) but no express 'no se devolverá' ban article read in full; not counted. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013 art. 32 (compiled as Decreto 1067 de 2015, art. 2.2.3.1.6.20): 'No se devolverá al solicitante de refugio... donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas.' Starting implementation from 2020 kept; no practice evidence read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Decreto 666 de 1992 / nothing refugee-specific",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "until 2001-10-08",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 2450 de 2002",
+     "article": "(no text read)",
+     "role": "predecessor",
+     "in_force": "2002-10-30 to 2009-11-19",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1 (wide refugee definition)",
+     "role": "predecessor",
+     "in_force": "2009-11-19 to 2013-12-06",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "role": "predecessor",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 4",
+     "role": "other_in_force",
+     "in_force": "from 2021 (not in force on 1 Jan 2020)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-10-30",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "all",
+     "kind": "new_instrument",
+     "what_changed": "Refugee recognition procedure; no explicit non-refoulement ban (CAT 2008-2010 noted incomplete; not read in full).",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/arbol/44865.htm",
+     "passage": null
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Adopted wide refugee definition (incl. Cartagena grounds and torture-based art. 1(c)); no express no-refoulement article read.",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/",
+     "passage": "Decreto 4503 de 2009, que en su artículo 1 ratifica tanto la definición global que trae el Estatuto para los Refugiados, como la Declaración de Cartagena."
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "amended",
+     "what_changed": "Adds express non-refoulement: no return of asylum seekers to countries where their life/freedom/integrity are threatened by race, religion, nationality, social-group membership or political opinion.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "ARTÍCULO 32. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 2840 de 2013 verbatim (principle of non-refoulement).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.3.1.6.20. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas. (Decreto 2840 de 2013, art. 32)"
+    }
+   ],
+   "repealed_search": "Earlier refugee decrees (2450 de 2002, 4503 de 2009) were repealed, but none contained an express non-refoulement ban; the protection first appeared in 2013 (Decreto 2840, art. 32) and persists as Decreto 1067 art. 2.2.3.1.6.20.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "No practice evidence read (law-only)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2015-2020 dating is strong ( Decreto 2840/1067 read). 2005-2010 rests on Decreto 4503 art. 1 (read via Redalyc) and the CAT observation; Decreto 2450 de 2002 is cited but not read. 2000 has no refugee law (no procedure in force).",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 2840 de 2013 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Redalyc - Colombia y los flujos mixtos de migrantes",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer cites Ley 2136 de 2021 (post-2020); the 2020 answer rests on Decreto 1067 de 2015 art. 2.2.3.1.6.20 (compiled from Decreto 2840 de 2013 art. 32), which is retained on 1 Jan 2020. Consistency of the 'Yes' answer: correct.",
+   "confidence": "medium",
+   "notes": "Same regime as q49. The MRD 2020 starting citation includes Ley 2136 de 2021 applied to a 2020 date in its 2023 second pass."
+  },
+  "q53": {
+   "question_id": 53,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No torture/fundamental-rights-based refoulement ban in force on 1 Jan 2000; no practice evidence read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2450 de 2002 in force (Oct 2002); no express non-refoulement ban read; no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4503 de 2009 in force (Nov 2009); wide refugee definition incl. torture-based art. 1(c) (redalyc) but no express no-refoulement article read — no serious-deprivation ban within the torture-based protection; not counted. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 2840 de 2013 art. 32 (life/freedom/integrity) compiled by Decreto 1067 de 2015 art. 2.2.3.1.6.20; also the Decreto 4503-based refugee definition (a recognized refugee cannot be returned to a place where his/her torture/cruel/inhuman/degrading treatment risk is) — plus Constitutional art. 22.8 incorporation via art. 93. Starting implementation kept; no practice evidence read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Decreto 666 de 1992 / nothing refugee-specific",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "until 2001-10-08",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 2450 de 2002",
+     "article": "(no text read)",
+     "role": "predecessor",
+     "in_force": "2002-10-30 to 2009-11-19",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1 (wide refugee definition)",
+     "role": "predecessor",
+     "in_force": "2009-11-19 to 2013-12-06",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "role": "predecessor",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.3.1.6.20",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 4",
+     "role": "other_in_force",
+     "in_force": "from 2021 (not in force on 1 Jan 2020)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-10-30",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "all",
+     "kind": "new_instrument",
+     "what_changed": "Refugee recognition procedure; no express torture/deprivation-based refoulement ban (not read; CAT noted incomplete).",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/arbol/44865.htm",
+     "passage": null
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Adopted torture-based refugee definition (art. 1(c)); no express no-refoulement ban article read.",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/",
+     "passage": "Decreto 4503 de 2009, que en su artículo 1 ratifica tanto la definición global que trae el Estatuto para los Refugiados, como la Declaración de Cartagena. Adicional a las categorías plasmadas en la Declaración, el artículo 1, en el numeral (c), expresa que también es refugiado quien tenga razones fundadas para creer que estaría en peligro de ser sometido a tortura en caso de que se procediera a su expulsión, devolución o extradición a su país de origen."
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "amended",
+     "what_changed": "Adds express non-refoulement: no return to a country where life/libertad/integridad are at risk.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "ARTÍCULO 32. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 2840 de 2013 art. 32 verbatim.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.3.1.6.20. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre... (Decreto 2840 de 2013, art. 32)"
+    }
+   ],
+   "repealed_search": "Decreto 2450 de 2002 and 4503 de 2009 repealed by later decrees; none contained a torture/fundamental-rights-based ban in readable text. First express ban appears in Decreto 2840 de 2013 (art. 32), compiled into Decreto 1067 de 2015.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "No practice evidence read (law-only)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2015-2020 dating strong; 2000-2013 rests on Decreto 4503 arts. 1(c) (redalyc) and CAT search note; Decreto 2450 de 2002 could not be opened. 2000-2005 sourcing very weak.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 2840 de 2013 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Redalyc - Colombia y los flujos mixtos de migrantes",
+     "url": "https://www.redalyc.org/journal/945/94550080004/html/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer cites Ley 2136 de 2021 (post-2020) — the 2020 citation is Decreto 1067 de 2015 art. 2.2.3.1.6.20 (compiled from Decreto 2840 de 2013 art. 32). The answer 'Yes' holds for 1 Jan 2020.",
+   "confidence": "medium",
+   "notes": "Same regime as q49/q51. No rulings relied on."
+  }
+ },
+ "meta": {
+  "turns": 48,
+  "calls": 49,
+  "searches": 27,
+  "reads": 22,
+  "out_tokens": 33205,
+  "peak_context": 69658,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 776
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1067_2015.htm",
+   "find": "2.2.1.13.2.1 | 2.2.1.13.2.2 | 2.2.1.13.2.3 | 2.2.3.1.6.20"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.2.1 | 2.2.1.13.2.2 | 2.2.1.13.2.3 | 2.2.3.1.6.20"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.1.1 | 2.2.1.13.1.2 | 2.2.1.13.1.3 | DEPORTACIÓN"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "artículo 15 | ARTÍCULO 15 | condenad"
+  },
+  {
+   "url": "https://www.cpip.gov.co/wp-content/uploads/2022/05/RESOLUCION-2357-DE-29-SEPTIEMBRE-2020-SANCIONATORIA-1-1.pdf",
+   "find": "artículo 15 | ARTÍCULO 15 | condenad"
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202020/UAEMC%20Resolucion%202357%20de%202020%20(Cumplimiento%20de%20obligaciones%20migratorias).pdf",
+   "find": "artículo 15 | ARTÍCULO 15 | condenad"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "artículo 15 | ARTÍCULO 15 | condenad"
+  },
+  {
+   "url": "https://www.leyex.info/documents/leyes/2bf3352cf282566c04a72a57c921eac8.htm",
+   "find": "artículo 15 | ARTÍCULO 15 | condenad"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 15 | Infracciones gravísimas | condenado"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.1.1 | 2.2.1.13.2.2 | DEPORTACIÓN"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "No abandonar el país dentro de los treinta"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "expulsión | deportación | condenad"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "ARTÍCULO 141"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+   "find": "no devolución | devolución"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm",
+   "find": "devolución | tortura | no se devolverá"
+  },
+  {
+   "url": "https://docs.colombia.justia.com/nacionales/decretos/decreto-no-4503.pdf",
+   "find": "no devolución | devolución | tortura | no se devolverá"
+  },
+  {
+   "url": "https://www.redalyc.org/journal/945/94550080004/html/",
+   "find": "Decreto 4503 | no devolución | tortura"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/decreto_4503_2009.htm",
+   "find": "devolución"
+  },
+  {
+   "url": "https://vlex.com.co/source/diario-oficial-2549/issue/2009/11/19",
+   "find": "no devolución"
+  },
+  {
+   "url": "https://historico.gobiernobogota.gov.co/sites/gobiernobogota.gov.co/files/imagenes/informe_migracion_en_bogota_1.pdf",
+   "find": "expulsiones | deportación | deportacion"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=1758567",
+   "find": "deroga"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_0666_1992.htm",
+   "find": "expulsión | deportación | condenad"
+  }
+ ],
+ "searches": [
+  "Resolución 2357 de 2020 Migración Colombia expulsión artículos",
+  "Decreto 1067 de 2015 2.2.1.13.2.1 expulsión causales",
+  "Resolución 2357 de 2020 Migración Colombia \"artículo 15\" condenado expulsión",
+  "\"Resolución 2357 de 2020\" \"gravísimas\" expulsión condenado",
+  "Decreto 2107 de 2001 expulsión deportación artículos",
+  "Decreto 4503 de 2009 refugio \"no se devolverá\" solicitante",
+  "Decreto 4503 de 2009 \"no devolución\" \"país\" refugiado",
+  "site:funcionpublica.gov.co Decreto 4503 de 2009 no devolución",
+  "\"Decreto 4503 de 2009\" \"No se devolverá al solicitante\"",
+  "\"Decreto 2450 de 2002\" refugiado \"no devolución\" OR \"no devolución a otro país\"",
+  "funcionpublica.gov.co Decreto 2450 de 2002 refugio procedimiento",
+  "\"Decreto 2450\" 2002 \"tortura\" OR \"crueles\" refugiado literal c",
+  "Decreto 4503 de 2009 refugiado \"principio de no devolución\" OR \"No se devolverá\"",
+  "\"4503 de 2009\" artículo \"no devolución\" refugiado",
+  "icbf.gov.co Decreto 2450 de 2002 refugiado \"artículo 1\"",
+  "funcionpublica \"Decreto 2450 de 2002\" refugiado procedimiento",
+  "\"Decreto 4503\" \"principios\" refugiado \"no devolución\" OR \"no regresar\" OR \"derecho\"",
+  "Decreto 4503 2009 artículo 19 OR 20 OR 21 \"no se\" OR \"no retornar\"",
+  "Código de Procedimiento Penal Colombia artículo 494",
+  "Decreto 1384 de 2002 expulsión artículo 143",
+  "Colombia 2010-2015 deporta expulsión extranjeros Migración Colombia estadísticas",
+  "Colombia refugio non-refoulement caso devolución solicitantes refugio",
+  "Decreto 2107 de 2001 derogó anterior decreto extranjeros migración Colombia",
+  "Decreto 1384 de 2002 Colombia extranjeros derogar Decreto 2107",
+  "Decreto 505 de 1997 Colombia visas control extranjeros",
+  "Decreto \"visas\" \"control\" extranjeros 1990 1995 Colombia DAS",
+  "funcionpublica.gov.co \"Decreto 2450 de 2002\" OR \"decreto 2450\""
+ ]
+}

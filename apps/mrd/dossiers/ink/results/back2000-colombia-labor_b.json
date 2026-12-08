@@ -1,0 +1,614 @@
+{
+ "name": "back2000-colombia-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Decreto 2107 de 2001 Art. 13 (2001, effective) sets visa caducidad for termination of authorized activity/change of employer, with 30 days to request a new visa. But 1 Jan 2000 pre-dates the 2001 decree; the regime then was Decretos 1384 de 2002/2107 precedents not available here; sourcing thin. No practice documents located."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Decreto 4000 de 2004 (in force 2005): Art. 9(9.9) terminates visa on change of employer/termination of activity (except family/refugee/resident visas), Parágrafo 2: 30 days to request new visa. Practice sparse; no court/ombudsman data located."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 Art. 9.9/9.10 + par. 2 unchanged. Migración Colombia practice-reports (e.g., DAS/UAFAE compliance) not located; thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (in force since 2013-04-25) Art. 15(5): visa terminates when conditions that justified it change or extinguish; Parágrafo: 30 days to request new visa. Decreto 1336/2014: Decreto 132 de 2014 modified Art. 2/7. No practice documents located."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 13 (caducidad) + parágrafo 2",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 9 (9.9 y 9.10) + Parágrafo 2º",
+     "role": "other_in_force",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 15 (causales de terminación) + Parágrafo",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.1.12 (compiled Art. 15)",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2017-11-02",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 63 (terminación anticipada) y Art. 65 (permanencia regular automática, 30 días hábiles)",
+     "role": "cited",
+     "in_force": "2017-11-02 to 2022-10-20",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Arts. y 30-días rule",
+     "role": "cited",
+     "in_force": "2022-10-20 (outside window)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 13",
+     "kind": "enacted",
+     "what_changed": "Visa termination by terminating activity/employer with 30-day grace for new visa",
+     "passage": "f) Por cambio de empleador; ... Parágrafo Segundo. Ocurrida la caducidad, el extranjero podrá solicitar nueva visa sin necesidad de salir del territorio nacional, ni obtener salvoconducto, de acuerdo con las nuevas circunstancias, dentro de los treinta (30) días siguientes a la ocurrencia del hecho.",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm"
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 9 y Art. 125",
+     "kind": "new_instrument",
+     "what_changed": "Replaces Decreto 2107 de 2001 (except arts 29-38); same 30-day rule: 30.9 terminates on change of employer/termination of activity; Parágrafo 2 gives 30 days to seek new visa",
+     "passage": "9.9 Por cambio de empleador o terminación de la actividad autorizada, excepto las Visas Temporal Cónyuge o Compañero(a) Permanente ..., Temporal Padre o Madre de Nacional; Temporal Refugiado o Asilado y Residente ... Parágrafo 2º. En los casos establecidos en los numerales 9.7 al 9.10, el extranjero, dentro de los 30 días siguientes a la ocurrencia del hecho, podrá solicitar nueva visa...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 15",
+     "kind": "new_instrument",
+     "what_changed": "Derogates Decreto 4000 de 2004 (Art. 76); visa terminates when enabling conditions extinguish; 30-day grace period retained",
+     "passage": "5. Si las condiciones en virtud de las cuales el extranjero obtuvo la visa se modifican o extinguen. Parágrafo. En el caso establecido en el numeral 5 del presente artículo, el extranjero, dentro de los treinta (30) días siguientes a la ocurrencia del hecho podrá solicitar nueva visa...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Part 2.2.1.11",
+     "kind": "replaced",
+     "what_changed": "Compiles/repeals Decreto 834 de 2013 in part; the 30-day rule is preserved",
+     "passage": null,
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Arts. 63, 65",
+     "kind": "new_instrument",
+     "what_changed": "Visa terminates early when M/V conditions extinguish; 30 business days regular stay to leave or apply for new visa; replaces Resolución 5512 de 2015",
+     "passage": "ARTÍCULO 65. PERMANENCIA REGULAR AUTOMÁTICA. Terminada anticipadamente la vigencia de una por alguna de las causales indicadas en los artículos anteriores, el extranjero contará automáticamente con 30 días hábiles de permanencia regular para abandonar el territorio nacional o solicitar nueva visa...",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "date": "2022-07-22",
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Art. 124",
+     "kind": "repealed",
+     "what_changed": "Derogates Resolución 6045 de 2017; outside window",
+     "passage": "RESOLUCIÓN 6045 DE 2017 ... derogada a partir del 20 de octubre de 2022, por el artículo 124 de la Resolución 5477 de 2022",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Resolución 2357 de 2020 (Migración Colombia, sancionatoria)",
+     "url": "https://www.cpip.gov.co/wp-content/uploads/2022/05/RESOLUCION-2357-DE-29-SEPTIEMBRE-2020-SANCIONATORIA-1-1.pdf",
+     "year": 2020,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Law texts read online; the 2020 MRD citation cites Resolución 5477 de 2022 (post-2020), so the in-force 2020 rule is Resolución 6045 de 2017 (Art. 63/65), itself replacing later decisions. Dates of entry into force verified from portals. Practice evidence is thin (no ombudsmen/case data located for any past date); confidence medium/low.",
+   "sources_opened": [
+    {
+     "title": "Resolución 6045 de 2017",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "title": "Decreto 2107 de 2001 (Medellín copy)",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm"
+    },
+    {
+     "title": "Decreto 2107 de 2001",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 4000 de 2004",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 starting answer is consistent with Resolución 6045 de 2017 (in force 2017-11-02), but the MRD cites Resolución 5477 de 2022 (2022): the 2020 citation should have referred to 6045 de 2017. The 2020 answer (same as 2023) holds.",
+   "confidence": "medium",
+   "notes": "The 30-day protection is universal for all visa types that terminate early (M/V); migrants whose regularization depends on employment (TP/M/R) face early termination on job loss but get the 30-day window and in 2017 a 30-business-day regular stay."
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Decreto 2107 de 2001 Art. 66/Residente Calificado (5 years continuous Temporal) existed pre-2001; pre-October 2001 text unavailable; sourcing thin; no case data."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 Art. 51 (Residente Calificado after 5 years continuous Visa Temporal, or 3 years family visas; exclusions: Preferencial, Cortesía, Negocios, Tripulante, Estudiante, Tratamiento médico, voluntario, adopción, Visitante). No case data located."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 Art. 51 unchanged. No case data located."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (pre-2015) Art. 8: RE visa after 5 years TP-3, TP-4, TP-5, TP-7, TP-9 or 3 years TP-10; employment-linked TP-4 eligible. No case data located."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 66 (Residente Calificado)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51 (Residente Calificado)",
+     "role": "other_in_force",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8 (Visa de Residente RE)",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21 (Visa de Residente)",
+     "role": "cited",
+     "in_force": "2017-11-02 to 2022-10-20",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Arts. 17, 21 (Visa Tipo R)",
+     "role": "cited",
+     "in_force": "2022-10-20 (outside window)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51",
+     "kind": "enacted",
+     "what_changed": "Residente Calificado after 5 years continuous Visa Temporal (3 years for spouse/parent of Colombian nat.); excludes certain categories (estudiante, medicina, etc.)",
+     "passage": "Artículo 51. El Grupo Interno de Trabajo ... podrán otorgar Visa de Residente Calificado al extranjero que haya sido titular de Visa Temporal durante cinco (5) años continuos e ininterrumpidos, que haya permanecido en el territorio nacional en forma regular, y presente la solicitud por lo menos dentro de los treinta (30) días calendario anteriores al vencimiento...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8",
+     "kind": "new_instrument",
+     "what_changed": "Defines RE visa after 5 years TP-3/4/5/7/9 or 3 years TP-10 (spouse of Colombian nat.)",
+     "passage": "*Cuando haya sido titular de una de las siguientes visas TP durante un tiempo mínimo de cinco (5) años continuos e ininterrumpidos: - TP-3. - TP-4. - TP-5. - TP-7 - TP-9. ... *Cuando haya sido titular de la Visa TP-10 durante un tiempo mínimo de tres (3) años continuos e ininterrumpidos.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.2.4 (RE)",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834 de 2013 in part",
+     "passage": null,
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21",
+     "kind": "new_instrument",
+     "what_changed": "Visa R after 2 years M (family/Mercosur) or 5 years M for others; visa R changes; consolidates the 5-year/2-year path",
+     "passage": "3. Ha permanecido en el territorio nacional de forma continua e ininterrumpida por dos (2) años como titular principal de visa tipo “M” en las condiciones de los numerales 1 al 3 del artículo 17. 4. Ha permanecido ... por cinco (5) años en alguna de las siguientes condiciones: a) Como titular principal de visa tipo “M” en las condiciones de los numerales 4 al 11...",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migración Colombia, Resolución 2357 de 2020",
+     "url": "https://www.cpip.gov.co/wp-content/uploads/2022/05/RESOLUCION-2357-DE-29-SEPTIEMBRE-2020-SANCIONATORIA-1-1.pdf",
+     "year": 2020,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2020 MRD citation (5477 de 2022) post-dates 2020; in-force 2020 rule is Resolución 6045 de 2017 Art. 21 and Decreto 1067 de 2015 for 2015-2017. Practice evidence thin; no practice reports located.",
+   "sources_opened": [
+    {
+     "title": "Decreto 4000 de 2004 Art. 51",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 Art. 8",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Resolución 6045 de 2017 Art. 21",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "starting_answer_concern": "MRD 2020 starting answer consistent with Resolución 6045 de 2017 Art. 21 (2 or 5 years path); citation should be to 6045/2017, not 5477/2022.",
+   "confidence": "medium",
+   "notes": "The 2020 provision foresees a 2-year (family) or 5-year (others) switch. In all periods the temporary worker visa is eligible after a period of continuous residence."
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 (not yet in force at 1 Jan 2000) Art. 66/Residente Calificado: 5 years continuous Temporal; but certain temporary visas (estudiante, turismo, etc.) excluded; thin sourcing pre-2001."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 Art. 51: Residente Calificado after 5 years, but excludes Visa Preferencial, Cortesía, Negocios, Tripulante, Estudiante, Tratamiento Médico, voluntario, trámites de adopción, Visitante — visa-type-dependent."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same Decreto 4000 de 2004 Art. 51 (unchanged)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 Art. 8: RE visa only after 5 years TP-3/4/5/7/9 or 3 years TP-10 — not all TP categories qualify."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 66 (Residente Calificado)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51",
+     "role": "other_in_force",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21",
+     "role": "cited",
+     "in_force": "2017-11-02 to 2022-10-20",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 51",
+     "kind": "enacted",
+     "what_changed": "Residente Calificado only for eligible temporary visas — 5 years, not all",
+     "passage": "No podrán solicitar Visa de Residente Calificado los titulares de Visa: Preferencial; Cortesía; Negocios; Tripulante; Temporal en las categorías Estudiante, Especial para Tratamiento Médico, intervenir en procesos administrativos o judiciales, como cooperante voluntario...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 8",
+     "kind": "new_instrument",
+     "what_changed": "RE visa after 5 years TP-3/4/5/7/9 or 3 years TP-10 — visa-type-conditional",
+     "passage": "*Cuando haya sido titular de una de las siguientes visas TP durante un tiempo mínimo de cinco (5) años continuos e ininterrumpidos: - TP-3. - TP-4. - TP-5. - TP-7 - TP-9.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 21",
+     "kind": "new_instrument",
+     "what_changed": "2 years for numerals 1-3 (family, Mercosur); 5 years for others — still conditional",
+     "passage": "3. Ha permanecido en el territorio nacional de forma continua e ininterrumpida por dos (2) años como titular principal de visa tipo “M” en las condiciones de los numerales 1 al 3 del artículo 17.",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Conditional-on-visa-type protection exists throughout 2000-2020; no sources show it was unconditional; implementation rating is Does Not Apply because answer is the lowest option.",
+   "sources_opened": [
+    {
+     "title": "Decreto 4000 de 2004 Art. 51",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 Art. 8",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Resolución 6045 de 2017 Art. 21",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Unconditionality never existed; the current MRD citation does not change."
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes",
+     "basis": "Constitutional Arts. 13/25/100 (1991) and Código Sustantivo del Trabajo (arts 10, 13, 64, 65, 249) apply to all migrants in formal contract; thin practice evidence pre-2004."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes",
+     "basis": "Same instruments. Thin practice evidence; no labor-inspection data for foreign workers located."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes",
+     "basis": "Same instruments (Constitución 1991 + CST). Ley 1465 de 2011 not yet in force. Thin practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but limited",
+     "implementation": "Sometimes",
+     "basis": "Same instruments; Ley 1465 de 2011 (Sistema Nacional de Migraciones) in force, not directly labor-related; Consejo de Estado practice on migrant workers not located."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Arts. 13, 25, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo",
+     "article": "Arts. 10, 13, 64, 65, 249",
+     "role": "cited",
+     "in_force": "1930s (Ley 6 de 1940, unchanged) to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Arts. 13, 25, 100",
+     "kind": "enacted",
+     "what_changed": "Establishes equal protection (Art. 13), labor rights (Art. 25), and equal civil rights for foreigners (Art. 100)",
+     "passage": null,
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47133"
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional and labor-code provisions read; no amendments to arts. 10/13/64/65/249 found in window; no practice reports located. Confidence medium.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Colombia",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47133"
+    }
+   ],
+   "starting_answer_concern": "MRD starting answer is consistent with the Constitution and CST; no change in protection; the limitation may reflect the lack of a specific migrant-labour protection and weak enforcement.",
+   "confidence": "medium",
+   "notes": "The MRD's own implementation rating (Sometimes; Usually) is dated 2023; for past dates no data located."
+  }
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 34,
+  "searches": 12,
+  "reads": 22,
+  "out_tokens": 15101,
+  "peak_context": 63440,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 226
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_6045_2017.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": null
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": null
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": null
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "30 días hábiles | terminación | cancelación | visa definitiva"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "ARTÍCULO 61 | ARTÍCULO 62 | ARTÍCULO 63 | ARTÍCULO 64 | termina"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "cambio de calidad | cambio de visa | visa de Migrante | visa de Residente | cinco años | cinco (5)"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": null
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 30|31|32|permaneciente superior|visa permanente|cambio de visa"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Colombia/Decreto%20N%C2%B0%204000%2027-12-2004.pdf",
+   "find": null
+  },
+  {
+   "url": "https://normativa.colpensiones.gov.co/colpens/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 30 | ARTÍCULO 31 | ARTÍCULO 32 | permanencia | residencia"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "ARTÍCULO 30 | ARTÍCULO 31 | ARTÍCULO 32 | ARTÍCULO 33"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "ARTÍCULO 30"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "ARTÍCULO 30 | ARTÍCULO 75 | cancelación | permanencia"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "ARTÍCULO 21 | ARTÍCULO 22 | ARTÍCULO 16 | termina anticip | 30 días"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Visas | visa de residente | visa de migrante | definitiva"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 8°. Visa de Residente | haya sido titular de una de las siguientes"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "terminación | treinta días calendario | visa temporal trabajador | residente"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "Ocurrida la caducidad"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "sin necesidad de salir del territorio nacional"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "Residente Calificado | cinco (5) años continuos"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "TP-1 | TP-2 | TP-3 | TP-4 | TP-5"
+  }
+ ],
+ "searches": [
+  "Resolución 6045 de 2017 Colombia visas \"30\" días empleo terminación",
+  "Resolución 5477 de 2022 Colombia visas art. pérdida empleo 30 días",
+  "Decreto 4000 de 2004 Colombia visa trabajo residencia \"treinta\" días terminación",
+  "Decreto 4000 de 2004 \"ARTÍCULO 30\" visas temporales trabajador Colombia",
+  "Decreto 4000 2004 Colombia \"terminación del contrato\" visa temporal trabajador",
+  "Decreto 834 de 2013 Colombia \"30 días\" permanencia regular terminación anticipada visa",
+  "Decreto 2107 de 2001 Colombia visas terminación empleo \"30 días\"",
+  "Decreto 4000 de 2004 \"Visa Temporal Trabajador\" \"Residente\" cambio 5 años",
+  "Decreto 2107 de 2001 \"Residente Calificado\" cinco años continuos",
+  "Decreto 834 de 2013 \"TP-3\" \"TP-4\" \"TP-5\" \"TP-7\" \"TP-9\" visas temporales",
+  "Colombia extranjeros visa terminación empleo 2020 Migración Colombia",
+  "Colombia \"residencia\" extranjeros derecho trabajo tutelage 2010 2015"
+ ]
+}

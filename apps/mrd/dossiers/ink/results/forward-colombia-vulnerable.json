@@ -1,0 +1,528 @@
+{
+ "name": "forward-colombia-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2024-09-26",
+     "instrument": "Decreto 1209 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 2.2.1.11.2.5 (sustituido) y Subsección 1, Sección 2, Capítulo 11, Título 1, Parte 2, Libro 2, Decreto 1067 de 2015 (adición)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1. Sustitución del artículo 2.2.1.11.2.5. del Decreto 1067 de 2015... PARÁGRAFO TRANSITORIO 2. Créase el Permiso Especial de Permanencia para representantes legales o custodios de niñas, niños y adolescentes (PEP-TUTOR), el cual se otorgará a los nacionales venezolanos que tengan esta calidad respecto de niñas, niños y adolescentes titulares de un Permiso por Protección Temporal... ARTÍCULO 3. Vigencia. ... entrará en vigor a partir de la fecha de su publicación en el diario oficial y sus disposiciones serán ejecutables a partir de los (3) meses",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+     "what_changed": "Replaces art. 2.2.1.11.2.5 of Decreto 1067/2015 and adds a PEP-TUTOR subsection, creating a special residence permit (regularisation, full legal activity rights) for Venezuelan legal representatives/custodians of child PPT holders - a new, strengthened mechanism for migrant children and their caregivers."
+    },
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 3, Par. 3 (Visa V – Visitante Especial); Art. 4 (vigencia)",
+     "kind": "amended",
+     "passage": "La autoridad migratoria, en el marco del otorgamiento de esta categoría de visado, aplicará el enfoque diferencial por razón de género, edad, situación de discapacidad o eventos de caso fortuito o fuerza mayor, removiendo cualquier obstáculo administrativo que impida a los nacionales venezolanos adelantar este trámite",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "what_changed": "Adds the Visa V – Visitante Especial (Venezuelans who entered before 4 Dec 2024) with an age-based differential approach - the added beneficiary visa routes for migrant children's caregivers alongside the PEP-TUTOR; enforceable 3 months after publication (from 4 March 2025) and valid 2 years."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023: Education access for migrant children (T-356/2023, Circular 038/2023) and the PPT framework coexisted; enforcement of special protections was procedural but broadly applied, so Usually. 2026: same pattern plus the PEP-TUTOR, launched by Migración Colombia on 1 September 2025 (valid through 30 April 2026) for Venezuelan caregivers of children with PPT - a concrete, operating 2025 child-protection regularisation route - alongside continued education access and tutela-based case-by-case enforcement. Still Usually: education access is near-universal, but PPT/PEP processing backlog and PPT-cancelation rules still leave some children without status.",
+   "notes": "Starting answer holds. New child-specific 2023-2026 instruments (PEP-TUTOR; Visa V-Visitante Especial) strengthen, not replace, the 2023 framework. Resolución 2451/2025 operationalizes the PEP-TUTOR but was not read line-by-line (only its launch is documented in the news source). Constitutional/Ley 1098/Ley 12/2021/Decreto 216 art. 12/Res 971 arts 25-35/Res 2357 arts 11,16: no amendments recorded in the window, not re-read in full here.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "Decreto 1209 de 2024 - PEP-Tutor (law + its in-force rules)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Activan PEP Tutor para representantes legales de menores venezolanos (El Universal, 1 Sep 2025)",
+     "url": "https://www.eluniversal.com.co/colombia/2025/09/01/activan-pep-tutor-para-representantes-legales-de-menores-venezolanos/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-356 de 2023 (education for irregular migrant children) - law-only pointer, not read",
+     "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Constitución Política, Arts. 5, 13, 44",
+     "article": "Arts. 5, 13, 44",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 12 de 1991",
+     "article": "Convención sobre los Derechos del Niño (ratificación)",
+     "enacted": "1991-04-19",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia)",
+     "article": "integral protection",
+     "enacted": "2006-11-01",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Arts. 3, 4",
+     "enacted": "2021-08-04",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 216 de 2021",
+     "article": "Art. 12, par. 1",
+     "enacted": "2021-03-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 971 de 2021",
+     "article": "Arts. 25-35 (Título IV - menores)",
+     "enacted": "2021-04-28",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Arts. 11, 16",
+     "enacted": "2020-12-15",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Art. 93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.2.5 (reemplazado) + Subsección 1 añadida",
+     "enacted": "2015-07-09",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "sourcing_note": "Decreto 1209/2024 and Res 12509/2024 were read in full. Res 971/2021 Título IV (arts 25-35) read in full (no 2023-2026 amendments recorded). Res 2357/2020 arts 11-16 not read - listed as unverified. Decreto 216 art 12 and Ley 1098 not read - marked current_text_only / not_found. Constitution arts 5,13,44 were not re-read line by line. The 2024 and 2025 T-tutela rulings (T-166/24, T-060/25 etc.) were not read; PEP-TUTOR launch is documented in the El Universal report (1 Sep 2025) rather than the resolution itself.",
+   "starting_answer_concern": "None - protection Yes in 2023 is supported by Res 971/2021 Título IV and Decreto 216/2021 art. 12 (both unchanged in the window) and by the child-protection logic of Ley 1098 and Res 5477/2022 art. 93.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1209 de 2024 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136"
+    },
+    {
+     "title": "Resolución 5477 de 2022 - jurinfo.jep.gov.co",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 12509 de 2024 - normograma.com",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm"
+    },
+    {
+     "title": "Ley 2136 de 2021 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067"
+    },
+    {
+     "title": "Resolución 971 de 2021 - legislación arL/alcaldiabogota",
+     "url": "http://normograma.legislacionarl.co/arl/compilacion/docs/resolucion_uaemc_0971_2021.htm"
+    },
+    {
+     "title": "Decreto 216 de 2021 - Icbf mirror (not ARTÍCULO 12 read)",
+     "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/decreto_0216_2021.htm"
+    },
+    {
+     "title": "El Universal - Activan PEP Tutor (1 Sep 2025)",
+     "url": "https://www.eluniversal.com.co/colombia/2025/09/01/activan-pep-tutor-para-representantes-legales-de-menores-venezolanos/"
+    }
+   ]
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 3, Par. 3; Art. 4",
+     "kind": "amended",
+     "passage": "La autoridad migratoria, en el marco del otorgamiento de esta categoría de visado, aplicará el enfoque diferencial por razón de género, edad, situación de discapacidad o eventos de caso fortuito o fuerza mayor, removiendo cualquier obstáculo administrativo que impida a los nacionales venezolanos adelantar este trámite",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "what_changed": "Adds a Visa V – Visitante Especial (Venezuelans entered before 4 Dec 2024) with an express gender/age/disability differential approach and removal of administrative obstacles - extends the special-protection catalogue to gender-vulnerability for Venezuelan migrant women; enforceable 3 months after publication (4 Mar 2025) with a 2-year validity."
+    }
+   ],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "2023: Pregnant/needy women migrants obtained prenatal/maternity care mainly through tutela (T-075/19, T-298/19, T-074/19); no systemic mechanism - Sometimes. 2026: Same pattern of tutela-driven access (T-213/2025 explicitly orders comprehensive prenatal, delivery and postpartum care for pregnant migrant women; T-186/2025 addresses migrant women's reproductive health) plus the new gender differential approach in the Visa V-Visitante Especial (from 4 Mar 2025) and the PPT/PPT-related guarantees - consistent with Sometimes; documented improvement in tutela-driven practice but still case-by-case and not systematic.",
+   "notes": "Starting answer holds. Ley 2292/2023 (women heads of household, penal policy) was not read in full and does not obviously apply to migrant women - recorded in notes, not as an event. Decreto 89/2025 (refugee procedure) not read - recorded as unchecked. Resolución 1823/2024 (health affiliation) not read - noted. T-213/2025 and T-365/2024 are practice evidence, not protection rules.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "T-213 de 2025 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-213-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Resolución 12509 de 2024 (gender differential approach)",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "T-075/19, T-298/19, T-074/19 (pre-2023 precedent - not read this session)",
+     "url": "https://www.corteconstitucional.gov.co",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 360 de 1997",
+     "article": "(violence against women)",
+     "enacted": "1997-11-29",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 906 de 2004 (Código Procesal Penal)",
+     "article": "(violence against women)",
+     "enacted": "2004-08-12",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 1146 de 2007",
+     "article": "(gender justice)",
+     "enacted": "2007-07-31",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 1257 de 2008",
+     "article": "(gender equality)",
+     "enacted": "2008-12-05",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 1719 de 2014",
+     "article": "(women's access to justice)",
+     "enacted": "2014-04-23",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 985 de 2005",
+     "article": "(trata de personas)",
+     "enacted": "2005-03-02",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 2 (PIM objectives)",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1069 de 2014",
+     "article": "(violent incidents)",
+     "enacted": "2014-10-09",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1066 de 2015",
+     "article": "(humanitarian aspects)",
+     "enacted": "2015-07-09",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencias T-075/19, T-298/19, T-074/19",
+     "article": "precedent on migrant women's health access",
+     "enacted": "2019-01-01",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "sourcing_note": "Res 12509/2024 (gender differential for the Visa V) was read. T-213/2025 was read for practice (expects comprehensive maternity care for pregnant migrant women). The pre-2023 tutela rulings, Ley 360/1146/1257/1719 and Decreto 1069/1066 were not re-read; Ley 2292/2023 and Decreto 89/2025 were not read and are not relied on as events.",
+   "starting_answer_concern": "Starting answer holds. Its T-tutela precedent (T-075/19, T-298/19, T-074/19) predates the 2023-2026 window but is consistent with new documented practice in T-213/2025. The implementation rating (Sometimes) is consistent with tutela-driven, case-by-case practice rather than a systemic mechanism.",
+   "sources_opened": [
+    {
+     "title": "Resolución 12509 de 2024 - normograma.com",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm"
+    },
+    {
+     "title": "T-213 de 2025 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-213-25.htm"
+    },
+    {
+     "title": "Ley 2136 de 2021 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067"
+    }
+   ]
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 3, Par. 3; Art. 4",
+     "kind": "amended",
+     "passage": "La autoridad migratoria, en el marco del otorgamiento de esta categoría de visado, aplicará el enfoque diferencial por razón de género, edad, situación de discapacidad o eventos de caso fortuito o fuerza mayor, removiendo cualquier obstáculo administrativo que impida a los nacionales venezolanos adelantar este trámite",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "what_changed": "Adds the gender/age/disability differential approach to the Visa V – Visitante Especial, extending special-protection recognition to migrants with disabilities within the Visa V category; enforceable 4 Mar 2025."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023: Res 5477/2022 art. 93 (disability-beneficiary visa) and Ley 2136/2021 were applied with tutela-driven support; usually working. 2026: Same baseline plus T-365/2024 (disability-laden migration cases, e.g. a cognitive-impairment refugee applicant) and T-507/2025 (sets a reinforced duty to give differentiated assistance to women, older persons, persons with disabilities, children) - the framework is now expressly recognized in court practice, but actual disability-special-benefit issuance still rests on individual assessment; Usually, not higher.",
+   "notes": "Res 5477/2022 art. 93 (beneficiary visa for persons with disability over 25 whose disability prevents financial independence) was not amended in the window (no amending act recorded; art. 93 untouched by 10434/2023, 9316/2024, 12509/2024). Decreto 89/2025 and Ley 2466/2025 not read and not relied on. T-507/2025 and T-365/2024 are practice evidence, not protection rules.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "title": "T-507 de 2025 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/T-507-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "T-365 de 2024 (cognitive-impairment applicant) - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-365-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Resolución 12509 de 2024 (disability differential approach)",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Art. 93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "(PIM - disability recognition)",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 89 de 2025 (refugee procedure)",
+     "article": "(not read)",
+     "enacted": "2025-01-25",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "sourcing_note": "Res 12509/2024 (age/gender/disability differential) was read; T-507/2025 was read for practice; T-365/2024 was found via search snippet but not opened line by line. Res 5477 art. 93 and Ley 2136 were read only in current consolidated form; no amending acts were recorded against art. 93 in the window, so 'unchanged' is based on that absence, not on a full act-by-act history.",
+   "starting_answer_concern": "None - the starting Yes is supported by Res 5477 art. 93 and Ley 2136. The implementation rating (Usually) is a reasonable summary of the state of practice in 2023 (visa-based + tutela-driven), though pre-window disability cases went undocumented.",
+   "sources_opened": [
+    {
+     "title": "Resolución 12509 de 2024 - normograma.com",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm"
+    },
+    {
+     "title": "T-507 de 2025 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/T-507-25.htm"
+    },
+    {
+     "title": "Resolución 5477 de 2022 - jurinfo.jep.gov.co",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Ley 2136 de 2021 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 35,
+  "searches": 14,
+  "reads": 21,
+  "out_tokens": 21533,
+  "peak_context": 58868,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 420
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 93 | Beneficiarios | discapacidad | articulo 93"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+   "find": "PEP-TUTOR | Artículo | sustituye | permanencia"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=252136",
+   "find": "Artículo 1 | PEP-TUTOR | Subsección 1"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30052890",
+   "find": "Artículo 93 | beneficiarios | discapacidad"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=136635&dt=S",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205477%20de%202022%20(Visas).pdf",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": "Artículo 22"
+  },
+  {
+   "url": "https://nexusmigracion.cancilleria.gov.co/sites/default/files/documentos/2026-03/Resolucion_0971_de_2021_Reglamentacion_ETPV.pdf",
+   "find": "Artículo 25 | Artículo 26 | Artículo 30 | Niños"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=110857",
+   "find": "Artículo 25"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=110857",
+   "find": "NIÑOS, NIÑAS Y ADOLESCENTES"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=110857",
+   "find": "ARTÍCULO 25"
+  },
+  {
+   "url": "http://normograma.legislacionarl.co/arl/compilacion/docs/resolucion_uaemc_0971_2021.htm",
+   "find": "TÍTULO IV"
+  },
+  {
+   "url": "http://normograma.legislacionarl.co/arl/compilacion/docs/resolucion_uaemc_0971_2021.htm",
+   "find": "ARTÍCULO 26"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-213-25.htm",
+   "find": "mujeres migrantes"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "enfoque diferencial"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/decreto_0216_2021.htm",
+   "find": "ARTÍCULO 12"
+  },
+  {
+   "url": "https://www.eluniversal.com.co/colombia/2025/09/01/activan-pep-tutor-para-representantes-legales-de-menores-venezolanos/",
+   "find": "PEP"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/T-507-25.htm",
+   "find": "discapacidad"
+  }
+ ],
+ "searches": [
+  "Resolución 5477 de 2022 artículo 93 Colombia visa",
+  "Decreto 1209 de 2024 PEP-TUTOR artículo 2.2.1.11.2.5",
+  "Resolución 5477 de 2022 \"Artículo 93\" beneficiarios",
+  "Resolución 12509 de 2024 artículo 22 visa visitante especial discapacidad género",
+  "Ley 2136 de 2021 artículo 2 artículo 3 artículo 4 Política Migratoria Integral",
+  "Resolución 971 de 2021 artículos 25 35 Permiso por Protección Temporal",
+  "\"971 de 2021\" \"ARTÍCULO 25\" niños niñas adolescentes",
+  "PEP-TUTOR migración Colombia 2025 registro cupos",
+  "Colombia migrantes discapacidad tutela sentencia 2024 2025",
+  "T-365 de 2024 Corte Constitucional mujer migrante discapacidad",
+  "Colombia tutela mujer migrante embarazada 2024 2025 derechos",
+  "Circular 038 de 2023 educación migrantes sentencia T-356 de 2023",
+  "Decreto 216 de 2021 artículo 12 Estatuto Temporal Protección Migrantes Venezolanos niños",
+  "Decreto 89 de 2025 refugio niños discapacidad \"especial protección\""
+ ]
+}

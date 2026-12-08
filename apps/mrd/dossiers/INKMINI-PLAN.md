@@ -198,6 +198,17 @@ whole Max limit.
   changed nothing in total (25 of 32 both ways, $1.90 against $1.63): the 1994 regulation behind the
   year-2000 answers could not be opened by anyone, Opus alone included.
 
+### Colombia (night of Dec 7 to 8): Inkmini's half is done, Opus's is not
+
+- Update, with Opus's list of 25 acts: 18 chunks in 75 minutes; Inkmini reports 4 changed answers
+  (q57, q117, q127, q137). History, with Inkmini's own list of 24 acts: 18 chunks in about 145 minutes;
+  it reports 8 moving answers. Both unchecked, and Inkmini alone is not to be trusted on either count.
+- Opus did not decide: $46.74 was paid, the stop is $50. To finish, about $17 each:
+  `node cc/ink-opus.mjs colombia --mode packet --step forward --tag fwd-packet --leads acts --fill 8` and
+  `... --step back2000 --tag back-packet --leads acts-ink --fill 8`.
+- Chile's lost back2000 chunk ran on Inkmini (all 18 now: 215 of 256 the same as Opus alone); Opus has
+  not decided that chunk either (`--only expulsion_b`, about $0.60).
+
 ## The experiments
 
 Each one gives a number for the strategy. One run each (Bart: "1 quick test, not 30").

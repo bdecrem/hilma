@@ -1,0 +1,448 @@
+{
+ "name": "back2000-colombia-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "starting_answer_concern": "Starting answer (1 Jan 2020) cites Ley 43 de 1993 Arts. 20 and 24, which were in force on that date; the 2023-instrument citation is likewise for the pre-2020 text. No problem with the starting answer itself. Note: Art. 20 (nullity) only removes a naturalization for false or extrating offenses (fraud, and a pre-settlement extraditable offence abroad); Art. 24 loss applies only to adoption-obtained citizenship. So the phrase 'major convictions lead to loss of citizenship status' is broader than Arts. 20/24; for adoption-obtained nationality the loss is indeed tied to serious offences.",
+   "confidence": "medium",
+   "notes": "Law unchanged across 2000-2020 (Ley 43 de 1993 arts. 20 and 24 were never amended within the window; repealed by Ley 2332 de 2023, outside it). Loss of citizenship is rare; no documented practice of revocation or loss of citizenship for convictions found. 2023 instrument's second-pass rating 'Usually' is unsupported by practice evidence; past-date ratings are low-confidence. Decreto 2106 de 2019 amended recovery (Art. 25), not loss (Arts. 20/24). C-029 de 2009 (which conditionally exequated Art. 5's Latin-American clause) exists in the Gestor Normativo note but was not read in full and is not relying on it.",
+   "past_versions": "read_the_version_in_force",
+   "sources_opened": [
+    {
+     "title": "Ley 43 de 1993 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    },
+    {
+     "title": "Ley 43 de 1993 - Senado",
+     "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html"
+    },
+    {
+     "title": "Decreto 2106 de 2019 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2106_2019.html"
+    },
+    {
+     "title": "Ley 962 de 2005 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ley 43 de 1993, Arts. 20 and 24 (Ley 43 de 1993, Arts. 20 and 24), Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "year": 1993,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "rulings": [],
+   "events": [],
+   "repealed_search": "Not applicable - this is not a 'No' answer; the 2020 answer is the settled one. Checked for any protection that existed pre-2020 and was repealed/narrowed before 2020 for Arts. 20/24: none found (the Gestor Normativo shows no amendment or repeal of Arts. 20 or 24 within 2000-2020). Ley 2332 de 2023 (outside the window) is the instrument that repealed Ley 43 de 1993 and recast Art. 24 as requiring 'sentencia condenatoria por delitos cometidos que afecten o pongan en riesgo la existencia y seguridad del Estado'; it is what changed the regime after 2020.",
+   "sourcing_note": "Ley 43 de 1993 arts. 20 and 24 are unchanged in the window; dates of entry into force (1993-02-01) verified. No practice or revocation evidence was found for 2000-2020. Decreto 2106 de 2019 (in force 2019-11-22) amended Art. 25 (recovery) - included as other_in_force; it does not touch Arts. 20/24. Ley 1997 de 2019 amends Art. 2 only - does not bear on Arts. 20/24.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Art. 20 (nullity only for falsehood or extradition) and Art. 24 (adoption-nationality loss for serious crimes against existence/security of State) in force since 1993. No practice evidence; no documented revocations."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same arts. 20/24. Arts. 20/24 untouched by Ley 962 de 2005. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same arts. 20/24. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same arts. 20/24. Decreto 2840 de 2013 (refugee procedure) does not touch nationality. No practice evidence."
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 20",
+     "role": "cited",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023 outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 24",
+     "role": "cited",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023 outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 25",
+     "role": "other_in_force",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023)",
+     "history_read": "version_history"
+    }
+   ]
+  },
+  "q65": {
+   "question_id": 65,
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "The MRD 2020 answer rests on Art. 5 (as amended by Ley 962 de 2005). Economic migrants are not specially singled out; the same 5-year/residency-visa pathway applies to them. Ley 1997 de 2019 (paragraph of Art. 2) and Decreto 2106 de 2019 (paragraph of Art. 25) do not change this pathway. C-029 de 2009 (conditional exequibilidad of the Latin-American clause) unread - noted, not relied on. No practice evidence (codes of naturalization granted) found for 2000-2020; all implementation ratings low-confidence.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sources_opened": [
+    {
+     "title": "Ley 43 de 1993 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    },
+    {
+     "title": "Ley 43 de 1993 - Senado",
+     "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html"
+    },
+    {
+     "title": "Ley 962 de 2005 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ley 43 de 1993, Art. 5, Gestor Normativo (text and amendment history)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "year": 1993,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "rulings": [],
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005 (Ley 962 de 2005)",
+     "article": "Art. 39",
+     "kind": "amended",
+     "what_changed": "Art. 5 was rewritten: pre-2005, a naturalization was granted to foreigners in the literal a) of numeral 2 of Art. 96 of the Constitution after 5 years continuous domicile, Latin Americans/Caribbean after 1 year (reciprocation) and spouses of Colombians after 2 years. Post-2005 (Ley 962 de 2005, Art. 39), cartas or resolutions are granted only to those in literal a) who have had lawful domicile for 5 years and hold a residency visa (visa de residente), reduced to 2 years if married, permanent companion or with Colombian children; the Latin American/Caribbean one-year clause and the 2-year married clause were recast into a single reduction. Notably pre-2005 the requirement was domicile; post-2005 it is visa de residente.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "passage": "Requisitos para la adquisición de la nacionalidad colombiana por adopción. Sólo se podrá expedir Carta de Naturaleza o Resolución de Inscripción: A los extranjeros a que se refiere el literal a) del numeral 2 del artículo 96 de la Constitución Política que durante los cinco (5) años inmediatamente anteriores a la fecha de presentación de la solicitud hayan estado domiciliados en el país en forma continua y el extranjero titular de visa de residente."
+    }
+   ],
+   "repealed_search": "Not applicable - not a 'No' answer. Art. 5 was not repealed or narrowed in the window; only amended by Ley 962 de 2005 to require a residency visa.",
+   "sourcing_note": "Art. 5 (as amended 2005) is read in full via the Gestor Normativo version-history page; the pre-2005 text is reconstructed from the 'Texto anterior' shown on the same page (5-year domicile, 1-year LatAm, 2-year married). No practice or naturalization-statistics data was found for the 2000-2020 window; implementation ratings are low-confidence and not a documented change.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 5 (original 1993 text): 5-year continuous domicile for all foreigners in literal a) of numeral 2 of Art. 96; 1-year for Latin Americans and the Caribbean (reciprocity); 2-year for married to Colombians. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Pre-July-2005 text (5-year domicile, 1-year LatAm, 2-year married). Ley 962 de 2005 (in force 2005-07-08) rewrites Art. 5: 5-year domicile with visa de residente, reduced to 2 years for married/permanent companions/with Colombian children. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Post-2005 Art. 5 text (5-year domicile with visa de residente; 2-year reduction). No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text. No practice evidence."
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 5",
+     "role": "cited",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023 outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 957 de 2006 Nachtrag",
+     "article": "pre-2005 Art. 5 original text",
+     "role": "predecessor",
+     "in_force": "1993-02-01 to 2005-07-08",
+     "history_read": "amending_acts"
+    }
+   ]
+  },
+  "q67": {
+   "question_id": 67,
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "starting_answer_concern": "The 2020 MRD citation cites Decreto 216 de 2021 (Art. 11), which postdates 1 January 2020 - it is not part of the 1 Jan 2020 law. On 1 Jan 2020 the humanitarian pathway is the general Art. 5 (5-year/2-year residency); no special refugee/humanitarian pathway existed. Decreto 2840 de 2013 (refugee procedure) does not grant citizenship. Ley 1997 de 2019 (in force 2019-09-16) presumes residence for Venezuelan children only - it does not change the general naturalization pathway for humanitarian migrants.",
+   "confidence": "medium",
+   "notes": "The humanitarian group is not separately protected by any national-law naturalization pathway in the window; they are covered by the general Art. 5 pathway like all migrants. Ley 1997 de 2019 added a paragraph to Art. 2 which is relevant to Venezuelan humanitarian migrants (children born in Colombia from 1 Jan 2015) but does not change the general pathway or the answer. Decreto 2106 de 2019 amended Art. 25 (recovery), not acquisition. No practice evidence for 2010-2020 on refugee naturalization; refugee status itself is regulated by the refugee-procedure decrees but grants no citizenship.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sources_opened": [
+    {
+     "title": "Ley 43 de 1993 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    },
+    {
+     "title": "Ley 1997 de 2019 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=100253"
+    },
+    {
+     "title": "Ley 962 de 2005 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ley 43 de 1993, Art. 5 (as amended by Ley 962 de 2005), Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "year": 1993,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "several"
+    }
+   ],
+   "rulings": [],
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005 (Ley 962 de 2005)",
+     "article": "Art. 39 (Art. 5)",
+     "kind": "amended",
+     "what_changed": "Same change as q65: Art. 5 now requires a residency visa and rewrites the 2-year family reduction. Refugees/humanitarian migrants remain covered by the 5-year requirement (reduced to 2 years for family ties).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "passage": "Sólo se podrá expedir Carta de Naturaleza o Resolución de Inscripción: A los extranjeros a que se refiere el literal a) del numeral 2 del artículo 96 de la Constitución Política que durante los cinco (5) años inmediatamente anteriores a la fecha de presentación de la solicitud hayan estado domiciliados en el país en forma continua y el extranjero titular de visa de residente."
+    },
+    {
+     "date": "2019-09-16",
+     "instrument": "Ley 1997 de 2019",
+     "article": "Art. 1 (paragraph of Art. 2)",
+     "kind": "amended",
+     "what_changed": "Added a presumption of residence/intention to remain in Colombia of Venezuelan people in regular or irregular migration status or refugee claimants whose children were born in Colombia between 1 Jan 2015 and 2 years after promulgation - acquisition-by-birth regime for Venezuelan children, not a naturalization pathway for humanitarian migrants.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=100253",
+     "passage": "Excepcionalmente se presumirá la residencia y ánimo de permanencia en Colombia de las personas venezolanas en situación migratoria regular o irregular, o solicitantes de refugio, cuyos hijos e hijas hayan nacido en territorio colombiano desde el 1 de enero de 2015 y hasta 2 años después de la promulgación de esta ley."
+    }
+   ],
+   "repealed_search": "Not applicable - not a 'No' answer. The 2020 answer rests on Art. 5 (general pathway) and Ley 1997 de 2019-style exceptional regimes; no refugee-specific naturalization pathway existed anywhere in the window; nothing was repealed in that respect. Decreto 2106 de 2019 and Ley 1997 de 2019 (2019) relate to recovery and birth-based acquisition only.",
+   "sourcing_note": "Art. 5 history read via Gestor Normativo; Ley 1997 de 2019 text verified via Gestor Normativo. Decreto 216 de 2021 Art. 11 (cited in the 2023 citation) is post-2020 and was not used. No practice evidence for refugee naturalization.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Original Art. 5 (1993): 5-year continuous domicile, 1-year LatAm/Caribe, 2-year married. Applies to refugees/humanitarian migrants like all migrants. No special humanitarian pathway. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Pre-July-2005 text (5-y domicile). Ley 962 de 2005 (2005-07-08) requires visa de residente + 5 years, reduced to 2 years for family ties. No special humanitarian pathway. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Post-2005 Art. 5 (5-year visa de residente regime). No special humanitarian pathway. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text. Ley 1997 de 2019 (Sep 2019) not yet in force. Decreto 2840 de 2013 (refugee procedure) does not grant citizenship. No practice evidence."
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 5",
+     "role": "cited",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023 outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "pre-2005 Art. 5 original text",
+     "role": "predecessor",
+     "in_force": "1993-02-01 to 2005-07-08",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 1997 de 2019",
+     "article": "Art. 1 (paragraph of Art. 2)",
+     "role": "other_in_force",
+     "in_force": "2019-09-16 onwards",
+     "history_read": "version_history"
+    }
+   ]
+  },
+  "q69": {
+   "question_id": 69,
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "starting_answer_concern": "The 2020 MRD citation cites Resolución 5477 de 2022 (Arts. 3, 90), which postdates 1 January 2020 - it is not part of the 1 Jan 2020 law. On 1 Jan 2020 the family pathway is the 2-year reduced-domicile clause in Art. 5; there is no separate family-specific naturalization pathway. Resolución 5477 de 2022 is mentioned in the 2023 citation only.",
+   "confidence": "medium",
+   "notes": "Family migrants are covered by Art. 5's reduced 2-year clause (married/permanent companions/with Colombian children) - the threshold in force from 2005-07-08 (Ley 962 de 2005). Pre-2005 the reduced 2-year clause applied to spouses of Colombians; the family tiered pathway is otherwise the same. Decreto 2106 de 2019 pre-dates no family amendment. No practice evidence for family naturalization.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sources_opened": [
+    {
+     "title": "Ley 43 de 1993 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    },
+    {
+     "title": "Ley 962 de 2005 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ley 43 de 1993, Art. 5 (as amended), Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "year": 1993,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "rulings": [],
+   "events": [
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005 (Ley 962 de 2005)",
+     "article": "Art. 39 (Art. 5)",
+     "kind": "amended",
+     "what_changed": "Recast Art. 5. Pre-2005: 2-year term for 'extranjeros casados con colombianos'. Post-2005: 2-year reduction applies to extranjeros married, permanent companions or with Colombian children (casados, compañeros permanentes o tengan hijos colombianos), with a residency visa and 5 years' domicile as the base.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "passage": "En el evento en que los mencionados extranjeros se encuentren casados, o sean compañeros permanentes de nacional colombiano, o tengan hijos colombianos, el término de domicilio continuo se reducirá a dos (2) años."
+    }
+   ],
+   "repealed_search": "Not applicable - not a 'No' answer. Art. 5 was not repealed or narrowed before 2020; only amended by Ley 962 de 2005 to require a residency visa and broaden the 2-year reduced-term clause beyond spouses only.",
+   "sourcing_note": "Art. 5 history read via Gestor Normativo; pre-2005 text reconstructed from the 'Texto anterior'. No practice evidence for family naturalization.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Pre-2005 Art. 5: 2-year reduced term for spouses of Colombians (and 1-year LatAm clause). No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Pre-2005 text (pre-2005-07-08); Ley 962 de 2005 (2005-07-08) broadens family reduction to spouses/permanent companions/Colombian children and requires visa de residente with 5-year domicile. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Post-2005 Art. 5 text. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text. No practice evidence."
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 5",
+     "role": "cited",
+     "in_force": "1993-02-01 to today (repealed by Ley 2332 de 2023 outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "pre-2005 Art. 5 original text",
+     "role": "predecessor",
+     "in_force": "1993-02-01 to 2005-07-08",
+     "history_read": "amending_acts"
+    }
+   ]
+  }
+ },
+ "meta": {
+  "turns": 19,
+  "calls": 19,
+  "searches": 8,
+  "reads": 11,
+  "out_tokens": 17648,
+  "peak_context": 40385,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 359
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "artículo 5 | artículo 20 | artículo 24"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "Artículo 6 | Artículo 7 | Artículo 8 | Artículo 9 | Artículo 10"
+  },
+  {
+   "url": "http://secretariasenado.gov.co/senado/basedoc/ley_0043_1993.html",
+   "find": "Artículo 5 | Artículo 20 | Artículo 24 | Artículo 25 | artículo 9"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=103352",
+   "find": "artículo 25 | artículo 9 | art. 1 | disposición"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2106_2019.htm",
+   "find": "ARTÍCULO 35 | artículo 25 | parágrafo"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_2106_2019.html",
+   "find": "ARTÍCULO 35 | artículo 25 | nacionalidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "Texto anterior"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "co[ntinua]"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "2 años"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0962_2005.html",
+   "find": "ARTÍCULO 39"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/nacionalidad/naturalizacion",
+   "find": "naturalización | requisitos"
+  }
+ ],
+ "searches": [
+  "Ley 43 de 1993 Colombia artículo 5 nacionalidad naturalización texto",
+  "Ley 43 de 1993 artículo 24 pérdida de nacionalidad",
+  "Decreto 2106 de 2019 Ley 43 de 1993 recuperación nacionalidad parágrafo artículo 25",
+  "Ley 1997 de 2019 venezolanos nacionalidad artículo 1 texto",
+  "Ley 962 de 2005 artículo 39 artículo 5 Ley 43 de 1993 texto",
+  "Colombia naturalización cartas de naturaleza cuántos 2000 2010 2019 estadística Ministerio de Relaciones Exteriores",
+  "Colombia \"cartas de naturaleza\" estadísticas anuales presidencia informes 2019 2020",
+  "Colombia pérdida de nacionalidad por condena penal naturalizado delito"
+ ]
+}

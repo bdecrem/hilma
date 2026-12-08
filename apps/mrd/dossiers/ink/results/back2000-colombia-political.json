@@ -1,0 +1,275 @@
+{
+ "name": "back2000-colombia-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Before 2006 no statute granted foreigners the right to vote; Constitución Art. 100 (in force since 1991-07-04) only conferred the law ('la ley podrá conceder') the power to grant municipal/district voting to resident foreigners, leaving no legal entitlement. No practice evidence was found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 1070 de 2006 had not yet entered into force on 2005-01-01 (enacted 2006-07-31); the Constitución (1991) had no implementing law and there is no documented practice of foreigners voting."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Right to vote in local or regional elections",
+     "implementation": "Sometimes",
+     "basis": "Ley 1070 de 2006 (in force 2006-07-31) grants resident foreigners with residency visa, ≥5 years continuous residence and a CE Residente the right to vote in municipal/district elections — the first 2011 local elections (Oct 30, 2011) were held; the same conditions were used again in 2015 and 2019. Evidence is thin: I found the registration/voting process documented by the Registraduría (2011 elections balance, 2015 and 2019 election notices) but no full turnout numbers for foreigners for 2010, so confidence is medium-low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Right to vote in local or regional elections",
+     "implementation": "Sometimes",
+     "basis": "Ley 1070 remained in force and unchanged. Practice documented: 2015 local elections — the Registraduría (and Grupo Hispanocolombiano) announced that resident foreigners could inscribirse and vote in the 2015 municipal elections; inscription had to be verified by Migración Colombia, and only eligible residents could vote; no documented turnout figures were found."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia 1991, Art. 100",
+     "article": "Art. 100",
+     "role": "other_in_force",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1070 de 2006, reglamentación del voto de extranjeros residentes",
+     "article": "Arts. 1-7",
+     "role": "cited",
+     "in_force": "2006-07-31 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Art. 100",
+     "kind": "enacted",
+     "what_changed": "Constitution enacted; Art. 100 reserves political rights to nationals but allows the law 'la ley podrá conceder a los extranjeros residentes en Colombia el derecho al voto en las elecciones y consultas populares de carácter municipal o distrital'.",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm",
+     "passage": "Los derechos políticos se reservan a los nacionales, pero la ley podrá conceder a los extranjeros residentes en Colombia el derecho al voto en las elecciones y consultas populares de carácter municipal o distrital."
+    },
+    {
+     "date": "2006-03-29",
+     "instrument": "Corte Constitucional, Sentencia C-238-06",
+     "article": "Art. 4 (проект)",
+     "kind": "ruling",
+     "what_changed": "Declared inexequible the Parágrafo 2 of the draft law (Ley 1070). The final law retained only Parágrafo 1 of Art. 4 (Registraduría inscription in separate lists).",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1070_2006.html",
+     "passage": "PARÁGRAFO 2o. <Parágrafo INEXEQUIBLE>"
+    },
+    {
+     "date": "2006-07-31",
+     "instrument": "Ley 1070 de 2006",
+     "article": "Arts. 1-7",
+     "kind": "enacted",
+     "what_changed": "Grants resident foreigners the right to vote in municipal/district and Juntas Administradoras Locales elections and municipal/district popular consultations, subject to residency visa, 5 years' continuous residence, CE Residente, registration in the electoral register and absence of disqualifications.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=20871",
+     "passage": "Artículo 1°. Los extranjeros residentes en Colombia podrán votar en las elecciones y consultas populares de carácter municipal y distrital, del último lugar donde hayan fijado su domicilio."
+    }
+   ],
+   "repealed_search": "Before Ley 1070 de 2006 (in force 2006-07-31) and 1 January 2000, no implementing law existed; the 1991 Constitution Art. 100 only conferred the power on the legislature. An earlier (non-existent) statutory right was searched in electronic senado/funcionpublica sources and none was found — so the 2000 answer is the constitution-only situation, not a repealed right.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "Sentencia C-238-06",
+     "date": "2006-03-29",
+     "general_rule": false,
+     "read_in_full": false,
+     "later": "none found",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1070_2006.html"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Registraduría Nacional del Estado Civil - Los extranjeros con visa de residentes en Colombia pueden inscribirse y votar (2019)",
+     "url": "https://www.registraduria.gov.co/Los-extranjeros-con-visa-de-residentes-en-Colombia-pueden-inscribirse-y-votar.html",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Ciudadanos extranjeros residentes en Colombia podrán votar a las municipales de 2015 (Grupo Hispanocolombiano)",
+     "url": "https://grupohispanocolombiano.com/relaciones-internacionales/ciudadanos-extranjeros-residentes-en-colombia-podran-votar-a-las-municipales-de-2015/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Balance de las elecciones de autoridades locales, octubre 30 de 2011 (Registraduría)",
+     "url": "https://www.registraduria.gov.co/IMG/pdf/separata_elec2011.pdf",
+     "year": 2011,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 1070 de 2006 and the Constitución 1991 were read directly; its version history (no amendments found in 2000-2020; only the inexequible Parágrafo 2) is recorded. 2000 and 2005 practice is undocumented; 2010/2015 practice rests on election notices and the Registraduría's 2011/2015 inscription process, with no turnout numbers — confidence medium-low.",
+   "sources_opened": [
+    {
+     "title": "Ley 1070 de 2006 - Gestor Normativo - Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=20871"
+    },
+    {
+     "title": "Leyes desde 1992 - Ley 1070 de 2006 - Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1070_2006.html"
+    },
+    {
+     "title": "Compilación jurídica de la Cancillería - Constitución Política de Colombia",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm"
+    },
+    {
+     "title": "Registraduría - Los extranjeros con visa de residentes pueden inscribirse y votar (2019)",
+     "url": "https://www.registraduria.gov.co/Los-extranjeros-con-visa-de-residentes-en-Colombia-pueden-inscribirse-y-votar.html"
+    },
+    {
+     "title": "Grupo Hispanocolombiano - Ciudadanos extranjeros residentes en Colombia podrán votar a las municipales de 2015",
+     "url": "https://grupohispanocolombiano.com/relaciones-internacionales/ciudadanos-extranjeros-residentes-en-colombia-podran-votar-a-las-municipales-de-2015/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer of 'No right to vote in any election' (and 'Does Not Apply' implementation) is wrong for 1 January 2020: Ley 1070 de 2006 is in force since 2006-07-31 and grants resident foreigners the right to vote in local/district elections; the MRD itself answers 'No right to vote in any election' — over-reading the national (presidential/congressual) ban. Implementation is also 'Does Not Apply', but the right is exercised (2015 and 2019 elections), so the MRD rating should be 'Sometimes'-'Usually'.",
+   "confidence": "medium",
+   "notes": "The starting answer conflates the national ban (no national elections) with the local right. Pre-2006: no implementing law → no right. Implementation 2000/2005: Does Not Apply (no right existed). 2010/2015: Sometimes. 2020: right exists; MRD's rating is under-stated."
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Constitución Política Art. 99 (in force since 1991-07-04) provides: 'La calidad de ciudadano en ejercicio es condición previa e indispensable para ejercer el derecho de sufragio, para ser elegido y para desempeñar cargos públicos que lleven anexa autoridad o jurisdicción.' Foreigners do not have Colombian citizenship (ejercicio); no constitutional/statutory exception grants foreigners standing for election anywhere. No practice evidence for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged since 1991; Ley 1070 de 2006 only concerns voting, not standing. No exception or precedent granting foreigners candidacy. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Art. 99 unchanged and in force; no law in 2000-2020 grants foreigners the right to be elected. No practice evidence of foreign candidates (none documented)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Art. 99 unchanged and in force; Ley 1070 de 2006 does not cover candidacy. No practice evidence of foreign candidates."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia 1991, Art. 99",
+     "article": "Art. 99",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Art. 99",
+     "kind": "enacted",
+     "what_changed": "Constitution enacted; Art. 99 states that 'ciudadano en ejercicio' is required to be elected or hold public office carrying authority/jurisdiction — no exception for foreigners.",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm",
+     "passage": "ARTICULO 99. La calidad de ciudadano en ejercicio es condición previa e indispensable para ejercer el derecho de sufragio, para ser elegido y para desempeñar cargos públicos que lleven anexa autoridad o jurisdicción."
+    }
+   ],
+   "repealed_search": "Searched for any provision 2000-2020 granting foreigners the right to stand for election (constitutional reform, Law 134 de 1994 electoral system, Law 1070 de 2006): none found. Art. 99 has never granted it and no later act amended it.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "The Constitution Art. 99 text was read directly and was unchanged in 2000-2020 (no amendments found). 2000-2015 practice is undocumented (no foreign candidates documented).",
+   "sources_opened": [
+    {
+     "title": "Compilación jurídica de la Cancillería - Constitución Política de Colombia",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "The starting answer is correct: no provision in any year granting foreigners the right to stand for election was found. Constitution Art. 99 (1991) remains unamended."
+  }
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 18,
+  "searches": 10,
+  "reads": 8,
+  "out_tokens": 8648,
+  "peak_context": 27766,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 301
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/ley_1070_2006.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr003.html",
+   "find": "ARTICULO 99 | ARTICULO 96 | ALMARIO | voto"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=20871",
+   "find": null
+  },
+  {
+   "url": "https://www.ramajudicial.gov.co/documents/10228/1547471/CONSTITUCION-Interiores.pdf",
+   "find": "ARTÍCULO 99 | ARTÍCULO 100"
+  },
+  {
+   "url": "https://pdba.georgetown.edu/Constitutions/Colombia/colombia91.pdf",
+   "find": "ARTÍCULO 99 | ARTICULO 99 | derechos políticos | sufragio"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/constitucion_politica_1991.htm",
+   "find": "ARTÍCULO 99 | ARTICULO 99 | derechos políticos | voto"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1070_2006.html",
+   "find": null
+  },
+  {
+   "url": "https://www.registraduria.gov.co/Los-extranjeros-con-visa-de-residentes-en-Colombia-pueden-inscribirse-y-votar.html",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 1070 de 2006 voto extranjeros residentes Colombia",
+  "Constitución Política Colombia artículo 99 extranjeros elecciones",
+  "Ley 1070 de 2006 modificada por | derogada | versión",
+  "Constitución Política Colombia artículo 99 voto extranjeros text texto completo",
+  "\"Ley 1070\" inexequible parágrafo 2 C- | Corte Constitucional voto extranjeros",
+  "\"Ley 1070 de 2006\" modificada modificación",
+  "Ley 1453 de 2011 reforma constitucional artículo 99",
+  "Registraduría extranjeros residentes votos elecciones 2019 registro electoral total",
+  "extranjeros votaron elecciones municipales 2007 2011 2015 2019 Colombia",
+  "extranjeros votaron elecciones municipales 2011 o 2015 Colombia Registraduría"
+ ]
+}

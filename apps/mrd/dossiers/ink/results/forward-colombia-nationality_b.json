@@ -1,0 +1,210 @@
+{
+ "name": "forward-colombia-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2023": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993 (Law 43 of 1993), Art. 14",
+     "article": "Art. 14",
+     "enacted": "1993-02-01",
+     "history_read": "current_text_only",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Ley 2332 de 2023 (Law 2332 of 2023), Art. 34",
+     "article": "Art. 34",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "article": "Art. 34",
+     "kind": "replaced",
+     "what_changed": "Ley 43 de 1993 was replaced and re-enacted; the dual-nationality rule was carried over into Art. 34 of Ley 2332 de 2023 ('La calidad de nacional colombiano no se pierde por el hecho de adquirir otra nacionalidad'), with the same substance as the former Art. 14 of Ley 43 de 1993 ('Los nacionales por adopción no están obligados a renunciar a su nacionalidad de origen'). No substantive change in the protection.",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm",
+     "passage": "ARTÍCULO 34. DOBLE NACIONALIDAD. La calidad de nacional colombiano no se pierde por el hecho de adquirir otra nacionalidad."
+    }
+   ],
+   "implementation_then_now": "The MRD's own rating, Effectively Always, carries over to 1 January 2026. No practice evidence on dual-nationality retention was located (no reports captured), so the rating is carried forward from the starting coding, not re-derived from practice. The law is unchanged in substance.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 43 de 1993 Art. 14 was read only via search snippets (its consolidated text was not opened); Ley 2332 de 2023 Art. 34 was read in full and confirmed identical in substance. No version history of Ley 43 was opened.",
+   "sources_opened": [
+    {
+     "title": "Ley 2332 de 2023 (cancilleria)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm"
+    },
+    {
+     "title": "Ley 2332 de 2023 (secretariasenado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    }
+   ],
+   "starting_answer_concern": "The starting citation names Ley 43 de 1993 Art. 14; that provision was repealed/replaced by Ley 2332 de 2023 (Art. 34) between the dates, and the protection should be cited to the new art. The protection answer is otherwise correct in substance. The 'Effectively Always' implementation rating has no located practice evidence — treat it as carried forward, not re-verified.",
+   "confidence": "medium",
+   "notes": "Dual nationality: unchanged in substance; the instrument changed."
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2023": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 2357 de 2020, Art. 16",
+     "article": "Art. 16",
+     "enacted": "2020-09-29",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Decreto 216 de 2021",
+     "article": "—",
+     "enacted": "2021-11-24",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Resolución 971 de 2021",
+     "article": "—",
+     "enacted": "2021-11-24",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "The starting coding relied on the PPT/ETPV route (Decreto 216 de 2021 / Resolución 971 de 2021) and no practice evidence for either date was located in this review. Implementation carried forward at 'Usually' for both dates. Between 1 January 2023 and 1 January 2026 several regularisation routes were added for irregularised migrants (e.g., the visa V – Visitante Especial of Res. 12509 de 2024 for Venezuelans, the PEP-Tutor of Decreto 1209 de 2024 / Res. 2451 de 2025), which tend to preserve or increase the opportunity to regularize, but none of these instruments was read in full here, so they are not recorded as events.",
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Neither Resolución 2357 de 2020 Art. 16 (regularisation) nor Decreto 216 de 2021 / Resolución 971 de 2021 was read in full — the cancilleria page blocked the search and the 2357 page was not opened. No dated event with a verifiable URL or passage is recorded for this indicator. Confidence is low on the provision history and the implementation rating.",
+   "sources_opened": [
+    {
+     "title": "Resolución 2357 de 2020 (search snippet)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting citation is weak: Resolución 2357 de 2020 Art. 16 was not verified (its content seems to concern migration obligations/sanctions, not regularization), and the starting answer cites provisions (Decreto 216 de 2021 / Resolución 971 de 2021, ETPV/PPT) that concern temporary protection for Venezuelans, not irregular migrant workers generally. The underlying answer is broadly correct because regularization routes exist (PPT/ETPV and later the Visitante Especial visa), but the cited provisions are not right. Implementation rating 'Usually' has no located supporting practice evidence.",
+   "confidence": "low",
+   "notes": "Answer unchanged; coverage of 'irregular migrant workers' is thin in the citation."
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022, Art. 80",
+     "article": "Art. 80",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Ley 2332 de 2023, Arts. 25-27",
+     "article": "Arts. 25-27",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "article": "Arts. 25-27",
+     "kind": "new_instrument",
+     "what_changed": "Creates a statutory regime guaranteeing citizenship to stateless persons: persons born abroad, domiciled in Colombia and recognised as stateless may apply free of charge for naturalisation after one year of domicile (art. 25), with facilitated naturalisation and an exemption from knowledge exams (art. 25, par.), extensions of nationality to minors (art. 26), and for minors recognised as stateless the nationality is granted by administrative act of adoption (art. 27), with ICBF representation for unaccompanied minors.",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm",
+     "passage": "ARTÍCULO 25. DE LA NATURALIZACIÓN Y SU COMPETENCIA. Las personas nacidas fuera del territorio nacional, radicadas en Colombia, a las que se haya reconocido la condición de persona apátrida de conformidad con la legislación vigente, podrán solicitar de manera gratuita la naturalización ante el Ministerio de Relaciones Exteriores, una vez hayan cumplido con el término de un (1) año de domicilio"
+    },
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023",
+     "article": "Arts. 1-75",
+     "kind": "amended",
+     "what_changed": "Regulates the statelessness recognition procedure and facilitated naturalisation (Ley 2136 de 2021 arts. 65-67), and modifies/adds to Resolución 5477 de 2022 (art. 22 modified, art. 80 repealed by art. 75, art. 90 modified).",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+     "passage": "RESOLUCIÓN 10434 DE 2023 (Diciembre 28) ... Por la cual se reglamentan los artículos 65, 66 y 67 de la Ley 2136 del 4 de agosto de 2021, referentes al procedimiento para el reconocimiento de personas apátridas dentro del territorio colombiano y las facilidades para su naturalización"
+    }
+   ],
+   "implementation_then_now": "No practice evidence on stateless-person naturalisation was located in this review for either date — the starting coding rated Does Not Apply (no protection). As of 2026 the protection exists in law (Arts. 25-27 Ley 2332 de 2023, implemented by Res. 10434 de 2023) but no practice evidence of applications or grants was located; rate Rarely with low confidence.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 2332 de 2023 arts. 25-27 and Res. 10434 de 2023 were read in full. The cited Resolución 5477 de 2022 art. 80 was not itself read (search snippet only); its repeal in Res. 10434 is per the task list, not independently verified in the text. No practice sources located.",
+   "sources_opened": [
+    {
+     "title": "Ley 2332 de 2023 (cancilleria)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm"
+    },
+    {
+     "title": "Ley 2332 de 2023 (secretariasenado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    },
+    {
+     "title": "Resolución 10434 de 2023 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632"
+    }
+   ],
+   "starting_answer_concern": "The starting answer says 'No protection' and cites Res. 5477 art. 80 (a stateless Migrant Visa route). The protection was nonetheless evolving; by 1 January 2023 the starting answer was arguably 'No' for citizenship (the visa was only a residency route, not naturalisation) — fine as stated, but the citation's cited art. 80 was repealed in Dec 2023. The new protection (Ley 2332 arts. 25-27) is real and reaches the indicator.",
+   "confidence": "medium",
+   "notes": "Core change: stateless-person citizenship protection was created in the window (Ley 2332 arts. 25-27; Res. 10434 de 2023)."
+  }
+ },
+ "meta": {
+  "turns": 7,
+  "calls": 10,
+  "searches": 5,
+  "reads": 5,
+  "out_tokens": 6779,
+  "peak_context": 26997,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 95
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "Artículo 34 | doble nacionalidad | apátrida | stateless | apátrida | naturalización | hijo | menor de edad"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 16 | regularización"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2332_2023.htm",
+   "find": "Artículo 34 | Doble nacionalidad | apátrida | persona apátrida"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": "apátrida | facilidades | naturalización | procedimiento"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": "Artículo 75 | derogad | 87 | estado | estado | Visa R – Refugiado | apátrida | 80"
+  }
+ ],
+ "searches": [
+  "Ley 2332 de 2023 nacionalidad artículo 34 doble nacionalidad",
+  "Resolución 2357 de 2020 Migración Colombia regularización artículos",
+  "Ley 2332 de 2023 apátrida carta de naturaleza facilitado",
+  "Ley 43 de 1993 artículo 14 doble nacionalidad texto",
+  "Resolución 2357 de 2020 artículo 16 regularización"
+ ]
+}

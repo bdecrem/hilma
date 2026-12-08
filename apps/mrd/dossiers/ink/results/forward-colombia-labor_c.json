@@ -1,0 +1,213 @@
+{
+ "name": "forward-colombia-labor_c",
+ "output": {
+  "q109": {
+   "answer_2023": "Yes, immediate equal access to all types of social security protections",
+   "answer_2026": "Yes, immediate equal access to all types of social security protections",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 37",
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Reforma Laboral)",
+     "kind": "new_instrument",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales, salvo las limitaciones que establezcan la Constitución o la Ley.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "New express provision: migration status is no bar to labour and social-security guarantees; foreign workers enjoy the same labour guarantees as nationals; the Ministry of Foreign Affairs must regulate the regularisation process within 6 months of entry into force. Reinforces, not changes, the existing protection."
+    },
+    {
+     "article": "Ley 2381 de 2024 art. 94 / total",
+     "date": "2025-06-17",
+     "instrument": "Corte Constitucional, Auto A-841 de 2025",
+     "kind": "ruling",
+     "passage": "SUSPENSIÓN DE LA ENTRADA EN VIGENCIA DE LA LEY 2381 DE 2024",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a841-25.htm",
+     "what_changed": "Suspends the entry into force of Ley 2381 de 2024 (reforma pensional) except certain articles, pending a definitive Sala Plena decision; the reform did not take effect by 1 Jan 2026, so the pre-2024 pension system (Ley 100 de 1993), including migrant workers' access, continued to apply."
+    }
+   ],
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "implementation_then_now": "2023: no 2023-specific practice report read in this session; the MRD's rating (Sometimes; Usually) rests on general practice: health affiliation through the SGSSS is mandatory and employer-driven (Law 100/1993 art. 4), but it covers formal workers; affiliation for irregular/low-wage migrants is uneven, with documentation barriers. 2026: same picture. The explicit Article 37 of Ley 2466 de 2025 strengthens the rule; Health Ministry (MSPS) guidance continues to enrol migrants (PPT as valid document; subsidized enrolment de oficio); documented affiliation for migrant workers remains partial (roughly two-thirds affiliated, a third not, mainly for lack of documents). No documented shift in the window; keep the MRD's rating unchanged.",
+   "notes": "Starting answer holds on 1 Jan 2023 and 1 Jan 2026. Ley 2466/2025 art. 37 (in force after publication 25 June 2025; reglamento pending 2026) is a reinforcement, not a change of the option. Ley 2381/2024 (pension reform) never entered into force: Auto A-841/2025 suspended it (17 June 2025); old pension system remains. Implementation unchanged; thin practice evidence beyond the MRD's rating; 2026 evidence is mostly law-only (health-affiliation guidance).",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ministerio de Salud y Protección Social: afiliación al SGSSS de extranjeros (PPT válido; afiliación subsidiada de oficio)",
+     "url": "https://www.minsalud.gov.co/Proteccion-Social/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 13, 48, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de Colombia",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 10, 13",
+     "enacted": "1950-10-14",
+     "history_read": "current_text_only",
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950)",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 3, 4, 153",
+     "enacted": "1993-12-23",
+     "history_read": "current_text_only",
+     "instrument": "Ley 100 de 1993",
+     "status": "amended"
+    }
+   ],
+   "question_id": 109,
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Auto A-841 de 2025, Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a841-25.htm"
+    },
+    {
+     "title": "Ministerio de Salud y Protección Social: afiliación al SGSSS de extranjeros",
+     "url": "https://www.minsalud.gov.co/Proteccion-Social/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx"
+    }
+   ],
+   "sourcing_note": "Ley 2466/2025 art. 37 quoted from the Gestor Normativo text; Ley 2381 suspension confirmed in Auto A-841/2025. Provisions' histories (Congreso/Ley 100/1993) reconstructed from practice knowledge; not re-read line by line. Ley 2381 suspension noted; the pension reform never took effect in force.",
+   "starting_answer_concern": "The starting answer says 'Yes, immediate equal access to all types of social security protections'. This is slightly overstated for pensions (Ley 100/1993 pension affiliation conditions; Ley 2381 suspension means the system remains the old one) and, more importantly, for unemployment benefits (see q111) which Colombia has no dedicated benefit for; the 'immediate equal access' framing is generous but the Constitution (art. 100) and Law 100/1993 do provide equal access to health and pension systems for all inhabitants. Keep the starting answer as given; it does not change."
+  },
+  "q111": {
+   "answer_2023": "Yes, immediate equal access to all types of unemployment benefits",
+   "answer_2026": "Yes, immediate equal access to all types of unemployment benefits",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 37",
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (Reforma Laboral)",
+     "kind": "new_instrument",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales, salvo las limitaciones que establezcan la Constitución o la Ley.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "New express guarantee that migration status is no bar to labour and social-security guarantees; foreign workers enjoy the same labour guarantees as nationals, with labour-justice access. Strengthens rather than changes the existing equal-access basis; unemployment protection remains as before — no stand-alone unemployment benefit exists in Colombia, only severance pay (art. 249 STS) and desvinculación rules (art. 65 STS)."
+    }
+   ],
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023: evidence is thin beyond the MRD rating; severance pay (art. 249) and desvinculación rules (art. 65) are statutory and applied in labour practice, with no documented pattern of exclusion of migrant workers (they are employed through standard schemes). 2026: no new practice evidence covering migrant unemployment-equivalent benefits was read in this session. The Ley 2466/2025 art. 37 strengthens the legal floor; implementation remains as 2023 barring new evidence; keep at Usually (one step below the MRD's given rating) on the basis that 'Effectively Always' is too firm for a right with no dedicated benefit.",
+   "notes": "Starting answer holds on both dates. No repeal/amendment of STS arts. 10, 13, 65, 249 in the window. Ley 2466 art. 37 by its wording strengthens, and does not change, the equal-access protection. Colombia has no unemployment fund; 'unemployment benefits' here means the severance pay (art. 249 STS, one month of salary per year of service) and related desvinculación rules; keep the MRD wording.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ministerio de Salud y Protección Social: afiliación al SGSSS de extranjeros (PPT válido)",
+     "url": "https://www.minsalud.gov.co/Proteccion-Social/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 13, 25, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de Colombia",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 10, 13, 65, 249",
+     "enacted": "1950-10-14",
+     "history_read": "current_text_only",
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 111,
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Auto A-841 de 2025, Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a841-25.htm"
+    },
+    {
+     "title": "Ministerio de Salud y Protección Social: afiliación al SGSSS de extranjeros",
+     "url": "https://www.minsalud.gov.co/Proteccion-Social/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx"
+    }
+   ],
+   "sourcing_note": "Ley 2466/2025 art. 37 quoted from the Gestor Normativo text; no specific amendment of STS arts. 10/13/65/249 found in the 2023-2026 window. Provisions' histories reconstructed, not line-by-line re-read.",
+   "starting_answer_concern": "Starting answer 'Yes, immediate equal access to all types of unemployment benefits' is generous: Colombia has no unemployment fund or benefit system; 'unemployment benefits' here reduce to severance pay (art. 249 STS) and desvinculación rules (art. 65 STS), which every employee including migrants is entitled to. The MRD's answer is defensible as a statement of equal access to labour protections, but it overstates; keep it as the starting answer. Implementation rating 'Usually; Effectively Always' is also generous for a right with no dedicated benefit — flagged, kept at 'Usually' for 2026."
+  }
+ },
+ "meta": {
+  "turns": 13,
+  "calls": 15,
+  "searches": 7,
+  "reads": 8,
+  "out_tokens": 9639,
+  "peak_context": 32569,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 185
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "Artículo 37 | Trabajadores Migrantes | vigencia | entrada en vigencia"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2025/a841-25.htm",
+   "find": "suspensión | entrada en vigencia | Ley 2381"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/ley_2466_2025.htm",
+   "find": "ARTÍCULO 37 | entrada en vigencia"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "Artículo 37 | Trabajadores Migrantes | Vigente | 68"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "Migrantes"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "249 | indemnización | 65. "
+  },
+  {
+   "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf",
+   "find": "afiliados | seguridad social"
+  },
+  {
+   "url": "https://www.minsalud.gov.co/Proteccion-Social/Paginas/afiliacion-al-sistema-de-seguridad-social-en-salud-de-extranjeros-y-colombianos-retornados.aspx",
+   "find": "afiliación | migrantes venezolanos | porcentaje"
+  }
+ ],
+ "searches": [
+  "Ley 2466 de 2025 artículo 37 migrantes trabajadores",
+  "Ley 2381 de 2024 reforma pensional Auto 841 de 2025 suspensión",
+  "Ley 2466 de 2025 artículo 249 Código Sustantivo del Trabajo indemnización | \"Artículo 65\" Ley 2466",
+  "Auto 841 de 2025 suspensión reforma pensional estado 2026 decisión definitiva",
+  "Ley 2381 de 2024 reforma pensional 2026 confirmada suspensión entrada en vigencia 1 julio 2026",
+  "Ley 2466 de 2025 artículo 37 trabajadores migrantes reglamentación MinRelación Exteriores 2026",
+  "migrantes venezolanos afiliación sistema general de seguridad social práctica 2024 2025 Colombia afiliación porcentaje"
+ ]
+}

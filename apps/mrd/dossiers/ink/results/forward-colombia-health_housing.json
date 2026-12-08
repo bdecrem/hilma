@@ -1,0 +1,237 @@
+{
+ "name": "forward-colombia-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "past_versions": "not_available",
+   "provisions": [
+    {
+     "instrument": "Decreto 780 de 2016 (Decreto Único Reglamentario del Sector Salud y Protección Social)",
+     "article": "Art. 2.5.3.2.2",
+     "enacted": "2016",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 3015 de 2017",
+     "article": "N/A",
+     "enacted": "2017",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Decreto 064 de 2020",
+     "article": "N/A",
+     "enacted": "2020",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Resolución 1178 de 2021",
+     "article": "N/A",
+     "enacted": "2021",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-05-19",
+     "instrument": "Ley 2294 de 2023 (Plan Nacional de Desarrollo 2022-2026 'Colombia Potencia Mundial de la Vida')",
+     "article": "Art. 154 (art. 67 lit. j) Ley 1753 de 2015 / art. 198 Estatuto Orgánico del Sistema Financiero)",
+     "kind": "enacted",
+     "what_changed": "Adds a co-financing rule: the Nation co-finances health care for unaffiliated migrants, using surpluses from art. 67 lit. j) of Ley 1753 de 2015 and art. 198 of the Estatuto Orgánico del Sistema Financiero; funds go to ADRES and are assigned by the Ministry of Health (MinSalud) to departments and districts. It does not change the core rule that non-emergency services require affiliation.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=142257",
+     "passage": "ARTÍCULO 154. COFINANCIACIÓN DE LA ATENCIÓN EN SALUD DE LA POBLACIÓN MIGRANTE. La Nación cofinanciará las atenciones en salud de la población migrante no afiliada; para el efecto, se destinarán los excedentes de los recursos de que trata el literal j) del artículo 67 de la Ley 1753 de 2015 así como los excedentes de los recursos de que trata el artículo 198 del Estatuto Orgánico del Sistema Financiero, con corte a 31 de diciembre de cada vigencia. Estos recursos se incorporarán en el presupuesto de la Administradora de Recursos del Sistema General de Seguridad Social -ADRES- de la siguiente vigencia y serán asignados por el Ministerio de Salud y Protección Social a los departamentos y distritos, quienes los ejecutarán en cumplimiento del numeral 43.2.11 del artículo 43 y el artículo 45 de la Ley 715 de 2001. Esto podrá aplicarse una vez garantizado el aseguramiento en salud."
+    }
+   ],
+   "implementation_then_now": "Implementation is graded from documented practice: affiliation of Venezuelan migrants grew from 6,441 (Nov 2017) to 1.552.041 in 2024 (299,130 contributory; 1.252.911 subsidised), with >2.7 billones COP invested 2017-2024, and IPS paid 2.2 billones COP for unlinked migrants with 0.9 billones from the Government; in addition the Nation begins to co-finance care for unaffiliated migrants (Ley 2294/2023, art. 154) and the Ministry reported 1.5M+ migrants served by 2024. In 2023 affiliation was much lower and unaffiliated emergency care relied on IPS capacity; practice is broadly honoured but uneven, with gaps for non-Venezuelan/irregular groups. In 2026 this has improved (co-financing and ~1.5M affiliated), though the core gap remains: non-emergency services for unaffiliated and irregular migrants are not guaranteed by law.",
+   "practice_sources": [
+    {
+     "title": "MinSalud presenta logros en atención sanitaria a más de 1.5 millones de migrantes (Consultorsalud, 10 Dec 2024)",
+     "url": "https://consultorsalud.com/minsalud-logros-atencion-sanitaria-a-migrantes/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Afiliación de personas migrantes al Sistema de Salud — MinSalud, June 2024",
+     "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/PS/afiliacion-personas-migrantes-sistema-salud-junio-2024.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 2294 de 2023 (art. 154)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=142257"
+    },
+    {
+     "title": "Decreto 780 de 2016 (gestor normativo, art. 2.5.3.2.2 texto)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813"
+    },
+    {
+     "title": "Resolución 1271 de 2023 (verificación: reforma de anexos PILA, no de afiliación migratoria)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1271_2023.htm"
+    },
+    {
+     "title": "MinSalud logros sanitarios a migrantes (Consultorsalud)",
+     "url": "https://consultorsalud.com/minsalud-logros-atencion-sanitaria-a-migrantes/"
+    }
+   ],
+   "sourcing_note": "Version history of Decreto 780/2016 Art. 2.5.3.2.2 not opened; current text read only. SU-677/2017, T-298/2019, T-705/2017, T-210/2018, T-197/2010, T-246/2020, T-496/2020 and Resoluciones 3015/2017, 1178/2021, Decreto 064/2020 were not independently opened; the starting answer is kept as-is. Ley 2294 art. 154 was read in full. The June 2024 MinSalud affiliation PDF could not be parsed (pdftotext unavailable); practice evidence leans on the Consultorsalud report (read) and PDF snippets (second-hand).",
+   "starting_answer_concern": "The starting answer treats judicial recognition for irregular migrants (pregnant women, terminal/chronic illnesses) as part of the protection, which is reasonable, but it does not capture the Ley 2294/2023 art. 154 co-financing rule and it understates 2023-2026 growth of affiliation; also it does not say emergency care (Decreto 780, Art. 2.5.3.2.2) is universal. Those points are noted but the answer itself does not become more restrictive in 2023.",
+   "notes": "Ley 2294/2023 art. 154 is a new co-financing instrument (published 2023-05-19), not an amendment to Decreto 780. The leads list described Resolución 1271 de 2023 as an affiliation rule for Venezuelans, but the actual act (Diario Oficial 52.488, 14 Aug 2023) reformats Annexes 1,2,3 of Res. 2388/2016 (PILA); not relied on. Resolución 1823 de 2024 (24 Sep 2024) adopts a single affiliation form and was not read in full (PDF unavailable); not relied on as a change event.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "not_available",
+   "provisions": [
+    {
+     "instrument": "Decreto 1077 de 2015 (Decreto Único Reglamentario del Sector Vivienda, Ciudad y Territorio)",
+     "article": "Art. 2.1.1.6.9.1 (adicionado por Decreto 57 de 2021, art. 10)",
+     "enacted": "2021",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 51",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitutional Court, SU 016 de 2021",
+     "article": "N/A",
+     "enacted": "2021",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "The 2.1.1.6.9.1 subsidy is still being allocated in 2024-2025: MinVivienda resolutions (e.g. Res. 0926 de 2025, 0845 de 2025, 0711 de 2025, 1038 de 2025) assign housing-rental subsidies to migrant households under this provision, showing continued practice of regular+temporary migrant access (e.g. 74 subsidies in 2025; 432 in 2025; 30 in 2024). No 2023-2026 change in the rule itself was found; the same 'regular/temporary migrants only, irregular excluded' gap persists. 2023 implementation is inferred from the same trajectory (2024-2025 allocations); evidence is thin on the 2023 baseline specifically.",
+   "practice_sources": [
+    {
+     "title": "Resolución 0926 de 12 de noviembre 2025 — asignación de 432 subsidios familiares de vivienda para población migrante (MinVivienda)",
+     "url": "https://minvivienda.gov.co/sites/default/files/normativa/0926-2025.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Resolución 0845 de 2025 (Asignación de 74 subsidios familiares de vivienda – modalidad arrendamiento población migrante), MinVivienda",
+     "url": "https://minvivienda.gov.co/sites/default/files/normativa/0845-2025.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Decreto 1077 de 2015 — art. 2.1.1.6.9.1 (cancillería compilation)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1077_2015.htm"
+    },
+    {
+     "title": "Ley 2294 de 2023 (art. 154; no housing provision found, listed for context)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=142257"
+    }
+   ],
+   "sourcing_note": "No 2023-2026 amending act to Decreto 1077/2015 art. 2.1.1.6.9.1 was found (resolutions 0845/2025 and 0926/2025 apply it, not amend it). The provision's version history was not systematically parsed; current text read only. SU 016/2021 not opened; Constitution art. 51 not re-opened. No event recorded, which is consistent with 'no change'.",
+   "starting_answer_concern": "The starting answer is consistent with the record (regular/temporary migrants only; irregular excluded); its implementation rating of 'Sometimes; Usually' is reasonable given continued subsidy allocations but thin 2023-baseline evidence.",
+   "notes": "Articles 51 of the Constitution not re-opened; SU 016/2021 not opened in this session. Practice 2023 evidence relies on the 2024-2025 allocations and their direction, not on a 2023-specific document.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 18,
+  "searches": 8,
+  "reads": 10,
+  "out_tokens": 11671,
+  "peak_context": 34974,
+  "nudges": 1,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 163
+ },
+ "opened": [
+  {
+   "url": "https://normograma.sena.edu.co/docs/ley_2294_2023_pr004.htm",
+   "find": "ARTÍCULO 154"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813",
+   "find": "2.5.3.2.2"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=142257",
+   "find": "154"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1077_2015.htm",
+   "find": "2.1.1.6.9.1"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1077_2015.htm",
+   "find": "2.1.1.6.9.1"
+  },
+  {
+   "url": "https://www.minsalud.gov.co/Paginas/minsalud-destina-327-mil-millones-para-cubrir-deficit-de-los-prestadores-de-salud-por-atencion-medica-a-migrantes.aspx?ID=11683",
+   "find": null
+  },
+  {
+   "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/PS/afiliacion-personas-migrantes-sistema-salud-junio-2024.pdf",
+   "find": null
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_minsaludps_1271_2023.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1823-de-2024.pdf",
+   "find": null
+  },
+  {
+   "url": "https://consultorsalud.com/minsalud-logros-atencion-sanitaria-a-migrantes/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Decreto 780 de 2016 artículo 2.5.3.2.2 acceso a servicios de salud migrantes",
+  "Ley 2294 de 2023 artículo 154 salud migrantes",
+  "Decreto 1077 de 2015 \"2.1.1.6.9.1\" vivienda subsidio régimen transitorio",
+  "Resolución 1271 de 2023 salud afiliación migrantes venezolanos PPT",
+  "\"2.1.1.6.9.1\" modificación 2024 OR 2025 OR \"subsidio familiar de vivienda\" migrante",
+  "\"2.5.3.2.2\" modificación OR decreto 2024 OR decreto 2025",
+  "Colombia 2024 afiliación IPS población migrante cobertura salud informe Ministerio Salud",
+  "Resolución 1823 de 2024 formulario único afiliación SGSSS migrantes PT PPT salvoconducto CE"
+ ]
+}

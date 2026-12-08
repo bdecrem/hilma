@@ -1,0 +1,262 @@
+{
+ "name": "forward-colombia-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer_2023": "Yes (including irregular migrants)",
+   "answer_2026": "Yes (including irregular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, arts. 13, 44, 45, 67",
+     "article": "arts. 13, 44, 45, 67",
+     "enacted": "1991-07-07",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 146 de 1994 (ratifying ICMW), art. 30",
+     "article": "art. 30",
+     "enacted": "unknown",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto Único Reglamentario del Sector Educación (Decreto 1075 de 2015), arts. 2.3.3.1.2.1, 2.3.3.1.2.3",
+     "article": "arts. 2.3.3.1.2.1, 2.3.3.1.2.3",
+     "enacted": "2015-05-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Circular Conjunta 1 de 2017 / Circular Conjunta 16 de 2018",
+     "article": "full text",
+     "enacted": "2017",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-09-12",
+     "instrument": "Corte Constitucional, Sentencia T-356 de 2023",
+     "article": "s.s. (citas Art. 2.3.3.1.3.3 Decreto 1075 de 2015)",
+     "kind": "ruling",
+     "passage": "la falta de un documento de identificación válido en Colombia puede impedir que los migrantes venezolanos accedan al grado de bachiller y continúen su proceso de formación en el sistema educativo",
+     "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm",
+     "what_changed": "Holding that lack of a valid Colombian ID document (ability to get PPT) cannot block migrants/youth from graduating and from continuing education; the Court instó the Ministry of Education to issue guidelines facilitating access to higher and technical education for migrants. Does not amend any statute; sets a general rule of protection for migrant children and young people."
+    },
+    {
+     "date": "2023-11-21",
+     "instrument": "Circular 038 de 2023 (Ministerio de Educación Nacional)",
+     "article": "full text",
+     "kind": "new_instrument",
+     "passage": "Lineamientos para la atención educativa en los niveles de educación preescolar, básica, media y superior de la población migrante que garantice su acceso y permanencia – Socialización de la sentencia T-356 de 2023 de la Corte Constitucional",
+     "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/",
+     "what_changed": "New circular addressed to education authorities and institutions, instructing them to enrol and retain migrant students (preschool, basic, media and higher education) regardless of documentation status, following T-356/2023. Guidance instrument, not a statute."
+    }
+   ],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes; Usually",
+   "implementation_then_now": "On 1 January 2023 the practical position was mixed: free entry and enrolment existed in law and had been progressively enforced, but schools routinely required valid identification (PPT) before issuing diplomas/actas de grado, and migrant children were systematically treated as a special group. T-356/2023 and Circular 038/2023 (21 November 2023) then tightened the hand: authorities are now instructed to enrol and keep migrant children whatever their documentation. Post-2023 data confirm a sharp rise in enrolment (623,059 students in 2023; 609,160 through mid-2024, about 90% coverage of the 667,887 school-age migrant children), alongside persistent barriers in access to documentation and continuity. 2026 rating: clearer practice, but not fully reliable; sometimes/usually.",
+   "past_versions": "not_available",
+   "sourcing_note": "The consolidated Ley 146 de 1994, Decree 1075/2015 arts. 2.3.3.1.2.1/2.3.3.1.2.3 (read today) and T-356/2023 + Circular 038/2023 (read and quoted) are solid for the 2023-2026 window. Constitution arts. 13/44/45/67, circulars 1/2017 and 16/2018 and the Ley 146/1994 text were not read in this session; no amendment touching education access was recorded in the 2023-2026 window, so they are treated as unchanged, not as verified.",
+   "sources_opened": [
+    {
+     "title": "Corte Constitucional, Sentencia T-356 de 2023",
+     "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm"
+    },
+    {
+     "title": "Secretaría de Educación de Boyacá, Circular 038 del 21 de noviembre de 2023",
+     "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/"
+    },
+    {
+     "title": "Decreto 1075 de 2015, arts. 2.3.3.1.2.1 y 2.3.3.1.2.3 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913"
+    },
+    {
+     "title": "El Tiempo, 19.11.2024 – Estudiantes migrantes venezolanos en Colombia",
+     "url": "https://www.eltiempo.com/vida/educacion/en-seis-anos-los-estudiantes-migrantes-venezolanos-en-colombia-pasaron-de-ser-34-000-a-mas-de-600-000-3401252"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "El Tiempo (19.11.2024) – Estudiantes venezolanos en Colombia: cifras",
+     "url": "https://www.eltiempo.com/vida/educacion/en-seis-anos-los-estudiantes-migrantes-venezolanos-en-colombia-pasaron-de-ser-34-000-a-mas-de-600-000-3401252",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "confidence": "high",
+   "notes": "None.",
+   "starting_answer_concern": "Starting answer holds as of 1 January 2023; the 'Sometimes' implementation is of the coder's own wording, not an evidence-based rating; the real implementation story is in the El Tiempo 2024 data (~90% coverage) and Circular 038/2023, not in the citation."
+  },
+  "q127": {
+   "question_id": 127,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "answer_2026": "Yes (including irregular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, arts. 13, 67",
+     "article": "arts. 13, 67",
+     "enacted": "1991-07-07",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 860 de 2003, arts. 1-3",
+     "article": "arts. 1-3",
+     "enacted": "2003-04-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 30 de 1992, arts. 5, 14",
+     "article": "arts. 5, 14",
+     "enacted": "1992-08-22",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia T-068 de 2012",
+     "article": "full text",
+     "enacted": "2012-07-12",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-09-12",
+     "instrument": "Corte Constitucional, Sentencia T-356 de 2023",
+     "article": "s.s.",
+     "kind": "ruling",
+     "passage": "la falta de un documento de identificación válido en Colombia puede impedir que los migrantes venezolanos accedan al grado de bachiller y continúen su proceso de formación en el sistema educativo",
+     "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm",
+     "what_changed": "T-356/2023 held that a migratory-status or identification gap cannot block access to technical, technological or higher education for migrants/youth; the Court instó the Ministry of Education to issue guidelines facilitating access to higher education and technical education for migrants. Not overturning T-068/2012 but effectively extending the protection to irregular and undocumented migrants."
+    },
+    {
+     "date": "2023-11-21",
+     "instrument": "Circular 038 de 2023 (Ministerio de Educación Nacional)",
+     "article": "full text",
+     "kind": "new_instrument",
+     "passage": "Lineamientos para la atención educativa en los niveles de educación preescolar, básica, media y superior de la población migrante que garantice su acceso y permanencia",
+     "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/",
+     "what_changed": "Circular 038/2023 instructs higher-education institutions to admit and retain migrant students regardless of documentation status, extending access to higher education and technical/technological education to irregular migrants. Administrative guidance, not a statute; it is the enforcing mechanism of the T-356 ruling."
+    }
+   ],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "On 1 January 2023 there was no general mechanism for migrant-irregular learners to gain access: higher-education institutions typically required a valid Colombian identity document and, in practice, regularisation, making the protection unevenly applied. After T-356/2023 and Circular 038/2023, higher-education institutions are formally instructed to admit and retain migrants (including irregular) without requiring a valid ID, but no systematic enforcement data for higher education was produced in that window; available practice evidence covers basic/media (see 2024 SIMAT/Javeriana figures), not higher education. Rating remains Sometimes, evidence-limited.",
+   "past_versions": "not_available",
+   "sourcing_note": "T-068/2012, Ley 30/1992 arts. 5 and 14, Decreto 860/2003 arts. 1-3 and the Constitution were not read in this session; they are treated as unchanged (no amendment in the window) but marked 'not_found'/current_text_only rather than verified. T-356/2023 and Circular 038/2023 were read and quoted.",
+   "sources_opened": [
+    {
+     "title": "Corte Constitucional, Sentencia T-356 de 2023",
+     "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm"
+    },
+    {
+     "title": "Secretaría de Educación de Boyacá, Circular 038 del 21 de noviembre de 2023",
+     "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/"
+    },
+    {
+     "title": "Decreto 1075 de 2015, arts. 2.3.3.1.2.1 y 2.3.3.1.2.3 (Función Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913"
+    },
+    {
+     "title": "El Tiempo (19.11.2024) – Estudiantes migrantes venezolanos en Colombia",
+     "url": "https://www.eltiempo.com/vida/educacion/en-seis-anos-los-estudiantes-migrantes-venezolanos-en-colombia-pasaron-de-ser-34-000-a-mas-de-600-000-3401252"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Circular 038 de 2023, lineamientos para la educación superior de migrantes (law/guidance)",
+     "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El Tiempo (19.11.2024) – Estudiantes migrantes venezolanos en Colombia",
+     "url": "https://www.eltiempo.com/vida/educacion/en-seis-anos-los-estudiantes-migrantes-venezolanos-en-colombia-pasaron-de-ser-34-000-a-mas-de-600-000-3401252",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Higher-education-specific enforcement evidence (specific enrollment, admission and graduation for irregular migrants at university level) was not found in the window. The change in protection rests on the T-356/2023 holding and Circular 038/2023, not on a statute.",
+   "starting_answer_concern": "Starting answer is the correct 1-January-2023 position (regular-status requirement) but is stale for 1 January 2026: T-356/2023 and Circular 038/2023 extend access to migrants regardless of status. It is also built substantially on T-068/2012 (a tutela) rather than statute; the enforcing mechanism today is the MEN circular, not a statute."
+  }
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 15,
+  "searches": 7,
+  "reads": 8,
+  "out_tokens": 10042,
+  "peak_context": 34262,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 198
+ },
+ "opened": [
+  {
+   "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/Relatoria/2023/T-356-23.htm",
+   "find": "FALLO | DESCONCENTRACION | lineamientos | educación superior | Order"
+  },
+  {
+   "url": "https://www.mineducacion.gov.co/1780/articles-422283_recurso_02.pdf",
+   "find": "actos | lineamientos | educación superior | preescolar | básica | media | Resolución 0298"
+  },
+  {
+   "url": "https://cundinetapp.cundinamarca.gov.co/aplicaciones/gobernacion/centroDocumental/doc-educacion.nsf/0/429C9CFBF01F658305258A89005B123B/$FILE/Circular%20038%20de%202023%20Atencion_Poblacion_Migrante.pdf",
+   "find": "lineamientos | educación superior | preescolar | básica | media | Resolución 0298"
+  },
+  {
+   "url": "http://sedboyaca.gov.co/2023/11/29/circular-038-del-21nov2023-del-men-lineamientos-para-la-atencion-de-poblacion-migrante/",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913",
+   "find": "2.3.3.1.2.1 | 2.3.3.1.2.3 | migrantes"
+  },
+  {
+   "url": "https://www.javeriana.edu.co/pesquisa/estudiantes-venezolanos-en-colombia/",
+   "find": null
+  },
+  {
+   "url": "https://www.eltiempo.com/vida/educacion/en-seis-anos-los-estudiantes-migrantes-venezolanos-en-colombia-pasaron-de-ser-34-000-a-mas-de-600-000-3401252",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Sentencia T-356 de 2023 Colombia migrantes educación",
+  "Circular 038 de 2023 Ministerio de Educación migrantes acceso educación",
+  "\"Circular 038 de 2023\" Ministerio de Educación lineamientos población migrante texto",
+  "Decreto 1075 de 2015 \"2.3.3.1.2.1\" migrantes educación",
+  "Decreto 860 de 2003 Colombia educación superior extranjeros ingreso",
+  "migrantes niños educación Colombia registro matrícula 2024 2025 informe",
+  "educación superior migrantes venezolanos Colombia matrícula cifras 2024"
+ ]
+}

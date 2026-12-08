@@ -1,0 +1,525 @@
+{
+ "name": "forward-colombia-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.2.1 and 2.2.1.13.2.2 (expulsion)",
+     "enacted": "2015-05-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 89 de 2025 (replacing Decreto 1067 Libro 2 Parte 2 Título 3)",
+     "article": "Art. 2.2.3.1.1.7 and Art. 2.2.1.11.4.9 (salvoconducto)",
+     "enacted": "2025-01-25",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 089 de 2025",
+     "article": "Art. 1 (replaced Título 3) and art. 2 (salvoconducto SC)",
+     "kind": "replaced",
+     "what_changed": "Replaces the refugee-procedure title of Decreto 1067 de 2015 (which had held the refugee/non-refoulement framework) and modifies art. 2.2.1.11.4.9. No provision requiring a person to be advised of the possible availability of asylum before expulsion or prevented entry is added.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "ARTÍCULO 2.2.3.1.1.7. DEL PROCEDIMIENTO. El desarrollo del procedimiento de determinación de la condición de refugiado incluirá, entre otras, las siguientes fases: 1. Evaluación de la solicitud... 2. Realización de entrevista... 3. Evaluación de fondo... 4. Adopción de decisiones de trámite y de fondo... 5. Recursos de ley... 6. Notificaciones y comunicaciones"
+    }
+   ],
+   "implementation_then_now": "No rule requiring advice on asylum before expulsion exists on either date, so the protection is not implemented (Does Not Apply). The same holds in 2026: Decreto 89 de 2025 does not add any such advise-before-expulsion provision (it replaces refugee-procedure rules and the salvoconducto art. 2.2.1.11.4.9). Practice in 2024-2025 (T-060-25, inter-American practice, ~6,000 deportations/expulsions during the Petro government) shows that a person can be handed to a return flight without the state demonstrating a risk assessment or any mention of asylum. Implementation stays Does Not Apply.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia, cifras de deportaciones y expulsiones (Gobierno Petro)",
+     "url": "https://portal.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/actualidad-y-recursos/notas-de-prensa/detalle/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-realizo-casi-6000-deportaciones-y-expulsiones-durante-el-gobierno-petro",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Version history of Decreto 1067 de 2015 (expulsion sections) was read in the funcionpublica consolidated text (unchanged); Decreto 89 de 2025 was read explicitly for its entry-into-force date (1 July 2025) and for its omission of any asylum-advice provision. The expulsion articles 2.2.1.13.2.1/.2.2.1.13.2.2 were read as they stand today; no amending act in the window was found in the portals and searches.",
+   "sources_opened": [
+    {
+     "title": "Decreto 089 de 2025 (Bogotá)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica consolidated)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (No) is consistent with the text: the expulsion framework in Decreto 1067 de 2015 (arts. 2.2.1.13.2.1/2.2.1.13.2.2) contains no advise-of-asylum obligation, and Decreto 89 de 2025 does not add one. No change.",
+   "confidence": "medium",
+   "notes": "Decreto 89 de 2025 art. 2 changed salvoconducto SC-1 to include deportation/expulsion (30 days), which did not add any advisory right."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "provisions": [
+    {
+     "instrument": "Decreto 2840 de 2013 (compilado en Decreto 1067 de 2015, art. 2.2.3.1.6.20)",
+     "article": "Art. 32 (principio de no devolución a otro país)",
+     "enacted": "2013-12-06",
+     "history_read": "version_history",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Decreto 89 de 2025 (replacing Decreto 1067 Libro 2 Parte 2 Título 3)",
+     "article": "Art. 2.2.3.1.1.1 (condición de refugiado, para. c)",
+     "enacted": "2025-01-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 4, principio 11 (No Devolución) and Parágrafo 2 (medidas de deportación o expulsión no deben socavar el principio de no devolución)",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 089 de 2025",
+     "article": "Art. 1 (replacing Título 3) and art. 2 (art. 2.2.1.11.4.9 salvoconducto)",
+     "kind": "replaced",
+     "what_changed": "Decreto 89 de 2025 replaces the refugee-procedure title of Decreto 1067 de 2015 (originally Decreto 2840 de 2013) which carried the 'no se devolverá' provision (old art. 32, compiled as art. 2.2.3.1.6.20). The new title defines the refugee in art. 2.2.3.1.1.1, para. c, and does not add an express chain-refoulement ban; it retains non-refoulement against torture-risk returns.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "ARTÍCULO 2.2.3.1.1.1. CONDICIÓN DE REFUGIADO. ... c) Que haya razones fundadas para creer que estaría en peligro de ser sometida a tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición al país de su nacionalidad o, en el caso que carezca de nacionalidad, al país de residencia habitual."
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "General principles of non-devolución/chain refoulement",
+     "kind": "ruling",
+     "what_changed": "Ruling expressly states that the non-devolución principle includes the prohibition of indirect return (devolución en cadena) and applies 'sin importar su estatuto legal o condición migratoria', not only to refugee seekers. This states the general rule reaching chain refoulement as of 2026.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "passage": "En particular, el Estado debe respetar este principio, incluida la prohibición de devolución indirecta, sin importar su estatuto legal o condición migratoria en el país en que se encuentren. Se considera devolución en cadena (devolución indirecta) el retorno de una persona a un país o territorio desde donde será devuelta a un país donde su vida, libertad o integridad personal están en peligro."
+    }
+   ],
+   "implementation_then_now": "On 1 January 2023 there was no chain-refoulement ban in national law, so the protection is not implemented (Does Not Apply). From 2026, the constitutional court (T-060-25, 2025) holds the indirect-return prohibition to apply to all persons. Practice evidence (the same ruling and 2024-2025 records of ~6,000 deportations/expulsions; see T-060-25's finding that Migración Colombia failed to assess non-return risk for denied entrants) shows the protection is not routinely applied: officers still order returns/expulsions without adequate risk assessment, leaving compliance rare-to-sometimes. Newly in force Decreto 89 de 2025 does not add implementation guidance; registration/PPT/SC-2 practice documents risk assessments mainly for refugee seekers.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia, cifras de deportaciones y expulsiones",
+     "url": "https://portal.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/actualidad-y-recursos/notas-de-prensa/detalle/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-realizo-casi-6000-deportaciones-y-expulsiones-durante-el-gobierno-petro",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Ley 2136 de 2021, principio 11 (No Devolución)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+     "year": 2021,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decreto 89 de 2025 replaced the refugee-procedure title in 2025; its text and entry-into-force date (2025-07-01 per its art. 3) were read directly, and its omission of an express chain-refoulement clause is stated. The old Decreto 2840 de 2013 art. 32 was read in the medellin.gov.co compilation. T-060-25 (2025-02-17) was read directly for the general rule on indirect return. The starting citation's 'section 32 of Decreto 2840 de 2013' was confirmed (it is a provision on refugee-seekers; compiled as Decreto 1067 art. 2.2.3.1.6.20). Constitutional court rulings reach the situation only as of the ruling date.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2840 de 2013 (medellin.gov.co)",
+     "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2840_2013.htm"
+    },
+    {
+     "title": "Decreto 089 de 2025 (Bogotá)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "Ley 2136 de 2021 (Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    }
+   ],
+   "starting_answer_concern": "The starting 'No' for 2023 is consistent with the statutory text (Ley 2136 de 2021 art. 11 prohibits return to the dangerous country but does not expressly ban chain refoulement; the constitutional-court interpretation of indirect return postdates 2023). The starting answer (No) does not hold for 2026 once T-060-25 is applied as a general rule.",
+   "confidence": "medium",
+   "notes": "Chain-refoulement protection in 2026 rests on T-060-25 (a ruling) and Ley 2136 de 2021's principle 11 + its Parágrafo 2 (deportation/expulsion must not undermine no-return), not on an express statute. Flagged as ruling-based."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Código de Procedimiento Administrativo y de lo Contencioso Administrativo (Law 1437 de 2011)",
+     "article": "Arts. 47, 49",
+     "enacted": "2011-01-18",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020 (Migración Colombia)",
+     "article": "Arts. 1, 13, 18-20 (graduación de sanciones)",
+     "enacted": "2020-09-29",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 29",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.2.1 and 2.2.1.13.2.2",
+     "enacted": "2015-05-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "General principle of due process in migratory sanction proceedings",
+     "kind": "ruling",
+     "what_changed": "Ruling reaffirms that Migración Colombia must motivate the expulsion/deportation act and respect minimum due-process guarantees; does not change statutory law but sets the due-process standard. The provision text itself is unchanged.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "passage": "DERECHO AL DEBIDO PROCESO DE MIGRANTES-Autoridad migratoria está en la obligación de motivar adecuadamente acto administrativo que sanciona al extranjero con la medida de deportación o expulsión"
+    },
+    {
+     "date": "2025-01-25",
+     "instrument": "Decreto 089 de 2025",
+     "article": "Art. 2 (salvoconducto SC, art. 2.2.1.11.4.9)",
+     "kind": "amended",
+     "what_changed": "Decreto 89 de 2025 modifies art. 2.2.1.11.4.9 (salvoconducto), which covers deportation/expulsion departures, but does not change the expulsion framework or the due-process rules of Resolución 2357 de 2020 or Law 1437 de 2011.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "- Cuando el extranjero sea deportado o expulsado, salvo en los casos previstos en el artículo 2.2.1.13.2.2 del presente decreto, situación en la cual el extranjero deberá salir del país de manera inmediata. En el presente caso, el término de duración del Salvoconducto será de hasta por treinta (30) días calendario."
+    }
+   ],
+   "implementation_then_now": "2023: the protection is required by law (Law 1437/2011 arts. 47, 49; Resolución 2357/2020; Constitution art. 29). Documented practice (T-060-25 and T-357-25 in 2025; T-056-24, T-143-24 and T-166-24 family/regularity cases) shows persistent due-process breaches: expulsions issued without notice, adhesion/violation of defense, and inappropriate use of deportation for PPT applicants. Rating: Sometimes; Usually in 2023. 2026: same legal baseline (no amendments to Resolución 2357/2020 or Law 1437/2011), but the 2024-2025 ruling stream (T-357-25, T-060-25, T-187-25) documented more systematic misuse (deportations for PPT holders; summary proceedings; lack of defense). Rating unchanged: Sometimes; Usually. Migración Colombia reports ~6,000 expulsions/deportations in four years (2022-2026), with no published compliance study.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia, cifras de deportaciones y expulsiones (Gobierno Petro)",
+     "url": "https://portal.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/actualidad-y-recursos/notas-de-prensa/detalle/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-realizo-casi-6000-deportaciones-y-expulsiones-durante-el-gobierno-petro",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "The expulsion provisions of Decreto 1067 de 2015 (arts. 2.2.1.13.2.1/2.2.1.13.2.2) were read in the funcionpublica consolidated text; Decreto 89 de 2025 modified only art. 2.2.1.11.4.9 (salvoconducto), not the expulsion sections. Resolución 2357 de 2020 was not amended in the window (the only amending act found in searches was Resolución 971 de 2021, outside the window). Law 1437 de 2011 arts. 47, 49 and Constitución art. 29 are unamended in the window. T-357-25 (2025-08-28) was read for the due-process standard.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica consolidated)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 089 de 2025 (Bogotá)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "Sentencia T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes) and its rating 'Sometimes; Usually' are consistent with the text; the rating direction ('Sometimes; Usually' vs the MRD's reversed 'Usually; Sometimes') is a wording mismatch only. No substantive concern with the protection answer.",
+   "confidence": "high",
+   "notes": "No event changed the law; changes are in practice only (ruling stream) and are not reflected in the rating choice."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Código de Procedimiento Administrativo y de lo Contencioso Administrativo (Law 1437 de 2011)",
+     "article": "Arts. 47, 74",
+     "enacted": "2011-01-18",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020 (Migración Colombia)",
+     "article": "Art. 1 (obligaciones migratorias/procedimientos)",
+     "enacted": "2020-09-29",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 29",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "General due-process standard in migratory sanction proceedings",
+     "kind": "ruling",
+     "what_changed": "Ruling reaffirms the right to defense/reasons in sanction proceedings and that the administrative act must be motivate; does not amend Law 1437 de 2011 or Resolución 2357 de 2020.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "passage": "DERECHO DE CONTRADICCION Y DEFENSA DE MIGRANTES-Presupone que estos deben conocer y comprender el trámite en el que se encuentran involucrados"
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Procedural due process in expulsion/inadmisión",
+     "kind": "ruling",
+     "what_changed": "Ruling requires the person to be informed of the decision and of its administration; 'procédure migratoire' as administrative, mixed sanctionatorio/não sancionatorio; does not amend statutory text.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "passage": "Procedimiento migratorio: Los procedimientos migratorios son de carácter administrativo y pueden ser sancionatorios y no sancionatorios. Las autoridades administrativas sujetarán sus actuaciones a los procedimientos que se establecen en el CPACA"
+    }
+   ],
+   "implementation_then_now": "2023: an opportunity to submit reasons exists in law; administrative and judicial remedies (Law 1437 art. 74) and the administrative appeal in Resolución 2357 de 2020 (applied under the administrative due-process procedure) are available, but practice documented in 2024-2025 (T-357-25, T-060-25, T-511-25) shows notices often lacking, defense waived under pressure, and summary proceedings; rating: Sometimes; Usually. 2026: same legal baseline and the same documented practice — violations recorded in rulings; Migración Colombia reported ~6,000 expulsions/deportations in four years. Rating unchanged: Sometimes; Usually. No change in legal protection in either definitional sense.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia, cifras de deportaciones y expulsiones",
+     "url": "https://portal.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/actualidad-y-recursos/notas-de-prensa/detalle/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-realizo-casi-6000-deportaciones-y-expulsiones-durante-el-gobierno-petro",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Resolución 2357 de 2020 arts. 1, 13, 18-20 were not amended in the window (the only amending act found in searches was Resolución 971 de 2021, outside the window); Law 1437 de 2011 arts. 47 and 74 unchanged; Constitución art. 29 unchanged. Tiller-357-25 and T-060-25 were read for practice evidence.",
+   "sources_opened": [
+    {
+     "title": "Sentencia T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica consolidated)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes) and rating (the MRD itself notes 'Usually; Sometimes' reversed) are consistent with the text; rating wording order is a mismatch only.",
+   "confidence": "high",
+   "notes": "No statutory change; practice evidence shows repeated due-process/defense violations recorded by tutela rulings in 2024-2025."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 32,
+  "searches": 13,
+  "reads": 19,
+  "out_tokens": 16052,
+  "peak_context": 53349,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 370
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_uaemc_2357_2020.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.cpip.gov.co/wp-content/uploads/2022/05/RESOLUCION-2357-DE-29-SEPTIEMBRE-2020-SANCIONATORIA-1-1.pdf",
+   "find": null
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202020/UAEMC%20Resolucion%202357%20de%202020%20(Cumplimiento%20de%20obligaciones%20migratorias).pdf",
+   "find": null
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30054456",
+   "find": null
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": null
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "no | refoulement | expulsión | devolución | regreso | no será rechazado | diferir"
+  },
+  {
+   "url": "https://www.leyex.info/documents/leyes/2bf3352cf282566c04a72a57c921eac8.htm",
+   "find": "expulsión | infracción | recurso | artículo 13 | artículo 18 | artículo 1 "
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.2"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.2.4 | afectado con medida de expulsión | asilo"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "proteger | devolución | expulsar | inadmitir | no podrá | no se podrá | rechazo"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "expulsar | rechazar | regresar | no podrá ser rechazado | salvoconducto de permanencia | no es procedente"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_2840_2013.htm",
+   "find": "ARTÍCULO 32"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2840_2013.htm",
+   "find": "ARTÍCULO 32"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "DEVOLUCIÓN | devolución | expulsión | no se devolverá | regresar"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "no devolución | chain | refoulement | expulsión"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+   "find": "No Devolución | devolución indirecta | en cadena"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+   "find": "debido proceso | expulsión | sanción | Migración"
+  }
+ ],
+ "searches": [
+  "Resolución 2357 de 2020 Colombia expulsión sanción migrantes texto",
+  "Decreto 89 de 2025 Colombia refugiado título 3 libro 2 texto",
+  "Decreto 1067 de 2015 refugiado \"no\" \"expulsión\" o \"rechazado\" \"no será\" refugio sección 32 Decreto 2840",
+  "Resolución 2357 de 2020 modificada 2024 o 2025 expulsión",
+  "\"Resolución 2357 de 2020\" modificada OR derogada OR \"se modifica\" 2023 OR 2024 OR 2025",
+  "Decreto 1067 de 2015 artículo expulsión infracción extranjero \"2.2.1.13\" procedimiento",
+  "Decreto 2840 de 2013 \"sección 32\" OR \"artículo 32\" refugio \"no serán\" expulsión",
+  "Decreto 2840 de 2013 refugiado artículo \"no podrán ser\" expulsados",
+  "Colombia refugiado \"expulsado\" \"2.2.3.1\" Decreto 1067 no podrá ser expulsado",
+  "Decreto 2840 de 2013 Colombia \"artículo 32\" OR \"sección\" refugio expulsión",
+  "Decreto 089 de 2025 \"no devolución\" OR \"principio de no devolución\" refugiado",
+  "Ley 2136 de 2021 artículo 4.11 \"No se devolverá\" persona alguna",
+  "Colombian Migración Colombia deportaciones expulsiones 2024 estadística tutela"
+ ]
+}

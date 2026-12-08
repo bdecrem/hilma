@@ -1,0 +1,862 @@
+{
+ "name": "back2000-colombia-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2000: Constitution arts. 5, 13, 44 (1991) child rights + CRC as incorporated by Ley 12 de 1991 (CRC is incorporated/self-executing) and Decreto 2107 de 2001 (children as beneficiaries of visa; parental authorization for minors). No migrant-child practice documented for 2000 — Rarely, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2005: Constitution arts. 5, 13, 44; Ley 12 de 1991; Decreto 4000 de 2004 (in force Dec 2004; art. 53: children as beneficiaries of visas for spouse/parents/children dependent economically — read). Código de la Infancia Ley 1098 de 2006 NOT yet in force (published 2006-11-08, effective ~2007). Thin practice; Rarely."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2010: Constitution; Ley 12 de 1991 (CRC); Ley 1098 de 2006 (in force ~2007-05, read — best interest principle, arts. 1-11); Ley 1146 de 2007 (2007-07-10, children sexual-violence protection — read); Decreto 4000 de 2004 (beneficiaries incl. children); refugee regime Decreto 4503 de 2009. No documented migrant-child practice for 2010; Rarely."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "In force 1 Jan 2015: Código de la Infancia (2006), Ley 1146 de 2007, Decreto 834 de 2013 (2013-04-25, art. 9: beneficiaries incl. children and art. 33: cédula for minors — read), Decreto 2840 de 2013 (2013-12-06, art. 25: refugee family unit children — read). Migration flows begun rising (2014-2015); no ICBF-specific practice data found for 2015 alone; Rarely; Sometimes, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia (1991)",
+     "article": "Arts. 5, 13, 44",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 12 de 1991",
+     "article": "CRC incorporation",
+     "role": "cited",
+     "in_force": "1991-01-22 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 1098 de 2006",
+     "article": "Arts. 1-11",
+     "role": "cited",
+     "in_force": "2006-11-08 (effective 2007) to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Arts. 3, 4 (Integral Migratory Policy)",
+     "role": "cited",
+     "in_force": "2021-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 216 de 2021",
+     "article": "Art. 12",
+     "role": "cited",
+     "in_force": "2021-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Resolución 971 de 2021",
+     "article": "Arts. 25-35",
+     "role": "cited",
+     "in_force": "2021-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Arts. 11, 16",
+     "role": "cited",
+     "in_force": "2020-12-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Art. 93",
+     "role": "cited",
+     "in_force": "2022-07-22 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Arts. 7, 9, 33",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25 (refugee family unit)",
+     "role": "other_in_force",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53 (beneficiaries)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "minors (art. 17-18)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 4503 de 2009",
+     "article": "refugee procedure",
+     "role": "predecessor",
+     "in_force": "2009-11-19 to 2013-12-06",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 2450 de 2002",
+     "article": "refugee procedure",
+     "role": "predecessor",
+     "in_force": "2002-10-30 to 2009-11-19",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 1146 de 2007",
+     "article": "Art. 1 (prohibition of sexual violence to children)",
+     "role": "other_in_force",
+     "in_force": "2007-07-10 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53",
+     "kind": "enacted",
+     "what_changed": "Visas granted to spouse/companion, parents and children dependent economically — children as beneficiaries (no disability clause). Read: 'las visas ... podrán otorgarse ... en calidad de Beneficiario al cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero'.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+     "passage": "Las visas ... podrán otorgarse ... en calidad de Beneficiario al cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero, previa prueba del vínculo"
+    },
+    {
+     "date": "2006-11-08",
+     "instrument": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia)",
+     "article": "Art. 1 (Finalidad)",
+     "kind": "enacted",
+     "what_changed": "Best interest of all children (minors), regardless of nationality, is obligatory — children as holders of rights, not as 'foreigners'.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+     "passage": "ARTÍCULO 1o. FINALIDAD. Este código tiene por finalidad garantizar a los niños, a las niñas y a los adolescentes su pleno y armonioso desarrollo para que crezcan en el seno de la familia y de la comunidad"
+    },
+    {
+     "date": "2007-07-10",
+     "instrument": "Ley 1146 de 2007",
+     "article": "Art. 1",
+     "kind": "enacted",
+     "what_changed": "Sexual-violence prevention and integral care for children/adolescents.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669",
+     "passage": "Artículo 1°. Objeto. La presente ley tiene por objeto la prevención de la violencia sexual y la atención integral de los niños, niñas y adolescentes víctimas de abuso sexual"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Arts. 7, 9, 33",
+     "kind": "amended",
+     "what_changed": "Replaces Decreto 4000 de 2004 (art. 76); beneficiaries now include children over 25 with disability who cannot care for themselves. Read: 'Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad y no se pueda valer por sí mismo, será titular de visa en calidad de beneficiario'.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Podrá otorgarse visa en calidad de beneficiario al cónyuge, compañero(a) permanente, padres e hijos menores de veinticinco (25) años que dependan económicamente del titular ... Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad y no se pueda valer por sí mismo, será titular de visa en calidad de beneficiario"
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25",
+     "kind": "replaced",
+     "what_changed": "Refugee family unit: recognition extends to children and children over 25 with disability dependent on the refugee. Read passage.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "una vez otorgada la condición de refugiado, quien ha sido reconocido como tal, podrá presentar solicitud para que dicha condición se extienda a: 1. El cónyuge o compañero(a) permanente. 2. Los hijos menores de edad. 3. Los hijos mayores de edad hasta los 25 años, que dependan económicamente del refugiado. 4. Los hijos en condiciones de discapacidad de acuerdo con los preceptos de la legislación colombiana."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.9, 2.2.3.1.6.13",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834 de 2013 and Decreto 2840 de 2013; children and disability beneficiaries survive in compiled text.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.11.9. De los beneficiarios. Podrá otorgarse visa en calidad de beneficiario al cónyuge, compañero(a) permanente, padres e hijos menores de veinticinco (25) años ... Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad y no se pueda valer por sí mismo, será titular de visa en calidad de beneficiario"
+    }
+   ],
+   "repealed_search": "No repeal search needed: q3 answer stays Yes across the whole window; protection was never repealed (Código de la Infancia, Constitution, CRC and Decreto 834/1067 all remain in force).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "ICBF atiende a cerca de 59 mil niños y adolescentes venezolanos (ICBF, 2018)",
+     "url": "https://www.icbf.gov.co/noticias/icbf-atiende-cerca-de-59-mil-ninos-y-adolescentes-venezolanos",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Los 38 menores de edad migrantes que han fallecido bajo protección del ICBF (El Espectador, 2019)",
+     "url": "https://www.elespectador.com/investigacion/los-38-menores-de-edad-refugiados-migrantes-que-han-fallecido-bajo-cuidado-del-icbf/",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "See sourcing_note.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 (cancilleria)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5477_2022.pdf"
+    },
+    {
+     "title": "Ley 360 de 1997 (secretariasenado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0360_1997.html"
+    },
+    {
+     "title": "Decreto 834 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 2840 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Ley 1098 de 2006 (secretariasenado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html"
+    },
+    {
+     "title": "Ley 1146 de 2007 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669"
+    },
+    {
+     "title": "T-074 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-074-19.htm"
+    },
+    {
+     "title": "T-298 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-298-19.htm"
+    },
+    {
+     "title": "T-075 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-075-19.htm"
+    },
+    {
+     "title": "ICBF — 59 mil niños venezolanos (2018)",
+     "url": "https://www.icbf.gov.co/noticias/icbf-atiende-cerca-de-59-mil-ninos-y-adolescentes-venezolanos"
+    },
+    {
+     "title": "Ley 1257 de 2008 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34054"
+    },
+    {
+     "title": "Ley 1618 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081"
+    },
+    {
+     "title": "Ley 1719 de 2014 (search via cancilleria)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_1719_2014.htm"
+    },
+    {
+     "title": "Ley 12 de 1991 (search)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=10579"
+    }
+   ],
+   "starting_answer_concern": "The MRD 2020 citation rests on post-2020 provisions (Ley 2136 de 2021, Resolución 971 de 2021, Resolución 2357 de 2020 (entered force 2020-12), Resolución 5477 de 2022, Decreto 216 de 2021) that were not in force on 1 Jan 2020. The correct 2020 basis is constitutional + CRC + Código de la Infancia (Ley 1098 de 2006) + Decreto 1067 de 2015 art. 2.2.1.11.9 + Decreto 2840 de 2013 art. 25 + Ley 1146 de 2007. Answer Yes still holds; implementation Usually is supported by 2018-2019 ICBF data, thinner for 2015.",
+   "confidence": "low",
+   "notes": "Ley 12 de 1991 = CRC instrument; Ley 1098 de 2006 = Código de la Infancia y la Adolescencia. Decreto 4062 de 2011 (Migración Colombia) and Decreto 132 de 2014 (amends art. 7 of Decreto 834) are events in the window but are not relied on for this indicator."
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2000: Constitution art. 13 (equality), Ley 360 de 1997 (Ley 360: women victims of sexual violence; tort/access to justice) — all women benefit, migrants included. Ley 906 de 2004 not yet in force (in force 2005-01-01). No migrant-women practice documented; Rarely, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2005: Constitution art. 13; Ley 360 de 1997; Ley 906 de 2004 (in force Jan 2005, due process/accompaniment for women victims of violence — Ley 906 incorporated victim rights for women in conflict/violence). Ley 985 de 2005 (2005-08-26) NOT yet in force. Thin practice; Rarely."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2010: Constitution art. 13; Ley 360 de 1997; Ley 906 de 2004; Ley 1257 de 2008 (in force Dec 2008 — discrimination/violence against women, art. 1); Ley 1146 de 2007 (2007). No migrant-women practice documented; Rarely, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "In force 1 Jan 2015: Constitution art. 13; Ley 360 (1997), Ley 906 (2004), Ley 1146 (2007), Ley 1257 (Dec 2008), Ley 985 (Aug 2005 — trafficking, foreign victims included per Decreto 1069 de 2014 regulation), Ley 1719 de 2014 (June 2014 — access to justice for violent-sexual victims, prioritizing women/girls/adolescents). No migrant-women practice data found for 2015 specifically; Rarely; Sometimes."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 360 de 1997",
+     "article": "Arts. 2, 3 (sexual violence)",
+     "role": "cited",
+     "in_force": "1997-02-07 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 906 de 2004",
+     "article": "Art. 11 (victims)",
+     "role": "cited",
+     "in_force": "2005-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 1146 de 2007",
+     "article": "Art. 1",
+     "role": "cited",
+     "in_force": "2007-07-10 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1257 de 2008",
+     "article": "Arts. 1, 8",
+     "role": "cited",
+     "in_force": "2008-12-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1719 de 2014",
+     "article": "Arts. 1-5 (access to justice for violent-sexual victims)",
+     "role": "cited",
+     "in_force": "2014-06-18 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 985 de 2005",
+     "article": "Arts. 1-6 (trafficking of persons)",
+     "role": "cited",
+     "in_force": "2005-08-26 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 1069 de 2014",
+     "article": "trafficking regulation",
+     "role": "other_in_force",
+     "in_force": "2014-06-12 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 1066 de 2015",
+     "article": "interior sector compiled decree",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "immigration provisions",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 2 (Integral Migratory Policy)",
+     "role": "cited",
+     "in_force": "2021-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Sentencia T-074 de 2019",
+     "article": "",
+     "role": "other_in_force",
+     "in_force": "2019-02-25 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Sentencia T-298 de 2019",
+     "article": "",
+     "role": "other_in_force",
+     "in_force": "2019-06-28 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1997-02-07",
+     "instrument": "Ley 360 de 1997",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": " sexual-violence criminal-law regime revised; victims of sexual violence get access to justice and care. Women victims (incl. migrants) beneficiary.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0360_1997.html",
+     "passage": "ARTÍCULO 2o. <Decreto 100 de 1980 derogado por el 474 de la Ley 599 de 2000> El artículo 298 del Código Penal quedará así: ARTÍCULO 298. ACCESO CARNAL VIOLENTO."
+    },
+    {
+     "date": "2007-07-10",
+     "instrument": "Ley 1146 de 2007",
+     "article": "Art. 1",
+     "kind": "enacted",
+     "what_changed": "Sexual violence against minors — integral care and prevention.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669",
+     "passage": "Artículo 1°. Objeto. La presente ley tiene por objeto la prevención de la violencia sexual y la atención integral de los niños, niñas y adolescentes víctimas de abuso sexual"
+    },
+    {
+     "date": "2008-12-04",
+     "instrument": "Ley 1257 de 2008",
+     "article": "Art. 1",
+     "kind": "enacted",
+     "what_changed": "Discrimination/violence against women — prevention, public/private sphere, accessible justice for all women (incl. migrants).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34054",
+     "passage": "Artículo 1. Objeto de la ley. La presente ley tiene por objeto la adopción de normas que permitan garantizar para todas las mujeres una vida libre de violencia, tanto en el ámbito público como en el privado"
+    }
+   ],
+   "repealed_search": "No repealed protection found for before 2000; Ley 360 renewed via Ley 906 de 2004 and Ley 599 de 2000; nothing repealed before 2020 for this indicator.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-074/19",
+     "date": "2019-02-25",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "T-298/19 (2019-06-28); T-296/22 (2022, same precedent for migrant women health)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-074-19.htm"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-298/19",
+     "date": "2019-06-28",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "T-296/22 (2022)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-298-19.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ensuring public services for Venezuelan migrant women (UN Women, 2019)",
+     "url": "https://www.unwomen.org/en/news/stories/2019/7/feature-ensuring-public-services-for-venezuelan-migrant-women",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Americas: Unprotected: Gender-based violence against Venezuelan refugee women (Amnesty, 2022)",
+     "url": "https://www.amnesty.org/en/documents/amr01/5675/2022/en/",
+     "year": 2022,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers",
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Defensoría del Pueblo — feminicidios y violencia contra la mujer; migrant women rarely denounce (2019-2020)",
+     "url": "https://www.defensoria.gov.co/en/-/feminicidios-y-violencia-contra-la-mujer-no-dan-tregua-advierte-el-defensor-del-pueblo",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "See sourcing_note.",
+   "sources_opened": [
+    {
+     "title": "Ley 360 de 1997 (secretariasenado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0360_1997.html"
+    },
+    {
+     "title": "Ley 1257 de 2008 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34054"
+    },
+    {
+     "title": "Ley 1146 de 2007 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "T-074 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-074-19.htm"
+    },
+    {
+     "title": "T-298 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-298-19.htm"
+    },
+    {
+     "title": "T-075 de 2019 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-075-19.htm"
+    },
+    {
+     "title": "Ley 1719 de 2014 (search; cancilleria)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_1719_2014.htm"
+    },
+    {
+     "title": "Ley 1145 de 2007 (search; funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25670"
+    },
+    {
+     "title": "Ley 1618 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation includes Sentencia T-075/19 which I read and found to be an unrelated labor/procedural tutela ruling (ACCION DE TUTELA CONTRA PROVIDENCIAS JUDICIALES — executivo process), not a women-migrant ruling. The real migrant-woman health rulings cited are T-074/19 and T-298/19 (both read in full) and the real substantive protection is general gender-equality + violence-against-women law (Ley 360/906/1146/1257/1719/985), not migration-specific norms. Answer Yes still holds; implementation Sometimes rests on 2019-2020 practice; 2000-2015 dates carry thin evidence and Rarely.",
+   "confidence": "low",
+   "notes": "For q5, Ley 360 de 1997 is sexual-violence criminal law (not migration-specific); Ley 1146/2007 is about children (cited by MRD); Ley 906 de 2004 incorporates victims (incl. women) due-process and assistance rights."
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force 1 Jan 2000: Constitution art. 13 (equality) but NO disability-specific migration provision: Decreto 4000/2107 de 2001/2004 known to deal only with spouse/parent/child beneficiaries (no disability clause); Ley 1618 de 2013 not yet in force; Ley 1145 de 2007 not yet in force. Disability-in-migration: no specific protection."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force 1 Jan 2005: Decreto 4000 de 2004 (in force Dec 2004) — beneficiaries: spouse/companion, parents and children dependent economically, no disability-specific provision (read; no 'discapacidad' in Art. 53). No migration-specific disability protection."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force 1 Jan 2010: Decreto 4000 de 2004 (still in force — no disability provision, read); Ley 1145 de 2007 (Sistema Nacional de Discapacidad) in force since 2007-07-10 (general disability law, not migration-specific). Ley 1618 de 2013 not yet in force. No migration-specific disability protection; question properly answered 'No'."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "In force 1 Jan 2015: Decreto 834 de 2013 (in force 2013-04-25; art. 9 — children over 25 with disability as beneficiary visa holders — read), Decreto 2840 de 2013 (in force 2013-12-06; art. 25 — refugee family unit children with disability — read), Ley 1618 de 2013 (in force 2013-02-27, general disability rights law — read), Ley 1145 de 2007. No documented disability-specific migrant practice found for 2015; Rarely; Sometimes, low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "Art. 93",
+     "role": "cited",
+     "in_force": "2022-07-22 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 2/4",
+     "role": "cited",
+     "in_force": "2021-01-01 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 9 (disability beneficiary)",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25 (refugee family unit, disability)",
+     "role": "predecessor",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53 (beneficiaries, no disability clause)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "minors/beneficiaries",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 1145 de 2007",
+     "article": "Sistema Nacional de Discapacidad",
+     "role": "other_in_force",
+     "in_force": "2007-07-10 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 1618 de 2013",
+     "article": "Arts. 10-12 (disability rights)",
+     "role": "other_in_force",
+     "in_force": "2013-02-27 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2013-02-27",
+     "instrument": "Ley 1618 de 2013",
+     "article": "Art. 12",
+     "kind": "enacted",
+     "what_changed": "General disability rights law ('derechos de las personas con discapacidad'); obligations of Estado toward disability persons.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081",
+     "passage": "Artículo 12. Derecho a la protección social. Las personas con discapacidad tienen derecho a la protección social especial del Estado"
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 9",
+     "kind": "amended",
+     "what_changed": "Disability beneficiary provision added: children over 25 with disability who cannot care for themselves are visa holders.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Cuando el hijo mayor de veinticinco (25) años tenga una discapacidad y no se pueda valer por sí mismo, será titular de visa en calidad de beneficiario"
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 25",
+     "kind": "amended",
+     "what_changed": "Refugee family unit: recognition extends to refugee children AND children with disability dependent on the refugee.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "Los hijos en condiciones de discapacidad de acuerdo con los preceptos de la legislación colombiana"
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.11.9, 2.2.3.1.6.13",
+     "kind": "replaced",
+     "what_changed": "Compiles 834/2840; disability beneficiary and refugee disability-family provisions survive in compiled text.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.3.1.6.13. Aplicación del principio de unidad de la familia: 4. Los hijos en condiciones de discapacidad de acuerdo con los preceptos de la legislación colombiana."
+    }
+   ],
+   "repealed_search": "Disability-specific migration protection existed 2013-onward (Decreto 834 art. 9 / Decreto 2840 art. 25). Before 2000 and 2000-2013 there was NO disability-specific migration provision (Decreto 4000 de 2004 arts. 53, beneficiaries only with spouse/parent/child — read; Decreto 2107 de 2001 — not read). No repeal of disability provisions before 2020 (Decreto 1067 de 2015 compiled them). No protection existed 2000-2013; protection entered force 2013-04-25.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "See sourcing_note.",
+   "sources_opened": [
+    {
+     "title": "Decreto 834 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 2840 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Ley 1618 de 2013 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081"
+    },
+    {
+     "title": "Ley 1146 de 2007 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669"
+    },
+    {
+     "title": "Resolución 5477 de 2022 (cancilleria — Cloudflare blocked)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5477_2022.pdf"
+    },
+    {
+     "title": "Ley 1145 de 2007 (search via funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25670"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation rests on Resolution 5477 of 2022 art. 93 and Ley 2136 de 2021 — both post-2020 (not in force on 1 Jan 2020). The correct 2020 basis is Decreto 1067 de 2015 arts. 2.2.1.11.9 (beneficiary disability) and 2.2.3.1.6.13 (refugee disability family unit), plus Ley 1618 de 2013. Answer Yes still holds. Implementation Usually is thin: no disability-specific migrant practice documented at all — implementation should be Rarely; Sometimes at best.",
+   "confidence": "low",
+   "notes": "Ley 1145 de 2007 (Sistema Nacional de Discapacidad, 2007-07-10 — same DO as Ley 1146) is in force but not migration-specific; not read. Only Ley 1618 de 2013 (disability rights) is read. 2000-2010 answer No rests on: Constitution art. 13 only + Decreto 4000 de 2004 (no disability clause) + Decreto 2107 de 2001 (not read; no disability clause found)."
+  }
+ },
+ "meta": {
+  "turns": 35,
+  "calls": 41,
+  "searches": 18,
+  "reads": 23,
+  "out_tokens": 32693,
+  "peak_context": 61358,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 795
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
+   "find": "Artículo 93 | niños | discapacidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "discapacidad | menor | niño | refugiado | apátrida"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=25669",
+   "find": "objeto | niños | niñas | atención integral"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-074-19.htm",
+   "find": "general | mujer | prenatal | tutela | refugiada"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-298-19.htm",
+   "find": "general | salud | migrante | mujer | embarazo"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2019/t-075-19.htm",
+   "find": "violencia de género | mujer | migrante | refugiada | preferencial"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=29203",
+   "find": "Artículo 1 | interés superior | objeto"
+  },
+  {
+   "url": "https://www.icbf.gov.co/sites/default/files/codigoinfancialey1098.pdf",
+   "find": "Artículo 1 | interés superior | Artículo 5"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+   "find": "Artículo 1 | interés superior | Finalidad"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+   "find": "menor | beneficiario | discapacidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "Beneficiario | menor | discapacidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "Artículo 53"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4503_2009.htm",
+   "find": "menor"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+   "find": "menor | refugiado"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34166",
+   "find": "menor | beneficiario | discapacidad"
+  },
+  {
+   "url": "https://www.icbf.gov.co/noticias/icbf-atiende-cerca-de-59-mil-ninos-y-adolescentes-venezolanos",
+   "find": "2019 | 2018 | 2017"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_1146_de_2007_colombia.pdf",
+   "find": "mujer"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/1997_col_ley360.pdf",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0360_1997.html",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34054",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "discapacidad"
+  },
+  {
+   "url": "https://historico.presidencia.gov.co/prensa_new/decretoslinea/2001/octubre/08/dec2107082001.doc",
+   "find": "discapacidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081",
+   "find": "Artículo 1"
+  }
+ ],
+ "searches": [
+  "Resolución 5477 de 2022 Migración Colombia artículo 93 niños niñas discapacidad",
+  "Ley 360 de 1997 Colombia mujeres víctimas de violencia",
+  "Decreto 834 de 2013 niños discapacidad menores extranjeros protección",
+  "Ley 1146 de 2007 Colombia",
+  "Decreto 1069 de 2014 Colombia migración mujeres",
+  "Decreto 1066 de 2015 Colombia",
+  "Sentencia T-074 de 2019 Corte Constitucional mujer migrante verificación ret productiva",
+  "Ley 1719 de 2014 Colombia mujer",
+  "Ley 1098 de 2006 artículo 1 interés superior niño",
+  "Decreto 4000 de 2004 Colombia menores niños beneficiarios",
+  "Ley 1618 de 2013 Colombia discapacidad",
+  "Defensoría del Pueblo Colombia mujeres migrantes venezolanas violencia 2019",
+  "niñez migrante venezolana Colombia ICBF protección difícil cifras 2018 2019",
+  "personas con discapacidad migrantes internacionales Colombia protección",
+  "\"Ley 1145 de 2007\" Colombia Sistema Nacional de Discapacidad",
+  "Decreto 2107 de 2001 Colombia beneficiarios menores",
+  "Ley 1719 de 2014 \"días\" fecha de sanción",
+  "Ley 12 de 1991 Colombia"
+ ]
+}

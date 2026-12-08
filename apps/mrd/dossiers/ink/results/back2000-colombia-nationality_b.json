@@ -1,0 +1,466 @@
+{
+ "name": "back2000-colombia-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "Ley 43 de 1993 Art. 14 (in force 1993; the regime in force 1993-2023, including 2000 and 2020) plus Art. 22 (no loss of nationality through acquisition of another). Decreto Ley 2150 de 1995 (Dec 5, 1995) had amended Art. 14 to refer to adopción; the naturalized-citizen regime was already in force. No practice evidence was found for 2000; rating extrapolated, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "Same instrument (Ley 43 de 1993, Art. 14 and Art. 22) in force. Ley 962 de 2005 amended other articles (Arts. 3-38 area: prueba de nacionalidad, requisitos) but did not touch Art. 14. No practice evidence located for 2005; rating extrapolated from the MRD's 2020 rating, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "Same instruments. No amendment to Art. 14 in 2005-2010. No practice evidence located; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "Same instruments; Decreto 834/1067 migration regulation does not touch nationality. Ley 1588 de 2012 (Nov 2012) approves the stateless conventions but does not affect dual nationality. No practice evidence located; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993 (Ley 43 de 1993, por medio de la cual se establecen las normas relativas a la adquisición, renuncia, pérdida y recuperación de la nacionalidad colombiana)",
+     "article": "Art. 14 (Derecho del naturalizado a conservar su nacionalidad de origen)",
+     "role": "cited",
+     "in_force": "1993-02-01 to 2023-07-?? (derogated by Ley 2332 de 2023, outside window)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 43 de 1993",
+     "article": "Art. 22 (No se pierde la calidad de nacional colombiano)",
+     "role": "other_in_force",
+     "in_force": "1993-02-01 to 2023 (derogated by Ley 2332 de 2023, outside window)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 2150 de 1995 (Decreto 2150 de 1995)",
+     "article": "Art. 81 (sustitucion del texto del Art. 14 de la Ley 43 de 1993)",
+     "role": "predecessor",
+     "in_force": "1995-12-05 to 2023 (outside window start)",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ley 43 de 1993, Art. 14 and Art. 22 (functional texts)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+     "year": 1993,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 43 de 1993's version history was read on the Gestor Normativo (Ley 2332 de 2023 derogation and Decreto 2106 de 2019 modification noted; Art. 14 text in force 1993-2023 with one amendment from Dec 1995). No practice evidence was found for any of the four periods; implementation ratings for 2000-2015 are extrapolations marked 'usually' and flagged low confidence. The starting answer (MRD, 1 Jan 2020) is kept even though its citation is arguably overbroad (see starting_answer_concern).",
+   "sources_opened": [
+    {
+     "title": "Ley 43 de 1993 - Gestor Normativo - Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    }
+   ],
+   "starting_answer_concern": "Art. 14 as it stands (como modificado por el art. 81 del Decreto Ley 2150 de 1995) covers only 'los nacionales por adopción' - adoption nationals, not every naturalizing migrant. The MRD's answer 'Yes, all migrants' rests on a broad reading. Broader coverage can be argued from Art. 1/2 (nationality by birth) and Art. 22 (no loss of Colombian nationality through acquisition of another) plus the constitutional Art. 96, but these do not speak to a foreigner acquiring Colombian nationality who retains his origin nationality. The article is also sometimes read as only covering adoption, so keeping the MRD's starting answer but with this caveat.",
+   "confidence": "medium",
+   "notes": "Answer per MRD kept. Ley 962 de 2005 and Decreto 2106 de 2019 / Ley 1997 de 2019 amended other articles of Ley 43 de 1993 (Arts. 3, 2, 5, 25) but not Art. 14; not recorded as events."
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, there is no opportunity for irregular migrant workers to regularize",
+     "implementation": "Does Not Apply",
+     "basis": "No migration decree in force on 1 Jan 2000 with a standby regularization provision. The governing framework was the pre-2001 regime (Decreto 2268 de 1995 lineage, visas/control) which contains no standby regularization mechanism. Decreto 2107 de 2001 (oct 2001) later created the one-time window of Art. 163. No practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely",
+     "basis": "Decreto 4000 de 2004 (in force 1 Dec 2004) Art. 124: 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' This was a standby executive-order mechanism, seldom used; no specific regularization orders found for the period. Thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely",
+     "basis": "Decreto 4000 de 2004 Art. 124 in force (replaced in Apr 2013 by Decreto 834 de 2013 Art. 62). No specific regularization orders documented for 2010; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 Art. 62 (in force 25 Apr 2013): 'El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros.' Also, Ley 1465 de 2011 created the Sistema Nacional de Migraciones and Decreto 4062 de 2011 created Migración Colombia, the authority. Venezuelan migration began in 2015; Permiso Especial de Permanencia (2017) is outside this period. Practice evidence for 2015: rare. Lagedy low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Decreto 4000 de 2004 (Decreto 4000 de 2004, por el cual se dictan disposiciones sobre la expedición de visas, control de extranjeros y se dictan otras disposiciones en materia de migración)",
+     "article": "Art. 124 (regularización)",
+     "role": "other_in_force",
+     "in_force": "2004-11-30 (in force 2004-12-01) to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 834 de 2013 (Decreto 834 de 2013, disposiciones migratorias)",
+     "article": "Art. 62 (De la regularización)",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015 (Decreto Único Reglamentario del Sector Relaciones Exteriores)",
+     "article": "Art. 2.2.1.11.7.10 (De la regularización)",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001 (Decreto 2107 de 2001, visas/control/regularización)",
+     "article": "Art. 163 (regularización; one-time window for persons in irregular permanence at publication)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 5797 de 2017 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 1 (creación del Permiso Especial de Permanencia para venezolanos)",
+     "role": "other_in_force",
+     "in_force": "2017-07-25 to ~2021 (remplacd by Estatuto Temporal de Protección, Decreto 216 de 2021)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 163",
+     "kind": "enacted",
+     "what_changed": "Establishes the 2001-2004 migration regime; Art. 163 provides a one-time regularization window for foreigners who entered before 31 Dec 2000 and are in irregular permanence at publication.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 163. El extranjero que hubiese ingresado al país con anterioridad al treinta y uno (31) de diciembre de 2000 y se encuentre en permanencia irregular a la fecha de publicación del presente Decreto, podrá regularizar su situación migratoria en los términos y condiciones que se establecen en este Título."
+    },
+    {
+     "date": "2004-11-30",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 124 / Art. 125",
+     "kind": "amended",
+     "what_changed": "Replaces Decreto 2107 de 2001 (except Arts. 29-38 and partial Art. 28). Art. 124: standby regularization by government order. Art. 125 derogated the 2001 decree except surviving articles.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+     "passage": "Artículo 124. Derogado por el art. 76, Decreto Nacional 834 de 2013. El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 62 / Art. 76",
+     "kind": "amended",
+     "what_changed": "Replaces Decreto 4000 de 2004 (Art. 76). Art. 62 keeps the standby regularización by government order.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Artículo 62. De la regularización. El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.11.7.10",
+     "kind": "replaced",
+     "what_changed": "Compiles and repeals Decreto 834 de 2013 (and the refugee decree). Art. 2.2.1.11.7.10 keeps the standby regularización by government order.",
+     "url": "https://normograma.mincultura.gov.co/mincultura/compilacion/docs/decreto_1067_2015.htm",
+     "passage": "ARTÍCULO 2.2.1.11.7.10. DE LA REGULARIZACIÓN. El Gobierno Nacional, por razones de conveniencia, podrá en cualquier momento ordenar la regularización de extranjeros."
+    },
+    {
+     "date": "2017-07-25",
+     "instrument": "Resolución 5797 de 2017",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Creates the Permiso Especial de Permanencia (PEP), an irregular-migrant regularization for Venezuelan nationals meeting conditions, in force 2017-2021.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70183",
+     "passage": "Artículo 1°. Creación. Créase el Permiso Especial de Permanencia (PEP), el cual se otorgará únicamente a los nacionales venezolanos que cumplan con los siguientes requisitos: 1. Encontrarse en el territorio colombiano a la fecha de publicación de la presente resolución. 2. Haber ingresado al territorio nacional por Puesto de Control Migratorio habilitado con pasaporte..."
+    }
+   ],
+   "repealed_search": "Searched for a protection that existed between 2000 and 2020 and was repealed before 2020. Found: the one-time window of Decreto 2107 de 2001 Art. 163 (2001-2004) was replaced by the standby Art. 124 of Decreto 4000 de 2004; Decreto 834 de 2013 Art. 62 and Decreto 1067 de 2015 Art. 2.2.1.11.7.10 both preserve the government-order opportunity. No stand-alone regularization statute was repealed before 2020; the PEP of Resolución 5797 de 2017 continued until 2021 (Estatuto Temporal de Protección, Decreto 216 de 2021, outside window).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Resolución 5797 de 2017 (creación del PEP)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70183",
+     "year": 2017,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Decreto 834 de 2013 funcionpublica text (Art. 62)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "year": 2013,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decreto 4000 de 2004 Art. 124 confirmed in the current text with the 2013 repeal note (only current text read, not 2004-2013 original). Decreto 834 de 2013 Art. 62 read in force. 2017 Ans PEP read in full. No practice data located for 2000-2015.",
+   "sources_opened": [
+    {
+     "title": "Decreto 4000 de 2004 - Gestor Normativo - Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 - Gestor Normativo - Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 2107 de 2001 - Gestor Normativo - Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Resolución 5797 de 2017 - Alcaldía Mayor de Bogotá (Leyex)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70183"
+    },
+    {
+     "title": "Resolución 2357 de 2020 - Compilación SuperSalud",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation for the starting answer (Resolución 2357 de 2020, Art. 16) does not exist on 1 January 2020: it entered into force 22 October 2020. On 1 Jan 2020 the standing regularización opportunity rested on Decreto 1067 de 2015 Art. 2.2.1.11.7.10 (government order) and on Resolución 5797 de 2017 (PEP for Venezuelans). Resolución 2357 de 2020 Art. 16 concerns sanctioning (conmutación de la deportación por multa), not a standby opportunity; the MRD citation is loose. The starting answer (Yes) is nonetheless consistent on 1 Jan 2020, so it is kept.",
+   "confidence": "medium",
+   "notes": "Answer kept from MRD starting answer (1 Jan 2020). 2000 answer: no standby regularización provision under the pre-2001 regime (no decree with regularización en force Jan 2000). Implementation ratings are extrapolations; very little practice evidence."
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No domestic provision grants citizenship to stateless migrants: Ley 43 de 1993 Art. 1 guarantees nationality by birth to children in Colombia whose parent is domiciled; not a stateless-person clause. The 1954/1961 Conventions were neither approved nor ratified. Law-only; no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000. Decreto 2268 de 1995 / Decreto 4000 de 2004 lineage adds no stateless-person citizenship right. Law-only; no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000/2005. Ley 1588 de 2012 has not yet been enacted. Law-only; no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 1588 de 2012 was enacted (Nov 19, 2012) approving the 1954 and 1961 Conventions, but neither was ratified by Colombia until 7 Oct 2019, so they are not internal law as of 1 Jan 2015. Ley 43 de 1993 unchanged (Art. 1/2). No stateless recognition procedure in Colombia until Ley 2136 de 2021 (Art. 65)."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley 43 de 1993 (Ley 43 de 1993)",
+     "article": "Art. 1 (nacionalidad por nacimiento)",
+     "role": "other_in_force",
+     "in_force": "1993-02-01 to 2023-?? (derogated by Ley 2332 de 2023)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1588 de 2012 (aprobación de la Convención de 1954 y la Convención de 1961)",
+     "article": "Art. 1 de la Convención de 1961",
+     "role": "other_in_force",
+     "in_force": "2012-11-19 (ley de aprobación) to 2019-10-07 (ratificación) to today",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2012-11-19",
+     "instrument": "Ley 1588 de 2012",
+     "article": "--",
+     "kind": "enacted",
+     "what_changed": "Congress approves the 1954 Convention (status of stateless persons) and the 1961 Convention (reduction of cases of statelessness). Ratification is not yet deposited; conventions not in force domestically.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html",
+     "passage": "Por medio de la cual se aprueba la 'Convención sobre el Estatuto de los Apátridas', adoptada en Nueva York, el 28 de septiembre de 1954 y la 'Convención para reducir los casos de Apatridia', adoptada en Nueva York, el 30 de agosto de 1961."
+    },
+    {
+     "date": "2019-10-07",
+     "instrument": "Ministerio de Relaciones Exteriores (firma/deposito de instrumenta de ratificación)",
+     "article": "--",
+     "kind": "new_instrument",
+     "what_changed": "Colombia deposits the ratification instruments, making the 1954 Convention part of domestic law; the 1961 Convention's ratification is unverified.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=152632",
+     "passage": "Que el 7 de octubre de 2019, Colombia ratificó la 'Convención sobre el Estatuto de los Apátridas', adoptada en Nueva York, el 28 de septiembre de 1954."
+    }
+   ],
+   "repealed_search": "For the 2020 answer ('No'), searched for a protection that existed between 2000 and 2020 and was repealed before 2020. Found: nothing repealed before 2020; the 1954/1961 conventions were approved by Ley 1588 de 2012 but not ratified until 7 Oct 2019; Ley 43 de 1993 Art. 1's birth-based nationality was never repealed. No stateless-person citizenship protection existed in Colombia between 2000 and 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ley 1588 de 2012 (aprobación de convenciones)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html",
+     "year": 2012,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 1588 de 2012 read on the Senado portal. The 2019 ratification is confirmed by the 2023 Resolución 10434 de 2023 passage (read), which quotes 7 Oct 2019; the same portal contains the full 1954 and 1961 convention texts. No practice evidence located for the 2000-2020 period.",
+   "sources_opened": [
+    {
+     "title": "Ley 1588 de 2012 - Leyes del Congreso",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html"
+    },
+    {
+     "title": "Resolución 10434 de 2023 - Alcaldía Mayor de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=152632"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation (Resolución 5477 de 2022, Art. 80) does not exist on 1 January 2020. On 1 Jan 2020, the 1954 Convention was ratified on 7 Oct 2019 (Ley 1588 de 2012 approval + 2019 ratification; the 1961 Convention's ratification is unverified). The 1961 Convention Art. 1 grants nationality by birth to persons born in Colombia who would otherwise be stateless, which would give at least some children of stateless migrants Colombian nationality after Oct 2019. The MRD coded 'No' and the starting answer is kept; this is the main caveat.",
+   "confidence": "low",
+   "notes": "Answer kept from MRD starting answer (1 Jan 2020). No domestic recognition/procedure for stateless persons until Ley 2136 de 2021 (Art. 65). Ratification of the 1961 Convention unverified."
+  }
+ },
+ "meta": {
+  "turns": 38,
+  "calls": 41,
+  "searches": 20,
+  "reads": 21,
+  "out_tokens": 29969,
+  "peak_context": 65902,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 516
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "Artículo 14 | doble nacionalidad | vigencia | redacción anterior"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_uaemc_2357_2020.pdf",
+   "find": "ARTÍCULO 16 | artículo 16 | regularización"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2008/6466.pdf",
+   "find": "Artículo 14 | doble nacionalidad | Artículo 22"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 16 | regularización | Artículo 16"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 16 | regularización"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 16"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "regularización"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Colombia/Decreto%20N%C2%B0%204000%2027-12-2004.pdf",
+   "find": "regularización"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "ARTÍCULO 163 | regularización"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html",
+   "find": "Convención | aprobación | día | fecha"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html",
+   "find": "CONVENCIÓN PARA REDUCIR LOS CASOS DE APATRIDIA | ARTÍCULO 1"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1588_2012.html",
+   "find": "Si el padre y la madre tenían la misma nacionalidad | ARTÍCULO 1. | nacionalidad que tenían"
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201993/Ley%2043%20de%201993.pdf",
+   "find": "Artículo 14 | doble nacionalidad | Artículo 22 | naturalización"
+  },
+  {
+   "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=51876",
+   "find": "Artículo 14 | texto original"
+  },
+  {
+   "url": "https://www1.funcionpublica.gov.co/documents/34645357/34703558/Ley_43_de_1993.pdf/8c81d8e4-5f3d-8d61-53da-bb59e0e9ff0e?t=1694554656839",
+   "find": "texto original|duplicado|naturalizado|Artículo 14"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 62 | regularización"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "Fecha de Expedición | regularización | Artículo 124"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=152632",
+   "find": "7 de octubre de 2019 | ratificó"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "parágrafo 1o del artículo 16"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Art 16 | Conmutación | conmutar la deportación"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70183",
+   "find": "Permiso Especial de Permanencia | ARTÍCULO 1 | irregular"
+  }
+ ],
+ "searches": [
+  "Ley 43 de 1993 Colombia artículo 14 doble nacionalidad",
+  "Resolución 2357 de 2020 Colombia regularización extranjeros",
+  "Resolución 2357 de 2020 Migración Colombia \"Artículo 16\" regularización",
+  "\"Resolución 2357\" 2020 \"Artículo 16\" \"regularización\" extranjeros",
+  "Decreto 834 de 2013 Colombia \"regularización\" extranjeros",
+  "Decreto 4000 de 2004 Colombia \"regularización\" extranjeros",
+  "Decreto 2107 de 2001 Colombia regularización extranjeros",
+  "Decreto 4000 de 2004 Colombia artículo \"regularización\" texto",
+  "Permiso Especial de Permanencia venezolanos 2017 decreto resolución",
+  "Colombia 1954 Convención personas apátridas ratificación",
+  "Colombia ratificó Convención sobre el Estatuto de los Apátridas 1954 2019 ley",
+  "Ley 43 de 1993 Colombia \"Artículo 14\" \"nacionalizado\" texto original",
+  "\"Decreto 2150 de 1995\" artículo 81 \"Artículo 14\" Ley 43 de 1993 naturalizado",
+  "\"Artículo 14\" Ley 43 de 1993 \"Derecho del naturalizado a conservar su nacionalidad de origen\" original 1993 texto",
+  "\"Artículo 14\" \"Ley 43\" 1993 naturalizado texto original 1993 \"Los nacionales por adopcion\"",
+  "Colombia decreto 1994 1999 visas control extranjeros anterior a 2001",
+  "apátvida tutela Colombia apátrida procedimiento",
+  "Colombia visa control extranjeros 1994 1998 decreto antes 2107",
+  "Decreto 2268 de 1995 Colombia regularización extranjeros artículo",
+  "\"Decreto 2268 de 1995\" regularización"
+ ]
+}

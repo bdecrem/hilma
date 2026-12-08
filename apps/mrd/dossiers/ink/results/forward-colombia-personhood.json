@@ -1,0 +1,329 @@
+{
+ "name": "forward-colombia-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2150 de 1995",
+     "article": "art. 18",
+     "enacted": "1995-12-05",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 962 de 2005",
+     "article": "art. 23",
+     "enacted": "2005-07-08",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Concepto No. 3 de 2011, Ministerio de Relaciones Exteriores",
+     "article": "n/a",
+     "enacted": "2011",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No dated events between 2023 and 2026 affect this right; no confiscation cases tracked in the window. The normative basis is unchanged, so practice continues at roughly the same level. Usually is the MRD's expected rating: authorities in practice do not systematically retain identity documents, though there is no public dataset quantifying confiscations; evidence is second-hand/inferred rather than a dedicated study, so confidence is medium-low on the practice side.",
+   "practice_sources": [
+    {
+     "title": "Decreto 2150 de 1995 art. 18 and amending act (Ley 962 de 2005), read in Alcaldía Mayor compilation",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=1208",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 18 of Decreto 2150/1995 was read in the current consolidated text; its only amendment noted is Ley 962 de 2005 (art. 23), with no 2023-2026 amendments found. No practice source specifically on identity-document confiscation was opened; rating is inferred from absence of documented systematic failure and the unchanged law. The 2011 ministry concept could not be opened (no URL) and was not relied on.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2150 de 1995, arts. 17-19 (current text)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=1208"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Concepto 3/2011 could not be opened (no link); it is not needed since art. 18 already protects the right. No changes 2023-2026."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 1260 de 1970",
+     "article": "art. 44",
+     "enacted": "1970-07-27",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 1098 de 2006",
+     "article": "arts. 25, 29",
+     "enacted": "2006-11-08",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 8617 de 2021",
+     "article": "n/a",
+     "enacted": "2021-08-19",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-08-12",
+     "instrument": "Resolución 9820 de 2025 (Registraduría Nacional del Estado Civil)",
+     "article": "art. 1 (modifies art. 3 of Resolución 8617 de 2021)",
+     "kind": "amended",
+     "what_changed": "Extended the 'Primero la Niñez' temporary measure (nationality of Venezuelan children born in Colombia) for 2 more years from 21 Aug 2025, until 20 Aug 2027 or earlier upon Cancillería communication. Before: measure in force temporarily until 20 Aug 2025; after: extended 2 more years. Touches the migrant-children birth-registration right (children get register/nationality by birth).",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm",
+     "passage": "Prorróguese la medida excepcional dispuesta en la Resolución número 8470 de 2019 modificada por la Resolución número 8617 de 2021, por un término de dos (2) años más, o hasta una fecha anterior, en caso de que el Ministerio de Relaciones Exteriores de la República de Colombia comunique a la Registraduría Nacional del Estado Civil que han cesado las circunstancias particulares que dieron lugar a la expedición de la presente resolución. La prórroga de esta medida será a partir de las cero horas (00:00 a. m.) del 21 de agosto de 2025."
+    }
+   ],
+   "implementation_then_now": "In 2023, the measure ran until 20 Aug 2023/2025 window: registration of Venezuelan newborns occurred routinely with retroactive nationality for pre-2019 children, but structural barriers (consular coverage, documentary requirements, costs of civil-record corrections) meant coverage was uneven; rating Sometimes; Usually. By 2026, the measure was confirmed operational and extended (94.305 births to March 2025; 138.000 by Aug 2025), so practice is on the Usually side, but barriers persist — Same band, higher within it; Treated as no level change (same band, better momentum).",
+   "practice_sources": [
+    {
+     "title": "FIP / Universidad de los Andes, 'La medida para que niños venezolanos accedan a nacionalidad colombiana' (2025)",
+     "url": "https://ideaspaz.org/publicaciones/investigaciones-analisis/2025-08/la-medida-para-que-ninos-venezolanos-accedan-a-nacionalidad-colombiana",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "RESEL/Resolución 9820 de 2025 (Prorroga of Res. 8617/2021)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decreto 1260 de 1970 art. 44 (inscripción de nacimientos ocurridos en Colombia) read as current text; no amendments found 2023-2026. Ley 1098 arts. 25, 29 unchanged (Ley 2530/2025 modifies other parts). Resolución 8617/2021 was amended by Resolución 9820/2025 (read in full); its original validity window ended 20 Aug 2025.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1260 de 1970 art. 44 (current text, funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8256"
+    },
+    {
+     "title": "Resolución 9820 de 2025 (Registraduría) - compilation",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm"
+    },
+    {
+     "title": "FIP/Universidad de los Andes, La medida para que niños venezolanos accedan a nacionalidad colombiana (2025)",
+     "url": "https://ideaspaz.org/publicaciones/investigaciones-analisis/2025-08/la-medida-para-que-ninos-venezolanos-accedan-a-nacionalidad-colombiana"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "high",
+   "notes": "Ley 2530 de 2025 (5 Aug 2025) modified Ley 1098/2006 but not arts 25/29; not cited. Event 9820/2025 is the only dated change."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer_2023": "Yes",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022",
+     "article": "art. 102",
+     "enacted": "2022-07-22",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2061 de 2020",
+     "article": "art. 8",
+     "enacted": "2020-09-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Both 2023 and 2026: issuance of cédulas de extranjería, visas and PPT/PEP certificates is broadly performed by Migración Colombia; practice sources indicate heavy volumes (2.8M+ Venezuelan migrants with ETPV registrations and CE issuance). No dated event changes this in the window. Rating kept at Effectively Always; confidence medium on the practice side given no dedicated open dataset.",
+   "practice_sources": [
+    {
+     "title": "Migración Colombia, Informe de migrantes venezolanos en Colombia a junio de 2025 (observatorio)",
+     "url": "https://www.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/dinamicas-migratorias/dinamica-migratoria/agenda-migcol/comunicaciones-y-prensa/informe-de-migrantes-venezolanasos-en-colombia-junio-2025",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Resolución 5477 de 2022 art. 102 (current text)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 102 of Res. 5477/2022 read in the JEP/compilation as current text with no amendment note in the window (2023-2026 amendments touched arts. 22, 80, 90, 106, 118, 123, not 102). Art. 8 of Res. 2061/2020 read as current text; no amendment found 2023-2026. New documents (PPT certificate, PEP-Tutor) were created by Res. 1054/2023, Res. 2189/2024, Decreto 1209/2024 and Res. 2451/2025 — not opened in full, so not recorded as events; they are consistent with the Yes answer but were not read.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022, art. 102 (compilación)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 2061 de 2020, art. 8 (suin-juriscol, search)",
+     "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30051731"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No changes to the cited provisions or practice in the window; the right is unchanged."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Penal (Ley 599 de 2000)",
+     "article": "arts. 292, 293",
+     "enacted": "2000-08-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Law unchanged; criminal enforcement of destruction/suppression/concealment of documents is rarely documented in practice. No court decisions applying arts. 292/293 to migrants found in the window; rating kept as given (Usually; Effectively Always) with low confidence on practice.",
+   "practice_sources": [
+    {
+     "title": "Código Penal art. 292 (suin-juriscol / leyes.co search) - no amendment found",
+     "url": "https://leyes.co/codigo_penal/292.htm",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 292/293 of Ley 599 de 2000 read in current text; Ley 2292 de 2023 (women heads of household) does not touch these articles; no 2023-2026 amendments found. No practice evidence on document destruction for migrants was opened — practice rating is inferred. Ley 2292/2023 amended the Penal Code (penalties substitution) but no article in arts. 286-296.",
+   "sources_opened": [
+    {
+     "title": "Código Penal art. 292 (leyes.co)",
+     "url": "https://leyes.co/codigo_penal/292.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Starting answer's implementation rating (Usually; Effectively Always) has weak practice backing; not in the window with any court decision."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 28,
+  "searches": 17,
+  "reads": 11,
+  "out_tokens": 9249,
+  "peak_context": 38402,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 295
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8256",
+   "find": "ARTÍCULO 44"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=1208",
+   "find": "ARTÍCULO 18"
+  },
+  {
+   "url": "https://suin-juriscol.gov.co/clp/contenidos.dll/Resolucion/30045268",
+   "find": "vencimiento | vigencia | prorroga | 2023 | 2025 | artículo 3 | provisión | vigencia"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_registraduria_8617_2021.htm",
+   "find": "vigencia | vigencia | excepcional | agosto | meses | registro de nacimiento"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/resolucion_registraduria_8617_2021.htm",
+   "find": "vigencia | excepcional | prorroga | 2023 | 2025"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm",
+   "find": "prorroga | vigencia | 2030 | 2025"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_registraduria_9820_2025.htm",
+   "find": "ARTÍCULO PRIMERO | ARTICULO 1 | prórroga por | prorrogada por | vigencia hasta"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 102"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 102"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30051731",
+   "find": "ARTÍCULO 8"
+  },
+  {
+   "url": "https://ideaspaz.org/publicaciones/investigaciones-analisis/2025-08/la-medida-para-que-ninos-venezolanos-accedan-a-nacionalidad-colombiana",
+   "find": "94.305 | nacionalidad | menores | 2025"
+  }
+ ],
+ "searches": [
+  "Decreto 2150 de 1995 artículo 18 Colombia",
+  "Decreto 1260 de 1970 artículo 44 Colombia registro civil",
+  "Decreto 2150 de 1995 artículo 18 modificación Ley 962 de 2005",
+  "Ley 1098 de 2006 artículo 25 artículo 29 Constitución de identidad infante",
+  "Resolución 8617 de 2021 registro nacimientos venezolanos",
+  "Resolución 8617 de 2021 Registraduría \"medida temporal\" vigencia registre nacimiento",
+  "Registraduría prorroga Resolución 8617 de 2021 agosto 2025",
+  "Resolución 2061 de 2020 artículo 8 cédula de extranjería",
+  "Resolución 5477 de 2022 artículo 102 información visa",
+  "Resolución 2061 de 2020 artículo 8 \"Cédula de Extranjería\" extranjeros visa superior a 3 meses",
+  "Código Penal Colombia artículo 292 293 modificación Ley 2292 de 2023",
+  "\"Artículo 292\" Código Penal Colombia \"destrucción\" documento modificación",
+  "Colombia cédula expedición extranjería práctica 2024 2025 migrantes registro nacimientos venezolanos",
+  "UNICEF Registraduría nacimientos venezolanos registro 2024 Colombia cifras",
+  "Ley 1098 de 2006 artículo 25 modificación 2023 2024 2025",
+  "Ley 2530 de 2025 Colombia artículo 25 identidad modificación",
+  "Colombia Registros de nacimiento venezolanos 2025 Migración Colombia cifras"
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "name": "back2000-colombia-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Regime in force on 2000-01-01: no migration statute existed; entry control, visas and expulsion were governed by executive decrees in the pre-2001 block (Decreto 2107 de 2001 did not yet exist), and police use of force by officers was governed by the Código Nacional de Policía in force then (Decreto 1355 de 1970, arts. 24, 29-31: force only when 'estrictamente necesario', for defence/self-defence/order). Nothing in this regime prohibits the use of force by officers to prevent migrants from entering; no specific protection exists. Implementation does not apply (lowest option)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force on 2005-01-01: Decreto 4000 de 2004 (published 2004-12-01; visas, control of foreigners, grounds of expulsion/deportation) governs entry admission and deportation; Decreto 1355 de 1970 arts. 24/29-31 govern use of force (force only when 'estrictamente necesario'). Neither mentions or prohibits the use of force to prevent entry. No explicit protection exists. Implementation does not apply."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Regime in force on 2010-01-01: Decreto 4000 de 2004 still governs admission, visas and deportation; Decreto 2450 de 2002 had been replaced by Decreto 4503 de 2009 (in force 2009-11-19) for refugees; Ley 1465 de 2011 (Sistema Nacional de Migraciones) is not yet in force. Police use of force by officers remains governed by Decreto 1355 de 1970 (arts. 24, 29-31) and the Manual de Derecho Operacional 2015-type systems, which do not prohibit force used to prevent entry. No explicit protection. Implementation does not apply."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Regime in force on 2015-01-01: Decreto 834 de 2013 (in force 2013-04-25; compiled in Decreto 1067 de 2015 only from 2015-05-26) governs entry, visas, expulsion/deportation and refugees (Decreto 2840 de 2013, in force 2013-12-06). Use of force remains governed by Decreto 1355 de 1970 arts. 24/29-31 (which Ley 1801 de 2016 later repealed) — the use-of-force code and Resolución 2903 de 2017 are not yet in force. No explicit prohibition of force against migrants at entry. Implementation does not apply."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto 1355 de 1970, Código Nacional de Policía (arts. 24, 29-31), predecessor",
+     "article": "Art. 24 (obligado por la fuerza); art. 29 (empleo de la fuerza)",
+     "role": "predecessor",
+     "in_force": "1970-08-04 to 2017-01-29 (repealed by Ley 1801 de 2016)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana (art. 22, 149, 166, 168)",
+     "article": "arts. 22, 24, 149, 166, 168",
+     "role": "cited",
+     "in_force": "2016-07-29 (promulgated); in force 2017-01-29",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 2903/2017 (Policía Nacional), Reglamento Uso de la Fuerza",
+     "article": "Sections 7-13 (use of force/firearms)",
+     "role": "other_in_force",
+     "in_force": "2017-06-23 (in force on 2020-01-01)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015, Decreto Único Reglamentario del Sector Relaciones Exteriores, ch. 11",
+     "article": "ch. 11, secs. 4, 5, 6 (refugees/entry decisions)",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today (replaces Decreto 834 de 2013 and Decreto 2840 de 2013)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004, visas/control de extranjeros/expulsión",
+     "article": "(arts. covering admission and expulsion)",
+     "role": "other_in_force",
+     "in_force": "2004-12-01 to 2013-04-25 (repealed by Decreto 834 de 2013, art. 76)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001 (visas/control)",
+     "article": "(predecessor)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01 (replaced by Decreto 4000 de 2004, except arts. 29-38)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76 (repeal of Decreto 4000 de 2004)",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26 (compiled into Decreto 1067 de 2015)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "—",
+     "kind": "enacted",
+     "what_changed": "Introduces executive-decree regime for visa control/entry of foreigners; supersedes the earlier pre-2001 decrees.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2107_2001.htm",
+     "passage": null
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "—",
+     "kind": "replaced",
+     "what_changed": "Replaces Decreto 2107 de 2001 (except arts. 29-38) for visas, control of foreigners, expulsion/deportation.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "passage": null
+    },
+    {
+     "date": "2011-06-29",
+     "instrument": "Ley 1465 de 2011",
+     "article": "—",
+     "kind": "new_instrument",
+     "what_changed": "Creates the Sistema Nacional de Migraciones; governance structure; does not itself prohibit force to prevent entry.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43219",
+     "passage": null
+    },
+    {
+     "date": "2011-10-31",
+     "instrument": "Decreto 4062 de 2011",
+     "article": "—",
+     "kind": "new_instrument",
+     "what_changed": "Creates Migración Colombia agency (replaces DAS migration-control powers); assigns admission/expulsion powers.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541",
+     "passage": null
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "replaced",
+     "what_changed": "Derogates Decreto 4000 de 2004 (Art. 76); admission categories, visa TP/PIP, family admission, deportation grounds; compiled in Decreto 1067 de 2015.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": null
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "part 2 (immigration)",
+     "kind": "replaced",
+     "what_changed": "Compiles/repeals Decreto 834 de 2013 (and Decreto 2840 de 2013) into a single Decreto Único for the Relaciones Exteriores sector; migration control remains in ch. 11.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": null
+    },
+    {
+     "date": "2016-07-29",
+     "instrument": "Ley 1801 de 2016",
+     "article": "art. 22; 166",
+     "kind": "new_instrument",
+     "what_changed": "Enacts the Código Nacional de Seguridad y Convivencia Ciudadana; repeals Decreto 1355 de 1970 (Código de Policía); use of force is now limited to police use as last-physical-resource (arts. 22, 166). Does not prohibit force to prevent entry.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+     "passage": "ARTÍCULO 22. TITULAR DEL USO DE LA FUERZA POLICIAL. La utilización de la fuerza legítima corresponde de manera exclusiva, en el marco de este Código, a los miembros uniformados de la Policía Nacional, de conformidad con el marco jurídico vigente, salvo en aquellos casos en los que de manera excepcional se requiera la asistencia militar."
+    },
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016",
+     "article": "—",
+     "kind": "enacted",
+     "what_changed": "Enters into force six months after promulgation; police use-of-force regime becomes in force.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+     "passage": null
+    },
+    {
+     "date": "2017-06-23",
+     "instrument": "Resolución 2903 de 2017",
+     "article": "secs. 7-13",
+     "kind": "new_instrument",
+     "what_changed": "Reglamenta el uso de la fuerza y el empleo de armas, municiones, elementos y dispositivos menos letales; use of firearms only under strict conditions. No explicit prohibition of force to prevent entry.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2023/A1403-23.htm",
+     "passage": "Artículo 5. Normatividad internacional. Para el uso de la fuerza y el empleo [de] armas, municiones, elementos y dispositivos menos letales por la Policía Nacional se debe considerar la siguiente normatividad internacional convencional y no convencional: [...] 7. Principios básicos sobre el empleo de la fuerza y de las armas de fuego por funcionarios encargados de hacer cumplir la ley."
+    }
+   ],
+   "repealed_search": "Searched for an earlier protection explicitly prohibiting use of force to prevent entry in force pre-2020: none — the pre-2016 regime (Decreto 1355 de 1970 arts. 24/29-31) and the 2004/2013 migration decrees (visas, control de extranjeros, expulsión) regulate order/police force and admission, not lethal or non-lethal force against migrants at entry; the Ley 1801/Resolution 2903 regime does not either.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Human Rights Watch, World Report 2015: Colombia",
+     "url": "https://www.hrw.org/es/world-report/2015/country-chapters/world-report-2015-colombia",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The pre-2016 police-use-of-force regime was reconstructed from the Código de Policía (Decreto 1355 de 1970) and from the Ley 1801 de 2016 text (which states it derogates Decreto 1355 de 1970). The pre-2004 migration regime is reconstructed from the list of instruments; the pre-2001 decree was not read. Implementation is 'Does Not Apply' because the protection answer is the lowest option on all dates; no practice evidence specific to migrants entering Colombia could be read.",
+   "sources_opened": [
+    {
+     "title": "Ley 1801 de 2016",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538"
+    },
+    {
+     "title": "Ley 1801 de 2016 (Senate)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html"
+    },
+    {
+     "title": "Decreto 1355 de 1970",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945"
+    },
+    {
+     "title": "Resolución 2903 de 2017 (vía Corte Constitucional A-1403-23)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2023/A1403-23.htm"
+    },
+    {
+     "title": "Human Rights Watch, World Report 2015: Colombia",
+     "url": "https://www.hrw.org/es/world-report/2015/country-chapters/world-report-2015-colombia"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "The starting answer ('No', Does Not Apply) is consistent with the file's predecessors and the recorded events; no recorded event shows it was wrong on its own date. The migration decrees control entry but do not regulate force at entry, so Migración Colombia and police/military rules do not themselves answer the question."
+  },
+  "q11": {
+   "question_id": 11,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 2000-01-01 the Constitutional right to life (Art. 11, in force since 1991) existed, but no police-use-of-force code or regulation explicitly prohibited the lethal force of officers to prevent entry. Predecessor Código de Policía (Decreto 1355 de 1970, arts. 24/29-30) permits police use of force when 'estrictamente necesario' and self-defence/protection; it does not prohibit lethal force. Entry decisions governed by earlier migration decrees (no migration statute)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 2005-01-01 the Constitutional right to life (Art. 11) existed, but no police-use-of-force code/regulation explicitly prohibited lethal force for entry prevention; Decreto 4000 de 2004 governs entry; use-of-force regime is still the pre-2016 Decreto 1355 de 1970 arts. 24/29-30. No specific lethal-force prohibition."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 2010-01-01 Constitutional right to life (Art. 11) in force; police use of force governed by Decreto 1355 de 1970 (arts. 24/29-30); Decreto 4000 de 2004 governs entry; Ley 1801 de 2016 and Resolución 2903 de 2017 not yet in force. No specific lethal-force prohibition."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "On 2015-01-01 Decreto 834 de 2013 (entry/visas/expulsion) and Decreto 2840 de 2013 (refugees) govern; use of force still governed by pre-2016 Código de Policía (Decreto 1355 de 1970) — arts. 24 and 29 permit force when 'estrictamente necesario'; Ley 1801 de 2016 enters into force only in January 2017 and Resolución 2903 de 2017 not yet in force. No specific lethal-force prohibition. Constitution Art. 11 (life inviolable) exists but is not a specific prohibition of lethal force at entry for any migrant."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991 (art. 11)",
+     "article": "Art. 11",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1801 de 2016, Código Nacional de Seguridad y Convivencia Ciudadana (s. 166)",
+     "article": "s. 166 (and s. 22)",
+     "role": "cited",
+     "in_force": "2016-07-29; in force 2017-01-29",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 2903 de 2017 (Policía Nacional)",
+     "article": "secs. 7-13 (use of force/firearms)",
+     "role": "cited",
+     "in_force": "2017-06-23 (in force 2020-01-01)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1355 de 1970 (Código Nacional de Policía), arts. 24/29-30",
+     "article": "arts. 24, 29-30",
+     "role": "predecessor",
+     "in_force": "1970-08-04 to 2017-01-29 (repealed by Ley 1801 de 2016)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015 (ch. 11, secs. 4, 5, 6)",
+     "article": "ch. 11, secs. 4, 5, 6",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de 1991",
+     "article": "Art. 11",
+     "kind": "enacted",
+     "what_changed": "Constitutional right to life (inviolable), no death penalty; in force since 1991.",
+     "url": "https://leyes.co/constitucion/11.htm",
+     "passage": "Artículo 11. El derecho a la vida es inviolable. No habrá pena de muerte."
+    },
+    {
+     "date": "2016-07-29",
+     "instrument": "Ley 1801 de 2016",
+     "article": "art. 22; art. 166",
+     "kind": "enacted",
+     "what_changed": "Repeals Decreto 1355 de 1970 (Código de Policía) and codifies police powers; s. 166 limits the use of force to police use as 'último recurso físico'.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+     "passage": "ARTÍCULO 166. Uso de la fuerza. Es el medio material, necesario, proporcional y racional, empleado por el personal uniformado de la Policía Nacional, como último recurso físico para proteger la vida e integridad física de las personas incluida la de ellos mismos, sin mandamiento previo y escrito, para prevenir, impedir o superar la amenaza o perturbación de la convivencia y la seguridad pública, de conformidad con la ley."
+    },
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016",
+     "article": "—",
+     "kind": "enacted",
+     "what_changed": "Force enters into force six months after promulgation.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+     "passage": null
+    },
+    {
+     "date": "2017-06-23",
+     "instrument": "Resolución 2903 de 2017",
+     "article": "secs. 7-13",
+     "kind": "enacted",
+     "what_changed": "Reglamenta el uso de la fuerza y el empleo de armas; firearms only in strict conditions (self-defence, imminent threat of death or serious injury, serious crimes threatening life, etc.).",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2023/A1403-23.htm",
+     "passage": "9. Los funcionarios encargados de hacer cumplir la ley no emplearán armas de fuego contra las personas salvo en defensa propia o de otras personas, en caso de peligro inminente de muerte o lesiones graves, o con el propósito de evitar la comisión de un delito particularmente grave que entrañe una seria amenaza para la vida, o con el objeto de detener a una persona que represente ese peligro y oponga resistencia a su autoridad, o para impedir su fuga, y sólo en caso de que resulten insuficientes medidas menos extremas para lograr dichos objetivos. En cualquier caso, sólo se podrá hacer uso intencional de armas letales cuando sea estrictamente inevitable para proteger una vida"
+    }
+   ],
+   "repealed_search": "Searched for a pre-2017 protection explicitly prohibiting lethal force in use against migrants at entry: the pre-2016 Código de Policía (Decreto 1355 de 1970 arts. 24, 29-30) permits force only when 'estrictamente necesario' and for defence/protection; the Army Manual 627 and the 2015 Manual de Derecho Operacional do not specifically prohibit lethal force for entry prevention. The only real change is caused by Ley 1801 de 2016 (in force 2017-01-29) and Resolución 2903 de 2017 (2017-06-23).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Human Rights Watch, World Report 2015: Colombia (militaries' use of force; falsos positivos 2002-2008)",
+     "url": "https://www.hrw.org/es/world-report/2015/country-chapters/world-report-2015-colombia",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 1801 de 2016 and Decreto 1355 de 1970 were read in full; Resolución 2903 de 2017 was read through Corte Constitucional A-1403-23 (which quotes its article 5) — exact section numbers 7-13 were not read digitally (PDF could not be rendered). Implementation is 'Does Not Apply' before 2017 because the answer on those dates is the lowest option. The starting answer ('Yes', 'Usually', 2020) is supported by the cited provisions entering into force in 2017, plus Constitution Art. 11.",
+   "sources_opened": [
+    {
+     "title": "Ley 1801 de 2016",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538"
+    },
+    {
+     "title": "Decreto 1355 de 1970",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945"
+    },
+    {
+     "title": "Resolución 2903 de 2017 via A-1403-23",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2023/A1403-23.htm"
+    },
+    {
+     "title": "Constitution Art. 11",
+     "url": "https://leyes.co/constitucion/11.htm"
+    },
+    {
+     "title": "Human Rights Watch World Report 2015",
+     "url": "https://www.hrw.org/es/world-report/2015/country-chapters/world-report-2015-colombia"
+    }
+   ],
+   "starting_answer_concern": "The MRD starting answer (2020: 'Yes', 'Usually') is consistent for 2020 but was not resting on the Art. 11 Constitution provision alone — the specific prohibitions (s. 166; Resolución 2903 de 2017) entered into force only in 2017, so the starting answer does not apply to 2000-2015.",
+   "confidence": "medium",
+   "notes": "No rulings tracked; several use-of-force rulings (e.g. Corte Constitucional) could be on record but none were read in full."
+  },
+  "q13": {
+   "question_id": 13,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "On 2000-01-01 the Código Penal (Ley 599 de 2000, in force 2000-07-24; Art. 188 'Del tráfico de personas') is the only trafficking-related code provision. Art. 188A (Trata de personas) is added by Ley 747 de 2002 from 2002-07-19 — so on 2000-01-01 trafficking was not even a coded criminal offence, and there is no provision exempting trafficked or smuggled migrants from prosecution. Implementation does not apply."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "On 2005-01-01: Ley 985 de 2005 entered into force only 2005-08-29 (published 2005-08-26) — not yet in force. Ley 890 de 2004 (penalties increased, in force 2005-01-01) is in force but establishes penalties, not an exemption. The only migration-protection provisions available (Código Penal Arts. 188/188A; Ley 747 de 2002) do not exempt smuggled/trafficked migrants from prosecution. Implementation does not apply."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes",
+     "basis": "On 2010-01-01 Ley 985 de 2005 (in force since 2005-08-29) is in force and establishes protection/assistance for victims of trafficking (arts. 7-9); the mirror of the starting answer is 'Yes'. Honest caveat: the cited provisions do not establish an explicit exemption from criminal prosecution for trafficked/smuggled migrants. Practice: UNODC 2015 descriptive study (published 2015, covering 2010-2014) reports detection/assistance of trafficking victims (women and girls dominant; 86% female) — partial practice, thin evidence about migration-status victims. Confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Sometimes",
+     "basis": "On 2015-01-01: Ley 985 de 2005 (in force 2005-08-29) plus Decreto 1069 de 2014 (in force 2014-06-12, regulating Ley 985) are in force; Art. 188A unchanged. Mirroring the starting answer, 'Yes'. Same caveat as above: no explicit prosecution exemption. Practice: UNODC 2015 Colombia descriptive study (Dec 2015, Medellín — covers 2010-2014) and UNODC press (July 2015) report trafficking-victim detection statistics; Procuraduría anti-trafficking vigilance model (2015) is law/practice-shaped. Evidence is soft and mostly about internal (Medellín) victims, not migrants in transit. Confidence low."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Código Penal (Ley 599 de 2000), arts. 188/188A/188B",
+     "article": "Arts. 188, 188A, 188B",
+     "role": "cited",
+     "in_force": "2000-07-24 to today; Art. 188A added by Ley 747 de 2002 (2002-07-19); amended by Ley 890 de 2004 (2005-01-01 penalties) and Ley 985 de 2005 (2005-08-29)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 985 de 2005, medidas contra la trata de personas",
+     "article": "Arts. 1-3, 7-9 (protection/assistance; Art. 3 amends Art. 188A)",
+     "role": "cited",
+     "in_force": "2005-08-29 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 1069 de 2014, Reglamentación Ley 985 de 2005",
+     "article": "Art. 2 (definitions)",
+     "role": "cited",
+     "in_force": "2014-06-12 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 747 de 2002",
+     "article": "Art. 1 (modifying art. 188); Art. 2 (adding art. 188A)",
+     "role": "predecessor",
+     "in_force": "2002-07-19 to today (amended by Ley 985 de 2005)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 890 de 2004",
+     "article": "Art. 14 (penalties)",
+     "role": "other_in_force",
+     "in_force": "2004-11-16+ (penalties in force 2005-01-01) — exact publication date not read",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-07-24",
+     "instrument": "Ley 599 de 2000 (Código Penal)",
+     "article": "Art. 188",
+     "kind": "enacted",
+     "what_changed": "Establishes smuggling-of-persons offence (Del tráfico de personas): 'El que promueve, induzca, constriña, facilite, colabore o de cualquier otra forma participe en la entrada o salida de personas del país sin el cumplimiento de los requisitos legales, incurrirá en prisión de seis (6) años a ocho (8) años'. Does not exempt victims from prosecution.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+     "passage": "ARTÍCULO 188. Del trafico de personas. Modificado por el art. 1, Ley 747 de 2002 El que promueve, induzca, constriña, facilite, colabore o de cualquier otra forma participe en la entrada o salida de personas del pais sin el cumplimiento de los requisitos legales, incurrirá en prisión de seis (6) años a ocho (8) años y multa de cincuenta a cien salarios minimos legales mensuales."
+    },
+    {
+     "date": "2002-07-19",
+     "instrument": "Ley 747 de 2002",
+     "article": "Arts. 1-2",
+     "kind": "amended",
+     "what_changed": "Modifies art. 188 and adds art. 188A (Trata de personas) — adds the trafficking offence (13-23 years); does not exempt victims.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6881",
+     "passage": "ARTÍCULO 188A. Adicionado por el art. 2, Ley 747 de 2002, Modificado por el art. 3, Ley 985 de 2005 Trata de personas. El que capte, traslade, acoja o reciba a una persona, dentro del territorio nacional o hacia el exterior, con fines de explotación, incurrirá en prisión de trece (13) a veintitrés (23) años y una multa de ochocientos (800) a mil quinientos (1.500) salarios mínimos legales mensuales vigentes."
+    },
+    {
+     "date": "2004",
+     "instrument": "Ley 890 de 2004",
+     "article": "Art. 14",
+     "kind": "amended",
+     "what_changed": "Increases the penalties for the offences in arts. 188/188A (in force from 2005-01-01 per Senado annotations).",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html",
+     "passage": "ARTÍCULO 188. DEL TRÁFICO DE MIGRANTES. <Artículo modificado por el artículo 1 de la Ley 747 de 2002. Penas aumentadas por el artículo 14 de la Ley 890 de 2004, a partir del 1o."
+    },
+    {
+     "date": "2005-08-29",
+     "instrument": "Ley 985 de 2005",
+     "article": "Art. 3 (Código Penal); Arts. 1-9 (protection)",
+     "kind": "amended",
+     "what_changed": "Amends Art. 188A (new text), adopts prevention/protection/assistance measures for trafficking victims — protection but no prosecution exemption.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+     "passage": "Artículo 3°. Trata de personas. Modifica parcialmente el Artículo 188a de la Ley 599 de 2000. El artículo 188A de la Ley 599 de 2000, adicionado por la Ley 747 de 2002 y modificado por la Ley 890 de 2004, quedará así: \"Artículo 188A. Trata de personas. El que capte, traslade, acoja o reciba a una persona, dentro del territorio nacional o hacia el exterior, con fines de explotación, incurrirá en prisión de trece (13) a veintitrés (23) años y una multa de ochocientos (800) a mil quinientos (1.500) salarios mínimos legales mensuales vigentes\""
+    },
+    {
+     "date": "2014-06-12",
+     "instrument": "Decreto 1069 de 2014",
+     "article": "Art. 2",
+     "kind": "new_instrument",
+     "what_changed": "Regulates Ley 985 de 2005 (protection/assistance programmes); Art. 2 defines 'víctima' and 'trata externa'/'interna' — no prosecution exemption.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693",
+     "passage": "ARTÍCULO 2°.Definiciones. Para los efectos del presente decreto se entenderá que: 1. Víctima. Es víctima directa del delito de trata contemplado en el artículo 3° de la Ley 985 de 2005 aquella persona que haya sido captada, trasladada, acogida o recibida en el territorio nacional o en el exterior, con el fin de obtener provecho económico o cualquier otro beneficio para sí o para otras personas, con fines de explotación, vulnerando su autonomía personal, conservando dicha calidad aun cuando esta haya dado su consentimiento."
+    }
+   ],
+   "repealed_search": "Searched for a pre-2020 protection that was repealed or narrowed: none found. Ley 985 de 2005 and Decreto 1069 de 2014 are in force throughout 2005-2020; Código Penal arts. 188/188A/188B are in force throughout 2000-2020. No earlier 2000-2020 provision was repealed; Ley 747 de 2002 and Ley 985 de 2005 absorbed by amendment only.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional de Colombia",
+     "reference": "C-470/16",
+     "date": "2016",
+     "read_in_full": true,
+     "general_rule": false,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2016/C-470-16.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "UNODC Colombia: Informe Anual del Departamento de Estado de EE.UU. (July 2015)",
+     "url": "https://www.unodc.org/colombia/es/press/2015/julio/informe-trata-eeuu.html",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "UNODC Colombia: Estudio descriptivo del delito de trata de personas (Medellín, Dec 2015)",
+     "url": "https://www.unodc.org/documents/colombia/2015/Diciembre/cartilla_estudiodescriptivo.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Código Penal arts. 188/188A text in force on 2020-01-01 read in the consolidated text; the amending texts (Ley 747 de 2002, Ley 985 de 2005, Ley 890 de 2004) were read in full. Ley 890 de 2004's exact day of publication is not known (only 2004) and its precise entry into force is recorded as 2005-01-01 via the Senado annotations — weak link. The UNODC report PDF could not be rendered; only the press page was rendered, so the Colombia-2015 study is second-hand.",
+   "sources_opened": [
+    {
+     "title": "Ley 985 de 2005",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416"
+    },
+    {
+     "title": "Código Penal Ley 599 de 2000",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388"
+    },
+    {
+     "title": "Decreto 1069 de 2014",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693"
+    },
+    {
+     "title": "Ley 747 de 2002 (Ley 599 Senado annotations)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr006.html"
+    },
+    {
+     "title": "Corte Constitucional C-470/16",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2016/C-470-16.htm"
+    },
+    {
+     "title": "UNODC — Informe 2015 (July 2015 press)",
+     "url": "https://www.unodc.org/colombia/es/press/2015/julio/informe-trata-eeuu.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD starting answer (2020: 'Yes, the national law provides exemption'; 2023: same) is questionable: Colombia has no explicit provision which exempts trafficked or smuggled migrants from criminal prosecution. The cited instruments establish offences (arts. 188/188A), protection and assistance for victims (Ley 985 de 2005, arts. 7-9; Decreto 1069 de 2014) — not a non-punishment clause. Contrast: Argentina's Ley 26.364 art. 5 explicitly exempts victims; Colombia has no such clause. The MRD's answer is likely inflated by the protection/assistance provisions. On this basis the strict answer is 'No, government may punish trafficked or smuggled migrants' (with the exception of general principles of inimputability applied by courts, which were not read here).",
+   "confidence": "low",
+   "notes": "Implementation ratings for 2010/2015 are mirrors of the starting answer with the same caveat; not independent ratings from practice."
+  }
+ },
+ "meta": {
+  "turns": 37,
+  "calls": 38,
+  "searches": 24,
+  "reads": 14,
+  "out_tokens": 39171,
+  "peak_context": 81788,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 517
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+   "find": "Artículo 188 | 188A | 188B"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": "punibilidad | exención | exent | no será | víctima"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2016/C-470-16.htm",
+   "find": "revictimización | no penalización | no punible | trata"
+  },
+  {
+   "url": "https://www.policia.gov.co/sites/default/files/resolucion-02903-uso-fuerza-empleo-armas.pdf",
+   "find": "arma | letal | fuerza letal | armas menos letales | seccion | 7 | 8 | 9 | 10"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2023/A1403-23.htm",
+   "find": "Resolución 02903 | uso de la fuerza | letal"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016.html",
+   "find": "Artículo 22 | Artículo 149 | Artículo 166 | Artículo 168"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "ARTÍCULO 149 | ARTÍCULO 166 | ARTÍCULO 168 | ARTÍCULO 22"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=37645",
+   "find": "fuerza | armas | uso"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945",
+   "find": "fuerza"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "Vigencia | Vigencias | regirá"
+  },
+  {
+   "url": "https://www.hrw.org/es/world-report/2015/country-chapters/world-report-2015-colombia",
+   "find": "fuerza | executions | militares"
+  },
+  {
+   "url": "https://www.unodc.org/colombia/es/press/2015/julio/informe-trata-eeuu.html",
+   "find": "2015"
+  }
+ ],
+ "searches": [
+  "Código Penal Ley 599 de 2000 Colombia Art. 188 trata de personas no punibilidad",
+  "Ley 985 de 2005 Colombia trata de personas disposiciones exencion criminal",
+  "Decreto 1069 de 2014 Colombia artículo 2 trata de personas exención punibilidad víctimas",
+  "Colombia \"exención de punibilidad\" trata de personas víctimas",
+  "Colombia trata de personas \"víctimas\" \"no serán punibles\" OR \"exención de responsabilidad\" OR \"no serán castigadas\"",
+  "\"Ley 985\" Colombia \"exemp\" OR \"exent\" víctimas penalización",
+  "Código Penal Colombia \"exención\" \"trata\" OR \"tráfico de personas\" víctima inimputable",
+  "\"trata de personas\" Colombia \"no será punible\" OR \"no son punibles\" víctimas Código Penal",
+  "\"Articulo 188\" \"tráfico de personas\" Colombia \"víctima\" exención",
+  "Colombia corte suprema trata de personas víctima \"no es punible\" exención",
+  "\"no será punible\" Código Penal Colombia trata víctimas no punibles",
+  "Colombia regulación uso de la fuerza Policía antes Ley 1801 de 2016 código",
+  "Resolución 2903 de 2017 Colombia uso de la fuerza fuerza letal",
+  "\"Resolución 2903\" 2017 \"uso de la fuerza\" policía texto \"arma de fuego\"",
+  "\"Artículo 166\" \"uso de la fuerza\" Ley 1801 de 2016 Código Nacional de Seguridad Convivencia",
+  "Colombia antes 2016 regulación uso de la fuerza policía Código Nacional de Policía Ley 1801 antecedentes",
+  "Ley 1801 de 2016 deroga Decreto 1355 de 1970 Código de Policía articulo",
+  "Ley 1356 de 2009 Código de Policía uso de la fuerza artículo",
+  "Decreto 1355 de 1970 Código de Policía Colombia \"uso de la fuerza\" artículo",
+  "Constitución Política de Colombia artículo 11 texto",
+  "Colombia uso de fuerza policial 2015 datos injusticias ONU OHCHR 2015",
+  "Colombia trata de personas reporte 2015 UNODC vigilancia protección víctimas",
+  "Ley 747 de 2002 Colombia Código Penal 188A adición entrada en vigencia",
+  "\"Resolución 2903\" 2017 Policía Nacional fecha Diario Oficial"
+ ]
+}

@@ -1,0 +1,962 @@
+{
+ "name": "back2000-colombia-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The Constitution (1991, in force) guarantees equal protection and due process in all judicial and administrative actions (arts. 13, 29; art. 100 extends civil rights to foreigners) and the right of access to justice (art. 229); Ley 600/2000 (Código de Procedimiento Penal) in force since 2000 applied due process, and foreigners had the same rights under art. 100. Pre-2001 administrative entry regime (Decree 2107/2001 in force from 2001) left the court system unaffected: access to justice is constitutional and not migration-status conditioned. No documented 2000-era practice evidence for this right was found in Colombia sources."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitutional guarantee unchanged; Ley 906/2004 (in force 2005-01-01) art. 4 (equality) and Ley 906 arts. 4 and 11 cover equality before the courts generally. Ley 600/2000 was replaced 1 Jan 2005. Practice evidence still thin in 2005; equality-law jurisprudence was beginning to develop."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same constitutional text; Ley 906/2004 in force. No indicator-specific 2005-2010 migration statute (Decreto 2107 de 2001 was superseded by Decreto 4000 de 2004, 2004-12-01) affects courts. Constitutional tutela practice was well-developed: tutela T-956/2013 (2013), T-295/2018 and T-530/2019 later articulate equal judicial protection for foreigners. Thin documented 2010 practice specific to equal court access for migrants found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution unchanged; Código General del Proceso (Ley 1564 de 2012, in force 2013-01-13) complements equal access; Decreto 1067/2015 (2015-05-26) does not regulate court access. Practice: tutela cases (e.g., T-295/2018) enforce due process for foreigners; 2015-era migrants' due-process practice still incipient. No migration-specific statute covering equal protection."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia (1991), Arts. 13, 28, 29, 30, 100, 229",
+     "article": "Arts. 13, 29, 100, 229",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 906 de 2004 (Código de Procedimiento Penal)",
+     "article": "Art. 4 (igualdad)",
+     "role": "cited",
+     "in_force": "2005-01-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 600 de 2000 (Código de Procedimiento Penal, anterior)",
+     "article": "Art. 147 et seq.",
+     "role": "predecessor",
+     "in_force": "2000-07-24 to 2004-12-31",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 1564 de 2012 (Código General del Proceso)",
+     "article": "general",
+     "role": "cited",
+     "in_force": "2013-01-13 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-07-24",
+     "instrument": "Ley 600 de 2000 (Código de Procedimiento Penal)",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Ley 0600 de 2000 (JULIO 24)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389",
+     "what_changed": "New criminal procedure code for 2000-2004; replaced by Ley 906/2004 (in force 2005-01-01)."
+    },
+    {
+     "date": "2004-08-31",
+     "instrument": "Ley 906 de 2004 (Código de Procedimiento Penal)",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Ley 906 (AGOSTO 31)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+     "what_changed": "Replaced Ley 600 de 2000; equal treatment of litigants (art. 4) ensures migrants equal treatment before criminal courts."
+    },
+    {
+     "date": "2012-06-12",
+     "instrument": "Ley 1564 de 2012 (Código General del Proceso)",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Ley 1564 DE 2012 (JUNE 12)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43219",
+     "what_changed": "New civil/general procedural code (in force 2013-01-13), requiring equal access to justice."
+    }
+   ],
+   "repealed_search": "Not applicable — protection existed throughout 2000-2020; Article 29-100 Constitution unchanged; no superseded protection needed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4-Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2019,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitution and Ley 906 read in current text; Ley 600/2000 read in current text (superseded); Ley 1564 cited but not read at length. Practice evidence thin, especially 2000-2010.",
+   "sources_opened": [
+    {
+     "title": "Constitución Política de Colombia — secretariasenado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html"
+    },
+    {
+     "title": "Ley 906 de 2004 — funcionpublica",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787"
+    },
+    {
+     "title": "Ley 600 de 2000 — funcionpublica",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389"
+    },
+    {
+     "title": "Ley 1564 de 2012 (Código General del Proceso)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43219"
+    },
+    {
+     "title": "Boletín temático de jurisprudencia 4-Migrantes",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Equal protection of the law rests on the Constitution (art. 13 equality, art. 29 due process, art. 100 civil rights for foreigners, art. 229 access to justice); Ley 906/2004 art. 4 (equality in the criminal process) and Ley 600/2000 (2000-2004); Código General del Proceso (Ley 1564/2012, in force 2013-01-13). The citing Decree/Resolution are not judicial provisions; they were mis-cited as the basis for court access. No amendment ever changed this; the answer is stable."
+  },
+  "q37": {
+   "question_id": 37,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": " Constitución art. 29 (de oficio defense for the sindicado) existed in 1991 and grants a counsel-of-record for the charged; no statute existed before Ley 941/2005. The protection is only for persons charged (sindicado); for migration-status proceedings the constitutional right is thin, and no statute (Ley 941/2005, in force 2005-01-14) covered it. Thin 2000-era practice."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 941/2005 (in force 2005-01-14): sistema nacional de defensoría pública, arts. 2 and 43 (cobertura + gratuidad) — gratuita defense for people in need financially, including, in the penal field, migrants; art. 43 gratuitas for impossibility. In force on 1 Jan 2005 only from 14 Jan 2005 — strictly on 1 Jan 2005 not in force, but the MRD 2020 answer cites it; review noting this."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 941/2005 in force (not touched except repeal of arts. 20/21/22 by Decreto 25/2014 in 2014). Constitution art. 29. In-practice: defensoría pública expanding but thin for irregular migrants in status proceedings; tutela decisions enforce defense rights."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 941/2005 in force; Decreto 25/2014 repealed arts. 20/21/22 (administrative structure) only, arts 2 and 43 remain. Constitutional art. 29 unchanged. Practice T-295/2018 enforces defense to foreigners (2018 — later); 2015 thin."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia (1991)",
+     "article": "Art. 29",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 941 de 2005",
+     "article": "Arts. 2, 43",
+     "role": "cited",
+     "in_force": "2005-01-14 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 25 de 2014",
+     "article": "Art. 28 (derogatoria de arts. 20, 21, 22)",
+     "role": "other_in_force",
+     "in_force": "2014-02 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2005-01-14",
+     "instrument": "Ley 941 de 2005 (Sistema Nacional de Defensoría Pública)",
+     "article": "Arts. 2, 43",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 2°. Cobertura. El Sistema Nacional de Defensoría Pública prestará sus servicios en favor de las personas que por sus condiciones económicas o sociales se encuentran en circunstancias de desigualdad",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617",
+     "what_changed": "New law organizing free public defense; Arts. 2 and 43 remain in force."
+    },
+    {
+     "date": "2014-01-06",
+     "instrument": "Decreto 25 de 2014",
+     "article": "Art. 28",
+     "kind": "amended",
+     "passage": "Derogado por el Artículo 28 del Decreto 25 de 2014",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617",
+     "what_changed": "Repealed Ley 941 arts. 20, 21, 22 (administrative structure of the director); arts. 2 and 43 unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable — Ley 941/2005 still in force; no repealed protection to replace.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ley 941 de 2005 — sistema nacional de defensoría pública (norma)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617",
+     "year": 2005,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 941 read in consolidated form; Decreto 25/2014 date not independently verified (only its citation appears in Ley 941's text). Practice evidence for 2000-2015 is thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 941 de 2005",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617"
+    },
+    {
+     "title": "Decreto 25 de 2014 (via Ley 941 citation)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617"
+    }
+   ],
+   "starting_answer_concern": "The MRD cites Arts. 2 and 43 of Ley 941/2005 for 'proceedings related to migrant status' — those arts cover penal defense (materia penal), not migration-status proceedings; the constitutional art. 29 for charged persons is the more accurate basis for status proceedings. The answer 'Yes' still stands on the constitutional guarantee.",
+   "confidence": "medium",
+   "notes": "Ley 941/2005 Arts. 2 and 43 are the cited provisions. Decreto 25/2014 removed administrative-structure articles only. No full version history read beyond current consolidated text."
+  },
+  "q39": {
+   "question_id": 39,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Pre-2005 Código de Procedimiento Penal Ley 600/2000 (in force 2000), art. 147: acts in castellano; where a person cannot express/understand castellano, translation or interpreter is used. The right existed in the criminal-procedure codes throughout 2000-2020. No Acuerdo 1518/2002 before 2002; interpreter honoraria regime introduced 2002."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 906/2004 (in force 2005-01-01) art. 144: 'El imputado, el acusado o la víctima serán asistidos por un traductor debidamente acreditado... en caso de no poder entender o expresarse en el idioma oficial'. Acuerdo 1518/2002 sets interpreter honoraria (judicial auxiliaries)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 906/2004 unchanged; Acuerdo PSAA10-7339/2010 (2010-10-06) modified the 1518/2002 honoraria regime. T-956/2013 (2013) extends the duty of gratuitous interpreter to migrants in migration proceedings."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same; T-956/2013 and later T-295/2018 and T-530/2019 reinforce the interpreter duty. Acuerdo 1518/2002 as amended by 2010 acuerdo is the operative honoraria regime."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 906 de 2004 (Código de Procedimiento Penal)",
+     "article": "Art. 144",
+     "role": "cited",
+     "in_force": "2005-01-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 600 de 2000 (Código de Procedimiento Penal, anterior)",
+     "article": "Art. 147",
+     "role": "predecessor",
+     "in_force": "2000-07-24 to 2004-12-31",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Acuerdo 1518 de 2002 (Consejo Superior de la Judicatura, Sala Administrativa)",
+     "article": "general (interpreter honoraria)",
+     "role": "cited",
+     "in_force": "2002-08-28 to today (as amended)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Acuerdo PSAA10-7339 de 2010",
+     "article": "general",
+     "role": "cited",
+     "in_force": "2010-10-06 to today (as amended)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-07-24",
+     "instrument": "Ley 600 de 2000",
+     "article": "Art. 147",
+     "kind": "enacted",
+     "passage": "Las actuaciones deberán adelantarse en idioma castellano... se hará la traducción correspondiente o se utilizará un intérprete",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389",
+     "what_changed": "New penal procedure code (in force 2000); Art. 147 requires interpreter/translation when a person cannot express or understand castellano."
+    },
+    {
+     "date": "2002-08-28",
+     "instrument": "Acuerdo 1518 de 2002 (CSJ, Sala Administrativa)",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Traductores e intérpretes. Los traductores devengarán honorarios entre uno y seis salarios mínimos legales diarios por página; y los intérpretes entre seis y diez salarios mínimos legales diarios, por hora",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52526",
+     "what_changed": "Sets judicial-auxiliary honoraria incl. interpreters."
+    },
+    {
+     "date": "2004-08-31",
+     "instrument": "Ley 906 de 2004",
+     "article": "Art. 144",
+     "kind": "enacted",
+     "passage": "El idioma oficial en la actuación será el castellano. El imputado, el acusado o la víctima serán asistidos por un traductor debidamente acreditado... o por un intérprete",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+     "what_changed": "Replaced Ley 600/2000 (in force 2005-01-01); art. 144 explicitly grants interpreter assistance to imputado, acusado and víctima."
+    },
+    {
+     "date": "2010-10-06",
+     "instrument": "Acuerdo PSAA10-7339 de 2010 (CSJ, Sala Administrativa)",
+     "article": "general",
+     "kind": "amended",
+     "passage": "Por medio del cual se modifica el Acuerdo 1518 de 2002 de la Sala Administrativa...",
+     "url": "https://actosadministrativos.ramajudicial.gov.co/web/Acto%20Administrativo/Default.aspx?ID=9005",
+     "what_changed": "Modified the honoraria regime established by Acuerdo 1518/2002."
+    },
+    {
+     "date": "2013",
+     "instrument": "Sentencia T-956/2013",
+     "article": "general",
+     "kind": "ruling",
+     "passage": "En esta actuación no existe referencia alguna a que el afectado haya contado con intérprete",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2013/T-956-13.htm",
+     "what_changed": "General rule: state must grant gratuitous interpreter to migrants in migration proceedings."
+    },
+    {
+     "date": "2018",
+     "instrument": "Sentencia T-295/2018",
+     "article": "general",
+     "kind": "ruling",
+     "passage": "Los extranjeros tienen derecho a un debido proceso...",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/T-295-18.htm",
+     "what_changed": "Reiteration: foreigners enjoy due process (incl. defense) in Colombia."
+    },
+    {
+     "date": "2019",
+     "instrument": "Sentencia T-530/2019",
+     "article": "general",
+     "kind": "ruling",
+     "passage": "El contenido del derecho de defensa y contradicción también comprende el deber del Estado de asistir gratuitamente por un traductor o interprete, a todo extranjero que no comprenda o",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/T-530-19.htm",
+     "what_changed": "States the duty to provide gratuitous interpreter to any foreigner not understanding/speaking official language (general rule)."
+    }
+   ],
+   "repealed_search": "Not applicable — the protection existed throughout 2000-2020.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-956/2013",
+     "date": "2013",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "T-295/2018, T-530/2019, SU-397/21 (later than window)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2013/T-956-13.htm"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-295/2018",
+     "date": "2018",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "none found before window end",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/T-295-18.htm"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-530/2019",
+     "date": "2019",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "SU-397/21 post-window",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/T-530-19.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4-Migrantes (Corte Constitucional, 2019)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2019,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "T-956/2013 — derecho al intérprete para migrantes",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2013/T-956-13.htm",
+     "year": 2013,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Rulings read only via snippets (web search and boletin). Ley 600/2000 art. 147 read in consolidated text. Practice evidence for 2000-2010 is thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 600 de 2000",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389"
+    },
+    {
+     "title": "Ley 906 de 2004 (arts. 4, 11, 144)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787"
+    },
+    {
+     "title": "Acuerdo 1518 de 2002",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52526"
+    },
+    {
+     "title": "T-956/2013",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2013/T-956-13.htm"
+    },
+    {
+     "title": "T-295/2018",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/T-295-18.htm"
+    },
+    {
+     "title": "T-530/2019",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2019/T-530-19.htm"
+    }
+   ],
+   "starting_answer_concern": "The MRD cites Acuerdo PSAA10-7339/2010 as governing — the 2010 acuerdo modified the 1518/2002 honoraria regime; later Supreme Council agreements (e.g., Acuerdo 15xx/2015) may supersede it — the vigente honoraria regime at the relevant time is not independently confirmed. T-956/2013 and T-530/2019 were read via snippets, not in full.",
+   "confidence": "medium",
+   "notes": "Right existed in Colombia 2000-2020 continuously. Implementation evidence thin pre-2015."
+  },
+  "q41": {
+   "question_id": 41,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Unauthorized entry in Colombia has never been criminalized — Ley 15 de 1968 (fines) and subsequent Decreto 2107/2001/Decreto 4000/2004/Decreto 834/2013/Decreto 1067/2015/Resolución 2357/2020 govern migration administrative sanctions only (fine, deportation, expulsion — administrative). No law in 2000-2020 criminalizes unauthorized entry."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same; Decreto 4000/2004 (2004-12-01) in force: deportation/expulsion and fines only. Ley 961/2005 (2005-07-08) regulated migration fees; no criminal sanction."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same; Decreto 4000/2004 still in force until Decreto 834/2013 (2013-04-25) repeals it (Art. 76)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 1067/2015 (2015-05-26) compiled Decreto 834/2013; arts. 2.2.1.13.x govern fines, deportation and expulsion; no criminal sanction for 2015 either. Decreto 4062/2011 (2011-10-31) created Migración Colombia as the sanctioning authority."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "arts. 29-38 (sobrevivientes)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-11-30",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 97-103 (sanciones, expulsión)",
+     "role": "other_in_force",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "arts. 76, 33",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.1-2.2.1.13.2",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4062 de 2011",
+     "article": "Arts. 3, 23",
+     "role": "cited",
+     "in_force": "2011-10-31 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020 (post-window)",
+     "article": "Arts. 14, 15, 23",
+     "role": "other_in_force",
+     "in_force": "2020-10-22 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 29-38",
+     "kind": "enacted",
+     "passage": "Derogato por el Decreto 4000 de 2004, salvo los artículos 29 a 38",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2107_2001.htm",
+     "what_changed": "First migration-control decree after the DAS creation; deportation/expulsion only, no criminal sanction."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 97-103",
+     "kind": "enacted",
+     "passage": "las sanciones económicas por transgresiones a las normas de control de los extranjeros",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "what_changed": "Replaced Decreto 2107/2001 (Arts. 29-38 surviving); fines, deportation and expulsion — never criminal sanctions."
+    },
+    {
+     "date": "2011-10-31",
+     "instrument": "Decreto 4062 de 2011",
+     "article": "Arts. 3, 23",
+     "kind": "enacted",
+     "passage": "El objetivo de Migración Colombia, es ejercer las funciones de autoridad de vigilancia y control migratorio",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541",
+     "what_changed": "Created Migración Colombia (administrative agency); Art. 23 is regional-direction functions (not the sanctioning authority); the MRD's citation of 'arts. 3 and 23' mis-identifies the sanctioning provisions."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "passage": "El presente decreto deroga... el Decreto 4000 de 2004",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "what_changed": "Repealed Decreto 4000/2004 and replaced by the 2013 migration regime."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.1-2.2.1.13.2",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 2.2.1.13.2. Graduación de las sanciones... El Director de la Unidad Administrativa Especial Migración Colombia... podrán exonerar al infractor",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Compiled the 2013 migration decree; fines, deportation and expulsion only (no criminal sanction)."
+    }
+   ],
+   "repealed_search": "Searched for repealed criminal sanctions for unauthorized entry: none exist — Law 15 de 1968 (art. 3, pecuniary fines) and later decrees only provide administrative sanctions.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Tipos de sanciones y marco jurídico que se aplica en Colombia a los extranjeros fuera de estaus jurídico (research article, ~2006)",
+     "url": "https://www.researchgate.net/publication/320818363_Tipos_de_sanciones_y_marco_juridico_que_se_aplica_en_Colombia_a_los_extranjeros_fuera_de_estaus_juridico.pdf",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decreto 2107/2001 and Decreto 4000/2004 history reconstructed from citations; no direct text read. Practice evidence is a single research article on fines and deportation.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (art. 2.2.1.13.2)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 4062 de 2011",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541"
+    },
+    {
+     "title": "Interactive migration-sanctions framework (research article)",
+     "url": "https://www.researchgate.net/publication/320818363_Tipos_de_sanciones_y_marco_juridico_que_se_aplica_en_Colombia_a_los_extranjeros_fuera_de_estaus_juridico.pdf"
+    }
+   ],
+   "starting_answer_concern": "The citation to Decreto 4062 arts. 3 and 23 appears mis-cited: art. 3 is the agency's purpose and art. 23 governs regional directions, neither of which exempts from sanctions; the actual protection for unauthorized entry is that migration sanctions are administrative (fine, deportation, expulsion) and never criminal in the 2000-2020 window.",
+   "confidence": "medium",
+   "notes": "No criminal sanction for unauthorized entry existed or has been repealed in 2000-2020; the regime is administrative."
+  },
+  "q43": {
+   "question_id": 43,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 13 (equality), art. 29 (due process), art. 100 (foreigners enjoy civil rights), art. 229 (access to justice); Ley 600/2000 (criminal procedure) gave victims access to the process (art. 11 et seq.; verified partially). Access by migrant victims flows from equality and civil-rights guarantees — no migration-specific condition."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 906/2004 (in force 2005-01-01) replaced Ley 600/2000; art. 4 (equality) and art. 11 (rights of victims — access to justice) expressly apply to victims (whether citizens or migrants) without nationality distinction."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same. Ley 906/2004 arts. 4 and 11. No migration-specific regime affected victim access."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same; Código General del Proceso (Ley 1564/2012, in force from 2013-01-13) covers civil/judicial access; Ley 906 unaffected. Ley 1448/2011 (2011-06-10) regulates victim participation in contrast (conflict victims) — relevant for Colombian nationals, less for migrant victims of crime."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia (1991)",
+     "article": "Arts. 13, 29, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 906 de 2004 (Código de Procedimiento Penal)",
+     "article": "Arts. 4, 11",
+     "role": "cited",
+     "in_force": "2005-01-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 600 de 2000 (Código de Procedimiento Penal, anterior)",
+     "article": "general",
+     "role": "predecessor",
+     "in_force": "2000-07-24 to 2004-12-31",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 1448 de 2011 (víctimas)",
+     "article": "general",
+     "role": "other_in_force",
+     "in_force": "2011-06-10 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-07-24",
+     "instrument": "Ley 600 de 2000",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Ley 0600 DE 2000 (JULIO 24)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389",
+     "what_changed": "New criminal procedure code; replaced by Ley 906/2004."
+    },
+    {
+     "date": "2004-08-31",
+     "instrument": "Ley 906 de 2004",
+     "article": "Arts. 4, 11",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 11. Derechos de las víctimas. El Estado garantizará el acceso de las víctimas a la administración de justicia",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+     "what_changed": "Expressly guarantees victims' access to justice, applying to plain citizens and foreigners alike (no nationality distinction)."
+    },
+    {
+     "date": "2011-06-10",
+     "instrument": "Ley 1448 de 2011 (Ley de Víctimas)",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Dicta medidas de atención, asistencia y reparación integral a las víctimas del conflicto armado interno",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043",
+     "what_changed": "Victims framework (conflict-victim status) — relevant context, not a migrant-victim-status channel."
+    }
+   ],
+   "repealed_search": "Not applicable — the right was continuously protected 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ley 906 de 2004 (arts. 4, 11)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+     "year": 2004,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 600/2000 full text not read at length (only art. 147 via search snippets). Ley 1448 cited but not analyzed in detail. Practice evidence thin pre-2015.",
+   "sources_opened": [
+    {
+     "title": "Ley 906 de 2004 (arts. 4, 11)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787"
+    },
+    {
+     "title": "Ley 600 de 2000",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389"
+    },
+    {
+     "title": "Ley 1448 de 2011",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Ley 906 art. 11 guarantees victims' access to justice; effective since 2005-01-01. Ley 600/2000 predecessor had an analogous victims' entitlement (not read in full)."
+  },
+  "q45": {
+   "question_id": 45,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No status or relief-from-expulsion channel for victims of crime existed in 2000 (no migration statute; administrative sanctions via DAS were limited to infractions, not victim standing)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Decreto 4000/2004 (2004-12-01) and Decreto 2107/2001 (2001-10-08) provide expulsion/fines without any victim-status exoneration. Ley 985/2005 (2005-08-26) protects trafficking victims in the trafficking context, not general crime victims, and grants no immigration status."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same; Ley 985/2005 (trafficking) exists but no status-relief category for victims of crime. Decreto 4000/2004 exoneration grounds (art. 99): caso fortuito, indigencia, international agreements, authority convenience — not victim of crime."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 1067/2015 (2015-05-26) art. 2.2.1.13.2 (graduación de sanciones) — exoneration grounds: fortuitous case, indigencia, international agreements, authority convenience — no victim-of-crime category. Decreto 4062/2011 does not change. Resolución 2357/2020 art. 23 — same grounds, no victim-of-crime relief."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.2",
+     "role": "cited",
+     "in_force": "2015-05-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Art. 23",
+     "role": "cited",
+     "in_force": "2020-10-22 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 99-103",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "arts. 76, 33",
+     "role": "predecessor",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 29-38",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-11-30",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 985 de 2005 (trata de personas)",
+     "article": "general",
+     "role": "other_in_force",
+     "in_force": "2005-08-26 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 29-38",
+     "kind": "enacted",
+     "passage": "Derogado por el Decreto 4000 de 2004, salvo los artículos 29 a 38",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2107_2001.htm",
+     "what_changed": "Migration regime pre-2004 — no victim-of-crime status."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 99-103",
+     "kind": "enacted",
+     "passage": "El Director de la Unidad Administrativa Especial Migración Colombia... podrá exonerar al infractor mediante resolución motivada, cuando: se presente caso fortuito o fuerza mayor...",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "what_changed": "Exoneration grounds: fortuitous case, indigencia, international agreements, authority convenience — no victim-of-crime relief."
+    },
+    {
+     "date": "2005-08-26",
+     "instrument": "Ley 985 de 2005",
+     "article": "general",
+     "kind": "enacted",
+     "passage": "Ley 985 DE 2005 (AGOSTO 26)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+     "what_changed": "Protection of trafficking victims (broader crime-victim definition) — but no immigration-status/expulsion relief category."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "passage": "El presente decreto deroga... el Decreto 4000 de 2004",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "what_changed": "Repealed Decreto 4000/2004; same exoneration grounds."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.2",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 2.2.1.13.2. Graduación de las sanciones... podrán exonerar al infractor mediante resolución motivada, cuando: se presente caso fortuito o fuerza mayor; el extranjero o colombiano se encuentre en estado de indigencia...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Compiled the 2013 regime; the exhaustive exoneration grounds remain unchanged."
+    }
+   ],
+   "repealed_search": "Searched for a protection for victims of crime that existed 2000-2020 and was repealed before 2020: nothing found. Ley 985/2005 (trafficking-victim protection) and Ley 1448/2011 (conflict-victims framework) create no immigration-status or expulsion-relief channel. Decrees 2107/2001, 4000/2004, 834/2013 and 1067/2015 all enumerated exoneration grounds without any victim-of-crime category, consistently.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Decreto 1067 de 2015 (art. 2.2.1.13.2, exoneration grounds)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decree texts 2107/2001 and 4000/2004 history reconstructed from citations, not direct reads of pre-2013 versions. Resolución 2357/2020 post-window only.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (art. 2.2.1.13.2)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Resolución 2357 de 2020 (art. 23)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    },
+    {
+     "title": "Ley 985 de 2005",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416"
+    }
+   ],
+   "starting_answer_concern": "The MRD cites Resolución 2357/2020 art. 23, which is in force only from 2020-10-22 (after the window and after 1 Jan 2020) — the equivalent 2000-2020 text is Decreto 1067/2015 art. 2.2.1.13.2, which contains the same exoneration grounds. Recommending the same answer (No) is nevertheless correct given the consistent grounds.",
+   "confidence": "medium",
+   "notes": "No victim-of-crime status or expulsion relief exists in Colombia 2000-2020."
+  }
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 27,
+  "searches": 13,
+  "reads": 14,
+  "out_tokens": 22127,
+  "peak_context": 47589,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 457
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=15617",
+   "find": "Artículo 2 | Artículo 43"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541",
+   "find": "Artículo 3 | Artículo 23"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+   "find": "Artículo 4 | Artículo 11 | Artículo 144"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.2"
+  },
+  {
+   "url": "https://www.ramajudicial.gov.co/documents/10228/1271836/ACUERDO+No1518.pdf/efca0fd4-bd2c-47ce-8636-3bf25998e9a6",
+   "find": "intérpretes | idioma | derecho a interpretar"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52526",
+   "find": "intérprete | traductores | art"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+   "find": "Artículo 144"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47133",
+   "find": "Artículo 100 | Artículo 28 | Artículo 29 | Artículo 229 | Artículo 13"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+   "find": "ARTICULO 29 | ARTICULO 100 | ARTICULO 30 | ARTICULO 229 | ARTICULO 13"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6389",
+   "find": "intérprete | traductor | idioma"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 23 | artículo 14 | artículo 15"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 23 | Artículo 15 | Artículo 14"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541",
+   "find": "ARTÍCULO 33"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043",
+   "find": "Artículo 1 | igualdad"
+  }
+ ],
+ "searches": [
+  "Ley 941 de 2005 Colombia defensoría pública artículo 2 43",
+  "Decreto 4062 de 2011 Colombia artículo 3 23 migración expulsión",
+  "Decreto 2357 de 2020 Colombia visas vigencia artículo 14 15",
+  "Acuerdo 1518 de 2002 Sala Administrativa Consejo Superior de la Judicatura intérprete extranjero",
+  "Acuerdo PSAA10-7339 de 2010 Consejo Superior de la Judicatura intérprete",
+  "Constitución Política Colombia artículo 100 extranjeros mismos derechos civiles artículo 29 debido proceso",
+  "Constitución artículo 229 Colombia acceso a la justicia",
+  "T-956/2013 Corte Constitucional intérprete extranjero",
+  "T-295/2018 Corte Constitucional intérprete nacionalidad",
+  "T-530/2019 Corte Constitucional intérprete extranjero derecho defensa",
+  "Colombia 2005 2006 extranjeros intérprete justicia migrantes práctica",
+  "Colombia 2010 2015 migración extranjeros vulnerabilidad defensoría pública",
+  "Colombia Código de Procedimiento Penal 2000 Ley 600 de 2000 derogado Ley 906 de 2004"
+ ]
+}

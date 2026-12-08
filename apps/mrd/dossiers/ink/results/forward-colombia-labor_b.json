@@ -1,0 +1,342 @@
+{
+ "name": "forward-colombia-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer_2023": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation_2023": "Usually",
+   "answer_2026": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Arts. 109, 111)",
+     "article": "Arts. 109 y 111",
+     "enacted": "2022-07-22",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022 (Art. 80)",
+     "article": "Art. 80",
+     "enacted": "2022-07-22",
+     "history_read": "amending_acts",
+     "status": "repealed"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 80 de Res. 5477 de 2022",
+     "kind": "repealed",
+     "passage": "Deróguese el artículo 80 de la Resolución número 5477 del 22 de julio de 2022",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+     "what_changed": "Repealed the then-Art. 80 (Visa M Apátrida). Arts. 109-111 (the 30-day rule after early termination of a visa) were untouched."
+    },
+    {
+     "date": "2024-09-27",
+     "instrument": "Resolución 9316 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Arts. 106, 118, 123 de Res. 5477 de 2022",
+     "kind": "amended",
+     "passage": "La presente resolución entrará en vigor a partir de la fecha de su publicación... modifica los artículos 106, 118 y 123 de la Resolución número 5477 de 2022.",
+     "url": "https://www.leyex.info/documents/leyes/5d7835618c9328a8465b3fed042fc1b9.htm",
+     "what_changed": "Extended the transitional R-visa transfer deadline (to 31 Oct 2026) and modified transfer/cédula rules; not the 30-day rule after loss of employment."
+    }
+   ],
+   "implementation_then_now": "2023: no practice reports were located specifically on the 30-day grace period after loss of employment; the starting rating 'Usually' was accepted as law-bonded. 2026: same. No documented shift found.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Read the consolidated Res. 5477 text (forseti.defensoria.gov.co, carrying the official version-history notes) for Arts. 106-111 and the alcaldiabogota.gov.co text of Res. 10434 de 2023 (repeal of Art. 80, modification of Art. 90, modification of Art. 22). Arts. 109-111 were not amended in the window. Ley 2466 de 2025 (art. 37) addresses migrant workers' labour guarantees, not their migration status.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 (consolidated, Forseti/Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 10434 de 2023 (alcaldiabogota.gov.co)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632"
+    },
+    {
+     "title": "Resolución 9316 de 2024 (leyex.info)",
+     "url": "https://www.leyex.info/documents/leyes/5d7835618c9328a8465b3fed042fc1b9.htm"
+    }
+   ],
+   "starting_answer_concern": "No dated event in the window alters the 30-day rule or its scope; the starting answer holds. The starting answer cites the 30-day window in arts. 109-111, not the repealed Art. 80, which dealt with the M Apátrida visa.",
+   "confidence": "medium",
+   "notes": "Art. 111 (30 days to exit or apply for a new visa after termination of the visa, during which the extranjero is in migratory regularity) is unchanged; arts. 109 para 3 and 118-123 were amended only in transfer/cédula rules (Res. 9316 de 2024). Ley 2466 de 2025 does not regulate status after loss of employment."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer_2023": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Art. 90)",
+     "article": "Art. 90",
+     "enacted": "2022-07-22",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023",
+     "article": "Art. 90",
+     "kind": "amended",
+     "passage": "M Trabajador 5 años",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+     "what_changed": "Art. 90 was re-drafted to add the R Apátrida category and to align the minimum accumulated-time table, including the 5-year M Trabajador requirement (unchanged). Art. 22 was also re-drafted; Art. 80 (Visa M Apátrida) repealed."
+    },
+    {
+     "date": "2024-09-27",
+     "instrument": "Resolución 9316 de 2024",
+     "article": "Art. 123",
+     "kind": "amended",
+     "passage": "Amplía el plazo para realizar el traspaso de visas de Residente Permanente... hasta el 31 de octubre de 2026",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/hasta-el-2026-se-amplia-el-plazo-para-realizar-traspasos-de-visa-de-residente-permanente",
+     "what_changed": "Transitional traspaso deadline for legacy R visas extended; no change to the 5-year M-to-R route."
+    }
+   ],
+   "implementation_then_now": "2023: starting rating Usually stands. 2026: no documented shift in practice for this right located. Usually retained.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Res. 10434 de 2023 re-drafted Art. 90 (per its art. 76) keeping the 5-year M Trabajador minimum; the pre-2023 5-year figure is corroborated by the starting citation and by the consolidated text carrying the official version-history note.",
+   "sources_opened": [
+    {
+     "title": "Resolución 10434 de 2023 (alcaldiabogota.gov.co)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632"
+    },
+    {
+     "title": "Resolución 5477 de 2022 (consolidated, Forseti/Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 9316 de 2024 (cancilleria.gov.co)",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/hasta-el-2026-se-amplia-el-plazo-para-realizar-traspasos-de-visa-de-residente-permanente"
+    }
+   ],
+   "starting_answer_concern": "Holds as of 1 Jan 2023; the 2023 amendment did not change the 5-year condition.",
+   "confidence": "medium",
+   "notes": "Res. 12509 de 2024 (new Visa V Visitante Especial, in force 2025-03-04) is a Venezuelan regularisation route requiring no work-visa condition; it neither creates nor destroys the Art. 90 M-to-R route. Not relied on."
+  },
+  "q115": {
+   "question_id": 115,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Arts. 22, 90)",
+     "article": "Arts. 22, 90",
+     "enacted": "2022-07-22",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023",
+     "article": "Arts. 22, 80, 90",
+     "kind": "amended",
+     "passage": "Visa de Residente Permanente (R) 5. Apátrida",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+     "what_changed": "Art. 22 re-drafted (M Apátrida removed; R Apátrida added); Art. 90 re-drafted keeping 5-year minimum for M Trabajador; the M-to-R avenue remains limited to Migrante (M) visas."
+    }
+   ],
+   "implementation_then_now": "2023 and 2026: Does Not Apply — the unconditionality question is answered 'No', so there is no additional implementation to rate.",
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same sources as q113; the key visa-type point (visitor visas not eligible for R conversion) is unchanged.",
+   "sources_opened": [
+    {
+     "title": "Resolución 10434 de 2023 (alcaldiabogota.gov.co)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632"
+    },
+    {
+     "title": "Resolución 5477 de 2022 (consolidated, Forseti/Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    }
+   ],
+   "starting_answer_concern": "Holds as of 1 Jan 2023 and unchanged for 1 Jan 2026: the R-visa-by-accumulated-time route is only for M-visa holders; V visas (including the new V Visitante Especial of Res. 12509 de 2024) do not qualify.",
+   "confidence": "medium",
+   "notes": "Res. 12509 de 2024 added V Visitante Especial (in force 2025-03-04), a Venezuelan regularisation visa; it does not carry accumulated time for R-visa purposes under Art. 90 (it is a V visa). Not an avenue for workers to settle."
+  },
+  "q117": {
+   "question_id": 117,
+   "answer_2023": "Yes, but limited",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes, same as citizens",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 13, 25, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo",
+     "article": "Arts. 10, 13, 64, 65, 249",
+     "enacted": "1976-07-21",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "passage": "El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales, salvo las limitaciones que establezcan la Constitución o la Ley.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+     "what_changed": "Antes, redress was limited to migrants in regular status with a formal contract. Ley 2466 art. 37 (in force from promulgation, 25 June 2025) extends the same labour guarantees to all foreign workers 'sin consideración de su situación migratoria', and guarantees them access to labor justice; the contract-linked migration regularization is facilitated (MinRelReg to reglamentar within 6 months)."
+    }
+   ],
+   "implementation_then_now": "2023: 'Sometimes; Usually' — practice evidence is thin; ILO 2024 cartilla and Dejusticia/T-246/24 document labour-rights access for migrants, but implementation gaps persist. 2026: same rating — Ley 2466 art. 37 entered into force 25 June 2025, so implementation is nascent and regulation lags; no systematic practice shift documented.",
+   "practice_sources": [
+    {
+     "title": "Las personas refugiadas y migrantes trabajadoras tienen derechos en Colombia (ILO cartilla)",
+     "url": "https://www.ilo.org/sites/default/files/2024-07/Cartilla_Derechos%20Laborales_Migrantes_Colombia_web.PDF",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Corte Constitucional, Sentencia T-246 de 2024",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-246-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 2466 de 2025 is the only event; it amended the SLC (incl. new arts 64/65 regime) and added Art. 37. 2023 rating retained; implementation evidence is law-plus-courts-plus-ILO (medium confidence).",
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 (secretariasenado.gov.co)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html"
+    },
+    {
+     "title": "Corte Constitucional T-246 de 2024 (dejusticia)",
+     "url": "https://www.dejusticia.org/litigation/fallo-de-la-corte-constitucional-protege-el-derecho-al-trabajo-de-la-poblacion-migrante/"
+    },
+    {
+     "title": "ILO cartilla 2024",
+     "url": "https://www.ilo.org/sites/default/files/2024-07/Cartilla_Derechos%20Laborales_Migrantes_Colombia_web.PDF"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('Yes, but limited', citing Constitution arts 13/25/100 and SLC arts 10/13/64/65/249) was correct as of 1 Jan 2023 but is understated for 2026: Ley 2466 art. 37 covers irregular workers too.",
+   "confidence": "high",
+   "notes": "Ley 2466 has also rewritten parts of the SLC (contract types, pay, working hours) applying equally to migrants under art. 37; the 'same as citizens' answer rests on that article, not on the pre-2023 arts 64/65 alone."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 24,
+  "searches": 10,
+  "reads": 14,
+  "out_tokens": 17161,
+  "peak_context": 56277,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 284
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": null
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205477%20de%202022%20(Visas).pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30052890",
+   "find": null
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": null
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": "Artículo 75 | Artículo 76 | Artículo 22 | Artículo 90 | Visa R Por tiempo acumulado"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 90 | Visa R Por tiempo acumulado | M Trabajador | Artículo 22 | categorías | Artículo 106 | Artículo 118 | Artículo 123"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "30 días | terminación automática | terminación de la visa | trabajo | Artículo 80"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 106 | ARTÍCULO 118 | ARTÍCULO 123 | ARTÍCULO 105 | ARTÍCULO 104"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "terminación anticipada | ARTÍCULO 108 | ARTÍCULO 109 | ARTÍCULO 110 | ARTÍCULO 111"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_9316_2024.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.leyex.info/documents/leyes/5d7835618c9328a8465b3fed042fc1b9.htm",
+   "find": null
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "Artículo 37 | migrantes | trabajadore"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2466_2025.html",
+   "find": "VIGENCIA | entrada en vigor | deroga"
+  }
+ ],
+ "searches": [
+  "Resolución 5477 de 2022 artículo 90 visa R M período acumulado residente Permanente",
+  "\"Artículo 80\" \"Resolución 5477\" visa terminación 30 días trabajo",
+  "Resolución 5477 de 2022 artículo 80 \"30\" \"terminación\" visa M Trabajador empleador",
+  "Resolución 5477 2022 \"treinta (30) días\" visa",
+  "\"ARTÍCULO 80\" \"Resolución 5477\" OR \"resolución 5477\" alusión",
+  "Resolución 9316 de 2024 Colombia visas 106 118 123 traspaso",
+  "Resolución 9316 de 2024 \"Artículo 106\" \"Artículo 118\" \"Artículo 123\" texto",
+  "Resolución 5477 2022 \"Artículo 90\" \"Visa R Por tiempo acumulado\" \"M Trabajador\" cinco años",
+  "Ley 2466 2025 Código Sustantivo del Trabajo artículo 64 65 modificación estabilidad",
+  "Colombia trabajadores migrantes acceso justicia laboral demanda 2024 2025"
+ ]
+}

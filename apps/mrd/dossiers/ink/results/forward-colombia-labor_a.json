@@ -1,0 +1,471 @@
+{
+ "name": "forward-colombia-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 100",
+     "article": "13, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950), Art. 138",
+     "article": "138",
+     "enacted": "1950-08-25",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 146 de 2004, Arts. 7, 10",
+     "article": "7, 10",
+     "enacted": "2004-09-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2466 de 2025, Art. 37 (new)",
+     "article": "37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales, salvo las limitaciones que establezcan la Constitución o la Ley. Una vez suscrito el contrato de trabajo con persona natural o jurídica, se facilitará la regulación migratoria de la persona trabajadora ... En todo caso a los trabajadores migrantes se les garantizará el acceso a la justicia laboral.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "New provision (June 2025) explicitly guaranteeing that migration status is no bar to labour and social-security guarantees; foreign workers receive the same guarantees as nationals, and labour justice is guaranteed. CST art. 138 itself unchanged."
+    }
+   ],
+   "implementation_then_now": "Practice still shows high informal employment among migrants in Colombia: a 2024 R4V/IOM bulletin reports informality for Venezuelans falling from ~75.3% (2023) but remaining high, and a 2025 Servicio de Empleo bulletin reports low formality rates. RN: equal-pay claims are hard to verify for informal/self-employed workers, so 2023 and 2026 were both 'Sometimes'; I rate 2026 'Usually' only because Ley 2466 strengthened the guarantee, not because verified practice improved. Rating is low confidence.",
+   "practice_sources": [
+    {
+     "title": "Boletín de Mercado Laboral de la Población Extranjera Venezolana en Colombia 2024 (R4V/IOM)",
+     "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "Boletín: Migrantes en el mercado laboral colombiano (Servicio de Empleo)",
+     "url": "https://www.serviciodeempleo.gov.co/wp-content/uploads/2025/08/Boletin-Migrantes-en-el-mercado-laboral-colombiano.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 2466 de 2025 read in full (funcionpublica gestor normativo, exp. 2025-06-25, in force same day). No amendments to CST art. 138 or Constitution arts. 13/100 and Ley 146/2004 art. 7/10 were found in the window. Res. 5477 art. 93 not amended. Started from the MRD coding; Ley 2466 is the only event.",
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Boletín Mercado Laboral Población Extranjera Venezolana 2024",
+     "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf"
+    }
+   ],
+   "starting_answer_concern": "Starting rating 'Effectively Always' is not supported by practice evidence: ~60-75% of migrant workers are informally employed, so equal-pay enforcement is spotty at best. I retain the protection Yes but lower implementation.",
+   "confidence": "medium",
+   "notes": "Art. 138 of CST unchanged by Ley 2466 (checked); Ley 2466 adds a cross-cutting provision rather than amending art. 138."
+  },
+  "q97": {
+   "question_id": 97,
+   "answer_2023": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "answer_2026": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 26, 13",
+     "article": "26, 13",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 74 de 1968, Art. 6",
+     "article": "6",
+     "enacted": "1968-12-06",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo, Art. 11",
+     "article": "11",
+     "enacted": "1950-08-25",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 5477 de 2022, Arts. 109, 111",
+     "article": "109, 111",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2466 de 2025, Art. 37 (new)",
+     "article": "37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "replaced"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. ... Una vez suscrito el contrato de trabajo con persona natural o jurídica, se facilitará la regulación migratoria de la persona trabajadora ...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "New: upon signing an employment contract, migration regularization is facilitated (MinRelRect); migrant workers keep the same labour guarantees. Core visa-based rule (closed/open work permit, early termination, 30-day window to apply for new visa) unchanged."
+    }
+   ],
+   "implementation_then_now": "Closed-permit holders remain tied to the sponsoring employer and must apply for a new visa on change; the 30-day regular-stay window of Art. 111 remains. The new facilitation of regularization upon contract (Ley 2466) is not yet verified in practice. Rating Usually in both years is kept from the MRD starting rating; low-confidence as to practice improvement.",
+   "practice_sources": [
+    {
+     "title": "Servicio de Empleo Boletín: Migrantes en el mercado laboral colombiano",
+     "url": "https://www.serviciodeempleo.gov.co/wp-content/uploads/2025/08/Boletin-Migrantes-en-el-mercado-laboral-colombiano.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Res. 5477 arts. 109/111 confirmed unchanged (only arts. 22, 80, 90, 106, 118, 123 and additions were modified by Res. 10434/9316/12509). Ley 2466 art. 37 is new. No change to the answer.",
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Resolución 5477 de 2022 - Jurinfo JEP",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Res. 9316 de 2024 (arts. 106, 118, 123) and Res. 10434 de 2023 (art. 90) do not touch arts. 109/111."
+  },
+  "q99": {
+   "question_id": 99,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022, Art. 93",
+     "article": "93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2466 de 2025, Art. 37 (new)",
+     "article": "37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. La condición migratoria no es impedimento... (the visa beneficiary is NOT amended).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "The beneficiary visa (Art. 93, unchanged) still states: 'PARÁGRAFO 2o. La visa en calidad de beneficiario no permite trabajar.' Ley 2466 guarantees labour/social-security guarantees to foreign workers regardless of status, but it does not amend the visa regime; a spouse on a beneficiary visa still cannot hold a work visa or permit."
+    }
+   ],
+   "implementation_then_now": "No right to work on the beneficiary visa in either period, so implementation is Does Not Apply in both years. Ley 2466 improves the enforcement position of any foreign worker present in Colombia (incl. spouses who get another status), but does not grant an automatic work right to the beneficiary. No practice evidence specific to spouses was found.",
+   "practice_sources": [
+    {
+     "title": "Resolución 5477 de 2022 - Jurinfo JEP",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+     "year": 2022,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 93 text confirmed unchanged; para 2 of art. 93 confirmed: beneficiary visa does not permit work. Res. 10434/9316/12509 did not amend art. 93 (they touched arts. 22, 80, 90, 106, 118, 123).",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 - Jurinfo JEP",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Ley 2466 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Ley 2466 means a spouse already working can claim labour guarantees regardless of status, but the visa still does not allow work; the MRD coding answer 'No' (no automatic right to work) is retained."
+  },
+  "q103": {
+   "question_id": 103,
+   "answer_2023": "Yes, migrants have a right to the same employment conditions and protections",
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 25, 100",
+     "article": "13, 25, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo, Arts. 10, 13",
+     "article": "10, 13",
+     "enacted": "1950-08-25",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2466 de 2025, Art. 37 (new)",
+     "article": "37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "enacted",
+     "passage": "Artículo 37. Trabajadores Migrantes. El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria ... gozarán de las mismas garantías laborales concedidas a las nacionales...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "Explicit equal-guarantee provision for migrant workers and access to labour justice; CST arts. 10 and 13 unchanged."
+    }
+   ],
+   "implementation_then_now": "Informal work persists (~60-75% of migrant employment), so full enforcement is spotty; 2023 and 2026 are both around 'Sometimes; Usually', with the 2026 law strengthening the baseline. Low confidence on any improvement.",
+   "practice_sources": [
+    {
+     "title": "Boletín: Migrantes en el mercado laboral colombiano (Servicio de Empleo)",
+     "url": "https://www.serviciodeempleo.gov.co/wp-content/uploads/2025/08/Boletin-Migrantes-en-el-mercado-laboral-colombiano.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Boletín Mercado Laboral Población Extranjera Venezolana en Colombia 2024 (R4V/IOM)",
+     "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same Ley 2466 event as q95/q97/q99/q135. CST arts. 10/13 and Constitution arts. 13/25/100 unchanged.",
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Servicio de Empleo Boletín: Migrantes en el mercado laboral colombiano",
+     "url": "https://www.serviciodeempleo.gov.co/wp-content/uploads/2025/08/Boletin-Migrantes-en-el-mercado-laboral-colombiano.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Enforcement gap: high informality."
+  },
+  "q135": {
+   "question_id": 135,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Art. 13",
+     "article": "13",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2136 de 2021, Art. 4",
+     "article": "4",
+     "enacted": "2021-07-29",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 2466 de 2025, Art. 37 (new)",
+     "article": "37",
+     "enacted": "2025-06-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 4 (principles incl. anti-discrimination) and Art. 37",
+     "kind": "enacted",
+     "passage": "Artículo 4°. Principios. ... asegurando ... la igualdad de género, y la erradicación de toda forma de discriminación o violencia en el lugar de trabajo ...",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+     "what_changed": "Ley 2466 adds anti-discrimination as a labour-law principle and guarantees equal guarantees for migrant workers; Const. art. 13 and Ley 2136 art. 4 unchanged."
+    }
+   ],
+   "implementation_then_now": "Discrimination claims by migrants are relatively rare in public reports; no WPS/Ombudsman findings on race/ethnicity discrimination of migrants in the window were located in this pass. Ley 2466 strengthens the legal baseline. Rate 'Usually' in both years, low-confidence and short of evidence.",
+   "practice_sources": [
+    {
+     "title": "Ley 2136 de 2021 (Ley 2136 de 2021, Art. 4) - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067",
+     "year": 2021,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "Boletín Mercado Laboral Población Extranjera Venezolana en Colombia 2024 (R4V/IOM)",
+     "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 2136 art. 4 read via secondary search snippet; Const. art. 13 not directly re-read in full. Ley 2466 read in full.",
+   "sources_opened": [
+    {
+     "title": "Ley 2466 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676"
+    },
+    {
+     "title": "Ley 2136 de 2021 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Practice evidence on race/ethnicity discrimination is thin; rating is largely law-anchored."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 18,
+  "searches": 7,
+  "reads": 11,
+  "out_tokens": 10972,
+  "peak_context": 34949,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 244
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/ley_2466_2025.pdf",
+   "find": "Artículo 37"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 93 | Artículo 109 | Artículo 111"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "Artículo 37 | migrantes | migrante"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "Artículo 138 | entrad en vigencia | entra en vigencia | Disposiciones"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "Igualdad | igualdad salarial | salario | remuneración | 138 | igualdad de retribución"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=141397",
+   "find": null
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 93 | ARTÍCULO 109 | ARTÍCULO 111"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30052890",
+   "find": "Artículo 93 | Artículo 109 | Artículo 111"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 93 | ARTÍCULO 109 | ARTÍCULO 111"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 93 | Artículo 109 | Artículo 111"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "La visa en calidad de beneficiario no permite trabajar"
+  }
+ ],
+ "searches": [
+  "Ley 2466 de 2025 Colombia artículo 37 migrantes código sustantivo del trabajo",
+  "Resolución 5477 de 2022 Colombia artículo 93 visa beneficiario trabajo",
+  "Resolución 5477 de 2022 artículo 93 visa beneficiario \"Trabajo\" cónyuge",
+  "\"Artículo 93\" \"beneficiario\" \"Resolución 5477 de 2022\" visa",
+  "Resolución 5477 de 2022 \"visa de beneficiario\" \"no permite\" trabajar",
+  "Colombia migrantes trabajadores empleo discriminación informalidad informe 2024",
+  "Ley 2136 de 2021 artículo 4 Colombia no discriminación migrantes"
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "name": "forward-colombia-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2023": "Conditional",
+   "implementation_2023": "Usually",
+   "answer_2026": "Conditional",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Resolution 5477 of 2022)",
+     "article": "Art. 93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Resolución 5477 de 2022, art. 22 and new Art. Transitorio 57A",
+     "kind": "amended",
+     "passage": "Beneficiarios: Esta visa permite a su titular principal solicitar visa para beneficiarios de acuerdo con lo estipulado en los artículos 3 y 93 de la presente Resolución... Para el efecto deberán presentar los requisitos previstos en dicho artículo 93 con excepción del numeral 4.",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "what_changed": "Adds the transitory 57A (Visa V – Visitante Especial) and modifies art. 22 of Res. 5477/2022, allowing Venezuelan holders of a new Visa V to apply for beneficiaries under art. 93 with the exemption of numeral 4 (income proof). Art. 93 itself is unchanged; the beneficiary avenues remain limited to spouses/permanent partners and children under 25 (or disabled over-25) economically dependent on the titular."
+    }
+   ],
+   "implementation_then_now": "No practice evidence specifically documenting reunification decisions for settled migrants was found for either date; the 'Usually' rating is inherited from the starting answer and should be treated as unverified (law-only). 2024-2026 tutela practice on family unity (T-056-24, T-166-24) documents the tutela being used to protect family unity of migrants but not the beneficiary-visa route.",
+   "practice_sources": [
+    {
+     "title": "Resolución 5477 de 2022, Art. 93 consolidated text (defensoria.gov.co)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+     "year": 2022,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The consolidated text of art. 93 was read (no amendment note next to it); the 2023-2026 amending resolutions (10434/2023, 9316/2024, 12509/2024) touch other articles (22, 80, 90, 106, 118, 123) and not art. 93, so art. 93 was read in its current form and is taken as the text in force on both dates. No practice evidence specific to reunification was found.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 consolidated (Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 12509 de 2024 (Keralty normograma)",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm"
+    },
+    {
+     "title": "Sentencia T-056/24 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is not wrong, but its 'Usually' implementation rating carries no verifiable practice evidence; it should be treated as an unsupported assumption.",
+   "confidence": "medium",
+   "notes": "Resolución 12509/2024 created a transitory Visa V – Visitante Especial open to Venezuelans admitted before 4 Dec 2024 and allows its holders to request beneficiaries under art. 93 with numeral 4 (income proof) exempted; it does not extend the ordinary family-reunification avenue to non-dependent relatives or to all migrants. Art. 90 (residence periods) was modified by Res. 10434/2023 but that bears on residence status, not on the family-reunification definition."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2023": "Conditional",
+   "implementation_2023": "Rarely",
+   "answer_2026": "Conditional",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 86",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 2591 de 1991",
+     "article": "Art. 2 et seq. (general tutela procedure)",
+     "enacted": "1991-11-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-01",
+     "instrument": "Corte Constitucional, Sentencia T-056 de 2024",
+     "article": "not applicable (tutela; interpreting Decreto 216 de 2021)",
+     "kind": "ruling",
+     "passage": "la Unidad Administrativa Especial Migración Colombia UAEMC ignoró que la cancelación del PPT implicaba que el (accionante) debía salir del país, lo que suponía una separación de su familia, y ponía en riesgo los derechos de su hijo menor de edad",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+     "what_changed": "Tutela remedy applied in 2024 to protect family unity of a Venezuelan migrant; documents the tutela action being used for family-unity/reunification-type claims in the 2023-2026 window. Not a legal amendment."
+    },
+    {
+     "date": "2024-02-01",
+     "instrument": "Corte Constitucional, Sentencia T-166 de 2024",
+     "article": "not applicable",
+     "kind": "ruling",
+     "passage": "de no permitir el acceso extemporáneo al RUMV y al PPT por parte de la accionante, corre peligro el derecho a la unidad familiar de ella y sus hijos, entre los que hay menores de edad",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-166-24.htm",
+     "what_changed": "Tutela remedy again applied in 2024 for family unity of a migrant (protection of the child). Same as above: practice evidence, not an amendment."
+    }
+   ],
+   "implementation_then_now": "2023: tutela was rarely used for reunification-type claims; the starting 'Rarely' is consistent with the limited documented use. 2026: more recorded 2024-2025 tutela decisions protect family unity of migrants (T-056-24, T-166-24 and related 2025 rulings), so the remedy is more visibly implemented; the protection remains conditional on proving a fundamental right violation. This is a documented shift in practice, not in the law.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-056/24 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-166/24 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/T-166-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Art. 86 (constitutional) and Decree 2591 de 1991 were not read in their entirety; no amendments were located in the window, so they are taken as unchanged. Rulings were read for their general rules about family unity via tutela.",
+   "sources_opened": [
+    {
+     "title": "Art. 86 Constitución (constitucioncolombia.com)",
+     "url": "https://www.constitucioncolombia.com/titulo-2/capitulo-4/articulo-86"
+    },
+    {
+     "title": "Sentencia T-056/24",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm"
+    },
+    {
+     "title": "Sentencia T-166/24 (vLex)",
+     "url": "https://vlex.com.co/vid/sentencia-tutela-n-t-1025863325"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's 'Rarely' rating underrates documented 2024-2026 tutela practice; it was 'Rarely' only until the 2024 family-unity tutela decisions appeared.",
+   "confidence": "medium",
+   "notes": "The tutela remedy is a general, conditional constitutional remedy (art. 86; Decreto 2591/1991) and the family-reunification-specific protections are the beneficiary-visa avenues; the remedy reaches family unity claims but the 2024-2025 rulings were about expulsion/PPT/refugio, not about beneficiary-visa denials."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2023": "Yes",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Resolution 5477 of 2022)",
+     "article": "Art. 93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia C-075 de 2007",
+     "article": "not applicable (ruling)",
+     "enacted": "2007",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia C-131 de 2018",
+     "article": "not applicable (ruling)",
+     "enacted": "2018",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia C-577 de 2011",
+     "article": "not applicable (ruling)",
+     "enacted": "2011",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia SU-216 de 2016",
+     "article": "not applicable (ruling)",
+     "enacted": "2016-04-28",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 42, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Recognition of same-sex relationships under the reunification framework is anchored in art. 93 ('cónyuge, compañero(a) permanente') and in C-075/2007, C-577/2011 and SU-216/2016 (marriage equality), read indirectly through summaries rather than full texts. No ruling or amendment in the 2023-2026 window touched this avenue, so implementation stayed effectively always. No practice evidence specific to same-sex reunification was found for either date.",
+   "practice_sources": [
+    {
+     "title": "Resolución 5477 de 2022, Art. 93 consolidated text (defensoria.gov.co)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+     "year": 2022,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The recognition rulings (C-075/2007, C-131/2018, C-577/2011, SU-216/2016) were not read in full; only search snippets and summaries were available. Art. 93 (unamended in the window) is taken as the text in force on both dates.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 consolidated (Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Matrimonio igualitario en Colombia - Wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Matrimonio_igualitario_en_Colombia"
+    }
+   ],
+   "starting_answer_concern": "The starting answer rests on rulings that were not read in full; the legal anchor (art. 93 wording) is sufficient to support the answer, but the Constitutional Court citations should be treated as second-hand.",
+   "confidence": "medium",
+   "notes": "SU-216/2016 (28 Apr 2016) formally made marriage equality enforceable in Colombia; art. 93's 'cónyuge, compañero(a) permanente' reaches same-sex spouses/partners with no change in the window."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Resolución 5477 de 2022 (Resolution 5477 of 2022)",
+     "article": "Art. 93",
+     "enacted": "2022-07-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Resolución 5477 de 2022, new Art. Transitorio 57A",
+     "kind": "new_instrument",
+     "passage": "Beneficiarios: Esta visa permite a su titular principal solicitar visa para beneficiarios de acuerdo con lo estipulado en los artículos 3 y 93 de la presente Resolución, los cuales deben estar descritos en el acta de verificación y compromiso de que trata el numeral 1 de este artículo. Para el efecto deberán presentar los requisitos previstos en dicho artículo 93 con excepción del numeral 4.",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "what_changed": "Creates a transitory Visa V – Visitante Especial for Venezuelans admitted before 4 Dec 2024; its beneficiaries present art. 93 requirements EXCEPT numeral 4 (income proof). This is a partial exemption from income conditions for Visa V (visitor) holders, not a general right to reunification without resource conditions."
+    }
+   ],
+   "implementation_then_now": "2023: does not apply (no resource-condition-free avenue existed). 2026: rare and limited - since 4 March 2025 Visa V holders (Venezuelans) may request beneficiaries with the income-proof requirement (numeral 4) exempted, but dependency (numeral 3) still applies and no general right exists. No practice evidence specific to beneficiary visa processing or the Visa V route was found, so the rating is low-confidence.",
+   "practice_sources": [
+    {
+     "title": "Resolución 12509 de 2024 (Keralty normograma)",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Art. 93 was not amended in the window; the only 2026 change is the Visa V transitory route (Resol. 12509/2024, effective 2025-03-04) which exempts the income-proof requirement for its beneficiaries. No practice evidence specific to beneficiary visas or Visa V was found.",
+   "sources_opened": [
+    {
+     "title": "Resolución 5477 de 2022 consolidated (Defensoría)",
+     "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm"
+    },
+    {
+     "title": "Resolución 12509 de 2024 (Keralty normograma)",
+     "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is not wrong but understates a partial avenue added in 2025: Visa V beneficiaries are exempt from the income-proof requirement (numeral 4), which the MRD binary Yes/No cannot fully capture.",
+   "confidence": "medium",
+   "notes": "Resolution 10434 de 2023 (art. 90 - accumulated residence periods for M visas) and 9316 de 2024 (arts. 106/118/123) do not touch resource conditions for family reunification."
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 18,
+  "searches": 8,
+  "reads": 10,
+  "out_tokens": 17629,
+  "peak_context": 39139,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 264
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/pdf/resolucion_minrelaciones_5477_2022.pdf",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202022/MRE%20Resoluci%C3%B3n%205477%20de%202022%20(Visas).pdf",
+   "find": "Artículo 93"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Artículo 93|Art. 93"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 93"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "beneficiario|cónyuge|compañero|familia"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "beneficiario|cónyuge|compañero"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "Beneficiarios: Esta visa p"
+  },
+  {
+   "url": "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Comunicación escrita del titular principal en la cual solicite"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+   "find": "unidad familiar"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/suin/normas/Norma1.aspx?i=391856",
+   "find": "Artículo 86"
+  }
+ ],
+ "searches": [
+  "Resolución 5477 de 2022 artículo 93 visa beneficiario familia reunificación",
+  "\"Artículo 93\" \"Resolución 5477\" 2022 beneficiarios texto",
+  "Sentencia SU-216 de 2016 Corte Constitucional Colombia matrimonio igualitario",
+  "Resolución 12509 de 2024 Colombia visa V Visitante Especial beneficiarios esposos",
+  "Colombia visa V Visitante Especial beneficiarios 2025 no numeral 4 requisitos impuestos",
+  "T-056-24 T-166-24 Colombia tutela migrante familia unidad PPT",
+  "T-060-25 Colombia tutela migrante familia",
+  "Constitución política Colombia artículo 86 tutela texto"
+ ]
+}

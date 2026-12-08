@@ -1,0 +1,869 @@
+{
+ "name": "back2000-colombia-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No provision in force on 1 Jan 2000 requires advice of asylum availability before expulsion/entry prevention. In force: Constitución Política (1991) arts. 13, 93, 29 (no advice duty), and the migration regime of Decreto 2107 de 2001 (no deportation/expulsion rule with advice duty; motivated resolution and gubernativa appeal, arts. 140-143, not read in force pre-2001). No practice evidence; Confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No provision in force on 1 Jan 2005 requires advice of asylum availability before expulsion. Decreto 4000 de 2004 (in force since 2004-12-01): deportation/expulsion by motivated resolution with gubernativa/administrative-procedure resources; Decreto 2450 de 2002: refugee procedure, no advice duty. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 (in force) deportation/expulsion; Decreto 4503 de 2009 (in force since 2009-11-19): refugee procedure, salvoconducto grants regularized stay after application; no requirement to advise of asylum availability. Full text of Decreto 4503 not read (blocked). No practice evidence; Confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force: Decreto 834 de 2013 (deportation/expulsion, arts. 101-107-equivalent) and Decreto 2840 de 2013 (refugee procedure). No provision requires advice of asylum availability before expulsion. Decreto 1067 de 2015 entered force 2015-05-26, after 1 Jan 2015. No practice evidence; Confidence low."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 13, 29, 93",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143 (deportación/expulsión)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2013-04-25",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Deportation/expulsion chapters",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Inadmisión/deportación chapters",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Arts. 7-8 (salvoconducto)",
+     "role": "other_in_force",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2 (deportación/expulsión)",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2020-12-31",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 35 de 1961",
+     "article": "Convención de Refugiados 1951",
+     "role": "other_in_force",
+     "in_force": "1961 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "enacted",
+     "what_changed": "Pre-2004 regime: deportation/expulsion by motivated resolution with gubernativa appeal; no duty to advise of asylum availability.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 140. El Director del Departamento Administrativo de Seguridad -DAS-, o sus delegados, mediante Resolución motivada podrán ordenar la deportación... Contra dicho acto administrativo proceden los recursos de la vía gubernativa..."
+    },
+    {
+     "date": "2002-10-30",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Refugee procedure",
+     "kind": "new_instrument",
+     "what_changed": "Sets the 2002-2009 refugee procedure; no provision requires advice of asylum availability before expulsion. Text not read (blocked).",
+     "url": null,
+     "passage": null
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Deportation/expulsion",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 2107 de 2001 (except Arts. 29-38); deportation/expulsion by motivated resolution with administrative-procedure resources; no duty to advise.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "passage": "El Departamento Administrativo de Seguridad, DAS, podrá celebrar acuerdos con empresas transportadoras para que estas transporten extranjeros afectados con medida de deportación..."
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Refugee procedure",
+     "kind": "enacted",
+     "what_changed": "Derogates Decreto 2450 de 2002 (art. 31); grants salvoconducto after application; no duty to advise. Full text not read.",
+     "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm",
+     "passage": "El presente decreto rige a partir de la fecha de su publicación y deroga el Decreto 2450 de 2002..."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Inadmisión/deportación",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 4000 de 2004 (art. 76); motivated deportation/expulsion; no advice duty.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "La inadmisión y rechazo es la decisión administrativa por la cual la autoridad migratoria, al efectuar el control de inmigración o de personas en tránsito, le niega el ingreso a un extranjero..."
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Arts. 7-8",
+     "kind": "enacted",
+     "what_changed": "Derogates Decreto 4503 de 2009 (art. 38); grants salvoconducto only after application; no advice duty.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "Una vez el interesado haya presentado su solicitud de refugio... la Unidad Administrativa Especial Migración Colombia expedirá un salvoconducto de permanencia por cinco (5) días hábiles..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834/2840; no change in substance; no duty to advise.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.1.1. Deportación... mediante Resolución motivada podrán ordenar la deportación... Contra dicho acto administrativo proceden los recursos del procedimiento administrativo."
+    }
+   ],
+   "repealed_search": "No pre-2020 protection requiring advice of asylum availability before expulsion was found in: Decreto 2107 de 2001 arts. 140-143, Decreto 4000 de 2004, Decreto 834 de 2013, Decreto 1067 de 2015 (2.2.1.13.1-13.2), and Decreto 2840 de 2013. Nothing repealed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4 - Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating strong for Decreto 2107/4000/834/2840/1067 (in-force dates confirmed). Decreto 2450/4503 not read (blocked). No practice evidence 2000-2015; low confidence.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2107 de 2001 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 834 de 2013 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 2840 de 2013 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Decreto 1067 de 2015 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 4503 de 2009 (unreadable)",
+     "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm"
+    },
+    {
+     "title": "Resolución 2357 de 2020 - Compilación SuperSalud",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Starting answer (No) stands on all dates."
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No provision bans expulsion to a country where a migrant is likely to be subjected to refoulement through a subsequent expulsion. In force: Constitución Política; Ley 35 de 1961 (ratifying the 1951 Convention, regular non-refoulement — no chain ban); Decreto 2107 de 2001 regime. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 deportation/expulsion; Decreto 2450 de 2002 refugee procedure (not read in full; blocked); Ley 35 de 1961 regular non-refoulement only. No chain-refoulement ban; Confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 still in force; Decreto 4503 de 2009 grants refugee procedure, no chain-refoulement ban. Decreto 2840 de 2013 (explicit non-refoulement) not yet in force. No chain-refoulement ban; Confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2840 de 2013 art. 32 (no non-origin-country return where life/freedom/integrity threatened) and Ley 35 de 1961 give only regular non-refoulement; no chain-refoulement ban. No practice evidence; Confidence low."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley 35 de 1961",
+     "article": "Convención de Refugiados 1951",
+     "role": "cited",
+     "in_force": "1961 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Refugee procedure",
+     "role": "predecessor",
+     "in_force": "2002-10-30 to 2009-11-19",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Refugee procedure",
+     "role": "predecessor",
+     "in_force": "2009-11-19 to 2013-12-06",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32 (Principio de no devolución a otro país)",
+     "role": "cited",
+     "in_force": "2013-12-06 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2020-12-31",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1961",
+     "instrument": "Ley 35 de 1961",
+     "article": "Convención de Refugiados 1951",
+     "kind": "enacted",
+     "what_changed": "Colombia ratifies the 1951 Convention (Decreto 2840 de 2013 preamble: 'aprobada por la Ley 35 de 1961'); regular non-refoulement; no chain-refoulement ban. NOTE: MRD citation says 'Law 35 of 1951'; Decreto 2840 preamble reads Ley 35 de 1961.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "Colombia es parte de la Convención sobre el Estatuto de los Refugiados suscrita en Ginebra en 1951, aprobada por la Ley 35 de 1961"
+    },
+    {
+     "date": "2002-10-30",
+     "instrument": "Decreto 2450 de 2002",
+     "article": "Refugee procedure",
+     "kind": "enacted",
+     "what_changed": "Sets 2002-2009 refugee procedure; derogated by Decreto 4503 de 2009 (art. 31). Text not read (blocked).",
+     "url": null,
+     "passage": null
+    },
+    {
+     "date": "2009-11-19",
+     "instrument": "Decreto 4503 de 2009",
+     "article": "Refugee procedure",
+     "kind": "enacted",
+     "what_changed": "Derogates Decreto 2450 de 2002 (art. 31); 2009-2013 refugee procedure. Text not read (blocked).",
+     "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm",
+     "passage": "El presente decreto rige a partir de la fecha de su publicación y deroga el Decreto 2450 de 2002..."
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "enacted",
+     "what_changed": "Derogates Decreto 4503 de 2009 (art. 38); adds explicit regular non-refoulement; no chain-refoulement ban.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+     "passage": "ARTÍCULO 32. Principio de no devolución a otro país. No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 2840 art. 32; no change.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad..."
+    }
+   ],
+   "repealed_search": "Searched for a chain-refoulement protection repealed or narrowed before 2020: only regular non-refoulement in Ley 35 de 1961, Decreto 2840 de 2013 (art. 32), 2.2.3.1.6.20; no chain ban in any period 2000-2020. Nothing repealed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4 - Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "refugees_asylum_seekers",
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating strong for Decreto 2840 (read in full) and Decreto 1067 (compiled). Decreto 2450/4503 blocked; 2000/2005/2010 rest on Ley 35 de 1961 + decree regime. No practice evidence; low confidence. MRD citation's 'Law 35 of 1951' appears as Ley 35 de 1961 in Decreto 2840 preamble.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2840 de 2013 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610"
+    },
+    {
+     "title": "Decreto 1067 de 2015 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 4503 de 2009 (unreadable)",
+     "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Starting answer (No) stands on all dates."
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "In force: Constitución Política de 1991, art. 29 (no punishment except pursuant to prior legal sentence); Decreto 2107 de 2001 (in force 2001-10-08): deportation/expulsion by 'Resolución motivada' with gubernativa appeal (arts. 140-143). Pre-2001 no migration statute; the constitution controls. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (in force since 2004-12-01): deportation/expulsion by motivated resolution; individual causales (arts. 101-107); administrative-procedure resources. Law 1437 de 2011 not yet in force. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (still in force; Decreto 834 de 2013 in force only from 2013-04-25): grounds for deportation/expulsion and motivated resolutions; Ley 1437 de 2011 (in force since 2011-01-18) arts. 47-49. No practice evidence on review in 2010; Confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (in force until 2015-05-26) deportation/expulsion: motivated resolution, administrative-procedure resources; Law 1437 arts. 47-49, 74. Resolución 2357 de 2020 not yet in force. Practice: DPPC article notes expulsions as sanction rose from 16% of expulsions in 2015 to 94% in 2020; the Corte boletín confirms expulsion as administrative sanction. Confidence low/medium."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 29",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Administrativo y de lo Contencioso Administrativo (Ley 1437 de 2011)",
+     "article": "Arts. 47, 49",
+     "role": "cited",
+     "in_force": "2011-01-18 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-107",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Deportation/expulsion chapters",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2020-12-31",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Arts. 1, 13, 18, 19, 20",
+     "role": "other_in_force",
+     "in_force": "2020-10-22 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "enacted",
+     "what_changed": "Pre-2004: motivated deportation/expulsion with gubernativa appeal.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 140. El Director del Departamento Administrativo de Seguridad -DAS-, o sus delegados, mediante Resolución motivada podrán ordenar la deportación... Contra dicho acto administrativo proceden los recursos de la vía gubernativa... ARTÍCULO 143... mediante resolución motivada la expulsión del territorio nacional..."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-107",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 2107 de 2001 (except arts. 29-38); motivated deportation/expulsion; administrative-procedure resources.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "passage": "El Departamento Administrativo de Seguridad, DAS, podrá celebrar acuerdos con empresas transportadoras para que estas transporten extranjeros afectados con medida de deportación, expulsión o cancelación de visa."
+    },
+    {
+     "date": "2011-01-18",
+     "instrument": "Ley 1437 de 2011",
+     "article": "Arts. 47, 49",
+     "kind": "new_instrument",
+     "what_changed": "Administrative procedure: sancionatory procedure (art. 47); content of the decision must individualize the person (art. 49: 'La individualización de la persona natural ó jurídica a sancionar').",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+     "passage": "ARTÍCULO 49. Contenido de la decisión... 1. La individualización de la persona natural ó jurídica a sancionar."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Deportation/expulsion chapters",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 4000 de 2004 (art. 76); motivated deportation/expulsion with administrative-procedure resources.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Artículo 76. De la vigencia y derogatorias. El presente decreto empezará a regir sesenta (60) días después de su expedición y deroga del Decreto 4000 de 2004..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834/2840; motivated resolution; resources; no need of new rule.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.1.1. Deportación... mediante Resolución motivada podrán ordenar la deportación... Contra dicho acto administrativo proceden los recursos del procedimiento administrativo."
+    },
+    {
+     "date": "2020-10-22",
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Arts. 1, 13, 18, 19, 20",
+     "kind": "new_instrument",
+     "what_changed": "Post-window instrument: sancionatory criteria; not in force on 1 Jan 2020.",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+     "passage": "ARTÍCULO 19. La valoración de la sanción atenderá los principios de proporcionalidad, objetividad y razonabilidad, argumentando en el acto administrativo que decide, la descripción típica de los hechos atribuibles al sujeto de verificación..."
+    }
+   ],
+   "repealed_search": "No pre-2020 protection found repealed or narrowed. Resolución 2357 de 2020 post-dates 1 Jan 2020; the protection in 2000-2020 comes from Constitución art. 29 and decrees (motivated resolution) + Law 1437 arts. 47, 49. No repeal in window.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4 - Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Migración y derecho administrativo sancionatorio en Colombia (DPPC)",
+     "url": "https://dppc.online/sites/default/files/articles/9%20Gonzalez-Figueroa%20DPPC%202026%20(2).pdf",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating strong. Resolución 2357 de 2020 post-window — recorded as a post-2020 event; does not change the 2020 answer. 2000-2015 practice evidence thin; 2015-2020 practice from the DPPC article. Confidence medium-low → rated low.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2107 de 2001 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (webpage)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm"
+    },
+    {
+     "title": "Decreto 834 de 2013 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 1067 de 2015 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Ley 1437 de 2011 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249"
+    },
+    {
+     "title": "Resolución 2357 de 2020 - Compilación SuperSalud",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "The 2023 citation rests on Resolución 2357 de 2020 (not in force on 1 Jan 2020). On that date the right was already protected via Constitución art. 29 and Decreto 1067 de 2015 (pre-compilation Decreto 834 de 2013) plus Law 1437 arts. 47 and 49. Starting answer (Yes) holds, though the 2020 citation should be grounded in the pre-2020 regime.",
+   "confidence": "low",
+   "notes": "Answer stays Yes across dates; implementation strengthens late 2015-2020."
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "In force: Constitución Política art. 29; Decreto 2107 de 2001 arts. 140-143: motivated resolution and gubernativa appeal. Ley 1437 de 2011 (since 2011-01-18) arts. 74 not yet in force on 1 Jan 2000. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (in force 2004-12-01): motivated resolution, 'administrative-procedure resources' (art. 101); no administrative-procedure code yet. No practice evidence; Confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (still in force; Decreto 834 only since 2013-04-25); Ley 1437 de 2011 (in force since 2011-01-18) arts. 47 and 74 (reposición, apelación contra los actos definitivos). No practice evidence; Confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (in force until 2015-05-26) deportation/expulsion: motivated resolution, administrative-procedure resources; Ley 1437 arts. 47, 74. Practice: expulsions as sanction rose from 16% (2015) to 94% (2020) (DPPC); Corte boletín confirms expulsion as administrative sanction. Confidence low/medium."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 29",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Administrativo y de lo Contencioso Administrativo (Ley 1437 de 2011)",
+     "article": "Arts. 47, 74",
+     "role": "cited",
+     "in_force": "2011-01-18 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Art. 1",
+     "role": "other_in_force",
+     "in_force": "2020-10-22 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-107",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Deportation/expulsion chapters",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2020-12-31",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "enacted",
+     "what_changed": "Pre-2004: motivated resolution and gubernativa appeal.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 140. El Director del Departamento Administrativo de Seguridad -DAS-, o sus delegados, mediante Resolución motivada podrán ordenar la deportación... Contra dicho acto administrativo proceden los recursos de la vía gubernativa que se concederán en el efecto suspensivo."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-107",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 2107 de 2001; motivated resolution, administrative-procedure resources.",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+     "passage": "El Departamento Administrativo de Seguridad, DAS, podrá celebrar acuerdos con empresas transportadoras para que estas transporten extranjeros afectados con medida de deportación, expulsión o cancelación de visa."
+    },
+    {
+     "date": "2011-01-18",
+     "instrument": "Ley 1437 de 2011",
+     "article": "Arts. 47, 74",
+     "kind": "new_instrument",
+     "what_changed": "Administrative procedure: sancionatory procedure (art. 47); reposición/apelación/queja contra los actos definitivos (art. 74).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+     "passage": "ARTÍCULO 74. Recursos contra los actos administrativos. Por regla general, contra los actos definitivos procederán los siguientes recursos: 1. El de reposición... 2. El de apelación... 3. El de queja, cuando..."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Deportation/expulsion chapters",
+     "kind": "enacted",
+     "what_changed": "Replaces Decreto 4000 de 2004 (art. 76).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Artículo 76. De la vigencia y derogatorias... deroga del Decreto 4000 de 2004..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1-13.2",
+     "kind": "replaced",
+     "what_changed": "Compiles Decreto 834/2840; motivated resolution, administrative-procedure resources; expulsion: 'contra el acto administrativo que imponga la medida de expulsión procederán los recursos de la sede administrativa, que se concederán en el efecto suspensivo.'",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.2.1. De la expulsión... Contra el acto administrativo que imponga la medida de expulsión procederán los recursos de la sede administrativa, que se concederán en el efecto suspensivo."
+    },
+    {
+     "date": "2020-10-22",
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Post-window; no change in protection.",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+     "passage": "ARTÍCULO 1o. OBJETO. La presente Resolución tiene por objeto definir los criterios aplicables al procedimiento administrativo sancionatorio..."
+    }
+   ],
+   "repealed_search": "No pre-2020 protection repealed or narrowed. 2023 citation's Resolución 2357 de 2020 post-dates 1 Jan 2020. Protection 2000-2020: Constitución art. 29, Decreto 2107/4000/834/1067 (motivated resolution + administrative-procedure resources) and Ley 1437 arts. 47, 74. No repeal in window.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Boletín temático de jurisprudencia 4 - Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": null,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Migración y derecho administrativo sancionatorio en Colombia (DPPC)",
+     "url": "https://dppc.online/sites/default/files/articles/9%20Gonzalez-Figueroa%20DPPC%202026%20(2).pdf",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating strong; Resolución 2357 de 2020 post-window. 2000-2015 practice evidence thin; 2015-2020 practice from the DPPC article. Confidence medium-low → rated low.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2107 de 2001 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 1067 de 2015 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Ley 1437 de 2011 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249"
+    },
+    {
+     "title": "Decreto 834 de 2013 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Resolución 2357 de 2020 - Compilación SuperSalud",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "2023 citation rests on Resolución 2357 de 2020 (not in force on 1 Jan 2020). On that date, the right was already protected through Constitución art. 29, Ley 1437 arts. 47 and 74, and Decreto 1067 de 2015 (2.2.1.13.1.1, 2.2.1.13.2.1), which guarantee administrative-procedure resources against deportation and expulsion. Starting answer (Yes) holds.",
+   "confidence": "low",
+   "notes": "Answer stays Yes across dates; implementation strengthens late 2015-2020."
+  }
+ },
+ "meta": {
+  "turns": 42,
+  "calls": 42,
+  "searches": 15,
+  "reads": 27,
+  "out_tokens": 35005,
+  "peak_context": 82214,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 656
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "expulsión|deportación|recurso|art. 1 |Artículo 1"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_0834_2013.htm",
+   "find": "expulsión|deportación|expedir|artículo 61|artículo 60|artículo 59"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "expulsión|deportación|repatriación"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 29|Artículo 28|deportar|medida de expulsión|expulsión del"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Causales|expulsión"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "CAPÍTULO"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 5[0-9]|Artículo 6[0-9]|Artículo 7[0-9]"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "ARTÍCULO 2.2.2"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "deportación"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "medida de expulsión | medida de deportación | expulsión de"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "DE LA DEPORTACIÓN|recursos contra|RECURSO DE"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "refoulem | regresar|no será |condición de refugiado |no será retornado"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+   "find": "refoulement|no será|no se le podrá|expulsión"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+   "find": "Artículo 32|Artículo 31|Artículo 33|no se retornar|no podrá ser retornado"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4503_2009.htm",
+   "find": "refoulement|no devolución|no será devolv|otro país|expulsión"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/arbol/44862.htm",
+   "find": "refoulem | devolución | no se devolverá | otro país"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/dpngceedpeextradd_presidencia_republica.html",
+   "find": "4503"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_4503_2009.pdf",
+   "find": "no se devolver|no devolverá|otro país"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76610",
+   "find": "inform|asilo|informar|voluntad|notificar"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+   "find": "Artículo 47|Artículo 49|Artículo 74|Art. 49"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 1 | Artículo 13 | Artículo 18 | Artículo 19 | Artículo 20 | expulsión"
+  },
+  {
+   "url": "https://www.cpip.gov.co/wp-content/uploads/2022/05/RESOLUCION-2357-DE-29-SEPTIEMBRE-2020-SANCIONATORIA-1-1.pdf",
+   "find": "Artículo 1 | Artículo 13 | Artículo 18 | Artículo 19 | Artículo 20 | expulsión"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 1 | Artículo 13 | Artículo 18 | Artículo 19 | Artículo 20"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 20|ARTÍCULO 18|ARTÍCULO 19"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "deportación|expulsión"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+   "find": "expulsión"
+  }
+ ],
+ "searches": [
+  "Resolución 2357 de 2020 Migración Colombia expulsión deportación",
+  "Decreto 834 de 2013 expulsión deportación artículos",
+  "Decreto 4503 de 2009 refugio \"no se devolverá\" OR \"no devolverá\" artículo",
+  "Decreto 4503 de 2009 \"no devolución\" artículo refugio",
+  "\"Decreto 4503 de 2009\" \"no\" \"otro país\" refugiado artículo",
+  "funcionpublica Decreto 4503 de 2009 gestornormativo",
+  "\"Decreto 4503 de 2009\" \"devolución\"",
+  "\"Decreto 2450 de 2002\" refugio \"devolución\"",
+  "normograma.info decreto 4503 de 2009",
+  "leyex \"4503 de 2009\"",
+  "Ley 1437 de 2011 artículo 47 artículo 49 artículo 74",
+  "funcionpublica Resolución 2357 de 2020 sancionatoria",
+  "Decreto 2107 de 2001 deportación expulsión",
+  "Colombia Migración expulsión tutela 2015 Migración Colombia práctica refugio",
+  "Constitución Política Colombia artículo 93 asilo"
+ ]
+}

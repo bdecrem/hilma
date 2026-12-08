@@ -1,0 +1,490 @@
+{
+ "name": "forward-colombia-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 28, 29, 30, 100, 229",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código General del Proceso (Ley 1564 de 2012)",
+     "article": "(general due-process provisions)",
+     "enacted": "2012-07-12",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "n/a (interprets due-process guarantees for migration sanctioning)",
+     "kind": "ruling",
+     "what_changed": "Tutela protecting migrants' due process in the administrative sanctioning track (expulsion/deportation), stressing that the authority must motivate the sanctioning act and give information. Practice, not a law change.",
+     "passage": "DERECHO AL DEBIDO PROCESO DE MIGRANTES-Autoridad migratoria está en la obligación de motivar adecuadamente acto administrativo que sanciona al extranjero con la medida de deportación o expulsión",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "date": "2023-12-05",
+     "instrument": "Corte Constitucional, Sentencia SU-543 de 2023",
+     "article": "n/a (right of access/refugee procedure)",
+     "kind": "ruling",
+     "what_changed": "Unification ruling on due process and right of petition/access in refugee proceedings; migrants are entitled to adequate procedure in migration/refugee tracks. Practice, not a law change.",
+     "passage": "DERECHO DE ASILO-Alcance (…), comprende el asilo diplomático y el asilo territorial. También, la institución del refugio.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23.htm"
+    }
+   ],
+   "implementation_then_now": "2023: constitutional right incorporated in law; in practice migrants gain access through tutela, and protection is applied in most cases, with gaps — MRD rating 'Sometimes; Usually'. 2026: tutela rulings (T-357/25, T-159/25, T-419/25, SU-543/23, boletín 4-Migrantes) keep enforcing due process and equal access in administrative migration proceedings; no law change. Rating unchanged: Sometimes; Usually.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-357/25 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia SU-543/23 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23.htm",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Boletín temático de jurisprudencia 4-Migrantes (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional articles and CGP were read as current text; version histories were not read directly (search results only). Tutela rulings are practice, and were relied on for both dates.",
+   "sources_opened": [
+    {
+     "title": "Sentencia T-357/25",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "title": "Sentencia SU-543/23",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23.htm"
+    },
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting citation relies on the Constitution and the CGP but names no migrant-specific instrument; protection is indirect (art. 100, 229) — a fine reading, not a change. The MRD's own implementation rating is recorded as 'Usually; Sometimes' while the dossier says 'Sometimes; Usually'; treated here as equivalent 'Sometimes; Usually'.",
+   "confidence": "medium",
+   "notes": "No dated law amendment changed this indicator in the window; Constitution and CGP (Ley 1564/2012, modified in 2025 by Ley 2452/2025 only in isolated articles) unchanged as to cited provisions."
+  },
+  "q37": {
+   "question_id": 37,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 29",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 941 de 2005",
+     "article": "Arts. 2, 43",
+     "enacted": "2005-01-14",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "n/a (due process in migration sanctioning)",
+     "kind": "ruling",
+     "what_changed": "Migrant in a sanctioning proceeding entitled to be informed of the nature and consequences and effective defense; practice enforcing counsel-related guarantees. Not a law change.",
+     "passage": "DERECHO AL DEBIDO PROCESO DE MIGRANTES-Autoridad migratoria está en la obligación de motivar adecuadamente acto administrativo que sanciona al extranjero con la medida de deportación o expulsión",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    }
+   ],
+   "implementation_then_now": "2023: constitutional art. 29 and Ley 941/2005 provide public-defender coverage for deserving migrants; practice in 2023 shows variable access through tutela. 2026: tutela rulings (T-357/25, T-159/25) keep pushing authorities to guarantee effective defense and information; no law change. Rating unchanged: Sometimes; Usually.",
+   "practice_sources": [
+    {
+     "title": "Sentencia T-357/25 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Boletín temático de jurisprudencia 4-Migrantes",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 941/2005 and Constitution art. 29 were read as current text; no amending acts read. Implementation is tutela-based: practice directly usable for irregular migrants in sanctioning proceedings, less direct for administrative remedies.",
+   "sources_opened": [
+    {
+     "title": "Sentencia T-357/25",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    }
+   ],
+   "starting_answer_concern": "Ley 941/2005 arts. 2 and 43 primarily govern the public defender in criminal proceedings (sponsorship and gratuity); they are the MRD's own reading for migrant-status proceedings, not something I am contesting as a change. The MRD cites the articles without URL and without quotes; the provision text itself was not opened.",
+   "confidence": "medium",
+   "notes": "No dated amendment in the window; counsel for status proceedings is still mostly enforced by tutela practice."
+  },
+  "q39": {
+   "question_id": 39,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Art. 144",
+     "enacted": "2004-09-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Acuerdo 1518 de 2002 (Sala Administrativa del CSJ)",
+     "article": "(interpreter rules)",
+     "enacted": "2002",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Acuerdo PSAA10-7339 de 2010",
+     "article": "(interpreter rules)",
+     "enacted": "2010",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: constitutional guarantee (art. 29), art. 144 of Ley 906 and rulings (T-956/13, T-295/18, T-530/19, SU-397/21) provide free interpretation in criminal proceedings; practice Usually. 2026: no dated change; Ley 2292/2023 amended the CPRP but not art. 144 (verified only at description level). Rating unchanged: Usually.",
+   "practice_sources": [
+    {
+     "title": "Código de Procedimiento Penal (Ley 906 de 2004), arts. 4, 11, 144 (search results/reading)",
+     "url": "https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_906_2004.pdf",
+     "year": 2004,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "No practice source directly documenting 2023-2026 interpretation deployment was read; the MRD starting rating is carried over and flagged low on practice.",
+   "sources_opened": [
+    {
+     "title": "Código de Procedimiento Penal (Ley 906 de 2004) (search results/reading)",
+     "url": "https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_906_2004.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting answer cites Acuerdo 1518/2002 and Acuerdo PSAA10-7339/2010 without URLs; neither was read directly (search results only). Ley 906 art. 144 is the governing provision and was not changed.",
+   "confidence": "low",
+   "notes": "Low confidence: no 2023-2026 window ruling on interpretation in criminal proceedings was read in this session."
+  },
+  "q41": {
+   "question_id": 41,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 4062 de 2011",
+     "article": "Arts. 3, 23",
+     "enacted": "2011-10-31",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Arts. 14, 15",
+     "enacted": "2020-10-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-01",
+     "instrument": "Corte Constitucional, Sentencia T-187 de 2025",
+     "article": "n/a (non-penalization of irregular entry)",
+     "kind": "ruling",
+     "what_changed": "Ruling that law and international standards prohibit penalizing or sanctioning irregular entry/presence; irregular status calls only for administrative response (PPT/regularity paths), not criminal sanctions. Practice, not a law change.",
+     "passage": "Estos derechos y garantías incluyen, entre otros, (i) el principio de no devolución (non-refoulement); (ii) la obligación de no penalizar o sancionar por ingreso o presencia irregular",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-187-25.htm"
+    }
+   ],
+   "implementation_then_now": "2023: irregular entry regulated administratively (Decreto 4062/2011; Resolución 2357/2020); constitutional and rulings reiterate no criminal sanctions; practice Usually. 2026: same framework (Col. no criminal provision; Ley 2466/2025 labour reform unrelated); tutela rulings (T-187/25, T-357/25, SU-543/23) and the boletín of jurisprudence 4-Migrantes reinforce non-penalization. Rating unchanged: Usually.",
+   "practice_sources": [
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+     "year": 2020,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "Sentencia T-187/25 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-187-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Resolución 2357/2020 arts. 14 and 15 read in current text; not art. 23 beyond the snippet. Decreto 4062 arts. 3 and 23 were read and are not sanctions provisions (art. 3 objective; art. 23 regional directorates). No window ruling read in full beyond the T-187/25 passage.",
+   "sources_opened": [
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    },
+    {
+     "title": "Decreto 4062 de 2011 (funcionpública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541"
+    },
+    {
+     "title": "Sentencia T-187/25",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-187-25.htm"
+    }
+   ],
+   "starting_answer_concern": "Starting citation uses Decreto 4062/2011 arts. 3 and 23 — these concern Migración Colombia's objective (art. 3) and regional directorates (art. 23), not sanctions for unauthorized entry. The substantive provision is Resolución 2357/2020 (arts. 14, 15) and Decreto 1067/2015 s. 2.2.1.13.x; the starting citation is imprecise, which is why I do not treat the answer as changed — the substance is the same for 2023 and 2026.",
+   "confidence": "medium",
+   "notes": "Resolución 2451/2025 modified only art. 17 of Resolución 2357/2020 (not arts. 14-15). Decreto 89/2025 (refugee procedure) leaves no criminal sanction intact."
+  },
+  "q43": {
+   "question_id": 43,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 13, 29, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Arts. 4, 11",
+     "enacted": "2004-09-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023: Ley 906/2004 grants victims access to justice (art. 11) without nationality distinction (art. 4; Constitución arts. 13, 100, 29); practice Usually/Effectively Always. 2026: no legal change; no window event on victims' access read. Rating unchanged.",
+   "practice_sources": [
+    {
+     "title": "Código de Procedimiento Penal (Ley 906 de 2004) — Arts. 4, 11 (search results)",
+     "url": "https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_906_2004.pdf",
+     "year": 2004,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "before_2023"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 906 arts. 4 and 11 were read only via search results and a snippet; no practice source directly covering migrant victims was opened.",
+   "sources_opened": [
+    {
+     "title": "Código de Procedimiento Penal (Ley 906 de 2004) (search results)",
+     "url": "https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_906_2004.pdf"
+    }
+   ],
+   "starting_answer_concern": "No practice evidence of the MRD's own strength was found; the starting implementation rating is carried over. The answer itself (Yes) is consistent with the text: victims' access is general, not limited to nationals.",
+   "confidence": "low",
+   "notes": "Low on practice: no 2023-2026 practice source for migrant victims was read in this session."
+  },
+  "q45": {
+   "question_id": 45,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.2",
+     "enacted": "2015-05-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020",
+     "article": "Art. 23",
+     "enacted": "2020-10-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "2023 and 2026: no provision gives crime victims relief from expulsion or immigration status; Decreto 1067/2015 s. 2.2.1.13.2 and Resolución 2357/2020 art. 23 list exoneration circumstances (force majeure, indigencia, international agreements, Ley de retorno, administrative convenience) and do not include crime victims. No dated change.",
+   "practice_sources": [
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+     "year": 2020,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Art. 23 of Resolución 2357/2020 was read in full text (exoneration list, no crime-victim relief); Decreto 1067 s. 2.2.1.13.2 was read only at the level of search results — 2.2.1.13.2.2 references are well documented but the provision text itself was not opened.",
+   "sources_opened": [
+    {
+     "title": "Resolución 2357 de 2020 (compilación SuperSalud)",
+     "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm"
+    },
+    {
+     "title": "Decreto 4062 de 2011 (funcionpública, Art. 23)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541"
+    }
+   ],
+   "starting_answer_concern": "The starting citation is accurate as to the absence of crime-victim relief; it does not include a supporting instrument for the answer No other than the exoneration list, which is exactly what I verified — the No stands and is unchanged.",
+   "confidence": "medium",
+   "notes": "No dated change; Decreto 89/2025 (new refugee procedure), Decreto 1209/2024 and Resolución 2451/2025 (PEP-TUTOR) do not evoke crime-victim relief. Ley 2466/2025 (labour) unrelated."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 26,
+  "searches": 16,
+  "reads": 10,
+  "out_tokens": 20147,
+  "peak_context": 47463,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 353
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "Artículo 14 | Artículo 15 | Artículo 23"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion%2F30052886",
+   "find": "Artículo 14 | Artículo 15 | Artículo 23"
+  },
+  {
+   "url": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/8_RESOLUCIONES/RESOLUCIONES%202020/UAEMC%20Resolucion%202357%20de%202020%20(Cumplimiento%20de%20obligaciones%20migratorias).pdf",
+   "find": "Artículo 14 | Artículo 15 | Artículo 23 | Artículo 3"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 14"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4062_2011.htm",
+   "find": "ARTÍCULO 23"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44541",
+   "find": "ARTÍCULO 23"
+  },
+  {
+   "url": "https://normograma.supersalud.gov.co/compilacion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 23"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+   "find": "debido proceso | expuls"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-187-25.htm",
+   "find": "no penalizar | penalizar | refugio"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23",
+   "find": "refugio|PPT|ETPMV"
+  }
+ ],
+ "searches": [
+  "Suin-Juriscol Ley 906 de 2004 Código de Procedimiento Penal vigencia artículo 144",
+  "Suin-Juriscol Decreto 2357 de 2020 artículos 14 15 23 sanciones migrantes",
+  "Decreto 1067 de 2015 artículo 2.2.1.13.2 exención sanción expulsión",
+  "Resolución 2357 de 2020 Migración Colombia texto completo artículo 14 15 23 exoneración",
+  "Resolución 2357 de 2020 modificada 2023 2024 2025 Migración Colombia",
+  "Ley 941 de 2005 artículo 2 43 defensa pública migrantes",
+  "Ley 941 de 2005 modificada 2023 2024 2025 artículo 2",
+  "Código General del Proceso Ley 1564 de 2012 modificada 2023 2024 2025 artículo",
+  "Decreto 4062 de 2011 artículo 3 23 Migración Colombia texto",
+  "\"2357\" 2020 Migración Colombia \"modificado\" OR \"derogado\" OR \"adiciona\" 2024 OR 2025",
+  "Ley 2292 de 2023 Código de Procedimiento Penal artículo 144",
+  "Corte Constitucional T-357-25 due process migración expulsión",
+  "Consejo de Estado migrantes acceso justicia Colombia 2023 2024 2025",
+  "Ley 906 de 2004 artículo 4 artículo 11 víctima",
+  "Decreto 89 de 2025 2.2.1.11.4.9 salvoconductos",
+  "Ley 2136 de 2021 migrantes víctimas de delitos expulsión"
+ ]
+}

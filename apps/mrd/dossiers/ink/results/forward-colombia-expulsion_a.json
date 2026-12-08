@@ -1,0 +1,515 @@
+{
+ "name": "forward-colombia-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2023": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Resolución 2357 de 2020 (Migración Colombia), Art. 15",
+     "article": "Art. 15",
+     "enacted": "2020-10-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015, Art. 2.2.1.13.2.1",
+     "article": "2.2.1.13.2.1",
+     "enacted": "2015-08-31",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 89 de 2025, Art. 2 (modifies 2.2.1.11.4.9)",
+     "article": "Art. 2",
+     "enacted": "2025-01-25",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025",
+     "article": "Art. 2 (mod. 2.2.1.11.4.9)",
+     "kind": "amended",
+     "what_changed": "Salvoconducto rules (2.2.1.11.4.9) amended; the expulsion-for-conviction rule (2.2.1.13.2.1) was NOT amended and is unchanged. New safe-conduct SC-2 wording.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "modifica parcialmente el artículo 2.2.1.11.4.9 de la sección 4 del Capítulo 11 del Título 1 de la Parte 2 del Libro 2"
+    },
+    {
+     "date": "2024-12-05",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores)",
+     "article": "Art. 22",
+     "kind": "new_instrument",
+     "what_changed": "Adds Visa V – Visitante Especial (from 4 Mar 2025). Excludes people deprived of liberty, people under deportation/expulsion order and people with criminal or police records. New route of exclusion for convicted migrants but does NOT amend the expulsion-for-conviction rule. Visa in force 2025, after 1 Jan 2026.",
+     "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+     "passage": "c) Excluidos: ... personas con antecedentes penales o policiales ..."
+    },
+    {
+     "date": "2025-08-29",
+     "instrument": "Resolución 2451 de 2025 (Migración Colombia)",
+     "article": "PEP-Tutor",
+     "kind": "new_instrument",
+     "what_changed": "Implements PEP-Tutor (Decreto 1209 de 2024): excludes holders of expulsion/deportation/financial sanctions and of PPT or visa. Adds eligibility criteria for a permit, does not amend expulsion-for-conviction rule.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=190826",
+     "passage": "requiere que el solicitante no tenga una sanción en firme o expulsión..."
+    }
+   ],
+   "implementation_then_now": "Evidence from the Migración Colombia period Aug 2022-June 2026 shows 6,465 administrative sanctions (3,389 deportations and 2,576 expulsions), of which 190 were for people convicted of prison sentences not carrying expulsion as an accessory — i.e., they were expelled under 2.2.1.13.2.1 item 3. In both 2023 and 2026 the authorities do not protect the residence status of convicted migrants: they expel them. The starting MRD rating ('Does Not Apply') is kept as the rating for both dates, and is not improved by anything that changed in the window.",
+   "practice_sources": [
+    {
+     "title": "En los últimos cuatro años, Migración Colombia aplicó 6.465 sanciones administrativas",
+     "url": "https://www.presidencia.gov.co/prensa/Paginas/En-los-ultimos-cuatro-anos-Migracion-Colombia-aplico-6465-sanciones-administrativas-entre-deportaciones-260716.aspx",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia: 6.465 sanciones (deportaciones y expulsiones) - balance",
+     "url": "https://occidente.co/colombia/balance-sanciones-administrativas-deportacion-expulsion-migran-colombia/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Decreto 89 de 2025 replaced Título 3 of Decreto 1067 de 2015 (refugee) from 1 July 2025; its full text could not be read (Cancillería/SUIN blocked; alcaldiabogota and funcionpublica pages truncated). The expulsion-for-conviction provision (2.2.1.13.2.1, item 3) and Resolution 2357 de 2020 art. 15 were not amended in the window, and were read in the current consolidated text; Res. 2357 art. 15 is the 'Clasificación de las Infracciones migratorias' and is a weaker citation than the starting answer implies.",
+   "sources_opened": [
+    {
+     "title": "Decreto 89 de 2025 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=259622"
+    },
+    {
+     "title": "Decreto 89 de 2025 - Alcaldía de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "Decreto 1067 de 2015 compilación (Mintic) - 2.2.1.13.2.x",
+     "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm"
+    },
+    {
+     "title": "Resolución 2357 de 2020 - cancillería/normograma",
+     "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm"
+    },
+    {
+     "title": "Presidencia de la República - 6.465 sanciones",
+     "url": "https://www.presidencia.gov.co/prensa/Paginas/En-los-ultimos-cuatro-anos-Migracion-Colombia-aplico-6465-sanciones-administrativas-entre-deportaciones-260716.aspx"
+    },
+    {
+     "title": "Occidente - balance sanciones",
+     "url": "https://occidente.co/colombia/balance-sanciones-administrativas-deportacion-expulsion-migran-colombia/"
+    }
+   ],
+   "starting_answer_concern": "The starting citation is wrong on its face: Resolution 2357 de 2020 art. 15 is the 'Clasificación de las Infracciones migratorias' (leves, moderadas, graves, gravísimas), NOT the conviction-expulsion rule. The conviction-expulsion rule is Decreto 1067 art. 2.2.1.13.2.1 item 3: 'Haber sido condenado en Colombia a pena de prisión cuya sentencia no contemple como accesoria la expulsión del territorio Nacional' — i.e. prison convictions only, not administrative or minor offenses. This makes the starting answer ('any conviction') overbroad; only major convictions (prison) can lead to loss of residence status. Also note Resolución 2451 de 2025 and Resolución 12509 de 2024 add exclusion categories for convicted people.",
+   "confidence": "medium",
+   "notes": "The option options offered do not include 'only major convictions can lead to loss of residence status' being the correct legal reading; the MRD starting answer kept it. The expulsion-for-conviction provision and the class-15 classification of infractions were not amended in 2023-2026; the 2025 salvoconducto amendment (2.2.1.11.4.9) and the two 2024-2025 resolutions do not touch the expulsion-for-conviction rule."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 2136 de 2021, Art. 4",
+     "article": "Art. 4",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004), Art. 494",
+     "article": "Art. 494",
+     "enacted": "2004-08-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015, Art. 2.2.3.1.6.20",
+     "article": "2.2.3.1.6.20",
+     "enacted": "2013-12-30",
+     "history_read": "version_history",
+     "status": "replaced"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025",
+     "article": "Art. 1",
+     "kind": "replaced",
+     "what_changed": "Substituted Título 3 (Asuntos relativos a la condición de refugiado) of Decreto 1067 de 2015, including the old 2.2.3.1.6.20 non-refoulement article and 2.2.1.11.4.9 salvoconductos. Non-refoulement principle retained in the new Título 3 (new text not fully read).",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "Se sustituyen los artículos 2.2.3.1.6.1 a 2.2.3.1.6.21 del Título 3..."
+    },
+    {
+     "date": "2023-12-05",
+     "instrument": "Sentencia SU-543 de 2023 (Corte Constitucional)",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Interprets Decreto 216 de 2021 / Res. 971 de 2021 (ETPV) and the refugee procedure (Decreto 1067 de 2015): Venezuelans with pending refugee claims should not have to abandon the claim to obtain a PPT. Practice/standard, not a change in the non-refoulement rule.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23",
+     "passage": null
+    },
+    {
+     "date": "2025-05-2025",
+     "instrument": "Sentencia T-156-25 (Corte Constitucional)",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Confirms the non-refoulement guarantee extends to the protection of women's rights before/after the refugee recognition (no devolución / non-refoulement beyond recognized refugees); standards for due-process in expulsion.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm",
+     "passage": "la garantía del refugio implica no solo el derecho a no ser devuelto, sino también el derecho a"
+    }
+   ],
+   "implementation_then_now": "Implementation is 'Sometimes' in both periods: lawful claimants are kept in Colombia under salvoconducto SC-2 while claims are pending, and tutela rulings confirm non-refoulement; but the 2024 official figures show only 118 foreigners recognized as refugees in 2024 out of ~9,163 admissions (94.5% Venezuelans), reflecting a large backlog and slow processing. CONARE keeps respecting the principle, but implementation is limited by delays/backlog.",
+   "practice_sources": [
+    {
+     "title": "Cancillería: cifras oficiales 2024 refugiados (118 reconocidos)",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "La República: Gobierno admitió 9.163 solicitudes de reconocimiento como refugiados en 2024",
+     "url": "https://www.larepublica.co/economia/se-admitieron-9-163-reconocimientos-como-refugiado-en-2024-94-de-venezolanos-4093219",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "T-156/25 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The non-refoulement-for-torture protection survived substitution; the old (2013) article 2.2.3.1.6.20 text was read ('No se devolverá al solicitante de refugio...'), the new Título 3 text was not read in full (blocked portals), so the 2026 protection is reconstructed from the replaced-text note and the Decreto 89 de 2025 entry-into-force notice, not from the new article.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 compilación (Mintic) - art. 2.2.3.1.6.20",
+     "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm"
+    },
+    {
+     "title": "Decreto 89 de 2025 - Alcaldía de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "T-156/25 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm"
+    },
+    {
+     "title": "Cancillería - cifras oficiales 2024",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Ley 2136 art. 4 and Código Penal art. 494 were not re-read in full; they were kept as cited. The new Título 3 was not fully read."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015, Art. 2.2.3.1.6.20",
+     "article": "2.2.3.1.6.20",
+     "enacted": "2013-12-30",
+     "history_read": "version_history",
+     "status": "replaced"
+    },
+    {
+     "instrument": "Ley 2136 de 2021 (Política Integral Migratoria)",
+     "article": "Art. 4",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025",
+     "article": "Art. 1",
+     "kind": "replaced",
+     "what_changed": "Substituted Título 3 of Decreto 1067 de 2015 (refugee procedure and non-refoulement), replacing old 2.2.3.1.6.20. New Título 3 text not fully read.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "Se sustituyen los artículos 2.2.3.1.6.1 a 2.2.3.1.6.21 del Título 3..."
+    },
+    {
+     "date": "2023-12-05",
+     "instrument": "Sentencia SU-543 de 2023",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Interprets Decreto 216 de 2021 / Res. 971 de 2021 (ETPV) and the refugee procedure (Decreto 1067 de 2015): Venezuelans with pending refugee claims should not be made to abandon them to obtain a PPT.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23",
+     "passage": null
+    }
+   ],
+   "implementation_then_now": "Implementation is 'Sometimes' in both periods: the non-refoulement principle is applied to refugee claimants, who are kept regular in Colombia under salvoconducto SC-2 while claims are pending; but the 2024 figures (118 recognized refugees vs ~9,163 admissions) show slow recognition/processing. Tutela rulings (T-156/25, T-488/25, T-507/25, T-510/25) continue to order non-refoulement; no practice shift of substance in the window.",
+   "practice_sources": [
+    {
+     "title": "Cancillería - cifras oficiales 2024 (118 reconocidos)",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "T-156/25 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same limits as q49: Decreto 89 de 2025 replaced Título 3 from 1 July 2025; the new article text was not read (portals blocked/truncated). Protection preserved/reaffirmed; reconstructed. Ley 2136 art. 4 not re-read.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Mintic)",
+     "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm"
+    },
+    {
+     "title": "Decreto 89 de 2025 - Alcaldía de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "T-156/25 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm"
+    },
+    {
+     "title": "Cancillería - cifras oficiales 2024",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Protection tied to the refugee procedure of Decreto 1067 (old Título 3) for the 2023 date and of Decreto 89 de 2025 for 2026. Ley 2136 art. 4 cited but not re-read."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015, Art. 2.2.3.1.6.20",
+     "article": "2.2.3.1.6.20",
+     "enacted": "2013-12-30",
+     "history_read": "version_history",
+     "status": "replaced"
+    },
+    {
+     "instrument": "Ley 2136 de 2021 (Política Integral Migratoria)",
+     "article": "Art. 4",
+     "enacted": "2021-08-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025",
+     "article": "Art. 1",
+     "kind": "replaced",
+     "what_changed": "Substituted Título 3 of Decreto 1067 de 2015 (refugee procedure and non-refoulement), replacing old 2.2.3.1.6.20. New text not fully read; principle retained.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+     "passage": "Se sustituyen los artículos 2.2.3.1.6.1 a 2.2.3.1.6.21 del Título 3..."
+    },
+    {
+     "date": "2023-12-05",
+     "instrument": "Sentencia SU-543 de 2023",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Interprets the refugee procedure, not the non-refoulement rule: Venezuelans with pending refugee claims should not be made to abandon them to obtain a PPT.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2023/SU543-23",
+     "passage": null
+    }
+   ],
+   "implementation_then_now": "Implementation is 'Sometimes' in both periods: the non-refoulement principle applies to claimants (kept regular via SC-2 while pending), but the slow 2024 recognition rate (118 recognized vs ~9,163 admissions) and tutela rulings confirming guarantees both sides. No practice shift in the window.",
+   "practice_sources": [
+    {
+     "title": "Cancillería - cifras oficiales 2024",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "T-156/25 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same limits as q49 and q51. The old non-refoulement article was read; Decreto 89 de 2025's new Título 3 was not read in full; the 2026 protection is reconstructed.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Mintic)",
+     "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm"
+    },
+    {
+     "title": "Decreto 89 de 2025 - Alcaldía de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579"
+    },
+    {
+     "title": "T-156/25 - Corte Constitucional",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm"
+    },
+    {
+     "title": "Cancillería - cifras oficiales 2024",
+     "url": "https://www.cancilleria.gov.co/sala-de-prensa/noticias/la-cancilleria-compartio-las-cifras-oficiales-2024-y-los-avances-en-el-sistema-de-refugio-en-colombia"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Protection tied to the refugee procedure; q53 covers deprivations of fundamental rights beyond the narrow refugee definition — the old 2.2.3.1.6.20 only speaks of life/libertad/integrity of refugee claimants and Decreto 89 de 2025 retains the same approach; the wider deprivations protection is only partially read here."
+  }
+ },
+ "meta": {
+  "turns": 29,
+  "calls": 31,
+  "searches": 14,
+  "reads": 17,
+  "out_tokens": 16170,
+  "peak_context": 43366,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 444
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/decreto_0089_2025.htm",
+   "find": "refoulement | no devolución | devolución | 2.2.3.1 | no devolver"
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "2.2.3.1.6.20 | no devolver | no ser devuelto | no ser expulsado"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "refoulement | devolución | expulsión | salvoconducto"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "NO DEVOLUCIÓN | No se devolverá | no ser retornada | principio de no devolución"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "tortura"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30054456",
+   "find": "refoulement | no se devuelva | no ser devuelt | no extraditar | tortura u otros"
+  },
+  {
+   "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=259622",
+   "find": "NO DEVOLUCIÓN | no devuelto | tortura | 2.2.3.1.6"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=259622",
+   "find": "no devuelto | tortura | NO DEVOLUCIÓN | expulsión"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/decreto_1067015-textos_19derogados.htm",
+   "find": "NO DEVOLUCIÓN | 2.2.3.1.6.2"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/decreto_1067015.htm",
+   "find": "2.2.3.1.6"
+  },
+  {
+   "url": "https://www.ambitojuridico.com/sites/default/files/2025-05/Sent-T-156-25.pdf",
+   "find": "no devolver | no ser devuel | no ser extradit | no ser expuls"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-156-25.htm",
+   "find": "no devuelto | no ser devuel | expulsión | no refoulement | NO DEVOLUCIÓN"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 15 | artículo 15 | sanción | expulsión"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2357_2020.htm",
+   "find": "ARTÍCULO 15"
+  },
+  {
+   "url": "https://www.leyex.info/documents/leyes/2bf3352cf282566c04a72a57c921eac8.htm",
+   "find": "ARTÍCULO 15 | artículo 15"
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "2.2.1.13.2.1 | 2.2.1.13.2.2 | 2.2.1.13.2.3"
+  },
+  {
+   "url": "https://www.unhcr.org/sites/default/files/2025-06/colombia_arr_2024.pdf",
+   "find": "non-refoulement | no devolução | measured | refugee status | con reconocimiento"
+  }
+ ],
+ "searches": [
+  "Decreto 89 de 2025 Colombia condición de refugiado Título 3 sustitución Decreto 1067 de 2015",
+  "Resolución 2357 de 2020 artículo 15 Colombia expulsión migratoria",
+  "Decreto 89 de 2025 Colombia \"no ser devuelto\" OR \"no podrá ser devuelto\" refugio artículo",
+  "\"Decreto 89 de 2025\" \"2.2.3.1\" artículo no ser devuelto OR no devolver",
+  "Decreto 89 de 2025 Colombia título 3 \"no devolución\" OR \"principio de no devolución\" texto",
+  "Resolución 2357 de 2020 Migración Colombia artículo 15 texto \"expulsión\" sanción",
+  "site:alcaldiabogota.gov.co Resolución 2357 de 2020",
+  "\"2.2.3.1.6.20\" Decreto 89 de 2025",
+  "\"decreto 89 de 2025\" \"2.2.3.1\" refugio no devolución artículo texto",
+  "\"Resolución 2357\" Colombia \"artículo 15\" texto",
+  "Resolución 5477 de 2022 artículo 118 visa cancelación castigo",
+  "Colombia refugio 2024 2025 migrantes no devolución tutela CODHES UNHCR datos",
+  "Migración Colombia sancionatorio expulsión extranjeros condenados 2024 2025",
+  "Colombia refugiados 2024 2025 reconocimiento rate CONARE no devolución folleto"
+ ]
+}
