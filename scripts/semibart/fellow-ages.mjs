@@ -17,7 +17,7 @@ import os from 'node:os'
 import path from 'node:path'
 
 const ROSTER = 'src/lib/semibart/ghost-roster.json'
-const VITAL = 'src/lib/semibart/ghost-vital.json'
+const VITAL = 'scripts/semibart/fellow-ages-wikidata.json' // { id: birth year }, taken from ghost-vital-known/decisions.json ("Wikidata Q…, born 1945")
 const OUT = path.join(os.homedir(), 'Desktop', 'casbs-ages')
 const CACHE = path.join(os.homedir(), '.cache', 'casbs-ages')
 const UA = 'casbs-ages/1.0 (a small research script; two requests at a time)'
@@ -210,12 +210,15 @@ const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`
 const WEB = 'scripts/semibart/fellow-ages-web.json'
 const web = fs.existsSync(WEB) ? JSON.parse(fs.readFileSync(WEB, 'utf8')) : {}
 const out = [['id', 'name', 'fellowship', 'institution', 'field', 'birth_year', 'birth_date', 'age_at_fellowship', 'precision', 'source', 'library_heading', 'wikidata_birth_year', 'agree', 'note']]
+// Checked by hand 2026-12-08: the library heading is an older namesake, Wikidata has the fellow.
+const PREFER_WIKIDATA = new Set(["harris-ron-2017", "lawrence-deborah-2016", "mueller-walter-1989", "swain-carol-1997", "goldberg-adele-2003", "levin-henry-1976", "zhou-xueguang-2008", "bertram-hans-1998"])
 const ages = []
 rows.forEach((r, i) => {
-  const L = results[i], wd = vital[r.id]?.born ?? null, w = web[r.id]
+  const L = results[i], wd = vital[r.id] ?? null, w = web[r.id]
   const ok = y => y && r.year - y >= 27 && r.year - y <= 80
   let by = null, date = null, src = '', precision = '', note = '', est = false
-  if (L.status === 'found') { by = L.y; date = L.date; src = 'Library of Congress' + (L.how ? ` (${L.how})` : '') }
+  if (PREFER_WIKIDATA.has(r.id) && ok(wd)) { by = wd; src = 'Wikidata (library heading is a namesake)' }
+  else if (L.status === 'found') { by = L.y; date = L.date; src = 'Library of Congress' + (L.how ? ` (${L.how})` : '') }
   else if (ok(wd)) { by = wd; src = 'Wikidata' }
   else if (w && ok(w.born)) { by = w.born; date = w.date || null; src = 'web: ' + w.source }
   else if (L.status === 'estimated') { by = L.y; est = true; src = `Library of Congress (PhD ${L.phd}, minus ${PHD_AGE})` }
@@ -225,7 +228,7 @@ rows.forEach((r, i) => {
   if (w?.evidence) note = (note ? note + ' | ' : '') + 'web: ' + w.evidence
   const age = by ? ageOn(by, date, r.year) : null
   if (by) precision = est ? 'estimate from PhD year (±5)' : date ? 'exact date' : 'birth year (±1)'
-  const agree = L.status === 'found' && wd ? (L.y === wd ? 'yes' : 'NO') : ''
+  const agree = PREFER_WIKIDATA.has(r.id) ? 'corrected' : L.status === 'found' && wd ? (L.y === wd ? 'yes' : 'NO') : ''
   if (age != null) ages.push({ year: r.year, age, est })
   out.push([r.id, r.name, r.years, r.inst, r.field, by, date, age, precision, src, L.label || '', wd, agree, note])
 })
