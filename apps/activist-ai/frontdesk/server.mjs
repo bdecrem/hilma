@@ -321,8 +321,9 @@ export function makeFrontDesk(cfg = config()) {
   // What was asked of a project while its computer was off, said once when it starts: the way to
   // see what turned a project on (a page that only looks must not).
   const offAsks = new Map()
+  // The kept view stays when the computer starts: the next stop writes a new one, and a stop that
+  // wrote none (a restart, a crash, a save that ran out of time) still leaves the last one to show.
   const started = (slug) => {
-    look?.drop(slug)
     const asks = (offAsks.get(slug) ?? []).filter((a) => Date.now() - a.at < 60_000).map((a) => a.what)
     offAsks.delete(slug)
     log(`${slug}: its computer is on${asks.length ? `; asked while it was off: ${[...new Set(asks)].join(', ')}` : ''}`)
@@ -388,10 +389,14 @@ export function makeFrontDesk(cfg = config()) {
       try {
         return JSON.parse(fs.readFileSync(lookPath(slug), 'utf8'))
       } catch {
-        return null
+        // Nothing kept (a project stopped before Dec 4, or never started): an empty view, and the
+        // computer stays off. Looking never turns it on (Bart, Dec 7: clicking from one project to
+        // the next lit the dot); a request, opening a file or "Turn on" does.
+        return EMPTY_LOOK
       }
     },
   }
+  const EMPTY_LOOK = { at: 0, project: { things: [], files: [], otherTotal: 0, filesUploaded: 0 }, files: { files: [] }, oc: { '/api/session': { data: [], cursor: {} } }, claude: {} }
   const OFF = { error: 'off', message: 'This project’s computer is off.' }
   // Until image 2.3.2-62 one person's kept requests were copied to <ws HOME>/examples and shown in every
   // project. Examples now stay inside their own project, so that copy is removed (the kept turns stay).
