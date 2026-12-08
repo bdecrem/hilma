@@ -785,7 +785,7 @@ disabled ("Not yet on the Ola machine"), and the phone shows Claude turns but ca
 surfaces)" (`OlaKit/Commands.swift`). The reaction rules reach opencode as an `instructions` file in
 both configs (machine and this Mac) and Claude Code through its system prompt.
 
-**The + in the box (Mac only, 2026-12-07).** A "+" at the left of the composer (as in Messages) is a
+**The + in the box (Mac and iPhone, 2026-12-07).** A "+" at the left of the composer (as in Messages) is a
 native menu: Ola's skills, then the commands the "/" list shows. Skills are `SkillCommand` in
 `OlaKit/Commands.swift`: /design (designer), /app (app-designer), /sound, /chart, /excel (workbook),
 /report, /publish. Picking one puts "/design " at the start of the draft (a "/word" already there is

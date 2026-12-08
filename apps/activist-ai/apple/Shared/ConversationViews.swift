@@ -570,9 +570,7 @@ struct Composer: View {
 
   var body: some View {
     HStack(alignment: .bottom, spacing: Space.s) {
-      #if os(macOS)
       plus.frame(height: button)
-      #endif
       TextField("Ask, or tell it what to do next", text: $text, axis: .vertical)
         .textFieldStyle(.plain)
         .font(OlaFont.serif(Metrics.reading))
@@ -594,11 +592,7 @@ struct Composer: View {
           .help("Send (Return)").accessibilityLabel("Send")
       }
     }
-    #if os(macOS)
     .padding(.leading, 6)
-    #else
-    .padding(.leading, Space.m)
-    #endif
     .padding(.trailing, 6).padding(.vertical, 6)
     .background(RoundedRectangle(cornerRadius: corner).fill(Ola.field))
     .overlay(RoundedRectangle(cornerRadius: corner).strokeBorder(focused ? Ola.ink3.opacity(0.6) : Ola.ruleStrong, lineWidth: 1))
@@ -608,7 +602,6 @@ struct Composer: View {
     #endif
   }
 
-  #if os(macOS)
   /// "+" at the left of the box, as in Messages: Ola's skills, then the commands of the "/" list.
   /// Nothing is sent from it: a skill puts "/word " at the start of the draft, a command does what
   /// picking it in the "/" list does.
@@ -628,7 +621,6 @@ struct Composer: View {
     .menuStyle(.button).buttonStyle(.plain).menuIndicator(.hidden).fixedSize()
     .accessibilityLabel("Add")
   }
-  #endif
 }
 
 /// A small, quiet pull-down: the label in small grey type with a chevron, the system menu under it.
