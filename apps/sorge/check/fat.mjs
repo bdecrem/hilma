@@ -3,7 +3,7 @@
 // Covers what a reader sees: the pages in public/, the app's strings and the Sources text. update.sh runs it first.
 import { readFileSync } from 'node:fs'
 const here = new URL('..', import.meta.url).pathname
-const files = ['public/index.html', 'public/app.js', 'public/hannelore.html', 'db/repositories.json']
+const files = ['public/index.html', 'public/app.js', 'public/hannelore.html', 'public/leads.json', 'db/repositories.json']
 const banned = [/by script/i, /robots/i, /by hand/i, /collected by/i, /handed over/i, /requested by/i, /how it got here/i,
   /the agent\b/i, /written in \d{4}/i, /every fact/i, /is sourced/i, /friend of bart/i, /automated/i, /last checked/i,
   /was first named/i, /\bsorge\b(?!:)/i]

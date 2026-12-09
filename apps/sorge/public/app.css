@@ -204,6 +204,18 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 .src dd a { text-decoration: none }
 .src dd a:hover { text-decoration: underline }
 .src .complete { color: var(--navy) }
+/* leads: the Sources layout, then each source's documents as a dated list (date 176 + gap 32, the dl's columns) */
+.lead-intro { margin-top: 8px; color: var(--grey); font-style: italic }
+.lead-docs { list-style: none; padding: 0; margin: 32px 0 0 }
+.lead-docs li { display: grid; grid-template-columns: 176px 1fr; gap: 0 32px; padding: 12px 0; border-top: 1px solid var(--rule) }
+.lead-docs .lead-date { color: var(--grey); font-size: 15px; padding-top: 2px }
+.lead-docs div { max-width: 640px; font-size: 17px; line-height: 1.5 }
+.lead-docs a { text-decoration: none }
+.lead-docs a:hover { text-decoration: underline }
+.lead-docs p { margin: 4px 0 0; font-size: 15px; line-height: 1.5 }
+.lead-docs .lead-meta { color: var(--grey); font-style: italic }
+.lead-docs .lead-meta:empty { display: none }
+@media (max-width: 860px) { .lead-docs li { grid-template-columns: 1fr } }
 
 /* the reader: a typed page, wide margins, the memo's own heading block */
 .reader > * { max-width: 720px }

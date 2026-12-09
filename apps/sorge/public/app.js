@@ -79,7 +79,7 @@ function submitOnEnter(ta, form) {
 // ---------- shell + routing ----------
 function top(active) {
   return `<header class="top"><a class="name word" href="#/">Hannelore</a>
-    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a>
+    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a><a href="#/leads" class="${active === 'leads' ? 'on' : ''}">Leads</a>
     <span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></nav></header>`
 }
 app.addEventListener('click', async e => {
@@ -96,6 +96,7 @@ function route() {
   if (h === '/list') return renderMain(null, true)
   if ((m = h.match(/^\/library(?:\/([\w.-]+)(\/offline)?)?$/))) return renderLibrary(m[1] || '', !!m[2])
   if (h === '/sources') return renderSources()
+  if (h === '/leads') return renderLeads()
   if ((m = h.match(/^\/d\/([\w.-]+)(?:\/(\d+))?$/))) return renderReader(m[1], m[2] ? +m[2] : null)
   return renderMain(null)
 }
@@ -364,6 +365,38 @@ async function renderSources() {
         ${row('What we could not get', p(r.missing) + (r.offline ? `<p><a href="#/library/${esc(r.id)}/offline">${plural(r.offline, 'item')} on the Not online list</a></p>` : ''))}
         ${row('How complete', r.completeness ? `<p class="complete">${esc(r.completeness)}</p>` : '<p>Not checked yet.</p>')}
       </dl></section>`).join('')}`
+  $('#src').addEventListener('click', e => {
+    const a = e.target.closest('[data-go]'); if (!a) return
+    e.preventDefault()
+    $('.page').scrollTop = $(`#src-${a.dataset.go}`).offsetTop - 24
+  })
+}
+
+// ---------- leads: sources and documents that are not in the library yet (public/leads.json) ----------
+async function renderLeads() {
+  document.title = 'Leads · Hannelore'
+  app.innerHTML = top('leads') + '<main class="page sources leads"><h1>Leads</h1><p class="lead-intro">Sources and documents on unification that are not in the library yet.</p><div id="src"></div></main>'
+  let L
+  try { L = await (await fetch(`${BASE}/static/leads.json`, { cache: 'no-cache' })).json() } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  const row = (term, html) => html ? `<dt>${term}</dt><dd>${html}</dd>` : ''
+  // "state-c06265644 p1" in a citation opens that page of the held document
+  const cited = t => esc(t).replace(/\b((?:state|bush|cia|nsa|adst|miller)[\w.-]*-[\w.-]+) p(\d+)/g, (m, id, pg) => `<a href="#/d/${id}/${pg}">${m}</a>`)
+  $('#src').innerHTML = `<ul class="src-index">${L.sources.map(s => `<li><a href="#/leads" data-go="${esc(s.id)}">${esc(s.name)}</a><span>${esc(s.language)}</span></li>`).join('')}</ul>
+    ${L.sources.map(s => `<section class="src" id="src-${esc(s.id)}">
+      <h2>${esc(s.name)}</h2>
+      ${s.where ? `<p class="src-where"><a href="${esc(s.where)}" target="_blank" rel="noopener">${esc(host(s.where))}</a></p>` : ''}
+      <dl>
+        ${row('What is there', `<p>${esc(s.what)}</p>`)}
+        ${row('Language', `<p>${esc(s.language)}</p>`)}
+        ${row('Not online', s.lacking ? `<p>${esc(s.lacking)}</p>` : '')}
+      </dl>
+      <ol class="lead-docs">${s.documents.map(d => `<li>
+        <span class="lead-date">${esc(d.date || '')}</span>
+        <div>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)}
+          ${d.why ? `<p>${esc(d.why)}</p>` : ''}
+          ${d.cited ? `<p>Cited in ${cited(d.cited.replace(/^cited by \d+: /, ''))}</p>` : ''}
+          <p class="lead-meta">${[d.who, d.length && (/^\d+$/.test(d.length) ? d.length + ' pages' : d.length), d.language !== s.language ? d.language : ''].filter(Boolean).map(esc).join(' · ')}</p></div></li>`).join('')}</ol>
+      </section>`).join('')}`
   $('#src').addEventListener('click', e => {
     const a = e.target.closest('[data-go]'); if (!a) return
     e.preventDefault()

@@ -1,0 +1,706 @@
+{
+ "sources": [
+  {
+   "id": "german",
+   "name": "West German Foreign Office and Chancellery",
+   "language": "German",
+   "what": "Four published editions of West German records. Three are free online as whole books, about 1,050 documents in all: the Foreign Office volumes Akten zur Auswärtigen Politik der Bundesrepublik Deutschland for 1989 and 1990 (437 documents each), Die Einheit (2015; 170 documents of the West and East German foreign ministries on the Two Plus Four) and Diplomatie für die deutsche Einheit (2011; German-Soviet relations).",
+   "where": "https://open.ifz-muenchen.de",
+   "lacking": "The Chancellery edition Deutsche Einheit (1998), about 430 records of Kohl's talks, calls and letters, exists only in print and on a 1999 CD-ROM.",
+   "documents": [
+    {
+     "title": "Gespräch des Bundesministers Genscher mit dem amerikanischen Außenminister Baker in Washington (AAPD 1989, Dok. 374)",
+     "date": "1989-11-21",
+     "who": "Genscher, Baker",
+     "length": "1590-1595 (6)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/4625dc7e-e4ee-4833-a8e5-c4fcedb4de4e/content#page=1692",
+     "why": "The German record of Genscher's first Washington talk after the Wall opened: the future of NATO and the German question. The library has only the Bush-Genscher memcon of the same day."
+    },
+    {
+     "title": "Gespräch der Außenminister Genscher, Baker, Dumas und Hurd in Brüssel (Die Einheit, Dok. 29)",
+     "date": "1989-12-13",
+     "who": "Genscher, Baker, Dumas, Hurd",
+     "length": "160-168 (9)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/24f47a4c-7496-41cc-ba59-c8b0e6e1f606/content#page=160",
+     "why": "The four Western foreign ministers after the Soviet-called Four-Power ambassadors' meeting in Berlin; how to keep the Four Powers from deciding for the Germans."
+    },
+    {
+     "title": "Ministerialdirektor Kastrup, z. Z. Ottawa, an das Auswärtige Amt (AAPD 1990, Dok. 36)",
+     "date": "1990-02-12",
+     "who": "Kastrup on Genscher-Baker",
+     "length": "147-149 (3)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/bb8d40bb-6eff-4b6a-8f58-e0ba71eb25df/content#page=251",
+     "why": "The cable reporting that Genscher and Baker agreed in Ottawa on the \"2+4\" formula."
+    },
+    {
+     "title": "Gespräch des Bundesministers Genscher mit der britischen Premierministerin Thatcher in London (Die Einheit, Dok. 51)",
+     "date": "1990-02-14",
+     "who": "Genscher, Thatcher",
+     "length": "263-271 (9)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/24f47a4c-7496-41cc-ba59-c8b0e6e1f606/content#page=263",
+     "why": "Thatcher's doubts about unification put directly to Genscher, the day after Ottawa."
+    },
+    {
+     "title": "Erstes 2+4-Ministertreffen in Bonn (AAPD 1990, Dok. 125)",
+     "date": "1990-05-05",
+     "who": "Six foreign ministers",
+     "length": "533-542 (10)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/bb8d40bb-6eff-4b6a-8f58-e0ba71eb25df/content#page=637",
+     "why": "The German record of the first Two Plus Four ministerial: the agenda, Poland's place, and Shevardnadze's proposal to separate internal and external unification."
+    },
+    {
+     "title": "Gespräch des Bundesministers Genscher mit dem amerikanischen Außenminister Baker in Washington (Die Einheit, Dok. 102)",
+     "date": "1990-05-25",
+     "who": "Genscher, Baker",
+     "length": "508-517 (10)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/24f47a4c-7496-41cc-ba59-c8b0e6e1f606/content#page=508",
+     "why": "Baker after his Moscow trip and before the Washington summit; the \"nine points\" offered to the Soviets on NATO."
+    },
+    {
+     "title": "Delegationsgespräch des Bundeskanzlers Kohl mit dem sowjetischen Präsidenten Gorbatschow in Archys (AAPD 1990, Dok. 219)",
+     "date": "1990-07-16",
+     "who": "Kohl, Genscher, Waigel, Teltschik; Gorbachev, Shevardnadze, Kvitsinsky",
+     "length": "918-933 (16)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/bb8d40bb-6eff-4b6a-8f58-e0ba71eb25df/content#page=1022",
+     "why": "The full German record of the Caucasus meeting where Gorbachev accepted a united Germany in NATO. The library has only Soviet excerpts of the Moscow talk the day before."
+    },
+    {
+     "title": "Drittes 2+4-Ministertreffen in Paris (AAPD 1990, Dok. 224)",
+     "date": "1990-07-17",
+     "who": "Six foreign ministers plus Poland's Skubiszewski",
+     "length": "954-968 (15)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/bb8d40bb-6eff-4b6a-8f58-e0ba71eb25df/content#page=1058",
+     "why": "The ministerial that settled the Polish border, the day after Archys: troop ceiling, ABC weapons, NATO."
+    },
+    {
+     "title": "Gespräch des Ministerialdirektors Kastrup mit dem sowjetischen Stellvertretenden Außenminister Kwizinskij in Moskau (AAPD 1990, Dok. 251)",
+     "date": "1990-08-13",
+     "who": "Kastrup, Kvitsinsky",
+     "length": "1068-1081 (14)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/bb8d40bb-6eff-4b6a-8f58-e0ba71eb25df/content#page=1172",
+     "why": "The two chief negotiators drafting the text of the Two Plus Four treaty line by line."
+    },
+    {
+     "title": "Gespräch des Bundesministers Genscher mit Präsident Gorbatschow in Moskau (Die Einheit, Dok. 153)",
+     "date": "1990-09-12",
+     "who": "Genscher, Gorbachev",
+     "length": "706-710 (5)",
+     "url": "https://open.ifz-muenchen.de/server/api/core/bitstreams/24f47a4c-7496-41cc-ba59-c8b0e6e1f606/content#page=706",
+     "why": "Genscher with Gorbachev on the day the treaty was signed."
+    }
+   ]
+  },
+  {
+   "id": "soviet",
+   "name": "Soviet record",
+   "language": "Russian; the diaries in English",
+   "what": "The Gorbachev Foundation's volume of Politburo notes, 1985-91 (800 pages, the notes of Chernyaev, Medvedev and Shakhnazarov), and Chernyaev's complete diaries for 1989 and 1990 in English translation. Also Soviet records of Gorbachev's conversations in Russian.",
+   "where": "https://www.gorby.ru",
+   "lacking": "The volume Mikhail Gorbachev i germanskii vopros (2006) is in print only; its preface is online. It has the Soviet records of 1990 with Modrow, with Kohl in February and at Arkhyz in July, and of the calls with Bush.",
+   "documents": [
+    {
+     "title": "V Politbyuro TsK KPSS... (notes of Chernyaev, Medvedev, Shakhnazarov, 1985-91), 2nd ed.",
+     "date": "2008 (covers 1985-91)",
+     "who": "Gorbachev Foundation",
+     "length": "800",
+     "language": "Russian",
+     "url": "https://www.gorby.ru/userfiles/politburo_1_800.pdf",
+     "why": "The whole Politburo record in one file; the three sessions below are cut from it"
+    },
+    {
+     "title": "Meeting on the German question in Gorbachev's office (Gorbachev, Ryzhkov, Shevardnadze, Yakovlev, Kryuchkov, Akhromeev, Chernyaev, Shakhnazarov, Falin, Fedorov)",
+     "date": "1990-01-26",
+     "who": "Chernyaev's notes",
+     "length": "5 (book pp. 579-583)",
+     "language": "Russian",
+     "url": "https://www.gorby.ru/userfiles/politburo_1_800.pdf",
+     "why": "The meeting where the Soviet line on unification turned: Chernyaev proposes \"4+2\", Gorbachev backs it, Kryuchkov says the SED's days are numbered, Ryzhkov warns of a third world war"
+    },
+    {
+     "title": "Politburo session: Gorbachev reports on Kohl's visit",
+     "date": "1990-02-13",
+     "who": "Chernyaev's notes",
+     "length": "3 (pp. 592-594)",
+     "language": "Russian",
+     "url": "https://www.gorby.ru/userfiles/politburo_1_800.pdf",
+     "why": "Gorbachev's own read of the 10 Feb Kohl talks: the GDR is about to collapse, the Germans have \"made a deal\" with the Americans, work the USSR-Germany-US triangle"
+    },
+    {
+     "title": "Session after the return from Bonn",
+     "date": "1990-11-10",
+     "who": "Chernyaev's notes",
+     "length": "3 (pp. 655-657)",
+     "language": "Russian",
+     "url": "https://www.gorby.ru/userfiles/politburo_1_800.pdf",
+     "why": "What followed the treaty: Teltschik's aid mission and food aid from Germany"
+    },
+    {
+     "title": "The Diary of Anatoly S. Chernyaev, 1990 (full, trans. Melyakova, ed. Savranskaya)",
+     "date": "1990",
+     "who": "Chernyaev",
+     "length": "82",
+     "language": "English",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB317/chernyaev_1990.pdf",
+     "why": "The whole year from inside Gorbachev's office; about 70 lines mention Germany, Kohl or the GDR. The library holds only the 2 Jan excerpt"
+    },
+    {
+     "title": "The Diary of Anatoly S. Chernyaev, 1989 (full)",
+     "date": "1989",
+     "who": "Chernyaev",
+     "length": "57",
+     "language": "English",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB275/1989%20for%20posting.pdf",
+     "why": "Adds the rest of autumn 1989 around the two held entries (9 Oct, 10 Nov)"
+    },
+    {
+     "title": "Record of conversation Gorbachev-Mitterrand, Kiev",
+     "date": "1989-12-06",
+     "who": "Soviet record (excerpts, from \"Gorbachev i vossoedinenie Germanii\")",
+     "length": "3",
+     "language": "Russian",
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.12.06%20-Gorbachev%20and%20Mitterand.pdf",
+     "why": "Days after Kohl's Ten Points: Gorbachev calls Germany \"a sore point\" and tells Mitterrand he warned Genscher bluntly"
+    },
+    {
+     "title": "Gorbachev's meeting with the SED Politburo, East Berlin",
+     "date": "1989-10-07",
+     "who": "Soviet record",
+     "length": "8",
+     "language": "Russian",
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.10.07%20-Meeting%20between%20Gorbachev%20and%20SED%20CC%20Politburo%20%28ru%29.pdf",
+     "why": "The GDR's 40th anniversary, the meeting before Honecker's fall"
+    },
+    {
+     "title": "Record of conversation Gorbachev-Mulroney",
+     "date": "1989-11-21",
+     "who": "Soviet record",
+     "length": "3",
+     "language": "Russian",
+     "url": "https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.11.21%20-Gorbachev%20and%20Mulroney.pdf",
+     "why": "Gorbachev on the German question two weeks after the Wall, ahead of Malta"
+    },
+    {
+     "title": "Preface to \"Mikhail Gorbachev i germanskii vopros\" (Galkin, Chernyaev)",
+     "date": "2006-03-02",
+     "who": "Galkin and Chernyaev",
+     "length": "13",
+     "language": "Russian",
+     "url": "https://www.gorby.ru/userfiles/predislovie_k_russkomu_izdaniyu.pdf",
+     "why": "Says what the 2006 volume holds: records of conversations, Chernyaev's transcribed notebooks of meetings on Germany (originals in the Foundation archive), and staff memos"
+    }
+   ]
+  },
+  {
+   "id": "public-papers",
+   "name": "Public Papers of President Bush",
+   "language": "English",
+   "what": "1,255 items for November 1989 to October 1990: speeches, news conferences, joint statements and interviews. About 60 to 70 bear on Germany, NATO or the summits by their titles, and about 40 more news conferences and interviews may. The library holds one of them, the remarks of November 9, 1989.",
+   "where": "https://www.bush41library.gov/digital-research-room",
+   "lacking": "No list of Secretary Baker's speeches of January to August 1990 was found online.",
+   "documents": [
+    {
+     "title": "Outline of Remarks at the North Atlantic Treaty Organization Headquarters in Brussels (ID 1297)",
+     "date": "1989-12-04",
+     "who": "Bush to NATO leaders",
+     "length": "~2,000 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/outline-remarks-north-atlantic-treaty-organization",
+     "why": "Bush's briefing to the allies after Malta; the full text of the four US principles for unification (self-determination, NATO and the EC, gradual, Helsinki borders)."
+    },
+    {
+     "title": "The President's News Conference in Brussels (ID 1298)",
+     "date": "1989-12-04",
+     "who": "Bush, press",
+     "length": "~5,400 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/presidents-news-conference-brussels",
+     "why": "The same day before the press: \"end the division of Europe and Germany\", US troops stay as long as allies want them."
+    },
+    {
+     "title": "Address by Secretary Baker to the Berlin Press Club, \"A New Europe, A New Atlanticism: Architecture for a New Era\" (State Dept. Current Policy No. 1233)",
+     "date": "1989-12-12",
+     "who": "James Baker",
+     "length": "8 pp.",
+     "language": "English",
+     "url": "https://aei.pitt.edu/101501/1/1.pdf",
+     "why": "Baker's main public statement of the architecture: a united Germany in NATO and the EC, a new role for the CSCE."
+    },
+    {
+     "title": "Joint News Conference Following Discussions With Chancellor Helmut Kohl (Camp David) (ID 1585)",
+     "date": "1990-02-25",
+     "who": "Bush, Kohl, press",
+     "length": "~5,800 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/joint-news-conference-following-discussions",
+     "why": "The public side of the Camp David memcons: full NATO membership including military structures, the Polish border question; \"German\" 69 times."
+    },
+    {
+     "title": "Interview With Gerd Helbig of ZDF, German Television (ID 1922)",
+     "date": "1990-05-24",
+     "who": "Bush",
+     "length": "~1,100 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/interview-gerd-helbig-zdf-german-television",
+     "why": "Bush speaking to Germans directly a week before the Washington summit."
+    },
+    {
+     "title": "News Conference of President Bush and President Mikhail Gorbachev (ID 1946)",
+     "date": "1990-06-03",
+     "who": "Bush, Gorbachev, press",
+     "length": "~5,600 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/news-conference-president-bush-and-president-0",
+     "why": "Close of the Washington summit; both leaders in public on Germany's alliance choice."
+    },
+    {
+     "title": "London Declaration on a Transformed North Atlantic Alliance (ID 2055)",
+     "date": "1990-07-06",
+     "who": "NATO heads of government",
+     "length": "~2,100 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/london-declaration-transformed-north-atlantic",
+     "why": "The NATO text written to let Gorbachev accept a united Germany in NATO."
+    },
+    {
+     "title": "The President's News Conference Following the NATO Summit in London (ID 2056)",
+     "date": "1990-07-06",
+     "who": "Bush, press",
+     "length": "~5,400 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/presidents-news-conference-following-north-0",
+     "why": "Bush explaining the London Declaration and what it offers Moscow."
+    },
+    {
+     "title": "Statement on German Membership in the North Atlantic Treaty Organization (ID 2079)",
+     "date": "1990-07-16",
+     "who": "Bush",
+     "length": "~200 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/statement-german-membership-north-atlantic-treaty",
+     "why": "Bush's reply the day Gorbachev accepted, with Kohl, Germany's right to stay in NATO; ties it to London."
+    },
+    {
+     "title": "Address to the German People on the Reunification of Germany (ID 2290)",
+     "date": "1990-10-02",
+     "who": "Bush",
+     "length": "~600 words",
+     "language": "English",
+     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/address-german-people-reunification-germany",
+     "why": "The US message on the eve of unity."
+    }
+   ]
+  },
+  {
+   "id": "east-german",
+   "name": "East German records",
+   "language": "German; the treaties also in English",
+   "what": "The transcripts of all 38 sessions of the freely elected Volkskammer, April to October 1990; about 25 Stasi reports to the SED leadership of November and December 1989; documents of Krenz, Modrow and the Round Table; and the treaties of 1990.",
+   "where": "https://www.bundestag.de",
+   "lacking": "The files of the SED Politburo and the Council of Ministers are listed in the Bundesarchiv's catalogue (invenio.bundesarchiv.de); the Stasi records are at stasi-mediathek.de.",
+   "documents": [
+    {
+     "title": "Volkskammer, 3rd session: government declaration of Lothar de Maizière",
+     "date": "19 Apr 1990",
+     "who": "Volkskammer of the GDR",
+     "length": "24",
+     "language": "German",
+     "url": "https://www.bundestag.de/resource/blob/1187896/Protokoll.pdf",
+     "why": "The new government's program for unification, in its own words (GHDI has an English excerpt)"
+    },
+    {
+     "title": "Volkskammer, 16th session: State Treaty on monetary union and the resolution on Poland's western border",
+     "date": "21 Jun 1990",
+     "who": "Volkskammer of the GDR",
+     "length": "68",
+     "language": "German",
+     "url": "https://www.bundestag.de/resource/blob/1190860/Protokoll.pdf",
+     "why": "East Berlin ratifies monetary union and the Oder-Neisse declaration the same day as the Bundestag"
+    },
+    {
+     "title": "Volkskammer, 30th (special) session: accession under Article 23 effective 3 Oct 1990",
+     "date": "22-23 Aug 1990",
+     "who": "Volkskammer of the GDR",
+     "length": "20",
+     "language": "German",
+     "url": "https://www.bundestag.de/resource/blob/1190892/Protokoll.pdf",
+     "why": "The night vote: 294 yes, 62 no, 7 abstentions; ended 3 a.m."
+    },
+    {
+     "title": "Stasi Information 519/89: citizens' groups force entry to the security service's district offices",
+     "date": "5 Dec 1989",
+     "who": "MfS, ZAIG, to Krenz, Modrow, Maleuda",
+     "length": "about 8 (HTML)",
+     "language": "German",
+     "url": "https://www.ddr-im-blick.de/jahrgaenge/jahrgang-1989/report/besetzung-von-mfs-dienststellen-1/",
+     "why": "The secret police reporting its own occupation; edited with archive signature and distribution list"
+    },
+    {
+     "title": "Stasi Information 517/89: leading West German politicians' plans to support the GDR opposition",
+     "date": "2 Dec 1989",
+     "who": "MfS, ZAIG, to Modrow",
+     "length": "3 (HTML)",
+     "language": "German",
+     "url": "https://www.ddr-im-blick.de/jahrgaenge/jahrgang-1989/report/unterstuetzung-der-ddr-opposition-durch-brd-politiker-1/",
+     "why": "How the regime read Bonn's moves in the first weeks after the Wall"
+    },
+    {
+     "title": "Telegram from Egon Krenz to Mikhail Gorbachev on opening the border",
+     "date": "10 Nov 1989",
+     "who": "Egon Krenz (SAPMO-BA, DY 30/IV 2/1/704)",
+     "length": "1",
+     "language": "German",
+     "url": "https://www.chronik-der-mauer.de/system/files/dokument_pdf/58661_cdm-891110-krenz-telegramm.pdf",
+     "why": "East Berlin asks Moscow to get the Western powers to keep order in West Berlin; the library has the Krenz-Gorbachev talk of 1 Nov but not this"
+    },
+    {
+     "title": "\"Für Deutschland, einig Vaterland\": Modrow's concept for German unity",
+     "date": "1 Feb 1990",
+     "who": "Hans Modrow (text from Neues Deutschland, 2 Feb 1990)",
+     "length": "1 web page",
+     "language": "German",
+     "url": "https://www.chronik-der-mauer.de/material/180345/8222fuer-deutschland-einig-vaterland-deutschlandpolitische-konzeption-von-ddr-ministerpraesident-hans-modrow-1-februar-1990",
+     "why": "The GDR government's own turn to unity (neutral Germany, step by step), days after Moscow accepted it"
+    },
+    {
+     "title": "Results of the 12th session of the Central Round Table",
+     "date": "12 Feb 1990",
+     "who": "Central Round Table (ZZF private archive)",
+     "length": "1 web page",
+     "language": "German",
+     "url": "https://www.chronik-der-mauer.de/material/180408/ergebnisse-der-12-sitzung-des-runden-tisches-der-ddr-am-12-februar-1990",
+     "why": "The Round Table's position for Modrow's Bonn visit the next day"
+    },
+    {
+     "title": "The State Treaty on Monetary, Economic and Social Union (English, excerpts)",
+     "date": "18 May 1990",
+     "who": "FRG and GDR",
+     "length": "8",
+     "language": "English",
+     "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/the-state-treaty-between-the-frg-and-the-gdr-on-the-creation-of-a-monetary-economic-and-social-union-may-18-1990.pdf",
+     "why": "The first treaty of unification, in English; abridged, with the federal government's 1991 translation as source"
+    },
+    {
+     "title": "The Unification Treaty (English, excerpts)",
+     "date": "31 Aug 1990",
+     "who": "FRG and GDR",
+     "length": "15",
+     "language": "English",
+     "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/unification-treaty-august-31-1990.pdf",
+     "why": "The treaty itself, in English; abridged. Full German text: https://www.gesetze-im-internet.de/einigvtr/"
+    }
+   ]
+  },
+  {
+   "id": "nato",
+   "name": "NATO",
+   "language": "English, some French",
+   "what": "The verbatim record of the London Summit of July 5 and 6, 1990 (89 pages, declassified in 2014), the communiqués and declarations of the North Atlantic Council, ten speeches by Secretary General Wörner and about 70 short notes.",
+   "where": "https://www.nato.int",
+   "lacking": "NATO has released no other Council records of 1989-90; its regular releases stop at 1983.",
+   "documents": [
+    {
+     "title": "Verbatim record of the North Atlantic Council with Heads of State and Government, London Summit, Part I (C-VR(90)36)",
+     "date": "1990-07-05",
+     "who": "NATO Council: Bush, Kohl, Thatcher, Mitterrand, Wörner and the other leaders",
+     "length": "64",
+     "language": "English and French",
+     "url": "https://archive.margaretthatcher.org/doc19/900705%20NATO%20cnv%20LONDON%20SMT%20C-VR_90_36-PART1_ENG_NHQP1644626.pdf",
+     "why": "The leaders' own words on \"how we treat German unification\" and a united Germany in NATO, ten days before Kohl went to the Caucasus; declassified by NATO in 2014"
+    },
+    {
+     "title": "Same, Part II",
+     "date": "1990-07-06",
+     "who": "Same",
+     "length": "25",
+     "language": "English and French",
+     "url": "https://archive.margaretthatcher.org/doc19/900706%20NATO%20cnv%20LONDON%20SMT%20C-VR_90_36-PART2_ENG_NHQP1644628.pdf",
+     "why": "The leaders negotiating the London Declaration line by line (nuclear weapons as \"last resort\", arms control wording)"
+    },
+    {
+     "title": "Declaration on a Transformed North Atlantic Alliance (\"London Declaration\")",
+     "date": "1990-07-05",
+     "who": "Heads of State and Government, North Atlantic Council",
+     "length": "web page, about 2,900 words",
+     "language": "English (also French, Russian on the page)",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1990/07/05/declaration-on-a-transformed-north-atlantic-alliance",
+     "why": "The text Gorbachev needed to accept a united Germany in NATO; invitation to Gorbachev, liaison with Warsaw Pact states"
+    },
+    {
+     "title": "Message from Turnberry",
+     "date": "1990-06-08",
+     "who": "NATO foreign ministers",
+     "length": "web page, short",
+     "language": "English",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1990/06/08/message-from-turnberry",
+     "why": "The \"hand of friendship\" to the Soviet Union and Eastern Europe, the opening move toward London"
+    },
+    {
+     "title": "Final communiqué, NAC foreign ministers, Turnberry",
+     "date": "1990-06-08",
+     "who": "NATO foreign ministers",
+     "length": "web page",
+     "language": "English",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1990/06/08/meeting-of-the-north-atlantic-council-at-the-level-of-foreign-ministers",
+     "why": "The Alliance's stated position on Two Plus Four and Germany's security status a month before London"
+    },
+    {
+     "title": "Final communiqué, NAC foreign ministers, Brussels",
+     "date": "1989-12-14",
+     "who": "NATO foreign ministers",
+     "length": "web page, long",
+     "language": "English",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1989/12/14/final-communique",
+     "why": "The first Alliance text after the Wall fell; takes up Bush's four principles on German unity"
+    },
+    {
+     "title": "Wörner, \"Atlantic Alliance and German Unity\", Hamburg",
+     "date": "1990-02-08",
+     "who": "Manfred Wörner",
+     "length": "web page",
+     "language": "English",
+     "url": "https://www.nato.int/en/news-and-events/events/transcripts/1990/02/08/atlantic-alliance-and-german-unity",
+     "why": "\"German unity will come\": NATO's Secretary General on unity and membership, the day before Baker saw Gorbachev"
+    },
+    {
+     "title": "Wörner, \"The Atlantic Alliance and European Security in the 1990s\", Bremen",
+     "date": "1990-05-17",
+     "who": "Manfred Wörner",
+     "length": "web page",
+     "language": "English",
+     "url": "https://www.nato.int/en/news-and-events/events/transcripts/1990/05/17/the-atlantic-alliance-and-european-security-in-the-1990s",
+     "why": "Holds the line \"we are ready not to deploy NATO troops beyond the territory of the Federal Republic\", later quoted in the NATO-expansion debate"
+    },
+    {
+     "title": "Wörner, opening statement to the NATO summit, London",
+     "date": "1990-07-05",
+     "who": "Manfred Wörner",
+     "length": "web page",
+     "language": "English",
+     "url": "https://www.nato.int/en/news-and-events/events/transcripts/1990/07/05/opening-statement-to-the-nato-summit-meeting",
+     "why": "The public frame for the summit whose closed session is in the verbatim above"
+    },
+    {
+     "title": "Wörner, address to the North Atlantic Council on German unification",
+     "date": "1990-10-03",
+     "who": "Manfred Wörner",
+     "length": "web page",
+     "language": "English",
+     "url": "https://www.nato.int/en/news-and-events/events/transcripts/1990/10/03/address-to-the-north-atlantic-council-on-the-occasion-of-german-unification",
+     "why": "NATO welcoming united Germany as a member on unification day"
+    }
+   ]
+  },
+  {
+   "id": "thatcher",
+   "name": "The Prime Minister's office (Margaret Thatcher Foundation)",
+   "language": "English",
+   "what": "About nine No. 10 files on Germany for November 1989 to November 1990 (PREM 19/2696 and 2997 to 3007), each a scan of roughly 300 pages: Thatcher's meetings and calls with Kohl, Mitterrand, Bush and Gorbachev, Charles Powell's notes, and the Chequers seminar on Germany of March 24, 1990. The library has only the US records of her talks with Bush.",
+   "where": "https://www.margaretthatcher.org/source/prem19/prem19-2696",
+   "documents": [
+    {
+     "title": "Chequers Seminar on Germany, \"Summary Record\" (Powell), declassified 2007",
+     "date": "1990-03-24",
+     "who": "Thatcher, Hurd, Powell; historians incl. Gordon Craig, Timothy Garton Ash, Norman Stone",
+     "url": "https://www.margaretthatcher.org/document/111047",
+     "why": "The leaked \"German character\" memo; the core British document on Thatcher's fears"
+    },
+    {
+     "title": "Powell letter to seminar participants, agenda",
+     "date": "Mar 1990",
+     "who": "Powell",
+     "url": "https://www.margaretthatcher.org/document/247088",
+     "why": "What No. 10 wanted answered"
+    },
+    {
+     "title": "Powell to Wall: Thatcher-Mitterrand lunch at the Elysée",
+     "date": "1990-01-20",
+     "who": "Thatcher, Mitterrand, Hennekinne, Powell",
+     "url": "https://www.margaretthatcher.org/document/113883",
+     "why": "Mitterrand's warnings about German power; Thatcher's hope of a joint brake"
+    },
+    {
+     "title": "No.10 record, Thatcher-Kohl one-to-one (0810-0940Z), PREM19/3007",
+     "date": "1990-03-30 (summit)",
+     "who": "Thatcher, Kohl",
+     "url": "https://www.margaretthatcher.org/document/246814",
+     "why": "Kohl \"determinedly elusive\" on GDR troop arrangements"
+    },
+    {
+     "title": "FCO record, plenary (Thatcher, Kohl, Hurd, Genscher, ministers), PREM19/3007",
+     "date": "1990-03-30 (summit)",
+     "who": "as named",
+     "url": "https://www.margaretthatcher.org/document/246813",
+     "why": "The summit where Thatcher's line shifted"
+    },
+    {
+     "title": "No.10 record, Strasbourg European Council dinner",
+     "date": "1989-12-08",
+     "who": "Thatcher and EC leaders",
+     "url": "https://www.margaretthatcher.org/document/247018",
+     "why": "Strasbourg, where unification was first endorsed by the EC"
+    },
+    {
+     "title": "No.10 record, Thatcher-Hurd, on her Strasbourg talk with Mitterrand about Germany",
+     "date": "Dec 1989",
+     "who": "Thatcher, Hurd",
+     "url": "https://www.margaretthatcher.org/document/247531",
+     "why": "Her own account of the Mitterrand conversation"
+    },
+    {
+     "title": "No.10 record, Thatcher-Kohl on unification and German elections",
+     "date": "date not seen",
+     "who": "Thatcher, Kohl",
+     "url": "https://www.margaretthatcher.org/document/215386",
+     "why": "Kohl to Thatcher directly"
+    },
+    {
+     "title": "UKE East Berlin telegram on Weizsäcker's speech on reunification, PREM19/2696 ff31-32",
+     "date": "date not seen",
+     "who": "British embassy East Berlin",
+     "url": "https://www.margaretthatcher.org/document/246150",
+     "why": "The East Berlin embassy's view"
+    },
+    {
+     "title": "No.10 record on unification, considers UKE Bonn 634 and Two Plus Four timing",
+     "date": "1990 (date not seen)",
+     "who": "No. 10",
+     "url": "https://www.margaretthatcher.org/document/246624",
+     "why": "UK line that unity should not come before Two Plus Four ends"
+    },
+    {
+     "title": "Charles Powell on the Chequers Meeting (excerpts of the summary record, as published by German History in Documents and Images)",
+     "date": "1990-03-24",
+     "who": "Powell for Thatcher",
+     "length": "3",
+     "language": "English",
+     "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/charles-powell-on-the-chequers-meeting-march-24-1990.pdf",
+     "why": "Text of the Chequers memo, cut with \". . .\" in places; the full record is document 111047 above"
+    },
+    {
+     "title": "Anglo-German Relations and German Reunification: ICBH witness seminar transcript",
+     "date": "held 2000-10-18, published 2003",
+     "who": "Lord Wright (chair); Sir Michael Alexander, Sir Rodric Braithwaite, Sir Michael Burton, Sir Christopher Mallaby, Markus Meckel, Colin Munro and others",
+     "length": "60",
+     "language": "English",
+     "url": "https://www.kcl.ac.uk/sspp/assets/icbh-witness/germanreunification.pdf",
+     "why": "The British ambassadors in Bonn, Moscow, NATO and Berlin, and the last GDR foreign minister, talking it through; a British match for the Miller Center and ADST oral histories"
+    }
+   ]
+  },
+  {
+   "id": "british-fo",
+   "name": "British Foreign Office",
+   "language": "English",
+   "what": "Documents on British Policy Overseas, Series III, Volume VII: German Unification, 1989-1990 (2009) is sold in print and by subscription; the library holds four of its documents. Free online: two seminars at which the ambassadors and officials of the time speak (Mallaby, Braithwaite, Powell, Munro), the parliamentary debates on Germany, and the book When the Wall Came Down, with six Foreign Office documents of 1989-90.",
+   "where": "https://www.dodis.ch/res/doc/QdD12.pdf",
+   "documents": [
+    {
+     "title": "Berlin: The British Perspective 1945-1990 (Windsor Park Seminar, Allied Museum)",
+     "date": "held 1-2 Sep 2009",
+     "who": "Mallaby, Charles Powell, Pauline Neville-Jones, Munro, Burton; moderated by Patrick Salmon (FCO chief historian, DBPO editor)",
+     "length": "120 pp",
+     "language": "English",
+     "url": "https://www.alliiertenmuseum.de/wp-content/uploads/2021/06/Berlin_-_The_British_Perspective_1945-1990__The_Windsor_Park_Seminar.pdf",
+     "why": "Thatcher's foreign-policy secretary and the Bonn embassy on Thatcher and the fall of the Wall, with the DBPO editor asking"
+    },
+    {
+     "title": "European Council (Strasbourg), Commons statement",
+     "date": "12 Dec 1989",
+     "who": "Margaret Thatcher, questions from the House",
+     "length": "~6,300 words",
+     "language": "English",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1989/dec/12/european-council-strasbourg",
+     "why": "Thatcher's public account of the summit where the EC set its terms for German unity"
+    },
+    {
+     "title": "Germany: Unification Prospect, Lords debate",
+     "date": "17 Jan 1990",
+     "who": "Opened by Lord Callaghan; government reply",
+     "length": "~19,000 words",
+     "language": "English",
+     "url": "https://api.parliament.uk/historic-hansard/lords/1990/jan/17/germany-unification-prospect",
+     "why": "The first full British parliamentary debate on unification itself"
+    },
+    {
+     "title": "East-West Relations, Commons debate",
+     "date": "22 Feb 1990",
+     "who": "Douglas Hurd, George Robertson, William Waldegrave and others",
+     "length": "~44,500 words",
+     "language": "English",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1990/feb/22/east-west-relations",
+     "why": "Hurd defending Two plus Four in the House ten days after Ottawa"
+    },
+    {
+     "title": "German Unification, Commons debate",
+     "date": "19 Oct 1990",
+     "who": "David Howell (Foreign Affairs Committee) and others; government reply",
+     "length": "~36,000 words",
+     "language": "English",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1990/oct/19/german-unification",
+     "why": "The debate on the Foreign Affairs Committee report \"German Unification: Some Immediate Issues\" (HC 335) and the government's reply (Cm 1246), after unity"
+    }
+   ]
+  },
+  {
+   "id": "footnotes",
+   "name": "Documents cited in the library and not held",
+   "language": "English",
+   "what": "The NSC files on Germany and the State Department cables in the library cite about 60 cables and about 45 withheld NSC papers that the library does not hold. The ten that matter most are below. None is online: the cables are unreleased at the State Department, and the NSC papers are withheld at the Bush Library.",
+   "documents": [
+    {
+     "title": "STATE 068751: the Department's cable carrying Shevardnadze's letter to Baker (and the identical letters to Dumas and Hurd) proposing urgent Two-plus-Four consultations if \"unforeseen circumstances\" arise after the GDR election",
+     "date": "about 2-3 Mar 1990",
+     "cited": "cited by 7: state-c06265644 p1, state-c06265658 p1, state-c06265659 p1, state-c06265664 p1, state-c06265667 p1, state-c06265669 p1, state-c06265670 p1"
+    },
+    {
+     "title": "USBERLIN 00789: US Mission Berlin report of Soviet minister Igor Maksimychev's \"striking and disturbing\" views, including three Soviet options if the GDR joined the FRG under Article 23",
+     "date": "early Mar 1990 (before 9 Mar)",
+     "cited": "state-foiadocs-000053d2 p1 (BONN 08005); state-c06265660 p1-2 (the Legal Adviser's memo on it); bush-foia-2001-1166-cf00182-021 p80"
+    },
+    {
+     "title": "BONN 37202, 37382 and 37383: the Bonn embassy's first reports on the reception of Kohl's Ten-Point Plan",
+     "date": "about 28-30 Nov 1989",
+     "url": "https://www.margaretthatcher.org/document/246594",
+     "cited": "state-c05921964 p1 (BONN 37736); state-c05921967 p1"
+    },
+    {
+     "title": "Mazowiecki's letter to the Four Powers asking for a border treaty at the start of unification",
+     "date": "early 1990 (exact date not seen)",
+     "url": "https://www.margaretthatcher.org/document/246780",
+     "cited": "bush-foia-2001-1166-cf00721-013 p190 (also cf00721-010 p10, 53, 60; cf00721-014 p191, 198)"
+    },
+    {
+     "title": "Scowcroft's event plan for the President, \"Meetings with German Chancellor Helmut Kohl\" (Camp David)",
+     "date": "24-25 Feb 1990",
+     "cited": "withdrawal sheets in bush-foia-2001-1166-cf00774-016 p8, p31, p61 and cf00721-014 p62"
+    },
+    {
+     "title": "Rice to Scowcroft, \"Mounting Problems with 2+4\"",
+     "date": "28 Feb 1990",
+     "cited": "withdrawal sheet, bush-foia-2001-1166-cf00721-014 p142"
+    },
+    {
+     "title": "Germany Task Force papers: Berlin Garrison, Berlin Assets, Stationing Rights and the SOFA (29 Mar 1990); The ADIZ and the Air Defense of Germany (5 Mar 1990); Claims and Reparations (16 Feb 1990); Treaty Issues That May Follow Reunification (9 Mar 1990)",
+     "date": "Feb-Mar 1990",
+     "cited": "withdrawal sheets, bush-foia-2001-1166-cf00721-009 p40-43, cf00721-011 p56-59, cf00721-013 p206-207, cf00182-021 p85, 113, 114, 190"
+    },
+    {
+     "title": "Zoellick to Baker, \"Background on Two-Plus-Four for Namibia Meetings\" (the first ministerial talks, at Windhoek)",
+     "date": "16 Mar 1990",
+     "cited": "withdrawal sheet, bush-foia-2001-1166-cf00721-014 p161"
+    },
+    {
+     "title": "Cabinet Office London to White House: message to the President from Prime Minister Thatcher",
+     "date": "25 Jun 1990",
+     "cited": "withdrawal sheet, bush-foia-2001-1166-cf00182-022 p15"
+    },
+    {
+     "title": "\"One Plus Three\" meeting minutes (the Western allies plus the FRG), 18 pp.",
+     "date": "n.d. (1990)",
+     "url": "https://bush41library.tamu.edu/files/memcons-telcons/1990-08-23--One-Plus-Three%20Directors'%20Meeting.pdf",
+     "cited": "withdrawal sheet, bush-foia-2001-1166-cf00721-009 p17"
+    }
+   ]
+  }
+ ]
+}
