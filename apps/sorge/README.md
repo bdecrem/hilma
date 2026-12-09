@@ -13,7 +13,8 @@ A private research agent for the two of them: a chat with Claude over a library 
 government documents and oral histories of former US officials), and a Library screen. It copies the architecture
 of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 
-- **Not installed on the mini yet.** Once it is: https://sorge.tunn3l.sh/sorge/ from anywhere, and
+- **Live since 2026-12-08** at https://ola.cx/sorge (a forwarding rule in the repo's `next.config.ts`; the app, the agent and the
+  databases are all on the mini). Also https://sorge.tunn3l.sh/sorge/ from anywhere, and
   http://localhost:3930/sorge/ on the mini.
 - **Accounts**: one per person, Bart and Jim, each with a passcode, set in `SORGE_USERS`. Both see every conversation;
   a conversation records who started it.
