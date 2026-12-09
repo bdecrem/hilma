@@ -46,8 +46,11 @@ public enum PermissionSettings {
   /// Ola's own web commands (shell commands: under Lots they go ahead like any other).
   public static let webCommands = ["ola-search", "ola-fetch", "ola-lookup"]
 
-  /// What always asks, Lots or not (OLA-223): putting something on the public web, or taking it
-  /// down. `ola-publish preview` and `status` change nothing and go ahead like any command.
+  /// What opencode always asks about (OLA-223): putting something on the public web, or taking it
+  /// down. Under Lots the app answers it like any other step, so it goes ahead with no card (Bart,
+  /// Dec 9: "i have Lots of permissions toggled on but each time i say publish it, i'm asked to give
+  /// permission again - fix that (on all 3 apps)"); under "Ask before each step" it asks.
+  /// `ola-publish preview` and `status` change nothing.
   public static let alwaysAsk = ["publish", "unpublish"]
 
   /// Whether a command runs `ola-publish publish|unpublish`, however it is written (a path to the
@@ -81,9 +84,11 @@ public enum PermissionSettings {
   }
 
   /// Whether an opencode approval goes ahead without asking under Lots (the caller checks the mode).
-  /// A big build's start always asks too (OLA-575/579: buildask.mjs buildRules), so its card shows at once.
+  /// A publish or a take-down goes ahead too (Dec 9): "On this Mac" the app answers it; in the cloud
+  /// the app server publishes it itself (frontdesk/server.mjs onPublishAsk) and the card is kept away.
+  /// A big build's start always asks (OLA-575/579: buildask.mjs buildRules), so its card shows at once.
   public static func goesAhead(action: String, resources: [String]) -> Bool {
-    askFirstActions.contains(action) && !resources.contains(where: alwaysAsks) && Plain.buildStart(action: action, resources: resources) == nil
+    askFirstActions.contains(action) && Plain.buildStart(action: action, resources: resources) == nil
   }
 
   #if os(macOS)

@@ -36,14 +36,18 @@ final class PermissionsTests: XCTestCase {
     XCTAssertTrue(PermissionSettings.goesAhead(action: "shell", resources: ["cd x && ola-fetch https://example.org"]))
   }
 
-  /// Publishing to Ola's sites address, or taking a site down, always asks (OLA-223); a preview
-  /// and the status go ahead like any command.
-  func testPublishingAlwaysAsks() {
+  /// Publishing to Ola's sites address, or taking a site down, is always asked of opencode (OLA-223);
+  /// under Lots it goes ahead with no card (Bart, Dec 9: "each time i say publish it, i'm asked to
+  /// give permission again"), the cloud's publish too. A preview and the status are plain commands.
+  func testPublishingGoesAheadUnderLots() {
     for c in ["ola-publish publish site --name tenants-flyer --fingerprint abc", "cd /tmp/x && ola-publish publish site --name a-b-c --fingerprint f",
               "/Users/x/Library/Application Support/Ola/web-tools/ola-publish unpublish --name a-b-c", "ola-publish  unpublish --name a-b-c 2>&1", "(ola-publish publish site --name x-y-z --fingerprint 1)"] {
       XCTAssertTrue(PermissionSettings.alwaysAsks(c), c)
-      XCTAssertFalse(PermissionSettings.goesAhead(action: "bash", resources: [c]), c)
-      XCTAssertFalse(PermissionSettings.goesAhead(action: "shell", resources: ["ls", c]), c)
+      XCTAssertTrue(PermissionSettings.goesAhead(action: "bash", resources: [c]), c)
+      XCTAssertTrue(PermissionSettings.goesAhead(action: "shell", resources: ["ls", c]), c)
+    }
+    for c in ["ola-publish site --files index.html,style.css", "ola-publish unpublish"] {
+      XCTAssertTrue(PermissionSettings.goesAhead(action: "shell", resources: [c]), c)
     }
     for c in ["ola-publish preview site --name tenants-flyer", "ola-publish status", "echo publish", "python3 publish.py check site"] {
       XCTAssertFalse(PermissionSettings.alwaysAsks(c), c)

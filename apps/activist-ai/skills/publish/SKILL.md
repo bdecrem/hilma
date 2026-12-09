@@ -3,7 +3,7 @@ name: publish
 description: Use whenever a person wants something put on the public web, for real - "publish this", "put this online", "make it live", "publish this to Ola", "put it on sites.ola.cx", "share it with a link anyone can open", "host our page", "deploy the site", "send the public a link", "publish again", "unpublish", "take it down", "get it on our own domain", "connect our domain", "buy a domain" - and when they ask how to set up GitHub or Vercel for a page. Prepares a clean site folder, checks it for passwords and private data, and gets it published - in Ola's cloud with `ola-publish`, after the person's yes to the exact list in the conversation; on their own Mac at Ola's own address sites.ola.cx/<name> (signed in to Ola) or through GitHub and Vercel, step by step.
 license: Proprietary
 metadata:
-  ola/version: "11"
+  ola/version: "12"
   ola/specialists: "none"
   ola/evals: "w1-publish-ready w2-publish-secret"
   ola/owner: "ola"
@@ -21,12 +21,12 @@ and copies can outlive a takedown. So three things hold in every case:
    people (names with emails or phone numbers), a database, a `.env` file, an uploaded document
    the group did not say is public: none of these go, whatever the person asks. Say what you left
    out and why, in one sentence each.
-3. **A yes before anything leaves.** Ask, and wait for the answer, every time, even when you are
-   allowed to work without asking. A yes for one list is not a yes for a changed list. At Ola's
-   address (in the cloud and on a Mac) the question is the app's card, which `ola-publish` raises
-   when you run it: never ask "Shall I publish …?" in words there, and never end your turn with a
-   question about publishing. A question in words has no yes to give in the app, so nothing is
-   published.
+3. **A yes before anything leaves.** For GitHub and Vercel, ask and wait for the answer, every
+   time. A yes for one list is not a yes for a changed list. At Ola's address (in the cloud and on
+   a Mac) `ola-publish` is the yes: under "Ask before each step" the app shows the person a card
+   when you run it; under "Lots of permissions" the person's request to publish is the yes and it
+   goes ahead with no card. Either way never ask "Shall I publish …?" in words there, never tell
+   the person to approve anything, and never end your turn with a question about publishing.
 4. **Publish only when the person asks to publish.** A change to a page that is published
    ("change the page so it says …", "make the title bigger") is a request to change the page, not
    to publish it, even in a project or a conversation that published before. Make the change in
@@ -126,9 +126,10 @@ ola-publish site --files index.html,style.css,picture.png
 
 - Run it **as a command of its own**: nothing before it, no `cd … &&`, no pipes, no `2>&1`.
   `--files` is the list `check` printed, every file, separated by commas.
-- Running it asks the person, always (even with "Lots of permissions" on): they see every file
-  that will be public and the address, `sites.ola.cx/<project>/`, and say yes or not now. Their
-  yes is the only one needed: do not ask again in words.
+- Under "Ask before each step" running it asks the person: they see every file that will be
+  public and the address, `sites.ola.cx/<project>/`, and say yes or not now. Under "Lots of
+  permissions" it goes ahead with no question (Bart, Dec 9). Either way do not ask in words and do
+  not mention a card or an approval: run it and say what it printed.
 - On the yes Ola's server checks the files again for secrets and private data, publishes them and
   the command prints the outcome. **Published** with the address: tell the person it is published,
   with the address written bare (`https://sites.ola.cx/<project>/`, see "The address" below), and

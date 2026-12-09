@@ -93,7 +93,19 @@ export function makeChatPublish(deps) {
     })().catch((e) => (log(`${ws.slug}: an unpublish from the conversation failed (${e?.message ?? e})`), hand({ state: 'failed', message: 'The pages could not be taken down just now. They are still public.' })))
     return { decision: 'once', done }
   }
-  return {
+  const api = {
+    /**
+     * Under Lots of permissions (Bart, Dec 9: "i have Lots of permissions toggled on but each time i
+     * say publish it, i'm asked to give permission again"): the publish (or take-down) goes ahead as
+     * on the person's yes, with no question, and opencode hears the outcome's decision. Null when the
+     * ask is not a publish we act on (the caller asks the person as before).
+     */
+    async goAhead(ws, sess, sessionID, requestID, ocAsk) {
+      const pub = await api.onReply(ws, sess, sessionID, requestID, 'once', {}, ocAsk)
+      if (!pub) return null
+      await ocAsk('POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision: pub.decision, ...(pub.decision === 'reject' && pub.message ? { message: String(pub.message).slice(0, 2000) } : {}) })
+      return pub
+    },
     /** The person's answer to a permission request, before it goes on to opencode. */
     async onReply(ws, sess, sessionID, requestID, decision, body, ocAsk) {
       const list = await ocAsk('GET', `/api/session/${sessionID}/permission`)
@@ -122,4 +134,5 @@ export function makeChatPublish(deps) {
       return { decision: 'once', done }
     },
   }
+  return api
 }

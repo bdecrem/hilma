@@ -341,8 +341,8 @@ public final class LocalServer: @unchecked Sendable {
         // The model often adds "|| true" or "2>/dev/null; true" to the lookup; true does nothing.
         { "action": "shell", "resource": "true", "effect": "allow" },
         { "action": "bash", "resource": "true", "effect": "allow" },
-        // Publishing to Ola's sites address, or taking a site down, asks every time, Lots or not
-        // (OLA-223; the app never answers it by itself either: PermissionSettings.alwaysAsks).
+        // Publishing to Ola's sites address, or taking a site down, asks every time (OLA-223); under
+        // Lots the app answers it itself, so no card shows (Dec 9: PermissionSettings.goesAhead).
         { "action": "shell", "resource": "*ola-publish publish*", "effect": "ask" },
         { "action": "shell", "resource": "*ola-publish unpublish*", "effect": "ask" },
         { "action": "bash", "resource": "*ola-publish publish*", "effect": "ask" },

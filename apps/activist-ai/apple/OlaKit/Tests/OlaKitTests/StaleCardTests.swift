@@ -150,11 +150,12 @@ final class StaleCardTests: XCTestCase {
     XCTAssertEqual(store.conversations[sid]?.approval?.id, "per_1")
   }
 
-  /// The publish card is never answered by the app, and a Yes on a card whose request is gone takes
-  /// the card away with a plain sentence, never "Try again".
+  /// Under "Ask before each step" the publish card is the person's, and a Yes on a card whose
+  /// request is gone takes the card away with a plain sentence, never "Try again".
   func testAYesOnACardWhoseRequestEndedSaysSoAndTheCardGoes() async throws {
     let (server, st, store) = try await stub()
     defer { server.stop() }
+    store.goesAhead = { _, _ in false }
     let publish = "ola-publish publish site --name bart --fingerprint 5130"
     for e in ran("call_pub", publish) { store.handle(e) }
     st.add("per_pub", sid, publish)

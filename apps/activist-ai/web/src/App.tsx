@@ -10,7 +10,7 @@ import { Icon, Wordmark } from './components/Icon.tsx'
 import { Elsewhere, EmptyProject, groupThings, Sources, ThingCard } from './components/Things.tsx'
 import { Drawer, ProblemBox } from './components/Drawer.tsx'
 import { FilesView } from './components/FilesView.tsx'
-import { ApprovalSheet } from './components/ApprovalSheet.tsx'
+import { ApprovalSheet, shownApproval } from './components/ApprovalSheet.tsx'
 import { PublishSheet } from './components/PublishSheet.tsx'
 import { SettingsView } from './components/Settings.tsx'
 import { DataView, FileTableView } from './components/DataView.tsx'
@@ -231,8 +231,10 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
 
-  // A question from Ola opens the drawer, so the answer it waits for is in view.
-  createEffect(() => (ola.state.approval || ola.state.question) && setDrawer(true))
+  // A question from Ola opens the drawer, so the answer it waits for is in view; one the front desk
+  // answers itself under Lots of permissions (a web search, a publish) only if it is still waiting.
+  const asking = shownApproval(ola)
+  createEffect(() => (asking() || ola.state.question) && setDrawer(true))
   // Things Ola made appear on the home when a run finishes.
   createEffect((prev: string | undefined) => {
     const status = lastTurn()?.status
@@ -797,13 +799,13 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <Icon name="up" />
           </button>
         </form>
-          <Show when={working() || ola.state.connection === 'lost' || ola.state.approval || ola.state.question}>
+          <Show when={working() || ola.state.connection === 'lost' || asking() || ola.state.question}>
             <p class="askbar-status" role="status">
               <Show when={ola.state.connection === 'lost'} fallback={
-                <Show when={ola.state.approval || ola.state.question} fallback={<>
+                <Show when={asking() || ola.state.question} fallback={<>
                   <span class="lamp-dot" aria-hidden="true" /> Ola is working on your request · {count(lastTurn()?.steps.length ?? 0, 'step')} so far ·{' '}
                 </>}>
-                  <span class="mark-dot" aria-hidden="true" /> {ola.state.question && !ola.state.approval ? 'Ola is asking you something' : 'Ola is waiting for your yes'} ·{' '}
+                  <span class="mark-dot" aria-hidden="true" /> {ola.state.question && !asking() ? 'Ola is asking you something' : 'Ola is waiting for your yes'} ·{' '}
                 </Show>
               }>
                 <span class="mark-dot" aria-hidden="true" /> {ola.state.held ? 'Ola’s computer is full. Your project opens when a place frees' : 'Lost the connection to Ola’s computer. Trying again'} ·{' '}

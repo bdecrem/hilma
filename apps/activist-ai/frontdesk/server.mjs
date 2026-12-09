@@ -308,9 +308,23 @@ export function makeFrontDesk(cfg = config()) {
   // A publish ask that would not publish (OLA-267) is answered for the person, with the reason for
   // Ola: a command in a form the front desk does not act on, or a folder whose check refuses it
   // (an old copy of the page, a key in it). So the yes card only ever shows a list that would go.
-  const onPublishAsk = async (slug, workspaceId, sessionID, requestID, action, resources) => {
+  //
+  // Under Lots of permissions (`goBy`: the person whose request is running) a publish, or a take-down,
+  // goes ahead with no question (Bart, Dec 9: "i have Lots of permissions toggled on but each time i
+  // say publish it, i'm asked to give permission again - fix that (on all 3 apps)"): the same work as
+  // the person's yes (chatpublish.mjs, the owner only, the fresh check, the audit row), and the
+  // command prints the address or why nothing went public.
+  const onPublishAsk = async (slug, workspaceId, sessionID, requestID, action, resources, goBy = null) => {
     const parsed = publishAskOf(action, resources)
-    if (!parsed || parsed.status || parsed.unpublish) return
+    if (!parsed || parsed.status) return
+    if (goBy && !parsed.bad) {
+      const ws = membership(goBy, slug)
+      if (ws && ws.status === 'active' && ws.id === workspaceId) {
+        const pub = await chatPublish.goAhead(ws, { personId: goBy }, sessionID, requestID, (m, pathname, b) => workspaces.ocCall(slug, m, pathname, b))
+        if (pub) return log(`${slug}: a ${parsed.unpublish ? 'take-down' : 'publish'} under Lots of permissions went ahead without a question`)
+      }
+    }
+    if (parsed.unpublish) return
     let why = parsed.bad ?? null
     if (!why) {
       const look = await sites.preview(siteCtx({ slug, id: workspaceId }), parsed.sel, { fresh: true })

@@ -7,21 +7,44 @@
 // web search or a download ("Allow once" / "Always in this project" / "Not now"), with one line on
 // what leaves the machine. "Always in this project" is kept by the front desk for the project,
 // shown and reversible in Settings; the gateway enforces it.
-import { createEffect, createSignal, For, onCleanup, Show } from 'solid-js'
+import { createEffect, createSignal, For, onCleanup, Show, untrack } from 'solid-js'
 import { DeskError, jobs, site, type SitePreview } from '../lib/api.ts'
 import type { Approval, Build, Problem, PublishCard } from '../lib/types.ts'
 import type { Ola } from '../lib/ola.ts'
 import { ProblemBox } from './Drawer.tsx'
 import { publishWithPlan } from '../../server/cards.mjs'
 
+/** How long a question the front desk answers itself under "Lots of permissions" is held back:
+ *  a web search (OLA-139) and a publish or take-down (Bart, Dec 9: "i have Lots of permissions
+ *  toggled on but each time i say publish it, i'm asked to give permission again"). Shown only if
+ *  it is still waiting after that, so nothing flashes on the screen. 0: shown at once. */
+export const holdUnderLots = (ap: Approval, autonomy: string) => (autonomy !== 'go' ? 0 : ap.web ? 2500 : ap.publishing ? 4000 : 0)
+
+/** The approval as the person should see it: null while one is held back under Lots. */
+export function shownApproval(ola: Ola) {
+  const [shown, setShown] = createSignal<Approval | null>(null)
+  let wait: ReturnType<typeof setTimeout> | undefined
+  createEffect(() => {
+    const ap = ola.state.approval
+    clearTimeout(wait)
+    if (!ap) return setShown(null)
+    const hold = holdUnderLots(ap, ola.state.autonomy)
+    if (!hold || untrack(shown)?.id === ap.id) return setShown(ap)
+    setShown(null)
+    wait = setTimeout(() => ola.state.approval?.id === ap.id && setShown(ola.state.approval), hold)
+  })
+  onCleanup(() => clearTimeout(wait))
+  return shown
+}
+
 export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
   let dialog: HTMLDialogElement | undefined
   let first: HTMLButtonElement | undefined
   const a = () => props.ola.state.approval
   const [busy, setBusy] = createSignal(false)
-  // Under "Lots of permissions" the front desk answers a web search itself (OLA-139): its question
-  // is shown only if it is still waiting a moment later, so nothing flashes on the screen.
-  let wait: ReturnType<typeof setTimeout> | undefined
+  // Under "Lots of permissions" the front desk answers a web search and a publish itself: their
+  // question is shown only if it is still waiting a moment later (shownApproval).
+  const shown = shownApproval(props.ola)
   const show = () => {
     if (!dialog || dialog.open) return
     dialog.showModal()
@@ -30,12 +53,9 @@ export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
   }
   createEffect(() => {
     if (!dialog) return
-    const ap = a()
-    clearTimeout(wait)
-    if (ap && !dialog.open) {
-      if (ap.web && props.ola.state.autonomy === 'go') wait = setTimeout(() => a()?.id === ap.id && show(), 2500)
-      else show()
-    } else if (!ap && dialog.open) dialog.close()
+    const ap = shown()
+    if (ap && !dialog.open) show()
+    else if (!a() && dialog.open) dialog.close()
   })
   const reply = async (d: 'once' | 'always' | 'reject') => {
     setBusy(true)
@@ -51,7 +71,7 @@ export function ApprovalSheet(props: { ola: Ola; provider?: string }) {
   }
   return (
     <dialog ref={dialog} class="sheet approval" aria-labelledby="approval-title" aria-describedby="approval-why" onCancel={(e) => e.preventDefault()}>
-      <Show when={a()}>
+      <Show when={shown()}>
         {(ap) => (
           <div class="sheet-inner">
             <Show when={!ap().build} fallback={<BuildAsk id={ap().build!} busy={busy()} reply={reply} first={(b) => (first = b)} />}>

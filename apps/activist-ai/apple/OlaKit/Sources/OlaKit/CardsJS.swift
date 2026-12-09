@@ -3,7 +3,7 @@
 
 enum CardsJS {
   /// SHA-256 of the three sources, in order.
-  static let sourceHash = "71dc12ee2d21a2ac87364f4309c0994417f5e1a57f64a42f7eab6c5b2b97653c"
+  static let sourceHash = "040d18d6b342105cf5980a37aa55a6803d51fdbd0015e62859c8ef17a8cf02f2"
   static let script = ##"""
 const __webask = (() => {
 // What a web approval is about: the search words, the address or the reference in an `ola-search` /
@@ -107,8 +107,9 @@ const __publishask = (() => {
 //   ola-publish <folder | page.html> --files index.html,style.css,…
 //   ola-publish unpublish                 (the project's pages taken down, also asked)
 //
-// as a command of its own. opencode asks the person first, always, whatever "Lots of permissions"
-// says (proxy.mjs permissionsFor). The page shows that question as the Publish sheet's list (the
+// as a command of its own. opencode asks first, always (proxy.mjs permissionsFor). Under "Ask before
+// each step" the person answers; under "Lots of permissions" the front desk answers it itself and
+// publishes with no question (frontdesk/server.mjs onPublishAsk, Dec 9). The page shows that question as the Publish sheet's list (the
 // files that would go public, the address) and sends the fingerprint of the list it showed; the
 // Mac and iPhone apps show the command, whose --files is the list. On the person's yes the front
 // desk publishes (frontdesk/chatpublish.mjs, the same prepare() and checks as the Publish button)

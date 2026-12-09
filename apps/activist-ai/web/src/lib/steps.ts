@@ -271,15 +271,15 @@ const hostOf = (u: string) => {
 }
 
 /** A permission request as a question the person can answer. */
-export function describeApproval(action: string, resources: string[], metadata: Record<string, unknown> | undefined, dir: string | null): { title: string; items: { label: string; detail: string | null }[]; web?: { kind: 'search' | 'fetch' | 'lookup'; item: string | null } | null; publish?: { sel: { folder: string } | { page: string }; files: string[] } | null; card?: PublishCard | null; build?: string | null } {
+export function describeApproval(action: string, resources: string[], metadata: Record<string, unknown> | undefined, dir: string | null): { title: string; items: { label: string; detail: string | null }[]; web?: { kind: 'search' | 'fetch' | 'lookup'; item: string | null } | null; publish?: { sel: { folder: string } | { page: string }; files: string[] } | null; publishing?: boolean; card?: PublishCard | null; build?: string | null } {
   const files = Array.isArray(metadata?.files) ? (metadata.files as { file?: string; patch?: string; status?: string }[]) : []
   // Publishing from the conversation (OLA-230): the sheet shows the list that would go public.
   // The card's words come from server/cards.mjs (OLA-325), the same in the Mac and iPhone apps; never the command.
   const card = publishCard(action, resources)
-  if (card?.kind === 'unpublish') return { title: card.title, items: [], publish: null, card }
-  if (card?.kind === 'publish') return { title: card.title, items: card.files.map((f) => ({ label: f, detail: null })), publish: card.sel ? { sel: card.sel, files: card.files } : null, card }
+  if (card?.kind === 'unpublish') return { title: card.title, items: [], publish: null, publishing: true, card }
+  if (card?.kind === 'publish') return { title: card.title, items: card.files.map((f) => ({ label: f, detail: null })), publish: card.sel ? { sel: card.sel, files: card.files } : null, publishing: true, card }
   const pub = publishAskOf(action, resources)
-  if (pub && !pub.status) return { title: 'Ola wants to publish this on the web', items: resources.map((cmd) => ({ label: 'Publish', detail: cmd })), publish: null }
+  if (pub && !pub.status) return { title: 'Ola wants to publish this on the web', items: resources.map((cmd) => ({ label: 'Publish', detail: cmd })), publish: null, publishing: true }
   // A web search or download: the question says exactly what would leave the machine.
   const webs = action === 'shell' || action === 'bash' ? resources.map((r) => webRequestOf(r)).filter((x) => !!x) : []
   if (webs.length && webs.length === resources.length) {

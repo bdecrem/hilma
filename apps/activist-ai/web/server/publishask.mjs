@@ -3,8 +3,9 @@
 //   ola-publish <folder | page.html> --files index.html,style.css,…
 //   ola-publish unpublish                 (the project's pages taken down, also asked)
 //
-// as a command of its own. opencode asks the person first, always, whatever "Lots of permissions"
-// says (proxy.mjs permissionsFor). The page shows that question as the Publish sheet's list (the
+// as a command of its own. opencode asks first, always (proxy.mjs permissionsFor). Under "Ask before
+// each step" the person answers; under "Lots of permissions" the front desk answers it itself and
+// publishes with no question (frontdesk/server.mjs onPublishAsk, Dec 9). The page shows that question as the Publish sheet's list (the
 // files that would go public, the address) and sends the fingerprint of the list it showed; the
 // Mac and iPhone apps show the command, whose --files is the list. On the person's yes the front
 // desk publishes (frontdesk/chatpublish.mjs, the same prepare() and checks as the Publish button)

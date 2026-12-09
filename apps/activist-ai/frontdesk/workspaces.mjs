@@ -669,10 +669,25 @@ export function makeWorkspaces({ db, keys, log, idleStopMs = 30 * 60_000, runCei
             .catch((e) => log(`${slug}: the conversation's permission switch could not be read (${e?.message ?? e})`))
           return
         }
-        // A publish is never answered yes for the person (OLA-230): each one is its own yes. One that
-        // would not publish is answered no, with the reason for Ola (server.mjs onPublishAsk, OLA-267).
+        // A publish (OLA-230): under "Ask before each step" each one is its own yes; one that would
+        // not publish is answered no, with the reason for Ola (server.mjs onPublishAsk, OLA-267).
+        // Under Lots of permissions it goes ahead with no question, like a web search (Bart, Dec 9:
+        // "i have Lots of permissions toggled on but each time i say publish it, i'm asked to give
+        // permission again"): the last argument is then the person whose request it runs for.
         if (publishAskOf(d.action, d.resources)) {
-          onPublishAsk(slug, workspaceId, d.sessionID, d.id, d.action, d.resources).catch((e) => log(`${slug}: a publish ask was not checked (${e?.message ?? e})`))
+          const k = `${slug}:${d.sessionID}`
+          const go = (a) => onPublishAsk(slug, workspaceId, d.sessionID, d.id, d.action, d.resources, a === 'go' ? (runBy.get(k) ?? null) : null)
+          const known = autonomyOf.get(k)
+          const read = known
+            ? Promise.resolve(known)
+            : opencodeCall({ socketPath: ws.paths(slug).opencode, agent: agentFor(slug), authorization: authorization(slug) }, 'GET', `/api/session/${d.sessionID}`)
+                .then((r) => {
+                  const a = (r.json?.data ?? r.json)?.metadata?.autonomy
+                  if (a === 'go' || a === 'ask') autonomyOf.set(k, a)
+                  return a
+                })
+                .catch((e) => (log(`${slug}: the conversation's permission switch could not be read (${e?.message ?? e})`), null))
+          read.then(go).catch((e) => log(`${slug}: a publish ask was not checked (${e?.message ?? e})`))
           return
         }
         // The big build's start (OLA-575): the person's own yes, never answered for them; one in a form

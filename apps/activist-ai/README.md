@@ -3241,6 +3241,27 @@ that was open; it is not changed. Tests:
 `publish-third-page` (two pages published, each in its own conversation, then a third with a new
 word; `separate: true` in `cases.json`).
 
+**Under Lots of permissions a publish goes ahead with no question (2026-12-09).** Bart: "i have Lots
+of permissions toggled on but each time i say publish it, i'm asked to give permission again - fix
+that (on all 3 apps)". The model is the web search's (below, "Web search and downloads"): the session
+rules still make opencode ask for `ola-publish` (`publishRules`, both modes), and the app server's
+event watcher (`workspaces.mjs`) hands the ask to `server.mjs onPublishAsk` with the person whose
+request is running when the conversation is under Lots (its switch from memory, or read from the
+conversation's `metadata.autonomy` after a restart). Then `chatpublish.mjs goAhead` does exactly
+what the person's yes does (owner only, the fresh check, `--files` must be the list that would go,
+the audit row `site_published`/`site_updated`/`site_unpublished` with the person as actor) and
+answers opencode "once"; the command prints the address. A take-down (`ola-publish unpublish`) goes
+the same way. Under "Ask before each step" nothing changed: the card, the yes. The clients keep the
+card away while the server answers: the website holds a publish ask back 4 s under Lots
+(`ApprovalSheet.tsx shownApproval`, also the drawer and the "waiting for your yes" line), the Mac and
+iPhone apps through `PermissionSettings.goesAhead` (no longer excludes publishing; the cloud store
+shows the card only if it still waits after `serverGrace`, 4 s; "On this Mac" the app answers the
+Mac's own `ola-publish publish|unpublish` itself). The big build's start (`ola-build start`) still
+asks under Lots: its card carries the plan. The `publish` skill 12 and the abilities line say the
+same to Ola (never mention a card). Checks: `frontdesk/test/publish-lots.test.mjs` (Lots: handed on
+with the person, published, opencode told once, audited; Ask: handed on with nobody), OlaKit
+`PermissionsTests.testPublishingGoesAheadUnderLots`.
+
 **"Live" means every reader gets the new page (OLA-302, 2026-11-21).** After "publish it again"
 the check of the address saw one fresh copy and Ola said the new words were live; a reader's three
 fetches over the next 12 s still got the old page (a cache HIT on another of the host's edge
@@ -3307,9 +3328,9 @@ them, `apple/README.md` "Publish to Ola's address"): `ola-publish preview|publis
 talks to the app's model door with the door's key, exactly as `ola-search` does, and the door adds
 the device's pass and forwards `sites…` to `/api/device/sites…` (`AccountAPI.gateway`). The agent
 never holds the pass. Without the door (not signed in, or Bart's pasted setup through the machine's
-forwarder) it sends nothing and says how to sign in. `ola-publish publish` and `unpublish` always ask
-the person, "Lots of permissions" or not (`PermissionSettings.alwaysAsks` in the app, `ask` rules in
-the config for `ola`), on top of the skill's own question. The skill (`skills/publish`, version 2)
+forwarder) it sends nothing and says how to sign in. `ola-publish publish` and `unpublish` ask the
+person under "Ask before each step" (`ask` rules in the config for `ola`); under Lots the app answers
+them itself since 2026-12-09 (`PermissionSettings.goesAhead`). The skill (`skills/publish`, version 2)
 offers Ola's address or GitHub and Vercel, and asks which only when the request does not say.
 
 **Checks.** `frontdesk/test/sites-device.test.mjs` (run by `frontdesk/check.mjs`, with
