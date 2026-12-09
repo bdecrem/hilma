@@ -78,12 +78,24 @@ function submitOnEnter(ta, form) {
 
 // ---------- shell + routing ----------
 function top(active) {
+  const link = (href, key, label) => `<a href="${href}" class="${active === key ? 'on' : ''}"${active === key ? ' aria-current="page"' : ''}>${label}</a>`
   return `<header class="top"><a class="name word" href="#/">Hannelore</a>
-    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}"><span class="wide">Conversations</span><span class="narrow">Chats</span></a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a><a href="#/leads" class="${active === 'leads' ? 'on' : ''}">Leads</a>
-    <span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></nav></header>`
+    <button type="button" class="menu-btn" data-act="menu" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav">${link('#/list', 'chats', 'Conversations')}${link('#/library', 'library', 'Library')}${link('#/sources', 'sources', 'Sources')}${link('#/leads', 'leads', 'Leads')}
+    <span class="acct"><span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></span></nav></header>`
 }
+// the phone menu: open and close it; a tap anywhere else, a link or Escape closes it
+const setMenu = open => {
+  const h = $('.top'); if (!h) return
+  h.classList.toggle('open', open)
+  $('.menu-btn', h)?.setAttribute('aria-expanded', String(open))
+  $('.menu-btn', h) && ($('.menu-btn', h).textContent = open ? 'Close' : 'Menu')
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false) })
 app.addEventListener('click', async e => {
   const t = e.target.closest('[data-act]')
+  if (t?.dataset.act === 'menu') { setMenu(!$('.top').classList.contains('open')); return }
+  if (!e.target.closest('.top nav') || e.target.closest('.top nav a')) setMenu(false)
   if (t?.dataset.act === 'logout') { await api('/api/logout', { method: 'POST' }).catch(() => {}); state.me = null; location.hash = '#/'; route() }
 })
 function route() {

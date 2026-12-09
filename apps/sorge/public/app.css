@@ -73,8 +73,8 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 .top nav a.on { color: #fff }
 .top nav a:hover, .top nav button:hover { color: #fff }
 .top .me { color: var(--onnavy); font-style: italic }
-/* four links do not fit beside the name on a phone: "Conversations" reads "Chats" there */
-.top nav .narrow { display: none }
+.top .acct { display: contents }
+.top .menu-btn { display: none }
 
 /* ---------- main screen: conversation list | conversation ---------- */
 .chat { flex: 1; min-height: 0; display: grid; grid-template-columns: var(--side) 1fr }
@@ -237,11 +237,16 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 /* ---------- phone: one column; the conversation list is its own view ---------- */
 @media (max-width: 860px) {
   .top { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); gap: 16px; height: calc(56px + env(safe-area-inset-top)) }
-  /* HANNELORE is nine capitals: at 14 px and .24em they take about 125 px, which leaves the three links room at 390 px */
-  .top { gap: 12px }
-  .top .name { font-size: 14px; letter-spacing: .24em; margin-right: auto }
-  .top nav { gap: 12px; font-size: 15px }
-  .top .me, .top nav [data-act=logout] { display: none }
+  /* the four sections and the account do not fit beside the name: they open from Menu, as a panel under the bar */
+  .top { position: relative; z-index: 20 }
+  .top .name { font-size: 15px; letter-spacing: .24em; margin-right: auto }
+  .top .menu-btn { display: block; height: 44px; padding: 0 0 0 16px; border: 0; background: none; color: #fff; font-size: 16px }
+  .top nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--navy); padding: 0 max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); font-size: 20px;
+    border-top: 1px solid rgba(255,255,255,.14); box-shadow: 0 12px 24px rgba(20,40,75,.25) }
+  .top.open nav { display: flex }
+  .top nav a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.1) }
+  .top .acct { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; font-size: 16px }
   .side .out { display: block; margin: 16px 32px 0; padding: 0; text-align: left; font-size: 15px }
   .chat { grid-template-columns: 1fr }
   .side { display: none; border-right: 0 }
@@ -275,12 +280,3 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .memo dd { margin-bottom: 8px }
   .reader .pg .tx { font-size: 14px }
 }
-/* the smallest phones (375 px and under): a little less room between the links */
-@media (max-width: 389px) {
-  .top { gap: 8px }
-  .top nav { gap: 10px; font-size: 14px }
-  .top .name { letter-spacing: .2em }
-}
-
-/* four links beside the name at 390 px: Chats 33 + Library 46 + Sources 51 + Leads 36 + three 12 px gaps = 202, name about 115 */
-@media (max-width: 480px) { .top nav .wide { display: none } .top nav .narrow { display: inline } .top nav { font-size: 14px } .top .name { letter-spacing: .16em } }
