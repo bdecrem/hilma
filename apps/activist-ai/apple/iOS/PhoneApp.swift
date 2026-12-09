@@ -296,12 +296,6 @@ struct ConversationScreen: View {
       PlainBarItem {
         Button { filesShown = true } label: { Image(systemName: "folder").foregroundStyle(Ola.ink) }.accessibilityLabel("Files")
       }
-      // "…" for the project, as on the website's row: Turn off, Rename, Delete (each when it applies).
-      if let p = project, (PhoneWhereState.shared.cloudOn[p.slug] != nil && p.role != "viewer") || p.role == "owner" {
-        PlainBarItem {
-          Menu { PhoneProjectMenu(project: p) } label: { Image(systemName: "ellipsis").foregroundStyle(Ola.ink) }.accessibilityLabel("More")
-        }
-      }
     }
     // Words typed in the home screen's box: sent once this conversation can take them.
     .task {
