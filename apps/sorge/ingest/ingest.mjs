@@ -157,7 +157,7 @@ try {
         if (fmt === 'pdf' && e.file_pages) {
           const [a, b] = String(e.file_pages).split('-').map(Number)
           const cut = path.join(CACHE, `${e.id}.pdf`)
-          if (!fs.existsSync(cut)) run('qpdf', ['--empty', '--pages', cached, `${a}-${b || a}`, '--', cut])
+          if (!fs.existsSync(cut)) run('qpdf', ['--warning-exit-0', '--empty', '--pages', cached, `${a}-${b || a}`, '--', cut])
           cached = cut
         }
         const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : await pdfPages(cached, e.ocr_lang)
