@@ -2452,6 +2452,17 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
   everywhere). 9 counted rows. Checks 936 passed; module, scale intro, improv intro and the
   melody song looked at on the Mac build. Not played by hand.
 
+- **0.1 (141), 2026-12-09: the same suite in G, "G Blues: Slow Burn" (lesson-B1 grown).** Bart:
+  "complete the suite for the early track in G with all these same additions". Same nine rows
+  as B2: the three chord lessons, the song on every beat, The groove (step `groove`, the triad
+  on the 1 and the 3 at 90), `song-slow-burn-comp` (`slow_burn.py --comp`: the lesson's triads
+  in the record's rhythm, Medium 1.11 a second = the 1, the 3 and the 4), The G minor scale
+  (`scale-up`, `scale-updown`, G4–G5, spelled with flats), Five notes (G B♭ C D F), the record's
+  melody at **Easy** (0.43 a second; the sax line moves over two octaves, 14 hand moves, where
+  Roosevelt Road's has none: Easy+ is 0.87 and 18 moves), and the jam Your solo (`improv-burn`
+  over `song-slow-burn`'s band). The scale is minor over major chords on purpose and the
+  lesson says so. Slow Burn itself regenerates unchanged. Checks 936 passed.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

@@ -473,11 +473,12 @@ enum LessonCheck {
             let burnSong = Song.bundled("song-slow-burn-triads")
             let burnChart = burnSong.chart(.chords, tier: Charting.bundled.chords.medium)
             let burnEngine = LessonEngine(lesson: burn, ticksPerBeat: tpb, gated: true)
-            check("slow burn: the module opens on two cards with a picture, in G (I IV V = G C D), three lessons and the song",
+            check("slow burn: the module opens on two cards with a picture, in G (I IV V = G C D), six lessons, three songs between them and a solo",
                   burn.steps.prefix(2).map(\.figure) == ["form", "chords"] && burnEngine.output.card != nil && burnEngine.output.intro == nil
                   && burn.formBars.map(\.numeral) == ["I", "I", "I", "I", "IV", "IV", "I", "I", "V", "IV", "I", "V"]
-                  && burn.form == Array(burnSong.band.form.prefix(12)) && burn.lessons.count == 3
-                  && burn.song?.name == "song-slow-burn-triads" && !Song.catalog.contains("song-slow-burn-triads"),
+                  && burn.form == Array(burnSong.band.form.prefix(12)) && burn.lessons.count == 6 && (burn.jams ?? []).count == 1
+                  && burn.songGoals.map(\.goal.name) == ["song-slow-burn-triads", "song-slow-burn-comp", "song-slow-burn"]
+                  && burn.songGoals.map(\.after) == [3, 4, 6] && !Song.catalog.contains("song-slow-burn-triads"),
                   "\(burn.steps.prefix(2).map(\.figure)) \(burn.form)")
             check("slow burn: the step plays G B D, C E G, D F♯ A with 5 3 1 on every beat, and the song's Medium chart is those keys on every beat of 47 bars",
                   burnBeat.count == 144 && burnBeat.prefix(3).map(\.display) == [55, 59, 62] && burnBeat.prefix(3).map(\.finger) == [5, 3, 1]

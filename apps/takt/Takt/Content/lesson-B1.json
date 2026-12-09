@@ -1,10 +1,10 @@
 {
  "code": "B1",
- "title": "Blues Chord Progressions: Slow Burn",
+ "title": "G Blues: Slow Burn",
  "module": {
   "code": "slowburn",
-  "title": "Blues Chord Progressions: Slow Burn",
-  "detail": "Left hand · the 12-bar blues and its three chords, then the song"
+  "title": "G Blues: Slow Burn",
+  "detail": "Both hands · the chords, the song, the scale, the melody, your own solo"
  },
  "lessons": [
   {
@@ -48,17 +48,48 @@
     "title": "Faster each clean",
     "line": "60, 70, 80, 90. The horns join at 80, and 90 is the song."
    }
+  },
+  {
+   "title": "The groove",
+   "skill": "The chord on the 1 and the 3, the way a piano player comps",
+   "goal": "2 clean choruses at 90",
+   "steps": [
+    "groove"
+   ],
+   "theme": {
+    "glyph": "bars:13",
+    "title": "Leave room",
+    "line": "The 1 and the 3. What you leave out is where the sax plays."
+   }
+  },
+  {
+   "title": "The G minor scale",
+   "skill": "Right hand, G to G with B♭ and E♭, up and back",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "scale-up",
+    "scale-updown"
+   ],
+   "theme": {
+    "glyph": "hill",
+    "title": "Major chords, minor tune",
+    "line": "G to G with two black keys. The thumb tucks under going up, the middle finger crosses over coming down."
+   }
+  },
+  {
+   "title": "Five notes",
+   "skill": "G B♭ C D F: the minor pentatonic, the melody's notes",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "penta"
+   ],
+   "theme": {
+    "glyph": "steps:5",
+    "title": "The melody's five",
+    "line": "Leave out A and E♭. What is left is the sax's line."
+   }
   }
  ],
- "song": {
-  "name": "song-slow-burn-triads",
-  "part": "chords",
-  "difficulty": "medium",
-  "grade": "A",
-  "title": "Slow Burn",
-  "skill": "The whole song with the band, your three chords on every beat",
-  "goal": "Played to the end with an A (90% or better)"
- },
  "band": "band-blues-C",
  "chords": {
   "G": {
@@ -90,7 +121,7 @@
  ],
  "range": {
   "low": 36,
-  "high": 72
+  "high": 84
  },
  "displayRoot": 48,
  "channels": [
@@ -101,6 +132,10 @@
   {
    "name": "Bass",
    "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
   },
   {
    "name": "Horns",
@@ -456,6 +491,522 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
+   }
+  },
+  {
+   "id": "groove",
+   "kind": "play",
+   "title": "The 1 and the 3",
+   "skill": "lh.triad.groove.blues12.G",
+   "tempo": 90,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "A piano player does not hit every beat. Same three chords, same fingers, but only on the 1 and the 3: play, lift, and leave the 2 and the 4 to the snare. The room you leave is where the guitar goes. At 90, the song's speed.",
+   "coach": {
+    "intro": "The chord on the 1 and the 3. Leave the 2 and the 4.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. The 1 and the 3.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's a groove. Now with the record."
+   },
+   "transpose": -5
+  },
+  {
+   "id": "scale-up",
+   "kind": "play",
+   "title": "Up",
+   "skill": "rh.scale.up.B1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 24,
+     "finger": 5
+    }
+   ],
+   "about": "Now the right hand. The chords of a blues are major, but its melody is minor: that rub is the sound of the blues. The G minor scale is G A B♭ C D E♭ F G, two black keys. One note a beat over the drums: thumb on G, index, middle on B♭, then the thumb tucks under onto C and the hand walks on to the pinky on the top G. Four runs a chorus, at 60.",
+   "coach": {
+    "intro": "G minor, up. Right thumb on G.",
+    "change": "Up the scale. One note a beat.",
+    "hold": "Up the scale. One note a beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. That's the way up."
+   },
+   "band": [
+    "drums"
+   ],
+   "key": "G minor",
+   "form": [
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm"
+   ],
+   "chords": {
+    "Gm": {
+     "numeral": "i",
+     "root": 7
+    }
+   },
+   "transpose": -5,
+   "flats": true
+  },
+  {
+   "id": "scale-updown",
+   "kind": "play",
+   "title": "Up and down",
+   "skill": "rh.scale.updown.B1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 4,
+   "hand": "right",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 24,
+     "finger": 5
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 3,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 3,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 3,
+     "beat": 3,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Up to the top G and straight back down, one note a beat. Coming down, the middle finger crosses over the thumb onto B♭. Three runs a chorus.",
+   "coach": {
+    "intro": "Up and back. Thumb on G.",
+    "change": "Up and over the top, and back down.",
+    "hold": "Up and over the top, and back down.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. That's the G minor scale."
+   },
+   "band": [
+    "drums"
+   ],
+   "key": "G minor",
+   "form": [
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm"
+   ],
+   "chords": {
+    "Gm": {
+     "numeral": "i",
+     "root": 7
+    }
+   },
+   "transpose": -5,
+   "flats": true
+  },
+  {
+   "id": "penta",
+   "kind": "play",
+   "title": "Five notes",
+   "skill": "rh.penta.updown.B1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "G minor pentatonic",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 24,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 1
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Take two notes out of the scale, the A and the E♭, and five are left: G B♭ C D F. That is the minor pentatonic, and it is nearly every note of Slow Burn's sax line. Thumb, index on B♭, middle; thumb under onto D; index, then middle on the top G. Back the same way.",
+   "coach": {
+    "intro": "Five notes. Thumb on G.",
+    "change": "Up the five notes and back.",
+    "hold": "Up the five notes and back.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. Five notes, nothing to hit wrong."
+   },
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm",
+    "Gm"
+   ],
+   "chords": {
+    "Gm": {
+     "numeral": "i",
+     "root": 7
+    }
+   },
+   "transpose": -5,
+   "flats": true
+  },
+  {
+   "id": "improv-burn",
+   "kind": "free",
+   "title": "Your solo on Slow Burn",
+   "skill": "rh.improv.penta.B1",
+   "tempo": 90,
+   "hand": "right",
+   "feel": "shuffle",
+   "backing": "song-slow-burn",
+   "band": [
+    "drums",
+    "bass",
+    "keys"
+   ],
+   "minNotes": 8,
+   "form": [
+    "G7",
+    "G7",
+    "G7",
+    "G7",
+    "C7",
+    "C7",
+    "G7",
+    "G7",
+    "D7",
+    "C7",
+    "G7",
+    "D7"
+   ],
+   "chords": {
+    "G7": {
+     "numeral": "I",
+     "root": 7
+    },
+    "C7": {
+     "numeral": "IV",
+     "root": 0
+    },
+    "D7": {
+     "numeral": "V",
+     "root": 2
+    }
+   },
+   "scale": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "about": "Slow Burn's band without its sax: the solo is yours. Play anything on G B♭ C D F for two choruses or more. Start from a piece of the melody, change one note, leave a bar empty, answer yourself. When you're done, send it: the teacher listens and sends back notes and one idea, made from what you played.",
+   "coach": {
+    "change": "Get ready. {next} on the 1.",
+    "hold": "{chord}. Play what you hear.",
+    "clean": "That's a chorus. Keep going.",
+    "again": "{problem} Keep going.",
+    "join": "From the top.",
+    "intro": "Your solo. G B♭ C D F."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-slow-burn-triads",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Slow Burn",
+   "skill": "The whole song with the band, your three chords on every beat",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 3
+  },
+  {
+   "name": "song-slow-burn-comp",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Slow Burn, the groove",
+   "skill": "The same chords the way the piano plays them: the 1, the 3 and the 4",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 4,
+   "invite": "You have the 1 and the 3. Now the record: the same chords in the piano's own rhythm, with one more on the 4."
+  },
+  {
+   "name": "song-slow-burn",
+   "part": "melody",
+   "difficulty": "easy",
+   "grade": "A",
+   "title": "Slow Burn, the melody",
+   "skill": "Right hand: the sax's long notes, on your five, over the chords you just played",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 6,
+   "invite": "Those five notes are the sax's line. Now play it: the melody of Slow Burn, right hand, with the band on the chords you know."
+  }
+ ],
+ "jams": [
+  {
+   "after": 6,
+   "title": "Your solo",
+   "skill": "Improvise on G B♭ C D F over Slow Burn's band",
+   "goal": "Improvise two choruses or more. Get notes and one idea back.",
+   "step": "improv-burn",
+   "theme": {
+    "glyph": "keys:135",
+    "title": "Five notes, your way",
+    "line": "G B♭ C D F and the band. Play, leave space, play again."
    }
   }
  ]

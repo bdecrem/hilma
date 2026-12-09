@@ -23,6 +23,7 @@
 		039D08ACEEA27263F3BCEA10 /* gz-stab-em11-1-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = A0274762A8CDE248364FDD4D /* gz-stab-em11-1-44.caf */; };
 		03DF6FCDBED3E51870DB30D9 /* egt-42-3-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7401172E0F08056ED38EEB1C /* egt-42-3-2.caf */; };
 		03E11DA52EB7EB63BAA61F6E /* snare-5c.caf in Resources */ = {isa = PBXBuildFile; fileRef = 9E784B77A99187B44D2F3021 /* snare-5c.caf */; };
+		0441FF5C5D0B2E39608D877E /* song-slow-burn-comp.json in Resources */ = {isa = PBXBuildFile; fileRef = 70CCE13295B9873326F29DF6 /* song-slow-burn-comp.json */; };
 		054A003EAFCDFFA4439BBE4B /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB3654F5D791B885FCEED1B /* AccountStore.swift */; };
 		0558E9C44BDB9EC026C7D0D0 /* Calibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DB500F26FA68652350CA0F7 /* Calibration.swift */; };
 		059C3922347B32A9DCDF5089 /* syn-rhodes-81-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = A40F3B91A413E389657A0688 /* syn-rhodes-81-1.caf */; };
@@ -1766,6 +1767,7 @@
 		7082098CAA531A71F85C577E /* syn-stabMin-46-0.caf */ = {isa = PBXFileReference; path = "syn-stabMin-46-0.caf"; sourceTree = "<group>"; };
 		70AE5489ED8DD0C0C0F30596 /* pno-73-1.caf */ = {isa = PBXFileReference; path = "pno-73-1.caf"; sourceTree = "<group>"; };
 		70B1D48080A278A68278AC3F /* gtr-48-3-1.caf */ = {isa = PBXFileReference; path = "gtr-48-3-1.caf"; sourceTree = "<group>"; };
+		70CCE13295B9873326F29DF6 /* song-slow-burn-comp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-slow-burn-comp.json"; sourceTree = "<group>"; };
 		71005B1B1C38BB0EF65F7330 /* sl-clap-1.caf */ = {isa = PBXFileReference; path = "sl-clap-1.caf"; sourceTree = "<group>"; };
 		712B2E8F6C44DF3B51B066A6 /* gl-ohh-1-44.caf */ = {isa = PBXFileReference; path = "gl-ohh-1-44.caf"; sourceTree = "<group>"; };
 		717004B2938E04636A7CCE38 /* rho-91-5.caf */ = {isa = PBXFileReference; path = "rho-91-5.caf"; sourceTree = "<group>"; };
@@ -2745,6 +2747,7 @@
 				38A1B42D8452E03145BF9A5F /* song-roosevelt-road-comp.json */,
 				F580CBFF763B26C86140EABA /* song-roosevelt-road-triads.json */,
 				3FB6E96DD4230100C3FCE166 /* song-roosevelt-road.json */,
+				70CCE13295B9873326F29DF6 /* song-slow-burn-comp.json */,
 				B406B5EABFF2F1734A1E4E05 /* song-slow-burn-short.json */,
 				138F685BB0D4A84E30CE39FF /* song-slow-burn-triads.json */,
 				A4985865F2AE933A767D9B73 /* song-slow-burn.json */,
@@ -4912,6 +4915,7 @@
 				965CEB0508C1022FD9D9202B /* song-roosevelt-road-comp.json in Resources */,
 				A4079996702134A323656795 /* song-roosevelt-road-triads.json in Resources */,
 				672B8070A7219A6605D92A45 /* song-roosevelt-road.json in Resources */,
+				0441FF5C5D0B2E39608D877E /* song-slow-burn-comp.json in Resources */,
 				4B1361CAABC1BA0FBE776FD7 /* song-slow-burn-short.json in Resources */,
 				891BC927F4C097C00E78445D /* song-slow-burn-triads.json in Resources */,
 				D08F9AD8D242D5A9CE4CEE68 /* song-slow-burn.json in Resources */,
@@ -5226,7 +5230,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 140;
+				CURRENT_PROJECT_VERSION = 141;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -5293,7 +5297,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 140;
+				CURRENT_PROJECT_VERSION = 141;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_NS_ASSERTIONS = NO;

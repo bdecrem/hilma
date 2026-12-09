@@ -1196,8 +1196,8 @@ struct LessonEntry: Identifiable {
 
     /// A lesson that stands by itself (2026-12-08): the 12-bar form and its three chords, then
     /// Slow Burn on the Stage.
-    static let slowBurn = LessonEntry(kind: .lesson, code: "B1", title: "Blues Chord Progressions: Slow Burn",
-                                      meta: "Left hand · the 12-bar blues and its three chords, then the song · 3 lessons and a song",
+    static let slowBurn = LessonEntry(kind: .lesson, code: "B1", title: "G Blues: Slow Burn",
+                                      meta: "Both hands · chords, the song, the scale, the melody, your solo · 6 lessons and 3 songs",
                                       after: nil, playable: true)
 
     /// The A minor suite (2026-12-09): the minor twelve bars and Am Dm Em, the song, the groove,

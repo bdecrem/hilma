@@ -37,7 +37,13 @@ from common import BAR, TPB, Song  # noqa: E402
 FORM = ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
 SHORT = "--short" in sys.argv
 TRIADS = "--triads" in sys.argv
-if TRIADS:
+# `--comp` is **Slow Burn Groove**, the module's second song: the lesson's three triads in the
+# record's own rhythm (the 1, the 3 and the 4, the pushes on top).
+COMP = "--comp" in sys.argv
+if COMP:
+    s = Song("song-slow-burn-comp", "Slow Burn Groove", "Slow blues", "G", 90, "river",
+             "G, C and D the way the piano plays them: the 1, the 3 and the 4, with the pushes.", seed=68)
+elif TRIADS:
     s = Song("song-slow-burn-triads", "Slow Burn Chords", "Slow blues", "G", 90, "river",
              "Slow Burn with the three chords of the blues, plain, on every beat.", seed=68)
 elif SHORT:
@@ -185,7 +191,11 @@ FINGER = {"G7": {55: 5, 59: 3, 62: 2, 65: 1}, "C7": {55: 5, 58: 3, 60: 2, 64: 1}
 # (displayRoot 48 + the root), pinky middle thumb, every note of weight 1.
 TRIAD = {"G7": [55, 59, 62], "C7": [48, 52, 55], "D7": [50, 54, 57]}
 
-chords = s.part("chords", "Three chords" if TRIADS else "Comping", "piano", "keys", "piano")
+if COMP:
+    VOICING = TRIAD
+    ROLE = {ch: dict(zip(ns, ("root", "third", "fifth"))) for ch, ns in TRIAD.items()}
+    FINGER = {ch: dict(zip(ns, (5, 3, 1))) for ch, ns in TRIAD.items()}
+chords = s.part("chords", "Three chords" if TRIADS else "The groove" if COMP else "Comping", "piano", "keys", "piano")
 for bar in range(s.bars):
     o = bar * BAR
     ch = chord_at(bar)
@@ -272,8 +282,9 @@ for e in s.horns:
     if e["len"] >= 12:
         e["i"] = "saxLong"
 
-if TRIADS:
-    # The bars by the chord the hand plays (G, C, D), and the chart is nothing else.
+if TRIADS or COMP:
+    # The bars by the chord the hand plays (G, C, D).
     s.chords = [c.rstrip("7") for c in s.chords]
+if TRIADS:
     assert len(chords) == (s.bars - 1) * 12 + 3 and all(e["lv"] == 1 for e in chords)
 s.write()
