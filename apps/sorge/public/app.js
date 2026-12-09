@@ -1,5 +1,5 @@
 // Sorge: the web app. Hash routes: #/ a new conversation, #/list the conversations (a view of its own on a phone),
-// #/c/<id> a conversation, #/library, #/d/<id>[/<page>] one document in the reader.
+// #/c/<id> a conversation, #/library[/<repository>[/offline]], #/sources, #/d/<id>[/<page>] one document in the reader.
 const BASE = '/sorge'
 const app = document.getElementById('app')
 const state = { me: null, view: null, stats: null }
@@ -79,7 +79,7 @@ function submitOnEnter(ta, form) {
 // ---------- shell + routing ----------
 function top(active) {
   return `<header class="top"><a class="name word" href="#/">Sorge</a>
-    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a>
+    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a>
     <span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></nav></header>`
 }
 app.addEventListener('click', async e => {
@@ -94,7 +94,8 @@ function route() {
   let m
   if ((m = h.match(/^\/c\/(\w+)$/))) return renderMain(m[1])
   if (h === '/list') return renderMain(null, true)
-  if (h === '/library') return renderLibrary()
+  if ((m = h.match(/^\/library(?:\/([\w.-]+)(\/offline)?)?$/))) return renderLibrary(m[1] || '', !!m[2])
+  if (h === '/sources') return renderSources()
   if ((m = h.match(/^\/d\/([\w.-]+)(?:\/(\d+))?$/))) return renderReader(m[1], m[2] ? +m[2] : null)
   return renderMain(null)
 }
@@ -138,7 +139,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), teardown() { this.alive = false; clearTimeout(this.streamTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="village" href="/sorge/static/about.html">Sorge, Harz</a></aside>
+    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="village" href="/sorge/static/about.html">Sorge, Harz</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)
@@ -300,22 +301,23 @@ const host = u => { try { return new URL(u).host.replace(/^www\./, '') } catch {
 // how a document or a box came to be in the library
 const NAMES = { jim: 'Jim', bart: 'Bart' }
 const howCame = c => !c || c === 'agent' ? 'Collected by the agent' : `Requested by ${NAMES[c] || c}`
-async function renderLibrary() {
+async function renderLibrary(repo = '', toOffline = false) {
   document.title = 'Library · Sorge'
   app.innerHTML = top('library') + '<main class="page"><h1>Library</h1><div id="lib"></div></main>'
   let L
-  try { L = await api('/api/library') } catch (e) { $('#lib').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
-  const repos = L.repositories.map(r => `<li><div><div class="rn">${esc(r.name)}</div><div class="rh">${esc(r.holder || '')}</div></div>
-    <div><div class="ra">${esc(r.access || '')}</div>${r.url ? `<div class="ra"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(host(r.url))}</a></div>` : ''}</div></li>`).join('')
-  const offline = L.offline.map(o => `<li><div class="ow">${esc(o.description)}</div>
+  try { L = await api(`/api/library?repo=${encodeURIComponent(repo)}`) } catch (e) { $('#lib').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  const offlineItems = o => `<li><div class="ow">${esc(o.description)}</div>
     <div class="oc">${esc([o.collection, o.location_in_collection].filter(Boolean).join(', '))}</div>
     <div class="op">${esc(o.place || '')}</div>${o.how_to_see ? `<div class="oh">${esc(o.how_to_see)}</div>` : ''}
     <div class="ob">${esc(howCame(o.collected))}${o.request_note ? `: “${esc(o.request_note)}”` : ''}</div>
-    <div class="os">${esc(o.status || '')}</div></li>`).join('')
-  $('#lib').innerHTML = `<div class="docs-head"><h2>Documents</h2>${L.total ? `${L.collectors.length > 1 ? `<select aria-label="Show documents"><option value="">All documents</option>${L.collectors.map(c => `<option value="${esc(c.value)}">${esc(howCame(c.value))} (${c.n})</option>`).join('')}</select>` : ''}<input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">` : ''}</div>
+    <div class="os">${esc(o.status || '')}</div></li>`
+  const offlineList = r => { const os = L.offline.filter(o => !r || o.repository_id === r)
+    return os.length ? `<ul class="offline">${os.map(offlineItems).join('')}</ul>` : '<p class="empty-docs">Nothing listed from this source.</p>' }
+  const withDocs = L.repositories.filter(r => r.documents)
+  $('#lib').innerHTML = `<div class="docs-head"><h2>Documents</h2>${L.total ? `<select class="repo" aria-label="Source"><option value="">All sources</option>${withDocs.map(r => `<option value="${esc(r.id)}"${r.id === repo ? ' selected' : ''}>${esc(r.name)} (${r.documents})</option>`).join('')}</select>${L.collectors.length > 1 ? `<select class="by" aria-label="Show documents"><option value="">All documents</option>${L.collectors.map(c => `<option value="${esc(c.value)}">${esc(howCame(c.value))} (${c.n})</option>`).join('')}</select>` : ''}<input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">` : ''}</div>
     <div id="docs"></div>
-    <h2>Not online</h2>${L.offline.length ? `<ul class="offline">${offline}</ul>` : '<p class="empty-docs">Nothing listed.</p>'}
-    <details class="where"><summary>Where the sources come from</summary><ul class="repos">${repos}</ul></details>`
+    <h2 id="offline">Not online</h2><div id="offline-list">${L.offline.length ? offlineList(repo) : '<p class="empty-docs">Nothing listed.</p>'}</div>
+    <p class="where"><a href="#/sources">Where the sources come from</a></p>`
   const draw = docs => {
     if (!L.total) { $('#docs').innerHTML = '<p class="empty-docs">No documents yet.</p>'; return }
     if (!docs.length) { $('#docs').innerHTML = '<p class="empty-docs">Nothing matches.</p>'; return }
@@ -326,15 +328,63 @@ async function renderLibrary() {
   }
   draw(L.documents)
   $('#docs').addEventListener('click', e => { const r = e.target.closest('tr.row'); if (r && !e.target.closest('a')) location.hash = `#/d/${r.dataset.id}` })
-  const input = $('.docs-head input'), by = $('.docs-head select')
+  const input = $('.docs-head input'), by = $('.docs-head select.by'), rs = $('.docs-head select.repo')
   let t, n = 0
   const refresh = async () => {
     const my = ++n
-    const r = await api(`/api/library?q=${encodeURIComponent(input?.value || '')}&by=${encodeURIComponent(by?.value || '')}`).catch(() => null)
+    const r = await api(`/api/library?q=${encodeURIComponent(input?.value || '')}&by=${encodeURIComponent(by?.value || '')}&repo=${encodeURIComponent(rs?.value || '')}`).catch(() => null)
     if (r && my === n) draw(r.documents)
   }
   if (input) input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(refresh, 200) })
   if (by) by.addEventListener('change', refresh)
+  // the source chosen also narrows the Not online list, and stays in the address so Back returns to it
+  if (rs) rs.addEventListener('change', () => {
+    if (L.offline.length) $('#offline-list').innerHTML = offlineList(rs.value)
+    history.replaceState(null, '', rs.value ? `#/library/${rs.value}` : '#/library')
+    refresh()
+  })
+  if (toOffline) $('.page').scrollTop = $('#offline').offsetTop - 24
+}
+
+// ---------- sources: one entry per repository, its text from repositories.json, its counts from the documents ----------
+const COLLECTED = { agent: 'collected by the agent', bart: 'handed over by Bart', jim: 'handed over by Jim' }
+function heldLine(r) {
+  if (!r.documents) return ''
+  const span = r.first ? `, ${r.not_oral ? 'dated' : 'recorded'} ${docDate(r.first)}${r.last && r.last !== r.first ? ` to ${docDate(r.last)}` : ''}` : ''
+  const said = v => COLLECTED[v] || `brought in by ${v}`
+  const how = r.collected.length === 1
+    ? `${r.documents === 1 ? 'it was' : r.documents === 2 ? 'both' : 'all'} ${said(r.collected[0].value)}`
+    : r.collected.map(c => `${fmt(c.n)} ${said(c.value)}`).join(', ')
+  return `${plural(r.documents, 'document')}, ${plural(r.pages, 'page')}${span}; ${how}.`
+}
+async function renderSources() {
+  document.title = 'Sources · Sorge'
+  app.innerHTML = top('sources') + '<main class="page sources"><h1>Sources</h1><div id="src"></div></main>'
+  let S
+  try { S = await api('/api/sources') } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  // the sources we hold documents from first, most documents first; then the rest in the order of repositories.json
+  const rs = S.repositories.map((r, i) => ({ ...r, i })).sort((a, b) => (b.documents > 0) - (a.documents > 0) || b.documents - a.documents || a.i - b.i)
+  const row = (term, html) => html ? `<dt>${term}</dt><dd>${html}</dd>` : ''
+  const p = t => t ? `<p>${esc(t)}</p>` : ''
+  $('#src').innerHTML = `<ul class="src-index">${rs.map(r => `<li><a href="#/sources" data-go="${esc(r.id)}">${esc(r.name)}</a><span>${r.documents ? plural(r.documents, 'document') : 'nothing held'}</span></li>`).join('')}</ul>
+    ${rs.map(r => `<section class="src" id="src-${esc(r.id)}">
+      <h2>${esc(r.name)}</h2>
+      <p class="src-where">${esc(r.holder || '')}${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(host(r.url))}</a>` : ''}</p>
+      <dl>
+        ${row('What it is', p(r.description))}
+        ${row('On unification', p(r.relevant))}
+        ${row('What we hold', r.documents
+          ? `<p>${esc(heldLine(r))} <a href="#/library/${esc(r.id)}">Show them in the Library</a></p>${p(r.holding)}`
+          : p(r.holding || 'Nothing.'))}
+        ${row('What we could not get', p(r.missing) + (r.offline ? `<p><a href="#/library/${esc(r.id)}/offline">${plural(r.offline, 'item')} on the Not online list</a></p>` : ''))}
+        ${row('How complete', r.completeness ? `<p class="complete">${esc(r.completeness)}</p>` : '<p>Not checked yet.</p>')}
+        ${row('Last checked', r.last_checked ? `<p>${esc(docDate(r.last_checked))}</p>` : '<p>Not recorded.</p>')}
+      </dl></section>`).join('')}`
+  $('#src').addEventListener('click', e => {
+    const a = e.target.closest('[data-go]'); if (!a) return
+    e.preventDefault()
+    $('.page').scrollTop = $(`#src-${a.dataset.go}`).offsetTop - 24
+  })
 }
 
 // ---------- reader ----------

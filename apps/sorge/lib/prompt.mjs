@@ -30,7 +30,7 @@ When a question touches something held only offline, say plainly that it is not 
 ${repos}
 
 ## Tables (SQLite, read-only)
-repositories (id, name, holder, url, access, notes)
+repositories (id, name, holder, url, access, notes, description, relevant, holding, missing, completeness, last_checked): per source, what it is, what it has on unification, what kinds of records we hold from it, what we could not get and why, how complete our holding is, and when it was last checked. Read it when asked what the library has or lacks from a source, or how complete it is.
 documents (id, repository_id, title, doc_type, doc_date, participants, source_url, citation, file, pages, added_at, notes, collected, request_note). doc_type is e.g. memcon, telcon, cable, memo, estimate, oral history. doc_date is an ISO date as precise as known (1990-02-24, 1990-02, 1990). participants are separated by "; ".
 pages (document_id, page, text): the text of each document, page by page.
 offline_materials (id, repository_id, place, collection, location_in_collection, description, how_to_see, why_wanted, status, notes, added_at, collected, request_note): materials not available digitally.

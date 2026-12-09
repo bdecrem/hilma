@@ -146,20 +146,17 @@ mark { background: var(--mark); color: var(--navy); padding: 2px 0; -webkit-box-
 .page > * { max-width: 880px; margin-left: auto; margin-right: auto }
 .page h1 { font-size: 40px }
 .page h2 { font-size: 24px; margin-top: 56px }
-.repos { list-style: none; padding: 0; margin: 16px auto 0 }
-.repos li { display: grid; grid-template-columns: 1fr 296px; gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--rule) }
-.repos li:first-child { border-top: 1px solid var(--navy) }
-.repos .rn { font-size: 17px; color: var(--navy) }
-.repos .rh, .repos .ra { color: var(--grey); font-size: 15px }
-.repos .rh { font-style: italic }
-.repos .ra a { text-decoration: none }
-.repos .ra a:hover { text-decoration: underline }
 .docs-head { display: flex; align-items: baseline; gap: 24px; margin-top: 40px }
 .page .docs-head h2 { margin: 0 }
 .docs-head input { max-width: 320px; margin-left: auto; height: 40px; font-size: 16px }
 .docs-head select { margin-left: auto; height: 40px; font: inherit; font-size: 16px; color: var(--ink); background: #fff;
   border: 1px solid var(--field); border-radius: 2px; padding: 0 8px }
-.docs-head select + input { margin-left: 0 }
+.docs-head select + input, .docs-head select + select { margin-left: 0 }
+.docs-head { flex-wrap: wrap; row-gap: 16px }
+.page .docs-head h2 { flex: 1 0 100% }
+.docs-head select { min-width: 0; max-width: 320px; flex: 0 1 auto; margin-left: 0; padding-right: 28px; text-overflow: ellipsis }
+.docs-head input { flex: 1 1 200px; margin-left: 0; max-width: none }
+.side .out { display: none }
 .docs td.co { color: var(--grey); font-size: 15px }
 .empty-docs { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--navy); color: var(--grey); font-style: italic }
 table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 16px }
@@ -182,12 +179,30 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 .offline .op { font-style: italic }
 .offline .ob { color: var(--grey); font-size: 15px }
 .offline .os { grid-column: 2 !important; grid-row: 1; text-align: right; color: var(--grey); font-style: italic; font-size: 15px }
-/* the repositories: reachable, but secondary */
+/* the way to the Sources page, at the foot of the Library */
 .where { margin-top: 56px }
-.where summary { cursor: pointer; color: var(--blue); list-style: none; display: inline }
-.where summary::-webkit-details-marker { display: none }
-.where[open] summary { color: var(--navy); font-size: 20px }
-.where .repos { margin-top: 16px }
+.where a { text-decoration: none }
+.where a:hover { text-decoration: underline }
+
+/* ---------- sources: an index of names, then one entry per source as a list of terms ---------- */
+.src-index { list-style: none; padding: 0; margin: 32px auto 0 }
+.src-index li { display: flex; align-items: baseline; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--rule) }
+.src-index li:first-child { border-top: 1px solid var(--navy) }
+.src-index a { color: var(--navy); text-decoration: none; margin-right: auto }
+.src-index a:hover { text-decoration: underline }
+.src-index span { color: var(--grey); font-size: 15px; font-style: italic; white-space: nowrap }
+.src { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--navy) }
+.page .src h2 { margin: 0; font-size: 28px }
+.src-where { margin-top: 4px; color: var(--grey); font-style: italic; font-size: 15px }
+.src-where a { font-style: normal; text-decoration: none }
+.src-where a:hover { text-decoration: underline }
+.src dl { margin: 24px 0 0; display: grid; grid-template-columns: 176px 1fr; gap: 16px 32px }
+.src dt { color: var(--grey); font-style: italic; font-size: 15px; padding-top: 2px }
+.src dd { margin: 0; font-size: 17px; line-height: 1.6; max-width: 640px }
+.src dd p + p { margin-top: 8px }
+.src dd a { text-decoration: none }
+.src dd a:hover { text-decoration: underline }
+.src .complete { color: var(--navy) }
 
 /* the reader: a typed page, wide margins, the memo's own heading block */
 .reader > * { max-width: 720px }
@@ -208,7 +223,8 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .top { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); gap: 16px; height: calc(56px + env(safe-area-inset-top)) }
   .top .name { font-size: 17px; letter-spacing: .28em }
   .top nav { gap: 16px; font-size: 15px }
-  .top .me { display: none }
+  .top .me, .top nav [data-act=logout] { display: none }
+  .side .out { display: block; margin: 16px 32px 0; padding: 0; text-align: left; font-size: 15px }
   .chat { grid-template-columns: 1fr }
   .side { display: none; border-right: 0 }
   .chat.list .side { display: block }
@@ -222,12 +238,18 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .page { padding: 32px max(16px, env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)) }
   .page h1 { font-size: 32px }
   .page h2 { margin-top: 40px }
-  .repos li { grid-template-columns: 1fr }
   .offline li { grid-template-columns: 1fr auto; column-gap: 16px }
   .docs-head { flex-wrap: wrap; gap: 12px; margin-top: 40px }
   .docs-head input { max-width: none; margin-left: 0 }
   .docs th.ty, .docs th.re, .docs td.ty, .docs td.re, .docs th.co, .docs td.co { display: none }
-  .docs-head select { margin-left: 0; width: 100% }
+  .docs-head select { margin-left: 0; width: 100%; max-width: none }
+  .src { margin-top: 56px }
+  .page .src h2 { font-size: 24px }
+  .src dl { grid-template-columns: 1fr; gap: 0 }
+  .src dt { margin-top: 16px }
+  .src dt:first-child { margin-top: 0 }
+  .src dd { font-size: 16px }
+  .src-index li { gap: 16px }
   .docs .sub { display: block }
   .docs td.date { width: 104px; font-size: 13px }
   .reader h1 { font-size: 24px }

@@ -23,7 +23,14 @@ CREATE TABLE IF NOT EXISTS repositories (
   holder TEXT,                -- the institution that holds it
   url TEXT,                   -- its home page or finding aid
   access TEXT,                -- how to get at it, in plain words: online, in person at Stanford, subscription
-  notes TEXT
+  notes TEXT,
+  -- what the Sources view shows, written in repositories.json (counts come from the documents at request time)
+  description TEXT,           -- what the source is
+  relevant TEXT,              -- what it has that bears on German unification, 1989-90
+  holding TEXT,               -- what kinds of records we hold from it
+  missing TEXT,               -- what we could not get, and why
+  completeness TEXT,          -- how complete our holding is, one plain sentence with its reason
+  last_checked TEXT           -- ISO date the source was last looked at
 );
 CREATE TABLE IF NOT EXISTS documents (
   id TEXT PRIMARY KEY,        -- short slug, also the PDF's name: docs/<id>.pdf
@@ -81,6 +88,9 @@ CREATE TRIGGER IF NOT EXISTS pages_au AFTER UPDATE ON pages BEGIN
 END;
 `
 
+// the Sources view's text per repository, added after the first databases were made
+const REPO_TEXT = ['description', 'relevant', 'holding', 'missing', 'completeness', 'last_checked']
+
 export function initLibrary(file) {
   fs.mkdirSync(path.dirname(file), { recursive: true })
   const db = new DatabaseSync(file)
@@ -93,12 +103,15 @@ export function initLibrary(file) {
     if (!cols.has('collected')) { db.exec(`ALTER TABLE ${t} ADD COLUMN collected TEXT DEFAULT 'agent'`); added[t] = true }
     if (!cols.has('request_note')) db.exec(`ALTER TABLE ${t} ADD COLUMN request_note TEXT`)
   }
+  const repoCols = new Set(db.prepare('PRAGMA table_info(repositories)').all().map(c => c.name))
+  for (const c of REPO_TEXT) if (!repoCols.has(c)) db.exec(`ALTER TABLE repositories ADD COLUMN ${c} TEXT`)
+  // every field is taken from the JSON on every run: the text is revised there as the library grows
   const repos = JSON.parse(fs.readFileSync(path.join(HERE, 'repositories.json'), 'utf8'))
-  const up = db.prepare(`INSERT INTO repositories (id, name, holder, url, access, notes) VALUES (?,?,?,?,?,?)
-    ON CONFLICT(id) DO UPDATE SET name = excluded.name, holder = excluded.holder, url = excluded.url,
-    access = excluded.access, notes = excluded.notes`)
+  const cols = ['id', 'name', 'holder', 'url', 'access', 'notes', ...REPO_TEXT]
+  const up = db.prepare(`INSERT INTO repositories (${cols.join(', ')}) VALUES (${cols.map(() => '?').join(',')})
+    ON CONFLICT(id) DO UPDATE SET ${cols.slice(1).map(c => `${c} = excluded.${c}`).join(', ')}`)
   db.exec('BEGIN')
-  for (const r of repos) up.run(r.id, r.name, r.holder ?? null, r.url ?? null, r.access ?? null, r.notes ?? null)
+  for (const r of repos) up.run(...cols.map(c => r[c] ?? null))
   const offline = JSON.parse(fs.readFileSync(path.join(HERE, 'offline-materials.json'), 'utf8'))
   const add = db.prepare(`INSERT OR IGNORE INTO offline_materials (id, repository_id, place, collection, location_in_collection,
     description, how_to_see, why_wanted, status, notes, added_at, collected, request_note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`)

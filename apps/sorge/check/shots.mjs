@@ -1,6 +1,6 @@
 import { chromium } from 'playwright'
 // usage: node check/shots.mjs <out-dir> <base url> <passcode> [question]   (playwright comes from hilma's root node_modules)
-// Signs in as Bart and screenshots sign-in, the main screen, one conversation, the Library and (when the library
+// Signs in as Bart and screenshots sign-in, the main screen, one conversation, the Library, Sources and (when the library
 // has documents) the reader, at desktop and phone widths. With a question, it first asks it in a new conversation
 // and waits for the answer; without, it opens the newest conversation.
 const [,, out, base, pass, question] = process.argv
@@ -40,10 +40,13 @@ for (const [name, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { wi
   await page.waitForSelector('.docs-head')
   await page.waitForTimeout(500)
   await page.screenshot({ path: `${out}/${name}-4-library.png`, fullPage: false })
-  await page.click('.where summary')
   await page.evaluate(() => { const p = document.querySelector('.page'); p.scrollTop = p.scrollHeight })
   await page.waitForTimeout(300)
   await page.screenshot({ path: `${out}/${name}-4b-library-end.png` })
+  await page.goto(base + '/sorge/#/sources')
+  await page.waitForSelector('.src')
+  await page.waitForTimeout(500)
+  await page.screenshot({ path: `${out}/${name}-4c-sources.png` })
   if (await page.locator('table.docs tr.row').count()) {
     await page.click('table.docs tr.row a')
     await page.waitForSelector('.reader .pg')

@@ -49,13 +49,26 @@ Two kinds of things, plus where they come from:
   in their words. The Library screen shows it as plain text ("Collected by the agent", "Requested by Jim") with a
   filter on the documents once there is more than one kind; the reader shows it under ADDED. `db/init.mjs` adds the
   two columns to an older database and takes the existing offline rows' values from `offline-materials.json`.
-- **Repositories**: `repositories` (id, name, holder, url, access, notes): eleven archives and collections.
+- **Repositories**: `repositories` (id, name, holder, url, access, notes, and the Sources view's description, relevant,
+  holding, missing, completeness, last_checked): eleven archives and collections.
 
 `db/init.mjs` creates all of it and is safe to run any number of times; the server runs it at every start. It
 refreshes the repositories from `db/repositories.json` and adds the entries of `db/offline-materials.json` whose id
 is new (a status changed in the database is kept). Seeded: the eleven repositories, the three Hoover boxes worth a
 visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`, asked for by Bart) and the Bush
 Library folders and Baker papers listed as not online. Documents come in through `ingest/`.
+
+## The Sources view (`#/sources`)
+
+One entry per repository, the ones we hold documents from first: what it is, what it has on unification, what we
+hold (counted from `documents` and `pages` at request time: documents, pages, date range, who brought them in, a
+link to the Library filtered to that source), what we could not get and why (with a link to its items on the Not
+online list), how complete our holding is, and when it was last checked. The prose lives in `db/repositories.json`
+(`description`, `relevant`, `holding`, `missing`, `completeness`, `last_checked`); `db/init.mjs` writes it into
+the `repositories` table on every start, so revising the JSON and running `update.sh` is all it takes. Every
+sentence there must be backed by a note in `sources/`, a manifest or `offline-materials.json`; where the notes do
+not say, it says "not checked". Revise the entry the same day a source is fetched again. The chat agent reads the
+same columns through `sql`. The Library takes a source in its address (`#/library/<id>`, `#/library/<id>/offline`).
 
 ## Ingestion (`ingest/`)
 
@@ -153,8 +166,8 @@ no explaining hints, no copy about how it works. Structure comes from spacing an
 
 Screens: sign-in (the name, name, passcode, one button); the main screen (conversations in a left column, the open
 conversation in the wide one, the question box at the bottom; on a phone the list is its own view behind
-"Conversations"); the Library (Documents as a searchable table, Not online as a list, the repositories folded
-under "Where the sources come from"); the reader (a document's pages as text, the PDF link, a quote followed from a
+"Conversations"); the Library (Documents as a searchable table with a source filter, Not online as a list, a link to Sources); Sources (one
+entry per repository, above); the reader (a document's pages as text, the PDF link, a quote followed from a
 chat highlighted on its page). The agent's steps show as plain words ("Searching the library for …", "Reading …").
 
 ## Files
@@ -163,7 +176,7 @@ chat highlighted on its page). The agent's steps show as plain words ("Searching
 - `lib/config.mjs` (env), `lib/env.mjs` (child env), `lib/agent.mjs` (turns, events, long-poll), `lib/tools.mjs`,
   `lib/prompt.mjs`, `lib/db.mjs` + `lib/sqlworker.mjs` (read-only queries), `lib/store.mjs` (`app.db`).
 - `db/init.mjs`, `db/repositories.json`, `db/offline-materials.json`.
-- `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library`, `#/d/<id>/<page>`),
+- `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library[/<repo>]`, `#/sources`, `#/d/<id>/<page>`),
   `app.css`, `fonts/`.
 - `install.sh`, `update.sh`: launchd on the mini. `check/shots.mjs`: screenshots.
 - `ingest/`: `ingest.mjs`, the manifest builders and `manifests/`.

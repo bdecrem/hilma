@@ -71,7 +71,7 @@ const ops = {
   },
 
   // the Library screen: every repository, and the documents (all, or those matching what was typed)
-  library({ q, by }) {
+  library({ q, by, repo }) {
     const repositories = db.prepare(`SELECT r.*, (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents
       FROM repositories r ORDER BY r.rowid`).all()
     const total = db.prepare('SELECT count(*) AS n FROM documents').get().n
@@ -85,11 +85,27 @@ const ops = {
           OR d.id IN (SELECT document_id FROM pages_fts WHERE pages_fts MATCH :fts))`)
     }
     if (by && String(by).trim()) { args.by = String(by).trim(); conds.push(`coalesce(d.collected, 'agent') = :by`) }
+    if (repo && String(repo).trim()) { args.repo = String(repo).trim(); conds.push('d.repository_id = :repo') }
     const documents = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
       ${conds.length ? 'WHERE ' + conds.join(' AND ') : ''} ORDER BY d.doc_date, d.title LIMIT 2000`).all(args)
     const offline = db.prepare(`SELECT o.*, r.name AS repository FROM offline_materials o
       LEFT JOIN repositories r ON r.id = o.repository_id ORDER BY o.rowid`).all()
     return { repositories, total, collectors, documents, offline }
+  },
+
+  // the Sources view: each repository's text (from repositories.json) with what we hold from it, counted now
+  sources() {
+    const repos = db.prepare(`SELECT r.*,
+        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents,
+        (SELECT count(*) FROM pages p JOIN documents d ON d.id = p.document_id WHERE d.repository_id = r.id) AS pages,
+        (SELECT min(doc_date) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_date, '') <> '') AS first,
+        (SELECT max(doc_date) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_date, '') <> '') AS last,
+        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_type, '') <> 'oral history') AS not_oral,
+        (SELECT count(*) FROM offline_materials o WHERE o.repository_id = r.id) AS offline
+      FROM repositories r ORDER BY r.rowid`).all()
+    const by = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents WHERE repository_id = ? GROUP BY 1 ORDER BY n DESC`)
+    for (const r of repos) r.collected = by.all(r.id)
+    return { repositories: repos }
   },
 
   stats() {
