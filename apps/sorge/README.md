@@ -129,7 +129,8 @@ Second batch (2026-12-08): `cia-at-cold-wars-end.json` (page ranges of the CIA's
 the two sets Bart handed over: `state-foia-bart.json` and `cia-foia-bart.json`, built from the index that came with
 each (`local_file`). Third batch: `bush-foia-batch3.json` (the NSC chronological files and the Washington summit
 folders, about 16,000 pages, run on the mini one folder at a time with the download cache emptied after each,
-because the mini's disk is small).
+because the mini's disk is small). Fourth batch: `bush-foia-batch4.json` (the November 1990 trip book, the CFE files,
+the CSCE Paris books, Rice's subject files; about 10,000 pages, same way).
 
 Bush Library PDFs are fetched through the library's own viewer on bush41library.gov; catalog.archives.gov asks
 robots not to read it. Each repository has a dated note in `sources/` on what was fetched, how, under what terms,
@@ -139,10 +140,10 @@ To add documents: write or build a manifest, commit it, pull on the mini, run `i
 `launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
 every five minutes).
 
-## Holdings (2026-12-08, after the third batch)
+## Holdings (2026-12-09, after the fourth batch)
 
-522 documents, 27,244 pages, every one with its text (305 with some or all pages read by OCR), 10 GB of PDFs.
-377 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
+667 documents, 37,317 pages, every one with its text (450 with some or all pages read by OCR), 15 GB of PDFs.
+522 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
 hand).
 
 | Repository | Type | Documents | Pages |
@@ -151,7 +152,8 @@ hand).
 | Bush Library | telcon | 39 | 167 |
 | Bush Library | file folder: the NSC European directorate's chronological file, Sep 1989-Dec 1990 | 80 | 9,691 |
 | Bush Library | file folder: Blackwill's chronological files, Jan 1989-Mar 1990 | 55 | 5,982 |
-| Bush Library | file folder: other FOIA releases (2001-1166-F and eight more) | 75 | 6,234 |
+| Bush Library | file folder: Condoleezza Rice's subject files, 1989-90 | 107 | 8,467 |
+| Bush Library | file folder: other FOIA releases (2001-1166-F and eleven more; the November 1990 trip book, CFE, CSCE Paris among them) | 113 | 7,840 |
 | State Department FOIA (Bart) | cable 98, memo 6, letter 2, paper, speech, telex | 109 | 768 |
 | CIA reading room (Bart) | National Intelligence Daily 31, NIE, letter, clipping, untyped 2 | 36 | 881 |
 | CIA, "At Cold War's End" | estimate 6, NIC memorandum 4, assessment 1 | 11 | 187 |
@@ -160,7 +162,8 @@ hand).
 | ADST | oral history | 14 | 1,935 |
 
 The chronological files are the NSC's whole European traffic; about 7% of their subject lines concern Germany
-(`sources/bush-library.md`, "Third batch").
+(`sources/bush-library.md`, "Third batch"); of Rice's subject files about 8% of pages (most of her Germany
+folders were already in from FOIA 2001-1166-F).
 
 Documents dated 1989 to April 1991, most from November 1989 to December 1990; oral histories recorded
 1997-2011. Twenty-two materials not online: Zelikow-Rice boxes 1-3 at Hoover (Bart), thirteen groups of Bush Library
@@ -173,9 +176,9 @@ books, scripted reads of the State Department and CIA reading rooms (robots.txt 
 1989-92 Germany volume is not published), Princeton's finding aids (challenge page), the Wilson Center Digital
 Archive (its address did not resolve on 2026-12-08), four off-subject items in Bart's CIA set.
 
-Next, already found and online: the Presidential Briefing Book for the November 1990 trip (10 folders), the CFE files
-of 1989-90 (FOIA 2010-2614-F), the CSCE Paris briefing books of November 1990, Rice's USSR subject files, and the
-Wilson Center once it answers.
+Next: the Bush Library's online folders on Germany and Europe for 1989-90 have now been taken as far as the 34
+finding aids read show them; what is left there is on site. The Wilson Center Digital Archive, once its address
+resolves.
 
 ## The look
 

@@ -62,11 +62,9 @@ library (a folder listed in two releases is taken once, by its NAID):
 
 Dates are from the folder titles; for a range, the first month.
 
-Left out, online but not taken this time (see the README's "next"): the Presidential Briefing Book for the
-November 1990 trip (10 folders), CFE files of 1989-90 (FOIA 2010-2614-F), the CSCE Paris briefing books of November
-1990 (FOIA 2003-0373-F), Rice's USSR subject files (FOIA 2010-0156-F), and the Malta memcon folders (the memcons are
-in the library). Not on Germany: 1991-92 folders (Rome NATO summit, Munich economic summit, ESSG 1992), speech
-drafts, the G-7. (The chronological files and the Washington summit folders came in with the third batch, below.)
+Left out, online and not taken: 1991-92 folders (Rome NATO summit, Munich economic summit, ESSG 1992), speech
+drafts, the G-7. (The chronological files, the Washington summit folders, the November 1990 trip book, the CFE files,
+the CSCE Paris books and Rice's subject files came in with the third and fourth batches, below.)
 
 Marked On Site, added to `db/offline-materials.json`: Hutchings' Germany country files CF01411 and his
 chronological files for January-May 1990; FOIA 2009-0788-F "Selected NSC Records Germany" (1,269 folders and case
@@ -96,3 +94,26 @@ February 1990 (Kohl's trip to Moscow, the call from Kohl, Momper's visit, Woerne
 September 1990 (the Two Plus Four endgame). Blackwill's 1989 files: 8% of subject lines, 13% of pages. The summit
 folders: almost no subject line, 8-12% of pages. These are counts of subject lines found by a pattern in OCR text,
 a guide and not a census.
+
+## Fourth batch (2026-12-09)
+
+Same method; manifest `ingest/manifests/bush-foia-batch4.json`, 145 online folders, none already in the library,
+10,073 pages, all read by OCR:
+
+- FOIA 2009-0783-F: the Presidential Briefing Book for the trip to Czechoslovakia and Germany, November 16-18, 1990,
+  in three copies (John Sununu's [1]-[3], the President's [1]-[4], Robert Gates's [1]-[3]): 10 folders, 412 pages.
+  About 40% of the pages mention Germany.
+- FOIA 2010-2614-F: Arnold Kanter's CFE files, April 1989 to April 1990, with the Deputies Committee meetings of
+  July 21 and September 5, 1989 and the NSC meeting of January 4, 1990: 19 folders, 878 pages (the European Steering
+  Group CFE meeting was already in). About 7% of pages mention Germany.
+- FOIA 2003-0373-F: the CSCE Paris summit of November 18-21, 1990, the directorate's book [1]-[3] and the
+  Presidential Briefing Book [1]-[4] and Sununu's copy [1]-[2]: 9 folders, 316 pages. The two speech files of the
+  CSCE ministerial of October 1, 1990 were left out. About 8% of pages mention Germany.
+- FOIA 2010-0156-F: Condoleezza Rice's 1989-90 subject files and her Soviet Union subject files: 107 folders, 8,467
+  pages: arms control, START, the Baltics and Lithuania, the master chron logs for the USSR, memcons and telcons with
+  the Soviets, Shevardnadze, Jackson Hole, her handwritten notepads and travel notes, East European contingency
+  plans, Poland and Hungary, USSR economics. Already in, so not taken again (25): her 2+4 Germany files, "German
+  Unification", the Helsinki notepad, the Washington summit, Summit Ideas, Malta preparation, the Malta notebook,
+  Gorbachev correspondence, Helsinki. Left out as off the subject (10): two taxi reimbursement files, Children in Crisis, China,
+  the Space Council, the empty SCC folder, Soviet assistance to Cuba, space cooperation, two student exchange files.
+  About 8% of pages and 2% of subject lines mention Germany.
