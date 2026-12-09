@@ -106,6 +106,7 @@
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
 # its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
+# 2.4.2-37 (Dec 9): the ai skill 3, never says the AI fails in the preview. Builds on 2.4.2-36.
 # 2.4.2-36 (Dec 9): the ai skill 2, `ola/ai/` with the end slash (published pages). Builds on 2.4.2-35.
 # 2.4.2-35 (Bart, Dec 9, "add commands for ... AI features"): the `ai` skill (a page asks Ola's own model at ola/ai
 # beside it), allowed in the system config; AGENTS.md names it in one line; ola-skillcue 2.6.0 loads it for "/ai".

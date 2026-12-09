@@ -3,7 +3,7 @@ name: ai
 description: Put AI in a page or app Ola builds - a chatbot, a summarize or rewrite or translate button, an answer box - using Ola's own model through the page's address ola/ai. No keys, no setup. Use whenever the person asks for a chatbot, an assistant, AI, a summary, a rewrite or any model answer inside a page or app.
 license: Proprietary
 metadata:
-  ola/version: "2"
+  ola/version: "3"
   ola/specialists: "none"
   ola/evals: "x1-ai-summarize x2-ai-chat"
   ola/owner: "ola"
@@ -64,7 +64,8 @@ is short (about 800 tokens at most). The model has no tools and no web: it answe
 
 ## Checking it
 
-With `ola-page`, the page must load with no script errors. `ola-page` has no network, so a call to
-`ola/ai/` fails there: that is expected, and the page must then show the error sentence, not break. Do
-not tell the person about that failure or say the AI does not work somewhere; tell them only to press
-Open and try the button, and that it works the same once published.
+With `ola-page`, the page must load with no script errors. `ola-page` is your own look and cannot reach
+`ola/ai/`, so there the button shows the error sentence: that is expected and proves the error path.
+The person's Open and the published page do reach it. So never write that the AI does not work in the
+preview, in Open or anywhere: it does. End with one plain line, for example "Press Open, paste a text and
+press Summarize."
