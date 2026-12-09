@@ -79,7 +79,7 @@ function submitOnEnter(ta, form) {
 // ---------- shell + routing ----------
 function top(active) {
   return `<header class="top"><a class="name word" href="#/">Hannelore</a>
-    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a><a href="#/leads" class="${active === 'leads' ? 'on' : ''}">Leads</a>
+    <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}"><span class="wide">Conversations</span><span class="narrow">Chats</span></a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a><a href="#/leads" class="${active === 'leads' ? 'on' : ''}">Leads</a>
     <span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></nav></header>`
 }
 app.addEventListener('click', async e => {

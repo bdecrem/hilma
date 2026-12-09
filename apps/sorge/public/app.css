@@ -73,6 +73,8 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 .top nav a.on { color: #fff }
 .top nav a:hover, .top nav button:hover { color: #fff }
 .top .me { color: var(--onnavy); font-style: italic }
+/* four links do not fit beside the name on a phone: "Conversations" reads "Chats" there */
+.top nav .narrow { display: none }
 
 /* ---------- main screen: conversation list | conversation ---------- */
 .chat { flex: 1; min-height: 0; display: grid; grid-template-columns: var(--side) 1fr }
@@ -278,3 +280,6 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .top nav { gap: 10px; font-size: 14px }
   .top .name { letter-spacing: .2em }
 }
+
+/* four links beside the name at 390 px: Chats 33 + Library 46 + Sources 51 + Leads 36 + three 12 px gaps = 202, name about 115 */
+@media (max-width: 480px) { .top nav .wide { display: none } .top nav .narrow { display: inline } .top nav { font-size: 14px } .top .name { letter-spacing: .16em } }
