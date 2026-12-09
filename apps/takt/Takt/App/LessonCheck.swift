@@ -485,6 +485,24 @@ enum LessonCheck {
                   && burnChart.count == 47 * 12 + 3
                   && Set(burnChart.map(\.n)) == Set(burnBeat.map(\.display)),
                   "\(burnBeat.count) notes a chorus, \(burnChart.count) in the chart, keys \(Set(burnChart.map(\.n)).sorted())")
+            // The same lesson in A minor (2026-12-09), on Roosevelt Road: i iv v = Am Dm Em.
+            let road = Lesson.bundled("lesson-B2")
+            let roadBeat = road.expected(road.steps.first { $0.id == "beat" }!, ticksPerBeat: tpb)
+            let roadSong = Song.bundled("song-roosevelt-road-triads")
+            let roadChart = roadSong.chart(.chords, tier: Charting.bundled.chords.medium)
+            check("roosevelt road: the module opens on two cards with a picture, in A minor (i iv v = Am Dm Em), three lessons and the song",
+                  road.steps.prefix(2).map(\.figure) == ["form", "chords"] && LessonEngine(lesson: road, ticksPerBeat: tpb, gated: true).output.card != nil
+                  && road.formBars.map(\.numeral) == ["i", "i", "i", "i", "iv", "iv", "i", "i", "v", "iv", "i", "v"]
+                  && road.form == Array(roadSong.band.form.prefix(12)) && road.lessons.count == 3 && road.band == "band-minor-A"
+                  && road.song?.name == "song-roosevelt-road-triads" && !Song.catalog.contains("song-roosevelt-road-triads")
+                  && Song.catalog.contains("song-roosevelt-road"),
+                  "\(road.steps.prefix(2).map(\.figure)) \(road.form)")
+            check("roosevelt road: the step plays A C E, D F A, E G B with 5 3 1 on every beat, and the song's Medium chart is those keys on every beat of 47 bars",
+                  roadBeat.count == 144 && roadBeat.prefix(3).map(\.display) == [57, 60, 64] && roadBeat.prefix(3).map(\.finger) == [5, 3, 1]
+                  && roadBeat[48...50].map(\.display) == [50, 53, 57] && roadBeat[96...98].map(\.display) == [52, 55, 59]
+                  && roadChart.count == 47 * 12 + 3
+                  && Set(roadChart.map(\.n)) == Set(roadBeat.map(\.display)),
+                  "\(roadBeat.count) notes a chorus, \(roadChart.count) in the chart, keys \(Set(roadChart.map(\.n)).sorted()) \(roadBeat.prefix(3).map(\.display))")
             let m7 = shapes.expected(shapes.steps[0], ticksPerBeat: tpb)
             check("shapes: the minor seventh is A C E G on the 1 with 5 3 2 1, a chord, 48 notes a chorus",
                   m7.count == 48 && m7.prefix(4).map(\.display) == [57, 60, 64, 67] && m7.prefix(4).map(\.finger) == [5, 3, 2, 1]
@@ -2505,7 +2523,7 @@ enum LessonCheck {
             // the hand may jump to a new position in order (F♯4 to E5 with 1 then 2), as it does.
             let names = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
             func name(_ n: Int) -> String { "\(names[n % 12])\(n / 12 - 1)" }
-            for songName in ["song-blue-lantern-white", "song-maxwell-street-five", "song-slow-burn", "song-pearl-street", "song-boogie-shoes", "song-dockery", "song-friars-point", "song-halsted", "song-mclemore", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-maxwell-street", "song-blue-lantern"] {
+            for songName in ["song-blue-lantern-white", "song-maxwell-street-five", "song-slow-burn", "song-pearl-street", "song-boogie-shoes", "song-dockery", "song-friars-point", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-maxwell-street", "song-blue-lantern"] {
                 let song = Song.bundled(songName)
                 let e = GameEngine(song: song, part: .melody, difficulty: .hard)
                 var faults: [String] = []

@@ -6,6 +6,12 @@ Every call he has made about how hard something is, in his words where they are 
 when it becomes a rule, it goes into CHARTING.md's numbered list, and a number into
 LEVELING.md, and this file keeps the pointer.
 
+- **2026-12-09.** On the Slow Burn chord lesson (B1): "This is great but now make the exact same
+  lesson approach but for a track in Aminor." The B1 shape (two picture cards, the chord on the
+  1, on every beat, a ramp to the song's speed, then the song's triad chart with an A) is an
+  approved template: a new key is a new `lesson-B<n>.json` and a `--triads` variant of the
+  song, no code. Done as B2 on Roosevelt Road (Am Dm Em).
+
 ## Lessons
 
 - **2026-10-26 (0.1 (23–24)).** The shuffle lesson wanted the chord on the 1 and again on the

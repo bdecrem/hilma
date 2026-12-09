@@ -1,0 +1,456 @@
+{
+ "code": "B2",
+ "title": "Blues Chord Progressions: Roosevelt Road",
+ "module": {
+  "code": "rooseveltroad",
+  "title": "Blues Chord Progressions: Roosevelt Road",
+  "detail": "Left hand · the minor blues and its three chords, then the song"
+ },
+ "lessons": [
+  {
+   "title": "The twelve bars",
+   "skill": "How a minor blues is built, and Roosevelt Road's three chords",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "form",
+    "chords",
+    "one"
+   ],
+   "theme": {
+    "glyph": "form",
+    "title": "i, iv and v",
+    "line": "Four bars home, two away and two back, then the turnaround. Am, Dm and Em in this song."
+   }
+  },
+  {
+   "title": "On every beat",
+   "skill": "The chord of the bar, four times a bar",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "beat"
+   ],
+   "theme": {
+    "glyph": "bars:1234",
+    "title": "Four a bar",
+    "line": "The same shape on every beat. Lift between them, and move on the 1."
+   }
+  },
+  {
+   "title": "Up to speed",
+   "skill": "From 60 to 90, 10 faster each clean chorus",
+   "goal": "Clean up to 90, then 2 clean choruses at 90",
+   "steps": [
+    "speed",
+    "hold"
+   ],
+   "theme": {
+    "glyph": "tempo",
+    "title": "Faster each clean",
+    "line": "60, 70, 80, 90. The horns join at 80, and 90 is the song."
+   }
+  }
+ ],
+ "song": {
+  "name": "song-roosevelt-road-triads",
+  "part": "chords",
+  "difficulty": "medium",
+  "grade": "A",
+  "title": "Roosevelt Road",
+  "skill": "The whole song with the band, your three chords on every beat",
+  "goal": "Played to the end with an A (90% or better)"
+ },
+ "band": "band-minor-A",
+ "chords": {
+  "Am": {
+   "numeral": "i",
+   "root": 9
+  },
+  "Dm": {
+   "numeral": "iv",
+   "root": 2
+  },
+  "Em": {
+   "numeral": "v",
+   "root": 4
+  }
+ },
+ "form": [
+  "Am",
+  "Am",
+  "Am",
+  "Am",
+  "Dm",
+  "Dm",
+  "Am",
+  "Am",
+  "Em",
+  "Dm",
+  "Am",
+  "Em"
+ ],
+ "range": {
+  "low": 36,
+  "high": 72
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 80
+  }
+ ],
+ "steps": [
+  {
+   "id": "form",
+   "kind": "card",
+   "title": "Twelve bars",
+   "figure": "form",
+   "tempo": 90,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "card": "A blues is twelve bars: three lines of four. It uses three chords, and they always come in this order. In a minor blues all three are minor chords, so they are written small: i, iv and v. Listen to the bass walk through it.",
+   "coach": {
+    "intro": "Twelve bars, three minor chords. Watch it go round."
+   }
+  },
+  {
+   "id": "chords",
+   "kind": "card",
+   "title": "Roosevelt Road's three chords",
+   "figure": "chords",
+   "tempo": 90,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "card": "Roosevelt Road is in A minor. So its i is A minor, its iv is D minor and its v is E minor. Each one is three notes under the left hand: pinky, middle finger, thumb. All of them are white keys.",
+   "coach": {
+    "intro": "Am, Dm and Em. The same shape, three places."
+   }
+  },
+  {
+   "id": "one",
+   "kind": "play",
+   "title": "One chord a bar",
+   "skill": "lh.triad.minorblues12.A",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand, three fingers together: pinky (5) on the root, middle finger (3) on the flat third, thumb (1) on the fifth. Play the chord of the bar on the 1 and hold it: A C E, D F A, E G B. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
+   "coach": {
+    "intro": "The chord on the 1. Hold it through the bar.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. On the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the progression. Twelve bars, three minor chords."
+   }
+  },
+  {
+   "id": "beat",
+   "kind": "play",
+   "title": "On every beat",
+   "skill": "lh.triad.beat.minorblues12.A",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same three chords, now four times a bar: one on every beat, with the kick and the snare. Lift a little between them so each one speaks. On beat 4 your hand is already thinking about the next chord. Still at 60.",
+   "coach": {
+    "intro": "The chord on every beat. One, two, three, four.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Four a bar, all the way round."
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "ramp",
+   "title": "Up to speed",
+   "skill": "lh.triad.beat.minorblues12.A",
+   "ramp": {
+    "from": 60,
+    "to": 90,
+    "by": 10
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same chords on every beat. Each clean chorus moves the tempo up 10: 60, 70, 80, and then 90, the speed Roosevelt Road is played at. The horns join you at 80.",
+   "coach": {
+    "intro": "Same chords. Clean gets faster.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. Up 10.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "passed": "Ninety. That's the song's speed.",
+    "unlock": "Clean. Up 10. {channel} are in."
+   }
+  },
+  {
+   "id": "hold",
+   "kind": "play",
+   "title": "Hold it at 90",
+   "skill": "lh.triad.beat.minorblues12.A",
+   "tempo": 90,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Two clean choruses at 90 with the band. This is exactly what you will play in the song.",
+   "coach": {
+    "intro": "Every beat, at 90.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "You have the progression. Now the song."
+   }
+  }
+ ]
+}

@@ -2414,6 +2414,24 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
     Stage (`-Module B1 -Route lesson [-Step n] [-StepComplete 1]`, `-Module B1 -ModuleSong 1`).
     **Not looked at on a phone** (this iMac may not boot a simulator), and not played by hand.
 
+- **0.1 (139), 2026-12-09: "Blues Chord Progressions: Roosevelt Road", the same lesson in A minor,
+  on a new track.** Bart: "This is great but now make the exact same lesson approach but for a
+  track in Aminor. Make a new blues track if needed. Make it awesome in the type of blues we
+  like". **The record** (`scripts/songs/roosevelt_road.py` → `song-roosevelt-road.json`, on the
+  Stage under All tracks, glyph `road`): a West Side Chicago minor blues at 90, straight
+  eighths, four choruses (2:08), built the way McLemore was (the electric guitar and the bass
+  on one riff in unison, the piano on its accents); the plain minor form Am Am Am Am, Dm Dm Am
+  Am, Em Dm Am Em; the riff pushes on the "and" of 2 and the kick plays the push. Charts by
+  McLemore's patch: melody 0.33 · 0.45 · 0.71 · 1.15 · 1.70 a second (Beginner, Easy, Easy+,
+  Medium, Hard), no hand move below Medium (8 moves in 5 moments there), chords 0.36 · 0.68 ·
+  0.84 · 0.84 · 1.15 (Medium 0.06 under BLUES.md's 0.9 band: Easy+ and Medium differ by chord
+  size only). Render −22.7 dBFS mean, peak −1.3. Not heard by Bart yet. **The lesson**
+  (`lesson-B2.json`, second on Learn): B1's steps with no code change, over `band-minor-A`,
+  numerals i iv v, `minorThird` in the patterns, the keys A C E, D F A, E G B; it ends on
+  `song-roosevelt-road-triads` (`--triads`: the triad on every beat, 567 notes, not on the set
+  list). `-LessonCheck` 936 passed; the Learn list, module, first card and the song's chart
+  looked at on the Mac build.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

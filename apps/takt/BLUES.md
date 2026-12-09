@@ -113,6 +113,7 @@ Notes from play:
   sixteen songs unchanged (`measure.ts --compare`). To hear: Easy's hand still jumps the record's
   octaves (23 moves in 12 moments, 3 positions, 19 semitones; §6 and LEVELING.md §4).
 
+- 2026-12-09, **Roosevelt Road** melody (no column yet): 0.33 · 0.45 · 0.71 · 1.15 · 1.70 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard on McLemore's patch; hand 0 moves below Medium, 8 in 5 moments at Medium, 12 in 5 at Hard. Not played yet.
 - 2026-11-09, **McLemore** (96, straight eighths, the first track through both skills). One
   anchor a bar on the 1, every anchor and main note one of five keys (F4 A♭4 B♭4 C5 E♭5, the F
   minor pentatonic under one hand; the riff keeps its shape on those keys over the IV and the V
@@ -180,6 +181,7 @@ Notes from play:
   0.99 four times; Beginner and the second rung are both one chord a bar (0.35). Pearl Street's
   stab-and-chank (the 1, the "a" of 2, the 3) does the same at 0.87. If the comping ladders
   want a rhythm step, the sheet's note above applies to these two as well.
+- 2026-12-09, **Roosevelt Road** chords (no column yet): 0.36 · 0.68 · 0.84 · 0.84 · 1.15; Medium is 0.06 under the 0.9 band (Easy+ to Medium is the third note of the chord, the rhythm is the same). The lesson version (`-triads`) is the triad on every beat, 1.48 at Medium on purpose.
 - 2026-11-09, McLemore's stabs are written for a rhythm step (the open item of §6): the 1
   weight 1, the 3 weight 2, the 4 weight 2 in the answer bars only, the pushes (the "and" of 2
   with the riff, the "and" of 4 into the next bar) weight 3. Easy is tier 2 (two notes on the 1
@@ -256,6 +258,7 @@ weights cannot bring into its band is then `takt-chart`'s.
   held notes and answers; stop time with blues-scale runs; a guitar solo of rakes and hammered
   figures on the ride; one big stop. Your keys play the piano on both parts.
 
+- **Roosevelt Road**, A minor, 90, West Side Chicago minor blues, straight eighths (2026-12-09). Am Dm Em, the plain minor twelve bars. One riff with a push on the "and" of 2, the guitar and the bass in unison and the kick with them, the piano on the 1 and in the hole on the 3; a verse the guitar sings falling from the G with the piano answering; four bars of breaks, a solo on the ride; out on the riff. `--triads` is the chord lesson's song.
 - **McLemore**, F, 96, Memphis soul blues, straight eighths. The guitar and the piano trading:
   one riff in an arch (F, then A♭ B♭ C B♭ A♭ from the "and" of 2) played in unison by the bass
   and the guitar an octave apart, the piano stabbing its accents, the kick with it and the snare

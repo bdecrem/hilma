@@ -739,6 +739,29 @@ struct SongArt: View {
                     ctx.stroke(p, with: .color(i == 1 ? ink : dim), lineWidth: i == 1 ? 1.5 : 1)
                 }
                 ctx.fill(Path(ellipseIn: CGRect(x: w * 0.715 - 4.5, y: h * 0.35 - 4.5, width: 9, height: 9)), with: .color(hot))
+            case "road":
+                // Roosevelt Road: a road running to the horizon. The horizon is a line at 0.32 h
+                // from 0.14 w to 0.86 w; the road's two edges run from the vanishing point
+                // (0.5 w, 0.32 h) to (0.2 w, 0.84 h) and (0.8 w, 0.84 h). The center line is three
+                // dashes on the way down from the point to (0.5 w, 0.84 h), 0.52 h long: at
+                // 0.15–0.27, 0.42–0.60 and 0.76–1.0 of it, each wider (1.5, 2.5, 4 pt), the
+                // nearest lit.
+                var horizon = Path()
+                horizon.move(to: CGPoint(x: w * 0.14, y: h * 0.32))
+                horizon.addLine(to: CGPoint(x: w * 0.86, y: h * 0.32))
+                ctx.stroke(horizon, with: .color(dim), lineWidth: 1)
+                for x in [0.2, 0.8] {
+                    var edge = Path()
+                    edge.move(to: CGPoint(x: w * 0.5, y: h * 0.32))
+                    edge.addLine(to: CGPoint(x: w * x, y: h * 0.84))
+                    ctx.stroke(edge, with: .color(ink), lineWidth: 2)
+                }
+                for (i, d) in [(0.15, 0.27), (0.42, 0.60), (0.76, 1.0)].enumerated() {
+                    var dash = Path()
+                    dash.move(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.0)))
+                    dash.addLine(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.1)))
+                    ctx.stroke(dash, with: .color(i == 2 ? hot : dim), lineWidth: [1.5, 2.5, 4][i])
+                }
             case "penumbra":
                 // Halbschatten, the half shadow: two discs of radius 0.26 of the short side, their
                 // centres 0.16 w apart on the middle line (0.42 w and 0.58 w), so the pair spans

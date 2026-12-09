@@ -106,6 +106,10 @@ here.
   Its Beginner melody is one note a bar (0.36, a hair over the band); its chords ladder has the
   rhythm step between Easy and Medium.
 
+- Roosevelt Road (2026-12-09): asked for as "a new blues track if needed ... awesome in the type
+  of blues we like", in A minor, for the second chord-progression lesson. Read as: McLemore's
+  build (the one he called great) in a minor key, West Side Chicago. Not heard by him yet.
+
 ## How to add a line
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it

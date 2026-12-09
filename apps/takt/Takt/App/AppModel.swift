@@ -1185,8 +1185,14 @@ struct LessonEntry: Identifiable {
                                       meta: "Left hand · the 12-bar blues and its three chords, then the song · 3 lessons and a song",
                                       after: nil, playable: true)
 
+    /// The same lesson in A minor (2026-12-09): the minor twelve bars, Am Dm Em, then Roosevelt
+    /// Road on the Stage.
+    static let rooseveltRoad = LessonEntry(kind: .lesson, code: "B2", title: "Blues Chord Progressions: Roosevelt Road",
+                                           meta: "Left hand · the minor blues and its three chords, then the song · 3 lessons and a song",
+                                           after: nil, playable: true)
+
     /// Level 1 on the map, in order: the modules and what comes after them.
-    static let path = [slowBurn, scales, ear, shapes, minor, catalog[0]]
+    static let path = [slowBurn, rooseveltRoad, scales, ear, shapes, minor, catalog[0]]
 
     var module: Bool { kind == .lesson || kind == .earModule || kind == .readingModule }
 }
