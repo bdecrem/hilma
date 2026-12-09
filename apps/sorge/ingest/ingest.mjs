@@ -14,7 +14,7 @@
 // Polite: one request at a time, a pause between requests (default 3 s), a plain User-Agent, and the run stops at the
 // first 429 or 503 instead of retrying.
 import { DatabaseSync } from 'node:sqlite'
-import { execFileSync } from 'node:child_process'
+import { execFileSync, execFile } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -36,6 +36,7 @@ const db = new DatabaseSync(LIB)
 db.exec('PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 10000;')
 const ENV = { ...process.env, PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH}` }
 const run = (cmd, a, opts = {}) => execFileSync(cmd, a, { env: ENV, maxBuffer: 1 << 28, ...opts })
+const runAsync = (cmd, a) => new Promise((res, rej) => execFile(cmd, a, { env: ENV, maxBuffer: 1 << 28 }, (e, out) => e ? rej(e) : res(out)))
 
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 let lastFetch = 0
@@ -57,23 +58,35 @@ async function download(url, dest) {
 const words = t => (t.match(/[A-Za-zÀ-ž]{3,}/g) || []).length
 const tidy = t => t.replace(/\f/g, '').replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim()
 
-function pdfPages(file) {
+// OCR of one page: render at 300 dpi, tesseract it
+async function ocrPage(file, p) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sorge-ocr-'))
+  try {
+    await runAsync('pdftoppm', ['-r', '300', '-gray', '-f', String(p), '-l', String(p), '-png', file, path.join(tmp, 'p')])
+    const img = fs.readdirSync(tmp).find(f => f.endsWith('.png'))
+    return tidy(await runAsync('tesseract', [path.join(tmp, img), '-', '--psm', '6']))
+  } finally { fs.rmSync(tmp, { recursive: true, force: true }) }
+}
+
+// pages without a usable text layer are read by OCR, OCR_JOBS at a time (default 4)
+async function pdfPages(file) {
   const info = run('pdfinfo', [file]).toString()
   const n = Number(info.match(/^Pages:\s+(\d+)/m)?.[1] || 0)
-  const pages = [], ocred = []
+  const pages = [], ocred = [], need = []
   for (let p = 1; p <= n; p++) {
-    let t = tidy(run('pdftotext', ['-layout', '-f', String(p), '-l', String(p), file, '-']).toString())
-    if (words(t) < 25) {
-      const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sorge-ocr-'))
-      try {
-        run('pdftoppm', ['-r', '300', '-gray', '-f', String(p), '-l', String(p), '-png', file, path.join(tmp, 'p')])
-        const img = fs.readdirSync(tmp).find(f => f.endsWith('.png'))
-        const o = tidy(run('tesseract', [path.join(tmp, img), '-', '--psm', '6'], { stdio: ['ignore', 'pipe', 'ignore'] }).toString())
-        if (words(o) > words(t)) { t = o; ocred.push(p) }
-      } finally { fs.rmSync(tmp, { recursive: true, force: true }) }
-    }
-    pages.push(t)
+    pages.push(tidy(run('pdftotext', ['-layout', '-f', String(p), '-l', String(p), file, '-']).toString()))
+    if (words(pages[p - 1]) < 25) need.push(p)
   }
+  const jobs = Number(process.env.OCR_JOBS || 4)
+  let next = 0
+  await Promise.all(Array.from({ length: Math.min(jobs, need.length) }, async () => {
+    while (next < need.length) {
+      const p = need[next++]
+      const o = await ocrPage(file, p)
+      if (words(o) > words(pages[p - 1])) { pages[p - 1] = o; ocred.push(p) }
+    }
+  }))
+  ocred.sort((a, b) => a - b)
   return { pages, ocred }
 }
 
@@ -129,7 +142,7 @@ try {
       try {
         const cached = path.join(CACHE, `${e.id}.${fmt === 'html' ? 'html' : 'pdf'}`)
         const how = await download(url, cached)
-        const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : pdfPages(cached)
+        const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : await pdfPages(cached)
         if (!pages.some(p => words(p) > 0)) throw new Error('no text on any page')
         let file = null
         if (fmt === 'pdf') { fs.copyFileSync(cached, path.join(DOCS, `${e.id}.pdf`)); file = `${e.id}.pdf` }
