@@ -2819,3 +2819,68 @@ test('published change: a change to a page this conversation published is not a 
     await g.stop()
   }
 })
+
+test('pages (AI in pages Ola builds): general only, no tools, thinking none, short replies; only when no person is in flight, stopped when one comes, one at a time, a short wait then busy', async () => {
+  const up = await fakeUpstream()
+  const P = tok()
+  const g = await gateway({ ...baseEnv(up.url), GATEWAY_TOKENS: `a:${T.a},b:${T.b},pages:${P}`, GATEWAY_MAX_INFLIGHT: '4', GATEWAY_PAGES_WAIT_MS: '800', GATEWAY_PAGES_MAX_TOKENS: '600', GATEWAY_PAGES_QUEUED: '2' })
+  try {
+    // A call answers: the model is general, the reply is capped, thinking at none, no tools reach it.
+    const r = await call(g, P, chat({ reply: 'A short summary.' }, 'general', { max_tokens: 5000, reasoning: { effort: 'high' } }))
+    assert.equal(r.status, 200)
+    assert.equal(r.json.choices[0].message.content, 'A short summary.')
+    const seen = up.st.seen.at(-1)
+    assert.equal(seen.maxTokens, 600)
+    assert.equal(seen.effort, 'none')
+    assert.ok(!seen.keys.includes('reasoning') && !seen.keys.includes('tools'))
+    assert.equal((await call(g, P, chat({}, 'fast'))).status, 400, 'a page may ask only for general')
+    assert.equal((await call(g, P, chat({}, 'general', { tools: [{ type: 'function', function: { name: 'x', parameters: { type: 'object' } } }] }))).status, 400, 'no tools from a page')
+    assert.equal((await call(g, P, null, { path: '/v1/usage', method: 'GET' })).status, 403, 'the chat route only')
+    assert.equal((await call(g, P, chat({ reply: 'x'.repeat(70 * 1024) }))).status, 413, 'a small body')
+
+    // The model server answers one at a time: a page call waits while a person's request is in flight,
+    // and a person who comes while it waits still goes first.
+    const slow = (tag, ms) => chat({ tag, delay: ms })
+    const n0 = up.st.seen.length
+    const p1 = call(g, T.a, slow('person1', 500))
+    await waitFor(() => up.st.seen.length === n0 + 1, 3000, 'a person upstream')
+    const pg = call(g, P, slow('page1', 10))
+    await sleep(150)
+    assert.equal(up.st.seen.length, n0 + 1, 'the page waits while a person is in flight')
+    const p2 = call(g, T.b, slow('person2', 10))
+    await waitFor(() => up.st.seen.some((s) => s.tag === 'person2'), 3000, 'the second person upstream')
+    assert.ok(!up.st.seen.some((s) => s.tag === 'page1'), 'the person was served first')
+    assert.deepEqual([(await p1).status, (await p2).status], [200, 200])
+    assert.equal((await pg).status, 200, 'then the page call answers')
+    const order = up.st.seen.slice(n0).map((s) => s.tag)
+    assert.deepEqual(order, ['person1', 'person2', 'page1'])
+
+    // A person who comes while a page call runs stops it: the person is served at once, the page hears busy.
+    const n1 = up.st.seen.length
+    const cancelledBefore = up.st.cancelled
+    const long = call(g, P, slow('pageLong', 3000))
+    await waitFor(() => up.st.seen.length === n1 + 1, 3000, 'the page call upstream')
+    const t0 = Date.now()
+    const p3 = await call(g, T.a, slow('person3', 10))
+    assert.equal(p3.status, 200)
+    assert.ok(Date.now() - t0 < 1500, `the person waited ${Date.now() - t0} ms`)
+    const stopped = await long
+    assert.equal(stopped.status, 503, 'the stopped page call hears busy')
+    assert.equal(stopped.headers.get('retry-after'), '30')
+    await waitFor(() => up.st.cancelled > cancelledBefore, 3000, 'the model server told to stop the page call')
+
+    // One page call at a time, and busy after the short wait.
+    const n2 = up.st.seen.length
+    const a = call(g, P, slow('pageA', 1200))
+    await waitFor(() => up.st.seen.length === n2 + 1, 3000, 'the first page call upstream')
+    const busy = await call(g, P, slow('pageB', 10))
+    assert.equal(busy.status, 503, 'the second page call waited its short wait and got busy')
+    assert.equal((await a).status, 200)
+    assert.ok(!up.st.seen.some((s) => s.tag === 'pageB'))
+    await waitFor(() => g.logs().filter((l) => l.caller === 'pages' && l.route === 'chat').length >= 8, 3000, 'the page log lines')
+    assert.ok(g.logs().filter((l) => l.caller === 'pages' && l.status === 200).every((l) => l.lane === 'page'))
+    assert.ok(g.logs().some((l) => l.caller === 'pages' && l.preempted === 1 && l.status === 503))
+  } finally {
+    await g.stop()
+  }
+})

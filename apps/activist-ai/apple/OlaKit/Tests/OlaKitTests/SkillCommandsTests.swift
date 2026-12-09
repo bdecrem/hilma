@@ -4,9 +4,9 @@ import XCTest
 /// Ola's skills as "/" words: the Mac's "+" menu and the "/" list (apple/README.md, "The + in the box").
 final class SkillCommandsTests: XCTestCase {
   func testSkillData() {
-    XCTAssertEqual(SkillCommand.allCases.map(\.rawValue), ["search", "design", "app", "sound", "chart", "excel", "report", "quotes", "publish"])
-    XCTAssertEqual(SkillCommand.allCases.map(\.skill), ["web-search", "designer", "app-designer", "sound", "chart", "workbook", "report", "batch-quotes", "publish"])
-    XCTAssertEqual(SkillCommand.allCases.map(\.label), ["Search the web", "Design a page", "Design app screens", "Sound", "Chart", "Excel file", "Report", "Quotes from many documents", "Publish"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.rawValue), ["search", "design", "app", "sound", "chart", "excel", "report", "quotes", "publish", "ai"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.skill), ["web-search", "designer", "app-designer", "sound", "chart", "workbook", "report", "batch-quotes", "publish", "ai"])
+    XCTAssertEqual(SkillCommand.allCases.map(\.label), ["Search the web", "Design a page", "Design app screens", "Sound", "Chart", "Excel file", "Report", "Quotes from many documents", "Publish", "AI in a page"])
   }
 
   func testParseAndSentence() {
@@ -17,7 +17,8 @@ final class SkillCommandsTests: XCTestCase {
     XCTAssertEqual(SkillCommand.expand("/excel the budget"), "Use Ola's workbook skill. the budget")
     XCTAssertEqual(SkillCommand.expand("/search rent control laws in Oakland"), "Search the web with ola-search for: rent control laws in Oakland\nAnswer from what you find, and give each source you use as a link.")
     XCTAssertEqual(SkillCommand.expand("/search"), "/search")
-    XCTAssertEqual(SkillCommand.skills.count, 8)
+    XCTAssertEqual(SkillCommand.skills.count, 9)
+    XCTAssertEqual(SkillCommand.expand("/ai a summarize page"), "Use Ola's ai skill. a summarize page")
     XCTAssertEqual(SkillCommand.commandLike, [.search])
     // Alone: nothing to send.
     XCTAssertEqual(SkillCommand.parse("/design")?.rest, "")
@@ -59,6 +60,6 @@ final class SkillCommandsTests: XCTestCase {
     rows += SlashCommand.matches("/", picks: true).map { "\($0.summary)  /\($0.rawValue)" }
     rows += SkillCommand.commandLike.map { "\($0.label)  /\($0.rawValue)" }
     print("+ menu (Mac, picks on):\n" + rows.joined(separator: "\n"))
-    XCTAssertEqual(rows.count, 8 + 1 + SlashCommand.allCases.count + 1)
+    XCTAssertEqual(rows.count, 9 + 1 + SlashCommand.allCases.count + 1)
   }
 }

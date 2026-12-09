@@ -835,6 +835,16 @@ const MIGRATIONS = [
   ALTER TABLE audit_v22 RENAME TO audit;
   CREATE INDEX audit_workspace ON audit(workspace_id, at);
   `,
+  // AI in pages Ola builds (2026-12-09, pageai.mjs): counts only, per day and key ("page:<project or
+  // site name>", "ip:<a keyed hash of the visitor's address>"). No words, no address.
+  `
+  CREATE TABLE page_ai_counts (
+    day TEXT NOT NULL,
+    key TEXT NOT NULL,
+    n INTEGER NOT NULL CHECK (n >= 0),
+    PRIMARY KEY (day, key)
+  ) STRICT;
+  `,
 ]
 
 /** Opens (and creates, and migrates) the platform database in `dir`. */

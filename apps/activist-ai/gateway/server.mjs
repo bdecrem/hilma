@@ -92,6 +92,13 @@ const SETTINGS = {
   GATEWAY_PEOPLE_WEEKLY_TOKENS: [0, 0, 1e12],
   // The model check's own caller (`probe`, OLA-214): its week's tokens, apart from everyone else's.
   GATEWAY_PROBE_WEEKLY_TOKENS: [20_000_000, 1, 1e12],
+  // AI in pages Ola builds (2026-12-09): the app server's caller `pages` (PAGES below). One at a time,
+  // only when no person's request waits and a slot stays free for one; a short wait, then "busy".
+  GATEWAY_PAGES_INFLIGHT: [1, 1, 16],
+  GATEWAY_PAGES_QUEUED: [4, 0, 256],
+  GATEWAY_PAGES_WAIT_MS: [10_000, 10, 600_000],
+  GATEWAY_PAGES_MAX_TOKENS: [1_024, 16, 32_000],
+  GATEWAY_PAGES_MAX_BODY_BYTES: [64 * 1024, 1024, 4 * 1024 * 1024],
 }
 const OTHER_GATEWAY_SETTINGS = ['GATEWAY_TOKENS', 'GATEWAY_TOKENS_FILE', 'GATEWAY_PROBE_FILE', 'GATEWAY_PEOPLE_TOKENS_FILE', 'GATEWAY_PEOPLE_QUOTAS_FILE', 'GATEWAY_DOOR_DIR', 'GATEWAY_MODELS', 'GATEWAY_BACKUP_MODELS', 'GATEWAY_HOST', 'GATEWAY_DB', 'GATEWAY_QUOTAS', 'GATEWAY_USAGE_TOKEN', 'GATEWAY_REPORT_CACHED', 'GATEWAY_EXAMPLES', ...CLAUDE_SETTINGS, ...HOSTED_SETTINGS, ...WEB_SETTINGS, ...BATCH_SETTINGS, ...SPECIALIST_SETTINGS, ...DESIGN_SETTINGS]
 const NAME = /^[a-z0-9][a-z0-9._-]{0,63}$/i
@@ -309,6 +316,7 @@ function loadConfig(env) {
     perCaller: num.GATEWAY_MAX_INFLIGHT_PER_CALLER,
     perCallerQueue: num.GATEWAY_MAX_QUEUED_PER_CALLER,
     maxWait: num.GATEWAY_MAX_QUEUE_WAIT_MS,
+    pages: { inflight: num.GATEWAY_PAGES_INFLIGHT, queued: num.GATEWAY_PAGES_QUEUED, waitMs: num.GATEWAY_PAGES_WAIT_MS, maxTokens: num.GATEWAY_PAGES_MAX_TOKENS, maxBody: num.GATEWAY_PAGES_MAX_BODY_BYTES },
     connectMs: num.GATEWAY_CONNECT_TIMEOUT_MS,
     firstByteMs: num.GATEWAY_FIRST_BYTE_TIMEOUT_MS,
     totalMs: num.GATEWAY_TOTAL_TIMEOUT_MS,
@@ -364,6 +372,9 @@ function readTokens(line, file, bad) {
 
 /** The model check's caller (OLA-214). */
 const PROBE = 'probe'
+// The app server's caller for calls from pages Ola built (frontdesk/pageai.mjs): a plain name in the
+// tokens file, which the app server keeps there (ws.mjs keeps entries that are not a workspace's).
+const PAGES = 'pages'
 
 /**
  * The model check's token file: mode 600, one token (24 to 512 printable characters). A missing
@@ -612,22 +623,30 @@ function usageOf(name) {
 // slots at once (so a person always finds one), and may wait longer (batchWait). Each specialist
 // name also has its own pool (GATEWAY_LIMITS pool=), so a thousand `read` calls cannot fill the
 // slots the everyday model needs.
+//
+// A third line, `page` (2026-12-09): a call from a page Ola built, made by the app server as the caller
+// `pages`. The model server answers one request at a time (FACTORY-HANDBOOK, "The machine"), so a page
+// call starts only when nothing else is in flight, at most pageMax at once, after waiting at most pageWait
+// (then "busy"); and a person's request that arrives while one runs stops it (`preempt`: the page gets
+// "busy"), so a page never makes a person wait.
 
 const refusal = (code) => Object.assign(new Error(code), { code })
-const newLine = () => ({ inflight: 0, queue: [], batch: [] })
+const newLine = () => ({ inflight: 0, queue: [], batch: [], page: [] })
 
 class FairQueue {
-  constructor(callers, { max, perCaller, perCallerQueue, maxWait, batchMax = max, batchWait = maxWait, batchQueue = perCallerQueue }) {
-    Object.assign(this, { max, perCaller, perCallerQueue, maxWait, batchMax, batchWait, batchQueue })
+  constructor(callers, { max, perCaller, perCallerQueue, maxWait, batchMax = max, batchWait = maxWait, batchQueue = perCallerQueue, pageMax = 1, pageWait = maxWait, pageQueue = perCallerQueue }) {
+    Object.assign(this, { max, perCaller, perCallerQueue, maxWait, batchMax, batchWait, batchQueue, pageMax, pageWait, pageQueue })
     this.inflight = 0
     this.batchInflight = 0
+    this.pageInflight = 0
+    this.pagesRunning = new Set() // the preempt functions of page calls in flight
     this.lanes = new Map(callers.map((n) => [n, newLine()]))
     this.ring = [...callers]
     this.cursor = 0
   }
   get queued() {
     let n = 0
-    for (const l of this.lanes.values()) n += l.queue.length + l.batch.length
+    for (const l of this.lanes.values()) n += l.queue.length + l.batch.length + l.page.length
     return n
   }
   // A caller added by a token reload gets its own line; a removed one's line goes once empty.
@@ -636,19 +655,21 @@ class FairQueue {
     return this.lanes.get(name)
   }
   prune(keep) {
-    for (const [n, l] of this.lanes) if (!keep.has(n) && !l.inflight && !l.queue.length && !l.batch.length) this.lanes.delete(n)
+    for (const [n, l] of this.lanes) if (!keep.has(n) && !l.inflight && !l.queue.length && !l.batch.length && !l.page.length) this.lanes.delete(n)
     this.ring = this.ring.filter((n) => this.lanes.has(n))
     this.cursor = this.ring.length ? this.cursor % this.ring.length : 0
   }
   // Resolves with a release function once the request may go upstream.
-  acquire(name, signal, { batch = false, pool = null } = {}) {
+  acquire(name, signal, { batch = false, page = false, pool = null, preempt = null } = {}) {
     const lane = this.addCaller(name)
-    const line = batch ? lane.batch : lane.queue
+    // A person's request stops any page call in flight: the model server works on one at a time.
+    if (!page && !batch) for (const stop of this.pagesRunning) stop()
+    const line = page ? lane.page : batch ? lane.batch : lane.queue
     return new Promise((resolve, reject) => {
       if (signal.aborted) return reject(refusal('aborted'))
-      const now = this.inflight < this.max && lane.inflight < this.perCaller && line.length === 0 && (!pool || pool.inflight < pool.max) && (!batch || this.batchInflight < this.batchMax)
-      if (!now && line.length >= (batch ? this.batchQueue : this.perCallerQueue)) return reject(refusal('caller_busy'))
-      const w = { batch, pool }
+      const now = !page && this.inflight < this.max && lane.inflight < this.perCaller && line.length === 0 && (!pool || pool.inflight < pool.max) && (!batch || this.batchInflight < this.batchMax)
+      if (!now && line.length >= (page ? this.pageQueue : batch ? this.batchQueue : this.perCallerQueue)) return reject(refusal('caller_busy'))
+      const w = { batch, page, pool, preempt }
       const leave = () => {
         clearTimeout(w.timer)
         signal.removeEventListener('abort', w.onAbort)
@@ -659,7 +680,7 @@ class FairQueue {
         leave()
         reject(refusal(code))
       }
-      w.timer = setTimeout(() => drop('wait_timeout'), batch ? this.batchWait : this.maxWait)
+      w.timer = setTimeout(() => drop('wait_timeout'), page ? this.pageWait : batch ? this.batchWait : this.maxWait)
       w.onAbort = () => drop('aborted')
       w.grant = (release) => {
         leave()
@@ -683,13 +704,21 @@ class FairQueue {
     }
     return null
   }
+  // A person's request waiting anywhere (one that cannot start yet, for its caller's own limit or a pool).
+  get peopleWaiting() {
+    for (const l of this.lanes.values()) if (l.queue.length) return true
+    return false
+  }
   dispatch() {
     while (this.inflight < this.max) {
-      const p = this.pick('queue') ?? (this.batchInflight < this.batchMax ? this.pick('batch') : null)
+      const pageOk = this.pageInflight < this.pageMax && this.inflight === 0 && !this.peopleWaiting
+      const p = this.pick('queue') ?? (pageOk ? this.pick('page') : null) ?? (this.batchInflight < this.batchMax ? this.pick('batch') : null)
       if (!p) return
       const { lane, w } = p
       lane.inflight++
       this.inflight++
+      if (w.page) this.pageInflight++
+      if (w.page && w.preempt) this.pagesRunning.add(w.preempt)
       if (w.batch) this.batchInflight++
       if (w.pool) w.pool.inflight++
       let done = false
@@ -698,6 +727,8 @@ class FairQueue {
         done = true
         lane.inflight--
         this.inflight--
+        if (w.page) this.pageInflight--
+        if (w.page && w.preempt) this.pagesRunning.delete(w.preempt)
         if (w.batch) this.batchInflight--
         if (w.pool) w.pool.inflight--
         this.dispatch()
@@ -705,7 +736,7 @@ class FairQueue {
     }
   }
 }
-const queue = new FairQueue(C.tokens.map((t) => t.name), { max: C.maxInflight, perCaller: C.perCaller, perCallerQueue: C.perCallerQueue, maxWait: C.maxWait, batchMax: C.sp.batchMax, batchWait: C.sp.batchWait, batchQueue: C.sp.batchQueue })
+const queue = new FairQueue(C.tokens.map((t) => t.name), { max: C.maxInflight, perCaller: C.perCaller, perCallerQueue: C.perCallerQueue, maxWait: C.maxWait, batchMax: C.sp.batchMax, batchWait: C.sp.batchWait, batchQueue: C.sp.batchQueue, pageMax: C.pages.inflight, pageWait: C.pages.waitMs, pageQueue: C.pages.queued })
 // One pool per specialist name (its own server on the Studio), and that name's server.
 const pools = new Map(Object.values(C.sp.spec).filter((s) => s.pool > 0).map((s) => [s.name, { inflight: 0, max: s.pool }]))
 const targets = new Map()
@@ -1159,6 +1190,8 @@ async function handle(req, res, rec, signal) {
   }
   if (!who) return no(401, 'unknown caller', 'unknown caller', 'authentication_error', { Connection: 'close' })
   rec.caller = who
+  // The pages caller asks for chat replies and nothing else (no usage, no search, no specialists).
+  if (who === PAGES && rec.route !== 'chat') return no(403, 'a route the pages caller may not use', 'the pages caller may use the chat route only', 'permission_error')
 
   if (rec.route === 'usage' && req.method === 'GET') {
     rec.status = 200
@@ -1235,6 +1268,17 @@ async function handle(req, res, rec, signal) {
     return no(400, 'the request is not JSON', 'the request is not JSON', 'invalid_request_error')
   }
   if (!body || typeof body !== 'object' || Array.isArray(body)) return no(400, 'the request is not a JSON object', 'the request is not a JSON object', 'invalid_request_error')
+  // A call from a page Ola built (the app server's caller `pages`): Ola's own everyday model only, no
+  // tools, thinking at its lowest, a short reply, a small body, its own line in the queue (PAGES).
+  const isPage = who === PAGES
+  if (isPage) {
+    if (raw.length > C.pages.maxBody) return no(413, 'the body was over the size cap', `the request is larger than ${C.pages.maxBody} bytes`, 'invalid_request_error')
+    if (body.model !== 'general' || !C.models.has('general')) return no(400, 'an unknown model name', 'a page may ask only for general', 'invalid_request_error')
+    if ('tools' in body || 'tool_choice' in body) return no(400, 'tools from a page', 'a page may not offer tools', 'invalid_request_error')
+    for (const k of ['max_completion_tokens', 'reasoning', 'response_format']) delete body[k]
+    body.max_tokens = Math.min(Number.isSafeInteger(body.max_tokens) && body.max_tokens > 0 ? body.max_tokens : C.pages.maxTokens, C.pages.maxTokens)
+    body.reasoning_effort = 'none'
+  }
   // The model check (OLA-214) may name a backup model directly (`backup:general`), and its requests
   // never go anywhere but the model they name: no backup, no design hand-off, so a refusal shows.
   const isProbe = who === PROBE
@@ -1250,7 +1294,7 @@ async function handle(req, res, rec, signal) {
   // as it is there (its person chose that over waiting for one of the four). Every chat name it asks
   // for is served by the hosted model; its other requests (search, the specialists) are as always.
   // `second` is a model on this machine that a person picked for one request: it stays itself.
-  const remote = hosted !== null && !isProbe && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && body.model !== 'second' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
+  const remote = hosted !== null && !isProbe && !isPage && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && body.model !== 'second' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
   const isHosted = (body.model === 'hosted' || pick !== null || remote) && hosted !== null
   if (typeof body.model !== 'string' || !(C.models.has(body.model) || isHosted)) {
     // A specialist name that this machine has no server for: one plain sentence, nothing sent.
@@ -1273,7 +1317,7 @@ async function handle(req, res, rec, signal) {
   // and Ola is told to say that a stronger design model is available.
   let served = body.model
   let note = null
-  let why = !isHosted && !probeBackup && C.models.has('design') && body.model === 'general' && !isProbe ? designWhy(body.messages) : null
+  let why = !isHosted && !probeBackup && C.models.has('design') && body.model === 'general' && !isProbe && !isPage ? designWhy(body.messages) : null
   // The person's words count only for a working request (one that offers tools): opencode's title and
   // summary requests carry the same words and stay on the everyday model.
   if (why === 'words' && !(Array.isArray(body.tools) && body.tools.length)) why = null
@@ -1305,7 +1349,8 @@ async function handle(req, res, rec, signal) {
   // Pictures only as data: URLs, only to a name that takes them; nothing but text and pictures.
   const bad = checkChatContent(body.messages, s)
   if (bad) return no(400, 'a message part that is not allowed', bad, 'invalid_request_error')
-  rec.lane = lineOf(req, s)
+  rec.lane = isPage ? 'page' : lineOf(req, s)
+  if (isPage && laneOf(req)) return no(403, 'a page call in the batch lane', 'a page call is not a batch job', 'permission_error')
   if (tooFast(who, s)) return no(429, 'the per-minute limit for this name', `Ola has asked ${s.name} ${s.perMinute} times in the last minute for this project; wait a minute.`, 'rate_limit_error', { 'Retry-After': '60' })
 
   // Over quota counting what is already committed to the store plus `pending`, the tokens the
@@ -1339,11 +1384,15 @@ async function handle(req, res, rec, signal) {
 
   const queuedAt = Date.now()
   let release
+  // A page call runs under its own signal too, which a person's request arriving fires (FairQueue preempt).
+  const stopPage = isPage ? new AbortController() : null
+  if (isPage) signal = AbortSignal.any([signal, stopPage.signal])
   try {
-    release = await queue.acquire(who, signal, { batch: rec.lane === 'batch', pool: pools.get(s.name) ?? null })
+    release = await queue.acquire(who, signal, { batch: rec.lane === 'batch', page: isPage, pool: pools.get(s.name) ?? null, preempt: isPage ? () => stopPage.abort() : null })
   } catch (e) {
     batchHold?.()
     rec.wait_ms = Date.now() - queuedAt
+    if (isPage && (e.code === 'caller_busy' || e.code === 'wait_timeout')) return no(503, 'a page call found the model busy', 'the model is busy with people; try again in a minute', 'overloaded_error', { 'Retry-After': '30' })
     if (e.code === 'caller_busy') {
       return no(429, 'the caller has too many requests waiting', `too many requests at once from this caller (${C.perCaller} running, ${C.perCallerQueue} waiting); retry shortly`, 'rate_limit_error', { 'Retry-After': '5' })
     }
@@ -1376,10 +1425,10 @@ async function handle(req, res, rec, signal) {
     // A job's retries are checked against its budget, a conversation's against the weekly quota.
     const jobOver = lane ? (pending) => (batch.over(who, lane, pending) ? { quota: batch.jobOf(who)?.budget ?? 0, resets_at: new Date(Date.now() + 3600_000).toISOString() } : null) : null
     // OLA-325: the person asked to be asked first: Ola asks with the question tool (a card), not in words.
-    const askNote = isProbe ? null : askFirstNote(body.messages, offered)
+    const askNote = isProbe || isPage ? null : askFirstNote(body.messages, offered)
     if (askNote) rec.ask_first = 1
     // OLA-244: a change to a page this conversation published is not a request to publish it (publishedchange.mjs).
-    const pubNote = isProbe ? null : publishedChangeNote(body.messages, { local: isPersonName(who) })
+    const pubNote = isProbe || isPage ? null : publishedChangeNote(body.messages, { local: isPersonName(who) })
     if (pubNote) rec.published_change = 1
     // OLA-168: design work makes the first version before it asks anything (firstdraft.mjs).
     const draftNote = isProbe || !rec.design ? null : firstDraftNote(body.messages, why || 'name')
@@ -1406,7 +1455,7 @@ async function handle(req, res, rec, signal) {
       if ('max_completion_tokens' in body) upstreamBody.max_completion_tokens = body.max_completion_tokens
       out = await complete(upstreamBody, offered, signal, Date.now() + C.totalMs, tally, lane ? jobOver : overQuota, targets.get('general') ?? null)
     }
-    const backup = isHosted || rec.design || isProbe ? null : C.backups?.get(body.model)
+    const backup = isHosted || rec.design || isProbe || isPage ? null : C.backups?.get(body.model)
     if (out.status !== 200 && backup && /answered 5\d\d/.test(out.why || '')) {
       upstreamBody.model = backup
       rec.backup = backup
@@ -1414,6 +1463,11 @@ async function handle(req, res, rec, signal) {
     }
     unhold?.()
     if (res.olaHeld) rec.held = 1
+    if (isPage && stopPage.signal.aborted && out.status !== 200 && !res.destroyed) {
+      // Stopped for a person's request: the page hears "busy", never silence.
+      rec.preempted = 1
+      out = { status: 503, error: 'the model is busy with people; try again in a minute', type: 'overloaded_error', why: 'a page call stopped for a person', headers: { 'Retry-After': '30' } }
+    }
     rec.status = out.status
     if (out.argsRetried) rec.args_retried = 1
     if (out.argsMissed) rec.args_missed = 1

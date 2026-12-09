@@ -324,6 +324,12 @@ details{margin:8px 0 0;font-size:15px}summary{cursor:pointer;color:#25407a}
   }
 
   return {
+    /** The project of a page's AI call under a live page grant (/v/<grant>/…/ola/ai, pageai.mjs), or null. */
+    aiSlug(req, p) {
+      const m = /^\/v\/([A-Za-z0-9_-]{43})\//.exec(p)
+      const g = m && live(m[1], req)
+      return g && g.kind === 'page' ? g.slug : null
+    },
     /** GET /api/open?w=<slug>&path=<rel>: a signed-in member opens a page; answers the wrapper. */
     async open(req, res, sess, url) {
       const ws = membership(sess.personId, url.searchParams.get('w'))

@@ -2005,7 +2005,7 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/help` | Lists the commands. |
 | `/search <words>` | Searches the web for the words with `ola-search` and answers from what it found, each source as a link (2026-12-09). It is a request like a skill word, not a command: it sends "Search the web with ola-search for: <words>" and "Answer from what you find, and give each source you use as a link.", on whichever model is chosen, under the usual web permission (no question under "Lots of permissions"); alone it is not sent. In the "/" list it comes right after the commands; in the "+" menus (web, Mac, iPhone's Commands) it is listed with the commands. `SKILLS` entry with `command: true` on the web, `SkillCommand.search` (`isCommand`) in OlaKit. |
 
-**Skills as commands.** Seven of Ola's skills are `/` words too, listed after the commands:
+**Skills as commands.** Eight of Ola's skills are `/` words too, listed after the commands:
 
 | Word | Label | Skill |
 |---|---|---|
@@ -2017,10 +2017,11 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/report` | Report | report |
 | `/quotes` | Quotes from many documents | batch-quotes |
 | `/publish` | Publish | publish |
+| `/ai` | AI in a page | ai (see [AI in pages Ola builds](#ai-in-pages-ola-builds-2026-12-09)) |
 
 `/design make a page for our block party` sends the request "Use Ola's designer skill. make a page
 for our block party" on whichever model is chosen beside the composer. That sentence is what the
-workspace plugin `ola-skillcue` recognizes for designer, app-designer and sound
+workspace plugin `ola-skillcue` recognizes for designer, app-designer, sound and ai
 (`web/test/commands.test.ts` checks it against the plugin). A skill word is a request, not a
 command: with nothing after it nothing is sent and the text stays, and while a run works it waits
 like any other request. The list is `SKILLS` in `web/src/lib/commands.ts`.
@@ -3054,6 +3055,52 @@ frame stopped the first. A cookie set from script for all of ola-app.cx reaches 
 pages in the browser (not their servers); ola-app.cx on the Public Suffix List would close that. No
 WebSockets. The app's own sign-in is the app's (Ola does not know its users). Each project's servers
 share its four exec lanes with its files.
+
+## AI in pages Ola builds (2026-12-09)
+
+Bart: "add commands for ... AI features". A page or app Ola builds can answer with AI (a chatbot, a
+summarize button) without a key, a setup step or a question to him: the page posts to `ola/ai`, an
+address beside itself, and gets Ola's own model's answer. `/ai <request>` (web, Mac, iPhone) sends
+"Use Ola's ai skill. <request>"; asking for a chatbot or a summarize button in plain words works too
+(AGENTS.md names the skill in one line; `ola-skillcue` 2.6.0 loads it for the `/ai` sentence).
+
+The page's side (`skills/ai/SKILL.md`): `fetch('ola/ai', {method: 'POST', body: JSON.stringify({system?, prompt})})`
+or `{system?, messages: [{role, content}…]}`, answered `{text}`; an error is `{message}`, a sentence for the
+visitor, with 429 (a limit) or 503 (busy, `Retry-After: 30`).
+
+Where `ola/ai` answers (the app server, `frontdesk/pageai.mjs`):
+
+| Where the page is | Address | Counted as |
+|---|---|---|
+| Preview (Open, `/v/<grant>/…`) | `<origin>/v/<grant>/…/ola/ai` (same origin, allowed by the preview's CSP) | the project |
+| The project's own address (ola-app.cx) | `<slug>.ola-app.cx/…/ola/ai`, after the access cookie | the project |
+| Published (sites.ola.cx) | `sites.ola.cx/<name>/…/ola/ai`, a rewrite in the `ola-sites` vercel.json (`sites.mjs aiRewrites`) to `<OLA_FD_ORIGIN>/ola/ai/site/<name>`; answered only while the site is published | the site |
+
+The Mac and iPhone apps' own page views have no `ola/ai` (the skill's `ola/mac` says so). A page
+published from the test server is sent to the Studio's address, which does not know it (404).
+
+The call: the app server is the gateway caller `pages` (a `pages:<token>` line it adds to the gateway's
+tokens file at start, mode 600; ws.mjs keeps lines that are not a workspace's). The gateway lets that
+caller only `POST /v1/chat/completions` on `general` (Ola's own model on the Studio, never a hosted or
+outside one), no tools, `reasoning_effort: none`, `max_tokens` cut to 1,024, a body under 64 KiB, no
+notes, no backup. Page calls are their own line in the queue: one at a time, only when no request of a
+person is in flight or waiting (the model server answers one request at a time), at most 4 waiting and
+10 s of wait, then busy; and a person's request that arrives while a page call runs stops it (the page
+hears busy, the person is served at once). Settings `GATEWAY_PAGES_INFLIGHT`, `_QUEUED`, `_WAIT_MS`,
+`_MAX_TOKENS`, `_MAX_BODY_BYTES`.
+
+Limits, defaults in `LIMITS` in `frontdesk/pageai.mjs` (the three counts can be set with
+`OLA_FD_PAGE_AI_PER_PAGE_DAY`, `_PER_ADDRESS_MINUTE`, `_PER_ADDRESS_DAY`): 300 answers a page a day,
+6 a minute and 60 a day for one visitor address, 12,000 characters in, 24 messages, 800 tokens out,
+2 minutes. Only counts are kept (`page_ai_counts`: day, `page:<slug or site>` or `ip:<keyed hash>`, n),
+never what was asked or answered; a refused or failed call is not counted against the page.
+With the TLS front's site-wide passcode on (`OLA_TLS_GATE=1`, off on the Studio and the mini) these
+calls would be refused without it: the gate lets only GET and HEAD under `/v/` through.
+
+Checks: `gateway/test.mjs` "pages" (caps, one at a time, a person first, a person stops a page call,
+busy after the wait), `frontdesk/test/pageai.test.mjs`, and `frontdesk/check.mjs` "AI in pages Ola
+builds" (a page in the preview and on its own address gets an answer, the day's cap and the length
+cap refuse in the page's words).
 
 ## Publish: pages on the public web (2026-11-19, OLA-209)
 

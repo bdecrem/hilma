@@ -33,6 +33,7 @@ import { minLength } from './passwords.mjs'
 import { makeWorkspaces } from './workspaces.mjs'
 import { kindOf, makeViews } from './views.mjs'
 import { appDomainConfig, makeAppDomain, slugOfHost } from './appdomain.mjs'
+import { isAiPath, makePageAi, pageAiLimits, pagesToken } from './pageai.mjs'
 import { NAMES_CLAUDE, claudeConfig, makeClaude } from './claude.mjs'
 import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
@@ -125,6 +126,10 @@ export function config(env = process.env) {
     // Web search and downloads: the grants file the gateway reads (GATEWAY_WEB_FILE there), and
     // the provider's name for the line under the approval ("The words of the search go to …").
     webFile: env.OLA_FD_WEB_FILE ?? path.join(WS_HOME, 'gateway-web'),
+    // AI in pages Ola builds (pageai.mjs): the gateway's tokens file, where the app server keeps its
+    // caller `pages` (ws.mjs keeps the entry).
+    pagesTokensFile: env.OLA_FD_PAGES_TOKENS_FILE ?? path.join(WS_HOME, 'gateway-tokens'),
+    pageAiLimits: pageAiLimits(env),
     searchProvider: env.OLA_FD_SEARCH_PROVIDER ?? 'Brave Search',
     searchProviderFixed: env.OLA_FD_SEARCH_PROVIDER !== undefined,
     // Fallback to a hosted open model (hosted.mjs): the gateway's hosted grants file, the ceiling.
@@ -484,9 +489,16 @@ export function makeFrontDesk(cfg = config()) {
 
   // A grant answers only the addresses it knows (OLA-96): the one that opened it, and one that
   // brings the opener's own session cookie.
+  // AI in pages Ola builds: one address beside every page (README "AI in pages Ola builds").
+  const pageAi = makePageAi({ db, gateway: cfg.claude.gateway, tokensFile: cfg.pagesTokensFile, hashKey: keys.names, limits: cfg.pageAiLimits, log })
+  try {
+    pagesToken(cfg.pagesTokensFile)
+  } catch (e) {
+    log(`page ai: the gateway's tokens file could not be written (${e?.code ?? 'error'})`)
+  }
   const views = makeViews({ cfg, db, keys, auth, membership, workspaces, clientOf, sessionIdOf: (req) => auth.session(req)?.id ?? null })
   // Apps with their own address (OLA-576): with the apps' domain set, Open on a page goes there.
-  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log }) : null
+  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log, pageAi }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const second = makeSecond({ db, sc: cfg.second, cc: cfg.claude, runner: hosted.runner, log })
@@ -1716,6 +1728,21 @@ export function makeFrontDesk(cfg = config()) {
     if (req.headers.host !== originHost) return json(res, 421, { error: 'wrong_host' })
     const url = new URL(req.url ?? '/', cfg.origin)
     const p = url.pathname
+    // A page's AI address (pageai.mjs), before the origin rule below: the page's origin is opaque (the
+    // preview) or another site (sites.ola.cx, passed on by its host), and the call is not a sign-in.
+    if (isAiPath(p) && p.startsWith('/v/')) {
+      const slug = views.aiSlug(req, p)
+      if (!slug) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
+      return pageAi.handle(req, res, { key: slug, address: clientOf(req) })
+    }
+    const aiSite = /^\/ola\/ai\/site\/([a-z0-9][a-z0-9-]{0,62})\/?$/.exec(p)
+    if (aiSite) {
+      if (!sites.status(aiSite[1])) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
+      // The visitor's address as the site's host passed it on (its first X-Forwarded-For); the per-page
+      // day cap holds whatever a caller writes there.
+      const fwd = String(req.headers['x-forwarded-for'] ?? '').split(',')[0].trim()
+      return pageAi.handle(req, res, { key: aiSite[1], address: fwd ? addressKey(fwd) : clientOf(req) })
+    }
     const api = p.startsWith('/api/') || p.startsWith('/oc/')
     const site = req.headers['sec-fetch-site']
     if (api && site && site !== 'same-origin' && site !== 'none') return json(res, 403, { error: 'cross_site' })

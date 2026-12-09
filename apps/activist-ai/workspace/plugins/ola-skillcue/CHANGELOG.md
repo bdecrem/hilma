@@ -63,3 +63,5 @@
   here, as a rule in front of a request that asks for one (like `schedule`), word for word abilities.json's. A page or form
   that sends something, "make the text bigger", "text everyone the link" get none. Tests: skillcue.test.mjs 17 of 17
   (1 new), opencode.check.mjs 11 of 11.
+- 2.6.0 (2026-12-09): the `ai` skill (AI in pages Ola builds) is put in front of a request that names it ("Use Ola's
+  ai skill. …", what `/ai` sends), as the design and sound skills are. Tests: skillcue.test.mjs.

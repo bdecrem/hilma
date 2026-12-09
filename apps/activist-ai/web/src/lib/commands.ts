@@ -32,6 +32,7 @@ export const SKILLS: { word: string; skill: string; label: string; command?: tru
   { word: 'report', skill: 'report', label: 'Report' },
   { word: 'quotes', skill: 'batch-quotes', label: 'Quotes from many documents' },
   { word: 'publish', skill: 'publish', label: 'Publish' },
+  { word: 'ai', skill: 'ai', label: 'AI in a page' },
 ]
 
 /** The request a skill word sends: the skill named in the sentence the workspace recognizes, then the person's words. */
