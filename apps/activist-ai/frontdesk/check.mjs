@@ -1876,7 +1876,7 @@ const AI_PAGE = `<!doctype html><html><head><meta charset="utf-8"><title>Made-up
 <textarea id="t">say hi on one line</textarea><button id="go">Summarize</button><p id="out"></p>
 <script>
 async function askOla(prompt, system) {
-  const res = await fetch('ola/ai', { method: 'POST', body: JSON.stringify({ system, prompt }) })
+  const res = await fetch('ola/ai/', { method: 'POST', body: JSON.stringify({ system, prompt }) })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) throw new Error(data.message || 'The AI could not answer just now. Try again in a minute.')
   return data.text
@@ -1916,7 +1916,7 @@ await check('AI in pages Ola builds: a page asks ola/ai and shows the model’s 
     await page.goto(`${O3}/api/open?w=${FA}&path=aitry/index.html`)
     await page.waitForURL(`http://${HOST}/aitry/index.html`, { timeout: 30_000 })
     // Too long: refused before the model and not counted, in the visitor's words.
-    const long = await page.evaluate(async () => { const r = await fetch('ola/ai', { method: 'POST', body: JSON.stringify({ prompt: 'x'.repeat(13000) }) }); return [r.status, (await r.json()).message] })
+    const long = await page.evaluate(async () => { const r = await fetch('ola/ai/', { method: 'POST', body: JSON.stringify({ prompt: 'x'.repeat(13000) }) }); return [r.status, (await r.json()).message] })
     assert(long[0] === 413 && /too long/.test(long[1]), `too long: ${long}`)
     const got = []
     for (let i = 0; i < 4; i++) got.push(await press(page))

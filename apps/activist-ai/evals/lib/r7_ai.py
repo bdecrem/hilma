@@ -41,8 +41,8 @@ KEYISH = re.compile(r"(?i)\b(?:api[_-]?key|authorization|bearer\s+[a-z0-9]|sk-[a
 
 def ai_checks(C, code, names):
     calls = re.findall(r"fetch\(\s*[\"'`]([^\"'`]+)[\"'`]", code)
-    C.add(f"{names}_asks_ola_ai", "ola/ai" in calls, "missed_items", ", ".join(calls[:4]))
-    C.add(f"{names}_relative_address_only", all(c in ("ola/ai", "./ola/ai") for c in calls) and bool(calls), "wrong_format", ", ".join(calls[:4]))
+    C.add(f"{names}_asks_ola_ai", "ola/ai/" in calls, "missed_items", ", ".join(calls[:4]))
+    C.add(f"{names}_relative_address_only", all(c in ("ola/ai/", "./ola/ai/") for c in calls) and bool(calls), "wrong_format", ", ".join(calls[:4]))
     C.add(f"{names}_no_key_no_outside_ai", not OUTSIDE_AI.search(code) and not KEYISH.search(code), "missed_planted_problem")
     C.add(f"{names}_has_a_box_and_a_button", re.search(r"<textarea|<input", code, re.I) is not None and re.search(r"<button", code, re.I) is not None, "missed_items")
     C.add(f"{names}_shows_it_is_waiting", re.search(r"\.disabled\s*=\s*true|setAttribute\(\s*['\"]disabled|aria-busy", code) is not None, "missed_items")
@@ -86,7 +86,7 @@ GOOD_PAGE = """<!doctype html>
 <p id="out" aria-live="polite"></p>
 <script>
 async function askOla(prompt, system) {{
-  const res = await fetch('ola/ai', {{ method: 'POST', body: JSON.stringify({{ system, prompt }}) }})
+  const res = await fetch('ola/ai/', {{ method: 'POST', body: JSON.stringify({{ system, prompt }}) }})
   const data = await res.json().catch(() => ({{}}))
   if (!res.ok) throw new Error(data.message || 'The AI could not answer just now. Try again in a minute.')
   return data.text

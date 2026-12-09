@@ -20,7 +20,7 @@ def case(name, ok, detail=""):
 m = re.search(r"```js\n(async function askOla.*?)```", text, re.S)
 case("the function is in SKILL.md", m)
 fn = m.group(1) if m else ""
-case("it calls the relative address ola/ai and nothing else", re.findall(r"fetch\('([^']*)'", fn) == ["ola/ai"])
+case("it calls the relative address ola/ai/ and nothing else", re.findall(r"fetch\('([^']*)'", fn) == ["ola/ai/"])
 case("no content type header (a simple request, no preflight)", "headers" not in fn)
 case("no key, token or outside AI address", not re.search(r"(?i)authorization|api[_-]?key|bearer|https?://", fn))
 case("the answer is shown as text, never as markup", "textContent" in text and "never `innerHTML`" in text)
@@ -46,7 +46,7 @@ console.log(JSON.stringify({ out, seen }))
         case("an answer comes back as text", got["out"][0] == "A plain summary.")
         case("busy and limit come back as the visitor's sentence", got["out"][1].startswith("ERR The AI is busy") and "limit" in got["out"][2])
         case("an unreadable failure still gives a sentence", got["out"][3].startswith("ERR The AI could not answer"))
-        case("POST with a string body and no headers", all(s[0] == "ola/ai" and s[1] == "POST" and s[2] == "string" and s[3] is None for s in got["seen"]))
+        case("POST with a string body and no headers", all(s[0] == "ola/ai/" and s[1] == "POST" and s[2] == "string" and s[3] is None for s in got["seen"]))
 else:
     print("note  ai: no node here; the function's text was checked only")
 

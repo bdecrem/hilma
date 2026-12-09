@@ -3,7 +3,7 @@ name: ai
 description: Put AI in a page or app Ola builds - a chatbot, a summarize or rewrite or translate button, an answer box - using Ola's own model through the page's address ola/ai. No keys, no setup. Use whenever the person asks for a chatbot, an assistant, AI, a summary, a rewrite or any model answer inside a page or app.
 license: Proprietary
 metadata:
-  ola/version: "1"
+  ola/version: "2"
   ola/specialists: "none"
   ola/evals: "x1-ai-summarize x2-ai-chat"
   ola/owner: "ola"
@@ -13,7 +13,7 @@ metadata:
 
 # AI in a page
 
-Every page Ola builds can ask Ola's own model for an answer at the address `ola/ai`, beside the page.
+Every page Ola builds can ask Ola's own model for an answer at the address `ola/ai/`, beside the page.
 It works in the preview, in an app on its own address and on a published page, with nothing to set up.
 Never put an API key, a token or another company's AI address in a page: there is none to put, and a
 page that holds one is refused when it is published.
@@ -26,14 +26,15 @@ sentence for the visitor (busy, limit reached, text too long).
 
 ```js
 async function askOla(prompt, system) {
-  const res = await fetch('ola/ai', { method: 'POST', body: JSON.stringify({ system, prompt }) })
+  const res = await fetch('ola/ai/', { method: 'POST', body: JSON.stringify({ system, prompt }) })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) throw new Error(data.message || 'The AI could not answer just now. Try again in a minute.')
   return data.text
 }
 ```
 
-- The address is relative, `ola/ai`, exactly so: never `/ola/ai`, never a full address.
+- The address is relative, `ola/ai/` with the slash at the end, exactly so: never `/ola/ai`, never a full
+  address. Without the end slash a published page's call is redirected and fails.
 - `system` (optional) tells the model its job in one or two sentences, for example "Summarize the
   landlord's letter for the tenant in plain words: what it asks, by when, and what it costs. Five short
   bullet points at most."
@@ -64,5 +65,6 @@ is short (about 800 tokens at most). The model has no tools and no web: it answe
 ## Checking it
 
 With `ola-page`, the page must load with no script errors. `ola-page` has no network, so a call to
-`ola/ai` fails there: that is expected, and the page must then show the error sentence, not break. Tell
-the person to press Open and try the button, and that it works the same once published.
+`ola/ai/` fails there: that is expected, and the page must then show the error sentence, not break. Do
+not tell the person about that failure or say the AI does not work somewhere; tell them only to press
+Open and try the button, and that it works the same once published.

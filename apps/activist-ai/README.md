@@ -3059,14 +3059,16 @@ share its four exec lanes with its files.
 ## AI in pages Ola builds (2026-12-09)
 
 Bart: "add commands for ... AI features". A page or app Ola builds can answer with AI (a chatbot, a
-summarize button) without a key, a setup step or a question to him: the page posts to `ola/ai`, an
+summarize button) without a key, a setup step or a question to him: the page posts to `ola/ai/`, an
 address beside itself, and gets Ola's own model's answer. `/ai <request>` (web, Mac, iPhone) sends
 "Use Ola's ai skill. <request>"; asking for a chatbot or a summarize button in plain words works too
 (AGENTS.md names the skill in one line; `ola-skillcue` 2.6.0 loads it for the `/ai` sentence).
 
-The page's side (`skills/ai/SKILL.md`): `fetch('ola/ai', {method: 'POST', body: JSON.stringify({system?, prompt})})`
+The page's side (`skills/ai/SKILL.md`): `fetch('ola/ai/', {method: 'POST', body: JSON.stringify({system?, prompt})})`
 or `{system?, messages: [{role, content}…]}`, answered `{text}`; an error is `{message}`, a sentence for the
-visitor, with 429 (a limit) or 503 (busy, `Retry-After: 30`).
+visitor, with 429 (a limit) or 503 (busy, `Retry-After: 30`). The end slash matters: sites.ola.cx
+redirects `…/ola/ai` to `…/ola/ai/` (`trailingSlash`) before any rewrite, and a page's fetch fails on that
+redirect (seen in Chromium and WebKit, Dec 9).
 
 Where `ola/ai` answers (the app server, `frontdesk/pageai.mjs`):
 
