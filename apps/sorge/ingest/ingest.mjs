@@ -104,6 +104,7 @@ function htmlPages(file, e) {
   s = s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
     .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–')
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&sect;/g, '§').replace(/&pound;/g, '£')
   if (e.selector_start) { const i = s.indexOf(e.selector_start); if (i < 0) throw new Error('start marker not found'); s = s.slice(i) }
   if (e.selector_end) { const i = s.indexOf(e.selector_end); if (i > 0) s = s.slice(0, i) }
   const paras = s.split(/\n\s*\n/).map(x => x.replace(/[ \t]+/g, ' ').trim()).filter(Boolean)
