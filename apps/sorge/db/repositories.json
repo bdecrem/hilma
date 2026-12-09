@@ -190,9 +190,9 @@
     "notes": "Every public statement, news conference, interview and speech, one page each.",
     "description": "The official record of what the President said and released in public: news conferences, speeches, interviews, statements, joint declarations. The Bush Library has every item as a text page.",
     "relevant": "Bush's public words on Germany, NATO and the Soviet summits, November 1989 to October 1990: the four principles in Brussels, Camp David with Kohl, the Washington summit, the London Declaration, the statement on German membership in NATO, the address to the German people.",
-    "holding": "",
-    "missing": "",
-    "completeness": "",
+    "holding": "78 items of 7 November 1989 to 3 October 1990: 15 news conferences, 21 remarks, 17 statements, 7 interviews, 7 exchanges with reporters, joint statements and declarations, toasts and messages. Among them the four principles at NATO in Brussels (4 December 1989), Camp David with Kohl, the Washington summit with Gorbachev, the London Declaration, the statement on German membership in NATO (16 July 1990), the message transmitting the Two Plus Four treaty to the Senate, the address to the German people (2 October 1990). The remarks of 9 November 1989 are held from the National Security Archive.",
+    "missing": "The other items of those months, on other subjects. General news conferences in which Germany comes up only in passing.",
+    "completeness": "The items on Germany, NATO and the summits, and the news conferences and interviews with several questions on Germany.",
     "last_checked": "2026-12-09"
   },
   {
@@ -204,9 +204,9 @@
     "notes": "Verbatim transcripts of the freely elected Volkskammer, April to October 1990. In German.",
     "description": "The last parliament of the GDR, elected on 18 March 1990, sat 38 times between 5 April and 2 October 1990. The Bundestag publishes the verbatim transcript of every session. In German.",
     "relevant": "The de Maizière government's program, the State Treaty on monetary union, the declaration on Poland's western border, accession under Article 23, the Unification Treaty and the Two Plus Four treaty.",
-    "holding": "",
+    "holding": "All 38 sessions, 5 April to 2 October 1990, 1,875 pages: among them de Maizière's government declaration (19 April), the State Treaty and the declaration on the Polish border (21 June), the vote to accede on 3 October (22-23 August), the Unification Treaty and the Two Plus Four treaty (20 September). In German.",
     "missing": "The Volkskammer's printed papers (bills, committee reports) are not online; the Bundestag's parliamentary archive sends them on request.",
-    "completeness": "",
+    "completeness": "Complete for the transcripts.",
     "last_checked": "2026-12-09"
   },
   {
@@ -218,9 +218,9 @@
     "notes": "The Stasi's reports to the SED leadership, annotated, by year. In German.",
     "description": "An annotated edition of the reports the Stasi's central evaluation group (ZAIG) sent to the SED leadership, with archive signatures and distribution lists. The edition ends with 1989. In German.",
     "relevant": "The reports of November and December 1989: the opening of the border, the opposition, the occupation of the Stasi's own offices.",
-    "holding": "",
+    "holding": "The 25 reports of November and December 1989, as the edition gives them with archive signature and distribution list. In German.",
     "missing": "Nothing after 1989: the edition stops there.",
-    "completeness": "",
+    "completeness": "Complete for November and December 1989.",
     "last_checked": "2026-12-09"
   },
   {
@@ -232,9 +232,9 @@
     "notes": "A chronicle of the Berlin Wall with transcribed documents by month. In German.",
     "description": "A chronicle of the Berlin Wall from 1961 to 1990, with documents transcribed or scanned for each month: SED Politburo and Central Committee papers, government statements, speeches. In German.",
     "relevant": "The documents of November 1989 to October 1990: the Politburo and the Council of Ministers in November 1989, Krenz to Gorbachev, Modrow's plan for unity, the Round Table.",
-    "holding": "",
-    "missing": "",
-    "completeness": "",
+    "holding": "61 records of November 1989 to October 1990: SED Politburo and Central Committee papers, the Council of Ministers, Krenz's telegram to Gorbachev of 10 November 1989, Modrow's plan \"Für Deutschland, einig Vaterland\", the Round Table, government statements and speeches. In German.",
+    "missing": "Press clippings and the chronicle's own narrative chapters.",
+    "completeness": "The records of those months.",
     "last_checked": "2026-12-09"
   },
   {
@@ -246,9 +246,9 @@
     "notes": "Source texts in English and German, many abridged.",
     "description": "A collection of source texts and images on German history, with English translations, by the German Historical Institute in Washington. Many texts are excerpts.",
     "relevant": "The chapters on the peaceful revolution and on unification: the treaties, Kohl's Ten-Point Plan, government declarations, Powell's record of the Chequers seminar.",
-    "holding": "",
+    "holding": "31 texts of August 1989 to November 1990 in English: the State Treaty and the Unification Treaty (abridged), government statements, speeches, party programs, resolutions, interviews and newspaper reports, Powell's record of the Chequers seminar (excerpts).",
     "missing": "Most treaty texts are abridged; the full texts are in the Bundesgesetzblatt of 1990.",
-    "completeness": "",
+    "completeness": "The text items of the chapters on the peaceful revolution and on unification.",
     "last_checked": "2026-12-09"
   },
   {
@@ -260,9 +260,9 @@
     "notes": "Communiqués, declarations and the Secretary General's speeches; the declassified verbatim record of the London summit.",
     "description": "NATO's own public record: the Council's communiqués and declarations, the Secretary General's speeches, and the few Council records it has declassified for these years.",
     "relevant": "The Brussels communiqué of December 1989, Turnberry (June 1990), the London Declaration (July 1990), Manfred Wörner's speeches on German unity, and the verbatim record of the London summit, where Bush, Kohl, Thatcher and Mitterrand speak in closed session.",
-    "holding": "",
+    "holding": "18 texts of 14 December 1989 to 3 October 1990: the Brussels communiqué, the Nuclear Planning Group and Defence Planning Committee communiqués of May 1990 (the first in French), the Turnberry communiqué and Message from Turnberry, the London Declaration, ten speeches by Wörner (Hamburg on German unity, Bremen, Moscow, the Council on unification day), and the verbatim record of the London summit in two parts (89 pages).",
     "missing": "The Council's minutes for 1989-90 are not declassified, apart from the London summit.",
-    "completeness": "",
+    "completeness": "Everything on nato.int for these months, and the one declassified Council record.",
     "last_checked": "2026-12-09"
   },
   {
@@ -274,9 +274,9 @@
     "notes": "The verbatim record of both Houses, 1803-2005.",
     "description": "The verbatim record of debates, statements and questions in the House of Commons and the House of Lords.",
     "relevant": "Thatcher's statements to the Commons after European Councils, the Lords debate on unification of January 1990, Hurd on Two Plus Four, the debate on the Foreign Affairs Committee's report on German unification.",
-    "holding": "",
-    "missing": "",
-    "completeness": "",
+    "holding": "41 items of 13 November 1989 to 31 October 1990: 11 debates (the Lords on unification, 17 January 1990; East-West relations, 22 February 1990), 7 statements (Thatcher on Strasbourg and the Dublin Councils, her Moscow visit, Houston), 21 sets of oral answers and 2 written answers on Germany, Berlin, the GDR, Two Plus Four and the border, among them the Commons debate on German unification of 19 October 1990.",
+    "missing": "Written answers of passing interest.",
+    "completeness": "The debates, statements and oral answers on Germany of those months.",
     "last_checked": "2026-12-09"
   },
   {
@@ -288,7 +288,7 @@
     "notes": "Transcripts of seminars where the people involved discuss events of British history.",
     "description": "The Institute of Contemporary British History's witness seminars bring together those who took part in an event to discuss it on the record; the transcripts are published.",
     "relevant": "Anglo-German Relations and German Reunification (held 18 October 2000): the British ambassadors in Bonn, Moscow, NATO and East Berlin, the head of the Foreign Office, and Markus Meckel, the GDR's last foreign minister.",
-    "holding": "",
+    "holding": "The transcript of the seminar Anglo-German Relations and German Reunification (held 18 October 2000), 60 pages.",
     "missing": "",
     "completeness": "The one seminar on unification.",
     "last_checked": "2026-12-09"
@@ -302,7 +302,7 @@
     "notes": "Museum of the Western Allies in Berlin; publishes seminar transcripts.",
     "description": "The museum of the Western Allies in Berlin. It published the transcript of the Windsor Park seminar of 2009 on the British in Berlin.",
     "relevant": "Berlin: The British Perspective 1945-1990 (held 1-2 September 2009), with Mallaby, Charles Powell, Pauline Neville-Jones and Colin Munro on Thatcher and the fall of the Wall.",
-    "holding": "",
+    "holding": "The transcript of the Windsor Park seminar, Berlin: The British Perspective 1945-1990 (held 1-2 September 2009), 120 pages.",
     "missing": "",
     "completeness": "The one seminar.",
     "last_checked": "2026-12-09"

@@ -70,11 +70,11 @@ Two kinds of things, plus where they come from:
   filter on the documents once there is more than one kind; the reader shows it under ADDED. `db/init.mjs` adds the
   two columns to an older database and takes the existing offline rows' values from `offline-materials.json`.
 - **Repositories**: `repositories` (id, name, holder, url, access, notes, and the Sources view's description, relevant,
-  holding, missing, completeness, last_checked): eleven archives and collections.
+  holding, missing, completeness, last_checked): twenty-two archives and collections (eleven more since the sixth batch).
 
 `db/init.mjs` creates all of it and is safe to run any number of times; the server runs it at every start. It
 refreshes the repositories from `db/repositories.json` and adds the entries of `db/offline-materials.json` whose id
-is new (a status changed in the database is kept). Seeded: the eleven repositories, the three Hoover boxes worth a
+is new (a status changed in the database is kept). Seeded: the repositories, the three Hoover boxes worth a
 visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`, asked for by Bart) and the Bush
 Library folders and Baker papers listed as not online. Documents come in through `ingest/`.
 
@@ -132,7 +132,14 @@ folders, about 16,000 pages, run on the mini one folder at a time with the downl
 because the mini's disk is small). Fourth batch: `bush-foia-batch4.json` (the November 1990 trip book, the CFE files,
 the CSCE Paris books, Rice's subject files; about 10,000 pages, same way). Fifth batch (2026-12-09):
 `nsarchive-foreign.json`, the Soviet, British and West German records of 1989-90 in the same six National Security
-Archive books (`build-nsarchive.py --foreign` for the three new ones, the 2009 books from their pages).
+Archive books (`build-nsarchive.py --foreign` for the three new ones, the 2009 books from their pages). Sixth batch
+(2026-12-09, the Leads Bart approved: "the new Leads for sources are approved - please add all those to the library"),
+scouted first in `~/sorge-scout/` on the iMac (one report per source): `ifz-editions.json` (`build-ifz.py`: the West
+German editions cut by page from the four free books, `file_key` + `file_pages`), `soviet.json`, `public-papers.json`
+(`build-public-papers.py`), `east-german.json` and `ddr-im-blick.json` (`build-east-german.py` writes both as one; the
+Stasi reports are split off and run with `--pause 30`, the crawl delay that site asks), `nato.json` and `british.json`
+(`build-nato-british.py`). German and Russian scans are read with an entry's `ocr_lang` (`deu`, `rus`), whose models
+are in `~/sorge/tessdata/` on the mini (tessdata_fast files, eng copied in).
 
 Bush Library PDFs are fetched through the library's own viewer on bush41library.gov; catalog.archives.gov asks
 robots not to read it. Each repository has a dated note in `sources/` on what was fetched, how, under what terms,
@@ -142,11 +149,12 @@ To add documents: write or build a manifest, commit it, pull on the mini, run `i
 `launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
 every five minutes).
 
-## Holdings (2026-12-09, after the fifth batch)
+## Holdings (2026-12-09, after the sixth batch)
 
-705 documents, 37,648 pages, every one with its text (454 with some or all pages read by OCR), 15 GB of PDFs.
-560 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
-hand).
+1,425 documents, 43,557 pages, every one with its text (509 with some or all pages read by OCR), about 15 GB of PDFs.
+1,280 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
+hand). Since the sixth batch the library holds German and Russian texts as they are: the language is in each
+document's notes.
 
 | Repository | Type | Documents | Pages |
 |---|---|---:|---:|
@@ -163,13 +171,26 @@ hand).
 | National Security Archive, Soviet, British and West German records | record of conversation 7, diary 3, notes 3, memcon 2, telcon 2, memo 2, transcript 2, cable, draft, untyped 15 | 38 | 331 |
 | Miller Center | oral history | 8 | 638 |
 | ADST | oral history | 14 | 1,935 |
+| IfZ editions (AAPD 1989, 1990; Die Einheit; Diplomatie für die deutsche Einheit), German | memo 147, cable 122, record of conversation 114, letter, telcon, untyped 20 | 416 | 2,340 |
+| National Security Archive, Chernyaev's diaries 1989 and 1990 (English) and four Soviet records of 1989 (Russian) | diary 2, record of conversation 3, telcon | 6 | 154 |
+| Gorbachev Foundation, Russian | Politburo notes 3, preface | 4 | 24 |
+| Public Papers of President Bush | remarks 21, statement 17, news conference 15, interview 7, exchange with reporters 7, other 11 | 78 | 303 |
+| Volkskammer, 10th term, German | transcript | 38 | 1,875 |
+| Chronik der Mauer, German | records of Nov 1989-Oct 1990 | 61 | 225 |
+| Stasi reports (DDR im Blick), German | report | 25 | 75 |
+| GHDI, English | treaty 2, government statement 3, speech 4, other 22 | 31 | 113 |
+| NATO | speech 10, communiqué 4, declaration 2, verbatim record 2 | 18 | 152 |
+| Hansard | oral answers 21, debate 11, statement 7, written answers 2 | 41 | 468 |
+| ICBH and Windsor Park witness seminars | witness seminar | 2 | 180 |
 
 The chronological files are the NSC's whole European traffic; about 7% of their subject lines concern Germany
 (`sources/bush-library.md`, "Third batch"); of Rice's subject files about 8% of pages (most of her Germany
 folders were already in from FOIA 2001-1166-F).
 
 Documents dated 1989 to April 1991, most from November 1989 to December 1990; oral histories recorded
-1997-2011. Twenty-two materials not online: Zelikow-Rice boxes 1-3 at Hoover (Bart), thirteen groups of Bush Library
+1997-2011, witness seminars 2000 and 2009. Thirty-four materials not online: twelve documents the held papers cite
+that are withheld or unreleased (State cables such as STATE 068751 and USBERLIN 00789, NSC papers on the Bush
+Library's withdrawal sheets), and Zelikow-Rice boxes 1-3 at Hoover (Bart), thirteen groups of Bush Library
 folders marked On Site (among them FOIA 2009-0788-F, 1,269 Germany folders, and Hutchings' Germany files), six boxes
 and series of the Baker papers at Princeton.
 
@@ -179,7 +200,10 @@ scripted reads of the State Department and CIA reading rooms (robots.txt refuses
 for the CIA's "Collapse of Communism" collection), FRUS (the 1989-92 Germany volume is not published), Princeton's
 finding aids (challenge page, again on 2026-12-09, so no digitized Baker folder; Digital PUL has no Baker
 collection), the Wilson Center Digital Archive (its address did not resolve on 2026-12-08 or 2026-12-09), four
-off-subject items in Bart's CIA set.
+off-subject items in Bart's CIA set. From the sixth batch: www.margaretthatcher.org (challenge page; its ten No. 10
+records stay on the Leads page), the Archive of European Integration (rejected our request for Baker's Berlin
+speech, which stays on Leads), stasi-mediathek.de and the Bundesarchiv catalogue (refused), the Chancellery edition
+Deutsche Einheit and the Galkin/Chernyaev volume (print only), the AAPD documents on other subjects.
 
 Next: the Bush Library's online folders on Germany and Europe for 1989-90 have now been taken as far as the 34
 finding aids read show them; what is left there is on site. The Wilson Center Digital Archive, once its address
