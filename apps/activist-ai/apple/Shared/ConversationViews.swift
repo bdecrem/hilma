@@ -1079,7 +1079,7 @@ struct ConnectionBar: View {
     case .lost(let since, _):
       bar(icon: "wifi.exclamationmark") {
         TimelineView(.periodic(from: .now, by: 5)) { ctx in
-          (Text("The machine is not answering. ").font(OlaFont.sans(Metrics.ui, .semibold))
+          (Text(store.config?.account == true ? "Ola is not answering. " : store.config?.viaMac == true ? "Your Mac is not answering. " : "The machine is not answering. ").font(OlaFont.sans(Metrics.ui, .semibold))
            + Text("\(store.config?.account == true ? "Is this device online?" : "Is it on, and is this device on Tailscale?") Trying again (\(waited(ctx.date.timeIntervalSince(since)))).").font(OlaFont.sans(Metrics.ui)))
             .monospacedDigit().lineLimit(2)
         }

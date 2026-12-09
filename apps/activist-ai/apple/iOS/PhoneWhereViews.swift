@@ -93,6 +93,9 @@ final class PhoneWhereState {
       signedInName = AccountKeeper.name
       setup = nil
       use(.machine, store: store)
+      // The person's projects for the list (and "+" for an admin): until Dec 8 only a launch asked,
+      // so a phone just signed in showed "No sessions yet" over a project that was there.
+      await refreshCloud(store: store)
       // An admin's Ola sign-in also brings the Voice Chat tab (OLA-151).
       Task { await AdminState.shared.refresh() }
       return true
@@ -431,10 +434,9 @@ struct PhoneStart: View {
       VStack(alignment: .leading, spacing: 16) {
         Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
         Text("Ola").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink)
-        Text("Choose where Ola works for this phone. You can change it later in Settings.")
-          .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
-        StartChoice(title: "Pair with your Mac", detail: "Your phone shows what Ola on your Mac is doing, including work on the Mac itself.", symbol: "laptopcomputer") { picked = .mac }
-        StartChoice(title: "Sign in to Ola", detail: "Your phone works in your Ola projects, the same sessions as the website, even when your Mac is off.", symbol: "cloud") { picked = .machine }
+        // An Ola account is all the phone needs; the Mac is the other way in.
+        StartChoice(title: "Sign in to Ola", detail: "Your Ola projects, the same as on the website. No Mac needed.", symbol: "cloud") { picked = .machine }
+        StartChoice(title: "Pair with your Mac", detail: "What Ola on your Mac is doing, including work on the Mac itself.", symbol: "laptopcomputer") { picked = .mac }
       }
       .padding(24)
     }
@@ -492,8 +494,9 @@ struct MachineSignIn: View {
       VStack(alignment: .leading, spacing: 16) {
         Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
         Text("Sign in to Ola").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink).fixedSize(horizontal: false, vertical: true)
-        Text(reason ?? "Your phone works in your Ola projects, the same sessions as the website, even when your Mac is off. Use your Ola name and password.")
-          .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        if let reason {
+          Text(reason).font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        }
         VStack(spacing: 10) {
           TextField("Name", text: $name).textContentType(.username).textInputAutocapitalization(.never).autocorrectionDisabled()
             .font(OlaFont.sans(Metrics.ui + 1)).field().focused($field, equals: 0).submitLabel(.next).onSubmit { field = 1 }
@@ -618,6 +621,16 @@ struct PhoneNewSessionSheet: View {
 
   func ready(_ r: Runtime) -> Bool { place.fixture ? !ProcessInfo.processInfo.arguments.contains("-OlaNotPaired") || r == .cloud : PhoneWhere.ready(PhoneMode(r)) }
 
+  /// The Mac is paired but does not answer now (asleep, off, away).
+  var macAway: Bool {
+    guard let s = place.store(.local, store) else { return false }
+    if case .lost = s.connection { return true }
+    return false
+  }
+
+  /// The tick: the last choice, but the cloud while the Mac does not answer and the cloud is set up.
+  var preferred: Runtime { place.defaultRuntime == .local && macAway && ready(.cloud) ? .cloud : place.defaultRuntime }
+
   func row(_ r: Runtime) -> some View {
     let ok = ready(r)
     return Button {
@@ -630,17 +643,17 @@ struct PhoneNewSessionSheet: View {
         Image(systemName: r.symbol).font(.title3).foregroundStyle(ok ? Ola.blue : Ola.ink3).frame(width: 30)
         VStack(alignment: .leading, spacing: 2) {
           Text(r.label).foregroundStyle(ok ? Ola.ink : Ola.ink2)
-          Text(ok ? r.detail(phone: true) : r == .cloud ? "Not set up yet. Tap to sign in to Ola." : "Not set up yet. Tap to pair with your Mac.")
+          Text(ok ? (r == .local && macAway ? "Your Mac is not reachable now." : r.detail(phone: true)) : r == .cloud ? "Not set up yet. Tap to sign in to Ola." : "Not set up yet. Tap to pair with your Mac.")
             .font(.footnote).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
         }
         Spacer(minLength: 8)
-        if ok, r == place.defaultRuntime { Image(systemName: "checkmark").font(.body.weight(.semibold)).foregroundStyle(Ola.blue) }
+        if ok, r == preferred { Image(systemName: "checkmark").font(.body.weight(.semibold)).foregroundStyle(Ola.blue) }
       }
       .padding(.vertical, 4)
       .contentShape(Rectangle())
     }
     .buttonStyle(.plain)
-    .accessibilityAddTraits(r == place.defaultRuntime ? [.isSelected] : [])
+    .accessibilityAddTraits(r == preferred ? [.isSelected] : [])
   }
 }
 

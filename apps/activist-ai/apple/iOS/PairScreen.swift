@@ -2,8 +2,8 @@ import OlaKit
 import SwiftUI
 import VisionKit
 
-/// First run on the phone: pair with the Mac app. The phone then shows whatever the Mac app shows,
-/// through the Mac, and holds only the pairing secret.
+/// Pairing with the Mac app (the local runtime): the phone then shows what the Mac app shows, through
+/// the Mac, and holds only the pairing secret. The cloud needs no Mac (MachineSignIn).
 struct PairScreen: View {
   var store: OlaStore
   /// "Sign in to the Ola machine instead", on the first screen.
@@ -19,7 +19,7 @@ struct PairScreen: View {
       VStack(alignment: .leading, spacing: 16) {
         Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
         Text("Pair with your Mac").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink)
-        Text("Ola on your phone works through Ola on your Mac. On the Mac, open Ola, Settings, Phone, and choose Pair a Phone.")
+        Text("On the Mac, open Ola, Settings, Phone, and choose Pair a Phone.")
           .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
         Text("Your phone needs Tailscale, signed in to the same account as the Mac.")
           .font(OlaFont.sans(Metrics.ui, .medium)).foregroundStyle(Ola.ink).fixedSize(horizontal: false, vertical: true)
@@ -69,7 +69,7 @@ struct PairScreen: View {
       } catch OlaError.unauthorized {
         problem = "Your Mac did not accept this code. Pair again on the Mac."
       } catch {
-        problem = "Your Mac is not reachable. Ola on your phone works through the Mac app: is Ola open on the Mac, with Let my phone connect on, and is Tailscale on here?"
+        problem = "Your Mac is not reachable. Is Ola open on the Mac, with Let my phone connect on, and is Tailscale on here?"
       }
       busy = false
     }

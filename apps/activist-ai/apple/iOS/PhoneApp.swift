@@ -19,6 +19,15 @@ struct OlaPhoneApp: App {
     #endif
     // `-OlaFixture <name>`: made-up sessions, no network (for simulator screenshots).
     let args = ProcessInfo.processInfo.arguments
+    #if DEBUG
+    // A phone paired with a Mac that does not answer (asleep, off, off the network): OLA_DEAD_MAC=<host:port>
+    // in the environment (SIMCTL_CHILD_OLA_DEAD_MAC) keeps that pairing and puts the Mac on screen, as a
+    // phone paired before its Mac went away starts. Nothing at that address is ever reached.
+    if let dead = ProcessInfo.processInfo.environment["OLA_DEAD_MAC"], let url = URL(string: "http://\(dead)") {
+      try? Credentials.save(ServerConfig(url: url, password: PairingCode.normalize(PairingCode.newSecret()), viaMac: true, macName: "Test Mac"))
+      PhoneWhere.mode = .mac
+    }
+    #endif
     // `-OlaWhere mac|machine|none`: start in that place, as the Settings switch would leave it.
     if let i = args.firstIndex(of: "-OlaWhere"), i + 1 < args.count {
       PhoneWhere.mode = PhoneMode(rawValue: args[i + 1])
@@ -119,7 +128,8 @@ struct PhoneRoot: View {
 
   var body: some View {
     Group {
-      if store.connection == .notSetUp {
+      // Signed in to Ola is set up, with or without a project on screen yet (the list says which).
+      if store.connection == .notSetUp, !PhoneWhere.signedIn {
         PhoneStart(store: store)
       } else {
         PhoneShell(store: store, path: $path)
@@ -132,8 +142,7 @@ struct PhoneRoot: View {
     .onAppear {
       push.store = store
       Task { await push.refreshAllowed() }
-    }
-    // After pairing, once: may Ola notify? (Not at first launch.)
+    }    // After pairing, once: may Ola notify? (Not at first launch.)
     .onChange(of: store.connection) { _, c in
       if c == .open, store.config?.viaMac == true, !push.asked { askNotifications = true }
     }
@@ -158,6 +167,17 @@ struct PhoneRoot: View {
       // `-OlaAsk`: the conversation the hook started is on screen.
       if let id, ProcessInfo.processInfo.arguments.contains("-OlaAsk") { path = [id] }
     }
+    #if DEBUG
+    // `-OlaOpenProject <name>`: once the list has it, the cloud project opens as a tap on its row does.
+    .onChange(of: PhoneWhereState.shared.projects) { _, list in
+      let a = ProcessInfo.processInfo.arguments
+      guard !DebugHooks.projectOpened, let i = a.firstIndex(of: "-OlaOpenProject"), i + 1 < a.count,
+            let p = list.first(where: { $0.name == a[i + 1] || $0.slug == a[i + 1] }) else { return }
+      DebugHooks.projectOpened = true
+      PhoneWhereState.shared.openProject(p.slug, store: store)
+      path = [store.projectConversation ?? ""]
+    }
+    #endif
   }
 }
 
@@ -167,15 +187,18 @@ struct PhoneRoot: View {
 ///   -OlaSwitchAfter <s> <mode>   after s seconds, the Settings switch to mac or machine
 ///   -OlaPermissions lots|ask     once connected, "Lots of permissions" for the runtime on screen
 ///   -OlaNewSession               the New Session chooser, open
+///   -OlaOpenProject <name>       once listed, that cloud project open (a tap on its row)
+///   -OlaFiles <s> files|made     s seconds after a conversation opens, its Files sheet on that view
 @MainActor
 enum DebugHooks {
+  static var projectOpened = false
   static func run(_ store: OlaStore) {
     let a = ProcessInfo.processInfo.arguments
     if let i = a.firstIndex(of: "-OlaAsk"), i + 1 < a.count {
       let text = a[i + 1]
       Task {
-        // With a sign-in in the environment, the request is for the Ola machine: wait for it.
-        let machine = ProcessInfo.processInfo.environment["OLA_SIGNIN_HANDLE"] != nil
+        // With a sign-in in the environment, or a cloud project to open, the request is for the cloud: wait for it.
+        let machine = ProcessInfo.processInfo.environment["OLA_SIGNIN_HANDLE"] != nil || a.contains("-OlaOpenProject")
         @MainActor func ready() -> Bool { store.connection == .open && (!machine || store.config?.account == true) }
         for _ in 0..<120 where !ready() { try? await Task.sleep(nanoseconds: 500_000_000) }
         guard ready() else { return }
@@ -362,6 +385,7 @@ struct ConversationScreen: View {
   var id: String
   @State private var draft = ""
   @State private var filesShown = false
+  @State private var filesTab = PhoneFiles.Tab.files
   @State private var viewed: ViewedItem?
   /// "Add files" from the box's "+": the Files app's picker, or the photo library's.
   @State private var importing = false
@@ -422,6 +446,13 @@ struct ConversationScreen: View {
       }
     }
     .onAppear {
+      #if DEBUG
+      let a = ProcessInfo.processInfo.arguments
+      if let i = a.firstIndex(of: "-OlaFiles"), i + 2 < a.count, let s = Double(a[i + 1]) {
+        filesTab = a[i + 2] == "made" ? .made : .files
+        Task { try? await Task.sleep(nanoseconds: UInt64(s * 1_000_000_000)); filesShown = true }
+      }
+      #endif
       if !id.isEmpty, store.selectedID != id { store.selectedID = id }
       store.onView = { item in
         if item.kind == .page { PhoneOpen.page(item.target, store: store) { _ in viewed = ViewedItem(item: item) } } else { viewed = ViewedItem(item: item) }
@@ -437,7 +468,7 @@ struct ConversationScreen: View {
     .onChange(of: store.selectedID) { _, id in PhonePushState.shared.setViewing(id) }
     .sheet(item: $viewed) { v in ResultViewer(store: store, item: v.item) }
     .sensoryFeedback(.warning, trigger: store.conversation?.approval?.id) { _, new in new != nil }
-    .sheet(isPresented: $filesShown) { PhoneFiles(store: store) }
+    .sheet(isPresented: $filesShown) { PhoneFiles(store: store, tab: filesTab) }
   }
 }
 
@@ -531,6 +562,9 @@ struct PhoneFiles: View {
   @ViewBuilder var files: some View {
     if FilesActivity.shown(store) {
       FilesActivity(store: store).listRowBackground(Ola.paper)
+    }
+    if store.files[folder]?.isEmpty == true, !FilesActivity.shown(store) {
+      Text(folder.isEmpty ? "No files yet." : "This folder is empty.").foregroundStyle(Ola.ink3).listRowBackground(Ola.paper)
     }
     ForEach(store.files[folder] ?? []) { f in
       Button {

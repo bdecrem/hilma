@@ -413,6 +413,20 @@ website's projects. Now:
   `/work/.ola/data/opencode/opencode.db.before-ola150` inside `hello`, and
   `~/.ola-frontdesk/platform.db.before-ola150`.
 
+- **The phone with no Mac (Dec 8).** Bart: "I want to be able to use the iPhone app when its companion
+  Mac app is not reachable." An Ola account is all the phone needs: the first screen offers Sign in to
+  Ola first; a sign-in lists the projects at once (before, only the next launch did, so a fresh sign-in
+  showed "No sessions yet"). A paired Mac that does not answer says so in its own section only, one
+  quiet row with Try Again (and Sign In to Ola when the phone is not signed in); New Session ticks
+  the cloud while the Mac is away; pull to refresh never waits on the Mac; push registration and
+  "which session is on screen" go to the Mac's store whichever runtime is in front. Notifications for
+  the cloud would need push from the app server, which has none. Simulator hooks (debug builds):
+  `SIMCTL_CHILD_OLA_DEAD_MAC=<host:port>` (a pairing that never answers, the Mac in front),
+  `-OlaOpenProject <name>`, `-OlaFiles <s> files|made`, with `OLA_SIGNIN_*` and `-OlaAsk`. Walked on
+  app.ola.cx as a made-up admin, both ways (no Mac, Mac away): sign in, list, open, "What is 2 plus 3?"
+  answered, Files, Made by Ola, Settings. XCUITest runners hang at launch on the iMac's beta Xcode;
+  the drive (`tools/drive.sh`) on the mini is unaffected.
+
 **The check, all three paths** (a made-up account only): on the mini, from a copy of the branch,
 `ssh -t -L 4796:127.0.0.1:4796 admin@100.95.51.98 'cd <copy>/apps/activist-ai && node frontdesk/test/cloud-stage.mjs'`
 (its own gateway with the scripted model, a made-up admin and project; Ctrl-C ends it and destroys the

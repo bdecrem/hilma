@@ -230,14 +230,15 @@ struct SessionsHome: View {
 
   var body: some View {
     List {
-      if case .lost = store.connection {
-        Section { NotReachable(store: store) }
-      } else if store.connection == .refused, store.onMachine {
-        Section { SignedOutRow(store: store) }
-      }
       ForEach(sections) { sec in
         let r = sec.runtime, st = sec.store
         Section {
+          // A runtime that does not answer says so in its own section, and only there: the other
+          // one's sessions stay as they are (a Mac asleep never stands over the cloud's projects).
+          if !hidden(r) {
+            if case .lost = st.connection { NotReachable(store: st, runtime: r).listRowBackground(Ola.paper) }
+            else if st.connection == .refused, r == .cloud { SignedOutRow(store: st).listRowBackground(Ola.paper) }
+          }
           if byProject(r) {
             if !hidden(r) { projectRows(st) }
           } else {
@@ -258,7 +259,7 @@ struct SessionsHome: View {
                 if r != .cloud, !st.oneConversation { Button("Delete", systemImage: "trash", role: .destructive) { target = st; deleting = s } }
               }
             }
-            if !hidden(r), st.sessions.isEmpty, !allEmpty || st !== store {
+            if !hidden(r), st.sessions.isEmpty, !allEmpty || st !== store, !quiet(st) {
               Text(emptyLine(r, st)).font(.subheadline).foregroundStyle(Ola.ink2).listRowBackground(Ola.paper)
             }
           }
@@ -296,7 +297,10 @@ struct SessionsHome: View {
       if allEmpty {
         switch store.connection {
         case .connecting: ProgressView("Loading")
-        case .open: ContentUnavailableView { Label("No sessions yet", systemImage: "bubble.left.and.text.bubble.right") } description: { Text("Start one, and choose where Ola works on it: on the Ola machine, or through your Mac.") } actions: { Button("New Session") { place.chooserShown = true }.buttonStyle(.borderedProminent) }
+        case .open: ContentUnavailableView { Label("No sessions yet", systemImage: "bubble.left.and.text.bubble.right") } actions: { Button("New Session") { place.chooserShown = true }.buttonStyle(.borderedProminent) }
+        // Signed in, with no project to show (none yet, or the last one deleted).
+        case .notSetUp where PhoneWhere.signedIn && !place.makingProject:
+          ContentUnavailableView { Label("No projects yet", systemImage: "folder") } description: { Text(place.mayMakeProjects ? "Make one with +." : OlaCloud.noProject) }
         default: EmptyView()
         }
       } else if !query.isEmpty, sections.allSatisfy({ byProject($0.runtime) ? shownProjects().isEmpty : shown($0.store).isEmpty }) {
@@ -304,10 +308,7 @@ struct SessionsHome: View {
       }
     }
     .searchable(text: $query, prompt: "Search")
-    .refreshable {
-      await place.refreshCloud(store: store)
-      for sec in sections { await sec.store.refresh() }
-    }
+    .refreshable { await refreshAll() }
     .navigationTitle("Ola")
     .navigationBarTitleDisplayMode(.large)
     .toolbar {
@@ -341,6 +342,24 @@ struct SessionsHome: View {
       Button("Delete", role: .destructive) { if let s = deleting { Task { await (target ?? store).delete(s.id) } } }
     } message: {
       Text("This deletes it on your Mac too. Files stay.")
+    }
+  }
+
+  /// The section already says it does not answer (NotReachable, SignedOutRow).
+  func quiet(_ st: OlaStore) -> Bool {
+    if case .lost = st.connection { return true }
+    return st.connection == .refused && st.runtime == .cloud
+  }
+
+  /// Pull to refresh: each runtime on its own, so a Mac that does not answer never holds up the
+  /// cloud; one that is not connected is only tried again (its answer arrives on its own).
+  func refreshAll() async {
+    let list = sections.map(\.store), place = place, front = store
+    await withTaskGroup(of: Void.self) { g in
+      g.addTask { await place.refreshCloud(store: front) }
+      for st in list {
+        if st.connection == .open { g.addTask { await st.refresh() } } else { st.reconnect() }
+      }
     }
   }
 
@@ -397,6 +416,8 @@ struct SessionRow: View {
           if unseen && !needsYou && !running { Circle().fill(Ola.action).frame(width: 9, height: 9).accessibilityLabel("New") }
         }
         .font(.subheadline)
+        // Under the name, not under the project's dot.
+        .padding(.leading, on == nil ? 0 : 14)
       }
     }
     .padding(.vertical, 4)
@@ -405,19 +426,26 @@ struct SessionRow: View {
   }
 }
 
+/// A runtime that does not answer, one quiet row in its own section: the Mac asleep or away, or the
+/// cloud with this phone offline. Under a Mac that does not answer, a phone not signed in to Ola is
+/// offered the cloud, which works with the Mac off.
 struct NotReachable: View {
   var store: OlaStore
+  var runtime: Runtime
+  @State private var signingIn = false
   var body: some View {
     HStack(spacing: 10) {
-      Image(systemName: store.onMachine ? "exclamationmark.triangle" : "desktopcomputer.trianglebadge.exclamationmark").foregroundStyle(Ola.vermilionText)
       VStack(alignment: .leading, spacing: 2) {
-        Text(store.onMachine ? "Ola is not reachable" : "Your Mac is not reachable").font(.subheadline.weight(.semibold))
-        Text(store.onMachine ? PhoneWhere.unreachableLine : "Ola on your phone works through the Mac app.").font(.footnote).foregroundStyle(Ola.ink2)
+        Text(runtime == .cloud ? "Ola isn\u{2019}t answering." : "Your Mac is not reachable.").font(.subheadline).foregroundStyle(Ola.ink2)
+        if runtime == .local, !PhoneWhere.signedIn {
+          Button("Sign In to Ola") { signingIn = true }.font(.subheadline).buttonStyle(.borderless)
+        }
       }
       Spacer()
       Button("Try Again") { store.reconnect() }.buttonStyle(.bordered).controlSize(.small)
     }
-    .padding(.vertical, 4)
+    .padding(.vertical, 2)
+    .sheet(isPresented: $signingIn) { WhereSetupSheet(mode: .machine, store: store) }
   }
 }
 
@@ -601,7 +629,9 @@ struct SettingsScreen: View {
     .scrollContentBackground(styled ? .hidden : .automatic)
     .background(styled ? Ola.room : Color.clear)
     .navigationTitle("Settings")
-    .task { await local?.loadMacHello(); await push.refreshAllowed() }
+    // The Mac's hello may wait out a Mac that does not answer: nothing else waits on it.
+    .task { await push.refreshAllowed() }
+    .task { await local?.loadMacHello() }
     .sheet(isPresented: $pairAgain) { WhereSetupSheet(mode: .mac, store: store) }
     .sheet(isPresented: $signingIn) { AdminSignIn { signingIn = false } }
     .sheet(item: $place.setup) { m in WhereSetupSheet(mode: m, store: store) }
