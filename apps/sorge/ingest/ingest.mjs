@@ -1,6 +1,7 @@
 // Adds the documents listed in a manifest to the library: downloads each file, takes its text page by page, keeps the
 // PDF under docs/<id>.pdf and writes documents + pages (+ the full-text index, by trigger) into library.db.
-//   node ingest/ingest.mjs ingest/manifests/<name>.json [more.json ...] [--only <id>] [--dry-run] [--pause <seconds>]
+//   node ingest/ingest.mjs ingest/manifests/<name>.json [more.json ...] [--only <id>] [--dry-run] [--pause <seconds>] [--meta]
+// --meta: for documents already in, rewrite their catalogue entry from the manifest (title, date, notes...), keep the text.
 // Data folder: $SORGE_DATA, default ~/sorge. Runs on the Mac mini (it has pdftotext, pdftoppm and tesseract).
 //
 // A manifest is a JSON array, one entry per document:
@@ -23,7 +24,7 @@ const UA = 'Mozilla/5.0 (compatible; research-library-fetcher/1.0)'
 const args = process.argv.slice(2)
 const flag = n => { const i = args.indexOf(n); if (i < 0) return null; const v = args[i + 1]; args.splice(i, 2); return v }
 const has = n => { const i = args.indexOf(n); if (i < 0) return false; args.splice(i, 1); return true }
-const only = flag('--only'), pause = Number(flag('--pause') ?? 3) * 1000, dry = has('--dry-run')
+const only = flag('--only'), pause = Number(flag('--pause') ?? 3) * 1000, dry = has('--dry-run'), metaOnly = has('--meta')
 if (!args.length) { console.error('usage: node ingest/ingest.mjs <manifest.json> [...] [--only id] [--dry-run] [--pause s]'); process.exit(1) }
 
 const DATA = process.env.SORGE_DATA || path.join(os.homedir(), 'sorge')
@@ -98,6 +99,8 @@ const insDoc = db.prepare(`INSERT INTO documents (id, repository_id, title, doc_
   ON CONFLICT(id) DO UPDATE SET repository_id = excluded.repository_id, title = excluded.title, doc_type = excluded.doc_type,
   doc_date = excluded.doc_date, participants = excluded.participants, source_url = excluded.source_url, citation = excluded.citation,
   file = excluded.file, pages = excluded.pages, notes = excluded.notes, collected = excluded.collected, request_note = excluded.request_note`)
+const updMeta = db.prepare(`UPDATE documents SET title = ?, doc_type = ?, doc_date = ?, participants = ?, source_url = ?, citation = ?,
+  notes = ?, collected = ?, request_note = ? WHERE id = ?`)
 const delPages = db.prepare('DELETE FROM pages WHERE document_id = ?')
 const insPage = db.prepare('INSERT INTO pages (document_id, page, text) VALUES (?,?,?)')
 const repos = new Set(db.prepare('SELECT id FROM repositories').all().map(r => r.id))
@@ -111,7 +114,16 @@ try {
       if (only && e.id !== only) continue
       if (!e.id || !e.title || !repos.has(e.repository_id)) { tally.failed.push([e.id, 'bad entry (id, title or repository)']); continue }
       const have = has_.get(e.id)
-      if (have && have.n > 0) { tally.skipped++; continue }
+      if (have && have.n > 0) {
+        if (metaOnly) {
+          const old = db.prepare('SELECT notes FROM documents WHERE id = ?').get(e.id).notes || ''
+          const ocr = old.match(/Text of pages? [\d, ]+ read by OCR[^.]*\.[^.]*\./)?.[0]
+          updMeta.run(e.title, e.doc_type ?? null, e.doc_date ?? null, e.participants ?? null, e.source_url ?? e.file_url ?? null, e.citation ?? null,
+            [e.notes, ocr].filter(Boolean).join(' ') || null, e.collected ?? 'agent', e.request_note ?? null, e.id)
+          tally.updated = (tally.updated || 0) + 1
+        } else tally.skipped++
+        continue
+      }
       const fmt = e.format || 'pdf', url = e.file_url || e.source_url
       if (dry) { console.log(`would add ${e.id} from ${url}`); continue }
       try {
@@ -142,7 +154,7 @@ try {
 } catch (err) {
   console.log(`STOPPED: ${err.message}`)
 }
-console.log(`\n${tally.added} added, ${tally.skipped} already in, ${tally.failed.length} failed`)
+console.log(`\n${tally.added} added, ${tally.skipped} already in${tally.updated ? `, ${tally.updated} catalogue entries rewritten` : ''}, ${tally.failed.length} failed`)
 for (const [id, why] of tally.failed) console.log(`  ${id}: ${why}`)
 const n = db.prepare('SELECT count(*) AS d, (SELECT count(*) FROM pages) AS p FROM documents').get()
 console.log(`library: ${n.d} documents, ${n.p} pages`)

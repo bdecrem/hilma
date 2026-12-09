@@ -38,19 +38,62 @@ of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 Two kinds of things, plus where they come from:
 
 - **Documents we hold**: `documents` (id, repository_id, title, doc_type, doc_date, participants, source_url,
-  citation, file, pages, added_at, notes) and `pages` (document_id, page, text) with an FTS5 index `pages_fts`
+  citation, file, pages, added_at, notes, collected, request_note) and `pages` (document_id, page, text) with an FTS5 index `pages_fts`
   (porter stemming, accent-blind). A document may have its metadata and no text yet. Its PDF, if there is one, is
   `SORGE_DATA/docs/<id>.pdf`, served to signed-in readers at `/sorge/docs/<id>.pdf`.
 - **Materials not available digitally**: `offline_materials` (id, repository_id, place, collection,
-  location_in_collection, description, how_to_see, why_wanted, status, notes, added_at): boxes and folders that can
-  only be seen in person. `status` in plain words: to see, requested, seen.
+  location_in_collection, description, how_to_see, why_wanted, status, notes, added_at, collected, request_note):
+  boxes and folders that can only be seen in person. `status` in plain words: to see, requested, seen.
+- **How each item got here** (both tables, since 2026-12-08, Bart's rule): `collected` is `agent` (found by the
+  research agent on its own), `jim` or `bart` (that person asked for it), and `request_note` is what they asked for,
+  in their words. The Library screen shows it as plain text ("Collected by the agent", "Requested by Jim") with a
+  filter on the documents once there is more than one kind; the reader shows it under ADDED. `db/init.mjs` adds the
+  two columns to an older database and takes the existing offline rows' values from `offline-materials.json`.
 - **Repositories**: `repositories` (id, name, holder, url, access, notes): ten archives and collections.
 
 `db/init.mjs` creates all of it and is safe to run any number of times; the server runs it at every start. It
 refreshes the repositories from `db/repositories.json` and adds the entries of `db/offline-materials.json` whose id
-is new (a status changed in the database is kept). Seeded: the ten repositories and the three Hoover boxes worth a
-visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`). The documents table starts empty:
-documents come in through ingest scripts that do not exist yet.
+is new (a status changed in the database is kept). Seeded: the ten repositories, the three Hoover boxes worth a
+visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`, asked for by Bart) and the Bush
+Library folders and Baker papers listed as not online. Documents come in through `ingest/`.
+
+## Ingestion (`ingest/`)
+
+`ingest/ingest.mjs` adds the documents of a manifest to the library. A manifest (`ingest/manifests/*.json`,
+committed, so the library can be rebuilt) is a list of entries with id, repository_id, title, doc_type, doc_date,
+participants, source_url, file_url, format (`pdf` or `html`), citation, notes, collected, request_note. For each entry
+it downloads the file (one request at a time, 3 s apart, a plain User-Agent, and the run stops at the first 429 or
+503), takes the PDF's own text layer page by page (`pdftotext -layout`), runs OCR (`pdftoppm` 300 dpi +
+`tesseract`) only on a page with fewer than 25 real words and keeps the OCR when it reads more, stores the PDF as
+`~/sorge/docs/<id>.pdf` and writes `documents` and `pages` (the FTS index follows by trigger). OCR'd pages are named in
+the document's notes. A document already in with its pages is skipped; downloads are cached in `~/sorge/cache/files/`.
+`--meta` rewrites the catalogue entries of documents already in from the manifest without touching their text;
+`--only <id>`, `--dry-run`, `--pause <s>`.
+
+It runs on the mini, which has poppler, tesseract and ocrmypdf:
+
+```
+ssh admin@171.66.240.175
+cd ~/hilma-deploy/apps/sorge && node ingest/ingest.mjs ingest/manifests/<name>.json
+```
+
+Manifests are written by hand or by a builder that reads the source's own listing:
+
+- `build-bush-memcons.py`: the Bush Library's memcon/telcon index + NARA's open dataset (`scan-nara.sh` reads the
+  dataset's GB-NSC files from s3://nara-national-archives-catalog first) → `bush-memcons.json`.
+- `build-bush-foia.py`: a Bush Library FOIA finding aid; its "Online" folders become documents, its "On Site"
+  folders are printed for the list of materials not online → `bush-foia-2001-1166.json`.
+- `build-nsarchive.py`: National Security Archive briefing books on nsarchive.gwu.edu, documents of US origin only
+  → `nsarchive-germany.json`.
+- `adst-germany.json` and `miller-center-bush41.json` were made from the sources' pages (see `sources/`).
+
+Bush Library PDFs are fetched through the library's own viewer on bush41library.gov; catalog.archives.gov asks
+robots not to read it. Each repository has a dated note in `sources/` on what was fetched, how, under what terms,
+and what could not be got.
+
+To add documents: write or build a manifest, commit it, pull on the mini, run `ingest.mjs` with it, then
+`launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
+every five minutes).
 
 ## The look
 
@@ -81,7 +124,8 @@ chat highlighted on its page). The agent's steps show as plain words ("Searching
 - `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library`, `#/d/<id>/<page>`),
   `app.css`, `fonts/`.
 - `install.sh`, `update.sh`: launchd on the mini. `check/shots.mjs`: screenshots.
-- `sources/`: notes on individual archives.
+- `ingest/`: `ingest.mjs`, the manifest builders and `manifests/`.
+- `sources/`: a dated note per repository: what was fetched, how, the terms, and what could not be got.
 
 ## Settings (environment)
 
@@ -123,4 +167,4 @@ First time on the mini: write `~/.sorge.env` (the variables above, chmod 600), t
 ## Left out for now
 
 Artifacts (charts, tables, documents, pages) and coding runs, as the Almanac has them in `lib/artifacts.mjs` and
-`lib/jobs.mjs`; they can be brought over later. Ingestion: no script adds documents yet.
+`lib/jobs.mjs`; they can be brought over later.
