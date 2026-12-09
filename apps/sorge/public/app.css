@@ -106,9 +106,9 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 .turn + .turn { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--rule) }
 .q .who { font-size: 15px; color: var(--grey); font-style: italic; margin-bottom: 4px }
 .q .qtext { font-size: 22px; line-height: 1.4; color: var(--navy); white-space: pre-wrap; overflow-wrap: anywhere }
-.a { margin-top: 24px }
+.a { margin-top: 24px; min-width: 0; overflow-wrap: anywhere }
 .a > * + * { margin-top: 16px }
-.steps { font-size: 15px; color: var(--grey); font-style: italic; display: flex; flex-direction: column; gap: 4px }
+.steps { overflow-wrap: anywhere; font-size: 15px; color: var(--grey); font-style: italic; display: flex; flex-direction: column; gap: 4px }
 .step .res::before { content: ' · ' }
 .step .res:empty::before { content: none }
 .step.bad .res { color: var(--red) }
