@@ -41,7 +41,7 @@ number, FOIA case, original classification, pages, collection, the searches that
 address). Bart handed them over the same day; they are `collected = bart`. The reading-room address is recorded as
 each document's source; it was not fetched. The PDFs are on the mini in `~/sorge/incoming/cia-foia/`, not in git.
 
-- 32 National Intelligence Dailies, June 4 to July 31, 1990 (FOIA case F-2007-00571), each a whole day's issue of
+- 31 National Intelligence Dailies, June 4 to July 31, 1990 (FOIA case F-2007-00571), each a whole day's issue of
   about 25 pages, titled "National Intelligence Daily, <date>"; only some items in each are on Germany.
 - NIE 11-18-89 as the reading room released it (the same estimate as the book's document 3), "Developments in
   Eastern Europe" (December 5, 1989), "USSR: Developing a Game Plan for Six-Power Meetings on German Unification"

@@ -49,11 +49,11 @@ Two kinds of things, plus where they come from:
   in their words. The Library screen shows it as plain text ("Collected by the agent", "Requested by Jim") with a
   filter on the documents once there is more than one kind; the reader shows it under ADDED. `db/init.mjs` adds the
   two columns to an older database and takes the existing offline rows' values from `offline-materials.json`.
-- **Repositories**: `repositories` (id, name, holder, url, access, notes): ten archives and collections.
+- **Repositories**: `repositories` (id, name, holder, url, access, notes): eleven archives and collections.
 
 `db/init.mjs` creates all of it and is safe to run any number of times; the server runs it at every start. It
 refreshes the repositories from `db/repositories.json` and adds the entries of `db/offline-materials.json` whose id
-is new (a status changed in the database is kept). Seeded: the ten repositories, the three Hoover boxes worth a
+is new (a status changed in the database is kept). Seeded: the eleven repositories, the three Hoover boxes worth a
 visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`, asked for by Bart) and the Bush
 Library folders and Baker papers listed as not online. Documents come in through `ingest/`.
 
@@ -68,7 +68,10 @@ it downloads the file (one request at a time, 3 s apart, a plain User-Agent, and
 `~/sorge/docs/<id>.pdf` and writes `documents` and `pages` (the FTS index follows by trigger). OCR'd pages are named in
 the document's notes. A document already in with its pages is skipped; downloads are cached in `~/sorge/cache/files/`.
 `--meta` rewrites the catalogue entries of documents already in from the manifest without touching their text;
-`--only <id>`, `--dry-run`, `--pause <s>`.
+`--only <id>`, `--dry-run`, `--pause <s>`. An entry may also give `file_pages` (`"94-114"`: only those pages of the
+downloaded file, cut with qpdf, for one document out of a compendium; entries sharing a file give the same
+`file_key`) or `local_file` (a path under the data folder, for files handed over by hand, copied to the mini into
+`~/sorge/incoming/<folder>/` and never committed).
 
 It runs on the mini, which has poppler, tesseract and ocrmypdf:
 
@@ -87,6 +90,12 @@ Manifests are written by hand or by a builder that reads the source's own listin
   → `nsarchive-germany.json`.
 - `adst-germany.json` and `miller-center-bush41.json` were made from the sources' pages (see `sources/`).
 
+Second batch (2026-12-08): `cia-at-cold-wars-end.json` (page ranges of the CIA's book), `nsarchive-batch2.json`
+(old briefing books 293, 296, 298 written from their pages, plus "The Last Superpower Summits" from the builder),
+`adst-batch2.json`, `bush-foia-batch2.json` (seven FOIA finding aids through the builder, then chosen by hand), and
+the two sets Bart handed over: `state-foia-bart.json` and `cia-foia-bart.json`, built from the index that came with
+each (`local_file`).
+
 Bush Library PDFs are fetched through the library's own viewer on bush41library.gov; catalog.archives.gov asks
 robots not to read it. Each repository has a dated note in `sources/` on what was fetched, how, under what terms,
 and what could not be got.
@@ -95,27 +104,38 @@ To add documents: write or build a manifest, commit it, pull on the mini, run `i
 `launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
 every five minutes).
 
-## Holdings (2026-12-08, first batch, all collected by the agent)
+## Holdings (2026-12-08, after the second batch)
 
-156 documents, 4,514 pages, every one with its text (62 with some or all pages read by OCR), 1.1 GB of PDFs.
+381 documents, 10,978 pages, every one with its text (164 with some or all pages read by OCR), 2.8 GB of PDFs.
+236 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
+hand).
 
 | Repository | Type | Documents | Pages |
 |---|---|---:|---:|
 | Bush Library | memcon | 52 | 389 |
 | Bush Library | telcon | 39 | 167 |
-| Bush Library | file folder (FOIA 2001-1166-F) | 20 | 1,967 |
-| National Security Archive | memcon 6, cable 5, memo 4, letter 2, talking points 1, untyped 11 | 29 | 273 |
+| Bush Library | file folder (FOIA 2001-1166-F and seven more releases) | 69 | 5,641 |
+| State Department FOIA (Bart) | cable 98, memo 6, letter 2, paper, speech, telex | 109 | 768 |
+| CIA reading room (Bart) | National Intelligence Daily 31, NIE, letter, clipping, untyped 2 | 36 | 881 |
+| CIA, "At Cold War's End" | estimate 6, NIC memorandum 4, assessment 1 | 11 | 187 |
+| National Security Archive | memo 12, cable 6, memcon 6, letter 3, other 5, untyped 11 | 43 | 372 |
 | Miller Center | oral history | 8 | 638 |
-| ADST | oral history | 8 | 1,080 |
+| ADST | oral history | 14 | 1,935 |
 
-Documents dated November 1989 to April 1991 (one 1991 Wolfowitz memcon; the rest end in October 1990); oral
-histories recorded 1998-2011. Ten materials not online: Zelikow-Rice boxes 1-3 at Hoover (Bart), six groups of
-Bush Library folders marked On Site in FOIA 2001-1166-F, the Baker papers at Princeton.
+Documents dated 1989 to April 1991, most from November 1989 to December 1990; oral histories recorded
+1997-2011. Seventeen materials not online: Zelikow-Rice boxes 1-3 at Hoover (Bart), thirteen groups of Bush Library
+folders marked On Site (among them FOIA 2009-0788-F, 1,269 Germany folders, and Hutchings' Germany files), the Baker
+papers at Princeton.
 
-Left out of this batch, with the reasons in `sources/`: memcons the Bush Library denied or never made, Gulf-only
-calls with Thatcher and Mitterrand after August 1990, Soviet, British and German documents in the National Security
-Archive books, the State Department reading room (robots.txt refuses), the CIA reading room (Access Denied), FRUS
-(the 1989-92 Germany volume is not published), Princeton's finding aids (challenge page).
+Left out, with the reasons in `sources/`: memcons the Bush Library denied or never made, Gulf-only calls with
+Thatcher and Mitterrand after August 1990, Soviet, British and German documents in the National Security Archive
+books, scripted reads of the State Department and CIA reading rooms (robots.txt refuses; Access Denied), FRUS (the
+1989-92 Germany volume is not published), Princeton's finding aids (challenge page), the Wilson Center Digital
+Archive (its address did not resolve on 2026-12-08), four off-subject items in Bart's CIA set.
+
+Next, already found and online: the NSC European and Eurasian Directorate's central chronological file, September
+1989 to December 1990 (FOIA 2011-0002-F, 76 folders, about 10,000 scanned pages), Blackwill's chronological files
+for January-August 1989, the Washington summit and CFE folders, and the Wilson Center once it answers.
 
 ## The look
 
