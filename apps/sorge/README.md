@@ -95,6 +95,28 @@ To add documents: write or build a manifest, commit it, pull on the mini, run `i
 `launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
 every five minutes).
 
+## Holdings (2026-12-08, first batch, all collected by the agent)
+
+156 documents, 4,514 pages, every one with its text (62 with some or all pages read by OCR), 1.1 GB of PDFs.
+
+| Repository | Type | Documents | Pages |
+|---|---|---:|---:|
+| Bush Library | memcon | 52 | 389 |
+| Bush Library | telcon | 39 | 167 |
+| Bush Library | file folder (FOIA 2001-1166-F) | 20 | 1,967 |
+| National Security Archive | memcon 6, cable 5, memo 4, letter 2, talking points 1, untyped 11 | 29 | 273 |
+| Miller Center | oral history | 8 | 638 |
+| ADST | oral history | 8 | 1,080 |
+
+Documents dated November 1989 to April 1991 (one 1991 Wolfowitz memcon; the rest end in October 1990); oral
+histories recorded 1998-2011. Ten materials not online: Zelikow-Rice boxes 1-3 at Hoover (Bart), six groups of
+Bush Library folders marked On Site in FOIA 2001-1166-F, the Baker papers at Princeton.
+
+Left out of this batch, with the reasons in `sources/`: memcons the Bush Library denied or never made, Gulf-only
+calls with Thatcher and Mitterrand after August 1990, Soviet, British and German documents in the National Security
+Archive books, the State Department reading room (robots.txt refuses), the CIA reading room (Access Denied), FRUS
+(the 1989-92 Germany volume is not published), Princeton's finding aids (challenge page).
+
 ## The look
 
 US superpower, circa 1990, taken from two real things of the period. Air Force One's livery (Loewy): white, a dark
