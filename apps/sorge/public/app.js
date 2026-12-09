@@ -354,7 +354,9 @@ async function renderSources() {
   const rs = S.repositories.map((r, i) => ({ ...r, i })).sort((a, b) => (b.documents > 0) - (a.documents > 0) || b.documents - a.documents || a.i - b.i)
   const row = (term, html) => html ? `<dt>${term}</dt><dd>${html}</dd>` : ''
   const p = t => t ? `<p>${esc(t)}</p>` : ''
-  $('#src').innerHTML = `<ul class="src-index">${rs.map(r => `<li><a href="#/sources" data-go="${esc(r.id)}">${esc(r.name)}</a><span>${r.documents ? plural(r.documents, 'document') : 'nothing held'}</span></li>`).join('')}</ul>
+  const held = rs.filter(r => r.documents)
+  const sum = k => held.reduce((n, r) => n + (r[k] || 0), 0)
+  $('#src').innerHTML = `<p class="src-total">${plural(held.length, 'source')}, ${plural(sum('documents'), 'document')}, ${plural(sum('pages'), 'page')}</p><ul class="src-index">${rs.map(r => `<li><a href="#/sources" data-go="${esc(r.id)}">${esc(r.name)}</a><span>${r.documents ? plural(r.documents, 'document') : 'nothing held'}</span></li>`).join('')}</ul>
     ${rs.map(r => `<section class="src" id="src-${esc(r.id)}">
       <h2>${esc(r.name)}</h2>
       <p class="src-where">${esc(r.holder || '')}${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(host(r.url))}</a>` : ''}</p>

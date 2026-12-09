@@ -207,6 +207,7 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 .src dd a:hover { text-decoration: underline }
 .src .complete { color: var(--navy) }
 /* leads: the Sources layout, then each source's documents as a dated list (date 176 + gap 32, the dl's columns) */
+.src-total { margin: 4px 0 24px; color: var(--grey) }
 .lead-intro { margin-top: 8px; color: var(--grey); font-style: italic }
 .lead-docs { list-style: none; padding: 0; margin: 32px 0 0 }
 .lead-docs li { display: grid; grid-template-columns: 176px 1fr; gap: 0 32px; padding: 12px 0; border-top: 1px solid var(--rule) }
