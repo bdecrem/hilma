@@ -306,6 +306,10 @@ const nextConfig: NextConfig = {
         // Polly moved to its own backend on 2026-09-30 (../polly, its own repo;
         // polly-iota.vercel.app). App builds from before the move still call
         // this host, so /api/polly/* is forwarded there — cookies included.
+        // Sorge (apps/sorge) runs on the Mac mini behind sorge.tunn3l.sh. ola.cx/sorge
+        // is forwarded there, cookies included, so Bart and Jim have a plain address.
+        { source: '/sorge', destination: 'https://sorge.tunn3l.sh/sorge/' },
+        { source: '/sorge/:path*', destination: 'https://sorge.tunn3l.sh/sorge/:path*' },
         {
           source: '/api/polly/:path*',
           destination: 'https://polly-iota.vercel.app/api/polly/:path*',
