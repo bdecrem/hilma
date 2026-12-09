@@ -22,10 +22,10 @@
     "notes": "Electronic briefing books of declassified documents, free online. The Digital National Security Archive is a larger subscription collection, usually reached through a university library.",
     "description": "A private archive at George Washington University that obtains government documents under FOIA and publishes them in free online briefing books. A larger collection, the Digital National Security Archive, is by subscription.",
     "relevant": "Briefing books on what Gorbachev heard about NATO expansion, the Washington summit of 1990, Malta, the Soviet origins of Kohl's 10 Points, the fall of the Wall and the last superpower summits.",
-    "holding": "The US documents in six briefing books: \"NATO Expansion: What Gorbachev Heard\" (2017), \"The Washington/Camp David Summit 30 Years Ago\" (2020), \"The Last Superpower Summits\" (2017) and Nos. 293, 296 and 298 of 2009. State cables and memos, NSC papers, memcons not released by the Bush Library, and Kohl's letter to Bush of November 28, 1989.",
-    "missing": "The Soviet, British, German and Polish records in the same books, and copies of documents already held. The subscription collection.",
-    "completeness": "Most of the free books on Germany, Malta, NATO and Two Plus Four since 2016, and those of 2009.",
-    "last_checked": "2026-12-08"
+    "holding": "The US documents in six briefing books: \"NATO Expansion: What Gorbachev Heard\" (2017), \"The Washington/Camp David Summit 30 Years Ago\" (2020), \"The Last Superpower Summits\" (2017) and Nos. 293, 296 and 298 of 2009. State cables and memos, NSC papers, memcons not released by the Bush Library, and Kohl's letter to Bush of November 28, 1989. From the same books, 38 Soviet, British and West German records of 1989-90 in English: the Soviet records of Gorbachev's talks with Bush (Malta, Washington, Camp David), Baker, Kohl, Genscher, Thatcher, Mitterrand, Brandt and Krenz; Politburo notes of November 1989; Chernyaev's diary; Stepanov-Mamaladze's notes and diary from Ottawa; Falin's memo to Gorbachev of April 1990; the Central Committee's directives for Baker's visit of May 1990; Teltschik's memo to Kohl of December 6, 1989; Kohl and Wałęsa on November 9, 1989; and British telegrams and letters from Documents on British Policy Overseas.",
+    "missing": "The books' records of 1984-88 and 1991, and the Paris memcon of November 1990 (on the Gulf and the Baltics). Copies of documents already held. The subscription collection.",
+    "completeness": "Most of the free books on Germany, Malta, NATO and Two Plus Four since 2016, and those of 2009: their US records and their Soviet, British and German records of 1989-90.",
+    "last_checked": "2026-12-09"
   },
   {
     "id": "state-foia",
@@ -51,9 +51,9 @@
     "description": "The CIA's online reading room of declassified records: estimates, intelligence assessments, daily reports and other files.",
     "relevant": "Intelligence on the Soviet Union, Eastern Europe and Germany in 1989-90, including the reading room's collection \"The Collapse of Communism in Eastern Europe: A 30-Year Legacy\".",
     "holding": "The National Intelligence Dailies of June and July 1990, each a whole day's issue in which only some items are on Germany; NIE 11-18-89; \"Developments in Eastern Europe\" (December 1989); \"USSR: Developing a Game Plan for Six-Power Meetings on German Unification\" (February 1990); Les Aspin's letter to Webster of November 1989.",
-    "missing": "The reading room's collection on the collapse of communism in Eastern Europe.",
+    "missing": "The documents of the reading room's collection \"The Collapse of Communism in Eastern Europe: A 30-Year Legacy\": the reading room answers Access Denied to its collection pages, so none of them is held beyond the daily reports and estimates above.",
     "completeness": "Partial. Mostly the daily reports of two summer months of 1990.",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "cia-csi",
@@ -79,9 +79,9 @@
     "description": "The Wilson Center Digital Archive in Washington: documents from many countries' archives, often in English translation.",
     "relevant": "Known for Soviet and East and West German records in English translation, the other side of the talks the US documents describe.",
     "holding": "Nothing.",
-    "missing": "The site could not be reached on December 8, 2026.",
+    "missing": "Everything: the Soviet, East German and West German records in English translation. The site could not be reached on December 8 or December 9, 2026.",
     "completeness": "None.",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "zelikow-rice-hoover",
@@ -107,9 +107,9 @@
     "description": "The papers of James A. Baker III (MC197) at Princeton's Mudd Manuscript Library. Series 8 covers his years as Secretary of State.",
     "relevant": "In Series 8: the monthly files of State documents and Baker's notes and talking points from meetings and calls (boxes 108 and 109), his notes of meetings with Bush and Scowcroft, his correspondence with Genscher, Kohl, Gorbachev, Shevardnadze and the other Two Plus Four ministers, his trip books and his personal chronological files.",
     "holding": "Nothing.",
-    "missing": "Six groups of boxes and folders from the Series 8 folder list are on the Not online list. Series 8 is open for research; Baker's permission is needed only for the interviews in Series 12 and 14. Some Series 8 material is digitized.",
+    "missing": "Six groups of boxes and folders from the Series 8 folder list are on the Not online list. Series 8 is open for research; Baker's permission is needed only for the interviews in Series 12 and 14. No digitized Series 8 folder is held: Princeton's finding aid, which links the digitized folders, could not be opened on December 9, 2026, and its digital library has no Baker collection.",
     "completeness": "None. The folders that matter are to be seen at Princeton.",
-    "last_checked": "2026-12-08"
+    "last_checked": "2026-12-09"
   },
   {
     "id": "frus",

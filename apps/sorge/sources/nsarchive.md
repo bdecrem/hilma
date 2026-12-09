@@ -48,3 +48,27 @@ document pages and refuses only `/search/` and admin paths; the site search was 
 (`/postings/briefing-books`, 409 postings back to 2016) and the Russia program's list were read for other books on
 Germany, Malta, NATO or Two Plus Four: none beyond these. No. 290 ("A Different October Revolution") and No. 294
 ("Through Prague to Freedom") hold Soviet, East German and Czechoslovak records only.
+
+## Fifth batch, 2026-12-09
+
+Bart: "Yes all four". Manifest `ingest/manifests/nsarchive-foreign.json` (38 documents, 331 pages): the records of
+foreign origin in the same six books, 1989-90 only. The three books on nsarchive.gwu.edu went through
+`build-nsarchive.py --foreign --skip <the two earlier manifests>`; the 2009 books' entries were written from their
+index pages, as in the second batch. Each entry's notes name its origin (Soviet, British, West German) and keep the
+Archive's source line and description. Every text came in English (none of them is mostly Cyrillic).
+
+- From "NATO Expansion: What Gorbachev Heard": 13, among them the Soviet records of Gorbachev with Baker (February 9
+  and May 18, 1990), Kohl (February 10 and July 15), Mitterrand (May 25) and Bush (May 31), Stepanov-Mamaladze's
+  Ottawa notes and diary, Falin's memo of April 18, and three British telegrams and letters from Documents on British
+  Policy Overseas.
+- From "The Washington/Camp David Summit 30 Years Ago": 6, the Central Committee's directives for Baker's visit and
+  the Soviet records of the Baker talks and the summit.
+- From No. 293: 12 (Gorbachev with Thatcher, Brandt, Krenz, Kohl, Mitterrand; Medvedev-Hager; Yakovlev-Brzezinski;
+  Politburo notes of November 3 and 9; Chernyaev's diary of October 9 and November 10; Kohl-Wałęsa).
+- From No. 296: 3 (Gorbachev-Genscher, Teltschik's memo of December 6, Braithwaite's telegram of December 8).
+  Its Malta excerpts are left out: No. 298's full Soviet transcript is in.
+- From No. 298: 4 (Gorbachev and the Pope, the Soviet Malta transcript, the Soviet draft directives, Chernyaev's
+  diary of January 2, 1990).
+
+Left out: "The Last Superpower Summits" records of 1984-88 and its Paris memcon of November 19, 1990 (the Gulf and
+the Baltics); two NATO-book records of 1991 (Braithwaite's diary, a memo to Yeltsin).

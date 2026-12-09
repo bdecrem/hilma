@@ -130,7 +130,9 @@ the two sets Bart handed over: `state-foia-bart.json` and `cia-foia-bart.json`, 
 each (`local_file`). Third batch: `bush-foia-batch3.json` (the NSC chronological files and the Washington summit
 folders, about 16,000 pages, run on the mini one folder at a time with the download cache emptied after each,
 because the mini's disk is small). Fourth batch: `bush-foia-batch4.json` (the November 1990 trip book, the CFE files,
-the CSCE Paris books, Rice's subject files; about 10,000 pages, same way).
+the CSCE Paris books, Rice's subject files; about 10,000 pages, same way). Fifth batch (2026-12-09):
+`nsarchive-foreign.json`, the Soviet, British and West German records of 1989-90 in the same six National Security
+Archive books (`build-nsarchive.py --foreign` for the three new ones, the 2009 books from their pages).
 
 Bush Library PDFs are fetched through the library's own viewer on bush41library.gov; catalog.archives.gov asks
 robots not to read it. Each repository has a dated note in `sources/` on what was fetched, how, under what terms,
@@ -140,10 +142,10 @@ To add documents: write or build a manifest, commit it, pull on the mini, run `i
 `launchctl kickstart -k gui/$(id -u)/sh.sorge.server` so the agent's start-up counts refresh (they also refresh
 every five minutes).
 
-## Holdings (2026-12-09, after the fourth batch)
+## Holdings (2026-12-09, after the fifth batch)
 
-667 documents, 37,317 pages, every one with its text (450 with some or all pages read by OCR), 15 GB of PDFs.
-522 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
+705 documents, 37,648 pages, every one with its text (454 with some or all pages read by OCR), 15 GB of PDFs.
+560 collected by the agent, 145 handed over by Bart (State and CIA reading-room documents a friend of his found by
 hand).
 
 | Repository | Type | Documents | Pages |
@@ -157,7 +159,8 @@ hand).
 | State Department FOIA (Bart) | cable 98, memo 6, letter 2, paper, speech, telex | 109 | 768 |
 | CIA reading room (Bart) | National Intelligence Daily 31, NIE, letter, clipping, untyped 2 | 36 | 881 |
 | CIA, "At Cold War's End" | estimate 6, NIC memorandum 4, assessment 1 | 11 | 187 |
-| National Security Archive | memo 12, cable 6, memcon 6, letter 3, other 5, untyped 11 | 43 | 372 |
+| National Security Archive, US records | memo 12, cable 6, memcon 6, letter 3, other 5, untyped 11 | 43 | 372 |
+| National Security Archive, Soviet, British and West German records | record of conversation 7, diary 3, notes 3, memcon 2, telcon 2, memo 2, transcript 2, cable, draft, untyped 15 | 38 | 331 |
 | Miller Center | oral history | 8 | 638 |
 | ADST | oral history | 14 | 1,935 |
 
@@ -171,14 +174,16 @@ folders marked On Site (among them FOIA 2009-0788-F, 1,269 Germany folders, and 
 and series of the Baker papers at Princeton.
 
 Left out, with the reasons in `sources/`: memcons the Bush Library denied or never made, Gulf-only calls with
-Thatcher and Mitterrand after August 1990, Soviet, British and German documents in the National Security Archive
-books, scripted reads of the State Department and CIA reading rooms (robots.txt refuses; Access Denied), FRUS (the
-1989-92 Germany volume is not published), Princeton's finding aids (challenge page), the Wilson Center Digital
-Archive (its address did not resolve on 2026-12-08), four off-subject items in Bart's CIA set.
+Thatcher and Mitterrand after August 1990, the National Security Archive books' foreign records of 1984-88 and 1991,
+scripted reads of the State Department and CIA reading rooms (robots.txt refuses; Access Denied, again on 2026-12-09
+for the CIA's "Collapse of Communism" collection), FRUS (the 1989-92 Germany volume is not published), Princeton's
+finding aids (challenge page, again on 2026-12-09, so no digitized Baker folder; Digital PUL has no Baker
+collection), the Wilson Center Digital Archive (its address did not resolve on 2026-12-08 or 2026-12-09), four
+off-subject items in Bart's CIA set.
 
 Next: the Bush Library's online folders on Germany and Europe for 1989-90 have now been taken as far as the 34
 finding aids read show them; what is left there is on site. The Wilson Center Digital Archive, once its address
-resolves.
+resolves; the CIA collection and the Baker papers' digitized folders, if those sites open to plain requests.
 
 ## The look
 
