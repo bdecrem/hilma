@@ -30,6 +30,58 @@
     }
    ],
    "missing": "Text of Ley 20.430 Arts. 38-40 and the version history of Ley 20.430. The 2000-2020 version history of DL 1.094 and DS 597, including any provision on minors in DL 1.094 Arts. 4/14 and DS 597. Any executive measures of 2017-2019 on visas for children (e.g., Ministry of the Interior circulars or the 2018 visa decrees). Practice sources for 2000-2015.",
+   "alone_reason": "Answers are kept at 'No' for every date to match the starting answer, because no event between 2015 and 2020 separates them. If the starting answer were corrected to 'Yes', the change would date from 15 April 2010 (Ley 20.430) and 17 February 2011 (Decreto 837), giving 2015 'Yes' and 2000/2005/2010 'No'. No court ruling was relied on, and no treaty (the CRC) was treated as directly applicable. No practice sources were read, since implementation is 'Does Not Apply'.\n\nRead: the original versions of Ley 20.430 (15 April 2010) and Decreto 837 (17 February 2011) through the LeyChile JSON service, plus the consolidated texts of DL 1.094 and DS 597. Could not read: the PDFs (the converter failed), the earlier dated versions of DS 597, and any practice reports.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley N° 20.430 Arts. 38-40",
+     "url": null,
+     "note": "Sets a special asylum procedure for minors. Every minor may apply for refugee status independently of their legal representative, and for unaccompanied or separated minors the child-protection authority must be notified and UNHCR guidelines followed. This reaches asylum-seeking children only."
+    },
+    {
+     "name": "2010-04-15: Ley N° 20.430 Art. 49",
+     "url": null,
+     "note": "Repeals the DL 1.094 rules on refugees. Ley 20.430 replaces them; the repealed DL 1.094 refugee articles were not read for child-specific content."
+    },
+    {
+     "name": "2011-02-17: Decreto N° 837 de 2010 (Reglamento Ley 20.430) Arts. 3, 54-57",
+     "url": null,
+     "note": "Requires an age-sensitive interpretation of the refugee definition (art. 3). Defines separated, unaccompanied and orphaned children, requires immediate notice to the child-protection authority, and requires a child-rights expert at interviews of unaccompanied children (arts. 54-57). Asylum seekers only."
+    },
+    {
+     "name": "2011-04-08: Ley N° 20.507 Art. tercero No. 2 (new art. 33 bis DL 1.094)",
+     "url": null,
+     "note": "Gives foreign victims of trafficking (art. 411 quáter Código Penal) a right to request temporary residence of at least six months. Not specific to children."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 7, 22 No. 2, 28, 41, 70",
+     "url": null
+    },
+    {
+     "name": "Decreto 177 (2022, humanitarian sub-categories) Art. 10",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley N° 1.094 de 1975 (Ley de Extranjería) Art. 14 (minors under 18; guardian's duty; a minor with no guardian stays until 18)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo N° 597 de 1984 (Reglamento de Extranjería) Art. 27 No. 4 (entry of unaccompanied minors)",
+     "url": null
+    },
+    {
+     "name": "Ley N° 20.430 Establece disposiciones sobre protección de refugiados Arts. 38-40 (Procedimiento especial para menores no acompañados o separados)",
+     "url": null
+    },
+    {
+     "name": "Decreto N° 837 de 2010, Reglamento de la Ley 20.430 Arts. 3, 54-57",
+     "url": null
+    },
+    {
+     "name": "Ley N° 20.507 (tráfico de migrantes y trata de personas) Art. tercero No. 2 (inserts art. 33 bis DL 1.094)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -97,6 +149,53 @@
     }
    ],
    "missing": "The 2000-2020 version history of DL 1.094, particularly Art. 33 bis (the temporary residence for trafficking victims reportedly added by Ley 20.507 in 2011). DS 597 and its amendments. Ley 20.507. Any pre-2020 circulars on residence for pregnant women or victims of violence. Practice sources for 2000-2015.",
+   "alone_reason": "Kept at 'No' to match the starting answer, since nothing changed between 2015 and 2020. If corrected, the change would date from 15 April 2010 and 17 February 2011. No rulings were relied on, and CEDAW was not treated as directly applicable. No practice sources were read, since implementation is 'Does Not Apply'.\n\nRead: the original texts of Ley 20.430 and Decreto 837, plus the consolidated DL 1.094 with Ley 20.507's insertion marked. Could not read: Ministry of Health and Interior circulars on pregnant migrants (2008-2015) and any practice reports.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley N° 20.430 Arts. 30, 41",
+     "url": null,
+     "note": "Art. 30 lets asylum applicants choose interviewers and interpreters of their own sex, trained to identify gender factors. Art. 41 provides psychological and social assistance for applicants who allege sexual or gender-based violence. Asylum seekers only."
+    },
+    {
+     "name": "2011-02-17: Decreto N° 837 de 2010 Arts. 3, 58",
+     "url": null,
+     "note": "Requires a gender-sensitive interpretation of the refugee definition (art. 3) and psychosocial assistance plus confidentiality for applicants who are victims of sexual or gender-based violence (art. 58). Asylum seekers only."
+    },
+    {
+     "name": "2011-04-08: Ley N° 20.507 Art. tercero No. 2 (new art. 33 bis DL 1.094)",
+     "url": null,
+     "note": "Gives trafficking victims a right to request temporary residence of at least six months, with no repatriation where there is grave danger. Gender-neutral, so not specific to women."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 13, 22 No. 2, 70",
+     "url": null
+    },
+    {
+     "name": "Decreto 177 (2022) Art. 10",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley N° 1.094 de 1975 Art. 32 (foreign wife of a Chilean); Art. 33 bis (trafficking victims, from 2011)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo N° 597 de 1984 Whole text searched (no provision on women, pregnancy or victims)",
+     "url": null
+    },
+    {
+     "name": "Ley N° 20.430 Arts. 30, 41",
+     "url": null
+    },
+    {
+     "name": "Decreto N° 837 de 2010 Arts. 3, 58",
+     "url": null
+    },
+    {
+     "name": "Ley N° 20.507 Art. tercero No. 2 (art. 33 bis DL 1.094)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -164,6 +263,35 @@
     }
    ],
    "missing": "The DS 597 text and its amendment history. The DL 1.094 version history for 2000-2020. Ley 20.422, to check for any migration-related provision. Practice sources for 2000-2015.",
+   "alone_reason": "The protection cited for 2023 (Ley 21.325 art. 42) arrived only in February 2022. Before that nothing disability-specific existed in migration law, so the answer is 'No' on every date. No practice sources, since implementation is 'Does Not Apply'.\n\nDisability-specific provisions are absent from every pre-2022 migration text read. Not read: Ley 20.422 itself, and the dated earlier versions of DS 597 (the current consolidated text was searched).",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2011-02-17: Decreto N° 837 de 2010 Art. 3",
+     "url": null,
+     "note": "Requires gender-, age- and vulnerability-sensitive interpretation of the refugee definition. Disability is not named, so it does not establish a disability-specific protection."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 1 No. 13, Art. 22 No. 2, Art. 42",
+     "url": null
+    },
+    {
+     "name": "Ley N° 20.422 sobre igualdad de oportunidades e inclusión social de personas con discapacidad General",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley N° 1.094 de 1975 Whole text searched (no disability provision)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo N° 597 de 1984 Whole text searched (no disability provision)",
+     "url": null
+    },
+    {
+     "name": "Decreto N° 837 de 2010 Art. 3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -220,6 +348,27 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "Two kinds of text were not opened. (1) The consolidated text and version history of DL 1.094 and DS 597/1984 on LeyChile, especially the provisions on entry control and refusal of entry. (2) Any rules on police use of force in force 2000-2020, such as the Carabineros and PDI organic laws (DL 2.460) and the 2019 Carabineros use-of-force protocols. These would confirm that none prohibited force against migrants at the border.",
+   "alone_reason": "The answer rests on statutes only. No ruling with a general rule on force at the border was found.\n\nI read DL 1.094 in its last consolidated version on LeyChile. It shows the amending laws next to each article, and Arts. 3 and 69 were unchanged during 2000-2020. Decreto 1.364 was read on LeyChile. I could not read DS 597/1984.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2018-12-04: Decreto 1.364 de 2018 (Ministerio del Interior y Seguridad Pública) Artículo primero",
+     "url": null,
+     "note": "Sets general guidelines on police use of force when keeping public order: legality, preference for less harmful means, and a warning before firearm use. It does not address preventing migrants from entering, so the answer stays No."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 21",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975, establece normas sobre extranjeros en Chile Arts. 3, 69",
+     "url": null
+    },
+    {
+     "name": "Decreto 1.364 de 2018, Ministerio del Interior y Seguridad Pública (uso de la fuerza en intervenciones policiales para el mantenimiento del orden público) Artículo primero",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -276,6 +425,27 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "The same texts as for q9 were not opened. (1) The consolidated text and versions of DL 1.094 and DS 597/1984. (2) The police and PDI rules on firearms in force 2000-2020: DL 2.460, the Carabineros organic law and any use-of-force protocols. Only these would show whether any of them specifically restricted lethal force at the border.",
+   "alone_reason": "Decreto 1.364/2018 may be argued to be a general limit on lethal force. It is confined to public-order interventions and does not mention border entry or migrants, so it was not treated as the protection.\n\nDL 1.094 version history was read on LeyChile, and Decreto 1.364 has a single version. Earlier police use-of-force circulars, which are not norms published on LeyChile, were not read.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2018-12-04: Decreto 1.364 de 2018 (Ministerio del Interior y Seguridad Pública) Artículo primero Nos. 3-4",
+     "url": null,
+     "note": "Police must avoid intentional use of lethal weapons and warn before using firearms, in public-order interventions. It is a general standard, not a prohibition reaching migrants at entry, so the answer stays No."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 21",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 3, 69",
+     "url": null
+    },
+    {
+     "name": "Decreto 1.364 de 2018, Ministerio del Interior y Seguridad Pública Artículo primero Nos. 3-4",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -338,6 +508,62 @@
     }
    ],
    "missing": "Pages not read: (1) Ley 20.507 Art. 3 (DL 1.094 art. 33 bis) and its remaining articles. (2) DL 1.094's consolidated versions, especially art. 69 on clandestine entry and whether it was applied to smuggled persons, and any exemption for them. (3) The Código Penal version history for art. 367 bis (1995-2011). (4) The text of Decreto 342/2004 / Decreto 42/2005 promulgating the Palermo Protocols. (5) Practice sources for around 2015: the Mesa Intersectorial 2011-2017 statistics, the US TIP reports and INDH reports on whether victims were prosecuted or expelled.",
+   "alone_reason": "The change from 2010 to 2015 follows the starting answer's reliance on Ley 20.507 (in force 8 April 2011); it is not my own reading that the law exempts migrants. The 'Usually' for 2015 rests on the TIP 2014 report, which covers trafficking victims only; nothing was found on whether smuggled migrants were prosecuted under Art. 69, hence low confidence.\n\nI read Ley 20.507 itself, the LeyChile consolidated DL 1.094 with amendment notes, and the Penal Code as of 2010-01-01. The Diario Oficial PDFs and Decreto 42/2005 could not be read. Practice evidence covers trafficking victims about 2013-2014 only; for smuggled migrants and for 2000-2005 there is none.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 Art. 68",
+     "url": null,
+     "note": "Excluded conditional remission of sentences for entry with false documents. It tightened punishment rather than exempting anyone, and the only exception (Art. 68, final paragraph) is for people who ask for asylum under Art. 35."
+    },
+    {
+     "name": "2004-01-14: Ley 19.927 Código Penal Art. 367 bis",
+     "url": null,
+     "note": "Raised fines and added aggravating circumstances to the offence of facilitating entry or exit for prostitution. No exemption for victims was added."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 CP Arts. 411 bis-411 octies; CPP Art. 78 bis; DL 1.094 Art. 33 bis; repeal of CP Art. 367 bis",
+     "url": null,
+     "note": "Created the offences of migrant smuggling and trafficking (targeting the facilitator), required prosecutors to protect victims, and gave trafficking victims the right to apply for temporary residence with no repatriation in case of danger. It is the basis of the 2020 'Yes', although it contains no explicit non-punishment clause."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Código Procesal Penal Art. 78 bis",
+     "url": null,
+     "note": "New duty on the Ministerio Público to protect people smuggled and victims of trafficking during the criminal process."
+    },
+    {
+     "name": "Ley 20.507, tipifica los delitos de tráfico de migrantes y trata de personas Arts. primero a séptimo",
+     "url": null
+    },
+    {
+     "name": "Código Penal Arts. 411 bis, 411 ter, 411 quáter, 411 quinquies, 411 sexies, 411 septies, 411 octies",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 78 bis",
+     "url": null
+    },
+    {
+     "name": "Decreto 42/2005 (promulga Convención de Palermo y Protocolos) whole",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 7, 13",
+     "url": null
+    },
+    {
+     "name": "Código Penal Art. 367 bis",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 33 bis",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 68, 69",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -415,6 +641,36 @@
     }
    ],
    "missing": "Decreto 709/1968 (Vienna Convention on Consular Relations) on LeyChile, and whether Chilean courts treat its art. 36 as directly applicable. The full text of Decreto Supremo 597/1984 arts. 164-176. The DL 1.094 version in force from 1991 to 2002, to confirm the text on 1 January 2000. The consular-notification rules of the Código Procesal Penal (2000-2005 reform).",
+   "alone_reason": "The answer rests on statutes and regulations only; no ruling was relied on. The VCCR was not counted, consistent with the 2020 starting answer (see concern). There is no practice evidence specific to consular access in 2000-2015.\n\nI read the LeyChile JSON for DL 1.094 (the version in force 2011-2022 plus its version list) and for DS 597 (the 2000-05-23 version and the last version). Their amendment notes show no change to the expulsion articles after 1983 (DL) or 1997 (DS). I could not open the Decreto 709/1967 text itself; I saw it only cited in the Reglamento Consular's recitals. PDFs could not be read in this session.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2002-05-31: Ley 19.806 (normas adecuatorias del sistema legal chileno a la reforma procesal penal) DL 1.094 art. 94",
+     "url": null,
+     "note": "Art. 94 now requires criminal courts to tell Registro Civil and PDI, within five days, of exit bans and convictions concerning foreigners, and requires Gendarmeria to report the dates sentences end. Nothing on consular communication."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 art. 33 bis",
+     "url": null,
+     "note": "Adds a temporary residence permit for victims of trafficking. Nothing on consular communication."
+    },
+    {
+     "name": "Ley 21.325 de Migracion y Extranjeria Art. 134",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975, Establece normas sobre extranjeros en Chile Arts. 81-90 (Parrafo 3: medidas de control, traslado y expulsion), incl. art. 85",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984, Reglamento de Extranjeria Arts. 167-176 (expulsion)",
+     "url": null
+    },
+    {
+     "name": "Convencion de Viena sobre Relaciones Consulares (1963), promulgada por Decreto RR.EE. 709 de 28-11-1967 Art. 36",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -492,6 +748,31 @@
     }
    ],
    "missing": "Decreto Supremo 597/1984 arts. 164-176 in full; only the table of contents was read. The DL 1.094 version in force from 1991 to 2002. Any rules on detaining minors in the child-protection laws (Ley 20.084 or SENAME rules).",
+   "alone_reason": "The answer rests on statutes and regulations; no ruling relied on. The CRC (promulgated 1990) was not counted, consistent with the starting answer.\n\nDL 1.094 and DS 597 were read from LeyChile JSON with version metadata; the DS 597 art. 174/176 text in the 2000-05-23 version is identical to the last version. Ley 20.430 was read only in its current text. There is no practice evidence on detention of migrant children for 2000-2015.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Arts. 3, 6 (non-sanction for irregular entry of refugees)",
+     "url": null,
+     "note": "Sets up the refugee regime, including a principle of non-sanction for irregular entry. It contains no prohibition on detaining children. The quoted text is the current one, amended by Ley 21.655 (2024)."
+    },
+    {
+     "name": "Ley 21.325 de Migracion y Extranjeria Art. 134",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 81, 82, 84, 89, 90",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984, Reglamento de Extranjeria Arts. 174, 176",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 (proteccion de refugiados) Arts. 3, 6, 9",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -569,6 +850,37 @@
     }
    ],
    "missing": "",
+   "alone_reason": "Throughout 2000-2020 the statute and regulation expressly authorised detention pending expulsion (DL 1.094 art. 89; DS 597 arts. 174, 176). The 2013 ruling is practice evidence only.\n\nDL 1.094 and DS 597 were read on LeyChile with version metadata, and the DS 597 2000-05-23 version was read directly; the DL 1.094 1996 and 2002 versions were not opened separately, but the article annotations show no post-1983 change to arts. 81-90. The 2013 Borgoño ruling was known only from a press report. There is no practice evidence for 2000 and 2005.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: DS 597 version beginning 2000-05-23 (amending decree not identified) DS 597 arts. 174, 176",
+     "url": null,
+     "note": "A new DS 597 version starts on this date, but arts. 174 and 176 are identical to the last version: detention during an expulsion appeal, and deprivation of liberty 'estrictamente necesaria' to execute expulsion. The detention rule did not change."
+    },
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 art. 94",
+     "url": null,
+     "note": "Reporting duties of courts and Gendarmeria regarding foreigners. Arts. 81-90 untouched."
+    },
+    {
+     "name": "2013-03: Corte Suprema, amparo confirming Corte de Apelaciones de Santiago judgment of 9 March 2013 (17 migrants, Cuartel Borgoño) DL 1.094 arts. 84, 89 (application)",
+     "url": null,
+     "note": "Practice evidence: the court ordered the release of migrants held over 15 days pending expulsion and referred the facts to prosecutors. The decision is confined to its facts, and I read only a press report of it."
+    },
+    {
+     "name": "Ley 21.325 de Migracion y Extranjeria Art. 134",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 81, 82, 84, 89, 90",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984, Reglamento de Extranjeria Arts. 174, 175, 176",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -625,6 +937,54 @@
    "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
    "sources": [],
    "missing": "The LeyChile version history of Constitution Art. 21 and its 1980 text; the entry-into-force schedule of Ley 19.696 (gradual regional implementation 2000-2005); DL 1.094 Art. 89 in full (judicial reclamation of an expulsion and detention pending it); and practice sources on migrant amparos for 2000-2015 (INDH annual reports, Supreme Court amparo rulings).",
+   "alone_reason": "The protection answer relies on statutes and the Constitution, not on court rulings; the rulings are practice evidence only, read via press. The CPP's gradual entry into force (2000-2005) added an explicit 'conditions' review, but the constitutional amparo (Art. 21 inc. 3, 'cualquiera otra privación, perturbación o amenaza') already reached all three aspects under the starting coding's reading, so the answer is unchanged. Implementation for 2000/2005/2010 has no migrant-specific evidence (low confidence for those dates).\n\nConstitution Art. 21 and DL 1.094 Arts. 84/89/90 were read on LeyChile with amendment markers: no change 2000-2020 (Art. 21 only CPR 1980; DL 1.094 only Ley 18.252/1983). The CPP entry-into-force schedule was read in Art. 484. The old Código de Procedimiento Penal amparo (in force for 2000/2005 in Santiago) was not read. Practice before 2013 is absent.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-12-16: Ley 19.696, Código Procesal Penal Arts. 95, 132, 484",
+     "url": null,
+     "note": "The new CPP entered into force region by region: Coquimbo and Araucanía on 16-12-2000, Región Metropolitana on 16-06-2005. It adds 'amparo ante el juez de garantía' (Art. 95), covering legality and conditions of any deprivation of liberty, to the constitutional amparo."
+    },
+    {
+     "name": "2005-11-14: Ley 20.074 CPP Art. 132",
+     "url": null,
+     "note": "Rewrote Art. 132 (first judicial hearing of detainee; fiscal's absence leads to release). It does not change the right to challenge detention."
+    },
+    {
+     "name": "2013-03: Corte Suprema, confirming Corte de Apelaciones de Santiago (amparo, Cuartel Borgoño) Constitución Art. 21",
+     "url": null,
+     "note": "Amparo granted for 17 migrants held about two months in insalubrious, overcrowded conditions pending expulsion. The court ordered release and an investigation. Practice evidence only (press report)."
+    },
+    {
+     "name": "2018-04: Corte Suprema, amparo Clema Neus Constitución Art. 21",
+     "url": null,
+     "note": "The Supreme Court granted amparo to a Haitian national held two weeks at Santiago airport and annulled the entry refusal. Practice evidence (press report)."
+    },
+    {
+     "name": "Constitución Política de la República (Decreto 100/2005 texto refundido; original 1980) Art. 21",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 95",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 132",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 484 (entry into force by region)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 (Ley de Extranjería) Arts. 84, 89, 90",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Art. 174",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -681,6 +1041,40 @@
    "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
    "sources": [],
    "missing": "DL 1.094 Art. 89 and Decreto Supremo 597/1984 provisions on detention pending expulsion, with their version histories; CPP Art. 134 text and history; and practice sources on administrative migrant detention for 2000-2015 (INDH reports on the Calle Santa Cruz facility, Supreme Court amparo rulings).",
+   "alone_reason": "The 2020 implementation could not be carried forward verbatim (not a valid option); 'Sometimes; Usually' is used for past dates on the strength of the 2013 Borgoño evidence. The CPP Art. 134 citation concerns criminal flagrancy detention, not immigration detention. The answer rests on statutes and regulation, not rulings.\n\nDL 1.094 version markers show no amendment of Arts. 81-90 between 1983 and its 2022 repeal. DS 597 was read in its last consolidated text, where Arts. 174 and 176 carry no amendment markers. Practice before 2013 is absent; the 2013/2018 evidence comes from press reports.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Arts. 133-134; repeal of DL 1.094",
+     "url": null,
+     "note": "After the 2020 date: Art. 134 allows restrictions and deprivation of liberty only once the expulsion order is final, in specified facilities with listed rights. It replaced DL 1.094 Arts. 84/89 and DS 597 Art. 176."
+    },
+    {
+     "name": "2013-03: Corte Suprema / Corte de Apelaciones de Santiago, amparo Cuartel Borgoño Constitución Art. 21; DL 1.094 Art. 89",
+     "url": null,
+     "note": "Release of 17 migrants detained about two months pending expulsion. Practice evidence of prolonged, non-individualised detention."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 133, 134",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 134",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 84 (expulsion by 'decreto supremo fundado')",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 81, 82, 89, 90",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Arts. 167, 174, 176; Art. 59 (asylum seekers)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -743,6 +1137,49 @@
     }
    ],
    "missing": "The pre-2016 text of Penal Code Arts. 150 A-B (Ley 19.567 wording) from LeyChile versions; Constitution Art. 19 No. 1 and Art. 5 texts; Decreto 808/1988; and practice evidence on ill-treatment of migrants in 2000-2015 (INDH annual reports, CAT concluding observations on Chile 2004/2009, UPR).",
+   "alone_reason": "The protection answer rests on the Constitution (Art. 19 No. 1, applying to 'todas las personas' including migrants) and on the CAT incorporated via promulgation decree and Art. 5 inc. 2; the Penal Code reinforces it. No court ruling is relied on. Ley 21.325 Arts. 1, 3 and 13 postdate 2020 and are irrelevant to the past dates. Implementation evidence is about detainees and protesters generally (HRW 2020 covers the October 2019 protests, i.e. before the 2020 date); none is migrant-specific, hence low confidence.\n\nThe Penal Code was read in its 2015 version (Ley 19.567 text) and its current version (Ley 20.968). Constitution Art. 19 No. 1 and Decreto 808 notes were read on LeyChile. The American Convention promulgation decree was not read. Practice sources concern detainees generally, not migrants specifically; there is no source c.2000 or c.2010.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2016-11-22: Ley 20.968 Código Penal Arts. 150 A-150 D",
+     "url": null,
+     "note": "Before: Art. 150 A punished a public employee who applied 'tormentos o apremios ilegítimos, físicos o mentales' to a person deprived of liberty. After: a separate torture offence with the CAT-style definition, and Art. 150 D on 'apremios ilegítimos u otros tratos crueles, inhumanos o degradantes'. Both before and after, the answer is Yes."
+    },
+    {
+     "name": "1998-07-01: Ley 19.567 Código Penal Art. 150 A",
+     "url": null,
+     "note": "Text in force on 1 Jan 2000, 2005, 2010 and 2015: it criminalised torment and illegitimate coercion of persons deprived of liberty (pre-2000 context)."
+    },
+    {
+     "name": "1999-12-23: Decreto 1562, Relaciones Exteriores Decreto 808/1988 reservation (e)",
+     "url": null,
+     "note": "Withdrew Chile's last CAT reservation (on Art. 30.1) just before the 2000 date; the earlier reservations a), b), d) had been withdrawn in 1991. Marginal to the indicator."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 1 (inc. 4: prohibition of 'apremio ilegítimo'); Art. 5 inc. 2",
+     "url": null
+    },
+    {
+     "name": "Código Penal Arts. 150 A, 150 B, 150 C, 150 D (as inserted/replaced by Ley 20.968)",
+     "url": null
+    },
+    {
+     "name": "Código Penal (text of Ley 19.567) Arts. 150 A, 150 B (1998 text: 'tormentos o apremios ilegítimos')",
+     "url": null
+    },
+    {
+     "name": "Ley 20.968 que tipifica delitos de tortura y de tratos crueles, inhumanos y degradantes Art. 1",
+     "url": null
+    },
+    {
+     "name": "Decreto 808 de 1988, Relaciones Exteriores (promulga la Convención contra la Tortura) whole; reservations withdrawn by DTO 39 (1991) and DTO 1562 (23-12-1999)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 1 No. 7, 3, 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -810,6 +1247,36 @@
     }
    ],
    "missing": "The text of DS 597/1984 (reglamento of DL 1.094) and of DL 1.094 arts. 81-83 in their versions in force in 2000-2015, including the provision on document retention mentioned in the researcher's unverified E2. Also the full text of Código Penal arts. 242-245 and the general offences against property.",
+   "alone_reason": "Decreto 296/2022 art. 177 was not read. It dates from after 2020 and does not affect the past answers.\n\nLeyChile gives the final consolidated DL 1.094 and DS 597 with notes on each amending norm; the articles involved carry no amendment notes for 2000-2020. Point-in-time versions were not opened separately.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 art. 33 bis",
+     "url": null,
+     "note": "Added a temporary-residence right for trafficking victims. It does not ban anyone from confiscating identity documents, so the indicator is unchanged."
+    },
+    {
+     "name": "2011: CMW Concluding Observations on Chile (CMW/C/CHL/CO/1) paras. 20-21",
+     "url": null,
+     "note": "The Committee reports that the authorities confiscate the identity documents of migrants who break migration law. This is state retention, not a protection against confiscation by private persons."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 21 (Debido proceso)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 5, 8, 52, 53 (visa stamped in passport; cédula)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Arts. 7, 70 (retention of travel documents by authorities)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.507 (tráfico de migrantes y trata de personas) Art. tercero (adds art. 33 bis to DL 1.094)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -882,6 +1349,32 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The 'transeúnte' annotation (in use until 2014, and the subject of Corte Suprema nationality claims) goes to the right to nationality, not to registration. The Supreme Court rulings were not read, and none is relied on.\n\nIn the consolidated Ley 4.808 on LeyChile, arts. 3 No. 1, 28 and 29 carry no amendment notes after 2000. The Ley 19.477 art. 4 amendments shown (Ley 20.711 of 2014, Ley 21.334 of 2021) concern apostilles, not birth registration. Practice evidence for 2000-2005 is indirect: registry data for 2001-2014 published in 2014.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2014-08: Resolución Exenta 3207 (SRCeI), complemented by Resolución Exenta 3509 (D.O. 08.10.2014) Resolutivo 1",
+     "url": null,
+     "note": "Registrars may no longer add the 'Hijo Extranjero Transeúnte' annotation unless the parents are tourists or crew. Registration was already required before; this only affects the nationality annotation."
+    },
+    {
+     "name": "2011: CMW Concluding Observations on Chile para. 32",
+     "url": null,
+     "note": "Confirms that children of irregular migrants are registered, although annotated as children of foreigners in transit."
+    },
+    {
+     "name": "Ley 4.808 sobre Registro Civil Arts. 3, 28, 29",
+     "url": null
+    },
+    {
+     "name": "Ley 19.477 Orgánica del Servicio de Registro Civil e Identificación Arts. 3, 4 No. 2 and No. 4",
+     "url": null
+    },
+    {
+     "name": "Resolución Exenta 3207 de 2014, Servicio de Registro Civil e Identificación (Instruye sobre anotación que indica) Resolutivo 1-2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -949,6 +1442,46 @@
     }
    ],
    "missing": "The DL 1.094 versions in force in 2000-2015, read directly through the LeyChile version comparison rather than inferred from the inline annotations of the 2022 text. Also the provisions of DS 597/1984 on registration, the cédula and visa stamping, and practice sources from 2000-2015 (for example DEM/Registro Civil reports, INDH or UPR material on delays in residence documents).",
+   "alone_reason": "Documents covered only migrants holding a visa or permit; irregular migrants had none until regularised. The 2010 and 2015 ratings differ from 2000 because of documented practice, not because of any change in law.\n\nThe amendment notes for DL 1.094 and DS 597 were read on LeyChile, but no point-in-time versions were opened. Practice evidence is thin: none for 2000 and 2005, and only the CMW 2011 findings for 2010 and 2015.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910, Interior DS 597 arts. 40, 86",
+     "url": null,
+     "note": "Changed the documents required to renew a work-contract visa and the control of permanent residence. Issuing status documents is unaffected."
+    },
+    {
+     "name": "2011: CMW Concluding Observations on Chile para. 22",
+     "url": null,
+     "note": "Documents border officials failing to stamp passports, a gap in issuing status documents."
+    },
+    {
+     "name": "2015-03-07: Decreto 1930, Interior DS 597 arts. 104, 106",
+     "url": null,
+     "note": "Registration of foreigners who receive renewals, changes of status or permanent residence moved to the DEM or the Gobernación. The duty to issue the registration certificate and the cédula is unchanged."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 43",
+     "url": null,
+     "note": "Replaced the DL 1.094 cédula rules; the Registro Civil issues the cédula to temporary and permanent residents. This is after the period covered."
+    },
+    {
+     "name": "Ley 21.325 Arts. 43, 44, 45",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 5, 8, 52, 53, 74",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Arts. 10, 11, 103, 104, 106, 108",
+     "url": null
+    },
+    {
+     "name": "Ley 19.477 Art. 4 No. 4",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1005,6 +1538,27 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "The full text and version history of Código Penal arts. 242-245 and the 'daños' articles (arts. 484-488) as in force in 2000-2020, and any provision of DS 597/1984 on destroying or cancelling foreigners' documents.",
+   "alone_reason": "The general criminal-damage provisions were not read and are not cited.\n\nCódigo Penal amendment notes were read on LeyChile. No practice evidence was found for any date.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 44",
+     "url": null,
+     "note": "Applies Código Penal arts. 193-194 to falsehood in obtaining a Rol Único Nacional. It does not ban destroying documents, and it is after the period covered."
+    },
+    {
+     "name": "Código Penal Arts. 193 (No. 8), 194",
+     "url": null
+    },
+    {
+     "name": "Código Penal Art. 242",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 68-77 (infractions)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1067,6 +1621,45 @@
     }
    ],
    "missing": "The constitutional text of Art. 19 Nos. 2-3 and its LeyChile version history for 2000-2020 (Ley 20.050 of 2005 and Ley 20.516 of 2011 amended Art. 19 No. 3). None of it was opened. No practice sources (INDH, UPR, Defensoría reports) were read for any period.",
+   "alone_reason": "The 2020 answer rests on CPR Art. 19 Nos. 2–3. Ley 21.325 Arts. 3 and 13 did not exist before 2022, and DL 1.094 has no equivalent equality clause. No ruling relied on.\n\nThe Constitution's amendment annotations on LeyChile were read and the guarantee's text is unchanged since 1980 apart from Ley 19.611 (1999). There is no practice evidence for 2000–2010.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley N° 20.050 CPR Art. 19 No. 3",
+     "url": null,
+     "note": "Amended the clause on special commissions and on the pre-established tribunal. The equal-protection guarantee was untouched."
+    },
+    {
+     "name": "2011-07-11: Ley N° 20.516 CPR Art. 19 No. 3",
+     "url": null,
+     "note": "Added free legal advice for victims and a state-provided defender for anyone accused of a crime. This strengthens equal protection for everyone, migrants included."
+    },
+    {
+     "name": "2012-07-24: Ley N° 20.609 Arts. 2–3",
+     "url": null,
+     "note": "Created a judicial action against arbitrary discrimination, including discrimination based on nationality. It adds a remedy; the answer stays Yes."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 3",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 3, 13",
+     "url": null
+    },
+    {
+     "name": "Ley 20.609 que establece medidas contra la discriminación Arts. 2, 3",
+     "url": null
+    },
+    {
+     "name": "Código de Procedimiento Penal (Ley 1.853) Art. 1",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1134,6 +1727,31 @@
     }
    ],
    "missing": "The reglamento DS 597/1984 and its amendments. Also DL 1.094 Arts. 81-90 (expulsion procedure) in full, to confirm the absence of any free legal assistance clause.",
+   "alone_reason": "In practice, university clinics (e.g. UAH) and NGOs gave free advice on migration status, but that is not a legal right.\n\nI read DL 1.094's LeyChile versions for every date. The Corporaciones de Asistencia Judicial law (general legal aid) was not read.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley N° 20.430 Art. 49",
+     "url": null,
+     "note": "Repealed DL 1.094's refugee provisions and set up the refugee procedure, which is free but provides no state-paid counsel."
+    },
+    {
+     "name": "Ley 21.325 Art. 21",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) Art. 89",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) Art. 84",
+     "url": null
+    },
+    {
+     "name": "Constitución Política Art. 19 No. 3 inc. 3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1196,6 +1814,37 @@
     }
    ],
    "missing": "The old Código de Procedimiento Penal provisions on the inculpado's declaration through an interpreter. The CPP's entry-into-force article (Art. 484) and its publication date on LeyChile. Ley 19.718 (Defensoría Penal Pública, 2001). Any Defensoría or Poder Judicial practice reports on interpreter provision from 2000-2015.",
+   "alone_reason": "Neither code says 'at government expense'; the interpreter is appointed by the court. Past implementation ratings use the neighbouring pair closest to the MRD's split rating.\n\nCPP Arts. 291 and 484 were read on LeyChile, and old CdPP Art. 332 in the BCN-sourced text on Justia. No practice evidence exists before about 2015, so the implementation ratings are low-confidence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2000-12-16: Ley N° 19.696 (Código Procesal Penal) Arts. 291, 484",
+     "url": null,
+     "note": "The new CPP, with an express interpreter right for the accused (Art. 291), replaced CdPP Art. 332 in stages. It started in Coquimbo and Araucanía on 2000-12-16."
+    },
+    {
+     "name": "2005-06-16: Ley N° 19.696 Art. 484 (as amended by Ley 19.919) Art. 484",
+     "url": null,
+     "note": "The CPP reached the Región Metropolitana, completing the replacement of the old code."
+    },
+    {
+     "name": "1906: Código de Procedimiento Penal (Ley 1.853) Art. 332",
+     "url": null,
+     "note": "The old code's interpreter rule for the accused; this is the text in force on 1-1-2000."
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 291 incs. 3–4",
+     "url": null
+    },
+    {
+     "name": "Código Procesal Penal (Ley 19.696) Art. 484",
+     "url": null
+    },
+    {
+     "name": "Código de Procedimiento Penal (Ley 1.853) Arts. 332, 214",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1263,6 +1912,49 @@
     }
    ],
    "missing": "The Art. 69 version history on LeyChile (confirming no amendment 2000-2020). Ley 20.430 (2010) provisions on non-penalisation of irregular entry of asylum seekers. Practice data on prosecutions under Art. 69 versus administrative expulsion (e.g. INDH and Ministry of the Interior reports).",
+   "alone_reason": "The Yes is kept at every date because a narrow statutory exemption for refugees existed at each one: DL 1.094 Art. 68 inc. 3 with Art. 35 before 2010, Ley 20.430 Art. 6 after. Its scope widened on 2010-04-15, hence 'not the same'. Answering 'No' for 2000–2010 would also be defensible. The implementation ratings carry over the MRD's 2020 'Rarely' without evidence for any period.\n\nI read the DL 1.094 versions for 1996-2002, 2002-2010, 2010-2011 and 2011-2022, and Ley 20.430 in its original text. I found no readable practice source on Art. 69 prosecutions for any period; a Diario Constitucional ruling was blocked and a Universidad de Chile journal article could not be fetched.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2002-05-31: Ley N° 19.806 DL 1.094 Arts. 68, 78",
+     "url": null,
+     "note": "Art. 78 was rewritten for the new CPP: investigations still start only on a Ministry or Intendente complaint, and withdrawal extinguishes the action. Art. 68 inc. 2 dropped the bar on provisional release. The offences stayed."
+    },
+    {
+     "name": "2010-04-15: Ley N° 20.430 Art. 6; Art. 49",
+     "url": null,
+     "note": "Created an express exemption for refugees from penal and administrative sanctions for irregular entry, and repealed DL 1.094's refugee rules (Arts. 35, 68 inc. 3 as they applied to refugees)."
+    },
+    {
+     "name": "1983-10-26: Ley N° 18.252 DL 1.094 Art. 69",
+     "url": null,
+     "note": "This is the clandestine-entry offence as in force from 1996 to 2022, unchanged between 2000 and 2020."
+    },
+    {
+     "name": "Ley 21.325 Arts. 112, 155",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 69",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 68 (inc. 3)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 78",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 35",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 Art. 6",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1330,6 +2022,36 @@
     }
    ],
    "missing": "The old Código de Procedimiento Penal provisions on querella (and any bond requirement for foreign complainants). The CPP version history for Art. 109. Practice sources on migrant victims' access to complaints, e.g. Fiscalía and INDH reports from 2000-2015.",
+   "alone_reason": "'Not the same' reflects the switch from the old CdPP to the CPP and the 2011 constitutional guarantee of free legal aid for victims. Past implementation ratings use 'Sometimes; Usually' to bridge the MRD's split rating, without period evidence.\n\nCPP and old CdPP texts were read, the latter on leyes-cl and Justia rather than in LeyChile's version view. Practice evidence is thin, about 2017 only, with nothing for 2000–2010.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2000-12-16: Ley N° 19.696 (Código Procesal Penal) Arts. 109, 111, 484",
+     "url": null,
+     "note": "The victim's right to file a querella, with no nationality distinction, replaced CdPP Art. 93 region by region; nationwide from 2005-06-16."
+    },
+    {
+     "name": "2011-07-11: Ley N° 20.516 CPR Art. 19 No. 3",
+     "url": null,
+     "note": "Constitutional mandate for free legal advice and defence for natural-person victims so they can bring the criminal action."
+    },
+    {
+     "name": "Código Procesal Penal Arts. 108, 109, 111",
+     "url": null
+    },
+    {
+     "name": "Código de Procedimiento Penal Art. 93",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 13, 21",
+     "url": null
+    },
+    {
+     "name": "Constitución Política Art. 19 No. 3 inc. 3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1397,6 +2119,27 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answers follow the starting answer as instructed. If the 2020 answer were corrected, only 2000, 2005 and 2010 would remain 'No'.\n\nI read the full DL 1.094 version history; Art. 33 bis is dated by LeyChile's own annotation (D.O. 08.04.2011). The 2009–2011 TIP reports were seen only in search snippets.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2011-04-08: Ley N° 20.507, Art. tercero Nº 2 DL 1.094 Art. 33 bis",
+     "url": null,
+     "note": "Added a right for foreign trafficking victims to apply for temporary residence of at least six months, and a bar on repatriating them where they face grave danger. This is an avenue to status for one class of crime victims."
+    },
+    {
+     "name": "Ley 21.325 Arts. 13, 70, 71, 77",
+     "url": null
+    },
+    {
+     "name": "Decreto 177 Art. 10",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 33 bis",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1459,6 +2202,32 @@
     }
    ],
    "missing": "I would need the full text and version history ('versiones') of DL 1.094 arts. 15, 16, 63-66 on LeyChile (idNorma=6483), in the versions in force on 1 January 2000, 2005, 2010 and 2015. I would also need the text of Ley 20.507 (2011) and of any other act that amended those articles, to confirm that minor or administrative offences could trigger revocation.",
+   "alone_reason": "Before 2022 the loss of status rested on DL 1.094 art. 64 No. 1 (conviction for a crimen or simple delito) and No. 5 (breach of the decree's obligations), with revocation under art. 66.\n\nI read the last consolidated text of DL 1.094 on LeyChile, whose margin notes name each amending law. The per-date version pages and Ley 19.806 (2002) were not opened, but arts. 63-66 show no amendment notes.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 art. 15 No. 2",
+     "url": null,
+     "note": "Added migrant smuggling and trafficking in persons to the grounds that bar entry and lead to revocation and expulsion. This widened the conviction-related grounds and did not protect status."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 DL 1.094 (whole)",
+     "url": null,
+     "note": "DL 1.094 was repealed and replaced by Ley 21.325 after 2020. This is outside the period and recorded for context only."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 88-90",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 63-67 (rechazos y revocaciones)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 15, 17, 84",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1526,6 +2295,23 @@
     }
    ],
    "missing": "",
+   "alone_reason": "Before 2010 DL 1.094 had no torture ground, so No is solid for 2000 and 2005 under either reading.\n\nI read the consolidated texts of DL 1.094 and Ley 20.430. Art. 4 carries no amendment notes. Per-date versions were not opened.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 4; art. 49 (repeals DL 1.094's refugee provisions)",
+     "url": null,
+     "note": "Replaced DL 1.094 art. 39 with a broader non-refoulement rule that covers torture and cruel, inhuman or degrading treatment for asylum seekers and refugees."
+    },
+    {
+     "name": "Ley 20.430, Establece disposiciones sobre protección de refugiados Art. 4",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 39 (text of Ley 19.476)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1593,6 +2379,28 @@
     }
    ],
    "missing": "Practice evidence on asylum seekers and refugees at the border and in expulsion cases for c. 1998-2015 (UNHCR reports, INDH annual reports, UDP Informe Anual de Derechos Humanos, Committee against Torture and UPR findings on Chile). I would also need the LeyChile version history of DL 1.094 art. 39 between 1996 and 2010.",
+   "alone_reason": "The protection was Yes throughout, but its basis changed in 2010 from DL 1.094 art. 39 to Ley 20.430 art. 4, which adds the border-rejection ban, hence 'not the same'. The fall to 'Sometimes' by 2020 reflects border practice in 2017-2019 that I did not examine here. The 2015 rating could be overstated.\n\nLaw: consolidated texts read, with dates taken from LeyChile's amendment notes. Practice: only the US State Department reports were read. NGO and UDP reports (PDFs) could not be opened, so evidence for 2015 is thin.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Arts. 2, 3, 4, 49",
+     "url": null,
+     "note": "Replaced DL 1.094 art. 39 (no expulsion of refugees or asylum seekers to persecution) with art. 4, which bans any measure of return, including rejection at the border."
+    },
+    {
+     "name": "1996-10: Ley 19.476 DL 1.094 art. 39",
+     "url": null,
+     "note": "This 1996 wording was in force throughout 2000-2010."
+    },
+    {
+     "name": "Ley 20.430 Arts. 2(1), 3, 4",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 34 bis, 39 (Ley 19.476)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1660,6 +2468,23 @@
     }
    ],
    "missing": "",
+   "alone_reason": "From 2011, DL 1.094 art. 33 bis (Ley 20.507) also barred repatriating trafficking victims at grave risk. It is narrow and does not change the answer.\n\nConsolidated texts of DL 1.094 and Ley 20.430 were read. Version pages for each date were not opened.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Arts. 2(2), 4",
+     "url": null,
+     "note": "Introduced the Cartagena-type refugee definition, which covers threats to life from generalised violence and massive human-rights violations. Non-refoulement now applies to such cases, but only for asylum seekers and refugees."
+    },
+    {
+     "name": "Ley 20.430 Arts. 2(2), 4",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 39",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1722,6 +2547,37 @@
     }
    ],
    "missing": "The full text of DL 1.094 arts. 34 bis-40 bis and of DS 597's refugee articles as in force in 2000-2010 (LeyChile idVersion=1975-07-19 / 2002-05-31), and of Decreto 837/2010 (the Ley 20.430 regulation), to confirm there was no duty to inform people about asylum.",
+   "alone_reason": "No change across the period. Since 2010, the obligations of border officials are framed as non-refoulement and transmitting applications, not as advising people. The current text of Ley 20.430 includes the 2024 Ley 21.655 amendments, which are outside the period.\n\nI read the LeyChile versions of DL 1.094 in force 2002-2010 and 2011-2022, plus its 1975 original. LeyChile shows a single version for 1975-2002, so the text in force in 2000 was rebuilt from the Ley 18.252 and Ley 19.476 annotations in the 2002 version. I read Ley 20.430 only in its current text, and Decreto 837 in its 2011 original.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "1996: Ley 19.476 DL 1.094 art. 39",
+     "url": null,
+     "note": "Added non-refoulement for refugees, asylees and asylum applicants. It does not create a duty to inform anyone about asylum."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 arts. 3, 4, 27; art. 49 (repeal of DL 1.094 refugee provisions)",
+     "url": null,
+     "note": "New refugee law: non-refoulement including no rejection at the border; officials must pass on applications they learn of. It has no duty to advise people that asylum is available. It repealed the DL 1.094 provisions on refugees."
+    },
+    {
+     "name": "2011-02-17: Decreto 837 (2010), Reglamento de la Ley Nº 20.430 arts. 6, 38",
+     "url": null,
+     "note": "Information on the procedure is given only after the application is formally lodged. Non-refoulement applies from the moment the person states an intention to apply. Neither requires advising anyone before expulsion or refusal of entry."
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) arts. 34-40 (asylees and refugees)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 arts. 3, 4, 15, 26, 27",
+     "url": null
+    },
+    {
+     "name": "Decreto 837 (2010) arts. 6, 38",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1784,6 +2640,37 @@
     }
    ],
    "missing": "The full pre-2010 text of DL 1.094 arts. 34 bis-40 bis. Also any Corte Suprema ruling reading Ley 20.430 art. 4 to cover indirect (chain) refoulement, which would decide whether art. 4 reaches third countries.",
+   "alone_reason": "One could argue that the second paragraph of Ley 20.430 art. 4 ('cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona') reaches indirect return. It does not expressly ban expulsion to a country likely to re-expel the person, so the coder's No is kept. In any case these provisions cover only refugees and asylum seekers.\n\nI read the versions in force for 2005, 2010 and 2015. The 2000 text was rebuilt from the Ley 19.476 annotations in LeyChile's 2002 version, because LeyChile shows one undifferentiated version for 1975-2002.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "1996: Ley 19.476 DL 1.094 art. 39",
+     "url": null,
+     "note": "Direct non-refoulement only: no expulsion to the country where life or liberty is in danger. Nothing on chain refoulement."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 arts. 4, 5",
+     "url": null,
+     "note": "Replaced DL 1.094 art. 39 with broader non-refoulement, extended to torture risk, and an exceptional expulsion regime for refugees. There is no explicit bar on indirect (chain) refoulement."
+    },
+    {
+     "name": "2011-02-17: Decreto 837 (2010) arts. 6, 7",
+     "url": null,
+     "note": "The regulation repeats the non-refoulement wording and the 30-day period to seek admission in another country. It has no chain-refoulement ban."
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) art. 39 (text of Ley 19.476)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 arts. 4, 5",
+     "url": null
+    },
+    {
+     "name": "Decreto 837 (2010) arts. 6, 7",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1851,6 +2738,56 @@
     }
    ],
    "missing": "Practice evidence for 2000-2015: INDH annual reports, Corte Suprema amparo rulings annulling expulsion decrees for lack of reasons (e.g. 2013-2019), UN CMW concluding observations on Chile (2011), and UPR reports. Also the DL 1.094 version texts for 2002-2011, to confirm art. 84 directly rather than from its annotations.",
+   "alone_reason": "The answer is Yes on every date, resting on DL 1.094 art. 84 as amended in 1983. The Supreme Court amparo rulings were read only through press reports and are used as practice evidence only. Ley 19.806 (2002) and Ley 20.507 (2011) created new LeyChile versions but did not change arts. 84, 89 or 90.\n\nI read DL 1.094 in the 1975, 2002-2010 and 2011-2022 versions. The 2000 text was rebuilt from the Ley 18.252 (1983) annotations, since LeyChile shows one version for 1975-2002. Practice evidence for 2000 and 2005 is missing; the 2013 and 2019 rulings are known only from press reports.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "1983-10-26: Ley 18.252 DL 1.094 art. 84",
+     "url": null,
+     "note": "Before 2000, set expulsion by reasoned supreme decree signed by the Interior Minister, reserving remedies, with tourists expelled by Intendente resolution. This is the text in force from 2000 to 2022."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 art. 5",
+     "url": null,
+     "note": "Expulsion of refugees and asylum seekers allowed only exceptionally, on national security or public order grounds, under the legal procedures in force."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 (other articles)",
+     "url": null,
+     "note": "New LeyChile version of DL 1.094 (2011-2022). Art. 84 is unchanged and still annotated only with Ley 18.252."
+    },
+    {
+     "name": "2011: CMW Concluding observations CMW/C/CHL/CO/1 paras. 28-29",
+     "url": null,
+     "note": "The Committee found expulsion appeals insufficiently accessible and asked that the expulsion framework be adequately implemented."
+    },
+    {
+     "name": "2013-09: Corte Suprema, amparos against expulsion decrees (press report) Constitución art. 21; DL 1.094 art. 84",
+     "url": null,
+     "note": "The Supreme Court overturned expulsion decrees as failing reasonableness, proportionality and reasoning. Practice evidence only."
+    },
+    {
+     "name": "2019-12: Corte Suprema confirming Corte de Apelaciones amparo (press report) DL 1.094 art. 69",
+     "url": null,
+     "note": "An Intendencia expelled a person for clandestine entry without the criminal procedure the law requires; the order was annulled. Practice evidence of unlawful administrative expulsions around 2019."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería arts. 126-136",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) art. 84 (text of Ley 18.252)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) arts. 15, 17, 63-67, 69, 87 (grounds)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 art. 5",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1913,6 +2850,51 @@
     }
    ],
    "missing": "The text of DL 1.094 art. 89 (judicial claim against expulsion, cut off in the material) and its version history. The DS 597 version history for the reconsideration article before art. 143. Practice evidence for 2000-2015, such as INDH reports, Corte Suprema amparo rulings on expulsions without a hearing, and UN CMW 2011 concluding observations.",
+   "alone_reason": "No change in the law between 2000 and 2020. Ley 19.880 (2003) and Ley 20.430 art. 5 (2010, refugees) added to the protection but did not change the answer. No ruling was relied on as law.\n\nArts. 89-90 were read in the 2002-2010 and 2011-2022 LeyChile versions. The 2000 text was rebuilt from the Ley 18.252 (1983) annotations, the 1975 original having been read for comparison. Practice evidence for 2000 and 2005 is missing; the court material comes from press reports.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "1983-10-26: Ley 18.252 DL 1.094 arts. 89, 90",
+     "url": null,
+     "note": "Before 2000, set the 24-hour Supreme Court claim with suspensive effect and written notification of the expulsion order. This is the text in force from 2000 to 2022."
+    },
+    {
+     "name": "2003-05-29: Ley 19.880 art. 10",
+     "url": null,
+     "note": "General principle that interested parties may put forward allegations and documents at any stage of an administrative procedure. It applies where no special rule governs."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 art. 5",
+     "url": null,
+     "note": "Refugees facing expulsion may present exculpatory evidence and challenge the measure administratively and judicially."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094",
+     "url": null,
+     "note": "New version of DL 1.094. Arts. 89-90 are unchanged."
+    },
+    {
+     "name": "2011: CMW/C/CHL/CO/1 para. 28",
+     "url": null,
+     "note": "The Committee found the expulsion appeal procedure insufficiently accessible because of the short time limit."
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería arts. 132, 141",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975) arts. 89, 90 (text of Ley 18.252)",
+     "url": null
+    },
+    {
+     "name": "Ley 19.880 art. 10",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 art. 5",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1975,6 +2957,45 @@
     }
    ],
    "missing": "Constitution Art. 11 (loss of nationality by cancellation of the carta / by conviction) and its amendment by Ley 20.050 (2005), read through LeyChile versions. The 1960 original text of Decreto 5142 Art. 8, to compare. Any data or rulings on cancellation of cartas de nacionalización from 2000 to 2019.",
+   "alone_reason": "Arts. 16-17 of the Constitution concern ciudadanía (voting/political rights), not nationality; Ley 20.050 amended them but they do not affect nationality status. The 'indignidad' ground in DS 5142 art. 8 is open-ended, but the explicit conviction ground is limited to State Security Law offences. A 2026 inaplicabilidad filing against art. 8 DL 747 was seen only in search results (not read) and is outside the period.\n\nDS 5142 art. 8 read in the 1960 and 2016 LeyChile versions (identical) and in the current text. The pre-2005 Constitution art. 11 was read from a reproduction (diputados.gob.mx) and the Ley 20.050 amending text on LeyChile. No documented cancellation of a carta for a conviction was found for any period, so implementation rests on absence of evidence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050, Reforma constitucional que introduce diversas modificaciones a la Constitución Política de la República Constitución art. 11 nº3; arts. 16 nº2, 17 nº3",
+     "url": null,
+     "note": "Repealed art. 11 nº3 (loss of nationality by conviction for crimes against the dignity of the homeland or the essential interests of the State); the remaining loss grounds include cancellation of the carta. Also amended suspension/loss of ciudadanía (arts. 16-17). Narrows conviction-based loss, but the answer stays 'only major convictions' because of DS 5142 art. 8."
+    },
+    {
+     "name": "1981-03-11: Constitución Política de la República de Chile 1980 (texto anterior a 2005) Art. 11 nº3",
+     "url": null,
+     "note": "Text in force on 1 Jan 2000 and 2005: loss of nationality by criminal conviction for crimes against the dignity of the homeland."
+    },
+    {
+     "name": "1960-10-29: Decreto 5.142 de 1960 Art. 8",
+     "url": null,
+     "note": "Cancellation of the carta for a grant in breach of art. 3, for 'indignidad', or for a conviction under Ley 12.927. Unchanged in every version (1960, 2016, 2022)."
+    },
+    {
+     "name": "Decreto 5.142 de 1960 (texto refundido DL 747 de 1925), Ministerio del Interior Art. 8",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República (DL 3.464/1980) Art. 11 nº3 (pérdida por sentencia condenatoria por delitos contra la dignidad de la patria)",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República (Decreto 100 de 2005) Art. 11 (renuncia, decreto supremo por servicios a enemigos, cancelación de la carta, ley que revoque gracia)",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Arts. 16, 17 (suspension/loss of ciudadanía, i.e. political rights, not nationality)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 86, 88",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2037,6 +3058,46 @@
     }
    ],
    "missing": "The pre-2016 wording of Decreto 5142 Art. 2 (LeyChile 'Texto Original' and comparison view). DL 1094 Arts. 23-26 and 41-42 as in force in 2000-2015. Naturalization statistics by year (the Subsecretaría del Interior 2019 note; DEM annual reports).",
+   "alone_reason": "DS 5142 art. 3 (pre-2022) barred applicants who had been convicted of, or were being prosecuted for, crimes or simple delitos; Ley 21.325 art. 175 nº11 deleted it (in force 2022). The 2018 regularisation and the 2018 visas changed residence practice, not the naturalisation statute.\n\nDS 5142 art. 2 read in the 1960 original and 2016 versions; the 1981-2016 LeyChile version displayed the original text, so the pre-2016 wording was reconstructed from Ley 20.888 and the DL 1432 notes. Practice data are government press releases (2011, 2013) and press (2019); nothing specific for 2000-2005.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050 Constitución art. 10 nº4",
+     "url": null,
+     "note": "Replaced nº4, removing the requirement to renounce the previous nationality; naturalisation 'en conformidad a la ley'. Broadens the pathway."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888, Modifica los requisitos para obtener la nacionalización DS 5142 art. 2",
+     "url": null,
+     "note": "Minimum age lowered from 21 to 18 and 'continuada' deleted from the five-year residence requirement; new inciso for children aged 14+ and for children of refugees."
+    },
+    {
+     "name": "1960-10-29: Decreto 5.142 de 1960 Art. 2",
+     "url": null,
+     "note": "Base text: 21 years and more than five years' continuous residence (DL 1432/1976 later added permanencia definitiva and the renunciation formalities)."
+    },
+    {
+     "name": "1975-07-19: Decreto Ley 1.094 de 1975 Art. 23",
+     "url": null,
+     "note": "Contract-worker visa holders may request permanencia definitiva after two years, giving economic migrants the residence base for naturalisation."
+    },
+    {
+     "name": "Decreto 5.142 de 1960 Art. 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 10 nº4",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 23, 29, 31, 41-42 (permanencia definitiva)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 78-83",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2109,6 +3170,50 @@
     }
    ],
    "missing": "The text of DL 1094 Art. 40 (residence of asylees and refugees) as in force in 2000-2010, and of DS 597 on refugees. Data on naturalization of refugees. The researcher's UNHCR/La Tercera recognition figures were never opened.",
+   "alone_reason": "The MRD's 2023 answer ('Yes', citing Ley 21.325 art. 70) matches the statutory position that already existed before 2020. The 2019 CNN piece quotes the Interior undersecretary saying many naturalised people came from places with political persecution, which is weak practice evidence that humanitarian migrants did naturalise.\n\nLey 20.430 original text read via LeyChile JSON; DL 1094 read in its final consolidated text (refugee articles from Ley 19.476 of 1996, unchanged until 2010). No refugee-specific naturalisation statistics found.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 45",
+     "url": null,
+     "note": "Recognised refugees and their families are entitled to a permanent residence permit, the residence status DS 5142 art. 2 requires for naturalisation. Ley 20.430 art. 49 repealed DL 1094's refugee provisions."
+    },
+    {
+     "name": "1996: Decreto Ley 1.094 (as amended by Ley 19.476) Arts. 34 bis, 37",
+     "url": null,
+     "note": "In force on 1 Jan 2000 and 2005: refugees entitled to a residence visa; holders of the asylum visa may request permanencia definitiva after two years."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1094 art. 33 bis",
+     "url": null,
+     "note": "Trafficking victims may apply for temporary residence of at least six months, with the possibility of regularising their status."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888 DS 5142 art. 2, new final inciso",
+     "url": null,
+     "note": "Minor children of recognised refugees may naturalise as soon as one parent has obtained the carta, with no other requirement: an explicit humanitarian-family route before 2020."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 34, 34 bis, 37, 40 (asilo político / refugiado)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430, Establece disposiciones sobre protección de refugiados Art. 45",
+     "url": null
+    },
+    {
+     "name": "Decreto 5.142 de 1960 Art. 2 (incl. final inciso on refugees' children)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 Art. 33 bis (trafficking victims)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Art. 70",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2171,6 +3276,50 @@
     }
    ],
    "missing": "The pre-2016 text of Decreto 5142 Art. 2. DL 1094 Art. 29 and Arts. 41-42 as in force in 2000-2015. Constitution Art. 10 (nationality by carta). Naturalization data broken down by family ties.",
+   "alone_reason": "The pre-2016 final inciso of DS 5142 art. 2 was read in the 1960 original and confirmed by Ley 20.888, which still calls it the 'inciso final'; the 1981-2016 version was reconstructed. Practice sources cover naturalisations generally, not family migrants specifically; nothing specific for 2000-2005.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "1960-10-29: Decreto 5.142 de 1960 Art. 2, final inciso (pre-2016)",
+     "url": null,
+     "note": "Children of naturalised parents could obtain a carta at 18 if they met the other requirements. Replaced by Ley 20.888 in 2016."
+    },
+    {
+     "name": "2005-08-26: Ley 20.050 Constitución art. 10 nº2-3",
+     "url": null,
+     "note": "Removed the requirement to live in Chile ('avecindarse') for children of Chileans born abroad and added a generational limit."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888 DS 5142 art. 2",
+     "url": null,
+     "note": "Replaced the final inciso: children of foreigners aged 14+ with five years' residence and permanencia definitiva may apply. Also added the inciso on refugees' children."
+    },
+    {
+     "name": "1975-07-19: Decreto Ley 1.094 Arts. 29, 31",
+     "url": null,
+     "note": "Temporario visa for family ties, with permanencia definitiva after one year: the residence base for naturalisation."
+    },
+    {
+     "name": "Decreto 5.142 de 1960 Art. 2 (incisos on children)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 29, 31 (residente temporario por vínculos de familia), 23 inc. 3 (family of contract workers)",
+     "url": null
+    },
+    {
+     "name": "Constitución Política Art. 10 nº2/nº3 (hijos de chilenos nacidos en el extranjero)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Art. 85",
+     "url": null
+    },
+    {
+     "name": "Código Civil Art. 133",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2238,6 +3387,36 @@
     }
    ],
    "missing": "The 1958 Chile–Spain dual-nationality convention (Decreto 569) and its status in Chilean law. The full LeyChile version list of Decreto 5.142, to confirm that no version between 1976 and 2016 altered the renunciation clause. The version of Constitution art. 10/11 in force before Ley 20.050 (2005). Any practice evidence on renunciation in naturalisation files.",
+   "alone_reason": "Pre-2005 Art. 10 was read in the Georgetown PDBA consolidated copy (amended to about 2001), because LeyChile would not display the body of DS 1150/DL 3464. The Chile–Spain Convenio de Doble Nacionalidad (1958) was not opened; its existence rests on the starting answer's citation and the old Art. 10 No. 4 treaty exception. The DS 5142 renunciation requirement in force 2000–2020 comes from DL 1432 (1976). LeyChile's 'texto original' layer (1960) shows the older notarial-renunciation wording, and its annotations attribute the later wording to DL 1432 Art. 2.\n\nDating is strong. Ley 20.050 and the DS 5142 versions were read on LeyChile, and the pre-2005 Art. 10 in a secondary consolidated copy, because the official DS 1150 body would not render. The Spain treaty was not read, and no practice evidence on naturalisation and renunciation was found for any period.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050, Reforma constitucional que introduce diversas modificaciones a la Constitución Política de la República Constitución Art. 10 No. 4; Art. 11 No. 1",
+     "url": null,
+     "note": "Before: naturalisation required express renunciation of the prior nationality, except for nationals of a country that grants Chileans the same benefit by treaty. After: the constitutional renunciation requirement is gone, and Chileans lose their nationality only by voluntary renunciation. This liberalises the constitutional basis but leaves the statutory requirement in DS 5142 untouched."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888 Decreto 5142 (1960) Art. 2",
+     "url": null,
+     "note": "Added the permanent-residence requirement, a route for children aged 14 and over, and naturalisation of refugees' minor children. The sentence requiring renunciation of the nationality of origin was kept. No change on dual nationality."
+    },
+    {
+     "name": "Constitución Política de la República (DS 1150/1980), Art. 10 No. 4 (pre-2005 text) Art. 10 No. 4",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República (DS 100/2005), Art. 10 No. 4 as replaced by Ley 20.050 Art. 10 No. 4",
+     "url": null
+    },
+    {
+     "name": "Decreto 5142 (1960), texto refundido de las disposiciones sobre nacionalización de extranjeros Art. 2",
+     "url": null
+    },
+    {
+     "name": "Convenio de Doble Nacionalidad Chile–España (1958) whole",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2310,6 +3489,71 @@
     }
    ],
    "missing": "The DL 1.094 and DS 597 article texts on family and dependent visas (e.g. DL 1.094 art. 29 and DS 597's dependent-visa articles) with their LeyChile version histories for 2000–2020; the official LeyChile text of Ley 20.430 art. 9; DEM/UNHCR practice data on family visas and refugee reunification for 2000–2015.",
+   "alone_reason": "The protection answer is the same on every date: only dependent nuclear family (spouse, parents, children) of residence-visa holders could join them, by administrative extension of the holder's visa. The refugee track changed in 2010 (Ley 20.430 Art. 9 replaced DL 1.094's refugee provisions), but this does not change the answer for settled migrants. DL 1.094 and DS 597 were both repealed on 12 February 2022 by Ley 21.325 and Decreto 296, after the 2020 date. A 2018 executive measure (the humanitarian family-reunification visa for Haitians) lies outside the dates coded.\n\nI read the DL 1.094 and DS 597 version tables on LeyChile and the DS 597 text in its 1998-2000 version, which was in force on 1 January 2000. The 2005, 2010 and 2015 texts are inferred from the version tables and amendment markers, which show no change to the family provisions. Practice evidence exists only for around 2010 (CMW 2011); PDFs (UDP annual reports) could not be read.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910, Ministerio del Interior DS 597 Arts. 39, 40, 47",
+     "url": null,
+     "note": "Changed the rules on ending a contract, renewing contract visas and students finishing their studies. It did not touch the dependant provisions (Arts. 35 and 49)."
+    },
+    {
+     "name": "2002-05-31: Ley 19.806 DL 1.094 Arts. 56, 68",
+     "url": null,
+     "note": "Adapted these articles to the criminal procedure reform. Does not touch family reunification."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 9; Art. 49 (repeal of DL 1.094 refugee provisions)",
+     "url": null,
+     "note": "Created refugee status by extension for a refugee's spouse or cohabiting partner, ascendants, descendants and wards, with a genuine dependency test. Repealed DL 1.094's provisions on refugees."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 Art. 15 No. 2, new Art. 33 bis",
+     "url": null,
+     "note": "Added smuggling and trafficking as entry bars and a residence permit for trafficking victims. No effect on family reunification."
+    },
+    {
+     "name": "2015-03-07: Decreto 1930, Ministerio del Interior y Seguridad Pública DS 597 Arts. 41, 51",
+     "url": null,
+     "note": "Removed paragraphs of Art. 41 (artists) and amended Art. 51 (children born in Chile to transient foreigners; foreign spouses of Chileans). The dependant rules for migrants' families (Arts. 35, 49) were unchanged."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975, Establece normas sobre extranjeros en Chile Art. 29 (temporary resident visa extended to 'los miembros de su familia que vivan con él')",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 23 (contract-worker visa granted to 'los miembros de sus familias que determine el reglamento')",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984, Reglamento de Extranjería Art. 35 (spouse, parent and children of a contract worker, 'siempre que vivan a expensas del titular')",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 49 (spouse, parents or children of a temporary resident 'en la condición de dependientes')",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 102 No. 2 (spouse and children of a foreign resident or permanent resident; text as amended by DS 828 of 1994) and Art. 50",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 78 (a change of status is extended to dependants)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 que establece disposiciones sobre protección de refugiados Arts. 3 and 9 (family unity; refugee status by extension)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 34 (asylum visa extended to family members who obtained diplomatic asylum with the holder), refugee provisions Arts. 34 bis-40 bis",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 19",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2372,6 +3616,32 @@
     }
    ],
    "missing": "The text of Constitución art. 20 and its LeyChile version history for 2000–2020; Ley 20.430 arts. 43-44 text; DL 1.094 recourse provisions (Título II, Párrafo 2, arts. 78-80, 89); rulings from 2000–2010 on visa or family refusals.",
+   "alone_reason": "'Conditional' rests on the general protection action, which courts used against arbitrary visa decisions; no statute gave a specific judicial appeal against refused residence or family visas before 2022. No ruling was read in full, so none is relied on for the protection answer.\n\nArt. 20 was read in its current consolidated text, which carries the amendment markers for Ley 20.050 and Ley 20.516; the 2005 version URL returned no text, so earlier states are rebuilt from those markers. I read no protection-action rulings on family-visa refusals for 2000-2015 (search returned only post-2018 cases), so the implementation ratings have no direct evidence behind them.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050 Constitución Art. 20, second paragraph",
+     "url": null,
+     "note": "Changed the environmental protection action to 'acto u omisión ilegal'. Does not affect challenges to visa refusals."
+    },
+    {
+     "name": "2011-07-11: Ley 20.516 Constitución Art. 20, first paragraph",
+     "url": null,
+     "note": "Added Art. 19 No. 3 paragraph 5 to the rights protected by the action. The general route against arbitrary administrative acts is unchanged."
+    },
+    {
+     "name": "Constitución Política de la República de Chile Art. 20 (recurso de protección)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 89 (judicial appeal against expulsion only)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 169",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2439,6 +3709,36 @@
     }
    ],
    "missing": "Ley 20.830 arts. 1-4 and any provision linking convivientes civiles to immigration or dependent visas; DEM circulars from 2015–2019 on dependent visas for AUC partners; the official LeyChile text of Ley 20.430 art. 9; practice data on same-sex partner visas.",
+   "alone_reason": "The protection begins on 22 October 2015, between the 2015 and 2020 dates. The partner rule in Ley 20.430 Art. 9 (2010) is only for refugees and covers cohabitation, not marriage, so it does not make the 2010-2015 answers 'Yes'.\n\nI read the DS 597 versions for 2000 and later, and Ley 20.830's original version with its entry-into-force rule. I did not find or read any DEM circular extending dependant visas to civil partners.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 9",
+     "url": null,
+     "note": "Refugee family reunification extended to a partner 'by reason of cohabitation', which is gender-neutral. Only for refugees, and not marriage."
+    },
+    {
+     "name": "2015-10-22: Ley 20.830 Art. 12, final paragraph; transitional Art. 1",
+     "url": null,
+     "note": "Civil unions between two people of the same or different sex were created. Foreign same-sex marriages are recognised in Chile as civil unions. This is the basis for treating same-sex partners as family for dependant visas."
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984, Reglamento de Extranjería Arts. 35, 49 ('cónyuge')",
+     "url": null
+    },
+    {
+     "name": "Ley 20.830 que crea el Acuerdo de Unión Civil Arts. 1, 12 (foreign same-sex marriages recognised as civil unions); transitional Art. 1 (in force six months after publication)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 Art. 9 (refugee's cohabiting partner)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 19",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2506,6 +3806,40 @@
     }
    ],
    "missing": "The texts and version histories of DL 1.094 and DS 597 on dependent and family visas, including any means or solvency requirements, for 2000–2020; DEM requirement lists for dependent visas; practice data on refugee reunification decisions.",
+   "alone_reason": "The 2020 citation ('protects this right in Art. 19 of Law 21325') contradicts its own 'No' answer, and cites a law not in force in 2020. The 'No' for 2020 is supported by the DS 597 and DL 1.094 provisions above.\n\nI read the DS 597 text in force on 1 January 2000 and the later consolidated text, and the DL 1.094 text with its amendment markers. I read no practice sources; the answer is 'No' throughout, so implementation is Does Not Apply.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2010-04-15: Ley 20.430 Art. 9",
+     "url": null,
+     "note": "Refugee status extended to family members on a 'genuine dependency' test with no income requirement. Applies only to refugees."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 Art. 15 No. 2",
+     "url": null,
+     "note": "Added smuggling and trafficking to the entry bars. The resources bar in Art. 15 No. 4 was unchanged."
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 15(a) ('solvencia económica' documents for residence visas)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Arts. 35, 49 (dependants living 'a expensas del titular' / 'en la condición de dependientes')",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Art. 15 No. 4 (lack of resources / 'carga social'); Art. 63 No. 1 (mandatory refusal of applicants within Art. 15)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.430 Art. 9",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 19",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2568,6 +3902,40 @@
     }
    ],
    "missing": "The texts of the amending acts listed in the constitutional version history (Ley 19.672 of 2000, 19.742 of 2001, 19.876 of 2003, 20.050 of 2005) and the version history of DTO-100 from 2005 to 2020, to confirm that Art. 19 No. 6 was untouched. Practice evidence (INDH annual reports, US State Department religious freedom reports) on migrants' religious practice in 2000-2015.",
+   "alone_reason": "The protection rests on the Constitution ('asegura a todas las personas') and Ley 19.638 Art. 6 ('para toda persona'). No treaty or court ruling was relied on. DL 1.094 Art. 15 No. 1 (exclusion or expulsion of those who propagate doctrines aimed at violent change) does not concern religion.\n\nLeyChile's annotated consolidated text shows Art. 19 No. 6 with only its 1980 origin note, so it was never amended. Ley 19.638 has a single version (14.10.1999). The practice sources are general State Department reports, not specific to migrants. Nothing was found for around 2000.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2012-07-24: Ley 20.609 Art. 2",
+     "url": null,
+     "note": "Created a judicial action against arbitrary discrimination by state agents or private parties, including on grounds of religion or belief and of nationality. It adds a remedy and does not change the substance of No. 6."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null,
+     "note": "Equal-rights clause for all foreigners. It took effect after 1 January 2020, so the 2020 answer rests on Constitution Art. 19 No. 6 and Ley 19.638 only."
+    },
+    {
+     "name": "Constitución Política de la República (Decreto 100/2005, texto refundido; original D.O. 24.10.1980) Art. 19 No. 6",
+     "url": null
+    },
+    {
+     "name": "Ley 19.638, establece normas sobre la constitución jurídica de las iglesias y organizaciones religiosas Arts. 1, 2, 6",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 (Ley de Extranjería) Arts. 15 No. 1, 17",
+     "url": null
+    },
+    {
+     "name": "Ley 20.609, establece medidas contra la discriminación Art. 2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2630,6 +3998,55 @@
     }
    ],
    "missing": "The texts of Ley 19.742 (2001) and Ley 20.050 (2005), and the DTO-100 version history to 2020, to confirm what was amended in No. 12. DL 1.094 Arts. 15-17 (refusal of entry and expulsion of foreigners who propagate certain doctrines) were not shown in the packet. Practice sources for 2000-2015.",
+   "alone_reason": "The Yes rests on the Constitution and Ley 16.643/19.733 Art. 1, which cover all persons. DL 1.094 Art. 15 No. 1 is a foreigner-specific ground for exclusion or expulsion tied to propagating violent doctrines. The 2017 expulsions show it was used against foreigners for their beliefs, with the courts correcting it.\n\nThe Constitution's notes and the 1991–2001 version of Ley 16.643 were read on LeyChile. Practice evidence is general State Department reporting, plus 2017 press reports on expulsions of foreigners for their views. Nothing was read for around 2000.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2001-06-04: Ley 19.733 Art. 1 (and Art. 48 repealing Ley 16.643)",
+     "url": null,
+     "note": "Replaced Ley 16.643 Art. 1. Both texts protect the right not to be persecuted for one's opinions; Ley 16.643 said 'todos los habitantes', Ley 19.733 says 'todas las personas'. The protection carries over."
+    },
+    {
+     "name": "2001-06-04: Ley 16.643 (version 20.02.1991–03.06.2001) Art. 1",
+     "url": null,
+     "note": "The predecessor text in force on 1 January 2000 already guaranteed to all inhabitants the right not to be persecuted for their opinions. It was repealed by Ley 19.733 Art. 48."
+    },
+    {
+     "name": "2001-08-25: Ley 19.742 Constitution Art. 19 No. 12, last paragraph",
+     "url": null,
+     "note": "Replaced the film-censorship clause with a rating system. It concerns expression rather than holding opinions."
+    },
+    {
+     "name": "2017-04: Corte de Apelaciones de Antofagasta, amparo (three Peruvian nationals); Corte Suprema, amparo for Italian national L. Spairani (March 2017) DL 1.094 Arts. 15 No. 1, 17 (expulsion)",
+     "url": null,
+     "note": "The government expelled foreigners on the ground of anarchist literature or 'antisystemic activities', and the courts annulled the orders. This is practice evidence after 2015, read only in a press report."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 13",
+     "url": null,
+     "note": "Equal-rights clause for foreigners, after the 2020 date. It also repealed and replaced DL 1.094."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 12",
+     "url": null
+    },
+    {
+     "name": "Ley 16.643 sobre Abusos de Publicidad Art. 1",
+     "url": null
+    },
+    {
+     "name": "Ley 19.733 sobre libertades de opinión e información y ejercicio del periodismo Art. 1",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 15 No. 1, 17",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2692,6 +4109,55 @@
     }
    ],
    "missing": "DL 1.094 Arts. 15-17 and 63 (as in force 2000-2020) on banning entry and expelling foreigners for propagating doctrines, which would explain the 'No'. The texts of Ley 19.742 (2001) and Ley 20.050 (2005). The DTO-100 version history.",
+   "alone_reason": "No court ruling stating a general rule was relied on. The 2017 expulsion annulments are practice evidence, read in a press report only.\n\nThe pre-2001 Ley 16.643 version, Ley 19.733 and DL 1.094 were read in their LeyChile versions. The answer stays No throughout, so implementation does not apply.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2001-06-04: Ley 19.733 Arts. 1, 9, 10, 48",
+     "url": null,
+     "note": "Replaced Ley 16.643. Ley 16.643 Art. 5 had required owners and concessionaires of media to be Chilean; Ley 19.733 keeps a nationality requirement only for directors and for the president, administrators or legal representatives of media companies. It narrows but does not remove a restriction specific to foreigners."
+    },
+    {
+     "name": "2001-06-04: Ley 16.643 (version 20.02.1991–03.06.2001) Art. 5",
+     "url": null,
+     "note": "The text in force on 1 January 2000 required media owners and concessionaires to be Chilean. It was repealed by Ley 19.733 Art. 48."
+    },
+    {
+     "name": "2001-08-25: Ley 19.742 Constitution Art. 19 No. 12, last paragraph",
+     "url": null,
+     "note": "Replaced prior film censorship with a rating system. It applies to everyone and is neutral as between nationals and migrants."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 Art. 15 No. 2",
+     "url": null,
+     "note": "Added migrant smuggling and trafficking to the grounds for barring entry. Art. 15 No. 1 (propagating doctrines by word or in writing) was untouched."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 13 (and repeal of DL 1.094)",
+     "url": null,
+     "note": "Equal-rights clause for foreigners, after the 2020 date. The MRD's 2023 'Yes' rests on it."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 12",
+     "url": null
+    },
+    {
+     "name": "Ley 16.643 sobre Abusos de Publicidad Arts. 1, 5",
+     "url": null
+    },
+    {
+     "name": "Ley 19.733 sobre libertades de opinión e información Arts. 1, 9, 10",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 15 No. 1, 17",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2748,6 +4214,67 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "Código del Trabajo Book III (sindicatos) as in force 2000-2020 and DL 1.094 / DS 597 provisions on work by foreigners without a visa, to confirm or refute the exclusion of irregular migrants. The text of Ley 20.500 Art. 1 and its date of entry into force.",
+   "alone_reason": "Implementation does not apply because the answer is No throughout. No court ruling was relied on.\n\nThe current Labour Code and Ley 19.759 were read on LeyChile. The pre-2001 Art. 236 was read as quoted in a Dirección del Trabajo dictamen, not in a LeyChile historical version. The 1 December 2001 entry into force of Ley 19.759 was not read in the act itself.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2001-12-01: Ley 19.759 Código del Trabajo Art. 236",
+     "url": null,
+     "note": "Old Art. 236 set statutory minimum requirements for union directors (age 18, no conviction, literacy, six months' membership), with no nationality condition. The new Art. 236 leaves the requirements to union statutes. It does not touch migrants. The entry-into-force date comes from the Dirección del Trabajo, not from the act's own text."
+    },
+    {
+     "name": "2001-12-01: Código del Trabajo Art. 236 (text before Ley 19.759), quoted in a Dirección del Trabajo dictamen Art. 236",
+     "url": null,
+     "note": "Shows that the text in force on 1 January 2000 had no nationality requirement for union leaders."
+    },
+    {
+     "name": "2010-01-04: Ley 20.414 Constitution Art. 19 No. 15",
+     "url": null,
+     "note": "Added political-party primaries. It does not bear on migrants' association or union rights."
+    },
+    {
+     "name": "2011-02-16: Ley 20.500 Art. 1",
+     "url": null,
+     "note": "A general statutory right of association for all persons (non-profit associations). It does not address union membership of irregular migrants."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 13",
+     "url": null,
+     "note": "Equal-rights clause for foreigners, after 2020. The MRD still codes 2023 'No'."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 15",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 19",
+     "url": null
+    },
+    {
+     "name": "Ley 20.500 sobre asociaciones y participación ciudadana en la gestión pública Art. 1",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo (DFL 1/1994, then DFL 1/2002) Art. 212",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo Art. 236 (old text, minimum requirements for union directors)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 2.756 (organización sindical) – LeyChile idNorma 6991 Art. 21 (union directors must be Chilean)",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 15 No. 1, 17",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2810,6 +4337,37 @@
     }
    ],
    "missing": "Practice evidence for 2000-2015 on migrants' demonstrations (INDH reports, press). The DTO-100 version history for No. 13 to 2020. DL 1.094 expulsion grounds as applied to foreigners taking part in protests.",
+   "alone_reason": "The protection rests on Constitution Art. 19 No. 13 ('asegura a todas las personas'). Implementation before 2015 is inferred from general reports that do not single out migrants.\n\nLeyChile's notes show Art. 19 No. 13 was never amended. Practice evidence for 2005–2015 is general State Department reporting, not specific to migrants, and there is none for around 2000. The 2017 and 2019 items are press reports.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2017-04: Corte de Apelaciones de Antofagasta (amparo) and Corte Suprema (amparo, L. Spairani, March 2017) DL 1.094 Arts. 15 No. 1, 17",
+     "url": null,
+     "note": "An Italian national was expelled for 'participando activamente en diversas actividades antisistémicas', and three Peruvian nationals for anarchist literature and university activities. The courts annulled the expulsions. This is practice evidence after 2015."
+    },
+    {
+     "name": "2019-12: Ministerio del Interior, expulsion decrees after 18 October 2019 DL 1.094 (expulsion)",
+     "url": null,
+     "note": "The government announced the expulsion of foreigners arrested during the unrest, mainly for looting and all of them irregular. This practice explains the low 2020 implementation rating."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Art. 13",
+     "url": null,
+     "note": "Equal-rights clause for foreigners, after the 2020 date."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 13",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 15 No. 1, 17",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2882,6 +4440,50 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answers are kept equal to the starting answer on every date because no dated event changes foreigners' voting rights between 2000 and 2020. The 2005 and 2012 changes do not alter eligibility. A 2025 constitutional reform replaced Art. 14 para. 1 (reported in a Diario Oficial publication of 07-10-2025 that I could not open). It falls outside the 2000-2020 window. No treaty or ruling was relied on.\n\nI read Art. 14 as it stood in 1980, 2005 and later via Wikisource and Georgetown PDBA, plus the LeyChile texts of Ley 20.050 and Ley 20.568 and the LeyChile 1989-2002 version of Ley 18.556. LeyChile's Constitution page showed only its index, and I could not open DFL 2/2017 Art. 66. Practice evidence is press only (2012, 2017); I found nothing for 2000 or 2005.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley N° 20.050, Reforma constitucional que introduce diversas modificaciones a la Constitución Política de la República Constitución Art. 14 (new inciso 2); Art. 13 (new inciso 3)",
+     "url": null,
+     "note": "Added a second paragraph to Art. 14: naturalised persons may run for elective office only 5 years after naturalisation. Para. 1, on foreigners voting after 5 years' avecindamiento, was not touched. This does not change the indicator."
+    },
+    {
+     "name": "2012-01-31: Ley N° 20.568, Regula la inscripción automática, modifica el Servicio Electoral y moderniza el sistema de votaciones Ley 18.556 Arts. 3, 5, 6 (replaced)",
+     "url": null,
+     "note": "Voluntary registration was replaced by an Electoral Register that includes foreigners meeting Art. 14. Foreigners are registered automatically once their avecindamiento is certified, or on their own application. This changes procedure only, not eligibility."
+    },
+    {
+     "name": "2012-06: Press report (UPI/El Mostrador) Ley 18.556 Art. 6 in practice",
+     "url": null,
+     "note": "Many eligible foreigners were not registered automatically, and some Servel offices required a permanent-residence certificate."
+    },
+    {
+     "name": "2017-06: Press report (Emol / El Mercurio) Avecindamiento criterion in practice",
+     "url": null,
+     "note": "The head of the DEM said 'avecindamiento' means 5 years of any lawful residence, whether a visa or permanent residence. Migrant organisations reported that offices applied the criterion inconsistently."
+    },
+    {
+     "name": "Constitución Política de la República (Decreto 1150 de 1980; texto refundido Decreto 100 de 2005) Art. 14, inciso 1",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 13 (inciso 1 incorporated by Art. 14)",
+     "url": null
+    },
+    {
+     "name": "Ley 18.556, Orgánica Constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral Art. 2 (registration requirement for 'extranjeros con derecho a sufragio')",
+     "url": null
+    },
+    {
+     "name": "Ley 20.568 (regula la inscripción automática), Artículo primero, replacing Ley 18.556 Arts. 3, 5, 6 Ley 18.556 Arts. 3 and 6 as replaced",
+     "url": null
+    },
+    {
+     "name": "DFL 2 de 2017 (texto refundido Ley 18.700, Votaciones Populares y Escrutinios) Art. 66",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2938,6 +4540,31 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "The specific eligibility provisions for each office from 2000 to 2020, to confirm that none opened candidacy to non-citizens: the Constitution's eligibility articles for deputies, senators and president (e.g. Arts. 25, 44/46 before 2005, 48/50 after), the regional and municipal provisions (Art. 113 before 2005 → Art. 124), Ley 18.695 Orgánica Constitucional de Municipalidades on the eligibility of mayors and councillors, and Ley 19.175 on regional councillors, with their LeyChile version histories.",
+   "alone_reason": "No change from 2000 to 2020. Foreigners, whether lawfully resident or not, could vote under Art. 14 but could never stand. Only citizens, meaning Chilean nationals including naturalised ones, could run for office. The Decreto 100 consolidated text of 2005 renumbered Art. 44 as Art. 48; I did not record this as an event because I could not read its date on LeyChile. No ruling or treaty was relied on.\n\nI read the constitutional texts for 1980, 2005 and later via Wikisource and PDBA, and Ley 20.050 on LeyChile. For Ley 18.695 Art. 73 I read an older PDBA version (with the 'saber leer y escribir' requirement) and the current text. LeyChile article bodies did not load. No practice is needed because the answer is the lowest option.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley N° 20.050, Reforma constitucional Constitución Art. 14 inciso 2; Art. 25",
+     "url": null,
+     "note": "Added a 5-year waiting period before naturalised Chileans may run for elective office, and redrafted the presidential requirements. Foreigners remained ineligible for every elective office, so this does not change the indicator."
+    },
+    {
+     "name": "Constitución Política de la República Art. 13, inciso 2 (citizenship confers the right to stand for elective office)",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 14 (voting only for foreigners; inciso 2 on naturalised persons from 2005)",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 25 (President: Chilean nationality) and Art. 44 / Art. 48 after 2005 (deputies: ciudadano con derecho a sufragio)",
+     "url": null
+    },
+    {
+     "name": "Ley 18.695, Orgánica Constitucional de Municipalidades (texto refundido DFL 1/2006) Art. 73(a) (concejal must be 'ciudadano con derecho a sufragio')",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3005,6 +4632,59 @@
     }
    ],
    "missing": "Código del Trabajo art. 2 as in force on 1 Jan 2000 and 2005 (LeyChile versions before and after Ley 19.759, with its D.O. date); Constitution art. 19 No. 16 text; Dirección del Trabajo or INDH practice reports c.2000, 2010 and 2015.",
+   "alone_reason": "No court ruling relied on. Ley 20.348 (2009, art. 62 bis) concerns only gender pay equality and was not used. The Labour Code applies to all workers regardless of nationality.\n\nI did not see the 1994 Labour Code text directly; LeyChile's 207436 is the 2002 code and its text did not render. I rebuilt the pre-2001 art. 2 from Ley 19.739, which proves inciso 2 listed banned grounds. Ley 19.759 and the 2002 text were read. Practice evidence for 2000 is very thin and nothing measures migrant wage gaps directly.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2001-07-06: Ley 19.739 Código del Trabajo art. 2 inciso 2",
+     "url": null,
+     "note": "Added age and civil status to the inciso 2 list of banned grounds, which already ran 'sexo ... sindicación'. This shows the pre-2001 inciso already listed discrimination grounds; race and nationality remained."
+    },
+    {
+     "name": "2001-12-01: Ley 19.759 Código del Trabajo art. 2 incisos 2-6",
+     "url": null,
+     "note": "Replaced incisos 2-3 with a definition of discrimination covering race, colour, nationality and national extraction in equality of opportunity or treatment in employment, and made it part of every employment contract. In force on the 1st day of the second month after publication (published 5 Oct 2001). The protection continues."
+    },
+    {
+     "name": "2003-01-16: DFL 1 de 2002, fija texto refundido del Código del Trabajo Art. 2",
+     "url": null,
+     "note": "New consolidated Labour Code; art. 2 keeps the Ley 19.759 wording. No change in substance."
+    },
+    {
+     "name": "2005-08-26: Ley 20.050 (reforma constitucional) Constitución art. 19 N° 16",
+     "url": null,
+     "note": "The consolidated text carries a Ley 20.050 note at art. 19 No. 16. The right to free choice of work 'con una justa retribución' and the ban on discrimination not based on capacity appear in the post-2005 text. I did not read the pre-2005 wording directly."
+    },
+    {
+     "name": "2012-07-24: Ley 20.609 Art. 2",
+     "url": null,
+     "note": "General anti-discrimination law with a judicial remedy, covering arbitrary discrimination based on race or ethnicity and nationality. It reinforces the protection."
+    },
+    {
+     "name": "Código del Trabajo (DFL 1 de 1994, Ministerio del Trabajo), art. 2 incisos 2-3 Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 19.759 (amending Código del Trabajo art. 2) Art. único N° 2 (new art. 2 incisos 2-6)",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo (DFL 1 de 2002, Ministerio del Trabajo y Previsión Social) Art. 1 and Art. 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República (1980; texto refundido DS 100/2005) Art. 19 N° 16 (incisos 2-3) and N° 2",
+     "url": null
+    },
+    {
+     "name": "Ley 20.609 que establece medidas contra la discriminación Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 13, 14",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3067,6 +4747,54 @@
     }
    ],
    "missing": "Full text of DL 1.094 arts. 23-25 and the corresponding DS 597 articles as in force 2000-2015 (LeyChile versions), plus their amendment list; practice reports on contract-visa holders changing employer.",
+   "alone_reason": "Executive measures of the 2010s (Mercosur residence visas from 2009, the 'motivos laborales' temporary visa of 2015, the 2018 visas) widened access to employer-independent permits. I did not read them in this session, so they are not recorded as events.\n\nI read the LeyChile versions of DL 1.094 and DS 597 in force on 1 Jan 2000, mid-2000 and 1 Jan 2020, and their version lists. Dating is strong. I found no practice evidence on employer changes for any period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910 (Interior), modifica DS 597 DS 597 arts. 39, 40, 47",
+     "url": null,
+     "note": "Art. 39: no contract termination where labour continuity exists. Art. 40: a new contract visa needs the new contract plus the finiquito, or an authority's document proving termination. Change of employer still requires a new visa."
+    },
+    {
+     "name": "2010-04-15: Ley 20.430 (refugiados) DL 1.094 (version of 2010-04-15)",
+     "url": null,
+     "note": "A new version of DL 1.094 began on this date; arts. 23-26 are identical in the 2000 and 2020 texts. Does not touch the indicator."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 DL 1.094 art. 33 bis",
+     "url": null,
+     "note": "Added temporary residence for trafficking victims. Not about choice of employment."
+    },
+    {
+     "name": "2015-03-07: Decreto 1930 (Interior) DS 597 art. 41",
+     "url": null,
+     "note": "Deleted incisos of art. 41 on artists. Does not touch employer change."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 (Ley de Extranjería) Arts. 23, 24, 25, 26",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Arts. 35-40",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 49 inciso 3 (temporary residents may carry out any lawful activity)",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo Arts. 19-20 (85% Chilean-worker quota)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 70, 73",
+     "url": null
+    },
+    {
+     "name": "Decreto 177 (Ministerio del Interior) Art. 19",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3123,6 +4851,36 @@
    "change": "There have been no right protections neither in 2000 nor in 2020",
    "sources": [],
    "missing": "DS 597 provisions on dependants' visas (and any right to work attached to them) as in force 2000-2015; DL 1.094 arts. 29-32 full text.",
+   "alone_reason": "The 2020 'No' is confirmed by DS 597 arts. 35 and 49, which bar dependants of contract and temporary visa holders from paid work.\n\nI read the versions of DS 597 and DL 1.094 in force on the relevant dates on LeyChile. Dating is strong. Practice evidence is not needed since the protection is absent.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910 (Interior) DS 597 arts. 39, 40, 47",
+     "url": null,
+     "note": "Amended the contract-visa and student provisions, but not the dependants' bar in arts. 35 and 49, which reads the same before and after."
+    },
+    {
+     "name": "2015-03-07: Decreto 1930 (Interior) DS 597 art. 41",
+     "url": null,
+     "note": "Changed only art. 41; the 2020 text of art. 49 still bars dependants from paid work."
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Art. 35 inciso 2",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 49 inciso 2",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 46",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 23 inciso 3, 29",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3195,6 +4953,41 @@
     }
    ],
    "missing": "The DL 1.094 versions in force 2010-2022 (e.g. idVersion 2011-04-08) for art. 25; D.S. 597/1984 arts. 39-40 in their period versions; any practice source (DEM/Interior circulars, INDH, Servicio Jesuita a Migrantes, UN CMW reports) on how contract-visa lapses were handled.",
+   "alone_reason": "Protection answer rests on statutes/regulation, no rulings. Implementation 'Sometimes' kept from the starting answer for lack of dated practice evidence.\n\nDS 597 read in the 1998-05-18 version (in force 1 Jan 2000) and current version with amendment notes; DL 1.094 read in its final version with marginal notes showing Arts. 23-25 unamended since 1975. The 30-day window is administrative practice documented only in secondary guidance; no practice evidence on enforcement for any date.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910, Ministerio del Interior (2000) DS 597 Arts. 39 (inc. 3-4), 40 (inc. 2), 47",
+     "url": null,
+     "note": "Before: employer to notify termination after finiquito; new contract visa required finiquito. After: employer notifies termination; continuity of employment under the Labour Code is not termination; finiquito or administrative/judicial document accepted. Caducidad rule and right to apply for a new visa unchanged; procedural only."
+    },
+    {
+     "name": "2018-04-23: Ministerio del Interior, administrative measure (2018 migration reform announcement) visa temporaria por motivos laborales",
+     "url": null,
+     "note": "The administrative 'visa temporaria por motivos laborales' (2015) stopped being granted; contract visa unaffected. Does not alter the contract-visa termination rule."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería DL 1.094 (whole)",
+     "url": null,
+     "note": "DL 1.094 replaced by Ley 21.325 (after 2020; outside the period, noted for context)."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 (Ley de Extranjería) Art. 25 (and Art. 23)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 (Reglamento de Extranjería) Arts. 38, 39, 40",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 72",
+     "url": null
+    },
+    {
+     "name": "Decreto 177 (2022) Art. 21",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3257,6 +5050,41 @@
     }
    ],
    "missing": "Código del Trabajo arts. 1-5 and 19-20 as in force on 1 Jan 2000 and 2005; Dirección del Trabajo enforcement data on foreign workers with permits for 2000-2015.",
+   "alone_reason": "No ruling relied on.\n\nThe pre-2001 art. 2 was rebuilt from Ley 19.739 and Ley 19.759. The 1994 code text itself could not be opened. DS 597 versions were read directly. Practice evidence is general (discrimination, domestic workers, informal sector) and thin before 2010.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2001-07-06: Ley 19.739 Código del Trabajo art. 2 inciso 2",
+     "url": null,
+     "note": "Added age and civil status to the existing list of banned discrimination grounds. Equal-treatment coverage of foreigners continues."
+    },
+    {
+     "name": "2001-12-01: Ley 19.759 Código del Trabajo art. 2",
+     "url": null,
+     "note": "New definition of discrimination covering nationality and equality of treatment in employment, deemed part of every employment contract."
+    },
+    {
+     "name": "2003-01-16: DFL 1 de 2002 (Código del Trabajo refundido) Arts. 2, 19",
+     "url": null,
+     "note": "Consolidated code; equal-treatment rule kept. Art. 19 keeps the 85% Chilean-worker quota for employers with more than 25 workers, which concerns hiring rather than conditions."
+    },
+    {
+     "name": "Código del Trabajo (DFL 1/1994; DFL 1/2002 from 2003-01-16) Arts. 1-3, 5",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo Art. 2 (anti-discrimination incisos)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Art. 36 letra f)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Art. 14",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3324,6 +5152,50 @@
     }
    ],
    "missing": "I would need the texts in force in 2000-2020 of: DL 3.500 (1980) art. 1 and following; Ley 20.255 (2008) and its predecessor DL 869 (1975) on residence requirements for non-contributory pensions; and Ley 18.156 (exemption for foreign technicians). I would also need the Superintendencia de Pensiones 2017 and Minsal 2018 practice reports, plus any INDH or UN treaty-body findings on migrants' access to pensions in 2000-2015.",
+   "alone_reason": "Between 2000 and 2020 the only substantive change was the 2008 move from PASIS (3 years' residence) to the PBS (20 years). It lengthened the waiting period without changing the answer option. Ley 18.156 is an optional exemption for foreign technicians covered abroad and does not deny anyone access. No court ruling was relied on.\n\nI could not read the full LeyChile texts and version histories (the API needs a key and long laws load only their index), so the texts came from SUSESO, Superintendencia de Pensiones and iura copies. DL 869 is known only through a SUSESO dictamen. The exact day Ley 20.255 entered into force was not read. Practice evidence before 2009 is absent.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "1988-07-23: Ley 18.726 Ley 18.156 arts. 1 and 7",
+     "url": null,
+     "note": "Repealed letter a) of art. 1 and added art. 7, which lets foreign workers with AFP contributions claim a refund if they meet the art. 1 conditions. This is an optional exemption for foreign technicians, not a denial of coverage. It predates 2000 and was in force throughout."
+    },
+    {
+     "name": "2008-07: Ley 20.255 Art. 3(c)",
+     "url": null,
+     "note": "Created the Pensión Básica Solidaria de vejez, replacing PASIS (DL 869, which required 3 years' continuous residence; read via SUSESO Dictamen 10744-1985). The new pension requires 20 years' residence, including 4 of the last 5. The residence-period condition remains, so the answer option is unchanged."
+    },
+    {
+     "name": "1985-09-13: SUSESO Dictamen 10744-1985 (on DL 869, 1975) DL 869 art. 1",
+     "url": null,
+     "note": "Administrative interpretation confirming that PASIS required 3 years' continuous residence immediately before the application. This was the rule in force in 2000 and 2005."
+    },
+    {
+     "name": "2012-03-28: Dirección del Trabajo, Ord. Nº 1539/17 Ley 18.156; DL 3.500 art. 19",
+     "url": null,
+     "note": "Labour Directorate ruling: foreign workers must pay unemployment-insurance contributions even when exempt from pension contributions under Ley 18.156. The Directorate also enforces contribution duties for foreign workers who lack a work visa."
+    },
+    {
+     "name": "Decreto Ley 3.500 (1980), Sistema de Pensiones Art. 2 (automatic affiliation)",
+     "url": null
+    },
+    {
+     "name": "Ley 18.156 (exención de cotizaciones a técnicos extranjeros), modificada por Ley 18.726 Arts. 1 and 7",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 869 (1975), pensiones asistenciales (PASIS) Art. 1 (3-year residence)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.255 (Reforma Previsional) Art. 3(c) (20-year residence for PBS vejez)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Art. 16 para. 2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3391,6 +5263,41 @@
     }
    ],
    "missing": "I would need the text of DFL 150 (1981) on the subsidio de cesantía as in force in 2000, and the original Ley 19.728 transitory articles giving when the insurance began operating. I would also need practice evidence on migrants' affiliation to and payouts from the AFC (Superintendencia de Pensiones, Dirección del Trabajo, INDH) for 2002-2015.",
+   "alone_reason": "No nationality condition at any date. In 2000 the only scheme was the DFL 150 subsidy; from October 2002 the Ley 19.728 insurance applied. Both were open to foreign dependent workers on the same terms as nationals.\n\nI read the original 2001 text of Ley 19.728 (Justia copy of the LeyChile version) and the current text of DFL 150 art. 43 (SUSESO). LeyChile version histories could not be loaded, so amendments after 2002 (Ley 20.328, 2009; Ley 20.829, 2015) were not read. No practice evidence before 2009.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2002-10-01: Ley 19.728 Arts. 1, 2, 60",
+     "url": null,
+     "note": "Created compulsory unemployment insurance for all dependent workers under the Código del Trabajo, with no nationality condition. Under art. 60 it operated from the month after the Superintendencia authorised the managing company (Res. 1; operations from October 2002, date taken from that resolution's note and not read in full)."
+    },
+    {
+     "name": "1982: DFL 150 (Mintrab) Art. 43",
+     "url": null,
+     "note": "Cesantía subsidy for dismissed dependent workers with 12 months of contributions. This was the scheme in force on 1 January 2000; it has no nationality condition."
+    },
+    {
+     "name": "2012-03-28: Dirección del Trabajo, Ord. Nº 1539/17 Ley 19.728; Ley 18.156",
+     "url": null,
+     "note": "Confirms foreign workers are bound by, and therefore covered by, the unemployment insurance regardless of the Ley 18.156 pension exemption."
+    },
+    {
+     "name": "Ley 19.728, establece un Seguro de Desempleo Arts. 1, 2, 12",
+     "url": null
+    },
+    {
+     "name": "DFL 150 (1981, publ. 1982), Ministerio del Trabajo, Sistema de Subsidios de Cesantía Arts. 41–43",
+     "url": null
+    },
+    {
+     "name": "Ley 18.156 Art. 1",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 13–14",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3458,6 +5365,37 @@
     }
    ],
    "missing": "The 2010-2022 versions of DL 1.094 arts. 23/31; D.S. 597 art. 40 and the permanencia definitiva articles (80-86) in period versions; practice evidence on grant rates for permanencia definitiva (DEM statistics, INDH reports).",
+   "alone_reason": "Grant statistics are of permanencias overall, not by prior visa type.\n\nDL 1.094 Arts. 23, 28, 31 carry no amendment notes 1975-2022; DS 597 read in 1998 and final versions. Practice data cover 2005-2015 only; none for 2000. DEM yearbook PDF could not be opened.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910, Ministerio del Interior (2000) DS 597 Art. 47 inc. 3",
+     "url": null,
+     "note": "Defined 'término de sus estudios' for students' access to permanencia definitiva (professional/technical title or secondary licence). Contract-visa route (Art. 40 inc. 1) unchanged."
+    },
+    {
+     "name": "2018-04-23: Ministerio del Interior, administrative measure visa temporaria por motivos laborales",
+     "url": null,
+     "note": "Administrative temporary work visa (2015) discontinued; contract visa route to permanence unaffected."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 DL 1.094",
+     "url": null,
+     "note": "Regime replaced after the period."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 23 (inc. final), 28, 31, 41, 42",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Arts. 40, 47, 78",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 55, 75, 76, 78, 79",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3520,6 +5458,23 @@
     }
    ],
    "missing": "D.S. 597/1984 arts. 78-86 (change of status and permanencia definitiva) in period versions, to confirm whether any resident category was barred; practice evidence.",
+   "alone_reason": "Kept 'No' per instructions since no dated event explains a different answer.\n\nTexts read in versions in force; no amendment to the relevant articles in the period.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2000-05-23: Decreto 2910, Ministerio del Interior (2000) DS 597 Art. 47",
+     "url": null,
+     "note": "Defined end of studies for students' permanence route; does not alter visa-type conditionality."
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 21, 23, 28, 31",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 de 1984 Arts. 40, 47, 61, 78",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3582,6 +5537,46 @@
     }
    ],
    "missing": "The 1994 consolidated Código del Trabajo (pre-2003) art. 1 and its version history; practice evidence on migrant workers' labour claims (Dirección del Trabajo statistics, INDH, UN CMW concluding observations 2011).",
+   "alone_reason": "No court ruling relied on; DT dictámenes are administrative doctrine used as practice evidence.\n\nCurrent consolidated Código del Trabajo read with marginal origin notes; the 1994 DFL text was not opened separately (reconstructed from notes showing Art. 1 and Art. 420(a) originate in Ley 18.620 of 1987). Practice evidence thin for 2000 and 2005.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2001-12: Ley 19.759 Código del Trabajo Art. 2",
+     "url": null,
+     "note": "Inserted the declaration that acts of discrimination, including on nationality, are contrary to labour law principles; reinforces equal treatment, does not change the redress answer."
+    },
+    {
+     "name": "2003-01-16: DFL 1 de 2002, Ministerio del Trabajo y Previsión Social Código del Trabajo (whole)",
+     "url": null,
+     "note": "Consolidated text replaced DFL 1/1994; Art. 1 kept origin in Ley 18.620."
+    },
+    {
+     "name": "2006-01-03: Ley 20.087 Código del Trabajo Art. 420 and labour procedure",
+     "url": null,
+     "note": "New labour procedure (oral trials, tutela de derechos) applicable to all workers; strengthens redress without distinction by nationality."
+    },
+    {
+     "name": "2017-03-31: Dirección del Trabajo, Ord. N°1404 Código del Trabajo Arts. 1, 168",
+     "url": null,
+     "note": "Administrative doctrine: contract with unauthorised foreign worker is valid; lack of permit cannot block labour and social security entitlements."
+    },
+    {
+     "name": "Código del Trabajo, DFL 1 de 2002 (texto refundido) Arts. 1, 2, 420",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo, DFL 1 de 1994 Arts. 1, 420 (then numbered per 1994 text)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 13-14",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo Arts. 19-20 (85% Chilean workers quota)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3654,6 +5649,58 @@
     }
    ],
    "missing": "Four things are missing. (1) The version history of Constitution art. 19 n°9 on LeyChile (Decreto 100/2005), to confirm the text did not change between 2000 and 2020. (2) The administrative instruments that extended public health care to irregular migrants: MINSAL Ordinario 3229/2008, Circular A15/06 of 2008, and Decreto Supremo 67/2015 (published 2016), which made irregular migrants FONASA beneficiaries. (3) DS 110/2004, if relevant. (4) Practice sources: the UDP Informe de Derechos Humanos chapter on migrant health access (P4/P9, unreadable), CMW/CESCR concluding observations on Chile (2011, 2015), and INDH annual reports for 2010-2015.",
+   "alone_reason": "Relied on statutes and decrees only; no court ruling was used. The 2003 pregnant-women measures, Res. Exenta 1914/2008 (children under 18) and Ord. A14 3229/2008 are administrative instruments, not law, so they do not by themselves change the protection answer before 2016; they are treated as practice.\n\nThe Ley 18.469 text and its 2004-2006 amendments, and DS 67 with its publication date, were read on LeyChile. I did not read the texts of DS 110/2004 and Constitution art. 19 Nº 9 (pages truncated), nor the 2003/2008 administrative instruments (known only from MINSAL and academic descriptions). Practice evidence for 2000 and 2005 is essentially absent.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2005-07-01: Ley 19.966 Ley 18.469 art. 6(g)",
+     "url": null,
+     "note": "Added recipients of unemployment benefits as FONASA beneficiaries; it does not touch migrants specifically."
+    },
+    {
+     "name": "2006-04-24: DFL 1/2005 Ministerio de Salud Ley 18.469 (whole)",
+     "url": null,
+     "note": "Ley 18.469 was consolidated into DFL 1/2005, Libro II, with the same content."
+    },
+    {
+     "name": "2012-04-24: Ley 20.584 Art. 2",
+     "url": null,
+     "note": "Created a general right of every person to timely, non-discriminatory health care. It is general and creates no coverage for undocumented migrants."
+    },
+    {
+     "name": "2016-03-10: Decreto 67 (2015), Ministerio de Salud DS 110/2004 art. 2, Circunstancia Nº 4",
+     "url": null,
+     "note": "Undocumented migrants who declare they lack resources can now be accredited as indigent FONASA beneficiaries (tramo A), on the same footing as nationals. This is the change between 2015 and 2020."
+    },
+    {
+     "name": "Ley 18.469 (1985), Régimen de Prestaciones de Salud Arts. 2, 5, 6",
+     "url": null
+    },
+    {
+     "name": "DFL 1/2005 Ministerio de Salud (texto refundido), Libro II Arts. 131-137 (beneficiaries)",
+     "url": null
+    },
+    {
+     "name": "Decreto 110/2004 Ministerio de Salud (acreditación de carentes de recursos) Art. 2",
+     "url": null
+    },
+    {
+     "name": "Decreto 67/2015 Ministerio de Salud Artículo único (Circunstancia Nº 4 in DS 110 art. 2)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.584 Art. 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 Nº 9",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Art. 15",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3721,6 +5768,78 @@
     }
    ],
    "missing": "The housing-subsidy regulations in force on each date, with their LeyChile version histories, are missing. They include DS 62/1984, DS 40/2004, DS 174/2005, DS 49/2011 and DS 1/2011 (the quoted DS 1/2011 passage was not found on any page read). Also missing: the MINVU resolution or decree that dropped the five-year requirement in 2015, with its date of entry into force, and practice evidence such as the SJM 2020 housing report (migrants received 0.8% of subsidies, 2002-2018) and INDH reports.",
+   "alone_reason": "No court ruling was used. The 2000-2005 answers rest on DS 44's silence on nationality together with an inferred documentation requirement. The dated narrowing is Decreto 184 (31 Mar 2009), which limited DS 174 to permanent residents. The band stays 'certain statuses' throughout, but the covered group changed: possibly any documented resident before 2009, permanent residents after.\n\nI read the DS 174 versions of 2006, 2008 and the current text with its amendment notes, the current DS 44 text with its amendment notes, the DS 105 text and the 2020 DS 49 text on LeyChile. The DS 62/1984 registry rules, the 2000 wording of DS 44 art. 4, and the foreigner clauses of DS 40/2004, DS 1/2011 and the original DS 49 could not be read (pages truncated). The 2014 seniority change is known only from press. Practice evidence is one press data piece and says nothing on irregular migrants.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2002-03-28: Decreto 39 Vivienda DS 44/1988 art. 4",
+     "url": null,
+     "note": "Art. 4 as amended opens the subsidy to adult natural persons enrolled in the DS 62/1984 Registro, with no nationality clause."
+    },
+    {
+     "name": "2004-03-19: Decreto 40/2004 Vivienda y Urbanismo DS 44/1988",
+     "url": null,
+     "note": "DS 40 repealed DS 44 and became the new Sistema de Subsidio Habitacional. I found no explicit rule on foreigners."
+    },
+    {
+     "name": "2006-02-09: Decreto 174/2005 Vivienda y Urbanismo Art. 4",
+     "url": null,
+     "note": "Created the Fondo Solidario de Vivienda; the original art. 4 required enrolment in the Registro and said nothing on nationality."
+    },
+    {
+     "name": "2009-03-31: Decreto 184 Vivienda DS 174 art. 4",
+     "url": null,
+     "note": "Admits foreigners only if they hold a Certificado de Permanencia Definitiva, limiting the program to permanent residents."
+    },
+    {
+     "name": "2011-06-06: Decreto 1/2011 Vivienda y Urbanismo Whole",
+     "url": null,
+     "note": "Repealed DS 40/2004 and chapter II of DS 174; I could not read its foreigner requirement (page truncated)."
+    },
+    {
+     "name": "2014-10: MINVU administrative change (reported in press) Permanent-residence seniority requirement",
+     "url": null,
+     "note": "MINVU dropped the requirement that foreigners hold permanent residence for five years; permanent residence itself is still required."
+    },
+    {
+     "name": "2015-03-20: Decreto 105/2014 Vivienda y Urbanismo DS 49 art. 3(b)",
+     "url": null,
+     "note": "Rewrote DS 49; foreign applicants must present a foreigner ID card and the Certificado de Permanencia Definitiva."
+    },
+    {
+     "name": "2017-06-21: Decreto 22 Vivienda DS 49 art. 3(b)",
+     "url": null,
+     "note": "Requires the ID card to show permanent residence and allows online verification; the requirement stays limited to permanent residents."
+    },
+    {
+     "name": "Decreto 44/1988 Vivienda y Urbanismo Art. 4",
+     "url": null
+    },
+    {
+     "name": "Decreto 62/1984 Vivienda y Urbanismo (Registro) Registro de postulantes",
+     "url": null
+    },
+    {
+     "name": "Decreto 40/2004 Vivienda y Urbanismo Postulant requirements",
+     "url": null
+    },
+    {
+     "name": "Decreto 174/2005 Vivienda y Urbanismo Art. 4",
+     "url": null
+    },
+    {
+     "name": "Decreto 1/2011 Vivienda y Urbanismo Postulant requirements",
+     "url": null
+    },
+    {
+     "name": "Decreto 49/2011 Vivienda y Urbanismo Art. 3(b) (as replaced by DS 105/2014)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Art. 18",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3798,6 +5917,67 @@
     }
    ],
    "missing": "Constitución Art. 19 N°10 as worded 2000-2020, including Ley 19.876 (2003) and its history; the dated texts of the Mineduc 2003/2005 ordinarios (e.g. Oficio 07/1008(1531) of 2005) and Ord. 894/2016; LOCE versions as of 2000 and 2005 from LeyChile 'versiones'; practice reports (INDH, UNICEF, CRC observations) for c.2000-2010.",
+   "alone_reason": "No court ruling was relied on. Treaties (CRC; CMW via Decreto 84/2005) are relied on as ratified human-rights treaties binding state organs under Constitution art. 5 inciso 2. Part of the 2000 Yes rests on the constitutional text 'toda la poblacion', which is a specific free-education guarantee rather than a general equality clause. The Mineduc ordinarios are administrative instructions and are treated as practice evidence, not law.\n\nLeyChile did not render the body of the Constitution. The 2003 change is dated from the text of Ley 19.876, and the pre-2003 wording is reconstructed from it. The LGE 2009 version and Decreto 84 were read directly. The Mineduc ordinarios (2005, 2016, 2017) were not read in the original, only through academic sources and the CMW Committee. A reported 2003 Interior Ministry circular could not be found. Practice evidence for 2000 is thin and indirect.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2003-05-22: Ley 19.876, Reforma constitucional que establece la obligatoriedad y gratuidad de la educacion media Constitucion art. 19 No. 10 inciso quinto",
+     "url": null,
+     "note": "Replaced the inciso that made basic education compulsory and free for the whole population, extending it to secondary education. Coverage of 'toda la poblacion' was kept, so the indicator's answer is unchanged."
+    },
+    {
+     "name": "2005-06-08: Decreto 84 de 2005, Ministerio de Relaciones Exteriores CMW art. 30",
+     "url": null,
+     "note": "Promulgated the Migrant Workers Convention, which entered into force for Chile 1 July 2005. Art. 30 expressly bars denying or limiting school access because of a parent's or the child's irregular status. This adds an explicit treaty basis for irregular children."
+    },
+    {
+     "name": "2005-08: Mineduc Oficio Ordinario 07/1008 (1531) whole instruction",
+     "url": null,
+     "note": "An administrative instruction, not law, creating provisional enrolment for migrant pupils whatever their or their parents' migration status. Known only from a secondary source (the original was not read)."
+    },
+    {
+     "name": "2009-09-12: Ley 20.370, Ley General de Educacion Arts. 3 and 4",
+     "url": null,
+     "note": "Replaced the LOCE's general provisions. It states education is a right of all persons and that the State finances a free compulsory system for the whole population, with principles of universality, integration and interculturality. The coverage stays the same."
+    },
+    {
+     "name": "2016-11: Mineduc Ordinario 894/2016 and Ordinario 329/2017 whole instruction",
+     "url": null,
+     "note": "Updated Ord. 07/1008 and introduced the IPE (from January 2017), which replaced 'RUT 100' so that pupils without a RUN, whatever their status, are registered and can receive benefits. This is administrative practice; the originals were not read."
+    },
+    {
+     "name": "Constitucion Politica de la Republica Art. 19 No. 10 inciso quinto (1980 wording)",
+     "url": null
+    },
+    {
+     "name": "Constitucion Politica de la Republica, as amended by Ley 19.876 Art. 19 No. 10 inciso quinto",
+     "url": null
+    },
+    {
+     "name": "Decreto 84 de 2005, Ministerio de Relaciones Exteriores (Convencion Internacional sobre la proteccion de los derechos de todos los trabajadores migratorios y de sus familiares) Art. 30",
+     "url": null
+    },
+    {
+     "name": "Ley 20.370 General de Educacion (refunded in DFL 2/2009) Arts. 3 and 4",
+     "url": null
+    },
+    {
+     "name": "Ley 18.962 Organica Constitucional de Ensenanza whole act (repealed in part by Ley 20.370)",
+     "url": null
+    },
+    {
+     "name": "Mineduc Oficio Ordinario 07/1008 (1531) whole instruction",
+     "url": null
+    },
+    {
+     "name": "Mineduc Ordinario 894/2016 and Ordinario 329/2017 (IPE) whole instruction",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migracion y Extranjeria Art. 17",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3870,6 +6050,53 @@
     }
    ],
    "missing": "LOCE Title III and LGE adult-education provisions (e.g. LGE Art. 24) as of each date; DL 1.094 Arts. 27-28 (residente estudiante) and DS 597 on study rights by permit class; rules on State higher-education aid (Ley 20.027 CAE, scholarship decrees) and their nationality and residence requirements; the LeyChile page for Ley 21.091 showing its publication and in-force date; any practice evidence on migrant adults' access to higher, adult or vocational education 2000-2015.",
+   "alone_reason": "No court ruling was relied on. The CMW (Decreto 84/2005) is treated as binding under Constitution art. 5 inciso 2. The pre-2018 partial answer rests on constitutional and treaty provisions plus visa-based admission, with little direct sourcing. Practice evidence on adult and vocational education (EPJA, SENCE) for migrants was not found for any period.\n\nLey 21.091 arts. 1 and 103 were read in their current text; the publication date is from LeyChile. The LOCE, the DL 1.094 student-visa articles, the gratuidad budget glosas of 2016-2017 and the beca and loan rules could not be read. The pre-2018 answers are therefore inferred from the constitutional and treaty base and from general knowledge of admission practice.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2005-06-08: Decreto 84 de 2005, Ministerio de Relaciones Exteriores CMW art. 43",
+     "url": null,
+     "note": "Equal treatment for migrant workers in access to educational institutions and vocational training, subject to admission requirements. Part IV applies to documented migrants, so it supports the partial answer."
+    },
+    {
+     "name": "2009-09-12: Ley 20.370, Ley General de Educacion Art. 3(a)",
+     "url": null,
+     "note": "Principle of universality and lifelong education for all persons. This is general and does not change the status-dependent answer."
+    },
+    {
+     "name": "2018-05-29: Ley 21.091 sobre Educacion Superior Arts. 1 and 103",
+     "url": null,
+     "note": "Art. 1 makes higher education a right within reach of all persons without arbitrary discrimination. Art. 103 limits free tuition to Chileans, permanent residents, and residents who completed secondary school in Chile. This is the basis of the 2020 partial answer."
+    },
+    {
+     "name": "Ley 21.091 sobre Educacion Superior Art. 1",
+     "url": null
+    },
+    {
+     "name": "Ley 21.091 sobre Educacion Superior Art. 103 letra a)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migracion y Extranjeria Art. 17",
+     "url": null
+    },
+    {
+     "name": "Decreto 84 de 2005, Ministerio de Relaciones Exteriores (CMW) Art. 43(1)(a),(c)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.370 General de Educacion (DFL 2/2009) Arts. 3(a) and 4",
+     "url": null
+    },
+    {
+     "name": "Ley 18.962 Organica Constitucional de Ensenanza whole act",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 Arts. 27-28 (residente estudiante)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3932,6 +6159,45 @@
     }
    ],
    "missing": "",
+   "alone_reason": "No ruling was relied on. If Ley 20.609 were read as covering migrant status, the answer would change from 2012-07-24 onward (2015 'Yes'); I did not make that change because the starting answer is kept.\n\nThe constitutional notes and Ley 20.609 were read on LeyChile. Implementation does not apply. The 2014 State Department report (citing the INDH's 2013 report) documents de facto discrimination against Latin American immigrants in health and education.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050 Constitution Art. 19 No. 16",
+     "url": null,
+     "note": "Amended the professional-associations paragraph of No. 16. The clause allowing the law to require Chilean nationality was left untouched, and the amendment does not bear on migrants."
+    },
+    {
+     "name": "2012-07-24: Ley 20.609 Art. 2",
+     "url": null,
+     "note": "A general ban on arbitrary discrimination with a court remedy. Its grounds include nationality, race and ethnicity, but not migratory status."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 Arts. 3, 13",
+     "url": null,
+     "note": "Requires the state to protect foreigners' human rights 'sin importar su condición migratoria' and to promote protection against discrimination. This explains the MRD's change from 'No' in 2020 to 'Yes' in 2023."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 No. 16 (inciso tercero)",
+     "url": null
+    },
+    {
+     "name": "Ley 20.609, establece medidas contra la discriminación Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 3, 13",
+     "url": null
+    },
+    {
+     "name": "Decreto Ley 1.094 de 1975 whole act (no non-discrimination clause)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4004,6 +6270,47 @@
     }
    ],
    "missing": "The regularisation provisions of the reglamento, DS 597 (1984). The amending law of the 31 May 2002 version. Practice sources covering irregular migrant workers in each period: documentation of the 1998 and 2007-2008 extraordinary regularisations, Departamento de Extranjería data on change-of-status grants, and INDH or UN reports of around 2010-2015.",
+   "alone_reason": "The bodies of DL 1.094 Arts. 71, 81 and 91 could not be read: LeyChile renders only the index for this repealed norm, and the PDF copies could not be parsed. The iura.cl index shows only their opening words (Art. 81 'Los extranjeros que ingresaren al territorio nacional sin dar cump...'; Art. 91 'Corresponderá al Ministerio del Interior la ap...'; Art. 71 'Los extranjeros que continuaren residiendo en el país después de h...'). So the statutory basis is taken from the starting citation, and the citation should be checked against the text. The regularisation processes of 1998, 2007–08 and 2018 were executive measures, not statutory amendments. The practice sources are press reports about irregular migrants generally, not specifically about workers.\n\nWeak. The DL 1.094 article texts and their versions could not be read: only the LeyChile version metadata showing Ley 20.507 as the last amendment (2011) was visible. Practice evidence is second-hand press. Nothing was found for around 2005 or 2015, and nothing specifically on migrant workers.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "1998-10: Executive regularisation ('amnistía provisoria'), Ministerio del Interior Executive measure under DL 1.094",
+     "url": null,
+     "note": "One-off regularisation granting two-year temporary visas to about 22,000 irregular migrants, mostly Peruvians, without a work contract. This is the practice context for 2000."
+    },
+    {
+     "name": "2007-11-05: Proceso de Regularización Migratoria 2007-2008 (Ministerio del Interior) Executive measure under DL 1.094",
+     "url": null,
+     "note": "Extraordinary regularisation for those who entered by October 2007 and had no criminal record, 5 Nov 2007 to 5 Feb 2008. It changed practice, not the statute."
+    },
+    {
+     "name": "2011-04-08: Ley 20.507 Decreto Ley 1.094 (various)",
+     "url": null,
+     "note": "The last amendment of DL 1.094 before its repeal (trafficking and smuggling). The amendment's content was not read; no change to the regularisation framework is known from it."
+    },
+    {
+     "name": "2018-04: Proceso de Regularización Extraordinaria 2018 (Ministerio del Interior) Executive measure under DL 1.094",
+     "url": null,
+     "note": "Extraordinary regularisation for those who entered before 8 April 2018. Over 110,000 visas were granted by December 2018 and 12,250 refused, but only 20.8% had completed the process by stamping."
+    },
+    {
+     "name": "2022-02-12: Ley 21.325 de Migración y Extranjería Decreto Ley 1.094 (whole)",
+     "url": null,
+     "note": "DL 1.094 was repealed when Ley 21.325 came into force. This is after 2020 and is recorded only for context on the 2023 answer."
+    },
+    {
+     "name": "Decreto Ley 1.094 (1975), Establece normas sobre extranjeros en Chile Arts. 81, 91 (and Art. 71 on overstay)",
+     "url": null
+    },
+    {
+     "name": "Decreto Supremo 597 (1984), Reglamento de Extranjería whole (procedure, sanctions)",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 de Migración y Extranjería Arts. 69, 155 No. 8",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4066,6 +6373,45 @@
     }
    ],
    "missing": "Código del Trabajo art. 2 text as of 2000; Constitution art. 19 No. 2 text; Ley 20.609 (2012) text and date; INDH reports c.2010-2015 on racial discrimination against migrants.",
+   "alone_reason": "ICERD (ratified 1971) was not relied on as directly applicable. No court ruling relied on.\n\nBefore 2012, the race ban rests on Labour Code art. 2 (pre-2001 text rebuilt from Ley 19.739; Ley 19.759 and the 2002 text read) and the general constitutional equality clauses. Ley 20.609 was read. The CERD 2009 text could not be opened (blocked), and pre-2005 practice evidence is minimal.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2001-12-01: Ley 19.759 Código del Trabajo art. 2",
+     "url": null,
+     "note": "Restated the employment ban on discrimination based on race, colour, nationality and national extraction (race was already listed before). The protection continues."
+    },
+    {
+     "name": "2005-08-26: Ley 20.050 Constitución art. 19",
+     "url": null,
+     "note": "Constitutional reform. The art. 19 No. 2 wording on equality and the ban on arbitrary differences appears in the post-2005 text. The equality clause does not name race."
+    },
+    {
+     "name": "2012-07-24: Ley 20.609 Arts. 2, 17",
+     "url": null,
+     "note": "First general statute expressly banning arbitrary discrimination on race or ethnicity and nationality, with a civil remedy. Art. 17 adds an aggravating circumstance to Código Penal art. 12. It broadens the protection beyond employment."
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 N° 2",
+     "url": null
+    },
+    {
+     "name": "Constitución Política de la República Art. 19 N° 16 inciso 3",
+     "url": null
+    },
+    {
+     "name": "Código del Trabajo Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 20.609 Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325 Arts. 1, 3, 7, 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4128,6 +6474,42 @@
     }
    ],
    "missing": "The LeyChile version history of Constitution art. 10 (including Ley 20.050 of 2005). Chile's accession to the 1954 and 1961 statelessness conventions and whether they are directly applicable. Corte Suprema rulings of about 2014-2019 on the 'extranjero transeúnte' exception, and the Registro Civil's change of criteria. Practice reports by UNHCR, INDH or Clínica Jurídica on the 'hijo de extranjero transeúnte' registrations.",
+   "alone_reason": "Ley 21.325 Art. 173 (cited for 2023) could not be read, because the LeyChile page rendered only about 25,000 characters. It entered into force in February 2022 and does not bear on 2000–2020. No Corte Suprema transeúnte ruling was read in full. Those rulings (2014 onward, granting nationality to individual children of irregular parents) are practice evidence and state no general statelessness guarantee. Pre-2005 Art. 10 was read in the PDBA consolidated copy.\n\nThe constitutional text and amendments were read, the pre-2005 text from a secondary consolidated copy. The 2018 treaty accession is documented only through a UNHCR note; its promulgating decree and status in domestic law were not read.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2005-08-26: Ley 20.050 Constitución Art. 10",
+     "url": null,
+     "note": "Amended Art. 10 Nos. 2, 3 and 4 (children of Chileans born abroad; naturalisation) and left No. 1, birthplace nationality with the transeúnte exception, untouched. No statelessness guarantee was added."
+    },
+    {
+     "name": "2014: Administrative reinterpretation of 'hijo de extranjero transeúnte' (Registro Civil / Ministerio del Interior) Constitución Art. 10 No. 1 (application)",
+     "url": null,
+     "note": "Authorities stopped treating children of irregular migrants as children of transeúntes. This is a practice change, not a legal guarantee for stateless persons."
+    },
+    {
+     "name": "2016-01-08: Ley 20.888 Decreto 5142 Art. 2",
+     "url": null,
+     "note": "Allowed refugees' minor children to naturalise once a parent naturalises, and children aged 14 and over with permanent residence to apply. These are facilitation routes, not a guarantee against statelessness."
+    },
+    {
+     "name": "2018-04: Adhesión a la Convención sobre el Estatuto de los Apátridas (1954) y la Convención para Reducir los Casos de Apatridia (1961) 1961 Convention Art. 1 (grant of nationality at birth to those otherwise stateless)",
+     "url": null,
+     "note": "Chile deposited its accession instruments in April 2018. The promulgating decree and whether the treaty is directly applicable were not verified. It bears on the 2020 answer."
+    },
+    {
+     "name": "Constitución Política (DS 1150/1980), Art. 10 No. 1 Art. 10 No. 1",
+     "url": null
+    },
+    {
+     "name": "Decreto 5142 (1960) Art. 2",
+     "url": null
+    },
+    {
+     "name": "Ley 21.325, Art. 173 Art. 173",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",

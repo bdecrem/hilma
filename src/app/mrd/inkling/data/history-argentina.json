@@ -35,6 +35,67 @@
     }
    ],
    "missing": "The texts of Constitution art. 75 inc. 22 and of Ley 23.849 (Convention arts. 3, 10 and 22) were not shown. Ley 22.439's regulation, Decreto 1023/94, was not shown either. The entry-into-force date of Ley 25.871 does not appear in the pages shown, and there is no practice evidence for 2000-2012 (for example Defensoría del Pueblo reports or CAREF/CELS reports from that period).",
+   "alone_reason": "The 'Yes' on 1 January 2000 rests on the CRC, which has had constitutional rank since 1994 (art. 75(22)) and is treated as directly applicable; Ley 22.439 contained nothing child-specific. Later instruments added protections without removing any. DNU 70/2017 (Feb 2017 – March 2021) narrowed the art. 29 waiver and the expulsion safeguards; that history was not read, and it falls after 2015 in any case. Ley 26.842 (Dec 2012) amended Ley 26.364 but was not read.\n\nStrong for the law: the original texts of Ley 25.871 and Decreto 616/2010, the child-protection, refugee and trafficking laws, and Ley 22.439 were all read. Practice evidence for 2000 and 2005 is missing: the CELS annual-report PDFs and the CRC 2002 observations could not be opened (no PDF reader available).",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Arts. 3(d), 10, 29",
+     "url": null,
+     "note": "Replaced Ley 22.439, which had no child-specific rules. Introduced a guaranteed right to family reunification with minor children and a humanitarian and family-reunification waiver of the bars to entry and residence."
+    },
+    {
+     "name": "2005-11: Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes Arts. 1-3",
+     "url": null,
+     "note": "Made the CRC binding in every administrative or judicial decision about anyone under 18 present in the territory, and defined the best-interests principle."
+    },
+    {
+     "name": "2006-12: Ley 26.165 General de Reconocimiento y Protección al Refugiado Art. 53",
+     "url": null,
+     "note": "Special psychological care for child asylum seekers, especially unaccompanied ones; UNHCR child-protection guidelines to be applied, with referral to child-protection bodies."
+    },
+    {
+     "name": "2008-05: Ley 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Art. 6",
+     "url": null,
+     "note": "Child trafficking victims receive procedures adapted to their special needs, are not to be deprived of liberty, and family reintegration is to be sought; all victims may remain in the country."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Arts. 22(b), 23(m)",
+     "url": null,
+     "note": "First regulation of Ley 25.871, in force 60 days after publication on 6 May 2010. Permanent residence for unmarried children under 18 of permanent residents; humanitarian residence including for trafficking victims."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22 (CRC with constitutional rank) and inc. 23 (positive measures for children)",
+     "url": null
+    },
+    {
+     "name": "Ley 23.849 (aprueba la Convención sobre los Derechos del Niño) Arts. 1-2",
+     "url": null
+    },
+    {
+     "name": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes Arts. 1, 2, 3",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 3(d), 7, 10, 29 (last paragraph), 59",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Whole text (no child-specific provision)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Art. 42(f), art. 53",
+     "url": null
+    },
+    {
+     "name": "Ley 26.364 de Prevención y Sanción de la Trata de Personas Art. 6 (last paragraph, children)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (Reglamentación de la Ley 25.871) Arts. 22(b), 23(m)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -97,6 +158,63 @@
     }
    ],
    "missing": "I would need the texts of Ley 26.485 (art. 3 and its entry into force), Ley 23.179 (CEDAW), Constitution art. 75 inc. 22-23, and Ley 26.364 (trafficking, 2008), plus any practice source on migrant women covering 2000-2015.",
+   "alone_reason": "Yes is kept for 2000 and 2005 because the cited CEDAW and art. 75(23) were already in force. A stricter coder could answer No for those dates, since the migration-specific protections arrived only in 2006–2010.\n\nAll statutes were read in their original texts, so the dating is solid. Practice evidence exists only around 2010–2011. The 1997 CEDAW findings are not specific to migrants, and the CEDAW 2016 and CMW 2019 texts could not be read.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Art. 13",
+     "url": null,
+     "note": "New anti-discrimination definition covering sex and gender. Its text is unchanged in the current consolidated version."
+    },
+    {
+     "name": "2006-12: Ley 26.165 Art. 53",
+     "url": null,
+     "note": "Women asylum seekers who are victims of violence receive specialised psychological care, and UNHCR guidelines on refugee women and gender-based persecution apply."
+    },
+    {
+     "name": "2008-05: Ley 26.364 Art. 6(j)",
+     "url": null,
+     "note": "Trafficking victims, mostly women, have the right to remain in the country and receive documentation, and are exempt from migration sanctions (art. 5)."
+    },
+    {
+     "name": "2009-04: Ley 26.485 Art. 3",
+     "url": null,
+     "note": "Comprehensive law on violence against women, applying to all women in the territory."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Art. 23(m)(3)",
+     "url": null,
+     "note": "Humanitarian temporary residence to be specially considered for trafficking victims."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22 (CEDAW with constitutional rank), inc. 23",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 13",
+     "url": null
+    },
+    {
+     "name": "Ley 26.485 de Protección Integral a las Mujeres Art. 3",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole text (no women-specific provision)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 Arts. 42(f), 53",
+     "url": null
+    },
+    {
+     "name": "Ley 26.364 Art. 6",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 23(m)(3)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -159,6 +277,44 @@
     }
    ],
    "missing": "Ley 22.439 and Decreto 1023/94 searched for 'discapac'/'incapac'; Decreto 616/2010 arts. 10 and 23 searched for disability provisions.",
+   "alone_reason": "No is kept on every date because all the provisions that could support a Yes were already in force on 1 January 2020, when the MRD coded No. There is therefore no dated event between 2000 and 2020 that would change the answer within the starting coder's reading.\n\nLey 22.439, Ley 25.871 (original text) and Decreto 616/2010 were read. Decreto 1023/94 and Ley 26.378 (CRPD) were not.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Art. 23(h)",
+     "url": null,
+     "note": "Temporary residence for medical patients; the authorisation is extended to the relatives, legal representative or guardian of disabled patients."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Art. 20(c); art. 2 (repeal of Decreto 1023/94)",
+     "url": null,
+     "note": "Migrants with disabilities, of any age, receive the same residence category as their parents, children or spouses. Decreto 1023/94 was repealed."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 23",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 23(h)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 10",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 20(c), art. 22(b)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole text",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) Whole text",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -226,6 +382,45 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer is No on every date. The general limits in Ley 24.059 arts. 21-22 (fitting means to the case, protecting life, the UN Code of Conduct) apply to all police action. They do not prohibit force to prevent entry. DNU 366/2025 later changed arts. 35, 37 and 114; that is outside the period.\n\nI read the 1981 text of Ley 22.439, the original and consolidated texts of Ley 25.871 and Decreto 616/2010 as published. No provision on force at entry exists in any version, so the dating is strong.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 Arts. 35, 37, 113-114",
+     "url": null,
+     "note": "Replaced Ley 22.439. It sets up rejection at the border and expulsion for unauthorised entry and a Policía Migratoria Auxiliar. It says nothing on force, so the indicator is unaffected."
+    },
+    {
+     "name": "2006-12: Ley 26.165 Art. 2",
+     "url": null,
+     "note": "Created the principles of non-refoulement, including no rejection at the border, and no penalty for illegal entry, for asylum seekers and refugees. It does not address force."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 35",
+     "url": null,
+     "note": "Regulated rejection at the border. The authority 'arbitrará los medios necesarios' to remove the person quickly, and flagrante cases include pursuit by the fuerza pública. There is no ban on force."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 35, 37, 107-108, 113-114",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (Reglamento Ley 25.871) Art. 35",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 37, 39, 91-93",
+     "url": null
+    },
+    {
+     "name": "Ley 24.059 de Seguridad Interior Arts. 21-22",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Art. 2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -293,6 +488,41 @@
     }
    ],
    "missing": "",
+   "alone_reason": "No court ruling was found or relied on.\n\nI read the migration laws in every version and the 2018 and 2019 firearms resolutions. I did not read the annex of Resolución 956/2018 itself. The general police statutes of the Gendarmería and Prefectura were not read.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 Arts. 113-114",
+     "url": null,
+     "note": "Replaced Ley 22.439's Policía Migratoria Auxiliar provisions (art. 91) with the same set of forces. There is no rule on lethal force."
+    },
+    {
+     "name": "2018-12-04: Resolución 956/2018 (RESOL-2018-956-APN-MSG) Art. 1 and Annex",
+     "url": null,
+     "note": "Approved general firearms rules for the federal forces, which widened when lethal force may be used. It is not specific to migrants or entry, and it does not create a prohibition."
+    },
+    {
+     "name": "2019-12-24: Resolución 1231/2019 (RESOL-2019-1231-APN-MSG) Art. 1",
+     "url": null,
+     "note": "Repealed Resolución 956/2018 because it departed from the UN Code of Conduct that Ley 24.059 art. 22 incorporates. This puts back the general limits, not a prohibition aimed at entry."
+    },
+    {
+     "name": "Ley 24.059 de Seguridad Interior Arts. 21-22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 35, 37, 113-114",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 39, 91",
+     "url": null
+    },
+    {
+     "name": "Resolución 956/2018 Ministerio de Seguridad (Reglamento General para el Empleo de las Armas de Fuego) Arts. 1-3 and Annex",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -360,6 +590,50 @@
     }
    ],
    "missing": "",
+   "alone_reason": "Ley 26.165 art. 2 (no penalty for illegal entry) covers asylum seekers only. No rulings relied on.\n\nI read the original and current texts of Ley 26.364 and Ley 25.871, and the 1981 text of Ley 22.439. The exact days of entry into force were not checked; they are dated from Boletín Oficial publication.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 Arts. 116-121; art. 124 (repeal of Ley 22.439)",
+     "url": null,
+     "note": "Repealed Ley 22.439 and with it the art. 46 re-entry offence. It created smuggling offences aimed at the smuggler. There is no express exemption for the smuggled migrant."
+    },
+    {
+     "name": "2004-01: Ley 22.439 (repealed by Ley 25.871 art. 124) Art. 46",
+     "url": null,
+     "note": "Before: foreigners who returned after expulsion were punished with prison. Repealing it removed one ground on which smuggled migrants could be criminally punished."
+    },
+    {
+     "name": "2008-05: Ley 26.364 Art. 5",
+     "url": null,
+     "note": "Exempted trafficking victims from punishment for offences that directly result from being trafficked and from migration penalties. Smuggled migrants are not covered."
+    },
+    {
+     "name": "2012-12: Ley 26.842 Ley 26.364 arts. 2-6",
+     "url": null,
+     "note": "Replaced art. 2 and repealed arts. 3-4 of Ley 26.364. Art. 5 kept its original wording."
+    },
+    {
+     "name": "Ley 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Art. 5",
+     "url": null
+    },
+    {
+     "name": "Ley 26.842 Arts. 1-3 (amending Ley 26.364)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 37, 116-121",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 46-47",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 Art. 2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -432,6 +706,32 @@
     }
    ],
    "missing": "Art. 36 of the Convention text annexed to Ley 17.081 (P2 showed only arts. 1 and 5). Practice sources on consular notification for 2000–2015, such as the CELS 2002 report (unreadable, P13) and Procuración Penitenciaria reports.",
+   "alone_reason": "The protection rests on a treaty, the VCCR approved by Ley 17.081, which is directly applicable and ranks above statute (Constitution art. 75 inc. 22). No court ruling was relied on. Diario Judicial shows the article date as 16 July 2010, but the facts (a March 2004 notice, Petracchi as Consejo president) suggest the complaint dates from 2004-2005.\n\nI read the treaty text (argentina.gob.ar, texto original of Ley 17.081) and Decreto 616/2010 art. 61 on InfoLEG. Neither has been amended. PDFs could not be opened in this session (no pdftotext), so I could not read PPN, DGN Res. 770/2012 or CELS reports. Practice evidence is thin and comes from the press.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2010-05-06: Decreto 616/2010 art. 61",
+     "url": null,
+     "note": "This is the first domestic migration-law provision requiring DNM, when it orders expulsion, to safeguard the person's right to information on consular assistance under the VCCR. It adds to the treaty basis, which was unchanged."
+    },
+    {
+     "name": "2010-07: Consejo de la Magistratura de la Nación, plenary declaration (reported by Diario Judicial) VCCR art. 36",
+     "url": null,
+     "note": "After a UK consular complaint that a Ghanaian prisoner had not been notified, the Consejo told all national and federal criminal judges to comply with the consular-information right. This is practice evidence, not law."
+    },
+    {
+     "name": "Ley 17.081 (approves the Convención de Viena sobre Relaciones Consulares, 1963), Convention art. 36 art. 1 and annexed Convention art. 36",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (reglamentación de la Ley de Migraciones 25.871) art. 61",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional art. 75 inc. 22",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -504,6 +804,45 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The constitutional-rank CRC (arts. 37 and 9) sets general standards but contains no explicit ban on detaining children because of migration status, so it does not change the No. No court ruling was relied on.\n\nI read the texto original of Ley 25.871 and the text of Ley 22.439 on official portals. The CRC and the CMW Convention (approved by Ley 26.202) were not read in this session. No practice evidence was needed because the answer is 'Does Not Apply'.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 arts. 70-72, 124",
+     "url": null,
+     "note": "Administrative detention by DNM under Ley 22.439 art. 40 was replaced by retention ordered by a judge. Neither regime exempted children."
+    },
+    {
+     "name": "2005-10: Ley 26.061 art. 19",
+     "url": null,
+     "note": "Recognises children's right to personal liberty, but only requires that deprivation of liberty follow the law in force. It is not a prohibition of immigration detention."
+    },
+    {
+     "name": "2017-01-30: Decreto de Necesidad y Urgencia 70/2017 art. 21 (replacing Ley 25.871 art. 70)",
+     "url": null,
+     "note": "Widened retention, allowing preventive retention at any stage of the procedure. It added no child exception."
+    },
+    {
+     "name": "Ley 22.439 Ley General de Migraciones y de Fomento de la Inmigración arts. 40-42",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones arts. 70-72",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 art. 70",
+     "url": null
+    },
+    {
+     "name": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes art. 19",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional (CRC with constitutional rank) art. 75 inc. 22",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -576,6 +915,41 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer is No on every date. The regime moved from administrative detention by DNM (Ley 22.439, to January 2004), to judicial retention (Ley 25.871), to time-limited judicial retention (Decreto 616/2010), to wider retention (DNU 70/2017 from January 2017). DNU 70/2017's entry-into-force date of 30 January 2017 comes from my own knowledge; I did not see it on the page.\n\nI read the original text of Ley 25.871 and its version history on InfoLEG (which notes art. 70 restored by Decreto 138/2021), the text of Ley 22.439, and the amending text of DNU 70/2017. I could not open the CELS PDF annual reports (no pdftotext).",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 arts. 70-72, 124",
+     "url": null,
+     "note": "Replaced the DNM's power to order detention administratively (Ley 22.439 art. 40) with retention ordered by a judge, 'al solo y único efecto' of carrying out expulsion. Detention remained lawful."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 art. 70",
+     "url": null,
+     "note": "Set retention at up to 15 days, extendable by up to 30 days with reports to the judge every 10 days. It limits detention but does not prohibit it."
+    },
+    {
+     "name": "2017-01-30: Decreto de Necesidad y Urgencia 70/2017 arts. 11 (art. 69 bis) and 21 (art. 70)",
+     "url": null,
+     "note": "Allowed preventive retention 'en todo momento del procedimiento' and rewrote art. 70, widening detention."
+    },
+    {
+     "name": "Ley 22.439 arts. 40-42",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones arts. 70-72",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 arts. 70-71",
+     "url": null
+    },
+    {
+     "name": "Decreto de Necesidad y Urgencia 70/2017 arts. 11, 21",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -643,6 +1017,63 @@
     }
    ],
    "missing": "Constitución Nacional art. 43 (the page failed to load), the InfoLEG amendment list for Ley 23.098, the version of Ley 22.439 in force in 2000 (only the original text was read), and practice sources for 2000–2015 (e.g. PPN annual reports, CELS reports on detention under Ley 22.439, Global Detention Project profile).",
+   "alone_reason": "The protection answer rests on statutes and the Constitution, not on court rulings. On every date habeas corpus covers legality and conditions. Length is covered because the detention statutes ('estrictamente indispensable'; 15 days under Decreto 616/2010; 30+30 days under DNU 70/2017) make excess duration illegal and therefore open to habeas corpus. The Migrant Workers Convention (ratified 2007 via Ley 26.202, per secondary sources) is not counted for earlier dates; I did not open its text.\n\nI read the original and current texts of Ley 25.871, the DNU 70/2017 text, the Ley 22.439 text and the Decreto 616/2010 text. CELS annual-report PDFs and the UN PDFs (CAT 2017, CMW 2019) could not be opened; practice for 2000 rests on a press summary of CELS. The USDOS sources cover detainees generally, not migrants.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 70, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439. Detention ('retención') now needs a judicial order and may not exceed the strictly indispensable period. Under the old law the DNM or the Interior Ministry ordered detention itself. This strengthens the legality and length components."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124 (repeal of Ley 22.439 art. 40)",
+     "url": null,
+     "note": "Repealed Ley 22.439, including art. 40 on administrative detention by 'resolución fundada' of the Ministry or the DNM."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Arts. 70, 72",
+     "url": null,
+     "note": "Regulated retention: limited to 15 calendar days, extendable by a judge, and required detainees to be held in adequate places separate from criminal detainees. This adds rules on length and conditions."
+    },
+    {
+     "name": "2017-01-31: Decreto DNU 70/2017 Art. 21 (replacing art. 70 Ley 25.871)",
+     "url": null,
+     "note": "Allowed preventive retention before the expulsion order is final; set 30 days extendable by 30 for final orders; suspended the count while appeals are pending. Judicial control and the 'indispensable' limit remained."
+    },
+    {
+     "name": "2021-03-05: Decreto 138/2021 Art. 70 Ley 25.871 (restored)",
+     "url": null,
+     "note": "Repealed DNU 70/2017 and restored the original art. 70. This is after 2020 and recorded for context only."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 43 (hábeas corpus paragraph)",
+     "url": null
+    },
+    {
+     "name": "Ley 23.098 de Hábeas Corpus Art. 3",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 70 (texto original)",
+     "url": null
+    },
+    {
+     "name": "Decreto DNU 70/2017 Art. 21 (substituted art. 70 Ley 25.871); arts. 69 bis-69 octies",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (Reglamentación Ley 25.871) Arts. 70, 72",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 40-42",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 71-72",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -710,6 +1141,54 @@
     }
    ],
    "missing": "ACHR art. 22.9 and Constitución art. 75 inc. 22 texts; the version of Ley 22.439 and its regulations in force in 2000; practice sources on how detention decisions were made in 2000–2015 (CELS/FIDH migrants report, PPN 'Familias migrantes y detención', MPD report on procedural guarantees in expulsion; none could be read).",
+   "alone_reason": "The 2000 'Yes' is arguable. It rests on Ley 22.439 art. 40 (a reasoned resolution for an individual foreigner) and on ACHR art. 22.9, which has constitutional rank and has been directly applicable since 1994. Neither expressly requires an individualized assessment of the need to detain. A stricter coder could give 'No' for 2000, which would make the change 'no protection in 2000, protection now'.\n\nEvery version of the statutes was read. Practice evidence is thin for 2005 and 2015; the CELS and UN PDFs could not be opened.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 66",
+     "url": null,
+     "note": "Introduced an express statutory ban on collective expulsion and a duty of individual examination; Ley 22.439 had no such clause."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 70; art. 124 repeal of Ley 22.439 art. 40",
+     "url": null,
+     "note": "Detention moved from an administrative 'resolución fundada' (22.439 art. 40) to a reasoned request to a judge, who orders the retention of the individual."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 70",
+     "url": null,
+     "note": "Required each retention petition to precisely identify the person and to attach a certified copy of the expulsion resolution."
+    },
+    {
+     "name": "2017-01-31: Decreto DNU 70/2017 Art. 21 (art. 70 Ley 25.871)",
+     "url": null,
+     "note": "Extended preventive retention to non-final orders, 'en virtud de las circunstancias particulares de hecho y de derecho en el caso concreto'. The individual judicial decision was kept."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 66",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 70",
+     "url": null
+    },
+    {
+     "name": "Decreto DNU 70/2017 Art. 21 (art. 70 Ley 25.871)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 70",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Art. 40",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional / Convención Americana sobre Derechos Humanos Art. 75 inc. 22 / ACHR art. 22.9",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -772,6 +1251,27 @@
     }
    ],
    "missing": "Constitución art. 75 inc. 22 text (page failed); official InfoLEG text and amendment history of Código Penal arts. 144 bis–144 quinquies (only secondary sources); Ley 26.827 text; practice sources on ill-treatment of migrants in detention, 2000–2015 (PPN annual reports, RNCT reports, CAT concluding observations on Argentina 2004 and 2017).",
+   "alone_reason": "The answer relies on treaties with constitutional rank that apply directly to everyone in the territory, foreigners included (Const. art. 20). The protection answer is kept the same on every date, as the starting answer requires; only the implementation rating moves, based on reports of police torture.\n\nThe constitutional text has not changed since 1994, and Ley 25.871 art. 5 has never been amended. Practice sources mostly cover the general population, not migrants; Penal Code art. 144 ter was not read.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 5",
+     "url": null,
+     "note": "Added a statutory guarantee of equal treatment for foreigners, conditioned on meeting entry and stay requirements. It is supporting, not decisive, for this indicator; art. 5 has not been amended since."
+    },
+    {
+     "name": "Constitución Nacional Art. 75 inc. 22 (CAT constitutional rank)",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional Arts. 18, 20",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 5",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -839,6 +1339,50 @@
     }
    ],
    "missing": "The full text of Ley 22.439 and its regulation, Decreto 1023/1994, on retention of documents. Decreto-Ley 8204/63, the predecessor of Ley 26.413 art. 23. The original text of Ley 26.364 (2008).",
+   "alone_reason": "The answer stays No on every date, following the starting answer. No rulings were relied on. CP art. 294 (destroying or suppressing a document) and CP art. 140 (servitude) might reach some cases of document retention, but neither is a specific right against confiscation.\n\nThe current texts were read on InfoLEG together with their amendment notes. Ley 22.439 was read in its final consolidated text. Decreto 1023/94 was not read. The answer is No on every date, so the dating does not affect it.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Art. 124",
+     "url": null,
+     "note": "Repealed Ley 22.439 and Decreto 1023/94. Neither the old regime nor the new law has a clause against confiscating migrants' documents."
+    },
+    {
+     "name": "2008-05: Ley 26.364 Art. 6",
+     "url": null,
+     "note": "Created rights for trafficking victims, including documentation to remain in the country. There is no prohibition on employers or others retaining identity documents, so the indicator is not met."
+    },
+    {
+     "name": "2013-01: Ley 26.842 Ley 26.364 arts. 2, 3, 4, 6",
+     "url": null,
+     "note": "Replaced the definition of trafficking and exploitation (art. 2), repealed arts. 3-4 and replaced art. 6. Document retention was still not addressed."
+    },
+    {
+     "name": "2011-09: CMW/C/ARG/CO/1 (Committee on Migrant Workers, concluding observations) Para. 21",
+     "url": null,
+     "note": "Documented forced labour among irregular migrant workers and restrictions on their freedom of movement in the textile, agriculture and domestic-work sectors. It does not mention document confiscation."
+    },
+    {
+     "name": "Ley 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional Art. 14 (DNI may not be withheld from its holder, with listed exceptions); Art. 1 (applies to all persons domiciled in Argentina)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 98-105 (Título XIV, disposiciones complementarias)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 30-33 (Capítulo III, De los documentos)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Arts. 2 and 6 (as replaced by Ley 26.842)",
+     "url": null
+    },
+    {
+     "name": "Código Penal de la Nación (Ley 11.179) Art. 294",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -911,6 +1455,54 @@
     }
    ],
    "missing": "Decreto-Ley 8204/63, the civil-registry law until 2008. Ley 26.413 arts. 27-35 and its date of entry into force. Practice sources on registering children of undocumented migrants before 2015, such as UNICEF Argentina's report on birth registration (P12 could not be read) and CRC concluding observations.",
+   "alone_reason": "Ley 26.413, art. 27 was replaced by Ley 27.611 (B.O. 15/01/2021), after 1 January 2020, so the 2020 answer rests on the original 2008 text quoted above. The implementation ratings for 2000 and 2005 are inferred.\n\nI read the original 2008 text of Ley 26.413 and its current text with amendment notes. I could not open Decreto-Ley 8204/63 or Ley 24.540 (the PDF and the Buenos Aires City page failed), so the 2000 and 2005 answers rest on the repeal clause in Ley 26.413 and on secondary indications. The CRC 2010 evidence concerns children generally (indigenous, poor and remote children) rather than migrants specifically.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2005-10: Ley 26.061 Arts. 12-13",
+     "url": null,
+     "note": "Added a state guarantee of free, obligatory and immediate identification of newborns, including where a parent lacks documents. This strengthens registration regardless of status."
+    },
+    {
+     "name": "2008-10: Ley 26.413 Art. 27 (original text)",
+     "url": null,
+     "note": "New national civil registry law. Every birth on the territory must be registered, with no condition on the parents' status."
+    },
+    {
+     "name": "2008-10: Ley 26.413 Art. 95",
+     "url": null,
+     "note": "Repealed Decreto-Ley 8204/63, the predecessor regime. The territorial registration rule continued."
+    },
+    {
+     "name": "2010-06: CRC/C/ARG/CO/3-4 (Committee on the Rights of the Child) Paras. 39-40",
+     "url": null,
+     "note": "Welcomed universal, free, ex officio registration but noted insufficient implementation in the provinces."
+    },
+    {
+     "name": "Ley 26.413 de Registro del Estado Civil y Capacidad de las Personas Arts. 27-29 (original text), 95",
+     "url": null
+    },
+    {
+     "name": "Decreto-Ley 8204/63 (ratified by Ley 16.478), Registro del Estado Civil y Capacidad de las Personas Birth registration provisions (art. 27)",
+     "url": null
+    },
+    {
+     "name": "Ley 24.540 Régimen de Identificación de los Recién Nacidos Art. 1",
+     "url": null
+    },
+    {
+     "name": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes Arts. 12-13",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional Art. 20",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Arts. 1-3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -983,6 +1575,63 @@
     }
    ],
    "missing": "Ley 22.439's articles on documents (arts. 98-100, according to the researcher) and its regulation, Decreto 1023/1994. Practice evidence for 2000-2015, for example CELS reports, the DNM's Patria Grande data and CMW concluding observations (2011).",
+   "alone_reason": "The scale option 'not the same' was chosen because the DNI rule widened in 2004 (all temporary residents, plus refugees). Implementation also improved over the period.\n\nLey 22.439 (final text) and Ley 25.871 with its full list of amendments were read on InfoLEG. Arts. 30-33 have no amendment notes. Decreto 1023/94 was not read. I found no practice evidence for 2000, 2005 or 2015; CELS and CMW 2019 PDFs could not be opened. The 2000, 2005 and 2015 ratings are inferred.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Arts. 30-33, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439, arts. 98-100. The DNI was extended from permanent residents and temporary residents of one year or more to all permanent and temporary residents, plus recognised refugees and asylees (art. 31). The required entries were kept."
+    },
+    {
+     "name": "2004-01: Ley 22.439 Arts. 98-99",
+     "url": null,
+     "note": "Ley 25.871, art. 124 repealed the predecessor's DNI rule, which had been limited to permanent residents and temporary residents of one year or more."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 30",
+     "url": null,
+     "note": "Regulated the DNI procedure: the migration authority notifies RENAPER of every residence granted for a year or more, and the resident has 60 days to apply."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Ley 25.871 art. 20",
+     "url": null,
+     "note": "Replaced art. 20 (categories and precarious residence) until Decreto 138/2021 restored it. Arts. 30-33 were not affected."
+    },
+    {
+     "name": "2011-09: CMW/C/ARG/CO/1 Para. 6(a)",
+     "url": null,
+     "note": "Records the scale of regularisation and documentation through Patria Grande."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 30-33",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 20 (categories; precarious residence)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 22-26 (residence categories)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010, reglamentario de la Ley 25.871 Art. 30",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 98-100",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) Documentation provisions",
+     "url": null
+    },
+    {
+     "name": "Ley 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional Arts. 1, 11",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1039,6 +1688,18 @@
    "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
    "sources": [],
    "missing": "The text of art. 294 itself, which none of the pages shown contains, and the list of amending norms ('normas que modifican') for Ley 11.179 to confirm art. 294 was not amended between 2000 and 2020. Practice evidence: prosecutions or statistics on destruction of documents.",
+   "alone_reason": "Art. 294 reads: 'El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores'. It is a general offence, not specific to migrants. No amendment between 2000 and 2020 affected it.\n\nThe consolidated Código Penal on InfoLEG shows no amendment note on art. 294; the arts. 292-293 notes date from 1995 (Ley 24.410), before the period. I found no practice evidence on prosecutions for destroying migrants' documents, so the implementation ratings are not supported by evidence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "Código Penal de la Nación (Ley 11.179) Art. 294",
+     "url": null
+    },
+    {
+     "name": "Código Penal de la Nación (Ley 11.179) Arts. 292, 297 (penalties and equivalences referred to by art. 294; as replaced by Ley 24.410, B.O. 2/1/1995)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1375,6 +2036,58 @@
     }
    ],
    "missing": "The amendment history of Ley 22.439 to 2000 and its regulation (Decreto 1023/1994) on cancelling residence after convictions. The official text of Art. 95(a), to confirm 'a pena' against 'o pena'. Decreto 138/2021 itself (it falls outside the period). Practice sources on expulsions after convictions for 2000-2015: CELS 2016, PPN, Defensoría General de la Nación.",
+   "alone_reason": "The 2000 answer rests on Ley 22.439 art. 38, which let non-permanent residence be cancelled for any breach of the migration law or its regulations. Art. 95 alone, which reached permanent residents and used the >5-year threshold, would support 'only major convictions'. A reviewer may prefer that reading. The CNACAF Sala V ruling of March 2018 declaring DNU 70/2017 unconstitutional (CELS y otros c/ EN) is known only from press reports. It was not read, and the decree stayed in force pending the Supreme Court. Decreto 138/2021 (March 2021) repealed the decree and restored the original text, which explains the MRD's 2023 'only major' answer.\n\nThe original 2004 text of Ley 25.871, today's consolidated text, the amending DNU 70/2017 and the consolidated Ley 22.439 were all read on official portals. Decreto 1023/94 could not be opened: the InfoLEG file is missing and the ACNUR PDF returned 403. Practice for 2000–2010 is thin because CELS annual reports are PDFs the tool could not read.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 62, 29, 124",
+     "url": null,
+     "note": "Ley 25.871 repealed Ley 22.439 and Decreto 1023/94. It limited cancellation of residence on criminal grounds to intentional crimes carrying more than 5 years or repeated offending, with family and length-of-residence waivers, and dropped the old art. 38 ground of breaching the migration rules."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Art. 2 and Anexo I art. 62",
+     "url": null,
+     "note": "First regulation of Ley 25.871, in force 60 days after publication on 6 May 2010. It repealed Decreto 1023/94 and set how courts send final convictions to DNM under art. 62(b). The threshold was unchanged."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 6 (replacing art. 62 of Ley 25.871); art. 4 (art. 29)",
+     "url": null,
+     "note": "Residence could now be cancelled for a conviction, even a non-final one, for any offence punishable by imprisonment, and a final conviction cancelled it automatically. The waiver was limited to offences carrying at most 3 years or negligent ones. This is the basis of the 2020 lowest-option answer."
+    },
+    {
+     "name": "2015: Official DNM statistics reported by La Nación (5 March 2021) Expulsions practice",
+     "url": null,
+     "note": "Deportations rose from 239 in 2015 to 323 in 2016, 495 in 2017 and 703 in 2018. Before the 2017 decree, removals were limited."
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Art. 95 (expulsion after conviction >5 years) and art. 96 (waiver)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Art. 38 (cancellation of temporary/transitory/precarious residence for breach of the law or regulations)",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 Reglamento de Migración Arts. 21-23 (impediments, exceptions)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 62 (original text, inc. b: conviction >5 years or repeated offending)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 29 (original text, inc. c: conviction for listed crimes or crime carrying 3+ years)",
+     "url": null
+    },
+    {
+     "name": "Decreto de Necesidad y Urgencia 70/2017 Arts. 4 and 6 (replacing arts. 29 and 62 of Ley 25.871)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Reglamentación de la Ley de Migraciones 25.871 Arts. 29 and 62 of Anexo I",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1447,6 +2160,59 @@
     }
    ],
    "missing": "The text of Constitution Art. 75 inc. 22 and CAT Art. 3 as incorporated; the pre-2006 refugee regime (Decreto 464/1985, CEPARE). Practice evidence for 2000-2015: UNHCR, CAT Committee observations on Argentina (2004, 2017), the US State Department reports.",
+   "alone_reason": "The 2000 and 2005 'Yes' rests on CAT art. 3, which has had constitutional rank under art. 75(22) since 1994 and is self-executing in Argentina's monist system. No statute or court ruling was relied on for those dates. Practice evidence covers refugees and asylum seekers. Nothing was found on migrants facing a torture risk outside the asylum system. The USCR 2001 report on CEPARE's attempt to block Roma asylum seekers was seen only in search results and is not relied on.\n\nEvery past-date provision is unamended since enactment (Constitution 1994, Leyes 23.338 and 26.165, Decreto 616/2010), so the current text is the text in force on each date. Ley 22.439 was read in consolidated form. CEPARE decrees (Decreto 464/85) and the 1951 Convention approval (Ley 15.869) were not read. Practice evidence for 2000 is very thin and covers refugees only.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124",
+     "url": null,
+     "note": "Replaced Ley 22.439 and Decreto 1023/94. It did not codify non-refoulement, which still rested on constitutional-rank treaties."
+    },
+    {
+     "name": "2004-12: CERD concluding observations Argentina (CERD/C/65/CO/1) Para. 13",
+     "url": null,
+     "note": "Reported cases of refoulement of refugees and unfair status determination, and no comprehensive refugee law."
+    },
+    {
+     "name": "2006-12: Ley 26.165 General de Reconocimiento y Protección al Refugiado Arts. 2, 7, 39",
+     "url": null,
+     "note": "First statutory ban on refoulement, covering refugees and asylum seekers and expressly including the risk of torture and cruel, inhuman or degrading treatment."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Anexo I art. 23 inc. m",
+     "url": null,
+     "note": "Humanitarian residence for people protected by non-refoulement who are not refugees, and for those who would face human-rights violations on return. In force 60 days after publication on 6 May 2010."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 28 and amended arts. of Ley 25.871",
+     "url": null,
+     "note": "Created the summary expulsion procedure and narrowed waivers. It did not amend Ley 26.165 or the non-refoulement rules, but bears on implementation."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 23.338 (approves Convention against Torture) CAT art. 3",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Arts. 2, 7, 39",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I art. 23 inc. m.1, m.2",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 29 (humanitarian exception)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole law (no non-refoulement clause found in the passages searched)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1514,6 +2280,54 @@
     }
    ],
    "missing": "The text of Constitution Art. 75 inc. 22 and ACHR Art. 22.8; the 1951 Convention approval law (Ley 15.869) and the pre-2006 refugee decrees (Decreto 464/1985). Practice evidence for 2000-2015 (UNHCR, CAREF, US State Department).",
+   "alone_reason": "The 2000 and 2005 'Yes' rests on ACHR art. 22.8, which has constitutional rank and is directly applicable (as the MRD's own citation states). No court ruling was relied on. Ley 26.165 added the statutory layer from December 2006. Practice evidence concerns refugees and asylum seekers only.\n\nThe ACHR (Ley 23.054), the Constitution and Ley 26.165 are unamended, so the current text is the past text. The 1951 Convention art. 33 (Ley 15.869) and the CEPARE decree 464/85 were not read. Practice for 2000 is very thin.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124",
+     "url": null,
+     "note": "Replaced Ley 22.439 without adding a non-refoulement clause."
+    },
+    {
+     "name": "2004-12: CERD concluding observations Argentina (CERD/C/65/CO/1) Para. 13",
+     "url": null,
+     "note": "Reported refoulement of refugees."
+    },
+    {
+     "name": "2006-12: Ley 26.165 Arts. 2, 7, 39",
+     "url": null,
+     "note": "Statutory non-refoulement, including no rejection at the border, for refugees and asylum seekers."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Anexo I art. 23 inc. m",
+     "url": null,
+     "note": "Humanitarian residence for people protected by non-refoulement who are not refugees."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 23.054 (approves American Convention on Human Rights) ACHR art. 22.8",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Arts. 2, 7, 39",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I art. 23 inc. m.1, m.2",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 29",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole law (no non-refoulement clause found in the passages searched)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1581,6 +2395,58 @@
     }
    ],
    "missing": "The text of Constitution Art. 75 inc. 22, ACHR Art. 22.8 and ICCPR Arts. 6-7 as incorporated. Practice evidence for 2000-2015 on removals of non-refugee migrants facing risks to life (Defensoría General, CELS, UNHCR, Human Rights Committee observations).",
+   "alone_reason": "Coding 2000 and 2005 as 'Yes' assumes that ACHR art. 22.8 (risk to life or liberty) and CAT art. 3, both of constitutional rank, amount to a ban on return to serious deprivations of fundamental rights. A stricter reviewer could code 'No' before Ley 26.165 (Dec 2006), since no general life-risk ground independent of the persecution grounds existed in national law until then. No ruling was relied on.\n\nThe cited provisions are unamended, so today's text is the past text. The 2000 and 2005 answers rest on constitutional-rank treaties, not statute, which makes them weaker; ACHR 22.8 ties the risk to life to discriminatory grounds. Practice for 2000 is very thin and refugee-only.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124",
+     "url": null,
+     "note": "Replaced Ley 22.439 without codifying non-refoulement."
+    },
+    {
+     "name": "2004-12: CERD concluding observations Argentina Para. 13",
+     "url": null,
+     "note": "Reported refoulement of refugees."
+    },
+    {
+     "name": "2006-12: Ley 26.165 Art. 7",
+     "url": null,
+     "note": "Statutory ban on returning refugees and asylum seekers to a risk to life, liberty or security."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Anexo I art. 23 inc. m.2",
+     "url": null,
+     "note": "Humanitarian residence for anyone who would face human-rights violations on return, beyond refugees."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 23.054 (ACHR) ACHR art. 22.8",
+     "url": null
+    },
+    {
+     "name": "Ley 23.338 (CAT) CAT art. 3",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Arts. 2-3, 7, 29",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I art. 23 inc. m.1, m.2",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 29",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole law (no non-refoulement clause found in the passages searched)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1648,6 +2514,41 @@
     }
    ],
    "missing": "The full text of Ley 26.165 (especially its border and procedure provisions, arts. 31-50), Decreto 616/2010 (regulations of Ley 25.871) and the Ley 22.439 regulations (Decreto 1023/94), to confirm that none of them requires advice on asylum at the border or before expulsion. Only excerpts were shown.",
+   "alone_reason": "No treaty provision was relied on.\n\nOriginal texts read on InfoLEG and argentina.gob.ar. Ley 22.439 was read as displayed on argentina.gob.ar; I only saw the first page of its list of amending norms.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley de Migraciones N° 25.871 arts. 35, 61, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439, which art. 124 repealed. The new rules on border rejection and expulsion contain no duty to inform about asylum."
+    },
+    {
+     "name": "2006-12: Ley General de Reconocimiento y Protección al Refugiado N° 26.165 arts. 2, 7, 39",
+     "url": null,
+     "note": "Codified non-refoulement, including no rejection at the border. Art. 39 obliges officials who learn of a wish to seek asylum to respect non-refoulement and notify the Secretariat. There is no duty to tell people that asylum is available."
+    },
+    {
+     "name": "2010-07: Decreto N° 616/2010 Anexo I, art. 35(a)",
+     "url": null,
+     "note": "Regulated border rejection and flagrant irregular entry, with a cross-reference to arts. 39-40 of Ley 26.165. No duty to inform. Published 6 May 2010; in force 60 days after publication."
+    },
+    {
+     "name": "Ley 22.439 (Ley General de Migraciones y de Fomento de la Inmigración) arts. 25, 37-39",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 art. 35",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 arts. 2, 7, 39",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I art. 35",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1710,6 +2611,32 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The 1951 Refugee Convention (approved by Ley 15.869) was not treated as giving an express chain-refoulement bar.\n\nLey 26.165 was read in its original text; InfoLEG shows no amendment to art. 8. Ley 22.439 was read on argentina.gob.ar.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2006-12: Ley General de Reconocimiento y Protección al Refugiado N° 26.165 arts. 7, 8",
+     "url": null,
+     "note": "Art. 7 bars expelling, returning or extraditing refugees and asylum seekers to danger. Art. 8 lets an expelled refugee be removed only to a State that also guarantees protection against expulsion, return or extradition. This is a chain-refoulement bar limited to refugees."
+    },
+    {
+     "name": "2004-01-21: Ley de Migraciones N° 25.871 art. 124",
+     "url": null,
+     "note": "Repealed Ley 22.439 and with it art. 37, which allowed expulsion to any country that would admit the person. The new law has no rule on chain refoulement."
+    },
+    {
+     "name": "Ley 26.165 art. 8",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 art. 7",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 art. 37",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1777,6 +2704,53 @@
     }
    ],
    "missing": "Ley 22.439 as amended up to 2000, with its list of amending norms, and its regulations (Decreto 1023/94); Decreto 616/2010; and practice reports on expulsions for 2000-2015 (CELS annual reports, CMW concluding observations 2011, UPR 2008/2012).",
+   "alone_reason": "I coded 'Yes' in 2000 because Ley 22.439 made expulsion an administrative act on statutory grounds. A stricter reader might say 'No', given art. 39's summary expulsion and the absence of judicial review.\n\nLey 22.439, the original Ley 25.871, Decreto 616/2010 and DNU 70/2017 were all read. Practice evidence for 2000 and 2005 is thin: the CELS 2000-2005 PDFs and the IACHR De la Torre report could not be opened, so those ratings are low-confidence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley de Migraciones N° 25.871 arts. 61, 62, 66, 74, 89, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439. Expulsion now requires a prior summons to regularise that weighs personal circumstances, individual examination, a ban on collective expulsion, and judicial review of the expulsion decision."
+    },
+    {
+     "name": "2010-07: Decreto N° 616/2010 Anexo I, art. 61",
+     "url": null,
+     "note": "Regulated art. 61. The DNM must give written, understandable notice and up to 30 days (extendable) to regularise before ordering expulsion."
+    },
+    {
+     "name": "2017-01-30: Decreto de Necesidad y Urgencia N° 70/2017 Ley 25.871 arts. 29, 62, 69, 69 bis-undecies, 70, 82, 86",
+     "url": null,
+     "note": "Created the 'Procedimiento Migratorio Especial Sumarísimo' for people under impediments in arts. 29 and 62, with 3-day appeal deadlines. Expulsion still requires an administrative decision on statutory grounds, so the protection survives in a narrower procedural form. Repealed by Decreto 138/2021 in March 2021, after the 2020 date."
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 arts. 61, 62",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 art. 69",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 arts. 74, 89",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 art. 66",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 arts. 37, 38, 39, 95",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I art. 61",
+     "url": null
+    },
+    {
+     "name": "DNU 70/2017 arts. 10-19 (Ley 25.871 arts. 69-69 undecies)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1844,6 +2818,41 @@
     }
    ],
    "missing": "Ley 22.439 arts. 72-86 (appeals chapter) as in force in 2000, with any amending norms, and Decreto 1023/94, to see whether appeals suspended expulsion. Also the full Ley 25.871 art. 74 (subsection c), Decreto 616/2010, and practice reports on 2000-2015 expulsion proceedings (CELS, CMW 2011, UPR).",
+   "alone_reason": "The DNU 70/2017 date is its publication in the Boletín Oficial; I did not confirm the exact day it entered into force.\n\nAll regimes were read in their own texts. Practice evidence for 2000 and 2005 could not be read first-hand (PDFs failed; OAS blocked the IACHR report).",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley de Migraciones N° 25.871 arts. 74-89",
+     "url": null,
+     "note": "Replaced the Ley 22.439 appeal regime (arts. 73-82, with no judicial review) with administrative and judicial review, suspensive effect, legal aid and interpreters."
+    },
+    {
+     "name": "2017-01-30: Decreto de Necesidad y Urgencia N° 70/2017 Ley 25.871 arts. 69 quinquies, 69 septies, 69 decies, 74 bis, 82, 86",
+     "url": null,
+     "note": "Under the summary procedure, only a hierarchical appeal within 3 working days and a judicial appeal within 3 days are available; reconsideration and alzada are excluded. Suspensive effect is kept (art. 82). Review survives but is narrowed. Repealed March 2021."
+    },
+    {
+     "name": "1981-03-27: Ley 22.439 arts. 73, 78, 80, 82",
+     "url": null,
+     "note": "The regime in force in 2000: reconsideration and an appeal to the Interior Ministry against expulsion, with suspensive effect, but no further remedy after the Ministry decided."
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 arts. 74-89",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 art. 69",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 arts. 73-82",
+     "url": null
+    },
+    {
+     "name": "DNU 70/2017 Ley 25.871 arts. 69 quinquies, 69 septies, 69 decies, 74 bis, 82",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1916,6 +2925,50 @@
     }
    ],
    "missing": "Decreto 3213/84, which regulates Ley 346 (to confirm it has no revocation or nullity ground beyond fraud), and any practice evidence (court cases or reports) on naturalized citizens with convictions for 2000–2020. I saw none, so the implementation rating rests on law only.",
+   "alone_reason": "The protection rests on statutory silence plus Decreto 3213/84 art. 16, which separates the art. 8 suspension of political rights from nationality. Only fraud can annul a naturalisation (outside this indicator). The 'Effectively Always' rating is inferred from the absence of any documented loss, not from affirmative practice reports.\n\nInfoLEG's texto original and texto actualizado of Ley 346, with its antecedentes, and the texto actualizado of Decreto 3213/84 show no loss-for-conviction ground at any date from 2000 to 2020. Dating is strong. I found no practice source documenting loss, or its absence, for any period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "1984-04-10: Ley 23.059 Arts. 1, 3, 4",
+     "url": null,
+     "note": "Repealed Ley de facto 21.795, including its loss/cancellation provisions, restored Ley 346 and voided losses ordered under 21.795. This is the background to the 2000-2020 regime with no conviction-based loss."
+    },
+    {
+     "name": "1984-10-19: Decreto 3213/84 Art. 16",
+     "url": null,
+     "note": "Provides that suspension of political rights under art. 8 Ley 346 (including for convicts) does not deprive a person of nationality, native or acquired. Art. 18 limits annulment to fraud. In force unchanged throughout 2000-2020."
+    },
+    {
+     "name": "2004-11-19: Decreto 1601/2004 Art. 2 Decreto 3213/84",
+     "url": null,
+     "note": "Replaced the procedure for the option of citizenship by children of native Argentines born abroad. It does not touch loss or convictions."
+    },
+    {
+     "name": "2012-11-02: Ley 26.774 Art. 7 Ley 346",
+     "url": null,
+     "note": "Lowered the age for political rights to 16. It does not touch loss."
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 8 (suspension of political rights for sentence imposing 'pena infamante o de muerte')",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 9 (rehabilitation, text of Ley 20.835)",
+     "url": null
+    },
+    {
+     "name": "Decreto 3213/84 (reglamentación Ley 23.059) Arts. 10, 15, 16, 18 (annulment only for fraud; suspension of political rights does not affect nationality)",
+     "url": null
+    },
+    {
+     "name": "Ley 23.059 Arts. 1-4 (repeal of Ley de facto 21.795; losses voided)",
+     "url": null
+    },
+    {
+     "name": "Ley de facto 21.795 Arts. 7, 8, 11, 12, 13 (loss/cancellation of nationality)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -1983,6 +3036,69 @@
     }
    ],
    "missing": "Decreto 3213/84 (the procedure and requirements for naturalization) and practice evidence for 2000–2015, such as naturalization statistics, CSJN or federal court case law on refusals, or NGO reports. The RENAPER dashboard failed to load and the SAAP article was not read.",
+   "alone_reason": "The 'not the same' change rests on DNU 70/2017 art. 27 (in force 31 January 2017), which narrowed the general route to lawful permanent or temporary residents. The answer is 'Yes' at every date. Rulings are used as practice evidence because I did not read them in full. The 2025 investment route and the move to DNM processing are outside the period.\n\nThe texts are well dated: the 1869 text of art. 2 is on InfoLEG's texto original, the DNU 70/2017 replacement in the DNU's own text, and the restoration and 2025 changes in the antecedentes. Practice evidence covers 2009 and 2017-2020 only, through secondary reports. For 2000-2005 there is none, and Ni I-Hsing could not be read in full.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "1995-09-14: Ley 24.533 Arts. 10, 11 Ley 346",
+     "url": null,
+     "note": "Replaced the gratuity and procedure articles (court reports from DNM and police). It added no new substantive requirements. Pre-2000 background."
+    },
+    {
+     "name": "2009-06-23: CSJN, 'Ni, I-Hsing s/ carta de ciudadanía' (Fallos 332:1466) Ley 346 art. 2 inc. 1 / Const. art. 20",
+     "url": null,
+     "note": "The CSJN held that the residence needed for naturalisation does not require lawful migration status. I did not read it in full (PDF unreadable), so it is treated as practice evidence."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 27 (replacing art. 2 inc. 1 Ley 346)",
+     "url": null,
+     "note": "Before: two years' continuous residence of any kind. After: two years' continuous residence as a permanent or temporary resident under migration law. Regular economic migrants keep the pathway; irregular residence no longer counts."
+    },
+    {
+     "name": "2018: Judicial practice (CNACCF 10/7/2018; Cámara Federal de La Plata 24/5/2018) Art. 27 DNU 70/2017",
+     "url": null,
+     "note": "Federal chambers declared the DNU change to Ley 346 unconstitutional in individual naturalisation cases. Practice only (inter partes), as reported by Courtis & Penchaszadeh."
+    },
+    {
+     "name": "2020-02-11: CSJN, 'Liu Cairong s/ solicitud carta de ciudadanía' Ley 346 art. 2",
+     "url": null,
+     "note": "After 1 January 2020. The CSJN reversed a denial based on lack of Spanish, holding that Ley 346 imposes no language requirement. Practice evidence."
+    },
+    {
+     "name": "2021-03-05: Decreto 138/2021 Art. 2 inc. 1 Ley 346",
+     "url": null,
+     "note": "After the period. Restored the 1869 text of art. 2 inc. 1."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 Art. 2 Ley 346",
+     "url": null,
+     "note": "After the period. Two years' continuous and lawful residence with no exits abroad, application before DNM, and a new investment route."
+    },
+    {
+     "name": "Constitución Nacional Art. 20",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 1 (1869 text)",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 1 as replaced by art. 27 DNU 70/2017",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 as replaced by art. 37 DNU 366/2025",
+     "url": null
+    },
+    {
+     "name": "Decreto 3213/84 Art. 3 (conditions and impediments)",
+     "url": null
+    },
+    {
+     "name": "Ley 24.533 Arts. 1-2 (replacing arts. 10 and 11 Ley 346: gratuity, court reports)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2055,6 +3171,45 @@
     }
    ],
    "missing": "The full text of Ley 26.165 (the residence status of recognized refugees, and naturalization or integration provisions if any), Ley 25.871 Art. 23 (humanitarian temporary residence), Decreto 3213/84, and practice evidence on refugees' naturalization (UNHCR, CAREF, CONARE reports). None covering refugees or humanitarian migrants was read.",
+   "alone_reason": "There is no humanitarian-specific naturalisation clause in Argentine law between 2000 and 2020; the pathway is the general one. Art. 34 of the 1951 Convention (facilitate naturalisation) applies through Ley 26.165 art. 1 from 2006; it is not a separate statutory route. The implementation rating carries the starting level forward because refugee-specific evidence is lacking.\n\nLey 346 versions are well dated. I did not read the pre-2006 refugee decrees (CEPARE, Decreto 464/85) or the residence category for refugees in Ley 25.871. I found almost no refugee-specific naturalisation practice for any date.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2006-12: Ley 26.165 Art. 1",
+     "url": null,
+     "note": "New refugee law incorporating the 1951 Convention and its 1967 Protocol. It has no naturalisation provision, so refugees keep the general Ley 346 route."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 27 (art. 2 inc. 1 Ley 346)",
+     "url": null,
+     "note": "Required residence as a permanent or temporary resident. Recognised refugees with residence permits qualify; asylum seekers on precarious residence do not accrue time."
+    },
+    {
+     "name": "2021-03-05: Decreto 138/2021 Art. 2 inc. 1 Ley 346",
+     "url": null,
+     "note": "After the period. Restored the 1869 text."
+    },
+    {
+     "name": "Constitución Nacional Art. 20",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 1 (1869 text)",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 1 per art. 27 DNU 70/2017",
+     "url": null
+    },
+    {
+     "name": "Ley 26.165 General de Reconocimiento y Protección al Refugiado Arts. 1-2 (incorporation of 1951 Convention; no naturalisation clause)",
+     "url": null
+    },
+    {
+     "name": "Decreto 3213/84 Art. 3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2122,6 +3277,50 @@
     }
    ],
    "missing": "The pre-2025 consolidated text of Ley 346 Art. 2(2)(7), to see whether the gendered spouse wording was read or applied neutrally; Decreto 3213/84; and practice evidence on naturalization of family migrants for 2000–2015.",
+   "alone_reason": "The 'not the same' change reflects DNU 70/2017's narrowing of the general route (inc. 1), which family migrants also use. Their specific route (inc. 2 point 7; Decreto 3213/84 art. 3(f)) did not change between 2000 and 2020. If the reviewer treats only the family-specific route as decisive, 'no change' would be the alternative.\n\nThe 1869 text of art. 2 and art. 12 (InfoLEG texto original) and Decreto 3213/84 art. 3 (texto actualizado) were read, and their dating is strong. I found no family-specific practice evidence for any period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "1984-10-19: Decreto 3213/84 Art. 3",
+     "url": null,
+     "note": "Lets foreigners with an Argentine spouse or native Argentine child naturalise whatever their length of residence. Unchanged 2000-2020."
+    },
+    {
+     "name": "2004-11-19: Decreto 1601/2004 Art. 2 Decreto 3213/84",
+     "url": null,
+     "note": "Option procedure for children of native Argentines born abroad (consulate or RENAPER). It does not affect art. 3."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 27 (art. 2 inc. 1 Ley 346)",
+     "url": null,
+     "note": "Narrowed the general two-year route to permanent or temporary residents. The family route in inc. 2 point 7 and Decreto 3213/84 art. 3(f) was left untouched."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 Art. 2 Ley 346",
+     "url": null,
+     "note": "After the period. Art. 2 replaced; the inc. 2 'services' list, including marriage to an Argentine, no longer appears in the statute."
+    },
+    {
+     "name": "Constitución Nacional Art. 20",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 2 point 7 ('Haberse casado con mujer argentina')",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 2 inc. 1",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 12 (transitional: children of native Argentines and foreigners then exercising citizenship in 1869)",
+     "url": null
+    },
+    {
+     "name": "Decreto 3213/84 Art. 3 para. 2 (f) 'tener cónyuge o hijo argentino nativo'",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2184,6 +3383,51 @@
     }
    ],
    "missing": "The 2000-era consolidated text of Ley 346 art. 2 (P13 showed only arts. 6-14) and Decreto 3213/1984, the regulation of Ley 23.059, to confirm that neither requires renunciation; the full Padilla ruling (Fallos 330:1436); any practice source on naturalization procedure for 2000-2015.",
+   "alone_reason": "Implementation drops to 'Usually' for 2000–2010 because the courts' application form required a formal renunciation of the nationality of origin until the 'Zunino' plenary of 1 July 2010. That renunciation had no basis in Argentine law, and its effect depended on the law of the country of origin. The 1969 Argentina–Spain and 1971 Argentina–Italy dual-nationality agreements also applied throughout the period.\n\nThe InfoLEG consolidated text of Ley 346 lists every amendment with its date. Together with the Decreto 3213/84 consolidated text, it shows that no renunciation requirement existed at any date between 2000 and 2020. Neither 'Padilla' nor 'Zunino' could be read in full (CSJN text not located; HCDN and Refworld PDFs timed out or were blocked), so both rulings are known only through press reports, and the renunciation-form practice is dated only by the 2010 plenary.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-11-19: Decreto 1601/2004 Decreto 3213/84 art. 2",
+     "url": null,
+     "note": "Replaced the procedure by which children of native Argentines born abroad opt for Argentine nationality. It does not touch naturalization or dual nationality."
+    },
+    {
+     "name": "2007-04-10: Corte Suprema de Justicia de la Nación, 'Padilla, Miguel s/ presentación' Ley 346; Ley 20.588 (Argentina–Italy nationality agreement)",
+     "url": null,
+     "note": "The Court (sitting as conjueces) rejected a request to strike Justice Zaffaroni from the electoral roll for holding Italian nationality. As reported, it stated that acquiring a nationality other than that of origin is admissible and that one may naturalize as an Argentine without losing the nationality of origin. Read only through press reports."
+    },
+    {
+     "name": "2010-07-01: Cámara Nacional de Apelaciones en lo Civil y Comercial Federal en pleno, 'Zunino, Ignacio s/ petición' Citizenship application form (Ley 346 procedure)",
+     "url": null,
+     "note": "Ordered the removal of the 'renuncia a la nacionalidad de origen' requirement, and of the religion item, from the form that opens the judicial naturalization procedure, applying the 'Padilla' rule. Before this, applicants signed a renunciation; after it, they did not."
+    },
+    {
+     "name": "2012-11-02: Ley 26.774 Ley 346 art. 7",
+     "url": null,
+     "note": "Political rights from age 16. Does not touch dual nationality."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Ley 346 art. 2 inc. 1",
+     "url": null,
+     "note": "Required two years of continuous legal residence before naturalization. It added no renunciation requirement and does not affect retention of the nationality of origin."
+    },
+    {
+     "name": "Ley 346 de Ciudadanía (1869), restored by Ley 23.059 Arts. 1-2 (naturalization conditions; no renunciation requirement)",
+     "url": null
+    },
+    {
+     "name": "Ley 346 Art. 8 (suspension of political rights of those naturalized abroad; not loss of nationality)",
+     "url": null
+    },
+    {
+     "name": "Decreto 3213/84, reglamentario de la Ley 23.059 Art. 3 (naturalization conditions: 18 years, two years' continuous residence, declaration before federal judges; no renunciation)",
+     "url": null
+    },
+    {
+     "name": "CSJN, 'Padilla, Miguel s/ presentación' (P.1571.XL) ruling of 10 April 2007 (the MRD's cited source)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2261,6 +3505,68 @@
     }
    ],
    "missing": "Decreto 1023/1994 (Reglamento de Migración under Ley 22.439), in the version in force on 1-1-2000, to check whether it gave family-based admission categories for relatives of residents. Also any practice source (CELS/FIDH 2012, MPF 2019, DNM statistics) on how reunification applications were handled 2004-2015.",
+   "alone_reason": "No court decision is relied on; the protection rests on statutes and regulations only. Ley 26.202 (the Migrant Workers Convention) is cited through Decreto 616 art. 10; I did not open Ley 26.202 itself. The scope narrowed between 2000 and 2020: the age limit for children fell from under 21 (1023/94 era) to under 18 (Decreto 616). That narrowing, together with the 2004 statutory guarantee, is why I chose 'not the same' rather than a change in implementation only.\n\nI read the original and current texts of Ley 25.871 and Ley 22.439, and Decreto 616/2010, on InfoLEG and argentina.gob.ar. The Decreto 1023/94 text (an SCBA PDF) could not be opened, so its art. 15 is rebuilt from DNM Disp. 48.328/2006. Practice evidence before 2010 is thin and general, not specific to family residence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley N° 25.871 Arts. 3(d), 10, 22, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439. It put a statutory guarantee of family reunification into law and kept Decreto 1023/94 in force until the new regulation took effect."
+    },
+    {
+     "name": "2004-01-21: Ley N° 25.871 Art. 124",
+     "url": null,
+     "note": "Repealed Ley 22.439 and Decreto 1023/94, which nevertheless stayed in force until the new law and its regulation took effect."
+    },
+    {
+     "name": "2006-12-21: Disposición DNM 48.328/2006 Art. 13(b) of Disp. 53.253/2005",
+     "url": null,
+     "note": "The DNM applied the inherited 1023/94-era family category (children under 21) to relatives of permanent residents under Patria Grande."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Anexo I arts. 10, 22, 23; art. 2-3",
+     "url": null,
+     "note": "First regulation of Ley 25.871 (in force 60 days after publication on 6 May 2010). It set the reunification categories (child under 18) for relatives of permanent and temporary residents and repealed Decreto 1023/94."
+    },
+    {
+     "name": "2015-10-01: Disposición DNM 4880/2015 Note to Ley 25.871 arts. 10, 22",
+     "url": null,
+     "note": "Gave registered cohabiting partners (unión convivencial) of Argentines or residents the same effect as spouses. This came after 1 Jan 2015."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 29 and 62 of Ley 25.871",
+     "url": null,
+     "note": "Required proof of cohabitation when family reunification is invoked to waive impediments or cancellation of residence. This affects expulsion waivers, not the reunification avenue for settled migrants. Repealed in March 2021."
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Art. 3(d) (MRD cites 3.E)",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Art. 10",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Art. 22 (relatives of Argentines; original text)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, arts. 10, 22(a)-(b), 23 last paragraph",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) Art. 15 (family of Argentines and of residents)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Ley General de Migraciones y de Fomento de la Inmigración Art. 12",
+     "url": null
+    },
+    {
+     "name": "Disposición DNM 53.253/2005 as amended by Disposición DNM 48.328/2006 Art. 13(b)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2328,6 +3634,50 @@
     }
    ],
    "missing": "The rest of Ley 22.439 arts. 76-81 (the text read cuts off at art. 76) and Ley 19.549 arts. 23-25 / CN art. 43, to check whether general contentious-administrative review or amparo reached migration denials in 2000. Also practice data on judicial challenges to DNM refusals 2004-2015.",
+   "alone_reason": "I coded 2000 as 'Conditional' by analogy with the instrument's Colombia tutela example: the migration statute excluded any judicial appeal, and only the general amparo of CN art. 43 remained. No court decision is relied on. The 2017-2020 evidence (125 family-unity expulsion cases, 3-day appeal deadlines) concerns expulsions under DNU 70/2017, not refusals of reunification.\n\nI read the original texts of Ley 22.439 and Ley 25.871. Ley 24.393 amended other articles of Ley 22.439; I did not open it, but art. 80 is shown unamended in the text I read. The IACHR De la Torre friendly settlement (Report 85/11) was blocked by Cloudflare, and CELS annual-report PDFs could not be converted.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley N° 25.871 Art. 74",
+     "url": null,
+     "note": "Replaced the Ley 22.439 scheme, which barred any further recourse after the Ministry's decision. It introduced administrative and judicial review of refusals of admission or residence."
+    },
+    {
+     "name": "1981-03-27: Ley N° 22.439 Art. 80",
+     "url": null,
+     "note": "The text in force in 2000: an appeal went to the Ministry of the Interior, with no further recourse. Background to the 2000 answer."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Art. 69 septies (new)",
+     "url": null,
+     "note": "Created a summary procedure with 3-day judicial appeals against expulsion. It did not alter art. 74(a) review of refusals of residence. Repealed by Decreto 138/2021."
+    },
+    {
+     "name": "2025-05-29: Decreto Nº 366/2025 Art. 74",
+     "url": null,
+     "note": "Replaced art. 74 but kept judicial review of refusals of admission or residence. This is after 2020 and is noted only for completeness."
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Art. 74",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Arts. 79, 82, 84, 87-89, 98",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 73-80",
+     "url": null
+    },
+    {
+     "name": "Constitución Nacional Art. 43 (amparo)",
+     "url": null
+    },
+    {
+     "name": "Decreto de Necesidad y Urgencia 70/2017 Arts. 69 bis-69 octies, 74 bis, 82",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2405,6 +3755,41 @@
     }
    ],
    "missing": "The text of Ley 26.618 (Infoleg, BO 22-07-2010), arts. 1 and 42, to confirm the date and the 'mismo o de diferente sexo' rule. Also any DNM practice or reporting on same-sex spousal residence applications 2010-2015.",
+   "alone_reason": "Protection follows from the general marriage-equality statute, Ley 26.618 art. 42, applied to Ley 25.871's 'cónyuges'. The implementation rating for 2015 has no practice evidence behind it.\n\nI read Ley 26.618 on InfoLEG, but the page did not show the exact date it was published in the Boletín Oficial. I found no practice evidence on same-sex spouse residences for any period.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "2010-07: Ley N° 26.618 Art. 2 (Código Civil art. 172), art. 42",
+     "url": null,
+     "note": "Opened marriage to same-sex couples and extended every legal reference to marriage, which brings same-sex spouses within the migration law's 'cónyuges'."
+    },
+    {
+     "name": "2004-01-21: Ley N° 25.871 Art. 10",
+     "url": null,
+     "note": "Created a reunification right for 'cónyuges' that was gender-neutral on its face but tied to the Civil Code's definition of marriage."
+    },
+    {
+     "name": "2015-10-01: Disposición DNM 4880/2015 Note to Ley 25.871 arts. 10, 22",
+     "url": null,
+     "note": "Extended spouse treatment to registered cohabiting partners, including same-sex partners under the Civil and Commercial Code. This came after 1 Jan 2015."
+    },
+    {
+     "name": "Ley N° 26.618 (Matrimonio Civil) Arts. 2 (Civil Code art. 172) and 42",
+     "url": null
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Art. 10",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I arts. 22(a)-(b), 23 last paragraph",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 Art. 15",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2472,6 +3857,46 @@
     }
    ],
    "missing": "Decreto 1023/1994 (pre-2004 regulation) on any family admission categories and their conditions; Decreto 616/2010 art. 73 on caución exemptions for family members; DNM requirement lists or practice reports for reunification applications 2004-2015.",
+   "alone_reason": "Ley 25.871 art. 73 requires a caución from persons or companies that sponsor a foreigner's entry; it is not a family-reunification resource test. The change in implementation between 2000 and 2020 rests on thin evidence: high procedural costs under the Ley Videla, reported in 2003.\n\nFor 2004-2020 the original Ley 25.871 and Decreto 616/2010 texts were read. For 2000, Decreto 1023/94 could not be opened; the absence of a means test there is inferred from Ley 22.439 and later DNM rules.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley N° 25.871 Art. 22 (original)",
+     "url": null,
+     "note": "Defined permanent residence, including relatives of Argentines, with no means test."
+    },
+    {
+     "name": "2010-07: Decreto 616/2010 Anexo I art. 23 last paragraph",
+     "url": null,
+     "note": "Granted temporary residence to relatives of temporary residents on proof of the family tie alone. This is the same regime as in 2020."
+    },
+    {
+     "name": "2006-12-21: Disposición DNM 48.328/2006 Art. 13 of Disp. 53.253/2005",
+     "url": null,
+     "note": "Shows the documents required for family-based permanent residence: proof of the tie and of the relative's residence, with no income test."
+    },
+    {
+     "name": "2025-05-29: Decreto Nº 366/2025 Art. 22 Ley 25.871",
+     "url": null,
+     "note": "Added a requirement to prove sufficient economic means for permanent residence. This is after 2020 and noted only for completeness."
+    },
+    {
+     "name": "Ley de Migraciones N° 25.871 Arts. 3(d), 10, 22 (original text, no means requirement)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I arts. 22(a)-(b), 23 last paragraph",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 Art. 15",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 12, 24",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2539,6 +3964,36 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer rests on the Constitution: arts. 14 and 20 are directly applicable, and art. 75 inc. 22 gives the listed treaties constitutional rank. The statutory additions (2004, 2007) reinforce the protection; they do not create it. The implementation ratings carry the 2020 rating back because no breach is documented. They are not based on positive evidence.\n\nInfoLEG shows that the constitutional text has been unchanged since 1994, and we read both the original and the updated text of Ley 25.871. We could not open Ley 26.202. Practice evidence specific to religious freedom is essentially absent for every period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 5, 6, 13, 14, 122, 124",
+     "url": null,
+     "note": "The new migration law entered into force on publication. It added equality of treatment, religion as a prohibited ground of discrimination and the valuing of immigrants' religious expressions, and it repealed Ley 22.439. The constitutional protection was already in place."
+    },
+    {
+     "name": "2007-02-23: Ley 26.202 ICRMW art. 12",
+     "url": null,
+     "note": "Argentina approved and ratified the Migrant Workers Convention. This reinforces an existing protection. We did not open the text, so the event does not count."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14, 20, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 13, 14(c)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Whole act (no religion provision)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (approving the ICRMW) Convention art. 12",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2606,6 +4061,31 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer rests on the Constitution throughout. The implementation ratings carry the 2020 rating back for want of any documented breach.\n\nThe constitutional and statutory texts were read on InfoLEG. Practice evidence specific to the freedom to hold opinions does not exist for any period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 5, 6, 13, 122, 124",
+     "url": null,
+     "note": "The new migration law entered into force. Its art. 13 lists ideology and political opinion as prohibited grounds. It repealed Ley 22.439. The core constitutional protection did not change."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14, 19, 20, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 13, 14(c)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Whole act",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (ICRMW) Convention art. 13",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2673,6 +4153,41 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer rests on the Constitution. Repealing Ley 22.439 art. 95(b) in 2004 removed a broad expulsion ground that could reach political expression. We did not treat that as changing the Yes answer, because the constitutional right applied throughout and we found no documented use of art. 95(b) against speech.\n\nWe read the constitutional text, Ley 25.871 and Ley 22.439. Practice evidence specific to migrants' expression before 2018 was not found, so the past implementation ratings carry the 2020 rating back.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 122, 124",
+     "url": null,
+     "note": "Ley 25.871 repealed Ley 22.439, including art. 95(b), which had allowed expulsion of any foreigner for activities affecting 'la paz social' or 'el orden público', and added equality provisions. The constitutional protection did not change."
+    },
+    {
+     "name": "1981-03: Ley 22.439 Art. 95(b)",
+     "url": null,
+     "note": "The provision in force on 1 Jan 2000 (until 2004) allowed expulsion of any foreigner whatever their residence status for activities affecting social peace, national security or public order."
+    },
+    {
+     "name": "2018-10: Government statements on the expulsion of foreigners detained at the Congress protest n/a",
+     "url": null,
+     "note": "Ministers called for the expulsion of four foreigners arrested at the protest against the 2019 budget. This is practice evidence for the 2020 rating, not for the past dates."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14, 20, 32, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 13, 14(c)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Art. 95(b) (expulsion for activities affecting social peace/public order)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (ICRMW) Convention arts. 13, 26",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2740,6 +4255,36 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer rests on Constitution arts. 14, 14 bis and 20. No event in 2000-2020 altered association rights specifically.\n\nWe read the Constitution, Ley 25.871 and Ley 22.439. We could not open Ley 23.551 (trade unions) or Ley 26.202. There is no union-specific practice evidence for any past period.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 5, 6, 13, 16, 124",
+     "url": null,
+     "note": "The new law replaced Ley 22.439. It added equality, union opinion as a prohibited ground and protection of irregular workers' rights against employers. It kept the bar on irregular migrants working (art. 53)."
+    },
+    {
+     "name": "1981-03: Ley 22.439 Art. 30",
+     "url": null,
+     "note": "Under the provision in force in 2000, irregular migrants could not work. It contains no explicit bar on joining associations or unions."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14, 14 bis, 20, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 13, 16, 53",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 30, 31 (irregular migrants barred from work)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (ICRMW) Convention arts. 26, 40",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2807,6 +4352,36 @@
     }
    ],
    "missing": "",
+   "alone_reason": "The answer rests on the Constitution and the treaties with constitutional rank (art. 75 inc. 22), which have been directly applicable since 1994.\n\nThe legal texts were read. Practice evidence on migrants' assembly is absent before 2018, so the past ratings carry the 2020 rating back.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 14, 124",
+     "url": null,
+     "note": "The new law replaced Ley 22.439, including the art. 95(b) public-order expulsion ground, and added integration provisions. The constitutional protection did not change."
+    },
+    {
+     "name": "2018-10: Government statements on the expulsion of foreigners detained at the Congress protest n/a",
+     "url": null,
+     "note": "Ministers called for deporting foreigners arrested at a protest. This is practice relevant to the 2020 rating only."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14, 14 bis, 20, 33, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 14(c)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Art. 95(b)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (ICRMW) Convention art. 26",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2879,6 +4454,66 @@
     }
    ],
    "missing": "The Código Electoral Nacional (Ley 19.945), Art. 1, with its InfoLEG list of amending norms for 2000-2020 (to confirm that national electors must be Argentine nationals), and the text and dates of entry into force of Buenos Aires Leyes 12.312 and 14.470.",
+   "alone_reason": "No court ruling relied on. I did not count ICRMW (ratified by Ley 26.202, 2007), because its art. 42(3) leaves political rights to the State's discretion. Implementation is 'Does Not Apply' on all dates. The provincial and City norms are recorded as context only, and I read the Buenos Aires Province constitution from an unofficial copy (PDBA Georgetown).\n\nI read the original and current texts of the Electoral Code art. 1, the amending Ley 26.774, and the original and current texts of Ley 25.871. The constitution was read in its current text; it has not been amended since 1994. Practice evidence is not needed because the answer is the lowest option, and the 2011 CMW observations say nothing on voting.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2000-02: Ley 334 (Legislatura de la Ciudad Autónoma de Buenos Aires) Arts. 1-2",
+     "url": null,
+     "note": "Subnational: created the foreign voters' register of the City of Buenos Aires. Permanent residents aged 18+ who hold a DNI and have 3 years' residence may vote in City elections after registering voluntarily. This is not national law, so it does not change the national answer."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 11; art. 124 (repeal of Ley 22.439)",
+     "url": null,
+     "note": "The new migration law replaced Ley 22.439, which had no political-participation clause. Art. 11 commits the State to facilitate foreigners' consultation or participation in local public life, in accordance with national and provincial legislation. It is a facilitation clause and grants no voting right."
+    },
+    {
+     "name": "2012-11: Ley 26.774 de Ciudadanía Argentina Código Electoral Nacional (Ley 19.945) art. 1; Ley 346 art. 7",
+     "url": null,
+     "note": "Before: electors were 'ciudadanos de ambos sexos nativos, por opción y naturalizados' aged 18+. After: native and by-option Argentines from 16, naturalized Argentines from 18. Citizenship remained the condition, so foreigners stayed excluded."
+    },
+    {
+     "name": "2020-01-01: Ley 6031 (Ciudad Autónoma de Buenos Aires), Código Electoral de la Ciudad Art. 43 (repeal of Ley 334)",
+     "url": null,
+     "note": "Subnational: Ley 334 was repealed from 1 January 2020 and replaced by the City's new Electoral Code. The repeal takes effect on the 2020 date itself and does not touch the national answer."
+    },
+    {
+     "name": "Constitución de la Nación Argentina (reforma 1994) Art. 37",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina (reforma 1994) Art. 20 (foreigners enjoy civil rights of the citizen)",
+     "url": null
+    },
+    {
+     "name": "Código Electoral Nacional, Ley 19.945 (t.o. Decreto 2135/83) Art. 1 (electores) – wording 'ciudadanos de ambos sexos nativos, por opción y naturalizados, desde los dieciocho años'",
+     "url": null
+    },
+    {
+     "name": "Código Electoral Nacional, Ley 19.945, as replaced by Ley 26.774 Art. 1 (electores) – 'argentinos nativos y por opción ... y los argentinos naturalizados'",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 7 (political rights of Argentines; replaced by Ley 26.774)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 11 (State to facilitate foreigners' consultation/participation in local public life)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Whole law (no political-rights provision found)",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Provincia de Buenos Aires (1994) Art. 191 inc. 2 (foreign electors in municipal elections)",
+     "url": null
+    },
+    {
+     "name": "Ley 334 (Ciudad Autónoma de Buenos Aires), Registro de Electoras y Electores Extranjeros Arts. 1-2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -2946,6 +4581,44 @@
     }
    ],
    "missing": "Arts. 48, 55 and 89 of the 1994 national Constitution (citizenship requirements for deputies, senators and president), which were not shown in the page passages; the Código Electoral Nacional on candidacy; and any amendment history of Buenos Aires Constitution Art. 191 after 1994.",
+   "alone_reason": "No court ruling relied on, and no treaty relied on: ICRMW art. 42(3) leaves political rights to the State. Implementation is 'Does Not Apply' on all dates. The answer does not change over 2000-2020.\n\nThe relevant constitutional articles have not been amended since 1994, and I read them in the current InfoLEG text. I read the Buenos Aires provincial constitution from an unofficial copy (PDBA Georgetown) and found no version history for it. No practice evidence was sought, since implementation is 'Does Not Apply'.",
+   "alone_change": "There have been no right protections neither in 2000 nor in 2020",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 11",
+     "url": null,
+     "note": "Replaced Ley 22.439. Art. 11 commits the State to facilitate foreigners' consultation or participation in local public life, subject to national and provincial legislation. It creates no right to stand for election."
+    },
+    {
+     "name": "2012-11: Ley 26.774 de Ciudadanía Argentina Código Electoral Nacional art. 1; Ley 346 art. 7",
+     "url": null,
+     "note": "Lowered the voting age for citizens and reworded who counts as an elector. Political rights stay tied to Argentine nationality ('Los argentinos que hubiesen cumplido la edad de dieciséis (16) años, gozan de todos los derechos políticos'). No effect on foreigners' eligibility."
+    },
+    {
+     "name": "Constitución de la Nación Argentina (reforma 1994) Art. 48 (requirements for deputy)",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina (reforma 1994) Art. 55 (requirements for senator)",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina (reforma 1994) Art. 87 (President is 'un ciudadano')",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Provincia de Buenos Aires (1994) Art. 191 (foreign councillors, max one third)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 11",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Whole law (no political-rights provision found)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3013,6 +4686,55 @@
     }
    ],
    "missing": "The texts of Constitution art. 14 bis and LCT art. 81 (and art. 17 of the LCT, which bans discrimination by nationality) with their amendment history; the original 2004 text of Ley 25.871 art. 6; and practice sources for 2000-2015 (the ILO 2009-2010 study, CELS reports).",
+   "alone_reason": "The answer rests on statutes, not rulings. Through 2020, the equal-pay guarantee for regular workers rests on Constitution art. 14 bis and LCT arts. 17 and 81, all in force before 2000. The 2004 change widened protection for irregular workers (art. 56 replaced 22.439 art. 109).\n\nI read the original and updated texts of Ley 25.871, the text of Ley 22.439 as published on argentina.gob.ar, and the updated texts of the LCT and the Constitution. The LCT's amendment list shows arts. 17 and 81 unchanged. Practice evidence on wages is indirect for 2000-2005 and thin for 2015.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 124 (repeal of Ley 22.439 and Decreto 1023/94)",
+     "url": null,
+     "note": "Ley 22.439, including art. 109 (which exempted employers from labour obligations towards workers who became irregular after hiring), was replaced by Ley 25.871 arts. 6, 16 and 56, which keep labour rights irrespective of migratory status."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 56",
+     "url": null,
+     "note": "New: an employer's labour-law obligations towards a foreign worker apply whatever the worker's migratory status. This reaches the indicator."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 6 (original text)",
+     "url": null,
+     "note": "Equal access for immigrants and their families to the protections nationals enjoy, in particular in work and employment."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Art. 56",
+     "url": null,
+     "note": "Regulated art. 56: migrants may use free legal services, which may not refuse them for lack of documents. Adds a means of enforcement."
+    },
+    {
+     "name": "2017-02-01: Decreto de Necesidad y Urgencia 70/2017 Arts. 20, 20 bis, 29, 54 et seq. of Ley 25.871",
+     "url": null,
+     "note": "Amended admission, impediment, domicile and expulsion provisions. It did not touch arts. 5, 6, 16 or 56. No effect on this indicator."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 14 bis",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 5, 6, 16, 56",
+     "url": null
+    },
+    {
+     "name": "Ley 20.744 de Contrato de Trabajo Arts. 17 and 81",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 26, 27, 109",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 56",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3085,6 +4807,55 @@
     }
    ],
    "missing": "Decreto 1023/94 (regulation of Ley 22.439), its rules on contract workers and change of employer, and its amendments; any DNM dispositions between 2004 and 2010 on the migrant-worker subcategory; and practice sources on changing employers.",
+   "alone_reason": "The option stays the same across all dates, but the regime changed: in 2000, labour residence depended on a written contract with a specific employer and no nationality route existed. From 2004, art. 23(l) (Mercosur nationality) gave most regional migrants residence free of any employer tie. This is why the change is coded 'not the same'.\n\nI could not open the text of Decreto 1434/87 and Decreto 1023/94: argentina.gob.ar has no text page, and the ACNUR copy returned 403. The 2000 regime is rebuilt from Decreto 1117/98, which replaced art. 15(e), and from Ley 22.439. Practice evidence for 2005 and 2015 is thin.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "1998: Decreto 1117/98 Art. 15(e) Decreto 1434/87; arts. 32, 36 Reglamento 1023/94",
+     "url": null,
+     "note": "Defined the labour route as workers contracted by employers established in Argentina under a written contract. Change of category to 'temporario trabajador-contratado' was allowed only for those who had entered before the decree. This was the regime in force on 1 Jan 2000."
+    },
+    {
+     "name": "1995-06-28: Ley 24.493 Arts. 1-2",
+     "url": null,
+     "note": "Reserved work to nationals and to foreigners authorised by migration law, and barred work authorisation for transitory residents where national labour was available. In force throughout 2000-2020."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 23(a), 23(l)",
+     "url": null,
+     "note": "Replaced the 22.439/1023/94 categories. Created the 'trabajador migrante' subcategory (dependent work) and residence by Mercosur/associated nationality, which carries no employer tie."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Arts. 22(c), 23(a)",
+     "url": null,
+     "note": "Regulated Ley 25.871: migrant-worker definitions follow the ICRMW, and permanent residence ('arraigo') follows 2 years (Mercosur) or 3 years of temporary residence. Repealed Decreto 1023/94."
+    },
+    {
+     "name": "2017-02-01: DNU 70/2017 Various articles of Ley 25.871",
+     "url": null,
+     "note": "Did not amend arts. 23 or 51. No effect on this indicator."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 6, 16, 19, 23(a), 23(l), 51",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Arts. 22(c), 23(a)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 12, 26, 27, 28, 31",
+     "url": null
+    },
+    {
+     "name": "Decreto 1434/87 (Reglamento) as amended by Decreto 1023/94 and Decreto 1117/98 Art. 15(e) (trabajadores contratados); Reglamento art. 36",
+     "url": null
+    },
+    {
+     "name": "Ley 24.493 (Mano de obra nacional) Arts. 1, 2",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3157,6 +4928,45 @@
     }
    ],
    "missing": "Decreto 1023/94 on the admission and work rights of family members of temporary residents; the work conditions attached to family-member residences of temporary residents under Ley 25.871 and DNM practice; and any practice evidence on spouses.",
+   "alone_reason": "The answer is the same on every date. The work right of a spouse who holds residence follows from the residence category (22.439 arts. 26-27, later 25.871 art. 51). The spouse must still obtain residence, which counts as applying for status, not for a work permit.\n\nThe 2000 rule on derived residence for spouses (Decreto 1434/87 art. 15 as amended by 1023/94) could not be read. The coding rests on Ley 22.439 arts. 26-27, which I read, and on Decreto 1117/98. No practice source deals specifically with spouses at any date, so the ratings are inferred.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 51",
+     "url": null,
+     "note": "Replaced Ley 22.439 arts. 26-27 with materially the same rule: permanent residents may do any paid work, temporary residents during their authorised stay."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Art. 23, last paragraph",
+     "url": null,
+     "note": "Expressly grants temporary residence to the spouse of a temporary resident (family reunification). Under art. 51 of the law, that residence carries the right to work."
+    },
+    {
+     "name": "2015-10-01: Disposición DNM 4880/2015 (text per Disposición 6206/2017) Art. 1",
+     "url": null,
+     "note": "Registered unions convivenciales are treated like marriage for admission under Ley 25.871 art. 22 and Decreto 616/10 arts. 22-23. This extends the indicator to partners."
+    },
+    {
+     "name": "Ley 25.871 Arts. 9, 22, 23, 51",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Arts. 22(a)-(b), 23 (last paragraph), 23(a)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 26, 27",
+     "url": null
+    },
+    {
+     "name": "Decreto 1434/87 as amended by Decreto 1023/94 and 1117/98 Art. 15; Reglamento art. 32",
+     "url": null
+    },
+    {
+     "name": "Disposición DNM 4880/2015 (text per Disposición 6206/2017) Art. 1",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3229,6 +5039,72 @@
     }
    ],
    "missing": "For 2000: the Ley 22.439 articles on temporary residence, cancellation and regularisation (around arts. 12–40) and its regulation, Decreto 1023/94. For later dates: the original incisos c)–e) of Ley 25.871 art. 62, confirmation that DNU 70/2017 left art. 61 untouched, and any practice evidence on cancellations after job loss for 2000–2015.",
+   "alone_reason": "The 2000 answer rests on Ley 22.439 arts. 20, 37–38 (read), which give no regularisation period. Decreto 1023/94 (Reglamento de Migración) could not be opened: the InfoLEG link was dead and the ACNUR and SCBA PDFs failed. It might have contained a change-of-category rule. The 50-point answer for 2005 and 2010 rests on the art. 61 duty to give a regularisation deadline, which the DNM set itself; the length was fixed at 30+30 days only by Decreto 616/2010. ICRMW art. 51 (Ley 26.202, 2007) was not read and is not relied on. No rulings were relied on.\n\nThe Ley 25.871 original and current texts, Decreto 616/2010, DNU 70/2017 and Ley 22.439 were all read on InfoLEG. Decreto 1023/94 could not be read, so the 2000 answer is weaker. Practice evidence is thin: CMW 2011 for around 2010 and the CMW 2019 review via CELS; nothing for 2000, 2005 or 2015.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones arts. 61, 62(d), 63, 65, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439. Art. 61 created a duty to give irregular migrants a deadline to regularise. Art. 65 bars loss of residence for breach of a work-contract obligation unless it was a condition of the permit. Art. 62(d) cancels a residence whose grounds are 'desnaturalizado'."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones art. 61 (texto original)",
+     "url": null,
+     "note": "On finding an irregular stay, the DNM must order regularisation within a deadline it sets before decreeing expulsion. There was no equivalent in Ley 22.439 art. 37."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 (reglamentación de la Ley 25.871) Anexo I, arts. 61 and 20(a)",
+     "url": null,
+     "note": "Fixed the regularisation window at up to 30 days, extendable by 30, where the grounds for admission were 'desnaturalizado'. Art. 20(a) allows a change of category or subcategory. This is the basis of the starting answer."
+    },
+    {
+     "name": "2017-01: Decreto de Necesidad y Urgencia 70/2017 art. 6 (sustituye art. 62 Ley 25.871)",
+     "url": null,
+     "note": "Rewrote the cancellation grounds. Denatured grounds became inc. e), and cancellation became discretionary ('podrá cancelar'). The art. 61 regularisation duty and Decreto 616 art. 61 were untouched, so the answer did not change."
+    },
+    {
+     "name": "2021-03-05: Decreto 138/2021 art. 2 (restitución de textos de la Ley 25.871)",
+     "url": null,
+     "note": "Repealed DNU 70/2017 and restored the original texts. This is after the 2020 date and recorded for completeness."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 art. 15 (sustituye art. 61 Ley 25.871)",
+     "url": null,
+     "note": "Art. 61 now says the DNM 'podrá intimarlo', where it used to say 'deberá conminarlo'. This is after 2020 and recorded for completeness."
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración arts. 18, 20, 37, 38",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones art. 61",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones art. 62",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones art. 65",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones art. 23(a)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, art. 61",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, art. 20(a)",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) not read",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3296,6 +5172,50 @@
     }
    ],
    "missing": "The text of Constitution art. 14 bis and the LCT (arts. 17 and 81) as in force in 2000; the original 2004 text of Ley 25.871 art. 6; and practice sources for 2000-2015 on migrant workers' conditions (ILO, CELS, labour inspection data).",
+   "alone_reason": "For permit holders, equal employment conditions rested on the Constitution and the LCT throughout 2000-2020. Ley 25.871 added express equality clauses but did not change the protection's content.\n\nI read the statutory texts for each date (Ley 22.439, the original and updated Ley 25.871, the LCT, the Constitution). The practice evidence mostly concerns irregular or informal workers, not permit holders, and is thin for 2005 and 2015.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 Arts. 5, 6",
+     "url": null,
+     "note": "Added an express guarantee of equal treatment and equal access to work and employment protections. The protection for permit holders already existed under the Constitution, the LCT and 22.439 arts. 26-27."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 124",
+     "url": null,
+     "note": "Repealed Ley 22.439, whose art. 27 had given temporary residents the protection of labour laws."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Art. 56",
+     "url": null,
+     "note": "Gives access to free legal services to enforce art. 56 rights."
+    },
+    {
+     "name": "2017-02-01: DNU 70/2017 Various",
+     "url": null,
+     "note": "Did not touch arts. 5, 6 or 56. No effect on this indicator."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14 bis, 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 Arts. 5, 6, 56",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 56 (arts. 5-6 not checked)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 26, 27, 109",
+     "url": null
+    },
+    {
+     "name": "Ley 20.744 LCT Arts. 17, 75, 81",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3368,6 +5288,90 @@
     }
    ],
    "missing": "I would need to read: Constitution Art. 14 bis (the page failed to load); the version history and repeal of Ley 22.439 (the 'actualizacion' page failed); the rules on non-contributory pensions with residence requirements for foreigners (e.g. Decreto 432/1997) and any CSJN ruling on them, which may be the real ground for the 'after some period' answer; and practice reports for 2000-2015 (ANSES, the Defensoría del Pueblo, CELS, UN treaty bodies).",
+   "alone_reason": "Protection answers rest on statutes and decrees. Reyes Aguilera was used only as practice evidence: I did not read it in full, it was a split decision, and its effect was confined to the claimant. The ICRMW (Ley 26.202) is directly applicable under art. 75 inc. 22, but its art. 27 defers to national eligibility requirements. Ley 25.871 art. 6 was later amended by DNU 366/2025 (after 2020).\n\nI read the original and current texts of Ley 25.871 art. 6, Ley 22.439, Decretos 432/97, 582/2003, 1602/2009 and 616/2010, and Ley 26.202 on InfoLEG/argentina.gob.ar. Ley 27.260 is known only from the official summary. The Reyes Aguilera ruling and every PDF report (CELS 2002-2007, CMW 2019) could not be opened, so evidence for 2000 and 2005 is missing and the ratings for those dates are carried over.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2003-08-14: Decreto 582/2003 Anexo I, punto 1 d)",
+     "url": null,
+     "note": "Replaced the old-age pension rules of Decreto 432/97. Foreigners must now prove 40 years' continuous residence, up from 20. This narrows non-contributory access for foreigners but keeps the 'after a period of time' answer."
+    },
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Art. 6 (and art. 124 repealing Ley 22.439)",
+     "url": null,
+     "note": "Replaced Ley 22.439. Art. 6 sets equal access for immigrants to social services and social security on the same terms as nationals."
+    },
+    {
+     "name": "2007-06-01: Ley 26.202 ICRMW art. 27",
+     "url": null,
+     "note": "The ICRMW took effect for Argentina (law published BO 17-01-2007; ratified 23-02-2007). Art. 27 gives equal social-security treatment, subject to the requirements of national legislation. Treaties are directly applicable and rank above statutes (Constitution art. 75 inc. 22)."
+    },
+    {
+     "name": "2007-09-04: CSJN, Reyes Aguilera, Daniela c/ Estado Nacional (Fallos 330:3853) Decreto 432/97 Anexo I 1.e",
+     "url": null,
+     "note": "The Court declared the 20-year residence requirement unconstitutional for one Bolivian claimant of a disability pension. The majority reasoning was split, and the rule was not repealed. I read only a press report, so this counts as practice evidence."
+    },
+    {
+     "name": "2009-11: Decreto 1602/2009 Ley 24.714 art. 14 ter inc. a)",
+     "url": null,
+     "note": "Created the non-contributory Asignación Universal por Hijo. It requires 3 years' legal residence where the child is not Argentine, a residence-based limit on a new social-security benefit."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Art. 6",
+     "url": null,
+     "note": "Regulated art. 6 of Ley 25.871: the Interior Ministry/DNM must work with other bodies to guarantee migrants' access to social security on equal terms."
+    },
+    {
+     "name": "2011-09: CMW, Concluding observations Argentina, CMW/C/ARG/CO/1 paras. 29-30",
+     "url": null,
+     "note": "The Committee found excessive residence requirements for non-contributory benefits (AUH 3 years, mothers' pension 15, disability 20, old-age 40) still applied after Reyes Aguilera, and recommended reviewing them."
+    },
+    {
+     "name": "2016-07: Ley 27.260 (PUAM) Art. 13",
+     "url": null,
+     "note": "Created the universal non-contributory old-age pension, with a 20-year residence requirement for foreigners. I read this from the official Derecho Fácil summary, not the statute itself."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 14 bis (social security comprehensive and inalienable) and Art. 20 (foreigners enjoy all civil rights of citizens)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 6",
+     "url": null
+    },
+    {
+     "name": "Ley 24.241 Sistema Integrado de Jubilaciones y Pensiones Arts. 2, 17, 19",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 26-31",
+     "url": null
+    },
+    {
+     "name": "Decreto 432/1997 (reglamentación art. 9 Ley 13.478, pensiones a la vejez y por invalidez) Anexo I, punto 1, inc. e) (20 years' residence for foreigners)",
+     "url": null
+    },
+    {
+     "name": "Decreto 582/2003 (pensiones a la vejez) Anexo I, punto 1, inc. d) (40 years' residence for foreigners)",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (aprueba la Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios y de sus Familiares) Convention art. 27",
+     "url": null
+    },
+    {
+     "name": "Decreto 1602/2009 (Asignación Universal por Hijo), incorporating art. 14 ter into Ley 24.714 Ley 24.714 art. 14 ter inc. a) (3 years' legal residence)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (reglamentario Ley 25.871) Art. 6",
+     "url": null
+    },
+    {
+     "name": "Ley 27.260 (Pensión Universal para el Adulto Mayor) Art. 13 (20 years' residence for foreigners)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3445,6 +5449,54 @@
     }
    ],
    "missing": "I would need to read: the consolidated Ley 24.013 Art. 113 with its amendment notes and Decreto 267/2006 itself; the promulgation and entry-into-force date of Ley 26.202; Constitution Art. 14 bis; the version history of Ley 22.439; and practice evidence for 2000-2015 on migrants' access to unemployment insurance (ANSES data, the Defensoría del Pueblo, CELS, the CMW Committee's 2011 concluding observations on Argentina).",
+   "alone_reason": "No rulings relied on. Decreto 90/2023 (after 2020) rewrote art. 112's first paragraph to cover domestic workers under Ley 26.844; it does not bear on 2000-2020. The ratings for past dates are carried over from the starting answer for lack of practice evidence.\n\nI read Ley 24.013's consolidated text with its amendment notes, part of InfoLEG's 'normas que modifican' list, the original and current Ley 25.871, Ley 22.439 and Ley 26.202. The pre-2006 wording of art. 113 c) was not read. I found no practice evidence specific to migrants' unemployment benefits for any date, and PDF reports could not be opened.",
+   "alone_change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "alone_sources": [
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones Art. 6",
+     "url": null,
+     "note": "Replaced Ley 22.439 and set equal access for immigrants to work, employment and social security on the same terms as nationals."
+    },
+    {
+     "name": "2006-03-13: Decreto 267/2006 Ley 24.013 art. 113 inc. c) and art. 117",
+     "url": null,
+     "note": "Set the contribution requirement at 6 months within the 3 years before dismissal and tied benefit duration to the contribution period. This applies equally to nationals and foreigners and has no nationality condition."
+    },
+    {
+     "name": "2007-06-01: Ley 26.202 ICRMW art. 54(1)(b)",
+     "url": null,
+     "note": "The ICRMW took effect for Argentina, giving equal treatment with nationals in unemployment benefits regardless of permit conditions. It is directly applicable under Constitution art. 75 inc. 22."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Art. 6",
+     "url": null,
+     "note": "Regulated art. 6 of Ley 25.871: the authorities must guarantee migrants' access to work, employment and social security on equal terms."
+    },
+    {
+     "name": "Ley 24.013 Ley Nacional de Empleo Arts. 111-118 (Título IV, Sistema integral de prestaciones por desempleo)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 6",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 14 bis, 20",
+     "url": null
+    },
+    {
+     "name": "Ley 26.202 (aprueba ICRMW) Convention art. 54(1)(b)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 26-31",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 6",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3517,6 +5569,50 @@
     }
    ],
    "missing": "For 2000: the Ley 22.439 provisions on residence categories and change of category, and Decreto 1023/94. Also the Decreto 616/2010 publication record, and practice evidence for 2000–2015 on grants of permanent residence to former temporary workers.",
+   "alone_reason": "The 2000 route is known from Disposición 5717/98's recital of Disp. 3/94 art. 4. I could not read Decreto 1023/94 itself, so the identification of inc. e) as 'trabajadores contratados' is second-hand (search snippets). The view that this route continued in 2004–2010 rests on Ley 25.871 art. 124 and on DNM acts of that era citing Decreto 1023/94; it is reconstructed. Seasonal workers are 'residentes transitorios' (art. 24(e)) and have no arraigo route. No rulings were relied on.\n\nThe 2010–2020 basis (Decreto 616 art. 22(c)) was read directly. The 2000 basis comes from Disp. 5717/98's recital of Disp. 3/94; Decreto 1023/94 itself could not be read. I found no practice evidence specific to switching from temporary to permanent status for any date.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "1998-09-28: Disposición DNM 5717/1998 arts. 1–2 (referring to art. 4 Disposición DNM 3/94)",
+     "url": null,
+     "note": "Set the procedure for changing from temporary to permanent residence under Disp. 3/94 art. 4. That route required 3 years' continuous legal residence and was limited to the listed art. 15 subcategories. This was the rule in force on 1 Jan 2000."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones arts. 22, 23, 124",
+     "url": null,
+     "note": "Defined permanent and temporary residents, including the 'trabajador migrante' subcategory. Repealed Ley 22.439 and Decreto 1023/94, but kept them valid until the new law was regulated."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Anexo I, art. 22(c)",
+     "url": null,
+     "note": "Made 'arraigo' through 2 or 3 years of continuous temporary residence a general route to permanent residence. This is the basis of the starting answer."
+    },
+    {
+     "name": "2017-01: Decreto de Necesidad y Urgencia 70/2017 art. 2 (sustituye art. 20 Ley 25.871)",
+     "url": null,
+     "note": "Time spent on a 'residencia precaria' no longer counts toward arraigo for permanent residence. The art. 22(c) route was untouched. Repealed by Decreto 138/2021."
+    },
+    {
+     "name": "Disposición DNM 3/94 (art. 4), as applied by Disposición DNM 5717/98 art. 4",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) art. 15",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones arts. 17, 22, 23",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, art. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones art. 20 (as replaced by DNU 70/2017)",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3584,6 +5680,41 @@
     }
    ],
    "missing": "Ley 22.439 and Decreto 1023/94 on change of category (for 2000). Any DNM dispositions setting arraigo conditions by type of temporary residence, for example for students. Practice evidence for 2000–2015.",
+   "alone_reason": "The 2000 'No' relies on Disposición 5717/98 (read), which was in force then. The 'No' for 2005 and 2010 is reconstructed from art. 124 of Ley 25.871, with no DNM act read that confirms the old rule was still applied. Decreto 1023/94 itself could not be opened. Repealed-protection search: not needed, since the 2020 answer is the top option.\n\nThe 2000 answer rests on a DNM disposition that was read. For 2005 and 2010 the continuation of the old rule is inferred from art. 124. I found no practice evidence on switching for any date.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "1998-09-28: Disposición DNM 5717/1998 considerandos and art. 2(5)",
+     "url": null,
+     "note": "Confirmed that the temporary-to-permanent route depended on the art. 15 subcategory. Time spent as a temporary resident was not enough on its own."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones art. 124",
+     "url": null,
+     "note": "Kept Decreto 1023/94 valid until the new law was regulated."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Anexo I, art. 22(c)",
+     "url": null,
+     "note": "Arraigo after 2 or 3 years now applies to any temporary residence, with further DNM conditions possible 'según el tipo de residencia temporaria'."
+    },
+    {
+     "name": "Disposición DNM 3/94 art. 4 / Disposición DNM 5717/98 art. 4 / arts. 1–2",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones arts. 17, 20, 22, 23",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, arts. 20(a), 22(c)",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) art. 15",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3646,6 +5777,40 @@
     }
    ],
    "missing": "The LCT texts on non-discrimination and on the cited art. 153 (art. 17 and others), with their amendment history; the Ley 22.439 provisions on employers' obligations towards foreign workers (for 2000); practice evidence on labour claims by migrants for 2000–2015.",
+   "alone_reason": "LCT arts. 17 and 42 carry no amendment notes on InfoLEG and were in force throughout 2000–2020. Ley 22.439 arts. 30, 31 and 104 were read and were in force until January 2004. No rulings were relied on. The starting answer's 'Usually' for 2020 is kept; the 2010 rating is lowered on CMW 2011 practice evidence.\n\nAll statutes were read on InfoLEG. Practice evidence exists only for around 2010 (CMW 2011) and 2019. The ratings for 2000, 2005 and 2015 are inferred.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones arts. 16, 56",
+     "url": null,
+     "note": "Added an explicit guarantee that employers' labour-law obligations apply whatever the worker's migration status. Under Ley 22.439, by contrast, arts. 30–31 banned work by irregular migrants and art. 104 required officials to report them."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Anexo I, art. 56",
+     "url": null,
+     "note": "Free legal services may not refuse migrants for lack of Argentine documents when they claim the rights in art. 56."
+    },
+    {
+     "name": "Ley 20.744 de Contrato de Trabajo arts. 17, 40, 42",
+     "url": null
+    },
+    {
+     "name": "Ley 20.744 de Contrato de Trabajo art. 153",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones arts. 16, 56, 67, 68",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 arts. 30, 31, 104",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Anexo I, art. 56",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3723,6 +5888,50 @@
     }
    ],
    "missing": "Practice evidence: the 2012 UPR documents (A/HRC/22/4 and Argentina's national report), the 2019 IOM study 'Estudio sobre acceso a servicios sociales de las personas migrantes' (the reader got a 403), CELS/CAREF reports from about 2005–2015, and Defensoría del Pueblo findings. Also Decreto 616/2010, art. 8 (the regulation of art. 8), and the parts of Ley 22.439 on reporting obligations of public institutions (e.g. arts. 102–103), to confirm the pre-2004 position.",
+   "alone_reason": "The answer rests on statutes only; no court ruling is relied on. The 2000 answer uses the treaty route that the MRD itself cites (ICESCR art. 12, constitutional rank under art. 75 inc. 22, directly applicable), together with Const. art. 20, to treat lawful residents as covered. Ley 22.439 art. 103 conditioned irregular migrants' care on being reported, which falls short of equality with citizens. DNU 70/2017 (Feb 2017 – Mar 2021) did not amend arts. 6 or 8. Decreto 366/2025 narrowed art. 8 in May 2025; this is outside the window but relevant to the current (2026) coding.\n\nThe original 2004 text of Ley 25.871 (InfoLEG 'texto original') and the consolidated Ley 22.439 that was in force until 2004 were both read, so the dating is solid. PDF reports could not be opened in this session (CELS annual reports 2002–2012, the IPPDH 2014 report), so practice for 2000 and 2005 rests on one press report and treaty-body statements.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 8",
+     "url": null,
+     "note": "This replaced the Ley 22.439 regime, under which hospitals had to demand proof of legal stay and report irregular patients. The new rule says health care cannot be denied or restricted to any foreigner, whatever their migration status."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124 (repeal of Ley 22.439 incl. art. 103); art. 122 (entry into force on publication)",
+     "url": null,
+     "note": "Ley 22.439 and its Decreto 1023/94 were repealed, including the art. 103 hospital duty to check legal stay and report irregular patients."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 8",
+     "url": null,
+     "note": "Regulation of art. 8: the Ministry of Health must guarantee free access to health and social assistance even for irregular migrants, and identity may be shown with documents from the country of origin. This reinforces the 2004 protection."
+    },
+    {
+     "name": "2025-05-29: Decreto Nº 366/2025 Art. 8 and art. 6 of Ley 25.871",
+     "url": null,
+     "note": "This falls after the 2000-2020 window, noted for completeness. Art. 8 now limits access regardless of status to emergencies, gives equality to permanent residents, and otherwise requires insurance or payment in national establishments. Art. 6 now adds 'de acuerdo con … cada categoría migratoria'."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 8 (original text)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 6 (original text)",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Art. 103",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (Reglamentación de la Ley 25.871) Arts. 6 and 8",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina / Pacto Internacional de Derechos Económicos, Sociales y Culturales Art. 75 inc. 22 / PIDESC art. 12",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3795,6 +6004,50 @@
     }
    ],
    "missing": "Practice evidence: the 2022 RID-UNRN report 'Migrantes y vivienda' (it could not be read), provincial and CABA housing-programme rules on nationality and residence requirements in force from about 2005 to 2015, and CELS, CAREF and Defensoría reports on housing exclusions. Also any case law applying art. 6 or art. 14 bis to migrants' access to public housing (e.g. TSJ CABA or CSJN rulings).",
+   "alone_reason": "The option stays at 50 on every date. The legal basis changed, however: Ley 22.439 art. 32, which excluded irregular migrants from paid lodging, was repealed in 2004, and Ley 25.871 art. 6 was added. That is why the change scale reads 'not the same' and not 'no change'. Q.C. (CSJN 2012; per secondary sources the claimant was a Bolivian national) is a general right-to-housing case decided without regard to migration status. I did not read it in full and do not rely on it. The 5% disability quota in Ley 24.464 art. 12(e) (reportedly added by Ley 26.182) does not bear on this indicator.\n\nThe original 2004 text of Ley 25.871, the consolidated Ley 22.439 and Ley 24.464 with its amendment notes were all read. Ley 24.464 sets no nationality criterion, and I did not read its amending acts themselves. Practice evidence on migrants' access to housing is very thin for every period: the CELS, IPPDH and UNRN PDF reports could not be opened, and nothing was found for 2000 or 2005.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 6",
+     "url": null,
+     "note": "This is a new statutory guarantee of equal access for immigrants and their families to social services and public goods on the same terms as nationals. It is not housing-specific, and the original text sets no status condition."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Art. 124 (repeal of Ley 22.439, incl. arts. 32 and 35)",
+     "url": null,
+     "note": "This removed the ban on providing paid lodging to irregular foreigners and the duty to report free lodging and property transactions with them."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 6",
+     "url": null,
+     "note": "Regulation of art. 6: the DNM is to cooperate with national, provincial and municipal programmes guaranteeing migrants' access to social services and public goods on equal terms with nationals. Housing is not named."
+    },
+    {
+     "name": "2018-12-04: Ley N° 27.467 Ley 24.464 arts. 6 and 7",
+     "url": null,
+     "note": "Replaced the articles on how FONAVI funds may be used (housing purchase and construction, infrastructure, with a 30% cap). Eligibility and nationality are not affected."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 14 bis",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 6 (original text)",
+     "url": null
+    },
+    {
+     "name": "Ley 24.464 Sistema Federal de la Vivienda Arts. 1, 6, 7, 12",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 32, 35",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 6",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3872,6 +6125,59 @@
     }
    ],
    "missing": "The full text of Ley 22.439 as in force in 2000, especially its articles on admitting foreign pupils (arts. 102-103), to confirm that nothing barred irregular children from primary school. Ley 24.195's article on free public education (Título on Gratuidad). The derogation article of Ley 26.206 and its entry-into-force date. Practice evidence for every period, all of which failed to load or was not opened: the CELS 2002 report (P8), Redalyc 2016 (P13), the CAREF/UNICEF 2020 and CAREF 2024 reports, and Defensoría del Pueblo or UN Committee on the Rights of the Child / Committee on Migrant Workers observations on enrolment and certificates for undocumented children.",
+   "alone_reason": "The 2000 answer rests on the CRC and ICESCR, which have constitutional rank under art. 75 inc. 22 and are directly applicable, together with Ley 24.195. Ley 22.439 restricted only secondary and higher education. The Ley Videla reporting duty and the documented exclusions bear on implementation, not on the protection answer. No rulings were relied on. Buenos Aires City Ley 203 (1999) is subnational and was not counted.\n\nI read the original texts of Ley 25.871, Ley 26.206 and Decreto 616/2010 and the texts of Ley 22.439 and Ley 24.195 on InfoLEG and argentina.gob.ar, so the dating of the law is strong. Practice evidence for 2005 and 2015 is thin: the CELS annual reports and the CAREF study are PDFs that could not be opened.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 7 and art. 124",
+     "url": null,
+     "note": "Replaced Ley 22.439, which barred irregular foreigners only from secondary and higher schools and obliged public bodies to report them. The new art. 7 says irregular status can never prevent admission at any level, primary included."
+    },
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 124 (repeal of Ley 22.439 arts. 102, 104)",
+     "url": null,
+     "note": "Repealed Ley 22.439, ending the enrolment restriction for secondary and higher education and the duty of officials to report irregular residents."
+    },
+    {
+     "name": "2007-01: Ley 26.206 de Educación Nacional Art. 4; final migrants article (art. 143); art. 132 repealing Ley 24.195",
+     "url": null,
+     "note": "Free education for all inhabitants, and a specific guarantee of access, continued attendance and completion at all levels for migrants without a DNI. Replaced Ley 24.195."
+    },
+    {
+     "name": "2010-05: Decreto 616/2010 Art. 7",
+     "url": null,
+     "note": "Regulation of Ley 25.871 art. 7: the Ministry of Education must ensure that irregular foreigners have access to every level of education."
+    },
+    {
+     "name": "2025-05-29: Decreto DNU 366/2025 Ley 25.871 arts. 6-7; Ley 26.206 art. 143",
+     "url": null,
+     "note": "After 2020 and outside the period: art. 7 now covers initial, primary and secondary schooling only, and art. 6 is tied to each migratory category. Primary schooling for irregular migrants remains protected."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 14; art. 75 inc. 22 (CRC art. 28, ICESCR art. 13 with constitutional rank)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 6 and 7",
+     "url": null
+    },
+    {
+     "name": "Ley 26.206 de Educación Nacional Art. 4; art. 143 (printed as a second 'art. 141' in the original text)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 Art. 7",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 102, 104",
+     "url": null
+    },
+    {
+     "name": "Ley 24.195 Federal de Educación Art. 3",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -3934,6 +6240,45 @@
     }
    ],
    "missing": "Ley 23.592 (1988 anti-discrimination act) and whether it covers nationality or migrant status. CSJN rulings before 2000 applying arts. 16/20 to foreigners (e.g. Repetto, 1988). The full Ley 22.439 text and its regulation (Decreto 1023/94) for provisions on irregular migrants. Practice evidence on discrimination against migrants for 2004–2015 (INADI, CELS, UN CMW/CERD observations).",
+   "alone_reason": "The 2000 'No' is a judgement call. Ley 23.592 art. 1 (1988) already listed 'nacionalidad' as a ground, as Ley 25.871 art. 13 later did. Read the way the Colombia example reads national origin, it could support a 'Yes'. However, Ley 22.439 in force in 2000 expressly required exclusion and reporting of irregular migrants, so no general prohibition of discrimination by migration status existed until Ley 25.871 arts. 6-8 (21 Jan 2004). The 2020 citation's own basis for status-based protection is arts. 6-8.\n\nWe read the original and updated texts of Ley 25.871, Ley 22.439 and Ley 23.592. We did not read Decreto 616/2010. The UN treaty-body observations give practice evidence for 2001, 2004 and 2011; there is no source specifically for around 2015.",
+   "alone_change": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 de Migraciones Arts. 6, 7, 8, 13, 122, 124",
+     "url": null,
+     "note": "The new law replaced Ley 22.439, which had mandated status-based exclusions. It introduced equal access for immigrants (art. 6), a ban on refusing education or health because of irregular status (arts. 7-8) and a definition of discrimination (art. 13)."
+    },
+    {
+     "name": "1981-03: Ley 22.439 Arts. 102, 103",
+     "url": null,
+     "note": "Under the provisions in force on 1 Jan 2000, education beyond primary level required regular residence and hospitals had to report irregular migrants, i.e. discrimination by migration status was mandated."
+    },
+    {
+     "name": "2025-05-29: Decreto de Necesidad y Urgencia 366/2025 Ley 25.871 art. 6",
+     "url": null,
+     "note": "After 2020, art. 6 equal access was made subject to 'los derechos y obligaciones correspondientes a cada categoría migratoria'. This does not affect the past dates."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Arts. 6, 7, 8, 13",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 Arts. 30, 31, 32, 102, 103, 104",
+     "url": null
+    },
+    {
+     "name": "Ley 23.592 de Actos Discriminatorios Art. 1",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina Arts. 16, 20",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (reglamentario Ley 25.871) Regulation of arts. 6-8",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4006,6 +6351,87 @@
     }
    ],
    "missing": "Decreto 1023/94 (regulation of Ley 22.439) and Ley 22.439 amendments up to 2000; the Ley 25.871 provision repealing Ley 22.439 and its date of entry into force; Decreto 1169/2004, Decreto 836/2004 and Decreto 578/2005 (Patria Grande); practice sources (CELS, DNM statistics, CMW 2011/2019 concluding observations) for each period.",
+   "alone_reason": "For 2000 the 'Yes' is weaker: Ley 22.439 art. 21 recognized regularization requests (residencia precaria), but art. 37 provided only departure or expulsion. Actual routes were one-off amnesties and bilateral windows for Bolivian (and Peruvian) nationals. The change is coded 'not the same' because the 2004 law turned an ad hoc possibility into a statutory duty to regularize before expulsion (arts. 17 and 61), and implementation also rose.\n\nThe original and current texts of Ley 25.871, the texts of Ley 22.439, DNU 70/2017, Decreto 616/2010 and the regularization instruments were all read on InfoLEG. Decreto 1023/94 and the 1998 Bolivia agreement itself (Ley 25.098) could not be read. The CELS PDFs on practice around 2015 could not be opened, so the 2015 rating rests on thin evidence.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2000-11: Protocolo Adicional al Convenio de Migración Argentina–Bolivia (signed 6 November 2000) Convenio art. 2 b), art. 4",
+     "url": null,
+     "note": "Amended the 1998 agreement so that Bolivian nationals in an irregular situation could apply for regularization within a 365-day window. Date given is the signature date; the date of entry into force was not established."
+    },
+    {
+     "name": "2003-12-12: Segundo Protocolo Adicional al Convenio de Migración Argentina–Bolivia (approved by Ley 26.091, B.O. 27/04/2006) Convenio art. 2 b)",
+     "url": null,
+     "note": "Extended the regularization window by 365 days from 2 August 2003 for nationals in an irregular situation seeking formal work."
+    },
+    {
+     "name": "2004-01: Ley 25.871 de Migraciones (B.O. 21/01/2004) Arts. 17, 61, 124",
+     "url": null,
+     "note": "Replaced Ley 22.439, whose art. 37 allowed only an order to leave or expulsion. The new art. 17 creates a State duty to regularize, and art. 61 requires the DNM to order regularization before any expulsion. Art. 124 repealed Ley 22.439 and Decreto 1023/94."
+    },
+    {
+     "name": "2004-09-13: Decreto 1169/2004 Arts. 1 ff.",
+     "url": null,
+     "note": "Regularization programme for nationals of non-MERCOSUR countries residing de facto in Argentina at 30 June 2004, adopted under Ley 25.871 art. 17."
+    },
+    {
+     "name": "2005-12-15: Disposición DNM 53.253/2005 (Programa Patria Grande), implementing Decreto 578/2005 Arts. 1-4",
+     "url": null,
+     "note": "Regularization programme for nationals of MERCOSUR and associated states who had entered Argentina before the disposición took effect."
+    },
+    {
+     "name": "2010-05-06: Decreto 616/2010 Reglamento arts. 17, 61",
+     "url": null,
+     "note": "Regulated art. 61: 30 days to regularize, extendable by 30, with written notice of the consequences. Regulated art. 17: simplified procedures, agreements and special programmes."
+    },
+    {
+     "name": "2011-09: UN Committee on Migrant Workers, Concluding observations on Argentina (CMW/C/ARG/CO/1) paras. 6(a), 22(c), 23",
+     "url": null,
+     "note": "Found that Patria Grande gave permanent or temporary residence to more than half of 423,711 MERCOSUR applicants and that about 13,000 non-MERCOSUR migrants were regularized. It recommended wider access to regularization."
+    },
+    {
+     "name": "2014-04-30: Disposición DNM 979/2014 Art. 1 and Annex I",
+     "url": null,
+     "note": "Special regularization regime for Korean nationals, adopted under Ley 25.871 art. 17 and Decreto 616/2010 art. 17."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Ley 25.871 arts. 20, 20 bis, 29, 54, 62 and the summary procedure (not arts. 17 or 61)",
+     "url": null,
+     "note": "Tightened impediments, cancellation and expulsion rules and created a summary expulsion procedure. It left the texts of arts. 17 and 61 untouched but narrowed regularization in practice. Repealed by Decreto 138/2021 in March 2021."
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 17 (State to adopt regularization measures)",
+     "url": null
+    },
+    {
+     "name": "Ley 25.871 de Migraciones Art. 61 (order to regularize before expulsion)",
+     "url": null
+    },
+    {
+     "name": "Decreto 616/2010 (Reglamento de la Ley 25.871) Arts. 17 and 61",
+     "url": null
+    },
+    {
+     "name": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración Arts. 21, 30, 37",
+     "url": null
+    },
+    {
+     "name": "Decreto 1023/94 (Reglamento de Migración) Regularization / change-of-category rules",
+     "url": null
+    },
+    {
+     "name": "Convenio de Migración Argentina–Bolivia (1998, Ley 25.098) and Additional Protocols (2000; 2003, Ley 26.091) Art. 2 b) (regularization window for nationals in an irregular situation)",
+     "url": null
+    },
+    {
+     "name": "Decreto 1169/2004 Arts. 1 ff. (regularization of non-MERCOSUR nationals)",
+     "url": null
+    },
+    {
+     "name": "Disposición DNM 53.253/2005 (Patria Grande) Arts. 1-4",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4068,6 +6494,41 @@
     }
    ],
    "missing": "The text of Constitution art. 75(22) and the CERD; Ley 23.592 and its amendment history; and practice sources for 2000-2015 (INADI reports, CERD concluding observations of 2004 and 2010).",
+   "alone_reason": "Before Ley 25.871, the prohibition rested on Ley 23.592 (1988), LCT arts. 17 and 81, and CERD with constitutional rank (1994). These are statutes, not court rulings.\n\nI read Ley 23.592's updated text with its amendment notes and the original and updated texts of Ley 25.871 art. 13. The practice evidence comes from UN treaty bodies around 2000, 2010 and 2019; 2005 and 2015 are thin.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2004-01-21: Ley 25.871 Art. 13",
+     "url": null,
+     "note": "New migration-specific definition of discriminatory acts, including ethnicity and physical characteristics. It adds to Ley 23.592, which already covered race and nationality."
+    },
+    {
+     "name": "1988-08: Ley 23.592 Art. 1",
+     "url": null,
+     "note": "General anti-discrimination statute covering race and nationality; in force throughout 2000-2020 with no change to art. 1."
+    },
+    {
+     "name": "2017-02-01: DNU 70/2017 Various",
+     "url": null,
+     "note": "Did not touch art. 13. No effect on this indicator."
+    },
+    {
+     "name": "Ley 25.871 Art. 13",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22",
+     "url": null
+    },
+    {
+     "name": "Ley 23.592 (Actos discriminatorios) Arts. 1-3",
+     "url": null
+    },
+    {
+     "name": "Ley 20.744 LCT Arts. 17, 81",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",
@@ -4124,6 +6585,49 @@
    "change": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
    "sources": [],
    "missing": "Text, publication and entry-into-force dates of Ley 27.512 (Boletín Oficial / InfoLEG); the 2000-era consolidated text of Ley 346 arts. 1-2; Constitution arts. 20 and 75 inc. 22 with American Convention art. 20(2); practice sources on stateless people and birth registration of migrants' children (UNHCR, CONARE) for 2000-2015.",
+   "alone_reason": "The 'Yes' for 2000–2015 rests on unconditional ius soli and the constitutional-rank American Convention art. 20(2), both in force throughout. Ley 27.512 (2019) added a stateless-specific naturalization right, so the protection changed in content although the answer did not. Implementation is kept at the starting level 'Sometimes; Usually' for lack of contrary evidence; the only practice source read (CRC 2010) documents gaps in birth registration.\n\nThe ius soli rule (Ley 346 art. 1) and the American Convention art. 20 are unchanged throughout and were read in the InfoLEG texts, and the Ley 27.512 dates were read in the Boletín Oficial. Practice evidence is thin: the CRC 2010 observations concern children generally rather than stateless migrants specifically, and UNHCR and Cancillería PDFs could not be opened. The law approving the 1961 Convention on the Reduction of Statelessness could not be verified.",
+   "alone_change": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "alone_sources": [
+    {
+     "name": "2010-06: UN Committee on the Rights of the Child, Concluding observations CRC/C/ARG/CO/3-4 paras. 39-40 (birth registration)",
+     "url": null,
+     "note": "Welcomed free, universal, ex officio birth registration but found insufficient provincial implementation leaving many children unregistered. This is practice evidence on access to nationality by birth."
+    },
+    {
+     "name": "2017-01-31: Decreto de Necesidad y Urgencia 70/2017 Ley 346 art. 2 inc. 1",
+     "url": null,
+     "note": "Naturalization now required two years of continuous legal (permanent or temporary) residence. This narrowed access for stateless migrants without residence until Decreto 138/2021 restored the earlier text."
+    },
+    {
+     "name": "2019-09: Ley 27.512 General de Reconocimiento y Protección de las Personas Apátridas Arts. 1, 17, 56-59",
+     "url": null,
+     "note": "Created a statelessness-determination procedure (CONARE), a right of stateless persons to naturalize under Ley 346 with facilitations, priority processing and fee and document exemptions, and naturalization applications for unaccompanied stateless children."
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 20 (naturalization after two years' residence)",
+     "url": null
+    },
+    {
+     "name": "Constitución de la Nación Argentina Art. 75 inc. 22 (constitutional rank of the American Convention on Human Rights, art. 20, and the CRC)",
+     "url": null
+    },
+    {
+     "name": "Ley 23.054 (American Convention on Human Rights) Art. 20 (Derecho a la Nacionalidad)",
+     "url": null
+    },
+    {
+     "name": "Ley 346 de Ciudadanía Art. 1 inc. 1 (ius soli); art. 2 (naturalization)",
+     "url": null
+    },
+    {
+     "name": "Ley 27.512 General de Reconocimiento y Protección de las Personas Apátridas Arts. 17, 56-59",
+     "url": null
+    },
+    {
+     "name": "Ley 19.510 (accession to the 1954 Convention relating to the Status of Stateless Persons) Art. 1",
+     "url": null
+    }
+   ],
    "ours_dates": [
     {
      "date": "2000",

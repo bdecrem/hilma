@@ -48,3 +48,19 @@
   .ik .q dd { margin-bottom: 8px; }
 }
 .ik .q .dates tr.ref td { color: var(--mute); }
+
+/* two versions of the same answer, side by side, to read */
+.ik main.pairs { max-width: 1240px; }
+.ik main.pairs > .answer, .ik main.pairs > .note { max-width: 860px; }
+.ik .q .ref { margin-top: 8px; font-size: 15px; color: var(--mute); }
+.ik .q .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 16px; }
+.ik .q .pair.one { grid-template-columns: minmax(0, 760px); }
+.ik .q .side { font-size: 15px; line-height: 1.55; min-width: 0; overflow-wrap: break-word; }
+.ik .q .who { font-weight: 650; font-size: 14px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
+.ik .q .ans { margin-top: 10px; font-weight: 600; }
+.ik .q .side p { margin-top: 10px; }
+.ik .q .change { color: var(--mute); }
+.ik .q .laws { margin-top: 14px; font-size: 14px; color: var(--mute); }
+.ik .q .side ul { margin-top: 4px; font-size: 14px; }
+.ik .q .side .dates { margin-top: 8px; }
+@media (max-width: 800px) { .ik .q .pair { grid-template-columns: 1fr; gap: 28px; } }

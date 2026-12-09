@@ -7,6 +7,7 @@ export type D = { date: string; answer: string; implementation?: string }
 export type Row = {
   id: number; topic: string; question: string; start: string | null; reason: string; change: string; missing: string; sources: Src[]
   ours?: string; ours_impl?: string; key?: string | null; key_impl?: string | null; alone?: string | null; alone_impl?: string | null
+  alone_reason?: string; alone_change?: string; alone_sources?: Src[]
   ours_dates?: D[]; key_dates?: D[] | null; same_dates?: number; same: boolean | null
 }
 export type Test = { test: string; country: string; compared_with: 'cornell' | 'opus' | null; cost: number; alone_cost: number | null; questions: Row[] }

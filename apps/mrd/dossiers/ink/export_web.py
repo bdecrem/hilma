@@ -76,6 +76,22 @@ def sources(a):
     return out
 
 
+def alone_detail(a, step):
+    """Claude alone's own reasoning and laws for one answer, in the same shape as ours."""
+    if step == "code":
+        reason = "\n\n".join(x for x in [a.get("citation"), a.get("evidence")] if x)
+        change = ""
+    else:
+        reason = "\n\n".join(x for x in [a.get("notes"), a.get("sourcing_note")] if x)
+        change = a.get("change_2023_2026") or a.get("change_2000_2020") or ""
+    src = sources(a)
+    for pv in a.get("provisions") or []:
+        name = " ".join(x for x in [pv.get("instrument"), pv.get("article")] if x)
+        if name and not any(name == s["name"] for s in src):
+            src.append({"name": name, "url": pv.get("url") or None})
+    return {"alone_reason": reason, "alone_change": change, "alone_sources": src}
+
+
 def dates(a):
     return [{"date": d["date"][:4], "answer": d["answer"], "implementation": d.get("implementation")} for d in a.get("answers_by_date") or []]
 
@@ -99,6 +115,9 @@ def main():
                     "reason": a.get("reason") or "", "change": a.get("change_2023_2026") or a.get("change_2000_2020") or "",
                     "sources": sources(a), "missing": a.get("missing") or "",
                 }
+                ka = alone.get(qid) if step == "code" else key.get(qid)
+                if ka:
+                    row.update(alone_detail(ka, step))
                 if step == "code":
                     row["ours"] = a["answer"]; row["ours_impl"] = a.get("implementation")
                     row["key"] = start["answer"] if start else None; row["key_impl"] = start.get("implementation") if start else None
