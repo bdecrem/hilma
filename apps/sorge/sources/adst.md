@@ -15,8 +15,16 @@ Greenwald (East Berlin, 1988-90), James Alan Williams (Political Advisor, Berlin
 
 Each transcript carries "Copyright <year> ADST"; no further terms on the pages read.
 
+Second batch, 2026-12-08 (`ingest/manifests/adst-batch2.json`): James Dobbins (Principal Deputy Assistant
+Secretary for Europe, 1989-91; his PDF is `Dobbins, James.toc.pdf`), Pierre Shostal (Director of Central European
+Affairs, 1987-90), Thomas M. T. Niles (US Mission to the European Community, 1989-91), Geoffrey W. Chapman (Bonn,
+1985-89, then political-military affairs for Europe, 1989-91), Ralph H. Ruedy (USIS Bonn, 1987-91), John Nix
+(Berlin, 1990-94). Each was kept after a count of "unification" in its text (6 to 30 times).
+
 ## Not found (under the file names tried)
 
-Raymond Seitz, John Kornblum, James Dobbins, Vernon Walters, Harry Gilmore, Peter K. Murphy: no PDF at the
-guessed address. They may exist under another spelling of the name; ADST's site search was not used.
+Raymond Seitz, John Kornblum, Vernon Walters, Harry Gilmore, Peter K. Murphy, Robert Kimmitt, Robert Zoellick,
+Reginald Bartholomew, William H. Taft IV, Jack Matlock, Robert Hutchings, Paula Dobriansky: no PDF at the guessed
+addresses (with and without middle initials). They may exist under another spelling; ADST's site search was not used.
+Read and left out: Robert L. Barry (no mention of unification), Anthony Zinni (one), Harold Geisel (administration).
 Nelson Ledsky is in the reader for 1991 but was on Cyprus in 1989-92, so he was left out.

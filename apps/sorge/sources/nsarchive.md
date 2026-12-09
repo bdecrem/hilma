@@ -18,7 +18,33 @@ the Archive's words. Left out:
 
 The site footer says: "For educational or noncommercial use, contact the Archive … for permission."
 
-## Not yet read
+## Second batch, 2026-12-08
 
-The older books on nsarchive2.gwu.edu: No. 296 "The Soviet Origins of Helmut Kohl's 10 Points" (2009) and
-No. 298 "Bush and Gorbachev at Malta" (2009) have a different page layout the builder does not read yet.
+Manifest `ingest/manifests/nsarchive-batch2.json` (14 documents, US origin only, except Kohl's letter):
+
+- No. 296 "The Soviet Origins of Helmut Kohl's 10 Points" (2009): Kohl's letter to Bush of November 28, 1989, the
+  day of the 10 Points (a German letter in US files, marked so). Its Bush-Kohl telcon of November 17 and memcon of
+  December 3 are in the library from the Bush Library; Malta excerpts, Gorbachev-Genscher, Teltschik and Braithwaite
+  are Soviet, German and British records.
+- No. 298 "Bush and Gorbachev at Malta" (2009): Matlock's cable, the INR memos, Baker's memo to the President, the
+  NSC meeting papers before and after Malta (Scowcroft, Rice) and excerpts of the President's briefing book.
+  Left out: NIE 11-18-89 (in the library from the CIA's own book), Rowny's memo (taken from "The Last Superpower
+  Summits", the same memo), the Soviet transcript of Malta, the Soviet draft directives, Yakovlev's notes of
+  Gorbachev and the Pope, Chernyaev's diary.
+- No. 293 "Fall of Berlin Wall Caused Anxiety More than Joy at Highest Levels" (2009): NSD 23, the Bush-Kohl telcon
+  of October 23, 1989 (the library's Bush Library telcons start in November), Bush's remarks of November 9, 1989.
+  Left out: the CIA assessment SOV 89-10077 (from the CIA's book), the Bush-Kohl telcon of November 10 (held), a
+  Sofia cable on Bulgaria, and the Soviet, British and Polish records.
+- "The Last Superpower Summits" (2017-01-23): Scowcroft's memos to Bush on short-range nuclear forces and NATO's
+  "comprehensive concept" (circa February 1989) and "Getting Ahead of Gorbachev" (March 1, 1989), and Rowny's memo
+  to Baker before Malta. The Baker-Gorbachev memcon of May 18, 1990, the Washington summit briefing points and the
+  Gates-Kryuchkov memcon are already in the library from the 2017 and 2020 books; the Paris memcon of November 19,
+  1990 is about the Gulf and the Baltics; the rest is 1984-88.
+
+The old books (nsarchive2.gwu.edu/NSAEBB/...) list their documents as links to `docNN.pdf` with the Archive's
+heading and description; their entries were written from those pages (title as the Archive gives it, the
+description kept in the notes). nsarchive2's robots.txt redirects to nsarchive.gwu.edu's, which allows the
+document pages and refuses only `/search/` and admin paths; the site search was not used. The list of postings
+(`/postings/briefing-books`, 409 postings back to 2016) and the Russia program's list were read for other books on
+Germany, Malta, NATO or Two Plus Four: none beyond these. No. 290 ("A Different October Revolution") and No. 294
+("Through Prague to Freedom") hold Soviet, East German and Czechoslovak records only.

@@ -19,4 +19,11 @@ readers' own research behind a sign-in; extensive quotation in the book needs th
 
 The project's list has no interviews with Robert Zoellick, Condoleezza Rice, Philip Zelikow, Robert Blackwill,
 Robert Hutchings, Robert Kimmitt or Raymond Seitz. Left out as not about Germany: the domestic and campaign
-interviews. Quayle, Sununu, Haass, Pickering, Jeremiah are there and could be added.
+interviews.
+
+## Checked 2026-12-08, second batch: none added
+
+The transcripts of Quayle, Sununu (June and November 2000), Jeremiah, Haass, Pickering, Catto and Popadiuk were read
+for Germany: Germany or unification comes up 0 to 10 times in each, in passing (Popadiuk, the NSC deputy press
+secretary, has the most, as general reflections). Sir John Major's interview (9 mentions) is a British official's.
+None was added; any of them can be, from the same page.

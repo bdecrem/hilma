@@ -32,6 +32,14 @@
     "notes": "Declassified estimates, intelligence assessments and other CIA records."
   },
   {
+    "id": "cia-csi",
+    "name": "CIA Center for the Study of Intelligence",
+    "holder": "Central Intelligence Agency, History Staff",
+    "url": "https://www.cia.gov/resources/csi/",
+    "access": "online",
+    "notes": "Publishes declassified documents in its Cold War Records series. \"At Cold War's End: US Intelligence on the Soviet Union and Eastern Europe, 1989-1991\" (ed. Benjamin B. Fischer, 1999) reprints 24 National Intelligence Estimates and assessments; the book is on cia.gov as PDFs."
+  },
+  {
     "id": "wilson-center",
     "name": "Wilson Center Digital Archive",
     "holder": "Wilson Center, Washington",

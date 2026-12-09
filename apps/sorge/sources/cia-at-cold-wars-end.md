@@ -1,0 +1,32 @@
+# CIA, "At Cold War's End" (Center for the Study of Intelligence, 1999)
+
+Fetched 2026-12-08 from cia.gov. Manifest: `ingest/manifests/cia-at-cold-wars-end.json`.
+
+The book: Benjamin B. Fischer, ed., "At Cold War's End: US Intelligence on the Soviet Union and Eastern Europe,
+1989-1991" (CIA History Staff, 1999), made for the conference "US Intelligence and the End of the Cold War" at
+Texas A&M, November 1999. It reprints 24 National Intelligence Estimates and assessments declassified for it. The
+page https://www.cia.gov/resources/csi/books-monographs/at-cold-wars-end/ links the whole compendium as one PDF
+(450 pages) and in five parts. cia.gov's robots.txt allows these pages (it disallows only the reading room's search
+and request pages, scripts and previews); the book page and the PDF answered normally. The CIA reading room
+(cia.gov/readingroom), which answered "Access Denied" in the first batch, was not tried again.
+
+## In the library
+
+Eleven documents of 1989-90, each cut from the complete PDF by its page range (the manifest's `file_pages`):
+SOV 89-10077 (September 1989), NIE 11-18-89 (November 1989), NIE 11-18-90 (November 1990), NIE 12-90 "The Future of
+Eastern Europe" (April 1990, Key Judgments), NIE 11-4-89 "Soviet Policy Toward the West" (April 1989), NIE 11-14-89
+(February 1989), M/H NIE 4-1-84 (September 1989, Key Judgments), and the NIC memoranda 89-10002 "The Post-CFE
+Environment in Europe", 89-10003, 89-10005 and 90-10002 "The Direction of Change in the Warsaw Pact".
+
+Each document's date is the month the book gives. The PDF's text layer is an old OCR of the scan and is rough in
+places; the ingest reads a page again by OCR only where that layer has almost no words.
+
+## Left out
+
+- The 13 other documents: dated 1988 (before the Bush administration) or 1991 (after unification), or on
+  Afghanistan and strategic nuclear forces.
+- The front matter: Fischer's preface is a historian's essay, not a source. Its chronology (book pages xlv-lvi) and
+  the appendix, a list of other estimates released to NARA in 1999, are in the complete PDF (pages 50-65) for anyone who
+  wants them.
+- NIE 11-18-89 and SOV 89-10077 are also in National Security Archive books 298 and 293; they are in the library
+  once, from this book.

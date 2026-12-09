@@ -9,6 +9,10 @@
 //     collected, request_note }
 // file_url is the file that is downloaded (defaults to source_url); format is "pdf" (default) or "html".
 // For "html", the entry may give `selector_start` / `selector_end`: text markers between which the transcript lies.
+// For "pdf", `file_pages: "94-114"` keeps only those pages of the downloaded file (one document out of a compendium);
+// entries that share a file give the same `file_key`, so it is downloaded once.
+// `local_file: "incoming/<folder>/<name>.pdf"` (relative to the data folder) takes a file handed over by hand instead
+// of downloading one; such files are copied to the mini by hand and never committed.
 //
 // Idempotent: a document already in the library with its pages is skipped; files already downloaded are reused.
 // Polite: one request at a time, a pause between requests (default 3 s), a plain User-Agent, and the run stops at the
@@ -140,8 +144,19 @@ try {
       const fmt = e.format || 'pdf', url = e.file_url || e.source_url
       if (dry) { console.log(`would add ${e.id} from ${url}`); continue }
       try {
-        const cached = path.join(CACHE, `${e.id}.${fmt === 'html' ? 'html' : 'pdf'}`)
-        const how = await download(url, cached)
+        let cached = path.join(CACHE, `${e.file_key || e.id}.${fmt === 'html' ? 'html' : 'pdf'}`)
+        let how
+        if (e.local_file) {   // a file handed over by hand, already on this machine under the data folder
+          const src = path.join(DATA, e.local_file)
+          if (!fs.existsSync(src)) throw new Error(`local file missing: ${src}`)
+          fs.copyFileSync(src, cached); how = 'local'
+        } else how = await download(url, cached)
+        if (fmt === 'pdf' && e.file_pages) {
+          const [a, b] = String(e.file_pages).split('-').map(Number)
+          const cut = path.join(CACHE, `${e.id}.pdf`)
+          if (!fs.existsSync(cut)) run('qpdf', ['--empty', '--pages', cached, `${a}-${b || a}`, '--', cut])
+          cached = cut
+        }
         const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : await pdfPages(cached)
         if (!pages.some(p => words(p) > 0)) throw new Error('no text on any page')
         let file = null
