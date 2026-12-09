@@ -33,7 +33,7 @@ east = ''.join(state_path(f['geometry']) for f in states if f['properties']['nam
 
 # Layers: a line under everything gives the outline; each half is then filled, covering the lines inside it,
 # so what is left is the country's outline and the line between the two halves.
-def draw(line, land, shade, text, halo):
+def draw(line, land, shade, text, halo, sorge=True):
     def place(lon, lat, name, side, big=False):
         x, y = xy(lon, lat); r = 4.5 if big else 2.5
         dx, anchor = (-(r + 9), 'end') if side == 'left' else (r + 9, 'start')
@@ -50,7 +50,7 @@ def draw(line, land, shade, text, halo):
 </g>
 {place(7.10, 50.73, 'Bonn', 'right')}
 {place(13.40, 52.52, 'Berlin', 'left')}
-{place(10.683, 51.683, 'Sorge', 'left', big=True)}
+{place(10.683, 51.683, 'Sorge', 'left', big=True) if sorge else ''}
 </svg>'''
 
 svg = draw('#14284b', '#fff', '#cde2f6', '#14284b', '#fff')
@@ -65,12 +65,12 @@ html = f'''<!doctype html>
 <title>About Sorge</title>
 <meta property="og:title" content="Sorge">
 <meta property="og:description" content="A village in the Harz, on the old border between the two Germanys.">
-<meta property="og:image" content="https://ola.cx/sorge/static/og.png">
+<meta property="og:image" content="https://ola.cx{{{{BASE}}}}/static/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://ola.cx/sorge/static/about.html">
+<meta property="og:url" content="https://ola.cx{{{{BASE}}}}/static/about.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/sorge/static/app.css">
+<link rel="stylesheet" href="{{{{BASE}}}}/static/app.css">
 <style>
 /* 8 px grid. Desktop: text column 440 + gap 64 + map 360 = 864, centered. Phone: one column, map after the first paragraph. */
 html, body {{ height: auto }}
@@ -92,13 +92,13 @@ html, body {{ height: auto }}
 </head>
 <body>
 <main class="about">
-<a class="back" href="/sorge/">Library</a>
+<a class="back" href="{{{{BASE}}}}/">Library</a>
 <h1 class="word">Sorge</h1>
 <div class="cols">
 <div>
 <p>Sorge is a village of 81 people in the Harz mountains, in the German state of Saxony-Anhalt. Its name is the German word for worry. The next stop on the narrow-gauge railway that runs through it is Elend, which means misery.</p>
 <p>Until 1989 the border between the two Germanys ran through the woods just west of the village. A stretch of it is still there: two lines of fence, a watchtower and a bunker, kept as an open-air museum that anyone can walk through. Where the death strip was, the artist Herman Prigann built a ring of dead wood in 1993, seventy metres around, and left it to rot back into the forest.</p>
-<p>This library is named after the village. The documents in it are about how that border came to an end, between the autumn of 1989 and October 3, 1990.</p>
+<p>This library was first named after the village. The documents in it are about how that border came to an end, between the autumn of 1989 and October 3, 1990.</p>
 </div>
 <figure>
 {svg}
@@ -114,15 +114,16 @@ open(out, 'w').write(html)
 print(W, H, len(html))
 
 # The share image, 1200 x 630, as a page for about/og.mjs to photograph (second argument: where to write it).
-# Navy field. Left: the name at 96 px, cap height about 67, and one line under it. Right: the map 414 px tall
+# Navy field. Left: the name (HANNELORE since 2026-12-08, 64 px so its nine spaced capitals end 48 px short of the
+# map) and one line under it. Right: the map 414 px tall
 # (630 - 2 x 108 margins), 306 wide, its right edge 120 px from the edge.
 if len(sys.argv) > 2:
     og = f'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="app.css"><style>
 html, body {{ width: 1200px; height: 630px; margin: 0; background: #14284b; color: #fff; overflow: hidden }}
 .l {{ position: absolute; left: 120px; top: 0; height: 630px; display: flex; flex-direction: column; justify-content: center }}
-h1 {{ color: #fff; font-size: 96px; line-height: 1; margin: 0 0 40px }}
+h1 {{ color: #fff; font-size: 64px; line-height: 1; margin: 0 0 40px }}
 p {{ font-size: 30px; line-height: 1.4; color: #b8c5da; margin: 0 }}
 svg {{ position: absolute; right: 120px; top: 108px; height: 414px; width: auto }}
-</style></head><body><div class="l"><h1 class="word">Sorge</h1><p>Primary sources on German<br>unification, 1989 to 1990</p></div>
-{draw('#fff', '#14284b', '#2f73b5', '#fff', '#14284b')}</body></html>'''
+</style></head><body><div class="l"><h1 class="word">Hannelore</h1><p>Primary sources on German<br>unification, 1989 to 1990</p></div>
+{draw('#fff', '#14284b', '#2f73b5', '#fff', '#14284b', sorge=False)}</body></html>'''
     open(sys.argv[2], 'w').write(og)

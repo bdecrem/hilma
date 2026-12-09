@@ -12,7 +12,7 @@ for (const [name, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { wi
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()) })
-  await page.goto(base + '/sorge/')
+  await page.goto(base + '/hannelore/')
   await page.waitForSelector('.signin form')
   await page.screenshot({ path: `${out}/${name}-1-signin.png` })
   await page.fill('input[name=name]', 'Bart')
@@ -30,20 +30,20 @@ for (const [name, vp] of [['desk', { width: 1440, height: 900 }], ['phone', { wi
     asked = true
     console.log('answer:', (await page.locator('.turn .a').last().innerText()).slice(0, 3000))
   } else {
-    if (name === 'phone') { await page.goto(base + '/sorge/#/list'); await page.waitForSelector('#side-list a') ; await page.screenshot({ path: `${out}/${name}-2b-list.png` }) }
+    if (name === 'phone') { await page.goto(base + '/hannelore/#/list'); await page.waitForSelector('#side-list a') ; await page.screenshot({ path: `${out}/${name}-2b-list.png` }) }
     await page.click('#side-list a')
     await page.waitForSelector('.turn .a .md')
   }
   await page.waitForTimeout(800)
   await page.screenshot({ path: `${out}/${name}-3-chat.png` })
-  await page.goto(base + '/sorge/#/library')
+  await page.goto(base + '/hannelore/#/library')
   await page.waitForSelector('.docs-head')
   await page.waitForTimeout(500)
   await page.screenshot({ path: `${out}/${name}-4-library.png`, fullPage: false })
   await page.evaluate(() => { const p = document.querySelector('.page'); p.scrollTop = p.scrollHeight })
   await page.waitForTimeout(300)
   await page.screenshot({ path: `${out}/${name}-4b-library-end.png` })
-  await page.goto(base + '/sorge/#/sources')
+  await page.goto(base + '/hannelore/#/sources')
   await page.waitForSelector('.src')
   await page.waitForTimeout(500)
   await page.screenshot({ path: `${out}/${name}-4c-sources.png` })

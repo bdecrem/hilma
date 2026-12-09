@@ -1,8 +1,11 @@
-# Sorge
+# Hannelore (was Sorge)
 
 A CASBS project with Jim Goldgeier (a fellow this year; he studies how great powers push other
-countries around, and with what tools), started 2026-12-08. Named after Sorge, a village of a few dozen houses in the Harz,
-on the old border between the two Germanys.
+countries around, and with what tools), started 2026-12-08. First named after Sorge, a village of a few dozen houses
+in the Harz, on the old border between the two Germanys; renamed Hannelore the same evening, after Hannelore Kohl
+(Bart: "Rename the site to Hannelore"). Everything a person sees says Hannelore. Internal names stay Sorge and are not
+renamed: the folder `apps/sorge`, the launchd jobs `sh.sorge.server` and `sh.tunn3l.sorge`, the data folder `~/sorge/`,
+`~/.sorge.env` and the `SORGE_*` variables, the tunnel `sorge.tunn3l.sh`, the cookie `sorge_session`, the databases.
 
 Jim is writing a book, and Bart and Jim are working together on one chapter of it: German reunification.
 Claude's part: help them build a library for the chapter.
@@ -13,9 +16,14 @@ A private research agent for the two of them: a chat with Claude over a library 
 government documents and oral histories of former US officials), and a Library screen. It copies the architecture
 of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 
-- **Live since 2026-12-08** at https://ola.cx/sorge (a forwarding rule in the repo's `next.config.ts`; the app, the agent and the
-  databases are all on the mini). Also https://sorge.tunn3l.sh/sorge/ from anywhere, and
-  http://localhost:3930/sorge/ on the mini.
+- **Live since 2026-12-08** at https://ola.cx/hannelore (a forwarding rule in the repo's `next.config.ts`; the app, the
+  agent and the databases are all on the mini). Also https://sorge.tunn3l.sh/hannelore/ from anywhere, and
+  http://localhost:3930/hannelore/ on the mini.
+- **The address** is `BASE` in `lib/config.mjs`, one constant: the server's routes use it, and every HTML page it serves
+  has `{{BASE}}` filled in (the front end reads it from `<html data-base>`). The old address redirects permanently,
+  deep links and the `#` part included: Vercel sends `/sorge` and `/sorge/*` to `/hannelore...` (`redirects()` in
+  `next.config.ts`), and the server itself answers any `/sorge...` request with a 301 to the same path under `BASE`
+  (`OLD_BASES`). The sign-in cookie's path moved with it, so everyone signed in once more on 2026-12-08.
 - **Accounts**: one per person, Bart and Jim, each with a passcode, set in `SORGE_USERS`. Both see every conversation;
   a conversation records who started it.
 - **The agent** is Claude Code through the Agent SDK on Bart's Max login (`CLAUDE_CODE_OAUTH_TOKEN`;
@@ -33,6 +41,18 @@ of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 - **Live updates** by long-poll (`/api/chats/:id/events?after=…&wait=25`), because tunn3l holds a streamed response
   until it ends. Conversations and their events are in `app.db`.
 
+## The page about Hannelore Kohl
+
+`public/hannelore.html` (served at `/hannelore/static/hannelore.html`, linked as "Hannelore Kohl" at the foot of the
+conversation list): five short paragraphs on her life and where it meets the subject, every sentence sourced in
+`sources/hannelore-kohl.md` (what was looked for and left out is listed there too), and one photograph:
+`public/hannelore-kohl.jpg`, Bundesarchiv Bild 183-1990-1003-010, Peer Grimm (ADN-Zentralbild), Hannelore and Helmut
+Kohl outside the Reichstag on 3 October 1990, CC BY-SA 3.0 DE, from Wikimedia Commons, unaltered, credited under it as
+the license asks. The village page (`public/about.html`, built by `about/build.py`) stays at
+`/hannelore/static/about.html`, linked from the foot of the new page. Written by hand; the share image is the app's.
+The share image `public/og.png` (HANNELORE beside the map of the two Germanys) is built by `about/build.py` with a
+second argument and `about/og.mjs`.
+
 ## The library (`library.db`)
 
 Two kinds of things, plus where they come from:
@@ -40,7 +60,7 @@ Two kinds of things, plus where they come from:
 - **Documents we hold**: `documents` (id, repository_id, title, doc_type, doc_date, participants, source_url,
   citation, file, pages, added_at, notes, collected, request_note) and `pages` (document_id, page, text) with an FTS5 index `pages_fts`
   (porter stemming, accent-blind). A document may have its metadata and no text yet. Its PDF, if there is one, is
-  `SORGE_DATA/docs/<id>.pdf`, served to signed-in readers at `/sorge/docs/<id>.pdf`.
+  `SORGE_DATA/docs/<id>.pdf`, served to signed-in readers at `/hannelore/docs/<id>.pdf`.
 - **Materials not available digitally**: `offline_materials` (id, repository_id, place, collection,
   location_in_collection, description, how_to_see, why_wanted, status, notes, added_at, collected, request_note):
   boxes and folders that can only be seen in person. `status` in plain words: to see, requested, seen.
@@ -160,7 +180,7 @@ Wilson Center once it answers.
 ## The look
 
 US superpower, circa 1990, taken from two real things of the period. Air Force One's livery (Loewy): white, a dark
-navy, one clear lighter blue, and the name in widely spaced Caslon capitals; so a navy bar with SORGE spaced out,
+navy, one clear lighter blue, and the name in widely spaced Caslon capitals; so a navy bar with HANNELORE spaced out,
 and Libre Caslon Text for every heading and line of text. The documents themselves: memoranda of conversation and
 cables were typed, so what is quoted from a document and the reader are set in Courier Prime, with the memo's own
 PARTICIPANTS / DATE blocks and wide margins. The clear blue, as a highlighter, sits behind words quoted from a
@@ -207,7 +227,7 @@ On the mini these go in `~/.sorge.env` (chmod 600). Logs: `~/Library/Logs/sorge/
 ```
 cd apps/sorge && npm install
 SORGE_PORT=3931 SORGE_DATA=/tmp/sorge-dev SORGE_USERS=Bart:1111,Jim:2222 SORGE_SECRET=dev node server.mjs
-# http://localhost:3931/sorge/
+# http://localhost:3931/hannelore/
 node check/shots.mjs <out-dir> http://localhost:3931 1111 ["a question to ask"]   # from the repo root's node_modules
 ```
 
@@ -224,7 +244,7 @@ ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/sorge/update.sh'
 
 First time on the mini: write `~/.sorge.env` (the variables above, chmod 600), then
 `bash ~/hilma-deploy/apps/sorge/install.sh`. It installs two launchd jobs, `sh.sorge.server` (port 3930) and
-`sh.tunn3l.sorge` (subdomain `sorge`), and prints `/sorge/health`.
+`sh.tunn3l.sorge` (subdomain `sorge`), and prints `/hannelore/health`.
 
 ## Left out for now
 

@@ -1,12 +1,13 @@
-// Sorge: a research agent over a library of primary sources on German reunification, for Jim Goldgeier and Bart.
-// One Node process on the Mac mini: the web app under /sorge, its JSON API and the documents' PDFs. See README.md.
+// Hannelore (named Sorge until 2026-12-08): a research agent over a library of primary sources on German reunification,
+// for Jim Goldgeier and Bart. One Node process on the Mac mini: the web app under BASE (/hannelore), its JSON API and
+// the documents' PDFs; the old /sorge addresses redirect there. See README.md.
 import http from 'node:http'
 import fs from 'node:fs'
 import fsp from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { fileURLToPath } from 'node:url'
-import { PORT, BASE, USERS, SECRET, DOCS, LIBRARY_DB, MODEL } from './lib/config.mjs'
+import { PORT, BASE, OLD_BASES, USERS, SECRET, DOCS, LIBRARY_DB, MODEL } from './lib/config.mjs'
 import { initLibrary } from './db/init.mjs'
 import * as store from './lib/store.mjs'
 import { runDb, libraryStats } from './lib/db.mjs'
@@ -58,6 +59,12 @@ async function sendFile(req, res, file, { type, headers = {}, cache = 'no-store'
   try { st = await fsp.stat(file) } catch { return send(res, 404, { error: 'not found' }) }
   if (!st.isFile()) return send(res, 404, { error: 'not found' })
   const ct = type || TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream'
+  // the pages carry {{BASE}} where the app's address goes, so it is set in one place (lib/config.mjs)
+  if (ct.startsWith('text/html')) {
+    const html = Buffer.from((await fsp.readFile(file, 'utf8')).replaceAll('{{BASE}}', BASE))
+    res.writeHead(200, { 'Content-Type': ct, 'Content-Length': html.length, 'Cache-Control': cache, ...headers })
+    return res.end(req.method === 'HEAD' ? undefined : html)
+  }
   const range = req.headers.range?.match(/^bytes=(\d*)-(\d*)$/)
   if (range && (range[1] || range[2])) {
     const start = range[1] ? Number(range[1]) : Math.max(0, st.size - Number(range[2]))
@@ -148,6 +155,9 @@ route('GET', '/', (req, res) => sendFile(req, res, path.join(PUBLIC, 'index.html
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x')
+  // the old address: /sorge and everything under it, to the same place under BASE (the hash stays in the browser)
+  const old = OLD_BASES.find(b => url.pathname === b || url.pathname.startsWith(b + '/'))
+  if (old) return send(res, 301, '', { Location: BASE + url.pathname.slice(old.length) + url.search })
   if (url.pathname === '/' || url.pathname === BASE) return send(res, 302, '', { Location: `${BASE}/` })
   const method = req.method === 'HEAD' ? 'GET' : req.method
   for (const r of routes) {
@@ -167,6 +177,6 @@ const server = http.createServer(async (req, res) => {
 server.requestTimeout = 0
 server.headersTimeout = 60e3
 server.listen(PORT, () => {
-  log(`Sorge on http://localhost:${PORT}${BASE}/ (model ${MODEL}; library ${lib.repositories} repositories, ${lib.documents} documents)`)
+  log(`Hannelore on http://localhost:${PORT}${BASE}/ (model ${MODEL}; library ${lib.repositories} repositories, ${lib.documents} documents)`)
   libraryStats().catch(e => log('stats failed', e.message))
 })

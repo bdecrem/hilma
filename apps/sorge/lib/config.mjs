@@ -5,7 +5,10 @@ import fs from 'node:fs'
 
 const HOME = os.homedir()
 export const PORT = Number(process.env.SORGE_PORT || 3930)
-export const BASE = '/sorge'
+// The app's address under ola.cx. It was /sorge until 2026-12-08; the server redirects that one here.
+// The front end gets BASE from the HTML the server serves ({{BASE}} is filled in), never its own copy.
+export const BASE = '/hannelore'
+export const OLD_BASES = ['/sorge']
 export const DATA = process.env.SORGE_DATA || path.join(HOME, 'sorge')
 export const LIBRARY_DB = path.join(DATA, 'library.db')   // the sources; the agent only reads it
 export const APP_DB = path.join(DATA, 'app.db')           // conversations and their events

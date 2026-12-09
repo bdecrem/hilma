@@ -60,4 +60,4 @@ for job in sh.sorge.server sh.tunn3l.sorge; do
   launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/$job.plist"
 done
 sleep 4
-curl -s -m 5 http://localhost:3930/sorge/health; echo
+curl -s -m 5 http://localhost:3930/hannelore/health; echo

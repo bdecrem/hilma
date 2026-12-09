@@ -1,4 +1,4 @@
-/* Sorge. US superpower, circa 1990, taken from two real things of the period:
+/* Hannelore (named Sorge until 2026-12-08). US superpower, circa 1990, taken from two real things of the period:
    - Air Force One's livery (Loewy): white, a dark navy, one clear lighter blue; the name in widely spaced Caslon
      capitals. That gives the navy bar, the wordmark, the Caslon of every heading and line of text.
    - The documents themselves: memoranda of conversation and cables were typed. So what is quoted from a document,
@@ -56,7 +56,8 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 /* ---------- sign-in: the navy of the livery, the name large ---------- */
 .signin { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px; background: var(--navy); color: #fff }
 .signin form { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 16px; margin-top: -8vh }
-.signin h1 { color: #fff; font-size: 40px; text-align: center; margin-bottom: 32px }
+/* nine spaced capitals at 32 px are about 300 px: the width of the form */
+.signin h1 { color: #fff; font-size: 32px; text-align: center; margin-bottom: 32px }
 .signin label { display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: var(--onnavy) }
 .signin input { height: 44px; font-size: 16px; border-color: #fff }
 .signin input:focus { box-shadow: 0 0 0 2px #7fb2e3 }
@@ -84,10 +85,10 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 .side li a.on { background: #e6ecf4 }
 .side .t { font-size: 15px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
 .side .m { font-size: 14px; color: var(--grey); font-style: italic; margin-top: 2px }
-/* the one quiet way to the page about the village: small, at the foot of the column */
+/* the one quiet way to the page about Hannelore Kohl: small, at the foot of the column */
 .side { display: flex; flex-direction: column }
-.side .village { margin: auto 32px 0; padding-top: 24px; font-size: 13px; font-style: italic; color: var(--field); text-decoration: none }
-.side .village:hover { color: var(--grey) }
+.side .namesake { margin: auto 32px 0; padding-top: 24px; font-size: 13px; font-style: italic; color: var(--field); text-decoration: none }
+.side .namesake:hover { color: var(--grey) }
 .side .empty { padding: 8px 16px; color: var(--grey) }
 
 .convo { min-height: 0; display: flex; flex-direction: column }
@@ -221,8 +222,10 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 /* ---------- phone: one column; the conversation list is its own view ---------- */
 @media (max-width: 860px) {
   .top { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); gap: 16px; height: calc(56px + env(safe-area-inset-top)) }
-  .top .name { font-size: 17px; letter-spacing: .28em }
-  .top nav { gap: 16px; font-size: 15px }
+  /* HANNELORE is nine capitals: at 14 px and .24em they take about 125 px, which leaves the three links room at 390 px */
+  .top { gap: 12px }
+  .top .name { font-size: 14px; letter-spacing: .24em; margin-right: auto }
+  .top nav { gap: 12px; font-size: 15px }
   .top .me, .top nav [data-act=logout] { display: none }
   .side .out { display: block; margin: 16px 32px 0; padding: 0; text-align: left; font-size: 15px }
   .chat { grid-template-columns: 1fr }
@@ -256,4 +259,10 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .memo { grid-template-columns: 1fr; font-size: 14px }
   .memo dd { margin-bottom: 8px }
   .reader .pg .tx { font-size: 14px }
+}
+/* the smallest phones (375 px and under): a little less room between the links */
+@media (max-width: 389px) {
+  .top { gap: 8px }
+  .top nav { gap: 10px; font-size: 14px }
+  .top .name { letter-spacing: .2em }
 }

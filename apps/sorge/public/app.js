@@ -1,6 +1,6 @@
-// Sorge: the web app. Hash routes: #/ a new conversation, #/list the conversations (a view of its own on a phone),
+// Hannelore (named Sorge until 2026-12-08): the web app. Hash routes: #/ a new conversation, #/list the conversations (a view of its own on a phone),
 // #/c/<id> a conversation, #/library[/<repository>[/offline]], #/sources, #/d/<id>[/<page>] one document in the reader.
-const BASE = '/sorge'
+const BASE = document.documentElement.dataset.base   // filled in by the server from lib/config.mjs
 const app = document.getElementById('app')
 const state = { me: null, view: null, stats: null }
 const sleep = ms => new Promise(r => setTimeout(r, ms))
@@ -78,7 +78,7 @@ function submitOnEnter(ta, form) {
 
 // ---------- shell + routing ----------
 function top(active) {
-  return `<header class="top"><a class="name word" href="#/">Sorge</a>
+  return `<header class="top"><a class="name word" href="#/">Hannelore</a>
     <nav><a href="#/list" class="${active === 'chats' ? 'on' : ''}">Conversations</a><a href="#/library" class="${active === 'library' ? 'on' : ''}">Library</a><a href="#/sources" class="${active === 'sources' ? 'on' : ''}">Sources</a>
     <span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></nav></header>`
 }
@@ -103,11 +103,11 @@ window.addEventListener('hashchange', route)
 
 // ---------- sign-in ----------
 function renderSignin() {
-  document.title = 'Sorge'
+  document.title = 'Hannelore'
   let name = ''
   try { name = localStorage.getItem('sorge:name') || '' } catch {}
   app.innerHTML = `<div class="signin"><form>
-    <h1 class="word">Sorge</h1>
+    <h1 class="word">Hannelore</h1>
     <label>Name<input type="text" name="name" autocomplete="username" autocapitalize="words" required value="${esc(name)}"></label>
     <label>Passcode<input type="password" name="passcode" autocomplete="current-password" required></label>
     <p class="err" role="alert"></p>
@@ -139,7 +139,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), teardown() { this.alive = false; clearTimeout(this.streamTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="village" href="/sorge/static/about.html">Sorge, Harz</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
+    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)
@@ -162,7 +162,7 @@ async function renderMain(id, list = false) {
   })
 
   if (!id) {
-    document.title = 'Sorge'
+    document.title = 'Hannelore'
     const intro = el('p', 'intro', '')
     view.turns.append(intro)
     const s = state.stats || (state.stats = await api('/api/stats').catch(() => null))
@@ -176,7 +176,7 @@ async function renderMain(id, list = false) {
   let snap
   try { snap = await api(`/api/chats/${id}`) } catch (err) { view.turns.innerHTML = `<p class="note-err">${esc(err.message)}</p>`; return }
   if (!view.alive) return
-  document.title = `${snap.chat.title} · Sorge`
+  document.title = `${snap.chat.title} · Hannelore`
   const meta = el('div', 'meta', `<span>Started by ${esc(snap.chat.author || 'someone')}, ${when(snap.chat.created)}</span><button type="button" class="link">Delete</button>`)
   view.thread.prepend(meta)
   $('button', meta).addEventListener('click', ev => confirmInline(ev.target, 'Delete this conversation?', async () => {
@@ -302,7 +302,7 @@ const host = u => { try { return new URL(u).host.replace(/^www\./, '') } catch {
 const NAMES = { jim: 'Jim', bart: 'Bart' }
 const howCame = c => !c || c === 'agent' ? 'Collected by the agent' : `Requested by ${NAMES[c] || c}`
 async function renderLibrary(repo = '', toOffline = false) {
-  document.title = 'Library · Sorge'
+  document.title = 'Library · Hannelore'
   app.innerHTML = top('library') + '<main class="page"><h1>Library</h1><div id="lib"></div></main>'
   let L
   try { L = await api(`/api/library?repo=${encodeURIComponent(repo)}`) } catch (e) { $('#lib').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
@@ -358,7 +358,7 @@ function heldLine(r) {
   return `${plural(r.documents, 'document')}, ${plural(r.pages, 'page')}${span}; ${how}.`
 }
 async function renderSources() {
-  document.title = 'Sources · Sorge'
+  document.title = 'Sources · Hannelore'
   app.innerHTML = top('sources') + '<main class="page sources"><h1>Sources</h1><div id="src"></div></main>'
   let S
   try { S = await api('/api/sources') } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
@@ -403,7 +403,7 @@ async function renderReader(id, page) {
   let d
   try { d = await api(`/api/documents/${encodeURIComponent(id)}`) } catch (e) { $('#doc').innerHTML = `<p class="note-err" style="margin-top:16px">${esc(e.message)}</p>`; return }
   const m = d.meta
-  document.title = `${m.title} · Sorge`
+  document.title = `${m.title} · Hannelore`
   $('#doc').innerHTML = `<h1>${esc(m.title)}</h1>
     <dl class="memo">${[['PARTICIPANTS:', m.participants], ['DATE:', docDate(m.doc_date)], ['TYPE:', m.doc_type],
       ['SOURCE:', m.repository], ['CITATION:', m.citation],

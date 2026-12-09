@@ -8,5 +8,5 @@ git -C "$(git rev-parse --show-toplevel)" pull -q --ff-only
 npm install --silent --no-audit --no-fund
 launchctl kickstart -k "gui/$(id -u)/sh.sorge.server" 2>/dev/null || echo "not installed yet: run install.sh"
 sleep 3
-curl -s -m 5 http://localhost:3930/sorge/health || echo "(no answer on 3930 yet)"
+curl -s -m 5 http://localhost:3930/hannelore/health || echo "(no answer on 3930 yet)"
 echo

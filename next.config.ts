@@ -306,10 +306,11 @@ const nextConfig: NextConfig = {
         // Polly moved to its own backend on 2026-09-30 (../polly, its own repo;
         // polly-iota.vercel.app). App builds from before the move still call
         // this host, so /api/polly/* is forwarded there — cookies included.
-        // Sorge (apps/sorge) runs on the Mac mini behind sorge.tunn3l.sh. ola.cx/sorge
-        // is forwarded there, cookies included, so Bart and Jim have a plain address.
-        { source: '/sorge', destination: 'https://sorge.tunn3l.sh/sorge/' },
-        { source: '/sorge/:path*', destination: 'https://sorge.tunn3l.sh/sorge/:path*' },
+        // Hannelore (apps/sorge, named Sorge until 2026-12-08) runs on the Mac mini behind
+        // sorge.tunn3l.sh. ola.cx/hannelore is forwarded there, cookies included, so Bart and
+        // Jim have a plain address. The old ola.cx/sorge addresses redirect (see redirects()).
+        { source: '/hannelore', destination: 'https://sorge.tunn3l.sh/hannelore/' },
+        { source: '/hannelore/:path*', destination: 'https://sorge.tunn3l.sh/hannelore/:path*' },
         {
           source: '/api/polly/:path*',
           destination: 'https://polly-iota.vercel.app/api/polly/:path*',
@@ -518,6 +519,9 @@ const nextConfig: NextConfig = {
       // the board's Numbers page became Learning (2026-11-18); old links and bookmarks follow
       { source: '/numbers', has: [{ type: 'host', value: 'app.kochitolabs.com' }], destination: '/learning', permanent: false },
       { source: '/kochito/kit/numbers', destination: '/kochito/kit/learning', permanent: false },
+      // Sorge became Hannelore (2026-12-08): every old address, deep links included, goes to the new one
+      { source: '/sorge', destination: '/hannelore', permanent: true },
+      { source: '/sorge/:path*', destination: '/hannelore/:path*', permanent: true },
       // www.decremental.com/anything → decremental.com/anything (except root which rewrites above)
       {
         source: '/:path+',
