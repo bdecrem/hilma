@@ -136,3 +136,5 @@ against the app's `-DumpCharts`), `fingering.ts` is `Fingering.swift` (the same 
 every song, checked in `solo-check.ts` and `-LessonCheck`), `leveling.ts`'s budgets are
 `Fingering.Budget`. Change one, change the other, run both checks. A number moves in
 LEVELING.md first.
+
+- A module's songs (2026-12-09): `songs: [{name, part, difficulty, grade, title, skill, goal, after, invite}]` in a `lesson-*.json` puts Stage songs between the lessons (`after` = the lesson each follows; they never block the next lesson). `song` (one, at the end) still works. Example: `lesson-B2.json`.

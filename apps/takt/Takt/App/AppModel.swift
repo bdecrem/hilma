@@ -575,7 +575,10 @@ final class AppModel {
             }
         }
         // `-Module B1 -ModuleSong 1` opens the module's song on the Stage, as its row does.
-        if UserDefaults.standard.bool(forKey: "ModuleSong") { startModuleSong(currentModule) }
+        if UserDefaults.standard.object(forKey: "ModuleSong") != nil {
+            // `-ModuleSong n`: the module's nth song (1-based).
+            startModuleSong(currentModule, index: max(0, UserDefaults.standard.integer(forKey: "ModuleSong") - 1))
+        }
         if UserDefaults.standard.string(forKey: "Route") == "quiz" {
             startQuiz()
             let answers = (UserDefaults.standard.string(forKey: "QuizAnswers") ?? "").split(separator: ",").compactMap { Int($0) }
@@ -794,29 +797,41 @@ final class AppModel {
 
     // MARK: The song a module ends on (`Lesson.SongGoal`)
 
-    /// The module's song is mastered: a run on its part and level, played to the end, at its
+    /// A module's song is mastered: a run on its part and level, played to the end, at its
     /// grade or better.
-    func moduleSongDone(_ content: Lesson) -> Bool {
-        guard let g = content.song, let floor = GameEngine.Result.floor(of: g.grade) else { return false }
+    func songDone(_ g: Lesson.SongGoal) -> Bool {
+        guard let floor = GameEngine.Result.floor(of: g.grade) else { return false }
         return progress.scores(song: g.name).contains { $0.part == g.part && $0.difficulty == g.difficulty && $0.accuracy >= floor }
     }
 
-    /// A module's lessons done and in all, its song counted as one more.
-    func moduleProgress(_ content: Lesson) -> (done: Int, count: Int) {
+    /// Every song of the module mastered (true with none).
+    func moduleSongDone(_ content: Lesson) -> Bool { content.songGoals.allSatisfy { songDone($0.goal) } }
+
+    /// The first song that is open (its lesson done) and not mastered, by row order, when it
+    /// comes before the next lesson; its index in `songGoals`.
+    func nextSong(_ content: Lesson) -> Int? {
         let done = lessonsDone(content)
-        guard content.song != nil else { return (done, content.lessons.count) }
-        return (done + (moduleSongDone(content) ? 1 : 0), content.lessons.count + 1)
+        return content.songGoals.firstIndex { $0.after <= done && !songDone($0.goal) }
+    }
+
+    /// A module's lessons done and in all, each song counted as one more.
+    func moduleProgress(_ content: Lesson) -> (done: Int, count: Int) {
+        let songs = content.songGoals
+        return (lessonsDone(content) + songs.filter { songDone($0.goal) }.count, content.lessons.count + songs.count)
     }
 
     /// A song opened from its module: leaving the Stage lands on the module again.
     private(set) var fromModuleSong = false
 
-    /// The module's song on the Stage, at the goal's part and level (`practice`: held at bar 1
-    /// in practice mode, as the set list's Practice opens it).
-    func startModuleSong(_ code: String, practice: Bool = false) {
-        guard let player, let g = module(code).song, let part = Song.PartKey(rawValue: g.part),
-              let difficulty = GameEngine.Difficulty(rawValue: g.difficulty) else { return }
-        let song = Song.bundled(g.name)
+    /// A module's song on the Stage, at the goal's part and level (`index` in `songGoals`; nil:
+    /// the next open one, else the last. `practice`: held at bar 1 in practice mode).
+    func startModuleSong(_ code: String, index: Int? = nil, practice: Bool = false) {
+        let content = module(code), songs = content.songGoals
+        guard let player, !songs.isEmpty else { return }
+        let i = index ?? nextSong(content) ?? songs.count - 1
+        guard songs.indices.contains(i), let part = Song.PartKey(rawValue: songs[i].goal.part),
+              let difficulty = GameEngine.Difficulty(rawValue: songs[i].goal.difficulty) else { return }
+        let song = Song.bundled(songs[i].goal.name)
         currentModule = code
         pick(song: song, part: part)
         pick(song: song, difficulty: difficulty)
@@ -1185,10 +1200,10 @@ struct LessonEntry: Identifiable {
                                       meta: "Left hand · the 12-bar blues and its three chords, then the song · 3 lessons and a song",
                                       after: nil, playable: true)
 
-    /// The same lesson in A minor (2026-12-09): the minor twelve bars, Am Dm Em, then Roosevelt
-    /// Road on the Stage.
-    static let rooseveltRoad = LessonEntry(kind: .lesson, code: "B2", title: "Blues Chord Progressions: Roosevelt Road",
-                                           meta: "Left hand · the minor blues and its three chords, then the song · 3 lessons and a song",
+    /// The A minor suite (2026-12-09): the minor twelve bars and Am Dm Em, the song, the groove,
+    /// the scale, the melody and a solo, all on Roosevelt Road.
+    static let rooseveltRoad = LessonEntry(kind: .lesson, code: "B2", title: "A Minor Blues: Roosevelt Road",
+                                           meta: "Both hands · chords, the song, the scale, the melody, your solo · 6 lessons and 3 songs",
                                            after: nil, playable: true)
 
     /// Level 1 on the map, in order: the modules and what comes after them.

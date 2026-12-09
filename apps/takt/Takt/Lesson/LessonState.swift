@@ -49,6 +49,9 @@ struct LessonState {
     var cardChords: [CardChord] = []
     /// The song the module ends on (`Lesson.SongGoal`): Module complete offers it.
     var moduleSong: String? = nil
+    /// Its index in the module's songs, and the line that offers it.
+    var moduleSongIndex: Int? = nil
+    var moduleSongInvite: String? = nil
     var tempo: Int
     /// A tempo change waiting for the next downbeat.
     var pendingTempo: Int? = nil

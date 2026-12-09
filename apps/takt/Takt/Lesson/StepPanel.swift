@@ -31,8 +31,8 @@ struct StepPanel: View {
                 Text("Lesson \(c.number) · \(c.done)")
                     .dataLabel(compact ? 11 : 13, weight: .semibold)
                     .foregroundStyle(Palette.muted)
-                if c.next == nil {
-                    Text(state.moduleSong.map { "You can play the progression. Now play it in the song: \($0), with the whole band." }
+                if c.next == nil || state.moduleSong != nil {
+                    Text(state.moduleSong.map { state.moduleSongInvite ?? "You can play the progression. Now play it in the song: \($0), with the whole band." }
                          ?? "That's every lesson in \(state.moduleTitle). More are on the way.")
                         .bodyText(compact ? 15 : 18, weight: .semibold)
                         .foregroundStyle(Palette.text)
@@ -83,10 +83,11 @@ struct StepPanel: View {
 
     @ViewBuilder
     private func completeButtons(_ c: LessonEngine.Complete) -> some View {
-        if let n = c.next {
-            PrimaryButton(title: "Start lesson \(n.number) · \(n.title)", action: controls.nextStep)
-        } else if let song = state.moduleSong {
+        if let song = state.moduleSong {
             PrimaryButton(title: "Play \(song)", action: controls.playSong)
+            if let n = c.next { QuietButton(title: "Lesson \(n.number) · \(n.title)", action: controls.nextStep) }
+        } else if let n = c.next {
+            PrimaryButton(title: "Start lesson \(n.number) · \(n.title)", action: controls.nextStep)
         }
         QuietButton(title: controls.backTitle, action: controls.back)
     }

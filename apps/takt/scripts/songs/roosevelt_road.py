@@ -38,6 +38,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import BAR, TPB, Song  # noqa: E402
 
 TRIADS = "--triads" in sys.argv
+# `--comp` is **Roosevelt Road Groove**, the module's second song: the same three triads in the
+# record's own rhythm (the 1, the push with the riff, the 3; the 4 and the push into the next
+# chord in the answer bars; out for the intro, one hit a bar in the breaks).
+COMP = "--comp" in sys.argv
 FORM = ["Am7", "Am7", "Am7", "Am7", "Dm7", "Dm7", "Am7", "Am7", "Em7", "Dm7", "Am7", "Em7"]
 NAMES = ["Head", "Verse", "Guitar", "Out"]
 HEAD, VERSE, SOLO, OUT = range(4)
@@ -45,6 +49,9 @@ LINE = "The guitar and the piano on one riff in A minor. A push on the two, a ve
 if TRIADS:
     s = Song("song-roosevelt-road-triads", "Roosevelt Road Chords", "Minor blues", "A minor", 90, "road",
              "Am, Dm and Em on every beat, under the guitar.", seed=1957)
+elif COMP:
+    s = Song("song-roosevelt-road-comp", "Roosevelt Road Groove", "Minor blues", "A minor", 90, "road",
+             "Am, Dm and Em the way the piano plays them: on the 1 and the 3, with the pushes.", seed=1957)
 else:
     s = Song("song-roosevelt-road", "Roosevelt Road", "Minor blues", "A minor", 90, "road", LINE, seed=1957)
 s.sounds = {
@@ -225,7 +232,9 @@ VOICING = {  # (note, role, finger), the left hand, the pinky low
 }
 # The lesson's keys (displayRoot 48 + the root), pinky middle thumb: A C E, D F A, E G B.
 TRIAD = {"Am7": [57, 60, 64], "Dm7": [50, 53, 57], "Em7": [52, 55, 59]}
-chords = s.part("chords", "Three chords" if TRIADS else "The stabs", "piano", "keys", "piano")
+chords = s.part("chords", "Three chords" if TRIADS else "The groove" if COMP else "The stabs", "piano", "keys", "piano")
+if COMP:
+    VOICING = {ch: list(zip(TRIAD[ch], ("root", "third", "fifth"), (5, 3, 1))) for ch in TRIAD}
 for bar in range(s.bars):
     o = bar * BAR
     ch = chord_at(bar)
@@ -246,7 +255,7 @@ for bar in range(s.bars):
         continue
     if kind(bar) == "A":
         # The 1, the push with the riff, and the 3 in the hole the held note leaves.
-        s.pchord(chords, o, VOICING[ch], 1, 6)
+        s.pchord(chords, o, VOICING[ch], 1, 10 if COMP else 6)
         s.pchord(chords, o + 18, VOICING[ch], 3, 5)
         s.pchord(chords, o + 24, VOICING[ch], 2, 8)
     else:
@@ -393,8 +402,9 @@ for e in list(melody):
         s.note(s.horns, e["t"] - 2, e["n"] - 1, 0.66, 2)
 s.horns.sort(key=lambda e: e["t"])
 
-if TRIADS:
-    # The bars by the chord the hand plays (Am, Dm, Em), and the chart is nothing else.
+if TRIADS or COMP:
+    # The bars by the chord the hand plays (Am, Dm, Em).
     s.chords = [c.rstrip("7") for c in s.chords]
+if TRIADS:
     assert len(chords) == (s.bars - 1) * 12 + 3 and all(e["lv"] == 1 for e in chords)
 s.write()

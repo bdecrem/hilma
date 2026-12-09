@@ -17,7 +17,9 @@ struct ModuleScreen: View {
         let next = finished ? nil : min(done, content.lessons.count - 1)
         // The song the module ends on counts as one more lesson.
         let all = app.moduleProgress(content)
-        let songDone = app.moduleSongDone(content)
+        let songs = content.songGoals
+        // The song that comes before the next lesson in row order, if one is open and not mastered.
+        let nextSong = app.nextSong(content).flatMap { i in next.map { songs[i].after <= $0 } ?? true ? i : nil }
         VStack(alignment: .leading, spacing: 0) {
             HStack(alignment: .center, spacing: 16) {
                 TransportButton(symbol: "chevron.left", lit: false, size: compact ? 34 : 36, label: "Learn") {
@@ -53,21 +55,22 @@ struct ModuleScreen: View {
                 VStack(spacing: 8) {
                     ForEach(Array(content.lessons.enumerated()), id: \.offset) { i, spec in
                         LessonRowView(number: i + 1, title: spec.title, skill: spec.skill, goal: spec.goal,
-                                      state: i < done ? .done : i == next ? .next : .locked, compact: compact) {
+                                      state: i < done ? .done : i == next ? (nextSong == nil ? .next : .open) : .locked, compact: compact) {
                             app.start(module: code, lesson: i + 1)
+                        }
+                        // The songs after this lesson: open once it is done, done at their grade.
+                        ForEach(Array(songs.enumerated()).filter { $0.element.after == i + 1 }, id: \.offset) { s, g in
+                            LessonRowView(number: i + 1, title: g.goal.title, skill: g.goal.skill, goal: g.goal.goal,
+                                          state: app.songDone(g.goal) ? .done : i >= done ? .locked : s == nextSong ? .next : .open,
+                                          compact: compact, label: "The song") {
+                                app.startModuleSong(code, index: s)
+                            }
                         }
                         // Play mode: the jam under the lesson, open once the lesson is done.
                         ForEach(Array((content.jams ?? []).filter { $0.after == i + 1 }.enumerated()), id: \.offset) { _, j in
                             JamRowView(jam: j, state: i < done ? (app.jamDone(content, j) ? .done : .open) : .locked, compact: compact) {
                                 app.start(module: code, jam: j)
                             }
-                        }
-                    }
-                    // The song: open once the lessons are done, done at its grade.
-                    if let g = content.song {
-                        LessonRowView(number: content.lessons.count + 1, title: g.title, skill: g.skill, goal: g.goal,
-                                      state: songDone ? .done : finished ? .next : .locked, compact: compact, label: "The song") {
-                            app.startModuleSong(code)
                         }
                     }
                     ForEach(Array((content.later ?? []).enumerated()), id: \.offset) { i, l in
@@ -80,12 +83,12 @@ struct ModuleScreen: View {
             }
             .scrollBounceBehavior(.basedOnSize)
 
-            if let n = next {
-                PrimaryButton(title: "Start lesson \(n + 1) · \(content.lessons[n].title)") { app.start(module: code, lesson: n + 1) }
+            if let s = nextSong {
+                PrimaryButton(title: "Play the song · \(songs[s].goal.title)") { app.startModuleSong(code, index: s) }
                     .padding(.top, 8)
                     .padding(.bottom, compact ? 8 : 24)
-            } else if let g = content.song, !songDone {
-                PrimaryButton(title: "Play the song · \(g.title)") { app.startModuleSong(code) }
+            } else if let n = next {
+                PrimaryButton(title: "Start lesson \(n + 1) · \(content.lessons[n].title)") { app.start(module: code, lesson: n + 1) }
                     .padding(.top, 8)
                     .padding(.bottom, compact ? 8 : 24)
             } else {
@@ -392,7 +395,9 @@ struct ModuleCard: View {
         let next = finished ? nil : content.lessons[min(done, content.lessons.count - 1)]
         // The module's song, once its lessons are done and until it is mastered.
         let all = app.moduleProgress(content)
-        let song = finished && !app.moduleSongDone(content) ? content.song : nil
+        // The song up next: one open and not mastered that comes before the next lesson.
+        let songs = content.songGoals
+        let song = app.nextSong(content).flatMap { i in !finished && songs[i].after > done ? nil : songs[i].goal }
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline) {
                 Text(content.module.title)
@@ -412,19 +417,19 @@ struct ModuleCard: View {
             ModuleBar(done: all.done, count: all.count)
             HStack(alignment: .center, spacing: 12) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(next.map { _ in "Next · Lesson \(done + 1)" } ?? (song == nil ? "Every lesson done" : "Next · The song"))
+                    Text(song != nil ? "Next · The song" : next.map { _ in "Next · Lesson \(done + 1)" } ?? "Every lesson done")
                         .dataLabel(10)
                         .foregroundStyle(Palette.signal)
-                    Text(next?.title ?? song?.title ?? "Play any of them again")
+                    Text(song?.title ?? next?.title ?? "Play any of them again")
                         .bodyText(16, weight: .semibold)
                         .foregroundStyle(Palette.text)
                         .lineLimit(1)
                 }
                 Spacer(minLength: 8)
-                if next != nil {
-                    PrimaryButton(title: done == 0 ? "Start" : "Continue") { app.start(module: code, lesson: done + 1) }
-                } else if song != nil {
+                if song != nil {
                     PrimaryButton(title: "Play") { app.startModuleSong(code) }
+                } else if next != nil {
+                    PrimaryButton(title: done == 0 ? "Start" : "Continue") { app.start(module: code, lesson: done + 1) }
                 } else {
                     QuietButton(title: "Open") { app.openModule(code) }
                 }

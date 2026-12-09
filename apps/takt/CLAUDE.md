@@ -2432,6 +2432,26 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
   list). `-LessonCheck` 936 passed; the Learn list, module, first card and the song's chart
   looked at on the Mac build.
 
+- **0.1 (140), 2026-12-09: the A minor suite, "A Minor Blues: Roosevelt Road" (lesson-B2 grown).**
+  Bart: after the full song "add another more advanced chord progression mode that's more
+  musical ... then add the scales component: now practice the A minor scale, and then a
+  companion melody line, in that scale ... and then a scale improv ... that should be the full
+  suite". **A module can hold songs between its lessons**: `Lesson.songs` (each `SongGoal` with
+  `after`, the lesson it follows, and an `invite` line), `songGoals` in row order (`song` still
+  works: B1). A song opens when its lesson is done and never blocks the lessons after it; the
+  module's button and card point at the first open item in row order (`AppModel.nextSong`,
+  `songDone`, `startModuleSong(code, index:)`; DEBUG `-ModuleSong n`, 1-based); a completed
+  lesson offers its song first, the next lesson as the quiet button. **B2's rows:** lessons 1–3
+  (as before), song 1 (`-triads`, every beat), lesson 4 The groove (step `groove`: the triad on
+  the 1 and the 3 at 90), song 2 `song-roosevelt-road-comp` (`roosevelt_road.py --comp`: the
+  same triads in the record's rhythm; Medium 0.84 a second = the 1 and the 3, the 4 in the
+  answer bars; the pushes are Hard), lesson 5 The A minor scale (`scale-up`, `scale-updown`:
+  S1m's runs an octave up, A4–A5, each step with its own all-Am form), lesson 6 Five notes
+  (`penta`, A C D E G), song 3 the record's melody at Easy+ (0.71 a second, no hand move), and
+  the jam Your solo (`improv-road`, free, over `song-roosevelt-road`'s band, the teacher as
+  everywhere). 9 counted rows. Checks 936 passed; module, scale intro, improv intro and the
+  melody song looked at on the Mac build. Not played by hand.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

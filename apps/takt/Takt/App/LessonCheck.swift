@@ -490,11 +490,12 @@ enum LessonCheck {
             let roadBeat = road.expected(road.steps.first { $0.id == "beat" }!, ticksPerBeat: tpb)
             let roadSong = Song.bundled("song-roosevelt-road-triads")
             let roadChart = roadSong.chart(.chords, tier: Charting.bundled.chords.medium)
-            check("roosevelt road: the module opens on two cards with a picture, in A minor (i iv v = Am Dm Em), three lessons and the song",
+            check("roosevelt road: the module opens on two cards with a picture, in A minor (i iv v = Am Dm Em), six lessons, three songs between them and a solo",
                   road.steps.prefix(2).map(\.figure) == ["form", "chords"] && LessonEngine(lesson: road, ticksPerBeat: tpb, gated: true).output.card != nil
                   && road.formBars.map(\.numeral) == ["i", "i", "i", "i", "iv", "iv", "i", "i", "v", "iv", "i", "v"]
-                  && road.form == Array(roadSong.band.form.prefix(12)) && road.lessons.count == 3 && road.band == "band-minor-A"
-                  && road.song?.name == "song-roosevelt-road-triads" && !Song.catalog.contains("song-roosevelt-road-triads")
+                  && road.form == Array(roadSong.band.form.prefix(12)) && road.lessons.count == 6 && road.band == "band-minor-A" && (road.jams ?? []).count == 1
+                  && road.songGoals.map(\.goal.name) == ["song-roosevelt-road-triads", "song-roosevelt-road-comp", "song-roosevelt-road"]
+                  && road.songGoals.map(\.after) == [3, 4, 6] && !Song.catalog.contains("song-roosevelt-road-triads")
                   && Song.catalog.contains("song-roosevelt-road"),
                   "\(road.steps.prefix(2).map(\.figure)) \(road.form)")
             check("roosevelt road: the step plays A C E, D F A, E G B with 5 3 1 on every beat, and the song's Medium chart is those keys on every beat of 47 bars",

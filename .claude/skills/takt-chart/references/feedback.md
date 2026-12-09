@@ -12,6 +12,14 @@ LEVELING.md, and this file keeps the pointer.
   approved template: a new key is a new `lesson-B<n>.json` and a `--triads` variant of the
   song, no code. Done as B2 on Roosevelt Road (Am Dm Em).
 
+- **2026-12-09.** Same day, on B2: "after play the full song, add another more advanced chord
+  progression mode that's more musical ... which is i think the approach we take in many of the
+  songs in our catalog already", then the scale, "a companion melody line, in that scale", and
+  "a scale improv, just like we offer improv in other parts of the app". Read as: a key's
+  module is a suite (chords explained, practiced, the song plain, the song in the record's
+  rhythm, the scale, the melody, an improv). The "more musical" chart keeps the hand shapes the
+  lesson taught and changes only the rhythm (`--comp`), one new thing at a time.
+
 ## Lessons
 
 - **2026-10-26 (0.1 (23–24)).** The shuffle lesson wanted the chord on the 1 and again on the

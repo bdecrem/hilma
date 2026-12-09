@@ -1,10 +1,10 @@
 {
  "code": "B2",
- "title": "Blues Chord Progressions: Roosevelt Road",
+ "title": "A Minor Blues: Roosevelt Road",
  "module": {
   "code": "rooseveltroad",
-  "title": "Blues Chord Progressions: Roosevelt Road",
-  "detail": "Left hand · the minor blues and its three chords, then the song"
+  "title": "A Minor Blues: Roosevelt Road",
+  "detail": "Both hands · the chords, the song, the scale, the melody, your own solo"
  },
  "lessons": [
   {
@@ -48,17 +48,48 @@
     "title": "Faster each clean",
     "line": "60, 70, 80, 90. The horns join at 80, and 90 is the song."
    }
+  },
+  {
+   "title": "The groove",
+   "skill": "The chord on the 1 and the 3, the way a piano player comps",
+   "goal": "2 clean choruses at 90",
+   "steps": [
+    "groove"
+   ],
+   "theme": {
+    "glyph": "bars:13",
+    "title": "Leave room",
+    "line": "The 1 and the 3. What you leave out is where the guitar plays."
+   }
+  },
+  {
+   "title": "The A minor scale",
+   "skill": "Right hand, A to A on the white keys, up and back",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "scale-up",
+    "scale-updown"
+   ],
+   "theme": {
+    "glyph": "hill",
+    "title": "Seven white keys",
+    "line": "A to A. The thumb tucks under going up, the middle finger crosses over coming down."
+   }
+  },
+  {
+   "title": "Five notes",
+   "skill": "A C D E G: the minor pentatonic, the melody's notes",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "penta"
+   ],
+   "theme": {
+    "glyph": "steps:5",
+    "title": "The melody's five",
+    "line": "Leave out B and F. What is left is the guitar's whole line."
+   }
   }
  ],
- "song": {
-  "name": "song-roosevelt-road-triads",
-  "part": "chords",
-  "difficulty": "medium",
-  "grade": "A",
-  "title": "Roosevelt Road",
-  "skill": "The whole song with the band, your three chords on every beat",
-  "goal": "Played to the end with an A (90% or better)"
- },
  "band": "band-minor-A",
  "chords": {
   "Am": {
@@ -90,7 +121,7 @@
  ],
  "range": {
   "low": 36,
-  "high": 72
+  "high": 84
  },
  "displayRoot": 48,
  "channels": [
@@ -101,6 +132,10 @@
   {
    "name": "Bass",
    "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
   },
   {
    "name": "Horns",
@@ -450,6 +485,515 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
+   }
+  },
+  {
+   "id": "groove",
+   "kind": "play",
+   "title": "The 1 and the 3",
+   "skill": "lh.triad.groove.minorblues12.A",
+   "tempo": 90,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "minorThird",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "A piano player does not hit every beat. Same three chords, same fingers, but only on the 1 and the 3: play, lift, and leave the 2 and the 4 to the snare. The room you leave is where the guitar goes. At 90, the song's speed.",
+   "coach": {
+    "intro": "The chord on the 1 and the 3. Leave the 2 and the 4.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. The 1 and the 3.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's a groove. Now with the record."
+   }
+  },
+  {
+   "id": "scale-up",
+   "kind": "play",
+   "title": "Up",
+   "skill": "rh.scale.up.B2",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 24,
+     "finger": 5
+    }
+   ],
+   "about": "Now the right hand. The A minor scale is the seven white keys from A to A, the notes Roosevelt Road is made of. One note a beat over the drums: thumb on A, index, middle, then the thumb tucks under onto D and the hand walks on to the pinky on the top A. Four runs a chorus, at 60.",
+   "coach": {
+    "intro": "A minor, up. Right thumb on A.",
+    "change": "Up the scale. One note a beat.",
+    "hold": "Up the scale. One note a beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. That's the way up."
+   },
+   "band": [
+    "drums"
+   ],
+   "key": "A minor",
+   "form": [
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am"
+   ],
+   "chords": {
+    "Am": {
+     "numeral": "i",
+     "root": 9
+    }
+   }
+  },
+  {
+   "id": "scale-updown",
+   "kind": "play",
+   "title": "Up and down",
+   "skill": "rh.scale.updown.B2",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 4,
+   "hand": "right",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 24,
+     "finger": 5
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 4
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 20,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 1
+    },
+    {
+     "bar": 3,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 3
+    },
+    {
+     "bar": 3,
+     "beat": 2,
+     "semitones": 14,
+     "finger": 2
+    },
+    {
+     "bar": 3,
+     "beat": 3,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Up to the top A and straight back down, one note a beat. Coming down, the middle finger crosses over the thumb onto C. Three runs a chorus.",
+   "coach": {
+    "intro": "Up and back. Thumb on A.",
+    "change": "Up and over the top, and back down.",
+    "hold": "Up and over the top, and back down.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. That's the A minor scale."
+   },
+   "band": [
+    "drums"
+   ],
+   "key": "A minor",
+   "form": [
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am"
+   ],
+   "chords": {
+    "Am": {
+     "numeral": "i",
+     "root": 9
+    }
+   }
+  },
+  {
+   "id": "penta",
+   "kind": "play",
+   "title": "Five notes",
+   "skill": "rh.penta.updown.B2",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "A minor pentatonic",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 24,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 1
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Take two notes out of the scale, the B and the F, and five are left: A C D E G. That is the minor pentatonic, and it is every note of Roosevelt Road's guitar line. Thumb, index, middle; thumb under onto E; index, then middle on the top A. Back the same way.",
+   "coach": {
+    "intro": "Five notes. Thumb on A.",
+    "change": "Up the five notes and back.",
+    "hold": "Up the five notes and back.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. Five notes, nothing to hit wrong."
+   },
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am",
+    "Am"
+   ],
+   "chords": {
+    "Am": {
+     "numeral": "i",
+     "root": 9
+    }
+   }
+  },
+  {
+   "id": "improv-road",
+   "kind": "free",
+   "title": "Your solo on Roosevelt Road",
+   "skill": "rh.improv.penta.B2",
+   "tempo": 90,
+   "hand": "right",
+   "feel": "straight",
+   "backing": "song-roosevelt-road",
+   "band": [
+    "drums",
+    "bass",
+    "keys"
+   ],
+   "minNotes": 8,
+   "form": [
+    "Am7",
+    "Am7",
+    "Am7",
+    "Am7",
+    "Dm7",
+    "Dm7",
+    "Am7",
+    "Am7",
+    "Em7",
+    "Dm7",
+    "Am7",
+    "Em7"
+   ],
+   "chords": {
+    "Am7": {
+     "numeral": "i",
+     "root": 9
+    },
+    "Dm7": {
+     "numeral": "iv",
+     "root": 2
+    },
+    "Em7": {
+     "numeral": "v",
+     "root": 4
+    }
+   },
+   "scale": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "about": "Roosevelt Road's band without its guitar: the solo is yours. Play anything on A C D E G for two choruses or more. Start from the riff you know, change one note, leave a bar empty, answer yourself. When you're done, send it: the teacher listens and sends back notes and one idea, made from what you played.",
+   "coach": {
+    "change": "Get ready. {next} on the 1.",
+    "hold": "{chord}. Play what you hear.",
+    "clean": "That's a chorus. Keep going.",
+    "again": "{problem} Keep going.",
+    "join": "From the top.",
+    "intro": "Your solo. A C D E G."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-roosevelt-road-triads",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Roosevelt Road",
+   "skill": "The whole song with the band, your three chords on every beat",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 3
+  },
+  {
+   "name": "song-roosevelt-road-comp",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Roosevelt Road, the groove",
+   "skill": "The same chords the way the piano plays them: the 1 and the 3, and the 4 in the answer bars",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 4,
+   "invite": "You have the 1 and the 3. Now the record: the same chords in the piano's own rhythm. In every other bar there is one more, on the 4."
+  },
+  {
+   "name": "song-roosevelt-road",
+   "part": "melody",
+   "difficulty": "easy+",
+   "grade": "A",
+   "title": "Roosevelt Road, the melody",
+   "skill": "Right hand: the guitar's line on your five notes, over the chords you just played",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 6,
+   "invite": "Those five notes are the guitar's line. Now play it: the melody of Roosevelt Road, right hand, with the band on the chords you know."
+  }
+ ],
+ "jams": [
+  {
+   "after": 6,
+   "title": "Your solo",
+   "skill": "Improvise on A C D E G over Roosevelt Road's band",
+   "goal": "Improvise two choruses or more. Get notes and one idea back.",
+   "step": "improv-road",
+   "theme": {
+    "glyph": "keys:135",
+    "title": "Five notes, your way",
+    "line": "A C D E G and the band. Play, leave space, play again."
    }
   }
  ]

@@ -256,7 +256,7 @@ struct LiveLessonScreen: View {
                 back: { app.leaveLesson() },
                 backTitle: player.content.isStageJam ? "Back to the stage" : app.fromLevel == nil ? "Back to the module" : "Back to the map",
                 showMe: player.toggleDemo,
-                playSong: { app.startModuleSong(app.currentModule) },
+                playSong: { app.startModuleSong(app.currentModule, index: player.lessonState().moduleSongIndex) },
                 sendTake: app.sendTake,
                 highway: { player.versionHighway(keys: $0) }
             ))

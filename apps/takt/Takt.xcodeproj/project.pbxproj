@@ -734,6 +734,7 @@
 		962B76F42985D592CAEE7C7C /* gz-stab-dm11-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 967056D8D969683CCC04DA89 /* gz-stab-dm11-0.caf */; };
 		962D19045929545335A3904A /* hs-bass-20-38.caf in Resources */ = {isa = PBXBuildFile; fileRef = EDDE87D95A63C143F426870F /* hs-bass-20-38.caf */; };
 		9652061CCAC7F4DAC95F6ACD /* syn-bleep-57-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 589512E7CF6461E8F5610EBC /* syn-bleep-57-1.caf */; };
+		965CEB0508C1022FD9D9202B /* song-roosevelt-road-comp.json in Resources */ = {isa = PBXBuildFile; fileRef = 38A1B42D8452E03145BF9A5F /* song-roosevelt-road-comp.json */; };
 		966573FB3715057E232B53B4 /* sl-ir-hall-48.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8291A9ADB26D69B255C8FA5F /* sl-ir-hall-48.wav */; };
 		96AB6A1EB19140B7BF94D465 /* launch-blues-b1.caf in Resources */ = {isa = PBXBuildFile; fileRef = D547A323DF4BB9614F6A2A35 /* launch-blues-b1.caf */; };
 		96B6501FE50A36334940F650 /* rho-50-3.caf in Resources */ = {isa = PBXBuildFile; fileRef = DF70D333D8F79A59F0C80595 /* rho-50-3.caf */; };
@@ -1507,6 +1508,7 @@
 		383352AA5F8628AB9C118CA4 /* egt-54-4-2.caf */ = {isa = PBXFileReference; path = "egt-54-4-2.caf"; sourceTree = "<group>"; };
 		3850DD4EA00102DB3C079571 /* gl-chh-1-44.caf */ = {isa = PBXFileReference; path = "gl-chh-1-44.caf"; sourceTree = "<group>"; };
 		38834D480215A86BC50C3E26 /* sl-ohh-1-44.caf */ = {isa = PBXFileReference; path = "sl-ohh-1-44.caf"; sourceTree = "<group>"; };
+		38A1B42D8452E03145BF9A5F /* song-roosevelt-road-comp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-roosevelt-road-comp.json"; sourceTree = "<group>"; };
 		38B649DB06CA92616878DDF6 /* Convolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Convolver.swift; sourceTree = "<group>"; };
 		38E529345A2E7CF8AD577CA1 /* hs-riser-0-44.caf */ = {isa = PBXFileReference; path = "hs-riser-0-44.caf"; sourceTree = "<group>"; };
 		38E5F2DEA3C4568CFE64B5DF /* ride-1b.caf */ = {isa = PBXFileReference; path = "ride-1b.caf"; sourceTree = "<group>"; };
@@ -2740,6 +2742,7 @@
 				2120F8290B3A557F4E6C3EC4 /* song-mclemore.json */,
 				48BEC1DC3AA0BBC2F6DC7F33 /* song-pearl-street.json */,
 				D4C7C005465F7973E2667FF8 /* song-restlicht.json */,
+				38A1B42D8452E03145BF9A5F /* song-roosevelt-road-comp.json */,
 				F580CBFF763B26C86140EABA /* song-roosevelt-road-triads.json */,
 				3FB6E96DD4230100C3FCE166 /* song-roosevelt-road.json */,
 				B406B5EABFF2F1734A1E4E05 /* song-slow-burn-short.json */,
@@ -4906,6 +4909,7 @@
 				57FC82F81877364CA8C6EB0D /* song-mclemore.json in Resources */,
 				40BC777B2258F7F54D5CF35B /* song-pearl-street.json in Resources */,
 				FA4C3EF540F4B6835C9EF2C8 /* song-restlicht.json in Resources */,
+				965CEB0508C1022FD9D9202B /* song-roosevelt-road-comp.json in Resources */,
 				A4079996702134A323656795 /* song-roosevelt-road-triads.json in Resources */,
 				672B8070A7219A6605D92A45 /* song-roosevelt-road.json in Resources */,
 				4B1361CAABC1BA0FBE776FD7 /* song-slow-burn-short.json in Resources */,
@@ -5222,7 +5226,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 139;
+				CURRENT_PROJECT_VERSION = 140;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -5289,7 +5293,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 139;
+				CURRENT_PROJECT_VERSION = 140;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_NS_ASSERTIONS = NO;

@@ -862,6 +862,15 @@ final class Player {
         let cue = demo ? engine.cue(at: heardTick) : nil
         let coach = demo ? (countIn != nil ? "Watch and listen." : lesson.coach)
                   : demoEnded && !playing ? "Your turn." : lesson.coach
+        // The song a completed lesson leads to: the first not mastered of those right after it.
+        let songs = content.songGoals
+        let offered = lesson.complete.flatMap { c in
+            songs.firstIndex { g in
+                g.after == c.number && !progress.scores(song: g.goal.name).contains {
+                    $0.part == g.goal.part && $0.difficulty == g.goal.difficulty && $0.accuracy >= (GameEngine.Result.floor(of: g.goal.grade) ?? 2)
+                }
+            }
+        }
         return LessonState(
             code: content.code,
             title: content.title,
@@ -871,7 +880,9 @@ final class Player {
             card: lesson.card,
             cardFigure: lesson.card == nil ? nil : engine.step.figure,
             cardChords: lesson.card != nil && engine.step.figure == "chords" ? cardChords(engine.step) : [],
-            moduleSong: content.song?.title,
+            moduleSong: offered.map { songs[$0].goal.title },
+            moduleSongIndex: offered,
+            moduleSongInvite: offered.flatMap { songs[$0].goal.invite },
             tempo: tempo,
             pendingTempo: pendingTempo,
             playing: playing,

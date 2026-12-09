@@ -144,6 +144,12 @@ struct Lesson: Decodable {
         let title: String
         let skill: String
         let goal: String
+        /// The lesson it follows (1-based) when the module has more than one (`songs`): its row
+        /// sits under that lesson and opens once it is done. Nil: after the last lesson. A
+        /// song never blocks the lessons after it.
+        var after: Int? = nil
+        /// The line that offers it when its lesson completes. Nil: the chord lesson's own.
+        var invite: String? = nil
     }
 
     struct Step: Decodable {
@@ -215,6 +221,14 @@ struct Lesson: Decodable {
     let channels: [LessonChannel]
     let steps: [Step]
     var song: SongGoal? = nil
+    /// Songs between the lessons (2026-12-09, the A minor suite): each after its `after` lesson.
+    var songs: [SongGoal]? = nil
+
+    /// Every song of the module in row order, with the lesson each follows.
+    var songGoals: [(goal: SongGoal, after: Int)] {
+        ((songs ?? []) + (song.map { [$0] } ?? [])).map { ($0, $0.after ?? lessons.count) }
+            .enumerated().sorted { ($0.element.1, $0.offset) < ($1.element.1, $1.offset) }.map(\.element)
+    }
 
     static let tones = ["root": 0, "second": 2, "minorThird": 3, "third": 4, "fourth": 5, "flatFifth": 6, "fifth": 7,
                         "sixth": 9, "seventh": 10, "majorSeventh": 11, "octave": 12, "ninth": 14]
@@ -254,7 +268,8 @@ struct Lesson: Decodable {
             let first = steps.first { $0.id == l.steps[0] }
             if first?.kind == .card, first?.figure == nil { fatalError("lesson \(code): lesson \(l.title) starts on a card with no picture") }
         }
-        if let g = song {
+        for (g, after) in songGoals {
+            if !(1...lessons.count).contains(after) { fatalError("lesson \(code): song \(g.name) after lesson \(after)?") }
             if Bundle.main.url(forResource: g.name, withExtension: "json") == nil { fatalError("lesson \(code): song \(g.name) is not in the bundle") }
             if Song.PartKey(rawValue: g.part) == nil || GameEngine.Difficulty(rawValue: g.difficulty) == nil || GameEngine.Result.floor(of: g.grade) == nil {
                 fatalError("lesson \(code): the song needs a part, a level and a grade (\(g.part), \(g.difficulty), \(g.grade))")
