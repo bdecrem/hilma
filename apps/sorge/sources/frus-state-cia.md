@@ -13,7 +13,8 @@ Looked up 2026-12-08.
   by hand by a friend of Bart's are now in the library, see `state-foia.md`.
 - **CIA reading room**: the collection page "The Collapse of Communism in Eastern Europe: A 30-Year Legacy"
   (https://www.cia.gov/readingroom/collection/collapse-communism-eastern-europe-30-year-legacy) answered "Access
-  Denied" to a scripted request; not tried again. The compendium "At Cold War's End: US Intelligence on the Soviet
+  Denied" to a scripted request; not tried again. 36 reading-room documents found there by hand by a friend of Bart's
+  came in on 2026-12-08, see `cia-at-cold-wars-end.md`. The compendium "At Cold War's End: US Intelligence on the Soviet
   Union and Eastern Europe, 1989-1991" (CIA History Staff, 1999) is published as PDFs at
   https://cia.gov/resources/csi/books-monographs/at-cold-wars-end; fetched in the second batch, see
   `cia-at-cold-wars-end.md`. One CIA assessment of
