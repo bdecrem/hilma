@@ -62,16 +62,37 @@ library (a folder listed in two releases is taken once, by its NAID):
 
 Dates are from the folder titles; for a range, the first month.
 
-Left out, online but not taken this time (see the README's "next"): the European and Eurasian Directorate's central
-chronological file, September 1989 to December 1990 (FOIA 2011-0002-F, 76 folders; one folder probed has 128
-scanned pages and no text layer, so about 10,000 pages of OCR), Blackwill's chronological files January-August 1989
-(49 folders), the Presidential Briefing Book for the November 1990 trip (10 folders), the Washington summit papers
-of Rice and the directorate (FOIA 1999-0301-F, 2008-1295-F), CFE files of 1989-90 (FOIA 2010-2614-F), the CSCE
-Paris briefing books of November 1990 (FOIA 2003-0373-F), Rice's USSR subject files (FOIA 2010-0156-F), and the
-Malta memcon folders (the memcons are in the library). Not on Germany: 1991-92 folders (Rome NATO summit, Munich
-economic summit, ESSG 1992), speech drafts, the G-7.
+Left out, online but not taken this time (see the README's "next"): the Presidential Briefing Book for the
+November 1990 trip (10 folders), CFE files of 1989-90 (FOIA 2010-2614-F), the CSCE Paris briefing books of November
+1990 (FOIA 2003-0373-F), Rice's USSR subject files (FOIA 2010-0156-F), and the Malta memcon folders (the memcons are
+in the library). Not on Germany: 1991-92 folders (Rome NATO summit, Munich economic summit, ESSG 1992), speech
+drafts, the G-7. (The chronological files and the Washington summit folders came in with the third batch, below.)
 
 Marked On Site, added to `db/offline-materials.json`: Hutchings' Germany country files CF01411 and his
 chronological files for January-May 1990; FOIA 2009-0788-F "Selected NSC Records Germany" (1,269 folders and case
 files, none online); Craig Chellis' three Germany files (FOIA 2021-0033-F); the London NATO summit of July 1990
 (FOIA 2003-0370-F); Zelikow's 1989 NSR files; the Irkutsk files of August 1990 (FOIA 2008-1274-F).
+
+## Third batch (2026-12-08)
+
+Same method (`ingest/build-bush-foia.py` on the finding aid, one document per folder, collected by the agent).
+Manifest `ingest/manifests/bush-foia-batch3.json`, 141 online folders, none already in the library, 16,266 scanned
+pages, every folder read by OCR (none has a text layer):
+
+- FOIA 2011-0002-F, the European and Eurasian Directorate's central chronological file, September 1989 to December
+  1990: 80 folders, 9,691 pages (the finding aid goes on to January 1993; 1991-92 left out). The earlier count of 76
+  folders was wrong: the finding aid lists 80 for these months.
+- FOIA 2011-0298-F, Robert D. Blackwill's chronological files, January to August 1989: 49 folders, 5,735 pages.
+- The Washington summit of May 30 to June 3, 1990: Rice's "Washington Summit June 1990" [1]-[4] and "Summit Ideas -
+  June 1990" [1]-[4] (FOIA 1999-0301-F; the first four are listed again in 2008-1295-F and taken once), and the
+  European and Soviet Directorate's summit briefing books (FOIA 2008-1295-F, four folders): 12 folders, 840 pages.
+  The Helsinki summit book listed in the same release was left out.
+
+How much of it concerns Germany, measured on the OCR text: in the central chron file 231 of 3,314 subject lines
+(7%) name Germany, Kohl, Genscher, Berlin, the GDR, unification or the Two Plus Four, and 13% of its pages mention
+Germany at all. The rest is the whole directorate's traffic: the Soviet Union, Poland, Hungary, Romania, Yugoslavia,
+the Baltics, visits and letters to and from every European leader, scheduling. The German share is highest in
+February 1990 (Kohl's trip to Moscow, the call from Kohl, Momper's visit, Woerner's Berlin speech) and in August and
+September 1990 (the Two Plus Four endgame). Blackwill's 1989 files: 8% of subject lines, 13% of pages. The summit
+folders: almost no subject line, 8-12% of pages. These are counts of subject lines found by a pattern in OCR text,
+a guide and not a census.
