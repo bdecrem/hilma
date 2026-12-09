@@ -445,12 +445,50 @@ async function renderReader(id, page) {
       ['SOURCE:', m.repository], ['CITATION:', m.citation],
       ['NOTES:', m.notes]].filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
     ${m.file ? `<a class="pdf" href="${BASE}/docs/${encodeURIComponent(m.id)}.pdf${page ? `#page=${page}` : ''}" target="_blank" rel="noopener">Open the PDF</a>` : ''}
-    ${d.pages.length ? d.pages.map(p => `<section class="pg" id="p${p.page}"><h2 aria-label="Page ${p.page}">- ${p.page} -</h2><div class="tx">${p.page === page ? highlight(p.text, quote) : esc(p.text)}</div></section>`).join('')
+    ${m.summary ? `<section class="summary"><h2>Summary in English</h2><p>${esc(m.summary)}</p></section>` : ''}
+    ${d.pages.length ? d.pages.map(p => `<section class="pg" id="p${p.page}" data-page="${p.page}"><div class="pg-h"><h2 aria-label="Page ${p.page}">- ${p.page} -</h2>${m.language
+      ? `<button type="button" class="link lang" aria-pressed="false">English</button>` : ''}</div><div class="tx">${p.page === page ? highlight(p.text, quote) : esc(p.text)}</div></section>`).join('')
       : '<p class="pg muted">No text for this document.</p>'}`
+  if (m.language) englishPages(m.id, d)
   if (page) {
     const target = $('#reader mark') || $(`#p${page}`)
     if (target) $('#reader').scrollTop = target.offsetTop - 24
   }
+}
+
+// a page of a document not in English can be read in English: the first time the server has it translated (and keeps
+// it), after that it comes straight back. The pages a reader switched to English stay in English on this device.
+function englishPages(id, d) {
+  const key = `sorge:en:${id}`
+  let shown
+  try { shown = new Set(JSON.parse(localStorage.getItem(key) || '[]')) } catch { shown = new Set() }
+  const remember = () => { try { shown.size ? localStorage.setItem(key, JSON.stringify([...shown])) : localStorage.removeItem(key) } catch {} }
+  const original = Object.fromEntries(d.pages.map(p => [p.page, p.text]))
+  const english = { ...d.english }
+  const show = (sec, en) => {
+    const n = +sec.dataset.page, b = $('.lang', sec), tx = $('.tx', sec)
+    tx.textContent = en ? english[n] : original[n]
+    tx.lang = en ? 'en' : ''
+    b.textContent = en ? 'Original' : 'English'
+    b.setAttribute('aria-pressed', String(en))
+    en ? shown.add(n) : shown.delete(n)
+    remember()
+  }
+  for (const sec of document.querySelectorAll('#doc .pg[data-page]')) if (shown.has(+sec.dataset.page) && english[sec.dataset.page] != null) show(sec, true)
+  $('#doc').addEventListener('click', async e => {
+    const b = e.target.closest('.lang'); if (!b || b.disabled) return
+    const sec = b.closest('.pg'), n = +sec.dataset.page
+    $('.pg-err', sec)?.remove()
+    if (b.getAttribute('aria-pressed') === 'true') return show(sec, false)
+    if (english[n] == null) {
+      b.disabled = true; b.textContent = 'Translating…'
+      try { english[n] = (await api(`/api/documents/${encodeURIComponent(id)}/pages/${n}/english`, { method: 'POST' })).text }
+      catch (err) { b.disabled = false; b.textContent = 'English'; $('.pg-h', sec).after(el('p', 'note-err pg-err', esc(err.message))); return }
+      b.disabled = false
+      if (!sec.isConnected) return
+    }
+    show(sec, true)
+  })
 }
 
 // ---------- start ----------

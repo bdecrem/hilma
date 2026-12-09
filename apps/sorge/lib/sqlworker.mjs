@@ -1,6 +1,7 @@
 // Runs one read-only operation against library.db in a child process, so a slow query never blocks the server
 // and a runaway one can be killed (a worker thread can't be stopped while SQLite is busy).
 import { DatabaseSync } from 'node:sqlite'
+import { LANG_SQL } from './language.mjs'
 
 let db
 function open(libraryDb) {
@@ -59,11 +60,21 @@ const ops = {
     const hits = db.prepare(`SELECT d.id, d.title, d.doc_date, d.doc_type, p.page,
       snippet(pages_fts, 2, '[', ']', '…', 24) AS snippet ${base} ORDER BY f.rank LIMIT ?2`).all(query, limit)
     for (const h of hits) h.snippet = h.snippet.replace(/\s+/g, ' ')
-    return { total, docs, hits }
+    // the English summaries of the documents not in English (machine-written; for finding, never for quoting)
+    const sbase = `FROM summaries_fts f JOIN summaries s ON s.rowid = f.rowid JOIN documents d ON d.id = s.document_id
+      WHERE summaries_fts MATCH ?1 AND (${where})`
+    let sumTotal = 0, summaries = []
+    try {
+      sumTotal = db.prepare(`SELECT count(*) AS n ${sbase}`).get(query).n
+      if (sumTotal) summaries = db.prepare(`SELECT d.id, d.title, d.doc_date, d.doc_type, s.language,
+        snippet(summaries_fts, 1, '[', ']', '…', 40) AS snippet ${sbase} ORDER BY f.rank LIMIT ?2`).all(query, Math.min(limit, 15))
+    } catch {}   // a condition written for pages (p.) does not apply here; the page search above stands
+    return { total, docs, hits, sumTotal, summaries }
   },
 
   document({ id, pages }) {
-    const meta = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id WHERE d.id = ?`).get(String(id))
+    const meta = db.prepare(`SELECT ${DOC_COLS}, ${LANG_SQL} AS language, s.text AS summary
+      FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id LEFT JOIN summaries s ON s.document_id = d.id WHERE d.id = ?`).get(String(id))
     if (!meta) throw new Error(`no document with id ${id}`)
     const all = db.prepare('SELECT page, text FROM pages WHERE document_id = ? ORDER BY page').all(String(id))
     const keep = pageRange(pages, Math.max(meta.pages || 0, all.at(-1)?.page || 0))
@@ -82,7 +93,8 @@ const ops = {
       args.like = `%${String(q).trim()}%`
       args.fts = ftsWords(q) || '""'
       conds.push(`(d.title LIKE :like OR d.participants LIKE :like OR d.doc_type LIKE :like OR d.citation LIKE :like OR r.name LIKE :like
-          OR d.id IN (SELECT document_id FROM pages_fts WHERE pages_fts MATCH :fts))`)
+          OR d.id IN (SELECT document_id FROM pages_fts WHERE pages_fts MATCH :fts)
+          OR d.id IN (SELECT document_id FROM summaries_fts WHERE summaries_fts MATCH :fts))`)
     }
     if (by && String(by).trim()) { args.by = String(by).trim(); conds.push(`coalesce(d.collected, 'agent') = :by`) }
     if (repo && String(repo).trim()) { args.repo = String(repo).trim(); conds.push('d.repository_id = :repo') }

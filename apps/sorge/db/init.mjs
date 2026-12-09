@@ -1,5 +1,5 @@
 // Creates the library database (library.db), fills the repositories from repositories.json and adds the
-// materials that are not online from offline-materials.json.
+// materials that are not online from offline-materials.json. Also the English summaries' table (summaries).
 // The library holds two kinds of things: documents we hold (documents + pages: metadata and, in most cases, the
 // full text) and materials not available digitally (offline_materials: things in the world we want, seen in person).
 // Both record how each item came to be here (collected: agent, jim or bart; request_note: what was asked for).
@@ -85,6 +85,29 @@ END;
 CREATE TRIGGER IF NOT EXISTS pages_au AFTER UPDATE ON pages BEGIN
   INSERT INTO pages_fts (pages_fts, rowid, document_id, page, text) VALUES ('delete', old.rowid, old.document_id, old.page, old.text);
   INSERT INTO pages_fts (rowid, document_id, page, text) VALUES (new.rowid, new.document_id, new.page, new.text);
+END;
+-- an English summary of each document not in English, written by a model (ingest/summarize.mjs), so it can be found
+-- in English; never a source of quotes
+CREATE TABLE IF NOT EXISTS summaries (
+  document_id TEXT PRIMARY KEY REFERENCES documents(id),
+  language TEXT,              -- the document's language: German, Russian, French
+  text TEXT NOT NULL,
+  model TEXT,
+  made_at TEXT
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS summaries_fts USING fts5(
+  document_id UNINDEXED, text,
+  content='summaries', content_rowid='rowid', tokenize='porter unicode61 remove_diacritics 2'
+);
+CREATE TRIGGER IF NOT EXISTS summaries_ai AFTER INSERT ON summaries BEGIN
+  INSERT INTO summaries_fts (rowid, document_id, text) VALUES (new.rowid, new.document_id, new.text);
+END;
+CREATE TRIGGER IF NOT EXISTS summaries_ad AFTER DELETE ON summaries BEGIN
+  INSERT INTO summaries_fts (summaries_fts, rowid, document_id, text) VALUES ('delete', old.rowid, old.document_id, old.text);
+END;
+CREATE TRIGGER IF NOT EXISTS summaries_au AFTER UPDATE ON summaries BEGIN
+  INSERT INTO summaries_fts (summaries_fts, rowid, document_id, text) VALUES ('delete', old.rowid, old.document_id, old.text);
+  INSERT INTO summaries_fts (rowid, document_id, text) VALUES (new.rowid, new.document_id, new.text);
 END;
 `
 

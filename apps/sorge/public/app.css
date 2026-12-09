@@ -231,7 +231,19 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 .reader .pdf { display: inline-block; margin-top: 16px; text-decoration: none }
 .reader .pdf:hover { text-decoration: underline }
 .reader .pg { margin-top: 48px }
-.reader .pg h2 { font: 400 15px/1 'Typed', ui-monospace, monospace; color: var(--grey); text-align: center; margin: 0 0 24px }
+/* the page number centered; on a page not in English, the English / Original switch at the right of the same line */
+.reader .pg-h { position: relative; margin: 0 0 24px; min-height: 24px }
+.reader .pg h2 { font: 400 15px/24px 'Typed', ui-monospace, monospace; color: var(--grey); text-align: center; margin: 0 }
+.reader .pg .lang { position: absolute; right: 0; top: 0; height: 24px; line-height: 24px; font-size: 15px; color: var(--blue) }
+.reader .pg .lang:hover { color: var(--navy); text-decoration: underline }
+.reader .pg .lang:disabled { color: var(--grey); text-decoration: none; cursor: default }
+.reader .pg-err { margin: -16px 0 16px; text-align: right; font-size: 15px }
+/* the English of a page is ours, not the typed original: set in the text face */
+.reader .pg .tx[lang=en] { font: 400 17px/1.7 'Caslon', Georgia, serif }
+/* the summary in English, above the pages: ours too, in the text face */
+.reader .summary { margin-top: 40px }
+.reader .summary h2 { font-size: 20px; margin: 0 0 8px }
+.reader .summary p { font-size: 17px; line-height: 1.65 }
 .reader .pg .tx { font: 400 15px/1.75 'Typed', ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere }
 
 /* ---------- phone: one column; the conversation list is its own view ---------- */
@@ -278,4 +290,6 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .memo { grid-template-columns: 1fr; font-size: 14px }
   .memo dd { margin-bottom: 8px }
   .reader .pg .tx { font-size: 14px }
+  .reader .pg .tx[lang=en] { font-size: 16px }
+  .reader .summary p { font-size: 16px }
 }

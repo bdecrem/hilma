@@ -7,7 +7,8 @@ import fsp from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { fileURLToPath } from 'node:url'
-import { PORT, BASE, OLD_BASES, USERS, SECRET, DOCS, LIBRARY_DB, MODEL } from './lib/config.mjs'
+import { PORT, BASE, OLD_BASES, USERS, SECRET, DOCS, LIBRARY_DB, MODEL, TRANSLATE_MODEL } from './lib/config.mjs'
+import { ask } from './lib/model.mjs'
 import { initLibrary } from './db/init.mjs'
 import * as store from './lib/store.mjs'
 import { runDb, libraryStats } from './lib/db.mjs'
@@ -104,8 +105,48 @@ route('GET', '/api/library', async (req, res, p, who, url) => send(res, 200, awa
   { q: url.searchParams.get('q') || '', by: url.searchParams.get('by') || '', repo: url.searchParams.get('repo') || '' })))
 route('GET', '/api/sources', async (req, res) => send(res, 200, await runDb('sources')))
 route('GET', '/api/documents/:id', async (req, res, p) => {
-  try { send(res, 200, await runDb('document', { id: decodeURIComponent(p.id) })) }
+  const id = decodeURIComponent(p.id)
+  let d
+  try { d = await runDb('document', { id }) }
   catch (e) { throw new HttpError(404, String(e.message).startsWith('no document') ? 'No such document.' : e.message) }
+  send(res, 200, { ...d, english: d.meta.language ? store.translations.forDocument(id) : {} })
+})
+
+// the English of one page of a document not in English: made once by the model, then kept in app.db. A second
+// request for the same page while the first is being made waits for it instead of asking the model again.
+const TRANSLATE = `You translate pages of archival documents on German unification, 1989-90, into English for two historians.
+Translate the whole page faithfully and completely: every sentence, in order, nothing summarized, left out or added. No commentary, no notes, no heading, no preamble, no markdown: only the translation.
+Keep the paragraph breaks of the page; lines broken only by the typewriter or the page layout inside a sentence may be joined. Keep headings, numbered points, speaker names, file numbers, dates, abbreviations and footnote numbers where they are. Names stay as written. Where the scan is garbled beyond reading, write [illegible]. A passage already in English stays as it is.`
+const translating = new Map()
+async function translatePage(id, page, who) {
+  const { meta, pages } = await runDb('document', { id, pages: String(page) })
+  if (!meta.language) throw new HttpError(400, 'This document is in English.')
+  const pg = pages.find(x => x.page === page)
+  if (!pg || !pg.text.trim()) throw new HttpError(404, 'No text on this page.')
+  const t0 = Date.now()
+  const text = await ask({ system: TRANSLATE, model: TRANSLATE_MODEL, timeoutMs: 5 * 60e3,
+    prompt: `A page of: ${meta.title} (${meta.doc_type || 'document'}, ${meta.doc_date || 'undated'}), in ${meta.language}. Page ${page}:\n\n${pg.text}` })
+  store.translations.save(id, page, text, TRANSLATE_MODEL, who)
+  log('translated', id, 'page', page, `${((Date.now() - t0) / 1000).toFixed(1)} s`)
+  return text
+}
+route('POST', '/api/documents/:id/pages/:page/english', async (req, res, p, who) => {
+  const id = decodeURIComponent(p.id), page = Number(p.page)
+  if (!Number.isInteger(page) || page < 1) throw new HttpError(400, 'bad page')
+  const cached = store.translations.get(id, page)
+  if (cached != null) return send(res, 200, { text: cached })
+  const key = `${id}#${page}`
+  let job = translating.get(key)
+  if (!job) {
+    job = translatePage(id, page, who).finally(() => translating.delete(key))
+    translating.set(key, job)
+  }
+  try { send(res, 200, { text: await job }) }
+  catch (e) {
+    if (e instanceof HttpError) throw e
+    log('translation failed', id, page, String(e?.message || e).slice(0, 300))
+    throw new HttpError(502, 'The translation did not come through. Try again.')
+  }
 })
 
 route('GET', '/api/chats', (req, res) => send(res, 200, store.chats.list().map(c => ({ ...c, running: isRunning(c.id) }))))

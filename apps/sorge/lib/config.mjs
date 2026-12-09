@@ -16,6 +16,7 @@ export const DOCS = path.join(DATA, 'docs')               // the PDFs, <document
 export const WORKSPACE = path.join(DATA, 'workspace')     // the Claude Code working directory (it has no file tools)
 export const MODEL = process.env.SORGE_MODEL || 'claude-opus-5-5'
 export const EFFORT = process.env.SORGE_EFFORT || 'high'
+export const TRANSLATE_MODEL = process.env.SORGE_TRANSLATE_MODEL || 'claude-sonnet-5-5'   // the English of a page in the reader
 
 // The accounts: SORGE_USERS="Bart:passcode,Jim:passcode". The name before the colon is the one shown on
 // conversations; sign-in matches it without regard to case.
