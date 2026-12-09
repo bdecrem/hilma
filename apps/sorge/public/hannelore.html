@@ -38,29 +38,41 @@ html, body { height: auto }
   .about .text > p { grid-column: 1 }
   .about h1 { font-size: 32px; margin: 32px 0 24px }
 }
+.memo p, .memo dl { font-family: 'Typed', ui-monospace, monospace; font-size: 15px; line-height: 1.6 }
+.memo dl { display: grid; grid-template-columns: 96px 1fr; gap: 0 8px; margin: 0 0 24px; padding-bottom: 16px; border-bottom: 1px solid var(--navy) }
+.memo dt, .memo dd { margin: 0 }
+.memo .head { font-family: 'Typed', ui-monospace, monospace; font-size: 15px; letter-spacing: .2em; margin: 48px 0 24px; font-weight: 700 }
+@media (max-width: 912px) { .memo .head { margin: 32px 0 16px } }
 </style>
 </head>
 <body>
-<main class="about">
+<main class="about memo">
 <a class="back" href="{{BASE}}/">Library</a>
-<h1>Hannelore Kohl</h1>
+<h1 class="head">MEMORANDUM</h1>
 <div class="cols">
 <div class="text">
-<p>Hannelore Renner was born in Berlin in 1933 and grew up in Leipzig, where her father was an engineer at the armaments maker HASAG. Her biographer Heribert Schwan found that he was a Nazi party member and a director of the firm, which worked concentration-camp prisoners.</p>
-<p>In May 1945, at twelve, she left Leipzig with her family and a handcart. On the way, Schwan wrote, Russian soldiers raped her and injured her spine. In July they reached Mutterstadt, near Ludwigshafen, and lived in a wash house.</p>
-<p>She met Helmut Kohl at a school dance in 1948, when she was fifteen. She trained as an interpreter in English and French until her father's death in 1952 ended it, worked as a clerk at BASF, and married Kohl in 1960.</p>
-<p>For sixteen years, from 1982 to 1998, she was the chancellor's wife. Der Spiegel wrote that she surprised hosts abroad with her English and French; the Guardian judged that she kept out of politics. Her own cause was people with injuries to the brain and spinal cord: the foundation she started for them in 1983 still carries her name.</p>
-<p>Of 1989 and 1990 the record holds little of her own. She stood beside her husband outside the Reichstag on the night of October 3, 1990, in the photograph here, and that November she was with Mikhail and Raisa Gorbachev at Speyer Cathedral. No statement of hers about unification has been found. Leipzig, the city she had fled at twelve, was in Germany again; Schwan said she longed for it all her life.</p>
-<p>From 1993 a reaction to an antibiotic left her with a rare sensitivity to light. She took her own life at home in Oggersheim on July 5, 2001. She was 68.</p>
-<p>This library is named after her.</p>
+<dl>
+<dt>TO:</dt><dd>Readers of this library</dd>
+<dt>FROM:</dt><dd>The library</dd>
+<dt>DATE:</dt><dd>December 8, 2026</dd>
+<dt>SUBJECT:</dt><dd>Mrs. Hannelore Kohl</dd>
+</dl>
+<p>1. Summary. The Chancellor's wife is a Leipziger by upbringing and a refugee by experience. Expect good English and French and nothing on the record about unification. Her one public cause is the injured.</p>
+<p>2. Background. Born Hannelore Renner, Berlin, 1933; raised in Leipzig. Her father was an engineer and, according to her biographer Heribert Schwan, a Nazi party member and a director of the armaments firm HASAG, which worked concentration-camp prisoners.</p>
+<p>3. In May 1945, at twelve, she left Leipzig for the west with her family and a handcart. Schwan writes that Soviet soldiers raped her on the way and injured her spine. The family reached Mutterstadt, near Ludwigshafen, in July and lived in a wash house.</p>
+<p>4. She met Helmut Kohl at a school dance in 1948, at fifteen. She trained as an interpreter in English and French until her father's death in 1952 ended it, worked as a clerk at BASF, and married Kohl in 1960.</p>
+<p>5. Public role. Chancellor's wife, 1982 to 1998. Der Spiegel reports that she surprised foreign hosts with her languages. The Guardian judged that she kept out of politics and doubted she had any influence over him. In 1983 she founded a foundation for people with brain and spinal injuries; it still carries her name.</p>
+<p>6. 1989 to 1990. The record holds little of her own. She stood at her husband's side outside the Reichstag on the night of October 3, 1990 (photograph attached), and was with Mikhail and Raisa Gorbachev at Speyer Cathedral that November. No statement of hers on unification has been located. Comment: Leipzig, the city she fled at twelve, was in Germany again. Schwan says she longed for it all her life. End comment.</p>
+<p>7. Subsequent. From 1993 a reaction to an antibiotic left her with a rare sensitivity to light. She took her own life at home in Oggersheim on July 5, 2001, aged 68.</p>
+<p>8. This library carries her name.</p>
 </div>
 <figure>
 <img src="{{BASE}}/static/hannelore-kohl.jpg" width="800" height="634" alt="Hannelore and Helmut Kohl, smiling, each with a hand raised to wave, at night.">
-<figcaption>Hannelore and Helmut Kohl greet the crowd outside the Reichstag in Berlin on the night of October 3, 1990.</figcaption>
+<figcaption>Attachment. Hannelore and Helmut Kohl greet the crowd outside the Reichstag in Berlin on the night of October 3, 1990.</figcaption>
 <p class="credit">Photograph: Peer Grimm (ADN-Zentralbild). <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-1003-010,_Berlin,_Reichstag,_Hannelore_und_Helmut_Kohl.jpg">Bundesarchiv, Bild 183-1990-1003-010 / Grimm, Peer</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 DE</a>.</p>
 </figure>
 </div>
-<p class="first"><a href="{{BASE}}/static/about.html">The library was first named Sorge, after a village in the Harz.</a></p>
+<p class="first">Written in 2026 in the form of a briefing memorandum; every fact in it is sourced.</p>
 </main>
 </body>
 </html>
