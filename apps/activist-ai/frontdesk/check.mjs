@@ -1915,13 +1915,13 @@ await check('AI in pages Ola builds: a page asks ola/ai and shows the model’s 
     await until(async () => (await fetch(`${O3}/api/health`)).ok, 30_000, 'the second front desk answering')
     await page.goto(`${O3}/api/open?w=${FA}&path=aitry/index.html`)
     await page.waitForURL(`http://${HOST}/aitry/index.html`, { timeout: 30_000 })
+    // Too long: refused before the model and not counted, in the visitor's words.
+    const long = await page.evaluate(async () => { const r = await fetch('ola/ai', { method: 'POST', body: JSON.stringify({ prompt: 'x'.repeat(13000) }) }); return [r.status, (await r.json()).message] })
+    assert(long[0] === 413 && /too long/.test(long[1]), `too long: ${long}`)
     const got = []
     for (let i = 0; i < 4; i++) got.push(await press(page))
     assert(got.slice(0, 3).every((t) => /^ANSWER \S/.test(t)), `own address: ${got.join(' | ')}`)
     assert(got[3] === 'ERROR This page has reached today’s limit of AI answers. Try again tomorrow.', `over the cap: ${got[3]}`)
-    // Too long: refused before the model, in the visitor's words.
-    const long = await page.evaluate(async () => { const r = await fetch('ola/ai', { method: 'POST', body: JSON.stringify({ prompt: 'x'.repeat(13000) }) }); return [r.status, (await r.json()).message] })
-    assert(long[0] === 413 && /too long/.test(long[1]), `too long: ${long}`)
     // The app server's caller is in the gateway's tokens file beside the workspaces'.
     assert(/(^|,)pages:[0-9a-f]{48}(,|\n|$)/.test(readFileSync(path.join(env.OLA_HOME, 'gateway-tokens'), 'utf8')), 'no pages caller in the tokens file')
     return `preview answered; own address: 3 answers, the 4th "${got[3].slice(6, 40)}…"; 13,000 characters refused`
