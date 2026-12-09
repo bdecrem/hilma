@@ -1577,6 +1577,7 @@ export function makeFrontDesk(cfg = config()) {
   //   POST /api/device/w/<project>/api/hosted/run  one request on the hosted model or a picked choice
   //   GET /api/device/w/<project>/api/site/preview  the files a publish yes would put online (owner only)
   //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
+  //   POST /api/device/w/<project>/api/page-ai      a page's ola/ai/ call from the apps' page view (pageai.mjs)
   //   POST /api/device/w/<project>/api/files?name=  one file added, as the website's Upload
   //   POST|GET|PUT|DELETE /api/device/w/<project>/api/uploads[/<id>[/finish]]  a big file in pieces
   //   DELETE /api/device/w/<project>/api/files/<f>  a file deleted
@@ -1636,6 +1637,16 @@ export function makeFrontDesk(cfg = config()) {
       if (!appdomain || !ws || kindOf(rel) !== 'page' || !workspaces.validRel(rel) || rel.split('/').some((x) => x.startsWith('.'))) return json(res, 404, NOT_FOUND)
       if (ws.status !== 'active') return json(res, 423, CLOSED)
       return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
+    }
+    // AI in a page Ola built, opened in the Mac or iPhone app's own page view (Bart, Dec 9: a feature
+    // goes on all three apps): the page's POST to ola/ai/, passed on by the app as the signed-in
+    // device for a project the person is in. The same call, caps and queue as the preview's (pageai.mjs):
+    // counted for the project, the visitor's address is the device's.
+    if (m && rest === '/api/page-ai') {
+      const ws = membership(dev.personId, m[1])
+      if (!ws) return json(res, 404, NOT_FOUND)
+      if (ws.status !== 'active') return json(res, 423, CLOSED)
+      return pageAi.handle(req, res, { key: ws.slug, address: clientOf(req) })
     }
     if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark && !made && !publishing && !projectSettings)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
