@@ -172,6 +172,14 @@ written from now on: replies to Bart, commit messages, tickets, new docs and com
 `frontdesk/`, the launchd job `cx.ola.frontdesk` and other identifiers keep their names (not
 renamed); older docs that still say "front desk" mean the app server.
 
+## Ola: a feature goes on all three apps (2026-12-09)
+
+Bart: "from now on, when i ask for a feature it should always go on all 3 apps if that's logical, unless
+i request otherwise". A feature asked for in Ola is built on the website, the Mac app and the iPhone app
+in the same piece of work, and is done only when all three have it: the website live, the Mac app installed
+on this iMac (`apple/tools/build.sh mac`, then `install-mac`, only when Ola is not open), the iPhone build
+on TestFlight. Skip an app only when the feature makes no sense there, and say which one in the report.
+
 ## What is this
 
 Hilma is a clean Next.js project — the new home for new things. Replaces the bloated vibeceo8/web codebase. Cherry-pick from vibeceo8 as needed, don't migrate.
