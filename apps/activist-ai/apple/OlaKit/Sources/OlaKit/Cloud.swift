@@ -101,6 +101,39 @@ public enum OlaCloud {
     return j["ok"].bool == true
   }
 
+  /// Turns a project's computer on: the yes to the dot by its name (Bart, Dec 9), as the website's
+  /// wake. A start can take a while; the app server says "waking" and this asks again each second,
+  /// for up to two minutes. Owners and members only: a reader hears the server's own sentence.
+  public static func turnOn(_ s: AccountSession, project: String, api: AccountAPI = AccountAPI()) async -> Result<Void, CloudProblem> {
+    let fallback = "Ola\u{2019}s computer could not start your project just now. Nothing was changed. Try again in a minute."
+    for _ in 0..<120 {
+      var r = URLRequest(url: api.url("/api/device/projects/wake"))
+      r.httpMethod = "POST"
+      r.timeoutInterval = 60
+      r.setValue("Bearer \(s.token)", forHTTPHeaderField: "Authorization")
+      r.setValue("application/json", forHTTPHeaderField: "Content-Type")
+      r.httpBody = JSON.object(["slug": .string(project)]).data
+      let watch = NoCredentials()
+      guard let (d, res) = try? await api.session.data(for: r, delegate: watch), let h = res as? HTTPURLResponse else {
+        return .failure(CloudProblem(watch.refusal != nil ? signedOutWords : "Ola didn\u{2019}t answer. Try again in a moment."))
+      }
+      switch wakeAnswer(d, status: h.statusCode, fallback: fallback) {
+      case .on: return .success(())
+      case .waking: try? await Task.sleep(nanoseconds: 1_000_000_000)
+      case .refused(let words): return .failure(CloudProblem(words))
+      }
+    }
+    return .failure(CloudProblem(fallback))
+  }
+
+  enum WakeAnswer: Equatable { case on, waking, refused(String) }
+  /// One answer of the wake: on, still waking (ask again), or no in the server's words.
+  static func wakeAnswer(_ d: Data, status: Int, fallback: String) -> WakeAnswer {
+    if (200..<300).contains(status) { return .on }
+    if status == 503, JSON.parse(d)?["error"].string == "waking" { return .waking }
+    return .refused(problem(d, status: status, fallback: fallback))
+  }
+
   /// "+": a new project, made at once with no name; its first request names it (the website's rule,
   /// Dec 7). Admins only: the server says no to anyone else.
   public static func newProject(_ s: AccountSession, api: AccountAPI = AccountAPI()) async -> Result<CloudProject, CloudProblem> {

@@ -106,6 +106,12 @@ test('Rename and Delete: the owner only; a reader is told so in the website’s 
   assert.equal(nameOf('elsewhere-cd34'), 'Made-up elsewhere')
   // Turn off: a reader may not either.
   assert.equal((await asMac('omar', '/api/device/projects/off', { slug: 'tenants-ab12' })).json.error, 'read_only')
+  // Turn on (the dot's yes, Dec 9): a reader may not, a stranger hears 404, and it is a POST.
+  const on = await asMac('omar', '/api/device/projects/wake', { slug: 'tenants-ab12' })
+  assert.equal(on.status, 403)
+  assert.equal(on.json.message, 'You can read this project, but not turn its computer on. Ask its owner.')
+  assert.equal((await asMac('nell', '/api/device/projects/wake', { slug: 'elsewhere-cd34' })).status, 404)
+  assert.equal((await asMac('nell', '/api/device/projects/wake', { slug: '../x' })).status, 404)
 })
 
 test('Rename by its owner from the Mac, then from the website: the same rule, the same answer', async () => {

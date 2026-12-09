@@ -1567,6 +1567,57 @@ extension View {
   }
 }
 
+/// Left of a cloud project's name in its conversation: a filled orange dot while its computer is on,
+/// a hollow ring while it is off, the same size in both (Bart, Dec 9: "just show either an ORANGE dot
+/// (virtual machine is up) or a light stroke hollow dot (virtual machine is off), and the user can tap
+/// or click on that to flip that state (throw a modal to avoid fat-finger mistakes)"). `ask` puts up
+/// the confirmation (the projects' dialogs hold it); a reader's dot does nothing.
+struct PowerDot: View {
+  var on: Bool
+  var working: Bool
+  var mayChange: Bool
+  /// A yes is on its way to the server: the dot stays as it was, fainter, until the server says.
+  var busy: Bool = false
+  var size: CGFloat = 8
+  var ask: () -> Void
+
+  var body: some View {
+    Group {
+      if mayChange {
+        Button(action: ask) { face }
+          .buttonStyle(.plain)
+          .disabled(busy)
+      } else {
+        face
+      }
+    }
+    .accessibilityElement(children: .ignore)
+    .accessibilityLabel(on ? "Computer on" : "Computer off")
+    .accessibilityAddTraits(mayChange ? .isButton : [])
+  }
+
+  private var face: some View {
+    Group {
+      if on { OnDot(working: working, size: size) } else { Circle().strokeBorder(Ola.ink3, lineWidth: 1.25).frame(width: size, height: size) }
+    }
+    .opacity(busy ? 0.4 : 1)
+    .frame(width: 24, height: 24)
+    .contentShape(Rectangle())
+  }
+}
+
+/// The dot was clicked: the project and which way it would go.
+struct PowerAsk: Equatable {
+  var slug: String
+  var turnOn: Bool
+}
+
+/// What the dot asks before it changes anything: the words, the same on the Mac and the iPhone.
+enum PowerWords {
+  static func title(turningOn: Bool) -> String { turningOn ? "Turn on this project\u{2019}s computer?" : "Turn off this project\u{2019}s computer?" }
+  static func yes(turningOn: Bool) -> String { turningOn ? "Turn On" : "Turn Off" }
+}
+
 /// The orange dot of a project whose computer is on, as on the website (Rail.tsx, `on-dot` in
 /// app.css). While Ola is working there it pulses gently, so a glance at the list says where work
 /// is going on; it holds still under Reduce Motion.

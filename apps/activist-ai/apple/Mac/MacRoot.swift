@@ -118,18 +118,14 @@ struct MacRoot: View {
     .navigationTitle(title)
     .navigationSubtitle(subtitle)
     .toolbar {
-      // The orange dot left of the project's name while its computer is on, as on the website.
-      if let slug = store.config?.cloudProject, let on = whereOla?.cloudOn[slug] {
-        ToolbarItem(placement: .navigation) {
-          OnDot(working: on, size: 8)
-        }
-        .plainToolbarItem()
-      }
-      // "…" for the open project, as on the website's row: Turn off, Rename, Delete.
+      // Left of the project's name: the orange dot while its computer is on, a hollow ring while it
+      // is off; a click asks, then turns it the other way (Bart, Dec 9). Rename and Delete are on the
+      // project's row in the sidebar.
       if let w = whereOla, let slug = store.config?.cloudProject, let p = w.cloudProjects.first(where: { $0.slug == slug }) {
         ToolbarItem(placement: .navigation) {
-          Menu { ProjectMenu(whereOla: w, project: p) } label: { Image(systemName: "ellipsis") }
-            .menuIndicator(.hidden).accessibilityLabel("More")
+          PowerDot(on: w.cloudOn[slug] != nil, working: w.cloudOn[slug] == true, mayChange: p.role != "viewer", busy: w.powerBusy == slug) {
+            w.powerAsk = PowerAsk(slug: slug, turnOn: w.cloudOn[slug] == nil)
+          }
         }
         .plainToolbarItem()
       }
@@ -375,8 +371,7 @@ struct Sidebar: View {
 }
 
 /// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and the
-/// person is not a reader; Rename and Delete for its owner only. The row's context menu and the
-/// toolbar's "…" show the same.
+/// person is not a reader; Rename and Delete for its owner only. The row's context menu.
 struct ProjectMenu: View {
   var whereOla: WhereOlaWorks
   var project: CloudProject
@@ -417,6 +412,12 @@ private struct ProjectDialogs: ViewModifier {
         Button("Keep it", role: .cancel) {}
       } message: {
         Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(PowerWords.title(turningOn: whereOla?.powerAsk?.turnOn ?? false), isPresented: Binding(get: { whereOla?.powerAsk != nil }, set: { if !$0 { whereOla?.powerAsk = nil } })) {
+        Button(PowerWords.yes(turningOn: whereOla?.powerAsk?.turnOn ?? false)) {
+          if let w = whereOla, let a = w.powerAsk { Task { await w.flipPower(a) } }
+        }
+        Button("Cancel", role: .cancel) {}
       }
       .alert(whereOla?.projectProblem ?? "", isPresented: Binding(get: { whereOla?.projectProblem != nil }, set: { if !$0 { whereOla?.projectProblem = nil } })) {
         Button("OK", role: .cancel) {}

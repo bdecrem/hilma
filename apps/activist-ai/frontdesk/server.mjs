@@ -705,6 +705,22 @@ export function makeFrontDesk(cfg = config()) {
       return said(502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
     }
   }
+  // The dot by a project's name in the apps (Bart, Dec 9: "the user can tap or click on that to flip
+  // that state (throw a modal to avoid fat-finger mistakes)"): its computer turned on after that yes,
+  // as the website's POST /api/project/wake does. Owners and members; a reader may not. Looking still
+  // never turns it on (Dec 8); this explicit yes does. A start that takes longer than wakeWaitMs is
+  // "waking", 503 with retry-after, and the app asks again.
+  async function turnOnProject(sess, body) {
+    const w = membership(sess.personId, body?.slug)
+    if (!w || w.status !== 'active') return said(404, NOT_FOUND)
+    if (w.role !== 'owner' && w.role !== 'member') return said(403, { error: 'read_only', message: 'You can read this project, but not turn its computer on. Ask its owner.' })
+    const waking = workspaces.ensureRunning(w.slug)
+    waking.catch(() => {})
+    const done = await Promise.race([waking.then(() => true, (e) => e), new Promise((r) => setTimeout(() => r(false), cfg.wakeWaitMs))])
+    if (done === false) return said(503, { error: 'waking', message: 'Waking your project…' }, { 'retry-after': '1' })
+    if (done !== true) return { refused: done }
+    return said(200, { ok: true })
+  }
   // OLA-597, Rename and Delete: a new name, or the project deleted for good. Its owner only.
   async function changeProject(sess, what, body) {
     const w = membership(sess.personId, body?.slug)
@@ -1588,6 +1604,7 @@ export function makeFrontDesk(cfg = config()) {
   //   GET /api/device/projects/on                  which of them have their computer on, as /api/projects/on
   //   POST /api/device/projects                    a new project, as POST /api/projects (admins)
   //   POST /api/device/projects/off|rename|delete  as /api/projects/off|rename|delete
+  //   POST /api/device/projects/wake               its computer on, as /api/project/wake (the dot's yes)
   //   ANY /api/device/w/<project>/oc/<opencode>    the web's one list of opencode routes (proxy.mjs)
   //   GET /api/device/w/<project>/oc/api/info      answered here: the pass and the membership work
   //   GET /api/device/w/<project>/api/files[/<f>]  the file list and a download
@@ -1622,6 +1639,11 @@ export function makeFrontDesk(cfg = config()) {
     const person = { personId: dev.personId, handle: dev.person.handle, name: dev.person.name, isAdmin: dev.person.admin }
     const column = { '/api/device/projects/off': turnOffProject, '/api/device/projects/rename': (s, b) => changeProject(s, 'rename', b), '/api/device/projects/delete': (s, b) => changeProject(s, 'delete', b) }
     if (column[p]) return req.method === 'POST' ? send(res, await column[p](person, await readJson(req, 16 * 1024))) : json(res, 405, { error: 'method' })
+    if (p === '/api/device/projects/wake') {
+      if (req.method !== 'POST') return json(res, 405, { error: 'method' })
+      const r = await turnOnProject(person, await readJson(req, 16 * 1024))
+      return r.refused ? startRefused(res, r.refused) : send(res, r)
+    }
     if (p === '/api/device/projects' && req.method === 'POST') return send(res, await newProject(person, await readJson(req, 16 * 1024)))
     if (p === '/api/device/projects') return req.method === 'GET' ? json(res, 200, { projects: projectsOf(dev.personId) }) : json(res, 405, { error: 'method' })
     const m = /^\/api\/device\/w\/([^/]{1,40})(\/.*)$/.exec(p)
@@ -1780,7 +1802,7 @@ export function makeFrontDesk(cfg = config()) {
     // What this release serves (only past the door with a device's pass): the Mac app compares skills.
     if (p === '/api/device/version' && req.method === 'GET') return json(res, 200, release)
     // A signed-in device (the Mac app, the command line): its pass, no cookie, no Origin (devices.mjs).
-    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p === '/api/device/projects/off' || p === '/api/device/projects/rename' || p === '/api/device/projects/delete' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
+    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p === '/api/device/projects/off' || p === '/api/device/projects/wake' || p === '/api/device/projects/rename' || p === '/api/device/projects/delete' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
     if (devices.enabled && (p === '/api/device/sites' || p.startsWith('/api/device/sites/'))) return deviceSites(req, res, p)
     if (devices.isDeviceRoute(p)) return devices.handle(req, res, p)
     const writes = req.method !== 'GET' && req.method !== 'HEAD'

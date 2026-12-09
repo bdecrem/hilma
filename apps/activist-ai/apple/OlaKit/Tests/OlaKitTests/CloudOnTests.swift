@@ -28,4 +28,12 @@ final class CloudOnTests: XCTestCase {
     XCTAssertFalse(OlaStore.readOnly(config: OlaCloud.config(token: "made-up", project: "unknown-ef56"), roles: roles))
     XCTAssertFalse(OlaStore.readOnly(config: nil, roles: roles))
   }
+
+  /// The dot's "Turn On" (Dec 9): on, waking (asked again), or no in the server's words.
+  func testReadsTheWakesAnswer() {
+    XCTAssertEqual(OlaCloud.wakeAnswer(Data(#"{"ok":true}"#.utf8), status: 200, fallback: "f"), .on)
+    XCTAssertEqual(OlaCloud.wakeAnswer(Data(#"{"error":"waking","message":"Waking your project…"}"#.utf8), status: 503, fallback: "f"), .waking)
+    XCTAssertEqual(OlaCloud.wakeAnswer(Data(#"{"error":"machine_busy","message":"Ola’s computer is running as many projects as it can just now. Try again in a few minutes."}"#.utf8), status: 503, fallback: "f"), .refused("Ola\u{2019}s computer is running as many projects as it can just now. Try again in a few minutes."))
+    XCTAssertEqual(OlaCloud.wakeAnswer(Data(#"{"error":"read_only","message":"You can read this project, but not turn its computer on. Ask its owner."}"#.utf8), status: 403, fallback: "f"), .refused("You can read this project, but not turn its computer on. Ask its owner."))
+  }
 }

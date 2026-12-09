@@ -240,6 +240,16 @@ enum DebugHooks {
     // -OlaNewSession: the New Session chooser on screen (a screenshot).
     // -OlaProjects: made-up cloud projects in the home list (a fixture has no server to list them).
     if a.contains("-OlaProjects") { PhoneWhereState.shared.fixtureProjects() }
+    // -OlaPowerOn <project>: that project's computer on (the dot filled); -OlaPowerAsk: the dot's
+    // question up after two seconds, as a tap on it puts it up (screenshots, Dec 9).
+    if let i = a.firstIndex(of: "-OlaPowerOn"), i + 1 < a.count { PhoneWhereState.shared.fixtureOn(a[i + 1]) }
+    if a.contains("-OlaPowerAsk") {
+      Task {
+        try? await Task.sleep(nanoseconds: 2_000_000_000)
+        let slug = store.config?.cloudProject ?? "pagoda"
+        PhoneWhereState.shared.powerAsk = PowerAsk(slug: slug, turnOn: PhoneWhereState.shared.cloudOn[slug] == nil)
+      }
+    }
     if let i = a.firstIndex(of: "-OlaSwitchAfter"), i + 2 < a.count, let s = Double(a[i + 1]), let m = PhoneMode(rawValue: a[i + 2]) {
       Task {
         try? await Task.sleep(nanoseconds: UInt64(s * 1_000_000_000))
@@ -297,12 +307,18 @@ struct ConversationScreen: View {
     .toolbarBackground(Ola.paper, for: .navigationBar)
     .toolbarBackground(.visible, for: .navigationBar)
     .toolbar {
-      // The orange dot only while Ola works in the project (build 54: nothing at rest).
+      // A cloud project: left of its name the orange dot while its computer is on, a hollow ring
+      // while it is off; a tap asks, then turns it the other way (Bart, Dec 9). A Mac session keeps
+      // only the dot while Ola works in it.
       ToolbarItem(placement: .principal) {
-        HStack(spacing: Space.s) {
-          if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] == true || !store.running.isEmpty {
-            OnDot(working: true, size: 8)
-          } else if store.config?.cloudProject == nil, let id = store.selectedID, store.running.contains(id) {
+        HStack(spacing: Space.xs) {
+          if let slug = store.config?.cloudProject {
+            let place = PhoneWhereState.shared
+            PowerDot(on: place.cloudOn[slug] != nil, working: place.cloudOn[slug] == true || !store.running.isEmpty,
+                     mayChange: !store.readOnly, busy: place.powerBusy == slug) {
+              place.powerAsk = PowerAsk(slug: slug, turnOn: place.cloudOn[slug] == nil)
+            }
+          } else if let id = store.selectedID, store.running.contains(id) {
             OnDot(working: true, size: 8)
           }
           Text(title).font(.headline).foregroundStyle(Ola.ink).lineLimit(1)

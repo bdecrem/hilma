@@ -86,6 +86,20 @@ enum Snapshot {
         write(Sidebar(store: one, whereOla: w).frame(width: 260).defaultAppStorage(suite), size: CGSize(width: 260, height: 420), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-sidebar-\(mode).png"), titled: false)
       }
     }
+    // The dot left of a cloud project's name (Bart, Dec 9): on and off, light and dark, in the real
+    // window's toolbar as the window server draws it (the question is the system's alert).
+    if only == nil || only == "power" {
+      for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
+        for (state, on, ask) in [("on", ["pagoda": false], nil), ("off", [:], nil)] as [(String, [String: Bool], PowerAsk?)] {
+          let one = OlaStore(fixture: Fixture.named("one-conversation"))
+          one.previewAs(.cloud, project: "pagoda")
+          let w = WhereOlaWorks(store: one)
+          w.previewProjects([CloudProject(slug: "pagoda", name: "Pagoda", role: "owner", changedAt: Date())])
+          w.previewPower(on: on, ask: ask)
+          writeLive(MacRoot(store: one, whereOla: w), size: CGSize(width: 1100, height: 700), appearance: appearance, to: dir.appendingPathComponent("mac-power-\(state)-\(mode).png"))
+        }
+      }
+    }
     // Made by Ola, Publish and the project's Settings (Dec 8, as the website): made-up things, one
     // page published, the owner's publish sheet, and the cloud project's settings in Models and Project.
     if only == nil || "mac-made".contains(only!) || only == "made" {

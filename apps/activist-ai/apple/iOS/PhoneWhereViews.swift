@@ -108,9 +108,31 @@ final class PhoneWhereState {
 
   /// Asks which projects are on (every few seconds while the app is in front). Changes nothing else.
   func refreshOn() async {
-    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
+    if fixture { return } // a fixture's dots stay as it set them
+    guard PhoneWhere.signedIn, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
     let on = await OlaCloud.on(s)
     if on != cloudOn { cloudOn = on }
+  }
+
+  /// The dot by the open project's name was clicked: which project, and which way (the projects'
+  /// dialogs ask "Turn on/off this project's computer?" while this is set).
+  var powerAsk: PowerAsk?
+  /// A yes to the dot is on its way: the project's address.
+  private(set) var powerBusy: String?
+
+  /// The dot's yes (Bart, Dec 9): the computer turned on or off, then the dots read again. A refusal
+  /// is shown in the app server's words.
+  func flipPower(_ ask: PowerAsk) async {
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { return }
+    powerBusy = ask.slug
+    defer { powerBusy = nil }
+    if ask.turnOn {
+      if case .failure(let e) = await OlaCloud.turnOn(s, project: ask.slug) { projectProblem = e.text }
+      await refreshOn()
+    } else {
+      if await OlaCloud.turnOff(s, project: ask.slug) { cloudOn[ask.slug] = nil } else { projectProblem = "Ola\u{2019}s computer could not turn this project off just now. Try again in a moment." }
+      await refreshOn()
+    }
   }
 
   /// "Turn off" on a project: its computer stops, and the dot goes out.
@@ -142,6 +164,8 @@ final class PhoneWhereState {
     cloudOn = ["rent": true]
     mayMakeProjects = true
   }
+  /// Screenshots (`-OlaPowerOn`): one project's computer on.
+  func fixtureOn(_ slug: String) { cloudOn[slug] = false }
   #endif
   /// The person may make projects (an admin, as the website's "+" shows only to them).
   private(set) var mayMakeProjects = false
@@ -266,8 +290,7 @@ final class PhoneWhereState {
 extension PhoneMode: Identifiable { public var id: String { rawValue } }
 
 /// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and
-/// the person is not a reader; Rename and Delete for its owner only. The list's row and the
-/// conversation's "…" show the same.
+/// the person is not a reader; Rename and Delete for its owner only, on the list's row.
 struct PhoneProjectMenu: View {
   var project: CloudProject
   @Bindable private var place = PhoneWhereState.shared
@@ -311,6 +334,12 @@ private struct PhoneProjectDialogs: ViewModifier {
         Button("Keep it", role: .cancel) {}
       } message: {
         Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(PowerWords.title(turningOn: place.powerAsk?.turnOn ?? false), isPresented: Binding(get: { place.powerAsk != nil }, set: { if !$0 { place.powerAsk = nil } })) {
+        Button(PowerWords.yes(turningOn: place.powerAsk?.turnOn ?? false)) {
+          if let a = place.powerAsk { Task { await place.flipPower(a) } }
+        }
+        Button("Cancel", role: .cancel) {}
       }
       .alert(place.projectProblem ?? "", isPresented: Binding(get: { place.projectProblem != nil }, set: { if !$0 { place.projectProblem = nil } })) {
         Button("OK", role: .cancel) {}

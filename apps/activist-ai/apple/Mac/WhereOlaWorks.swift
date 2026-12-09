@@ -79,6 +79,27 @@ final class WhereOlaWorks {
     if on != cloudOn { cloudOn = on }
   }
 
+  /// The dot by the open project's name was clicked: which project, and which way (the projects'
+  /// dialogs ask "Turn on/off this project's computer?" while this is set).
+  var powerAsk: PowerAsk?
+  /// A yes to the dot is on its way: the project's address.
+  private(set) var powerBusy: String?
+
+  /// The dot's yes (Bart, Dec 9): the computer turned on or off, then the dots read again. A refusal
+  /// is shown in the app server's words.
+  func flipPower(_ ask: PowerAsk) async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { return }
+    powerBusy = ask.slug
+    defer { powerBusy = nil }
+    if ask.turnOn {
+      if case .failure(let e) = await OlaCloud.turnOn(s, project: ask.slug) { projectProblem = e.text }
+      await refreshOn()
+    } else {
+      if await OlaCloud.turnOff(s, project: ask.slug) { cloudOn[ask.slug] = nil } else { projectProblem = "Ola\u{2019}s computer could not turn this project off just now. Try again in a moment." }
+      await refreshOn()
+    }
+  }
+
   /// "Turn off" on a project: its computer stops, and the dot goes out.
   func turnOff(_ slug: String) async {
     guard account?.signedIn == true, let s = AccountKeeper.session else { return }
@@ -176,6 +197,12 @@ final class WhereOlaWorks {
     if let p = list.first { accountCloud = OlaCloud.config(token: "made-up", project: p.slug) }
   }
 
+  /// Screenshots only: which projects' computers are on, and the dot's question up.
+  func previewPower(on: [String: Bool], ask: PowerAsk? = nil) {
+    cloudOn = on
+    powerAsk = ask
+  }
+
   /// Settings' project picker: the cloud shows that project's sessions from now on.
   func chooseProject(_ slug: String) {
     guard let s = AccountKeeper.session, cloudProjects.contains(where: { $0.slug == slug }) else { return }
@@ -245,8 +272,16 @@ final class WhereOlaWorks {
   }
 
   /// New Session's choice: the runtime remembered as the next default, then a new session there.
+  /// In the cloud a new session is a new project, made at once with no name asked, as the sidebar's
+  /// "+" does (Bart, Dec 9: "when i click on New Session in the macOS app, then Cloud, then Start, it
+  /// should start a New Project, Right? but instead it just sends me to the most recent project").
+  /// Someone who may not make projects sees the app server's sentence.
   func startSession(in r: Runtime) {
     RuntimeChoice.remember(r, LocalSettings.defaults)
+    if r == .cloud {
+      Task { await newProject() }
+      return
+    }
     show(r)
   }
 

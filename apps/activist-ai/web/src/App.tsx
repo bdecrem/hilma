@@ -17,7 +17,7 @@ import { DataView, FileTableView } from './components/DataView.tsx'
 import { JobsView } from './components/JobsView.tsx'
 import { ActivityView } from './components/ActivityView.tsx'
 import { QualityView } from './components/Compare.tsx'
-import { openRail, PowerPill, Rail, type OnEntry, type RailProps } from './components/Rail.tsx'
+import { openRail, PowerDot, Rail, type OnEntry, type RailProps } from './components/Rail.tsx'
 
 type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity' | 'made' | 'view'
 const routeOf = (hash: string): Route => (hash.startsWith('#/made') ? 'made' : hash.startsWith('#/view') ? 'view' : hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
@@ -57,7 +57,7 @@ export const remoteOfferSentence = (r: RemoteModel) =>
 export const remoteNote = (r: RemoteModel) =>
   `This project is running on ${remoteWords(r)}, because Ola’s computer was full when it opened. Your files are on Ola’s computer. It goes back to Ola’s own model the next time it opens with a place free.`
 
-export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: RailProps; on: () => OnEntry | undefined; onTurnOff: () => Promise<void> }) {
+export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: RailProps; on: () => OnEntry | undefined; onKnown: () => boolean; onTurnOff: () => Promise<void>; refreshOn: () => Promise<unknown> }) {
   const canRun = () => props.role !== 'viewer'
   const [route, setRoute] = createSignal<Route>(routeOf(location.hash))
   const [jobId, setJobId] = createSignal<string | null>(jobOf(location.hash))
@@ -467,7 +467,18 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   })
   // On again: the things and files as they are now.
   createEffect(onChange(() => ola.state.off, (off, was) => was === true && !off && void refetch(), { defer: true }))
-  const Power = () => <PowerPill on={props.on()} off={ola.state.off} waking={ola.state.waking} canTurnOff={canRun()} onTurnOff={turnOff} onTurnOn={() => ola.wakeUp()} />
+  // The dot's yes to "Turn on": as a first request does (wakeUp), then the list reads again so the
+  // column's dot follows.
+  const turnOn = async () => {
+    if (ola.state.off) await ola.wakeUp()
+    else await desk.wake()
+    await props.refreshOn()
+  }
+  const Power = () => (
+    <Show when={props.onKnown()}>
+      <PowerDot on={!!props.on()} working={!!props.on()?.working} mayChange={canRun()} onTurnOff={turnOff} onTurnOn={turnOn} />
+    </Show>
+  )
 
   // OLA-603: under the full machine's sentence, the choice: the hosted model now, or wait. "Wait"
   // only puts the offer away; the page was waiting all along and opens the project by itself.

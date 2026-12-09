@@ -2,7 +2,7 @@
 // else; it took over everything the "Your projects" page did, so that page is gone: which projects
 // have their computer on (an orange dot that breathes), "…" on a row for Turn off, Rename and
 // Delete, and "+" for a new project (admins; made at once, named by its first request). The same column sits beside every signed-in page.
-// Also here: the "On" pill a project page shows by its name, which turns that project off.
+// Also here: the dot a project page shows left of its name, which turns its computer off or on.
 import { createEffect, createSignal, For, onCleanup, Show } from 'solid-js'
 import { desk, DeskError, projectsApi } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
@@ -245,13 +245,67 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
 }
 
 /**
- * By the project's name: an orange dot while its computer is on, nothing while it is off (Bart, Dec 7:
- * the pill with "On" and a popup that explained it was "TERRIBLE UI"). Turn off is on the project's row.
+ * Left of the project's name: a filled orange dot while its computer is on, a hollow one while it is
+ * off (Bart, Dec 9: "just show either an ORANGE dot (virtual machine is up) or a light stroke hollow
+ * dot (virtual machine is off), and the user can tap or click on that to flip that state (throw a
+ * modal to avoid fat-finger mistakes)"). A reader sees the dot and it does nothing. Rename and Delete
+ * stay on the project's row in the column.
  */
-export function PowerPill(props: { on?: OnEntry; off: boolean; waking: boolean; canTurnOff?: boolean; onTurnOff?: () => Promise<void>; onTurnOn?: () => Promise<void> }) {
+export function PowerDot(props: { on: boolean; working: boolean; mayChange: boolean; onTurnOff: () => Promise<void>; onTurnOn: () => Promise<void> }) {
+  const [asking, setAsking] = createSignal(false)
+  const [busy, setBusy] = createSignal(false)
+  const [problem, setProblem] = createSignal<Problem | null>(null)
+  // What the dialog asks is fixed when it opens, so it does not change under the person's finger.
+  const [turning, setTurning] = createSignal<'on' | 'off'>('off')
+  let dialog: HTMLDialogElement | undefined
+  createEffect(() => {
+    if (!dialog) return
+    if (asking() && !dialog.open) dialog.showModal()
+    else if (!asking() && dialog.open) dialog.close()
+  })
+  const ask = () => {
+    setTurning(props.on ? 'off' : 'on')
+    setProblem(null)
+    setAsking(true)
+  }
+  const yes = async () => {
+    if (busy()) return
+    setBusy(true)
+    setProblem(null)
+    try {
+      await (turning() === 'off' ? props.onTurnOff() : props.onTurnOn())
+      setAsking(false)
+    } catch (e) {
+      setProblem(problemOf(e, turning() === 'off' ? 'Ola’s computer could not turn this project off just now. Try again in a moment.' : 'Ola’s computer could not start your project just now. Nothing was changed. Try again in a minute.'))
+    } finally {
+      setBusy(false)
+    }
+  }
+  const label = () => (props.on ? 'Computer on' : 'Computer off')
+  const dot = () => <span class="power-dot" classList={{ on: props.on, working: props.on && props.working }} aria-hidden="true" />
   return (
-    <Show when={props.on && !props.off && !props.waking}>
-      <span class="on-dot head-dot" classList={{ working: !!props.on?.working }} role="img" aria-label="On" />
-    </Show>
+    <>
+      <Show when={props.mayChange} fallback={<span class="power-button still" role="img" aria-label={label()}>{dot()}</span>}>
+        <button type="button" class="power-button" aria-label={label()} aria-haspopup="dialog" onClick={ask}>
+          {dot()}
+        </button>
+      </Show>
+      <dialog ref={dialog} class="sheet confirm power-sheet" aria-labelledby="power-title" onClose={() => !busy() && setAsking(false)} onCancel={(e) => busy() && e.preventDefault()}>
+        <div class="sheet-inner">
+          <h2 id="power-title" class="sheet-title">
+            {turning() === 'off' ? 'Turn off this project’s computer?' : 'Turn on this project’s computer?'}
+          </h2>
+          <Show when={problem()}>{(p) => <p class="sheet-lede" role="alert">{p().text}</p>}</Show>
+          <div class="sheet-actions">
+            <button type="button" class="primary-button" disabled={busy()} onClick={() => void yes()}>
+              {busy() ? (turning() === 'off' ? 'Turning off…' : 'Turning on…') : turning() === 'off' ? 'Turn Off' : 'Turn On'}
+            </button>
+            <button type="button" class="ghost-button on-paper" disabled={busy()} onClick={() => setAsking(false)}>
+              Cancel
+            </button>
+          </div>
+        </div>
+      </dialog>
+    </>
   )
 }

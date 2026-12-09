@@ -191,10 +191,49 @@
   padding: 0 var(--s3);
 }
 
-/* ---- The orange dot by the project's name while its computer is on */
-.head-dot {
+/* ---- The dot left of the project's name: filled orange while its computer is on, a hollow ring
+   while it is off. The same 9 px in both states; the button around it is the size of a finger. */
+.power-button {
   flex: none;
-  margin: 0;
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: 0 -6px 0 -9px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+.power-button.still {
+  cursor: default;
+}
+button.power-button:hover {
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+}
+.power-dot {
+  box-sizing: border-box;
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink-3);
+  background: transparent;
+}
+.power-dot.on {
+  border-color: var(--vermilion);
+  background: var(--vermilion);
+  animation: on-dot 2.4s ease-in-out infinite;
+}
+.power-dot.on.working {
+  animation-duration: 0.9s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .power-dot.on {
+    animation: none;
+  }
 }
 .crumbs {
   align-items: center;

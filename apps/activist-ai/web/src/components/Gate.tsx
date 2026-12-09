@@ -160,7 +160,7 @@ export function Gate() {
       </Match>
       <Match when={me() && current()}>
         <Notices notices={me()!.notices} />
-        <App me={me()!} role={current()!.role} onSignOut={signOut} rail={rail} on={() => on.latest?.on.find((x) => x.slug === current()?.slug)} onTurnOff={() => turnOff(current()!.slug)} />
+        <App me={me()!} role={current()!.role} onSignOut={signOut} rail={rail} on={() => on.latest?.on.find((x) => x.slug === current()?.slug)} onKnown={() => !!on.latest} onTurnOff={() => turnOff(current()!.slug)} refreshOn={async () => void (await askOn())} />
       </Match>
       <Match when={me()}>
         <Notices notices={me()!.notices} />
