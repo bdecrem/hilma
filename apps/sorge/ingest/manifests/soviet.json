@@ -13,7 +13,8 @@
     "file_pages": "579-583",
     "citation": "Обсуждение германского вопроса на узком совещании у Горбачева. V Politbyuro TsK KPSS... Po zapisyam Anatoliya Chernyaeva, Vadima Medvedeva, Georgiya Shakhnazarova (1985-1991), 2nd ed. (Moscow: Gorbachev-Fond, 2008), pp. 579–583. https://www.gorby.ru/userfiles/politburo_1_800.pdf",
     "notes": "In Russian. Chernyaev's notes, as published by the Gorbachev Foundation. The meeting where the Soviet line on unification turned: Chernyaev proposes the \"4+2\" format, Gorbachev backs it, Kryuchkov says the SED's days are numbered.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "gorby-pb-1990-02-13",
@@ -29,7 +30,8 @@
     "file_pages": "592-594",
     "citation": "Заседание Политбюро ЦК КПСС, 13 февраля 1990 года. V Politbyuro TsK KPSS... Po zapisyam Anatoliya Chernyaeva, Vadima Medvedeva, Georgiya Shakhnazarova (1985-1991), 2nd ed. (Moscow: Gorbachev-Fond, 2008), pp. 592–594. https://www.gorby.ru/userfiles/politburo_1_800.pdf",
     "notes": "In Russian. Chernyaev's notes, as published by the Gorbachev Foundation. Gorbachev's own account of the 10 February talks with Kohl, three days later. The pages include other business of the session.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "gorby-pb-1990-11-10",
@@ -45,7 +47,8 @@
     "file_pages": "655-657",
     "citation": "Заседание Политбюро ЦК КПСС после возвращения из Бонна, 10 ноября 1990 года. V Politbyuro TsK KPSS... Po zapisyam Anatoliya Chernyaeva, Vadima Medvedeva, Georgiya Shakhnazarova (1985-1991), 2nd ed. (Moscow: Gorbachev-Fond, 2008), pp. 655–657. https://www.gorby.ru/userfiles/politburo_1_800.pdf",
     "notes": "In Russian. Chernyaev's notes, as published by the Gorbachev Foundation. What followed the treaty signing in Bonn: German food aid and Teltschik's mission. The pages include other business of the session.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "gorby-galkin-chernyaev-2006-preface",
@@ -59,7 +62,8 @@
     "format": "pdf",
     "citation": "A. A. Galkin and A. S. Chernyaev, preface to Mikhail Gorbachev i germanskii vopros. Sbornik dokumentov 1986-1991 (Moscow: Ves' Mir, 2006), dated 2 March 2006. https://www.gorby.ru/userfiles/predislovie_k_russkomu_izdaniyu.pdf",
     "notes": "In Russian. The editors' preface to the Soviet document volume on Germany, which is in print only: what the volume holds (records of conversations, Chernyaev's notebooks of meetings on Germany, staff memos) and where the originals are.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "nsa-chernyaev-diary-1989",
@@ -101,7 +105,8 @@
     "format": "pdf",
     "citation": "Запись основного содержания беседы М.С. Горбачева с членами Политбюро ЦК СЕПГ. Russian original as published by the National Security Archive, \"Объединение Германии\" (German reunification) page, https://nsarchive.gwu.edu/russian-pages/german-reunification ; file https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.10.07%20-Meeting%20between%20Gorbachev%20and%20SED%20CC%20Politburo%20%28ru%29.pdf",
     "notes": "In Russian. A Soviet record. The GDR's fortieth anniversary, eleven days before Honecker fell.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "nsa-ru-1989-10-11-gorbachev-kohl",
@@ -115,7 +120,8 @@
     "format": "pdf",
     "citation": "Из телефонного разговора М.С. Горбачева с Федеральным Канцлером ФРГ Г. Колем. Russian original as published by the National Security Archive, \"Объединение Германии\" (German reunification) page, https://nsarchive.gwu.edu/russian-pages/german-reunification ; file https://nsarchive.gwu.edu/rus/text_files/GermanReunification/1989.10.11%20-Gorbachev%20and%20Kohl.pdf",
     "notes": "In Russian. A Soviet record. Kohl and Gorbachev on the GDR a week before Honecker's fall.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "nsa-ru-1989-11-21-gorbachev-mulroney",
@@ -129,7 +135,8 @@
     "format": "pdf",
     "citation": "Запись беседы М.С. Горбачева с Премьер Министром Канады Б. Малруни. Russian original as published by the National Security Archive, \"Объединение Германии\" (German reunification) page, https://nsarchive.gwu.edu/russian-pages/german-reunification ; file https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.11.21%20-Gorbachev%20and%20Mulroney.pdf",
     "notes": "In Russian. A Soviet record. Gorbachev on the German question two weeks after the Wall opened, ahead of Malta.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   },
   {
     "id": "nsa-ru-1989-12-06-gorbachev-mitterrand",
@@ -143,6 +150,7 @@
     "format": "pdf",
     "citation": "Запись беседы М.С. Горбачева с Президентом Франции Ф. Миттераном (Киев). Russian original as published by the National Security Archive, \"Объединение Германии\" (German reunification) page, https://nsarchive.gwu.edu/russian-pages/german-reunification ; file https://nsarchive.gwu.edu/sites/default/files/documents/r0bhvx-cg25r/1989.12.06%20-Gorbachev%20and%20Mitterand.pdf",
     "notes": "In Russian. A Soviet record. Days after Kohl's Ten Points: Gorbachev calls Germany a sore point and tells Mitterrand how bluntly he warned Genscher. Excerpts.",
-    "collected": "agent"
+    "collected": "agent",
+    "ocr_lang": "rus"
   }
 ]

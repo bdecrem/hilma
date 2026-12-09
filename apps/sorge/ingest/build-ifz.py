@@ -156,7 +156,7 @@ def main():
             out.append(dict(
                 id=f"ifz-{key}-{d['n']:03d}", repository_id='ifz-editions', title=f'{title} ({label})', doc_type=dtype,
                 doc_date=d['date'], participants='', source_url=f"{B['url']}#page={d['page']}", file_url=B['url'], format='pdf',
-                file_key=f'ifz-{key}', file_pages=f"{d['page']}-{d['end']}",
+                file_key=f'ifz-{key}', file_pages=f"{d['page']}-{d['end']}", ocr_lang='deu',
                 citation=f"{title}. {B['cite']}, {'Dok.' if key != 'diplomatie2011' else 'Nr.'} {d['n']}, PDF pages {d['page']}-{d['end']}. {B['landing']}",
                 notes=('In German. A record of the West German Foreign Office or of the GDR foreign ministry (MfAA), as published in the edition, with its editors\' notes.'
                        if key == 'einheit2015' else 'In German. A West German record as published in the edition, with its editors\' notes.')

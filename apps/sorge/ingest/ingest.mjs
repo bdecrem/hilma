@@ -5,7 +5,7 @@
 // Data folder: $SORGE_DATA, default ~/sorge. Runs on the Mac mini (it has pdftotext, pdftoppm and tesseract).
 //
 // A manifest is a JSON array, one entry per document:
-//   { id, repository_id, title, doc_type, doc_date, participants, source_url, file_url, format, citation, notes,
+//   { id, repository_id, title, doc_type, doc_date, participants, source_url, file_url, format, citation, notes, ocr_lang,
 //     collected, request_note }
 // file_url is the file that is downloaded (defaults to source_url); format is "pdf" (default) or "html".
 // For "html", the entry may give `selector_start` / `selector_end`: text markers between which the transcript lies.
@@ -59,21 +59,24 @@ async function download(url, dest) {
 }
 
 // a page's own text is usable when it has a fair number of real words
-const words = t => (t.match(/[A-Za-zÀ-ž]{3,}/g) || []).length
+const words = t => (t.match(/\p{L}{3,}/gu) || []).length   // any script: Latin, Cyrillic...
 const tidy = t => t.replace(/\f/g, '').replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').trim()
 
-// OCR of one page: render at 300 dpi, tesseract it
-async function ocrPage(file, p) {
+// OCR of one page: render at 300 dpi, tesseract it. A language other than English (an entry's `ocr_lang`, e.g. "deu",
+// "rus", "deu+eng") is read with the models in <data>/tessdata/ (tessdata_fast files, eng included).
+const TESSDATA = path.join(DATA, 'tessdata')
+async function ocrPage(file, p, lang = 'eng') {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sorge-ocr-'))
   try {
     await runAsync('pdftoppm', ['-r', '300', '-gray', '-f', String(p), '-l', String(p), '-png', file, path.join(tmp, 'p')])
     const img = fs.readdirSync(tmp).find(f => f.endsWith('.png'))
-    return tidy(await runAsync('tesseract', [path.join(tmp, img), '-', '--psm', '6']))
+    const langArgs = lang === 'eng' ? [] : ['--tessdata-dir', TESSDATA, '-l', lang]
+    return tidy(await runAsync('tesseract', [path.join(tmp, img), '-', '--psm', '6', ...langArgs]))
   } finally { fs.rmSync(tmp, { recursive: true, force: true }) }
 }
 
 // pages without a usable text layer are read by OCR, OCR_JOBS at a time (default 4)
-async function pdfPages(file) {
+async function pdfPages(file, lang) {
   const info = run('pdfinfo', [file]).toString()
   const n = Number(info.match(/^Pages:\s+(\d+)/m)?.[1] || 0)
   const pages = [], ocred = [], need = []
@@ -86,7 +89,7 @@ async function pdfPages(file) {
   await Promise.all(Array.from({ length: Math.min(jobs, need.length) }, async () => {
     while (next < need.length) {
       const p = need[next++]
-      const o = await ocrPage(file, p)
+      const o = await ocrPage(file, p, lang)
       if (words(o) > words(pages[p - 1])) { pages[p - 1] = o; ocred.push(p) }
     }
   }))
@@ -157,7 +160,7 @@ try {
           if (!fs.existsSync(cut)) run('qpdf', ['--empty', '--pages', cached, `${a}-${b || a}`, '--', cut])
           cached = cut
         }
-        const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : await pdfPages(cached)
+        const { pages, ocred } = fmt === 'html' ? htmlPages(cached, e) : await pdfPages(cached, e.ocr_lang)
         if (!pages.some(p => words(p) > 0)) throw new Error('no text on any page')
         let file = null
         if (fmt === 'pdf') { fs.copyFileSync(cached, path.join(DOCS, `${e.id}.pdf`)); file = `${e.id}.pdf` }
