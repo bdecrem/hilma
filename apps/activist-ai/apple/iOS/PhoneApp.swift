@@ -14,6 +14,12 @@ struct OlaPhoneApp: App {
 
   init() {
     OlaFont.register()
+    // Build 54 gives the phone one deliberate dark (near black). A dark style picked before it starts
+    // again from that, once; Settings, Appearance, Dark style still offers the others.
+    if !UserDefaults.standard.bool(forKey: "ola.phone.dark54") {
+      UserDefaults.standard.set(true, forKey: "ola.phone.dark54")
+      DarkStyle.standard.apply()
+    }
     #if DEBUG
     KitShots.runIfAsked()
     #endif
@@ -52,6 +58,8 @@ struct OlaPhoneApp: App {
         if args[i + 1] == "one-conversation" { front.previewAs(.cloud, project: "pagoda") }
         _peer = State(initialValue: OlaStore(config: nil))
       }
+      // What Ola made, for the Files sheet's second view.
+      front.previewMade(MadeFixture.list, site: MadeFixture.site, settings: MadeFixture.settings)
       _store = State(initialValue: front)
     } else {
       // The runtime on screen: its Mac (the pairing), or the Ola machine (the sign-in). The other
@@ -186,7 +194,7 @@ struct PhoneRoot: View {
 ///   -OlaAsk "<request>"          once connected, a new session with that request
 ///   -OlaSwitchAfter <s> <mode>   after s seconds, the Settings switch to mac or machine
 ///   -OlaPermissions lots|ask     once connected, "Lots of permissions" for the runtime on screen
-///   -OlaNewSession               the New Session chooser, open
+///   -OlaProjects                 made-up cloud projects in the list (with -OlaFixture)
 ///   -OlaOpenProject <name>       once listed, that cloud project open (a tap on its row)
 ///   -OlaFiles <s> files|made     s seconds after a conversation opens, its Files sheet on that view
 @MainActor
@@ -215,7 +223,8 @@ enum DebugHooks {
       }
     }
     // -OlaNewSession: the New Session chooser on screen (a screenshot).
-    if a.contains("-OlaNewSession") { PhoneWhereState.shared.chooserShown = true }
+    // -OlaProjects: made-up cloud projects in the home list (a fixture has no server to list them).
+    if a.contains("-OlaProjects") { PhoneWhereState.shared.fixtureProjects() }
     if let i = a.firstIndex(of: "-OlaSwitchAfter"), i + 2 < a.count, let s = Double(a[i + 1]), let m = PhoneMode(rawValue: a[i + 2]) {
       Task {
         try? await Task.sleep(nanoseconds: UInt64(s * 1_000_000_000))
@@ -225,158 +234,6 @@ enum DebugHooks {
   }
 }
 #endif
-
-// MARK: sessions, in the room
-
-struct SessionsScreen: View {
-  @Bindable var store: OlaStore
-  var open: (String) -> Void
-  @State private var renaming: SessionInfo?
-  @State private var newTitle = ""
-  @State private var deleting: SessionInfo?
-  @State private var reconnectShown = false
-  @State private var notificationsShown = false
-  @Environment(\.colorScheme) private var scheme
-
-  var body: some View {
-    List {
-      Section {
-        ForEach(store.sessions) { s in
-          Button { open(s.id) } label: {
-            PhoneSessionRow(session: s, running: store.running.contains(s.id), unseen: store.unseen.contains(s.id), needsYou: store.needsYou(s.id), waiting: store.waitingWords(s.id))
-          }
-          .listRowBackground(Ola.room)
-          .listRowSeparatorTint(Ola.roomRule)
-          .swipeActions {
-            if store.runtime != .cloud { Button("Delete") { deleting = s }.tint(Ola.vermilion) }
-            Button("Rename") { newTitle = s.title; renaming = s }.tint(Ola.roomRaised)
-          }
-          .contextMenu {
-            Button("Rename", systemImage: "pencil") { newTitle = s.title; renaming = s }
-            if store.runtime != .cloud { Button("Delete", systemImage: "trash", role: .destructive) { deleting = s } }
-          }
-        }
-      } header: {
-        PhoneMachineHeader(store: store)
-      }
-      if store.sessions.isEmpty, store.connection == .open {
-        Text("No sessions yet. Start one with the pencil above.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.dim).listRowBackground(Ola.room)
-      }
-    }
-    .listStyle(.plain)
-    .scrollContentBackground(.hidden)
-    .background(Ola.room)
-    .refreshable { await store.refresh() }
-    .navigationTitle("Ola")
-    .navigationBarTitleDisplayMode(.inline)
-    // The bar is the frame's tone in each mode, so the system draws its title in the right ink.
-    .toolbarBackground(UIScheme.room(scheme), for: .navigationBar)
-    .toolbarBackground(.visible, for: .navigationBar)
-    .toolbar {
-      ToolbarItem(placement: .principal) {
-        HStack(spacing: 8) {
-          Image("Mark").resizable().frame(width: 24, height: 24).clipShape(RoundedRectangle(cornerRadius: 6))
-          Text("Ola").font(OlaFont.sans(20, .display)).foregroundStyle(Ola.onRoom)
-        }
-      }
-      ToolbarItem(placement: .topBarLeading) {
-        Menu {
-          Button("Notifications", systemImage: "bell") { notificationsShown = true }
-          Button("Pair again", systemImage: "qrcode") { reconnectShown = true }
-          Button("Forget this Mac", systemImage: "xmark.circle", role: .destructive) { store.forget() }
-        } label: { Image(systemName: "ellipsis.circle") }
-      }
-      ToolbarItem(placement: .topBarTrailing) {
-        Button { store.newSession(); open("") } label: { Image(systemName: "square.and.pencil") }.accessibilityLabel("New session")
-      }
-    }
-    .alert("Rename session", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
-      TextField("Name", text: $newTitle)
-      Button("Rename") { if let s = renaming { Task { await store.rename(s.id, to: newTitle) } } }
-      Button("Cancel", role: .cancel) {}
-    }
-    .confirmationDialog("Delete \u{201C}\(deleting?.title ?? "")\u{201D}?", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
-      Button("Delete Session", role: .destructive) { if let s = deleting { Task { await store.delete(s.id) } } }
-    } message: {
-      Text("It is deleted on the machine, for the Mac too. Files Ola made stay in the folder.")
-    }
-    .sheet(isPresented: $notificationsShown) { NotificationSettingsSheet().presentationDetents([.medium]) }
-    .sheet(isPresented: Binding(get: { reconnectShown || store.connection == .refused }, set: { reconnectShown = $0 })) {
-      PairScreen(store: store) { reconnectShown = false }
-    }
-  }
-}
-
-struct PhoneMachineHeader: View {
-  var store: OlaStore
-  var body: some View {
-    HStack(spacing: 10) {
-      DeskMarkSmall(lit: store.connection == .open, working: !store.running.isEmpty)
-      VStack(alignment: .leading, spacing: 1) {
-        Text(status).font(OlaFont.sans(Metrics.meta + 0.5, .semibold)).foregroundStyle(Ola.onRoom)
-        Text(store.config?.url.host() ?? "").font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.dim)
-      }
-      Spacer()
-      if case .lost = store.connection { Button("Try now") { store.reconnect() }.font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.lamp) }
-    }
-    .textCase(nil)
-    .padding(.vertical, 8)
-  }
-  var status: String {
-    switch store.connection {
-    case .open: store.running.isEmpty ? "The machine is idle" : store.running.count == 1 ? "Working on 1 session" : "Working on \(store.running.count) sessions"
-    case .connecting: "Connecting"
-    case .lost: "The machine is not answering"
-    case .refused: "The password was refused"
-    case .notSetUp: "Not connected"
-    }
-  }
-}
-
-struct DeskMarkSmall: View {
-  var lit: Bool
-  var working: Bool
-  var body: some View {
-    ZStack(alignment: .bottomLeading) {
-      RoundedRectangle(cornerRadius: 3).fill(Ola.paper).frame(width: 30, height: 21)
-      HStack(spacing: 3) {
-        Circle().fill(lit ? Ola.leaf : Ola.ink3).frame(width: 4, height: 4)
-        Circle().fill(working ? Ola.lamp : Ola.rule).frame(width: 4, height: 4)
-      }
-      .padding(5)
-    }
-  }
-}
-
-struct PhoneSessionRow: View {
-  var session: SessionInfo
-  var running: Bool
-  var unseen: Bool
-  var needsYou: Bool
-  /// "Needs your yes" or "Waits for your answer" (OLA-321).
-  var waiting: String? = nil
-  var body: some View {
-    HStack(alignment: .center, spacing: 12) {
-      Hopping(running: running) { hopping in
-        ZStack {
-          if needsYou { Circle().fill(Ola.vermilion).frame(width: 9, height: 9) }
-          else if hopping { ListHop(label: nil) }
-          else if unseen { Circle().fill(Ola.vermilion).frame(width: 8, height: 8) }
-        }
-      }
-      .frame(width: 12)
-      VStack(alignment: .leading, spacing: 3) {
-        Text(session.title).font(OlaFont.sans(Metrics.ui + 1, unseen || needsYou ? .semibold : .medium)).foregroundStyle(Ola.onRoom).lineLimit(2)
-        Text(needsYou ? waiting ?? "Needs your yes" : running ? "Working" : shortTime(session.updated))
-          .font(OlaFont.sans(Metrics.meta, needsYou ? .semibold : .regular)).foregroundStyle(needsYou ? Ola.vermilion : running ? Ola.lamp : Ola.dim)
-      }
-      Spacer()
-      Image(systemName: "chevron.right").font(.system(size: 12, weight: .semibold)).foregroundStyle(Ola.dim.opacity(0.7))
-    }
-    .padding(.vertical, 6)
-    .contentShape(Rectangle())
-  }
-}
 
 // MARK: the conversation, on paper
 
@@ -413,7 +270,7 @@ struct ConversationScreen: View {
   var body: some View {
     VStack(spacing: 0) {
       ConnectionBar(store: store)
-      ConversationPane(store: store, draft: $draft, columnWidth: 640, sidePadding: 18)
+      ConversationPane(store: store, draft: $draft, columnWidth: 640, sidePadding: Space.l)
         .environment(\.cloudLots, cloudLots)
         .environment(\.addFiles, store.mayChangeFiles ? AddFiles(files: { importing = true }, photos: { choosingPhotos = true }) : nil)
     }
@@ -425,25 +282,34 @@ struct ConversationScreen: View {
     .toolbarBackground(Ola.paper, for: .navigationBar)
     .toolbarBackground(.visible, for: .navigationBar)
     .toolbar {
-      // The orange dot left of the project's name while its computer is on, as on the website.
+      // The orange dot only while Ola works in the project (build 54: nothing at rest).
       ToolbarItem(placement: .principal) {
-        HStack(spacing: 7) {
-          if let slug = store.config?.cloudProject, let on = PhoneWhereState.shared.cloudOn[slug] {
-            OnDot(working: on, size: 8)
+        HStack(spacing: Space.s) {
+          if let slug = store.config?.cloudProject, PhoneWhereState.shared.cloudOn[slug] == true || !store.running.isEmpty {
+            OnDot(working: true, size: 8)
+          } else if store.config?.cloudProject == nil, let id = store.selectedID, store.running.contains(id) {
+            OnDot(working: true, size: 8)
           }
-          Text(title).font(.headline).lineLimit(1)
+          Text(title).font(.headline).foregroundStyle(Ola.ink).lineLimit(1)
         }
       }
-      ToolbarItem(placement: .topBarTrailing) {
-        Button { filesShown = true } label: { Image(systemName: "folder") }.tint(Ola.blue).accessibilityLabel("Files")
+      PlainBarItem {
+        Button { filesShown = true } label: { Image(systemName: "folder").foregroundStyle(Ola.ink) }.accessibilityLabel("Files")
       }
       // "…" for the project, as on the website's row: Turn off, Rename, Delete (each when it applies).
       if let p = project, (PhoneWhereState.shared.cloudOn[p.slug] != nil && p.role != "viewer") || p.role == "owner" {
-        ToolbarItem(placement: .topBarTrailing) {
-          Menu { PhoneProjectMenu(project: p) } label: { Image(systemName: "ellipsis") }
-            .tint(Ola.blue).accessibilityLabel("More")
+        PlainBarItem {
+          Menu { PhoneProjectMenu(project: p) } label: { Image(systemName: "ellipsis").foregroundStyle(Ola.ink) }.accessibilityLabel("More")
         }
       }
+    }
+    // Words typed in the home screen's box: sent once this conversation can take them.
+    .task {
+      guard let text = PhoneSend.shared.take() else { return }
+      try? await Task.sleep(nanoseconds: 400_000_000)
+      for _ in 0..<120 where store.connection != .open { try? await Task.sleep(nanoseconds: 500_000_000) }
+      guard store.connection == .open else { draft = text; return }
+      await store.send(text)
     }
     .onAppear {
       #if DEBUG
@@ -498,85 +364,107 @@ struct PhoneFiles: View {
 
   var body: some View {
     NavigationStack {
-      List {
-        if cloud, folder.isEmpty {
-          Picker("", selection: $tab) {
+      list(folder: "")
+        .navigationDestination(for: FileEntry.self) { f in list(folder: f.path) }
+    }
+    // A system sheet: half height first, pulled up for the rest (build 54).
+    .presentationDetents([.medium, .large])
+    .presentationDragIndicator(.visible)
+    .presentationBackground(Ola.paper)
+    .tint(Ola.action)
+    // Delete, with the website's words: the path, what it means, and Keep it.
+    .confirmationDialog(CloudFiles.deleteTitle(deleting?.path ?? ""), isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+      if let f = deleting {
+        Button(CloudFiles.deleteButton(f.path), role: .destructive) { Task { await store.deleteFile(f.path) } }
+        Button(CloudFiles.keep, role: .cancel) {}
+      }
+    } message: {
+      Text(CloudFiles.deleteNotice)
+    }
+    .phoneAddFiles(store, files: $importing, photos: $choosingPhotos) {}
+    .replaceFileAlert(store)
+    .quickLookPreview($preview)
+    .sheet(item: Binding(get: { page.map { PagePath(path: $0) } }, set: { page = $0?.path })) { p in
+      NavigationStack { PageView(store: store, path: p.path).ignoresSafeArea(edges: .bottom).navigationTitle((p.path as NSString).lastPathComponent).navigationBarTitleDisplayMode(.inline) }
+    }
+    .sheet(item: Binding(get: { publishing.map { PagePath(path: $0) } }, set: { publishing = $0?.path })) { p in
+      PublishSheet(store: store, page: p.path) { publishing = nil }
+    }
+  }
+
+  /// One folder's list; the top one carries the Files | Made by Ola switch in the bar when the
+  /// project is in the cloud. A folder opens as a pushed list with the system back button.
+  func list(folder: String) -> some View {
+    let made = cloud && folder.isEmpty && tab == .made
+    return List {
+      if made {
+        PhoneMadeRows(store: store, open: openThing, publish: { publishing = $0 })
+      } else {
+        files(folder)
+      }
+    }
+    .listStyle(.plain)
+    .listSectionSeparator(.hidden)
+    .scrollContentBackground(.hidden)
+    .background(Ola.paper)
+    .navigationTitle(made ? MadeWords.tab : folder.isEmpty ? "Files" : FileEntry(path: folder, isDirectory: true).name)
+    .navigationBarTitleDisplayMode(.inline)
+    .toolbar {
+      if cloud, folder.isEmpty {
+        ToolbarItem(placement: .principal) {
+          Picker("Show", selection: $tab) {
             Text("Files").tag(Tab.files)
             Text(MadeWords.tab).tag(Tab.made)
           }
-          .pickerStyle(.segmented).labelsHidden()
-          .listRowBackground(Color.clear).listRowInsets(EdgeInsets())
-        }
-        if showsMade {
-          PhoneMadeRows(store: store, open: openThing, publish: { publishing = $0 })
-        } else {
-          files
+          .pickerStyle(.segmented)
+          .fixedSize()
         }
       }
-      .scrollContentBackground(.hidden)
-      .background(Ola.paper)
-      .navigationTitle(showsMade ? MadeWords.tab : folder.isEmpty ? "Files" : folder)
-      .navigationBarTitleDisplayMode(.inline)
-      .toolbar {
-        if !folder.isEmpty, !showsMade {
-          ToolbarItem(placement: .topBarLeading) {
-            Button("Up") { folder = (folder.dropLast() as Substring).split(separator: "/").dropLast().joined(separator: "/").appending(folder.split(separator: "/").count > 1 ? "/" : "") }
-          }
+      if store.mayChangeFiles, !made {
+        PlainBarItem(placement: .topBarTrailing) {
+          Menu {
+            Button("Files", systemImage: "folder") { importing = true }
+            Button("Photos", systemImage: "photo") { choosingPhotos = true }
+          } label: { Image(systemName: "plus").foregroundStyle(Ola.ink) }
+          .accessibilityLabel("Add files")
+          .disabled(store.uploading != nil)
         }
-        if store.mayChangeFiles, !showsMade {
-          ToolbarItem(placement: .topBarTrailing) {
-            Menu {
-              Button("Files", systemImage: "folder") { importing = true }
-              Button("Photos", systemImage: "photo") { choosingPhotos = true }
-            } label: { Text("Add files") }
-            .disabled(store.uploading != nil)
-          }
-        }
-      }
-      // Delete, with the website's words: the path, what it means, and Keep it.
-      .confirmationDialog(CloudFiles.deleteTitle(deleting?.path ?? ""), isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
-        if let f = deleting {
-          Button(CloudFiles.deleteButton(f.path), role: .destructive) { Task { await store.deleteFile(f.path) } }
-          Button(CloudFiles.keep, role: .cancel) {}
-        }
-      } message: {
-        Text(CloudFiles.deleteNotice)
-      }
-      .phoneAddFiles(store, files: $importing, photos: $choosingPhotos) {}
-      .replaceFileAlert(store)
-      .task { await store.loadFiles(folder) }
-      // What Ola made is read when it is shown (a look: it never turns the computer on).
-      .task(id: showsMade) { if showsMade { await store.loadMade() } }
-      .refreshable { if showsMade { await store.loadMade() } else { await store.loadFiles(folder) } }
-      .quickLookPreview($preview)
-      .sheet(item: Binding(get: { page.map { PagePath(path: $0) } }, set: { page = $0?.path })) { p in
-        NavigationStack { PageView(store: store, path: p.path).ignoresSafeArea(edges: .bottom).navigationTitle((p.path as NSString).lastPathComponent).navigationBarTitleDisplayMode(.inline) }
-      }
-      .sheet(item: Binding(get: { publishing.map { PagePath(path: $0) } }, set: { publishing = $0?.path })) { p in
-        PublishSheet(store: store, page: p.path) { publishing = nil }
       }
     }
-    .tint(Ola.blue)
+    .task { if !made { await store.loadFiles(folder) } }
+    // What Ola made is read when it is shown (a look: it never turns the computer on).
+    .task(id: made) { if made { await store.loadMade() } }
+    .refreshable { if made { await store.loadMade() } else { await store.loadFiles(folder) } }
   }
 
-  @ViewBuilder var files: some View {
-    if FilesActivity.shown(store) {
+  @ViewBuilder func files(_ folder: String) -> some View {
+    if folder.isEmpty, FilesActivity.shown(store) {
       FilesActivity(store: store).listRowBackground(Ola.paper)
     }
     if store.files[folder]?.isEmpty == true, !FilesActivity.shown(store) {
-      Text(folder.isEmpty ? "No files yet." : "This folder is empty.").foregroundStyle(Ola.ink3).listRowBackground(Ola.paper)
+      Text(folder.isEmpty ? "No files yet." : "This folder is empty.").font(PhoneType.body).foregroundStyle(Ola.ink3)
+        .listRowBackground(Ola.paper).listRowSeparator(.hidden)
+    } else if store.files[folder] == nil {
+      ProgressView().frame(maxWidth: .infinity).listRowBackground(Ola.paper).listRowSeparator(.hidden)
     }
     ForEach(store.files[folder] ?? []) { f in
-      Button {
-        if f.isDirectory { folder = f.path; Task { await store.loadFiles(f.path) } }
-        else if f.name.hasSuffix(".html") { PhoneOpen.page(f.path, store: store) { page = $0 } }
-        else { open(f) }
-      } label: {
-        Label(f.name, systemImage: f.isDirectory ? "folder" : "doc").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+      Group {
+        if f.isDirectory {
+          NavigationLink(value: f) { PhoneFileRow(name: f.name, symbol: "folder.fill", folder: true) }
+        } else {
+          Button {
+            if f.name.hasSuffix(".html") { PhoneOpen.page(f.path, store: store) { page = $0 } } else { open(f) }
+          } label: { PhoneFileRow(name: f.name, symbol: PhoneFileRow.symbol(f.name), folder: false) }
+        }
       }
       .listRowBackground(Ola.paper)
+      .listRowSeparatorTint(Ola.rule)
+      .listRowSeparator(f.id == store.files[folder]?.first?.id ? .hidden : .automatic, edges: .top)
       .swipeActions {
-        if store.mayChangeFiles, !f.isDirectory { Button("Delete") { deleting = f }.tint(Ola.vermilion) }
+        if store.mayChangeFiles, !f.isDirectory { Button("Delete", role: .destructive) { deleting = f } }
+      }
+      .contextMenu {
+        if store.mayChangeFiles, !f.isDirectory { Button("Delete", systemImage: "trash", role: .destructive) { deleting = f } }
       }
     }
   }
@@ -610,46 +498,39 @@ struct PhoneMadeRows: View {
   var body: some View {
     if let m = store.made {
       ForEach(m.groups) { g in
-        Section { ForEach(g.things) { t in row(t) } } header: { Text("\(g.title)  \(g.things.count)") }
+        Section { ForEach(g.things) { t in row(t) } } header: { PhoneHeader(text: g.title) }
       }
-      if m.things.isEmpty { Text(MadeWords.nothing).foregroundStyle(Ola.ink3).listRowBackground(Ola.paper) }
+      if m.things.isEmpty { Text(MadeWords.nothing).font(PhoneType.body).foregroundStyle(Ola.ink3).listRowBackground(Ola.paper).listRowSeparator(.hidden) }
       if !m.sources.isEmpty {
-        Section { ForEach(m.sources) { t in row(t) } } header: { Text("\(MadeWords.sources)  \(m.sources.count)") }
+        Section { ForEach(m.sources) { t in row(t) } } header: { PhoneHeader(text: MadeWords.sources) }
       }
       if !m.links.isEmpty {
         Section {
           ForEach(m.links) { l in
             Button { openURL(l.url) } label: {
-              VStack(alignment: .leading, spacing: 2) {
-                Text(l.label).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
-                Text(MadeWords.shortAddress(l.url)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
-                if let n = l.note { Text(n).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3) }
-              }
+              PhoneFileRow(name: l.label, symbol: "link", folder: false, detail: [MadeWords.shortAddress(l.url), l.note].compactMap { $0 }.joined(separator: " · "))
             }
             .listRowBackground(Ola.paper)
+            .listRowSeparatorTint(Ola.rule)
           }
-        } header: { Text("\(MadeWords.elsewhere)  \(m.links.count)") }
+        } header: { PhoneHeader(text: MadeWords.elsewhere) }
       }
     } else if let p = store.madeProblem {
-      Text(p).foregroundStyle(Ola.vermilionText).listRowBackground(Ola.paper)
+      Text(p).font(PhoneType.body).foregroundStyle(Ola.vermilionText).listRowBackground(Ola.paper).listRowSeparator(.hidden)
     } else {
-      ProgressView().frame(maxWidth: .infinity).listRowBackground(Color.clear)
+      ProgressView().frame(maxWidth: .infinity).listRowBackground(Color.clear).listRowSeparator(.hidden)
     }
   }
 
   func row(_ t: MadeThing) -> some View {
     let address = store.site?.address(of: t.file, copies: t.copies)
     return Button { if let f = t.file { open(f) } } label: {
-      Label {
-        VStack(alignment: .leading, spacing: 2) {
-          Text(t.title).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
-          Text(madeLine(t, site: store.site)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(2)
-        }
-      } icon: { Image(systemName: MadeIcons.of(t.kind)) }
+      PhoneFileRow(name: t.title, symbol: MadeIcons.of(t.kind), folder: false, detail: madeLine(t, site: store.site))
     }
     .listRowBackground(Ola.paper)
+    .listRowSeparatorTint(Ola.rule)
     .swipeActions {
-      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? MadeWords.publish : MadeWords.published) { publish(f) }.tint(Ola.blue) }
+      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? MadeWords.publish : MadeWords.published) { publish(f) }.tint(Ola.action) }
     }
     .contextMenu {
       if let f = t.file { Button(MadeWords.open, systemImage: "doc") { open(f) } }
@@ -658,6 +539,49 @@ struct PhoneMadeRows: View {
         Button(PublishWords.copy, systemImage: "doc.on.doc") { Pasteboard.copy(address) }
         Button("Open \(MadeWords.short(address))", systemImage: "safari") { if let u = URL(string: address) { openURL(u) } }
       }
+    }
+  }
+}
+
+/// One row of the Files sheet: a symbol in the accent's quiet tone, the name, an optional second line.
+struct PhoneFileRow: View {
+  var name: String
+  var symbol: String
+  var folder: Bool
+  var detail: String? = nil
+  @ScaledMetric(relativeTo: .body) private var icon: CGFloat = 28
+
+  var body: some View {
+    HStack(spacing: Space.m) {
+      Image(systemName: symbol)
+        .font(.system(size: 17))
+        .foregroundStyle(folder ? Ola.action : Ola.ink2)
+        .frame(width: icon)
+      VStack(alignment: .leading, spacing: 2) {
+        Text(name).font(PhoneType.body).foregroundStyle(Ola.ink).lineLimit(1).truncationMode(.middle)
+        if let detail, !detail.isEmpty {
+          Text(detail).font(PhoneType.second).foregroundStyle(Ola.ink2).lineLimit(2)
+        }
+      }
+      Spacer(minLength: 0)
+    }
+    .frame(minHeight: 44)
+    .contentShape(Rectangle())
+  }
+
+  /// A symbol for a file by its ending.
+  static func symbol(_ name: String) -> String {
+    switch (name as NSString).pathExtension.lowercased() {
+    case "html", "htm": "globe"
+    case "png", "jpg", "jpeg", "gif", "heic", "webp", "svg": "photo"
+    case "csv", "xlsx", "xls", "tsv", "numbers": "tablecells"
+    case "pdf": "doc.richtext"
+    case "md", "txt", "rtf", "docx", "doc": "doc.text"
+    case "py", "js", "ts", "json", "sh", "swift", "css", "mjs": "chevron.left.forwardslash.chevron.right"
+    case "mp3", "wav", "m4a": "waveform"
+    case "mp4", "mov": "film"
+    case "zip": "doc.zipper"
+    default: "doc"
     }
   }
 }
@@ -674,13 +598,6 @@ enum PhoneOpen {
   }
 }
 
-
-enum UIScheme {
-  static func room(_ scheme: ColorScheme) -> Color {
-    _ = scheme
-    return Ola.room
-  }
-}
 
 /// "Add files" on the iPhone: the Files app's picker and the photo library's, each choice sent to the
 /// cloud project (`OlaStore.upload`). A photo becomes a file named for when it was picked; one the

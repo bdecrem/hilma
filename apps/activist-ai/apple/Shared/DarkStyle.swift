@@ -26,7 +26,11 @@ enum DarkStyle: String, CaseIterable, Identifiable {
   /// One line under the choice.
   var note: String {
     switch self {
+    #if os(iOS)
+    case .standard: "Near black."
+    #else
     case .standard: "The dark gray of Notes and Mail."
+    #endif
     case .graphite: "A lighter page to read on, in a near-black frame."
     case .ink: "Ola\u{2019}s evening blue, cream text, the vermilion comma."
     }

@@ -55,8 +55,8 @@ through its Mac). `OlaKit/Runtime.swift` has the words every screen uses.
 - **Checks:** `swift test` (`SessionYesTests`), `node ../bart/permissions-check.mjs` (the machine),
   `tools/permissions-selftest.sh` (the Mac, real requests; `OLA_MODEL_URL` reaches the model
   through an ssh tunnel on a Mac without Tailscale), `Ola -OlaSnapshot <dir> -OlaOnly runtimes`
-  (the chooser and the two-section list), and on the phone `-OlaFixture main -OlaBoth` with
-  `-OlaNewSession` or `-OlaTab settings`.
+  (the chooser and the two-section list), and on the phone `-OlaFixture main -OlaBoth -OlaProjects`
+  with `-OlaTab settings`.
 
 ## Build
 
@@ -979,14 +979,31 @@ commands and skills install from Resources, a page renders at 390 and 1280 px, 2
 app, a request to another address is reported, a page outside the project is refused, the designer
 skill's `look.py` runs through it).
 
-## The phone app's shape (2026-11-17)
+## The phone app's shape (build 54, 2026-12-08)
 
-`iOS/PhoneShell.swift`: a tab bar with **Sessions** (large title, search, swipe to rename or delete,
-pull to refresh, New in the top bar; each row shows the title, a line of the last reply, the time, and
-"Needs your OK" or "Working"), **Kit** (only when signed in as an admin) and **Settings** (My Mac,
-Notifications, Working animation with a live preview, Appearance, Fallback to Claude as the Mac
-reports it, Admin, About). The tab bar hides inside a conversation. A gear on Sessions instead of a tab
-bar is kept as `-OlaLayout gear` (both were drawn: `apple-shots/phone-app/`).
+Bart: "the iPhone ola app feels ugly and non-designed. I do want to keep the voice feature for admin
+user Bart but make the rest of the app feel elegant and beautiful and modern." One screen, no tab bar
+(`iOS/PhoneShell.swift`, `iOS/PhoneDesign.swift`):
+
+- **Home** (`SessionsHome`): large title "Ola", search, pull to refresh. Rows are projects and Mac
+  sessions: the name, one line of the last answer when there is one, the time at the right; an orange
+  dot in the margin only while Ola works there or waits on the person. Sections "Projects" and "On
+  your Mac" when both are set up, otherwise Today / Yesterday / Earlier. Rename, Delete and Turn Off
+  are on the row's swipe and long press.
+- **The box at the bottom** starts things: its "+" has Start in (New project for an admin, Ola
+  account, Your Mac); the words typed there open the conversation and are sent there
+  (`PhoneSend`). The top bar has Settings (a sheet) and, for an admin, Voice Chat (the waveform,
+  `KitRootView` full screen).
+- **Conversation**: the person's words in a tinted bubble at the right, Ola's answer full width,
+  a day and time line when an hour or more passed. Try Again With, Copy Answer and This was wrong
+  are under each answer's "…" and on a long press. The box is one rounded field with "+" (Files,
+  Photos, Skills, Commands, Model, Lots of permissions) and Send. The top bar: the folder (the
+  Files sheet, with Files | Made by Ola) and the project's "…".
+- Colors: `Palette.native` on iOS is white or near black (#0e0e10) with one navy accent; the Mac
+  keeps its own (`Shared/Theme.swift`, `#if os(iOS)`). Hairlines round boxes are the Mac's only
+  (`boxEdge`).
+- Debug hooks for the simulator: `-OlaFixture <name>`, `-OlaBoth`, `-OlaProjects`, `-OlaOpen`,
+  `-OlaFiles <s> files|made`, `-OlaTab settings|kit`, `-OlaAdminFixture`, `-OlaWhere none|machine|mac`.
 
 **Admin sign-in**: Settings, Admin, Sign In, with the name and password of the app.kochitolabs.com
 account. The site's `/api/kochito/app-token` checks them with the same accounts and wrong-try limits

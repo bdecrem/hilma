@@ -207,8 +207,8 @@ struct CodeBlock: View {
           .padding(.horizontal, Space.m).padding(.bottom, Space.m)
       }
     }
-    .background(Ola.details, in: RoundedRectangle(cornerRadius: 5))
-    .overlay(RoundedRectangle(cornerRadius: 5).strokeBorder(Ola.rule, lineWidth: 1))
+    .background(Ola.details, in: RoundedRectangle(cornerRadius: .box(5)))
+    .boxEdge(5)
   }
 
   func copy() {
