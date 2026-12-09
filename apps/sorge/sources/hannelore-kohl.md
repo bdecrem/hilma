@@ -42,6 +42,14 @@ Short names:
 - From 1993, after an antibiotic given in hospital, a rare sensitivity to light: Spiegel (February 1993, hospital, antibiotic, "eine seltene Lichtempfindlichkeit"); IrishT ("diagnosed in 1993 … a reaction to a dose of penicillin"); FemBio ("Seit 1993 litt sie an einer Lichtallergie").
 - Took her own life at home in Ludwigshafen-Oggersheim on 5 July 2001, at 68: epd (at home in Ludwigshafen-Oggersheim; statement of Kohl's office, "entschloss sie sich, freiwillig aus dem Leben zu scheiden"); IrishT; Guardian, ZNS-P and FemBio give 5 July 2001. Spiegel puts the death late on 4 July, found the next morning; 5 July is the date of record.
 
+## Added in the edit of 2026-12-08 (Bart: "make it shorter, tighter, more interesting to read")
+
+- Father a Nazi party member and a director of HASAG, which worked concentration-camp prisoners: Spiegel, reporting Schwan.
+- Left Leipzig with a handcart: deWP (5 May 1945, to Taucha with a handcart).
+- The foundation still carries her name: ZNS-H ("initiiert von Hannelore Kohl").
+- Leipzig in Germany again: Leipzig lay in the GDR, joined to the Federal Republic on 3 October 1990.
+- Cut from the page in the same edit: the cookbook, the Mainz photograph with the Bushes, her sons' names, the parents' first names, BASF dates.
+
 ## Looked for and left out (no source read that holds)
 
 - Where she was on 9-10 November 1989.
@@ -50,7 +58,6 @@ Short names:
 - That her languages served her husband's diplomacy (enWP cites the Guardian, which does not say it).
 - Raisa Gorbachev with her in Bonn, June 1989; the Saumagen dinner at the Deidesheimer Hof; Thatcher or Mitterrand at Oggersheim in 1989-90; her presence at Bush's Speyer visit of 18 November 1990.
 - Her work as an interpreter (only the training is sourced).
-- That her father was an NSDAP member and director at HASAG, which used concentration-camp prisoners (Spiegel reporting Schwan): sourced, but left off the page to keep it to her own life.
 - No biography of her at the Konrad-Adenauer-Stiftung or LeMO (Haus der Geschichte) was found.
 
 ## The photograph
