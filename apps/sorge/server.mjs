@@ -117,6 +117,22 @@ route('GET', '/api/documents/:id', async (req, res, p) => {
 const TRANSLATE = `You translate pages of archival documents on German unification, 1989-90, into English for two historians.
 Translate the whole page faithfully and completely: every sentence, in order, nothing summarized, left out or added. No commentary, no notes, no heading, no preamble, no markdown: only the translation.
 Keep the paragraph breaks of the page; lines broken only by the typewriter or the page layout inside a sentence may be joined. Keep headings, numbered points, speaker names, file numbers, dates, abbreviations and footnote numbers where they are. Names stay as written. Where the scan is garbled beyond reading, write [illegible]. A passage already in English stays as it is.`
+// what is left in the original language: a paragraph of German, Cyrillic or French running text, or a note to itself
+const STOP = { German: /^(der|die|das|und|ist|nicht|mit|den|dem|des|sich|auch|wir|ein|eine|zu|von|für|auf|daß|dass|wird|werden)$/i,
+  French: /^(le|la|les|et|est|des|du|une|pour|dans|qui|que|sur|avec|aux|nous|sont)$/i }
+function untranslated(text, language) {
+  if (/^\s*\[(correction|note)/im.test(text)) return 'a note to itself'
+  if (language === 'Russian') {
+    const cyr = (text.match(/\p{Script=Cyrillic}/gu) || []).length, all = (text.match(/\p{L}/gu) || []).length
+    return cyr > all * 0.05 ? 'Russian' : ''
+  }
+  const stop = STOP[language]; if (!stop) return ''
+  for (const para of text.split(/\n\s*\n/)) {
+    const words = para.match(/\p{L}+/gu) || []
+    if (words.length >= 12 && words.filter(w => stop.test(w)).length > words.length * 0.2) return language
+  }
+  return ''
+}
 const translating = new Map()
 async function translatePage(id, page, who) {
   const { meta, pages } = await runDb('document', { id, pages: String(page) })
@@ -124,8 +140,16 @@ async function translatePage(id, page, who) {
   const pg = pages.find(x => x.page === page)
   if (!pg || !pg.text.trim()) throw new HttpError(404, 'No text on this page.')
   const t0 = Date.now()
-  const text = await ask({ system: TRANSLATE, model: TRANSLATE_MODEL, timeoutMs: 5 * 60e3,
-    prompt: `A page of: ${meta.title} (${meta.doc_type || 'document'}, ${meta.doc_date || 'undated'}), in ${meta.language}. Page ${page}:\n\n${pg.text}` })
+  const prompt = `A page of: ${meta.title} (${meta.doc_type || 'document'}, ${meta.doc_date || 'undated'}), in ${meta.language}.\n\n`
+    + `<page number="${page}">\n${pg.text}\n</page>\n\nTranslate the page above into English. Begin the answer with the first words of the page in English.`
+  // a model sometimes starts by copying the original, then corrects itself in a bracket: such an answer is asked again
+  let text = '', bad = ''
+  for (let attempt = 0; attempt < 3; attempt++) {
+    text = await ask({ system: TRANSLATE, model: TRANSLATE_MODEL, timeoutMs: 5 * 60e3, prompt })
+    if (!(bad = untranslated(text, meta.language))) break
+    log('translation retried', id, page, bad)
+  }
+  if (bad) throw new Error(`still ${bad} after three tries`)
   store.translations.save(id, page, text, TRANSLATE_MODEL, who)
   log('translated', id, 'page', page, `${((Date.now() - t0) / 1000).toFixed(1)} s`)
   return text

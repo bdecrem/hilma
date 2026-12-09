@@ -78,6 +78,28 @@ is new (a status changed in the database is kept). Seeded: the repositories, the
 visit (Zelikow-Rice papers boxes 1-3, from `sources/zelikow-rice-hoover.md`, asked for by Bart) and the Bush
 Library folders and Baker papers listed as not online. Documents come in through `ingest/`.
 
+## English for the documents not in English (2026-12-09)
+
+Bart: "yes", to "a short English summary of each of the roughly 550 non-English documents, so they can be found in
+English" and "an English button on each page when it's opened, saved once translated".
+
+- **Which documents**: `lib/language.mjs`, read from the notes (`In German…`, `In Russian…`, `In French`): 547
+  documents with text (549 in all: German 539, Russian 8, French 2, the NATO texts NATO gives only in French).
+- **Summaries**: `summaries` (document_id, language, text, model, made_at) with the FTS index `summaries_fts`, in
+  `library.db`, written by `ingest/summarize.mjs` (Sonnet 5.5 through the Agent SDK on the Max login, the whole text
+  of the document in one call, 3 to 6 sentences with key German terms in parentheses; skips documents already done,
+  so a stopped run resumes; how to run it detached is at the top of the file). The chat's `search` tool lists
+  matching summaries after the pages and `read_document` shows a document's summary; the prompt says they are
+  machine summaries and never a source of quotes. The Library's search matches them too. The reader shows the
+  summary above the pages as "Summary in English". After ingesting new German or Russian documents, run it again.
+- **Translation of a page**: on a page of such a document the reader has "English" at the right of the page number;
+  `POST /api/documents/:id/pages/:page/english` has Sonnet 5.5 (`SORGE_TRANSLATE_MODEL`) translate the whole page,
+  keeps it in `app.db` (`translations`, keyed by document and page, with who asked), and a second request for the
+  same page while the first is being made waits for it. "Original" switches back; the pages a reader left in
+  English stay in English on that device (localStorage). A first translation takes about 15 s for a Volkskammer
+  page; after that it is instant. The model also untangles the two-column OCR of the Volkskammer pages.
+- Check: `SORGE_PASS=… node check/english.mjs <dir> <base> <doc id> <page> <english term>` (phone and desktop).
+
 ## The Sources view (`#/sources`)
 
 One entry per repository, the ones we hold documents from first: what it is, what it has on unification, what we
@@ -238,7 +260,8 @@ chat highlighted on its page). The agent's steps show as plain words ("Searching
 - `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library[/<repo>]`, `#/sources`, `#/d/<id>/<page>`),
   `app.css`, `fonts/`.
 - `install.sh`, `update.sh`: launchd on the mini. `check/shots.mjs`: screenshots.
-- `ingest/`: `ingest.mjs`, the manifest builders and `manifests/`.
+- `ingest/`: `ingest.mjs`, the manifest builders and `manifests/`; `summarize.mjs` (the English summaries).
+- `lib/language.mjs` (which documents are not in English), `lib/model.mjs` (one model call, no tools).
 - `sources/`: a dated note per repository: what was fetched, how, the terms, and what could not be got.
 
 ## Settings (environment)
