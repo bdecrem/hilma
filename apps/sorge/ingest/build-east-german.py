@@ -184,12 +184,12 @@ def stasi():
             aside = raw[raw.find('<aside'):raw.find('</aside>')]
             fields = {}
             for k, v in re.findall(r'<p><b>(Quelle|Serie|Verteiler|Vermerk|Bemerkungen)</b><br>([\s\S]*?)</p>', aside):
-                fields[k] = text(v)
+                fields[k] = re.sub(r' (?=[,;:./)])', '', text(v))
             k1 = raw.find('<div class="headline')
             navs = [m.start() for m in re.finditer(r'<ol class="doc-navigation">', raw)]
             k2 = navs[1] if len(navs) > 1 else raw.find('<div class="article-footer')
             start, end = markers(raw, k1, k2)
-            num = re.match(r'(?:Info Nr\.|Bericht)\s*(\S+)', label)[1]
+            num = re.match(r'(?:Info Nr\.|Bericht)\s*([A-Z] \d+/\d+|\S+)', label)[1]
             out.append(dict(url=url, label=label, h1=h1, date=iso_de(date_s), full_title=full_title, fields=fields,
                             num=num, start=start, end=end))
     return out
@@ -362,7 +362,7 @@ GHDI_META = {
 
 
 # chronik-der-mauer.de: type, who, why it matters (the language is German unless CDM_LANG says otherwise)
-CDM = {
+CDM_META = {
     178905: ('memcon', 'Egon Krenz; Mikhail Gorbachev', 'The East German record of Krenz’s first talk with Gorbachev as party leader: the GDR’s debts laid bare and a plea for Soviet help.'),
     180400: ('decree', 'Ministerrat der DDR; Günter Schabowski', 'The Council of Ministers’ draft travel regulation that Schabowski read out at his press conference on 9 November, which opened the Wall.'),
     180338: ('draft law', 'Ministerium des Innern der DDR', 'The travel law draft of 6 November, whose limits angered the public and set off the crisis that opened the border.'),
@@ -429,6 +429,37 @@ CDM_LANG = {180340: 'In English.', 178903: 'In German translation from the Russi
             178902: 'In German translation from the Russian.', 178910: 'In German translation from the Russian.'}
 
 
+# ddr-im-blick.de: why each report matters (all in German)
+STASI = {
+    '486/89': 'Weekly count of West Germans paying the compulsory exchange at the border, a gauge of contact between the two states in the last days before the Wall opened.',
+    '487/89': 'How the bloc parties allied to the SED were breaking away from it in the autumn of 1989.',
+    'O/232': 'The Stasi’s picture of popular opinion on domestic problems in early November 1989, with the demand for travel and reform.',
+    '496/89': 'The Stasi on New Forum and the other civic movements as they became a mass force.',
+    '497/89': 'The extraordinary session of the Conference of Protestant Church Leaders, the churches’ stand in the crisis.',
+    '499/89': 'Cross-border travel and transit in the third quarter of 1989, the months of the exodus through Hungary.',
+    '500/89': 'Statistics of traffic across the GDR border in the third quarter of 1989.',
+    '498/89': 'Visits and incidents of members of the three Western garrisons of Berlin in East Berlin and the GDR, a sign of the four-power status still in force.',
+    '501/89': 'The compulsory exchange figures for the week before the Wall opened.',
+    '502/89': 'The Stasi on the political situation in the East German CDU, the bloc party that went on to lead the first freely elected government.',
+    'K 1/211': 'An inquiry into fascist and antisemitic slogans in Erfurt on the day the Wall fell.',
+    'O/233': 'Popular reactions to the new SED Politbüro elected on 8 November, on the eve of the opening of the Wall.',
+    '503/89': 'New Forum’s second meeting of spokespeople after the Wall opened: its course toward elections and the SED.',
+    '504/89': 'The compulsory exchange figures for the week the Wall opened.',
+    'K 2/42': 'How the Stasi’s own officers reacted to the collapse of the regime after the Wall opened.',
+    '505/89': 'The Protestant church leaders’ conference of November 1989, after the Wall opened.',
+    '506/89': 'The compulsory exchange figures for the first full week of open borders.',
+    'O/234': 'Popular reactions to the Volkskammer session that elected Modrow head of government.',
+    '515/89': 'The compulsory exchange figures for the week of Kohl’s Ten-Point Plan.',
+    '516/89': 'Local demands to open more crossings on the border with the Federal Republic, and the Stasi’s fear of losing control of the border.',
+    '517/89': 'How the regime read Bonn’s contacts with the opposition in the weeks after the Wall, Kohl and the SPD among them.',
+    '518/89': 'New Forum’s conference on the economy and the relations between the two German states.',
+    '519/89': 'The secret police reporting the occupation of its own district offices by citizens’ committees in December 1989.',
+    '520/89': 'The last compulsory exchange report, for the week the SED leadership resigned.',
+    '521/89': 'On plans to found a new party in the GDR, among the last reports before the Stasi was dissolved.',
+}
+STASI_UNDATED = {'502/89': '1989-11-01'}
+
+
 def vk_entries(rows):
     out = []
     for r in rows:
@@ -453,17 +484,18 @@ def stasi_entries(rows):
         sid = f'stasi-{slug}' if '/89' in num else f'stasi-{slug}-89'
         kind = 'Information' if r['label'].startswith('Info') else 'Bericht'
         f = r['fields']
-        why = STASI.get(num, '')
+        why = STASI[num]
         dist = f.get('Verteiler', '')
         out.append(dict(
-            id=sid, repository_id='ddr-im-blick', title=f'{r["full_title"]} ({r["h1"]})', doc_type='report', doc_date=r['date'],
+            id=sid, repository_id='ddr-im-blick', title=f'{r["full_title"]} ({r["h1"]})', doc_type='report',
+            doc_date=r['date'] or STASI_UNDATED[num],
             participants='MfS, Zentrale Auswertungs- und Informationsgruppe (ZAIG)' + (f'; Verteiler: {dist}' if dist else ''),
             source_url=r['url'], file_url=r['url'], format='html',
             selector_start=r['start'], selector_end=r['end'],
-            citation=f'Ministerium für Staatssicherheit, ZAIG, {r["full_title"]}, {fmt_de(r["date"])}, '
+            citation=f'Ministerium für Staatssicherheit, ZAIG, {r["full_title"]}, {fmt_de(r["date"]) if r["date"] else "ohne Datum"}, '
                      f'{f.get("Quelle", "").rstrip(".")}; in: Die DDR im Blick der Stasi 1989. Die geheimen Berichte an die '
                      f'SED-Führung, hg. vom Bundesbeauftragten für die Stasi-Unterlagen (BStU), {r["url"]}',
-            notes=f'In German, with the edition’s source note. {why}'.strip(), collected='agent'))
+            notes=f'In German, with the edition’s source note{" (undated; filed between the reports of 8 and 9 November 1989)" if not r["date"] else ""}. {why}', collected='agent'))
     return out
 
 
@@ -471,7 +503,7 @@ def cdm_entries(rows):
     out = []
     for r in rows:
         num = r['num']
-        meta = CDM.get(num)
+        meta = CDM_META.get(num)
         if not meta:
             print(f'chronik {num}: no catalogue text', file=sys.stderr)
             continue
