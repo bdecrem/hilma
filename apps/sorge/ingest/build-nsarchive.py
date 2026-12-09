@@ -2,9 +2,11 @@
 """Builds a manifest from National Security Archive briefing books on nsarchive.gwu.edu: one entry per document of
 US origin, with the title, date, source line and the Archive's description from the document's own page.
 
-  python3 ingest/build-nsarchive.py <briefing-book url> [...] > ingest/manifests/nsarchive-<name>.json
+  python3 ingest/build-nsarchive.py [--foreign] [--skip <manifest.json> ...] <briefing-book url> [...] > ingest/manifests/nsarchive-<name>.json
 
-Documents of foreign origin (Soviet, British, German, French records) are listed on stderr and left out for now.
+By default only documents of US origin; documents of foreign origin (Soviet, British, German, French records) are
+listed on stderr and left out. With --foreign it is the other way round: only the foreign records, each marked by
+its origin (fifth batch). --skip leaves out the ids already in the given manifests.
 One request per document page, three seconds apart.
 """
 import html, json, re, sys, time, urllib.request
@@ -57,9 +59,36 @@ def kind(title):
     return ''
 
 
+ORIGINS = [('Soviet', r'Gorbachev Foundation|Russian State|State Archive of the Russian|Archive of the President of the Russian|Soviet|'
+                      r'Chernyaev|Mamaladze|Falin|Shakhnazarov|Yakovlev|Russian'),
+           ('British', r'British|UK |Foreign and Commonwealth|National Archives of the UK|Thatcher|Braithwaite|Hurd|TNA'),
+           ('French', r'Mitterrand|Archives nationales|French'),
+           ('East German', r'SAPMO|SED|GDR|East German|Stasi|BStU|DDR'),
+           ('Polish', r'Polish|Poland|Warsaw|Jaruzelski|Mazowiecki'),
+           ('West German', r'Deutsche Einheit|Bundesarchiv|Bundeskanzleramt|Auswärtig|Kohl|Genscher|Teltschik|German')]
+
+
+def origin_of(source, title):
+    for name, rx in ORIGINS:
+        if re.search(rx, source, re.I):
+            return name
+    for name, rx in ORIGINS:
+        if re.search(rx, title, re.I):
+            return name
+    return 'foreign'
+
+
 def main():
+    args = sys.argv[1:]
+    foreign = '--foreign' in args
+    args = [a for a in args if a != '--foreign']
+    skip = set()
+    while '--skip' in args:
+        i = args.index('--skip')
+        skip |= {e['id'] for e in json.load(open(args[i + 1]))}
+        del args[i:i + 2]
     out = []
-    for book in sys.argv[1:]:
+    for book in args:
         page = get(book)
         bt = re.search(r'<title>(.*?)\s*\|', page)
         book_title = html.unescape(bt.group(1)).strip() if bt else book
@@ -81,16 +110,22 @@ def main():
             if not pdf:
                 print(f'  no PDF: {title}', file=sys.stderr)
                 continue
-            if not us:
-                print(f'  left out (not US-origin by its source line): {title} | {source}', file=sys.stderr)
+            if us == foreign:
+                print(f'  left out ({"US" if us else "not US"}-origin by its source line): {title} | {source}', file=sys.stderr)
                 continue
             num = re.search(r'/document/(\d+)', path).group(1)
+            if f'nsa-{num}' in skip:
+                print(f'  left out (already held): {title}', file=sys.stderr)
+                continue
+            org = origin_of(source, title) if foreign else ''
+            lang = 'The PDF holds the record as the Archive publishes it: an English translation where it offers one, the original where it does not. ' if foreign else ''
+            print(f'  in: {iso(date)} [{org or "US"}] {title} | {source}', file=sys.stderr)
             url = pdf.group(1) if pdf.group(1).startswith('http') else BASE + pdf.group(1)
             out.append(dict(
                 id=f'nsa-{num}', repository_id='nsarchive', title=title, doc_type=kind(title), doc_date=iso(date), participants='',
                 source_url=url, file_url=url, format='pdf',
                 citation=f'{title}, {date or "undated"}. Source: {source or "not stated"}. Published in the National Security Archive briefing book "{book_title}", {BASE}{path}',
-                notes=f'Source as the National Security Archive gives it: {source or "not stated"}. The Archive\'s description (its words, not the document\'s): {desc}' if desc else f'Source as the National Security Archive gives it: {source or "not stated"}.',
+                notes=(f'A {org} record. ' if org else '') + lang + (f'Source as the National Security Archive gives it: {source or "not stated"}. The Archive\'s description (its words, not the document\'s): {desc}' if desc else f'Source as the National Security Archive gives it: {source or "not stated"}.'),
                 collected='agent'))
     seen, uniq = set(), []
     for e in out:
