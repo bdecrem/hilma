@@ -433,9 +433,7 @@ test('2.4.0: while a publish is still being checked, a status question gets the 
   assert.ok(!has(d, OUTCOME_HEAD) && has(d, `${RULE_HEAD} link]`))
 })
 
-test('2.6.0: /ai loads the ai skill; nothing else does by accident', async () => {
+test('2.7.0: no cue for the ai skill (the /ai command is gone); the model loads it itself', async () => {
   const { CUES } = await import('./index.js')
-  const ids = (r) => CUES.filter((c) => c.when.test(r)).map((c) => c.skill)
-  assert.deepEqual(ids("Use Ola's ai skill. make a page where a tenant pastes a letter and gets a summary"), ['ai'])
-  for (const r of ['make a page with a chatbot', 'add AI to the page', 'the train is at 8', "Use Ola's designer skill. a page"]) assert.ok(!ids(r).includes('ai'), r)
+  assert.ok(!CUES.some((c) => c.skill === 'ai'))
 })

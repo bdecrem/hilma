@@ -2884,3 +2884,18 @@ test('pages (AI in pages Ola builds): general only, no tools, thinking none, sho
     await g.stop()
   }
 })
+
+test('pages (web search in pages Ola builds): the pages caller searches with no grant; no downloads, no lookups', async () => {
+  const P = tok()
+  const { g, brave } = await webGateway({}, `,pages:${P}`)
+  try {
+    const r = await webCall(g, P, 'search', { q: 'made-up rivers news', count: 3 })
+    assert.equal(r.status, 200)
+    assert.equal(r.json.results[0].url, 'https://www.example.org/a')
+    assert.equal(new URL(brave.st.seen.at(-1).url, 'http://x').searchParams.get('q'), 'made-up rivers news')
+    assert.equal((await webCall(g, P, 'fetch', { url: 'https://good.test/a' })).status, 403, 'no downloads for pages')
+    assert.equal((await webCall(g, P, 'lookup', { q: '10.1000/x' })).status, 403, 'no lookups for pages')
+  } finally {
+    await g.stop()
+  }
+})

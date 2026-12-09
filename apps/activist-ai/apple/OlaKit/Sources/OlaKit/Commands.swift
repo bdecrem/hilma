@@ -53,20 +53,14 @@ public enum SlashCommand: String, CaseIterable, Sendable {
 /// "/design make a page" sends "Use Ola's designer skill. make a page", the sentence
 /// workspace/plugins/ola-skillcue recognizes for designer, app-designer and sound.
 public enum SkillCommand: String, CaseIterable, Sendable {
-  case search, design, app, sound, chart, excel, report, quotes, publish, ai
-
-  /// Not a skill but a request in a sentence of its own (`request`): shown with the commands in the
-  /// "+" menus, first among the skills in the "/" list (web: `command: true` in SKILLS).
-  public var isCommand: Bool { self == .search }
-  /// The skills the "+" menus list as skills.
-  public static var skills: [SkillCommand] { allCases.filter { !$0.isCommand } }
-  /// The ones the "+" menus list with the commands.
-  public static var commandLike: [SkillCommand] { allCases.filter(\.isCommand) }
+  case design, app, sound, chart, excel, report, quotes, publish
+  // No "/search" or "/ai" (Bart, Dec 9: "if we don't need the / commands for that, sure, then remove
+  // them"): Ola searches when asked in plain words, and builds pages that search or ask AI from the
+  // line in AGENTS.md and the ai skill.
 
   /// The skill's own name (skills/<name>).
   public var skill: String {
     switch self {
-    case .search: "web-search"
     case .design: "designer"
     case .app: "app-designer"
     case .sound: "sound"
@@ -75,13 +69,11 @@ public enum SkillCommand: String, CaseIterable, Sendable {
     case .report: "report"
     case .quotes: "batch-quotes"
     case .publish: "publish"
-    case .ai: "ai"
     }
   }
 
   public var label: String {
     switch self {
-    case .search: "Search the web"
     case .design: "Design a page"
     case .app: "Design app screens"
     case .sound: "Sound"
@@ -90,7 +82,6 @@ public enum SkillCommand: String, CaseIterable, Sendable {
     case .report: "Report"
     case .quotes: "Quotes from many documents"
     case .publish: "Publish"
-    case .ai: "AI in a page"
     }
   }
 
@@ -107,7 +98,6 @@ public enum SkillCommand: String, CaseIterable, Sendable {
   /// What is sent for "/word rest": nil when there is no request after the word (it is not sent).
   public func request(_ rest: String) -> String? {
     if rest.isEmpty { return nil }
-    if self == .search { return "Search the web with ola-search for: \(rest)\nAnswer from what you find, and give each source you use as a link." }
     return "Use Ola's \(skill) skill. \(rest)"
   }
 

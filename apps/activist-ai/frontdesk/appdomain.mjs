@@ -200,7 +200,7 @@ function send(res, status, html, extra = {}) {
   res.end(req?.method === 'HEAD' ? undefined : html)
 }
 
-export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membership, workspaces, clientOf, log = () => {}, pageAi = null, exec = (args, opts) => spawn(CONTAINER, args, opts), now = () => Date.now() }) {
+export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membership, workspaces, clientOf, log = () => {}, pageAi = null, pageSearch = null, exec = (args, opts) => spawn(CONTAINER, args, opts), now = () => Date.now() }) {
   if (!app) throw new Error('appdomain: no apps domain set')
   if (!Buffer.isBuffer(key) || key.length < 32) throw new Error('appdomain: a key of 32 bytes is required')
   const https = app.scheme === 'https:'
@@ -426,6 +426,8 @@ export function makeAppDomain({ app, origin, key, db, keys, auth, devices, membe
     if (!ws) return refused(res, 'You are not signed in to this app, or your Ola sign-in has ended.')
     // A page's AI address (pageai.mjs): answered here, the project's computer is not needed for it.
     if (pageAi && pageAi.isAiPath(p)) return pageAi.handle(req, res, { key: slug, address: clientOf(req) })
+    // Its web search address (pagesearch.mjs), the same way.
+    if (pageSearch && pageSearch.isSearchPath(p)) return pageSearch.handle(req, res, { key: slug, address: clientOf(req) })
     let rel
     try {
       rel = decodeURIComponent(p.slice(1))

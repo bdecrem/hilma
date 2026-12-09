@@ -10,7 +10,7 @@ import WebKit
 // it may run its own JavaScript, and it can load files from the project folder through the
 // `ola-page` scheme, and nothing else. No http, https, websockets, file URLs or other schemes:
 // a content rule blocks every load that is not ola-page, and navigation away is refused. The one call
-// that leaves: a POST to `ola/ai/` beside the page, which the handler passes to the app server for a
+// that leaves: a POST to `ola/ai/` (or `ola/search/`) beside the page, which the handler passes to the app server for a
 // cloud project (AI in pages Ola builds); a project on this Mac gets a plain refusal.
 
 enum PageScheme {
@@ -108,11 +108,13 @@ enum PageScheme {
       // AI in a page Ola built (README "AI in pages Ola builds"): the page's POST to ola/ai/ beside
       // itself goes to the app server as this device, for this project, and the answer comes back as
       // the web's does. Nothing else leaves the project's files.
-      if PageAIReply.isAIPath(path) {
+      // Its web search, ola/search/, the same way (Dec 9, pagesearch.mjs).
+      let search = PageAIReply.isSearchPath(path)
+      if search || PageAIReply.isAIPath(path) {
         let method = task.request.httpMethod ?? "GET"
         let body = task.request.httpBody ?? Self.drain(task.request.httpBodyStream)
         Task { @MainActor in
-          let reply = method == "POST" ? await store.pageAI(body) : .badMethod
+          let reply = method == "POST" ? await store.pageAI(body, search: search) : (search ? .searchBadMethod : .badMethod)
           guard !stopped.contains(id) else { return }
           var headers = ["Content-Type": "application/json; charset=utf-8", "Content-Length": String(reply.body.count), "Cache-Control": "no-store"]
           if let r = reply.retryAfter { headers["Retry-After"] = r }

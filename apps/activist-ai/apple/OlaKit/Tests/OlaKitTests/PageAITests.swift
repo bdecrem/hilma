@@ -33,4 +33,15 @@ final class PageAITests: XCTestCase {
     XCTAssertEqual(j?["message"].string, "AI in this page works when the project is in Ola’s cloud. This project is on this Mac.")
     XCTAssertEqual(JSON.parse(PageAIReply.failed.body)?["message"].string, "The AI could not answer just now. Try again in a minute.")
   }
+
+  /// Web search in a page (Dec 9): ola/search/ beside it goes to /api/page-search the same way.
+  func testTheSearchAddressGoesToPageSearch() {
+    XCTAssertTrue(PageAIReply.isSearchPath("ola/search/"))
+    XCTAssertTrue(PageAIReply.isSearchPath("news/ola/search"))
+    XCTAssertFalse(PageAIReply.isSearchPath("ola/searches"))
+    XCTAssertFalse(PageAIReply.isAIPath("ola/search/"))
+    let cloud = OpenCodeClient(OlaCloud.config(token: "made-up-pass", project: "tenants-ab12", base: URL(string: "https://app.ola.cx")!))
+    XCTAssertEqual(cloud.pageAIRequest(Data("{}".utf8), search: true).url?.absoluteString, "https://app.ola.cx/api/device/w/tenants-ab12/api/page-search")
+    XCTAssertEqual(JSON.parse(PageAIReply.searchNotHere.body)?["message"].string, "Web search in this page works when the project is in Ola’s cloud. This project is on this Mac.")
+  }
 }

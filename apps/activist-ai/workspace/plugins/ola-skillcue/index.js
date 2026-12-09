@@ -122,9 +122,6 @@ CUES.push(
     when: /(?<!app[- ]?)\bdesigner skill\b|\buse (?:ola'?s |the )?designer\b|\bola'?s (?:house )?style\b|\bhouse style\b|\b(?:two|three|four|2|3|4|several) (?:design )?(?:concepts|directions)\b/i,
   },
   { skill: 'sound', about: "Ola's sound skill, asked for by name", when: /\bsound skill\b|\buse (?:ola'?s |the )?sound\b(?! (?:on|off|effects?|of)\b)/i },
-  // 2.6.0 (2026-12-09): the ai skill (AI in pages Ola builds), loaded every time the person asks for it by
-  // name ("/ai …" sends "Use Ola's ai skill. …"); the model may also load it itself (it is allowed there).
-  { skill: 'ai', about: "Ola's ai skill, asked for by name", when: /\bola'?s ai skill\b|\buse the ai skill\b/i },
 )
 
 {

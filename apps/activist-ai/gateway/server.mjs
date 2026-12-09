@@ -555,7 +555,7 @@ const design = makeDesign({ cfg: C.design, db })
 // A person's own caller (from the people file) answers every web question in their own app, as
 // Bart does for the `bart` caller: a standing grant, by where the caller came from, never by a
 // name a workspace could hold (readTokens refuses p-* anywhere else).
-const web = makeWeb({ cfg: C.web, db, readBody: (req, max) => readBody(req, max), send: (...a) => send(...a), fail: (...a) => fail(...a), standing: (who) => C.people.has(who) })
+const web = makeWeb({ cfg: C.web, db, readBody: (req, max) => readBody(req, max), send: (...a) => send(...a), fail: (...a) => fail(...a), standing: (who) => C.people.has(who), pages: PAGES })
 const readByModel = db.prepare(`SELECT model, requests, tokens_in, tokens_out FROM usage WHERE week = ? AND caller = ? AND model NOT LIKE 'web-%' ORDER BY model`)
 const readUsage = db.prepare(`SELECT coalesce(sum(CASE WHEN model IN ('web-search', 'web-fetch', 'web-lookup') THEN 0 ELSE requests END), 0) AS requests, coalesce(sum(tokens_in), 0) AS tokens_in, coalesce(sum(tokens_out), 0) AS tokens_out FROM usage WHERE week = ? AND caller = ?`)
 
@@ -1190,8 +1190,10 @@ async function handle(req, res, rec, signal) {
   }
   if (!who) return no(401, 'unknown caller', 'unknown caller', 'authentication_error', { Connection: 'close' })
   rec.caller = who
-  // The pages caller asks for chat replies and nothing else (no usage, no search, no specialists).
-  if (who === PAGES && rec.route !== 'chat') return no(403, 'a route the pages caller may not use', 'the pages caller may use the chat route only', 'permission_error')
+  // The pages caller asks for chat replies and web searches, nothing else (no usage, no downloads, no
+  // specialists). Its searches need no project's grant: the app server's caps are the gate
+  // (frontdesk/pagesearch.mjs, web.mjs `pages`).
+  if (who === PAGES && rec.route !== 'chat' && rec.route !== 'search') return no(403, 'a route the pages caller may not use', 'the pages caller may use the chat and search routes only', 'permission_error')
 
   if (rec.route === 'usage' && req.method === 'GET') {
     rec.status = 200

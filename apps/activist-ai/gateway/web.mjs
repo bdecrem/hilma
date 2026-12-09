@@ -255,7 +255,7 @@ export const searchItem = (q) => String(q).replace(/\s+/g, ' ').trim()
 export const fetchItem = (u) => new URL(String(u).trim()).href
 export const itemHash = (kind, item) => sha(`${kind}\0${item}`)
 
-export function makeWeb({ cfg, db, readBody, send, fail, standing = () => false }) {
+export function makeWeb({ cfg, db, readBody, send, fail, standing = () => false, pages = null }) {
   // ------------------------------------------------------------ grants, from the front desk's file
   let grants = new Map()
   let seen = ''
@@ -339,6 +339,8 @@ export function makeWeb({ cfg, db, readBody, send, fail, standing = () => false 
 
   /** May `who` make this call? Spends a matching "once" grant. Reloads the file once on a miss. */
   function grantFor(who, kind, item) {
+    // Pages Ola built search with no grant (frontdesk/pagesearch.mjs keeps their caps); nothing else.
+    if (pages && who === pages) return kind === 'search' ? 'pages' : null
     const h = itemHash(kind, item)
     for (let attempt = 0; attempt < 2; attempt++) {
       const g = grants.get(who) ?? hostGrants.get(who)
@@ -411,7 +413,7 @@ export function makeWeb({ cfg, db, readBody, send, fail, standing = () => false 
     if (times.length >= cfg.perMinute) return no(429, 'the per-minute web limit', `Ola has made ${cfg.perMinute} web requests in the last minute for this project; wait a minute.`, 'rate_limit_error', { 'Retry-After': '60' })
     const w = weekOf(who)
     if (w.used >= w.limit) return no(429, 'the weekly web limit', `This project has made its ${w.limit} web searches and downloads for the week; the count starts again on Monday.`, 'insufficient_quota')
-    if ((inflight.get(who) ?? 0) >= 2 || allInflight >= 8) return no(429, 'too many web requests at once', 'Ola is already making two web requests for this project; try again when one finishes.', 'rate_limit_error', { 'Retry-After': '5' })
+    if ((inflight.get(who) ?? 0) >= (pages && who === pages ? 4 : 2) || allInflight >= 8) return no(429, 'too many web requests at once', 'Ola is already making two web requests for this project; try again when one finishes.', 'rate_limit_error', { 'Retry-After': '5' })
     times.push(now)
     inflight.set(who, (inflight.get(who) ?? 0) + 1)
     allInflight++

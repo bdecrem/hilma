@@ -34,6 +34,7 @@ import { makeWorkspaces } from './workspaces.mjs'
 import { kindOf, makeViews } from './views.mjs'
 import { appDomainConfig, makeAppDomain, slugOfHost } from './appdomain.mjs'
 import { isAiPath, makePageAi, pageAiLimits, pagesToken } from './pageai.mjs'
+import { isSearchPath, makePageSearch, pageSearchLimits } from './pagesearch.mjs'
 import { NAMES_CLAUDE, claudeConfig, makeClaude } from './claude.mjs'
 import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
@@ -130,6 +131,7 @@ export function config(env = process.env) {
     // caller `pages` (ws.mjs keeps the entry).
     pagesTokensFile: env.OLA_FD_PAGES_TOKENS_FILE ?? path.join(WS_HOME, 'gateway-tokens'),
     pageAiLimits: pageAiLimits(env),
+    pageSearchLimits: pageSearchLimits(env),
     searchProvider: env.OLA_FD_SEARCH_PROVIDER ?? 'Brave Search',
     searchProviderFixed: env.OLA_FD_SEARCH_PROVIDER !== undefined,
     // Fallback to a hosted open model (hosted.mjs): the gateway's hosted grants file, the ceiling.
@@ -505,6 +507,8 @@ export function makeFrontDesk(cfg = config()) {
   // brings the opener's own session cookie.
   // AI in pages Ola builds: one address beside every page (README "AI in pages Ola builds").
   const pageAi = makePageAi({ db, gateway: cfg.claude.gateway, tokensFile: cfg.pagesTokensFile, hashKey: keys.names, limits: cfg.pageAiLimits, log })
+  // Web search in pages Ola builds (pagesearch.mjs): the same caller, the gateway's /web/search, its own caps.
+  const pageSearch = makePageSearch({ db, gateway: cfg.claude.gateway, tokensFile: cfg.pagesTokensFile, hashKey: keys.names, limits: cfg.pageSearchLimits, log })
   try {
     pagesToken(cfg.pagesTokensFile)
   } catch (e) {
@@ -512,7 +516,7 @@ export function makeFrontDesk(cfg = config()) {
   }
   const views = makeViews({ cfg, db, keys, auth, membership, workspaces, clientOf, sessionIdOf: (req) => auth.session(req)?.id ?? null })
   // Apps with their own address (OLA-576): with the apps' domain set, Open on a page goes there.
-  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log, pageAi }) : null
+  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log, pageAi, pageSearch }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const second = makeSecond({ db, sc: cfg.second, cc: cfg.claude, runner: hosted.runner, log })
@@ -1592,6 +1596,7 @@ export function makeFrontDesk(cfg = config()) {
   //   GET /api/device/w/<project>/api/site/preview  the files a publish yes would put online (owner only)
   //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
   //   POST /api/device/w/<project>/api/page-ai      a page's ola/ai/ call from the apps' page view (pageai.mjs)
+  //   POST /api/device/w/<project>/api/page-search  a page's ola/search/ call from the apps' page view (pagesearch.mjs)
   //   POST /api/device/w/<project>/api/files?name=  one file added, as the website's Upload
   //   POST|GET|PUT|DELETE /api/device/w/<project>/api/uploads[/<id>[/finish]]  a big file in pieces
   //   DELETE /api/device/w/<project>/api/files/<f>  a file deleted
@@ -1656,11 +1661,11 @@ export function makeFrontDesk(cfg = config()) {
     // goes on all three apps): the page's POST to ola/ai/, passed on by the app as the signed-in
     // device for a project the person is in. The same call, caps and queue as the preview's (pageai.mjs):
     // counted for the project, the visitor's address is the device's.
-    if (m && rest === '/api/page-ai') {
+    if (m && (rest === '/api/page-ai' || rest === '/api/page-search')) {
       const ws = membership(dev.personId, m[1])
       if (!ws) return json(res, 404, NOT_FOUND)
       if (ws.status !== 'active') return json(res, 423, CLOSED)
-      return pageAi.handle(req, res, { key: ws.slug, address: clientOf(req) })
+      return (rest === '/api/page-ai' ? pageAi : pageSearch).handle(req, res, { key: ws.slug, address: clientOf(req) })
     }
     if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark && !made && !publishing && !projectSettings)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
@@ -1755,18 +1760,19 @@ export function makeFrontDesk(cfg = config()) {
     const p = url.pathname
     // A page's AI address (pageai.mjs), before the origin rule below: the page's origin is opaque (the
     // preview) or another site (sites.ola.cx, passed on by its host), and the call is not a sign-in.
-    if (isAiPath(p) && p.startsWith('/v/')) {
+    // Its search address (pagesearch.mjs) the same way, ola/search/ beside the page.
+    if ((isAiPath(p) || isSearchPath(p)) && p.startsWith('/v/')) {
       const slug = views.aiSlug(req, p)
       if (!slug) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
-      return pageAi.handle(req, res, { key: slug, address: clientOf(req) })
+      return (isAiPath(p) ? pageAi : pageSearch).handle(req, res, { key: slug, address: clientOf(req) })
     }
-    const aiSite = /^\/ola\/ai\/site\/([a-z0-9][a-z0-9-]{0,62})\/?$/.exec(p)
+    const aiSite = /^\/ola\/(ai|search)\/site\/([a-z0-9][a-z0-9-]{0,62})\/?$/.exec(p)
     if (aiSite) {
-      if (!sites.status(aiSite[1])) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
+      if (!sites.status(aiSite[2])) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
       // The visitor's address as the site's host passed it on (its first X-Forwarded-For); the per-page
       // day cap holds whatever a caller writes there.
       const fwd = String(req.headers['x-forwarded-for'] ?? '').split(',')[0].trim()
-      return pageAi.handle(req, res, { key: aiSite[1], address: fwd ? addressKey(fwd) : clientOf(req) })
+      return (aiSite[1] === 'ai' ? pageAi : pageSearch).handle(req, res, { key: aiSite[2], address: fwd ? addressKey(fwd) : clientOf(req) })
     }
     const api = p.startsWith('/api/') || p.startsWith('/oc/')
     const site = req.headers['sec-fetch-site']

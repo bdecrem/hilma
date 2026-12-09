@@ -257,11 +257,14 @@ const NOT_FOUND_PAGE = `<!doctype html>
 // `api --input` does for sites-live.mjs, then sends the very same bytes).
 /**
  * A published page's AI address (README "AI in pages Ola builds"): `ola/ai` beside the page, passed on
- * to the app server that published it (pageai.mjs, POST <app server>/ola/ai/site/<name>). The site's
+ * to the app server that published it (pageai.mjs, POST <app server>/ola/ai/site/<name>); its web
+ * search address `ola/search` the same way (pagesearch.mjs, <app server>/ola/search/site/<name>). The site's
  * host proxies it; the page's own origin stays sites.ola.cx, which its CSP allows (connect-src 'self').
  */
 export const aiRewrites = (aiOrigin) =>
-  aiOrigin ? ['/:name/ola/ai', '/:name/ola/ai/', '/:name/:path*/ola/ai', '/:name/:path*/ola/ai/'].map((source) => ({ source, destination: `${aiOrigin}/ola/ai/site/:name` })) : []
+  aiOrigin
+    ? ['ai', 'search'].flatMap((what) => [`/:name/ola/${what}`, `/:name/ola/${what}/`, `/:name/:path*/ola/${what}`, `/:name/:path*/ola/${what}/`].map((source) => ({ source, destination: `${aiOrigin}/ola/${what}/site/:name` })))
+    : []
 export const vercelJson = (aiOrigin = null) => JSON.stringify({ trailingSlash: true, headers: [{ source: '/(.*)', headers: SITE_HEADERS }], ...(aiOrigin ? { rewrites: aiRewrites(aiOrigin) } : {}) })
 
 /**

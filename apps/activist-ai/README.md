@@ -2003,7 +2003,6 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/stop` | Stops the run. |
 | `/files` | Shows or hides the files panel (Mac, web), or opens the files list (phone). |
 | `/help` | Lists the commands. |
-| `/search <words>` | Searches the web for the words with `ola-search` and answers from what it found, each source as a link (2026-12-09). It is a request like a skill word, not a command: it sends "Search the web with ola-search for: <words>" and "Answer from what you find, and give each source you use as a link.", on whichever model is chosen, under the usual web permission (no question under "Lots of permissions"); alone it is not sent. In the "/" list it comes right after the commands; in the "+" menus (web, Mac, iPhone's Commands) it is listed with the commands. `SKILLS` entry with `command: true` on the web, `SkillCommand.search` (`isCommand`) in OlaKit. |
 
 **Skills as commands.** Eight of Ola's skills are `/` words too, listed after the commands:
 
@@ -2017,11 +2016,10 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/report` | Report | report |
 | `/quotes` | Quotes from many documents | batch-quotes |
 | `/publish` | Publish | publish |
-| `/ai` | AI in a page | ai (see [AI in pages Ola builds](#ai-in-pages-ola-builds-2026-12-09)) |
 
 `/design make a page for our block party` sends the request "Use Ola's designer skill. make a page
 for our block party" on whichever model is chosen beside the composer. That sentence is what the
-workspace plugin `ola-skillcue` recognizes for designer, app-designer, sound and ai
+workspace plugin `ola-skillcue` recognizes for designer, app-designer and sound
 (`web/test/commands.test.ts` checks it against the plugin). A skill word is a request, not a
 command: with nothing after it nothing is sent and the text stays, and while a run works it waits
 like any other request. The list is `SKILLS` in `web/src/lib/commands.ts`.
@@ -3060,9 +3058,11 @@ share its four exec lanes with its files.
 
 Bart: "add commands for ... AI features". A page or app Ola builds can answer with AI (a chatbot, a
 summarize button) without a key, a setup step or a question to him: the page posts to `ola/ai/`, an
-address beside itself, and gets Ola's own model's answer. `/ai <request>` (web, Mac, iPhone) sends
-"Use Ola's ai skill. <request>"; asking for a chatbot or a summarize button in plain words works too
-(AGENTS.md names the skill in one line; `ola-skillcue` 2.6.0 loads it for the `/ai` sentence).
+address beside itself, and gets Ola's own model's answer. Asking for a chatbot, a summarize
+button or a news page in plain words is enough: AGENTS.md names the `ai` skill in one line and the model
+loads it. (The `/ai` and `/search` commands of the morning were removed the same day, Bart: "if we don't
+need the / commands for that, sure, then remove them"; `ola-skillcue` 2.7.0 has no `/ai` cue. Ola's own
+search in a conversation, `ola-search`, is unchanged.)
 
 The page's side (`skills/ai/SKILL.md`): `fetch('ola/ai/', {method: 'POST', body: JSON.stringify({system?, prompt})})`
 or `{system?, messages: [{role, content}…]}`, answered `{text}`; an error is `{message}`, a sentence for the
@@ -3110,6 +3110,35 @@ busy after the wait), `frontdesk/test/pageai.test.mjs`, `frontdesk/test/pageai-d
 apps' route: who may ask, the caps), `apple/OlaKit` `PageAITests`, and `frontdesk/check.mjs` "AI in pages Ola
 builds" (a page in the preview and on its own address gets an answer, the day's cap and the length
 cap refuse in the page's words).
+
+## Web search in pages Ola builds (2026-12-09)
+
+Bart's request was that apps Ola builds can call web search and AI; only AI was built at first, and a
+"Rivian news" page with a refresh button called a search address that did not exist ("Load failed").
+Asked to fix it, Ola asked him "Why did it fail, and what do you want me to do?" with two technical
+choices. Now a page posts `{q, count?}` to `ola/search/` beside itself and gets
+`{"results": [{title, url, snippet, date}]}` (date: the search's own age of the result, or null) from
+the same search Ola uses (Brave, through the gateway's `/web/search`).
+
+- **Where it answers**: exactly where `ola/ai/` does (the table above): the preview (`/v/<grant>/…/ola/search/`),
+  a project's own address (`<project>.ola-app.cx/…/ola/search/`), a published page (sites.ola.cx's
+  rewrite `…/ola/search/` → `<app server>/ola/search/site/<name>`, in the one `vercel.json` written at
+  every publish, so a site gets it at the next publish by anyone), and the Mac and iPhone apps' page view
+  (the scheme handler passes it to `POST /api/device/w/<project>/api/page-search`).
+- **The gate** (`frontdesk/pagesearch.mjs`, `LIMITS`, one place): 100 searches a page a day, 3 a minute
+  and 20 a day per visitor address, 200 characters a query, 1 to 10 results; counted before the call
+  (a search costs whether or not it returns), counts only, in `page_ai_counts` under `search:page:` and
+  `search:ip:<keyed hash>`; nothing a page sends is logged. Environment: `OLA_FD_PAGE_SEARCH_PER_PAGE_DAY`,
+  `_PER_ADDRESS_MINUTE`, `_PER_ADDRESS_DAY`.
+- **The gateway**: the app server's caller `pages` may use `/web/search` (not fetch, not lookup) with no
+  project's grant (`web.mjs grantFor`); its weekly and per-minute web caps still hold for all pages
+  together, and up to 4 at once. A search never waits behind the model queue.
+- **Teaching Ola**: the `ai` skill 4 (`searchOla`, the news-with-refresh recipe: search on load and on
+  Refresh, then `askOla` for a digest if wanted), named in AGENTS.md's skills line. AGENTS.md also says:
+  when something Ola built fails, Ola finds the cause and fixes it; it never asks the person why it failed
+  or to choose between technical ways of building it. Image 2.4.2-39.
+- Checks: `frontdesk/test/pagesearch.test.mjs` (a search answers; the caps refuse; bad input and busy),
+  the gateway test "pages (web search …)", OlaKit `PageAITests.testTheSearchAddressGoesToPageSearch`.
 
 ## Publish: pages on the public web (2026-11-19, OLA-209)
 

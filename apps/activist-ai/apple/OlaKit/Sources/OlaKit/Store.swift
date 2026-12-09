@@ -1485,9 +1485,9 @@ public final class OlaStore {
 
   /// A page's `ola/ai/` call from the page view (`OpenCodeClient.pageAI`): the app server's answer in a
   /// cloud project; a plain refusal for a project on this Mac, or when nothing is connected.
-  public func pageAI(_ body: Data) async -> PageAIReply {
-    guard let client else { return .failed }
-    return await client.pageAI(body) ?? .notHere
+  public func pageAI(_ body: Data, search: Bool = false) async -> PageAIReply {
+    guard let client else { return search ? .searchFailed : .failed }
+    return await client.pageAI(body, search: search) ?? (search ? .searchNotHere : .notHere)
   }
 
   /// Open on a page in a cloud project (OLA-579): its own address on the apps domain, a one-time

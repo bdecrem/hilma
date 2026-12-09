@@ -379,19 +379,20 @@ public final class OpenCodeClient: @unchecked Sendable {
   /// its body as it is, passed on as this device (`POST /api/device/w/<project>/api/page-ai`, the app
   /// server's pageai.mjs, the preview's caps). The answer comes back as it is, any status, so the page
   /// shows its own words for a limit or busy. A cloud project only; nil elsewhere.
-  public func pageAI(_ body: Data) async -> PageAIReply? {
+  /// `search`: the page's POST to `ola/search/` instead (`/api/page-search`, pagesearch.mjs).
+  public func pageAI(_ body: Data, search: Bool = false) async -> PageAIReply? {
     guard config.account else { return nil }
     do {
-      let (data, response) = try await http.data(for: pageAIRequest(body))
-      guard let res = response as? HTTPURLResponse else { return .failed }
+      let (data, response) = try await http.data(for: pageAIRequest(body, search: search))
+      guard let res = response as? HTTPURLResponse else { return search ? .searchFailed : .failed }
       return PageAIReply(status: res.statusCode, body: data, retryAfter: res.value(forHTTPHeaderField: "Retry-After"))
     } catch {
-      return .failed
+      return search ? .searchFailed : .failed
     }
   }
 
-  func pageAIRequest(_ body: Data) -> URLRequest {
-    var r = URLRequest(url: url("/project/api/page-ai"))
+  func pageAIRequest(_ body: Data, search: Bool = false) -> URLRequest {
+    var r = URLRequest(url: url(search ? "/project/api/page-search" : "/project/api/page-ai"))
     r.httpMethod = "POST"
     r.setValue(authorization, forHTTPHeaderField: "Authorization")
     r.setValue("application/json", forHTTPHeaderField: "Accept")

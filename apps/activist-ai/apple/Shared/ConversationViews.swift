@@ -837,15 +837,12 @@ struct Composer: View {
         }
         Divider()
       }
-      ForEach(SkillCommand.skills, id: \.self) { s in
+      ForEach(SkillCommand.allCases, id: \.self) { s in
         Button { text = s.put(in: text); focused = true } label: { Text(s.label); Text("/\(s.rawValue)") }
       }
       Divider()
       ForEach(SlashCommand.matches("/", picks: picks), id: \.self) { c in
         Button { text = "/\(c.rawValue) "; focused = true } label: { Text(c.summary); Text("/\(c.rawValue)") }
-      }
-      ForEach(SkillCommand.commandLike, id: \.self) { s in
-        Button { text = s.put(in: text); focused = true } label: { Text(s.label); Text("/\(s.rawValue)") }
       }
     } label: {
       Image(systemName: "plus").font(.system(size: button * 0.55, weight: .medium))
@@ -926,16 +923,13 @@ struct PhoneComposerMenu: View {
       Divider()
     }
     Menu("Skills", systemImage: "wand.and.stars") {
-      ForEach(SkillCommand.skills, id: \.self) { s in
+      ForEach(SkillCommand.allCases, id: \.self) { s in
         Button { text = s.put(in: text) } label: { Text(s.label); Text("/\(s.rawValue)") }
       }
     }
     Menu("Commands", systemImage: "slash.circle") {
       ForEach(SlashCommand.matches("/", picks: store.offersEveryChoice), id: \.self) { c in
         Button { text = "/\(c.rawValue) " } label: { Text(c.summary); Text("/\(c.rawValue)") }
-      }
-      ForEach(SkillCommand.commandLike, id: \.self) { s in
-        Button { text = s.put(in: text) } label: { Text(s.label); Text("/\(s.rawValue)") }
       }
     }
     if store.offersEveryChoice {
