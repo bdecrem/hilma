@@ -3,6 +3,7 @@
  "country": "chile",
  "compared_with": "opus",
  "cost": 10.96,
+ "alone_cost": 39.76,
  "questions": [
   {
    "id": 3,

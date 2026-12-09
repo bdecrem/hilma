@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { load } from './data'
+import { load, COUNTRY } from './data'
 
 export const dynamic = 'force-static'
 
@@ -27,6 +27,34 @@ function tally(test: string, countries: string[]) {
 
 const W = (test: string, c: string, label: string) => <a href={`/mrd/inkling/${test}/${c}`}>{label}</a>
 
+const usd = (n: number) => `$${n.toFixed(2)}`
+
+// one row per country: how often our answers matched the comparison, and what each way cost
+function Work({ test, countries, extra }: { test: 'update' | 'history'; countries: string[]; extra: Record<string, number> }) {
+  return (
+    <div className="scroll">
+      <table className="work">
+        <thead><tr><th>See the work</th><th className="n">Same as Claude alone</th><th className="n">Inkling + Opus</th><th className="n">Claude alone</th></tr></thead>
+        <tbody>
+          {countries.map(c => {
+            const d = load(test, c)!
+            const t = tally(test, [c])
+            const cost = d.cost + (extra[c] || 0)
+            return (
+              <tr key={c}>
+                <td>{W(test, c, COUNTRY[c])}</td>
+                <td className="n">{d.compared_with ? `${t.same} of ${t.total}` : 'no Claude-alone run'}</td>
+                <td className="n">{usd(cost)}</td>
+                <td className="n">{d.alone_cost ? usd(d.alone_cost) : '—'}</td>
+              </tr>
+            )
+          })}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
 export default function Page() {
   const dossier = tally('dossier', ['chile'])
   const update = tally('update', ['argentina', 'chile'])
@@ -39,43 +67,48 @@ export default function Page() {
       <p className="date">December 8, 2026</p>
 
       <p className="answer">
-        Finishing the MRD means three kinds of work: new dossiers for 25 countries, updating the existing countries to 2026, and
-        legislative histories back to 2000 for all 77. Done entirely on Claude, that is about $22,300 of work, more than a month of the
-        whole Claude plan. We tested whether Inkling 2 Mini, a free model that runs on our own Mac Studio, can do the legal research,
-        with Claude only making the final call on each answer.
+        Finishing the MRD is about $22,000 of work on Claude: new dossiers for 25 countries, updates to 2026 for the countries already
+        coded, and legislative histories back to 2000 for all 77. Using Inkling 2 Mini, a free model that runs on our own Mac Studio,
+        for the research brings that to about $19,000, if its answers are judged as good as Claude&apos;s.
       </p>
 
       <h2>Three tests</h2>
       <p>
-        One run each. In every test Inkling searched for the laws, read them and cut out the passages that matter; Claude Opus read
-        those passages and gave the answer. Each page below shows every question, the answer, what it is compared with, and the
-        reasoning and laws behind it.
+        We ran one test of each kind of work. Inkling searched for the laws, read them and cut out the passages that matter; Claude
+        Opus read those passages and gave the answer. Each test is compared with the expensive way: Claude Opus doing all the
+        research itself, or for the new dossier, Cornell&apos;s own coding. Each country page lists the answers that differ first.
       </p>
 
       <h3>1. A new dossier</h3>
       <p>
-        Chile coded from scratch, compared with Cornell&apos;s own coding for 2023: the same answer on <b>{dossier.same} of {dossier.total}</b>,
-        exactly what Claude alone gets. It cost $4.96 against $19.55 for Claude alone.
+        Chile coded from scratch, compared with Cornell&apos;s coding for 2023. Claude alone matches Cornell on 50 of 64 answers; with
+        Inkling doing the research, also {dossier.same} of {dossier.total}, at a quarter of the cost.
       </p>
-      <p className="work">See the work: {W('dossier', 'chile', 'Chile')}</p>
+      <div className="scroll">
+        <table className="work">
+          <thead><tr><th>See the work</th><th className="n">Same as Cornell</th><th className="n">Inkling + Opus</th><th className="n">Claude alone</th></tr></thead>
+          <tbody>
+            <tr><td>{W('dossier', 'chile', 'Chile')}</td><td className="n">{dossier.same} of {dossier.total} (Claude alone: 50)</td><td className="n">$4.96</td><td className="n">$19.55</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h3>2. Updates to 2026</h3>
       <p>
-        Argentina and Chile, compared with Claude doing the same update alone: the same 2026 answer on <b>{update.same} of {update.total}</b>,
-        for about $8.50 a country against $31. Answers that really change are rare, and this is where it is weakest: it found 1 of the
-        3 that Claude alone found. Giving it a list of every new law in the period first, and letting Claude open up to 8 laws itself,
-        found the one it missed in Chile. Colombia was then done that way for real, $11.60 in all, with 3 changed answers.
+        Argentina and Chile, compared with Claude doing the same update alone. The answers agree almost everywhere. The weak spot is
+        the few answers that really change since 2023: Inkling&apos;s research found 1 of the 3 that Claude alone found. Giving it a list
+        of every new law in the period first, and letting Opus open up to 8 laws itself, found the one it missed in Chile. Colombia
+        was then done that way, once, with no Claude-alone run beside it.
       </p>
-      <p className="work">See the work: {W('update', 'argentina', 'Argentina')} · {W('update', 'chile', 'Chile')} · {W('update', 'colombia', 'Colombia')}</p>
+      <Work test="update" countries={['argentina', 'chile', 'colombia']} extra={{ colombia: 1.3 }} />
 
       <h3>3. Histories back to 2000</h3>
       <p>
-        Argentina and Chile, each question answered for 2000, 2005, 2010 and 2015, compared with Claude alone: the same answer
-        on <b>{history.same} of {history.total}</b> date-answers, for about $11 a country against $38 ($20.70 with the list of laws and
-        the 8 extra laws, measured on Colombia). The weak spot is the year 2000: some laws in force then were later replaced, and their
-        texts from the 1990s could not be found online by any model. Those answers need a person.
+        Argentina and Chile, each question answered for 2000, 2005, 2010 and 2015, compared with Claude alone. The weak spot is the
+        year 2000: some laws in force then were later replaced, and their texts from the 1990s could not be found online by either
+        way. Those answers need a person. Colombia was done with the list of laws and the 8 extra laws, as above.
       </p>
-      <p className="work">See the work: {W('history', 'argentina', 'Argentina')} · {W('history', 'chile', 'Chile')} · {W('history', 'colombia', 'Colombia')}</p>
+      <Work test="history" countries={['argentina', 'chile', 'colombia']} extra={{ colombia: 2.23 }} />
 
       <h3>And the checks</h3>
       <p>
@@ -85,7 +118,7 @@ export default function Page() {
       </p>
 
       <h2>Proposal</h2>
-      <p>Do all 77 countries this way:</p>
+      <p>If the answers are judged as good, do all 77 countries this way:</p>
       <ul>
         <li><b>Inkling 2 Mini</b> (free, on the Mac Studio): all the searching and reading, and the check that every quote is really in the law.</li>
         <li><b>Claude Opus</b>: a list of each country&apos;s new laws, every answer from Inkling&apos;s research, and the second reader who tries to prove each answer wrong.</li>
@@ -93,11 +126,12 @@ export default function Page() {
         <li><b>The Cornell team</b>: the answers no model can find a source for, mostly the year 2000.</li>
       </ul>
 
-      <h3>Quality to expect</h3>
+      <h3>Quality</h3>
       <p>
-        The same as doing it all on Claude: {update.pct}% of update answers and {history.pct}% of history answers are the same as Claude
-        alone, and a new dossier scores exactly what Claude alone scores. The weak spot is the small number of answers that really
-        change over time; the list of new laws and the extra reading make up for some of that, not yet measured on a whole country.
+        In the tests, {update.pct}% of update answers and {history.pct}% of history answers were the same as Claude alone, and the new
+        dossier matched Cornell exactly as often as Claude alone did. Whether that counts as the same quality is for the people who
+        know the law to judge from the pages above. Where it is weaker, on the few answers that change over time, the list of new
+        laws and the extra reading help, but that has not yet been measured on a whole country.
       </p>
 
       <h3>Cost</h3>
@@ -118,7 +152,7 @@ export default function Page() {
         </table>
       </div>
       <p>
-        Almost all of it is checking. The checks on updates and histories have not been measured yet; their price comes from earlier
+        The saving is about $3,500, all of it in the research. Almost all of the rest is checking, which stays on Claude. The checks on updates and histories have not been measured yet; their price comes from earlier
         estimates. Half of a dossier&apos;s checking is Fable redoing answers, about $8 each.
       </p>
 

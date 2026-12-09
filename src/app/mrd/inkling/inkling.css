@@ -47,3 +47,4 @@
   .ik .q dl { grid-template-columns: 1fr; gap: 0; }
   .ik .q dd { margin-bottom: 8px; }
 }
+.ik .q .dates tr.ref td { color: var(--mute); }

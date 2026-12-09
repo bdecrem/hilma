@@ -22,6 +22,10 @@ CHUNKS = C.CODEBOOK["chunks"]
 LABEL = {c["key"]: c["label"] for c in CHUNKS}
 ALLQ = [q for ch in CHUNKS for q in ch["questions"]]
 
+# what Claude alone cost for the same country and job (INKMINI-PLAN.md, "Jobs 2 and 3 on Opus alone"; REPORT-opus.md)
+ALONE_COST = {("code", "chile"): 19.55, ("forward", "argentina"): 30.17, ("forward", "chile"): 32.48,
+              ("back2000", "argentina"): 37.08, ("back2000", "chile"): 39.76}
+
 TESTS = [
     ("dossier", "code", "packet", ["chile"]),
     ("update", "forward", "fwd-packet", ["argentina", "chile", "colombia"]),
@@ -83,6 +87,7 @@ def main():
             mine, cost = ours(step, tag, slug)
             base = cornell(slug, 2023 if step != "back2000" else 2020)
             key = opus_alone(slug, step) if step != "code" else {}
+            alone = {qid: a for qid, (a, _) in ours("code", "opus", slug)[0].items()} if step == "code" else {}
             qs = []
             for qid in sorted(mine):
                 a, chunk = mine[qid]
@@ -99,6 +104,8 @@ def main():
                     row["key"] = start["answer"] if start else None; row["key_impl"] = start.get("implementation") if start else None
                     row["same"] = row["key"] is not None and row["ours"] == row["key"]
                     row["start"] = None
+                    al = alone.get(qid)
+                    row["alone"] = al["answer"] if al else None; row["alone_impl"] = al.get("implementation") if al else None
                 elif step == "forward":
                     row["ours"] = a["answer_2026"]; row["ours_impl"] = a.get("implementation_2026")
                     k = key.get(qid)
@@ -114,10 +121,11 @@ def main():
                     row["same"] = None if not k else row["same_dates"] == len(row["ours_dates"])
                 qs.append(row)
             data = {"test": test, "country": slug, "compared_with": "cornell" if step == "code" else ("opus" if key else None),
-                    "cost": round(cost, 2), "questions": qs}
+                    "cost": round(cost, 2), "alone_cost": ALONE_COST.get((step, slug)), "questions": qs}
             json.dump(data, open(os.path.join(OUT, f"{test}-{slug}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             n = sum(1 for r in qs if r["same"])
-            print(f"{test}-{slug}: {len(qs)} questions, same {n}, ${cost:.2f}")
+            na = sum(1 for r in qs if r.get("alone") is not None and r["alone"] == r.get("key"))
+            print(f"{test}-{slug}: {len(qs)} questions, same {n}, alone same {na}, ${cost:.2f}")
 
 
 if __name__ == "__main__":

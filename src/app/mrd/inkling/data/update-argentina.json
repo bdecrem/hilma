@@ -3,6 +3,7 @@
  "country": "argentina",
  "compared_with": "opus",
  "cost": 8.91,
+ "alone_cost": 30.17,
  "questions": [
   {
    "id": 3,

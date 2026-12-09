@@ -6,10 +6,10 @@ export type Src = { name: string; url: string | null; note?: string }
 export type D = { date: string; answer: string; implementation?: string }
 export type Row = {
   id: number; topic: string; question: string; start: string | null; reason: string; change: string; missing: string; sources: Src[]
-  ours?: string; ours_impl?: string; key?: string | null; key_impl?: string | null
+  ours?: string; ours_impl?: string; key?: string | null; key_impl?: string | null; alone?: string | null; alone_impl?: string | null
   ours_dates?: D[]; key_dates?: D[] | null; same_dates?: number; same: boolean | null
 }
-export type Test = { test: string; country: string; compared_with: 'cornell' | 'opus' | null; cost: number; questions: Row[] }
+export type Test = { test: string; country: string; compared_with: 'cornell' | 'opus' | null; cost: number; alone_cost: number | null; questions: Row[] }
 
 export const TESTS = {
   dossier: { name: 'New dossier', countries: ['chile'] },

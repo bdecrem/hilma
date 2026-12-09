@@ -3,6 +3,7 @@
  "country": "colombia",
  "compared_with": null,
  "cost": 10.29,
+ "alone_cost": null,
  "questions": [
   {
    "id": 3,

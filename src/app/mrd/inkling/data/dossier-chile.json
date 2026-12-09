@@ -3,6 +3,7 @@
  "country": "chile",
  "compared_with": "cornell",
  "cost": 4.96,
+ "alone_cost": 19.55,
  "questions": [
   {
    "id": 3,
@@ -26,7 +27,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 5,
@@ -50,7 +53,9 @@
    "ours_impl": "Rarely; Sometimes",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Rarely; Sometimes"
   },
   {
    "id": 7,
@@ -74,7 +79,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 9,
@@ -94,7 +101,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 11,
@@ -114,7 +123,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 13,
@@ -138,7 +149,9 @@
    "ours_impl": "Does Not Apply",
    "key": "Yes, the national law provides exemption",
    "key_impl": "Usually",
-   "same": false
+   "same": false,
+   "alone": "No, government may punish trafficked or smuggled migrants",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 15,
@@ -158,7 +171,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Effectively Always; Rarely",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 17,
@@ -182,7 +197,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 19,
@@ -206,7 +223,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 21,
@@ -238,7 +257,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 23,
@@ -266,7 +287,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 25,
@@ -290,7 +313,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 27,
@@ -310,7 +335,9 @@
    "ours_impl": "Does Not Apply",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": false
+   "same": false,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 29,
@@ -330,7 +357,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually; Effectively Always"
   },
   {
    "id": 31,
@@ -354,7 +383,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 33,
@@ -369,7 +400,9 @@
    "ours_impl": "Usually",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 35,
@@ -389,7 +422,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 37,
@@ -409,7 +444,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Sometimes",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 39,
@@ -429,7 +466,9 @@
    "ours_impl": "Usually",
    "key": "No",
    "key_impl": "Usually",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 41,
@@ -449,7 +488,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Rarely",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually; Effectively Always"
   },
   {
    "id": 43,
@@ -473,7 +514,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 45,
@@ -493,7 +536,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Effectively Always; Rarely",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 47,
@@ -517,7 +562,9 @@
    "ours_impl": "Usually",
    "key": "any conviction (even minor administrative offenses) can lead to loss of residence status",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 49,
@@ -541,7 +588,9 @@
    "ours_impl": "Sometimes",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 51,
@@ -565,7 +614,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Usually; Rarely",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 53,
@@ -589,7 +640,9 @@
    "ours_impl": "Sometimes",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 55,
@@ -613,7 +666,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 57,
@@ -637,7 +692,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 59,
@@ -661,7 +718,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 61,
@@ -685,7 +744,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 63,
@@ -717,7 +778,9 @@
    "ours_impl": "Usually; Effectively Always",
    "key": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
    "key_impl": "Effectively Never; Rarely",
-   "same": true
+   "same": true,
+   "alone": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "alone_impl": "Usually; Effectively Always"
   },
   {
    "id": 65,
@@ -745,7 +808,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 67,
@@ -769,7 +834,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Effectively Never",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Rarely; Sometimes"
   },
   {
    "id": 69,
@@ -797,7 +864,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Sometimes; Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 71,
@@ -821,7 +890,9 @@
    "ours_impl": "Usually; Effectively Always",
    "key": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "alone_impl": "Effectively Always"
   },
   {
    "id": 73,
@@ -845,7 +916,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 75,
@@ -865,7 +938,9 @@
    "ours_impl": "Sometimes",
    "key": "Conditional",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 77,
@@ -889,7 +964,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 79,
@@ -909,7 +986,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 81,
@@ -933,7 +1012,9 @@
    "ours_impl": "Effectively Always",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Effectively Always"
   },
   {
    "id": 83,
@@ -957,7 +1038,9 @@
    "ours_impl": "Effectively Always",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually; Effectively Always"
   },
   {
    "id": 85,
@@ -981,7 +1064,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 87,
@@ -1005,7 +1090,9 @@
    "ours_impl": "Usually",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 89,
@@ -1029,7 +1116,9 @@
    "ours_impl": "Usually",
    "key": "Yes",
    "key_impl": "Sometimes; Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   },
   {
    "id": 91,
@@ -1053,7 +1142,9 @@
    "ours_impl": "Usually",
    "key": "No right to vote in any election",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Right to vote in national elections",
+   "alone_impl": "Usually; Effectively Always"
   },
   {
    "id": 93,
@@ -1073,7 +1164,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No right to run for public office in any election",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No right to run for public office in any election",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 95,
@@ -1097,7 +1190,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 97,
@@ -1121,7 +1216,9 @@
    "ours_impl": "Usually",
    "key": "Migrant workers have completely free choice of employment",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Migrant workers have completely free choice of employment",
+   "alone_impl": "Usually"
   },
   {
    "id": 99,
@@ -1141,7 +1238,9 @@
    "ours_impl": "Usually",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes, unrestricted right to work",
+   "alone_impl": "Usually"
   },
   {
    "id": 101,
@@ -1169,7 +1268,9 @@
    "ours_impl": "Usually",
    "key": "Loss of employment does not affect immigration status",
    "key_impl": "Effectively Always; Sometimes",
-   "same": false
+   "same": false,
+   "alone": "Loss of employment does not affect immigration status",
+   "alone_impl": "Usually"
   },
   {
    "id": 103,
@@ -1193,7 +1294,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes, migrants have a right to the same employment conditions and protections",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes, migrants have a right to the same employment conditions and protections",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 109,
@@ -1217,7 +1320,9 @@
    "ours_impl": "Usually",
    "key": "Equal access to all types of social security protections after some period of time",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Equal access to all types of social security protections after some period of time",
+   "alone_impl": "Usually"
   },
   {
    "id": 111,
@@ -1245,7 +1350,9 @@
    "ours_impl": "Usually",
    "key": "Yes, immediate equal access to all types of unemployment benefits",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes, immediate equal access to all types of unemployment benefits",
+   "alone_impl": "Usually"
   },
   {
    "id": 113,
@@ -1273,7 +1380,9 @@
    "ours_impl": "Usually",
    "key": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 115,
@@ -1297,7 +1406,9 @@
    "ours_impl": "Does Not Apply",
    "key": "No",
    "key_impl": "Does Not Apply",
-   "same": true
+   "same": true,
+   "alone": "No",
+   "alone_impl": "Does Not Apply"
   },
   {
    "id": 117,
@@ -1321,7 +1432,9 @@
    "ours_impl": "Sometimes; Usually",
    "key": "Yes, same as citizens",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes, same as citizens",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 119,
@@ -1341,7 +1454,9 @@
    "ours_impl": "Usually",
    "key": "Yes, for all visa types (including irregular migrants)",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes, for all visa types (including irregular migrants)",
+   "alone_impl": "Usually"
   },
   {
    "id": 123,
@@ -1369,7 +1484,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
    "key_impl": "Effectively Always; Effectively Never",
-   "same": true
+   "same": true,
+   "alone": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 125,
@@ -1393,7 +1510,9 @@
    "ours_impl": "Usually",
    "key": "Yes (including irregular migrants)",
    "key_impl": "Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes (including irregular migrants)",
+   "alone_impl": "Usually"
   },
   {
    "id": 127,
@@ -1417,7 +1536,9 @@
    "ours_impl": "Usually",
    "key": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
    "key_impl": "Usually; Effectively Always",
-   "same": true
+   "same": true,
+   "alone": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "alone_impl": "Sometimes; Usually"
   },
   {
    "id": 131,
@@ -1441,7 +1562,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 133,
@@ -1465,7 +1588,9 @@
    "ours_impl": "Sometimes",
    "key": "No, there is no opportunity for irregular migrant workers to regularize",
    "key_impl": "Does Not Apply",
-   "same": false
+   "same": false,
+   "alone": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 135,
@@ -1489,7 +1614,9 @@
    "ours_impl": "Sometimes",
    "key": "Yes",
    "key_impl": "Usually",
-   "same": true
+   "same": true,
+   "alone": "Yes",
+   "alone_impl": "Sometimes"
   },
   {
    "id": 137,
@@ -1513,7 +1640,9 @@
    "ours_impl": "Does Not Apply",
    "key": "Yes",
    "key_impl": "Usually; Effectively Never",
-   "same": false
+   "same": false,
+   "alone": "Yes",
+   "alone_impl": "Usually"
   }
  ]
 }
