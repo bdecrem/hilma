@@ -2381,6 +2381,39 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
   the playhead, an Adaptive run at "Level 4.5", the card's Jam, and Restlicht's jam screen.
   DEBUG: `-Jam <song>`.
 
+- **A lesson that stands by itself, "Blues Chord Progressions: Slow Burn": 0.1 (138), 2026-12-08.**
+  Bart: "make me a Lesson that stands by itself ... (a) an illustration / explanation ... that
+  explains the structure of blues (b) and then the specific chords in this song (c) and then it
+  shows me the fingering for that chord progression and has me practice that at various speeds
+  ... (d) THEN it has me play the song and master it ... with MINIMAL changes to software
+  modules". Slow Burn already is the standard 12 bars in G (G G G G, C C G G, D C G D), so the
+  song stayed. What was added:
+  - **The chart**: `slow_burn.py --triads` → `song-slow-burn-triads.json` ("Slow Burn Chords"),
+    the record with its chords part replaced by the triad of the bar in root position (G B D,
+    C E G, D F♯ A; 5 3 1) on every beat, every note weight 1, the bars named G, C, D. It carries
+    Slow Burn's ladder patch: Beginner 0.38/s (the root, once a bar), Easy 0.74 (two notes on 1
+    and 3), Medium and up 1.48 (the whole chart). Medium is over BLUES.md's band (0.9–1.2) on
+    purpose: every quarter note at 90 is what he asked for. **Not in `Song.catalog`**, so it is
+    not on the Stage's set list; the module opens it.
+  - **The module** `Content/lesson-B1.json` (entry `LessonEntry.slowBurn`, first on Learn), on
+    the lesson band transposed to G (`transpose: -5`): lesson 1 two cards and the chord on the
+    1 at 60; lesson 2 the chord on every beat at 60; lesson 3 a ramp 60 → 90 by 10 (horns in at
+    80) and two clean at 90; then the song.
+  - **A card with a picture** (`Lesson.Step.figure`, `Lesson/CardFigure.swift`): `form` draws
+    the twelve bars as three labeled lines of four, the bar being played filled; `chords` draws
+    each chord of the form on a small keyboard with the card's own `pattern` as keys and
+    fingers, the sounding one lit. Both move with the band behind the card. A card with a
+    picture may open a lesson (and a module); a plain card still may not.
+  - **A module that ends on a song** (`Lesson.SongGoal`, the module file's `song`): a row
+    after the lessons ("The song"), locked until they are done, done at the grade (an A on
+    chords, Medium); it counts as one more lesson on the module's bar and its Learn card.
+    Lessons complete offers "Play Slow Burn"; leaving the Stage lands on the module
+    (`AppModel.startModuleSong`, `fromModuleSong`). The engine knows nothing of it.
+  - Checks: `-LessonCheck` 910 of 910 (two new "slow burn" cases). Looked at on the Mac build
+    headlessly: Learn, the module, both cards, the intro, Lessons complete, the song on the
+    Stage (`-Module B1 -Route lesson [-Step n] [-StepComplete 1]`, `-Module B1 -ModuleSong 1`).
+    **Not looked at on a phone** (this iMac may not boot a simulator), and not played by hand.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

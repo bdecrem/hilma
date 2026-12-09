@@ -25,6 +25,8 @@ struct LessonControls {
     var backTitle = "Back to the module"
     /// Show me: the step played for you; again to stop it.
     var showMe: () -> Void = {}
+    /// Module complete's "Play <song>": the song the module ends on, on the Stage.
+    var playSong: () -> Void = {}
     /// An improv's take to the teacher.
     var sendTake: () -> Void = {}
     /// Your version's notes coming down, this frame, for a keyboard of these keys
@@ -105,7 +107,7 @@ struct WideLessonLayout: View {
                         if !state.demo, let panel = StepPanel(state: state) {
                             panel.frame(width: geo.size.width, height: geo.size.height)
                         } else if let card = state.card {
-                            CardPanel(text: card, title: state.stepTitle)
+                            CardPanel(text: card, title: state.stepTitle, state: state)
                                 .frame(width: geo.size.width, height: geo.size.height)
                         } else if state.highway {
                             // The highway and its own keyboard, one width, so every lane sits on its key.
@@ -202,7 +204,7 @@ struct StackedLessonLayout: View {
                     panel.frame(height: side * 3 + gap * 2)
                 } else if let card = state.card {
                     // The card holds the pads' height, so nothing below it moves.
-                    CardPanel(text: card, title: state.stepTitle)
+                    CardPanel(text: card, title: state.stepTitle, state: state)
                         .frame(height: side * 3 + gap * 2)
                 } else if state.highway {
                     // Same width as the keyboard below, so the lanes land on the keys.
@@ -237,11 +239,52 @@ struct StackedLessonLayout: View {
 struct CardPanel: View {
     let text: String
     let title: String
+    var state: LessonState? = nil
     @Environment(\.lessonControls) private var controls
+    @Environment(\.horizontalSizeClass) private var sizeClass
 
     var body: some View {
+        if let state, let figure = state.cardFigure {
+            explained(state, figure)
+        } else {
+            plain
+        }
+    }
+
+    /// A card with a picture: the title, the picture moving with the band, the words, Continue.
+    private func explained(_ state: LessonState, _ figure: String) -> some View {
+        let compact = sizeClass == .compact
         let shape = RoundedRectangle(cornerRadius: 8)
-        VStack(alignment: .leading, spacing: 20) {
+        return VStack(alignment: .leading, spacing: compact ? 10 : 16) {
+            // The picture and the words scroll where the box is short (the phone); Continue stays.
+            ScrollView {
+                VStack(alignment: .leading, spacing: compact ? 10 : 20) {
+                    Text(title)
+                        .font(.display(compact ? 24 : 36))
+                        .textCase(.uppercase)
+                        .foregroundStyle(Palette.text)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                    CardFigure(kind: figure, state: state, compact: compact)
+                    Text(text)
+                        .bodyText(compact ? 13 : 18, weight: .semibold)
+                        .foregroundStyle(Palette.text)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .frame(maxWidth: .infinity, alignment: .topLeading)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            PrimaryButton(title: "Continue", action: controls.continueCard)
+        }
+        .padding(compact ? 14 : 24)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .background(shape.fill(Palette.panel))
+        .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
+    }
+
+    private var plain: some View {
+        let shape = RoundedRectangle(cornerRadius: 8)
+        return VStack(alignment: .leading, spacing: 20) {
             Text(title)
                 .dataLabel(12)
                 .foregroundStyle(Palette.muted)

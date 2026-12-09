@@ -23,7 +23,7 @@ struct StepPanel: View {
                 HStack(spacing: 10) {
                     Image(systemName: "checkmark.circle.fill")
                         .font(.system(size: compact ? 22 : 28, weight: .semibold))
-                    Text(c.next == nil ? "Module complete" : "Lesson complete")
+                    Text(c.next != nil ? "Lesson complete" : state.moduleSong != nil ? "Lessons complete" : "Module complete")
                         .font(.display(compact ? 28 : 40))
                         .textCase(.uppercase)
                 }
@@ -32,7 +32,8 @@ struct StepPanel: View {
                     .dataLabel(compact ? 11 : 13, weight: .semibold)
                     .foregroundStyle(Palette.muted)
                 if c.next == nil {
-                    Text("That's every lesson in \(state.moduleTitle). More are on the way.")
+                    Text(state.moduleSong.map { "You can play the progression. Now play it in the song: \($0), with the whole band." }
+                         ?? "That's every lesson in \(state.moduleTitle). More are on the way.")
                         .bodyText(compact ? 15 : 18, weight: .semibold)
                         .foregroundStyle(Palette.text)
                         .fixedSize(horizontal: false, vertical: true)
@@ -84,6 +85,8 @@ struct StepPanel: View {
     private func completeButtons(_ c: LessonEngine.Complete) -> some View {
         if let n = c.next {
             PrimaryButton(title: "Start lesson \(n.number) · \(n.title)", action: controls.nextStep)
+        } else if let song = state.moduleSong {
+            PrimaryButton(title: "Play \(song)", action: controls.playSong)
         }
         QuietButton(title: controls.backTitle, action: controls.back)
     }

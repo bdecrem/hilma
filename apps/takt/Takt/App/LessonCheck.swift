@@ -465,6 +465,26 @@ enum LessonCheck {
                                                      "Suspend, resolve", "The shell", "Minor nine"]
                   && Lesson.tones["ninth"] == 14 && Lesson.tones["majorSeventh"] == 11 && Lesson.tones["fourth"] == 5,
                   "\(shapes.lessons.map(\.title))")
+            // Blues Chord Progressions: Slow Burn (2026-12-08): a lesson that stands by itself. Two
+            // cards with a picture open it, the chord of the bar is played on the 1, then on
+            // every beat, up to 90, and the module ends on the song with the same chart.
+            let burn = Lesson.bundled("lesson-B1")
+            let burnBeat = burn.expected(burn.steps.first { $0.id == "beat" }!, ticksPerBeat: tpb)
+            let burnSong = Song.bundled("song-slow-burn-triads")
+            let burnChart = burnSong.chart(.chords, tier: Charting.bundled.chords.medium)
+            let burnEngine = LessonEngine(lesson: burn, ticksPerBeat: tpb, gated: true)
+            check("slow burn: the module opens on two cards with a picture, in G (I IV V = G C D), three lessons and the song",
+                  burn.steps.prefix(2).map(\.figure) == ["form", "chords"] && burnEngine.output.card != nil && burnEngine.output.intro == nil
+                  && burn.formBars.map(\.numeral) == ["I", "I", "I", "I", "IV", "IV", "I", "I", "V", "IV", "I", "V"]
+                  && burn.form == Array(burnSong.band.form.prefix(12)) && burn.lessons.count == 3
+                  && burn.song?.name == "song-slow-burn-triads" && !Song.catalog.contains("song-slow-burn-triads"),
+                  "\(burn.steps.prefix(2).map(\.figure)) \(burn.form)")
+            check("slow burn: the step plays G B D, C E G, D F♯ A with 5 3 1 on every beat, and the song's Medium chart is those keys on every beat of 47 bars",
+                  burnBeat.count == 144 && burnBeat.prefix(3).map(\.display) == [55, 59, 62] && burnBeat.prefix(3).map(\.finger) == [5, 3, 1]
+                  && burnBeat[48...50].map(\.display) == [48, 52, 55] && burnBeat[96...98].map(\.display) == [50, 54, 57]
+                  && burnChart.count == 47 * 12 + 3
+                  && Set(burnChart.map(\.n)) == Set(burnBeat.map(\.display)),
+                  "\(burnBeat.count) notes a chorus, \(burnChart.count) in the chart, keys \(Set(burnChart.map(\.n)).sorted())")
             let m7 = shapes.expected(shapes.steps[0], ticksPerBeat: tpb)
             check("shapes: the minor seventh is A C E G on the 1 with 5 3 2 1, a chord, 48 notes a chorus",
                   m7.count == 48 && m7.prefix(4).map(\.display) == [57, 60, 64, 67] && m7.prefix(4).map(\.finger) == [5, 3, 2, 1]

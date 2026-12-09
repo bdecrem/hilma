@@ -404,6 +404,19 @@ final class Player {
         publish()
     }
 
+    /// A "chords" card: each chord of the step's form once, with the keys and fingers the
+    /// card's pattern gives it.
+    private func cardChords(_ step: Lesson.Step) -> [LessonState.CardChord] {
+        let form = content.form(of: step), chords = content.chords(of: step)
+        let notes = content.expected(step, ticksPerBeat: 12)
+        var out: [LessonState.CardChord] = []
+        for (bar, name) in form.enumerated() where !out.contains(where: { $0.name == name }) {
+            let keys = Dictionary(notes.filter { $0.bar == bar }.map { ($0.display, $0.finger ?? 0) }, uniquingKeysWith: { a, _ in a })
+            out.append(.init(name: name, numeral: chords[name]?.numeral ?? "", keys: keys))
+        }
+        return out
+    }
+
     private func loadBand() {
         let step = engine.step
         let want = (name: step.backing ?? content.band, straight: step.straight)
@@ -856,6 +869,9 @@ final class Player {
             stepCount: lesson.stepCount,
             stepTitle: lesson.stepTitle,
             card: lesson.card,
+            cardFigure: lesson.card == nil ? nil : engine.step.figure,
+            cardChords: lesson.card != nil && engine.step.figure == "chords" ? cardChords(engine.step) : [],
+            moduleSong: content.song?.title,
             tempo: tempo,
             pendingTempo: pendingTempo,
             playing: playing,

@@ -43,6 +43,12 @@ struct LessonState {
     var stepTitle: String = ""
     /// A card step's text: the card takes the pads' place until Continue.
     var card: String? = nil
+    /// The card's picture (`Lesson.Step.figure`), and for "chords" each chord of the form once,
+    /// in the order the form meets them, with its keys and fingers.
+    var cardFigure: String? = nil
+    var cardChords: [CardChord] = []
+    /// The song the module ends on (`Lesson.SongGoal`): Module complete offers it.
+    var moduleSong: String? = nil
     var tempo: Int
     /// A tempo change waiting for the next downbeat.
     var pendingTempo: Int? = nil
@@ -103,6 +109,13 @@ struct LessonState {
     var highway = false
     /// A jam on a Stage song (`Lesson.isStageJam`): the header says "Jam", not a lesson number.
     var stageJam = false
+
+    struct CardChord: Equatable {
+        let name: String
+        let numeral: String
+        /// Key (MIDI) → finger.
+        let keys: [Int: Int]
+    }
 
     struct Improv: Equatable {
         let notes: Int

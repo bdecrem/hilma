@@ -132,6 +132,20 @@ struct Lesson: Decodable {
         let skill: String
     }
 
+    /// The song a module ends on (2026-12-08, "Blues Chord Progressions: Slow Burn"): after the
+    /// last lesson, a Stage song on one part and level, mastered at `grade` or better. A row of
+    /// its own at the end of the module; the engine's lessons know nothing of it.
+    struct SongGoal: Decodable {
+        /// The bundled song's file ("song-slow-burn-triads"), its part and level, the grade.
+        let name: String
+        let part: String
+        let difficulty: String
+        let grade: String
+        let title: String
+        let skill: String
+        let goal: String
+    }
+
     struct Step: Decodable {
         let id: String
         let kind: Kind
@@ -174,6 +188,11 @@ struct Lesson: Decodable {
         let scale: [Int]?
         let minNotes: Int?
         let card: String?
+        /// A card's picture, drawn live to the band (`CardFigure`): "form" the twelve bars with
+        /// their numerals, the bar being played lit; "chords" each chord of the form on a small
+        /// keyboard with the card's own `pattern` as its keys and fingers. A card with a picture
+        /// is an explanation, and may open a lesson.
+        var figure: String? = nil
         /// What to do, in a sentence or two: the step's intro, and the "Next" of the step before.
         let about: String?
         let coach: Coach
@@ -195,6 +214,7 @@ struct Lesson: Decodable {
     let displayRoot: Int
     let channels: [LessonChannel]
     let steps: [Step]
+    var song: SongGoal? = nil
 
     static let tones = ["root": 0, "second": 2, "minorThird": 3, "third": 4, "fourth": 5, "flatFifth": 6, "fifth": 7,
                         "sixth": 9, "seventh": 10, "majorSeventh": 11, "octave": 12, "ninth": 14]
@@ -230,8 +250,15 @@ struct Lesson: Decodable {
             if let f = s.form, f.count != form.count { fatalError("lesson \(code) step \(s.id): a form of \(f.count) bars, the module's has \(form.count)") }
             for chord in form(of: s) where chords(of: s)[chord] == nil { fatalError("lesson \(code) step \(s.id): no chord \(chord)") }
         }
-        for l in lessons where steps.first { $0.id == l.steps[0] }?.kind == .card {
-            fatalError("lesson \(code): lesson \(l.title) starts on a card")
+        for l in lessons {
+            let first = steps.first { $0.id == l.steps[0] }
+            if first?.kind == .card, first?.figure == nil { fatalError("lesson \(code): lesson \(l.title) starts on a card with no picture") }
+        }
+        if let g = song {
+            if Bundle.main.url(forResource: g.name, withExtension: "json") == nil { fatalError("lesson \(code): song \(g.name) is not in the bundle") }
+            if Song.PartKey(rawValue: g.part) == nil || GameEngine.Difficulty(rawValue: g.difficulty) == nil || GameEngine.Result.floor(of: g.grade) == nil {
+                fatalError("lesson \(code): the song needs a part, a level and a grade (\(g.part), \(g.difficulty), \(g.grade))")
+            }
         }
         for step in steps {
             let c = step.coach
@@ -241,6 +268,7 @@ struct Lesson: Decodable {
             switch step.kind {
             case .card:
                 need(step.card != nil, "card text")
+                need(step.figure == nil || ["form", "chords"].contains(step.figure!), "a picture the app can draw (form, chords)")
                 continue
             case .play:
                 need(step.tempo != nil && step.gate != nil, "tempo and gate")

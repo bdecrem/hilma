@@ -256,7 +256,9 @@ final class LessonEngine {
         self.ticksPerBeat = ticksPerBeat
         chorusTicks = lesson.form.count * 4 * ticksPerBeat
         loopTicks = chorusTicks
-        guard lesson.steps.first?.kind == .play else { fatalError("lesson \(lesson.code): step 1 must be a play step") }
+        guard let first = lesson.steps.first, first.kind == .play || (first.kind == .card && first.figure != nil) else {
+            fatalError("lesson \(lesson.code): step 1 must be a play step, or a card with a picture")
+        }
         startStep(0)
     }
 

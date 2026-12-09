@@ -7,6 +7,15 @@ at every level. Slow Burn was 68 until 0.1 (57) (2026-10-31): Bart heard 68 as t
 
     python3 apps/takt/scripts/songs/slow_burn.py          -> Takt/Content/song-slow-burn.json
     python3 apps/takt/scripts/songs/slow_burn.py --short  -> Takt/Content/song-slow-burn-short.json
+    python3 apps/takt/scripts/songs/slow_burn.py --triads -> Takt/Content/song-slow-burn-triads.json
+
+`--triads` is **Slow Burn Chords** (2026-12-08), the song of the Learn module "Blues Chord
+Progressions: Slow Burn" (`lesson-B1.json`): the same record, and the chords part is the
+progression in its plainest form, the three-finger chord of the bar in root position (G B D,
+C E G, D F# A; left hand, pinky middle thumb) on every beat. Bart's ask: "a chart that
+faithfully uses the standard 3-finger chords in that progression in some really simple form -
+eg hit every 1/4 note". The piano on the record plays that chart, the bars are named G, C and D,
+and the song is not on the Stage's set list (the module opens it).
 
 Slow Burn Short (2026-10-30) is the same song once round: one chorus (12 bars, 32 s, 35 with
 the stop ringing) played the way the second chorus of the long one is (snare in, the head with
@@ -27,7 +36,11 @@ from common import BAR, TPB, Song  # noqa: E402
 
 FORM = ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
 SHORT = "--short" in sys.argv
-if SHORT:
+TRIADS = "--triads" in sys.argv
+if TRIADS:
+    s = Song("song-slow-burn-triads", "Slow Burn Chords", "Slow blues", "G", 90, "river",
+             "Slow Burn with the three chords of the blues, plain, on every beat.", seed=68)
+elif SHORT:
     s = Song("song-slow-burn-short", "Slow Burn Short", "Slow blues", "G", 90, "river",
              "The slow one in G, once round. Twelve bars and the stop.", seed=68)
 else:
@@ -168,11 +181,22 @@ ROLE = {
 }
 FINGER = {"G7": {55: 5, 59: 3, 62: 2, 65: 1}, "C7": {55: 5, 58: 3, 60: 2, 64: 1}, "D7": {54: 5, 57: 3, 60: 2, 62: 1}}
 
-chords = s.part("chords", "Comping", "piano", "keys", "piano")
+# The lesson version: the triad of the bar in root position, the keys the lesson's steps teach
+# (displayRoot 48 + the root), pinky middle thumb, every note of weight 1.
+TRIAD = {"G7": [55, 59, 62], "C7": [48, 52, 55], "D7": [50, 54, 57]}
+
+chords = s.part("chords", "Three chords" if TRIADS else "Comping", "piano", "keys", "piano")
 for bar in range(s.bars):
     o = bar * BAR
     ch = chord_at(bar)
     a = feel(bar // 12)
+    if TRIADS:
+        # The last bar is the stop: the G chord once, held.
+        last = bar == s.bars - 1
+        for beat in range(1 if last else 4):
+            for n, role, f in zip(TRIAD["G7" if last else ch], ("root", "third", "fifth"), (5, 3, 1)):
+                s.pnote(chords, o + beat * TPB, n, 40 if last else 10, 1, f, role)
+        continue
     if bar == s.bars - 1:
         # The last chord: the whole voicing, held.
         for n in VOICING["G7"]:
@@ -248,4 +272,8 @@ for e in s.horns:
     if e["len"] >= 12:
         e["i"] = "saxLong"
 
+if TRIADS:
+    # The bars by the chord the hand plays (G, C, D), and the chart is nothing else.
+    s.chords = [c.rstrip("7") for c in s.chords]
+    assert len(chords) == (s.bars - 1) * 12 + 3 and all(e["lv"] == 1 for e in chords)
 s.write()

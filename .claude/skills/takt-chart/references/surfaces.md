@@ -97,6 +97,11 @@ song regenerates byte-identical from the same script.
   "form"|"alone"|"tempo"|"blue"|"bars:13"|"hand", "title", "line"}}`; a `jams[]` row: `{"after":
   <lesson number>, "title", "skill", "goal", "step", "theme"}`. New lessons are appended after
   the module's last, so no one's record of lessons done moves.
+- A `card` step may carry a `figure` ("form": the twelve bars, the one being played lit;
+  "chords": each chord on a small keyboard from the card's own `pattern`), with a `tempo`,
+  `band` and `transpose` for the band behind it; only a card with a figure may open a lesson.
+  A module file may end on a `song` (`{"name", "part", "difficulty", "grade", "title", "skill",
+  "goal"}`): a Stage song as the row after the last lesson. `lesson-B1.json` is the example.
 - The rules (CURRICULUM.md): one new thing a lesson (a scale or a key or a hand or a rhythm);
   one note a beat at 60 before eighths at 72; the written fingering is the taught one and the
   `about` says it ("thumb under after the middle finger"); the level screen prints the fingering

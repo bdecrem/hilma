@@ -1,0 +1,462 @@
+{
+ "code": "B1",
+ "title": "Blues Chord Progressions: Slow Burn",
+ "module": {
+  "code": "slowburn",
+  "title": "Blues Chord Progressions: Slow Burn",
+  "detail": "Left hand · the 12-bar blues and its three chords, then the song"
+ },
+ "lessons": [
+  {
+   "title": "The twelve bars",
+   "skill": "How a blues is built, and Slow Burn's three chords",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "form",
+    "chords",
+    "one"
+   ],
+   "theme": {
+    "glyph": "form",
+    "title": "I, IV and V",
+    "line": "Four bars home, two away and two back, then the turnaround. G, C and D in this song."
+   }
+  },
+  {
+   "title": "On every beat",
+   "skill": "The chord of the bar, four times a bar",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "beat"
+   ],
+   "theme": {
+    "glyph": "bars:1234",
+    "title": "Four a bar",
+    "line": "The same shape on every beat. Lift between them, and move on the 1."
+   }
+  },
+  {
+   "title": "Up to speed",
+   "skill": "From 60 to 90, 10 faster each clean chorus",
+   "goal": "Clean up to 90, then 2 clean choruses at 90",
+   "steps": [
+    "speed",
+    "hold"
+   ],
+   "theme": {
+    "glyph": "tempo",
+    "title": "Faster each clean",
+    "line": "60, 70, 80, 90. The horns join at 80, and 90 is the song."
+   }
+  }
+ ],
+ "song": {
+  "name": "song-slow-burn-triads",
+  "part": "chords",
+  "difficulty": "medium",
+  "grade": "A",
+  "title": "Slow Burn",
+  "skill": "The whole song with the band, your three chords on every beat",
+  "goal": "Played to the end with an A (90% or better)"
+ },
+ "band": "band-blues-C",
+ "chords": {
+  "G": {
+   "numeral": "I",
+   "root": 7
+  },
+  "C": {
+   "numeral": "IV",
+   "root": 0
+  },
+  "D": {
+   "numeral": "V",
+   "root": 2
+  }
+ },
+ "form": [
+  "G",
+  "G",
+  "G",
+  "G",
+  "C",
+  "C",
+  "G",
+  "G",
+  "D",
+  "C",
+  "G",
+  "D"
+ ],
+ "range": {
+  "low": 36,
+  "high": 72
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 80
+  }
+ ],
+ "steps": [
+  {
+   "id": "form",
+   "kind": "card",
+   "title": "Twelve bars",
+   "figure": "form",
+   "tempo": 90,
+   "transpose": -5,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "card": "A blues is twelve bars: three lines of four. It uses three chords, called I, IV and V, and they always come in this order. Listen to the bass walk through it.",
+   "coach": {
+    "intro": "Twelve bars, three chords. Watch it go round."
+   }
+  },
+  {
+   "id": "chords",
+   "kind": "card",
+   "title": "Slow Burn's three chords",
+   "figure": "chords",
+   "tempo": 90,
+   "transpose": -5,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "card": "Slow Burn is in G. So its I is G, its IV is C and its V is D. Each one is three notes under the left hand: pinky, middle finger, thumb. Only D has a black key, the F sharp.",
+   "coach": {
+    "intro": "G, C and D. The same shape, three places."
+   }
+  },
+  {
+   "id": "one",
+   "kind": "play",
+   "title": "One chord a bar",
+   "skill": "lh.triad.blues12.G",
+   "tempo": 60,
+   "gate": 2,
+   "transpose": -5,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand, three fingers together: pinky (5) on the root, middle finger (3) on the third, thumb (1) on the fifth. Play the chord of the bar on the 1 and hold it: G B D, C E G, D F sharp A. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
+   "coach": {
+    "intro": "The chord on the 1. Hold it through the bar.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. On the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the progression. Twelve bars, three chords."
+   }
+  },
+  {
+   "id": "beat",
+   "kind": "play",
+   "title": "On every beat",
+   "skill": "lh.triad.beat.blues12.G",
+   "tempo": 60,
+   "gate": 2,
+   "transpose": -5,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same three chords, now four times a bar: one on every beat, with the kick and the snare. Lift a little between them so each one speaks. On beat 4 your hand is already thinking about the next chord. Still at 60.",
+   "coach": {
+    "intro": "The chord on every beat. One, two, three, four.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Four a bar, all the way round."
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "ramp",
+   "title": "Up to speed",
+   "skill": "lh.triad.beat.blues12.G",
+   "ramp": {
+    "from": 60,
+    "to": 90,
+    "by": 10
+   },
+   "transpose": -5,
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same chords on every beat. Each clean chorus moves the tempo up 10: 60, 70, 80, and then 90, the speed Slow Burn is played at. The horns join you at 80.",
+   "coach": {
+    "intro": "Same chords. Clean gets faster.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. Up 10.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "passed": "Ninety. That's the song's speed.",
+    "unlock": "Clean. Up 10. {channel} are in."
+   }
+  },
+  {
+   "id": "hold",
+   "kind": "play",
+   "title": "Hold it at 90",
+   "skill": "lh.triad.beat.blues12.G",
+   "tempo": 90,
+   "gate": 2,
+   "transpose": -5,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Two clean choruses at 90 with the band. This is exactly what you will play in the song.",
+   "coach": {
+    "intro": "Every beat, at 90.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "You have the progression. Now the song."
+   }
+  }
+ ]
+}

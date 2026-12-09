@@ -15,6 +15,9 @@ struct ModuleScreen: View {
         let done = app.lessonsDone(content)
         let finished = done >= content.lessons.count
         let next = finished ? nil : min(done, content.lessons.count - 1)
+        // The song the module ends on counts as one more lesson.
+        let all = app.moduleProgress(content)
+        let songDone = app.moduleSongDone(content)
         VStack(alignment: .leading, spacing: 0) {
             HStack(alignment: .center, spacing: 16) {
                 TransportButton(symbol: "chevron.left", lit: false, size: compact ? 34 : 36, label: "Learn") {
@@ -25,7 +28,8 @@ struct ModuleScreen: View {
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)
-                    .minimumScaleFactor(0.7)
+                    .minimumScaleFactor(0.45)
+                    .layoutPriority(1)
                 StaffLines()
                     .frame(maxWidth: .infinity)
                 AskButton(size: compact ? 34 : 36)
@@ -37,12 +41,12 @@ struct ModuleScreen: View {
                     .bodyText(15)
                     .foregroundStyle(Palette.muted)
                 Spacer(minLength: 12)
-                Text(finished ? "Done" : "\(done) of \(content.lessons.count) lessons")
+                Text(all.done >= all.count ? "Done" : "\(all.done) of \(all.count) lessons")
                     .dataLabel(11, weight: .semibold)
-                    .foregroundStyle(finished ? Palette.good : Palette.text)
+                    .foregroundStyle(all.done >= all.count ? Palette.good : Palette.text)
             }
             .padding(.top, 10)
-            ModuleBar(done: done, count: content.lessons.count)
+            ModuleBar(done: all.done, count: all.count)
                 .padding(.top, 10)
 
             ScrollView {
@@ -59,6 +63,13 @@ struct ModuleScreen: View {
                             }
                         }
                     }
+                    // The song: open once the lessons are done, done at its grade.
+                    if let g = content.song {
+                        LessonRowView(number: content.lessons.count + 1, title: g.title, skill: g.skill, goal: g.goal,
+                                      state: songDone ? .done : finished ? .next : .locked, compact: compact, label: "The song") {
+                            app.startModuleSong(code)
+                        }
+                    }
                     ForEach(Array((content.later ?? []).enumerated()), id: \.offset) { i, l in
                         LessonRowView(number: content.lessons.count + i + 1, title: l.title, skill: l.skill, goal: "Coming soon",
                                       state: .soon, compact: compact) {}
@@ -71,6 +82,10 @@ struct ModuleScreen: View {
 
             if let n = next {
                 PrimaryButton(title: "Start lesson \(n + 1) · \(content.lessons[n].title)") { app.start(module: code, lesson: n + 1) }
+                    .padding(.top, 8)
+                    .padding(.bottom, compact ? 8 : 24)
+            } else if let g = content.song, !songDone {
+                PrimaryButton(title: "Play the song · \(g.title)") { app.startModuleSong(code) }
                     .padding(.top, 8)
                     .padding(.bottom, compact ? 8 : 24)
             } else {
@@ -113,6 +128,8 @@ struct LessonRowView: View {
     let goal: String
     let state: State
     var compact = false
+    /// The line over the title in place of "Lesson n" (the module's song).
+    var label: String? = nil
     let action: () -> Void
 
     var body: some View {
@@ -134,7 +151,7 @@ struct LessonRowView: View {
             }
             .frame(width: 36, height: 36)
             VStack(alignment: .leading, spacing: 3) {
-                Text("Lesson \(number)")
+                Text(label ?? "Lesson \(number)")
                     .dataLabel(10)
                     .foregroundStyle(state == .next ? Palette.signal : Palette.muted)
                 Text(title)
@@ -373,6 +390,9 @@ struct ModuleCard: View {
         let done = app.lessonsDone(content)
         let finished = done >= content.lessons.count
         let next = finished ? nil : content.lessons[min(done, content.lessons.count - 1)]
+        // The module's song, once its lessons are done and until it is mastered.
+        let all = app.moduleProgress(content)
+        let song = finished && !app.moduleSongDone(content) ? content.song : nil
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline) {
                 Text(content.module.title)
@@ -382,20 +402,20 @@ struct ModuleCard: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
                 Spacer(minLength: 8)
-                Text(finished ? "Done" : "\(done) of \(content.lessons.count) lessons")
+                Text(all.done >= all.count ? "Done" : "\(all.done) of \(all.count) lessons")
                     .dataLabel(11, weight: .semibold)
-                    .foregroundStyle(finished ? Palette.good : Palette.muted)
+                    .foregroundStyle(all.done >= all.count ? Palette.good : Palette.muted)
             }
             Text(content.module.detail)
                 .bodyText(14)
                 .foregroundStyle(Palette.muted)
-            ModuleBar(done: done, count: content.lessons.count)
+            ModuleBar(done: all.done, count: all.count)
             HStack(alignment: .center, spacing: 12) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(next.map { _ in "Next · Lesson \(done + 1)" } ?? "Every lesson done")
+                    Text(next.map { _ in "Next · Lesson \(done + 1)" } ?? (song == nil ? "Every lesson done" : "Next · The song"))
                         .dataLabel(10)
                         .foregroundStyle(Palette.signal)
-                    Text(next?.title ?? "Play any of them again")
+                    Text(next?.title ?? song?.title ?? "Play any of them again")
                         .bodyText(16, weight: .semibold)
                         .foregroundStyle(Palette.text)
                         .lineLimit(1)
@@ -403,6 +423,8 @@ struct ModuleCard: View {
                 Spacer(minLength: 8)
                 if next != nil {
                     PrimaryButton(title: done == 0 ? "Start" : "Continue") { app.start(module: code, lesson: done + 1) }
+                } else if song != nil {
+                    PrimaryButton(title: "Play") { app.startModuleSong(code) }
                 } else {
                     QuietButton(title: "Open") { app.openModule(code) }
                 }

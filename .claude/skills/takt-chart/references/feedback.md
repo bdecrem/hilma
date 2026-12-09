@@ -237,6 +237,15 @@ LEVELING.md, and this file keeps the pointer.
   −20.5 dB mix); a part now takes `level` (dB, `Song.Part.level`) for your keys, Gegenlicht's
   pad +12 (−24.3 dB alone).
 
+- **2026-12-08, 0.1 (138), a lesson of its own on one song's chords.** "USE or MAKE a chart
+  that faithfully uses the standard 3-finger chords in that progression in some really simple
+  form - eg hit every 1/4 note", then "practice that at various speeds until i can play that
+  progression and THEN it has me play the song and master it". Density, asked for by name: the
+  chords part of `song-slow-burn-triads` is the root-position triad on every beat, 1.48/s at
+  Medium (over the 0.9–1.2 band, his call), Easy 0.74, Beginner 0.38. The chart and the lesson
+  steps use the same keys and fingers (G3 B3 D4, C3 E3 G3, D3 F♯3 A3; 5 3 1), so the drill is
+  the song. Not yet played by him.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

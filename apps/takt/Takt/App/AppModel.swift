@@ -16,6 +16,7 @@ final class AppModel {
             player?.inGame = route == .game
             if route != .map { openVenue = nil }
             if ![.lesson, .result, .calibrate, .game].contains(route) { fromLevel = nil }
+            if route != .game { fromModuleSong = false }
             // Off the lesson screen the teacher's idea goes and the module is as bundled again.
             if route != .lesson { player?.dropVersion() }
         }
@@ -573,6 +574,8 @@ final class AppModel {
                 if i < script.count - 1 { nextEarRound() }
             }
         }
+        // `-Module B1 -ModuleSong 1` opens the module's song on the Stage, as its row does.
+        if UserDefaults.standard.bool(forKey: "ModuleSong") { startModuleSong(currentModule) }
         if UserDefaults.standard.string(forKey: "Route") == "quiz" {
             startQuiz()
             let answers = (UserDefaults.standard.string(forKey: "QuizAnswers") ?? "").split(separator: ",").compactMap { Int($0) }
@@ -787,6 +790,39 @@ final class AppModel {
         currentModule = code
         player.start(jam: j)
         open(lesson: code)
+    }
+
+    // MARK: The song a module ends on (`Lesson.SongGoal`)
+
+    /// The module's song is mastered: a run on its part and level, played to the end, at its
+    /// grade or better.
+    func moduleSongDone(_ content: Lesson) -> Bool {
+        guard let g = content.song, let floor = GameEngine.Result.floor(of: g.grade) else { return false }
+        return progress.scores(song: g.name).contains { $0.part == g.part && $0.difficulty == g.difficulty && $0.accuracy >= floor }
+    }
+
+    /// A module's lessons done and in all, its song counted as one more.
+    func moduleProgress(_ content: Lesson) -> (done: Int, count: Int) {
+        let done = lessonsDone(content)
+        guard content.song != nil else { return (done, content.lessons.count) }
+        return (done + (moduleSongDone(content) ? 1 : 0), content.lessons.count + 1)
+    }
+
+    /// A song opened from its module: leaving the Stage lands on the module again.
+    private(set) var fromModuleSong = false
+
+    /// The module's song on the Stage, at the goal's part and level (`practice`: held at bar 1
+    /// in practice mode, as the set list's Practice opens it).
+    func startModuleSong(_ code: String, practice: Bool = false) {
+        guard let player, let g = module(code).song, let part = Song.PartKey(rawValue: g.part),
+              let difficulty = GameEngine.Difficulty(rawValue: g.difficulty) else { return }
+        let song = Song.bundled(g.name)
+        currentModule = code
+        pick(song: song, part: part)
+        pick(song: song, difficulty: difficulty)
+        player.startGame(song: song, part: part, difficulty: difficulty, practice: practice)
+        route = .game
+        fromModuleSong = true
     }
 
     func jamDone(_ content: Lesson, _ j: Lesson.JamSpec) -> Bool {
@@ -1025,7 +1061,9 @@ final class AppModel {
         player?.endGame()
         // A song played from a Stage jam's whole track: the jam is over too.
         leaveStageJam()
-        if let level = fromLevel {
+        if fromModuleSong {
+            route = .module
+        } else if let level = fromLevel {
             route = .map
             openVenue = level
         } else {
@@ -1141,8 +1179,14 @@ struct LessonEntry: Identifiable {
     static let shapes = LessonEntry(kind: .lesson, code: "H", title: "Chord Shapes", meta: "Left hand · sevenths, inversions, voice leading, the club voicings · 8 lessons",
                                     after: nil, playable: true)
 
+    /// A lesson that stands by itself (2026-12-08): the 12-bar form and its three chords, then
+    /// Slow Burn on the Stage.
+    static let slowBurn = LessonEntry(kind: .lesson, code: "B1", title: "Blues Chord Progressions: Slow Burn",
+                                      meta: "Left hand · the 12-bar blues and its three chords, then the song · 3 lessons and a song",
+                                      after: nil, playable: true)
+
     /// Level 1 on the map, in order: the modules and what comes after them.
-    static let path = [scales, ear, shapes, minor, catalog[0]]
+    static let path = [slowBurn, scales, ear, shapes, minor, catalog[0]]
 
     var module: Bool { kind == .lesson || kind == .earModule || kind == .readingModule }
 }
