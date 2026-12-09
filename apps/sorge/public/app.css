@@ -84,6 +84,10 @@ input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px v
 .side li a.on { background: #e6ecf4 }
 .side .t { font-size: 15px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
 .side .m { font-size: 14px; color: var(--grey); font-style: italic; margin-top: 2px }
+/* the one quiet way to the page about the village: small, at the foot of the column */
+.side { display: flex; flex-direction: column }
+.side .village { margin: auto 32px 0; padding-top: 24px; font-size: 13px; font-style: italic; color: var(--field); text-decoration: none }
+.side .village:hover { color: var(--grey) }
 .side .empty { padding: 8px 16px; color: var(--grey) }
 
 .convo { min-height: 0; display: flex; flex-direction: column }
@@ -153,6 +157,10 @@ mark { background: var(--mark); color: var(--navy); padding: 2px 0; -webkit-box-
 .docs-head { display: flex; align-items: baseline; gap: 24px; margin-top: 40px }
 .page .docs-head h2 { margin: 0 }
 .docs-head input { max-width: 320px; margin-left: auto; height: 40px; font-size: 16px }
+.docs-head select { margin-left: auto; height: 40px; font: inherit; font-size: 16px; color: var(--ink); background: #fff;
+  border: 1px solid var(--field); border-radius: 2px; padding: 0 8px }
+.docs-head select + input { margin-left: 0 }
+.docs td.co { color: var(--grey); font-size: 15px }
 .empty-docs { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--navy); color: var(--grey); font-style: italic }
 table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 16px }
 .docs th { text-align: left; font-weight: 400; font-style: italic; color: var(--grey); font-size: 15px; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--navy) }
@@ -172,6 +180,7 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
 .offline .oc { font-family: 'Typed', ui-monospace, monospace; font-size: 14px; margin-top: 4px }
 .offline .op, .offline .oh { color: var(--grey); font-size: 15px }
 .offline .op { font-style: italic }
+.offline .ob { color: var(--grey); font-size: 15px }
 .offline .os { grid-column: 2 !important; grid-row: 1; text-align: right; color: var(--grey); font-style: italic; font-size: 15px }
 /* the repositories: reachable, but secondary */
 .where { margin-top: 56px }
@@ -217,7 +226,8 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .offline li { grid-template-columns: 1fr auto; column-gap: 16px }
   .docs-head { flex-wrap: wrap; gap: 12px; margin-top: 40px }
   .docs-head input { max-width: none; margin-left: 0 }
-  .docs th.ty, .docs th.re, .docs td.ty, .docs td.re { display: none }
+  .docs th.ty, .docs th.re, .docs td.ty, .docs td.re, .docs th.co, .docs td.co { display: none }
+  .docs-head select { margin-left: 0; width: 100% }
   .docs .sub { display: block }
   .docs td.date { width: 104px; font-size: 13px }
   .reader h1 { font-size: 24px }

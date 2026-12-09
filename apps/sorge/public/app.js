@@ -138,7 +138,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), teardown() { this.alive = false; clearTimeout(this.streamTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul></aside>
+    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="village" href="/sorge/static/about.html">Sorge, Harz</a></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)
@@ -297,6 +297,9 @@ function confirmInline(btn, question, action) {
 
 // ---------- library ----------
 const host = u => { try { return new URL(u).host.replace(/^www\./, '') } catch { return u } }
+// how a document or a box came to be in the library
+const NAMES = { jim: 'Jim', bart: 'Bart' }
+const howCame = c => !c || c === 'agent' ? 'Collected by the agent' : `Requested by ${NAMES[c] || c}`
 async function renderLibrary() {
   document.title = 'Library · Sorge'
   app.innerHTML = top('library') + '<main class="page"><h1>Library</h1><div id="lib"></div></main>'
@@ -307,33 +310,31 @@ async function renderLibrary() {
   const offline = L.offline.map(o => `<li><div class="ow">${esc(o.description)}</div>
     <div class="oc">${esc([o.collection, o.location_in_collection].filter(Boolean).join(', '))}</div>
     <div class="op">${esc(o.place || '')}</div>${o.how_to_see ? `<div class="oh">${esc(o.how_to_see)}</div>` : ''}
+    <div class="ob">${esc(howCame(o.collected))}${o.request_note ? `: “${esc(o.request_note)}”` : ''}</div>
     <div class="os">${esc(o.status || '')}</div></li>`).join('')
-  $('#lib').innerHTML = `<div class="docs-head"><h2>Documents</h2>${L.total ? '<input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">' : ''}</div>
+  $('#lib').innerHTML = `<div class="docs-head"><h2>Documents</h2>${L.total ? `${L.collectors.length > 1 ? `<select aria-label="Show documents"><option value="">All documents</option>${L.collectors.map(c => `<option value="${esc(c.value)}">${esc(howCame(c.value))} (${c.n})</option>`).join('')}</select>` : ''}<input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">` : ''}</div>
     <div id="docs"></div>
     <h2>Not online</h2>${L.offline.length ? `<ul class="offline">${offline}</ul>` : '<p class="empty-docs">Nothing listed.</p>'}
     <details class="where"><summary>Where the sources come from</summary><ul class="repos">${repos}</ul></details>`
   const draw = docs => {
     if (!L.total) { $('#docs').innerHTML = '<p class="empty-docs">No documents yet.</p>'; return }
     if (!docs.length) { $('#docs').innerHTML = '<p class="empty-docs">Nothing matches.</p>'; return }
-    $('#docs').innerHTML = `<table class="docs"><thead><tr><th>Date</th><th>Title</th><th class="ty">Type</th><th class="re">Repository</th></tr></thead><tbody>
+    $('#docs').innerHTML = `<table class="docs"><thead><tr><th>Date</th><th>Title</th><th class="ty">Type</th><th class="re">Repository</th><th class="co">How it got here</th></tr></thead><tbody>
       ${docs.map(d => `<tr class="row" data-id="${esc(d.id)}"><td class="date">${esc(docDate(d.doc_date))}</td>
         <td><a href="#/d/${esc(d.id)}">${esc(d.title)}</a><div class="sub">${esc([d.doc_type, d.repository].filter(Boolean).join(' · '))}</div></td>
-        <td class="ty">${esc(d.doc_type || '')}</td><td class="re">${esc(d.repository || '')}</td></tr>`).join('')}</tbody></table>`
+        <td class="ty">${esc(d.doc_type || '')}</td><td class="re">${esc(d.repository || '')}</td><td class="co">${esc(howCame(d.collected))}</td></tr>`).join('')}</tbody></table>`
   }
   draw(L.documents)
   $('#docs').addEventListener('click', e => { const r = e.target.closest('tr.row'); if (r && !e.target.closest('a')) location.hash = `#/d/${r.dataset.id}` })
-  const input = $('.docs-head input')
-  if (input) {
-    let t, n = 0
-    input.addEventListener('input', () => {
-      clearTimeout(t)
-      t = setTimeout(async () => {
-        const my = ++n
-        const r = await api(`/api/library?q=${encodeURIComponent(input.value)}`).catch(() => null)
-        if (r && my === n) draw(r.documents)
-      }, 200)
-    })
+  const input = $('.docs-head input'), by = $('.docs-head select')
+  let t, n = 0
+  const refresh = async () => {
+    const my = ++n
+    const r = await api(`/api/library?q=${encodeURIComponent(input?.value || '')}&by=${encodeURIComponent(by?.value || '')}`).catch(() => null)
+    if (r && my === n) draw(r.documents)
   }
+  if (input) input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(refresh, 200) })
+  if (by) by.addEventListener('change', refresh)
 }
 
 // ---------- reader ----------
@@ -355,7 +356,8 @@ async function renderReader(id, page) {
   document.title = `${m.title} · Sorge`
   $('#doc').innerHTML = `<h1>${esc(m.title)}</h1>
     <dl class="memo">${[['PARTICIPANTS:', m.participants], ['DATE:', docDate(m.doc_date)], ['TYPE:', m.doc_type],
-      ['SOURCE:', m.repository], ['CITATION:', m.citation]].filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+      ['SOURCE:', m.repository], ['CITATION:', m.citation],
+      ['NOTES:', m.notes], ['ADDED:', howCame(m.collected) + (m.request_note ? `: “${m.request_note}”` : '')]].filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
     ${m.file ? `<a class="pdf" href="${BASE}/docs/${encodeURIComponent(m.id)}.pdf${page ? `#page=${page}` : ''}" target="_blank" rel="noopener">Open the PDF</a>` : ''}
     ${d.pages.length ? d.pages.map(p => `<section class="pg" id="p${p.page}"><h2 aria-label="Page ${p.page}">- ${p.page} -</h2><div class="tx">${p.page === page ? highlight(p.text, quote) : esc(p.text)}</div></section>`).join('')
       : '<p class="pg muted">No text for this document.</p>'}`

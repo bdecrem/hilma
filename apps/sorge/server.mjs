@@ -93,7 +93,7 @@ route('POST', '/api/logout', (req, res) => send(res, 200, { ok: true }, { 'Set-C
 route('GET', '/api/me', (req, res) => { const who = whoIs(req); send(res, who ? 200 : 401, who ? { name: who } : { error: 'signed out' }) }, true)
 
 route('GET', '/api/stats', async (req, res) => send(res, 200, await libraryStats()))
-route('GET', '/api/library', async (req, res, p, who, url) => send(res, 200, await runDb('library', { q: url.searchParams.get('q') || '' })))
+route('GET', '/api/library', async (req, res, p, who, url) => send(res, 200, await runDb('library', { q: url.searchParams.get('q') || '', by: url.searchParams.get('by') || '' })))
 route('GET', '/api/documents/:id', async (req, res, p) => {
   try { send(res, 200, await runDb('document', { id: decodeURIComponent(p.id) })) }
   catch (e) { throw new HttpError(404, String(e.message).startsWith('no document') ? 'No such document.' : e.message) }

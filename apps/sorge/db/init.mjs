@@ -2,6 +2,7 @@
 // materials that are not online from offline-materials.json.
 // The library holds two kinds of things: documents we hold (documents + pages: metadata and, in most cases, the
 // full text) and materials not available digitally (offline_materials: things in the world we want, seen in person).
+// Both record how each item came to be here (collected: agent, jim or bart; request_note: what was asked for).
 // Safe to run any number of times: tables and indexes are created only when missing, the repositories are updated
 // from their JSON file, and an offline material is added only if its id is new (so a status changed in the database,
 // e.g. to "seen", is kept). Documents and pages are never touched here (ingest scripts add them).
@@ -36,7 +37,9 @@ CREATE TABLE IF NOT EXISTS documents (
   file TEXT,                  -- the PDF under SORGE_DATA/docs/, by convention <id>.pdf; NULL when there is none
   pages INTEGER,
   added_at TEXT,
-  notes TEXT
+  notes TEXT,
+  collected TEXT DEFAULT 'agent', -- how it came to be here: agent (found by the agent), jim or bart (that person asked for it)
+  request_note TEXT             -- what the person asked for, in their words, when collected is jim or bart
 );
 CREATE INDEX IF NOT EXISTS documents_repository ON documents(repository_id);
 CREATE INDEX IF NOT EXISTS documents_date ON documents(doc_date);
@@ -52,7 +55,9 @@ CREATE TABLE IF NOT EXISTS offline_materials (
   why_wanted TEXT,
   status TEXT,                  -- in plain words: to see, requested, seen
   notes TEXT,
-  added_at TEXT
+  added_at TEXT,
+  collected TEXT DEFAULT 'agent', -- as in documents: agent, jim or bart
+  request_note TEXT
 );
 CREATE TABLE IF NOT EXISTS pages (
   document_id TEXT NOT NULL REFERENCES documents(id),
@@ -81,6 +86,13 @@ export function initLibrary(file) {
   const db = new DatabaseSync(file)
   db.exec('PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;')
   db.exec(SCHEMA)
+  // columns added after the first databases were made: add them where missing
+  const added = {}
+  for (const t of ['documents', 'offline_materials']) {
+    const cols = new Set(db.prepare(`PRAGMA table_info(${t})`).all().map(c => c.name))
+    if (!cols.has('collected')) { db.exec(`ALTER TABLE ${t} ADD COLUMN collected TEXT DEFAULT 'agent'`); added[t] = true }
+    if (!cols.has('request_note')) db.exec(`ALTER TABLE ${t} ADD COLUMN request_note TEXT`)
+  }
   const repos = JSON.parse(fs.readFileSync(path.join(HERE, 'repositories.json'), 'utf8'))
   const up = db.prepare(`INSERT INTO repositories (id, name, holder, url, access, notes) VALUES (?,?,?,?,?,?)
     ON CONFLICT(id) DO UPDATE SET name = excluded.name, holder = excluded.holder, url = excluded.url,
@@ -89,9 +101,15 @@ export function initLibrary(file) {
   for (const r of repos) up.run(r.id, r.name, r.holder ?? null, r.url ?? null, r.access ?? null, r.notes ?? null)
   const offline = JSON.parse(fs.readFileSync(path.join(HERE, 'offline-materials.json'), 'utf8'))
   const add = db.prepare(`INSERT OR IGNORE INTO offline_materials (id, repository_id, place, collection, location_in_collection,
-    description, how_to_see, why_wanted, status, notes, added_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)`)
+    description, how_to_see, why_wanted, status, notes, added_at, collected, request_note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`)
   for (const m of offline) add.run(m.id, m.repository_id ?? null, m.place ?? null, m.collection ?? null, m.location_in_collection ?? null,
-    m.description, m.how_to_see ?? null, m.why_wanted ?? null, m.status ?? 'to see', m.notes ?? null, new Date().toISOString())
+    m.description, m.how_to_see ?? null, m.why_wanted ?? null, m.status ?? 'to see', m.notes ?? null, new Date().toISOString(),
+    m.collected ?? 'agent', m.request_note ?? null)
+  // when the column was just added, the rows already there take who collected them from the JSON file
+  if (added.offline_materials) {
+    const set = db.prepare('UPDATE offline_materials SET collected = ?, request_note = ? WHERE id = ?')
+    for (const m of offline) set.run(m.collected ?? 'agent', m.request_note ?? null, m.id)
+  }
   db.exec('COMMIT')
   const n = db.prepare(`SELECT (SELECT count(*) FROM repositories) AS repositories, (SELECT count(*) FROM documents) AS documents,
     (SELECT count(*) FROM offline_materials) AS offline`).get()

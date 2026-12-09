@@ -31,9 +31,10 @@ ${repos}
 
 ## Tables (SQLite, read-only)
 repositories (id, name, holder, url, access, notes)
-documents (id, repository_id, title, doc_type, doc_date, participants, source_url, citation, file, pages, added_at, notes). doc_type is e.g. memcon, telcon, cable, memo, estimate, oral history. doc_date is an ISO date as precise as known (1990-02-24, 1990-02, 1990). participants are separated by "; ".
+documents (id, repository_id, title, doc_type, doc_date, participants, source_url, citation, file, pages, added_at, notes, collected, request_note). doc_type is e.g. memcon, telcon, cable, memo, estimate, oral history. doc_date is an ISO date as precise as known (1990-02-24, 1990-02, 1990). participants are separated by "; ".
 pages (document_id, page, text): the text of each document, page by page.
-offline_materials (id, repository_id, place, collection, location_in_collection, description, how_to_see, why_wanted, status, notes, added_at): materials not available digitally.
+offline_materials (id, repository_id, place, collection, location_in_collection, description, how_to_see, why_wanted, status, notes, added_at, collected, request_note): materials not available digitally.
+In both tables, collected says how the item came to be in the library: 'agent' (found and collected by the research agent on its own), 'jim' or 'bart' (that person asked for it); request_note is what they asked for, in their words. "What did Jim ask for" is WHERE collected = 'jim'.
 pages_fts (document_id, page, text): FTS5 index over pages; join on pages.rowid. The search tool does this for you.
 
 # Rules for sources

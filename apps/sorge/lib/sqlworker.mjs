@@ -45,7 +45,7 @@ function pageRange(spec, last) {
 const ftsWords = q => String(q).split(/\s+/).map(w => w.replace(/"/g, '')).filter(Boolean).map(w => `"${w}"*`).join(' ')
 
 const DOC_COLS = `d.id, d.title, d.doc_type, d.doc_date, d.participants, d.repository_id, r.name AS repository,
-  d.source_url, d.citation, d.file, d.pages, d.added_at, d.notes`
+  d.source_url, d.citation, d.file, d.pages, d.added_at, d.notes, d.collected, d.request_note`
 
 const ops = {
   sql: ({ query, maxRows = 200, cellMax = 1500 }) => select(query, maxRows, cellMax),
@@ -71,25 +71,25 @@ const ops = {
   },
 
   // the Library screen: every repository, and the documents (all, or those matching what was typed)
-  library({ q }) {
+  library({ q, by }) {
     const repositories = db.prepare(`SELECT r.*, (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents
       FROM repositories r ORDER BY r.rowid`).all()
     const total = db.prepare('SELECT count(*) AS n FROM documents').get().n
-    let documents
+    // who brought them in, with a count each, for the filter
+    const collectors = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents GROUP BY 1 ORDER BY n DESC`).all()
+    const conds = [], args = {}
     if (q && String(q).trim()) {
-      const like = `%${String(q).trim()}%`
-      const fts = ftsWords(q)
-      documents = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
-        WHERE d.title LIKE ?1 OR d.participants LIKE ?1 OR d.doc_type LIKE ?1 OR d.citation LIKE ?1 OR r.name LIKE ?1
-          OR d.id IN (SELECT document_id FROM pages_fts WHERE pages_fts MATCH ?2)
-        ORDER BY d.doc_date, d.title LIMIT 2000`).all(like, fts || '""')
-    } else {
-      documents = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
-        ORDER BY d.doc_date, d.title LIMIT 2000`).all()
+      args.like = `%${String(q).trim()}%`
+      args.fts = ftsWords(q) || '""'
+      conds.push(`(d.title LIKE :like OR d.participants LIKE :like OR d.doc_type LIKE :like OR d.citation LIKE :like OR r.name LIKE :like
+          OR d.id IN (SELECT document_id FROM pages_fts WHERE pages_fts MATCH :fts))`)
     }
+    if (by && String(by).trim()) { args.by = String(by).trim(); conds.push(`coalesce(d.collected, 'agent') = :by`) }
+    const documents = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
+      ${conds.length ? 'WHERE ' + conds.join(' AND ') : ''} ORDER BY d.doc_date, d.title LIMIT 2000`).all(args)
     const offline = db.prepare(`SELECT o.*, r.name AS repository FROM offline_materials o
       LEFT JOIN repositories r ON r.id = o.repository_id ORDER BY o.rowid`).all()
-    return { repositories, total, documents, offline }
+    return { repositories, total, collectors, documents, offline }
   },
 
   stats() {
