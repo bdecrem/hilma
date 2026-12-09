@@ -230,6 +230,8 @@ function describe(name, i = {}) {
     case 'search': return `Searching the library for “${one(i.query)}”`
     case 'read_document': return `Reading ${one(i.id)}${i.pages ? `, ${/^\d+$/.test(one(i.pages)) ? 'page' : 'pages'} ${one(i.pages)}` : ''}`
     case 'sql': return 'Looking through the catalogue'
+    case 'WebSearch': return `Searching the web for “${one(i.query)}”`
+    case 'WebFetch': return `Opening ${one(i.url)}`
     default: return 'Working'
   }
 }

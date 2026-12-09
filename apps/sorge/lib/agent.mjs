@@ -85,8 +85,8 @@ async function attempt(L, prompt, resume) {
   L.abort = abort
   const options = {
     model: MODEL, effort: EFFORT, thinking: { type: 'adaptive', display: 'summarized' },
-    tools: [], mcpServers: { sorge: sorgeServer() },
-    allowedTools: TOOL_NAMES.map(n => `mcp__sorge__${n}`), permissionMode: 'dontAsk', settingSources: [],
+    tools: ['WebSearch', 'WebFetch'], mcpServers: { sorge: sorgeServer() },
+    allowedTools: [...TOOL_NAMES.map(n => `mcp__sorge__${n}`), 'WebSearch', 'WebFetch'], permissionMode: 'dontAsk', settingSources: [],
     systemPrompt: systemPrompt(await libraryStats()), includePartialMessages: true, maxTurns: 80, cwd: WORKSPACE, env: childEnv(),
     abortController: abort, ...(resume ? { resume } : {}),
   }
