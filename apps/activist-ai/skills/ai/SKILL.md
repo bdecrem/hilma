@@ -3,7 +3,7 @@ name: ai
 description: Put AI or web search in a page or app Ola builds - a chatbot, a summarize or rewrite or translate button, an answer box, latest news with a refresh button, live search results - using Ola's own model at the page's address ola/ai and Ola's web search at ola/search. No keys, no setup. Use whenever the person asks for a chatbot, an assistant, AI, a summary, news, current results or anything a page should look up or answer by itself.
 license: Proprietary
 metadata:
-  ola/version: "4"
+  ola/version: "5"
   ola/specialists: "none"
   ola/evals: "x1-ai-summarize x2-ai-chat"
   ola/owner: "ola"
@@ -93,7 +93,8 @@ is short (about 800 tokens at most). The model has no tools and no web: it answe
 With `ola-page`, the page must load with no script errors. `ola-page` is your own look and cannot reach
 `ola/ai/` or `ola/search/`, so there the button shows the error sentence: that is expected and proves the
 error path. The person's Open and the published page do reach them. So never write that the AI or the
-search does not work in the preview, in Open or anywhere: it does. If the person says a button fails,
+search does not work, or shows an error, in the preview, in Open or anywhere, and never mention your own
+look or its error line to the person: it works for them. If the person says a button fails,
 look at the page's code yourself (the address must be exactly `ola/ai/` or `ola/search/`, relative, with
 the slash, a POST), fix it, and say what you fixed; never ask them why it failed. End with one plain line, for example "Press Open, paste a text and
 press Summarize."

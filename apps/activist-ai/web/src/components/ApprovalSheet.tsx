@@ -20,6 +20,9 @@ import { publishWithPlan } from '../../server/cards.mjs'
  *  it is still waiting after that, so nothing flashes on the screen. 0: shown at once. */
 export const holdUnderLots = (ap: Approval, autonomy: string) => (autonomy !== 'go' ? 0 : ap.web ? 2500 : ap.publishing ? 4000 : 0)
 
+/** The step whose question is held back just now (its "waiting for your yes" tag is not shown either). */
+export const [heldStep, setHeldStep] = createSignal<string | null>(null)
+
 /** The approval as the person should see it: null while one is held back under Lots. */
 export function shownApproval(ola: Ola) {
   const [shown, setShown] = createSignal<Approval | null>(null)
@@ -27,11 +30,12 @@ export function shownApproval(ola: Ola) {
   createEffect(() => {
     const ap = ola.state.approval
     clearTimeout(wait)
-    if (!ap) return setShown(null)
+    if (!ap) return setHeldStep(null), setShown(null)
     const hold = holdUnderLots(ap, ola.state.autonomy)
-    if (!hold || untrack(shown)?.id === ap.id) return setShown(ap)
+    if (!hold || untrack(shown)?.id === ap.id) return setHeldStep(null), setShown(ap)
     setShown(null)
-    wait = setTimeout(() => ola.state.approval?.id === ap.id && setShown(ola.state.approval), hold)
+    setHeldStep(ap.stepID)
+    wait = setTimeout(() => ola.state.approval?.id === ap.id && (setHeldStep(null), setShown(ola.state.approval)), hold)
   })
   onCleanup(() => clearTimeout(wait))
   return shown

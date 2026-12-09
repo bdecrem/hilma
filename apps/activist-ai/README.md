@@ -3134,9 +3134,11 @@ the same search Ola uses (Brave, through the gateway's `/web/search`).
   project's grant (`web.mjs grantFor`); its weekly and per-minute web caps still hold for all pages
   together, and up to 4 at once. A search never waits behind the model queue.
 - **Teaching Ola**: the `ai` skill 4 (`searchOla`, the news-with-refresh recipe: search on load and on
-  Refresh, then `askOla` for a digest if wanted), named in AGENTS.md's skills line. AGENTS.md also says:
+  Refresh, then `askOla` for a digest if wanted; 5: never mention its own look's error line), named in AGENTS.md's skills line. AGENTS.md also says:
   when something Ola built fails, Ola finds the cause and fixes it; it never asks the person why it failed
-  or to choose between technical ways of building it. Image 2.4.2-39.
+  or to choose between technical ways of building it. Image 2.4.2-40. Live try (Dec 9, a made-up admin, no command):
+  "Make a small page with the latest news about community gardens, with a refresh button", then "publish it":
+  no question from Ola, the published page loaded results and Refresh searched again (both POSTs 200).
 - Checks: `frontdesk/test/pagesearch.test.mjs` (a search answers; the caps refuse; bad input and busy),
   the gateway test "pages (web search …)", OlaKit `PageAITests.testTheSearchAddressGoesToPageSearch`.
 

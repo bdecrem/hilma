@@ -17,6 +17,7 @@ import { StretchCard } from './StretchCard.tsx'
 import { QuestionCard } from './QuestionCard.tsx'
 import { canOpen, compare, desk, plainPath, wrong } from '../lib/api.ts'
 import { CompareLine, CompareSheet } from './Compare.tsx'
+import { heldStep } from './ApprovalSheet.tsx'
 
 // Requests that work in any project, empty or not: nothing here names a file the person may not have.
 
@@ -757,7 +758,7 @@ function StepRow(props: { step: Step; current: boolean; engine?: Turn['engine'] 
             {' '}
             <strong>{s().object}</strong>
           </Show>
-          <Show when={s().status === 'waiting'}>
+          <Show when={s().status === 'waiting' && heldStep() !== s().id}>
             <span class="waiting-tag">{s().tool === 'question' ? ' waiting for your answer' : ' waiting for your yes'}</span>
           </Show>
           <Show when={s().status === 'failed'}>
