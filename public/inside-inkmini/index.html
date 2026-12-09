@@ -112,7 +112,8 @@ ideas.forEach((idea, i) => {
   const div = document.createElement("div");
   div.className = "idea-item";
   div.innerHTML = `<span class="dot ${idea.works ? 'on' : ''}"></span><span>${escapeHtml(idea.name || idea.id)}</span>`;
-  div.addEventListener("click", () => { activeIdea = i; activeStop = 0; renderIdeas(); });
+  // The nudge level stays where it is, so two ideas can be compared at the same level.
+  div.addEventListener("click", () => { activeIdea = i; renderIdeas(); });
   ideasList.appendChild(div);
 });
 
