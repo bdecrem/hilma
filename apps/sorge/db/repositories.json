@@ -1,0 +1,82 @@
+[
+  {
+    "id": "bush-library",
+    "name": "George H.W. Bush Presidential Library",
+    "holder": "National Archives and Records Administration, at Texas A&M University, College Station",
+    "url": "https://bush41library.tamu.edu",
+    "access": "online, and in person in College Station",
+    "notes": "The President's memoranda of conversation (memcons) and of telephone conversations (telcons) are online. Also NSC staff files, and FOIA releases, among them \"Records on the Fall of the Berlin Wall and German Unification\". The classified US records Zelikow and Rice cite are here."
+  },
+  {
+    "id": "nsarchive",
+    "name": "National Security Archive",
+    "holder": "George Washington University",
+    "url": "https://nsarchive.gwu.edu",
+    "access": "online; the Digital National Security Archive is by subscription",
+    "notes": "Electronic briefing books of declassified documents, free online. The Digital National Security Archive is a larger subscription collection, usually reached through a university library."
+  },
+  {
+    "id": "state-foia",
+    "name": "State Department FOIA Virtual Reading Room",
+    "holder": "US Department of State",
+    "url": "https://foia.state.gov",
+    "access": "online",
+    "notes": "Cables, memos and other State Department records released under FOIA, searchable online."
+  },
+  {
+    "id": "cia-foia",
+    "name": "CIA FOIA Electronic Reading Room",
+    "holder": "Central Intelligence Agency",
+    "url": "https://www.cia.gov/readingroom/",
+    "access": "online",
+    "notes": "Declassified estimates, intelligence assessments and other CIA records."
+  },
+  {
+    "id": "wilson-center",
+    "name": "Wilson Center Digital Archive",
+    "holder": "Wilson Center, Washington",
+    "url": "https://digitalarchive.wilsoncenter.org",
+    "access": "online",
+    "notes": "Documents from many countries' archives, often in English translation, including Soviet and East and West German records."
+  },
+  {
+    "id": "zelikow-rice-hoover",
+    "name": "Philip Zelikow and Condoleezza Rice papers",
+    "holder": "Hoover Institution Library & Archives, Stanford",
+    "url": "https://oac.cdlib.org/findaid/ark:/13030/tf0f59n497/",
+    "access": "in person at Stanford",
+    "notes": "Collection 95062: the research material for their book \"Germany Unified and Europe Transformed\" (1995), 11 boxes. Nothing is online. Open in the Hoover reading room; boxes are requested ahead through Hoover's reservation system (Aeon). Boxes 1-3 are worth a visit: 1 their unpublished writings, notes and memoranda, 2 chronologies and biographical data, 3 photocopies of Russian archival documents with translations. Boxes 4-9 are documents that were public at the time, 10-11 printed matter. Cite as: [item], Philip Zelikow and Condoleezza Rice Papers, [Box no.], Hoover Institution Library & Archives."
+  },
+  {
+    "id": "baker-princeton",
+    "name": "James A. Baker III Papers",
+    "holder": "Seeley G. Mudd Manuscript Library, Princeton University",
+    "url": "https://library.princeton.edu",
+    "access": "in person at Princeton",
+    "notes": "The papers of the Secretary of State, at the Mudd Library."
+  },
+  {
+    "id": "frus",
+    "name": "Foreign Relations of the United States",
+    "holder": "US Department of State, Office of the Historian",
+    "url": "https://history.state.gov",
+    "access": "online",
+    "notes": "The official documentary record of US foreign policy, published in volumes by administration. Check which volumes cover 1989-90 before relying on it."
+  },
+  {
+    "id": "miller-center",
+    "name": "George H.W. Bush Oral History Project",
+    "holder": "Miller Center, University of Virginia",
+    "url": "https://millercenter.org",
+    "access": "online",
+    "notes": "Interviews with members of the Bush administration, as transcripts."
+  },
+  {
+    "id": "adst",
+    "name": "Foreign Affairs Oral History Collection",
+    "holder": "Association for Diplomatic Studies and Training",
+    "url": "https://adst.org",
+    "access": "online",
+    "notes": "Interviews with US diplomats about their careers, as transcripts."
+  }
+]

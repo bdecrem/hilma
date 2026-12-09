@@ -1,0 +1,106 @@
+// Creates the library database (library.db), fills the repositories from repositories.json and adds the
+// materials that are not online from offline-materials.json.
+// The library holds two kinds of things: documents we hold (documents + pages: metadata and, in most cases, the
+// full text) and materials not available digitally (offline_materials: things in the world we want, seen in person).
+// Safe to run any number of times: tables and indexes are created only when missing, the repositories are updated
+// from their JSON file, and an offline material is added only if its id is new (so a status changed in the database,
+// e.g. to "seen", is kept). Documents and pages are never touched here (ingest scripts add them).
+//   node db/init.mjs [path/to/library.db]     default: $SORGE_DATA/library.db, SORGE_DATA default ~/sorge
+// The server runs this at start-up.
+import { DatabaseSync } from 'node:sqlite'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+
+export const SCHEMA = `
+CREATE TABLE IF NOT EXISTS repositories (
+  id TEXT PRIMARY KEY,        -- short slug, e.g. bush-library
+  name TEXT NOT NULL,
+  holder TEXT,                -- the institution that holds it
+  url TEXT,                   -- its home page or finding aid
+  access TEXT,                -- how to get at it, in plain words: online, in person at Stanford, subscription
+  notes TEXT
+);
+CREATE TABLE IF NOT EXISTS documents (
+  id TEXT PRIMARY KEY,        -- short slug, also the PDF's name: docs/<id>.pdf
+  repository_id TEXT REFERENCES repositories(id),
+  title TEXT NOT NULL,
+  doc_type TEXT,              -- memcon, telcon, cable, memo, estimate, oral history, ...
+  doc_date TEXT,              -- ISO date, as precise as known: 1990-02-24, 1990-02, 1990
+  participants TEXT,          -- who spoke or wrote, separated by "; "
+  source_url TEXT,            -- where it was found online, if it was
+  citation TEXT,              -- the full citation as a footnote would give it
+  file TEXT,                  -- the PDF under SORGE_DATA/docs/, by convention <id>.pdf; NULL when there is none
+  pages INTEGER,
+  added_at TEXT,
+  notes TEXT
+);
+CREATE INDEX IF NOT EXISTS documents_repository ON documents(repository_id);
+CREATE INDEX IF NOT EXISTS documents_date ON documents(doc_date);
+-- materials not available digitally: things in the real world we want, which can only be seen in person
+CREATE TABLE IF NOT EXISTS offline_materials (
+  id TEXT PRIMARY KEY,
+  repository_id TEXT REFERENCES repositories(id),
+  place TEXT,                   -- where it is: Hoover Institution Library & Archives, Stanford
+  collection TEXT,
+  location_in_collection TEXT,  -- box / folder
+  description TEXT NOT NULL,
+  how_to_see TEXT,
+  why_wanted TEXT,
+  status TEXT,                  -- in plain words: to see, requested, seen
+  notes TEXT,
+  added_at TEXT
+);
+CREATE TABLE IF NOT EXISTS pages (
+  document_id TEXT NOT NULL REFERENCES documents(id),
+  page INTEGER NOT NULL,
+  text TEXT NOT NULL,
+  PRIMARY KEY (document_id, page)
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS pages_fts USING fts5(
+  document_id UNINDEXED, page UNINDEXED, text,
+  content='pages', content_rowid='rowid', tokenize='porter unicode61 remove_diacritics 2'
+);
+CREATE TRIGGER IF NOT EXISTS pages_ai AFTER INSERT ON pages BEGIN
+  INSERT INTO pages_fts (rowid, document_id, page, text) VALUES (new.rowid, new.document_id, new.page, new.text);
+END;
+CREATE TRIGGER IF NOT EXISTS pages_ad AFTER DELETE ON pages BEGIN
+  INSERT INTO pages_fts (pages_fts, rowid, document_id, page, text) VALUES ('delete', old.rowid, old.document_id, old.page, old.text);
+END;
+CREATE TRIGGER IF NOT EXISTS pages_au AFTER UPDATE ON pages BEGIN
+  INSERT INTO pages_fts (pages_fts, rowid, document_id, page, text) VALUES ('delete', old.rowid, old.document_id, old.page, old.text);
+  INSERT INTO pages_fts (rowid, document_id, page, text) VALUES (new.rowid, new.document_id, new.page, new.text);
+END;
+`
+
+export function initLibrary(file) {
+  fs.mkdirSync(path.dirname(file), { recursive: true })
+  const db = new DatabaseSync(file)
+  db.exec('PRAGMA journal_mode = WAL; PRAGMA busy_timeout = 5000;')
+  db.exec(SCHEMA)
+  const repos = JSON.parse(fs.readFileSync(path.join(HERE, 'repositories.json'), 'utf8'))
+  const up = db.prepare(`INSERT INTO repositories (id, name, holder, url, access, notes) VALUES (?,?,?,?,?,?)
+    ON CONFLICT(id) DO UPDATE SET name = excluded.name, holder = excluded.holder, url = excluded.url,
+    access = excluded.access, notes = excluded.notes`)
+  db.exec('BEGIN')
+  for (const r of repos) up.run(r.id, r.name, r.holder ?? null, r.url ?? null, r.access ?? null, r.notes ?? null)
+  const offline = JSON.parse(fs.readFileSync(path.join(HERE, 'offline-materials.json'), 'utf8'))
+  const add = db.prepare(`INSERT OR IGNORE INTO offline_materials (id, repository_id, place, collection, location_in_collection,
+    description, how_to_see, why_wanted, status, notes, added_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)`)
+  for (const m of offline) add.run(m.id, m.repository_id ?? null, m.place ?? null, m.collection ?? null, m.location_in_collection ?? null,
+    m.description, m.how_to_see ?? null, m.why_wanted ?? null, m.status ?? 'to see', m.notes ?? null, new Date().toISOString())
+  db.exec('COMMIT')
+  const n = db.prepare(`SELECT (SELECT count(*) FROM repositories) AS repositories, (SELECT count(*) FROM documents) AS documents,
+    (SELECT count(*) FROM offline_materials) AS offline`).get()
+  db.close()
+  return n
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  const file = process.argv[2] || path.join(process.env.SORGE_DATA || path.join(os.homedir(), 'sorge'), 'library.db')
+  const n = initLibrary(file)
+  console.log(`${file}: ${n.repositories} repositories, ${n.documents} documents, ${n.offline} materials not online`)
+}
