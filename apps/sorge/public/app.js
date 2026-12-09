@@ -106,6 +106,9 @@ function route() {
   let m
   if ((m = h.match(/^\/c\/(\w+)$/))) return renderMain(m[1])
   if (h === '/list') return renderMain(null, true)
+  if (h === '/new') return renderMain(null)
+  // on a phone the start page is the list of conversations; a new one is a tap away
+  if (h === '/' && matchMedia('(max-width: 860px)').matches) return renderMain(null, true)
   if ((m = h.match(/^\/library(?:\/([\w.-]+)(\/offline)?)?$/))) return renderLibrary(m[1] || '', !!m[2])
   if (h === '/sources') return renderSources()
   if (h === '/leads') return renderLeads()
@@ -152,7 +155,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), teardown() { this.alive = false; clearTimeout(this.streamTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
+    <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)

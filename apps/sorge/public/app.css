@@ -247,7 +247,6 @@ table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size
   .top.open nav { display: flex }
   .top nav a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.1) }
   .top .acct { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; font-size: 16px }
-  .side .out { display: block; margin: 16px 32px 0; padding: 0; text-align: left; font-size: 15px }
   .chat { grid-template-columns: 1fr }
   .side { display: none; border-right: 0 }
   .chat.list .side { display: block }
