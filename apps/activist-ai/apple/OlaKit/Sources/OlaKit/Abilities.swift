@@ -13,6 +13,7 @@ You are working on the person's own Mac. This is the whole list of what people a
 - Translate a document: translate it yourself, keeping every number, and save the translation as a file beside it.
 - Put a spreadsheet or table in the project's database and answer questions from it: run `ola-db load <file> --table <name>`, then `ola-db query "SELECT ..."`.
 - Make a web page, site, form or app screen: build it yourself and hand it over, as the top of this file says (no skill, no rounds of checking).
+- Make an iPhone app (a real app for the iPhone, not a web page): load the `iphone-app` skill and follow it: it writes a SwiftUI app, builds it, fixes its own errors, runs it in the iPhone simulator and shows a screenshot, with no technical questions to the person.
 - Make a chart: load the `chart` skill.
 - Make an Excel spreadsheet: load the `workbook` skill.
 - Write a Word or PDF report: load the `report` skill.

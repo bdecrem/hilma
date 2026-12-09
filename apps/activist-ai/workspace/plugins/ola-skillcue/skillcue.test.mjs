@@ -343,7 +343,8 @@ test('2.3.0 (OLA-497): designer, app-designer and sound load only when a person 
   // The system config denies exactly these, so the model is never offered them (skills/check.py keeps it so).
   const sys = readFileSync(path.resolve(HERE, '../../opencode-system.jsonc'), 'utf8')
   const denied = [...sys.matchAll(/"skill\.use", "resource": "([a-z0-9-]+)", "effect": "deny"/g)].map((m) => m[1]).sort()
-  assert.deepEqual(denied, BY_NAME)
+  // and iphone-app, which needs Xcode and so works only on a Mac (skills/check.py: ola/cloud no)
+  assert.deepEqual(denied, [...BY_NAME, 'iphone-app'].sort())
   reset()
   const ev = { system: [], messages: [{ role: 'user', content: 'use the designer skill for our block party page' }] }
   onContext(ev, env)

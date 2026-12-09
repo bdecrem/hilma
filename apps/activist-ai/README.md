@@ -3111,6 +3111,68 @@ apps' route: who may ask, the caps), `apple/OlaKit` `PageAITests`, and `frontdes
 builds" (a page in the preview and on its own address gets an answer, the day's cap and the length
 cap refuse in the page's words).
 
+## iPhone apps, made on the person's Mac (experimental) (2026-12-09)
+
+Bart: "let's try it. add experimental support for this in the macos app. and then make sure we have
+xcode/simulator installed here and let's try to make something". In the Mac app, with the project on
+this Mac ("On this Mac", or `ola` in a terminal), "make an iPhone app that ..." gets a real SwiftUI app:
+Ola writes it in the project folder from a template, builds it for the iPhone simulator with Xcode's
+command-line tools, fixes its own compile errors, runs it in a simulator, and answers with one line and
+a screenshot, which the conversation shows under the answer (the usual pictures-Ola-made rule,
+`TurnPictures`; the file is `<App>/screenshots/screen-<n>.png` in the project, a new number each run, so
+an earlier answer keeps its own picture). "Make the button bigger" edits and runs again (a new
+screenshot); "open it in the simulator" shows the Simulator app on that device for the person to click
+through. Experimental: nothing in the apps says so.
+
+- **The skill**, `skills/iphone-app/` (Mac only: `ola/cloud: no`): `SKILL.md` (short, one worked
+  example, the four common Swift errors), `assets/template/` (a hand-written Xcode project, objectVersion
+  77, whose `Sources` folder is a synchronized group, so every `.swift` file the model writes there is
+  built without touching the project; iOS 17, iPhone only, `ENABLE_DEBUG_DYLIB=NO` because Xcode 27
+  beta debug-dylib stubs open black; a shared scheme `App`), and `scripts/ola-ios.sh`, which the model
+  runs as `bash <skills>/iphone-app/scripts/ola-ios.sh <step> <Folder>`:
+  `check` (macOS, Xcode not only the command-line tools, its license, an iOS simulator runtime and an
+  iPhone device, 3 GB free; each missing piece is one sentence with what to install, exit 2), `new "Name"`
+  (the folder `Name` without spaces, bundle id `cx.ola.myapps.<name>`), `build` (xcodebuild, generic iOS
+  Simulator destination, arm64; on failure the first five `error:` lines as `Sources/File.swift:LINE:
+  message` with the line of code under each, nothing else), `run` (build, the simulator: an iPhone
+  already booted, else the one used last, else an iPhone of the newest iOS runtime, booted with `simctl
+  boot` + `bootstatus`, no Simulator window; status bar at 9:41; install, launch, 4 s, a check that it did
+  not crash, the screenshot), `open` (`open -a Simulator` on that device), `phone` (below). Build files go
+  to `$TMPDIR/ola-ios/<hash of the folder>`, wiped before each build; intermediates are removed after one.
+  It never downloads a runtime, never quits or restarts anything, and leaves the simulator booted.
+- **The standing instructions** (Mac only): the abilities list (`evals/asks/abilities.json`, ability
+  `iphone-app`) tells the local runtime to load the skill; `AgentNotes.skills` names it ("`iphone-app`
+  for a real iPhone app", and "no skill for ... a web app" instead of "an app"). In the cloud the same
+  list puts real iPhone apps among what is not offered (made in the Ola Mac app with the project on
+  that Mac; a web app that works on an iPhone instead), and the system config denies the skill by ID
+  (`workspace/opencode-system.jsonc`; `skills/check.py` requires a skill with `ola/cloud: no` to be
+  denied there and to have `ola/evals: none`). Image 2.4.2-41.
+- **Permissions**: nothing new. Under Lots of permissions the app answers shell steps itself, so build,
+  simulator and screenshot commands go ahead; the skill's path is inside the allowed skills folder.
+- **Put it on my phone** (`ola-ios.sh phone Folder [TEAM]`): the Team ID from Xcode's accounts
+  (`defaults read com.apple.dt.Xcode IDEProvisioningTeamByIdentifier`, then `IDEProvisioningTeams`); with
+  more than one, Ola asks once which; none: sign in to Xcode, Settings, Accounts. The bundle id gets the
+  team appended, `xcodebuild -allowProvisioningUpdates DEVELOPMENT_TEAM=…` for `generic/platform=iOS`,
+  then `devicectl device install app` and `process launch` on the first connected iPhone. **Never tried**:
+  no phone was touched when it was built.
+- **Checks**: `python3 skills/iphone-app/tests/test_iphone_app.py` (template, `new`, the error filter
+  against a fake xcodebuild, and off a Mac the one sentence; runs in the image too); on a Mac
+  `OLA_IOS_BUILD=1` builds the template and a broken copy for real.
+- **The try** (Dec 9, the built Mac app's own engine through `ola run` in a scratch folder with made-up
+  notes, Ola's own model through the account's door; the app's support folder kept apart with
+  `OLA_SUPPORT_DIR`; the model call used the saved Ola sign-in on this Mac, read only): the first request ("make an iPhone app with a list of made-up tenant repair requests; tapping one shows its
+  details and a Done button") built and ran on the first `run`, 0 compile-fix rounds, 1 min 58 s from the
+  command to the answer (`check`, `new`, one file written, `run`), no question to the person: seven requests
+  with unit, category and date, a Done button that marks one done and ticks it in the list. The follow-up in
+  the same conversation (`ola -c`, "make the Done button bigger") took 42 s, built at once and made
+  `screen-2.png`. Screenshots and the app's source: `~/Desktop/Ola/iphone-app-try/`. Weak: the screenshot is
+  always the first screen, so a change on the details screen does not show in it (the skill now says so in
+  one sentence and points to "open it in the simulator"); `open` and `phone` were not run (one would put a
+  window on Bart's screen, the other touch his iPhone).
+- **Disk**: booting an iPhone simulator the first time can add a few GB to
+  `~/Library/Developer/CoreSimulator/Devices/<id>`; a build of a small app is about 100 MB in
+  `$TMPDIR/ola-ios`. XCUITest hangs on Xcode 27 beta: the skill never uses it.
+
 ## Web search in pages Ola builds (2026-12-09)
 
 Bart's request was that apps Ola builds can call web search and AI; only AI was built at first, and a

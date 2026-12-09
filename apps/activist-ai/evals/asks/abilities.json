@@ -86,6 +86,17 @@
       }
     },
     {
+      "id": "iphone-app",
+      "what": "Make an iPhone app (a real app for the iPhone, not a web page)",
+      "short": "real iPhone apps (they are made in the Ola Mac app, with the project on that Mac; offer a web app that works on an iPhone instead)",
+      "cloud": {
+        "notOffered": "Real iPhone apps are made in the Ola Mac app, with the project on that Mac. Here I can make a web app that works on an iPhone."
+      },
+      "local": {
+        "tell": "load the `iphone-app` skill and follow it: it writes a SwiftUI app, builds it, fixes its own errors, runs it in the iPhone simulator and shows a screenshot, with no technical questions to the person"
+      }
+    },
+    {
       "id": "app-server",
       "what": "An app where people sign up, or that keeps what people save",
       "cloud": {

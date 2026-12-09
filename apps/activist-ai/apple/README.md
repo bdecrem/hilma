@@ -1125,6 +1125,14 @@ account"); `tools/install-local-opencode.sh` (npm, the same pinned 2.4.2, into
 `~/Library/Application Support/Ola/opencode`) still works and is found too. Proved with
 `OLA_LOCAL_FOLDER=<scratch> OLA_MODEL_TOKEN_FILE=<file> swift run olakit-selftest` (14 of 14).
 
+## iPhone apps (experimental, 2026-12-09)
+
+On this Mac only: "make an iPhone app that ..." loads Ola's `iphone-app` skill, which writes a SwiftUI
+app in the project, builds it for the iPhone simulator, runs it and saves a screenshot that shows under
+the answer (Pictures Ola made, inline). Nothing in the app changed for it but the standing instructions
+(`AgentNotes.skills`, `Abilities.swift`). The whole story is in `../README.md`, "iPhone apps, made on the
+person's Mac (experimental)".
+
 ## Permissions: "Lots of permissions" (2026-11-17; everywhere since OLA-139)
 
 Bart: "add a Lots Of Permissions options in the settings on the cli and macos app: too many nags",

@@ -263,7 +263,7 @@ public enum AgentNotes {
   /// For opencode only: Ola's own skills, which both of Bart's servers install (skills/README.md). In step
   /// with workspace/AGENTS.md, "Ola's skills"; bart/ola-bart.sh writes the same line.
   public static let skills = """
-  Skills. Ola has know-how for a few kinds of file, as skills. Load one with the skill tool when the request is for that kind: `chart` for a chart; `workbook` for an Excel file; `report` for a Word or PDF report; `publish` when the person wants something on the public web (publish it, put it online, a link anyone can open, their own domain). There is no skill for a page, a toy, an app, a game or a sound: never call the skill tool for one; build it yourself. (When a person asks for one of Ola's design or sound skills by name, it is already loaded for you.)
+  Skills. Ola has know-how for a few kinds of file, as skills. Load one with the skill tool when the request is for that kind: `chart` for a chart; `workbook` for an Excel file; `report` for a Word or PDF report; `publish` when the person wants something on the public web (publish it, put it online, a link anyone can open, their own domain); `iphone-app` for a real iPhone app (an iPhone app, an iOS app, an app for their phone). There is no skill for a page, a toy, a web app, a game or a sound: never call the skill tool for one; build it yourself. (When a person asks for one of Ola's design or sound skills by name, it is already loaded for you.)
   """
   /// For opencode only (OLA-455, in place of OLA-174's item-by-item check): build it and hand it over;
   /// OLA-474: anything that computes gets its cases run with ola-test.
