@@ -2087,7 +2087,7 @@ async function commandChecks(engine, label) {
       await type('/')
       const names = await pg.locator('.command-menu .command-name').allInnerTexts()
       const lines = await pg.locator('.command-menu .command-summary').allInnerTexts()
-      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/stop', '/files', '/help']) && lines.every((l) => l.length > 8), `menu: ${names} / ${lines}`)
+      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/stop', '/files', '/help', '/search', '/design', '/app', '/sound', '/chart', '/excel', '/report', '/quotes', '/publish']) && lines.every((l) => l.length >= 4), `menu: ${names} / ${lines}`)
       await pg.press('#ask-input', 'ArrowDown')
       const active = await pg.locator('.command-menu li[aria-selected="true"] .command-name').innerText()
       assert(active === '/ola', `after ArrowDown: ${active}`)
@@ -2114,7 +2114,7 @@ async function commandChecks(engine, label) {
       await enter() // Return on an exact command in the menu runs it
       await pg.locator('.command-help').waitFor()
       const rows = await pg.locator('.command-help dt').allInnerTexts()
-      assert(rows.length === 6 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
+      assert(rows.length === 15 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
       await shot('command-help')
     })
     await check(`${label}: /claude as the owner with the switch off: one request through the one-time path, the command not in the request, marked Claude; the switch stays off`, async () => {

@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { commandMatches, parseCommand, skillRequest, SKILLS, slashMatches, withSkillWord, reactionOnly, REACTION_INSTRUCTION, shown, splitReaction, turnReaction } from '../src/lib/commands.ts'
+import { commandMatches, parseCommand, requestFor, skillRequest, SKILLS, slashMatches, withSkillWord, reactionOnly, REACTION_INSTRUCTION, shown, splitReaction, turnReaction } from '../src/lib/commands.ts'
 import { applyClaudeEvent, applyEvent, contextOf, emptyConversation, startClaudeTurn, startTurn } from '../src/lib/conversation.ts'
 import type { Turn } from '../src/lib/types.ts'
 
@@ -35,12 +35,19 @@ test('the skills are "/" words too, after the commands, each with its skill', ()
   assert.deepEqual(parseCommand('/design make a page for our block party'), { kind: 'skill', word: 'design', skill: 'designer', rest: 'make a page for our block party' })
   assert.deepEqual(parseCommand('/Excel'), { kind: 'skill', word: 'excel', skill: 'workbook', rest: '' })
   assert.deepEqual(parseCommand('/designer x'), { kind: 'unknown', word: 'designer' })
-  assert.deepEqual(SKILLS.map((k) => `${k.word}:${k.skill}`), ['design:designer', 'app:app-designer', 'sound:sound', 'chart:chart', 'excel:workbook', 'report:report', 'quotes:batch-quotes', 'publish:publish'])
-  assert.deepEqual(slashMatches('/').map((m) => m.word), ['claude', 'ola', 'hosted', 'stop', 'files', 'help', 'design', 'app', 'sound', 'chart', 'excel', 'report', 'quotes', 'publish'])
+  assert.deepEqual(SKILLS.map((k) => `${k.word}:${k.skill}`), ['search:web-search', 'design:designer', 'app:app-designer', 'sound:sound', 'chart:chart', 'excel:workbook', 'report:report', 'quotes:batch-quotes', 'publish:publish'])
+  assert.deepEqual(slashMatches('/').map((m) => m.word), ['claude', 'ola', 'hosted', 'stop', 'files', 'help', 'search', 'design', 'app', 'sound', 'chart', 'excel', 'report', 'quotes', 'publish'])
   assert.deepEqual(slashMatches('/de'), [{ word: 'design', label: 'Design a page', skill: true }])
   assert.deepEqual(slashMatches('/h').map((m) => m.word), ['hosted', 'help'])
   assert.deepEqual(slashMatches('/design x'), [])
   assert.equal(skillRequest('designer', 'make a page for our block party'), "Use Ola's designer skill. make a page for our block party")
+})
+
+test('/search sends a request to search the web and answer with the sources as links; alone it is not sent', () => {
+  assert.deepEqual(parseCommand('/search rent control laws in Oakland'), { kind: 'skill', word: 'search', skill: 'web-search', rest: 'rent control laws in Oakland' })
+  assert.equal(requestFor('search', 'rent control laws in Oakland'), 'Search the web with ola-search for: rent control laws in Oakland\nAnswer from what you find, and give each source you use as a link.')
+  assert.equal(requestFor('design', 'a page'), "Use Ola's designer skill. a page")
+  assert.deepEqual(slashMatches('/se'), [{ word: 'search', label: 'Search the web', skill: true }])
 })
 
 test('picking a skill puts its word at the start of the draft and keeps the rest', () => {

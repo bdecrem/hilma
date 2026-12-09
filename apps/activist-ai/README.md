@@ -2003,6 +2003,7 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/stop` | Stops the run. |
 | `/files` | Shows or hides the files panel (Mac, web), or opens the files list (phone). |
 | `/help` | Lists the commands. |
+| `/search <words>` | Searches the web for the words with `ola-search` and answers from what it found, each source as a link (2026-12-09). It is a request like a skill word, not a command: it sends "Search the web with ola-search for: <words>" and "Answer from what you find, and give each source you use as a link.", on whichever model is chosen, under the usual web permission (no question under "Lots of permissions"); alone it is not sent. In the "/" list it comes right after the commands; in the "+" menus (web, Mac, iPhone's Commands) it is listed with the commands. `SKILLS` entry with `command: true` on the web, `SkillCommand.search` (`isCommand`) in OlaKit. |
 
 **Skills as commands.** Seven of Ola's skills are `/` words too, listed after the commands:
 

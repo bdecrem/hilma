@@ -21,7 +21,9 @@ export const COMMANDS: { name: CommandName; summary: string }[] = [
  * (skillRequest), the sentence the workspace plugin ola-skillcue recognizes for designer, app-designer
  * and sound. In the "+" menu under the composer and in the "/" list, after the commands.
  */
-export const SKILLS: { word: string; skill: string; label: string }[] = [
+export const SKILLS: { word: string; skill: string; label: string; command?: true }[] = [
+  // Not a skill: a request in a sentence of its own (requestFor), listed with the commands in the "+" menu.
+  { word: 'search', skill: 'web-search', label: 'Search the web', command: true },
   { word: 'design', skill: 'designer', label: 'Design a page' },
   { word: 'app', skill: 'app-designer', label: 'Design app screens' },
   { word: 'sound', skill: 'sound', label: 'Sound' },
@@ -34,6 +36,13 @@ export const SKILLS: { word: string; skill: string; label: string }[] = [
 
 /** The request a skill word sends: the skill named in the sentence the workspace recognizes, then the person's words. */
 export const skillRequest = (skill: string, rest: string) => `Use Ola's ${skill} skill. ${rest}`
+
+/** The request a "/" word sends (Apple: SkillCommand.request): /search asks for a web search with ola-search and an answer with its sources as links. */
+export const requestFor = (word: string, rest: string): string => {
+  if (word === 'search') return `Search the web with ola-search for: ${rest}\nAnswer from what you find, and give each source you use as a link.`
+  const k = SKILLS.find((x) => x.word === word)!
+  return skillRequest(k.skill, rest)
+}
 
 /** What was typed: no command, a command and the request after it, a skill and its request, or an unknown command. */
 export type Parsed =

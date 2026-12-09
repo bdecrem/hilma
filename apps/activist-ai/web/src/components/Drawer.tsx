@@ -252,9 +252,10 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
   const plusRows = (): MenuRow[] => [
     { label: 'Add files', act: props.onAddFiles },
     'divider',
-    ...SKILLS.map((k): MenuRow => ({ label: k.label, word: k.word, act: () => pickSkill(k.word) })),
+    ...SKILLS.filter((k) => !k.command).map((k): MenuRow => ({ label: k.label, word: k.word, act: () => pickSkill(k.word) })),
     'divider',
     ...COMMANDS.map((c): MenuRow => ({ label: c.summary, word: c.name, act: () => pick(c.name, false) })),
+    ...SKILLS.filter((k) => k.command).map((k): MenuRow => ({ label: k.label, word: k.word, act: () => pickSkill(k.word) })),
   ]
   const onKey = (e: KeyboardEvent) => {
     if (e.isComposing) return
