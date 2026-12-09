@@ -1483,6 +1483,13 @@ public final class OlaStore {
     return try await client.read(path, look: look)
   }
 
+  /// A page's `ola/ai/` call from the page view (`OpenCodeClient.pageAI`): the app server's answer in a
+  /// cloud project; a plain refusal for a project on this Mac, or when nothing is connected.
+  public func pageAI(_ body: Data) async -> PageAIReply {
+    guard let client else { return .failed }
+    return await client.pageAI(body) ?? .notHere
+  }
+
   /// Open on a page in a cloud project (OLA-579): its own address on the apps domain, a one-time
   /// link that lets the default browser in (`OpenCodeClient.openLink`). nil anywhere else, or when
   /// the front desk has none or could not make one: the caller opens the page in the app as before.

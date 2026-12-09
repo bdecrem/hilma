@@ -375,6 +375,33 @@ public final class OpenCodeClient: @unchecked Sendable {
     }
   }
 
+  /// AI in a page Ola built, opened in the apps' own page view (Dec 9): the page's POST to `ola/ai/`,
+  /// its body as it is, passed on as this device (`POST /api/device/w/<project>/api/page-ai`, the app
+  /// server's pageai.mjs, the preview's caps). The answer comes back as it is, any status, so the page
+  /// shows its own words for a limit or busy. A cloud project only; nil elsewhere.
+  public func pageAI(_ body: Data) async -> PageAIReply? {
+    guard config.account else { return nil }
+    do {
+      let (data, response) = try await http.data(for: pageAIRequest(body))
+      guard let res = response as? HTTPURLResponse else { return .failed }
+      return PageAIReply(status: res.statusCode, body: data, retryAfter: res.value(forHTTPHeaderField: "Retry-After"))
+    } catch {
+      return .failed
+    }
+  }
+
+  func pageAIRequest(_ body: Data) -> URLRequest {
+    var r = URLRequest(url: url("/project/api/page-ai"))
+    r.httpMethod = "POST"
+    r.setValue(authorization, forHTTPHeaderField: "Authorization")
+    r.setValue("application/json", forHTTPHeaderField: "Accept")
+    r.setValue("text/plain", forHTTPHeaderField: "Content-Type")
+    r.httpBody = body
+    // The app server waits up to 2 minutes for the model, after the page line's queue.
+    r.timeoutInterval = 150
+    return r
+  }
+
   // MARK: models
 
   /// Models the server offers through Ola's gateway (the config allows no other provider).

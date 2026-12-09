@@ -133,6 +133,8 @@ struct PhoneRoot: View {
   @State private var path: [String] = []
   @State private var askNotifications = false
   @Bindable private var push = PhonePushState.shared
+  /// `-OlaShowPage <path>` (checks only): the page shown in the app's own page view.
+  @State private var debugPage: String?
 
   var body: some View {
     Group {
@@ -184,6 +186,17 @@ struct PhoneRoot: View {
       DebugHooks.projectOpened = true
       PhoneWhereState.shared.openProject(p.slug, store: store)
       path = [store.projectConversation ?? ""]
+      // `-OlaShowPage <path>`: once the cloud project answers, that page in the app's page view
+      // (not the browser), as a page opens there when the project has no address of its own.
+      if let j = a.firstIndex(of: "-OlaShowPage"), j + 1 < a.count {
+        Task {
+          for _ in 0..<120 where !(store.connection == .open && store.config?.account == true) { try? await Task.sleep(nanoseconds: 500_000_000) }
+          debugPage = a[j + 1]
+        }
+      }
+    }
+    .sheet(item: Binding(get: { debugPage.map { PagePath(path: $0) } }, set: { debugPage = $0?.path })) { p in
+      NavigationStack { PageView(store: store, path: p.path).ignoresSafeArea(edges: .bottom) }
     }
     #endif
   }
@@ -196,6 +209,8 @@ struct PhoneRoot: View {
 ///   -OlaPermissions lots|ask     once connected, "Lots of permissions" for the runtime on screen
 ///   -OlaProjects                 made-up cloud projects in the list (with -OlaFixture)
 ///   -OlaOpenProject <name>       once listed, that cloud project open (a tap on its row)
+///   -OlaShowPage <path>          with -OlaOpenProject: that page in the app's page view
+///   -OlaPagePress <sel> <out>    in the page view: <sel> clicked once loaded, <out>'s text logged
 ///   -OlaFiles <s> files|made     s seconds after a conversation opens, its Files sheet on that view
 @MainActor
 enum DebugHooks {

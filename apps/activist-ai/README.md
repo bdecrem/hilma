@@ -3077,9 +3077,15 @@ Where `ola/ai` answers (the app server, `frontdesk/pageai.mjs`):
 | Preview (Open, `/v/<grant>/…`) | `<origin>/v/<grant>/…/ola/ai` (same origin, allowed by the preview's CSP) | the project |
 | The project's own address (ola-app.cx) | `<slug>.ola-app.cx/…/ola/ai`, after the access cookie | the project |
 | Published (sites.ola.cx) | `sites.ola.cx/<name>/…/ola/ai`, a rewrite in the `ola-sites` vercel.json (`sites.mjs aiRewrites`) to `<OLA_FD_ORIGIN>/ola/ai/site/<name>`; answered only while the site is published | the site |
+| The Mac or iPhone app's page view (`ola-page://project/…`, a cloud project) | `ola-page://project/…/ola/ai/`, which the app's scheme handler (`apple/Shared/PageScheme.swift`) passes on as the signed-in device to `POST /api/device/w/<project>/api/page-ai` | the project |
 
-The Mac and iPhone apps' own page views have no `ola/ai` (the skill's `ola/mac` says so). A page
-published from the test server is sent to the Studio's address, which does not know it (404).
+In the apps the page view still reads nothing but the project's files; a POST to `ola/ai/` is the one
+call that leaves, and only for a project the person is in (anyone else 404, no pass 401). The answer,
+its status and `Retry-After` reach the page as they are, so busy and the limits read as on the web;
+an app server out of reach is busy ("The AI could not answer just now…"). A project that runs on the
+person's own Mac has no `ola/ai` (the skill's `ola/mac` says so): the page gets 501 at once, "AI in
+this page works when the project is in Ola's cloud. This project is on this Mac." A page published
+from the test server is sent to the Studio's address, which does not know it (404).
 
 The call: the app server is the gateway caller `pages` (a `pages:<token>` line it adds to the gateway's
 tokens file at start, mode 600; ws.mjs keeps lines that are not a workspace's). The gateway lets that
@@ -3100,7 +3106,8 @@ With the TLS front's site-wide passcode on (`OLA_TLS_GATE=1`, off on the Studio 
 calls would be refused without it: the gate lets only GET and HEAD under `/v/` through.
 
 Checks: `gateway/test.mjs` "pages" (caps, one at a time, a person first, a person stops a page call,
-busy after the wait), `frontdesk/test/pageai.test.mjs`, and `frontdesk/check.mjs` "AI in pages Ola
+busy after the wait), `frontdesk/test/pageai.test.mjs`, `frontdesk/test/pageai-device.test.mjs` (the
+apps' route: who may ask, the caps), `apple/OlaKit` `PageAITests`, and `frontdesk/check.mjs` "AI in pages Ola
 builds" (a page in the preview and on its own address gets an answer, the day's cap and the length
 cap refuse in the page's words).
 
