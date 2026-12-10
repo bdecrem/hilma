@@ -17,6 +17,14 @@ final class Player {
     private(set) var muted: UInt8 = 0
     private(set) var pendingUnmute: UInt8 = 0
     var pressed: Set<Int> = []
+    /// Keys judged wrong, and when: red on the keyboard while held and a moment after.
+    var wrongAt: [Int: Double] = [:]
+    var wrongNotes: Set<Int> {
+        let now = CACurrentMediaTime()
+        return Set(wrongAt.filter { pressed.contains($0.key) || now - $0.value < 0.6 }.keys)
+    }
+    /// The wrong key that keeps coming back on a song (three times inside eight bars).
+    var strayLog: [(pc: Int, tick: Double)] = []
     private(set) var midiSources: [String] = []
     /// Computer-keyboard octave shift (Z / X), -2...2 around C3.
     private(set) var octave = 0
@@ -550,7 +558,7 @@ final class Player {
     /// asked for while the band played (the menu's band, a goal opened from the map) wait for a
     /// downbeat, and a stop drops what waits (0.1 (57)); stopped, they apply at once, so they go
     /// again after it.
-    private func stopKeepingPending() {
+    func stopKeepingPending() {
         let tempo = pendingTempo, unmute = pendingUnmute
         audio.send(.stop)
         if let tempo { audio.send(.tempo(Double(tempo))) }
@@ -690,6 +698,11 @@ final class Player {
     /// A press reaches the lesson at the transport position heard when it happened, moved by
     /// the calibration (autoplay's presses are exact and aren't). During a calibration it is a tap.
     func score(_ note: Int, hostTime: UInt64, velocity: Float = 0.8, calibrated: Bool = true) {
+        // Stopped for the wrong octave: the step's first key starts it again from the top.
+        if inLesson, game == nil, let o = engine.output.octave {
+            if note == o.start { beginStep() }
+            return
+        }
         // Calling (Player+Call): the key goes to the call, not the clock.
         if call != nil, inGame {
             callPlayed(note)
@@ -716,13 +729,25 @@ final class Player {
             guard s.epoch == gameEpoch else { return }
             let p = clock.position(atHost: calibrated ? shifted(hostTime, clock) : hostTime)
             if reading != nil { readingPress(note, tick: p.tick, msPerTick: p.msPerTick) }
-            game.played(note: note, tick: p.tick, msPerTick: p.msPerTick)
+            if game.played(note: note, tick: p.tick, msPerTick: p.msPerTick) {
+                wrongAt[note] = CACurrentMediaTime()
+                strayLog = strayLog.filter { $0.tick <= p.tick && p.tick - $0.tick < Double(8 * game.ticksPerBar) } + [(note % 12, p.tick)]
+            } else {
+                wrongAt[note] = nil
+            }
             return
         }
         // Show me: your keys sound along with it, nothing is scored.
         guard inLesson, !demo else { return }
         let p = clock.position(atHost: calibrated ? shifted(hostTime, clock) : hostTime)
-        engine.played(note: note, tick: p.tick, msPerTick: p.msPerTick, epoch: s.epoch, velocity: velocity)
+        wrongAt[note] = engine.played(note: note, tick: p.tick, msPerTick: p.msPerTick, epoch: s.epoch, velocity: velocity) ? CACurrentMediaTime() : nil
+        // The right notes in the wrong octave: the step stops, and the panel shows where to go.
+        if engine.output.octave != nil {
+            wrongAt = [:]
+            stopKeepingPending()
+            publish()
+            return
+        }
         if engine.step.id.hasPrefix(Improv.versionPrefix) {
             if s.epoch != versionEpoch { versionPresses = []; versionEpoch = s.epoch }
             versionPresses.append((p.tick, note))
@@ -911,6 +936,8 @@ final class Player {
             nowNotes: cue?.nowNotes ?? lesson.nowNotes,
             nextNotes: cue?.nextNotes ?? lesson.nextNotes,
             pressedNotes: pressed,
+            wrongNotes: wrongNotes,
+            octave: lesson.octave,
             run: runState(nowIndex: cue?.nowIndex ?? lesson.nowIndex),
             jam: lesson.jam,
             theme: lesson.theme,

@@ -2463,6 +2463,32 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
   over `song-slow-burn`'s band). The scale is minor over major chords on purpose and the
   lesson says so. Slow Burn itself regenerates unchanged. Checks 936 passed.
 
+- **0.1 (142), 2026-12-09: a wrong key shows, and the wrong octave stops the step.** Bart played
+  Roosevelt Road's chords with a fourth key in most chords (B with the A minor: 84 strays on a 567
+  combo, a B) and the screen said nothing: "no real-time feedback AT ALL ... was my streak
+  broken?"; then the A minor scale an octave too high for seventeen rounds: "had no idea ... the
+  exercise should have stopped after a few notes with a big indicator". Both fixed for every song
+  and every lesson, not these two:
+  - **A wrong key is red** on the on-screen keyboard, while held and 0.6 s after (`KeyboardStrip`
+    `wrong`, `Key.Role.wrong`; `Player.wrongAt`). Both engines' `played` now return whether the key
+    was wrong: on a song, a key the part has nowhere within a beat; in a lesson, a key that takes
+    no expected note (a free step: a key outside the scale).
+  - **A wrong key breaks the streak** on a song (`GameEngine`: `combo = 0`), and the ring flashes
+    red (`ComboMeter`, which lost its 6 pt "COMBO" label).
+  - **The same wrong key three times inside eight bars** says so where the bar number was:
+    "Extra key: B" (`GameState.stray`, `Player.stray(at:)`). The "Bar 6 · Head" label is gone (the
+    rail and the line under the title say it); the count-in still shows there.
+  - **The wrong octave**: four keys in a row that are the step's notes moved by the same number of
+    octaves stop the step and the band (`LessonEngine.watchOctave`, `Output.octave`, gated engines
+    only). `OctavePanel` (StepPanel.swift) takes the pads' place: "One octave lower", a keyboard
+    wide enough for both places (red where the hand was, outlined where the notes are, the step's
+    first key lit) and an arrow. Playing or touching the lit key starts the step from the top.
+  - Looked at with `-TestKeys "83,84,86,88" -TestKeysAt 9 -TestBegin 1` (new hook: keys half a
+    second apart) on `-Route lesson -Module B2 -Step 8`, and `-TestKeys 59,59,59,59` over
+    `-Route game ... -Autoplay perfect`. LessonCheck 936 passed, 0 failed. How to read a run's real
+    key presses: `/usr/bin/log show --info --last 30m --predicate 'subsystem == "takt" AND
+    eventMessage BEGINSWITH "midi on"'` (zsh's own `log` builtin shadows the command).
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

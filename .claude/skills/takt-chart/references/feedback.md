@@ -260,6 +260,16 @@ LEVELING.md, and this file keeps the pointer.
   steps use the same keys and fingers (G3 B3 D4, C3 E3 G3, D3 F♯3 A3; 5 3 1), so the drill is
   the song. Not yet played by him.
 
+- **2026-12-09, 0.1 (142), feedback while playing (not a chart).** "it gives me a b and 87 stray
+  keys, but i swear i'm hitting all the chords right" and, on the scale, "it's again marking me
+  doing stuff wrong and i don't know why". The charts were right: the key log showed a fourth key
+  in most chords (B with A C E, as hard as the others) and the scale played an octave up. What he
+  asked for: "fix those two lack of feedback issues ... throughout the app, in a way that makes
+  the UI less cluttered, more helpful, less wordy ... more musical, more fun". What moved: a wrong
+  key is red and breaks the streak, a repeated one is named, the wrong octave stops the step with
+  a picture of where to go (`apps/takt/CLAUDE.md`, 0.1 (142)). My reading: before calling a chart
+  too hard or the scoring wrong, read the run's key presses (the system log) and say which keys.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

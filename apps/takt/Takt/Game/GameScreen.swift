@@ -72,6 +72,10 @@ struct GameState {
     var nowNotes: Set<Int> = []
     var nextNotes: Set<Int> = []
     var pressedNotes: Set<Int> = []
+    /// Keys just judged wrong: red on the keyboard.
+    var wrongNotes: Set<Int> = []
+    /// A wrong key that keeps coming back (three times inside eight bars): its name.
+    var stray: String? = nil
     var fingers: [Int: Int] = [:]
     /// The hand in the corner: fingers down for the chord in the window, the next chord's
     /// first finger outlined; the right hand for a melody, the left for chords.
@@ -229,7 +233,7 @@ struct GameScreen: View {
             }
             Hairline()
             KeyboardStrip(low: state.keys.lowerBound, high: state.keys.upperBound, now: state.nowNotes, next: state.nextNotes,
-                          pressed: state.pressedNotes, fingers: state.fingers, soft: state.reading?.soft ?? [:])
+                          pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers, soft: state.reading?.soft ?? [:])
                 .frame(height: compact ? 112 : 128)
                 .padding(.horizontal, compact ? 16 : 24)
                 .padding(.vertical, compact ? 10 : 18)
@@ -345,6 +349,7 @@ struct ComboMeter: View {
     let combo: Int
     let multiplier: Int
     let compact: Bool
+    @State private var broke = 0.0
 
     var body: some View {
         let size: CGFloat = compact ? 40 : 50
@@ -360,17 +365,20 @@ struct ComboMeter: View {
                     .stroke(combo > 0 ? Palette.signal : Palette.line, style: StrokeStyle(lineWidth: compact ? 3 : 4, lineCap: .round))
                     .rotationEffect(.degrees(-90))
                     .animation(.easeOut(duration: 0.15), value: fill)
-                VStack(spacing: -2) {
-                    Text("\(combo)")
-                        .font(.display(compact ? 16 : 20))
-                        .monospacedDigit()
-                        .foregroundStyle(Palette.text)
-                    Text("COMBO")
-                        .font(.system(size: compact ? 5 : 6, weight: .semibold, design: .monospaced))
-                        .foregroundStyle(Palette.muted)
-                }
+                Text("\(combo)")
+                    .font(.display(compact ? 18 : 22))
+                    .monospacedDigit()
+                    .foregroundStyle(Palette.text)
+                // The streak just broke: the ring goes red and settles.
+                Circle().stroke(Palette.bad, lineWidth: compact ? 3 : 4).opacity(broke)
             }
             .frame(width: size, height: size)
+            .scaleEffect(1 + 0.18 * broke)
+            .onChange(of: combo) { old, new in
+                guard new == 0, old > 0 else { return }
+                broke = 1
+                withAnimation(.easeOut(duration: 0.7)) { broke = 0 }
+            }
             Text("×\(multiplier)")
                 .font(.display(compact ? 22 : 28))
                 .foregroundStyle(multiplier > 1 ? Palette.signal : Palette.muted)
@@ -379,7 +387,7 @@ struct ComboMeter: View {
                 .frame(minWidth: compact ? 30 : 40, alignment: .leading)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Combo \(combo), times \(multiplier)")
+        .accessibilityLabel("Streak \(combo), times \(multiplier)")
     }
 }
 
@@ -676,11 +684,22 @@ struct TransportRow: View {
             Scrubber(state: state)
                 .frame(height: 18)
             HStack(spacing: compact ? 4 : 10) {
-                Text(state.countIn.map { "Count-in \($0)" } ?? "Bar \(state.bar + 1)\(compact ? "" : " · \(state.section)")")
-                    .dataLabel(10)
-                    .foregroundStyle(state.countIn == nil ? Palette.muted : Palette.signal)
-                    .lineLimit(1)
-                    .frame(minWidth: compact ? 44 : 150, alignment: .leading)
+                // Only what needs saying (2026-12-09): the count-in, or the wrong key that keeps
+                // coming back. The bar and the section are on the rail and under the title.
+                Group {
+                    if let n = state.countIn {
+                        Text("Count-in \(n)").dataLabel(10).foregroundStyle(Palette.signal)
+                    } else if let key = state.stray, state.result == nil {
+                        Text("Extra key: \(key)")
+                            .bodyText(compact ? 13 : 15, weight: .semibold)
+                            .foregroundStyle(Palette.bad)
+                            .transition(.opacity)
+                            .accessibilityLabel("You keep playing an extra key: \(key)")
+                    }
+                }
+                .lineLimit(1)
+                .frame(minWidth: compact ? 44 : 150, alignment: .leading)
+                .animation(.easeOut(duration: 0.2), value: state.stray)
                 Spacer(minLength: 4)
                 if compact { GameKnob(state: state, compact: true) }
                 SmallButton(symbol: "gobackward", label: "Four bars back", action: controls.back)

@@ -51,6 +51,7 @@ struct TaktApp: App {
         // `-Step`, `-Lesson` and `-StepComplete` are applied in AppModel.init, after `-Module`.
         DebugHooks.recordIfRequested(audio)
         DebugHooks.pressIfRequested(player)
+        DebugHooks.keysIfRequested(player)
         DebugHooks.calibrateIfRequested(player)
         DebugHooks.autoplayIfRequested(player)
         DebugHooks.launchSoundCheckIfRequested(audio)

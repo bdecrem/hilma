@@ -11,6 +11,8 @@ struct KeyboardStrip: View {
     var now: Set<Int> = []
     var next: Set<Int> = []
     var pressed: Set<Int> = []
+    /// Keys just played wrong: red, over everything else.
+    var wrong: Set<Int> = []
     /// Keys → the finger that plays them, drawn as a numbered badge.
     var fingers: [Int: Int] = [:]
     /// Keys half lit, 0...1: the key a Reading lesson's note wanted, just after it was missed
@@ -79,6 +81,7 @@ struct KeyboardStrip: View {
     }
 
     private func role(_ note: Int) -> Key.Role {
+        if wrong.contains(note) { return .wrong }
         if pressed.contains(note) { return .pressed }
         return now.contains(note) ? .now : next.contains(note) ? .next : .rest
     }
@@ -120,7 +123,7 @@ struct KeyboardStrip: View {
 }
 
 struct Key: View {
-    enum Role { case now, next, rest, pressed }
+    enum Role { case now, next, rest, pressed, wrong }
 
     let note: Int
     let black: Bool
@@ -136,6 +139,7 @@ struct Key: View {
         let fill: Color = switch role {
         case .now: Palette.signal
         case .pressed: Palette.muted
+        case .wrong: Palette.bad
         default: black ? Palette.blackKey : Palette.panel
         }
 
@@ -169,7 +173,7 @@ struct Key: View {
             .padding(.bottom, 8)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(Self.name(note))\(role == .now ? ", play now" : role == .next ? ", next" : soft > 0 ? ", the note you missed" : "")\(finger.map { ", finger \($0)" } ?? "")")
+        .accessibilityLabel("\(Self.name(note))\(role == .wrong ? ", wrong key" : role == .now ? ", play now" : role == .next ? ", next" : soft > 0 ? ", the note you missed" : "")\(finger.map { ", finger \($0)" } ?? "")")
     }
 
     static func name(_ note: Int) -> String {
@@ -189,7 +193,7 @@ struct KeyCap: View {
 
     var body: some View {
         let ink: Color = switch role {
-        case .now, .pressed: Palette.blackKey
+        case .now, .pressed, .wrong: Palette.blackKey
         case .next: Palette.cue
         case .rest: black ? Color(dark: 0xF2F0EB, paper: 0xF2F0EB) : Palette.muted
         }

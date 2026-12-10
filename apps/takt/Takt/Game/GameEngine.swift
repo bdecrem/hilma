@@ -488,8 +488,10 @@ final class GameEngine {
     /// inside the Good window (the exact key first, then the nearest) or else the earliest
     /// inside half a beat, so a hand running late pays each note it meant and never the one
     /// after it; anything else is an extra.
-    func played(note: Int, tick: Double, msPerTick: Double) {
-        guard !finished, msPerTick.isFinite, msPerTick > 0 else { return }
+    /// True when the key was a wrong one (the screens light it red).
+    @discardableResult
+    func played(note: Int, tick: Double, msPerTick: Double) -> Bool {
+        guard !finished, msPerTick.isFinite, msPerTick > 0 else { return false }
         let reach = Self.goodMs / msPerTick
         let outer = loose(msPerTick: msPerTick)
         var best: (i: Int, d: Double, exact: Bool, near: Bool)?
@@ -506,14 +508,19 @@ final class GameEngine {
             if better { best = (i, d, exact, near) }
         }
         guard let b = best else {
-            if practice { return }
+            if practice { return false }
             extras += 1
+            var isWrong = false
             // A wrong key is one the tune has nowhere within a beat of here (at any tier): the
             // right key further off than half a beat is a miss, not a wrong key, and the
             // record's own notes the level left out are neither.
             if !notes.contains(where: { abs(tick - Double($0.t)) <= Double(ticksPerBeat) && $0.n % 12 == note % 12 }) {
                 wrong += 1
                 wrongTicks.append(tick)
+                // A wrong key breaks the streak (Bart, 2026-12-09: he played 87 of them on a
+                // 567 combo and nothing on screen said so).
+                combo = 0
+                isWrong = true
             }
             // A key the record doesn't play here counts against the level; its own notes the
             // level left out don't.
@@ -523,7 +530,7 @@ final class GameEngine {
                 missRun += 1
                 barMissRun[bar] = max(barMissRun[bar] ?? 0, missRun)
             }
-            return
+            return isWrong
         }
         let ms = b.d * msPerTick
         let j: Judgment = abs(ms) <= Self.perfectMs ? .perfect : abs(ms) <= Self.goodMs ? .good : ms < 0 ? .early : .late
@@ -531,7 +538,7 @@ final class GameEngine {
         if practice {
             seq += 1
             pop = Pop(judgment: j, note: notes[b.i].n, seq: seq)
-            return
+            return false
         }
         switch j {
         case .perfect: perfect += 1
@@ -549,6 +556,7 @@ final class GameEngine {
         score += points(j, multiplier: multiplier, level: level(atBar: notes[b.i].t / ticksPerBar))
         seq += 1
         pop = Pop(judgment: j, note: notes[b.i].n, seq: seq)
+        return false
     }
 
     func result() -> Result {

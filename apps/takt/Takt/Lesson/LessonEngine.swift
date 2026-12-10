@@ -83,6 +83,14 @@ final class LessonEngine {
         let next: StepInfo?
     }
 
+    /// Where the hand was and where the step is: octaves off (positive: too high), the keys
+    /// just played, and the step's first key.
+    struct OctaveOff: Equatable {
+        let octaves: Int
+        let played: [Int]
+        let start: Int
+    }
+
     struct Output: Equatable {
         var step = 1
         var stepCount = 1
@@ -116,6 +124,8 @@ final class LessonEngine {
         var lastNote: NoteMark?
         /// A play step waiting for Start (gated engines): its intro takes the pads' place.
         var intro: StepInfo?
+        /// The step stopped itself: the right notes, the wrong octave.
+        var octave: OctaveOff?
         /// A step just passed (gated engines): Lesson complete, and the next step.
         var complete: Complete?
         /// Keys of the current bar's notes → the finger for each (a run: every key of the run).
@@ -281,6 +291,8 @@ final class LessonEngine {
     func begin() {
         guard awaiting else { return }
         awaiting = false
+        octave = nil
+        offOctave = []
         firstChorus = Int(((heardTick - lead) / Double(loopTicks)).rounded(.up))
         stepStartBar = bar(at: heardTick)
         update()
@@ -376,6 +388,8 @@ final class LessonEngine {
         attempts = 0
         passed = false
         holding = false
+        octave = nil
+        offOctave = []
         completed = nil
         awaiting = gated && step.kind != .card
         verdict = nil
@@ -476,7 +490,8 @@ final class LessonEngine {
     /// The press against the nearest expected note within half a beat: the right pitch class is
     /// a hit, rushed or dragged by the window; another note there is wrong; a second press of a
     /// matched note, or one nowhere near a note, leaves the needle where it was.
-    private func markPress(note: Int, tick: Double, msPerTick: Double, chorus c: Int) {
+    @discardableResult
+    private func markPress(note: Int, tick: Double, msPerTick: Double, chorus c: Int) -> Bool {
         let base = Double(c * loopTicks)
         var right: (i: Int, d: Double)?
         var near: (i: Int, d: Double)?
@@ -499,6 +514,7 @@ final class LessonEngine {
             liveWrong.insert(c * expected.count + n.i)
             mark(.wrong, n.d * msPerTick, msPerTick: msPerTick)
         }
+        return right != nil
     }
 
     /// An expected note whose half beat has passed with nothing played at it is a miss, while
@@ -523,15 +539,44 @@ final class LessonEngine {
 
     /// A key press, placed on the transport (see TransportClock). Presses while the transport
     /// holds, on a card, and after a step passed or finished, are not scored.
-    func played(note: Int, tick: Double, msPerTick: Double, epoch: Int, velocity: Float = 0.8) {
+    /// True when the key was a wrong one (the screens light it red).
+    @discardableResult
+    func played(note: Int, tick: Double, msPerTick: Double, epoch: Int, velocity: Float = 0.8) -> Bool {
         let c = chorus(ofPress: tick)
-        guard epoch == self.epoch, msPerTick.isFinite, scoring, c >= nextChorus, c >= firstChorus else { return }
+        guard epoch == self.epoch, msPerTick.isFinite, scoring, c >= nextChorus, c >= firstChorus else { return false }
         presses.append(PlayedNote(note: note, tick: tick, msPerTick: msPerTick, velocity: velocity))
         lastPressTick = tick
-        markPress(note: note, tick: tick, msPerTick: msPerTick, chorus: c)
-        // The press knows its tempo too: display frames stop while the window is hidden.
-        minTempo[c] = min(minTempo[c] ?? .infinity, 60000 / (msPerTick * Double(ticksPerBeat)))
+        let right = markPress(note: note, tick: tick, msPerTick: msPerTick, chorus: c)
+        defer { minTempo[c] = min(minTempo[c] ?? .infinity, 60000 / (msPerTick * Double(ticksPerBeat))) }
+        if step.kind == .free {
+            return !lesson.scale(of: step).contains(((note % 12) + 12) % 12)
+        }
+        guard !expected.isEmpty else { return false }
+        if !right, gated { watchOctave(note) } else { offOctave = [] }
+        return !right
     }
+
+    /// The right notes in the wrong octave (Bart, 2026-12-09: the A minor scale an octave up,
+    /// seventeen rounds, "had no idea"): four keys in a row that are the step's notes moved by
+    /// the same number of octaves stop the step, and `Output.octave` shows where the hand goes.
+    private func watchOctave(_ note: Int) {
+        let displays = Set(expected.map(\.display))
+        let same = displays.filter { ($0 - note) % 12 == 0 }
+        guard !displays.contains(note), let target = same.min(by: { abs($0 - note) < abs($1 - note) }) else {
+            offOctave = []
+            return
+        }
+        let octaves = (note - target) / 12
+        if let last = offOctave.last, (last.note - last.target) / 12 != octaves { offOctave = [] }
+        offOctave.append((note, target))
+        guard offOctave.count >= 4 else { return }
+        octave = OctaveOff(octaves: octaves, played: offOctave.map(\.note), start: expected.min(by: { $0.tick < $1.tick })!.display)
+        offOctave = []
+        awaiting = true
+        update()
+    }
+    private var offOctave: [(note: Int, target: Int)] = []
+    private var octave: OctaveOff?
 
     /// A key let go: the length of its press, for the exported loop.
     func released(note: Int, tick: Double, epoch: Int) {
@@ -703,6 +748,7 @@ final class LessonEngine {
         o.rampTarget = step.kind == .ramp ? rampTarget : nil
         o.finished = finish != nil
         o.intro = awaiting ? info(step: stepIndex) : nil
+        o.octave = awaiting ? octave : nil
         o.complete = completed.map { c in
             Complete(number: c.lesson + 1, done: lesson.lessons[c.lesson].title, card: completedCard,
                      next: c.start < lesson.lessonStepCount ? info(step: c.start) : nil)

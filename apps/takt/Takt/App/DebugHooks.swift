@@ -179,6 +179,20 @@ enum DebugHooks {
         DispatchQueue.main.asyncAfter(deadline: .now() + 1) { player.press(note) }
     }
 
+    /// `-TestKeys "83,84,86,88" [-TestKeysAt 8] [-TestBegin 1]`: plays those keys half a second
+    /// apart, each held 0.3 s, starting that many seconds after launch (`-TestBegin`: presses
+    /// the intro's Start three seconds in, so the keys land in a scored step).
+    static func keysIfRequested(_ player: Player) {
+        let d = UserDefaults.standard
+        guard let list = d.string(forKey: "TestKeys") else { return }
+        if d.bool(forKey: "TestBegin") { DispatchQueue.main.asyncAfter(deadline: .now() + 3) { player.beginStep() } }
+        let at = d.double(forKey: "TestKeysAt") > 0 ? d.double(forKey: "TestKeysAt") : 8
+        for (i, n) in list.split(separator: ",").compactMap({ Int($0) }).enumerated() {
+            DispatchQueue.main.asyncAfter(deadline: .now() + at + 0.5 * Double(i)) { player.press(n) }
+            DispatchQueue.main.asyncAfter(deadline: .now() + at + 0.5 * Double(i) + 0.3) { player.release(n) }
+        }
+    }
+
     /// `-ReplayLog <lesson-log.txt> -ReplayModule S1 -ReplayStep 14 -ReplayTempo 50 [-ReplayEpoch 4]
     /// [-ReplayFilter 2026-11-04T18]`: runs a session's presses (the lines `Player.dump` wrote)
     /// through a fresh engine on that step and prints every verdict, run by run, with the

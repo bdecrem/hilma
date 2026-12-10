@@ -317,10 +317,18 @@ extension Player {
             notes: visible, keys: song.keyboard(game.part), nowNotes: reading != nil ? [] : cue.now, nextNotes: reading != nil ? [] : cue.next,
             // A Reading lesson lights only the keys you press: the staff is the thing to read
             // (Bart, 2026-11-07: lit keys are a cheat that defeats the lesson).
-            pressedNotes: pressed, fingers: reading != nil ? [:] : cue.fingers, nowFingers: cue.nowFingers, nextFinger: cue.nextFingers.min(),
+            pressedNotes: pressed, wrongNotes: wrongNotes, stray: stray(at: tick, bars: game.ticksPerBar), fingers: reading != nil ? [:] : cue.fingers, nowFingers: cue.nowFingers, nextFinger: cue.nextFingers.min(),
             rightHand: game.part == .melody, played: reading == nil ? played : nil, result: gameResult, lastRun: lastRun, mastery: lastMastery,
             mastered: progress.mastered(song: song.name, part: game.part.rawValue, difficulty: game.difficulty.rawValue),
             board: progress.scores(song: song.name), sections: song.meta.sections, reading: reading,
             staff: reading == nil && gameResult == nil ? staffState(tick: tick, msPerTick: msPerTick) : nil)
+    }
+
+    /// The wrong key played three times or more in the last eight bars, by name ("B").
+    func stray(at tick: Double, bars ticksPerBar: Int) -> String? {
+        let recent = strayLog.filter { $0.tick <= tick && tick - $0.tick < Double(8 * ticksPerBar) }
+        let counts = Dictionary(grouping: recent, by: \.pc).mapValues(\.count)
+        guard let top = counts.max(by: { $0.value < $1.value }), top.value >= 3 else { return nil }
+        return ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"][top.key]
     }
 }

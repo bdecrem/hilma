@@ -92,6 +92,10 @@ struct LessonState {
     var nextNotes: Set<Int> = []
     /// Keys held right now, from any input.
     var pressedNotes: Set<Int> = []
+    /// Keys just judged wrong: red on the keyboard.
+    var wrongNotes: Set<Int> = []
+    /// The step stopped itself: the right notes in the wrong octave.
+    var octave: LessonEngine.OctaveOff? = nil
     /// A scale lesson: the run takes the pads' place.
     var run: Run? = nil
     /// Play mode: a jam under `lesson`, no gate.

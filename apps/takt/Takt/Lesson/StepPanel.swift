@@ -9,7 +9,7 @@ struct StepPanel: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
 
     init?(state: LessonState) {
-        guard state.intro != nil || state.complete != nil else { return nil }
+        guard state.intro != nil || state.complete != nil || state.octave != nil else { return nil }
         self.state = state
     }
 
@@ -19,7 +19,9 @@ struct StepPanel: View {
         // Scrolls when the intro is taller than the pads' box (the Mac's Lesson complete).
         ScrollView {
         VStack(alignment: .leading, spacing: compact ? 10 : 14) {
-            if let c = state.complete {
+            if let o = state.octave {
+                OctavePanel(octave: o, pressed: state.pressedNotes, compact: compact)
+            } else if let c = state.complete {
                 HStack(spacing: 10) {
                     Image(systemName: "checkmark.circle.fill")
                         .font(.system(size: compact ? 22 : 28, weight: .semibold))
@@ -161,6 +163,71 @@ struct StepPanel: View {
             }
             .padding(.top, compact ? 0 : 4)
         }
+    }
+}
+
+/// The step stopped because the notes were right and the octave wrong: which way to go, and a
+/// keyboard wide enough for both places. Red is where the hand was, the outline where the notes
+/// are, the lit key where the step starts; playing that key (or touching it) starts again.
+struct OctavePanel: View {
+    let octave: LessonEngine.OctaveOff
+    let pressed: Set<Int>
+    let compact: Bool
+    @Environment(\.lessonControls) private var controls
+
+    var body: some View {
+        let n = abs(octave.octaves)
+        let home = octave.played.map { $0 - 12 * octave.octaves }
+        let all = octave.played + home + [octave.start]
+        // Whole octaves, C to B, around both places.
+        let low = all.min()! - all.min()! % 12
+        let high = all.max()! - all.max()! % 12 + 11
+        let name = String(Key.name(octave.start).prefix { !$0.isNumber && $0 != "-" })
+        VStack(alignment: .leading, spacing: compact ? 10 : 16) {
+            Text("\(n == 1 ? "One octave" : "\(n) octaves") \(octave.octaves > 0 ? "lower" : "higher")")
+                .font(.display(compact ? 30 : 44))
+                .textCase(.uppercase)
+                .foregroundStyle(Palette.signal)
+            Text("Right notes, wrong place. Play the lit \(name) to start again.")
+                .bodyText(compact ? 15 : 18, weight: .semibold)
+                .foregroundStyle(Palette.text)
+                .fixedSize(horizontal: false, vertical: true)
+            VStack(spacing: 4) {
+                GeometryReader { geo in
+                    let layout = KeyboardStrip.Layout(low: low, high: high, size: geo.size)
+                    let from = Self.center(octave.played, layout), to = Self.center(home, layout)
+                    let y = geo.size.height / 2, head: CGFloat = 9, dir: CGFloat = to > from ? 1 : -1
+                    Path { p in
+                        p.move(to: CGPoint(x: from, y: y))
+                        p.addLine(to: CGPoint(x: to, y: y))
+                        p.move(to: CGPoint(x: to - dir * head, y: y - head * 0.7))
+                        p.addLine(to: CGPoint(x: to, y: y))
+                        p.addLine(to: CGPoint(x: to - dir * head, y: y + head * 0.7))
+                    }
+                    .stroke(Palette.text, style: StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+                    Circle().fill(Palette.bad).frame(width: 8, height: 8).position(x: from, y: y)
+                }
+                .frame(height: 22)
+                .accessibilityHidden(true)
+                KeyboardStrip(low: low, high: high, now: [octave.start], next: Set(home).subtracting([octave.start]),
+                              pressed: pressed, wrong: Set(octave.played), keyCaps: false)
+                    .frame(height: compact ? 84 : 120)
+            }
+            HStack(spacing: 10) {
+                PrimaryButton(title: "Start again", action: controls.beginStep)
+                QuietButton(title: controls.backTitle, action: controls.back)
+            }
+        }
+        .accessibilityElement(children: .contain)
+    }
+
+    /// The middle of a group of keys, in the strip's x.
+    private static func center(_ notes: [Int], _ layout: KeyboardStrip.Layout) -> CGFloat {
+        let xs = notes.map { n -> CGFloat in
+            if KeyboardStrip.isBlack(n) { return layout.blackX(n) + layout.blackWidth / 2 }
+            return (CGFloat(layout.whites.firstIndex(of: n) ?? 0) + 0.5) * layout.white
+        }
+        return (xs.min()! + xs.max()!) / 2
     }
 }
 
