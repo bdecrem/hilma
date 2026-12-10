@@ -33,6 +33,8 @@ import Foundation
 final class LessonEngine {
     enum Action: Equatable {
         case tempo(Int)
+        /// Flex turned the band to this tempo (`FlexTempo`).
+        case flex(Int)
         /// Unmute a lesson channel (index into `lesson.channels`).
         case unlock(Int)
         /// The band sits out between these absolute ticks.
@@ -259,6 +261,23 @@ final class LessonEngine {
     /// judged at the tempo it ends at, so the hand-over to a faster step doesn't waste a chorus.
     private var tempoChangeChorus: Int?
 
+    /// Flex (the switch by the knob, `FlexTempo`): the band gives when the notes go wrong and
+    /// comes back when they go right, never over the tempo the step counts at. A chorus the
+    /// band spent any of under that tempo because of it doesn't count.
+    var flex = false {
+        didSet { if !flex { flexTempo.reset() } }
+    }
+    private var flexTempo = FlexTempo()
+    /// Flex has the band under the step's tempo (from its ask until the band is back).
+    private var flexHolding = false
+    /// Choruses the band was held under the step's tempo in.
+    private var flexLow: Set<Int> = []
+    /// The tempo Flex asked for, and the one heard then: set until the band's tempo moves
+    /// (the turn landed on its downbeat, or the knob overrode it).
+    private var flexAsked: (bpm: Int, from: Int)?
+    /// A tempo change waiting for the downbeat (the knob's or ours), as the host reports it.
+    private var heardPending: Int?
+
     var step: Lesson.Step { lesson.steps[stepIndex] }
     private var ticksPerBar: Int { 4 * ticksPerBeat }
     private var bars: Int { lesson.form.count }
@@ -419,6 +438,8 @@ final class LessonEngine {
         holding = false
         octave = nil
         offOctave = []
+        flexTempo.reset()
+        flexLow = []
         completed = nil
         awaiting = gated && step.kind != .card
         verdict = nil
@@ -468,8 +489,35 @@ final class LessonEngine {
 
     private func chorus(ofPress tick: Double) -> Int { Int(((tick + lead) / Double(loopTicks)).rounded(.down)) }
 
-    /// The transport position being heard now (absolute tick), every display frame.
-    func heard(tick: Double, tempo: Double, rolling: Bool, epoch: Int) {
+    /// The tempo the step counts at, where Flex takes the band back to; nil where there is
+    /// nothing to play to a tempo (a card).
+    private var flexTop: Int? { step.kind == .ramp ? rampTarget : step.kind == .card ? nil : step.tempo }
+
+    /// A note of the step went by, played right or not: Flex turns the band when it tips.
+    private func flexNote(ok: Bool, chorus c: Int, index i: Int) {
+        // An improv's pattern is only a starting idea: nothing there is a mistake.
+        // One step a bar: while a turn of ours waits for its downbeat, nothing is weighed.
+        guard flex, step.kind != .free, let top = flexTop, heardTempo > 0, flexAsked == nil else { return }
+        let heard = Int(heardTempo.rounded())
+        let now = heardPending ?? heard
+        guard let t = flexTempo.note(ok: ok, onset: c * loopTicks + expected[i].tick, tempo: now, top: top,
+                                     bottom: Player.tempoRange.lowerBound, bar: ticksPerBar) else { return }
+        flexAsked = (t, heard)
+        let here = Int((heardTick / Double(loopTicks)).rounded(.down))
+        if t < top {
+            flexHolding = true
+            flexLow.insert(here)
+            // Judged by its slowest bar, like any chorus the player slowed.
+            if tempoChangeChorus == here { tempoChangeChorus = nil }
+        }
+        onAction?(.flex(t))
+        banner = (t < now ? "Down to \(t). Play it right and the band comes back."
+                  : t >= top ? "Back at \(t). It counts again." : "Good. Up to \(t).", bar(at: heardTick) + 2)
+    }
+
+    /// The transport position being heard now (absolute tick), every display frame. `pending`:
+    /// a tempo change waiting for the downbeat.
+    func heard(tick: Double, tempo: Double, rolling: Bool, epoch: Int, pending: Int? = nil) {
         if epoch != self.epoch {
             // First call, or the transport was stopped: it starts again from the top.
             let first = self.epoch == nil
@@ -478,6 +526,8 @@ final class LessonEngine {
             attempted.removeAll()
             minTempo.removeAll()
             endTempo.removeAll()
+            flexLow.removeAll()
+            flexTempo.reset()
             verdict = nil
             liveMatched.removeAll()
             liveWrong.removeAll()
@@ -492,10 +542,17 @@ final class LessonEngine {
         }
         heardTick = tick
         heardTempo = tempo
+        heardPending = pending
+        if let a = flexAsked, Int(tempo.rounded()) != a.from { flexAsked = nil }
         if rolling {
             let c = Int((tick / Double(loopTicks)).rounded(.down))
             minTempo[c] = min(minTempo[c] ?? .infinity, tempo)
             endTempo[c] = tempo
+            if flexHolding {
+                // Back at the step's tempo (ours, the knob's or a new step's): it counts again
+                // from the next chorus that starts there.
+                if flexAsked == nil, pending == nil, tempo >= Double(flexTop ?? 0) - 0.5 { flexHolding = false } else { flexLow.insert(c) }
+            }
         }
         markMisses(through: tick)
         while tick >= Double((nextChorus + 1) * loopTicks) {
@@ -539,9 +596,11 @@ final class LessonEngine {
             let tempo = 60000 / (msPerTick * Double(ticksPerBeat))
             let w = rules.windowMs(tempo: tempo, chord: expected[r.i].chord)
             mark(abs(ms) <= w ? .hit : ms < 0 ? .early : .late, ms, msPerTick: msPerTick, window: w)
+            flexNote(ok: true, chorus: c, index: r.i)
         } else if let n = near, !liveMatched.contains(c * expected.count + n.i) {
             liveWrong.insert(c * expected.count + n.i)
             mark(.wrong, n.d * msPerTick, msPerTick: msPerTick)
+            flexNote(ok: false, chorus: c, index: n.i)
         }
         return right != nil
     }
@@ -562,6 +621,7 @@ final class LessonEngine {
                 let id = c * expected.count + i
                 guard deadline > liveChecked, deadline <= tick, !liveMatched.contains(id), !liveWrong.contains(id) else { continue }
                 mark(.missed, nil, msPerTick: 60000 / (heardTempo * Double(ticksPerBeat)))
+                flexNote(ok: false, chorus: c, index: i)
             }
         }
     }
@@ -625,6 +685,9 @@ final class LessonEngine {
         attempted.insert(c)
         let coach = step.coach
         let tempo = (c == tempoChangeChorus ? endTempo[c] : minTempo[c]) ?? 0
+        // Flex had the band under the step's tempo for some of it: practice, however clean.
+        let full = !flexLow.contains(c)
+        flexLow = flexLow.filter { $0 > c }
         let result = Scorer.judge(chorus: c, expected: expected, played: mine, loopTicks: loopTicks,
                                   ticksPerBeat: ticksPerBeat, rules: rules)
 
@@ -665,7 +728,7 @@ final class LessonEngine {
             let allowed = lesson.scale(of: step)
             let outside = mine.filter { !allowed.contains((($0.note % 12) + 12) % 12) }.map(\.note)
             let free = FreeResult(notes: mine.count, outside: outside, enough: mine.count >= (step.minNotes ?? 8))
-            counted = free.inScale && free.enough && tempo >= Double(step.tempo!) - 0.5
+            counted = free.inScale && free.enough && full && tempo >= Double(step.tempo!) - 0.5
             if counted {
                 clean += 1
                 line = coach.clean!
@@ -685,7 +748,7 @@ final class LessonEngine {
         }
         if step.kind == .ramp {
             let r = step.ramp!
-            counted = result.clean && (endTempo[c] ?? tempo) >= Double(rampTarget) - 0.5
+            counted = result.clean && full && (endTempo[c] ?? tempo) >= Double(rampTarget) - 0.5
             if counted {
                 rampTarget = min(r.to, rampTarget + r.by)
                 clean += 1
@@ -705,7 +768,7 @@ final class LessonEngine {
         } else if step.kind == .jam {
             // Play mode: a clean chorus at the tempo counts (and marks the jam done); nothing
             // passes, the band plays on.
-            counted = result.clean && tempo >= Double(step.tempo!) - 0.5
+            counted = result.clean && full && tempo >= Double(step.tempo!) - 0.5
             if counted {
                 clean += 1
                 line = coach.clean!
@@ -717,7 +780,7 @@ final class LessonEngine {
         } else {
             let gate = step.gate!
             let gateTempo = step.tempo!
-            counted = result.clean && tempo >= Double(gateTempo) - 0.5
+            counted = result.clean && full && tempo >= Double(gateTempo) - 0.5
             if counted { clean += 1 }
             if clean >= gate { passed = true }
             if passed {

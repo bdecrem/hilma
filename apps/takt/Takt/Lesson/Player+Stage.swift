@@ -19,12 +19,19 @@ extension Player {
         lastMastery = nil
         practice = false
         if !keepSpeed { gameSpeed = 1 }
+        gameFlex.reset()
+        gameFlexBar = -1
+        gameLastPressTick = -.infinity
+        if !keepSpeed { flexMoved = false }
         #if DEBUG
         // `-Speed <percent>`: the knob turned before the count-in.
         if !keepSpeed, UserDefaults.standard.integer(forKey: "Speed") > 0 {
             gameSpeed = Double(min(100, max(50, UserDefaults.standard.integer(forKey: "Speed")))) / 100
         }
         #endif
+        // A run that starts under full speed is practice to its end, even if it climbs back.
+        gameWasSlow = gameSpeed < 0.999
+        gameFlexed = gameWasSlow && flex && flexMoved
         practiceTick = 0
         practiceCountBase = 0
         let partChannel = song.channel(of: part)
@@ -33,6 +40,7 @@ extension Player {
         gameEpoch = audio.snapshot().epoch + 1
         game = GameEngine(song: song, part: part, difficulty: difficulty,
                           start: GameEngine.adaptiveStart(song: song.name, part: part, records: progress.scores(song: song.name), charting: song.charting))
+        game?.onOutcome = { [weak self] ok, onset in self?.gameFlexNote(ok: ok, onset: onset) }
         fillVelocity = [:]
         for e in partChannel == .horns ? song.band.channels.horns : song.band.channels.keys { fillVelocity[e.t * 128 + e.n] = Float(e.v) }
         for n in song.part(part).notes { if let v = n.v { fillVelocity[n.t * 128 + n.n] = Float(v) } }
@@ -75,6 +83,9 @@ extension Player {
         gameResult = nil
         practice = false
         gameSpeed = 1
+        gameFlexed = false
+        gameWasSlow = false
+        flexMoved = false
         practiceCountBase = 0
         // The module's band comes back with the lesson's step (`resume` → `restartLesson`).
         applyInstrument()
@@ -180,13 +191,38 @@ extension Player {
         guard let game else { return }
         let t = min(gameTempoRange.upperBound, max(gameTempoRange.lowerBound, bpm))
         gameSpeed = Double(t) / Double(game.song.meta.tempo)
+        if gameSpeed < 0.999, !practice, gameResult == nil { gameWasSlow = true }
         audio.send(.tempo(Double(t)))
         lessonLog.info("stage: knob \(t) (\(Int((self.gameSpeed * 100).rounded()))%)")
+    }
+
+    /// Flex on a song: a note of the level went by, played right or not. The band turns when
+    /// it tips (`FlexTempo`), the song's tempo its full speed; slowed in a run, the run is
+    /// practice from there on, like one the knob slowed. A note that goes by while nobody is
+    /// playing (no key in the last two bars) is not a mistake: the band doesn't crawl for a
+    /// listener.
+    func gameFlexNote(ok: Bool, onset: Int) {
+        // One step a bar: a turn lands on the next downbeat, and nothing is weighed until then.
+        guard flex, let game, gameResult == nil, call == nil, game.heardBar != gameFlexBar else { return }
+        let top = game.song.meta.tempo
+        let now = Int((Double(top) * gameSpeed).rounded())
+        if !ok, game.heardTick - gameLastPressTick > Double(2 * game.ticksPerBar) { return }
+        guard let t = gameFlex.note(ok: ok, onset: onset, tempo: now, top: top, bottom: gameTempoRange.lowerBound,
+                                    bar: game.ticksPerBar) else { return }
+        gameFlexBar = game.heardBar
+        if t < top, !practice, !gameFlexed {
+            gameFlexed = true
+            lessonLog.info("stage: flex slowed the band, the run is practice")
+        }
+        setGameTempo(t)
+        flexMoved = true
     }
 
     /// A step of the knob (± 5 from the lesson's keys and buttons) from where it was turned to.
     func nudgeGameTempo(_ delta: Int) {
         guard let game else { return }
+        // The knob by hand: the band is where you put it.
+        flexMoved = false
         setGameTempo(Int((Double(game.song.meta.tempo) * gameSpeed).rounded()) + delta)
     }
 
@@ -251,9 +287,10 @@ extension Player {
             let r = game.result()
             gameResult = r
             audio.send(.stop)
-            if gameSpeed < 0.999 {
-                // Under full speed the run was practice: the result shows, nothing is recorded.
-                lessonLog.info("stage: \(r.grade, privacy: .public) \(r.score) at \(Int((self.gameSpeed * 100).rounded()))% speed · \(r.perfect)/\(r.good)/\(r.early)/\(r.late)/\(r.missed) · not recorded")
+            if gameSpeed < 0.999 || gameWasSlow {
+                // Under full speed at any point (the knob, Flex, or the speed it started at)
+                // the run was practice: the result shows, nothing is recorded.
+                lessonLog.info("stage: \(r.grade, privacy: .public) \(r.score) at \(Int((self.gameSpeed * 100).rounded()))% speed\(self.gameFlexed ? ", flex" : "") · \(r.perfect)/\(r.good)/\(r.early)/\(r.late)/\(r.missed) · not recorded")
                 return
             }
             if !ProgressStore.readOnly {
@@ -312,7 +349,7 @@ extension Player {
             score: game.score, combo: game.combo, maxCombo: game.maxCombo, multiplier: game.multiplier,
             accuracy: game.accuracy, progress: min(1, max(0, tick / Double(song.bars * game.ticksPerBar))),
             countIn: countIn, playing: playing, pop: game.pop, practice: practice, call: callState(), muffle: muffleFills, speed: gameSpeed,
-            tempo: tempo, pendingTempo: pendingTempo, songTempo: song.meta.tempo,
+            tempo: tempo, pendingTempo: pendingTempo, songTempo: song.meta.tempo, flex: flex, flexed: gameFlexed, wasSlow: gameWasSlow,
             heardTick: tick, lookaheadTicks: lookahead, ticksPerBeat: game.ticksPerBeat, ticksPerBar: game.ticksPerBar,
             notes: visible, keys: song.keyboard(game.part), nowNotes: reading != nil ? [] : cue.now, nextNotes: reading != nil ? [] : cue.next,
             // A Reading lesson lights only the keys you press: the staff is the thing to read

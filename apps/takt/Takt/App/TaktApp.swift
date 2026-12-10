@@ -246,6 +246,7 @@ struct LiveLessonScreen: View {
                 restart: player.restart,
                 scrub: { player.seekLesson(bar: $0) },
                 nudgeTempo: player.nudgeTempo,
+                toggleFlex: player.toggleFlex,
                 toggleMute: { i in player.toggleMute(player.channels[i]) },
                 press: { player.press($0) },
                 release: player.release,
@@ -298,6 +299,7 @@ struct LiveGameScreen: View {
                 scrub: { player.scrub(bar: $0) },
                 back: { player.practiceBack() },
                 tempo: player.nudgeGameTempo,
+                flex: player.toggleFlex,
                 agent: { app.openAgent(fromGame: player) },
                 call: player.toggleCall,
                 muffle: { player.muffleFills.toggle() }

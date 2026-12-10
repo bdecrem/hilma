@@ -112,7 +112,7 @@ extension AppModel {
         ]
         if let r = player.gameResult {
             d["result"] = ["grade": r.grade, "accuracy": r.accuracy, "timing": r.timing, "leanMs": r.leanMs,
-                           "verdict": "\(r.verdict.title). \(r.verdict.line)", "recorded": !s.slowed] as [String: Any]
+                           "verdict": "\(r.verdict.title). \(r.verdict.line)", "recorded": !s.unrecorded] as [String: Any]
         }
         d["board"] = progress.scores(song: song.name).prefix(3).map {
             ["grade": $0.grade, "accuracy": $0.accuracy, "part": $0.part, "difficulty": $0.difficulty, "when": $0.date.formatted(.dateTime.day().month(.abbreviated))] as [String: Any]

@@ -739,9 +739,10 @@ enum LessonCheck {
         /// Plays the lesson from `start` (0-based step) like the app: tempo actions apply on the
         /// next downbeat (the renderer), a card is continued one bar after it shows, and the
         /// player plays every chorus `play(chorus, step)` returns presses for, at the tempo heard.
-        func lessonRun(from start: Int = 0, choruses: Int, bpm startTempo: Double = 70, followTempo: Bool = true,
+        func lessonRun(from start: Int = 0, choruses: Int, bpm startTempo: Double = 70, followTempo: Bool = true, flex: Bool = false,
                        play: (Int, LessonEngine) -> [(tick: Double, note: Int)]?) -> LessonRun {
             let engine = LessonEngine(lesson: lesson, ticksPerBeat: tpb)
+            engine.flex = flex
             var run = LessonRun()
             var tempo = startTempo
             var pendingTempo: Double?
@@ -749,6 +750,7 @@ enum LessonCheck {
             engine.onAction = { a in
                 run.actions.append(a)
                 if case .tempo(let t) = a, followTempo { pendingTempo = Double(t) }
+                if case .flex(let t) = a, followTempo { pendingTempo = Double(t) }
             }
             engine.heard(tick: 0, tempo: tempo, rolling: true, epoch: 0)
             if start > 0 { engine.start(step: start) }
@@ -761,7 +763,7 @@ enum LessonCheck {
                     tempo = p
                     pendingTempo = nil
                 }
-                engine.heard(tick: tick, tempo: tempo, rolling: true, epoch: 0)
+                engine.heard(tick: tick, tempo: tempo, rolling: true, epoch: 0, pending: pendingTempo.map { Int($0) })
                 let c = Int(tick) / loop
                 if tick.truncatingRemainder(dividingBy: Double(loop)) == 0 && tick > 0 { run.tempos.append(Int(tempo)) }
                 // Plan each chorus half a beat before it starts, with the step that is current.
@@ -1523,6 +1525,45 @@ enum LessonCheck {
         let slow = lessonRun(from: 3, choruses: 3, bpm: 60, followTempo: false, play: perfect)
         check("a clean chorus below the ramp's tempo doesn't raise it", !slow.actions.contains(.tempo(75)) && slow.output.clean == 0
               && slow.verdicts.first?.line == "Clean at 60. Keep it at 70.", describe(slow))
+
+        // MARK: Flex (the switch by the knob)
+
+        var fx = FlexTempo()
+        var turns = (0..<5).map { fx.note(ok: $0 % 2 == 0, onset: $0, tempo: 96, top: 96, bottom: 50, bar: 48) }
+        check("flex: two mistakes in eight notes turn nothing", turns.allSatisfy { $0 == nil }, "\(turns)")
+        check("flex: the third mistake takes a tenth off", fx.note(ok: false, onset: 5, tempo: 96, top: 96, bottom: 50, bar: 48) == 86)
+        turns = (0..<3).map { _ in fx.note(ok: false, onset: 100, tempo: 86, top: 96, bottom: 50, bar: 48) } + [fx.note(ok: false, onset: 101, tempo: 86, top: 96, bottom: 50, bar: 48)]
+        check("flex: a chord's three missed keys are one mistake", turns.allSatisfy { $0 == nil }, "\(turns)")
+        fx.reset()
+        turns = (0..<8).map { fx.note(ok: true, onset: 200 + $0, tempo: 86, top: 96, bottom: 50, bar: 48) }
+        check("flex: eight right in a row give a twentieth back", turns.dropLast().allSatisfy { $0 == nil } && turns.last == 91, "\(turns)")
+        turns = (0..<8).map { fx.note(ok: true, onset: 300 + $0, tempo: 94, top: 96, bottom: 50, bar: 48) }
+        check("flex: never over full speed", turns.last == 96 && (0..<8).allSatisfy { fx.note(ok: true, onset: 400 + $0, tempo: 96, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
+        fx.reset()
+        turns = (0..<3).map { fx.note(ok: true, onset: 1000 + 48 * $0, tempo: 86, top: 96, bottom: 50, bar: 48) }
+        check("flex: on a note a bar, two bars of right notes give it back", turns == [nil, nil, 91], "\(turns)")
+        fx.reset()
+        turns = (0..<3).map { fx.note(ok: false, onset: 500 + $0, tempo: 62, top: 96, bottom: 50, bar: 48) }
+        check("flex: never under 60% of full speed", turns.last == 58 && (0..<3).allSatisfy { fx.note(ok: false, onset: 600 + $0, tempo: 58, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
+
+        // The gate at 90 with Flex on: every other note dropped in the first chorus, then every
+        // note on the tick. The band gives, comes back, and only a chorus played wholly at 90 counts.
+        let flexPlay: (Int, LessonEngine) -> [(tick: Double, note: Int)]? = { c, e in
+            let ticks = Array(Set(e.expected.map(\.tick))).sorted()
+            return e.expected.filter { c > 0 || ticks.firstIndex(of: $0.tick)! % 2 == 0 }.map { (Double($0.tick), $0.display) }
+        }
+        let flexed = lessonRun(from: 4, choruses: 5, bpm: 90, flex: true, play: flexPlay)
+        let flexTurns = flexed.actions.compactMap { a -> Int? in if case .flex(let t) = a { return t }; return nil }
+        let flexMarks = flexed.verdicts.map { "\($0.chorus + 1):\(Int($0.tempo.rounded()))\($0.counted ? "+" : "-")" }.joined(separator: " ")
+        check("flex: a chorus of dropped notes slows the band, clean playing brings it back to the step's tempo",
+              flexTurns.first == 81 && flexTurns.last == 90 && flexTurns.min() ?? 0 >= 54, "\(flexTurns)")
+        let firstCounted = flexed.verdicts.first { $0.counted }
+        check("flex: nothing counts until a whole chorus is played at the step's tempo",
+              firstCounted.map { Int($0.tempo.rounded()) == 90 } == true
+              && flexed.verdicts.contains { !$0.counted && $0.result?.clean == true && $0.tempo < 89.5 }, flexMarks)
+        let unflexed = lessonRun(from: 4, choruses: 2, bpm: 90, play: flexPlay)
+        check("flex: off, the same playing turns nothing",
+              !unflexed.actions.contains { if case .flex = $0 { return true }; return false }, "\(unflexed.actions)")
 
         // MARK: TransportClock
 

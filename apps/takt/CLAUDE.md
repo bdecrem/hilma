@@ -2530,6 +2530,57 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
     LessonCheck: seven new cases (the keys of every new step against the songs' Medium charts,
     the spelling, the legend). Not played by Bart yet; nobody has heard it but the meters.
 
+- **0.1 (145), 2026-12-10: Flex, the switch by the tempo knob.** Bart: "let's add a toggle in the
+  UI next to the BPM and call it something short but it means 'adaptive' and what it does is it
+  slows down automatically below the 100% speed if i make a bunch of mistakes, and starts speeding
+  up again if i do better. but only for practices, not for 'you must get x% at 100% of speed on
+  this track to advance' types of things ... or better yet, it's OFF by default, and if it's ON
+  and it gets triggered, then that run will not count to pass the next treshold ... think like a
+  ui designer."
+  - **The name is Flex** ("Adaptive" is already the Stage's level that moves between charts). It
+    belongs to the knob, so it is wherever the knob is, lessons and songs: `FlexSwitch` in
+    `TempoKnob.swift`, a capsule the height of the − / + with a lamp (hollow off, filled and
+    `signal` on) beside them on the Mac, and on the phone (no room beside the knob in either row) a small
+    plate in the ring's open bottom. Off by default, remembered (`flexTempo` in UserDefaults,
+    `Player.flex`, `toggleFlex()`); hover on the Mac says what it does. The knob itself is the
+    display: the number drops, the arc goes muted under the tick where it counts.
+  - **The rule is one struct, `Lesson/FlexTempo.swift`**, for both: the third mistake in the last
+    eight notes takes a tenth of full speed off, never under 60% (or the knob's bottom); eight
+    right in a row, or two bars of nothing but right notes on a sparser part, give a twentieth
+    back, never over full speed. A mistake is a note that went by unplayed or a wrong key (early
+    and late are not); a chord is one note, a mistake when any key of it was. One step a bar
+    (a turn lands on the next downbeat). Full speed is the step's tempo in a lesson (a ramp:
+    its target) and the song's on the Stage.
+  - **Nothing counts while it is slowed.** Lessons (`LessonEngine.flexNote`, fed from the live
+    marks; action `.flex(bpm)`): a chorus the band spent any of under the step's tempo does not
+    count (`flexLow`; the ramp too, which otherwise judges by the tempo a chorus ends at), and
+    the first whole chorus back at the step's tempo does. The coach says each turn ("Down to 86.
+    Play it right and the band comes back." / "Good. Up to 91." / "Back at 96. It counts
+    again."). Not on an improv (its pattern is only an idea), not during Show me. Songs
+    (`GameEngine.onOutcome` → `Player.gameFlexNote`): the first time it slows a run the run is
+    practice for good (`gameFlexed`; the subtitle reads "· 80% speed", then "· practice run" once
+    back at full; the result card "Flex slowed the band · practice, not on the board"), nothing
+    recorded, no goal cleared, like a run the knob slowed. That closed a hole the knob already
+    had: a run is practice when the band was under full speed at any point of it, its start
+    included (`gameWasSlow`), not only when it ends there (a run started at 70% and turned up on
+    the way used to go on the board; by hand it now reads "Slowed on the way · practice, not on
+    the board"). A note that goes by with no key played
+    in the last two bars is not a mistake there (the band does not crawl for a listener). In
+    practice inside a song it just follows.
+  - **With the knob:** a turn by hand is where the band is; Flex goes on from there and never
+    above full speed. Restart keeps the speed (as the knob always did). Turning Flex off while
+    it has the band slowed sends the band back to full speed, so what comes next counts.
+  - Also: the lesson bar's title no longer gives way to the staff lines (`layoutPriority`); DEBUG
+    `-SnapshotPhone 1` renders `-SnapshotAt` pictures in the phone's layout (393 × 852), so the
+    compact screens can be looked at on this Mac without a simulator; `-flexTempo YES` turns
+    Flex on for a headless run.
+  - Checked: LessonCheck's ten "flex:" cases (the rule; a gate at 90 with every other note dropped
+    goes 81, 72 and comes back to 90, and only the chorus played wholly at 90 counts; off, nothing
+    turns); headless on this Mac, sloppy autoplay: lesson B3 "On every beat" 60 → 54 → 50 → 53
+    with the coach's line, Slow Burn Short 90 → 54 and "C … at 60% speed, flex · not recorded".
+    Not played by Bart yet: the thresholds (three in eight, a tenth down, a twentieth up) are a
+    first guess to tune by his hands.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:

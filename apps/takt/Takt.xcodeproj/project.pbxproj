@@ -425,6 +425,7 @@
 		55819E92B38BB5EA1EC0E2E9 /* hat-4b.caf in Resources */ = {isa = PBXBuildFile; fileRef = B85928F90C85C89D592A62C8 /* hat-4b.caf */; };
 		558B5F0664F0DFF92CCCDEE1 /* LearningPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9397CD048B844FF2F10E74E /* LearningPlan.swift */; };
 		55C46563C2EAFFAE485DC584 /* syn-rhodes-69-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = DDECB9C608B20BD717CFC010 /* syn-rhodes-69-0.caf */; };
+		55DDDCFDA162127000D114B9 /* FlexTempo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83996B9BB59D3A9C5EDA9037 /* FlexTempo.swift */; };
 		55E022BF34CD95BFA0DB88B6 /* egt-37-1-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 6BA33B7F22BC2AC6F90869C9 /* egt-37-1-1.caf */; };
 		55E990F56D098FD484F33B9D /* gl-chh-2-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4C5F0865E4B773FEA0F648E0 /* gl-chh-2-44.caf */; };
 		56A61CC81A4A5942D06BC512 /* gz-bass-10-40-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 59FA3D399DDBA4ECD43F2992 /* gz-bass-10-40-44.caf */; };
@@ -1874,6 +1875,7 @@
 		833C0B74ECF827EC84E3290A /* gl-clap.caf */ = {isa = PBXFileReference; path = "gl-clap.caf"; sourceTree = "<group>"; };
 		8379BCA88EDA82916046CC05 /* gz-tom-47-r-44.caf */ = {isa = PBXFileReference; path = "gz-tom-47-r-44.caf"; sourceTree = "<group>"; };
 		8390D1CC5F7D4A99E29FDA29 /* rl-chh-0.caf */ = {isa = PBXFileReference; path = "rl-chh-0.caf"; sourceTree = "<group>"; };
+		83996B9BB59D3A9C5EDA9037 /* FlexTempo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlexTempo.swift; sourceTree = "<group>"; };
 		8420A1FB1E82D963A1DCDA15 /* egt-63-2-1.caf */ = {isa = PBXFileReference; path = "egt-63-2-1.caf"; sourceTree = "<group>"; };
 		844127AD3D01F28724943CC8 /* syn-bleep-57-2.caf */ = {isa = PBXFileReference; path = "syn-bleep-57-2.caf"; sourceTree = "<group>"; };
 		8450AFA100BAFC1C3F93BC54 /* gtr-75-2-2.caf */ = {isa = PBXFileReference; path = "gtr-75-2-2.caf"; sourceTree = "<group>"; };
@@ -2665,6 +2667,7 @@
 				F8C3928533C5BB6418CCBE93 /* CoachPanel.swift */,
 				44B2DAD4F8E7620603BBBB6D /* Demo.swift */,
 				7E3E2A0CA1D7E6E8769485F4 /* DemoStage.swift */,
+				83996B9BB59D3A9C5EDA9037 /* FlexTempo.swift */,
 				062DF873145E0C3C0BDEFAFF /* Hands.swift */,
 				880D9001CE96FC6DB96D7635 /* KeyboardStrip.swift */,
 				D59BC4A000D534C926E8B67C /* Lesson.swift */,
@@ -5144,6 +5147,7 @@
 				1BDDD4CFEF6C835AD96A062C /* EarGameScreen.swift in Sources */,
 				211C74EF0D0806F850F7E84F /* ElectroRack.swift in Sources */,
 				FA86DC7F602882B9D46D2654 /* Fingering.swift in Sources */,
+				55DDDCFDA162127000D114B9 /* FlexTempo.swift in Sources */,
 				DA8FEB32DBD7329929BAA853 /* GameEngine.swift in Sources */,
 				9B294F89E0A8CA9A8188D92A /* GameScreen.swift in Sources */,
 				87D4E9667B5F05A2B8EB9CD4 /* GuitarAmp.swift in Sources */,
@@ -5250,7 +5254,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 144;
+				CURRENT_PROJECT_VERSION = 145;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -5317,7 +5321,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 144;
+				CURRENT_PROJECT_VERSION = 145;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_NS_ASSERTIONS = NO;

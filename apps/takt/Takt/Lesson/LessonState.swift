@@ -106,6 +106,8 @@ struct LessonState {
     var rightHand = false
     /// The tempo the step counts at: the knob's tick.
     var stepTempo: Int? = nil
+    /// Flex is on (the switch by the knob).
+    var flex = false
     /// Show me: the step is being played for you (the intro steps aside); and whether it can be.
     var demo = false
     var canDemo = false

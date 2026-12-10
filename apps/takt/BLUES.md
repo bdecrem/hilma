@@ -31,7 +31,9 @@ there (Easy = tier 2, a chorus-long phrase, no borrowing on tier 2).
   Adaptive at exactly that. Slow blues is 90, not 68 (Bart, 2026-10-31: 68 is "too boring");
   jump blues 120. A level is easier because it asks for fewer notes, never because the band
   slows down. The player's knob (0.1 (103)) can take a run under 1x to learn it; that run is
-  practice, not a score.
+  practice, not a score. Flex (0.1 (145), the switch by the knob, off unless turned on) does
+  the same by itself: the band gives when the notes go wrong and comes back when they go right,
+  and a run or a chorus it slowed is practice too. No level is ever cut by it.
 - **The band plays the rest.** Whatever a level leaves out of the part, the band's own
   instrument plays, so every level sounds like the record. The player hears the whole tune and
   plays a slice of it.

@@ -283,6 +283,19 @@ LEVELING.md, and this file keeps the pointer.
   record's (0.208 s at 96 against 0.25). A riff's first note under a beat long (10 ticks) is not
   on Beginner at all (`minBeats` 1): 0.23 until it was 12. Not played by him yet.
 
+- 2026-12-10, 0.1 (145), Flex (not a chart; the speed as a practice aid): "a toggle in the UI next
+  to the BPM ... it slows down automatically below the 100% speed if i make a bunch of mistakes,
+  and starts speeding up again if i do better. but only for practices ... it's OFF by default, and
+  if it's ON and it gets triggered, then that run will not count to pass the next treshold". What
+  moved: the Flex switch on the tempo knob, in lessons and songs (`FlexTempo.swift`: the third
+  mistake in eight notes takes a tenth off, eight right in a row or two clean bars give a
+  twentieth back, 60% to full speed; a chorus or a run it slowed does not count). The rule that a
+  level is never made easier by slowing the band stands: Flex cuts no chart and passes no gate,
+  it is the knob turned for you. My reading: when he says a step or a song is too fast to get
+  through, the answer is still the rung or the line, and Flex is what he practices with. The
+  thresholds are a first guess; his next word on them ("too jumpy", "too slow to come back")
+  changes the numbers in `FlexTempo`, nothing else. Not played by him yet.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

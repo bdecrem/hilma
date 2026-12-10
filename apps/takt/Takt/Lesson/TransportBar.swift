@@ -29,21 +29,24 @@ struct TransportBar: View {
                 Spacer(minLength: 8)
                 // No − / + here since the teacher's button took their room (0.1 (113)): the
                 // knob turns by drag, and VoiceOver adjusts it. Knob · ⏮ · ▶ · Ask, as on the Stage.
-                TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: state.stepTempo, compact: true, buttons: false)
+                TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: state.stepTempo, compact: true, buttons: false,
+                          flex: state.flex, onFlex: controls.toggleFlex)
                 transportButtons(size: 34)
                 AskButton(size: 34)
             }
         } else {
             HStack(alignment: .center, spacing: 20) {
                 backButton(size: 36)
+                // The staff gives way before the title does.
                 HStack(alignment: .firstTextBaseline, spacing: 12) {
                     title(size: 30)
                     stepLabel
                 }
+                .layoutPriority(1)
                 StaffLines()
                     .frame(maxWidth: .infinity)
                 ShowMeButton(on: state.demo, enabled: state.canDemo, size: 36)
-                TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: state.stepTempo)
+                TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: state.stepTempo, flex: state.flex, onFlex: controls.toggleFlex)
                 transportButtons(size: 36)
                 AskButton(size: 36)
             }

@@ -8,6 +8,8 @@ struct LessonControls {
     /// The chorus rail, dragged to a bar: the band holds there; Play counts in from it.
     var scrub: (Int) -> Void = { _ in }
     var nudgeTempo: (Int) -> Void = { _ in }
+    /// The Flex switch by the knob.
+    var toggleFlex: () -> Void = {}
     /// Toggle mute by channel index (0 drums, 1 bass, 2 keys, 3 horns).
     var toggleMute: (Int) -> Void = { _ in }
     var press: (Int) -> Void = { _ in }

@@ -62,6 +62,13 @@ struct GameState {
     var songTempo = 0
     /// Under full speed a run is practice: it goes on no board and clears no goal.
     var slowed: Bool { speed < 0.999 }
+    /// Flex is on (the switch by the knob). `wasSlow`: the band was under full speed at some
+    /// point of this run, so it is practice whatever speed it ends at; `flexed`: Flex did it.
+    var flex = false
+    var flexed = false
+    var wasSlow = false
+    /// The run goes on no board and clears no goal.
+    var unrecorded: Bool { slowed || wasSlow }
     var speedPercent: Int { Int((speed * 100).rounded()) }
     var heardTick = 0.0
     var lookaheadTicks = 1.0
@@ -133,6 +140,8 @@ struct GameControls {
     var back: () -> Void = {}
     /// The knob, a run or practice alike: the band's tempo by so many bpm (±5).
     var tempo: (Int) -> Void = { _ in }
+    /// The Flex switch by the knob.
+    var flex: () -> Void = {}
     /// Pause → Agent mode on this song, where the run sits.
     var agent: () -> Void = {}
     /// Call on and off: the next note called out, finger then key, the band held.
@@ -253,7 +262,7 @@ struct GameKnob: View {
     var body: some View {
         let top = max(1, state.songTempo)
         TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: top, compact: compact,
-                  range: max(1, (top + 1) / 2)...top, nudge: controls.tempo)
+                  range: max(1, (top + 1) / 2)...top, nudge: controls.tempo, flex: state.flex, onFlex: controls.flex)
     }
 }
 
@@ -274,7 +283,7 @@ struct GameHUD: View {
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
-                Text(state.reading?.subtitle ?? "\(state.partTitle) · \(state.difficulty == .adaptive ? (compact ? state.levelTitle : "Adaptive · \(state.levelTitle)") : state.difficulty.title)\(compact ? "" : " · \(state.section)")\(state.slowed && !state.practice ? " · \(state.speedPercent)% speed" : "")")
+                Text(state.reading?.subtitle ?? "\(state.partTitle) · \(state.difficulty == .adaptive ? (compact ? state.levelTitle : "Adaptive · \(state.levelTitle)") : state.difficulty.title)\(compact ? "" : " · \(state.section)")\(state.practice ? "" : state.slowed ? " · \(state.speedPercent)% speed" : state.wasSlow ? " · practice run" : "")")
                     .dataLabel(compact ? 10 : 12)
                     .foregroundStyle(Palette.muted)
                     .lineLimit(1)
@@ -895,9 +904,12 @@ struct GameResultPanel: View {
                         .dataLabel(12)
                         .foregroundStyle(Palette.muted)
                 }
-                if state.slowed {
-                    // The knob was under full speed: practice, however it went.
-                    Text("At \(state.speedPercent)% speed · practice, not on the board")
+                if state.unrecorded {
+                    // Under full speed at the end or on the way (the knob, or Flex): practice,
+                    // however it went.
+                    Text(state.flexed ? "Flex slowed the band · practice, not on the board"
+                         : state.slowed ? "At \(state.speedPercent)% speed · practice, not on the board"
+                         : "Slowed on the way · practice, not on the board")
                         .dataLabel(11, weight: .semibold)
                         .foregroundStyle(Palette.muted)
                 } else if let rank {

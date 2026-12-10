@@ -53,8 +53,11 @@ enum DebugHooks {
         snapshot(player, name: next.name, dir: dir)
     }
 
-    /// The screen now, both themes, to `<dir>/<name>-<theme>.png` (the Mac layout, offscreen).
+    /// The screen now, both themes, to `<dir>/<name>-<theme>.png` (the Mac layout, offscreen;
+    /// `-SnapshotPhone 1`: the phone's, 393 × 852, so the compact layout can be looked at
+    /// without a simulator).
     static func snapshot(_ player: Player, name: String, dir: String) {
+        let phone = UserDefaults.standard.bool(forKey: "SnapshotPhone")
         MainActor.assumeIsolated {
             for theme in [Theme.dark, .paper] {
                 // A song under way renders the game screen instead of the lesson's.
@@ -65,10 +68,10 @@ enum DebugHooks {
                         LessonScreen(state: player.lessonState())
                     }
                 }
-                    .environment(\.horizontalSizeClass, .regular)
+                    .environment(\.horizontalSizeClass, phone ? .compact : .regular)
                     .environment(\.colorScheme, theme.colorScheme)
                     .environment(\.offscreen, true)
-                    .frame(width: 1100, height: 768)
+                    .frame(width: phone ? 393 : 1100, height: phone ? 852 : 768)
                 let renderer = ImageRenderer(content: screen)
                 renderer.scale = 2
                 guard let png = renderer.uiImage?.pngData() else { fatalError("snapshot \(name) did not render") }

@@ -6,6 +6,8 @@ import SwiftUI
 /// muted: you can slow down to learn, it just won't count. On the Stage the same knob runs
 /// over half the song's tempo to the song's own (`range`, `counts` at its top, no tick there)
 /// and turns the song (`nudge`); the phone's HUD has no room for the − / + (`buttons`).
+/// The Flex switch (`FlexSwitch`) belongs to the knob: beside the − / + on the Mac, a small
+/// plate in the ring's open bottom on the phone.
 struct TempoKnob: View {
     let bpm: Int
     var pending: Int? = nil
@@ -16,6 +18,9 @@ struct TempoKnob: View {
     var buttons = true
     /// What a step of ±5 does; the lesson's controls when nil.
     var nudge: ((Int) -> Void)? = nil
+    /// Flex on or off (nil: no switch here), and its tap.
+    var flex: Bool? = nil
+    var onFlex: () -> Void = {}
     @Environment(\.lessonControls) private var controls
     @State private var dragSteps = 0
 
@@ -33,12 +38,28 @@ struct TempoKnob: View {
     }
 
     var body: some View {
+        if !compact {
+            HStack(spacing: 8) {
+                knob
+                if let flex { FlexSwitch(on: flex, action: onFlex) }
+            }
+        } else {
+            // The phone's rows have no room beside the knob (the song's row ran off the screen
+            // with a capsule there). The ring's gap is 0.71 of its width (a 270° sweep): the
+            // plate sits in it, its top just under "BPM", 6 pt of it below the ring.
+            knob.overlay(alignment: .bottom) {
+                if let flex { FlexSwitch(on: flex, plate: true, action: onFlex).offset(y: 6) }
+            }
+        }
+    }
+
+    private var knob: some View {
         let shown = pending ?? bpm
         let below = counts.map { shown < $0 } ?? false
         let arcColor: Color = pending != nil ? Palette.cue : below ? Palette.muted : Palette.signal
         let ring = StrokeStyle(lineWidth: compact ? 3 : 4, lineCap: .round)
         let low = angle(range.lowerBound), high = angle(range.upperBound)
-        HStack(spacing: compact ? 4 : 8) {
+        return HStack(spacing: compact ? 4 : 8) {
             if buttons { step(-5, symbol: "minus") }
             ZStack {
                 Ring(from: low, to: high).stroke(Palette.line, style: ring)
@@ -115,5 +136,47 @@ struct TempoKnob: View {
                      endAngle: to - .degrees(90), clockwise: false)
             return p
         }
+    }
+}
+
+/// Flex, the switch that belongs to the tempo knob (`FlexTempo`: the band slows when the notes
+/// go wrong and comes back when they go right; slowed, nothing counts). A capsule the height
+/// of the − / + with a lamp, lit in `signal` while on; `plate` is the small one for the ring's
+/// open bottom.
+struct FlexSwitch: View {
+    let on: Bool
+    var plate = false
+    var action: () -> Void = {}
+
+    var body: some View {
+        let ink = on ? Palette.signal : plate ? Palette.muted : Palette.text
+        Button(action: action) {
+            HStack(spacing: 5) {
+                if !plate {
+                    // The lamp: hollow off, filled on, so the state isn't color alone.
+                    Circle()
+                        .fill(on ? Palette.signal : Color.clear)
+                        .overlay(Circle().strokeBorder(on ? Palette.signal : Palette.muted, lineWidth: 1))
+                        .frame(width: 6, height: 6)
+                }
+                Text("Flex")
+                    .dataLabel(plate ? 8 : 10, weight: .semibold)
+                    .fixedSize()
+            }
+            .foregroundStyle(ink)
+            .padding(.horizontal, plate ? 6 : 10)
+            .frame(height: plate ? 14 : 26)
+            .background(Capsule().fill(plate ? Palette.ground : Palette.panel))
+            .overlay(Capsule().strokeBorder(on ? Palette.signal : Palette.line, lineWidth: on ? 1.5 : 1))
+            // A finger needs more than a 14 pt plate.
+            .padding(plate ? 8 : 0)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .padding(plate ? -8 : 0)
+        .help("Flex: the band slows down when you miss notes and comes back as you play them right. Nothing counts while it is slowed.")
+        .accessibilityLabel("Flex")
+        .accessibilityValue(on ? "On" : "Off")
+        .accessibilityHint("The band slows down when you miss notes and comes back as you play them right. Nothing counts while it is slowed.")
     }
 }
