@@ -2490,6 +2490,45 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
     `-Route game ... -Autoplay perfect`. LessonCheck 936 passed, 0 failed. How to read a run's real
     key presses: `/usr/bin/log show --info --last 30m --predicate 'subsystem == "takt" AND
     eventMessage BEGINSWITH "midi on"'` (zsh's own `log` builtin shadows the command).
+- **0.1 (144), 2026-12-09: the E suite, "E Blues: Lake Street" (lesson-B3, a new track).** Bart: "make
+  a learning module like we did for a and g, but this one is for e. And I want it to be by far our
+  most musical one: 1- the song needs to have awesome composition in one of the blues genres we
+  liked 2- the instrumentation needs to be carefully chosen and tuned etc 3- and it must have swing
+  and grit 4- and we want the same lessons approach and overall difficulty but we want to add in
+  more musical chords with swing and rhythmic patterns that just have great taste at each
+  difficulty and of course especially at the end of chords and for the melody tracks - I want to
+  be able to send this to a music teacher friend who loves blues and they should feel like we
+  respect the music and the music learning process".
+  - **The track: Lake Street**, a Chicago shuffle in E at 96, five choruses, 2:30
+    (`scripts/songs/lake_street.py`, through `takt-blues`; BLUES.md §5). The band of McLemore and
+    Halsted (the guitar through the amp, piano, bass, drums). One riff with a push; a verse sung
+    AAB with the piano answering; four bars of stop time; a solo over the piano's lump; the
+    half-step ending. Levels from stems; the mix −23.0 dB mean, peak −1.3. On the Stage under All
+    tracks, cover glyph `el` (the L on its trestle).
+  - **The module** (`Takt/Content/lesson-B3.json`, `LessonEntry.lakeStreet`, after B2 on the path):
+    seven lessons, four songs, a solo. 1 The twelve bars, 2 On every beat, 3 Up to speed (60 to 96
+    by 12), then the song with triads on every beat (`--triads`); **4 The boogie** (the root with
+    the fifth, sixth, seventh, sixth, a beat each, 72 then 96), then the song with the boogie
+    (`--boogie`; Hard doubles each beat on its late eighth); **5 Sevenths** (a card, then E7 A7 B7
+    as the third and the seventh alone, index finger and thumb: G♯ D, G C♯, A D♯, one key down to
+    the IV and two up to the V; then **the push**, the 1 and the late eighth of 2), then the song
+    in the record's rhythm (`--comp`); 6 Five notes (E G A B D under five fingers, on the beat
+    and then swung); **7 The blue note** (up through B♭, down without it), then the melody at
+    Easy+ and the solo jam (the scale with the B♭).
+  - The lesson format needed nothing new: the per-chord voicings, the swung tick and the negative
+    semitones were there already (the Chord Shapes module). The band is `band-blues-C` up four.
+  - **Two things the first look at the screens showed, fixed for every module:** the chords card
+    spelled E7 as "A♭ D" and B as "B E♭ F♯" from one fixed table; a chord's notes are now spelled
+    from the chord's own root (`LessonEngine.spell(_:in:)`: G♯ D, B D♯ F♯, and C7 keeps its B♭),
+    and a wrong key in a sharp major key is named with a sharp (`noteName(_:in:)`). And a step's
+    intro showed chords of more than four notes a bar as a row of finger badges ("2 1 2 1 2 1 …");
+    chords now always get the hand's legend, a row for each tone a finger plays, with when
+    ("Thumb (1) · sixth · on the 2 and the 4", "third of E7 · on the 1 and just before the 3").
+    A run (one note at a time) keeps its badges. `StepInfo.Finger` gained `before` and `when`.
+  - Measured (`measure.ts`, BLUES.md §2–3 notes): record chords 0.39 · 0.57 · 0.93 · 0.93 · 1.09,
+    melody 0.38 · 0.48 · 0.80 · 1.21 · 1.89 with 0 hand moves below Medium; no silence over 5 s.
+    LessonCheck: seven new cases (the keys of every new step against the songs' Medium charts,
+    the spelling, the legend). Not played by Bart yet; nobody has heard it but the meters.
 
 ## The one transport (2026-11-08)
 

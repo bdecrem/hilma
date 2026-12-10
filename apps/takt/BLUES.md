@@ -21,7 +21,7 @@ amp on the riff and a rolling piano, seven choruses with a stop-time chorus, 2:1
 2026-11-07) sits under All tracks too, charted to this sheet (its columns below). **McLemore** (Memphis soul blues in F, 96,
 straight eighths, the electric guitar and the piano trading over one riff in unison, five choruses with a
 piano chorus and a guitar chorus that opens on four bars of breaks, 2:30, added 2026-11-09) sits beside it,
-written by the `takt-blues` skill and charted by `takt-chart` (its columns below). Generators in `scripts/songs/`, charts cut at
+written by the `takt-blues` skill and charted by `takt-chart` (its columns below). **Roosevelt Road** (West Side minor blues in A minor, 90, 2:08, 2026-12-09) and **Lake Street** (Chicago shuffle in E, 96, the guitar through the amp and the piano on one riff with a push, five choruses with four bars of breaks, 2:30, 2026-12-09) are the songs of the Learn modules B2 and B3 and sit under All tracks; their figures are in the notes of §2 and §3. Generators in `scripts/songs/`, charts cut at
 load time by `Takt/Content/charting.json`; every blues melody carries the same `songs` patch
 there (Easy = tier 2, a chorus-long phrase, no borrowing on tier 2).
 
@@ -114,6 +114,7 @@ Notes from play:
   octaves (23 moves in 12 moments, 3 positions, 19 semitones; §6 and LEVELING.md §4).
 
 - 2026-12-09, **Roosevelt Road** melody (no column yet): 0.33 · 0.45 · 0.71 · 1.15 · 1.70 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard on McLemore's patch; hand 0 moves below Medium, 8 in 5 moments at Medium, 12 in 5 at Hard. Not played yet.
+- 2026-12-09, **Lake Street** melody (no column yet; a shuffle at 96): 0.38 · 0.48 · 0.80 · 1.21 · 1.89 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard on McLemore's patch; the hand 0 moves below Medium (E4 under the thumb, G A B, D5 under the pinky), 4 in 3 moments at Medium, 8 in 4 at Hard. Beginner is a hair over its band (the 1 of nearly every bar, as on McLemore); Medium is over 1.1 the way a riff is. **Swing below Hard is a push**: a note on the late eighth held across the next beat (the riff's B on tick 20) is a second apart from its neighbors and plays from Easy+ up; a pickup four ticks before a beat is 0.208 s at 96, under every tier's gap but the record's, so the swung pairs are Hard's alone. The head's second landing hangs on the B so Beginner has two keys in the first four bars (the app's check failed on E alone). Not played yet.
 - 2026-11-09, **McLemore** (96, straight eighths, the first track through both skills). One
   anchor a bar on the 1, every anchor and main note one of five keys (F4 A♭4 B♭4 C5 E♭5, the F
   minor pentatonic under one hand; the riff keeps its shape on those keys over the IV and the V
@@ -182,6 +183,7 @@ Notes from play:
   stab-and-chank (the 1, the "a" of 2, the 3) does the same at 0.87. If the comping ladders
   want a rhythm step, the sheet's note above applies to these two as well.
 - 2026-12-09, **Roosevelt Road** chords (no column yet): 0.36 · 0.68 · 0.84 · 0.84 · 1.15; Medium is 0.06 under the 0.9 band (Easy+ to Medium is the third note of the chord, the rhythm is the same). The lesson version (`-triads`) is the triad on every beat, 1.48 at Medium on purpose.
+- 2026-12-09, **Lake Street** chords (no column yet): 0.39 · 0.57 · 0.93 · 0.93 · 1.09 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard. Written for a rhythm at every level: Easy is the 1, and the 3 in the answer bars (0.03 under the 0.6 band); Easy+ and Medium the Charleston in the riff bars (the 1 and the push on the late eighth of 2) and the 1, the 3 and the 4 in the answer bars; Hard the pushes into the next chord. The three lesson versions: `-triads` the triad on every beat (0.40 · 0.79 · 1.58, over the band on purpose, as the other two modules); `-boogie` the root with the fifth, sixth, seventh, sixth (0.40 · 0.79 the 1 and the 3 · 1.58 every beat · 3.15 the lump, each beat doubled on its late eighth); `-comp` the third and the seventh alone in the record's rhythm (0.39 · 0.57 · 0.93 · 1.09).
 - 2026-11-09, McLemore's stabs are written for a rhythm step (the open item of §6): the 1
   weight 1, the 3 weight 2, the 4 weight 2 in the answer bars only, the pushes (the "and" of 2
   with the riff, the "and" of 4 into the next bar) weight 3. Easy is tier 2 (two notes on the 1
@@ -259,6 +261,7 @@ weights cannot bring into its band is then `takt-chart`'s.
   figures on the ride; one big stop. Your keys play the piano on both parts.
 
 - **Roosevelt Road**, A minor, 90, West Side Chicago minor blues, straight eighths (2026-12-09). Am Dm Em, the plain minor twelve bars. One riff with a push on the "and" of 2, the guitar and the bass in unison and the kick with them, the piano on the 1 and in the hole on the 3; a verse the guitar sings falling from the G with the piano answering; four bars of breaks, a solo on the ride; out on the riff. `--triads` is the chord lesson's song.
+- **Lake Street**, E, 96, Chicago shuffle (2026-12-09). The plain twelve bars in sevenths. One riff in E minor pentatonic under one hand: E on the 1, a D, the B pushed on the late half of 2 and held across the 3, A, and a G falling into the next bar; the band stabs the 1 and the push with it, so the piano's two hits in a riff bar are the Charleston, and in the answer bars it takes the 3 and the 4. The guitar alone for two bars, then the band with the snare from the start; a verse down on the cross-stick and a two-beat bass where the guitar sings one line twice, over the I and then the IV, and the piano's right hand answers with crushed thirds; four bars of stop time; a solo on the ride over the piano's left-hand lump; out on the riff with the bell, a stop, the chord a half step above, and home. Emilyguitar through the amp between McLemore's and Halsted's (drive 20). `--triads`, `--boogie` and `--comp` are the E module's three chord songs.
 - **McLemore**, F, 96, Memphis soul blues, straight eighths. The guitar and the piano trading:
   one riff in an arch (F, then A♭ B♭ C B♭ A♭ from the "and" of 2) played in unison by the bass
   and the guitar an octave apart, the piano stabbing its accents, the kick with it and the snare

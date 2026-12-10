@@ -64,14 +64,30 @@ final class LessonEngine {
         let goal: String
         let about: String?
         let kind: Lesson.Kind
-        /// (finger, tone), in the order the pattern plays them.
+        /// (finger, tone), in the order the pattern plays them: a row for each tone a finger plays
+        /// (the boogie's thumb has two, the sixth and the seventh).
         let fingers: [Finger]
-        /// A run (more than four notes): the fingers in playing order, instead of the legend.
+        /// A run (more than four notes, one at a time): the fingers in playing order, instead of
+        /// the legend. Chords keep the legend however many hits a bar they have.
         let fingering: [Int]
         let rightHand: Bool
         /// Play mode: `number` is the lesson it sits under.
         var jam = false
-        struct Finger: Equatable { let finger: Int; let tone: String; let beats: [Int] }
+        struct Finger: Equatable {
+            let finger: Int
+            let tone: String
+            /// The beats it plays on.
+            let beats: [Int]
+            /// The beats it plays just before (a hit on the late eighth of 2 is before the 3).
+            var before: [Int] = []
+
+            /// "on the 1 and the 3", "on every beat", "on the 1 and just before the 3".
+            var when: String {
+                let on = beats == [1, 2, 3, 4] ? "on every beat" : beats.isEmpty ? "" : "on the " + beats.map(String.init).joined(separator: " and the ")
+                let pre = before.isEmpty ? "" : "just before the " + before.map(String.init).joined(separator: " and the ")
+                return [on, pre].filter { !$0.isEmpty }.joined(separator: " and ")
+            }
+        }
     }
 
     /// A lesson just passed: its number and title, a card that closes it, and the next lesson
@@ -342,12 +358,25 @@ final class LessonEngine {
         let l = lesson.lessonIndex(ofStep: i)
         let spec = lesson.lessons[l]
         let pattern = (s.pattern ?? []).sorted { ($0.bar ?? 0, $0.beat, $0.tick ?? 0) < ($1.bar ?? 0, $1.beat, $1.tick ?? 0) }
-        var seen: Set<Int> = []
-        let fingers = pattern.compactMap { p -> StepInfo.Finger? in
-            guard let f = p.finger, seen.insert(f).inserted else { return nil }
-            return .init(finger: f, tone: p.tone ?? "", beats: pattern.filter { $0.finger == f }.map(\.beat))
+        // A pattern with a voicing per chord is shown on the first chord it names (the I); its
+        // tones are that chord's ("third of E7"), since the same finger has another tone on the IV.
+        let home = (s.pattern ?? []).first { $0.chord != nil }?.chord
+        let shown = pattern.filter { $0.chord == nil || $0.chord == home }
+        // Chords: two notes of the bar at one moment. A run is one note at a time.
+        let chordal = Set(shown.map { [$0.bar ?? 0, $0.beat, $0.tick ?? 0] }).count < shown.count
+        var seen: Set<String> = []
+        let fingers = shown.compactMap { p -> StepInfo.Finger? in
+            guard let f = p.finger, seen.insert("\(f) \(p.tone ?? "")").inserted else { return nil }
+            let mine = shown.filter { $0.finger == f && $0.tone == p.tone }
+            var beats: [Int] = [], before: [Int] = []
+            for m in mine {
+                if (m.tick ?? 0) == 0 { if !beats.contains(m.beat) { beats.append(m.beat) } }
+                else if !before.contains(m.beat % 4 + 1) { before.append(m.beat % 4 + 1) }
+            }
+            let tone = p.tone.map { p.chord != nil ? "\($0) of \(p.chord!)" : $0 } ?? ""
+            return .init(finger: f, tone: tone, beats: beats, before: before)
         }
-        let run = pattern.count > 4 ? pattern.compactMap(\.finger) : []
+        let run = pattern.count > 4 && !chordal ? pattern.compactMap(\.finger) : []
         if let j = lesson.jam(ofStep: i) {
             return StepInfo(number: j.after, count: lesson.lessons.count, title: j.title, skill: j.skill, goal: j.goal,
                             about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right", jam: true)
@@ -641,7 +670,7 @@ final class LessonEngine {
                 clean += 1
                 line = coach.clean!
             } else if let n = outside.first {
-                line = coach.again!.filled(["problem": "\(Self.noteName(n)) isn't in the scale."])
+                line = coach.again!.filled(["problem": "\(Self.noteName(n, in: lesson.form(of: step).first)) isn't in the scale."])
             } else if !free.enough {
                 line = coach.again!.filled(["problem": "Play more: \(step.minNotes ?? 8) notes a chorus at least."])
             } else {
@@ -727,9 +756,36 @@ final class LessonEngine {
                            jam: step.kind.isJam ? step.id : nil, stepId: step.id))
     }
 
-    /// "B♭" for a MIDI note (flats: the blues keys spell that way).
-    static func noteName(_ note: Int) -> String {
-        ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"][((note % 12) + 12) % 12]
+    /// "B♭" for a MIDI note (flats: the blues keys spell that way). In a major key on the sharp
+    /// side (a blues in D, A, E or B: `home` is its I chord, "E7") the black keys are sharps:
+    /// F♯ and G♯, never G♭ and A♭.
+    static func noteName(_ note: Int, in home: String? = nil) -> String {
+        let pc = ((note % 12) + 12) % 12
+        if let home, let root = home.first, "DAEB".contains(root), !home.dropFirst().hasPrefix("♭"), !home.dropFirst().hasPrefix("m") {
+            return ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"][pc]
+        }
+        return ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"][pc]
+    }
+
+    /// A chord's note spelled from the chord's own root, the way it is written: the third of E
+    /// is G♯ (never A♭), the seventh of C is B♭, the third of B is D♯. `chord` is its name ("E7",
+    /// "B♭", "F♯m"); anything else falls back to the usual names.
+    static func spell(_ note: Int, in chord: String) -> String {
+        let letters = Array("CDEFGAB"), naturals = [0, 2, 4, 5, 7, 9, 11]
+        let pc = ((note % 12) + 12) % 12
+        let usual = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"][pc]
+        guard let first = chord.first, let li = letters.firstIndex(of: first) else { return usual }
+        let rest = chord.dropFirst()
+        let root = (naturals[li] + (rest.hasPrefix("♯") || rest.hasPrefix("#") ? 1 : rest.hasPrefix("♭") ? -1 : 0) + 12) % 12
+        // Letters above the root for each interval in semitones (6 is the flat fifth).
+        let steps = [0, 1, 1, 2, 2, 3, 4, 4, 5, 5, 6, 6][(pc - root + 12) % 12]
+        let letter = (li + steps) % 7
+        switch (pc - naturals[letter] + 12) % 12 {
+        case 0: return String(letters[letter])
+        case 1: return "\(letters[letter])♯"
+        case 11: return "\(letters[letter])♭"
+        default: return usual
+        }
     }
 
     private func update() {

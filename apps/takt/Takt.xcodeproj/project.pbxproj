@@ -232,6 +232,7 @@
 		30C8853F452FAA1C3A694A44 /* rl-snare-0-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 3A39F45D91FA2495E741F00B /* rl-snare-0-44.caf */; };
 		30CEC54A141B2CF29FAE6DF2 /* org-36.caf in Resources */ = {isa = PBXBuildFile; fileRef = 38068BFF65C16DF9D08A8B48 /* org-36.caf */; };
 		30EF030BF126BFCC77B9CBA4 /* il-tom-47-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 19471CDA58B42F74FB270B24 /* il-tom-47-44.caf */; };
+		31586DC68B510482D760D95B /* song-lake-street-boogie.json in Resources */ = {isa = PBXBuildFile; fileRef = DDCCBA092715141D39847F79 /* song-lake-street-boogie.json */; };
 		315F09FDDF95F09C53DEC310 /* LaunchSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = C16E6A9D592B4301A750857A /* LaunchSound.swift */; };
 		31B098145D2ECCDD283167A5 /* kick-1b.caf in Resources */ = {isa = PBXBuildFile; fileRef = F2DE7F42AFB5948626DA2249 /* kick-1b.caf */; };
 		31B1C617B3AA7C6268E652CD /* gperc-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = DB0DA25CCFAA5832D8A4AFF5 /* gperc-1.caf */; };
@@ -329,6 +330,7 @@
 		4245984A3E9079B7FA7FFA43 /* bass-33.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0B26863B63DA1BADC4F27B21 /* bass-33.caf */; };
 		424CFD4441B71BC386DAA682 /* rl-ohh-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4DBFFB04753146C8A2B7FC08 /* rl-ohh-0.caf */; };
 		426AFA12E634232774141E07 /* rho-29-5.caf in Resources */ = {isa = PBXBuildFile; fileRef = 9C297AB854EF7FED4DE5515E /* rho-29-5.caf */; };
+		42AFF74092FA12A85D1043FE /* song-lake-street-comp.json in Resources */ = {isa = PBXBuildFile; fileRef = 58AD2FFC4CDFA14EECDBF55A /* song-lake-street-comp.json */; };
 		431B74793C876116FAFEC792 /* org-64.caf in Resources */ = {isa = PBXBuildFile; fileRef = D523211F03D0E521128D3051 /* org-64.caf */; };
 		433490A1AB172B088FBC98CA /* il-kick.caf in Resources */ = {isa = PBXBuildFile; fileRef = B81B29461CED5E671EFE8C72 /* il-kick.caf */; };
 		433698AAC5FBC94FF0E34E9E /* syn-stabMin-52-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = C5CFA00D8702090CDEEF22F3 /* syn-stabMin-52-1.caf */; };
@@ -749,6 +751,7 @@
 		9885800455255FC18441A232 /* syn-kickDub-1a.caf in Resources */ = {isa = PBXBuildFile; fileRef = A10099A7840240E068B457A4 /* syn-kickDub-1a.caf */; };
 		9887C8AB853D1A17A425B9DB /* rho-86-3.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830A0D670A22A910C8242F7B /* rho-86-3.caf */; };
 		98A90BB07168F73C2CB64C6D /* PadGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C87F42F08B755A7DD365B4F /* PadGrid.swift */; };
+		99062B6FB3418FC38F3E9107 /* lesson-B3.json in Resources */ = {isa = PBXBuildFile; fileRef = 2D113EFD1A78911FBF04468B /* lesson-B3.json */; };
 		99B17B3230B1091D08FAA5B8 /* rideBell-1b.caf in Resources */ = {isa = PBXBuildFile; fileRef = 90C962F13A5E9FD5B86B4D1E /* rideBell-1b.caf */; };
 		99F25389E4F63A294A62860A /* syn-hatDH-2a.caf in Resources */ = {isa = PBXBuildFile; fileRef = 25528A02CA41B21CADAD386D /* syn-hatDH-2a.caf */; };
 		9A1901D01896EE6B1BAA323F /* syn-kickDH-1a.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4F93CC645CACDF1097D39E4C /* syn-kickDH-1a.caf */; };
@@ -854,6 +857,7 @@
 		AF8A37BAE6D8628C8EFFB41B /* rl-tom-45.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7F1762F31F20216F5DD3A0B0 /* rl-tom-45.caf */; };
 		AFCBCFBCF808703345BA8090 /* egt-75-3-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = B253966448C37EBB8F4C00C8 /* egt-75-3-2.caf */; };
 		AFEA234614554AEFD8D8DD9D /* hs-noise.caf in Resources */ = {isa = PBXBuildFile; fileRef = 35F95BAA2F404CEAC521B93E /* hs-noise.caf */; };
+		B003F651BB0FE30D88108527 /* song-lake-street-triads.json in Resources */ = {isa = PBXBuildFile; fileRef = 305C64F5241FC1F4B0C88171 /* song-lake-street-triads.json */; };
 		B03A4E57F763A569E82464BB /* rl-noise-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = BD722FE48169940F6A1F3AD4 /* rl-noise-44.caf */; };
 		B0A619B666BF4C118911C2E6 /* gl-tom-55.caf in Resources */ = {isa = PBXBuildFile; fileRef = 567B3826AD04DE9D6CF9EE96 /* gl-tom-55.caf */; };
 		B0B5832F56CACB4A7AA93234 /* syn-clapDH-0b.caf in Resources */ = {isa = PBXBuildFile; fileRef = 42566E266BC54B8AEC8340D8 /* syn-clapDH-0b.caf */; };
@@ -1231,6 +1235,7 @@
 		FD0F8E8B2230CB38C1F96417 /* gl-chh-0-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 02CB979208324AED07D5801A /* gl-chh-0-44.caf */; };
 		FD1E26D4279899DD51CC29CB /* egt-86-4-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = E0FF5807D042803FFCB03EBF /* egt-86-4-2.caf */; };
 		FE046245CCB4E9AA0A103D2B /* rl-shk-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 83082ED5841847095E14A3E0 /* rl-shk-0.caf */; };
+		FE7881C7ACCC12F1310B07A9 /* song-lake-street.json in Resources */ = {isa = PBXBuildFile; fileRef = DDD535C8D43610575C9FB2F2 /* song-lake-street.json */; };
 		FF098609992B64F48C556EAA /* DebugHooks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012712C796C3F22B9A027D23 /* DebugHooks.swift */; };
 		FF5C87502FE79492DDDF3107 /* pno-77-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = B95EC50A329C813980EF7937 /* pno-77-2.caf */; };
 		FF77433E4255FDDD1DD94827 /* hs-bass-13-38-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4C07D000A243FF9E971A88A0 /* hs-bass-13-38-44.caf */; };
@@ -1460,6 +1465,7 @@
 		2CC2B855E23E19DBE42A94E4 /* gtr-45-2-2.caf */ = {isa = PBXFileReference; path = "gtr-45-2-2.caf"; sourceTree = "<group>"; };
 		2D022F2CF2A63D46D2B6360E /* egmute-2.caf */ = {isa = PBXFileReference; path = "egmute-2.caf"; sourceTree = "<group>"; };
 		2D0349D7ED7827C365C0528C /* hs-kick.caf */ = {isa = PBXFileReference; path = "hs-kick.caf"; sourceTree = "<group>"; };
+		2D113EFD1A78911FBF04468B /* lesson-B3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "lesson-B3.json"; sourceTree = "<group>"; };
 		2D2CA187597DBD959BC22896 /* org-84.caf */ = {isa = PBXFileReference; path = "org-84.caf"; sourceTree = "<group>"; };
 		2D6052FB0E9E7B3A7111DCB8 /* syn-rhodes-75-1.caf */ = {isa = PBXFileReference; path = "syn-rhodes-75-1.caf"; sourceTree = "<group>"; };
 		2D9F3A2AC28370A64DEBC7DE /* launch-acid-b4.caf */ = {isa = PBXFileReference; path = "launch-acid-b4.caf"; sourceTree = "<group>"; };
@@ -1473,6 +1479,7 @@
 		2FC86C2A9E24F7E687AF3D24 /* sax-81-s.caf */ = {isa = PBXFileReference; path = "sax-81-s.caf"; sourceTree = "<group>"; };
 		301C31E759DB7E68E46FC50B /* syn-bleep-78-0.caf */ = {isa = PBXFileReference; path = "syn-bleep-78-0.caf"; sourceTree = "<group>"; };
 		304532CB257EEB0B9C5531CA /* syn-rhodes-57-0.caf */ = {isa = PBXFileReference; path = "syn-rhodes-57-0.caf"; sourceTree = "<group>"; };
+		305C64F5241FC1F4B0C88171 /* song-lake-street-triads.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-lake-street-triads.json"; sourceTree = "<group>"; };
 		30B01F5D4CC045404821126D /* pno-55-1.caf */ = {isa = PBXFileReference; path = "pno-55-1.caf"; sourceTree = "<group>"; };
 		30D881D8D2DA6850092EADDA /* gtr-42-4-1.caf */ = {isa = PBXFileReference; path = "gtr-42-4-1.caf"; sourceTree = "<group>"; };
 		30E7FB862CBF900FC99D627F /* syn-bleep-63-0.caf */ = {isa = PBXFileReference; path = "syn-bleep-63-0.caf"; sourceTree = "<group>"; };
@@ -1658,6 +1665,7 @@
 		586FAD0BEBDF739818994F6C /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
 		588BC874D7BD9E07C8AFF958 /* egt-42-4-1.caf */ = {isa = PBXFileReference; path = "egt-42-4-1.caf"; sourceTree = "<group>"; };
 		589512E7CF6461E8F5610EBC /* syn-bleep-57-1.caf */ = {isa = PBXFileReference; path = "syn-bleep-57-1.caf"; sourceTree = "<group>"; };
+		58AD2FFC4CDFA14EECDBF55A /* song-lake-street-comp.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-lake-street-comp.json"; sourceTree = "<group>"; };
 		58EDE792C38D04BEBC1AA7CF /* rho-76-5.caf */ = {isa = PBXFileReference; path = "rho-76-5.caf"; sourceTree = "<group>"; };
 		58F90DDE2455C43A663D31D7 /* il-noise-44.caf */ = {isa = PBXFileReference; path = "il-noise-44.caf"; sourceTree = "<group>"; };
 		59155600836DBCC72DCA030F /* pno-35-2.caf */ = {isa = PBXFileReference; path = "pno-35-2.caf"; sourceTree = "<group>"; };
@@ -2282,6 +2290,8 @@
 		DD091B381A6345546DBD5D9B /* rl-shk-2.caf */ = {isa = PBXFileReference; path = "rl-shk-2.caf"; sourceTree = "<group>"; };
 		DD273770D768CFF957D48982 /* il-ohh-1-44.caf */ = {isa = PBXFileReference; path = "il-ohh-1-44.caf"; sourceTree = "<group>"; };
 		DDB3654F5D791B885FCEED1B /* AccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountStore.swift; sourceTree = "<group>"; };
+		DDCCBA092715141D39847F79 /* song-lake-street-boogie.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-lake-street-boogie.json"; sourceTree = "<group>"; };
+		DDD535C8D43610575C9FB2F2 /* song-lake-street.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "song-lake-street.json"; sourceTree = "<group>"; };
 		DDE64486201A29596A700B18 /* rl-ohh-0-44.caf */ = {isa = PBXFileReference; path = "rl-ohh-0-44.caf"; sourceTree = "<group>"; };
 		DDECB9C608B20BD717CFC010 /* syn-rhodes-69-0.caf */ = {isa = PBXFileReference; path = "syn-rhodes-69-0.caf"; sourceTree = "<group>"; };
 		DDF78106413A37CB24984E87 /* syn-rhodes-78-1.caf */ = {isa = PBXFileReference; path = "syn-rhodes-78-1.caf"; sourceTree = "<group>"; };
@@ -2717,6 +2727,7 @@
 				C25F3D56D94936B2DB7D9989 /* lesson-A1.json */,
 				2052B33E6DB61A9A38706598 /* lesson-B1.json */,
 				AA6F54C09D95B2CC8EFB2FB0 /* lesson-B2.json */,
+				2D113EFD1A78911FBF04468B /* lesson-B3.json */,
 				21CC267631B161A93A3F4CE6 /* lesson-H.json */,
 				FB59A4164192AD314B614695 /* lesson-M.json */,
 				ECECF1E4E590A9E81E139D89 /* lesson-S1.json */,
@@ -2739,6 +2750,10 @@
 				BADE0D7EFE5BABCE5210E53E /* song-hypnotist-2.json */,
 				C1D12DD782A48B03D2950F0D /* song-hypnotist.json */,
 				C5C86170D77BDD3337C12438 /* song-irrlicht.json */,
+				DDCCBA092715141D39847F79 /* song-lake-street-boogie.json */,
+				58AD2FFC4CDFA14EECDBF55A /* song-lake-street-comp.json */,
+				305C64F5241FC1F4B0C88171 /* song-lake-street-triads.json */,
+				DDD535C8D43610575C9FB2F2 /* song-lake-street.json */,
 				5FB1C79C55E8BFD0E83697D6 /* song-maxwell-street-five.json */,
 				597EBA6ECE301E5C95CEBF1A /* song-maxwell-street.json */,
 				2120F8290B3A557F4E6C3EC4 /* song-mclemore.json */,
@@ -4579,6 +4594,7 @@
 				7B34046ADB043B025F94F98D /* lesson-A1.json in Resources */,
 				F7B57A556D1642AFB7CB5FD8 /* lesson-B1.json in Resources */,
 				6F5DE35991DED6461AFB586F /* lesson-B2.json in Resources */,
+				99062B6FB3418FC38F3E9107 /* lesson-B3.json in Resources */,
 				1CCF034E6CB62BC0F91E35AD /* lesson-H.json in Resources */,
 				A92A8D6E0161BE1371B4D94C /* lesson-M.json in Resources */,
 				309573F5E58807A3E167DC31 /* lesson-S1.json in Resources */,
@@ -4907,6 +4923,10 @@
 				87FF85AFC0DC3AAC8933D48D /* song-hypnotist-2.json in Resources */,
 				74BA911C913AB1B9444320F4 /* song-hypnotist.json in Resources */,
 				37F7AEAF6ED0ECD6D3DB98CC /* song-irrlicht.json in Resources */,
+				31586DC68B510482D760D95B /* song-lake-street-boogie.json in Resources */,
+				42AFF74092FA12A85D1043FE /* song-lake-street-comp.json in Resources */,
+				B003F651BB0FE30D88108527 /* song-lake-street-triads.json in Resources */,
+				FE7881C7ACCC12F1310B07A9 /* song-lake-street.json in Resources */,
 				CD610613602840F122AC81C2 /* song-maxwell-street-five.json in Resources */,
 				EFF3EBD83E11EC5BB488123C /* song-maxwell-street.json in Resources */,
 				57FC82F81877364CA8C6EB0D /* song-mclemore.json in Resources */,
@@ -5230,7 +5250,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 143;
+				CURRENT_PROJECT_VERSION = 144;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -5297,7 +5317,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 143;
+				CURRENT_PROJECT_VERSION = 144;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 274T5WCVD2;
 				ENABLE_NS_ASSERTIONS = NO;

@@ -762,6 +762,42 @@ struct SongArt: View {
                     dash.addLine(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.1)))
                     ctx.stroke(dash, with: .color(i == 2 ? hot : dim), lineWidth: [1.5, 2.5, 4][i])
                 }
+            case "el":
+                // Lake Street: the L on its trestle. The deck is a line at 0.5 h from 0.1 w to
+                // 0.9 w with a lighter one 0.05 h under it (the girder). Three legs stand at
+                // 0.22 w, 0.5 w and 0.78 w from the girder down to 0.86 h, each braced by a
+                // diagonal to the next leg's foot (two braces). Two cars ride the deck: 0.24 w
+                // wide and 0.17 h tall with a 0.03 w gap, from 0.2 w and 0.47 w, the front one
+                // lit, each with two windows 0.05 w wide.
+                var deck = Path()
+                deck.move(to: CGPoint(x: w * 0.1, y: h * 0.5))
+                deck.addLine(to: CGPoint(x: w * 0.9, y: h * 0.5))
+                ctx.stroke(deck, with: .color(ink), lineWidth: 2)
+                var girder = Path()
+                girder.move(to: CGPoint(x: w * 0.1, y: h * 0.55))
+                girder.addLine(to: CGPoint(x: w * 0.9, y: h * 0.55))
+                ctx.stroke(girder, with: .color(dim), lineWidth: 1)
+                let legs: [CGFloat] = [0.22, 0.5, 0.78]
+                for x in legs {
+                    var leg = Path()
+                    leg.move(to: CGPoint(x: w * x, y: h * 0.55))
+                    leg.addLine(to: CGPoint(x: w * x, y: h * 0.86))
+                    ctx.stroke(leg, with: .color(ink), lineWidth: 1.5)
+                }
+                for i in 0..<2 {
+                    var brace = Path()
+                    brace.move(to: CGPoint(x: w * legs[i], y: h * 0.55))
+                    brace.addLine(to: CGPoint(x: w * legs[i + 1], y: h * 0.86))
+                    ctx.stroke(brace, with: .color(dim), lineWidth: 1)
+                }
+                for (i, x) in [0.2, 0.47].enumerated() {
+                    let car = CGRect(x: w * x, y: h * 0.5 - h * 0.17 - 1, width: w * 0.24, height: h * 0.17)
+                    ctx.stroke(Path(roundedRect: car, cornerRadius: 2), with: .color(i == 1 ? hot : ink), lineWidth: 1.5)
+                    for wx in [0.04, 0.15] {
+                        let win = CGRect(x: car.minX + w * wx, y: car.minY + car.height * 0.25, width: w * 0.05, height: car.height * 0.35)
+                        ctx.fill(Path(win), with: .color(i == 1 ? hot : dim))
+                    }
+                }
             case "penumbra":
                 // Halbschatten, the half shadow: two discs of radius 0.26 of the short side, their
                 // centres 0.16 w apart on the middle line (0.42 w and 0.58 w), so the pair spans

@@ -146,14 +146,14 @@ struct StepPanel: View {
                         .frame(width: compact ? 96 : 140, height: compact ? 80 : 116)
                 }
                 VStack(alignment: .leading, spacing: compact ? 6 : 10) {
-                    ForEach(s.fingers, id: \.finger) { f in
+                    ForEach(Array(s.fingers.enumerated()), id: \.offset) { _, f in
                         HStack(spacing: 10) {
                             FingerBadge(finger: f.finger, onFill: false)
                             VStack(alignment: .leading, spacing: 1) {
                                 Text(HandDiagram.name(f.finger))
                                     .bodyText(compact ? 13 : 15, weight: .semibold)
                                     .foregroundStyle(Palette.text)
-                                Text("\(f.tone) · on the \(f.beats.map(String.init).joined(separator: " and the "))")
+                                Text([f.tone, f.when].filter { !$0.isEmpty }.joined(separator: " · "))
                                     .dataLabel(10)
                                     .foregroundStyle(Palette.muted)
                             }

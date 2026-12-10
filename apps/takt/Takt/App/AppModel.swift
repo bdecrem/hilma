@@ -1206,8 +1206,14 @@ struct LessonEntry: Identifiable {
                                            meta: "Both hands · chords, the song, the scale, the melody, your solo · 6 lessons and 3 songs",
                                            after: nil, playable: true)
 
+    /// The E suite (2026-12-09), on Lake Street: the same arc with two more chord lessons, the
+    /// shuffle's left hand and the sevenths in two notes with the push.
+    static let lakeStreet = LessonEntry(kind: .lesson, code: "B3", title: "E Blues: Lake Street",
+                                        meta: "Both hands · chords, the boogie, sevenths, the melody, your solo · 7 lessons and 4 songs",
+                                        after: nil, playable: true)
+
     /// Level 1 on the map, in order: the modules and what comes after them.
-    static let path = [slowBurn, rooseveltRoad, scales, ear, shapes, minor, catalog[0]]
+    static let path = [slowBurn, rooseveltRoad, lakeStreet, scales, ear, shapes, minor, catalog[0]]
 
     var module: Bool { kind == .lesson || kind == .earModule || kind == .readingModule }
 }

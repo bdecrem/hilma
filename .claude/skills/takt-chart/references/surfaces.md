@@ -137,4 +137,4 @@ every song, checked in `solo-check.ts` and `-LessonCheck`), `leveling.ts`'s budg
 `Fingering.Budget`. Change one, change the other, run both checks. A number moves in
 LEVELING.md first.
 
-- A module's songs (2026-12-09): `songs: [{name, part, difficulty, grade, title, skill, goal, after, invite}]` in a `lesson-*.json` puts Stage songs between the lessons (`after` = the lesson each follows; they never block the next lesson). `song` (one, at the end) still works. Example: `lesson-B2.json`.
+- A module's songs (2026-12-09): `songs: [{name, part, difficulty, grade, title, skill, goal, after, invite}]` in a `lesson-*.json` puts Stage songs between the lessons (`after` = the lesson each follows; they never block the next lesson). `song` (one, at the end) still works. Example: `lesson-B2.json`. The fullest example is `lesson-B3.json` (E, Lake Street): a pattern with a voicing per chord (`chord`, a tone below the root as negative `semitones`) for the two-note sevenths, a swung hit (`beat` 2, `tick` 8), and one song variant per chord lesson written by the track's generator (`lake_street.py --triads / --boogie / --comp`).

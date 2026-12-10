@@ -110,6 +110,19 @@ here.
   of blues we like", in A minor, for the second chord-progression lesson. Read as: McLemore's
   build (the one he called great) in a minor key, West Side Chicago. Not heard by him yet.
 
+- Lake Street (2026-12-09, 0.1 (144)): "make a learning module like we did for a and g, but this
+  one is for e. And I want it to be by far our most musical one: 1- the song needs to have
+  awesome composition in one of the blues genres we liked 2- the instrumentation needs to be
+  carefully chosen and tuned etc 3- and it must have swing and grit ... I want to be able to
+  send this to a music teacher friend who loves blues and they should feel like we respect the
+  music and the music learning process". Read as (mine): the band of the two tracks he praised
+  (McLemore, Halsted: guitar through the amp, piano, bass, drums) on a shuffle, a Chicago shuffle
+  in E at 96; swing written as pushes (a note on the late eighth held across the beat) so it
+  survives at Medium; things a teacher would recognize (a verse sung AAB, four bars of stop
+  time, the half-step ending). Levels set from stems, not guessed: drums −29.6, bass −28.6,
+  keys −28.7, horns −27.1 on the first render, so keys −1.3, horns −1.4, bass −0.4; the mix
+  −23.0 mean, peak −1.3. Not heard by him yet, and I cannot hear it either.
+
 ## How to add a line
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it

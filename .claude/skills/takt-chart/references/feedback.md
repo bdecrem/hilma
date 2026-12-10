@@ -269,6 +269,19 @@ LEVELING.md, and this file keeps the pointer.
   key is red and breaks the streak, a repeated one is named, the wrong octave stops the step with
   a picture of where to go (`apps/takt/CLAUDE.md`, 0.1 (142)). My reading: before calling a chart
   too hard or the scoring wrong, read the run's key presses (the system log) and say which keys.
+- 2026-12-09, 0.1 (144), the E module (lesson-B3, Lake Street): "we want the same lessons approach
+  and overall difficulty but we want to add in more musical chords with swing and rhythmic
+  patterns that just have great taste at each difficulty and of course especially at the end of
+  chords and for the melody tracks". Both axes held where B1 and B2 are, the music added on top:
+  the triads on every beat are 1.58 a second at 96 (1.48 at 90); the boogie is the same 1.58 in
+  two notes; the sevenths are two notes (third and seventh) at 0.93. What "taste at each
+  difficulty" became (my reading): a level's rhythm is a real pattern, never a thinned one. The
+  comp is the 1 → the 1 and the answer bars' 3 → the Charleston (the 1 and the push) with the 3
+  and 4 in the answer bars → the pushes; the boogie is the 1 and the 3 → every beat → the lump.
+  The melody's Easy+ is the root and the pushed B (0.80, 0 hand moves, one position). Swing below
+  Hard has to be a push: a pickup four ticks before a beat is under every tier's gap but the
+  record's (0.208 s at 96 against 0.25). A riff's first note under a beat long (10 ticks) is not
+  on Beginner at all (`minBeats` 1): 0.23 until it was 12. Not played by him yet.
 
 ## How to add a line
 

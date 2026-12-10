@@ -124,7 +124,6 @@ private struct ChordsFigure: View {
     let state: LessonState
     let compact: Bool
 
-    private static let names = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
     private static func white(_ n: Int) -> Bool { [0, 2, 4, 5, 7, 9, 11].contains(((n % 12) + 12) % 12) }
 
     var body: some View {
@@ -155,7 +154,7 @@ private struct ChordsFigure: View {
                     .foregroundStyle(Palette.text)
                 Spacer(minLength: 0)
             }
-            Text(keys.map { Self.names[(($0 % 12) + 12) % 12] }.joined(separator: "  "))
+            Text(keys.map { LessonEngine.spell($0, in: chord.name) }.joined(separator: "  "))
                 .dataLabel(compact ? 10 : 12, weight: .semibold)
                 .foregroundStyle(Palette.muted)
             KeyboardStrip(low: low, high: high, now: now ? Set(keys) : [], next: now ? [] : Set(keys), fingers: chord.keys, keyCaps: false)
@@ -167,6 +166,6 @@ private struct ChordsFigure: View {
         .background(shape.fill(Palette.ground))
         .overlay(shape.strokeBorder(now ? color : Palette.line, lineWidth: now ? 2 : 1))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(chord.numeral), \(chord.name): " + keys.map { Self.names[(($0 % 12) + 12) % 12] }.joined(separator: " "))
+        .accessibilityLabel("\(chord.numeral), \(chord.name): " + keys.map { LessonEngine.spell($0, in: chord.name) }.joined(separator: " "))
     }
 }

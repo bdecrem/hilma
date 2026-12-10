@@ -505,6 +505,68 @@ enum LessonCheck {
                   && roadChart.count == 47 * 12 + 3
                   && Set(roadChart.map(\.n)) == Set(roadBeat.map(\.display)),
                   "\(roadBeat.count) notes a chorus, \(roadChart.count) in the chart, keys \(Set(roadChart.map(\.n)).sorted()) \(roadBeat.prefix(3).map(\.display))")
+            // The E suite (2026-12-09), on Lake Street: the same arc with a boogie lesson and the
+            // sevenths in two notes, four songs between the lessons.
+            let lake = Lesson.bundled("lesson-B3")
+            func lakeStep(_ id: String) -> [ExpectedNote] { lake.expected(lake.steps.first { $0.id == id }!, ticksPerBeat: tpb) }
+            let lakeBeat = lakeStep("beat"), lakeBoogie = lakeStep("boogie"), lakePush = lakeStep("push")
+            let lakeSong = Song.bundled("song-lake-street-triads")
+            let lakeChart = lakeSong.chart(.chords, tier: Charting.bundled.chords.medium)
+            check("lake street: the module opens on two cards with a picture, in E (I IV V = E A B), seven lessons, four songs between them and a solo",
+                  lake.steps.prefix(2).map(\.figure) == ["form", "chords"] && LessonEngine(lesson: lake, ticksPerBeat: tpb, gated: true).output.card != nil
+                  && lake.formBars.map(\.numeral) == ["I", "I", "I", "I", "IV", "IV", "I", "I", "V", "IV", "I", "V"]
+                  && lake.form == Array(lakeSong.band.form.prefix(12)) && lake.lessons.count == 7 && lake.band == "band-blues-C" && (lake.jams ?? []).count == 1
+                  && lake.songGoals.map(\.goal.name) == ["song-lake-street-triads", "song-lake-street-boogie", "song-lake-street-comp", "song-lake-street"]
+                  && lake.songGoals.map(\.after) == [3, 4, 5, 7] && !Song.catalog.contains("song-lake-street-triads")
+                  && !Song.catalog.contains("song-lake-street-boogie") && !Song.catalog.contains("song-lake-street-comp")
+                  && Song.catalog.contains("song-lake-street") && lake.steps.allSatisfy { $0.backing != nil || $0.transpose == 4 },
+                  "\(lake.steps.prefix(2).map(\.figure)) \(lake.form) \(lake.songGoals.map(\.after))")
+            check("lake street: the step plays E G♯ B, A C♯ E, B D♯ F♯ with 5 3 1 on every beat, and the song's Medium chart is those keys on every beat of 59 bars",
+                  lakeBeat.count == 144 && lakeBeat.prefix(3).map(\.display) == [52, 56, 59] && lakeBeat.prefix(3).map(\.finger) == [5, 3, 1]
+                  && lakeBeat[48...50].map(\.display) == [57, 61, 64] && lakeBeat[96...98].map(\.display) == [59, 63, 66]
+                  && lakeChart.count == 59 * 12 + 3
+                  && Set(lakeChart.map(\.n)) == Set(lakeBeat.map(\.display)),
+                  "\(lakeBeat.count) notes a chorus, \(lakeChart.count) in the chart, keys \(Set(lakeChart.map(\.n)).sorted())")
+            let boogieChart = Song.bundled("song-lake-street-boogie").chart(.chords, tier: Charting.bundled.chords.medium)
+            check("lake street: the boogie is the root with the fifth, the sixth, the seventh and the sixth, a beat each (E with B, C♯, D, C♯), and the song's Medium chart is those keys",
+                  lakeBoogie.count == 96 && lakeBoogie.prefix(8).map(\.display) == [52, 59, 52, 61, 52, 62, 52, 61]
+                  && lakeBoogie.prefix(8).map(\.finger) == [5, 2, 5, 1, 5, 1, 5, 1] && lakeBoogie[32...39].map(\.display) == [57, 64, 57, 66, 57, 67, 57, 66]
+                  && boogieChart.count == 59 * 8 + 2 && Set(boogieChart.map(\.n)) == Set(lakeBoogie.map(\.display)),
+                  "\(lakeBoogie.prefix(8).map(\.display)) \(boogieChart.count) keys \(Set(boogieChart.map(\.n)).sorted())")
+            let compChart = Song.bundled("song-lake-street-comp").chart(.chords, tier: Charting.bundled.chords.medium)
+            check("lake street: the sevenths are two notes, the third and the seventh (E7 G♯ D, A7 G C♯, B7 A D♯), on the 1 and the late eighth of 2; the song's Medium chart is those six keys (the ending's chord a half step above is B7's two notes again)",
+                  lakePush.count == 48 && lakePush.prefix(4).map(\.display) == [56, 62, 56, 62] && lakePush.prefix(4).map(\.tick) == [0, 0, 20, 20]
+                  && lakePush.prefix(2).map(\.finger) == [2, 1] && lakePush[16...17].map(\.display) == [55, 61] && lakePush[32...33].map(\.display) == [57, 63]
+                  && lakePush.allSatisfy(\.chord) && !lake.steps.first { $0.id == "push" }!.straight
+                  && Set(compChart.map(\.n)) == Set(lakePush.map(\.display)),
+                  "\(lakePush.prefix(4).map(\.display)) \(lakePush.prefix(4).map(\.tick)) keys \(Set(compChart.map(\.n)).sorted())")
+            let lakeSwing = lakeStep("penta-swing"), lakeBlue = lakeStep("blue")
+            check("lake street: the five notes sit under one hand (E4 G4 A4 B4 D5 with 1 2 3 4 5), swung on the beat and its late eighth; the blue note goes up through B♭ and comes down without it",
+                  lakeStep("penta").prefix(5).map(\.display) == [64, 67, 69, 71, 74] && lakeStep("penta").prefix(5).map(\.finger) == [1, 2, 3, 4, 5]
+                  && lakeSwing.prefix(9).map(\.tick) == [0, 8, 12, 20, 24, 32, 36, 44, 48] && lakeSwing.prefix(9).map(\.display) == [64, 67, 69, 71, 74, 71, 69, 67, 64]
+                  && !lake.steps.first { $0.id == "penta-swing" }!.straight
+                  && lakeBlue.prefix(10).map(\.display) == [64, 67, 69, 70, 71, 74, 71, 69, 67, 64] && lakeBlue.prefix(10).map(\.finger) == [1, 2, 3, 4, 4, 5, 4, 3, 2, 1]
+                  && lake.scale(of: lake.steps.last!) == [4, 7, 9, 10, 11, 2],
+                  "\(lakeSwing.prefix(9).map(\.tick)) \(lakeBlue.prefix(10).map(\.display))")
+            func lakeIntro(_ id: String) -> LessonEngine.StepInfo {
+                LessonEngine(lesson: lake, ticksPerBeat: tpb, gated: true).info(step: lake.steps.firstIndex { $0.id == id }!)
+            }
+            check("lake street: a chord's notes are spelled from its root (E7 is G♯ and D, B7 A and D♯, B has F♯; C7 keeps B♭), and a wrong key in E is a sharp",
+                  [56, 62].map { LessonEngine.spell($0, in: "E7") } == ["G♯", "D"] && [57, 63].map { LessonEngine.spell($0, in: "B7") } == ["A", "D♯"]
+                  && [59, 63, 66].map { LessonEngine.spell($0, in: "B") } == ["B", "D♯", "F♯"] && [55, 61].map { LessonEngine.spell($0, in: "A7") } == ["G", "C♯"]
+                  && [52, 58].map { LessonEngine.spell($0, in: "C7") } == ["E", "B♭"] && [57, 60, 64].map { LessonEngine.spell($0, in: "Am") } == ["A", "C", "E"]
+                  && [53, 56].map { LessonEngine.spell($0, in: "Fm") } == ["F", "A♭"]
+                  && LessonEngine.noteName(66, in: "E7") == "F♯" && LessonEngine.noteName(66, in: "Am") == "G♭" && LessonEngine.noteName(66) == "G♭",
+                  "\([56, 62].map { LessonEngine.spell($0, in: "E7") }) \([57, 63].map { LessonEngine.spell($0, in: "B7") })")
+            check("lake street: chords show the hand's legend, not a run of badges: the boogie's thumb has the sixth and the seventh, the push is on the 1 and just before the 3",
+                  lakeIntro("beat").fingering.isEmpty && lakeIntro("beat").fingers.map(\.when) == ["on every beat", "on every beat", "on every beat"]
+                  && lakeIntro("boogie").fingers == [.init(finger: 5, tone: "root", beats: [1, 2, 3, 4]), .init(finger: 2, tone: "fifth", beats: [1]),
+                                                     .init(finger: 1, tone: "sixth", beats: [2, 4]), .init(finger: 1, tone: "seventh", beats: [3])]
+                  && lakeIntro("push").fingering.isEmpty
+                  && lakeIntro("push").fingers == [.init(finger: 2, tone: "third of E7", beats: [1], before: [3]), .init(finger: 1, tone: "seventh of E7", beats: [1], before: [3])]
+                  && lakeIntro("push").fingers[0].when == "on the 1 and just before the 3"
+                  && lakeIntro("penta").fingering == [1, 2, 3, 4, 5, 4, 3, 2, 1] && lakeIntro("penta-swing").fingering.count == 9,
+                  "\(lakeIntro("boogie").fingers.map { "\($0.finger) \($0.tone) \($0.when)" }) \(lakeIntro("push").fingers.map { "\($0.finger) \($0.tone) \($0.when)" })")
             let m7 = shapes.expected(shapes.steps[0], ticksPerBeat: tpb)
             check("shapes: the minor seventh is A C E G on the 1 with 5 3 2 1, a chord, 48 notes a chorus",
                   m7.count == 48 && m7.prefix(4).map(\.display) == [57, 60, 64, 67] && m7.prefix(4).map(\.finger) == [5, 3, 2, 1]
@@ -2525,7 +2587,7 @@ enum LessonCheck {
             // the hand may jump to a new position in order (F♯4 to E5 with 1 then 2), as it does.
             let names = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"]
             func name(_ n: Int) -> String { "\(names[n % 12])\(n / 12 - 1)" }
-            for songName in ["song-blue-lantern-white", "song-maxwell-street-five", "song-slow-burn", "song-pearl-street", "song-boogie-shoes", "song-dockery", "song-friars-point", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-maxwell-street", "song-blue-lantern"] {
+            for songName in ["song-blue-lantern-white", "song-maxwell-street-five", "song-slow-burn", "song-pearl-street", "song-boogie-shoes", "song-dockery", "song-friars-point", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-lake-street", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-maxwell-street", "song-blue-lantern"] {
                 let song = Song.bundled(songName)
                 let e = GameEngine(song: song, part: .melody, difficulty: .hard)
                 var faults: [String] = []
