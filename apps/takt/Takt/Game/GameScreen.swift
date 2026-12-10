@@ -544,7 +544,9 @@ struct Highway: View {
                         .padding(.trailing, 2)
                         .accessibilityLabel(state.nowFingers.isEmpty ? "Hand" : "Fingers \(state.nowFingers.sorted().map(String.init).joined(separator: ", "))")
                 }
-                if let played = state.played {
+                // Only when it says something (2026-12-09): a key in the wrong octave, and by how
+                // many. A key in place already shows on the keyboard, red when it is wrong.
+                if let played = state.played, played.shift != nil {
                     HStack {
                         Spacer()
                         PlayedKeyBox(played: played, compact: compact)

@@ -2483,6 +2483,8 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
     only). `OctavePanel` (StepPanel.swift) takes the pads' place: "One octave lower", a keyboard
     wide enough for both places (red where the hand was, outlined where the notes are, the step's
     first key lit) and an arrow. Playing or touching the lit key starts the step from the top.
+  - The "You played" box under the hand shows only for a key in the wrong octave ("+1 oct"); a key
+    in place is on the keyboard already.
   - Looked at with `-TestKeys "83,84,86,88" -TestKeysAt 9 -TestBegin 1` (new hook: keys half a
     second apart) on `-Route lesson -Module B2 -Step 8`, and `-TestKeys 59,59,59,59` over
     `-Route game ... -Autoplay perfect`. LessonCheck 936 passed, 0 failed. How to read a run's real
