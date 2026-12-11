@@ -1155,6 +1155,28 @@ enum LessonCheck {
         let ve = LessonEngine(lesson: withVersion, ticksPerBeat: tpb, gated: false)
         ve.start(step: vi)
         check("improv: your version is judged run by run (two bars), not by the chorus", ve.loopTicks == 96 && ve.expected.count == 5)
+        // Bart's loop on Roosevelt Road (2026-12-10): D5 C5 D5 E5 | A4 C5 D5 E5. Keys above C5
+        // are right while playing, and Flex leaves the band alone over two clean runs.
+        let high = Improv.Review.Idea(title: "High loop", why: "", bars: 2, notes: [
+            .init(t: 0, n: 74, len: 12, f: 4), .init(t: 24, n: 72, len: 6, f: 3), .init(t: 30, n: 74, len: 6, f: 4), .init(t: 36, n: 76, len: 12, f: 5),
+            .init(t: 48, n: 69, len: 12, f: 1), .init(t: 72, n: 72, len: 6, f: 3), .init(t: 78, n: 74, len: 6, f: 4), .init(t: 84, n: 76, len: 12, f: 5)])
+        let (withHigh, hi) = upJam.withVersion(Improv.versionStep(high, of: improvStep, take: "high"), after: improvStep)
+        let he = LessonEngine(lesson: withHigh, ticksPerBeat: tpb, gated: false)
+        he.start(step: hi)
+        he.flex = true
+        var highFlex: [Int] = [], highWrong = 0
+        he.onAction = { if case .flex(let t) = $0 { highFlex.append(t) } }
+        let hTempo = Double(withHigh.steps[hi].tempo ?? 84), hMs = 60000 / (hTempo * Double(tpb))
+        he.heard(tick: 0, tempo: hTempo, rolling: true, epoch: 1)
+        for run in 0..<2 {
+            for n in high.notes {
+                let t = Double(run * 96 + n.t)
+                he.heard(tick: t, tempo: hTempo, rolling: true, epoch: 1)
+                if he.played(note: n.n, tick: t, msPerTick: hMs, epoch: 1) { highWrong += 1 }
+            }
+        }
+        check("improv: a version with keys above C5 marks them right while you play, and Flex does not slow the band for them",
+              highWrong == 0 && highFlex.isEmpty && he.output.lastNote?.kind == .hit, "\(highWrong) wrong, flex \(highFlex)")
         let xpStore = ProgressStore(url: nil)
         let first = xpStore.award("improv·r1", kind: "improv", points: Improv.XP.improv)
         let again = xpStore.award("improv·r1", kind: "improv", points: Improv.XP.improv)

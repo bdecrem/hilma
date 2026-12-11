@@ -567,6 +567,14 @@ final class LessonEngine {
     /// Half a beat: how far from an expected note a press still belongs to it.
     private var reach: Double { Double(ticksPerBeat) / 2 }
 
+    /// The keys a press can be right on while playing: the verdict's own range (`Scorer.judge`),
+    /// which always covers the step's notes. (Bart, 2026-12-10, the teacher's version on
+    /// Roosevelt Road, a loop with D5 and E5: "it never registers my notes as correct". The
+    /// rules' range ends at C5, so those keys lit wrong, and Flex took the band down for them.)
+    private var liveRange: ClosedRange<Int> {
+        min(rules.low, expected.map(\.display).min() ?? rules.low)...max(rules.high, expected.map(\.display).max() ?? rules.high)
+    }
+
     private func mark(_ kind: NoteMark.Kind, _ offsetMs: Double?, msPerTick: Double, window: Double? = nil) {
         markSeq += 1
         let tempo = 60000 / (msPerTick * Double(ticksPerBeat))
@@ -584,7 +592,7 @@ final class LessonEngine {
         for (i, e) in expected.enumerated() {
             let d = tick - (base + Double(e.tick))
             guard abs(d) <= reach else { continue }
-            if (rules.low...rules.high).contains(note) && note % 12 == e.pitchClass && !liveMatched.contains(c * expected.count + i) {
+            if liveRange.contains(note) && note % 12 == e.pitchClass && !liveMatched.contains(c * expected.count + i) {
                 if right == nil || abs(d) < abs(right!.d) { right = (i, d) }
             } else if near == nil || abs(d) < abs(near!.d) {
                 near = (i, d)

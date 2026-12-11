@@ -315,6 +315,15 @@ LEVELING.md, and this file keeps the pointer.
   the app to say which one he is in and when to move. His reaction to the feel is the next
   line here.
 
+- **2026-12-10, 0.1 (147), the scoring, not the chart.** On Roosevelt Road's improv, after
+  Try my version: "it returned a cool loop, but when i play it back it never registers my notes
+  as correct - something wrong with the scoring of that". Neither axis: the loop was fine and
+  he played it clean (8/8 at 90 in the log). While playing, a key above C5 was marked wrong
+  (the live mark's range ended at C5; the verdict's covers the step's notes), so the keys lit
+  red and Flex slowed the band to 54, where no run counts. Fixed in `LessonEngine.markPress`.
+  My reading: when he says nothing registers, read `lesson-log.txt` first and compare the live
+  marks with the verdicts before touching a chart.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

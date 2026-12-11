@@ -2684,6 +2684,18 @@ a mode-specific control without putting it in the same place on the other screen
     build: the song opens "goal, practice", a sloppy player's band goes 90, 72, 54; a perfect
     Practice run logs "not recorded" and shows the You're ready card; `-GoalMode real` opens
     "goal, for the A" with no Flex switch. Not played by him yet.
+- **0.1 (147), 2026-12-10: keys above C5 are right while you play.** Bart, on Roosevelt Road:
+  "when i sent my improv to the agent, it returned a cool loop, but when i play it back it never
+  registers my notes as correct". His log (`lesson-log.txt`) showed the verdicts reading his runs
+  right (8/8 at 90), and Flex taking the band from 90 to 72 to 54 inside two runs, where nothing
+  counts. Cause: `LessonEngine.markPress`, the live mark behind the needle, the red keys and
+  Flex, took a key as right only inside `ScoringRules` 36...72 (C2 to C5), while the verdict
+  (`Scorer.judge`) widens that range to the step's own notes. The loop was D5 C5 D5 E5 | A4 C5
+  D5 E5: five of its eight notes above C5, so every run was five "mistakes" to Flex. The live
+  mark now uses the verdict's range (`liveRange`). The same fault sat under every step written
+  above C5 (the two-octave runs to A5). One new check replays his loop twice with Flex on.
+
+
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's
