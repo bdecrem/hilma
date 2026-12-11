@@ -22,6 +22,14 @@ producer-theory writers); the choices below are the ones that fit how Takt alrea
    seventh; Mixolydian beside the dominant seventh (the blues band's C7).
 7. **Mastery is measured** (MIDI, two clean choruses at the lesson's tempo), and the jams
    under each lesson are where it becomes music.
+8. **Say which kind of blues it is, and one key first** (Bart, 2026-12-10, after the E module
+   showed him E G♯ B with no word of why: "what is the correct pedagogy? i'm going to spend a year
+   doing this"). Most blues is major chords with a flat seventh (C7 = C E G B♭) under a tune from
+   the minor pentatonic and the blues scale; the rub of the chord's E against the tune's E♭ is the
+   sound. A module says so on a card before the first chord, again where the lesson changes from
+   the left hand's chords to the right hand's scale, and again where the blue note comes in. A
+   minor blues (minor chords too: Roosevelt Road) is the other kind, comes later and is labeled.
+   The first months are one key, C (module B0, Tutwiler); the other keys follow.
 
 ## Scales (module S: `lesson-S1.json` C major / `lesson-S1m.json` A minor, by the taste setting)
 

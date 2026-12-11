@@ -21,6 +21,16 @@ struct Lesson: Decodable {
         let unlockAt: Int?
     }
 
+    /// One keyboard of a "keys" card: a word for what it is ("Major"), a line under it ("Left
+    /// hand · the chords"), its keys (MIDI, C4 = 60) with a finger each, and the keys to light.
+    struct KeyGroup: Decodable, Equatable {
+        let title: String
+        let line: String
+        let notes: [Int]
+        var fingers: [Int]? = nil
+        var mark: [Int]? = nil
+    }
+
     struct PatternNote: Decodable {
         /// 1-based beat in the bar.
         let beat: Int
@@ -199,6 +209,10 @@ struct Lesson: Decodable {
         /// keyboard with the card's own `pattern` as its keys and fingers. A card with a picture
         /// is an explanation, and may open a lesson.
         var figure: String? = nil
+        /// The picture "keys": one small keyboard a group, side by side (the left hand's chord
+        /// beside the right hand's scale; five notes beside six), with the keys that make the
+        /// point lit and the rest outlined.
+        var keys: [KeyGroup]? = nil
         /// What to do, in a sentence or two: the step's intro, and the "Next" of the step before.
         let about: String?
         let coach: Coach
@@ -283,7 +297,9 @@ struct Lesson: Decodable {
             switch step.kind {
             case .card:
                 need(step.card != nil, "card text")
-                need(step.figure == nil || ["form", "chords"].contains(step.figure!), "a picture the app can draw (form, chords)")
+                need(step.figure == nil || ["form", "chords", "keys"].contains(step.figure!), "a picture the app can draw (form, chords, keys)")
+                need(step.figure != "keys" || !(step.keys ?? []).isEmpty && step.keys!.allSatisfy { !$0.notes.isEmpty && ($0.fingers ?? $0.notes).count == $0.notes.count },
+                     "its keyboards (keys), a finger a note where fingers are given")
                 continue
             case .play:
                 need(step.tempo != nil && step.gate != nil, "tempo and gate")

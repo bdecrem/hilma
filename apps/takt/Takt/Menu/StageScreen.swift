@@ -891,6 +891,28 @@ struct SongArt: View {
                         ctx.fill(Path(win), with: .color(i == 1 ? hot : dim))
                     }
                 }
+            case "rails":
+                // Tutwiler: the track out of the depot. Two rails run from the bottom (0.2 w and
+                // 0.8 w at 0.86 h) toward one point, stopping at 0.24 h (0.46 w and 0.54 w). Five
+                // ties cross them at 0.86, 0.68, 0.54, 0.43 and 0.34 h, each a tenth wider than
+                // the gauge there on both sides; the nearest tie is lit.
+                func rail(_ y: CGFloat, left: Bool) -> CGFloat {
+                    let k = (0.86 - y) / (0.86 - 0.24)
+                    return left ? 0.2 + 0.26 * k : 0.8 - 0.26 * k
+                }
+                for left in [true, false] {
+                    var r = Path()
+                    r.move(to: CGPoint(x: w * rail(0.86, left: left), y: h * 0.86))
+                    r.addLine(to: CGPoint(x: w * rail(0.24, left: left), y: h * 0.24))
+                    ctx.stroke(r, with: .color(ink), lineWidth: 2)
+                }
+                for (i, y) in [0.86, 0.68, 0.54, 0.43, 0.34].enumerated() {
+                    let l = rail(y, left: true), r = rail(y, left: false), over = (r - l) * 0.1
+                    var tie = Path()
+                    tie.move(to: CGPoint(x: w * (l - over), y: h * y))
+                    tie.addLine(to: CGPoint(x: w * (r + over), y: h * y))
+                    ctx.stroke(tie, with: .color(i == 0 ? hot : dim), lineWidth: [3.5, 2.5, 2, 1.5, 1][i])
+                }
             case "penumbra":
                 // Halbschatten, the half shadow: two discs of radius 0.26 of the short side, their
                 // centres 0.16 w apart on the middle line (0.42 w and 0.58 w), so the pair spans

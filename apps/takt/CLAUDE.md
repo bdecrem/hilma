@@ -2729,6 +2729,28 @@ a mode-specific control without putting it in the same place on the other screen
   Not done: a melody part (the horns could not be taken down by measurement); the mod
   server (`songfile.ts`) does not know `record`; a record as an improv backing would not loop.
 
+- **0.1 (149), 2026-12-10: the C module, Tutwiler, first on the Learn list, and it says which
+  kind of blues this is.** Bart, after the E module showed him E G♯ B with no word of why ("this is
+  blues!!! i don't want major scales!!!", "what is the correct pedagogy? i'm going to spend a year
+  doing this"), chose one key for the first months, C, and asked: "build a new module, that's much
+  like our modules we built for A E G but add one or two explanation cards about the scales we are
+  playing, and again as we hop from chords to melody, since that will be confusing." **The song:**
+  Tutwiler (`scripts/songs/tutwiler.py`, variants `--triads --boogie --comp`), a lazy shuffle in C
+  at 84, 2:17, C7 F7 G7 under a C minor pentatonic riff from middle C, the E♭ of the tune written
+  on top of the piano's E (bar 2, the verse, the piano's crushed answers); cover `rails`; under All
+  tracks. Ladders and levels in BLUES.md. **The module** (`Content/lesson-B0.json`, `LessonEntry
+  .tutwiler`, first in `path`): Lake Street's seven lessons, four songs and solo in C, chords at
+  60 → 84, with three new cards: "Major chords, minor tune" after the chords card, "The other hand,
+  other notes" opening Five notes, "One more note" opening The blue note; the sevenths card says
+  C7 is the major chord with a B♭, not Cmaj7. **New card picture `keys`**: a step's `keys` (groups
+  of title, line, MIDI notes, fingers, the notes to light) drawn as small keyboards side by side
+  (`KeysFigure` in `CardFigure.swift`, `LessonState.cardKeys`). **A part's `box`** (key → finger,
+  `Song.Part.box`, `common.py part(box=)`): a module's song shows the fingers its lesson taught;
+  the Stage and `measure.ts` use it in place of the planner, which moved the hand to keep the pinky
+  off B♭. Keep such a song out of LessonCheck's planner-fault list (the box slides 4 from G♭ to G on
+  purpose). The teaching rule is CURRICULUM.md principle 8. The builder of the lessons file was a
+  one-off script; the JSON is the source now. Checks 1026/1026 (three new). Not done: the same
+  cards on the G, A minor and E modules (Bart stopped that; ask), his ear on the song.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

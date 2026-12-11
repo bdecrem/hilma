@@ -1,0 +1,1547 @@
+{
+ "code": "B0",
+ "title": "C Blues: Tutwiler",
+ "module": {
+  "code": "tutwiler",
+  "title": "C Blues: Tutwiler",
+  "detail": "Both hands · the chords, the boogie, the sevenths, the blues scale, your own solo"
+ },
+ "lessons": [
+  {
+   "title": "The twelve bars",
+   "skill": "How a blues is built, Tutwiler's three chords, and what kind of chords they are",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "form",
+    "chords",
+    "kind",
+    "one"
+   ],
+   "theme": {
+    "glyph": "form",
+    "title": "I, IV and V",
+    "line": "Four bars home, two away and two back, then the turnaround. C, F and G in this song."
+   }
+  },
+  {
+   "title": "On every beat",
+   "skill": "The chord of the bar, four times a bar",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "beat"
+   ],
+   "theme": {
+    "glyph": "bars:1234",
+    "title": "Four a bar",
+    "line": "The same shape on every beat. Lift between them, and move on the 1."
+   }
+  },
+  {
+   "title": "Up to speed",
+   "skill": "From 60 to 84, 12 faster each clean chorus",
+   "goal": "Clean up to 84, then 2 clean choruses at 84",
+   "steps": [
+    "speed",
+    "hold"
+   ],
+   "theme": {
+    "glyph": "tempo",
+    "title": "Faster each clean",
+    "line": "60, 72, 84. The horns join at 72, and 84 is the song."
+   }
+  },
+  {
+   "title": "The boogie",
+   "skill": "The shuffle's left hand: the root, with the fifth, the sixth and the seventh",
+   "goal": "2 clean choruses at 72, then 2 at 84",
+   "steps": [
+    "boogie",
+    "boogie-up"
+   ],
+   "theme": {
+    "glyph": "rock",
+    "title": "The root stays",
+    "line": "The pinky keeps the root. The top note walks: fifth, sixth, seventh, sixth."
+   }
+  },
+  {
+   "title": "Sevenths",
+   "skill": "C7, F7 and G7 in two notes, and the push that makes them swing",
+   "goal": "2 clean choruses at 72, then 2 at 84",
+   "steps": [
+    "sevenths",
+    "shells",
+    "push"
+   ],
+   "theme": {
+    "glyph": "keys:37",
+    "title": "Two notes say it",
+    "line": "The third and the seventh. One key down to the IV, one key up to the V."
+   }
+  },
+  {
+   "title": "Five notes",
+   "skill": "C E♭ F G B♭: the minor pentatonic under one hand, straight and then swung",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "hands",
+    "penta",
+    "penta-swing"
+   ],
+   "theme": {
+    "glyph": "steps:5",
+    "title": "One hand, five keys",
+    "line": "Thumb on middle C, pinky on B♭. The hand never moves."
+   }
+  },
+  {
+   "title": "The blue note",
+   "skill": "G♭, the note between: slide it up into the G",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "bluescale",
+    "blue"
+   ],
+   "theme": {
+    "glyph": "blue",
+    "title": "The note between",
+    "line": "A black key between F and G. Lean on it, then slide up."
+   }
+  }
+ ],
+ "band": "band-blues-C",
+ "chords": {
+  "C": {
+   "numeral": "I",
+   "root": 0
+  },
+  "F": {
+   "numeral": "IV",
+   "root": 5
+  },
+  "G": {
+   "numeral": "V",
+   "root": 7
+  }
+ },
+ "form": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "F",
+  "F",
+  "C",
+  "C",
+  "G",
+  "F",
+  "C",
+  "G"
+ ],
+ "range": {
+  "low": 36,
+  "high": 84
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 72
+  }
+ ],
+ "steps": [
+  {
+   "id": "form",
+   "kind": "card",
+   "title": "Twelve bars",
+   "figure": "form",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "card": "A blues is twelve bars: three lines of four. It uses three chords, called I, IV and V, and they always come in this order. Listen to the bass walk through it.",
+   "coach": {
+    "intro": "Twelve bars, three chords. Watch it go round."
+   }
+  },
+  {
+   "id": "chords",
+   "kind": "card",
+   "title": "Tutwiler's three chords",
+   "figure": "chords",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "card": "Tutwiler is in C. So its I is C, its IV is F and its V is G. Each one is three notes under the left hand: pinky, middle finger, thumb. They are all white keys, and it is the same shape in three places.",
+   "coach": {
+    "intro": "C, F and G. The same shape, three places."
+   }
+  },
+  {
+   "id": "kind",
+   "kind": "card",
+   "title": "Major chords, minor tune",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      48,
+      52,
+      55
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      52
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody, later",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      63
+     ]
+    }
+   ],
+   "card": "These chords are major: the middle note of C is an E. The tune of a blues is minor, where that note is an E♭, one key lower. Major chords under a minor tune is how most blues is built. The left hand first.",
+   "coach": {
+    "intro": "Major chords under a minor tune. That rub is the blues."
+   }
+  },
+  {
+   "id": "one",
+   "kind": "play",
+   "title": "One chord a bar",
+   "skill": "lh.triad.blues12.C",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand, three fingers together: pinky (5) on the root, middle finger (3) on the third, thumb (1) on the fifth. Play the chord of the bar on the 1 and hold it: C E G, F A C, G B D. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
+   "coach": {
+    "intro": "The chord on the 1. Hold it through the bar.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. On the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the progression. Twelve bars, three chords."
+   }
+  },
+  {
+   "id": "beat",
+   "kind": "play",
+   "title": "On every beat",
+   "skill": "lh.triad.beat.blues12.C",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same three chords, now four times a bar: one on every beat, with the kick and the snare. Lift a little between them so each one speaks. On beat 4 your hand is already thinking about the next chord. Still at 60.",
+   "coach": {
+    "intro": "The chord on every beat. One, two, three, four.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Four a bar, all the way round."
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "ramp",
+   "title": "Up to speed",
+   "skill": "lh.triad.beat.blues12.C",
+   "ramp": {
+    "from": 60,
+    "to": 84,
+    "by": 12
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same chords on every beat. Each clean chorus moves the tempo up 12: 60, 72, and then 84, the speed Tutwiler is played at. The horns join you at 72.",
+   "coach": {
+    "intro": "Same chords. Clean gets faster.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. Up 12.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "passed": "Eighty-four. That's the song's speed.",
+    "unlock": "Clean. Up 12. {channel} are in."
+   }
+  },
+  {
+   "id": "hold",
+   "kind": "play",
+   "title": "Hold it at 84",
+   "skill": "lh.triad.beat.blues12.C",
+   "tempo": 84,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Two clean choruses at 84 with the band. This is exactly what you will play in the song.",
+   "coach": {
+    "intro": "Every beat, at 84.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "You have the progression. Now the song."
+   }
+  },
+  {
+   "id": "boogie",
+   "kind": "play",
+   "title": "The boogie",
+   "skill": "lh.boogie.blues12.C",
+   "tempo": 72,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "sixth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "sixth",
+     "finger": 1
+    }
+   ],
+   "about": "This is the left hand that drives a shuffle, and every blues pianist learns it first. The pinky (5) plays the root on every beat. Above it one note walks up and back: the fifth with the index finger (2), then the sixth and the seventh with the thumb (1), then the sixth again. On C that is G, A, B♭, A. The B♭ is the first black key your left hand meets: it is the seventh, the note that turns C into C7. The same walk on F and on G. Two notes at a time, a beat each, at 72.",
+   "coach": {
+    "intro": "The root, and the top note walks: fifth, sixth, seventh, sixth.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. The root every beat, the top walks.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the boogie. Now at the song's speed."
+   }
+  },
+  {
+   "id": "boogie-up",
+   "kind": "play",
+   "title": "The boogie at 84",
+   "skill": "lh.boogie.blues12.C",
+   "tempo": 84,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "sixth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "sixth",
+     "finger": 1
+    }
+   ],
+   "about": "The same walk at 84. Keep the pinky heavy and the top note light. You play on the beat and the hat plays the skip between, and that is the shuffle.",
+   "coach": {
+    "intro": "The boogie, at 84.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. The root every beat, the top walks.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's a shuffle's left hand. Now with the record."
+   }
+  },
+  {
+   "id": "sevenths",
+   "kind": "card",
+   "title": "Sevenths, in two notes",
+   "figure": "chords",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "third",
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "tone": "third",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "tone": "third",
+     "finger": 1
+    }
+   ],
+   "card": "Blues chords are seventh chords: the major chord and one more note. C7 is C E G with a B♭ (Cmaj7, with a B, is another chord). The left hand plays just the third and the seventh: one key down for F7, one key up for G7.",
+   "coach": {
+    "intro": "C7, F7, G7. Two notes each, and they barely move."
+   }
+  },
+  {
+   "id": "shells",
+   "kind": "play",
+   "title": "Two notes a bar",
+   "skill": "lh.shell.blues12.C",
+   "tempo": 72,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "third",
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "tone": "third",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "tone": "third",
+     "finger": 1
+    }
+   ],
+   "about": "Index finger (2) and thumb (1), together on the 1, and hold. C7 is E and B♭. For F7 slide both down one key, to E♭ and A. For G7 both sit one key above C7's, on F and B. The bass plays the root under you, which is why two notes sound like the whole chord. At 72.",
+   "coach": {
+    "intro": "Two notes on the 1. Hold them.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. On the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Those are the sevenths. Now make them swing."
+   }
+  },
+  {
+   "id": "push",
+   "kind": "play",
+   "title": "The push",
+   "skill": "lh.shell.push.blues12.C",
+   "tempo": 84,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "third",
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "tone": "third",
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "tone": "third",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "C7",
+     "tone": "third",
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "C7",
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "F7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "F7",
+     "tone": "third",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "G7",
+     "semitones": -2,
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tick": 8,
+     "chord": "G7",
+     "tone": "third",
+     "finger": 1
+    }
+   ],
+   "about": "Twice a bar now: on the 1, and again just before the 3, on the skip after beat 2. Play that second one short and let it hang, with nothing on the 3. It is one of the oldest rhythms in swing, and it is what the piano plays under Tutwiler's riff. At 84, the song's speed.",
+   "coach": {
+    "intro": "The 1, and the push before the 3.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. The 1, and the push.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That swings. Now with the record."
+   }
+  },
+  {
+   "id": "hands",
+   "kind": "card",
+   "title": "The other hand, other notes",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      48,
+      52,
+      55
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      52
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      63
+     ]
+    }
+   ],
+   "card": "Now the right hand, on other notes: C, E♭, F, G and B♭, the C minor pentatonic. The left hand has an E, the right an E♭, the key beside it. Together they rub, and nobody fixes it. That rub is the blues.",
+   "coach": {
+    "intro": "Minor notes over major chords. Both are right."
+   }
+  },
+  {
+   "id": "penta",
+   "kind": "play",
+   "title": "Five notes",
+   "skill": "rh.penta.box.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "C minor pentatonic",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Put the thumb on middle C and let the other fingers fall on E♭, F, G and B♭: one key under each finger, two of them black. That is the C minor pentatonic, and it is every note of Tutwiler's guitar line. Up to the pinky and back, one note a beat, at 60. The hand never moves.",
+   "coach": {
+    "intro": "Five notes. Thumb on middle C.",
+    "change": "Up the five notes and back.",
+    "hold": "Up the five notes and back.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. Five keys, and the hand stayed put."
+   },
+   "flats": true
+  },
+  {
+   "id": "penta-swing",
+   "kind": "play",
+   "title": "Long, short",
+   "skill": "rh.penta.swing.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 2,
+   "hand": "right",
+   "key": "C minor pentatonic",
+   "feel": "shuffle",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 2,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 19,
+     "finger": 4,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 4,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 15,
+     "finger": 2,
+     "tick": 8
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "The same five notes in the shuffle's own rhythm: long, short, long, short. The long note is on the beat. The short one comes late, just before the next beat, where the hat skips. Up and back inside one bar, land on C and rest. Still at 60. Tutwiler's riff swings exactly like this.",
+   "coach": {
+    "intro": "Long, short. Thumb on middle C.",
+    "change": "Long, short, up and back. Land on C.",
+    "hold": "Long, short, up and back. Land on C.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's swing. The same notes, a different feel."
+   },
+   "flats": true
+  },
+  {
+   "id": "bluescale",
+   "kind": "card",
+   "title": "One more note",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Five notes",
+     "line": "The minor pentatonic",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "title": "Six notes",
+     "line": "The blues scale",
+     "notes": [
+      60,
+      63,
+      65,
+      66,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      5
+     ],
+     "mark": [
+      66
+     ]
+    }
+   ],
+   "card": "Add one note and it is the blues scale: the G♭, the black key between F and G. It is the sourest note against the chords, so it never stays: lean on it, then slide up to the G. Still a minor scale, still major chords under it.",
+   "coach": {
+    "intro": "The blues scale: the five notes and the G♭."
+   }
+  },
+  {
+   "id": "blue",
+   "kind": "play",
+   "title": "The blue note",
+   "skill": "rh.blues.box.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "C blues",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 18,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "The blue note is the G♭, the black key between F and G. It never rests. Play it with the ring finger (4) and slide the same finger off the black key up onto the G. On the way back down, leave it out. Up through the blue note, down without it, at 60.",
+   "coach": {
+    "intro": "Up through the blue note. Slide into the G.",
+    "change": "Up through the G♭, down without it.",
+    "hold": "Up through the G♭, down without it.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the blue note. Keep it for your solo."
+   }
+  },
+  {
+   "id": "improv-tutwiler",
+   "kind": "free",
+   "title": "Your solo on Tutwiler",
+   "skill": "rh.improv.blues.B0",
+   "tempo": 84,
+   "hand": "right",
+   "feel": "shuffle",
+   "backing": "song-tutwiler",
+   "band": [
+    "drums",
+    "bass",
+    "keys"
+   ],
+   "minNotes": 8,
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "scale": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "about": "Tutwiler's band without its guitar: the solo is yours. Play anything on C E♭ F G B♭ for two choruses or more, and slide the G♭ into the G when you want some dirt. The piano is on major chords under you and your notes are minor. That is right. Start from the riff, change one note, leave a bar empty, answer yourself. When you're done, send it: the teacher listens and sends back notes and one idea, made from what you played.",
+   "coach": {
+    "change": "Get ready. {next} on the 1.",
+    "hold": "{chord}. Play what you hear.",
+    "clean": "That's a chorus. Keep going.",
+    "again": "{problem} Keep going.",
+    "join": "From the top.",
+    "intro": "Your solo. C E♭ F G B♭, and the G♭."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-tutwiler-triads",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Tutwiler",
+   "skill": "The whole song with the band, your three chords on every beat",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 3
+  },
+  {
+   "name": "song-tutwiler-boogie",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Tutwiler, the boogie",
+   "skill": "The boogie under the whole song: the root on every beat, the top note walking",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 4,
+   "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Tutwiler, from the first bar to the last."
+  },
+  {
+   "name": "song-tutwiler-comp",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Tutwiler, the groove",
+   "skill": "The sevenths the way the piano plays them: the 1 and the push, then the 3 and the 4 where the guitar leaves room",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 5,
+   "invite": "You have the 1 and the push. Now the record: every other bar the guitar leaves room, and the piano fills it on the 3 and the 4."
+  },
+  {
+   "name": "song-tutwiler",
+   "part": "melody",
+   "difficulty": "easy+",
+   "grade": "A",
+   "title": "Tutwiler, the melody",
+   "skill": "Right hand: the guitar's riff on your five notes, over the chords you just played",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 7,
+   "invite": "Those five notes are the guitar's line. Now play it: the melody of Tutwiler, right hand, the hand never leaving its place. Listen in the second bar: your E♭ lands on the 3, right on top of the piano's E."
+  }
+ ],
+ "jams": [
+  {
+   "after": 7,
+   "title": "Your solo",
+   "skill": "Improvise on C E♭ F G B♭ and the blue note over Tutwiler's band",
+   "goal": "Improvise two choruses or more. Get notes and one idea back.",
+   "step": "improv-tutwiler",
+   "theme": {
+    "glyph": "keys:135",
+    "title": "Five notes, your way",
+    "line": "C E♭ F G B♭, the G♭ when you want it, and the band. Play, leave space, play again."
+   }
+  }
+ ]
+}

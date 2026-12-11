@@ -33,6 +33,9 @@ export type Part = {
   /** The band channel the part replaces: keys or horns. */
   channel: 'keys' | 'horns'
   notes: PartNote[]
+  /** A melody learned in one hand position: the finger for each key (MIDI number as a string),
+   *  used in place of the planner's (Tutwiler, 2026-12-10). */
+  box?: Record<string, number>
 }
 
 export type Section = { bar: number; name: string }

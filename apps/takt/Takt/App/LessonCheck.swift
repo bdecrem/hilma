@@ -527,6 +527,41 @@ enum LessonCheck {
                   && lakeChart.count == 59 * 12 + 3
                   && Set(lakeChart.map(\.n)) == Set(lakeBeat.map(\.display)),
                   "\(lakeBeat.count) notes a chorus, \(lakeChart.count) in the chart, keys \(Set(lakeChart.map(\.n)).sorted())")
+            // The C suite (2026-12-10), on Tutwiler: the place to start. The E suite's arc in one
+            // key, all white-key chords, and a card each time the lesson changes hands: major
+            // chords, a minor tune, and the blue note.
+            let tut = Lesson.bundled("lesson-B0")
+            func tutStep(_ id: String) -> [ExpectedNote] { tut.expected(tut.steps.first { $0.id == id }!, ticksPerBeat: tpb) }
+            let tutBeat = tutStep("beat"), tutPush = tutStep("push"), tutPenta = tutStep("penta"), tutBlue = tutStep("blue")
+            let tutSong = Song.bundled("song-tutwiler")
+            let tutCards = tut.steps.filter { $0.figure == "keys" }
+            check("tutwiler: the module is first on the path, in C (I IV V = C F G), seven lessons, four songs and a solo, and three cards with keyboards say what the hands play",
+                  LessonEntry.path.first?.code == "B0" && tut.steps.prefix(3).map(\.figure) == ["form", "chords", "keys"]
+                  && LessonEngine(lesson: tut, ticksPerBeat: tpb, gated: true).output.card != nil
+                  && tut.form == ["C", "C", "C", "C", "F", "F", "C", "C", "G", "F", "C", "G"] && tut.lessons.count == 7 && (tut.jams ?? []).count == 1
+                  && tut.songGoals.map(\.goal.name) == ["song-tutwiler-triads", "song-tutwiler-boogie", "song-tutwiler-comp", "song-tutwiler"]
+                  && tut.songGoals.map(\.after) == [3, 4, 5, 7] && Song.catalog.contains("song-tutwiler") && !Song.catalog.contains("song-tutwiler-triads")
+                  && tutCards.map(\.id) == ["kind", "hands", "bluescale"]
+                  // The chord's E lit on the left, the scale's E♭ on the right; then the G♭.
+                  && tutCards[0].keys?.map { $0.mark ?? [] } == [[52], [63]] && tutCards[1].keys?.map { $0.mark ?? [] } == [[52], [63]]
+                  && tutCards[2].keys?.last?.mark == [66] && tut.steps.allSatisfy { ($0.transpose ?? 0) == 0 },
+                  "\(tut.steps.prefix(3).map(\.figure)) \(tutCards.map(\.id)) \(tut.songGoals.map(\.after))")
+            check("tutwiler: the chords are C E G, F A C, G B D with 5 3 1 on every beat; the sevenths E B♭, E♭ A, F B; the scale C E♭ F G B♭ from middle C with 1 2 3 4 5, the blue note G♭ under the ring finger",
+                  tutBeat.count == 144 && tutBeat.prefix(3).map(\.display) == [48, 52, 55] && tutBeat.prefix(3).map(\.finger) == [5, 3, 1]
+                  && tutBeat[48...50].map(\.display) == [53, 57, 60] && tutBeat[96...98].map(\.display) == [55, 59, 62]
+                  && tutPush.prefix(2).map(\.display) == [52, 58] && tutPush[16...17].map(\.display) == [51, 57] && tutPush[32...33].map(\.display) == [53, 59]
+                  && tutPenta.prefix(5).map(\.display) == [60, 63, 65, 67, 70] && tutPenta.prefix(5).map(\.finger) == [1, 2, 3, 4, 5]
+                  && tutBlue.prefix(6).map(\.display) == [60, 63, 65, 66, 67, 70] && tutBlue.prefix(6).map(\.finger) == [1, 2, 3, 4, 4, 5],
+                  "\(tutBeat.prefix(3).map(\.display)) \(tutPush.prefix(2).map(\.display)) \(tutPenta.prefix(5).map(\.display)) \(tutBlue.prefix(6).map(\.display))")
+            let tutEngine = GameEngine(song: tutSong, part: .melody, difficulty: .easyPlus)
+            let tutTier = tutEngine.blockLevel[0]
+            let tutOn = tutEngine.notes.indices.filter { tutEngine.masks[tutTier - 1][$0] }
+            let tutBox = [60: 1, 63: 2, 65: 3, 67: 4, 70: 5]
+            check("tutwiler: the song's melody on Easy+ is the lesson's five keys, each under the finger the lesson taught (the part's box, not the planner), with the E♭ on the 3 of the second bar",
+                  !tutOn.isEmpty && tutOn.allSatisfy { tutBox[tutEngine.notes[$0].n] == tutEngine.fingers[tutTier - 1][$0] }
+                  && Set(tutOn.map { tutEngine.notes[$0].n }) == Set(tutBox.keys)
+                  && tutOn.contains { tutEngine.notes[$0].n == 63 && tutEngine.notes[$0].t == 48 + 24 },
+                  "\(tutOn.count) notes, keys \(Set(tutOn.map { tutEngine.notes[$0].n }).sorted())")
             let boogieChart = Song.bundled("song-lake-street-boogie").chart(.chords, tier: Charting.bundled.chords.medium)
             check("lake street: the boogie is the root with the fifth, the sixth, the seventh and the sixth, a beat each (E with B, C♯, D, C♯), and the song's Medium chart is those keys",
                   lakeBoogie.count == 96 && lakeBoogie.prefix(8).map(\.display) == [52, 59, 52, 61, 52, 62, 52, 61]

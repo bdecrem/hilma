@@ -543,7 +543,7 @@ export function figures(c: Charting, override: SongOverride | null, s: SongFile,
       quietest: rates.length ? Math.min(...rates) : 0,
       busiest: rates.length ? Math.max(...rates) : 0,
       // The hand (LEVELING.md): a melody tier's line fingered as the Stage fingers it.
-      hand: part === 'melody' ? handFigures(all.filter((_, i) => m[i]), true, s.ticksPerBeat) : undefined,
+      hand: part === 'melody' ? handFigures(all.filter((_, i) => m[i]), true, s.ticksPerBeat, s.song.parts[part]?.box) : undefined,
       silence: silenceFigure(s, all.filter((_, i) => m[i])),
     }
   })

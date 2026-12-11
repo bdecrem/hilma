@@ -47,6 +47,8 @@ struct LessonState {
     /// in the order the form meets them, with its keys and fingers.
     var cardFigure: String? = nil
     var cardChords: [CardChord] = []
+    /// For "keys": the card's keyboards (`Lesson.Step.keys`).
+    var cardKeys: [Lesson.KeyGroup] = []
     /// The song the module ends on (`Lesson.SongGoal`): Module complete offers it.
     var moduleSong: String? = nil
     /// Its index in the module's songs, and the line that offers it.

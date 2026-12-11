@@ -140,7 +140,7 @@ function measureSong(name: string, s: SongFile) {
     const tm = masks(charting, override, all, k, s.song.tempo, s.ticksPerBeat, tpb)
     for (const r of rungs(charting, all, tm, k, s.ticksPerBeat).filter((r) => r.step > 0)) {
       const on = all.filter((_, i) => r.mask[i])
-      const hand = k === 'melody' ? handFigures(on, true, s.ticksPerBeat) : null
+      const hand = k === 'melody' ? handFigures(on, true, s.ticksPerBeat, s.song.parts[k]?.box) : null
       line(`    L${rungName(r)} (Adaptive only): ${(new Set(on.map((n) => n.t)).size / songSeconds(s)).toFixed(2)}/s, ${on.length} notes, ${new Set(on.map((n) => n.n)).size} keys${hand ? `, hand ${short(hand)}` : ''}`)
     }
     // CHARTING.md rule 24: no silence over 15 s at any tier, at most one of 10 s or more.

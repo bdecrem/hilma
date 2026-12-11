@@ -40,6 +40,11 @@ struct Song {
         /// part whose record voice is a haze under the mix (Gegenlicht's pad, 2026-11-14: −36 dB
         /// alone against a −20.5 dB mix, Bart heard nothing of his chords).
         var level: Double? = nil
+        /// A melody learned in one hand position (a module's song): the finger for each key
+        /// (MIDI number as a string), the fingers its lesson taught. The Stage shows these in
+        /// place of the planner's, which would move the hand to keep the pinky off a black key
+        /// (Tutwiler's B♭, 2026-12-10). A key outside it, and the planner takes the line.
+        var box: [String: Int]? = nil
     }
 
     struct Section: Decodable, Equatable {
@@ -112,7 +117,7 @@ struct Song {
     var exact = false
 
     /// The set list, in order.
-    static let catalog = ["song-slow-burn", "song-slow-burn-short", "song-boogie-shoes", "song-pearl-street", "song-dockery", "song-friars-point", "song-texas-moaner", "song-dipper-mouth", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-lake-street", "song-blue-lantern-white", "song-maxwell-street-five", "song-maxwell-street", "song-blue-lantern", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-hypnotist", "song-hypnotist-2", "song-warm-nine", "song-abyss", "song-abyss-ref"]
+    static let catalog = ["song-slow-burn", "song-slow-burn-short", "song-boogie-shoes", "song-pearl-street", "song-dockery", "song-friars-point", "song-texas-moaner", "song-dipper-mouth", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-lake-street", "song-tutwiler", "song-blue-lantern-white", "song-maxwell-street-five", "song-maxwell-street", "song-blue-lantern", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-hypnotist", "song-hypnotist-2", "song-warm-nine", "song-abyss", "song-abyss-ref"]
 
     static func bundled(_ name: String) -> Song {
         guard let url = Bundle.main.url(forResource: name, withExtension: "json") else { fatalError("song \(name).json is not in the bundle") }

@@ -257,7 +257,11 @@ final class GameEngine {
         self.masks = masks
         fingers = song.exact ? [notes.map(\.f)] : part == .melody ? masks.map { m in
             let on = notes.indices.filter { m[$0] }
-            let f = Fingering.plan(on.map { notes[$0] }, ticksPerBeat: song.band.ticksPerBeat)
+            let boxed = song.meta.parts[part.rawValue]?.box.flatMap { box in
+                let f = on.compactMap { box[String(notes[$0].n)] }
+                return f.count == on.count ? f : nil
+            }
+            let f = boxed ?? Fingering.plan(on.map { notes[$0] }, ticksPerBeat: song.band.ticksPerBeat)
             var row = [Int?](repeating: nil, count: notes.count)
             for (k, i) in on.enumerated() { row[i] = f[k] }
             return row

@@ -5,6 +5,9 @@ import SwiftUI
 ///   being played filled, its beats counted in dots. A chord keeps one color everywhere.
 /// - `chords`: each chord of the form on a small keyboard, its keys and fingers from the
 ///   card's pattern; the chord of the bar being played is lit, the others outlined.
+/// - `keys`: one keyboard a group of the card's `keys`, side by side: the left hand's chord
+///   beside the right hand's scale, the one key that differs lit in each (2026-12-10, the C
+///   module: major chords under a minor melody, said out loud).
 /// Built 2026-12-08 for "Blues Chord Progressions: Slow Burn" (Bart: "an illustration /
 /// explanation ... animated cards ... that explains the structure of blues, and then the
 /// specific chords in this song").
@@ -17,6 +20,7 @@ struct CardFigure: View {
         switch kind {
         case "form": FormFigure(state: state, compact: compact)
         case "chords": ChordsFigure(state: state, compact: compact)
+        case "keys": KeysFigure(state: state, compact: compact)
         default: EmptyView()
         }
     }
@@ -167,5 +171,63 @@ private struct ChordsFigure: View {
         .overlay(shape.strokeBorder(now ? color : Palette.line, lineWidth: now ? 2 : 1))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(chord.numeral), \(chord.name): " + keys.map { LessonEngine.spell($0, in: chord.name) }.joined(separator: " "))
+    }
+}
+
+/// Keyboards side by side, each a group of the card's `keys`: a word for what it is, the line
+/// under it, the note names, and the keys with their fingers. The keys in `mark` are lit and
+/// their names are in `signal`; the others are outlined.
+private struct KeysFigure: View {
+    let state: LessonState
+    let compact: Bool
+
+    private static func white(_ n: Int) -> Bool { [0, 2, 4, 5, 7, 9, 11].contains(((n % 12) + 12) % 12) }
+
+    var body: some View {
+        HStack(alignment: .top, spacing: compact ? 8 : 16) {
+            ForEach(Array(state.cardKeys.enumerated()), id: \.offset) { _, group in
+                column(group)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .topLeading)
+    }
+
+    private func column(_ group: Lesson.KeyGroup) -> some View {
+        let keys = group.notes.sorted()
+        let mark = Set(group.mark ?? [])
+        // A window of white keys a step either side of the group, the same rule as the chords'.
+        var low = (keys.first ?? 48) - 2, high = (keys.last ?? 60) + 2
+        if !Self.white(low) { low -= 1 }
+        if !Self.white(high) { high += 1 }
+        let fingers = Dictionary(zip(group.notes, group.fingers ?? []), uniquingKeysWith: { a, _ in a })
+        let shape = RoundedRectangle(cornerRadius: 8)
+        return VStack(alignment: .leading, spacing: compact ? 4 : 8) {
+            Text(group.title)
+                .font(.display(compact ? 24 : 34))
+                .foregroundStyle(Palette.text)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            Text(group.line)
+                .bodyText(compact ? 11 : 14, weight: .semibold)
+                .foregroundStyle(Palette.muted)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+            HStack(spacing: compact ? 8 : 12) {
+                ForEach(keys, id: \.self) { key in
+                    Text(Key.letter(key, flats: true))
+                        .dataLabel(compact ? 11 : 14, weight: .semibold)
+                        .foregroundStyle(mark.contains(key) ? Palette.signal : Palette.muted)
+                }
+            }
+            KeyboardStrip(low: low, high: high, now: mark, next: Set(keys).subtracting(mark), fingers: fingers, keyCaps: false)
+                .frame(height: compact ? 64 : 124)
+                .allowsHitTesting(false)
+        }
+        .padding(compact ? 8 : 12)
+        .frame(maxWidth: .infinity, alignment: .topLeading)
+        .background(shape.fill(Palette.ground))
+        .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(group.title), \(group.line): " + keys.map { Key.letter($0, flats: true) }.joined(separator: " "))
     }
 }

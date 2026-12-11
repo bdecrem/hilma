@@ -1227,8 +1227,14 @@ struct LessonEntry: Identifiable {
                                         meta: "Both hands · chords, the boogie, sevenths, the melody, your solo · 7 lessons and 4 songs",
                                         after: nil, playable: true)
 
+    /// The C suite (2026-12-10), on Tutwiler, and the place to start: one key, the three major
+    /// chords, and the minor scale over them, with a card each time the lesson changes hands.
+    static let tutwiler = LessonEntry(kind: .lesson, code: "B0", title: "C Blues: Tutwiler",
+                                      meta: "Start here · both hands · chords, the boogie, sevenths, the blues scale, your solo · 7 lessons and 4 songs",
+                                      after: nil, playable: true)
+
     /// Level 1 on the map, in order: the modules and what comes after them.
-    static let path = [slowBurn, rooseveltRoad, lakeStreet, scales, ear, shapes, minor, catalog[0]]
+    static let path = [tutwiler, slowBurn, rooseveltRoad, lakeStreet, scales, ear, shapes, minor, catalog[0]]
 
     var module: Bool { kind == .lesson || kind == .earModule || kind == .readingModule }
 }

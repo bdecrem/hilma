@@ -184,8 +184,11 @@ export function handMoments(notes: FingeredNote[], moves: HandMove[], ticksPerBa
  *  them: moves, positions, the widest span in semitones. */
 export type HandFigures = { moves: HandMove[]; moments: number; positions: number; span: number; fingers: number[] }
 
-export function handFigures(notes: FingeredNote[], right = true, ticksPerBeat = 12): HandFigures {
-  const fingers = plan(notes, right, ticksPerBeat)
+export function handFigures(notes: FingeredNote[], right = true, ticksPerBeat = 12, box?: Record<string, number>): HandFigures {
+  // A part with a `box` (the hand position its lesson taught, a finger per key) is fingered by
+  // it, as the Stage does (GameEngine); any key outside it and the planner takes the line.
+  const boxed = box && notes.every((n) => box[String(n.n)]) ? notes.map((n) => box[String(n.n)]) : null
+  const fingers = boxed ?? plan(notes, right, ticksPerBeat)
   const moves = handMoves(notes, fingers, right)
   const positions = handPositions(notes, fingers, right).length
   const pitches = notes.map((n) => n.n)

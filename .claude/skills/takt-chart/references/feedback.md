@@ -324,6 +324,14 @@ LEVELING.md, and this file keeps the pointer.
   My reading: when he says nothing registers, read `lesson-log.txt` first and compare the live
   marks with the verdicts before touching a chart.
 
+- **2026-12-10, 0.1 (149), a module's song keeps the lesson's fingers.** No words from Bart yet; found
+  while measuring Tutwiler. The hand axis read 10 moves at Medium on a line that sits on five keys:
+  the planner keeps the pinky off a black key (B♭), so it re-fingered what the lesson had just taught
+  as 1 2 3 4 5 on C E♭ F G B♭. Lever: a part's `box` (key → finger) in the song file, honored by the
+  Stage (`GameEngine`) and by `measure.ts` / `charting.ts`; with it 0 moves through tier 4. Use it
+  when a module's song is written in the position its lesson teaches; any key outside the box and
+  the planner takes the whole line.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

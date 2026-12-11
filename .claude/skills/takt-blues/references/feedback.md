@@ -134,6 +134,22 @@ here.
   `scripts/songs/records.py`, the `record` block in a song file. Not heard by him yet, and I
   cannot hear it either: the bar lines, keys and doubtful bars wait for his ear.
 
+- **2026-12-10, the E module (Lake Street), and what a first module must say.** Bart, shown E G♯ B
+  on the chords card: "so why the fuck are there G# notes in your lesson for E??", "this is blues!!!
+  i don't want major scales!!!", then, when the answers mixed the two up: "you jsut said blues is minor
+  chords. THen one sentence later you said that your blues tracks are in MAJOR", "i was playing blues
+  with my friend and we always just played minor scales", "what is the correct pedagogy? i'm going to
+  spend a year doing this." Nothing in any module said that most blues is major (dominant seventh)
+  chords under a minor-scale tune, or that Roosevelt Road is the other kind (minor chords too). What
+  it means for a track and its module: **say which kind of blues it is, in the module, before the
+  first chord and again where the lesson changes hands**; C7 is a major chord with a B♭, never called
+  "major 7". He chose C as the one key for the first months ("lets start with 1. do it."), and asked
+  for the C module: "much like our modules we built for A E G but add one or two explanation cards
+  about the scales we are playing, and again as we hop from chords to melody, since that will be
+  confusing." Built as Tutwiler and module B0 (0.1 (149)): cards "Major chords, minor tune", "The
+  other hand, other notes", "One more note", each with two small keyboards (the card figure `keys`).
+  A minor blues is written later and labeled as one. His ear on Tutwiler: not yet.
+
 ## How to add a line
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it

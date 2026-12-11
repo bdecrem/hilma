@@ -97,7 +97,7 @@ class Song:
 
     # MARK: Parts
 
-    def part(self, key, title, monitor, channel, instrument, level=None):
+    def part(self, key, title, monitor, channel, instrument, level=None, box=None):
         """A part the player can take: `channel` is the band channel it replaces (keys or
         horns), `monitor` the instrument their keys play, `instrument` the band's for it.
         `level`: their keys' level in dB in place of the channel's (a record voice too quiet to
@@ -105,6 +105,9 @@ class Song:
         p = {"title": title, "monitor": monitor, "channel": channel, "notes": []}
         if level is not None:
             p["level"] = level
+        if box:
+            # The hand position a lesson taught: the finger for each key, in place of the planner's.
+            p["box"] = {str(k): f for k, f in box.items()}
         self.parts[key] = p
         self.instruments[channel] = instrument
         return p["notes"]

@@ -966,6 +966,7 @@ final class Player {
             card: lesson.card,
             cardFigure: lesson.card == nil ? nil : engine.step.figure,
             cardChords: lesson.card != nil && engine.step.figure == "chords" ? cardChords(engine.step) : [],
+            cardKeys: lesson.card != nil && engine.step.figure == "keys" ? (engine.step.keys ?? []) : [],
             moduleSong: offered.map { songs[$0].goal.title },
             moduleSongIndex: offered,
             moduleSongInvite: offered.flatMap { songs[$0].goal.invite },
