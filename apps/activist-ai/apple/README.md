@@ -939,7 +939,17 @@ tap one to read it back), built to drop into the admin-only `KitRootView` with t
   call `phone`), so the list, the minutes and `transcript.mjs` see it as any meeting. The Studio not
   answering ends the start with "The Mac Studio voice is not answering. Turn off Local voice…"; it
   never falls back to the paid voice. Proof of the network half against the live Studio:
-  `( set -a; . ./.env.local; set +a; node scripts/venture/phone-local-voice-check.mjs <audio> )`.
+  `node scripts/venture/phone-local-voice-check.mjs <audio>`.
+  **Since Dec 11, 2026** (Bart: "it's not useable so far. something with caching and delays, and
+  ability to interrupt it ... make it as good as the elevenlabs version"; the numbers are in the
+  factory handbook, section 11): the microphone goes up in 96 ms posts (`KitLocalVoice.chunk`), the
+  first piece of a reply is spoken at its first clause of four words or more (`KitSentences`), and
+  talking over Kit pauses the voice at once and lets his words decide (`KitCutIn.stops`): real
+  words stop the reply, "mm-hm" or Kit's own echo and it talks on from where it paused, and
+  "Hello?" while a reply is on its way no longer throws the reply away. While Kit's voice plays the
+  posts carry `k=1`, so the Studio asks for clearer speech before it calls it his turn. The turn's
+  end is decided on the Studio (`apps/venture/voice-local/server.py`). Time a turn end to end with
+  `node scripts/venture/voice-latency.mjs`.
 - Proof without a real call: `swift test --filter KitMeetingTests` (a fake connection and server;
   every exit closes and reports once). Screens: `-KitShots <dir>` on a simulator debug build draws
   every state, light and dark, with made-up words, and exits (`~/Desktop/ola-brand/apple-shots/kit-voice/`).

@@ -61,6 +61,33 @@ export async function talkSystem(lead = ''): Promise<string> {
   return lead + PERSONA + (await ventureNotes())
 }
 
+/// Every document, for the voice writer on the mini, which keeps one copy per call (notes.ts,
+/// "A call keeps one copy of the notes").
+export async function ventureDocs(): Promise<Doc[]> {
+  const { data, error } = await f2Supabase().from('venture_docs').select('slug, title, body, updated_at')
+  if (error) throw new Error(`venture docs read failed: ${error.message}`)
+  return (data ?? []) as Doc[]
+}
+
+/// Brings `known` up to date and says whether anything changed: one small read of every document's
+/// date, then the text of the changed ones only.
+export async function ventureDocsRefresh(known: Map<string, Doc>): Promise<boolean> {
+  const { data, error } = await f2Supabase().from('venture_docs').select('slug, updated_at')
+  if (error) throw new Error(`venture docs read failed: ${error.message}`)
+  const rows = (data ?? []) as { slug: string; updated_at: string | null }[]
+  const changed = rows.filter((r) => known.get(r.slug)?.updated_at !== r.updated_at).map((r) => r.slug)
+  const gone = [...known.keys()].filter((slug) => !rows.some((r) => r.slug === slug))
+  for (const slug of gone) known.delete(slug)
+  if (changed.length) {
+    const got = await f2Supabase().from('venture_docs').select('slug, title, body, updated_at').in('slug', changed)
+    if (got.error) throw new Error(`venture docs read failed: ${got.error.message}`)
+    for (const d of (got.data ?? []) as Doc[]) known.set(d.slug, d)
+  }
+  return changed.length > 0 || gone.length > 0
+}
+
+export const talkSystemOf = (lead: string, docs: Doc[]) => lead + PERSONA + notesText(pickNotes(docs))
+
 // The stored turns as a Messages conversation. Claude speaks first on the
 // call, so a stand-in user turn opens it.
 export function talkMessages(turns: Turn[]): TalkMsg[] {

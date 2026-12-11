@@ -119,8 +119,12 @@ on the device, swaps the ears and the mouth for Kit's voice server on the Mac St
 down, Kokoro `af_heart` reads each sentence). The browser reaches it at
 `https://kit-voice.tunn3l.sh` (Bart: "make it work over a tunn3l url", so the phone needs no
 Tailscale): plain HTTP, because a tunn3l tunnel carries only whole requests and answers. The
-microphone goes up in 256 ms posts whose answers carry the events since the last one (speech
+microphone goes up in 96 ms posts whose answers carry the events since the last one (speech
 started, stopped, the transcript); each sentence of a reply is one post answered with its audio.
+The Studio decides when he has finished (since Dec 11, 2026): a quarter second of quiet, then
+Smart Turn and the words' own ending say whether the turn is complete; if not, it stays open until
+he goes on or 1.8 s pass. The models are run when a call opens and every minute, so they never go
+cold. While the reply plays the posts carry `k=1` and a turn needs clearer speech to start.
 Every route but `/health` needs a six-hour token the session route signs from `KIT_VOICE_SECRET`
 (Vercel; the Studio's copy is `~/.kit-voice-secret`), in the query string so no request needs a
 preflight; the tunnel has no password page. `src/app/venture/local-voice.ts` speaks the same events
@@ -131,6 +135,17 @@ update with `apps/venture/voice-local/install.sh` (launchd `cx.kit.voice` and
 timings only), stop with `install.sh stop`. The tunnel's own log prints a claim link that holds
 the tunn3l account key: do not print it. Check:
 `VENTURE_KEY=<key> node scripts/venture/talk-local-check.mjs <dir> [base]`.
+Time a turn stage by stage, from the end of a spoken question to the first sound of the reply and
+to a cut-in being seen: `node scripts/venture/voice-latency.mjs` (`OLD=1` for the client as it was
+before Dec 11). The paid voice's same numbers come from ElevenLabs (`GET /v1/convai/conversations/<id>`,
+`conversation_turn_metrics` per turn). Results: the factory handbook, section 11.
+
+**The reply writer keeps one copy of the notes per call** (`scripts/venture/voice-server.ts`,
+`notesSince` in `src/lib/venture/notes.ts`, Dec 11, 2026): the prompt cache holds the notes as one
+block, so any changed note read all of them again on the next reply, and `terminal-chat` changes
+after every line typed in a session. The copy is taken at the warm-up; each turn carries what
+changed since as text, checked every five seconds while a call is on. A reply that arrives during
+the warm-up waits for it. Offline check: `npx tsx scripts/venture/notes-since-test.ts`.
 
 The check plays one spoken comment through a fake microphone, then (on a dev
 server, through `window.__talk`) compares what the voice said with what it was

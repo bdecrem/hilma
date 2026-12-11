@@ -6,8 +6,10 @@
 // reply's audio started, done, stopped). So the turn-taking logic is one piece of code for both.
 //
 // Plain HTTP, because the tunnel carries only whole requests and answers: the microphone goes up
-// as 16 kHz int16 PCM in ~250 ms posts, one after another, and each answer carries the events
-// since the last (Silero and the 800 ms pause run on the server). Each sentence of a reply is one
+// as 16 kHz int16 PCM in ~96 ms posts, one after another, and each answer carries the events
+// since the last (the server decides when he has finished: a quarter second of quiet and a model
+// that says whether the turn sounds complete). While the reply plays, the posts say so (&k=1), and
+// the server asks for clearer speech before it calls it his turn. Each sentence of a reply is one
 // post that answers with its 24 kHz int16 PCM, played back to back through Web Audio. The token
 // sits in the query string and bodies are text/plain, so no request needs a preflight.
 
@@ -35,7 +37,7 @@ class Down extends AudioWorkletProcessor {
 registerProcessor('kit-down', Down)
 `
 
-const CHUNK = 4096 // samples per microphone post: 256 ms
+const CHUNK = 1536 // samples per microphone post: 96 ms, so a cut-in is seen fast
 // A sentence ends at . ! or ? followed by a space, so "3.5" stays whole.
 const sentences = (text: string) => text.split(/(?<=[.!?]["')\]]?)\s+/).filter((s) => s.trim())
 
@@ -56,7 +58,7 @@ export class LocalVoice {
   private dead = 0 // ids up to this one were cancelled: their audio is dropped
   private sounding = false
   private stoppedAt: number | null = null
-  private endSilenceMs = 800
+  private endSilenceMs = 256
   // End of his speech to the first sound of the reply, per turn (read by talk-local-check.mjs).
   delays: number[] = []
 
@@ -119,7 +121,7 @@ export class LocalVoice {
       this.outbox = []
       this.queued = 0
       try {
-        const res = await fetch(this.at(`/call/${this.call}/audio`), {
+        const res = await fetch(this.at(`/call/${this.call}/audio`) + (this.sounding ? '&k=1' : ''), {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain' },
           body,

@@ -15,6 +15,41 @@ final class KitLocalVoiceTests: XCTestCase {
     XCTAssertNil(s.finish())
   }
 
+  /// The first piece ends at the first clause of four words or more; then whole sentences.
+  func testTheFirstPieceIsAClause() {
+    var s = KitSentences()
+    XCTAssertEqual(s.add("Yes, the factory ran all "), [])
+    XCTAssertEqual(s.add("night, and three of the five tickets passed. The rest, "), ["Yes, the factory ran all night,", "and three of the five tickets passed."])
+    XCTAssertEqual(s.add("two of them, failed. "), ["The rest, two of them, failed."])
+    XCTAssertNil(s.finish())
+    var t = KitSentences()
+    XCTAssertEqual(t.add("About 3,500 dollars a year: that is the whole cost. "), ["About 3,500 dollars a year:", "that is the whole cost."])
+    var u = KitSentences()
+    XCTAssertEqual(u.add("Go on. "), ["Go on."])
+  }
+
+  func testWhatStopsKit() {
+    let saying = "First, a batch of bug tickets goes in. Qwen reads the code and writes two tests per ticket."
+    // Listening sounds while Kit talks: Kit talks on.
+    for s in ["Mm-hmm.", "Yeah.", "Okay.", "Right, okay.", "I see.", "", "  "] {
+      XCTAssertFalse(KitCutIn.stops(s, kitSaying: saying, secondsLeft: 6), s)
+    }
+    // Words: Kit stops.
+    for s in ["Wait, stop.", "No.", "Hold on.", "What do you mean by a batch?", "Hello?"] {
+      XCTAssertTrue(KitCutIn.stops(s, kitSaying: saying, secondsLeft: 6), s)
+    }
+    // Kit's own voice coming back through the microphone is not him.
+    XCTAssertFalse(KitCutIn.stops("writes two tests per ticket", kitSaying: saying, secondsLeft: 6))
+    // In the reply's last second, "yes" is his answer.
+    XCTAssertTrue(KitCutIn.stops("Yes.", kitSaying: "Decided, or thinking out loud?", secondsLeft: 0.4))
+    // While the reply is still on its way, "Hello?" does not throw it away; a real line does.
+    XCTAssertFalse(KitCutIn.stops("Hello?", kitSaying: "", secondsLeft: 0, waiting: true))
+    XCTAssertFalse(KitCutIn.stops("Are you there?", kitSaying: "", secondsLeft: 0, waiting: true))
+    XCTAssertFalse(KitCutIn.stops("Okay.", kitSaying: "", secondsLeft: 0, waiting: true))
+    XCTAssertTrue(KitCutIn.stops("Never mind.", kitSaying: "", secondsLeft: 0, waiting: true))
+    XCTAssertTrue(KitCutIn.stops("And one more thing about the tests.", kitSaying: "", secondsLeft: 0, waiting: true))
+  }
+
   @MainActor
   func testAGrowingKitLineStaysOneLine() async throws {
     let fake = GrowFake()
@@ -38,8 +73,8 @@ final class KitLocalVoiceTests: XCTestCase {
     let v = KitLocalVoice(url: url, token: token)
     let pcm = try Data(contentsOf: URL(fileURLWithPath: path))
     let (call, silence) = try await v.open()
-    XCTAssertEqual(silence, 800)
-    // The recording, then two seconds of quiet so the server ends the turn, in 256 ms posts.
+    XCTAssertEqual(silence, 256)
+    // The recording, then two seconds of quiet so the server ends the turn, in 96 ms posts.
     let stream = pcm + Data(count: 2 * 16000 * 2 * 2)
     var events: [KitLocalEvent] = []
     var off = 0

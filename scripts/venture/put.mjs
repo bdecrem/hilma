@@ -2,6 +2,7 @@
 // Publish a private document or a call agenda (the repo is public, so both
 // live in the database; the source files stay in apps/venture/private/).
 //   node scripts/venture/put.mjs doc  <slug> <file.md>              title = the file's first "# " line
+//                                                                    (refused when the published text has many lines the file lacks; --replace)
 //   node scripts/venture/put.mjs call <slug> <file.md>              first "# " line = title, the next
 //                                                                    paragraph = the blurb on the page, the rest = the agenda
 import { readFileSync } from 'node:fs'
@@ -26,6 +27,19 @@ if (!m) throw new Error('the file must start with "# Title"')
 const title = m[1].trim()
 
 if (kind === 'doc') {
+  // An older copy must not replace a newer one (Dec 9, 2026: a machine that had not pulled first
+  // published its copy of the factory handbook over a longer one, and a third of the text was gone
+  // from the board for two days). If the published text has many lines this file lacks, stop.
+  const { data: was } = await db.from('venture_docs').select('body').eq('slug', slug).maybeSingle()
+  if (was?.body && !process.argv.includes('--replace')) {
+    const mine = new Set(text.split('\n'))
+    const theirs = was.body.split('\n').filter((l) => l.trim())
+    const lost = theirs.filter((l) => !mine.has(l)).length
+    if (theirs.length > 40 && lost / theirs.length > 0.15) {
+      console.error(`not published: the published "${slug}" has ${lost} of its ${theirs.length} lines that this file lacks, so this file looks like an older copy. Run "node scripts/venture/sync.mjs pull", make the change again, and publish; or add --replace if dropping them is meant.`)
+      process.exit(1)
+    }
+  }
   const { error } = await db.from('venture_docs').upsert({ slug, title, body: text, updated_at: new Date().toISOString() })
   if (error) throw new Error(error.message)
   console.log(`doc ${slug}: "${title}", ${text.length} chars → /venture/doc/${slug}`)

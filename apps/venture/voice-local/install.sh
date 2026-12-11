@@ -26,6 +26,9 @@ ssh "$HOST" bash -s <<EOF
 set -euo pipefail
 cd ~/kit-voice
 [ -f silero_vad.jit ] || curl -sSL -o silero_vad.jit https://github.com/snakers4/silero-vad/raw/master/src/silero_vad/data/silero_vad.jit
+# Smart Turn (pipecat-ai/smart-turn-v3, BSD-2): says whether a pause is the end of his turn.
+[ -s smart-turn-v3.2-cpu.onnx ] || curl -sSL -o smart-turn-v3.2-cpu.onnx https://huggingface.co/pipecat-ai/smart-turn-v3/resolve/main/smart-turn-v3.2-cpu.onnx
+~/voice-trial/.venv/bin/python -c 'import onnxruntime' 2>/dev/null || ~/voice-trial/.venv/bin/pip install -q onnxruntime
 [ -s ~/.kit-voice-secret ] || (umask 077; openssl rand -hex 32 > ~/.kit-voice-secret)
 chmod 600 ~/.kit-voice-secret
 echo "memory: \$(memory_pressure | tail -1)"

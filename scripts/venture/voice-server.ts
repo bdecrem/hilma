@@ -46,33 +46,71 @@ const head = () => execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encod
 
 type Msg = { role: 'user' | 'assistant'; content: string }
 
-// The system text (lead + persona + notes). A reply never waits on a megabyte of notes: it uses the
-// copy in memory, and a copy older than 15 seconds is read again in the background for the next
-// reply. Only the first reply after a start, or after ten quiet minutes, waits for the read.
-const systems = new Map<string, { at: number; text: string; reading: boolean }>()
-async function read(lead: string): Promise<string> {
-  const { talkSystem } = await import('../../src/lib/venture/talk')
-  const text = await talkSystem(lead)
-  systems.set(lead, { at: Date.now(), text, reading: false })
-  return text
-}
-async function system(lead: string): Promise<string> {
-  const had = systems.get(lead)
-  if (!had || Date.now() - had.at > 10 * 60_000) return read(lead)
-  if (Date.now() - had.at > 15_000 && !had.reading) {
-    had.reading = true
-    read(lead).catch((e) => {
-      had.reading = false
-      say(`(the notes could not be read again: ${(e as Error).message.slice(0, 200)})`)
-    })
+// The system text (lead + persona + notes): one copy per call (src/lib/venture/notes.ts, "A call
+// keeps one copy of the notes"). The copy is taken when a call warms up, or at a reply when there
+// is none, when the last one went unused for ten minutes or is an hour old; until then every reply
+// uses it unchanged, so the prompt cache holds, and carries what changed in the notes since as
+// text in the turn. While a call is on, the documents are checked every five seconds, so what the
+// terminal Kit wrote is in front of the voice Kit within seconds and no reply waits for a read.
+type Doc = { slug: string; title: string; body: string; updated_at?: string | null }
+type Copy = { at: number; used: number; text: string; loaded: Doc[] }
+const copies = new Map<string, Copy>()
+const known = new Map<string, Doc>() // every document, as last read
+let knownAt = 0
+let checking = false
+const QUIET_MS = 10 * 60_000
+const OLD_MS = 60 * 60_000
+const CACHE_MS = 4 * 60_000 // a copy used this recently is still in the prompt cache
+
+async function refresh(): Promise<void> {
+  if (checking) return
+  checking = true
+  try {
+    const { ventureDocs, ventureDocsRefresh } = await import('../../src/lib/venture/talk')
+    if (!known.size) for (const d of await ventureDocs()) known.set(d.slug, d)
+    else await ventureDocsRefresh(known)
+    knownAt = Date.now()
+  } finally {
+    checking = false
   }
-  return had.text
 }
+async function takeCopy(lead: string): Promise<Copy> {
+  const { talkSystemOf } = await import('../../src/lib/venture/talk')
+  const { pickNotes } = await import('../../src/lib/venture/notes')
+  await refresh()
+  const docs = [...known.values()]
+  const c = { at: Date.now(), used: Date.now(), text: talkSystemOf(lead, docs), loaded: pickNotes(docs).loaded }
+  copies.set(lead, c)
+  return c
+}
+/// The system text for a reply and what changed in the notes since that copy was taken.
+/// `callStarts`: a warm-up; a copy still in the prompt cache is kept (a redial), else a new one.
+async function system(lead: string, callStarts = false): Promise<{ text: string; since: string }> {
+  const { notesSince, pickNotes, SINCE_MAX } = await import('../../src/lib/venture/notes')
+  const had = copies.get(lead)
+  const now = Date.now()
+  if (!had || now - had.used > QUIET_MS || now - had.at > OLD_MS || (callStarts && now - had.used > CACHE_MS)) return { text: (await takeCopy(lead)).text, since: '' }
+  had.used = now
+  const since = notesSince(had.loaded, pickNotes([...known.values()]).loaded)
+  // So much has changed that carrying it costs more than reading the notes again.
+  if (since.length > SINCE_MAX) return { text: (await takeCopy(lead)).text, since: '' }
+  return { text: had.text, since }
+}
+setInterval(() => {
+  const live = [...copies.values()].some((c) => Date.now() - c.used < 3 * 60_000)
+  if (live && Date.now() - knownAt > 4000) refresh().catch((e) => say(`(the notes could not be checked: ${(e as Error).message.slice(0, 200)})`))
+}, 5000)
+
+// A reply that arrives while the call's warm-up is still reading the notes waits for it and then
+// reads them from the cache, instead of reading all of them a second time beside it (Nov 29: a
+// first question asked during the warm-up took 12.8 s to its first word).
+const warming = new Map<string, Promise<unknown>>()
 
 /// The call so far as one piece of text: Claude Code takes one prompt, not a list of turns.
-function transcript(messages: Msg[]): string {
+function transcript(messages: Msg[], since = ''): string {
   const lines = messages.map((m) => `${m.role === 'user' ? 'BART' : 'YOU'}: ${m.content}`)
-  return `The call so far, oldest first:\n\n${lines.join('\n\n')}\n\nSay your next turn: only the words to be spoken, nothing before or after them.`
+  const newer = since ? `Parts of the notes changed after the copy in your instructions was taken. These are newer; where they differ from THE NOTES, these are right:\n${since}\n\n` : ''
+  return `${newer}The call so far, oldest first:\n\n${lines.join('\n\n')}\n\nSay your next turn: only the words to be spoken, nothing before or after them.`
 }
 
 function claude(systemText: string, user: string, onText: (t: string) => void, signal: AbortSignal): Promise<{ said: boolean; ms: number; firstMs: number; why: string }> {
@@ -173,7 +211,9 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
     res.on('close', () => {
       if (!res.writableEnded) ac.abort() // the caller went away
     })
-    const r = await claude(await system(lead), 'BART: (The call just connected.)\n\nReply with the single word: ready', () => {}, ac.signal)
+    const run = (async () => claude((await system(lead, true)).text, 'BART: (The call just connected.)\n\nReply with the single word: ready', () => {}, ac.signal))()
+    warming.set(lead, run)
+    const r = await run.finally(() => warming.get(lead) === run && warming.delete(lead))
     say(`warm: ${r.said ? `notes cached in ${r.ms} ms` : `failed (${r.why})`}`)
     return void res.writeHead(r.said ? 200 : 502, { 'Content-Type': 'text/plain' }).end(r.said ? 'ok' : r.why)
   }
@@ -185,8 +225,12 @@ async function handle(req: IncomingMessage, res: ServerResponse) {
   }
   const last = messages[messages.length - 1]
   const opened = carry.open(carryKey(lead, messages), last.role === 'user' ? last.content : '', async (onText, signal) => {
-    const r = await claude(await system(lead), transcript(messages), onText, signal)
-    say(`reply: ${signal.aborted ? 'stopped: nobody took it over' : r.said ? `first words after ${r.firstMs} ms, done in ${r.ms} ms` : `failed (${r.why || 'nothing said'})`}`)
+    const waited = Date.now()
+    await warming.get(lead)?.catch(() => {})
+    const sys = await system(lead)
+    const r = await claude(sys.text, transcript(messages, sys.since), onText, signal)
+    const extra = `${Date.now() - waited - r.ms > 300 ? `, after ${Date.now() - waited - r.ms} ms waiting for the warm-up or the notes` : ''}${sys.since ? `, with ${sys.since.length} characters of newer notes` : ''}`
+    say(`reply: ${signal.aborted ? 'stopped: nobody took it over' : r.said ? `first words after ${r.firstMs} ms, done in ${r.ms} ms${extra}` : `failed (${r.why || 'nothing said'})`}`)
     return r
   })
   if (opened.carried) say(`reply: carried over, already ${opened.ms} ms along (he added a few words)`)

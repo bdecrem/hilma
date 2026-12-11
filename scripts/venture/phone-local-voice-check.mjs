@@ -1,19 +1,20 @@
 #!/usr/bin/env node
 // The phone's local voice (OLA-534), its network half, against the live Studio: OlaKit's
 // KitLocalVoice (what the iPhone app's LocalKitTransport posts) plays a recorded question to
-// https://kit-voice.tunn3l.sh in 256 ms posts and asks for one sentence back. Passes when the
+// https://kit-voice.tunn3l.sh in 96 ms posts and asks for one sentence back. Passes when the
 // question comes back as text and the sentence as audio. Nothing is played aloud, nothing reaches
 // ElevenLabs. The voice token comes from the talk session route (as the talk page gets it); that
 // session is marked "test". The token is never printed.
 //   ( set -a; . ./.env.local; set +a; node scripts/venture/phone-local-voice-check.mjs <audio file> [base] )
 import { execFileSync, spawnSync } from 'node:child_process'
-import { mkdtempSync } from 'node:fs'
+import { existsSync, mkdtempSync, readFileSync } from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 
 const input = process.argv[2]
 const base = process.argv[3] || 'https://ola.cx'
-const key = process.env.VENTURE_KEY
+const keyFile = new URL('../../apps/venture/private/KEY', import.meta.url)
+const key = process.env.VENTURE_KEY || (existsSync(keyFile) ? readFileSync(keyFile, 'utf8').trim() : '')
 if (!input) throw new Error('usage: phone-local-voice-check.mjs <audio file> [base]')
 if (!key) throw new Error('VENTURE_KEY is not set')
 

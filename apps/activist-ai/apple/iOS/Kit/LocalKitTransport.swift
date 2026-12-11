@@ -5,14 +5,18 @@ import OlaKit
 /// (hilma's apps/venture/voice-local/server.py) instead of ElevenLabs, behind the "Local voice (Mac
 /// Studio)" switch on Kit's screen. A port of the talk page's client (src/app/venture/local-voice.ts):
 ///
-/// - the microphone goes up as 16 kHz mono int16 in 256 ms posts, one after another
+/// - the microphone goes up as 16 kHz mono int16 in 96 ms posts, one after another
 ///   (OlaKit's KitLocalVoice); each answer carries the server's events: speech started, stopped,
-///   and his whole turn as text (the server ends a turn after 800 ms of quiet);
+///   and his whole turn as text (the server ends a turn a quarter second after he sounds finished);
 /// - his words go to /api/venture/phone/meeting/<id>/reply, which runs the same turn as an
 ///   ElevenLabs meeting (stored under call = 'phone', Claude with the Venture notes) and streams the
-///   reply back as text; each sentence is asked of the Studio as audio and played in order;
-/// - when he starts talking while Kit speaks, playback stops, the reply request is cancelled (the
-///   server keeps what was written, marked interrupted) and Kit listens.
+///   reply back as text; each piece (the first clause, then sentences) is asked of the Studio as
+///   audio and played in order;
+/// - when he starts talking while Kit speaks, Kit's voice pauses at once, and his words decide
+///   (OlaKit's KitCutIn): real words stop the reply (the request is cancelled, the server keeps
+///   what was written, marked interrupted) and get their own; "mm-hm", "okay", a cough or Kit's
+///   own echo, and Kit talks on from where it paused. While a reply is still on its way, "Hello?"
+///   does not throw it away (Nov 29, 2026: it did, twice, and he hung up).
 ///
 /// The audio session is .playAndRecord in .voiceChat mode with voice processing on the engine's
 /// input, so the phone cancels its own speaker's echo, as a phone call does.
@@ -44,6 +48,13 @@ final class LocalKitTransport: KitVoiceTransport {
   private var queued = 0 // buffers of the current reply not yet played
   private var speaking = false
   private var speakDone = true
+  // The pieces of the current reply handed to the speaker, in order, and where playback is.
+  private var pieces: [(text: String, seconds: Double)] = []
+  private var playedPieces = 0
+  private var pieceStartedAt = Date() // when the piece now playing began (moved on by a pause)
+  private var paused = false // he started talking over Kit: the voice waits for his words
+  private var pausedWaiting = false // ...and Kit had not begun to speak yet (the reply was on its way)
+  private var pausedAt = Date()
 
   private static let outFormat = AVAudioFormat(commonFormat: .pcmFormatFloat32, sampleRate: KitLocalVoice.sampleRateOut, channels: 1, interleaved: false)!
 
@@ -154,12 +165,12 @@ final class LocalKitTransport: KitVoiceTransport {
     let bytes = KitLocalVoice.chunk * 2
     while !Task.isCancelled, !closed {
       guard let chunk = mic.take(bytes: bytes) else {
-        try? await Task.sleep(for: .milliseconds(40))
+        try? await Task.sleep(for: .milliseconds(15))
         continue
       }
       guard let voice else { return }
       do {
-        let events = try await voice.audio(call, muted ? Data(count: chunk.count) : chunk)
+        let events = try await voice.audio(call, muted ? Data(count: chunk.count) : chunk, kitSpeaking: (speaking || queued > 0) && !paused)
         fails = 0
         for e in events { heard(e) }
       } catch {
@@ -177,12 +188,26 @@ final class LocalKitTransport: KitVoiceTransport {
   private func heard(_ e: KitLocalEvent) {
     switch e {
     case .speechStarted:
-      // He cut in: Kit stops and listens.
-      if speaking || queued > 0 { cutIn() }
+      // He started talking over Kit, or while Kit's reply is on its way: the voice stops (or does
+      // not start) at once, and his words decide what happens.
+      if !speakDone || speaking || queued > 0, !paused {
+        pausedWaiting = !(speaking || queued > 0)
+        pause()
+      }
     case .speechStopped:
       if !speaking { emit(.activity(.thinking)) }
     case .transcript(let text):
       let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
+      if paused {
+        // A listening sound, a cough, Kit's own echo, or "Hello?" while he waits: Kit talks on.
+        // Words: Kit stops for them.
+        guard KitCutIn.stops(t, kitSaying: saidAloud, secondsLeft: secondsLeft, waiting: pausedWaiting) else {
+          if !t.isEmpty { lastHeard = Date() }
+          resume()
+          return
+        }
+        cutIn()
+      }
       guard !t.isEmpty else {
         if !speaking && speakDone { emit(.activity(.listening)) }
         return
@@ -202,6 +227,8 @@ final class LocalKitTransport: KitVoiceTransport {
     let id = replyId
     spoken = ""
     queued = 0
+    pieces = []
+    playedPieces = 0
     speakDone = false
     let (sentences, out) = AsyncStream<String>.makeStream()
     let api = self.api, session = self.session
@@ -251,15 +278,17 @@ final class LocalKitTransport: KitVoiceTransport {
       let p = raw.bindMemory(to: Int16.self)
       for i in 0..<n { ch[i] = Float(Int16(littleEndian: p[i])) / 32768 }
     }
+    if queued == 0 { pieceStartedAt = paused ? pausedAt : Date() } // nothing was playing: this piece starts now
+    pieces.append((sentence, Double(n) / KitLocalVoice.sampleRateOut))
     queued += 1
     spoken = spoken.isEmpty ? sentence : spoken + " " + sentence
-    if !player.isPlaying { player.play() }
+    if !player.isPlaying, !paused { player.play() }
     player.scheduleBuffer(buf, completionCallbackType: .dataPlayedBack) { [weak self] _ in
       Task { @MainActor in self?.played(id) }
     }
     if !speaking {
       speaking = true
-      emit(.activity(.speaking))
+      if !paused { emit(.activity(.speaking)) }
     }
     emit(.kitSaid(spoken, id: id))
   }
@@ -267,6 +296,8 @@ final class LocalKitTransport: KitVoiceTransport {
   private func played(_ id: Int) {
     guard id == replyId, queued > 0 else { return }
     queued -= 1
+    playedPieces += 1
+    pieceStartedAt = Date()
     if queued == 0 && speakDone { quiet(id) }
   }
 
@@ -276,9 +307,40 @@ final class LocalKitTransport: KitVoiceTransport {
     emit(.activity(.listening))
   }
 
-  /// Stops Kit mid-reply: the audio, the sentences still coming, and the reply request.
+  /// What Kit has said aloud in this reply: the pieces played, and the one playing.
+  private var saidAloud: String { pieces.prefix(playedPieces + 1).map(\.text).joined(separator: " ") }
+
+  /// How much of the reply is still to be played; a minute while more of it is still being written.
+  private var secondsLeft: Double {
+    guard speakDone else { return 60 }
+    let rest = pieces.dropFirst(playedPieces)
+    guard let current = rest.first else { return 0 }
+    let at = paused ? pausedAt : Date()
+    return max(0, current.seconds - at.timeIntervalSince(pieceStartedAt)) + rest.dropFirst().reduce(0) { $0 + $1.seconds }
+  }
+
+  /// He started talking over Kit: the voice waits, nothing is thrown away yet.
+  private func pause() {
+    paused = true
+    pausedAt = Date()
+    player.pause()
+    emit(.activity(.listening))
+  }
+
+  /// It was a listening sound: Kit talks on from where it stopped.
+  private func resume() {
+    guard paused else { return }
+    paused = false
+    pieceStartedAt += Date().timeIntervalSince(pausedAt)
+    player.play()
+    emit(.activity(speaking ? .speaking : speakDone ? .listening : .thinking))
+  }
+
+  /// Stops Kit mid-reply: the audio, the pieces still coming, and the reply request. The line on
+  /// screen keeps what Kit got to say aloud, not what was written.
   private func cutIn() {
     let id = replyId
+    let said = saidAloud
     replyId += 1 // everything of the old reply is ignored from here
     replyTask?.cancel()
     speakTask?.cancel()
@@ -286,9 +348,12 @@ final class LocalKitTransport: KitVoiceTransport {
     player.play()
     queued = 0
     speakDone = true
-    if speaking || !spoken.isEmpty { emit(.kitCut(spoken, id: id)) }
+    paused = false
+    if speaking || !spoken.isEmpty { emit(.kitCut(said.isEmpty ? spoken : said, id: id)) }
     speaking = false
     spoken = ""
+    pieces = []
+    playedPieces = 0
   }
 
   // MARK: limits and levels

@@ -57,3 +57,52 @@ export function notesText({ loaded, listed }: { loaded: Doc[]; listed: Doc[] }):
   const titles = listed.map((d) => `- ${d.slug}: ${d.title} (${Math.round(d.body.length / 1000)}k characters)`).join('\n')
   return `${full}\n===== files that exist but are not loaded here (too long) =====\nOnly the terminal session can read these. If Bart asks for something that is in one of them, say that the file is not loaded here and that you will check after.\n${titles}\n`
 }
+
+// A call keeps one copy of the notes (Dec 11, 2026). The model's prompt cache holds the notes as one
+// block: one changed character anywhere and all 370,000 tokens are read again, 8 to 13 seconds
+// before the first word instead of 2.5 (the ordering above never helped: on Nov 29 two replies 23
+// seconds apart began after 12.8 and 8.4 s, each right after a warm-up that had hit the cache).
+// "terminal-chat" changes after every line typed in a terminal session, so a call held while a
+// session worked missed the cache again and again. Now the copy taken when the call starts stays
+// as it is for the whole call, and each turn carries only what changed since, as plain text.
+export const SINCE_MAX = 80_000 // characters of changes a turn carries before the call takes a new copy
+const SINCE_DOC_MAX = 30_000
+
+/// What was added to `was` to make `body`, when that is all that happened: text at its end, or
+/// (a file that keeps only its newest characters, like terminal-chat) the end moved on.
+function added(was: string, body: string): string | null {
+  if (body.startsWith(was)) return body.slice(was.length)
+  const mark = was.slice(-200)
+  const i = mark.length === 200 ? body.lastIndexOf(mark) : -1
+  return i >= 0 ? body.slice(i + mark.length) : null
+}
+
+/// What changed in the loaded notes since `then` (the copy the call began with), as text for the
+/// turn; '' when nothing did.
+export function notesSince(then: Doc[], now: Doc[]): string {
+  const old = new Map(then.map((d) => [d.slug, d.body]))
+  let out = ''
+  for (const d of now) {
+    const was = old.get(d.slug)
+    if (was === d.body) continue
+    let part = d.body
+    let how = 'a new file'
+    if (was !== undefined) {
+      const tail = added(was, d.body)
+      if (tail !== null) {
+        part = tail
+        how = 'added at its end'
+      } else {
+        let i = 0
+        const n = Math.min(was.length, d.body.length)
+        while (i < n && was.charCodeAt(i) === d.body.charCodeAt(i)) i++
+        part = d.body.slice(d.body.lastIndexOf('\n', i - 1) + 1)
+        how = 'its text from the first changed line to its end'
+      }
+    }
+    if (!part.trim()) continue
+    if (part.length > SINCE_DOC_MAX) part = `${part.slice(-SINCE_DOC_MAX)}`
+    out += `\n===== ${d.slug}: ${how} =====\n${part}\n`
+  }
+  return out
+}
