@@ -1,12 +1,17 @@
 // Adds the documents listed in a manifest to the library: downloads each file, takes its text page by page, keeps the
 // PDF under docs/<id>.pdf and writes documents + pages (+ the full-text index, by trigger) into library.db.
-//   node ingest/ingest.mjs ingest/manifests/<name>.json [more.json ...] [--only <id>] [--dry-run] [--pause <seconds>] [--meta]
+//   node ingest/ingest.mjs ingest/manifests/<name>.json [more.json ...] --chapter <id> [--only <id>] [--dry-run] [--pause <seconds>]
+//     [--meta] [--clean]
+// --chapter: the chapter the documents belong to (an entry's own chapter_id wins); every document must have one. The
+//   manifests made before 2026-12-11 are all German reunification's: --chapter german-reunification.
 // --meta: for documents already in, rewrite their catalogue entry from the manifest (title, date, notes...), keep the text.
+// --clean: delete each downloaded file (and a handed-over local_file) once its document is in (the mini's disk is small);
+//   lib/jobs.mjs runs collections with it.
 // Data folder: $SORGE_DATA, default ~/sorge. Runs on the Mac mini (it has pdftotext, pdftoppm and tesseract).
 //
 // A manifest is a JSON array, one entry per document:
-//   { id, repository_id, title, doc_type, doc_date, participants, source_url, file_url, format, citation, notes, ocr_lang,
-//     collected, request_note }
+//   { id, chapter_id, repository_id, title, doc_type, doc_date, participants, source_url, file_url, format, citation, notes,
+//     ocr_lang, collected, request_note }
 // file_url is the file that is downloaded (defaults to source_url); format is "pdf" (default) or "html".
 // For "html", the entry may give `selector_start` / `selector_end`: text markers between which the transcript lies.
 // For "pdf", `file_pages: "94-114"` keeps only those pages of the downloaded file (one document out of a compendium);
@@ -29,7 +34,8 @@ const args = process.argv.slice(2)
 const flag = n => { const i = args.indexOf(n); if (i < 0) return null; const v = args[i + 1]; args.splice(i, 2); return v }
 const has = n => { const i = args.indexOf(n); if (i < 0) return false; args.splice(i, 1); return true }
 const only = flag('--only'), pause = Number(flag('--pause') ?? 3) * 1000, dry = has('--dry-run'), metaOnly = has('--meta')
-if (!args.length) { console.error('usage: node ingest/ingest.mjs <manifest.json> [...] [--only id] [--dry-run] [--pause s]'); process.exit(1) }
+const chapterFlag = flag('--chapter'), clean = has('--clean')
+if (!args.length) { console.error('usage: node ingest/ingest.mjs <manifest.json> [...] --chapter <id> [--only id] [--dry-run] [--pause s] [--clean]'); process.exit(1) }
 
 const DATA = process.env.SORGE_DATA || path.join(os.homedir(), 'sorge')
 const DOCS = path.join(DATA, 'docs'), CACHE = path.join(DATA, 'cache', 'files')
@@ -115,9 +121,9 @@ function htmlPages(file, e) {
 }
 
 const has_ = db.prepare('SELECT pages, (SELECT count(*) FROM pages WHERE document_id = ?1) AS n FROM documents WHERE id = ?1')
-const insDoc = db.prepare(`INSERT INTO documents (id, repository_id, title, doc_type, doc_date, participants, source_url, citation, file,
-  pages, added_at, notes, collected, request_note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
-  ON CONFLICT(id) DO UPDATE SET repository_id = excluded.repository_id, title = excluded.title, doc_type = excluded.doc_type,
+const insDoc = db.prepare(`INSERT INTO documents (id, chapter_id, repository_id, title, doc_type, doc_date, participants, source_url, citation, file,
+  pages, added_at, notes, collected, request_note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+  ON CONFLICT(id) DO UPDATE SET chapter_id = excluded.chapter_id, repository_id = excluded.repository_id, title = excluded.title, doc_type = excluded.doc_type,
   doc_date = excluded.doc_date, participants = excluded.participants, source_url = excluded.source_url, citation = excluded.citation,
   file = excluded.file, pages = excluded.pages, notes = excluded.notes, collected = excluded.collected, request_note = excluded.request_note`)
 const updMeta = db.prepare(`UPDATE documents SET title = ?, doc_type = ?, doc_date = ?, participants = ?, source_url = ?, citation = ?,
@@ -125,6 +131,8 @@ const updMeta = db.prepare(`UPDATE documents SET title = ?, doc_type = ?, doc_da
 const delPages = db.prepare('DELETE FROM pages WHERE document_id = ?')
 const insPage = db.prepare('INSERT INTO pages (document_id, page, text) VALUES (?,?,?)')
 const repos = new Set(db.prepare('SELECT id FROM repositories').all().map(r => r.id))
+const chapterIds = new Set(db.prepare('SELECT id FROM chapters').all().map(r => r.id))
+if (chapterFlag && !chapterIds.has(chapterFlag)) { console.error(`no chapter "${chapterFlag}"; the chapters are: ${[...chapterIds].join(', ')}`); process.exit(1) }
 
 const tally = { added: 0, skipped: 0, failed: [] }
 try {
@@ -133,7 +141,9 @@ try {
     console.log(`${m}: ${entries.length} entries`)
     for (const e of entries) {
       if (only && e.id !== only) continue
-      if (!e.id || !e.title || !repos.has(e.repository_id)) { tally.failed.push([e.id, 'bad entry (id, title or repository)']); continue }
+      if (!e.id || !e.title || !repos.has(e.repository_id)) { tally.failed.push([e.id, 'bad entry (id, title or repository)']); console.log(`FAILED ${e.id}: bad entry (id, title or repository)`); continue }
+      const chapter = e.chapter_id || chapterFlag
+      if (!chapterIds.has(chapter)) { tally.failed.push([e.id, chapter ? `no chapter "${chapter}"` : 'no chapter: give --chapter']); console.log(`FAILED ${e.id}: no chapter`); continue }
       const have = has_.get(e.id)
       if (have && have.n > 0) {
         if (metaOnly) {
@@ -168,13 +178,19 @@ try {
         const notes = [e.notes, ocred.length ? `Text of page${ocred.length > 1 ? 's' : ''} ${ocred.join(', ')} read by OCR (tesseract) from the scan: rough, check against the PDF.` : '']
           .filter(Boolean).join(' ')
         db.exec('BEGIN')
-        insDoc.run(e.id, e.repository_id, e.title, e.doc_type ?? null, e.doc_date ?? null, e.participants ?? null, e.source_url ?? url,
+        insDoc.run(e.id, chapter, e.repository_id, e.title, e.doc_type ?? null, e.doc_date ?? null, e.participants ?? null, e.source_url ?? url,
           e.citation ?? null, file, pages.length, new Date().toISOString(), notes || null, e.collected ?? 'agent', e.request_note ?? null)
         delPages.run(e.id)
         pages.forEach((t, i) => insPage.run(e.id, i + 1, t))
         db.exec('COMMIT')
         tally.added++
         console.log(`added ${e.id}: ${pages.length} pages${ocred.length ? `, OCR on ${ocred.length}` : ''} (${how})`)
+        if (clean) {
+          // shared files (file_key) stay until the run ends; a document's own download goes now
+          if (!e.file_key) fs.rmSync(path.join(CACHE, `${e.id}.${fmt === 'html' ? 'html' : 'pdf'}`), { force: true })
+          if (e.file_pages) fs.rmSync(path.join(CACHE, `${e.id}.pdf`), { force: true })
+          if (e.local_file && e.local_file.startsWith('jobs/')) fs.rmSync(path.join(DATA, e.local_file), { force: true })
+        }
       } catch (err) {
         if (db.isTransaction) db.exec('ROLLBACK')
         if (err instanceof Stop) throw err
@@ -185,6 +201,9 @@ try {
   }
 } catch (err) {
   console.log(`STOPPED: ${err.message}`)
+}
+if (clean) for (const m of args) for (const e of JSON.parse(fs.readFileSync(m, 'utf8'))) if (e.file_key) {
+  for (const x of ['pdf', 'html']) fs.rmSync(path.join(CACHE, `${e.file_key}.${x}`), { force: true })
 }
 console.log(`\n${tally.added} added, ${tally.skipped} already in${tally.updated ? `, ${tally.updated} catalogue entries rewritten` : ''}, ${tally.failed.length} failed`)
 for (const [id, why] of tally.failed) console.log(`  ${id}: ${why}`)

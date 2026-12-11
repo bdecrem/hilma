@@ -26,5 +26,7 @@ export const USERS = new Map(String(process.env.SORGE_USERS || '').split(',').ma
   return [s.slice(0, i).trim().toLowerCase(), { name: s.slice(0, i).trim(), passcode: s.slice(i + 1) }]
 }))
 export const SECRET = process.env.SORGE_SECRET
+// who answers the requests that need an OK (lib/jobs.mjs), in the app and by text
+export const APPROVER = 'Bart'
 if (!USERS.size || !SECRET) throw new Error('SORGE_USERS and SORGE_SECRET must be set (see ~/.sorge.env)')
 for (const d of [DATA, DOCS, WORKSPACE]) fs.mkdirSync(d, { recursive: true })

@@ -73,7 +73,9 @@ function handle(L, m) {
       for (const b of content) {
         if (b.type !== 'tool_result') continue
         const t = typeof b.content === 'string' ? b.content : (b.content || []).filter(c => c.type === 'text').map(c => c.text).join('\n')
-        L.emit('tool_result', { id: b.tool_use_id, ok: !b.is_error, summary: t.split('\n')[0].slice(0, 400) })
+        // a collection started from the conversation: the app shows its progress where the step is
+        const job = t.match(/\[collection ([0-9a-f]{10})\]/)?.[1]
+        L.emit('tool_result', { id: b.tool_use_id, ok: !b.is_error, summary: t.split('\n')[0].replace(/\s*\[collection [0-9a-f]+\]/, '').slice(0, 400), ...(job ? { job } : {}) })
       }
       break
     }
@@ -85,7 +87,7 @@ async function attempt(L, prompt, resume) {
   L.abort = abort
   const options = {
     model: MODEL, effort: EFFORT, thinking: { type: 'adaptive', display: 'summarized' },
-    tools: ['WebSearch', 'WebFetch'], mcpServers: { sorge: sorgeServer() },
+    tools: ['WebSearch', 'WebFetch'], mcpServers: { sorge: sorgeServer({ chatId: L.chatId, author: L.author }) },
     allowedTools: [...TOOL_NAMES.map(n => `mcp__sorge__${n}`), 'WebSearch', 'WebFetch'], permissionMode: 'dontAsk', settingSources: [],
     systemPrompt: systemPrompt(await libraryStats()), includePartialMessages: true, maxTurns: 80, cwd: WORKSPACE, env: childEnv(),
     abortController: abort, ...(resume ? { resume } : {}),
@@ -153,7 +155,7 @@ export function snapshot(chatId) {
   const L = live.get(chatId)
   const running = !!L?.running
   return {
-    chat: { id: chat.id, title: chat.title, author: chat.author, created: chat.created, updated: chat.updated },
+    chat: { id: chat.id, title: chat.title, author: chat.author, created: chat.created, updated: chat.updated, chapters: JSON.parse(chat.chapters || '[]') },
     events: store.events.list(chatId),
     running,
     partial: running ? L.partial.slice(0, L.partial.length - L.pending.length) : '',

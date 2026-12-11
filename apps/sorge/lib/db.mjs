@@ -26,3 +26,4 @@ export async function libraryStats() {
   if (!statsCache || Date.now() - statsAt > 5 * 60e3) { statsCache = await runDb('stats', {}, { timeout: 60000 }); statsAt = Date.now() }
   return statsCache
 }
+export const refreshStats = () => { statsAt = 0 }

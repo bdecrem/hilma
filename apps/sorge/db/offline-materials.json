@@ -1,6 +1,7 @@
 [
   {
     "id": "zelikow-rice-box-1",
+    "chapter_id": "german-reunification",
     "repository_id": "zelikow-rice-hoover",
     "place": "Hoover Institution Library & Archives, Stanford",
     "collection": "Philip Zelikow and Condoleezza Rice papers (collection 95062)",
@@ -14,6 +15,7 @@
   },
   {
     "id": "zelikow-rice-box-2",
+    "chapter_id": "german-reunification",
     "repository_id": "zelikow-rice-hoover",
     "place": "Hoover Institution Library & Archives, Stanford",
     "collection": "Philip Zelikow and Condoleezza Rice papers (collection 95062)",
@@ -27,6 +29,7 @@
   },
   {
     "id": "zelikow-rice-box-3",
+    "chapter_id": "german-reunification",
     "repository_id": "zelikow-rice-hoover",
     "place": "Hoover Institution Library & Archives, Stanford",
     "collection": "Philip Zelikow and Condoleezza Rice papers (collection 95062)",
@@ -40,6 +43,7 @@
   },
   {
     "id": "bush-hutchings-cf01414",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Robert L. Hutchings' Country Files",
@@ -53,6 +57,7 @@
   },
   {
     "id": "bush-hutchings-cf01413",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Robert L. Hutchings' Country Files",
@@ -66,6 +71,7 @@
   },
   {
     "id": "bush-zelikow-nsc-files",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Philip D. Zelikow Subject Files",
@@ -79,6 +85,7 @@
   },
   {
     "id": "bush-nsc-prs-chron-germany",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), PRS (Presidential Records System) Chronological Files",
@@ -92,6 +99,7 @@
   },
   {
     "id": "bush-nsc-numbered-pa-files-germany",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration): NSC Numbered Chronological Files, Presidential Acquisitions (PA) Files, PRS Limited Access Chronological Files",
@@ -105,6 +113,7 @@
   },
   {
     "id": "bush-nsc-staff-files-germany-other",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council and of the Counsel to the President (George H. W. Bush Administration): other staff files",
@@ -118,6 +127,7 @@
   },
   {
     "id": "bush-hutchings-cf01411",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Robert L. Hutchings' Country Files",
@@ -131,6 +141,7 @@
   },
   {
     "id": "bush-hutchings-chron-1990",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Robert L. Hutchings' Chronological Files",
@@ -144,6 +155,7 @@
   },
   {
     "id": "bush-foia-2009-0788-germany",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council and White House Office of Records Management subject files (George H. W. Bush Administration)",
@@ -157,6 +169,7 @@
   },
   {
     "id": "bush-chellis-germany",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Craig Chellis' Subject Files",
@@ -170,6 +183,7 @@
   },
   {
     "id": "bush-london-nato-summit-1990",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council and White House staff files (George H. W. Bush Administration)",
@@ -183,6 +197,7 @@
   },
   {
     "id": "bush-zelikow-nsr-files",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), Philip D. Zelikow Subject Files",
@@ -196,6 +211,7 @@
   },
   {
     "id": "bush-irkutsk-1990",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration)",
@@ -208,6 +224,8 @@
     "collected": "agent"
   },
   {
+    "id": "baker-monthly-files-box-108",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -215,13 +233,14 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-monthly-files-box-108",
     "location_in_collection": "Subseries 8C, Monthly Files, box 108, folders 1-16",
     "description": "Monthly Files, January 1989 to April 1990. The finding aid says the Monthly Files hold State Department documents and Baker's notes and talking points from meetings and calls with President Bush and foreign leaders such as Gorbachev and Thatcher.",
     "why_wanted": "The best single lead in the collection: Baker's own month-by-month file from the fall of the Wall through the Ottawa agreement on Two Plus Four and the first rounds of talks.",
     "notes": "Finding aid: https://findingaids.princeton.edu/catalog/MC197_c01944 . The whole Series 8 folder list (327 files) is in apps/sorge/sources/baker-princeton-series8-folders.csv."
   },
   {
+    "id": "baker-monthly-files-box-109",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -229,13 +248,14 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-monthly-files-box-109",
     "location_in_collection": "Subseries 8C, Monthly Files, box 109, folders 1-9",
     "description": "Monthly Files, May 1990 to January 1991: State Department documents and Baker's notes and talking points from meetings and calls.",
     "why_wanted": "Covers the Two Plus Four ministerials, the Washington and London summits, the Moscow signing in September 1990 and unification day.",
     "notes": "Finding aid: https://findingaids.princeton.edu/catalog/MC197_c01945 . The whole Series 8 folder list (327 files) is in apps/sorge/sources/baker-princeton-series8-folders.csv."
   },
   {
+    "id": "baker-white-house-notes-box-115",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -243,13 +263,14 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-white-house-notes-box-115",
     "location_in_collection": "Subseries 8E, White House Meetings and Notes, box 115, folders 6-11",
     "description": "Meeting Agendas 1989-1992 (folders 6-9), POTUS Notes 1989-1992 (folder 10), Scowcroft Notes 1989-1991 (folder 11): Baker's notes from meetings with President Bush and the short notes and memos between Baker and Bush and between Baker and Scowcroft.",
     "why_wanted": "How Baker, Bush and Scowcroft settled the US line on Germany among themselves.",
     "notes": "Finding aid: https://findingaids.princeton.edu/catalog/MC197_c01958 . The whole Series 8 folder list (327 files) is in apps/sorge/sources/baker-princeton-series8-folders.csv."
   },
   {
+    "id": "baker-correspondence-germany",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -257,13 +278,14 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-correspondence-germany",
     "location_in_collection": "Subseries 8B, Correspondence, alphabetical files: Genscher, Hans-Dietrich 1989-1991 (box 100, folder 11); Kohl, Helmut 1989-1991 (box 100, folder 50); Meckel, Markus 1990 (box 101, folder 15); Gorbachev, Mikhail 1990-1992 (box 100, folder 18); Shevardnadze, Eduard A 1990-1991 (box 102, folder 35); Dubinin, Yuri V 1989-1990 (box 99, folder 62); Thatcher, Margaret 1989-1990 (box 102, folder 53); Dumas, Roland 1990 (box 99, folder 63); Bush, George 1990 (box 99, folder 30)",
     "description": "Baker's correspondence files with the other Two Plus Four foreign ministers and leaders, the Soviet ambassador, and President Bush.",
     "why_wanted": "Letters between Baker and the people across the table in 1989-90, both German states included.",
     "notes": "Finding aid: https://findingaids.princeton.edu/catalog/MC197_c01635 . The whole Series 8 folder list (327 files) is in apps/sorge/sources/baker-princeton-series8-folders.csv."
   },
   {
+    "id": "baker-trip-books-1989-90",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -271,13 +293,14 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-trip-books-1989-90",
     "location_in_collection": "Subseries 8D, Scheduling, Trip Books: box 114, folders 1-5 (July 1989 to August 1990) and box 115, folders 1-5 (from September 1990)",
     "description": "Trip books for Baker's travel as Secretary of State.",
     "why_wanted": "Baker's trips to Berlin and Potsdam (December 1989), Moscow (February and May 1990), Ottawa, Bonn, Berlin and the Moscow signing (September 1990) fall in these boxes.",
     "notes": "Finding aid: https://findingaids.princeton.edu/catalog/MC197_c01954 . The whole Series 8 folder list (327 files) is in apps/sorge/sources/baker-princeton-series8-folders.csv."
   },
   {
+    "id": "baker-personal-chron-box-104",
+    "chapter_id": "german-reunification",
     "repository_id": "baker-princeton",
     "place": "Seeley G. Mudd Manuscript Library, Princeton University",
     "collection": "James A. Baker III Papers (MC197), Series 8: Secretary of State",
@@ -285,7 +308,6 @@
     "status": "to see",
     "collected": "bart",
     "request_note": "Box and folder list read from Princeton's finding aid in a browser by a friend of Bart's, received 2026-12-08.",
-    "id": "baker-personal-chron-box-104",
     "location_in_collection": "Subseries 8B, Personal Chronological Files, box 104, folders 1-9",
     "description": "Personal chronological files, October 1989 to December 1991.",
     "why_wanted": "Baker's own outgoing letters in date order across the whole unification period.",
@@ -293,6 +315,7 @@
   },
   {
     "id": "fn-state-068751",
+    "chapter_id": "german-reunification",
     "repository_id": "state-foia",
     "place": "US Department of State, Washington",
     "collection": "Department of State cables",
@@ -306,6 +329,7 @@
   },
   {
     "id": "fn-usberlin-00789",
+    "chapter_id": "german-reunification",
     "repository_id": "state-foia",
     "place": "US Department of State, Washington",
     "collection": "Department of State cables",
@@ -319,6 +343,7 @@
   },
   {
     "id": "fn-bonn-ten-points-cables",
+    "chapter_id": "german-reunification",
     "repository_id": "state-foia",
     "place": "US Department of State, Washington",
     "collection": "Department of State cables",
@@ -332,6 +357,7 @@
   },
   {
     "id": "fn-mazowiecki-letter-four-powers",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -345,6 +371,7 @@
   },
   {
     "id": "fn-scowcroft-camp-david-plan",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -358,6 +385,7 @@
   },
   {
     "id": "fn-rice-mounting-problems-2plus4",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -371,6 +399,7 @@
   },
   {
     "id": "fn-germany-task-force-papers",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -384,6 +413,7 @@
   },
   {
     "id": "fn-zoellick-namibia-background",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -397,6 +427,7 @@
   },
   {
     "id": "fn-thatcher-message-1990-06-25",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -410,6 +441,7 @@
   },
   {
     "id": "fn-one-plus-three-minutes",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -423,6 +455,7 @@
   },
   {
     "id": "fn-nsc-other-withdrawn",
+    "chapter_id": "german-reunification",
     "repository_id": "bush-library",
     "place": "George Bush Presidential Library, College Station, Texas",
     "collection": "Records of the National Security Council (George H. W. Bush Administration), FOIA 2001-1166-F",
@@ -436,6 +469,7 @@
   },
   {
     "id": "fn-state-cables-cited",
+    "chapter_id": "german-reunification",
     "repository_id": "state-foia",
     "place": "US Department of State, Washington",
     "collection": "Department of State cables",

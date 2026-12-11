@@ -1,8 +1,9 @@
 // Hannelore (named Sorge until 2026-12-08): the web app. Hash routes: #/ a new conversation, #/list the conversations (a view of its own on a phone),
-// #/c/<id> a conversation, #/library[/<repository>[/offline]], #/sources, #/d/<id>[/<page>] one document in the reader.
+// #/c/<id> a conversation, #/library[/<chapter>[/<repository>[/offline]]], #/sources[/<chapter>], #/leads[/<chapter>],
+// #/d/<id>[/<page>] one document in the reader. The Library, Sources and Leads show one chapter of the book at a time.
 const BASE = document.documentElement.dataset.base   // filled in by the server from lib/config.mjs
 const app = document.getElementById('app')
-const state = { me: null, view: null, stats: null }
+const state = { me: null, approver: false, view: null, stats: null, chapters: null }
 const sleep = ms => new Promise(r => setTimeout(r, ms))
 const $ = (s, el = document) => el.querySelector(s)
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -79,9 +80,10 @@ function submitOnEnter(ta, form) {
 // ---------- shell + routing ----------
 function top(active) {
   const link = (href, key, label) => `<a href="${href}" class="${active === key ? 'on' : ''}"${active === key ? ' aria-current="page"' : ''}>${label}</a>`
+  const ch = state.chapter ? `/${state.chapter}` : ''
   return `<header class="top"><a class="name word" href="#/">Hannelore</a>
     <button type="button" class="menu-btn" data-act="menu" aria-expanded="false" aria-controls="topnav">Menu</button>
-    <nav id="topnav">${link('#/list', 'chats', 'Conversations')}${link('#/library', 'library', 'Library')}${link('#/sources', 'sources', 'Sources')}${link('#/leads', 'leads', 'Leads')}
+    <nav id="topnav">${link('#/list', 'chats', 'Conversations')}${link(`#/library${ch}`, 'library', 'Library')}${link(`#/sources${ch}`, 'sources', 'Sources')}${link(`#/leads${ch}`, 'leads', 'Leads')}
     <span class="acct"><span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></span></nav></header>`
 }
 // the phone menu: open and close it; a tap anywhere else, a link or Escape closes it
@@ -109,9 +111,9 @@ function route() {
   if (h === '/new') return renderMain(null)
   // on a phone the start page is the list of conversations; a new one is a tap away
   if (h === '/' && matchMedia('(max-width: 860px)').matches) return renderMain(null, true)
-  if ((m = h.match(/^\/library(?:\/([\w.-]+)(\/offline)?)?$/))) return renderLibrary(m[1] || '', !!m[2])
-  if (h === '/sources') return renderSources()
-  if (h === '/leads') return renderLeads()
+  if ((m = h.match(/^\/library(?:\/([\w.-]+))?(?:\/([\w.-]+))?(\/offline)?$/))) return renderLibrary(m[1] || '', m[2] || '', !!m[3])
+  if ((m = h.match(/^\/sources(?:\/([\w.-]+))?$/))) return renderSources(m[1] || '')
+  if ((m = h.match(/^\/leads(?:\/([\w.-]+))?$/))) return renderLeads(m[1] || '')
   if ((m = h.match(/^\/d\/([\w.-]+)(?:\/(\d+))?$/))) return renderReader(m[1], m[2] ? +m[2] : null)
   return renderMain(null)
 }
@@ -137,6 +139,7 @@ function renderSignin() {
       const r = await api('/api/login', { method: 'POST', body: { name: form.name.value, passcode: form.passcode.value } })
       try { localStorage.setItem('sorge:name', r.name) } catch {}
       state.me = r.name
+      state.approver = !!(await api('/api/me').catch(() => ({}))).approver
       route()
     } catch (err) { $('.err', form).textContent = err.message; btn.disabled = false }
   })
@@ -146,13 +149,13 @@ function renderSignin() {
 async function loadSide(currentId) {
   const list = $('#side-list'); if (!list) return
   const chats = await api('/api/chats').catch(() => [])
-  list.innerHTML = chats.map(c => `<li><a href="#/c/${c.id}" class="${c.id === currentId ? 'on' : ''}"><div class="t">${esc(c.title)}</div><div class="m">${esc(c.author || '')} · ${when(c.created)}</div></a></li>`).join('')
+  list.innerHTML = chats.map(c => `<li><a href="#/c/${c.id}" class="${c.id === currentId ? 'on' : ''}"><div class="t">${esc(c.title)}</div><div class="m">${[c.chapters?.length ? `<span class="ch">${esc(c.chapters.join(', '))}</span>` : '', esc(c.author || ''), when(c.created)].filter(Boolean).join(' · ')}</div></a></li>`).join('')
     || '<li class="empty">No conversations yet.</li>'
 }
 
 async function renderMain(id, list = false) {
   const view = { id, alive: true, last: 0, running: false, polling: false, answer: null, stream: null, streamText: '', streamTimer: null,
-    steps: new Map(), teardown() { this.alive = false; clearTimeout(this.streamTimer) } }
+    steps: new Map(), jobs: new Map(), jobTimer: null, teardown() { this.alive = false; clearTimeout(this.streamTimer); clearTimeout(this.jobTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
     <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
@@ -187,13 +190,14 @@ async function renderMain(id, list = false) {
   try { snap = await api(`/api/chats/${id}`) } catch (err) { view.turns.innerHTML = `<p class="note-err">${esc(err.message)}</p>`; return }
   if (!view.alive) return
   document.title = `${snap.chat.title} · Hannelore`
-  const meta = el('div', 'meta', `<span>Started by ${esc(snap.chat.author || 'someone')}, ${when(snap.chat.created)}</span><button type="button" class="link">Delete</button>`)
+  const meta = el('div', 'meta', `<span>Started by ${esc(snap.chat.author || 'someone')}, ${when(snap.chat.created)}${snap.chat.chapters?.length ? ` · ${esc(snap.chat.chapters.join(', '))}` : ''}</span><button type="button" class="link">Delete</button>`)
   view.thread.prepend(meta)
   $('button', meta).addEventListener('click', ev => confirmInline(ev.target, 'Delete this conversation?', async () => {
     await api(`/api/chats/${id}`, { method: 'DELETE' }); location.hash = '#/'
   }))
   for (const ev of snap.events) apply(view, ev)
   view.last = snap.last
+  pollJobs(view)
   if (snap.partial) { ensureStream(view); view.streamText = snap.partial; renderStream(view) }
   setRunning(view, snap.running)
   toBottom(view)
@@ -247,10 +251,16 @@ function describe(name, i = {}) {
     case 'sql': return 'Looking through the catalogue'
     case 'WebSearch': return `Searching the web for “${one(i.query)}”`
     case 'WebFetch': return `Opening a page on ${host(one(i.url))}`
+    case 'create_chapter': return `Starting the chapter “${one(i.title)}”`
+    case 'save_leads': return 'Saving the sources as leads'
+    case 'start_collection': return i.title ? `Collecting ${one(i.title)}` : 'Collecting'
+    case 'list_collections': return 'Looking at the collections'
+    case 'cancel_collection': return 'Cancelling a collection'
     default: return 'Working'
   }
 }
 function stepEl(view, id, name, input) {
+  if (name === 'label_conversation') return null   // noting the chapter is not a step anyone needs to see
   let s = view.steps.get(id)
   if (!s) { s = el('div', 'step', '<span class="tx"></span><span class="res"></span>'); stepsGroup(view).append(s); view.steps.set(id, s) }
   s.dataset.name = name
@@ -288,6 +298,8 @@ function apply(view, ev) {
       const s = view.steps.get(ev.id); if (!s) break
       const sum = String(ev.summary || '').replace(/^Error:\s*/, '')
       if (!ev.ok) { s.classList.add('bad'); $('.res', s).textContent = `did not work: ${sum}`; break }
+      // a collection: the step becomes its progress line, kept up to date while it runs
+      if (ev.job) { s.classList.add('job'); s.dataset.job = ev.job; view.jobs.set(ev.job, s); $('.res', s).textContent = ''; if (view.last) pollJobs(view); break }
       if (s.dataset.name === 'read_document') $('.tx', s).textContent = $('.tx', s).textContent.replace(/^Reading [^,]+/, `Reading ${sum}`)
       else $('.res', s).textContent = sum
       break
@@ -300,6 +312,57 @@ function apply(view, ev) {
       break
   }
 }
+// ---------- collections: one quiet line each, where they were asked for, and in the Library ----------
+function jobHtml(j, { decide = false } = {}) {
+  const missing = j.final && j.not_got?.length
+    ? `<details class="nogot"><summary class="link">What could not be got</summary><ul>${j.not_got.map(x => `<li>${esc(x.what)}${x.why ? `: ${esc(x.why)}` : ''}</li>`).join('')}</ul></details>` : ''
+  const ask = decide && state.approver && j.state === 'waiting'
+    ? `<span class="decide">About ${esc(j.cost)} in plan usage. <button type="button" class="link yes" data-decide="yes" data-job="${esc(j.id)}">Collect</button><button type="button" class="link" data-decide="no" data-job="${esc(j.id)}">Don't collect</button></span>` : ''
+  return `<span class="jl">${esc(j.line)}</span>${ask}${missing}`
+}
+async function pollJobs(view) {
+  clearTimeout(view.jobTimer)
+  if (!view.alive || !view.jobs.size) return
+  const list = await api(`/api/jobs?chat=${view.id}`).catch(() => null)
+  if (!view.alive || !list) return
+  let open = false
+  for (const j of list) {
+    const s = view.jobs.get(j.id); if (!s) continue
+    $('.tx', s).innerHTML = jobHtml(j)
+    s.classList.toggle('ended', j.final)
+    if (!j.final) open = true
+  }
+  if (open) view.jobTimer = setTimeout(() => pollJobs(view), 4000)
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-decide]'); if (!b) return
+  b.parentElement.querySelectorAll('button').forEach(x => { x.disabled = true })
+  try { await api(`/api/jobs/${b.dataset.job}/decide`, { method: 'POST', body: { answer: b.dataset.decide } }) }
+  catch (err) { b.parentElement.replaceWith(el('span', 'note-err', esc(err.message))); return }
+  state.view?.refreshJobs?.()
+})
+
+// ---------- chapters ----------
+async function loadChapters() {
+  state.chapters = await api('/api/chapters')
+  return state.chapters
+}
+// the chapter asked for, or the one last looked at, or the first
+function pickChapter(id) {
+  const cs = state.chapters
+  let c = cs.find(x => x.id === id)
+  if (!c) { try { c = cs.find(x => x.id === localStorage.getItem('sorge:chapter')) } catch {} }
+  c ||= cs[0]
+  state.chapter = c?.id || null
+  try { c && localStorage.setItem('sorge:chapter', c.id) } catch {}
+  return c
+}
+// the chapters as one line under the page's heading: the one shown in navy, the others links to the same page
+function chapterNav(current, page) {
+  return `<nav class="chapters" aria-label="Chapters">${state.chapters.map(c => c.id === current.id
+    ? `<span aria-current="page">${esc(c.title)}</span>` : `<a href="#/${page}/${esc(c.id)}">${esc(c.title)}</a>`).join('')}</nav>`
+}
+
 function confirmInline(btn, question, action) {
   const box = el('span', 'confirm', `${esc(question)} <button class="yes" type="button">Delete</button><button type="button">Keep</button>`)
   btn.replaceWith(box)
@@ -310,11 +373,22 @@ function confirmInline(btn, question, action) {
 
 // ---------- library ----------
 const host = u => { try { return new URL(u).host.replace(/^www\./, '') } catch { return u } }
-async function renderLibrary(repo = '', toOffline = false) {
+async function renderLibrary(chapterId = '', repo = '', toOffline = false) {
   document.title = 'Library · Hannelore'
   app.innerHTML = top('library') + '<main class="page"><h1>Library</h1><div id="lib"></div></main>'
-  let L
-  try { L = await api(`/api/library?repo=${encodeURIComponent(repo)}`) } catch (e) { $('#lib').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  const view = { alive: true, timer: null, teardown() { this.alive = false; clearTimeout(this.timer) } }
+  state.view = view
+  let L, ch
+  try {
+    await loadChapters()
+    // an older address named a repository where the chapter now goes
+    if (chapterId && !state.chapters.some(c => c.id === chapterId)) { repo = chapterId; chapterId = '' }
+    ch = pickChapter(chapterId)
+    if (!ch) { $('#lib').innerHTML = '<p class="empty-docs">No chapters yet.</p>'; return }
+    $('.top').outerHTML = top('library')
+    L = await api(`/api/library?chapter=${encodeURIComponent(ch.id)}&repo=${encodeURIComponent(repo)}`)
+  } catch (e) { $('#lib').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  if (!view.alive) return
   const offlineItems = o => `<li><div class="ow">${esc(o.description)}</div>
     <div class="oc">${esc([o.collection, o.location_in_collection].filter(Boolean).join(', '))}</div>
     <div class="op">${esc(o.place || '')}</div>${o.how_to_see ? `<div class="oh">${esc(o.how_to_see)}</div>` : ''}
@@ -322,12 +396,15 @@ async function renderLibrary(repo = '', toOffline = false) {
   const offlineList = r => { const os = L.offline.filter(o => !r || o.repository_id === r)
     return os.length ? `<ul class="offline">${os.map(offlineItems).join('')}</ul>` : '<p class="empty-docs">Nothing listed from this source.</p>' }
   const withDocs = L.repositories.filter(r => r.documents)
-  $('#lib').innerHTML = `<div class="docs-head"><h2>Documents</h2>${L.total ? `<select class="repo" aria-label="Source"><option value="">All sources</option>${withDocs.map(r => `<option value="${esc(r.id)}"${r.id === repo ? ' selected' : ''}>${esc(r.name)} (${r.documents})</option>`).join('')}</select><input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">` : ''}</div>
+  const base = `#/library/${ch.id}`
+  $('#lib').innerHTML = `${chapterNav(ch, 'library')}${ch.description ? `<p class="ch-desc">${esc(ch.description)}</p>` : ''}
+    <ul class="collections" id="collections"></ul>
+    <div class="docs-head"><h2>Documents</h2>${L.total ? `<select class="repo" aria-label="Source"><option value="">All sources</option>${withDocs.map(r => `<option value="${esc(r.id)}"${r.id === repo ? ' selected' : ''}>${esc(r.name)} (${r.documents})</option>`).join('')}</select><input type="search" placeholder="Search titles, people and text" aria-label="Search the documents">` : ''}</div>
     <div id="docs"></div>
-    <h2 id="offline">Not online</h2><div id="offline-list">${L.offline.length ? offlineList(repo) : '<p class="empty-docs">Nothing listed.</p>'}</div>
-    <p class="where"><a href="#/sources">Where the sources come from</a></p>`
+    ${L.offline.length || L.total ? `<h2 id="offline">Not online</h2><div id="offline-list">${L.offline.length ? offlineList(repo) : '<p class="empty-docs">Nothing listed.</p>'}</div>` : ''}
+    <p class="where"><a href="#/sources/${esc(ch.id)}">Where the sources come from</a></p>`
   const draw = docs => {
-    if (!L.total) { $('#docs').innerHTML = '<p class="empty-docs">No documents yet.</p>'; return }
+    if (!L.total) { $('#docs').innerHTML = '<p class="empty-docs">Nothing collected for this chapter yet.</p>'; return }
     if (!docs.length) { $('#docs').innerHTML = '<p class="empty-docs">Nothing matches.</p>'; return }
     $('#docs').innerHTML = `<table class="docs"><thead><tr><th>Date</th><th>Title</th><th class="ty">Type</th><th class="re">Repository</th></tr></thead><tbody>
       ${docs.map(d => `<tr class="row" data-id="${esc(d.id)}"><td class="date">${esc(docDate(d.doc_date))}</td>
@@ -340,18 +417,37 @@ async function renderLibrary(repo = '', toOffline = false) {
   let t, n = 0
   const refresh = async () => {
     const my = ++n
-    const r = await api(`/api/library?q=${encodeURIComponent(input?.value || '')}&by=${encodeURIComponent(by?.value || '')}&repo=${encodeURIComponent(rs?.value || '')}`).catch(() => null)
-    if (r && my === n) draw(r.documents)
+    const r = await api(`/api/library?chapter=${encodeURIComponent(ch.id)}&q=${encodeURIComponent(input?.value || '')}&by=${encodeURIComponent(by?.value || '')}&repo=${encodeURIComponent(rs?.value || '')}`).catch(() => null)
+    if (!r || my !== n || !view.alive) return
+    // the first documents of a chapter that was empty: draw the page again, with the search and the sources
+    if (!L.total && r.total) { L = r; return renderLibrary(ch.id, repo) }
+    L.total = r.total
+    draw(r.documents)
+    return r
   }
   if (input) input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(refresh, 200) })
   if (by) by.addEventListener('change', refresh)
   // the source chosen also narrows the Not online list, and stays in the address so Back returns to it
   if (rs) rs.addEventListener('change', () => {
     if (L.offline.length) $('#offline-list').innerHTML = offlineList(rs.value)
-    history.replaceState(null, '', rs.value ? `#/library/${rs.value}` : '#/library')
+    history.replaceState(null, '', rs.value ? `${base}/${rs.value}` : base)
     refresh()
   })
-  if (toOffline) $('.page').scrollTop = $('#offline').offsetTop - 24
+  // the chapter's collections: waiting for Bart, running, and those ended in the last week. While one runs, the line and
+  // the documents are read again every few seconds, so the Library fills as the documents come in.
+  let addedBefore = null
+  const drawJobs = js => {
+    $('#collections').innerHTML = js.slice().reverse().map(j => `<li class="${j.final ? 'ended' : ''}">${jobHtml(j, { decide: true })}</li>`).join('')
+    const open = js.some(j => !j.final)
+    const added = js.reduce((a, j) => a + (j.added || 0), 0)
+    if (addedBefore !== null && added !== addedBefore) refresh()
+    addedBefore = added
+    clearTimeout(view.timer)
+    if (open) view.timer = setTimeout(async () => { const js2 = await api(`/api/jobs?chapter=${encodeURIComponent(ch.id)}`).catch(() => null); if (js2 && view.alive) drawJobs(js2) }, 4000)
+  }
+  view.refreshJobs = async () => { const js2 = await api(`/api/jobs?chapter=${encodeURIComponent(ch.id)}`).catch(() => null); if (js2 && view.alive) drawJobs(js2) }
+  drawJobs(L.jobs)
+  if (toOffline && $('#offline')) $('.page').scrollTop = $('#offline').offsetTop - 24
 }
 
 // ---------- sources: one entry per repository, its text from repositories.json, its counts from the documents ----------
@@ -360,30 +456,37 @@ function heldLine(r) {
   const span = r.first ? `, ${r.not_oral ? 'dated' : 'recorded'} ${docDate(r.first)}${r.last && r.last !== r.first ? ` to ${docDate(r.last)}` : ''}` : ''
   return `${plural(r.documents, 'document')}, ${plural(r.pages, 'page')}${span}.`
 }
-async function renderSources() {
+async function renderSources(chapterId = '') {
   document.title = 'Sources · Hannelore'
   app.innerHTML = top('sources') + '<main class="page sources"><h1>Sources</h1><div id="src"></div></main>'
-  let S
-  try { S = await api('/api/sources') } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  let S, ch
+  try {
+    await loadChapters()
+    ch = pickChapter(chapterId)
+    if (!ch) { $('#src').innerHTML = '<p class="empty-docs">No chapters yet.</p>'; return }
+    $('.top').outerHTML = top('sources')
+    S = await api(`/api/sources?chapter=${encodeURIComponent(ch.id)}`)
+  } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
   // the sources we hold documents from first, most documents first; then the rest in the order of repositories.json
   const rs = S.repositories.map((r, i) => ({ ...r, i })).sort((a, b) => (b.documents > 0) - (a.documents > 0) || b.documents - a.documents || a.i - b.i)
   const row = (term, html) => html ? `<dt>${term}</dt><dd>${html}</dd>` : ''
   const p = t => t ? `<p>${esc(t)}</p>` : ''
   const held = rs.filter(r => r.documents)
   const sum = k => held.reduce((n, r) => n + (r[k] || 0), 0)
-  $('#src').innerHTML = `<p class="src-total">${plural(held.length, 'source')}, ${plural(sum('documents'), 'document')}, ${plural(sum('pages'), 'page')}</p><ul class="src-index">${rs.map(r => `<li><a href="#/sources" data-go="${esc(r.id)}">${esc(r.name)}</a><span>${r.documents ? plural(r.documents, 'document') : 'nothing held'}</span></li>`).join('')}</ul>
+  const on = ch.id === 'german-reunification' ? 'On unification' : 'On the chapter'
+  $('#src').innerHTML = chapterNav(ch, 'sources') + (!rs.length ? '<p class="empty-docs">No sources for this chapter yet.</p>' : `<p class="src-total">${plural(held.length, 'source')}, ${plural(sum('documents'), 'document')}, ${plural(sum('pages'), 'page')}</p><ul class="src-index">${rs.map(r => `<li><a href="#/sources" data-go="${esc(r.id)}">${esc(r.name)}</a><span>${r.documents ? plural(r.documents, 'document') : 'nothing held'}</span></li>`).join('')}</ul>
     ${rs.map(r => `<section class="src" id="src-${esc(r.id)}">
       <h2>${esc(r.name)}</h2>
-      <p class="src-where">${esc(r.holder || '')}${r.url ? ` · <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(host(r.url))}</a>` : ''}</p>
+      <p class="src-where">${esc(r.holder || '')}${r.url ? `${r.holder ? ' · ' : ''}<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(host(r.url))}</a>` : ''}</p>
       <dl>
         ${row('What it is', p(r.description))}
-        ${row('On unification', p(r.relevant))}
+        ${row(on, p(r.relevant))}
         ${row('What we hold', r.documents
-          ? `<p>${esc(heldLine(r))} <a href="#/library/${esc(r.id)}">Show them in the Library</a></p>${p(r.holding)}`
+          ? `<p>${esc(heldLine(r))} <a href="#/library/${esc(ch.id)}/${esc(r.id)}">Show them in the Library</a></p>${p(r.holding)}`
           : p(r.holding || 'Nothing.'))}
-        ${row('What we could not get', p(r.missing) + (r.offline ? `<p><a href="#/library/${esc(r.id)}/offline">${plural(r.offline, 'item')} on the Not online list</a></p>` : ''))}
+        ${row('What we could not get', p(r.missing) + (r.offline ? `<p><a href="#/library/${esc(ch.id)}/${esc(r.id)}/offline">${plural(r.offline, 'item')} on the Not online list</a></p>` : ''))}
         ${row('How complete', r.completeness ? `<p class="complete">${esc(r.completeness)}</p>` : '<p>Not checked yet.</p>')}
-      </dl></section>`).join('')}`
+      </dl></section>`).join('')}`)
   $('#src').addEventListener('click', e => {
     const a = e.target.closest('[data-go]'); if (!a) return
     e.preventDefault()
@@ -391,31 +494,40 @@ async function renderSources() {
   })
 }
 
-// ---------- leads: sources and documents that are not in the library yet (public/leads.json) ----------
-async function renderLeads() {
+// ---------- leads: sources and documents that are not in the library yet, per chapter ----------
+async function renderLeads(chapterId = '') {
   document.title = 'Leads · Hannelore'
-  app.innerHTML = top('leads') + '<main class="page sources leads"><h1>Leads</h1><p class="lead-intro">Sources and documents on unification that are not in the library yet.</p><div id="src"></div></main>'
-  let L
-  try { L = await (await fetch(`${BASE}/static/leads.json`, { cache: 'no-cache' })).json() } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
+  app.innerHTML = top('leads') + '<main class="page sources leads"><h1>Leads</h1><div id="src"></div></main>'
+  let L, ch
+  try {
+    await loadChapters()
+    ch = pickChapter(chapterId)
+    if (!ch) { $('#src').innerHTML = '<p class="empty-docs">No chapters yet.</p>'; return }
+    $('.top').outerHTML = top('leads')
+    L = (await api(`/api/leads?chapter=${encodeURIComponent(ch.id)}`)).leads
+  } catch (e) { $('#src').innerHTML = `<p class="note-err">${esc(e.message)}</p>`; return }
   const row = (term, html) => html ? `<dt>${term}</dt><dd>${html}</dd>` : ''
   // "state-c06265644 p1" in a citation opens that page of the held document
   const cited = t => esc(t).replace(/\b((?:state|bush|cia|nsa|adst|miller)[\w.-]*-[\w.-]+) p(\d+)/g, (m, id, pg) => `<a href="#/d/${id}/${pg}">${m}</a>`)
-  $('#src').innerHTML = `<ul class="src-index">${L.sources.map(s => `<li><a href="#/leads" data-go="${esc(s.id)}">${esc(s.name)}</a><span>${esc(s.language)}</span></li>`).join('')}</ul>
-    ${L.sources.map(s => `<section class="src" id="src-${esc(s.id)}">
+  const aside = s => [s.estimate, s.online, s.language].filter(Boolean).join(' · ')
+  $('#src').innerHTML = chapterNav(ch, 'leads') + (!L.length ? '<p class="empty-docs">No leads for this chapter yet.</p>' : `<p class="lead-intro">Sources and documents not in the library yet.</p><ul class="src-index">${L.map(s => `<li><a href="#/leads" data-go="${esc(s.id)}">${esc(s.name)}</a><span>${esc(aside(s))}</span></li>`).join('')}</ul>
+    ${L.map(s => `<section class="src" id="src-${esc(s.id)}">
       <h2>${esc(s.name)}</h2>
-      ${s.where ? `<p class="src-where"><a href="${esc(s.where)}" target="_blank" rel="noopener">${esc(host(s.where))}</a></p>` : ''}
+      ${s.where_url ? `<p class="src-where"><a href="${esc(s.where_url)}" target="_blank" rel="noopener">${esc(host(s.where_url))}</a></p>` : ''}
       <dl>
-        ${row('What is there', `<p>${esc(s.what)}</p>`)}
-        ${row('Language', `<p>${esc(s.language)}</p>`)}
+        ${row('What is there', s.what ? `<p>${esc(s.what)}</p>` : '')}
+        ${row('How much', s.estimate ? `<p>${esc(s.estimate)}</p>` : '')}
+        ${row('Online', s.online ? `<p>${esc(s.online)}</p>` : '')}
+        ${row('Language', s.language ? `<p>${esc(s.language)}</p>` : '')}
         ${row('Not online', s.lacking ? `<p>${esc(s.lacking)}</p>` : '')}
       </dl>
-      <ol class="lead-docs">${s.documents.map(d => `<li>
+      ${s.documents.length ? `<ol class="lead-docs">${s.documents.map(d => `<li>
         <span class="lead-date">${esc(d.date || '')}</span>
         <div>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)}
           ${d.why ? `<p>${esc(d.why)}</p>` : ''}
           ${d.cited ? `<p>Cited in ${cited(d.cited.replace(/^cited by \d+: /, ''))}</p>` : ''}
-          <p class="lead-meta">${[d.who, d.length && (/^\d+$/.test(d.length) ? d.length + ' pages' : d.length), d.language !== s.language ? d.language : ''].filter(Boolean).map(esc).join(' · ')}</p></div></li>`).join('')}</ol>
-      </section>`).join('')}`
+          <p class="lead-meta">${[d.who, d.length && (/^\d+$/.test(d.length) ? d.length + ' pages' : d.length), d.language && d.language !== s.language ? d.language : ''].filter(Boolean).map(esc).join(' · ')}</p></div></li>`).join('')}</ol>` : ''}
+      </section>`).join('')}`)
   $('#src').addEventListener('click', e => {
     const a = e.target.closest('[data-go]'); if (!a) return
     e.preventDefault()
@@ -440,6 +552,7 @@ async function renderReader(id, page) {
   try { d = await api(`/api/documents/${encodeURIComponent(id)}`) } catch (e) { $('#doc').innerHTML = `<p class="note-err" style="margin-top:16px">${esc(e.message)}</p>`; return }
   const m = d.meta
   document.title = `${m.title} · Hannelore`
+  if (m.chapter_id) $('#reader .back').href = `#/library/${m.chapter_id}`
   $('#doc').innerHTML = `<h1>${esc(m.title)}</h1>
     <dl class="memo">${[['PARTICIPANTS:', m.participants], ['DATE:', docDate(m.doc_date)], ['TYPE:', m.doc_type],
       ['SOURCE:', m.repository], ['CITATION:', m.citation],
@@ -492,4 +605,4 @@ function englishPages(id, d) {
 }
 
 // ---------- start ----------
-api('/api/me').then(r => { state.me = r.name }).catch(() => {}).finally(route)
+api('/api/me').then(r => { state.me = r.name; state.approver = !!r.approver }).catch(() => {}).finally(route)

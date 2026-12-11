@@ -45,7 +45,7 @@ function pageRange(spec, last) {
 // words typed in the app's search box, made safe for FTS5: each word a quoted prefix
 const ftsWords = q => String(q).split(/\s+/).map(w => w.replace(/"/g, '')).filter(Boolean).map(w => `"${w}"*`).join(' ')
 
-const DOC_COLS = `d.id, d.title, d.doc_type, d.doc_date, d.participants, d.repository_id, r.name AS repository,
+const DOC_COLS = `d.id, d.chapter_id, d.title, d.doc_type, d.doc_date, d.participants, d.repository_id, r.name AS repository,
   d.source_url, d.citation, d.file, d.pages, d.added_at, d.notes, d.collected, d.request_note`
 
 const ops = {
@@ -57,7 +57,7 @@ const ops = {
       WHERE pages_fts MATCH ?1 AND (${where})`
     const total = db.prepare(`SELECT count(*) AS n ${base}`).get(query).n
     const docs = db.prepare(`SELECT count(DISTINCT p.document_id) AS n ${base}`).get(query).n
-    const hits = db.prepare(`SELECT d.id, d.title, d.doc_date, d.doc_type, p.page,
+    const hits = db.prepare(`SELECT d.id, d.chapter_id, d.title, d.doc_date, d.doc_type, p.page,
       snippet(pages_fts, 2, '[', ']', '…', 24) AS snippet ${base} ORDER BY f.rank LIMIT ?2`).all(query, limit)
     for (const h of hits) h.snippet = h.snippet.replace(/\s+/g, ' ')
     // the English summaries of the documents not in English (machine-written; for finding, never for quoting)
@@ -73,7 +73,9 @@ const ops = {
   },
 
   document({ id, pages }) {
-    const meta = db.prepare(`SELECT ${DOC_COLS}, ${LANG_SQL} AS language, s.text AS summary
+    // the language is given (and with it the reader's English button) only in a chapter where Bart turned translation on
+    const meta = db.prepare(`SELECT ${DOC_COLS}, CASE WHEN (SELECT translate FROM chapters c WHERE c.id = d.chapter_id) = 1 THEN ${LANG_SQL} END AS language,
+      s.text AS summary
       FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id LEFT JOIN summaries s ON s.document_id = d.id WHERE d.id = ?`).get(String(id))
     if (!meta) throw new Error(`no document with id ${id}`)
     const all = db.prepare('SELECT page, text FROM pages WHERE document_id = ? ORDER BY page').all(String(id))
@@ -81,14 +83,15 @@ const ops = {
     return { meta, pages: keep ? all.filter(p => keep.has(p.page)) : all }
   },
 
-  // the Library screen: every repository, and the documents (all, or those matching what was typed)
-  library({ q, by, repo }) {
-    const repositories = db.prepare(`SELECT r.*, (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents
-      FROM repositories r ORDER BY r.rowid`).all()
-    const total = db.prepare('SELECT count(*) AS n FROM documents').get().n
+  // the Library screen for one chapter: its repositories, and its documents (all, or those matching what was typed)
+  library({ chapter, q, by, repo }) {
+    if (!db.prepare('SELECT 1 FROM chapters WHERE id = ?').get(String(chapter))) throw new Error(`no chapter ${chapter}`)
+    const repositories = db.prepare(`SELECT r.*, (SELECT count(*) FROM documents d WHERE d.repository_id = r.id AND d.chapter_id = :c) AS documents
+      FROM repositories r ORDER BY r.rowid`).all({ c: chapter })
+    const total = db.prepare('SELECT count(*) AS n FROM documents WHERE chapter_id = ?').get(chapter).n
     // who brought them in, with a count each, for the filter
-    const collectors = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents GROUP BY 1 ORDER BY n DESC`).all()
-    const conds = [], args = {}
+    const collectors = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents WHERE chapter_id = ? GROUP BY 1 ORDER BY n DESC`).all(chapter)
+    const conds = ['d.chapter_id = :chapter'], args = { chapter: String(chapter) }
     if (q && String(q).trim()) {
       args.like = `%${String(q).trim()}%`
       args.fts = ftsWords(q) || '""'
@@ -99,36 +102,45 @@ const ops = {
     if (by && String(by).trim()) { args.by = String(by).trim(); conds.push(`coalesce(d.collected, 'agent') = :by`) }
     if (repo && String(repo).trim()) { args.repo = String(repo).trim(); conds.push('d.repository_id = :repo') }
     const documents = db.prepare(`SELECT ${DOC_COLS} FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
-      ${conds.length ? 'WHERE ' + conds.join(' AND ') : ''} ORDER BY d.doc_date, d.title LIMIT 2000`).all(args)
+      WHERE ${conds.join(' AND ')} ORDER BY d.doc_date, d.title LIMIT 2000`).all(args)
     const offline = db.prepare(`SELECT o.*, r.name AS repository FROM offline_materials o
-      LEFT JOIN repositories r ON r.id = o.repository_id ORDER BY o.rowid`).all()
+      LEFT JOIN repositories r ON r.id = o.repository_id WHERE o.chapter_id = ? ORDER BY o.rowid`).all(chapter)
     return { repositories, total, collectors, documents, offline }
   },
 
   // the Sources view: each repository's text (from repositories.json) with what we hold from it, counted now
-  sources() {
-    const repos = db.prepare(`SELECT r.*,
-        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents,
-        (SELECT count(*) FROM pages p JOIN documents d ON d.id = p.document_id WHERE d.repository_id = r.id) AS pages,
-        (SELECT min(doc_date) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_date, '') <> '') AS first,
-        (SELECT max(doc_date) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_date, '') <> '') AS last,
-        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id AND coalesce(doc_type, '') <> 'oral history') AS not_oral,
-        (SELECT count(*) FROM offline_materials o WHERE o.repository_id = r.id) AS offline
-      FROM repositories r ORDER BY r.rowid`).all()
-    const by = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents WHERE repository_id = ? GROUP BY 1 ORDER BY n DESC`)
-    for (const r of repos) r.collected = by.all(r.id)
+  // for one chapter: the repositories added for it or holding anything of it, counted for that chapter only
+  sources({ chapter }) {
+    if (!db.prepare('SELECT 1 FROM chapters WHERE id = ?').get(String(chapter))) throw new Error(`no chapter ${chapter}`)
+    const repos = db.prepare(`SELECT * FROM (SELECT r.*,
+        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id AND d.chapter_id = :c) AS documents,
+        (SELECT count(*) FROM pages p JOIN documents d ON d.id = p.document_id WHERE d.repository_id = r.id AND d.chapter_id = :c) AS pages,
+        (SELECT min(doc_date) FROM documents d WHERE d.repository_id = r.id AND d.chapter_id = :c AND coalesce(doc_date, '') <> '') AS first,
+        (SELECT max(doc_date) FROM documents d WHERE d.repository_id = r.id AND d.chapter_id = :c AND coalesce(doc_date, '') <> '') AS last,
+        (SELECT count(*) FROM documents d WHERE d.repository_id = r.id AND d.chapter_id = :c AND coalesce(doc_type, '') <> 'oral history') AS not_oral,
+        (SELECT count(*) FROM offline_materials o WHERE o.repository_id = r.id AND o.chapter_id = :c) AS offline
+      FROM repositories r ORDER BY r.rowid) WHERE chapter_id = :c OR documents > 0 OR offline > 0`).all({ c: String(chapter) })
+    const by = db.prepare(`SELECT coalesce(collected, 'agent') AS value, count(*) AS n FROM documents WHERE repository_id = ? AND chapter_id = ? GROUP BY 1 ORDER BY n DESC`)
+    for (const r of repos) r.collected = by.all(r.id, chapter)
     return { repositories: repos }
   },
 
   stats() {
-    const repositories = db.prepare(`SELECT r.id, r.name, r.holder, r.access,
+    const chapters = db.prepare(`SELECT c.id, c.title, c.description, c.translate,
+      (SELECT count(*) FROM documents d WHERE d.chapter_id = c.id) AS documents,
+      (SELECT min(doc_date) FROM documents d WHERE d.chapter_id = c.id AND coalesce(doc_date, '') <> '') AS first,
+      (SELECT max(doc_date) FROM documents d WHERE d.chapter_id = c.id AND coalesce(doc_date, '') <> '') AS last,
+      (SELECT count(*) FROM offline_materials o WHERE o.chapter_id = c.id) AS offline,
+      (SELECT count(*) FROM leads l WHERE l.chapter_id = c.id) AS leads
+      FROM chapters c ORDER BY c.position, c.created_at`).all()
+    const repositories = db.prepare(`SELECT r.id, r.chapter_id, r.name, r.holder, r.access,
       (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents FROM repositories r ORDER BY r.rowid`).all()
     const totals = db.prepare(`SELECT count(*) AS documents, min(doc_date) AS first, max(doc_date) AS last,
       (SELECT count(*) FROM pages) AS pages FROM documents`).get()
     const types = db.prepare(`SELECT doc_type AS value, count(*) AS n FROM documents GROUP BY doc_type ORDER BY n DESC`).all()
     const withText = db.prepare('SELECT count(DISTINCT document_id) AS n FROM pages').get().n
-    const offline = db.prepare(`SELECT id, place, collection, location_in_collection, description, status FROM offline_materials ORDER BY rowid`).all()
-    return { repositories, totals: { ...totals, with_text: withText }, types, offline }
+    const offline = db.prepare(`SELECT id, chapter_id, place, collection, location_in_collection, description, status FROM offline_materials ORDER BY rowid`).all()
+    return { chapters, repositories, totals: { ...totals, with_text: withText }, types, offline }
   },
 }
 

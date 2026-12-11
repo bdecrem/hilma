@@ -1,6 +1,7 @@
 [
   {
     "id": "bush-library",
+    "chapter_id": "german-reunification",
     "name": "George H.W. Bush Presidential Library",
     "holder": "National Archives and Records Administration, at Texas A&M University, College Station",
     "url": "https://www.bush41library.gov",
@@ -15,6 +16,7 @@
   },
   {
     "id": "nsarchive",
+    "chapter_id": "german-reunification",
     "name": "National Security Archive",
     "holder": "George Washington University",
     "url": "https://nsarchive.gwu.edu",
@@ -29,6 +31,7 @@
   },
   {
     "id": "state-foia",
+    "chapter_id": "german-reunification",
     "name": "State Department FOIA Virtual Reading Room",
     "holder": "US Department of State",
     "url": "https://foia.state.gov",
@@ -43,6 +46,7 @@
   },
   {
     "id": "cia-foia",
+    "chapter_id": "german-reunification",
     "name": "CIA FOIA Electronic Reading Room",
     "holder": "Central Intelligence Agency",
     "url": "https://www.cia.gov/readingroom/",
@@ -57,6 +61,7 @@
   },
   {
     "id": "cia-csi",
+    "chapter_id": "german-reunification",
     "name": "CIA Center for the Study of Intelligence",
     "holder": "Central Intelligence Agency, History Staff",
     "url": "https://www.cia.gov/resources/csi/",
@@ -71,6 +76,7 @@
   },
   {
     "id": "wilson-center",
+    "chapter_id": "german-reunification",
     "name": "Wilson Center Digital Archive",
     "holder": "Wilson Center, Washington",
     "url": "https://digitalarchive.wilsoncenter.org",
@@ -85,6 +91,7 @@
   },
   {
     "id": "zelikow-rice-hoover",
+    "chapter_id": "german-reunification",
     "name": "Philip Zelikow and Condoleezza Rice papers",
     "holder": "Hoover Institution Library & Archives, Stanford",
     "url": "https://oac.cdlib.org/findaid/ark:/13030/tf0f59n497/",
@@ -99,6 +106,7 @@
   },
   {
     "id": "baker-princeton",
+    "chapter_id": "german-reunification",
     "name": "James A. Baker III Papers",
     "holder": "Seeley G. Mudd Manuscript Library, Princeton University",
     "url": "https://library.princeton.edu",
@@ -113,6 +121,7 @@
   },
   {
     "id": "frus",
+    "chapter_id": "german-reunification",
     "name": "Foreign Relations of the United States",
     "holder": "US Department of State, Office of the Historian",
     "url": "https://history.state.gov",
@@ -127,6 +136,7 @@
   },
   {
     "id": "miller-center",
+    "chapter_id": "german-reunification",
     "name": "George H.W. Bush Oral History Project",
     "holder": "Miller Center, University of Virginia",
     "url": "https://millercenter.org",
@@ -141,6 +151,7 @@
   },
   {
     "id": "adst",
+    "chapter_id": "german-reunification",
     "name": "Foreign Affairs Oral History Collection",
     "holder": "Association for Diplomatic Studies and Training",
     "url": "https://adst.org",
@@ -155,6 +166,7 @@
   },
   {
     "id": "ifz-editions",
+    "chapter_id": "german-reunification",
     "name": "West German Foreign Office document editions",
     "holder": "Institut für Zeitgeschichte München–Berlin",
     "url": "https://open.ifz-muenchen.de",
@@ -169,6 +181,7 @@
   },
   {
     "id": "gorbachev-foundation",
+    "chapter_id": "german-reunification",
     "name": "Gorbachev Foundation publications",
     "holder": "Gorbachev Foundation, Moscow",
     "url": "https://www.gorby.ru",
@@ -183,6 +196,7 @@
   },
   {
     "id": "public-papers",
+    "chapter_id": "german-reunification",
     "name": "Public Papers of the Presidents: George H. W. Bush",
     "holder": "George H.W. Bush Presidential Library",
     "url": "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers",
@@ -197,6 +211,7 @@
   },
   {
     "id": "volkskammer",
+    "chapter_id": "german-reunification",
     "name": "Volkskammer of the GDR, 10th term: transcripts",
     "holder": "Deutscher Bundestag",
     "url": "https://www.bundestag.de",
@@ -211,6 +226,7 @@
   },
   {
     "id": "ddr-im-blick",
+    "chapter_id": "german-reunification",
     "name": "DDR im Blick der SED-Führung: the Stasi's reports",
     "holder": "Bundesarchiv, Stasi Records Archive",
     "url": "https://www.ddr-im-blick.de",
@@ -225,6 +241,7 @@
   },
   {
     "id": "chronik-der-mauer",
+    "chapter_id": "german-reunification",
     "name": "Chronik der Mauer",
     "holder": "Bundeszentrale für politische Bildung, Leibniz-Zentrum für Zeithistorische Forschung, Deutschlandradio",
     "url": "https://www.chronik-der-mauer.de",
@@ -239,6 +256,7 @@
   },
   {
     "id": "ghdi",
+    "chapter_id": "german-reunification",
     "name": "German History in Documents and Images",
     "holder": "German Historical Institute Washington",
     "url": "https://germanhistorydocs.org",
@@ -253,6 +271,7 @@
   },
   {
     "id": "nato",
+    "chapter_id": "german-reunification",
     "name": "NATO official texts and speeches",
     "holder": "North Atlantic Treaty Organization",
     "url": "https://www.nato.int",
@@ -267,6 +286,7 @@
   },
   {
     "id": "hansard",
+    "chapter_id": "german-reunification",
     "name": "Hansard: House of Commons and House of Lords",
     "holder": "UK Parliament",
     "url": "https://api.parliament.uk/historic-hansard/",
@@ -281,6 +301,7 @@
   },
   {
     "id": "icbh-witness",
+    "chapter_id": "german-reunification",
     "name": "ICBH witness seminars",
     "holder": "King's College London",
     "url": "https://www.kcl.ac.uk/research/icbh-witness-seminars",
@@ -295,6 +316,7 @@
   },
   {
     "id": "alliiertenmuseum",
+    "chapter_id": "german-reunification",
     "name": "AlliiertenMuseum Berlin",
     "holder": "AlliiertenMuseum, Berlin",
     "url": "https://www.alliiertenmuseum.de",

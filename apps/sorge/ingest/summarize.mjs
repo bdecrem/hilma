@@ -1,3 +1,4 @@
+// Only for the chapters whose translate is 1 (German reunification; Bart decides about any other, 2026-12-11).
 // Writes a short English summary of every document not in English (German, Russian, French: lib/language.mjs) into
 // library.db's summaries table, so the documents can be found in English (the chat's search tool and the Library's
 // search read summaries_fts). One model call per document with its whole text, through the Agent SDK on Bart's
@@ -25,6 +26,7 @@ let todo = db.prepare(`SELECT d.id, d.title, d.doc_type, d.doc_date, d.participa
     r.name AS repository, ${LANG_SQL} AS language
   FROM documents d LEFT JOIN repositories r ON r.id = d.repository_id
   WHERE ${LANG_SQL} IS NOT NULL ${ONLY ? 'AND d.id = :only' : ''}
+    AND d.chapter_id IN (SELECT id FROM chapters WHERE translate = 1)
     ${REDO ? '' : 'AND d.id NOT IN (SELECT document_id FROM summaries)'}
     AND EXISTS (SELECT 1 FROM pages p WHERE p.document_id = d.id)
   ORDER BY d.id`).all(ONLY ? { only: ONLY } : {})

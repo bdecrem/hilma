@@ -1,5 +1,6 @@
-// Hannelore (named Sorge until 2026-12-08): a research agent over a library of primary sources on German reunification,
-// for Jim Goldgeier and Bart. One Node process on the Mac mini: the web app under BASE (/hannelore), its JSON API and
+// Hannelore (named Sorge until 2026-12-08): a research agent over a library of primary sources for Jim Goldgeier's book
+// on US foreign policy, chapter by chapter (German reunification first), for Jim and Bart. It also runs the collections
+// that fill a chapter (lib/jobs.mjs). One Node process on the Mac mini: the web app under BASE (/hannelore), its JSON API and
 // the documents' PDFs; the old /sorge addresses redirect there. See README.md.
 import http from 'node:http'
 import fs from 'node:fs'
@@ -7,12 +8,14 @@ import fsp from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { fileURLToPath } from 'node:url'
-import { PORT, BASE, OLD_BASES, USERS, SECRET, DOCS, LIBRARY_DB, MODEL, TRANSLATE_MODEL } from './lib/config.mjs'
+import { PORT, BASE, OLD_BASES, USERS, SECRET, DOCS, LIBRARY_DB, MODEL, TRANSLATE_MODEL, APPROVER } from './lib/config.mjs'
 import { ask } from './lib/model.mjs'
 import { initLibrary } from './db/init.mjs'
 import * as store from './lib/store.mjs'
 import { runDb, libraryStats } from './lib/db.mjs'
 import { startTurn, stopTurn, snapshot, waitEvents, removeChat, isRunning, HttpError } from './lib/agent.mjs'
+import * as jobs from './lib/jobs.mjs'
+import { chapters, leads } from './lib/libwrite.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const PUBLIC = path.join(HERE, 'public')
@@ -98,12 +101,60 @@ route('POST', '/api/login', async (req, res) => {
   send(res, 200, { name: user.name }, { 'Set-Cookie': sessionCookie(user.name) })
 }, true)
 route('POST', '/api/logout', (req, res) => send(res, 200, { ok: true }, { 'Set-Cookie': `${COOKIE}=; Path=${BASE}; Max-Age=0` }), true)
-route('GET', '/api/me', (req, res) => { const who = whoIs(req); send(res, who ? 200 : 401, who ? { name: who } : { error: 'signed out' }) }, true)
+route('GET', '/api/me', (req, res) => { const who = whoIs(req); send(res, who ? 200 : 401, who ? { name: who, approver: who === APPROVER } : { error: 'signed out' }) }, true)
 
 route('GET', '/api/stats', async (req, res) => send(res, 200, await libraryStats()))
-route('GET', '/api/library', async (req, res, p, who, url) => send(res, 200, await runDb('library',
-  { q: url.searchParams.get('q') || '', by: url.searchParams.get('by') || '', repo: url.searchParams.get('repo') || '' })))
-route('GET', '/api/sources', async (req, res) => send(res, 200, await runDb('sources')))
+const chapterParam = url => {
+  const c = url.searchParams.get('chapter')
+  if (!c) throw new HttpError(400, 'which chapter?')
+  if (!chapters.get(c)) throw new HttpError(404, 'No such chapter.')
+  return c
+}
+route('GET', '/api/chapters', (req, res) => send(res, 200, chapters.list().map(c => ({ id: c.id, title: c.title, description: c.description,
+  documents: c.documents, offline: c.offline, leads: c.leads }))))
+route('GET', '/api/library', async (req, res, p, who, url) => {
+  const chapter = chapterParam(url)
+  const L = await runDb('library', { chapter, q: url.searchParams.get('q') || '', by: url.searchParams.get('by') || '', repo: url.searchParams.get('repo') || '' })
+  send(res, 200, { ...L, jobs: collectionsOf(chapter) })
+})
+route('GET', '/api/sources', async (req, res, p, who, url) => send(res, 200, await runDb('sources', { chapter: chapterParam(url) })))
+route('GET', '/api/leads', (req, res, p, who, url) => send(res, 200, { leads: leads.list(chapterParam(url)) }))
+
+// collections: those of a conversation or of a chapter (the Library shows the ones waiting, running, and those that
+// ended in the last seven days)
+const collectionsOf = chapter => {
+  const since = new Date(Date.now() - 7 * 864e5).toISOString()
+  return store.jobs.list({ chapter }).filter(j => !['done', 'failed', 'cancelled'].includes(j.state) || (j.finished || j.updated) >= since).map(jobs.view)
+}
+route('GET', '/api/jobs', (req, res, p, who, url) => {
+  const chat = url.searchParams.get('chat'), chapter = url.searchParams.get('chapter')
+  if (!chat && !chapter) throw new HttpError(400, 'chat or chapter')
+  send(res, 200, chat ? store.jobs.list({ chat }).map(jobs.view) : collectionsOf(chapter))
+})
+// Bart's OK or no, in the app
+route('POST', '/api/jobs/:id/decide', async (req, res, p, who) => {
+  if (who !== APPROVER) throw new HttpError(403, `Only ${APPROVER} can answer this.`)
+  const { answer } = await readJson(req)
+  if (answer !== 'yes' && answer !== 'no') throw new HttpError(400, 'yes or no')
+  try { send(res, 200, jobs.decide(p.id, answer === 'yes', APPROVER.toLowerCase())) } catch (e) { throw new HttpError(409, e.message) }
+})
+route('POST', '/api/jobs/:id/cancel', (req, res, p, who) => {
+  try { send(res, 200, jobs.cancel(p.id, who.toLowerCase())) } catch (e) { throw new HttpError(409, e.message) }
+})
+// Bart's text "yes" or "no", passed on by the iMessage dispatcher on ola.cx (src/lib/imessage/dispatch.ts) with the shared
+// secret. It answers the most recently asked request still waiting; with none waiting it says so and the text goes on
+// to whoever would have had it.
+route('POST', '/api/approvals/reply', async (req, res) => {
+  const secret = process.env.SORGE_BRIDGE_SECRET
+  if (!secret) return send(res, 503, { error: 'SORGE_BRIDGE_SECRET is not set' })
+  if (!safeEqual(String(req.headers['x-hannelore-secret'] || ''), secret)) return send(res, 401, { error: 'no' })
+  const { answer } = await readJson(req)
+  const a = String(answer || '').trim().toLowerCase().replace(/\.$/, '')
+  if (a !== 'yes' && a !== 'no') return send(res, 400, { error: 'yes or no' })
+  const r = jobs.replyByText(a)
+  log('text from Bart:', a, r.handled ? `→ ${r.job}` : '(nothing waiting)')
+  send(res, 200, r)
+}, true)
 route('GET', '/api/documents/:id', async (req, res, p) => {
   const id = decodeURIComponent(p.id)
   let d
@@ -173,7 +224,10 @@ route('POST', '/api/documents/:id/pages/:page/english', async (req, res, p, who)
   }
 })
 
-route('GET', '/api/chats', (req, res) => send(res, 200, store.chats.list().map(c => ({ ...c, running: isRunning(c.id) }))))
+route('GET', '/api/chats', (req, res) => {
+  const titles = chapters.titles()
+  send(res, 200, store.chats.list().map(c => ({ ...c, chapters: c.chapters.map(id => titles[id]).filter(Boolean), running: isRunning(c.id) })))
+})
 route('POST', '/api/chats', async (req, res, p, who) => {
   const { text } = await readJson(req)
   const q = String(text || '').trim()
@@ -183,7 +237,11 @@ route('POST', '/api/chats', async (req, res, p, who) => {
   startTurn(id, q, who)
   send(res, 200, { id })
 })
-route('GET', '/api/chats/:id', (req, res, p) => send(res, 200, snapshot(p.id)))
+route('GET', '/api/chats/:id', (req, res, p) => {
+  const snap = snapshot(p.id), titles = chapters.titles()
+  snap.chat.chapters = snap.chat.chapters.map(id => titles[id]).filter(Boolean)
+  send(res, 200, snap)
+})
 route('DELETE', '/api/chats/:id', (req, res, p) => { removeChat(p.id); send(res, 200, { ok: true }) })
 route('POST', '/api/chats/:id/messages', async (req, res, p, who) => {
   const { text } = await readJson(req)
@@ -244,4 +302,5 @@ server.headersTimeout = 60e3
 server.listen(PORT, () => {
   log(`Hannelore on http://localhost:${PORT}${BASE}/ (model ${MODEL}; library ${lib.repositories} repositories, ${lib.documents} documents)`)
   libraryStats().catch(e => log('stats failed', e.message))
+  jobs.resume()
 })
