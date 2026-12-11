@@ -115,14 +115,13 @@ export default function AboutPage() {
           <p>
             For the past year, Bart has been exploring what AI agents can do across creativity,
             science, and community. During his fellowship year, he is focused on AI and human
-            flourishing: how ever more capable AI can make people more capable too, not less. He
-            works with other CASBS fellows to integrate AI deeper into their research, and is
+            flourishing. He works with other CASBS fellows to integrate AI deeper into their research, and is
             building{' '}
             <a href="https://ola.cx" target="_blank" rel="noopener">
               Ola
             </a>
-            , an AI agent for activists and academics that runs on one small machine, so sensitive
-            work never leaves the room.
+            , an AI coding and research agent for activists and academics that runs on local,
+            open-weights models.
           </p>
           <p>
             Bart earned his JD at Stanford Law School. He is a practitioner fellow at{' '}
