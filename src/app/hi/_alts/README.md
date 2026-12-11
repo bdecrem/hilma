@@ -4,7 +4,7 @@ Unfinished concepts retained for future editing. The existing `src/app/hi/page.t
 
 - `/hi/alt3` — **Small wonders**: supplied app screenshots woven into a personal introduction.
   **This design shipped on 2026-09-09 as the bartin16.xyz homepage.** Its markup now lives in
-  `../home.ts`, served by `../route.ts` with real (indexable) metadata and `public/hi/og.png`; the
+  `../home.ts`, served by `../route.ts` with real (indexable) metadata and `public/hi/og-play.png`; the
   previous React homepage is archived in `../_archive/`. `/hi/alt3` re-uses the same body behind
   noindex, so edit `../home.ts` and both follow. The `.edition-three` block in `styles.ts` is
   therefore live stylesheet, not draft — `.edition-four` beside it is still a draft.

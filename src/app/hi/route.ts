@@ -5,7 +5,7 @@ const TITLE = "Hi, I'm Bart in 16"
 const DESCRIPTION =
   'I like making tools that learn, toys that jam, and old things new again. Bart Decrem, practitioner fellow at CASBS.'
 const URL_BARTIN16 = 'https://bartin16.xyz/'
-const IMAGE = 'https://bartin16.xyz/hi/og.png'
+const IMAGE = 'https://bartin16.xyz/hi/og-play.png'
 
 // bartin16.xyz. Served as a whole document, not a React page, so the design keeps its own
 // stylesheet and native browser behaviour instead of inheriting the app's global resets.

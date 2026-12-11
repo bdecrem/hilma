@@ -1,4 +1,4 @@
-// Rebuilds the share card at public/hi/og.png (1200x630 @2x) from the live page, so the
+// Rebuilds the share card at public/hi/og-play.png (1200x630 @2x) from the live page, so the
 // card can never drift from the sentence or the photos in it. Run it after any change to
 // home.ts, the .edition-three type, or one of the three photos:
 //     pnpm dev          (port 3000)
@@ -6,7 +6,7 @@
 import { chromium } from 'playwright'
 
 const URL = process.env.OG_URL || 'http://localhost:3000/hi'
-const OUT = process.argv[2] || 'public/hi/og.png'
+const OUT = process.argv[2] || 'public/hi/og-play.png'
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 2 })
