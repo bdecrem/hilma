@@ -41,6 +41,34 @@ of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 - **Live updates** by long-poll (`/api/chats/:id/events?after=…&wait=25`), because tunn3l holds a streamed response
   until it ends. Conversations and their events are in `app.db`.
 
+## The whole book, by chapter (decided 2026-12-11; not built yet)
+
+Jim's book is about US foreign policy at key moments between the fall of the Berlin Wall and about the end of
+the Obama years: about five moments, one chapter each. German reunification is one; the next is PEPFAR. The
+moments are Jim's alone to choose: nobody here, and no agent, proposes or ranks them.
+
+Decided by Bart (by voice, Dec 11; the terminal conversation before it):
+
+- One data store; every document is marked with its chapter. The Library and Sources pages show materials by chapter.
+- **Jim's agent in the app does all of it**: set up a chapter, propose sources for it, and collect them
+  ("We have a general plan. It's that we're gonna do two, three, and four."). His reason: to Jim, setting up a
+  chapter is a higher step than fetching, so an agent that can find a hundred items at an archive and cannot
+  fetch them, or a chapter Jim can create and cannot fill, is broken.
+- **No translation or English summaries for new chapters.** Bart does that separately and stays in control of it
+  ("I don't think I wanna do any translation work for following chapters ... I sit in control of that").
+  `summarize.mjs` is not run on a new chapter unless he says so.
+
+Still open: whether Jim picks a chapter for a conversation or the agent works it out (proposed: he just chats,
+the agent searches everything and labels the conversation afterwards), and how a big collection runs in the
+app (proposed: a background job with progress).
+
+What the reunification chapter cost, from the session records (API list prices; it ran on the Max 20x login, so
+no money was paid): about $790 in all. Collecting the 1,280 documents the agents brought in $490 (about 40 cents
+a document: first batch $73, batches two to four $148, the fifth $18, eight scouts for the Leads $104, the sixth
+$150), building the app $77, the English summaries and the English button $56 ($31 to build, about $25 for
+Sonnet to read 24 million characters), the directing session on Fable $156. 83 web searches and 32 page
+fetches by the model; everything else was scripts. 1.3 million tokens written, 450 million read from cache.
+
 ## The page about Hannelore Kohl
 
 `public/hannelore.html` (served at `/hannelore/static/hannelore.html`, linked as "Hannelore Kohl" at the foot of the
