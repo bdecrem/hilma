@@ -1,0 +1,98 @@
+# FDA study
+
+Started 2026-12-11 by Bart, with Robert. A peer of Hannelore (`../sorge/`) in how it is set up: its own data on the
+Mac mini, its own small server there, an address under ola.cx.
+
+**The question**: have FDA's standards for approving new drugs become more lax, starting in 2016? And second, if
+so, are there consequences for public health?
+
+## Where it is
+
+- **https://ola.cx/fda-study** (a forwarding rule in the repo's `next.config.ts` to
+  https://fda-study.tunn3l.sh/fda-study/; on the mini http://localhost:3940/fda-study/).
+- **Accounts**: `FDA_STUDY_USERS` in `~/.fda-study.env` on the mini, `Bart:<code>,Robert:`. A name with nothing
+  after the colon has no code yet: that person picks one the first time they sign in (stored hashed in `app.db`).
+  To let someone pick again: `sqlite3 ~/fda-study/app.db "DELETE FROM codes WHERE name = 'Robert'"`.
+  Twenty wrong tries in ten minutes lock sign-in for ten minutes.
+- **Data**: `~/fda-study/` on the mini (`FDA_STUDY_DATA`): `study.db` (everything), `app.db` (picked access codes),
+  `incoming/` (the spreadsheet as handed over), `cache/` (FDA's two downloaded files).
+- **Deploy**: push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/fda-study/update.sh'`.
+  First time: `install.sh` (launchd `sh.fda-study.server` on 3940 and the tunnel `sh.tunn3l.fda-study`).
+
+The spreadsheet itself is not in this repo (the repo is public and the sheet is somebody's unpublished work): it
+lives in `~/fda-study/incoming/` on the mini, and on Bart's iMac in `misc/`.
+
+## The site (`server.mjs`, `public/index.html`)
+
+No dependencies: Node's own `node:sqlite` and `node:http`. It reads `study.db` and never writes it.
+
+- **Sheets**: every table as a grid. Click a column to sort, a cell to read all of it, type to filter the rows.
+  Drugs, Trials, Trials by drug (each trial timed against its drug's approval), FDA documents, All FDA approvals
+  since 1985, Submissions, the spreadsheet as received, Sources. A table with no rows is left out.
+- **A page per drug** (click its name): the facts, the advisory committee vote, FDA's documents on it, every
+  trial registered with it (grey = primary completion after the approval), and what changed after approval.
+- **A reader** for each document, page by page, with a link to the same page of the PDF on FDA's site.
+- **Search** (the box at the top): full text over every page of the documents, filtered by kind of document.
+
+## The database (`db/schema.sql`)
+
+One SQLite file. The schema file is the reference, with a comment on every column that needs one.
+
+| Table | What | From |
+|---|---|---|
+| `drugs` | one row per novel drug approved 2016-2024 (419) | the sheet, then FDA's records |
+| `sheet_rows` | the spreadsheet exactly as handed over, every column, as JSON | the sheet |
+| `fda_approvals` | every new molecular entity and new biologic since 1985 (1,236, to the end of 2022): receipt date, priority review, orphan, accelerated approval, breakthrough, fast track. **The years before 2016 are the baseline.** | FDA's own list |
+| `applications`, `submissions`, `application_docs` | each drug's FDA application, everything approved under it since (new uses, label changes) and links to the documents FDA posted | openFDA drugs@FDA |
+| `trials`, `trial_records`, `trial_results` | every trial registered with a drug: main fields, the whole record, posted results | clinicaltrials.gov |
+| `drug_trials`, view `drug_trial_timing` | which trial goes with which drug, and whether it started / finished / posted results before the approval | |
+| `documents`, `pages`, `pages_fts` | FDA's approval letter, label and reviews for each original approval, page by page, with a full-text index | Drugs@FDA |
+| `sources` | where each of the above came from and when it was loaded | |
+
+## The loaders (`ingest/`, Python, run on the mini)
+
+Run in this order; each is safe to run again and says what it did. `sheet.py` and `fda.py` need `openpyxl`
+(`python3 -m venv ~/fda-study/venv && ~/fda-study/venv/bin/pip install openpyxl`); the other three use only
+what Python ships with, plus `curl`, `pdftotext` and (for scanned pages) `tesseract`.
+
+1. `sheet.py`: the spreadsheet into `sheet_rows` and `drugs`. Cleans names (no-break spaces, "External Link
+   Disclaimer" stuck to a name); a drug listed on two rows becomes one drug.
+2. `fda.py`: FDA's list since 1985 and openFDA's drugs@FDA file; finds each drug's application by brand name and
+   approval date. Where the sheet's date and FDA's differ, `approval_date` is FDA's and `sheet_approval_date`
+   keeps the sheet's; `fda_match` says how each drug was matched or why not.
+3. `ac_votes.py`: the advisory committee tally split into `ac_for`, `ac_against`, `ac_abstain`, `ac_vote_on`.
+   Which number is on the drug's side depends on how the question was put, so the split was made by reading each
+   note and is written out in the script; the script checks each tally against its note. One vote per drug, the
+   one Favor / Opposed rests on; a meeting's other votes stay in `ac_notes`.
+4. `trials.py`: for each drug, every trial on clinicaltrials.gov whose interventions name the active ingredient
+   or the brand name, and the trials the sheet names. That is every trial that used the drug, for any use, before
+   or after approval; which of them FDA relied on is in the review documents.
+5. `documents.py`: for each original approval, the approval letter, the label and the review package (summary,
+   clinical, statistical, multi-discipline, cross-discipline team leader, office director memo, clinical
+   pharmacology, microbiology, risk, other reviews, earlier action letters; chemistry, animal studies and
+   paperwork only with `--all`). Text from the PDF's text layer, OCR for pages without one. The PDFs are not kept
+   (the mini's disk is small): `source_url` is the file at FDA. About four hours for everything; run it detached:
+   `cd ~/hilma-deploy/apps/fda-study && nohup python3 ingest/documents.py > ~/fda-study/documents.log 2>&1 &`.
+
+## What the first load found (2026-12-11)
+
+- **The sheet**: 424 rows, 419 drugs. Five drugs are on two rows (Spinraza, Giapreza, Lutathera, Jeuveau, Adbry).
+  One row has no name (pretomanid, 2019; it goes by its ingredient). "Amondys 46" and "Amondys 47" look like a
+  spreadsheet fill-down of Amondys 45 (casimersen appears three times). FDA's own counts by year are 22, 46, 59,
+  48, 53, 50, 37, 55, 50.
+- **The sheet's boxed warning and withdrawn columns are shifted.** That block has its own drug-name column, and
+  from sheet row 159 down it sits one row above the drug it belongs to. Read across the row, 59 drugs get the
+  wrong boxed warning or withdrawal. `sheet.py` takes the two values by the block's own name; the eight withdrawn
+  drugs then come out as Zinbryta, Lartruvo, Oxbryta, Ukoniq, Pepaxto, Aduhelm, Exkivity and Relyvrio.
+- **The sheet's trial per drug is often not a trial behind the approval**: it is the first search result on
+  clinicaltrials.gov, and many started after the drug was approved (Spinraza, approved 2016, has a 2023 trial).
+  The sheet's before / after counts are kept as `sheet_*` columns; the trials table is built fresh.
+- **Dates**: nine drugs have a sheet date that differs from FDA's record: four by whole years (Austedo, Fasenra,
+  Zemdri, Vyleesi), ExEM Foam by a month, Attruby by twenty days, three by a day; FDA's is used.
+- **410 of 419 drugs matched to an FDA application.** Not matched: Epidioloex (spelled Epidiolex at FDA), the two
+  gallium imaging agents (no brand name), Blenrep (withdrawn, re-approved 2025 under a new application), Amondys
+  46 and 47, Pepaxto (withdrawn), Krazati (sheet date 2022-01-12, FDA 2022-12-12), Nemluvio (no date in the sheet).
+- **FDA's list of designations ends in 2022**, so orphan / accelerated approval / breakthrough / fast track are
+  empty for 2023 and 2024 approvals; priority review (from openFDA) covers every year.
+- **Advisory committees**: 45 of 419 drugs went to one; 39 Favor, 5 Opposed (Exondys 51, Xpovio, Olinvyk,
+  Aduhelm, Exxua: all five approved), 1 with no vote.

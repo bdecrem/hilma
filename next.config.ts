@@ -311,6 +311,10 @@ const nextConfig: NextConfig = {
         // Jim have a plain address. The old ola.cx/sorge addresses redirect (see redirects()).
         { source: '/hannelore', destination: 'https://sorge.tunn3l.sh/hannelore/' },
         { source: '/hannelore/:path*', destination: 'https://sorge.tunn3l.sh/hannelore/:path*' },
+        // The FDA study (apps/fda-study) runs on the Mac mini behind fda-study.tunn3l.sh, like Hannelore:
+        // ola.cx/fda-study is forwarded there, cookies included.
+        { source: '/fda-study', destination: 'https://fda-study.tunn3l.sh/fda-study/' },
+        { source: '/fda-study/:path*', destination: 'https://fda-study.tunn3l.sh/fda-study/:path*' },
         {
           source: '/api/polly/:path*',
           destination: 'https://polly-iota.vercel.app/api/polly/:path*',

@@ -1,0 +1,9 @@
+{
+  "name": "fda-study",
+  "private": true,
+  "type": "module",
+  "description": "The FDA study: new drug approvals 2016-2024 in one SQLite file, and a private site over it. Runs on the Mac mini.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" data-base="{{BASE}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>FDA study</title>
+<style>
+  :root { --ink: #14181d; --soft: #5b6470; --faint: #8a929c; --rule: #d9dde2; --head: #f3f5f7; --blue: #0b4f8a; --mark: #ffe89a; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 14px/1.45 -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+  a { color: var(--blue); }
+  button, input, select { font: inherit; color: inherit; }
+  [hidden] { display: none !important; }
+
+  /* sign-in */
+  #signin { max-width: 320px; margin: 18vh auto 0; padding: 0 20px; }
+  #signin h1 { font-size: 22px; margin: 0 0 4px; }
+  #signin p { color: var(--soft); margin: 0 0 22px; }
+  #signin label { display: block; font-weight: 600; margin: 14px 0 4px; }
+  #signin input { width: 100%; padding: 9px 10px; border: 1px solid #aab1ba; border-radius: 5px; font-size: 16px; }
+  #signin input:focus, .find input:focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+  #signin button { margin-top: 18px; width: 100%; padding: 10px; border: 0; border-radius: 5px; background: var(--blue); color: #fff; font-weight: 600; cursor: pointer; }
+  #signin .error { color: #a4161a; margin-top: 12px; min-height: 1.4em; }
+
+  /* frame */
+  #app { height: 100dvh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; gap: 18px; padding: 10px 16px 0; padding-left: max(16px, env(safe-area-inset-left)); }
+  header h1 { font-size: 17px; font-weight: 650; margin: 0; }
+  header h1 a { color: inherit; text-decoration: none; }
+  .find { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+  .find input { width: 300px; max-width: 46vw; padding: 6px 9px; border: 1px solid #aab1ba; border-radius: 5px; }
+  #out { background: none; border: 0; color: var(--soft); cursor: pointer; padding: 6px 0; white-space: nowrap; }
+  #out:hover { color: var(--ink); }
+  nav { display: flex; gap: 2px; padding: 8px 16px 0; border-bottom: 1px solid var(--rule); overflow-x: auto; white-space: nowrap; }
+  nav a { color: var(--soft); text-decoration: none; border-bottom: 2px solid transparent; padding: 6px 10px; }
+  nav a:hover { color: var(--ink); }
+  nav a[aria-current=page] { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
+  nav small { color: var(--faint); margin-left: 5px; font-weight: 400; }
+  main { flex: 1; overflow: auto; }
+
+  /* a sheet */
+  .bar { display: flex; align-items: center; gap: 14px; padding: 8px 16px; color: var(--soft); position: sticky; left: 0; }
+  .bar input { padding: 5px 8px; border: 1px solid #aab1ba; border-radius: 5px; width: 240px; }
+  table.grid { border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.35; }
+  .grid th, .grid td { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 4px 8px; text-align: left;
+    vertical-align: top; max-width: 320px; min-width: 56px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .grid th { position: sticky; top: 0; z-index: 2; background: var(--head); font-weight: 600; cursor: pointer; user-select: none; border-top: 1px solid var(--rule); }
+  .grid th:hover { background: #e7ebef; }
+  .grid th .dir { color: var(--blue); margin-left: 4px; }
+  .grid td:first-child, .grid th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; border-right: 1px solid #aab1ba; font-weight: 600; }
+  .grid th:first-child { z-index: 3; background: var(--head); }
+  .grid td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .grid td.none { color: #c0c6cd; }
+  .grid tr:hover td { background: #f7f9fb; }
+  .grid td.open { white-space: pre-wrap; overflow: visible; max-width: 520px; background: #fff8dc !important; }
+  .more { margin: 12px 16px 24px; padding: 6px 12px; border: 1px solid #aab1ba; border-radius: 5px; background: #fff; cursor: pointer; }
+  .empty { padding: 24px 16px; color: var(--soft); }
+
+  /* a drug, a document, search results */
+  .page { max-width: 1080px; padding: 22px 20px 60px; }
+  .page h2 { font-size: 26px; line-height: 1.15; margin: 0; letter-spacing: -.01em; }
+  .page .sub { color: var(--soft); margin: 4px 0 0; font-size: 15px; }
+  .page h3 { font-size: 15px; margin: 30px 0 8px; padding-bottom: 5px; border-bottom: 1px solid var(--rule); }
+  .page h3 small { color: var(--faint); font-weight: 400; margin-left: 6px; }
+  .lead { font-size: 15px; max-width: 70ch; margin: 14px 0 0; }
+  dl.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 28px; margin: 18px 0 0; }
+  dl.facts dt { color: var(--soft); font-size: 12.5px; }
+  dl.facts dd { margin: 1px 0 0; font-weight: 550; }
+  .note { max-width: 78ch; }
+  .tally { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .tally span { font-size: 13px; font-weight: 400; color: var(--soft); margin-right: 14px; }
+  table.list { border-collapse: collapse; width: 100%; font-size: 13px; }
+  .list th { text-align: left; color: var(--soft); font-weight: 500; padding: 4px 10px 4px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+  .list td { padding: 5px 10px 5px 0; border-bottom: 1px solid #eceff2; vertical-align: top; }
+  .list td.num, .list th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .list .after td { color: var(--soft); }
+  .back { display: inline-block; margin-bottom: 14px; text-decoration: none; }
+  .pager { display: flex; align-items: center; gap: 10px; margin: 16px 0; color: var(--soft); }
+  .pager button { padding: 5px 11px; border: 1px solid #aab1ba; border-radius: 5px; background: #fff; cursor: pointer; }
+  .pager button:disabled { opacity: .4; cursor: default; }
+  .pager input { width: 64px; padding: 5px 7px; border: 1px solid #aab1ba; border-radius: 5px; text-align: right; }
+  pre.text { font: 12.5px/1.5 ui-monospace, Menlo, monospace; white-space: pre; overflow-x: auto; background: #fafbfc; border: 1px solid var(--rule); padding: 18px; margin: 0; min-height: 300px; }
+  mark { background: var(--mark); color: inherit; padding: 0 1px; }
+  .hit { padding: 12px 0; border-bottom: 1px solid #eceff2; max-width: 86ch; }
+  .hit a { font-weight: 600; text-decoration: none; }
+  .hit .where { color: var(--soft); font-size: 12.5px; margin-left: 8px; }
+  .hit p { margin: 4px 0 0; }
+  @media (max-width: 640px) { header { flex-wrap: wrap; } .find { margin-left: 0; width: 100%; } .find input { flex: 1; max-width: none; } }
+</style>
+</head>
+<body>
+
+<form id="signin" hidden>
+  <h1>FDA study</h1>
+  <p>New drug approvals, 2016 to 2024.</p>
+  <label for="name">Name</label>
+  <input id="name" autocomplete="username" autocapitalize="off" required>
+  <div id="codeRow">
+    <label for="code">Access code</label>
+    <input id="code" type="password" autocomplete="current-password">
+  </div>
+  <div id="chooseRow" hidden>
+    <label for="choose">Pick your access code</label>
+    <input id="choose" type="password" autocomplete="new-password" minlength="4">
+  </div>
+  <button id="go">Sign in</button>
+  <div class="error" id="error" role="alert"></div>
+</form>
+
+<div id="app" hidden>
+  <header>
+    <h1><a href="#sheet/drugs">FDA study</a></h1>
+    <form class="find" id="find">
+      <input type="search" id="findq" placeholder="Search FDA's documents" aria-label="Search FDA's documents">
+      <button id="out" type="button">Sign out</button>
+    </form>
+  </header>
+  <nav id="tabs"></nav>
+  <main id="main"></main>
+</div>
+
+<script>
+const BASE = document.documentElement.dataset.base
+const $ = id => document.getElementById(id)
+const esc = s => String(s ?? '').replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]))
+const api = async (path, body) => {
+  const r = await fetch(BASE + '/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {})
+  if (r.status === 401 && !path.startsWith('login')) { showSignin(); throw new Error('signed out') }
+  return { ok: r.ok, data: await r.json() }
+}
+const WORDS = { ac: 'AC', fda: 'FDA', nct: 'NCT', rct: 'RCT', rcts: 'RCTs', qidp: 'QIDP', prv: 'PRV', id: 'ID', url: 'URL' }
+const label = c => /[A-Z ]/.test(c) ? c : c.split('_').map((w, i) => WORDS[w] || (i ? w : w[0].toUpperCase() + w.slice(1))).join(' ')
+const YESNO = new Set(['boxed_warning', 'withdrawn', 'has_results', 'in_sheet', 'in_search', 'started_before_approval', 'primary_done_before_approval', 'results_before_approval'])
+const date = s => { if (!s) return ''; const [y, m, d] = s.split('-'); const mo = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1]; return d ? `${mo} ${+d}, ${y}` : mo ? `${mo} ${y}` : y }
+
+// ---- sign-in
+function showSignin() { $('app').hidden = true; $('signin').hidden = false; $('name').focus() }
+$('signin').onsubmit = async e => {
+  e.preventDefault(); $('error').textContent = ''
+  const { ok, data } = await api('login', { name: $('name').value, code: $('code').value, choose: $('choose').value })
+  if (ok && data.choose) {   // first sign-in for someone who has no code yet
+    $('codeRow').hidden = true; $('chooseRow').hidden = false; $('go').textContent = 'Save and sign in'; $('choose').focus(); return
+  }
+  if (!ok) { $('error').textContent = data.error; return }
+  start()
+}
+$('out').onclick = async () => { await api('logout', {}); location.hash = ''; location.reload() }
+
+// ---- the frame
+let sheets = []
+async function start() {
+  const me = await fetch(BASE + '/api/me')
+  if (!me.ok) return showSignin()
+  $('signin').hidden = true; $('app').hidden = false
+  const { data } = await api('sheets')
+  sheets = data.sheets
+  $('findq').placeholder = data.pages ? `Search ${data.pages.toLocaleString()} pages of FDA documents` : 'Search FDA\'s documents'
+  $('tabs').innerHTML = sheets.map(s => `<a href="#sheet/${s.id}" data-id="${s.id}">${esc(s.name)}<small>${s.rows.toLocaleString()}</small></a>`).join('')
+  route()
+}
+window.onhashchange = () => route()
+$('find').onsubmit = e => { e.preventDefault(); const q = $('findq').value.trim(); if (q) location.hash = 'search/' + encodeURIComponent(q) }
+function route() {
+  const [view, a, b] = location.hash.slice(1).split('/')
+  for (const t of $('tabs').children) t.toggleAttribute('aria-current', false)
+  if (view === 'drug') return drugPage(decodeURIComponent(a))
+  if (view === 'doc') return docPage(decodeURIComponent(a), Number(b) || 1)
+  if (view === 'search') return searchPage(decodeURIComponent(a || ''), decodeURIComponent(b || ''))
+  const id = sheets.some(s => s.id === a) ? a : sheets[0]?.id
+  if (!id) { $('main').innerHTML = '<p class="empty">Nothing is loaded yet.</p>'; return }
+  $('tabs').querySelector(`[data-id="${id}"]`).setAttribute('aria-current', 'page')
+  sheetPage(id)
+}
+
+// ---- a sheet
+const grid = { sheet: null, q: '', sort: null, dir: 'asc', offset: 0 }
+function sheetPage(id) {
+  Object.assign(grid, { sheet: id, q: '', sort: null, dir: 'asc' })
+  $('main').innerHTML = `<div class="bar"><input type="search" id="q" placeholder="Filter these rows" aria-label="Filter these rows"><span id="count"></span></div>
+    <table class="grid"><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table>
+    <div class="empty" id="none" hidden>Nothing matches.</div><button class="more" id="more" hidden>Show more rows</button>`
+  let timer
+  $('q').oninput = e => { clearTimeout(timer); timer = setTimeout(() => { grid.q = e.target.value; loadRows() }, 200) }
+  $('head').onclick = e => {
+    const th = e.target.closest('th'); if (!th) return
+    grid.dir = grid.sort === th.dataset.c && grid.dir === 'asc' ? 'desc' : 'asc'; grid.sort = th.dataset.c; loadRows()
+  }
+  // a click on a cell shows all of its text; a second click folds it back
+  $('body').onclick = e => { const td = e.target.closest('td'); if (td && !e.target.closest('a')) td.classList.toggle('open') }
+  $('more').onclick = () => loadRows(true)
+  loadRows()
+}
+async function loadRows(append) {
+  if (!append) grid.offset = 0
+  const p = new URLSearchParams({ sheet: grid.sheet, q: grid.q, offset: grid.offset })
+  if (grid.sort) { p.set('sort', grid.sort); p.set('dir', grid.dir) }
+  const { data: d } = await api('rows?' + p)
+  if (!$('head')) return
+  const link = { drugs: 'drug', documents: 'doc' }[grid.sheet]   // the first column is the row's id: shown as a link to its page
+  const cols = link ? d.cols.slice(1) : d.cols
+  if (!append) {
+    $('head').innerHTML = cols.map(c => `<th data-c="${esc(c)}">${esc(label(c))}${grid.sort === c ? `<span class="dir">${grid.dir === 'asc' ? '↑' : '↓'}</span>` : ''}</th>`).join('')
+    $('body').innerHTML = ''; $('main').scrollTop = 0
+  }
+  $('body').insertAdjacentHTML('beforeend', d.rows.map(r => {
+    const cells = link ? r.slice(1) : r
+    return '<tr>' + cells.map((v, i) => i === 0 && link ? `<td><a href="#${link}/${encodeURIComponent(r[0])}">${esc(v)}</a></td>` : cell(v, cols[i])).join('') + '</tr>'
+  }).join(''))
+  grid.offset += d.rows.length
+  $('count').textContent = `${d.total.toLocaleString()} ${d.total === 1 ? 'row' : 'rows'}`
+  $('more').hidden = grid.offset >= d.total
+  $('none').hidden = d.total > 0
+}
+function cell(v, col) {
+  if (v == null || v === '') return '<td class="none">–</td>'
+  if (YESNO.has(col)) return `<td>${v ? 'Yes' : 'No'}</td>`
+  if (col === 'nct_id' || col === 'NCT Number') return `<td><a href="https://clinicaltrials.gov/study/${esc(v)}" target="_blank" rel="noopener">${esc(v)}</a></td>`
+  if (col === 'drug_id') return `<td><a href="#drug/${encodeURIComponent(v)}">${esc(v)}</a></td>`
+  const s = String(v)
+  if (/^https?:\/\/\S+$/.test(s)) return `<td><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s.replace(/^https?:\/\/(www\.)?/, ''))}</a></td>`
+  return `<td${typeof v === 'number' && !/year/.test(col) ? ' class="num"' : ''}>${esc(s)}</td>`
+}
+
+// ---- a drug
+async function drugPage(id) {
+  const { ok, data } = await api('drug?id=' + encodeURIComponent(id))
+  if (!ok) { $('main').innerHTML = '<p class="empty">No such drug.</p>'; return }
+  const d = data.drug
+  const fact = (name, v) => v == null || v === '' ? '' : `<div><dt>${name}</dt><dd>${esc(v)}</dd></div>`
+  const yn = v => v == null ? null : v ? 'Yes' : 'No'
+  const before = data.trials.filter(t => t.primary_done_before_approval === 1).length
+  const supp = data.submissions.filter(s => s.submission_type === 'SUPPL')
+  $('main').innerHTML = `<div class="page">
+    <a class="back" href="#sheet/drugs">← All drugs</a>
+    <h2>${esc(d.name)}</h2>
+    <p class="sub">${esc(d.active_ingredient || '')}${d.approval_date ? ` · approved ${date(d.approval_date)}` : ''}</p>
+    ${d.indication ? `<p class="lead">${esc(d.indication)}</p>` : ''}
+    <dl class="facts">
+      ${fact('Sponsor', d.sponsor)}${fact('Application', d.application_number)}${fact('Received by FDA', date(d.receipt_date))}
+      ${fact('Review', d.review_priority && d.review_priority[0] + d.review_priority.slice(1).toLowerCase())}
+      ${fact('Orphan drug', d.orphan)}${fact('Accelerated approval', d.accelerated_approval)}${fact('Breakthrough therapy', d.breakthrough)}
+      ${fact('Fast track', d.fast_track)}${fact('Boxed warning', yn(d.boxed_warning))}${fact('Withdrawn', yn(d.withdrawn))}
+      ${fact('Trials in the approval', d.trials_in_approval)}${fact('Kind of application', d.submission_class)}
+    </dl>
+    ${d.sheet_approval_date && d.fda_approval_date && d.sheet_approval_date !== d.fda_approval_date ? `<p class="note">The spreadsheet gives ${date(d.sheet_approval_date)} as the approval date; FDA's record says ${date(d.fda_approval_date)}.</p>` : ''}
+    ${d.application_number ? '' : `<p class="note">No FDA application was matched to this drug${d.fda_match ? ': ' + esc(d.fda_match.replace(/^not matched: /, '')) : ''}.</p>`}
+
+    <h3>Advisory committee</h3>
+    ${d.ac_for != null ? `<p class="tally">${d.ac_for} <span>for</span>${d.ac_against} <span>against</span>${d.ac_abstain ? `${d.ac_abstain} <span>abstained</span>` : ''}</p><p class="note">Vote on: ${esc(d.ac_vote_on)}.</p>` : ''}
+    <p class="note">${esc(d.ac_notes || d.ac_vote || 'Not recorded.')}</p>
+    ${d.ac_source ? `<p><a href="${esc(d.ac_source)}" target="_blank" rel="noopener">Source</a></p>` : ''}
+
+    <h3>FDA documents<small>${data.documents.length || 'none loaded yet'}</small></h3>
+    ${data.documents.length ? `<table class="list"><tr><th>Document</th><th class="num">Pages</th><th></th></tr>${data.documents.map(x =>
+      `<tr><td><a href="#doc/${encodeURIComponent(x.id)}">${esc(x.doc_type[0].toUpperCase() + x.doc_type.slice(1))}</a></td><td class="num">${x.pages}</td>
+       <td><a href="${esc(x.source_url)}" target="_blank" rel="noopener">PDF at FDA</a></td></tr>`).join('')}</table>` : ''}
+
+    <h3>Trials on clinicaltrials.gov<small>${data.trials.length ? `${data.trials.length}, of which ${before} reached primary completion before the approval` : 'none loaded yet'}</small></h3>
+    ${data.trials.length ? `<table class="list"><tr><th>Trial</th><th>Title</th><th>Phase</th><th>Design</th><th class="num">Enrolled</th><th>Primary completion</th><th>Status</th></tr>
+      ${data.trials.map(t => `<tr class="${t.primary_done_before_approval === 1 ? '' : 'after'}"><td><a href="https://clinicaltrials.gov/study/${t.nct_id}" target="_blank" rel="noopener">${t.nct_id}</a></td>
+        <td>${esc(t.title)}</td><td>${esc((t.phases || '').replace(/PHASE/g, '').replace('|', '/'))}</td>
+        <td>${esc(t.allocation === 'RANDOMIZED' ? 'Randomized' : t.study_type === 'OBSERVATIONAL' ? 'Observational' : t.allocation === 'NON_RANDOMIZED' ? 'Not randomized' : t.allocation === 'NA' ? 'Single group' : '')}</td>
+        <td class="num">${t.enrollment ?? ''}</td><td>${esc(date(t.primary_completion_date))}</td><td>${esc((t.status || '').replace(/_/g, ' ').toLowerCase())}</td></tr>`).join('')}</table>
+      <p class="note" style="color:var(--soft)">Every trial registered with this drug, for any use. Grey rows reached primary completion after the approval, or have no date.</p>` : ''}
+
+    ${supp.length ? `<h3>Changes since approval<small>${supp.length}</small></h3>
+      <table class="list"><tr><th>Date</th><th>Kind</th><th>Review</th></tr>${supp.map(s => `<tr><td>${esc(date(s.status_date))}</td><td>${esc(s.class_description || '')}</td><td>${esc((s.review_priority || '').toLowerCase())}</td></tr>`).join('')}</table>` : ''}
+  </div>`
+  $('main').scrollTop = 0
+}
+
+// ---- a document
+async function docPage(id, page) {
+  const { ok, data: d } = await api(`document?id=${encodeURIComponent(id)}&page=${page}`)
+  if (!ok) { $('main').innerHTML = '<p class="empty">No such document.</p>'; return }
+  const go = p => { location.hash = `doc/${encodeURIComponent(id)}/${p}` }
+  $('main').innerHTML = `<div class="page">
+    <a class="back" href="#drug/${encodeURIComponent(d.drug_id)}">← ${esc(d.drug || 'Drug')}</a>
+    <h2>${esc(d.title)}</h2>
+    <p class="sub">${d.doc_date ? `Posted ${date(d.doc_date)} · ` : ''}<a href="${esc(d.source_url)}${d.page > 1 ? '#page=' + d.page : ''}" target="_blank" rel="noopener">PDF at FDA</a></p>
+    ${d.notes ? `<p class="note" style="color:var(--soft)">${esc(d.notes)}</p>` : ''}
+    <div class="pager"><button id="prev" ${d.page <= 1 ? 'disabled' : ''}>Previous</button>
+      <span>Page <input id="pg" type="number" min="1" max="${d.pages}" value="${d.page}" aria-label="Page"> of ${d.pages}</span>
+      <button id="next" ${d.page >= d.pages ? 'disabled' : ''}>Next</button></div>
+    <pre class="text">${d.text ? esc(d.text) : 'This page has no text (a figure, a scan or a redaction). Open the PDF at FDA to see it.'}</pre>
+  </div>`
+  $('prev').onclick = () => go(d.page - 1); $('next').onclick = () => go(d.page + 1)
+  $('pg').onchange = e => go(Math.min(d.pages, Math.max(1, Number(e.target.value) || 1)))
+  $('main').scrollTop = 0
+}
+
+// ---- search of the documents
+async function searchPage(q, type) {
+  $('findq').value = q
+  const { data: d } = await api(`search?q=${encodeURIComponent(q)}&type=${encodeURIComponent(type)}`)
+  const mark = s => esc(s).replace(/\u0001/g, '<mark>').replace(/\u0002/g, '</mark>')
+  $('main').innerHTML = `<div class="page">
+    <h2>${d.total.toLocaleString()} ${d.total === 1 ? 'page' : 'pages'} for “${esc(q)}”</h2>
+    <p class="sub">${d.total > d.hits.length ? `The best ${d.hits.length} are shown. ` : ''}Every word must be on the page; put words in quotes to keep them together.</p>
+    <p style="margin-top:14px"><select id="type" aria-label="Kind of document"><option value="">All kinds of document</option>
+      ${d.types.map(t => `<option value="${esc(t.type)}" ${t.type === type ? 'selected' : ''}>${esc(t.type[0].toUpperCase() + t.type.slice(1))}</option>`).join('')}</select></p>
+    ${d.hits.map(h => `<div class="hit"><a href="#doc/${encodeURIComponent(h.id)}/${h.page}">${esc(h.title)}, page ${h.page}</a>
+      <span class="where">${h.approval_date ? 'approved ' + h.approval_date.slice(0, 4) : ''}</span><p>${mark(h.snippet)}</p></div>`).join('')}
+  </div>`
+  $('type').onchange = e => { location.hash = `search/${encodeURIComponent(q)}/${encodeURIComponent(e.target.value)}` }
+  $('main').scrollTop = 0
+}
+
+start()
+</script>
+</body>
+</html>
