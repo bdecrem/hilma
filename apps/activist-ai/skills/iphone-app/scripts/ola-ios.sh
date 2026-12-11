@@ -204,7 +204,7 @@ cmd_phone() {
     exit 1
   fi
   xcrun devicectl device install app --device "$phone" "$dd/Build/Products/Debug-iphoneos/App.app" >>"$LOG" 2>&1 || stop "The iPhone did not take the app. Unlock it and try again; the first time, on the iPhone open Settings, General, VPN and Device Management, and trust your Apple account."
-  xcrun devicectl device process launch --device "$phone" "$bundle" >>"$LOG" 2>&1 || stop "The app is on your iPhone, but it did not open. On the iPhone, open Settings, General, VPN and Device Management, trust your Apple account, then open the app."
+  xcrun devicectl device process launch --device "$phone" "$bundle" >>"$LOG" 2>&1 || { grep -q 'Locked' "$LOG" && { say "The app is on your iPhone. The phone is locked, so it could not be opened for you: unlock it and tap $NAME."; exit 0; }; } || stop "The app is on your iPhone, but it did not open. On the iPhone, open Settings, General, VPN and Device Management, trust your Apple account, then open the app."
   say "The app is on your iPhone and open."
 }
 
