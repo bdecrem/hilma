@@ -2757,6 +2757,25 @@ a mode-specific control without putting it in the same place on the other screen
   common kind. A `keys` group may set `sharps` (G♯, C♯). The inserted steps move every later step's
   index by one or two in those modules (`-Step n`, a saved `reachedStep`); lessons done are
   unaffected. The record mark on the two 1920s tracks stays the raised disc (same answer).
+- **0.1 (151), 2026-12-10: the two records in three-finger chords at every level, and Adaptive
+  is Flex at Medium.** Bart: "For the two vintage tracks, chord mode: at all levels should be three
+  finger chords. But on beginner just two chords with lots of time to swap, on easy a little less
+  time to swap and three chords. And our adaptive feature should just be the flex mode throughout
+  the app, at medium difficulty. Change that everywhere". **The records** (`scripts/songs/records.py`,
+  its docstring has the levels): every chord is a root-position triad under 5 3 1 (Texas: E♭, A♭,
+  B♭ from E♭3; Dipper: C, F, G from C3, the C module's own shapes); Beginner plays the I and the IV
+  only with two bars or more round a change, Easy adds the V (a chord a bar on Texas, every two bars
+  on Dipper), Medium the record's other chords as three notes, Hard everything. Each hit carries
+  the lowest tier it is on (`from`), all weights 1; `charting.json` names the tiers (1, 2, 3, 4, 7)
+  and a tier patch may now set `notes` (the chord size) and `line` (the set list's words), in
+  `Charting.swift` and `charting.ts` both. Texas's bar 10 opens on the chord nobody could read: no
+  level plays its 1 now. **Flex:** the last level chip reads Flex (`Difficulty.adaptive`, title
+  "Flex", the stored value unchanged); picked, `Player.startGame` plays the Medium chart with the
+  Flex switch on, the run is filed as Medium, and one the band slowed is practice as before. It is
+  the default level of every song; a record has no Flex (its own speed), no chip, and starts on
+  Medium. The engine's level-walking (`adapt`, the rungs, `adaptiveStart`, the `adaptive` block of
+  charting.json) is still in the code and its checks, started from nowhere: remove it when the
+  charter is next touched. Old board lines filed as Adaptive still read so.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

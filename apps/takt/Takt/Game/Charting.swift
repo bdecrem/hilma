@@ -37,7 +37,7 @@ struct Charting: Decodable {
         /// The same tier with a song's own gap, space or minBeats (`Charting.songs`); space 0
         /// borrows nothing, minBeats 0 takes onsets of any length.
         func patched(_ p: Charting.TierPatch) -> Tier {
-            Tier(line: line, notes: notes, hits: hits, gap: p.gap ?? gap,
+            Tier(line: p.line ?? line, notes: p.notes ?? notes, hits: hits, gap: p.gap ?? gap,
                  space: p.space.map { $0 > 0 ? $0 : nil } ?? space, bonus: bonus, phrase: phrase,
                  fromAbove: fromAbove, minBeats: p.minBeats.map { $0 > 0 ? $0 : nil } ?? minBeats)
         }
@@ -50,6 +50,12 @@ struct Charting: Decodable {
         let gap: Double?
         let space: Double?
         var minBeats: Double? = nil
+        /// A chord size of its own for the tier: the two 1920s records play three-finger chords
+        /// at every level (Bart, 2026-12-10), so their Beginner and Easy keep 3 where the ladder
+        /// keeps 1 and 2.
+        var notes: Int? = nil
+        /// The set list's line for the tier, when the song's patch changes what it plays.
+        var line: String? = nil
     }
 
     /// A song's changes to one part's ladder: a tier of its own for a difficulty, a phrase of
@@ -321,7 +327,7 @@ struct Charting: Decodable {
                 guard let o = parts[name] else { continue }
                 guard [o.beginner, o.easy, o.easyPlus, o.medium, o.hard].allSatisfy({ $0 == nil || (1...n).contains($0!) }),
                       (o.phrase ?? 1) >= 1, (o.tiers ?? [:]).keys.allSatisfy({ Int($0).map { (1...n).contains($0) } ?? false }),
-                      (o.tiers ?? [:]).values.allSatisfy({ ($0.gap ?? 0) >= 0 && ($0.space ?? 0) >= 0 && ($0.minBeats ?? 0) >= 0 })
+                      (o.tiers ?? [:]).values.allSatisfy({ ($0.gap ?? 0) >= 0 && ($0.space ?? 0) >= 0 && ($0.minBeats ?? 0) >= 0 && ($0.notes ?? 1) >= 1 })
                 else { fatalError("charting.json: songs.\(song).\(name)") }
                 loosens(tiers(song: song, part: name == "chords" ? .chords : .melody), "songs.\(song).\(name)")
             }
@@ -356,8 +362,7 @@ struct Charting: Decodable {
     func line(_ difficulty: GameEngine.Difficulty, song: String, part: Song.PartKey) -> String {
         if difficulty == .solo { return "The teacher's whole track from your take, every note as written." }
         guard let t = tier(difficulty, song: song, part: part) else {
-            let n = ladder(part).tiers.count
-            return "Level \(adaptive.start) of \(n) the first time, then just under where your last run got to. Clean bars climb it a level at a time, with steps of its own between two levels where the jump is big; misses and wrong keys step it back at once, and the band plays whatever the level leaves out."
+            return "The Medium chart, and the band slows down when you miss notes. A run it slowed is practice."
         }
         return "Level \(t) of \(ladder(part).tiers.count). " + ladder(part).tier(t).line
     }

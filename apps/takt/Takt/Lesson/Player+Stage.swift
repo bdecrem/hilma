@@ -18,7 +18,11 @@ extension Player {
         loadFlex()
         // A Stage song is not a Reading lesson (`startReading` sets it after this).
         if !song.exact { reading = nil }
+        // The picked level is kept (Play again passes it back); Flex on the chips is the
+        // Medium chart with the switch on. The run for the grade has no Flex.
         gameDifficulty = difficulty
+        let chart = difficulty == .adaptive ? GameEngine.Difficulty.medium : difficulty
+        if difficulty == .adaptive, goalRun?.mode != .real, !song.isRecording { flex = true }
         gameResult = nil
         lastRun = nil
         lastMastery = nil
@@ -49,8 +53,7 @@ extension Player {
         chorusBars = audio.load(song: song, part: part).chorusBars
         loadedBand = nil
         gameEpoch = audio.snapshot().epoch + 1
-        game = GameEngine(song: song, part: part, difficulty: difficulty,
-                          start: GameEngine.adaptiveStart(song: song.name, part: part, records: progress.scores(song: song.name), charting: song.charting))
+        game = GameEngine(song: song, part: part, difficulty: chart)
         game?.onOutcome = { [weak self] ok, onset in self?.gameFlexNote(ok: ok, onset: onset) }
         fillVelocity = [:]
         for e in partChannel == .horns ? song.band.channels.horns : song.band.channels.keys { fillVelocity[e.t * 128 + e.n] = Float(e.v) }

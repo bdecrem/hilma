@@ -23,7 +23,7 @@ export type Tier = {
   minBeats?: number | null
 }
 
-export type TierPatch = { gap?: number | null; space?: number | null; minBeats?: number | null }
+export type TierPatch = { gap?: number | null; space?: number | null; minBeats?: number | null; notes?: number | null; line?: string | null }
 
 export type PartOverride = {
   beginner?: number | null
@@ -83,6 +83,8 @@ export function ladder(c: Charting, part: PartKey): Ladder {
 function patched(t: Tier, p: TierPatch): Tier {
   return {
     ...t,
+    line: p.line ?? t.line,
+    notes: p.notes ?? t.notes,
     gap: p.gap ?? t.gap,
     space: p.space != null ? (p.space > 0 ? p.space : null) : t.space,
     minBeats: p.minBeats != null ? (p.minBeats > 0 ? p.minBeats : null) : t.minBeats,
@@ -138,6 +140,7 @@ export function validateOverride(c: Charting, override: SongOverride): string | 
       if (p.gap != null && !(p.gap >= 0)) return `${part}.tiers.${k}.gap must be 0 or more`
       if (p.space != null && !(p.space >= 0)) return `${part}.tiers.${k}.space must be 0 or more (0 = never borrows)`
       if (p.minBeats != null && !(p.minBeats >= 0)) return `${part}.tiers.${k}.minBeats must be 0 or more (0 = any length)`
+      if (p.notes != null && !(Number.isInteger(p.notes) && p.notes >= 1)) return `${part}.tiers.${k}.notes must be a whole number, 1 or more`
     }
     const tiers = tiersOf(c, override, part)
     const ladderPhrase = l.phrase ?? 1

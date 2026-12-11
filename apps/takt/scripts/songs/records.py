@@ -34,8 +34,21 @@ two-bar ending: 62 bars, 3:10.
 - The ending: the band stops on the 4 of the last chorus's last bar, a break of five seconds,
   then one last chord. Its low notes read B flat with E flat and G above: written as E flat
   without a third (E flat and B flat, in every reading).
-A slow blues pianist of 1924 plays four to the bar, so that is the record's level: the 1
-(weight 1), the 3 (2), the 4 from Medium up, the 2 last.
+A slow blues pianist of 1924 plays four to the bar, so that is the record's level (Hard).
+
+**The levels of both records** (Bart, 2026-12-10: "at all levels should be three finger chords.
+But on beginner just two chords with lots of time to swap, on easy a little less time to swap and
+three chords"): every chord is a root-position triad under 5 3 1, the shape the modules teach,
+moved whole; a seventh chord is played as its triad. Each hit names the lowest tier it is on
+(`from`), every weight is 1, and charting.json keeps three notes at every tier for these two songs.
+- Beginner: the I and the IV only, with two bars or more to change (Texas: bars 1, 3, 5, 7, 8, 11
+  of each chorus; Dipper: 1, 3, 5, 11, so the F has four bars before it and six after).
+- Easy: the V joins, and a chord sits a bar apart on Texas (3 s), two bars apart on Dipper (2.4 s).
+- Easy+: the 3 as well (Texas), the 1 of every plain bar (Dipper).
+- Medium: the record's other chords as triads (A flat minor; A, C and E flat; A, E and G), the
+  4 on Texas, the 3 of the form's bars on Dipper.
+- Hard: everything (four to the bar on Texas; the two-beat and the stop-time hits on Dipper).
+Texas's bar 10 opens on the doubtful chord: no level plays its 1.
 
 **Dipper Mouth Blues**: King Oliver's Jazz Band (Oliver and Armstrong, cornets; Johnny Dodds,
 clarinet), Gennett, 1923. The tune is in C; this transfer runs slow and sounds 79 cents under
@@ -103,12 +116,13 @@ def record_song(name, title, key, tempo, art, line, file, first, bars, cents, ga
     return s
 
 
-def hit(notes, bar, beat, voicing, lv, ln=11, tier=None):
-    """A chord of weight `lv` on `beat` (0-3) of `bar`: `voicing` is [(note, role)] low to high,
-    fingered for the left hand, pinky low."""
+def hit(notes, bar, beat, voicing, tier=1, ln=11):
+    """A chord on `beat` (0-3) of `bar`, on every level from `tier` up: `voicing` is
+    [(note, role)] low to high, fingered for the left hand, pinky low."""
+    lv = 1
     fingers = {1: [1], 2: [5, 1], 3: [5, 3, 1], 4: [5, 3, 2, 1]}[len(voicing)]
     for (n, role), f in zip(voicing, fingers):
-        Song.pnote(notes, bar * BAR + beat * TPB, n, ln, lv, f, role, tier)
+        Song.pnote(notes, bar * BAR + beat * TPB, n, ln, lv, f, role, tier if tier > 1 else None)
 
 
 # MARK: Texas Moaner Blues
@@ -125,15 +139,13 @@ def texas():
                     pressing={"label": "OKeh", "catalog": "8171", "year": 1924, "color": "7A2A22"}, short=(SHORT,),
                     pin={(61, 1): 187.99})
     chords = s.part("chords", "The piano's chords", "piano", "keys", "piano")
-    V = {
-        "Eb": [(51, "root"), (55, "third"), (58, "fifth"), (63, "root")],
-        "Eb7": [(51, "root"), (55, "third"), (58, "fifth"), (61, "seventh")],
-        "Bb7": [(50, "third"), (53, "fifth"), (56, "seventh"), (58, "root")],
-        "Ab7": [(51, "fifth"), (54, "seventh"), (56, "root"), (60, "third")],
-        "Abm": [(51, "fifth"), (56, "root"), (59, "third"), (63, "fifth")],
-        # Bar 10's first half: the two notes every reading of it holds.
-        "Ab": [(51, "fifth"), (60, "third")],
-    }
+    def triad(root, minor=False):
+        return [(root, "root"), (root + (3 if minor else 4), "third"), (root + 7, "fifth")]
+    I, IV, V5, IVm = triad(51), triad(56), triad(58), triad(56, minor=True)
+    # Each chord of the record as the triad the hand plays, and the lowest level it is on:
+    # the I and the IV from Beginner, the V from Easy, A flat minor from Medium.
+    V = {"Eb": (I, 1), "Eb7": (I, 1), "Ab7": (IV, 1), "Bb7": (V5, 2), "Abm": (IVm, 4)}
+    BEGINNER = {0, 2, 4, 6, 7, 10}  # bars 1, 3, 5, 7, 8, 11: two bars or more round every change
     for c in range(5):
         s.section(c * 12, f"Chorus {c + 1}")
         two = "Bb7" if c < 3 else "Eb7"
@@ -142,19 +154,24 @@ def texas():
             bar = c * 12 + k
             a, b = ch if isinstance(ch, tuple) else (ch, ch)
             s.chords.append(a if a == b else f"{a} {b}")
-            hit(chords, bar, 0, V[a], 1)
+            # Bar 10 opens on the chord nobody could read: its first half rests at every level.
+            first = V.get(a)
+            if first:
+                hit(chords, bar, 0, first[0], max(first[1], 1 if k in BEGINNER else 2))
             if bar == SHORT:
                 continue
-            hit(chords, bar, 1, V[a], 3)
-            hit(chords, bar, 2, V[b], 2)
+            if first:
+                hit(chords, bar, 1, first[0], 7)
+            second, floor = V[b]
+            hit(chords, bar, 2, second, max(floor, 3))
             if bar == 59:
                 continue  # the band stops on the 4 of the last bar: the break
-            hit(chords, bar, 3, V[b], 2, tier=4)
+            hit(chords, bar, 3, second, max(floor, 4))
     # The ending: two bars of break (the chart rests, 5 s), then the last chord, out of tempo:
     # its attack was timed by itself (187.99 s) and the 2 of the last bar is pinned to it.
     s.section(60, "Ending")
     s.chords += ["—", "Eb"]
-    hit(chords, 61, 1, [(51, "root"), (58, "fifth"), (63, "root")], 1, ln=24)
+    hit(chords, 61, 1, [(51, "root"), (58, "fifth"), (63, "root")], ln=24)
     s.write()
 
 
@@ -167,18 +184,24 @@ def dipper():
                     "rec-dipper-mouth", first=10, bars=114, cents=-79, gain_db=-2.5,
                     pressing={"label": "Gennett", "catalog": "5132", "year": 1923, "color": "1F3A5F"})
     chords = s.part("chords", "The piano's chords", "piano", "keys", "piano")
+    def triad(root):
+        return [(root, "root"), (root + 4, "third"), (root + 7, "fifth")]
+    C, F, G = triad(48), triad(53), triad(55)
+    # The record's chords as the hand plays them, and the lowest level each is on: C and F from
+    # Beginner, G from Easy, the three the record leaves open from Medium (three notes each).
     V = {
-        "C": [(55, "fifth"), (57, "sixth"), (60, "root"), (64, "third")],
-        "C7": [(55, "fifth"), (58, "seventh"), (60, "root"), (64, "third")],
-        "F7": [(53, "root"), (57, "third"), (60, "fifth"), (63, "seventh")],
+        "C": (C, 1), "C7": (C, 1), "F7": (F, 1), "G7": (G, 2),
         # F7 or F sharp diminished: what the two share (no root).
-        "F7*": [(57, "third"), (60, "fifth"), (63, "seventh")],
-        "F#dim": [(57, "third"), (60, "fifth"), (63, "seventh")],
+        "F7*": ([(57, "third"), (60, "fifth"), (63, "seventh")], 4),
+        "F#dim": ([(57, "third"), (60, "fifth"), (63, "seventh")], 4),
         # A7 or C6: A, E and G.
-        "A7": [(55, "seventh"), (57, "root"), (64, "fifth")],
-        "G7": [(55, "root"), (59, "third"), (62, "fifth"), (65, "seventh")],
+        "A7": ([(55, "seventh"), (57, "root"), (64, "fifth")], 4),
     }
     NAME = {"F7*": "F7"}
+    # The 1 of these bars by level: Beginner bars 1, 3, 5, 11 (C, C, F, C: the F has four bars
+    # before it and six after); Easy adds 7 and 9 (C, G), a chord every two bars; Easy+ the 1 of
+    # every other plain bar.
+    FLOOR = {0: 1, 2: 1, 4: 1, 10: 1, 6: 2, 8: 2}
     s.section(0, "Intro")
     s.chords += ["C"] * 4
     names = ["Ensemble", "Ensemble", "Clarinet", "Clarinet", "Ensemble", "Cornet", "Cornet", "Cornet", "Out chorus"]
@@ -193,21 +216,20 @@ def dipper():
             s.chords.append(NAME.get(ch, ch))
             if c == 7 and k == 11:
                 continue  # the break: "Oh, play that thing!"
-            # The changes fall on the odd bars: those are the form's own hits.
-            hit(chords, bar, 0, V[ch], 1 if k % 2 == 0 else 2)
+            voicing, floor = V[ch]
+            hit(chords, bar, 0, voicing, max(floor, FLOOR.get(k, 3)))
             if c == 7 and k == 10:
                 continue  # the band stops after the 1
             if stops and k < 10:
-                hit(chords, bar, 1, V[ch], 3)
-                hit(chords, bar, 2, V[ch], 3)
-            elif k % 2 == 0:
-                hit(chords, bar, 2, V[ch], 2, tier=4)  # Medium's step: the 3 of the form's bars
+                hit(chords, bar, 1, voicing, 7)
+                hit(chords, bar, 2, voicing, 7)
             else:
-                hit(chords, bar, 2, V[ch], 3)
+                # Medium's step is the 3 of the form's bars; the two-beat everywhere is Hard.
+                hit(chords, bar, 2, voicing, 4 if k % 2 == 0 else 7)
     s.section(112, "Tag")
     s.chords += ["C", "C"]
-    hit(chords, 112, 0, V["C"], 1)
-    hit(chords, 113, 0, V["C"], 1, ln=22)
+    hit(chords, 112, 0, C)
+    hit(chords, 113, 0, C, ln=22)
     s.write()
 
 

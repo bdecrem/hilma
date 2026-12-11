@@ -16,7 +16,11 @@ final class GameEngine {
 
         /// Easy+ (0.1 (109)): a rung between Easy and Medium, for a song whose Medium grew
         /// (Blue Lantern II's riff moved here when its Medium took on the hand moves).
-        var title: String { self == .easyPlus ? "Easy+" : rawValue.capitalized }
+        /// `adaptive` is shown as **Flex** since 0.1 (151) (Bart, 2026-12-10: "our adaptive feature
+        /// should just be the flex mode throughout the app, at medium difficulty"): picked on a
+        /// song's card it plays the Medium chart with the Flex switch on (`Player.startGame`).
+        /// The engine's own level-walking is no longer started from anywhere in the app.
+        var title: String { self == .easyPlus ? "Easy+" : self == .adaptive ? "Flex" : rawValue.capitalized }
 
         /// The rungs of a ladder, in order, and Adaptive: what every song's card shows.
         static var ladder: [Difficulty] { allCases.filter { $0 != .solo } }

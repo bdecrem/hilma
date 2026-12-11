@@ -87,7 +87,7 @@ struct StageScreen: View {
             ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("\(Self.spelled(app.bundledSongs.count)) songs, all yours from the start. Take the chords or the melody, pick a level, and play with the band. Adaptive climbs as you play clean.\(app.mods.songs.isEmpty ? " Agent mode makes a track your own." : "")")
+                    Text("\(Self.spelled(app.bundledSongs.count)) songs, all yours from the start. Take the chords or the melody, pick a level, and play with the band. Flex slows the band when you miss notes.\(app.mods.songs.isEmpty ? " Agent mode makes a track your own." : "")")
                         .bodyText(compact ? 14 : 16)
                         .foregroundStyle(Palette.muted)
                         .fixedSize(horizontal: false, vertical: true)
@@ -562,7 +562,7 @@ struct Chips: View {
                 .dataLabel(9)
                 .foregroundStyle(Palette.muted)
             if scrolls && !offscreen {
-                // The picked chip in view from the start (Adaptive is the last of six).
+                // The picked chip in view from the start (Flex is the last of six).
                 ScrollViewReader { proxy in
                     ScrollView(.horizontal, showsIndicators: false) { row }
                         .scrollBounceBehavior(.basedOnSize)

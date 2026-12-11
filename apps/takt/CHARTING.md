@@ -134,6 +134,12 @@ chart" below for the rule this taught.
 
 ## Adaptive
 
+**Since 0.1 (151), 2026-12-10, nothing in the app starts an Adaptive run.** Bart: "our adaptive
+feature should just be the flex mode throughout the app, at medium difficulty". The last level chip
+reads **Flex**: the Medium chart with the Flex switch on (`FlexTempo`: the band slows when notes
+are missed and comes back; a run it slowed is practice). The two 1920s records have no Flex. What
+follows describes the level-walking code, which is still in the charter and its checks, unused.
+
 **The song's speed never changes by itself.** Each song's `tempo` is its 1x speed, set by the
 generator, and the Stage plays it at exactly that at every level and in Adaptive: `startGame`
 stops the band, sends the song's tempo, counts in, plays, and nothing in the app touches the

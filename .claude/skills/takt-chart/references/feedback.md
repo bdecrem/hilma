@@ -324,6 +324,21 @@ LEVELING.md, and this file keeps the pointer.
   My reading: when he says nothing registers, read `lesson-log.txt` first and compare the live
   marks with the verdicts before touching a chart.
 
+- **2026-12-10, 0.1 (151), the two 1920s records' chords.** "For the two vintage tracks, chord mode:
+  at all levels should be three finger chords. But on beginner just two chords with lots of time to
+  swap, on easy a little less time to swap and three chords". Both axes at once, and a third he
+  named himself: **how many different chords, and how long the hand has to move the shape**. Before:
+  Beginner one note a chord (0.32 / 0.40 a second), Easy two notes, four-note voicings on top. After:
+  root-position triads at every level; Beginner the I and the IV with two bars or more round a
+  change (0.16 / 0.28), Easy the V too (0.27 / 0.41). Lever: `from` on every hit with all weights 1,
+  the song's tiers named in charting.json, and a tier patch's new `notes` (chord size) and `line`.
+  My reading: for a chords part on a real record he judges a level by the chord vocabulary and the
+  time to change, before onsets a second.
+- **2026-12-10, 0.1 (151), Adaptive is gone as a level.** "our adaptive feature should just be the flex
+  mode throughout the app, at medium difficulty. Change that everywhere". The chip reads Flex: the
+  Medium chart with the band slowing when notes are missed. A complaint about "Adaptive toggling
+  between levels" can no longer arise; the rungs between tiers (rule 25) are unused.
+
 - **2026-12-10, 0.1 (149), a module's song keeps the lesson's fingers.** No words from Bart yet; found
   while measuring Tutwiler. The hand axis read 10 moves at Medium on a line that sits on five keys:
   the planner keeps the pinky off a black key (B♭), so it re-fingered what the lesson had just taught

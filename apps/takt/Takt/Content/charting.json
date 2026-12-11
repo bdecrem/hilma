@@ -639,8 +639,37 @@
   },
   "song-texas-moaner": {
    "chords": {
+    "beginner": 1,
     "easy": 2,
-    "easy+": 3
+    "easy+": 3,
+    "medium": 4,
+    "hard": 7,
+    "tiers": {
+     "1": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, two of them, lots of time to change."
+     },
+     "2": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, all three, a little less time."
+     },
+     "3": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, more of them."
+     },
+     "4": {
+      "gap": 0
+     },
+     "5": {
+      "gap": 0
+     },
+     "6": {
+      "gap": 0
+     }
+    }
    }
   },
   "song-tutwiler": {
@@ -716,6 +745,41 @@
    "chords": {
     "easy": 2,
     "easy+": 3
+   }
+  },
+  "song-dipper-mouth": {
+   "chords": {
+    "beginner": 1,
+    "easy": 2,
+    "easy+": 3,
+    "medium": 4,
+    "hard": 7,
+    "tiers": {
+     "1": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, two of them, lots of time to change."
+     },
+     "2": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, all three, a little less time."
+     },
+     "3": {
+      "notes": 3,
+      "gap": 0,
+      "line": "Three-note chords, more of them."
+     },
+     "4": {
+      "gap": 0
+     },
+     "5": {
+      "gap": 0
+     },
+     "6": {
+      "gap": 0
+     }
+    }
    }
   }
  }

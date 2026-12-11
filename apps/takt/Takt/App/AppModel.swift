@@ -991,9 +991,12 @@ final class AppModel {
     /// The level picked for the song; Solo only while the song has a solo and the melody is
     /// the part (the teacher's track is a melody line).
     func stageDifficulty(_ song: Song) -> GameEngine.Difficulty {
-        let d = stageDifficulties[song.name] ?? .adaptive
-        if d == .solo, solo(of: song) == nil || stagePart(song) != .melody { return .adaptive }
-        return d
+        // Flex (the Medium chart with the Flex switch on) to start; a record plays at its own
+        // speed, so it has no Flex and starts on Medium.
+        let start: GameEngine.Difficulty = song.isRecording ? .medium : .adaptive
+        let d = stageDifficulties[song.name] ?? start
+        if d == .solo, solo(of: song) == nil || stagePart(song) != .melody { return start }
+        return d == .adaptive ? start : d
     }
     func pick(song: Song, part: Song.PartKey) { stageParts[song.name] = part }
     func pick(song: Song, difficulty: GameEngine.Difficulty) { stageDifficulties[song.name] = difficulty }
@@ -1004,10 +1007,10 @@ final class AppModel {
         return mods.solo(of: song.name)
     }
 
-    /// The levels a song's card offers: the ladder and Adaptive, then Solo once the player has
+    /// The levels a song's card offers: the ladder and Flex (not on a record), then Solo once the player has
     /// the teacher's track on it and the melody is picked.
     func stageLevels(_ song: Song) -> [GameEngine.Difficulty] {
-        GameEngine.Difficulty.ladder + (solo(of: song) != nil && stagePart(song) == .melody ? [.solo] : [])
+        GameEngine.Difficulty.ladder.filter { $0 != .adaptive || !song.isRecording } + (solo(of: song) != nil && stagePart(song) == .melody ? [.solo] : [])
     }
 
     /// The levels of the song's picked part the player has mastered (an A or better at full
