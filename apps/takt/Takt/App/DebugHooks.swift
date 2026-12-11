@@ -7,8 +7,9 @@ import SwiftUI
 ///   renders the band offline (no device, faster than realtime) and exits. Script items are
 ///   `<seconds>:<command>`: play, pause, stop, tempo=N, mute=<channel>, unmute=<channel>,
 ///   on=<note>@<velocity>, off=<note>, fill=<note>@<velocity>@<tick>@<length>, muffle=0|1,
-///   band=<band>, song=<song>/<part> (the song with your keys on
-///   the part's instrument, as the Stage loads it). Channels: drums, bass, keys, horns.
+///   seek=<tick>, countin=<beats>, band=<band>, song=<song>/<part> (the song with your keys on
+///   the part's instrument, as the Stage loads it; a record song renders its record, which rides
+///   the drums channel, so mute=drums leaves your keys alone). Channels: drums, bass, keys, horns.
 ///
 /// `-RecordTo <wav> [-RecordSeconds 10]` records the live render (use with `-Silent 1`) and exits.
 ///
@@ -81,6 +82,37 @@ enum DebugHooks {
                 guard let png = renderer.uiImage?.pngData() else { fatalError("snapshot \(name) did not render") }
                 try? png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name)-\(theme.rawValue).png"))
             }
+        }
+    }
+
+    /// `-CardShots <dir> [-CardSongs a,b,c] [-DiscRise n]`: those songs' Stage cards stacked as on
+    /// the set list, offscreen, both themes, the Mac's width and the phone's:
+    /// `<dir>/cards-<wide|phone>-<theme>.png`. Then the app quits.
+    @MainActor static func cardShotsIfRequested(_ app: AppModel) {
+        guard let dir = UserDefaults.standard.string(forKey: "CardShots") else { return }
+        let names = (UserDefaults.standard.string(forKey: "CardSongs") ?? "song-friars-point,song-texas-moaner,song-dipper-mouth,song-halsted").split(separator: ",").map(String.init)
+        let songs = names.compactMap { n in app.songs.first { $0.name == n } }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+            for theme in [Theme.dark, .paper] {
+                for compact in [false, true] {
+                    let cards = VStack(alignment: .leading, spacing: 12) {
+                        ForEach(songs, id: \.name) { song in
+                            SongCard(app: app, song: song, compact: compact, onPin: { _ in }) {}
+                        }
+                    }
+                        .padding(compact ? 16 : 40)
+                        .frame(width: compact ? 393 : 1100)
+                        .background(Palette.ground)
+                        .environment(\.horizontalSizeClass, compact ? .compact : .regular)
+                        .environment(\.colorScheme, theme.colorScheme)
+                        .environment(\.offscreen, true)
+                    let renderer = ImageRenderer(content: cards)
+                    renderer.scale = 2
+                    guard let png = renderer.uiImage?.pngData() else { fatalError("card shots did not render") }
+                    try? png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("cards-\(compact ? "phone" : "wide")-\(theme.rawValue).png"))
+                }
+            }
+            exit(0)
         }
     }
 
@@ -304,6 +336,10 @@ enum DebugHooks {
                 let f = v.split(separator: "@").map { Double($0)! }
                 command = .schedule(note: Int(f[0]), velocity: Float(f[1]), tick: f[2], lengthTicks: f[3], fill: true)
             case ("muffle", let v?): command = .muffleFills(v == "1")
+            // `seek=<tick>` holds the transport there (practice's scrub); `countin=<beats>` clicks
+            // in before the next play (a record plays its own lead-in under them).
+            case ("seek", let v?): command = .seek(tick: Double(v)!)
+            case ("countin", let v?): command = .countIn(beats: Int(v)!)
             case ("transpose", let v?): command = .transpose(Int(v)!)
             case ("organ", let v?): command = .monitor(v == "1" ? SampledInstrument.shared("organ") : nil)
             case ("keys", let v?): command = .monitor(v == "0" ? nil : SampledInstrument.shared(v))  // your keys' instrument by name

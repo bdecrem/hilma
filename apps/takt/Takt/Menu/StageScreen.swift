@@ -16,7 +16,9 @@ struct StageScreen: View {
     /// vibe opens on a stage with something on it.
     static let bluesPins = Array(Song.catalog.prefix(6))
     static let electronicPins = ["song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-hypnotist-2", "song-warm-nine", "song-abyss"]
-    static let defaultPins = bluesPins + electronicPins
+    /// The two 1920s records (2026-12-10), pinned on the blues stage after the six.
+    static let recordPins = ["song-texas-moaner", "song-dipper-mouth"]
+    static let defaultPins = bluesPins + recordPins + electronicPins
     /// Tracks that joined the default set after players had sets of their own, and when: a
     /// stored set older than the date gets the track too (it had no say about it), one changed
     /// since is as the player set it. The electronic defaults joined with the vibes; a new
@@ -37,7 +39,9 @@ struct StageScreen: View {
         ($0, $0 == "song-gezeiten" ? gezeitenShipped : $0 == "song-gegenlicht" ? gegenlichtShipped
             : $0 == "song-restlicht" ? restlichtShipped : $0 == "song-streulicht" ? streulichtShipped
             : $0 == "song-irrlicht" ? irrlichtShipped : Vibe.pinsEpoch)
-    }
+    } + recordPins.map { ($0, recordsShipped) }
+    /// The records, 0.1 (148) (a time before its build).
+    static let recordsShipped = ISO8601DateFormatter().date(from: "2026-12-11T01:40:00Z")!
     /// The other vibe's pinned tracks, open under their header. Stored: once opened they stay
     /// open, on either vibe and across launches, until the player closes them (Bart, 2026-11-10).
     @AppStorage("stageOtherOpen") private var otherOpen = false
@@ -275,8 +279,21 @@ struct SongCard: View {
         let best = difficulty == .solo && solo != nil ? app.progress.best(song: solo!.name, part: Song.PartKey.melody.rawValue) : app.progress.best(song: song.name, part: part.rawValue)
         VStack(alignment: .leading, spacing: compact ? 12 : 14) {
             HStack(alignment: .top, spacing: compact ? 14 : 20) {
-                SongArt(kind: song.meta.art)
-                    .frame(width: compact ? 72 : 96, height: compact ? 72 : 96)
+                if let pressing = song.meta.pressing {
+                    // A real record (Bart, 2026-12-10: "mark the two new tracks visually
+                    // differently ... so people can tell these two tracks are special"): the card
+                    // is its sleeve and the disc sits a little out of it. Wider than a cover tile
+                    // (124 against 96, 92 against 72), and `rise` of it above the card's edge:
+                    // inside the 12 pt between two cards, so it never touches the one above.
+                    let d: CGFloat = compact ? 92 : 124, rise: CGFloat = RecordDisc.rise
+                    RecordDisc(pressing: pressing)
+                        .frame(width: d, height: d)
+                        .padding(.top, -((compact ? 16 : 20) + rise))
+                        .accessibilityHidden(true)
+                } else {
+                    SongArt(kind: song.meta.art)
+                        .frame(width: compact ? 72 : 96, height: compact ? 72 : 96)
+                }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(song.meta.title)
                         .font(.display(compact ? 30 : 38))
@@ -287,7 +304,8 @@ struct SongCard: View {
                     HStack(spacing: 8) {
                         // A mod wears its version; the title says what it came from.
                         if let mod = song.mod { VersionBadge(version: mod.version) }
-                        Text("\(song.meta.style) · \(song.meta.key) · \(song.meta.tempo) bpm · \(song.length)")
+                        // A record names its disc where another song names its style.
+                        Text("\(song.meta.pressing.map { "\($0.label) \($0.catalog) · recorded \($0.year)" } ?? song.meta.style) · \(song.meta.key) · \(song.meta.tempo) bpm · \(song.length)")
                             .dataLabel(11)
                             .foregroundStyle(Palette.muted)
                             .lineLimit(1)
@@ -374,27 +392,33 @@ struct SongCard: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Call: \(song.meta.title) one note at a time, each called out, finger then key")
-            // Jam (Bart, 2026-11-13): the song's band, your solo, the teacher after.
-            Button { app.jam(song: song) } label: {
-                Text("Jam")
-                    .dataLabel(11, weight: .semibold)
-                    .foregroundStyle(Palette.muted)
-                    .padding(.horizontal, 12)
-                    .frame(height: 32)
-                    .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Palette.line, lineWidth: 1))
+            // Jam (Bart, 2026-11-13): the song's band, your solo, the teacher after. Not over a
+            // record: a jam loops the band by its form, and a record plays once through.
+            if !song.isRecording {
+                Button { app.jam(song: song) } label: {
+                    Text("Jam")
+                        .dataLabel(11, weight: .semibold)
+                        .foregroundStyle(Palette.muted)
+                        .padding(.horizontal, 12)
+                        .frame(height: 32)
+                        .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Palette.line, lineWidth: 1))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Jam: improvise over \(song.meta.title)'s band; the teacher sends back an idea at your level")
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel("Jam: improvise over \(song.meta.title)'s band; the teacher sends back an idea at your level")
-            Button { app.openAgent(song: song) } label: {
-                Text("Agent")
-                    .dataLabel(11, weight: .semibold)
-                    .foregroundStyle(Palette.signal)
-                    .padding(.horizontal, 12)
-                    .frame(height: 32)
-                    .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Palette.line, lineWidth: 1))
+            // Not on a record either: a version would need the record's beats rewritten.
+            if !song.isRecording {
+                Button { app.openAgent(song: song) } label: {
+                    Text("Agent")
+                        .dataLabel(11, weight: .semibold)
+                        .foregroundStyle(Palette.signal)
+                        .padding(.horizontal, 12)
+                        .frame(height: 32)
+                        .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Palette.line, lineWidth: 1))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(song.mod == nil ? "Agent mode: your own version of \(song.meta.title)" : "Agent mode: continue \(song.meta.title)")
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel(song.mod == nil ? "Agent mode: your own version of \(song.meta.title)" : "Agent mode: continue \(song.meta.title)")
         }
     }
 
@@ -530,13 +554,14 @@ struct Chips: View {
     /// `Palette.mastery` (Bart, 2026-11-09).
     var mastered: Set<String> = []
     let pick: (String) -> Void
+    @Environment(\.offscreen) private var offscreen
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text(title)
                 .dataLabel(9)
                 .foregroundStyle(Palette.muted)
-            if scrolls {
+            if scrolls && !offscreen {
                 // The picked chip in view from the start (Adaptive is the last of six).
                 ScrollViewReader { proxy in
                     ScrollView(.horizontal, showsIndicators: false) { row }
@@ -620,6 +645,45 @@ struct BoardSheet: View {
 }
 
 /// A song's cover: a drawing in the app's own line, one colour on the panel.
+/// A 78 as a record song's cover: the shellac disc, its grooves with the light across them, and
+/// the label in the pressing's own color with its name and year in gold. Flat: no gradient.
+/// By radius (of half the side): the disc 1, grooves 0.94 down to 0.50 every 0.055, the label
+/// 0.40 with a gold rule at 0.36, the spindle hole 0.045; the name sits 0.19 above the centre and
+/// the year 0.19 under it, both inside the label's chord there (0.70 wide).
+struct RecordDisc: View {
+    let pressing: Song.Pressing
+    /// How far the disc stands out of the card's top edge. `-DiscRise 0` keeps it inside.
+    static var rise: CGFloat { UserDefaults.standard.object(forKey: "DiscRise") == nil ? 10 : UserDefaults.standard.double(forKey: "DiscRise") }
+
+    var body: some View {
+        let label = Color(uiColor: UIColor(hex: UInt32(pressing.color, radix: 16) ?? 0x7A2A22))
+        let gold = Color(uiColor: UIColor(hex: 0xE9D8A6))
+        Canvas { ctx, size in
+            let r = min(size.width, size.height) / 2, c = CGPoint(x: size.width / 2, y: size.height / 2)
+            func ring(_ k: CGFloat) -> Path { Path(ellipseIn: CGRect(x: c.x - r * k, y: c.y - r * k, width: 2 * r * k, height: 2 * r * k)) }
+            ctx.fill(ring(1), with: .color(Color(uiColor: UIColor(hex: 0x0A0908))))
+            ctx.stroke(ring(1 - 0.5 / r), with: .color(.white.opacity(0.16)), lineWidth: 1)
+            // Nine grooves; the light lies across them in two opposite wedges of 34 degrees.
+            for i in 0..<9 {
+                let k = 0.94 - 0.055 * CGFloat(i)
+                ctx.stroke(ring(k), with: .color(.white.opacity(0.07)), lineWidth: 0.75)
+                for start in [-62.0, 118.0] {
+                    var arc = Path()
+                    arc.addArc(center: c, radius: r * k, startAngle: .degrees(start), endAngle: .degrees(start + 34), clockwise: false)
+                    ctx.stroke(arc, with: .color(.white.opacity(0.26)), lineWidth: 0.75)
+                }
+            }
+            ctx.fill(ring(0.40), with: .color(label))
+            ctx.stroke(ring(0.36), with: .color(gold.opacity(0.7)), lineWidth: 0.75)
+            ctx.draw(Text(pressing.label).font(.system(size: r * 0.17, weight: .heavy).width(.condensed)).foregroundColor(gold),
+                     at: CGPoint(x: c.x, y: c.y - r * 0.19))
+            ctx.draw(Text(String(pressing.year)).font(.system(size: r * 0.14, weight: .semibold).monospacedDigit()).foregroundColor(gold),
+                     at: CGPoint(x: c.x, y: c.y + r * 0.19))
+            ctx.fill(ring(0.045), with: .color(Palette.panel))
+        }
+    }
+}
+
 struct SongArt: View {
     let kind: String
 
@@ -691,6 +755,35 @@ struct SongArt: View {
                     ctx.fill(Path(ellipseIn: CGRect(x: x - 2, y: y - 2, width: 4, height: 4)), with: .color(dim))
                 }
                 ctx.fill(Path(ellipseIn: CGRect(x: w * 0.5 - 7, y: h * 0.5 - 7, width: 14, height: 14)), with: .color(hot))
+            case "gramophone":
+                // A 78: the disc centred, radius 0.36 of the short side (so 0.14–0.86 of it),
+                // three grooves at 0.29, 0.22 and 0.15, the label (radius 0.09) lit.
+                let m = min(w, h), cx = w * 0.5, cy = h * 0.5
+                func ring(_ r: CGFloat) -> Path { Path(ellipseIn: CGRect(x: cx - r, y: cy - r, width: 2 * r, height: 2 * r)) }
+                ctx.stroke(ring(m * 0.36), with: .color(ink), lineWidth: 2)
+                for r in [0.29, 0.22, 0.15] { ctx.stroke(ring(m * r), with: .color(dim), lineWidth: 1) }
+                ctx.fill(ring(m * 0.09), with: .color(hot))
+            case "cornet":
+                // The horn from the side: the tube along 0.56 h from 0.14 w to 0.62 w, the bell a
+                // flare from there to 0.86 w opening to 0.36–0.76 h, lit; three valves standing on
+                // the tube at 0.28, 0.39 and 0.50 w, 0.34–0.56 h, a cap on each.
+                var tube = Path()
+                tube.move(to: CGPoint(x: w * 0.14, y: h * 0.56))
+                tube.addLine(to: CGPoint(x: w * 0.62, y: h * 0.56))
+                ctx.stroke(tube, with: .color(ink), style: StrokeStyle(lineWidth: 3, lineCap: .round))
+                var bell = Path()
+                bell.move(to: CGPoint(x: w * 0.62, y: h * 0.56))
+                bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.36))
+                bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.76))
+                bell.closeSubpath()
+                ctx.fill(bell, with: .color(hot))
+                for x in [0.28, 0.39, 0.50] {
+                    var v = Path()
+                    v.move(to: CGPoint(x: w * x, y: h * 0.56))
+                    v.addLine(to: CGPoint(x: w * x, y: h * 0.36))
+                    ctx.stroke(v, with: .color(ink), lineWidth: 2)
+                    ctx.fill(Path(ellipseIn: CGRect(x: w * x - 3, y: h * 0.34 - 3, width: 6, height: 6)), with: .color(dim))
+                }
             case "triplets":
                 // The Delta boogie: the slide's triplets, three rows of three dots climbing, the
                 // landing a bar at the right, lit. Dots 0.09 w apart from 0.12 w, the bar at 0.72 w.

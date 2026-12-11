@@ -19,11 +19,13 @@ were measured on the downloaded files; "great" is the record's reputation. Your 
 
 ## Recordings, best for the game first
 
-1. **Texas Moaner Blues** — Clarence Williams' Blue Five with Louis Armstrong and Sidney Bechet,
+1. **Texas Moaner Blues** (in the app since 0.1 (148), `song-texas-moaner`; mapped: E flat,
+   5 cents sharp, five choruses from the first beat and a two-bar ending) — Clarence Williams' Blue Five with Louis Armstrong and Sidney Bechet,
    1924 (OKeh). 78 bpm, steady to about 1%, plain 12-bar choruses every 36.8 s, about B flat,
    3:12. Light piano, banjo, no drums: room for a piano.
    https://archive.org/details/78_texas-moaner-blues-clarence-williams-blue-five-armstrong
-2. **Dipper Mouth Blues** — King Oliver's Jazz Band (Armstrong on second cornet), 1923.
+2. **Dipper Mouth Blues** (in the app since 0.1 (148), `song-dipper-mouth`; mapped: the tune's
+   C sounding 79 cents low, a 4-bar intro, nine choruses, a 2-bar tag) — King Oliver's Jazz Band (Armstrong on second cornet), 1923.
    About 200 bpm, steady to about 1%, 12-bar all the way, a chorus every 14.5 s, 2:24.
    Tagged public domain on Wikimedia Commons. The archive.org copy it came from is gone.
    https://commons.wikimedia.org/wiki/File:Dippermouth_Blues_-_KING_OLIVER%27S_JAZZ_BAND.flac

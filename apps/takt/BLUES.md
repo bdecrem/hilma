@@ -24,7 +24,7 @@ amp on the riff and a rolling piano, seven choruses with a stop-time chorus, 2:1
 2026-11-07) sits under All tracks too, charted to this sheet (its columns below). **McLemore** (Memphis soul blues in F, 96,
 straight eighths, the electric guitar and the piano trading over one riff in unison, five choruses with a
 piano chorus and a guitar chorus that opens on four bars of breaks, 2:30, added 2026-11-09) sits beside it,
-written by the `takt-blues` skill and charted by `takt-chart` (its columns below). **Roosevelt Road** (West Side minor blues in A minor, 90, 2:08, 2026-12-09) and **Lake Street** (Chicago shuffle in E, 96, the guitar through the amp and the piano on one riff with a push, five choruses with four bars of breaks, 2:30, 2026-12-09) are the songs of the Learn modules B2 and B3 and sit under All tracks; their figures are in the notes of §2 and §3. Generators in `scripts/songs/`, charts cut at
+written by the `takt-blues` skill and charted by `takt-chart` (its columns below). **Roosevelt Road** (West Side minor blues in A minor, 90, 2:08, 2026-12-09) and **Lake Street** (Chicago shuffle in E, 96, the guitar through the amp and the piano on one riff with a push, five choruses with four bars of breaks, 2:30, 2026-12-09) are the songs of the Learn modules B2 and B3 and sit under All tracks; their figures are in the notes of §2 and §3. **Two real records** (2026-12-10, public domain, `FREE-BLUES.md`): **Texas Moaner Blues** (Clarence Williams' Blue Five, 1924, E flat, about 78, 3:10) and **Dipper Mouth Blues** (King Oliver's Jazz Band, 1923, C, about 200, 2:17): the record is the band and the clock, the chords part is the only part, their figures are in the notes of §3 and how they are made in §5. Generators in `scripts/songs/`, charts cut at
 load time by `Takt/Content/charting.json`; every blues melody carries the same `songs` patch
 there (Easy = tier 2, a chorus-long phrase, no borrowing on tier 2).
 
@@ -190,6 +190,17 @@ Notes from play:
   stab-and-chank (the 1, the "a" of 2, the 3) does the same at 0.87. If the comping ladders
   want a rhythm step, the sheet's note above applies to these two as well.
 - 2026-12-09, **Roosevelt Road** chords (no column yet): 0.36 · 0.68 · 0.84 · 0.84 · 1.15; Medium is 0.06 under the 0.9 band (Easy+ to Medium is the third note of the chord, the rhythm is the same). The lesson version (`-triads`) is the triad on every beat, 1.48 at Medium on purpose.
+- 2026-12-10, **the two records** (no columns; chords only, from `scripts/songs/records.py`). They break
+  ground rule 1 the other way round: the speed is the record's, so there is no knob and no Flex,
+  and nothing fills what a level leaves out. **Texas Moaner Blues** (78): 0.32 · 0.63 · 0.94 ·
+  1.24 · 1.24 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard: a hit a bar more at every
+  rung (the 1; the 1 and the 3; the 1, 2 and 3; all four as triads; all four in four notes, the
+  way a 1924 pianist comps a slow blues). **Dipper Mouth Blues** (200): 0.40 · 0.80 · 1.11 · 1.72
+  for Beginner, Easy, Medium, Hard: a chord every two bars (the 12-bar's changes fall on exactly
+  those bars; 0.40 is the fast-song exception at the top of the band), a chord a bar, the 3 added
+  in every other bar, the two-beat in four notes; in the two stop-time choruses Hard plays the
+  band's three hits a bar. Where a bar reads differently from chorus to chorus the voicing holds
+  only the notes every reading shares (no root), so no level plays a note the record contradicts.
 - 2026-12-09, **Lake Street** chords (no column yet): 0.39 · 0.57 · 0.93 · 0.93 · 1.09 for Beginner, Easy (tier 2), Easy+ (3), Medium, Hard. Written for a rhythm at every level: Easy is the 1, and the 3 in the answer bars (0.03 under the 0.6 band); Easy+ and Medium the Charleston in the riff bars (the 1 and the push on the late eighth of 2) and the 1, the 3 and the 4 in the answer bars; Hard the pushes into the next chord. The three lesson versions: `-triads` the triad on every beat (0.40 · 0.79 · 1.58, over the band on purpose, as the other two modules); `-boogie` the root with the fifth, sixth, seventh, sixth (0.40 · 0.79 the 1 and the 3 · 1.58 every beat · 3.15 the lump, each beat doubled on its late eighth); `-comp` the third and the seventh alone in the record's rhythm (0.39 · 0.57 · 0.93 · 1.09).
 - 2026-11-09, McLemore's stabs are written for a rhythm step (the open item of §6): the 1
   weight 1, the 3 weight 2, the 4 weight 2 in the answer bars only, the pushes (the "and" of 2
@@ -279,8 +290,26 @@ weights cannot bring into its band is then `takt-chart`'s.
   Emilyguitar through a cleaner amp than Halsted's (drive 16, presence 6), with a fourth under
   the held stings and a slide from the fret below into them. Your keys play the piano on both
   parts.
+- **Texas Moaner Blues** and **Dipper Mouth Blues** (2026-12-10): not ours, and not produced:
+  the records themselves (Clarence Williams' Blue Five with Armstrong and Bechet, OKeh 1924;
+  King Oliver's Jazz Band with Armstrong on second cornet, Gennett 1923), played untouched.
+  What we made is the map (`scripts/records/map.py`: every beat tracked, the bar lines placed
+  where the chords change, the key and the tuning, the chord of each bar with its score) and
+  the pianist's chart on it. The player's keys are tuned to the record (E flat 5 cents sharp;
+  Dipper Mouth's transfer runs slow, so its C chart sounds 79 cents low). Read by measurement
+  only: the doubtful bars are named in the generator's docstring. Texas Moaner is a beat short
+  in chorus 3 (about 1:32; found because choruses 3 to 5 fitted the chart a beat early), so one
+  bar there is three beats long, and its last chord is out of tempo and timed by itself.
+  `scripts/records/fit.py` scores a chart against its record (the chord's notes against the
+  record's chroma, as written, transposed, and chorus by chorus a beat either way): run it
+  before believing a map; it found the short bar. To add another record:
+  `FREE-BLUES.md` for what is free, `map.py` for the map, `records.py` for the chart.
 
 ## 6. Open
+
+- The two records (2026-12-10) were charted without anyone hearing them against the chart: the
+  bar lines, the keys, bar 10 of Texas Moaner and bars 2, 6 and 8 of Dipper Mouth are for Bart's
+  ear. A melody part for either wants someone to take the horn lines down by ear.
 
 - **Boogie Shoes melody Easy** is inside its band since 2026-11-08 (0.52: the anchors, and the riff's landing F in the form's first bar so Beginner has a second key there; §2
   notes), with Easy+ at 0.83 between it and Medium. Open on the other axis: that Easy moves the

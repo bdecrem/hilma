@@ -106,6 +106,40 @@ struct EngineSnapshot {
     /// (or a pause) can be read after the render thread has moved on.
     var anchor = Anchor()
     var previousAnchor = Anchor()
+    /// The anchors before those, newest first, `olderCount` of them valid: a record re-anchors on
+    /// every beat (300 ms at 200 bpm), and a press read late still finds the beat it fell in.
+    var olderAnchors = (Anchor(), Anchor(), Anchor(), Anchor())
+    var olderCount = 0
+
+    /// The band the render thread plays, how many `.band` commands it has applied, and the
+    /// records it may still read (the band's, and one fading out; 0: none). `AudioEngine` frees a
+    /// replaced record only when none of these is it.
+    var bandSerial = 0
+    var bandsApplied = 0
+    var recordSerials = (0, 0)
+
+    func olderAnchor(_ i: Int) -> Anchor {
+        switch i {
+        case 0: olderAnchors.0
+        case 1: olderAnchors.1
+        case 2: olderAnchors.2
+        default: olderAnchors.3
+        }
+    }
+
+    /// The anchor that maps `frame`: the newest that starts at or before it (within half a
+    /// frame: a tick mapped to a host time and back can land a hair early). Back past the
+    /// previous one only through rolling anchors (a record's beats), never past a hold: a frame
+    /// from before a stop or a pause reads as that hold, as it always has.
+    func anchorAt(frame: Double) -> Anchor {
+        if frame >= Double(anchor.frame) - 0.5 { return anchor }
+        var a = previousAnchor
+        for i in 0..<olderCount {
+            if frame >= Double(a.frame) - 0.5 || !a.rolling { return a }
+            a = olderAnchor(i)
+        }
+        return a
+    }
 
     func level(_ c: Channel) -> Float {
         switch c {
@@ -223,8 +257,14 @@ final class BandRenderer {
         fileprivate let rack: (any Console)?
         /// The second duck envelope's shape (`Duck.second`), nil when the band has none.
         fileprivate let duckSecond: BandData.Duck.Shape?
+        /// The band's record (`BandData.Record`): the clock and the sound, nil for a band of events.
+        let record: RecordTrack?
+        /// Tells this band apart from every other one built (the render thread publishes the one it plays).
+        let serial: Int
+        private static var nextSerial = 0
         /// A band with its own chamber or console skips the app's room reverb: its low end stays dry.
-        var hasDub: Bool { dub != nil || rack != nil }
+        /// So does a record: the recording has its own room.
+        var hasDub: Bool { dub != nil || rack != nil || record != nil }
         let loopTicks: Int
         let chorusBars: Int
         let name: String
@@ -233,8 +273,11 @@ final class BandRenderer {
                          duck: [Float], duckRelease: Double, sends: [Float], dub: DubChamber.Settings?, knee: Float,
                          amps: [GuitarAmp.Settings?],
                          duckShape: (attack: Double, hold: Double, length: Double), kinds: [Kind], rack: (any Console)?,
-                         duckSecond: BandData.Duck.Shape?,
+                         duckSecond: BandData.Duck.Shape?, record: RecordTrack?,
                          loopTicks: Int, chorusBars: Int, name: String) {
+            Self.nextSerial += 1
+            serial = Self.nextSerial
+            self.record = record
             self.buffer = buffer
             self.drumSounds = drumSounds
             self.clickSound = clickSound
@@ -378,6 +421,26 @@ final class BandRenderer {
     private var monitorOverride: SampledInstrument?
     private var age = 0
 
+    /// The band's record (nil: a band of events). While it rolls, its file starts at engine frame
+    /// `recordOrigin`, and the transport re-anchors on every beat from there (`beat`).
+    private var record: RecordTrack?
+    private var recordOrigin: Int64 = 0
+    private var recordVoice = RecordVoice()
+    private let recL: UnsafeMutablePointer<Float>
+    private let recR: UnsafeMutablePointer<Float>
+    /// The record's 5 ms fade, per frame.
+    private let recordFade: Float
+    /// The band being played, and how many `.band` commands have been applied: `AudioEngine`
+    /// frees a replaced record only once the render thread is past it.
+    private var bandSerial = 0
+    private var bandsApplied = 0
+    /// The anchors before `previousAnchor`, newest first (a record re-anchors on every beat).
+    private var olderAnchors = (EngineSnapshot.Anchor(), EngineSnapshot.Anchor(), EngineSnapshot.Anchor(), EngineSnapshot.Anchor())
+    private var olderCount = 0
+    /// The band the renderer was built with, kept alive: its buffers are the renderer's until a
+    /// `.band` replaces them, and must not be freed on the render thread.
+    private let firstBand: Events
+
     init(band: BandData, sampleRate: Double, tempo: Double) {
         self.sampleRate = sampleRate
         self.tempo = tempo
@@ -392,6 +455,12 @@ final class BandRenderer {
         hostTicksPerSecond = 1e9 * Double(mach.denom) / Double(mach.numer)
 
         let first = Self.load(band, sampleRate: sampleRate, maxChunk: 4096)
+        firstBand = first
+        record = first.record
+        bandSerial = first.serial
+        recL = .allocate(capacity: 4096)
+        recR = .allocate(capacity: 4096)
+        recordFade = Float(1 / (0.005 * sampleRate))
         events = first.buffer
         drumSounds = first.drumSounds
         clickSound = first.clickSound
@@ -427,7 +496,8 @@ final class BandRenderer {
         stabVoices.initialize(repeating: DubStab.Voice())
         commands.reserveCapacity(256)
         inbox.withLock { $0.reserveCapacity(256) }
-        anchor = .init(frame: 0, tick: 0, samplesPerTick: .infinity, tempo: tempo)
+        holdRecord()
+        anchor = .init(frame: 0, tick: 0, samplesPerTick: .infinity, tempo: self.tempo)
         previousAnchor = anchor
         publish(hostTime: nil, frames: 0)
     }
@@ -462,8 +532,13 @@ final class BandRenderer {
             instrumentNames.append(name)
             return instrumentNames.count - 1
         }
+        let channelNotes = ["bass": band.channels.bass, "keys": band.channels.keys, "horns": band.channels.horns]
         for key in ["bass", "keys", "horns", "monitor"] {
-            guard let name = band.instruments[key] else { fatalError("band \(band.name): no instrument for \(key)") }
+            guard let name = band.instruments[key] else {
+                // A channel with nothing to play needs no instrument (a record's band).
+                if channelNotes[key]?.contains(where: { $0.i == nil }) == false { continue }
+                fatalError("band \(band.name): no instrument for \(key)")
+            }
             _ = instrument(name)
         }
         for n in band.channels.bass + band.channels.keys + band.channels.horns { if let i = n.i { _ = instrument(i) } }
@@ -490,7 +565,7 @@ final class BandRenderer {
                       knee: Float(band.knee ?? 1),
                       amps: ["drums", "bass", "keys", "horns", "monitor"].map { band.amp?[$0] },
                       duckShape: (band.duck?.attack ?? 0, band.duck?.hold ?? 0, band.duck?.length ?? 0), kinds: kinds, rack: rack,
-                      duckSecond: band.duck?.second,
+                      duckSecond: band.duck?.second, record: band.record.map { RecordTrack($0, sampleRate: sampleRate) },
                       loopTicks: band.loopTicks, chorusBars: band.chorusBars, name: band.name)
     }
 
@@ -509,11 +584,12 @@ final class BandRenderer {
         }
         for (channel, key, notes) in [(Channel.bass, "bass", band.channels.bass), (.keys, "keys", band.channels.keys),
                                       (.horns, "horns", band.channels.horns)] {
-            let own = instrument(band.instruments[key]!)
             let gain = Float(pow(10, (band.levels?[key] ?? 0) / 20))
             for n in notes {
+                // The channel's own instrument (`load` has it whenever a note plays it).
+                let i = n.i.map(instrument) ?? instrument(band.instruments[key]!)
                 list.append(Event(tick: n.t, channel: channel, value: n.n, velocity: Float(n.v), lengthTicks: n.len,
-                                  instrument: n.i.map(instrument) ?? own, gain: gain * Float(n.g ?? 1), late: Float(n.late ?? 0),
+                                  instrument: i, gain: gain * Float(n.g ?? 1), late: Float(n.late ?? 0),
                                   hold: n.hold ?? 0))
             }
         }
@@ -618,9 +694,13 @@ final class BandRenderer {
             var what = 0
             if playing {
                 let beatTick = Double(nextBeatTick)
-                let eventTick = Double(loopBase + events[nextEvent].tick)
+                // A record's band may have no events at all.
+                let eventTick = events.count > 0 ? Double(loopBase + events[nextEvent].tick) : .infinity
                 if beatTick <= eventTick {
-                    let f = frameFor(tick: beatTick)
+                    // A record's beat sits where its map puts it, from the one origin (never
+                    // through the last beat's pace, which would round a frame either way).
+                    let f = record.map { max(cursor, recordOrigin + $0.frame(ofBeat: nextBeatTick / ticksPerBeat)) }
+                        ?? frameFor(tick: beatTick)
                     if f < at { at = f; what = 1 }
                 } else {
                     let f = frameFor(tick: eventTick)
@@ -674,8 +754,45 @@ final class BandRenderer {
              live: false, in: monitorVoices, bus: .monitor, gain: monitorGain * (muffle ? Self.muffleGain : 1), tick: s.tick, muffle: muffle)
     }
 
-    /// Publishes the frame → tick mapping after the transport changed it.
+    // MARK: The record's clock
+
+    /// The beat a tick falls in (the count-in's ticks are negative).
+    @inline(__always) private func beatIndex(of tick: Double) -> Int {
+        Int((tick / Double(ticksPerBeat)).rounded(.down))
+    }
+
+    private func setRecordPace(_ spt: Double) {
+        samplesPerTick = spt
+        tempo = sampleRate * 60 / (spt * Double(ticksPerBeat))
+    }
+
+    /// A record rolling from `tick` at this frame: its file starts at the frame that puts `tick`
+    /// where the map has it (a whole frame, so the samples go out as they are), and the
+    /// transport runs at that beat's pace until the next beat re-anchors it (`beat`).
+    private func rollRecord(from tick: Double) {
+        guard let record else { return }
+        let b = beatIndex(of: tick)
+        let spt = record.samplesPerTick(beat: b, ticksPerBeat: ticksPerBeat)
+        let into = Double(record.frame(ofBeat: b)) + (tick - Double(b * ticksPerBeat)) * spt
+        recordOrigin = frame - Int64(into.rounded())
+        anchorFrame = frame
+        anchorTick = tick
+        setRecordPace(spt)
+    }
+
+    /// Held over a record: the pace of the beat it sits in (the tempo it shows, and what a
+    /// note's length is measured in until it rolls).
+    private func holdRecord() {
+        guard let record, !playing else { return }
+        setRecordPace(record.samplesPerTick(beat: beatIndex(of: heldTick), ticksPerBeat: ticksPerBeat))
+    }
+
+    /// Publishes the frame → tick mapping after the transport changed it. The anchors before
+    /// it are kept (four of them): a record re-anchors on every beat, and a press read a little
+    /// late must still map through the anchor of the beat it fell in.
     private func reanchor() {
+        olderAnchors = (previousAnchor, olderAnchors.0, olderAnchors.1, olderAnchors.2)
+        olderCount = min(4, olderCount + 1)
         previousAnchor = anchor
         anchor = playing
             ? .init(frame: anchorFrame, tick: anchorTick, samplesPerTick: samplesPerTick, tempo: tempo)
@@ -693,6 +810,14 @@ final class BandRenderer {
     private func beat(tick: Int, at: Int64, chunkStart: Int64, hostTime: UInt64?) {
         let beatIndex = tick / ticksPerBeat
         let beatInBar = beatIndex % (ticksPerBar / ticksPerBeat)
+        if let record {
+            // The record is the clock: every beat re-anchors where the map puts it, at that
+            // beat's own pace (`at` is the origin plus the beat's frame).
+            anchorFrame = at
+            anchorTick = Double(tick)
+            setRecordPace(record.samplesPerTick(beat: beatIndex, ticksPerBeat: ticksPerBeat))
+            reanchor()
+        }
         if beatInBar == 0 {
             if pendingTempo > 0 {
                 tempo = pendingTempo
@@ -829,9 +954,10 @@ final class BandRenderer {
             pool[i].note = -1
         }
         let p = inst.pick(note: note, velocity: velocity)
-        // Level follows velocity on top of the layer's own loudness.
+        // Level follows velocity on top of the layer's own loudness. Over a record every pitched
+        // note (your keys above all) is tuned to it.
         let k = slot(pool)
-        pool[k].start(p.buffer, ratio: p.ratio, gain: p.gain * gain * (0.35 + 0.65 * p.velocity), heldFrames: held,
+        pool[k].start(p.buffer, ratio: p.ratio * (record?.tune ?? 1), gain: p.gain * gain * (0.35 + 0.65 * p.velocity), heldFrames: held,
                       releaseSeconds: inst.release, note: note, live: live, sustain: true, age: age, sampleRate: sampleRate,
                       delay: delay)
         if muffle { pool[k].muffle(hz: Self.muffleHz, sampleRate: sampleRate) }
@@ -932,6 +1058,18 @@ final class BandRenderer {
                 e *= duckDecay
             }
         }
+        // The record: the file as it is, at its own level at the output. It rides the drums
+        // channel's fader (its mute, the band's trim from Settings, the master's knee) but not
+        // its duck, amp or send, and not the room (`Events.hasDub`).
+        var recordScale: Float = 0
+        if record != nil || recordVoice.track != nil {
+            recL.update(repeating: 0, count: n)
+            recR.update(repeating: 0, count: n)
+            if recordVoice.render(recL, recR, n: n, start: chunkStart, record: record, origin: recordOrigin, running: playing,
+                                  fade: recordFade) {
+                recordScale = 1 / (mix[Channel.drums.rawValue] * master)
+            }
+        }
         let dub = chamber.settings != nil
         for ch in Channel.allCases {
             let k = ch.rawValue
@@ -946,6 +1084,7 @@ final class BandRenderer {
             var level = self.level(ch)
             let depth = duck[k]
             let send = dub ? sends[k] : 0
+            let rec: Float = ch == .drums ? recordScale : 0
             for i in 0..<n {
                 g += (target - g) * glide
                 let d: Float = 1 - depth * kickEnv[i]
@@ -957,6 +1096,13 @@ final class BandRenderer {
                     sendR[i] += sr * send
                 }
                 level = max(abs(sl), level * levelDecay)
+                if rec > 0 {
+                    // The fader's share (mute, trim), undone for the master's gain.
+                    let k = g * rec
+                    outL[i] += recL[i] * k
+                    outR[i] += recR[i] * k
+                    level = max(abs(recL[i] * k * master), level)
+                }
             }
             setGain(ch, g)
             setLevel(ch, level)
@@ -1039,6 +1185,8 @@ final class BandRenderer {
             playing = true
             anchorFrame = frame
             anchorTick = heldTick
+            // A record rolls from the place in its file the map gives the tick.
+            if record != nil { rollRecord(from: heldTick) }
             nextBeatTick = Int((heldTick / Double(ticksPerBeat)).rounded(.up)) * ticksPerBeat
             reanchor()
         case .pause:
@@ -1046,6 +1194,7 @@ final class BandRenderer {
             heldTick = tickAt(frame: frame)
             playing = false
             releaseBand()
+            holdRecord()
             reanchor()
         case .stop:
             playing = false
@@ -1069,6 +1218,7 @@ final class BandRenderer {
             lastKick = .min / 2
             previousKick = .min / 2
             chunkKickCount = 0
+            holdRecord()
             reanchor()
         case .countIn(let beats):
             guard !playing, beats > 0 else { return }
@@ -1079,6 +1229,7 @@ final class BandRenderer {
                 schedule(Scheduled(tick: from - Double((beats - b) * ticksPerBeat), note: 0, velocity: b == 0 ? 1 : 0.7,
                                    lengthTicks: 0, click: true))
             }
+            holdRecord()
             reanchor()
         case .seek(let tick):
             if playing {
@@ -1089,8 +1240,11 @@ final class BandRenderer {
             scheduledCount = 0
             nextBeatTick = Int((heldTick / Double(ticksPerBeat)).rounded(.up)) * ticksPerBeat
             repositionCursor()
+            holdRecord()
             reanchor()
         case .tempo(let bpm):
+            // A record plays at its own speed: its map is the tempo.
+            if record != nil { break }
             if playing {
                 pendingTempo = bpm == tempo ? 0 : bpm
             } else {
@@ -1127,6 +1281,33 @@ final class BandRenderer {
         case .band(let e):
             // The new band from the same tick: the event cursor moves to where the transport is.
             // Its kit and instruments come with it; voices still sounding keep their buffers.
+            let tick = playing ? tickAt(frame: frame) : heldTick
+            let hadRecord = record != nil
+            record = e.record
+            bandSerial = e.serial
+            bandsApplied += 1
+            if record != nil {
+                // The record is the clock from here: nothing waits for a downbeat.
+                pendingTempo = 0
+                if playing {
+                    rollRecord(from: tick)
+                    reanchor()
+                } else {
+                    holdRecord()
+                    anchor.tempo = tempo
+                }
+            } else if hadRecord {
+                // Back to a band with a tempo of its own: a whole number again, from where it is.
+                tempo = tempo.rounded()
+                samplesPerTick = sampleRate * 60 / (tempo * Double(ticksPerBeat))
+                if playing {
+                    anchorFrame = frame
+                    anchorTick = tick
+                    reanchor()
+                } else {
+                    anchor.tempo = tempo
+                }
+            }
             events = e.buffer
             drumSounds = e.drumSounds
             clickSound = e.clickSound
@@ -1214,6 +1395,11 @@ final class BandRenderer {
             }
             s.anchor = anchor
             s.previousAnchor = previousAnchor
+            s.olderAnchors = olderAnchors
+            s.olderCount = olderCount
+            s.bandSerial = bandSerial
+            s.bandsApplied = bandsApplied
+            s.recordSerials = (record?.serial ?? 0, recordVoice.serial)
         }
     }
 }

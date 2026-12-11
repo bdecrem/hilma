@@ -658,8 +658,8 @@ final class Player {
     /// The Flex switch. Turned off while it has the band slowed, the band goes back to full
     /// speed (the step's tempo, the song's), so what comes next counts.
     func toggleFlex() {
-        // The run for the grade has no Flex (its switch is not shown).
-        guard goalRun?.mode != .real else { return }
+        // The run for the grade has no Flex (its switch is not shown), nor has a record.
+        guard goalRun?.mode != .real, game?.song.isRecording != true else { return }
         flex.toggle()
         UserDefaults.standard.set(flex, forKey: goalRun == nil ? "flexTempo" : "flexPractice")
         gameFlex.reset()

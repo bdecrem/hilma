@@ -34,6 +34,11 @@ extension Player {
             gameSpeed = Double(min(100, max(50, UserDefaults.standard.integer(forKey: "Speed")))) / 100
         }
         #endif
+        // A record plays at its own speed: no knob, no Flex, every run at full speed.
+        if song.isRecording {
+            gameSpeed = 1
+            flexMoved = false
+        }
         // A run that starts under full speed is practice to its end, even if it climbs back.
         gameWasSlow = gameSpeed < 0.999
         gameFlexed = gameWasSlow && flex && flexMoved
@@ -212,7 +217,8 @@ extension Player {
     /// downbeat while it plays, at once while it holds. The song's tempo is full speed; under
     /// it the run is practice (`runGame` records nothing).
     func setGameTempo(_ bpm: Int) {
-        guard let game else { return }
+        // A record has no knob: it plays at its own speed.
+        guard let game, !game.song.isRecording else { return }
         let t = min(gameTempoRange.upperBound, max(gameTempoRange.lowerBound, bpm))
         gameSpeed = Double(t) / Double(game.song.meta.tempo)
         if gameSpeed < 0.999, !practice, gameResult == nil { gameWasSlow = true }
@@ -228,7 +234,7 @@ extension Player {
     /// listener.
     func gameFlexNote(ok: Bool, onset: Int) {
         // One step a bar: a turn lands on the next downbeat, and nothing is weighed until then.
-        guard flex, let game, gameResult == nil, call == nil, game.heardBar != gameFlexBar else { return }
+        guard flex, let game, !game.song.isRecording, gameResult == nil, call == nil, game.heardBar != gameFlexBar else { return }
         let top = game.song.meta.tempo
         let now = Int((Double(top) * gameSpeed).rounded())
         if !ok, game.heardTick - gameLastPressTick > Double(2 * game.ticksPerBar) { return }
@@ -245,7 +251,7 @@ extension Player {
 
     /// A step of the knob (± 5 from the lesson's keys and buttons) from where it was turned to.
     func nudgeGameTempo(_ delta: Int) {
-        guard let game else { return }
+        guard let game, !game.song.isRecording else { return }
         // The knob by hand: the band is where you put it.
         flexMoved = false
         setGameTempo(Int((Double(game.song.meta.tempo) * gameSpeed).rounded()) + delta)
@@ -288,8 +294,9 @@ extension Player {
         guard epoch == gameEpoch else { return }
         game.heard(tick: heard.tick, msPerTick: heard.msPerTick)
         // The bar ahead's notes the level leaves out, on the part's instrument (its tier is
-        // decided two bars before it starts).
-        while fillThrough < min(game.heardBar + 1, game.song.bars - 1) {
+        // decided two bars before it starts). Over a record nothing is added: the record and
+        // your own keys.
+        while !game.song.isRecording, fillThrough < min(game.heardBar + 1, game.song.bars - 1) {
             fillThrough += 1
             for n in game.fill(bar: fillThrough) {
                 audio.send(.schedule(note: n.n, velocity: fillVelocity[n.t * 128 + n.n] ?? 0.6, tick: Double(n.t), lengthTicks: Double(n.len),
@@ -345,7 +352,11 @@ extension Player {
         let tick = callTick ?? (s.epoch == gameEpoch ? (heard?.tick ?? 0) : 0)
         // The band's own pace while it rolls (a knob turn lands on a downbeat); the knob's while it holds.
         let rolling = s.epoch == gameEpoch && (heard?.msPerTick.isFinite ?? false)
-        let msPerTick = rolling ? heard!.msPerTick : 60000 / (Double(game.song.meta.tempo) * gameSpeed * Double(game.ticksPerBeat))
+        // Held over a record: the pace of the beat it holds in (its tempo wanders; the file's
+        // `tempo` is only the median).
+        let heldTempo = game.song.isRecording && s.epoch == gameEpoch && (heard?.tempo ?? 0) > 0
+            ? heard!.tempo : Double(game.song.meta.tempo) * gameSpeed
+        let msPerTick = rolling ? heard!.msPerTick : 60000 / (heldTempo * Double(game.ticksPerBeat))
         _ = practiceTick  // a scrub while held redraws the highway
         let lookahead = GameState.lookaheadSeconds * 1000 / msPerTick
         let cue = call.map { callCue($0) } ?? game.cue(at: tick, msPerTick: msPerTick)
@@ -373,7 +384,8 @@ extension Player {
             bar: min(bar, song.bars - 1), bars: song.bars, beat: beat,
             score: game.score, combo: game.combo, maxCombo: game.maxCombo, multiplier: game.multiplier,
             accuracy: game.accuracy, progress: min(1, max(0, tick / Double(song.bars * game.ticksPerBar))),
-            countIn: countIn, playing: playing, pop: game.pop, practice: practice, call: callState(), muffle: muffleFills, speed: gameSpeed,
+            countIn: countIn, playing: playing, pop: game.pop, practice: practice, call: callState(), muffle: muffleFills,
+            recording: song.isRecording, speed: gameSpeed,
             tempo: tempo, pendingTempo: pendingTempo, songTempo: song.meta.tempo, flex: flex, flexed: gameFlexed, wasSlow: gameWasSlow, goal: goalRun, lowTempo: gameLowTempo,
             heardTick: tick, lookaheadTicks: lookahead, ticksPerBeat: game.ticksPerBeat, ticksPerBar: game.ticksPerBar,
             notes: visible, keys: song.keyboard(game.part), nowNotes: reading != nil ? [] : cue.now, nextNotes: reading != nil ? [] : cue.next,

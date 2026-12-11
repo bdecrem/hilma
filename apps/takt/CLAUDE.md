@@ -2696,6 +2696,39 @@ a mode-specific control without putting it in the same place on the other screen
   above C5 (the two-octave runs to A5). One new check replays his loop twice with Flex on.
 
 
+- **0.1 (148), 2026-12-10: two real records on the Stage, Texas Moaner Blues (1924) and Dipper
+  Mouth Blues (1923).** Bart: "add the easiest two, Texas Moaner and Dipper Mouth to the game,
+  like so: the actual recording, do not 'reinterpret it' but DO add it to the Game section of
+  our app, so it must have a chart for me to play. YOUR CALL: whether just chords and/or a
+  melody line, but definitely on various difficulty levels." Both are public domain in the US
+  (`FREE-BLUES.md`, `Takt/Licenses/README.md`).
+  **A record song** is a band whose top-level `record` is `{file, beats, cents, gainDb}`: the
+  audio (`Sounds/rec-*.caf`, mono 24 kHz ALAC, untouched), the second every beat falls on
+  (`beats[0]` = bar 1 beat 1; at least bars-with-tail × 4 + 1 of them, increasing), the tuning
+  your keys take (the record is never re-pitched), and its level. The record is the clock:
+  `Audio/Record.swift` plays it at full speed and `BandRenderer` re-anchors the transport on
+  every beat, so there is no tempo knob, no Flex, no fills, no Jam and no Agent mode on these
+  songs (`Song.isRecording`); pause, seek, count-in and practice work. It rides the drums
+  fader; the room reverb is off, so your keys are dry over it. Measured offline
+  (`scripts/takt/record-synctest.sh`, about 30 s): a scheduled piano note lands within 0.034 ms
+  of the record's beat over 72 beats, through a pause and a seek; other songs render
+  bit-identical.
+  **The charts** (my call: chords only; you are the band's pianist). `scripts/records/map.py`
+  tracks a record's beats and reads its bars; `scripts/songs/records.py` writes both songs from
+  the maps beside it; `scripts/records/fit.py <song.json> <audio> 48 <start>` checks a chart
+  against its record chorus by chorus. Texas Moaner: E♭, 5 cents sharp, 78, five choruses and
+  an ending, 62 bars; **one bar is a beat short** (chorus 3 bar 7, about 1:32: its four beats
+  are spread over the record's three and the chart plays only its 1); ladder 0.32 · 0.63 ·
+  0.94 · 1.24 · 1.24 (`charting.json` names Easy 2, Easy+ 3). Dipper Mouth: charted in C, the
+  transfer sounds 79 cents low so the keys are tuned down; 200, a 4-bar intro, nine choruses
+  (two in stop time, a break), a tag, 114 bars; ladder 0.40 · 0.80 · 1.11 · 1.72. Where a bar
+  reads differently from chorus to chorus the voicing holds only the notes every reading
+  shares. **Nobody has listened: beats, keys and chords are measurements; his ear decides.**
+  Both at −23.1 dBFS mean (peak −8.9 / −7.3). Pinned on the blues stage after the six
+  (`StageScreen.recordPins`, `joinedLater`); glyphs `gramophone` and `cornet`.
+  Not done: a melody part (the horns could not be taken down by measurement); the mod
+  server (`songfile.ts`) does not know `record`; a record as an improv backing would not loop.
+
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

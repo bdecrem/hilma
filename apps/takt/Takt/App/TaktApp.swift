@@ -21,6 +21,7 @@ struct TaktApp: App {
         account.onReady = { [weak mods] in await mods?.refresh() }
         _app = State(initialValue: AppModel(player: Self.makePlayer(progress: progress), progress: progress, account: account, mods: mods, chat: chat))
         #if DEBUG
+        DebugHooks.cardShotsIfRequested(_app.wrappedValue)
         if !UserDefaults.standard.bool(forKey: "Offline") {
             account.start()
         }

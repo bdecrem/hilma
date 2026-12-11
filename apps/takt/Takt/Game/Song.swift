@@ -57,8 +57,18 @@ struct Song {
         /// The cover's glyph (`SongArt`).
         let art: String
         let line: String
+        /// The disc a record song was cut on: the card draws it and names it.
+        var pressing: Pressing? = nil
         let sections: [Section]
         let parts: [String: Part]
+    }
+
+    /// A 78: its label, catalog number and year, and the label's color on the card (hex).
+    struct Pressing: Decodable {
+        let label: String
+        let catalog: String
+        let year: Int
+        let color: String
     }
 
     private struct File: Decodable {
@@ -102,7 +112,7 @@ struct Song {
     var exact = false
 
     /// The set list, in order.
-    static let catalog = ["song-slow-burn", "song-slow-burn-short", "song-boogie-shoes", "song-pearl-street", "song-dockery", "song-friars-point", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-lake-street", "song-blue-lantern-white", "song-maxwell-street-five", "song-maxwell-street", "song-blue-lantern", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-hypnotist", "song-hypnotist-2", "song-warm-nine", "song-abyss", "song-abyss-ref"]
+    static let catalog = ["song-slow-burn", "song-slow-burn-short", "song-boogie-shoes", "song-pearl-street", "song-dockery", "song-friars-point", "song-texas-moaner", "song-dipper-mouth", "song-halsted", "song-mclemore", "song-roosevelt-road", "song-lake-street", "song-blue-lantern-white", "song-maxwell-street-five", "song-maxwell-street", "song-blue-lantern", "song-halbschatten", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht", "song-hypnotist", "song-hypnotist-2", "song-warm-nine", "song-abyss", "song-abyss-ref"]
 
     static func bundled(_ name: String) -> Song {
         guard let url = Bundle.main.url(forResource: name, withExtension: "json") else { fatalError("song \(name).json is not in the bundle") }
@@ -166,7 +176,17 @@ struct Song {
     var bars: Int { band.bars - 1 }
     /// Where the game ends: half a bar into the tail, the last chord still ringing.
     var endTick: Int { bars * ticksPerBar + ticksPerBar / 2 }
-    var seconds: Double { Double(bars * band.beatsPerBar) * 60 / Double(meta.tempo) }
+    /// The band is a real recording (`BandData.Record`): it is the clock, it plays at its own
+    /// speed (no knob, no Flex), and nothing is played for you but the record.
+    var isRecording: Bool { band.record != nil }
+    /// The music's length: the record's own beats when it has them (a real band's tempo wanders),
+    /// else the bars at the song's tempo.
+    var seconds: Double {
+        if let beats = band.record?.beats, beats.count > bars * band.beatsPerBar {
+            return beats[bars * band.beatsPerBar] - beats[0]
+        }
+        return Double(bars * band.beatsPerBar) * 60 / Double(meta.tempo)
+    }
     var length: String {
         let s = Int(seconds.rounded())
         return String(format: "%d:%02d", s / 60, s % 60)

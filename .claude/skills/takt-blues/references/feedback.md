@@ -123,6 +123,17 @@ here.
   keys −28.7, horns −27.1 on the first render, so keys −1.3, horns −1.4, bass −0.4; the mix
   −23.0 mean, peak −1.3. Not heard by him yet, and I cannot hear it either.
 
+- 2026-12-10, real records on the Stage. Bart, after the list of free 1920s blues
+  (`apps/takt/FREE-BLUES.md`): "add the easiest two, Texas Moaner and Dipper Mouth to the game,
+  like so: the actual recording, do not 'reinterpret it' but DO add it to the Game section of
+  our app, so it must have a chart for me to play. YOUR CALL: whether just chords and/or a
+  melody line, but definitely on various difficulty levels." Read as (mine): the record plays
+  untouched and is the clock (the app follows its beats; no tempo knob, no Flex, no fills), and
+  the player is the band's pianist. Chords only, my call: the changes can be read from a 1920s
+  record by measurement, the horn lines cannot. Built in 0.1 (148): `scripts/records/map.py`,
+  `scripts/songs/records.py`, the `record` block in a song file. Not heard by him yet, and I
+  cannot hear it either: the bar lines, keys and doubtful bars wait for his ear.
+
 ## How to add a line
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it

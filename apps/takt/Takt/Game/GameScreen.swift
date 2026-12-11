@@ -54,6 +54,9 @@ struct GameState {
     var call: CallState? = nil
     /// Muffle: the notes the level leaves out play muffled, so yours stand out.
     var muffle = false
+    /// The band is a real recording (`Song.isRecording`): it plays at its own speed (no knob, no
+    /// Flex) and nothing is played for you (no Muffle).
+    var recording = false
     /// The knob: the band at this fraction of the song's tempo (0.5...1), the band's tempo now,
     /// the one waiting for the downbeat, and the song's own (full speed).
     var speed = 1.0
@@ -232,7 +235,7 @@ struct GameScreen: View {
                     if let n = state.countIn {
                         CountInBadge(n: n, compact: compact)
                     } else if !state.playing && state.heardTick > 0 && !state.practice {
-                        PausedBadge(compact: compact)
+                        PausedBadge(compact: compact, recording: state.recording)
                     }
                 }
             }
@@ -268,9 +271,12 @@ struct GameKnob: View {
     @Environment(\.gameControls) private var controls
 
     var body: some View {
-        let top = max(1, state.songTempo)
-        TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: top, compact: compact,
-                  range: max(1, (top + 1) / 2)...top, nudge: controls.tempo, flex: state.goal?.mode == .real ? nil : state.flex, onFlex: controls.flex)
+        // A record plays at its own speed: nothing to turn.
+        if !state.recording {
+            let top = max(1, state.songTempo)
+            TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: top, compact: compact,
+                      range: max(1, (top + 1) / 2)...top, nudge: controls.tempo, flex: state.goal?.mode == .real ? nil : state.flex, onFlex: controls.flex)
+        }
     }
 }
 
@@ -336,7 +342,7 @@ struct GameHUD: View {
                         .textCase(.uppercase)
                         .foregroundStyle(Palette.signal)
                     // The phone has room for the speed only when it says something (under full speed).
-                    Text(compact ? (state.slowed ? "\(state.speedPercent)% · nothing scored" : "Nothing scored") : "\(state.speedPercent)% speed · nothing scored")
+                    Text(compact || state.recording ? (state.slowed ? "\(state.speedPercent)% · nothing scored" : "Nothing scored") : "\(state.speedPercent)% speed · nothing scored")
                         .dataLabel(10)
                         .foregroundStyle(Palette.muted)
                         .lineLimit(1)
@@ -670,6 +676,8 @@ struct CountInBadge: View {
 
 struct PausedBadge: View {
     let compact: Bool
+    /// A real recording: no Agent mode (a version would need the record's beats rewritten).
+    var recording = false
     @Environment(\.gameControls) private var controls
     @Environment(\.ask) private var ask
 
@@ -705,13 +713,15 @@ struct PausedBadge: View {
             }
             .buttonStyle(.plain)
             // Or change the part itself: the agent makes your own version of the track.
-            Button(action: controls.agent) {
-                Text("Agent mode")
-                    .dataLabel(12, weight: .semibold)
-                    .foregroundStyle(Palette.signal)
-                    .padding(.vertical, 2)
+            if !recording {
+                Button(action: controls.agent) {
+                    Text("Agent mode")
+                        .dataLabel(12, weight: .semibold)
+                        .foregroundStyle(Palette.signal)
+                        .padding(.vertical, 2)
+                }
+                .buttonStyle(.plain)
             }
-            .buttonStyle(.plain)
         }
         .padding(28)
         .background(RoundedRectangle(cornerRadius: 8).fill(Palette.panel))
@@ -779,7 +789,10 @@ struct TransportRow: View {
                 // Muffle: the line's notes your level leaves out play muffled, so yours stand out
                 // (Bart, 2026-11-14); lit while on.
                 // On the phone the row has no room for a word: an ear, lit while on.
-                if compact, state.result == nil, state.reading == nil {
+                // Over a record nothing is played for you, so there is nothing to muffle.
+                if state.recording {
+                    EmptyView()
+                } else if compact, state.result == nil, state.reading == nil {
                     SmallButton(symbol: "ear", lit: state.muffle,
                                 label: state.muffle ? "Play the whole line full" : "Muffle the notes played for you, so yours stand out",
                                 action: controls.muffle)

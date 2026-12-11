@@ -117,6 +117,44 @@
    "uses": []
   },
   {
+   "name": "song-texas-moaner",
+   "title": "Texas Moaner Blues",
+   "style": "1920s record",
+   "key": "E♭",
+   "tempo": 78,
+   "bars": 62,
+   "seconds": 191,
+   "line": "Clarence Williams' Blue Five, 1924, with Louis Armstrong and Sidney Bechet. The record itself, slow. You are the piano.",
+   "sections": "Chorus 1 (bar 1), Chorus 2 (bar 13), Chorus 3 (bar 25), Chorus 4 (bar 37), Chorus 5 (bar 49), Ending (bar 61)",
+   "chorus": "1 Eb · 2 Bb7 · 3 Eb · 4 Eb7 · 5 Ab7 · 6 Abm · 7–8 Eb · 9 Bb7 · 10 Ab Bb7 · 11 Eb · 12 Eb7 Bb7",
+   "choruses": 5.2,
+   "parts": {
+    "chords": "The piano's chords",
+    "melody": null
+   },
+   "shelf": "all tracks",
+   "uses": []
+  },
+  {
+   "name": "song-dipper-mouth",
+   "title": "Dipper Mouth Blues",
+   "style": "1920s record",
+   "key": "C",
+   "tempo": 200,
+   "bars": 114,
+   "seconds": 137,
+   "line": "King Oliver's Jazz Band, 1923, young Louis Armstrong on second cornet. The record itself, fast. You are the piano.",
+   "sections": "Intro (bar 1), Ensemble (bar 5), Clarinet (bar 29), Ensemble (bar 53), Cornet (bar 65), Out chorus (bar 101), Tag (bar 113)",
+   "chorus": "1–5 C · 6 F7 · 7 C · 8 C7 · 9 F7 · 10 F#dim · 11 C · 12 A7",
+   "choruses": 9.5,
+   "parts": {
+    "chords": "The piano's chords",
+    "melody": null
+   },
+   "shelf": "all tracks",
+   "uses": []
+  },
+  {
    "name": "song-halsted",
    "title": "Halsted",
    "style": "Chicago boogie",

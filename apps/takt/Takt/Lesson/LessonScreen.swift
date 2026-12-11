@@ -244,6 +244,7 @@ struct CardPanel: View {
     var state: LessonState? = nil
     @Environment(\.lessonControls) private var controls
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.offscreen) private var offscreen
 
     var body: some View {
         if let state, let figure = state.cardFigure {
@@ -259,23 +260,28 @@ struct CardPanel: View {
         let shape = RoundedRectangle(cornerRadius: 8)
         return VStack(alignment: .leading, spacing: compact ? 10 : 16) {
             // The picture and the words scroll where the box is short (the phone); Continue stays.
-            ScrollView {
-                VStack(alignment: .leading, spacing: compact ? 10 : 20) {
-                    Text(title)
-                        .font(.display(compact ? 24 : 36))
-                        .textCase(.uppercase)
-                        .foregroundStyle(Palette.text)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                    CardFigure(kind: figure, state: state, compact: compact)
-                    Text(text)
-                        .bodyText(compact ? 13 : 18, weight: .semibold)
-                        .foregroundStyle(Palette.text)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .frame(maxWidth: .infinity, alignment: .topLeading)
+            let content = VStack(alignment: .leading, spacing: compact ? 10 : 20) {
+                Text(title)
+                    .font(.display(compact ? 24 : 36))
+                    .textCase(.uppercase)
+                    .foregroundStyle(Palette.text)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                CardFigure(kind: figure, state: state, compact: compact)
+                Text(text)
+                    .bodyText(compact ? 13 : 18, weight: .semibold)
+                    .foregroundStyle(Palette.text)
+                    .fixedSize(horizontal: false, vertical: true)
             }
-            .scrollBounceBehavior(.basedOnSize)
+            .frame(maxWidth: .infinity, alignment: .topLeading)
+            // An offscreen picture (`-SnapshotAt`) draws a ScrollView blank: unscrolled there.
+            if offscreen {
+                content
+                Spacer(minLength: 0)
+            } else {
+                ScrollView { content }
+                    .scrollBounceBehavior(.basedOnSize)
+            }
             PrimaryButton(title: "Continue", action: controls.continueCard)
         }
         .padding(compact ? 14 : 24)

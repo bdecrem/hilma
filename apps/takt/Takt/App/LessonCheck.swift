@@ -2193,12 +2193,14 @@ enum LessonCheck {
                 let oldApp = AppModel(player: nil, progress: before, account: AccountStore(progress: ProgressStore(url: nil)))
                 let newApp = AppModel(player: nil, progress: since, account: AccountStore(progress: ProgressStore(url: nil)))
                 check("vibes: a pinned set from before the vibes gets the electronic defaults, one changed since is as set",
-                      oldApp.pinnedSongs == ["song-dockery"] + StageScreen.electronicPins && newApp.pinnedSongs == ["song-dockery"]
-                      && sameDayApp.pinnedSongs == ["song-dockery", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht"],
+                      // The two records (2026-12-10) joined after all three sets were made: each gets them.
+                      oldApp.pinnedSongs == ["song-dockery"] + StageScreen.electronicPins + StageScreen.recordPins
+                      && newApp.pinnedSongs == ["song-dockery"] + StageScreen.recordPins
+                      && sameDayApp.pinnedSongs == ["song-dockery", "song-gezeiten", "song-gegenlicht", "song-restlicht", "song-streulicht", "song-irrlicht"] + StageScreen.recordPins,
                       oldApp.pinnedSongs.joined(separator: " "))
                 oldApp.setPinned(songs.first { $0.name == "song-halbschatten" }!, false)
                 check("vibes: unpinning from that set writes it whole, the rest of the electronic defaults kept",
-                      oldApp.pinnedSongs == ["song-dockery"] + StageScreen.electronicPins.filter { $0 != "song-halbschatten" }
+                      oldApp.pinnedSongs == ["song-dockery"] + StageScreen.electronicPins.filter { $0 != "song-halbschatten" } + StageScreen.recordPins
                       && (before.snapshot.pins?.at ?? .distantPast) > Vibe.pinsEpoch, oldApp.pinnedSongs.joined(separator: " "))
                 // Unpinning Gezeiten from the default set sticks (2026-11-10: its join date sat
                 // hours ahead of the ship, so every unpin came back on the next read).
