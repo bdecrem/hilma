@@ -75,7 +75,7 @@ function handle(L, m) {
         const t = typeof b.content === 'string' ? b.content : (b.content || []).filter(c => c.type === 'text').map(c => c.text).join('\n')
         // a collection started from the conversation: the app shows its progress where the step is
         const job = t.match(/\[collection ([0-9a-f]{10})\]/)?.[1]
-        L.emit('tool_result', { id: b.tool_use_id, ok: !b.is_error, summary: t.split('\n')[0].replace(/\s*\[collection [0-9a-f]+\]/, '').slice(0, 400), ...(job ? { job } : {}) })
+        L.emit('tool_result', { id: b.tool_use_id, ok: !b.is_error, summary: t.split('\n')[0].replace(/\s*\[(collection|chapter) [^\]]+\]/, '').slice(0, 400), ...(job ? { job } : {}) })
       }
       break
     }

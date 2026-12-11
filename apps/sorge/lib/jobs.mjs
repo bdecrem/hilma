@@ -39,7 +39,10 @@ const who = s => s ? s[0].toUpperCase() + s.slice(1) : 'Someone'
 export const cost = n => `$${Math.round(n * RULES.dollarsPerDoc).toLocaleString('en-US')}`
 
 // ---------- what people see ----------
-export function line(j) {
+// a title read inside a sentence: "Two of Bush's papers" → "two of Bush's papers"; names keep their capital
+const COMMON = /^(A|An|The|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|One|All|Every|Some|Each|About)\b/
+export function line(job) {
+  const j = { ...job, title: String(job.title || '').replace(COMMON, w => w.toLowerCase()) }
   switch (j.state) {
     case 'waiting': return `Waiting for Bart's OK: ${j.title}, about ${plural(j.estimate, 'document')}`
     case 'queued': return `Collecting ${j.title}: about to start`

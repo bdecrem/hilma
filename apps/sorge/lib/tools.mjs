@@ -62,7 +62,7 @@ export function sorgeServer(ctx = {}) {
       safe(async ({ title, description }) => {
         const c = chapters.create({ title, description, by })
         refreshStats()
-        return text(`Chapter "${c.title}" started (id ${c.id}). It holds nothing yet.`)
+        return text(`Chapter "${c.title}" started. It holds nothing yet. [chapter ${c.id}]`)
       })),
 
     tool('save_leads', 'Save sources worth collecting for a chapter as its leads (they show on the Leads page). Use it when you propose sources for a chapter: save what you proposed.',
